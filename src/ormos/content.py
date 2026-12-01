@@ -42,6 +42,7 @@ _FLASH_MARKER = re.compile(
 )
 _FLASH_LINK = re.compile(r'<a\b[^>]*\bhref="([^"<>]*\.swf[^"<>]*)"', re.IGNORECASE)
 ASSOCIATED_PAGES_SCRIPT = "associated-pages.js"
+SAMPLE_HAND_SCRIPT = "sample-hand.js"
 _BODY_CLEANER = nh3.Cleaner(
     tags={
         "a",
@@ -74,6 +75,7 @@ _BODY_CLEANER = nh3.Cleaner(
         "p",
         "pre",
         "s",
+        "section",
         "small",
         "span",
         "strong",
@@ -95,14 +97,31 @@ _BODY_CLEANER = nh3.Cleaner(
         "*": {"id", "lang"},
         "a": {"data-random-branch", "href", "name", "title"},
         "abbr": {"title"},
+        "div": {"data-deck-main"},
         "img": {"src", "alt", "title", "width", "height"},
+        "li": {"data-quantity"},
         "ol": {"start"},
+        "section": {"data-deck"},
         "td": {"align", "colspan", "rowspan"},
         "th": {"align", "colspan", "rowspan", "scope"},
     },
     tag_attribute_values={
-        "div": {"class": {"image-reveals"}},
+        "a": {"class": {"archive-deck-card-name"}},
+        "div": {
+            "class": {
+                "archive-deck-group",
+                "archive-deck-groups",
+                "archive-deck-extra",
+                "archive-deck-lists",
+                "archive-deck-main",
+                "archive-deck-section",
+                "image-reveals",
+            }
+        },
         "figure": {"class": {"card-frame"}},
+        "p": {"class": {"archive-deck-subtitle"}},
+        "section": {"class": {"archive-deck"}},
+        "span": {"class": {"archive-deck-quantity"}},
         "td": {"align": {"left", "center", "right"}},
         "th": {"align": {"left", "center", "right"}},
     },
@@ -437,6 +456,9 @@ class ArticleSource:
             article_parts=article_parts,
             card_script=f"/assets/{CARD_PREVIEW_SCRIPT}"
             if 'data-card-image="' in body
+            else "",
+            sample_hand_script=f"/assets/{SAMPLE_HAND_SCRIPT}"
+            if 'data-deck="' in body
             else "",
             script=f"/assets/{ASSOCIATED_PAGES_SCRIPT}" if random_branches else "",
         )
