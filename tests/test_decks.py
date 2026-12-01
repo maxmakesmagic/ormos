@@ -52,6 +52,13 @@ title: Test Deck
     assert 'class="archive-deck-section"' in page
     assert 'data-quantity="7"' in page
     assert 'class="archive-deck-card-name"' in page
-    assert '<script defer src="/assets/sample-hand.js"></script>' in page
+    assert (
+        '<script defer src="/assets/sample-hand.js"></script>\n<meta property="og:title"'
+        in page
+    )
     assert "sample-hand.js" not in article
+    assert (
+        '<link rel="canonical" href="/en/articles/story">\n\n<meta property="og:title"'
+        in article
+    )
     assert (output / "assets/sample-hand.js").is_file()
