@@ -132,7 +132,7 @@ Several cards in the ***Magic: The Gathering**—Conspiracy* set have abilities 
 ![](https://i.ormos.uk/c3/28/c328dbbd302102b1b879562d801c586f6d67fcb457aac181f080624162a36cb3.jpg)
 
 Cogwork Librarian  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif)  
+![4 generic mana](/assets/mana/colorless4.svg)  
  Artifact Creature — Construct  
  3/3  
  Draft Cogwork Librarian face up.  
@@ -154,7 +154,7 @@ Conspiracies are a new card type found in this set. They start the game in the c
 Worldknit  
  Conspiracy  
 *(Start the game with this conspiracy face up in the command zone.)*  
- As long as every card in your card pool started the game in your library or in the command zone, lands you control have " ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/tap.gif): Add one mana of any color to your mana pool."
+ As long as every card in your card pool started the game in your library or in the command zone, lands you control have " ![Tap](/assets/mana/tap.svg): Add one mana of any color to your mana pool."
 
 *   Conspiracies are never put into your deck. Instead, you put any number of conspiracies from your card pool into the command zone as the game begins. These conspiracies are face up unless they have hidden agenda (see "New Keyword: Hidden Agenda," below), in which case they begin the game face down.
 *   A Conspiracy doesn't count as a card in your deck for purposes of meeting minimum deck size requirements. (In most drafts, the minimum deck size is 40 cards.)
@@ -189,7 +189,7 @@ Dethrone is a new keyword that gives creatures a bonus for attacking the player 
 ![](https://i.ormos.uk/e2/a3/e2a3531f0f2b1be885aa2f5811c69cb1b0be10d3c23e282cdbc2ddb5b2152328.jpg)
 
 Marchesa's Infiltrator  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)![Blue mana](/assets/mana/blue.svg)  
  Creature — Human Rogue  
  1/1  
  Dethrone *(Whenever this creature attacks the player with the most life or tied for most life, put a +1/+1 counter on it.)*  
@@ -215,7 +215,7 @@ Nothing happens on Fiora without the consent of the enigmatic ruling council. Wi
 ![](https://i.ormos.uk/7e/bf/7ebfe347035bea39f40abb842399329e559181b9e0f81bedd27aa066669bea4e.jpg)
 
 Plea for Power  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)![Blue mana](/assets/mana/blue.svg)  
  Sorcery  
 *Will of the council* — Starting with you, each player votes for time or knowledge. If time gets more votes, take an extra turn after this one. If knowledge gets more votes or the vote is tied, draw three cards.
 
@@ -242,7 +242,7 @@ Even while at war, it often pays to stop and talk to your enemies. Parley is an 
 ![](https://i.ormos.uk/e0/4d/e04d59f82820afd3138c2f2f6b9e08f92aacbe711a1c0cc836fead9d428e610a.jpg)
 
 Rousing of Souls  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)![White mana](/assets/mana/white.svg)  
  Sorcery  
 *Parley* — Each player reveals the top card of his or her library. For each nonland card revealed this way, you put a 1/1 white Spirit creature token with flying onto the battlefield. Then each player draws a card.
 
@@ -263,7 +263,7 @@ Advantageous Proclamation
 ![](https://i.ormos.uk/06/98/0698c67b7ec264f31245bdf641f6f11bffaf164eee4d3fd3526701f20dbd293a.jpg)
 
 Æther Searcher  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless7.gif)  
+![7 generic mana](/assets/mana/colorless7.svg)  
  Artifact Creature — Construct  
  6/4  
  Reveal Æther Searcher as you draft it. Reveal the next card you draft and note its name.  
@@ -271,18 +271,18 @@ Advantageous Proclamation
 
 *   When casting a card this way, ignore timing restrictions based on the card's type. Other timing restrictions, such as "Cast \[this spell\] only during combat," must be followed.
 *   If you cast a card "without paying its mana cost," you can't pay alternative costs such as overload costs. You can pay additional costs such as kicker costs. If the card has mandatory additional costs, you must pay those.
-*   If the card has ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/x.gif) in its mana cost, you must choose 0 as its value.
+*   If the card has ![X generic mana](/assets/mana/x.svg) in its mana cost, you must choose 0 as its value.
 *   If Æther Searcher leaves the battlefield before its ability resolves, you'll still be able to search for the named card and cast it.
 *   If the card you draft after Æther Searcher is a land card, you won't be able to play that land using Æther Searcher's ability.
 *   If Æther Searcher is the last card you draft in any draft round other than the last one, you'll reveal the first card you draft in the following draft round and note its name.
 *   If Æther Searcher is the last card you draft, there won't be a noted name. You can still search your hand and/or library when it enters the battlefield, but you won't cast any card this way unless you also drafted an Æther Searcher and noted a card then.
 *   If an Æther Searcher owned by another player enters the battlefield under your control, you can search for a card you've named while drafting a card named Æther Searcher, not a card named by its owner. Unless you also drafted a card named Æther Searcher, you won't cast a card.
-*   You cast the card before shuffling your library (if it was searched). In some very rare cases, you may need to take actions involving your library while casting the card. For example, if it has an additional cost and you activate [Deranged Assistant](https://web.archive.org/web/20140604000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deranged+Assistant)'s ability ("![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/tap.gif), Put the top card of your library into your graveyard: Add ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif) to your mana pool.") to pay for it, you must maintain the order of your library while you search it.
+*   You cast the card before shuffling your library (if it was searched). In some very rare cases, you may need to take actions involving your library while casting the card. For example, if it has an additional cost and you activate [Deranged Assistant](https://web.archive.org/web/20140604000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deranged+Assistant)'s ability ("![Tap](/assets/mana/tap.svg), Put the top card of your library into your graveyard: Add ![1 generic mana](/assets/mana/colorless1.svg) to your mana pool.") to pay for it, you must maintain the order of your library while you search it.
 
 ![](https://i.ormos.uk/83/63/8363b61f8ad2191bb74610ea97414719622ebe0e3369884f3ed0c6bcad8b1272.jpg)
 
 Agent of Acquisitions  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)  
  Artifact Creature — Construct  
  2/1  
  Draft Agent of Acquisitions face up.  
@@ -304,7 +304,7 @@ Backup Plan
 ![](https://i.ormos.uk/16/e1/16e10cd52e471fec2fbffd8b5c0a29e82ba28a8766b695724f8b9ee4e41f85fa.jpg)
 
 Bite of the Black Rose  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)![Black mana](/assets/mana/black.svg)  
  Sorcery  
 *Will of the council* — Starting with you, each player votes for sickness or psychosis. If sickness gets more votes, creatures your opponents control get -2/-2 until end of turn. If psychosis gets more votes or the vote is tied, each opponent discards two cards.
 
@@ -313,7 +313,7 @@ Bite of the Black Rose
 ![](https://i.ormos.uk/56/34/5634c2db8770bcca55577d98a9645859a737416acf8785f6bcd6e71325ed644b.jpg)
 
 Brago, King Eternal  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)![White mana](/assets/mana/white.svg)![Blue mana](/assets/mana/blue.svg)  
  Legendary Creature — Spirit  
  2/4  
  Flying  
@@ -328,7 +328,7 @@ Brago, King Eternal
 Brago's Favor  
  Conspiracy  
  Hidden agenda *(Start the game with this conspiracy face down in the command zone and secretly name a card. You may turn this conspiracy face up any time and reveal the chosen name.)*  
- Spells with the chosen name you cast cost ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif) less to cast.
+ Spells with the chosen name you cast cost ![1 generic mana](/assets/mana/colorless1.svg) less to cast.
 
 *   The second ability can't reduce the colored mana requirement of a spell.
 *   The second ability can reduce alternative costs such as overload costs.
@@ -337,7 +337,7 @@ Brago's Favor
 ![](https://i.ormos.uk/a4/83/a483f2769ef94c3458b37dbd1fdabbceedbc9282abaa81302970dd6f6b62b491.jpg)
 
 Brago's Representative  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)![White mana](/assets/mana/white.svg)  
  Creature — Human Advisor  
  1/4  
  While voting, you get an additional vote. *(The votes can be for different choices or for the same choice.)*
@@ -349,12 +349,12 @@ Brago's Representative
 ![](https://i.ormos.uk/bb/1b/bb1bd966059e993297a5a9b95d7edb396bca4922d4572d0fbaf27166e7a0f439.jpg)
 
 Canal Dredger  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif)  
+![4 generic mana](/assets/mana/colorless4.svg)  
  Artifact Creature — Construct  
  1/5  
  Draft Canal Dredger face up.  
  Each player passes the last card from each booster pack to a player who drafted a card named Canal Dredger.  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/tap.gif): Put target card from your graveyard on the bottom of your library.
+![Tap](/assets/mana/tap.svg): Put target card from your graveyard on the bottom of your library.
 
 *   If you draft a card named Canal Dredger, you pass the last card from each booster pack to yourself. In other words, when you are passed two cards, you draft both of them.
 *   If multiple players have drafted a card named Canal Dredger, each player chooses which of those players to pass the last card to.
@@ -363,7 +363,7 @@ Canal Dredger
 ![](https://i.ormos.uk/2f/35/2f35920e059f916cb3d9689f8fa1e8af45d49172528fd3a94f07d7ff0f625191.jpg)
 
 Cogwork Grinder  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless6.gif)  
+![6 generic mana](/assets/mana/colorless6.svg)  
  Artifact Creature — Construct  
  0/0  
  Draft Cogwork Grinder face up.  
@@ -380,7 +380,7 @@ Cogwork Grinder
 ![](https://i.ormos.uk/c3/28/c328dbbd302102b1b879562d801c586f6d67fcb457aac181f080624162a36cb3.jpg)
 
 Cogwork Librarian  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif)  
+![4 generic mana](/assets/mana/colorless4.svg)  
  Artifact Creature — Construct  
  3/3  
  Draft Cogwork Librarian face up.  
@@ -393,7 +393,7 @@ Cogwork Librarian
 ![](https://i.ormos.uk/44/d2/44d28cd4babe70f4ce3476c432840f3cced41871bc37437aac1a9b27b5502d1f.jpg)
 
 Cogwork Spy  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)  
  Artifact Creature — Bird Construct  
  2/1  
  Reveal Cogwork Spy as you draft it. You may look at the next card drafted from this booster pack.  
@@ -405,7 +405,7 @@ Cogwork Spy
 ![](https://i.ormos.uk/7b/41/7b41b281561b9412d1b53bf6e22431ccd00f20095fe1d7d297a00f52acf0287d.jpg)
 
 Cogwork Tracker  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif)  
+![4 generic mana](/assets/mana/colorless4.svg)  
  Artifact Creature — Hound Construct  
  4/4  
  Reveal Cogwork Tracker as you draft it and note the player who passed it to you.  
@@ -421,7 +421,7 @@ Cogwork Tracker
 ![](https://i.ormos.uk/e5/7c/e57cf3cb2f749f85fd29ee4a091c5a7b014ba6f72a7fa85c762188a8899803fa.jpg)
 
 Council Guardian  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless5.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+![5 generic mana](/assets/mana/colorless5.svg)![White mana](/assets/mana/white.svg)  
  Creature — Giant Soldier  
  5/5  
 *Will of the council* — When Council Guardian enters the battlefield, starting with you, each player votes for blue, black, red, or green. Council Guardian gains protection from each color with the most votes or tied for most votes.
@@ -432,7 +432,7 @@ Council Guardian
 ![](https://i.ormos.uk/b0/a5/b0a5454248dfbb02490215842b9c898f964e3156bd519e16bb0b766d5532189f.jpg)
 
 Council's Judgment  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)![White mana](/assets/mana/white.svg)![White mana](/assets/mana/white.svg)  
  Sorcery  
 *Will of the council* — Starting with you, each player votes for a nonland permanent you don't control. Exile each permanent with the most votes or tied for most votes.
 
@@ -441,7 +441,7 @@ Council's Judgment
 ![](https://i.ormos.uk/f4/19/f4195e25c02e6cb6c0d2819df17179f50e942e597982f10c79eb458431c4b876.jpg)
 
 Custodi Squire  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+![4 generic mana](/assets/mana/colorless4.svg)![White mana](/assets/mana/white.svg)  
  Creature — Spirit Cleric  
  3/3  
  Flying  
@@ -453,7 +453,7 @@ Custodi Squire
 
 Dack Fayden  
  Planeswalker — Dack  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)![Blue mana](/assets/mana/blue.svg)![Red mana](/assets/mana/red.svg)  
  3  
  +1: Target player draws two cards, then discards two cards.  
  -2: Gain control of target artifact.  
@@ -467,7 +467,7 @@ Dack Fayden
 ![](https://i.ormos.uk/37/05/3705bfedf946c951bb10e583c78fb3f74180e10a2e58d837097f7c14d12df276.jpg)
 
 Dack's Duplicate  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)![Blue mana](/assets/mana/blue.svg)![Red mana](/assets/mana/red.svg)  
  Creature — Shapeshifter  
  0/0  
  You may have Dack's Duplicate enter the battlefield as a copy of any creature on the battlefield except it gains haste and dethrone. *(Whenever it attacks the player with the most life or tied for most life, put a +1/+1 counter on it.)*
@@ -475,7 +475,7 @@ Dack's Duplicate
 *   Haste and dethrone are part of the copiable values of Dack's Duplicate. If another creature enters the battlefield as or becomes a copy of Dack's Duplicate, it will copy whatever Dack's Duplicate is copying and have haste and dethrone.
 *   The ability of Dack's Duplicate doesn't target the creature.
 *   Dack's Duplicate copies exactly what was printed on the original creature and nothing more (unless that creature is copying something else or is a token; see below), except it will have haste and dethrone. It doesn't copy whether that creature is tapped or untapped, whether it has any counters on it or Auras attached to it, or any non-copy effects that have changed its power, toughness, types, color, and so on.
-*   If the copied creature has ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/x.gif) in its mana cost (such as Grenzo, Dungeon Warden), X is considered to be 0.
+*   If the copied creature has ![X generic mana](/assets/mana/x.svg) in its mana cost (such as Grenzo, Dungeon Warden), X is considered to be 0.
 *   If the chosen creature is copying something else (for example, if the chosen creature is another Dack's Duplicate), then Dack's Duplicate enters the battlefield as whatever the chosen creature is copying. It will have haste and dethrone.
 *   If the chosen creature is a token, Dack's Duplicate copies the original characteristics of that token as stated by the effect that put the token onto the battlefield. Dack's Duplicate is not a token, even when copying one.
 *   Any enters-the-battlefield abilities of the copied creature will trigger when Dack's Duplicate enters the battlefield. Any "as \[this creature\] enters the battlefield" or "\[this creature\] enters the battlefield with" abilities of the chosen creature will also work.
@@ -485,12 +485,12 @@ Dack's Duplicate
 ![](https://i.ormos.uk/f0/39/f03902deb99c460c69239c3d8c90ff118d4a3973441ab0330637cdcf471e221d.jpg)
 
 Deal Broker  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)  
  Artifact Creature — Construct  
  2/3  
  Draft Deal Broker face up.  
  Immediately after the draft, you may reveal a card in your card pool. Each other player may offer you one card in his or her card pool in exchange. You may accept any one offer.  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/tap.gif): Draw a card, then discard a card.
+![Tap](/assets/mana/tap.svg): Draw a card, then discard a card.
 
 *   You may reveal Deal Broker itself for its second ability. If you do, and you accept another player's offer, that player won't be able to use the second ability to offer another exchange.
 *   When you use Deal Broker's second ability, after you reveal your card, each other player chooses up to one card from his or her card pool, then all those chosen cards are revealed simultaneously.
@@ -504,7 +504,7 @@ Deal Broker
 ![](https://i.ormos.uk/d1/ac/d1ac758d7dc337c2fc4c58f8c840fc638fa3362e87fbb56b2534c54905e9423e.jpg)
 
 Deathreap Ritual  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)![Black mana](/assets/mana/black.svg)![Green mana](/assets/mana/green.svg)  
  Enchantment  
 *Morbid* — At the beginning of each end step, if a creature died this turn, you may draw a card.
 
@@ -528,18 +528,18 @@ Double Stroke
 ![](https://i.ormos.uk/20/aa/20aa8ae95fc9529605fc330e369c4b697959ab70ec38fe2177885513c51d512a.jpg)
 
 Drakestown Forgotten  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+![4 generic mana](/assets/mana/colorless4.svg)![Black mana](/assets/mana/black.svg)  
  Creature — Zombie  
  0/0  
  Drakestown Forgotten enters the battlefield with X +1/+1 counters on it, where X is the number of creature cards in all graveyards.  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif), Remove a +1/+1 counter from Drakestown Forgotten: Target creature gets -1/-1 until end of turn.
+![2 generic mana](/assets/mana/colorless2.svg)![Black mana](/assets/mana/black.svg), Remove a +1/+1 counter from Drakestown Forgotten: Target creature gets -1/-1 until end of turn.
 
 *   If Drakestown Forgotten enters the battlefield from a graveyard, it counts itself when determining the value of X.
 
 ![](https://i.ormos.uk/b1/5d/b15d16b181b0fe861cb1f493ec82724106cdb0ce291dcbddf36cbe5668ee0831.jpg)
 
 Extract from Darkness  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)![Blue mana](/assets/mana/blue.svg)![Black mana](/assets/mana/black.svg)  
  Sorcery  
  Each player puts the top two cards of his or her library into his or her graveyard. Then put a creature card from a graveyard onto the battlefield under your control.
 
@@ -548,11 +548,11 @@ Extract from Darkness
 ![](https://i.ormos.uk/1d/84/1d84c10072a22cbd545e6bce197847bd84a1e387efc60a7122aa2677c6f7ef1e.jpg)
 
 Grenzo, Dungeon Warden  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/x.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+![X generic mana](/assets/mana/x.svg)![Black mana](/assets/mana/black.svg)![Red mana](/assets/mana/red.svg)  
  Legendary Creature — Goblin Rogue  
  2/2  
  Grenzo, Dungeon Warden enters the battlefield with X +1/+1 counters on it.  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif): Put the bottom card of your library into your graveyard. If it's a creature card with power less than or equal to Grenzo's power, put it onto the battlefield.
+![2 generic mana](/assets/mana/colorless2.svg): Put the bottom card of your library into your graveyard. If it's a creature card with power less than or equal to Grenzo's power, put it onto the battlefield.
 
 *   Compare Grenzo's power when the ability resolves with the power of the creature card in your graveyard to determine if you put it onto the battlefield. If Grenzo isn't on the battlefield at this time, use its power from when it was last on the battlefield.
 *   If the card you put into your graveyard isn't a creature card or it's a creature card with power greater than Grenzo's power, it stays in your graveyard.
@@ -560,7 +560,7 @@ Grenzo, Dungeon Warden
 ![](https://i.ormos.uk/dd/81/dd81b8cfa4ecf9bd45c0d9d31d5b1d2ce34bf4e088a686f6e7578bb79abe2e8c.jpg)
 
 Grenzo's Rebuttal  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+![4 generic mana](/assets/mana/colorless4.svg)![Red mana](/assets/mana/red.svg)![Red mana](/assets/mana/red.svg)  
  Sorcery  
  Put a 4/4 red Ogre creature token onto the battlefield. Starting with you, each player chooses an artifact, a creature, and a land from among the permanents controlled by the player to his or her left. Destroy each permanent chosen this way.
 
@@ -572,7 +572,7 @@ Grenzo's Rebuttal
 ![](https://i.ormos.uk/fd/f5/fdf5d67b961ab09c26262a896f0a9dfb941551977e4dfadc0d18aa30d5463363.jpg)
 
 Grudge Keeper  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)![Black mana](/assets/mana/black.svg)  
  Creature — Zombie Wizard  
  2/1  
  Whenever players finish voting, each opponent who voted for a choice you didn't vote for loses 2 life.
@@ -585,13 +585,13 @@ Grudge Keeper
 ![](https://i.ormos.uk/0e/9c/0e9cc07edc9dbb4a21e476bb86159a3eac8e6713fe27cb89a6692fbcf0c42aff.jpg)
 
 Ignition Team  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless5.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+![5 generic mana](/assets/mana/colorless5.svg)![Red mana](/assets/mana/red.svg)![Red mana](/assets/mana/red.svg)  
  Creature — Goblin Warrior  
  0/0  
  Ignition Team enters the battlefield with X +1/+1 counters on it, where X is the number of tapped lands on the battlefield  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif), Remove a +1/+1 counter from Ignition Team: Target land becomes a 4/4 red Elemental creature until end of turn. It's still a land.
+![2 generic mana](/assets/mana/colorless2.svg)![Red mana](/assets/mana/red.svg), Remove a +1/+1 counter from Ignition Team: Target land becomes a 4/4 red Elemental creature until end of turn. It's still a land.
 
-*   If the target land hasn't been under its controller's control continuously since the beginning of his or her most recent turn, that land won't be able to attack and its ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/tap.gif) abilities can't be activated. In most cases, that means it will no longer be able to be tapped for mana that turn.
+*   If the target land hasn't been under its controller's control continuously since the beginning of his or her most recent turn, that land won't be able to attack and its ![Tap](/assets/mana/tap.svg) abilities can't be activated. In most cases, that means it will no longer be able to be tapped for mana that turn.
 *   This doesn't count as a creature entering the battlefield. The land was already on the battlefield; it only changed types.
 *   Ignition Team's ability doesn't affect the land's name or any other types, subtypes, or supertypes (such as basic or legendary) the land may have. The land will also keep any abilities it had.
 *   Effects that modify power and/or toughness without setting them to a specific value (like the one created by [Giant Growth](https://web.archive.org/web/20140604000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Giant+Growth)), power and toughness changes from counters, and effects that switch a creature's power and toughness will continue to apply. This may happen if the land was already a creature when the ability resolved.
@@ -600,7 +600,7 @@ Ignition Team
 ![](https://i.ormos.uk/f9/03/f9032c36eb13f396efdcf41996ceb9e6f567d4ce9d16e8a2d8941a54be483e7f.jpg)
 
 Lore Seeker  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)  
  Artifact Creature — Construct  
  2/2  
  Reveal Lore Seeker as you draft it. After you draft Lore Seeker, you may add a booster pack to the draft. *(Your next pick is from that booster pack. Pass it to the next player and it's drafted this draft round.)*
@@ -613,7 +613,7 @@ Lore Seeker
 ![](https://i.ormos.uk/ae/0b/ae0bde767035a4cd77ec919d3414e17408ef39c07ec5c4cd0751eaaf6f86335f.jpg)
 
 Lurking Automaton  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless5.gif)  
+![5 generic mana](/assets/mana/colorless5.svg)  
  Artifact Creature — Construct  
  0/0  
  Reveal Lurking Automaton as you draft it and note how many cards you've drafted this draft round, including Lurking Automaton.  
@@ -625,7 +625,7 @@ Lurking Automaton
 ![](https://i.ormos.uk/5b/ee/5bee046116f5c46a49766efde4266f6f50a466df7bad69b676d0f529dd19b9f9.jpg)
 
 Marchesa, the Black Rose  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)![Blue mana](/assets/mana/blue.svg)![Black mana](/assets/mana/black.svg)![Red mana](/assets/mana/red.svg)  
  Legendary Creature — Human Wizard  
  3/3  
  Dethrone *(Whenever this creature attacks the player with the most life or tied for most life, put a +1/+1 counter on it.)*  
@@ -639,10 +639,10 @@ Marchesa, the Black Rose
 ![](https://i.ormos.uk/85/6e/856eb1cb01970ab6aae99b0f2cec3138531697b3788dc04bf725a061aa0a89ea.jpg)
 
 Muzzio, Visionary Architect  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg)  
  Legendary Creature — Human Artificer  
  1/3  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif), ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/tap.gif): Look at the top X cards of your library, where X is the highest converted mana cost among artifacts you control. You may reveal an artifact card from among them and put it onto the battlefield. Put the rest on the bottom of your library in any order.
+![3 generic mana](/assets/mana/colorless3.svg)![Blue mana](/assets/mana/blue.svg), ![Tap](/assets/mana/tap.svg): Look at the top X cards of your library, where X is the highest converted mana cost among artifacts you control. You may reveal an artifact card from among them and put it onto the battlefield. Put the rest on the bottom of your library in any order.
 
 *   The value of X is determined as the ability resolves. If, at that time, you control no artifacts, you won't look at any cards.
 
@@ -651,7 +651,7 @@ Muzzio, Visionary Architect
 Paliano, the High City  
  Legendary Land  
  Reveal Paliano, the High City as you draft it. The player to your right chooses a color, you choose another color, then the player to your left chooses a third color.  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/tap.gif): Add one mana to your mana pool of any color chosen as you drafted cards named Paliano, the High City.
+![Tap](/assets/mana/tap.svg): Add one mana to your mana pool of any color chosen as you drafted cards named Paliano, the High City.
 
 *   The three chosen colors must be different.
 *   If you control Paliano, the High City but you didn't draft a card named Paliano, the High City, its second ability won't add mana to your mana pool. Notably, Paliano won't produce colorless mana.
@@ -668,11 +668,11 @@ Power Play
 ![](https://i.ormos.uk/ac/07/ac07cb357a638fd26df241d73b2167c470f46fbba64fc25e7cc6eff5d0f7b76d.jpg)
 
 Realm Seekers  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+![4 generic mana](/assets/mana/colorless4.svg)![Green mana](/assets/mana/green.svg)![Green mana](/assets/mana/green.svg)  
  Creature — Elf Scout  
  0/0  
  Realm Seekers enters the battlefield with X +1/+1 counters on it, where X is the total number of cards in all players' hands.  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif), Remove a +1/+1 counter from Realm Seekers: Search your library for a land card, reveal it, put it into your hand, then shuffle your library.
+![2 generic mana](/assets/mana/colorless2.svg)![Green mana](/assets/mana/green.svg), Remove a +1/+1 counter from Realm Seekers: Search your library for a land card, reveal it, put it into your hand, then shuffle your library.
 
 *   If Realm Seekers enters the battlefield directly from a player's hand without being cast, it counts itself when determining the value of X.
 *   The value of X is determined as Realm Seekers enters the battlefield. Players can cast spells and activate abilities while Realm Seekers is on the stack to remove cards from their hands if they wish, and this will result in fewer counters being placed on Realm Seekers as it enters the battlefield.
@@ -680,7 +680,7 @@ Realm Seekers
 ![](https://i.ormos.uk/5d/23/5d23a2ae6922f54f274fb4e53faabe88f5501ac77da37cbd1507120581a946bd.jpg)
 
 Reign of the Pit  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+![4 generic mana](/assets/mana/colorless4.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)  
  Sorcery  
  Each player sacrifices a creature. Put an X/X black Demon creature token with flying onto the battlefield, where X is the total power of the creatures sacrificed this way.
 
@@ -690,7 +690,7 @@ Reign of the Pit
 ![](https://i.ormos.uk/6a/72/6a7228339e875bef78e9bf45208046013174fbfdc7352953271401da869c2832.jpg)
 
 Scourge of the Throne  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+![4 generic mana](/assets/mana/colorless4.svg)![Red mana](/assets/mana/red.svg)![Red mana](/assets/mana/red.svg)  
  Creature — Dragon  
  5/5  
  Flying  
@@ -702,17 +702,17 @@ Scourge of the Throne
 ![](https://i.ormos.uk/78/68/786897a9af885ff413d17eca89e81a7ab014fe54fe657703199ed830461bcace.jpg)
 
 Selvala, Explorer Returned  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)![Green mana](/assets/mana/green.svg)![White mana](/assets/mana/white.svg)  
  Legendary Creature — Elf Scout  
  2/4  
-*Parley* — ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/tap.gif): Each player reveals the top card of his or her library. For each nonland card revealed this way, add ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif) to your mana pool and you gain 1 life. Then each player draws a card.
+*Parley* — ![Tap](/assets/mana/tap.svg): Each player reveals the top card of his or her library. For each nonland card revealed this way, add ![Green mana](/assets/mana/green.svg) to your mana pool and you gain 1 life. Then each player draws a card.
 
 *   Selvala's parley ability is a mana ability. It doesn't use the stack and can't be responded to.
 
 ![](https://i.ormos.uk/d7/09/d709dd3591bd9333be00bfac88f5e9b7eb9258de3fe3ced796b71a4bbba7344c.jpg)
 
 Selvala's Enforcer  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)![Green mana](/assets/mana/green.svg)  
  Creature — Elf Warrior  
  2/2  
 *Parley* — When Selvala's Enforcer enters the battlefield, each player reveals the top card of his or her library. For each nonland card revealed this way, put a +1/+1 counter on Selvala's Enforcer. Then each player draws a card.
@@ -722,7 +722,7 @@ Selvala's Enforcer
 ![](https://i.ormos.uk/d2/20/d220616ff1b9ba70eb0cafc4072517acc1f3798131ce97e65038a2337affd5bf.jpg)
 
 Split Decision  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)![Blue mana](/assets/mana/blue.svg)  
  Instant  
 *Will of the council* — Choose target instant or sorcery spell. Starting with you, each player votes for denial or duplication. If denial gets more votes, counter the spell. If duplication gets more votes or the vote is tied, copy the spell. You may choose new targets for the copy.
 
@@ -735,7 +735,7 @@ Split Decision
 ![](https://i.ormos.uk/13/6e/136ec03e9e75493d7094fbe876dcd83308e6e7ac6b39de4c368723a633a92e78.jpg)
 
 Tyrant's Choice  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)![Black mana](/assets/mana/black.svg)  
  Sorcery  
 *Will of the council* — Starting with you, each player votes for death or torture. If death gets more votes, each opponent sacrifices a creature. If torture gets more votes or the vote is tied, each opponent loses 4 life.
 
@@ -744,7 +744,7 @@ Tyrant's Choice
 ![](https://i.ormos.uk/8a/2d/8a2d830361d497032cd3d77b9549ab89579be61ce176faa9c3a067b3733c3f08.jpg)
 
 Whispergear Sneak  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)  
  Artifact Creature — Construct  
  1/1  
  Draft Whispergear Sneak face up.  
@@ -759,7 +759,7 @@ Whispergear Sneak
 Worldknit  
  Conspiracy  
 *(Start the game with this conspiracy face up in the command zone.)*  
- As long as every card in your card pool started the game in your library or in the command zone, lands you control have "![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/tap.gif): Add one mana of any color to your mana pool.
+ As long as every card in your card pool started the game in your library or in the command zone, lands you control have "![Tap](/assets/mana/tap.svg): Add one mana of any color to your mana pool.
 
 *   Your card pool includes every card you drafted or received after the draft because of Deal Broker. It doesn't include any cards removed from the draft with Cogwork Grinder.
 

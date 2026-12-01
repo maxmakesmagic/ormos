@@ -184,7 +184,7 @@ Artifact Creature —Human Archaeologist
 1/1  
 W,T: Return an artifact card with a converted mana cost of 1 or less from your graveyard to your hand.
 
-When we decided to move the cog collectors to the colored cards, we debated where to put Cog Collector. In the end, we decided to let white be the artifact retrieval color. (This can also be seen in things like Bringer of the White Dawn.) Note that the card is identical except for the mana cost ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif) becoming ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif).
+When we decided to move the cog collectors to the colored cards, we debated where to put Cog Collector. In the end, we decided to let white be the artifact retrieval color. (This can also be seen in things like Bringer of the White Dawn.) Note that the card is identical except for the mana cost ![2 generic mana](/assets/mana/colorless2.svg) becoming ![1 generic mana](/assets/mana/colorless1.svg)![White mana](/assets/mana/white.svg).
 
 CU03  
 Cog Prestidigitator  

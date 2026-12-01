@@ -170,7 +170,7 @@ I caught up with everyone on the list, with the exception of Aaron Forsythe and 
 
 ***BDM:** Did you find yourself autographing a lot of cards?*
 
-**Ryan Miller:** We had some common Eldrazi to hand out, and a couple of folks asked me to sign them. I took the opportunity to errata a single [Ulamog's Crusher](https://web.archive.org/web/20100416000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ulamog%27s+Crusher), giving it the ability "![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/tap.gif): [Ulamog's Crusher](https://web.archive.org/web/20100416000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ulamog%27s+Crusher) gets flying until end of turn." They laughed, then started talking about ways to take advantage of the ability, even though it was obviously powered-down. You gotta love **Magic** players!
+**Ryan Miller:** We had some common Eldrazi to hand out, and a couple of folks asked me to sign them. I took the opportunity to errata a single [Ulamog's Crusher](https://web.archive.org/web/20100416000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ulamog%27s+Crusher), giving it the ability "![Tap](/assets/mana/tap.svg): [Ulamog's Crusher](https://web.archive.org/web/20100416000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ulamog%27s+Crusher) gets flying until end of turn." They laughed, then started talking about ways to take advantage of the ability, even though it was obviously powered-down. You gotta love **Magic** players!
 
 ![Ulamog's Crusher](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ulamog%27s+Crusher)
 

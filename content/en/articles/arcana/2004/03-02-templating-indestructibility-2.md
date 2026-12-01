@@ -60,9 +60,9 @@ The indestructibility mechanic took some serious templating.
 At first, indestructible was a keyword mechanic, meaning that it would be like [Severed Legion](https://web.archive.org/web/20040302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Severed%2BLegion) or [Darksteel Colossus](https://web.archive.org/web/20040302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Darksteel%2BColossus) or [Birds of Paradise](https://web.archive.org/web/20040302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Birds%2Bof%2BParadise). So a card like [Darksteel Pendant](https://web.archive.org/web/20040302000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darksteel+Pendant) would have been templated initially this way (shown here with a first pass at some reminder text):
 
 > Darksteel Pendant  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)  
+> ![3 generic mana](/assets/mana/colorless3.svg)  
 >  Indestructible *(This card can't be destroyed but can be sacrificed or removed from the game.)*  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif), ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/tap.gif): Look at the top card of your library. You may put that card on the bottom of your library.
+> ![1 generic mana](/assets/mana/colorless1.svg), ![Tap](/assets/mana/tap.svg): Look at the top card of your library. You may put that card on the bottom of your library.
 
 The templating team worked on the reminder text, and came up with this (as seen on the playtest card at left):
 

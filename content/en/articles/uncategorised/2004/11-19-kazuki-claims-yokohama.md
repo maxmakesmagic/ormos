@@ -634,7 +634,7 @@ render_recovery:
 
 …そして、このロチェスター版「The Rock」の最後の2スロットを占めるのは･･･2体の《奈落の君、苦弄/[Kuro, Pitlord](https://web.archive.org/web/20041119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kuro%2C+Pitlord)》だ！
 
-**浅原 晃**「《沼/[Swamp](https://web.archive.org/web/20041119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swamp)》6枚、アップキープに支払うのは![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)ですからね（笑）」
+**浅原 晃**「《沼/[Swamp](https://web.archive.org/web/20041119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swamp)》6枚、アップキープに支払うのは![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)ですからね（笑）」
 
 と、眩しいアキラスマイル。見事にオチをつけてくれたわけだが、「強固なマナ」と「優秀なコントロール要素」をしっかりとおさえ、単なるパワーデッキの展覧会という方向に走りがちな緑多色路線において、明確な「進む道」を提示してくれた構築といえるだろう。
 

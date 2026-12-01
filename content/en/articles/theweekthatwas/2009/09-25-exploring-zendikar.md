@@ -311,7 +311,7 @@ The planeswalker that seems to get the least amount of press of the three is the
 
  
 
-Another of the flavorful aspects of the new set are the Trap cards. This weekend, make sure you do not fall into the trap of evaluating them strictly on the basis of their Trap conditions and costs under those scenarios. It is perfectly acceptable to pay full price for Mindbreak Trap and just counter a spell. Pitfall Trap would be a staple Limited combat trick at its printed casting cost of ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif) without any Trap mechanic added onto it. The trap for many players—myself included—will be focusing on the Trap condition so carefully that you miss an opportunity to pay full price when the card will be just as effective.
+Another of the flavorful aspects of the new set are the Trap cards. This weekend, make sure you do not fall into the trap of evaluating them strictly on the basis of their Trap conditions and costs under those scenarios. It is perfectly acceptable to pay full price for Mindbreak Trap and just counter a spell. Pitfall Trap would be a staple Limited combat trick at its printed casting cost of ![2 generic mana](/assets/mana/colorless2.svg)![White mana](/assets/mana/white.svg) without any Trap mechanic added onto it. The trap for many players—myself included—will be focusing on the Trap condition so carefully that you miss an opportunity to pay full price when the card will be just as effective.
 
 ![](https://i.ormos.uk/05/dc/05dc4a79c9706498a5f7295af3adf16a06d36deafce112403fe33a1cc2878458.jpg)
 

@@ -109,7 +109,7 @@ Finkelのランドがしばらくストップしてしまうというアクシ�
 
 Finkelは《非凡な虚空魔道士/[Voidmage Prodigy](https://web.archive.org/web/20030119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voidmage+Prodigy)》を2ターン目に召喚するという立ち上がり。一方のReinhardは《変異/Morph》を連続展開。Finkelは《魔道士》でアタックし、ブロックされなかったところを見計らっての《猛士の襲撃/[Commando Raid](https://web.archive.org/web/20030119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Commando+Raid)》をプレイして2匹目の《変異/Morph》を除去。
 
-そして、返すターンにFabioは《霧衣の壁》、Finkelは裏向きに《上昇するエイヴン/[Ascending Aven](https://web.archive.org/web/20030119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ascending+Aven)》を展開してこれをターン終了時に![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)を支払って表向きに。かくて、Finkelの3/2とReinhardtの2/2の殴りあいだ。
+そして、返すターンにFabioは《霧衣の壁》、Finkelは裏向きに《上昇するエイヴン/[Ascending Aven](https://web.archive.org/web/20030119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ascending+Aven)》を展開してこれをターン終了時に![2 generic mana](/assets/mana/colorless2.svg)![Blue mana](/assets/mana/blue.svg)を支払って表向きに。かくて、Finkelの3/2とReinhardtの2/2の殴りあいだ。
 
 それにしても、Kai Budde御大が盤上で睨みを聞かせている手前、Reinhardtはなかなか《火花鍛冶/[Sparksmith](https://web.archive.org/web/20030119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sparksmith)》や《流水の長魚》を思い切ってキャストできない。それでも、ようやく引き当てた《霧衣の夢幻》をカウンターするためにFinkelが《魔道士》を使ってくれたお陰で、待望の《火花鍛冶》をプレイできてReinhardtはニンマリ。しかし、Finkelはがこれを《脅しつけ》で即座に奪い取り、その場で自決を命令。ちょっとションボリ。
 

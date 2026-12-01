@@ -128,9 +128,9 @@ a) white-black
 
 a) flash; shroud  
  b) double strike  
- c) ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif): Switch Deflecting Mage's power and toughness until end of turn.  
- d) ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/tap.gif): Target player gains 2 life.  
- e) ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/tap.gif): Target player discards a card. Activate this ability only any time you could cast a sorcery.
+ c) ![2 generic mana](/assets/mana/colorless2.svg): Switch Deflecting Mage's power and toughness until end of turn.  
+ d) ![Tap](/assets/mana/tap.svg): Target player gains 2 life.  
+ e) ![Tap](/assets/mana/tap.svg): Target player discards a card. Activate this ability only any time you could cast a sorcery.
 
 **6) Design often makes creatures that have flash and "enters the battlefield" triggered abilities like Deflecting Mage. Which of the following abilities would we *least* likely pair with flash?**
 
@@ -239,11 +239,11 @@ a) Add flying.
 
 **16) Which mana cost is *least* appropriate for this card?**
 
-a) ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
- b) ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
- c) ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
- d) ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
- e) ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)
+a) ![1 generic mana](/assets/mana/colorless1.svg)![White mana](/assets/mana/white.svg)  
+ b) ![1 generic mana](/assets/mana/colorless1.svg)![Blue mana](/assets/mana/blue.svg)  
+ c) ![1 generic mana](/assets/mana/colorless1.svg)![Black mana](/assets/mana/black.svg)  
+ d) ![1 generic mana](/assets/mana/colorless1.svg)![Red mana](/assets/mana/red.svg)  
+ e) ![1 generic mana](/assets/mana/colorless1.svg)![Green mana](/assets/mana/green.svg)
 
 **17) This card is known in R&D slang as a "vanilla creature" because it has no abilities. Of the following reasons, which is the *least* important reason that Design creates vanilla creatures?**
 
@@ -369,11 +369,11 @@ a) Timmy
 
 **31) Which of the following abilities is R&D *most* likely to put on a common creature in an upcoming set?**
 
-a) ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/tap.gif): CARDNAME deals 1 damage to target creature or player.  
- b) ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/tap.gif): Prevent the next 1 damage that would be dealt to target creature this turn.  
- c) ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/tap.gif): Tap target creature.  
- d) ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/tap.gif): Target creature gains first strike until end of turn.  
- e) ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/tap.gif): Target creature gets +1/+1 until end of turn.
+a) ![Tap](/assets/mana/tap.svg): CARDNAME deals 1 damage to target creature or player.  
+ b) ![Tap](/assets/mana/tap.svg): Prevent the next 1 damage that would be dealt to target creature this turn.  
+ c) ![Tap](/assets/mana/tap.svg): Tap target creature.  
+ d) ![Tap](/assets/mana/tap.svg): Target creature gains first strike until end of turn.  
+ e) ![Tap](/assets/mana/tap.svg): Target creature gets +1/+1 until end of turn.
 
 **32) You're designing a rare card by starting with each of the common cards below and changing only numbers in that card's rules text. Assuming the mana cost will change to fit the power level of the card, which card is *least* likely to make a compelling rare?**
 

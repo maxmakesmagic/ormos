@@ -77,7 +77,7 @@ Pretty neat, huh? As we all remember, this was both a casual and a tournament po
 
 But wait! I have the unparalleled power of the Internet Columnist! There's a clause in the fine print of our contracts that allows us to change cards at the last minute. No one else seems to have realized this, and my egregious actions today will undoubtedly force the loophole to be closed, thus spoiling everyone else's fun. Sorry, Adrian. Sorry, Anthony. Sorry, other columnists whose names I haven't bothered to learn. But [Vernal Equinox](https://web.archive.org/web/20040506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vernal+Equinox) isn't going to cut it.
 
-First, I'm going to improve the mana cost. ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)? As if. How about if we can put it into every deck, not just green ones? ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif) it is. This mandates it becomes an artifact instead of an enchantment, which seems reasonable for the block.
+First, I'm going to improve the mana cost. ![3 generic mana](/assets/mana/colorless3.svg)![Green mana](/assets/mana/green.svg)? As if. How about if we can put it into every deck, not just green ones? ![4 generic mana](/assets/mana/colorless4.svg) it is. This mandates it becomes an artifact instead of an enchantment, which seems reasonable for the block.
 
 Now that it's not green, it doesn't need green's wussy “let's share everything” mentality. No parallelism here. I get the effect. Me, me, me. None for you.
 

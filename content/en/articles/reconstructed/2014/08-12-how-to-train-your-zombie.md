@@ -150,7 +150,7 @@ This deck essentially has two different modes of attack.
 
 The first is as an aggressive Zombie deck. It has plenty of efficient creatures that will attack turn after turn and deal damage, putting a clock on your opponent. Is it the strongest beatdown deck in Standard? Well, probably not—but that's mitigated by its other method of attack: [Necromancer's Stockpile](https://web.archive.org/web/20140812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Necromancer%27s+Stockpile).
 
-The Stockpile games radically change how this deck functions. With so many Zombies in your deck, most of the time you can pay ![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif) to make a Zombie over and over. This is the kind of thing that completely becomes a driving focal point of the game. [Necromancer's Stockpile](https://web.archive.org/web/20140812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Necromancer%27s+Stockpile) wins games completely on its own.
+The Stockpile games radically change how this deck functions. With so many Zombies in your deck, most of the time you can pay ![1 generic mana](/assets/mana/colorless1.svg)![Black mana](/assets/mana/black.svg) to make a Zombie over and over. This is the kind of thing that completely becomes a driving focal point of the game. [Necromancer's Stockpile](https://web.archive.org/web/20140812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Necromancer%27s+Stockpile) wins games completely on its own.
 
 ![](http://gatherer.wizards.com/Handlers/Image.ashx?multiverseid=383323&type=card)
 

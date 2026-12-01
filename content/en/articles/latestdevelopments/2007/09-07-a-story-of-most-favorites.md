@@ -85,7 +85,7 @@ archive_source:
   sha256: 3be1ea95e5968af10759a49b70fccb6f113fc030087b5c4b48920d9bae3e5b0c
 render_recovery: []
 ---
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)@
+![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg)![3 generic mana](/assets/mana/colorless3.svg)@
 
 Hello there! This is Devin Low, Lead Developer of *Lorwyn* and Head Developer for **Magic: The Gathering**. And now I'm the author of Latest Developments. "But wait a minute!", you might dramatically gasp. "Who are you, where did you come from, and what have you done with Aaron Forsythe??" First of all, rest assured: Aaron is still here. As you may have read in this very column, when Randy Buehler was promoted to Vice-President of Digital Games, Aaron was promoted from Head Developer to take Randy's place as Director of **Magic** R&D. With all the new responsibilities, it's as good a time as any for Aaron to hang up the keyboard. But he hasn't hung up the wand, and he's still heavily involved in designing cards, developing sets, and brawling in the FFL. You may remember me from [a few Latest Developments articles](https://web.archive.org/web/20070907000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/authorarchive&author=DevinLow) that I wrote when Aaron was out of the office. I think the best way to get to know me is to let me take you on a tour of the **Magic** cards I've loved, feared, and hated, from Alpha through *Lorwyn*.
 

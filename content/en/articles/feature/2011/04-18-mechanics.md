@@ -85,7 +85,7 @@ Though Phyrexians are now found in all five colors, there are some Phyrexian spe
 
 ![Mutagenic Growth](https://i.ormos.uk/98/60/986052a35ed419d09d82f3cada4ef2ea31c62bdf0e30aa8102da840532e00a37.jpg)  
 
-That strange symbol you see is a green Phyrexian mana symbol, and it has counterparts in the other four colors. A Phyrexian mana symbol can be paid with one mana of its color, just like a normal colored mana symbol. But it can also be paid with 2 life, letting you cast some spells on the cheap, cast other spells (like this one) for free, and cast spells of any of the five colors no matter what colors of mana you can generate. You can cast Mutagenic Growth for ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif), or you can cast it for 2 life and no mana at all—whether you control a Forest or not.
+That strange symbol you see is a green Phyrexian mana symbol, and it has counterparts in the other four colors. A Phyrexian mana symbol can be paid with one mana of its color, just like a normal colored mana symbol. But it can also be paid with 2 life, letting you cast some spells on the cheap, cast other spells (like this one) for free, and cast spells of any of the five colors no matter what colors of mana you can generate. You can cast Mutagenic Growth for ![Green mana](/assets/mana/green.svg), or you can cast it for 2 life and no mana at all—whether you control a Forest or not.
 
 In most ways, a Phyrexian mana symbol works like any other mana symbol of its color. Mutagenic Growth is always a green card, because it has a green mana symbol in its cost—it doesn't matter whether you actually paid any green mana to cast it. Its converted mana cost is always 1, which you might need to know for cards such as [Manaplasm](https://web.archive.org/web/20110418000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Manaplasm) and [Inquisition of Kozilek](https://web.archive.org/web/20110418000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inquisition+of+Kozilek). The life payment is a cost just like a mana payment is, so you don't get it back if the spell is countered.
 
@@ -95,7 +95,7 @@ In addition to appearing in cards' mana costs, Phyrexian mana shows up in other 
 
 ![Trespassing Souleater](https://i.ormos.uk/2b/6e/2b6e78108f70418a036a29a0ed03e85adef39b2f8021e03550710354a8208cea.jpg)  
 
-Activating Trespassing Souleater's ability more than once in a turn doesn't do anything—it's either unblockable or it's not—but there are cards in *New Phyrexia* with Phyrexian mana activated abilities you might want to activate multiple times in a turn. You can activate an ability like this one as many times as you want (as long as you can pay), by paying ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif) or 2 life each time.
+Activating Trespassing Souleater's ability more than once in a turn doesn't do anything—it's either unblockable or it's not—but there are cards in *New Phyrexia* with Phyrexian mana activated abilities you might want to activate multiple times in a turn. You can activate an ability like this one as many times as you want (as long as you can pay), by paying ![Blue mana](/assets/mana/blue.svg) or 2 life each time.
 
 ### Colored Artifacts
 
@@ -103,7 +103,7 @@ In *New Phyrexia*, every card with Phyrexian mana in its mana cost that isn't an
 
 ![Slash Panther](https://i.ormos.uk/de/8b/de8bf92c695923fe34d67dee2b139ce7bed92ff3f97227e5f0a7dd9546d8b0f9.jpg)  
 
-In the same way as colored artifacts in previous sets (such as *Shards of Alara*), Slash Panther is both an artifact card and a red card. It doesn't matter whether you paid ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif) or ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif) and 2 life; it's always red (and never colorless), it's always an artifact, and it always has a converted mana cost of 5.
+In the same way as colored artifacts in previous sets (such as *Shards of Alara*), Slash Panther is both an artifact card and a red card. It doesn't matter whether you paid ![4 generic mana](/assets/mana/colorless4.svg)![Red mana](/assets/mana/red.svg) or ![4 generic mana](/assets/mana/colorless4.svg) and 2 life; it's always red (and never colorless), it's always an artifact, and it always has a converted mana cost of 5.
 
 Slash Panther is an artifact because it says so on its type line; it's not because of some weird clause in the rules for Phyrexian mana. Mutagenic Growth, for instance, is not an artifact.
 
@@ -145,7 +145,7 @@ As you might recall, creatures with infect deal damage to creatures and players 
 
 *   When a creature with infect deals damage to a player, the player doesn't lose any life as a result of the damage; he or she gets that many poison counters instead. If a player ever has ten or more poison counters, that player loses the game.
 *   Unlike regular damage, -1/-1 counters remain on a creature indefinitely. A creature with 0 or less toughness is put into the graveyard, even if it's indestructible or can regenerate.
-*   Infect applies to any damage, not just combat damage—so if you can somehow give your [Prodigal Pyromancer](https://web.archive.org/web/20110418000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prodigal+Pyromancer) infect, its ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/tap.gif) ability will deal damage to creatures in the form of -1/-1 counters and to players in the form of poison counters.
+*   Infect applies to any damage, not just combat damage—so if you can somehow give your [Prodigal Pyromancer](https://web.archive.org/web/20110418000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prodigal+Pyromancer) infect, its ![Tap](/assets/mana/tap.svg) ability will deal damage to creatures in the form of -1/-1 counters and to players in the form of poison counters.
 *   Damage from a source with infect is damage, even though it does something different from most other damage. Lifelink, deathtouch, and abilities that trigger when a creature deals damage will all work as normal, and the damage can be prevented or redirected.
 *   Damage from a source with infect affects planeswalkers normally.
 

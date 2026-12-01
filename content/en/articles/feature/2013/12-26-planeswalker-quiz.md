@@ -131,7 +131,7 @@ Since I'm still figuring out what sort of questions work best for this sort of t
 
  
 
-**5\. Spend Wisely** - [Nicol Bolas, Planeswalker](https://web.archive.org/web/20131226000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nicol+Bolas%2C+Planeswalker) was introduced in Conflux, costing ![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif). A wise investor diversifies, so if you were to instead spend exactly that mana, which other two Planeswalkers could you cast in one turn?  
+**5\. Spend Wisely** - [Nicol Bolas, Planeswalker](https://web.archive.org/web/20131226000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nicol+Bolas%2C+Planeswalker) was introduced in Conflux, costing ![4 generic mana](/assets/mana/colorless4.svg)![Blue mana](/assets/mana/blue.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)![Red mana](/assets/mana/red.svg). A wise investor diversifies, so if you were to instead spend exactly that mana, which other two Planeswalkers could you cast in one turn?  
   
 *Difficulty: Hard*
 

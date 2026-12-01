@@ -93,7 +93,7 @@ It might be...
 
 ### The Mana Cost
 
-Sphinx Sovereign costs ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif), a mana cost unique in **Magic's** 15-year history. The fact that it's three colors is far from unique, though certainly unusual. The thing that sets it apart from most other three-colored cards is the imbalance, the fact that you need more blue mana to play Sphinx Sovereign than you do white or black. What's up with that funky cost? 
+Sphinx Sovereign costs ![4 generic mana](/assets/mana/colorless4.svg)![White mana](/assets/mana/white.svg)![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg)![Black mana](/assets/mana/black.svg), a mana cost unique in **Magic's** 15-year history. The fact that it's three colors is far from unique, though certainly unusual. The thing that sets it apart from most other three-colored cards is the imbalance, the fact that you need more blue mana to play Sphinx Sovereign than you do white or black. What's up with that funky cost? 
 
 ![](https://i.ormos.uk/2e/28/2e28ac9e7cb154566cd16ad1a1a6f041f97d234bf3c7de0b5a7d20f69cf12dff.jpg)
 

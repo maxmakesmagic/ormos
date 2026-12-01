@@ -59,11 +59,11 @@ So, maybe the cycle of *Legends* lands that grant banding abilities to certain-c
 
 But they are highly flavorful, and they have cool art. Check out some great old-school fantasy art from some unappreciated banding-era cards. Wouldn't your [Adun Oakenshield](https://web.archive.org/web/20031203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Adun+Oakenshield) feel right at home in one of these places, banding with his buddies [Hunding Gjornersen](https://web.archive.org/web/20031203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hunding+Gjornersen) and [Ramirez DePietro](https://web.archive.org/web/20031203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ramirez+DePietro)?
 
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)
+![White mana](/assets/mana/white.svg)
 
  **[Cathedral of Serra](https://web.archive.org/web/20031203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cathedral+of+Serra)** by Mark Poole
 
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)
+![Black mana](/assets/mana/black.svg)
 
 **[Unholy Citadel](https://web.archive.org/web/20031203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unholy+Citadel)** by Mark Poole 
 
@@ -71,4 +71,4 @@ But they are highly flavorful, and they have cool art. Check out some great old-
 
 **[Adventurers' Guildhouse](https://web.archive.org/web/20031203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Adventurers%27+Guildhouse)** by Tom Wänerstrand 
 
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)
+![Green mana](/assets/mana/green.svg)

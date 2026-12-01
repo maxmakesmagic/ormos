@@ -79,7 +79,7 @@ Can't find the answer to your question? Maybe he's already answered it! Try the 
 
 **Q:** How long do the lands from **[Llanowar Elves](https://web.archive.org/web/20030208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar+Elves)**' ability stay in play?
 
-**A:** Llanowar Elves doesn't make land - it makes mana. The rules say that Forests have the ability ": add ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif) to your mana pool." Llanowar Elves has the same ability, so you can tap it for mana just like you would tap a Forest.
+**A:** Llanowar Elves doesn't make land - it makes mana. The rules say that Forests have the ability ": add ![Green mana](/assets/mana/green.svg) to your mana pool." Llanowar Elves has the same ability, so you can tap it for mana just like you would tap a Forest.
 
 (And, like all mana, it will remain in your mana pool until the end of the current phase, or until you spend it.)
 
@@ -165,7 +165,7 @@ If the Drinker is in play when damage is dealt, it will die from the damage from
 
 **A:** Smother looks at the converted mana cost (CMC) of the target, you get the CMC by adding up all the numbers and symbols in the mana cost in the top right corner of the card.
 
-An ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/x.gif) is counted as zero when the card isn’t on the stack, so Ivy Elemental has a CMC of 1 while in play, and can be destroyed. 
+An ![X generic mana](/assets/mana/x.svg) is counted as zero when the card isn’t on the stack, so Ivy Elemental has a CMC of 1 while in play, and can be destroyed. 
 
 Kavu Titan has a CMC of 2, this doesn’t change even if the kicker has been paid, so it can be destroyed.
 

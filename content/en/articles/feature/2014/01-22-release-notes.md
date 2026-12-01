@@ -108,7 +108,7 @@ Go to [Wizards.com/Locator](https://web.archive.org/web/20140122000000/http://lo
 Some monsters demand respect from the denizens of Theros under the threat of terrible consequences. Tribute is a new keyword found on creatures that gives opponents an unfortunate choice: have the creature grow in size, or allow a powerful enters-the-battlefield ability to trigger. 
 
 > ![](https://i.ormos.uk/1b/a7/1ba779c6d24862dfce259883b5524b5a2492e675f967dee5d2d900783e8d4e22.jpg)Nessian Demolok  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+> ![3 generic mana](/assets/mana/colorless3.svg)![Green mana](/assets/mana/green.svg)![Green mana](/assets/mana/green.svg)  
 >  Creature — Beast  
 >  3/3  
 >  Tribute 3 *(As this creature enters the battlefield, an opponent of your choice may place three +1/+1 counters on it.)*  
@@ -139,10 +139,10 @@ The official rules for tribute are as follows:
 With creations of the divine, the epic deeds of mortals, and terrifying monsters all around, inspiration is everywhere on Theros. Inspired is an ability word that appears in italics at the beginning of abilities that trigger whenever the creature with the inspired ability becomes untapped. (An ability word has no rules meaning.) 
 
 > ![](https://i.ormos.uk/1e/3e/1e3e4438be8a2d30d15ddf78de5d6590d5e7a5e06ba7c47985aa1cc8e4165d8d.jpg)Aerie Worshippers  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+> ![3 generic mana](/assets/mana/colorless3.svg)![Blue mana](/assets/mana/blue.svg)  
 >  Creature — Human Cleric  
 >  2/4  
-> *Inspired* — Whenever Aerie Worshippers becomes untapped, you may pay ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif). If you do, put a 2/2 blue Bird enchantment creature token with flying onto the battlefield.
+> *Inspired* — Whenever Aerie Worshippers becomes untapped, you may pay ![2 generic mana](/assets/mana/colorless2.svg)![Blue mana](/assets/mana/blue.svg). If you do, put a 2/2 blue Bird enchantment creature token with flying onto the battlefield.
 
 *   Inspired abilities trigger no matter how the creature becomes untapped: by the turn-based action at the beginning of the untap step or by a spell or ability.
 *   If an inspired ability triggers during your untap step, the ability will be put on the stack at the beginning of your upkeep. If the ability creates one or more token creatures, those creatures won't be able to attack that turn (unless they gain haste).
@@ -160,14 +160,14 @@ With creations of the divine, the epic deeds of mortals, and terrifying monsters
 The five Gods that appear in the *Born of the Gods* set each have an ability that refers to your devotion to two colors. 
 
 > ![](https://i.ormos.uk/65/17/65177dec5cad904f5d7e6cec3eb70dc849652e4d3d11907edbae44c7bb585b61.jpg)Xenagos, God of Revels  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+> ![3 generic mana](/assets/mana/colorless3.svg)![Red mana](/assets/mana/red.svg)![Green mana](/assets/mana/green.svg)  
 >  Legendary Enchantment Creature — God  
 >  6/5  
 >  Indestructible  
 >  As long as your devotion to red and green is less than seven, Xenagos isn't a creature.  
 >  At the beginning of combat on your turn, another target creature you control gains haste and gets +X/+X until end of turn, where X is that creature's power.
 
-*   Your devotion to two colors is equal to the number of mana symbols that are the first color, the second color, or both colors among the mana costs of permanents you control. Specifically, a hybrid mana symbol counts only once toward your devotion to its two colors. For example, if the only nonland permanents you control are Xenagos, God of Revels and [Rubblebelt Raiders](https://web.archive.org/web/20140122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rubblebelt+Raiders) (whose mana cost is ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red-green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red-green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red-green.gif)), your devotion to red and green is five.
+*   Your devotion to two colors is equal to the number of mana symbols that are the first color, the second color, or both colors among the mana costs of permanents you control. Specifically, a hybrid mana symbol counts only once toward your devotion to its two colors. For example, if the only nonland permanents you control are Xenagos, God of Revels and [Rubblebelt Raiders](https://web.archive.org/web/20140122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rubblebelt+Raiders) (whose mana cost is ![1 generic mana](/assets/mana/colorless1.svg)![Red or green mana](/assets/mana/red-green.svg)![Red or green mana](/assets/mana/red-green.svg)![Red or green mana](/assets/mana/red-green.svg)), your devotion to red and green is five.
 
   
 
@@ -180,7 +180,7 @@ The five Gods that appear in the *Born of the Gods* set each have an ability tha
 The *Born of the Gods* set includes a cycle of creatures that grant your creatures a keyword while making sure your opponents' creatures can't have that same keyword. 
 
 > ![](https://i.ormos.uk/aa/d0/aad07f583e0070c994077bbb68f18f382902bbbaeab86c8e6969cafd691b4aaf.jpg)Archetype of Courage  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+> ![1 generic mana](/assets/mana/colorless1.svg)![White mana](/assets/mana/white.svg)![White mana](/assets/mana/white.svg)  
 >  Enchantment Creature — Human Soldier  
 >  2/2  
 >  Creatures you control have first strike.  
@@ -226,9 +226,9 @@ Under the previous rules, if there were two or more legendary permanents with th
 ### CARD-SPECIFIC NOTES
 
 > ![](https://i.ormos.uk/6b/f8/6bf88c241aa946694f02830552cff5d75739e1940c43ae018cd70e76cceb14ba.jpg)Acolyte's Reward  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+> ![1 generic mana](/assets/mana/colorless1.svg)![White mana](/assets/mana/white.svg)  
 >  Instant  
->  Prevent the next X damage that would be dealt to target creature this turn, where X is your devotion to white. If damage is prevented this way, Acolyte's Reward deals that much damage to target creature or player. *(Each ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif) in the mana costs of permanents you control counts toward your devotion to white.)*
+>  Prevent the next X damage that would be dealt to target creature this turn, where X is your devotion to white. If damage is prevented this way, Acolyte's Reward deals that much damage to target creature or player. *(Each ![White mana](/assets/mana/white.svg) in the mana costs of permanents you control counts toward your devotion to white.)*
 
 *   Acolyte's Reward has two targets: the creature that would be dealt damage and the creature or player that Acolyte's Reward will deal damage to. These targets are chosen as you cast Acolyte's Reward.
 *   The amount of damage the prevention shield will prevent is based on your devotion to white as Acolyte's Reward resolves. That amount won't change later in the turn, even if your devotion to white does.
@@ -248,7 +248,7 @@ Under the previous rules, if there were two or more legendary permanents with th
   
 
 > ![](https://i.ormos.uk/14/4f/144f9a3b65b19586c026030e50992f2baad976116cb9eafe9a8c9fac895cafe6.jpg)Akroan Conscriptor  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+> ![4 generic mana](/assets/mana/colorless4.svg)![Red mana](/assets/mana/red.svg)  
 >  Creature — Human Shaman  
 >  3/2  
 > *Heroic* — Whenever you cast a spell that targets Akroan Conscriptor, gain control of another target creature until end of turn. Untap that creature. It gains haste until end of turn.
@@ -264,7 +264,7 @@ Under the previous rules, if there were two or more legendary permanents with th
   
 
 > ![](https://i.ormos.uk/cb/92/cb92942a95e6a3205131991107b100755fcb30a898b714d87e8f4bdcf2f0d7f3.jpg)Arbiter of the Ideal  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+> ![4 generic mana](/assets/mana/colorless4.svg)![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg)  
 >  Creature — Sphinx  
 >  4/5  
 >  Flying  
@@ -280,9 +280,9 @@ Under the previous rules, if there were two or more legendary permanents with th
   
 
 > ![](https://i.ormos.uk/2a/50/2a50cbbb555973f2a2db002dba36f94d31a35c0ab8ef1e96684f09f1bfeed2a0.jpg)Aspect of Hydra  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+> ![Green mana](/assets/mana/green.svg)  
 >  Instant  
->  Target creature gets +X/+X until end of turn, where X is your devotion to green. *(Each ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif) in the mana costs of permanents you control counts toward your devotion to green.)*
+>  Target creature gets +X/+X until end of turn, where X is your devotion to green. *(Each ![Green mana](/assets/mana/green.svg) in the mana costs of permanents you control counts toward your devotion to green.)*
 
 *   The value of X is calculated as Aspect of Hydra resolves. The bonus won't change later in the turn, even if your devotion to green does.
 
@@ -293,12 +293,12 @@ Under the previous rules, if there were two or more legendary permanents with th
   
 
 > ![](https://i.ormos.uk/18/73/18730e19739e16c8f246f6fed16baa659e53721c9b8ac2aa78510790ec255a9c.jpg)Astral Cornucopia  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/x.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/x.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/x.gif)  
+> ![X generic mana](/assets/mana/x.svg)![X generic mana](/assets/mana/x.svg)![X generic mana](/assets/mana/x.svg)  
 >  Artifact  
 >  Astral Cornucopia enters the battlefield with X charge counters on it.  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/tap.gif): Choose a color. Add one mana of that color to your mana pool for each charge counter on Astral Cornucopia.
+> ![Tap](/assets/mana/tap.svg): Choose a color. Add one mana of that color to your mana pool for each charge counter on Astral Cornucopia.
 
-*   If you choose 1 for the value of X, Astral Cornucopia will cost ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif) to cast and enter the battlefield with one charge counter. If you choose 2 for the value of X, it will cost ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless6.gif) to cast and enter the battlefield with two charge counters, and so on.
+*   If you choose 1 for the value of X, Astral Cornucopia will cost ![3 generic mana](/assets/mana/colorless3.svg) to cast and enter the battlefield with one charge counter. If you choose 2 for the value of X, it will cost ![6 generic mana](/assets/mana/colorless6.svg) to cast and enter the battlefield with two charge counters, and so on.
 *   The last ability is a mana ability. It doesn't use the stack and can't be responded to.
 
   
@@ -308,7 +308,7 @@ Under the previous rules, if there were two or more legendary permanents with th
   
 
 > ![](https://i.ormos.uk/b5/06/b5069ba6d722976e84cb0dcf17da918583f42bb2dfc1cfa5e23a80aab790fb91.jpg)Bile Blight  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+> ![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)  
 >  Instant  
 >  Target creature and all other creatures with the same name as that creature get -3/-3 until end of turn.
 
@@ -323,11 +323,11 @@ Under the previous rules, if there were two or more legendary permanents with th
   
 
 > ![](https://i.ormos.uk/a5/35/a5355d75c0a131cd1b481f0f0e8ec5bf946a5ea30ccf837e485388b7c426a4bf.jpg)Black Oak of Odunos  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+> ![2 generic mana](/assets/mana/colorless2.svg)![Black mana](/assets/mana/black.svg)  
 >  Creature — Zombie Treefolk  
 >  0/5  
 >  Defender  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif), Tap another untapped creature you control: Black Oak of Odunos gets +1/+1 until end of turn.
+> ![Black mana](/assets/mana/black.svg), Tap another untapped creature you control: Black Oak of Odunos gets +1/+1 until end of turn.
 
 *   You can tap a creature that hasn't been under your control since your most recent turn began to activate the last ability.
 
@@ -338,7 +338,7 @@ Under the previous rules, if there were two or more legendary permanents with th
   
 
 > ![](https://i.ormos.uk/0e/6e/0e6e828e85e5abf3578fe48a7cd977671381312f5696c57616089c788bc8b4c4.jpg)Brimaz, King of Oreskos  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+> ![1 generic mana](/assets/mana/colorless1.svg)![White mana](/assets/mana/white.svg)![White mana](/assets/mana/white.svg)  
 >  Legendary Creature — Cat Soldier  
 >  3/4  
 >  Vigilance  
@@ -356,11 +356,11 @@ Under the previous rules, if there were two or more legendary permanents with th
   
 
 > ![](https://i.ormos.uk/67/16/6716912f7f393cb5de3d0c48b27fc927de2f0afc632df10ec5aaf4c651c97029.jpg)Champion of Stray Souls  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+> ![4 generic mana](/assets/mana/colorless4.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)  
 >  Creature — Skeleton Warrior  
 >  4/4  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif), ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/tap.gif), Sacrifice X other creatures: Return X target creature cards from your graveyard to the battlefield.  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless5.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif): Put Champion of Stray Souls on top of your library from your graveyard.
+> ![3 generic mana](/assets/mana/colorless3.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg), ![Tap](/assets/mana/tap.svg), Sacrifice X other creatures: Return X target creature cards from your graveyard to the battlefield.  
+> ![5 generic mana](/assets/mana/colorless5.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg): Put Champion of Stray Souls on top of your library from your graveyard.
 
 *   You choose the targets of the first ability as you activate that ability, before you pay any costs. You can't target any of the creatures you sacrifice.
 *   The last ability can be activated only if Champion of Stray Souls is in your graveyard.
@@ -372,7 +372,7 @@ Under the previous rules, if there were two or more legendary permanents with th
   
 
 > ![](https://i.ormos.uk/8e/5b/8e5be8f988fc9b4b912f89544344b01883fb295c4a7c0c9847c653233808d353.jpg)Courser of Kruphix  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+> ![1 generic mana](/assets/mana/colorless1.svg)![Green mana](/assets/mana/green.svg)![Green mana](/assets/mana/green.svg)  
 >  Enchantment Creature — Centaur  
 >  2/4  
 >  Play with the top card of your library revealed.  
@@ -391,7 +391,7 @@ Under the previous rules, if there were two or more legendary permanents with th
   
 
 > ![](https://i.ormos.uk/5c/15/5c152f2f3c050535fb79a7929741b39ba6e668572d18fad800be760e5453c2aa.jpg)Crypsis  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+> ![1 generic mana](/assets/mana/colorless1.svg)![Blue mana](/assets/mana/blue.svg)  
 >  Instant  
 >  Target creature you control gains protection from creatures your opponents control until end of turn. Untap it.
 
@@ -405,7 +405,7 @@ Under the previous rules, if there were two or more legendary permanents with th
   
 
 > ![](https://i.ormos.uk/1e/9b/1e9b813a957fcc3852986f873d9f105f2527a7e7593613b6a0e110c7f763c938.jpg)Culling Mark  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+> ![2 generic mana](/assets/mana/colorless2.svg)![Green mana](/assets/mana/green.svg)  
 >  Sorcery  
 >  Target creature blocks this turn if able.
 
@@ -420,7 +420,7 @@ Under the previous rules, if there were two or more legendary permanents with th
   
 
 > ![](https://i.ormos.uk/f3/16/f31671576d5676e5906e9aa877c831ec21ae32680bbfa2a9a9e27276dd8d17b3.jpg)Dawn to Dusk  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+> ![2 generic mana](/assets/mana/colorless2.svg)![White mana](/assets/mana/white.svg)![White mana](/assets/mana/white.svg)  
 >  Sorcery  
 >  Choose one or both — Return target enchantment card from your graveyard to your hand; and/or destroy target enchantment.
 
@@ -434,7 +434,7 @@ Under the previous rules, if there were two or more legendary permanents with th
   
 
 > ![](https://i.ormos.uk/1b/a8/1ba87833b4064928a23e01f48aa2fff9478b6d50fb490d9cbbd4094c4be451b9.jpg)Drown in Sorrow  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+> ![1 generic mana](/assets/mana/colorless1.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)  
 >  Sorcery  
 >  All creatures get -2/-2 until end of turn. Scry 1. *(Look at the top card of your library. You may put that card on the bottom of your library.)*
 
@@ -447,10 +447,10 @@ Under the previous rules, if there were two or more legendary permanents with th
   
 
 > ![](https://i.ormos.uk/fa/ba/fabaedeed3c97bd8a85a0439daffa92f0c916bdc42438a7195253b4ed6886d1f.jpg)Eidolon of Countless Battles  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+> ![1 generic mana](/assets/mana/colorless1.svg)![White mana](/assets/mana/white.svg)![White mana](/assets/mana/white.svg)  
 >  Enchantment Creature — Spirit  
 >  0/0  
->  Bestow ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)*(If you cast this card for its bestow cost, it's an Aura spell with enchant creature. It becomes a creature again if it's not attached to a creature.)*  
+>  Bestow ![2 generic mana](/assets/mana/colorless2.svg)![White mana](/assets/mana/white.svg)![White mana](/assets/mana/white.svg)*(If you cast this card for its bestow cost, it's an Aura spell with enchant creature. It becomes a creature again if it's not attached to a creature.)*  
 >  Eidolon of Countless Battles and enchanted creature each get +1/+1 for each creature you control and +1/+1 for each Aura you control.
 
 *   Eidolon of Countless Battles's last ability functions only on the battlefield. In other zones, it is a 0/0 enchantment creature card.
@@ -463,7 +463,7 @@ Under the previous rules, if there were two or more legendary permanents with th
   
 
 > ![](https://i.ormos.uk/18/94/189472d4bff52b6602ba1e57f50a544db242e3250eafdd83851a364c03688b50.jpg)Ephara, God of the Polis  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+> ![2 generic mana](/assets/mana/colorless2.svg)![White mana](/assets/mana/white.svg)![Blue mana](/assets/mana/blue.svg)  
 >  Legendary Enchantment Creature — God  
 >  6/5  
 >  Indestructible  
@@ -481,7 +481,7 @@ Under the previous rules, if there were two or more legendary permanents with th
   
 
 > ![](https://i.ormos.uk/d0/14/d01414beeeed38ada53d3abd440dcd24be14ee7616cc061d5bb13c8ab2cd44e1.jpg)Ephara's Enlightenment  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+> ![1 generic mana](/assets/mana/colorless1.svg)![White mana](/assets/mana/white.svg)![Blue mana](/assets/mana/blue.svg)  
 >  Enchantment — Aura  
 >  Enchant creature  
 >  When Ephara's Enlightenment enters the battlefield, put a +1/+1 counter on enchanted creature.  
@@ -498,11 +498,11 @@ Under the previous rules, if there were two or more legendary permanents with th
   
 
 > ![](https://i.ormos.uk/e1/1d/e11da84c2cc009bd8e21594ce4a8a96b3a5f9ccb019707282ddd51c4e586dc98.jpg)Everflame Eidolon  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+> ![1 generic mana](/assets/mana/colorless1.svg)![Red mana](/assets/mana/red.svg)  
 >  Enchantment Creature — Spirit  
 >  1/1  
->  Bestow ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)*(If you cast this card for its bestow cost, it's an Aura spell with enchant creature. It becomes a creature again if it's not attached to a creature.)*  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif): Everflame Eidolon gets +1/+0 until end of turn. If it's an Aura, enchanted creature gets +1/+0 until end of turn instead.  
+>  Bestow ![2 generic mana](/assets/mana/colorless2.svg)![Red mana](/assets/mana/red.svg)*(If you cast this card for its bestow cost, it's an Aura spell with enchant creature. It becomes a creature again if it's not attached to a creature.)*  
+> ![Red mana](/assets/mana/red.svg): Everflame Eidolon gets +1/+0 until end of turn. If it's an Aura, enchanted creature gets +1/+0 until end of turn instead.  
 >  Enchanted creature gets +1/+1.
 
 *   As Everflame Eidolon's ability resolves, the bonus is applied to either Everflame Eidolon (if it's a creature) or to the enchanted creature (if it's an Aura). If the bonus is applied to the enchanted creature, that bonus won't apply to Everflame Eidolon, even if it becomes a creature later that turn.
@@ -514,7 +514,7 @@ Under the previous rules, if there were two or more legendary permanents with th
   
 
 > ![](https://i.ormos.uk/eb/46/eb4696cd0c61e1e8f0360b5d277680c11d48b85169db828c31fab1cf2f7d81e3.jpg)Eye Gouge  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+> ![Black mana](/assets/mana/black.svg)  
 >  Instant  
 >  Target creature gets -1/-1 until end of turn. If it's a Cyclops, destroy it.
 
@@ -527,7 +527,7 @@ Under the previous rules, if there were two or more legendary permanents with th
   
 
 > ![](https://i.ormos.uk/23/59/23592518a1dcf97b12192b803c26bb0c0f1e0ab55a4c6c22f173ecdc9f6314eb.jpg)Fall of the Hammer  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+> ![1 generic mana](/assets/mana/colorless1.svg)![Red mana](/assets/mana/red.svg)  
 >  Instant  
 >  Target creature you control deals damage equal to its power to another target creature.
 
@@ -541,12 +541,12 @@ Under the previous rules, if there were two or more legendary permanents with th
   
 
 > ![](https://i.ormos.uk/95/cd/95cd89904526688330a05a24c42ed0743069f5493ea182090cb889a9c0e2cf16.jpg)Fated Infatuation  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+> ![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg)  
 >  Instant  
 >  Put a token onto the battlefield that's a copy of target creature you control. If it's your turn, scry 2. *(Look at the top two cards of your library, then put any number of them on the bottom of your library and the rest on top in any order.)*
 
 *   The token copies exactly what was printed on the original creature and nothing else (unless that permanent is copying something else or is a token; see below). It doesn't copy whether that creature is tapped or untapped, whether it has any counters on it or Auras and Equipment attached to it, or any non-copy effects that have changed its power, toughness, types, color, and so on.
-*   If the copied creature has ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/x.gif) in its mana cost, X is considered to be zero.
+*   If the copied creature has ![X generic mana](/assets/mana/x.svg) in its mana cost, X is considered to be zero.
 *   If the copied creature is copying something else (for example, if the copied creature is a Clone), then the token enters the battlefield as whatever that creature copied.
 *   If the copied creature is a token, the token created by Fated Infatuation copies the original characteristics of that token as stated by the effect that put the token onto the battlefield.
 *   Any enters-the-battlefield abilities of the copied creature will trigger when the token enters the battlefield. Any "as \[this permanent\] enters the battlefield" or "\[this permanent\] enters the battlefield with" abilities of the copied creature will also work.
@@ -558,7 +558,7 @@ Under the previous rules, if there were two or more legendary permanents with th
   
 
 > ![](https://i.ormos.uk/6f/a2/6fa2899c229365cdd1cb9d378808b4520456289e48dfe1c6123b667109466a46.jpg)Fated Return  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+> ![4 generic mana](/assets/mana/colorless4.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)  
 >  Instant  
 >  Put target creature card from a graveyard onto the battlefield under your control. It gains indestructible. If it's your turn, scry 2. *(Look at the top two cards of your library, then put any number of them on the bottom of your library and the rest on top in any order.)*
 
@@ -572,10 +572,10 @@ Under the previous rules, if there were two or more legendary permanents with th
   
 
 > ![](https://i.ormos.uk/6b/ee/6bee1cdbc852e13a8fe7665e67c8398179cd734e08440fc69f15898989f923b2.jpg)Fearsome Temper  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+> ![2 generic mana](/assets/mana/colorless2.svg)![Red mana](/assets/mana/red.svg)  
 >  Enchantment — Aura  
 >  Enchant creature  
->  Enchanted creature gets +2/+2 and has "![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif): Target creature can't block this creature this turn."
+>  Enchanted creature gets +2/+2 and has "![2 generic mana](/assets/mana/colorless2.svg)![Red mana](/assets/mana/red.svg): Target creature can't block this creature this turn."
 
 *   The activated ability granted by Fearsome Temper can't change or undo a block that's already happened. For it to have an effect, you must activate it no later than the declare attackers step.
 *   The target creature can still block other attacking creatures.
@@ -587,7 +587,7 @@ Under the previous rules, if there were two or more legendary permanents with th
   
 
 > ![](https://i.ormos.uk/05/6b/056b949e2415cc5fb4d9857f241c81e7d039bc0e5e0cb2e97b71cbbdd3f4e468.jpg)Felhide Brawler  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+> ![1 generic mana](/assets/mana/colorless1.svg)![Black mana](/assets/mana/black.svg)  
 >  Creature — Minotaur  
 >  2/2  
 >  Felhide Brawler can't block unless you control another Minotaur.
@@ -601,13 +601,13 @@ Under the previous rules, if there were two or more legendary permanents with th
   
 
 > ![](https://i.ormos.uk/90/78/9078dee0980c696fbcddbecbcf121068b0a5d9c1b74cdd1af5797d27f5405e79.jpg)Felhide Spiritbinder  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+> ![3 generic mana](/assets/mana/colorless3.svg)![Red mana](/assets/mana/red.svg)  
 >  Creature — Minotaur Shaman  
 >  3/4  
-> *Inspired* — Whenever Felhide Spiritbinder becomes untapped, you may pay ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif). If you do, put a token onto the battlefield that's a copy of another target creature except it's an enchantment in addition to its other types. It gains haste. Exile it at the beginning of the next end step.
+> *Inspired* — Whenever Felhide Spiritbinder becomes untapped, you may pay ![1 generic mana](/assets/mana/colorless1.svg)![Red mana](/assets/mana/red.svg). If you do, put a token onto the battlefield that's a copy of another target creature except it's an enchantment in addition to its other types. It gains haste. Exile it at the beginning of the next end step.
 
 *   The token copies exactly what was printed on the original creature (except that the copy is also an enchantment) and nothing else (unless that permanent is copying something else or is a token; see below). It doesn't copy whether that creature is tapped or untapped, whether it has any counters on it or Auras and Equipment attached to it, or any non-copy effects that have changed its power, toughness, types, color, and so on.
-*   If the copied creature has ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/x.gif) in its mana cost, X is considered to be zero.
+*   If the copied creature has ![X generic mana](/assets/mana/x.svg) in its mana cost, X is considered to be zero.
 *   If the copied creature is copying something else (for example, if the copied creature is a Clone), then the token enters the battlefield as whatever that creature copied.
 *   If the copied creature is a token, the token created by Felhide Spiritbinder copies the original characteristics of that token as stated by the effect that put the token onto the battlefield.
 *   Any enters-the-battlefield abilities of the copied creature will trigger when the token enters the battlefield. Any "as \[this permanent\] enters the battlefield" or "\[this permanent\] enters the battlefield with" abilities of the copied creature will also work.
@@ -620,7 +620,7 @@ Under the previous rules, if there were two or more legendary permanents with th
   
 
 > ![](https://i.ormos.uk/bc/d0/bcd0d324e5a93c410a401e5ae4b93d4a7eab831168b060f2e90b62c32d6b8c2e.jpg)Floodtide Serpent  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+> ![4 generic mana](/assets/mana/colorless4.svg)![Blue mana](/assets/mana/blue.svg)  
 >  Creature — Serpent  
 >  4/4  
 >  Floodtide Serpent can't attack unless you return an enchantment you control to its owner's hand. *(This cost is paid as attackers are declared.)*
@@ -634,11 +634,11 @@ Under the previous rules, if there were two or more legendary permanents with th
   
 
 > ![](https://i.ormos.uk/83/12/83127d4194c5eecb21ec1db511d1d57a17372be97c0dcd6404626c7320c362e5.jpg)Forgestoker Dragon  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+> ![4 generic mana](/assets/mana/colorless4.svg)![Red mana](/assets/mana/red.svg)![Red mana](/assets/mana/red.svg)  
 >  Creature — Dragon  
 >  5/4  
 >  Flying  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif): Forgestoker Dragon deals 1 damage to target creature. That creature can't block this combat. Activate this ability only if Forgestoker Dragon is attacking.
+> ![1 generic mana](/assets/mana/colorless1.svg)![Red mana](/assets/mana/red.svg): Forgestoker Dragon deals 1 damage to target creature. That creature can't block this combat. Activate this ability only if Forgestoker Dragon is attacking.
 
 *   Forgestoker Dragon's activated ability can target any creature, not just creatures controlled by the defending player or ones that could block.
 *   If you don't want the target creature to be able to block, Forgestoker Dragon's activated ability must be activated during the declare attackers step.
@@ -650,7 +650,7 @@ Under the previous rules, if there were two or more legendary permanents with th
   
 
 > ![](https://i.ormos.uk/a9/a8/a9a8659ab689d6cee7659dfab8617bf31b230d7b382f3f417a39b481b60791e9.jpg)Gild  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+> ![3 generic mana](/assets/mana/colorless3.svg)![Black mana](/assets/mana/black.svg)  
 >  Sorcery  
 >  Exile target creature. Put a colorless artifact token named Gold onto the battlefield. It has "Sacrifice this artifact: Add one mana of any color to your mana pool."
 
@@ -664,7 +664,7 @@ Under the previous rules, if there were two or more legendary permanents with th
   
 
 > ![](https://i.ormos.uk/38/24/38242bd316e9fdcf861c43d40c044c46487578055bfd6dd7ac6f4656d79c933a.jpg)Glimpse the Sun God  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/x.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+> ![X generic mana](/assets/mana/x.svg)![White mana](/assets/mana/white.svg)  
 >  Instant  
 >  Tap X target creatures. Scry 1. *(Look at the top card of your library. You may put that card on the bottom of your library.)*
 
@@ -677,11 +677,11 @@ Under the previous rules, if there were two or more legendary permanents with th
   
 
 > ![](https://i.ormos.uk/a8/31/a831c98118c54744bd9d125562734326194c49971f9b6d49cccdbb2a016c835e.jpg)Graverobber Spider  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+> ![3 generic mana](/assets/mana/colorless3.svg)![Green mana](/assets/mana/green.svg)  
 >  Creature — Spider  
 >  2/4  
 >  Reach  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif): Graverobber Spider gets +X/+X until end of turn, where X is the number of creature cards in your graveyard. Activate this ability only once each turn.
+> ![3 generic mana](/assets/mana/colorless3.svg)![Black mana](/assets/mana/black.svg): Graverobber Spider gets +X/+X until end of turn, where X is the number of creature cards in your graveyard. Activate this ability only once each turn.
 
 *   The number of creature cards in your graveyard is counted only as the ability resolves. Once the ability resolves, the bonus won't change, even if the number of creature cards in your graveyard changes later in the turn.
 
@@ -692,10 +692,10 @@ Under the previous rules, if there were two or more legendary permanents with th
   
 
 > ![](https://i.ormos.uk/1d/09/1d09d189286ee14adfcbd7c209d81ed9448f27fea4a3dff192c4b8ac748b1192.jpg)Herald of Torment  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+> ![1 generic mana](/assets/mana/colorless1.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)  
 >  Enchantment Creature — Demon  
 >  3/3  
->  Bestow ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)*(If you cast this card for its bestow cost, it's an Aura spell with enchant creature. It becomes a creature again if it's not attached to a creature.)*  
+>  Bestow ![3 generic mana](/assets/mana/colorless3.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)*(If you cast this card for its bestow cost, it's an Aura spell with enchant creature. It becomes a creature again if it's not attached to a creature.)*  
 >  Flying  
 >  At the beginning of your upkeep, you lose 1 life.  
 >  Enchanted creature gets +3/+3 and has flying.
@@ -709,10 +709,10 @@ Under the previous rules, if there were two or more legendary permanents with th
   
 
 > ![](https://i.ormos.uk/ef/8c/ef8c82f4a8bed0bbdb43ff54faa73ac8fa75067b277f80849aa34e1e6d468a2b.jpg)Hero of Iroas  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+> ![1 generic mana](/assets/mana/colorless1.svg)![White mana](/assets/mana/white.svg)  
 >  Creature — Human Soldier  
 >  2/2  
->  Aura spells you cast cost ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif) less to cast.  
+>  Aura spells you cast cost ![1 generic mana](/assets/mana/colorless1.svg) less to cast.  
 > *Heroic* — Whenever you cast a spell that targets Hero of Iroas, put a +1/+1 counter on Hero of Iroas.
 
 *   Hero of Iroas's first ability will apply if you cast a card for its bestow cost.
@@ -724,12 +724,12 @@ Under the previous rules, if there were two or more legendary permanents with th
   
 
 > ![](https://i.ormos.uk/f1/9b/f19b0102daf985adaed818507b64d6f6942bc7048bd4b2ade8417782502a11ac.jpg)Hero of Leina Tower  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+> ![Green mana](/assets/mana/green.svg)  
 >  Creature — Human Warrior  
 >  1/1  
-> *Heroic* — Whenever you cast a spell that targets Hero of Leina Tower, you may pay ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/x.gif). If you do, put X +1/+1 counters on Hero of Leina Tower.
+> *Heroic* — Whenever you cast a spell that targets Hero of Leina Tower, you may pay ![X generic mana](/assets/mana/x.svg). If you do, put X +1/+1 counters on Hero of Leina Tower.
 
-*   You decide the value of X and choose whether to pay ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/x.gif) as the heroic ability resolves.
+*   You decide the value of X and choose whether to pay ![X generic mana](/assets/mana/x.svg) as the heroic ability resolves.
 
   
 
@@ -738,10 +738,10 @@ Under the previous rules, if there were two or more legendary permanents with th
   
 
 > ![](https://i.ormos.uk/bd/05/bd05f11e8f0e658afa7a09dc76aee842daf7f6705c6c9b274d330619ee7fcf7d.jpg)Heroes' Podium  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless5.gif)  
+> ![5 generic mana](/assets/mana/colorless5.svg)  
 >  Legendary Artifact  
 >  Each legendary creature you control gets +1/+1 for each other legendary creature you control.  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/x.gif), ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/tap.gif): Look at the top X cards of your library. You may reveal a legendary creature card from among them and put it into your hand. Put the rest on the bottom of your library in a random order.
+> ![X generic mana](/assets/mana/x.svg), ![Tap](/assets/mana/tap.svg): Look at the top X cards of your library. You may reveal a legendary creature card from among them and put it into your hand. Put the rest on the bottom of your library in a random order.
 
 *   The bonus given by Heroes' Podium counts only legendary creatures. It won't count itself.
 *   Heroes' Podium will give a bonus to each legendary creature you control, even if gaining control of one causes the "legend rule" to apply. For example, if you control Brimaz, King of Oreskos (a 3/4 legendary creature), and gain control of another one, they'll each be 4/5 when you put one into its owner's graveyard. Then the remaining one will return to being 3/4.
@@ -753,7 +753,7 @@ Under the previous rules, if there were two or more legendary permanents with th
   
 
 > ![](https://i.ormos.uk/7d/8f/7d8f8378f655a007dc557c1a21c0a32b31923b2ede910aa19d0df607266b6a58.jpg)Impetuous Sunchaser  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+> ![1 generic mana](/assets/mana/colorless1.svg)![Red mana](/assets/mana/red.svg)  
 >  Creature — Human Soldier  
 >  1/1  
 >  Flying, haste  
@@ -769,7 +769,7 @@ Under the previous rules, if there were two or more legendary permanents with th
   
 
 > ![](https://i.ormos.uk/34/ac/34ac8dd71c4566688392f0fd70759cd0919189455fdc821fbd9d3673cd565669.jpg)Karametra, God of Harvests  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+> ![3 generic mana](/assets/mana/colorless3.svg)![Green mana](/assets/mana/green.svg)![White mana](/assets/mana/white.svg)  
 >  Legendary Enchantment Creature — God  
 >  6/7  
 >  Indestructible  
@@ -786,7 +786,7 @@ Under the previous rules, if there were two or more legendary permanents with th
   
 
 > ![](https://i.ormos.uk/bd/f7/bdf7ed89c280e81c06c980950dbd456a4462cfbbe565a7f7ef6446c25addc216.jpg)Kiora, the Crashing Wave  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+> ![2 generic mana](/assets/mana/colorless2.svg)![Green mana](/assets/mana/green.svg)![Blue mana](/assets/mana/blue.svg)  
 >  Planeswalker — Kiora  
 >  2  
 >  +1: Until your next turn, prevent all damage that would be dealt to and dealt by target permanent an opponent controls.  
@@ -806,7 +806,7 @@ Under the previous rules, if there were two or more legendary permanents with th
   
 
 > ![](https://i.ormos.uk/f3/0f/f30fc6ab3a83b7bd7b2f9e01f0fcc03626100ce0e8c69c4b44100590d8747281.jpg)Kraken of the Straits  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless5.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+> ![5 generic mana](/assets/mana/colorless5.svg)![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg)  
 >  Creature — Kraken  
 >  6/6  
 >  Creatures with power less than the number of Islands you control can't block Kraken of the Straits.
@@ -820,7 +820,7 @@ Under the previous rules, if there were two or more legendary permanents with th
   
 
 > ![](https://i.ormos.uk/6a/bd/6abd7af108a7cc375ce427e75ba722998b95eb5fcda4f6fca50a2620797af803.jpg)Loyal Pegasus  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+> ![White mana](/assets/mana/white.svg)  
 >  Creature — Pegasus  
 >  2/1  
 >  Flying  
@@ -838,13 +838,13 @@ Under the previous rules, if there were two or more legendary permanents with th
   
 
 > ![](https://i.ormos.uk/1b/f1/1bf180896a604e91b2de3a270c041fca052d69940dfbec0055d0cf4d3d5506eb.jpg)Marshmist Titan  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless6.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+> ![6 generic mana](/assets/mana/colorless6.svg)![Black mana](/assets/mana/black.svg)  
 >  Creature — Giant  
 >  4/5  
->  Marshmist Titan costs ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/x.gif) less to cast, where X is your devotion to black. *(Each ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif) in the mana costs of permanents you control counts toward your devotion to black.)*
+>  Marshmist Titan costs ![X generic mana](/assets/mana/x.svg) less to cast, where X is your devotion to black. *(Each ![Black mana](/assets/mana/black.svg) in the mana costs of permanents you control counts toward your devotion to black.)*
 
 *   Your devotion to black is calculated when you determine Marshmist Titan's total cost, and that cost is locked in before any costs are paid. For example, if you control a creature with black mana symbols in its mana cost that can be sacrificed for mana, those mana symbols will count toward your devotion to black. You can then sacrifice that creature for mana to pay the reduced total cost.
-*   If your devotion to black is greater than six, Marshmist Titan will cost ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif) to cast. The colored mana requirement isn't reduced.
+*   If your devotion to black is greater than six, Marshmist Titan will cost ![Black mana](/assets/mana/black.svg) to cast. The colored mana requirement isn't reduced.
 
   
 
@@ -853,11 +853,11 @@ Under the previous rules, if there were two or more legendary permanents with th
   
 
 > ![](https://i.ormos.uk/8a/96/8a96693506d987163941d64e2f803e7deed05c6a0ee14eb1e35b586cea28ae74.jpg)Mindreaver  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+> ![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg)  
 >  Creature — Human Wizard  
 >  2/1  
 > *Heroic* — Whenever you cast a spell that targets Mindreaver, exile the top three cards of target player's library.  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif), Sacrifice Mindreaver: Counter target spell with the same name as a card exiled with Mindreaver.
+> ![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg), Sacrifice Mindreaver: Counter target spell with the same name as a card exiled with Mindreaver.
 
 *   The cards are exiled face up. All players can look at them.
 *   If Mindreaver leaves the battlefield, and later another Mindreaver enters the battlefield, it is a new object (even if the two were represented by the same card). The last ability of the second Mindreaver doesn't refer to any cards exiled with the first one.
@@ -869,7 +869,7 @@ Under the previous rules, if there were two or more legendary permanents with th
   
 
 > ![](https://i.ormos.uk/6b/f7/6bf7e92d552013320bcf91d6f7ef99145da5de22ed41b40141b4cc92a2c38a90.jpg)Mogis, God of Slaughter  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+> ![2 generic mana](/assets/mana/colorless2.svg)![Black mana](/assets/mana/black.svg)![Red mana](/assets/mana/red.svg)  
 >  Legendary Enchantment Creature — God  
 >  7/5  
 >  Indestructible  
@@ -885,7 +885,7 @@ Under the previous rules, if there were two or more legendary permanents with th
   
 
 > ![](https://i.ormos.uk/40/c0/40c0b32434adb3fee9527f90ed2c6113c299de4627a40675473a8069a4c4823f.jpg)Oracle of Bones  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+> ![2 generic mana](/assets/mana/colorless2.svg)![Red mana](/assets/mana/red.svg)![Red mana](/assets/mana/red.svg)  
 >  Creature — Minotaur Shaman  
 >  3/1  
 >  Haste  
@@ -893,7 +893,7 @@ Under the previous rules, if there were two or more legendary permanents with th
 >  When Oracle of Bones enters the battlefield, if tribute wasn't paid, you may cast an instant or sorcery card from your hand without paying its mana cost.
 
 *   If you want to cast a card this way, you cast it as part of the resolution of the triggered ability. Timing restrictions based on the card's type (such as sorcery) are ignored. Other casting restrictions (such as "Cast \[this card\] only before attackers are declared") are not.
-*   If the card has ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/x.gif) in its mana cost, you must choose 0 as its value.
+*   If the card has ![X generic mana](/assets/mana/x.svg) in its mana cost, you must choose 0 as its value.
 *   If you cast a card "without paying its mana cost," you can't pay alternative costs such as overload costs. You can, however, pay additional costs such as kicker costs. If the card has mandatory additional costs, you must pay those.
 *   If you choose to cast a split card with fuse without paying its mana cost, you may cast both halves.
 
@@ -904,12 +904,12 @@ Under the previous rules, if there were two or more legendary permanents with th
   
 
 > ![](https://i.ormos.uk/53/ad/53ad43d1ec797c353e34d198f7ed2cfd6b46892d03fe127404e76e96a3a8d839.jpg)Pain Seer  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+> ![1 generic mana](/assets/mana/colorless1.svg)![Black mana](/assets/mana/black.svg)  
 >  Creature — Human Wizard  
 >  2/2  
 > *Inspired* — Whenever Pain Seer becomes untapped, reveal the top card of your library and put that card into your hand. You lose life equal to that card's converted mana cost.
 
-*   If the mana cost of the revealed card includes ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/x.gif), X is considered to be 0.
+*   If the mana cost of the revealed card includes ![X generic mana](/assets/mana/x.svg), X is considered to be 0.
 *   If the revealed card doesn't have a mana cost (because it's a land card, for example), its converted mana cost is 0.
 *   Split cards in your library have two converted costs, one for each half. If you reveal a split card this way, you'll lose life equal to the sum of those converted mana costs.
 
@@ -920,7 +920,7 @@ Under the previous rules, if there were two or more legendary permanents with th
   
 
 > ![](https://i.ormos.uk/f5/9b/f59b5509dfb3b838ec17246bf2a8458c1ec987f0c51dced5ad1505f6384a0603.jpg)Peregrination  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+> ![3 generic mana](/assets/mana/colorless3.svg)![Green mana](/assets/mana/green.svg)  
 >  Sorcery  
 >  Search your library for up to two basic land cards, reveal those cards, and put one onto the battlefield tapped and the other into your hand. Shuffle your library, then scry 1. *(Look at the top card of your library. You may put that card on the bottom of your library.)*
 
@@ -933,7 +933,7 @@ Under the previous rules, if there were two or more legendary permanents with th
   
 
 > ![](https://i.ormos.uk/28/ad/28ad277558ef3dfdd3ec689fa22779aefe7d7aa506ed9d1bee54f1fe77554709.jpg)Perplexing Chimera  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+> ![4 generic mana](/assets/mana/colorless4.svg)![Blue mana](/assets/mana/blue.svg)  
 >  Enchantment Creature — Chimera  
 >  3/3  
 >  Whenever an opponent casts a spell, you may exchange control of Perplexing Chimera and that spell. If you do, you may choose new targets for the spell. *(If the spell becomes a permanent, you control that permanent.)*
@@ -955,12 +955,12 @@ Under the previous rules, if there were two or more legendary permanents with th
   
 
 > ![](https://i.ormos.uk/73/42/73423bbe853c4513201940fba92a9a59e9c55d83dc5b043018aab139065dd1d1.jpg)Phenax, God of Deception  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+> ![3 generic mana](/assets/mana/colorless3.svg)![Blue mana](/assets/mana/blue.svg)![Black mana](/assets/mana/black.svg)  
 >  Legendary Enchantment Creature — God  
 >  4/7  
 >  Indestructible  
 >  As long as your devotion to blue and black is less than seven, Phenax isn't a creature.  
->  Creatures you control have "![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/tap.gif): Target player puts the top X cards of his or her library into his or her graveyard, where X is this creature's toughness."
+>  Creatures you control have "![Tap](/assets/mana/tap.svg): Target player puts the top X cards of his or her library into his or her graveyard, where X is this creature's toughness."
 
 *   If you activate the ability Phenax grants to creatures you control, the toughness of the creature is calculated as the ability resolves. If the creature is no longer on the battlefield at that time, use its toughness when it was last on the battlefield.
 *   If Phenax is a creature, it will grant itself the activated ability.
@@ -973,7 +973,7 @@ Under the previous rules, if there were two or more legendary permanents with th
   
 
 > ![](https://i.ormos.uk/4c/aa/4caa452cbdf7dff144de0a74ef8d64c99de8e05972f20b303559882f9d2caf51.jpg)Pillar of War  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)  
+> ![3 generic mana](/assets/mana/colorless3.svg)  
 >  Artifact Creature — Golem  
 >  3/3  
 >  Defender  
@@ -988,7 +988,7 @@ Under the previous rules, if there were two or more legendary permanents with th
   
 
 > ![](https://i.ormos.uk/d4/fc/d4fcef8d7b00f9a58ebca05bb27b7193529b5606e0b0d798ea19577dc3b0e682.jpg)Pinnacle of Rage  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+> ![4 generic mana](/assets/mana/colorless4.svg)![Red mana](/assets/mana/red.svg)![Red mana](/assets/mana/red.svg)  
 >  Sorcery  
 >  Pinnacle of Rage deals 3 damage to each of two target creatures and/or players.
 
@@ -1002,14 +1002,14 @@ Under the previous rules, if there were two or more legendary permanents with th
   
 
 > ![](https://i.ormos.uk/6b/70/6b701a156d30ce9991e645aa62292b550953bf3eaed929252e31bd59465acecc.jpg)Ragemonger  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+> ![1 generic mana](/assets/mana/colorless1.svg)![Black mana](/assets/mana/black.svg)![Red mana](/assets/mana/red.svg)  
 >  Creature — Minotaur Shaman  
 >  2/3  
->  Minotaur spells you cast cost ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif) less to cast. This effect reduces only the amount of colored mana you pay. *(For example, if you cast a Minotaur spell with mana cost ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif), it costs ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif) to cast.)*
+>  Minotaur spells you cast cost ![Black mana](/assets/mana/black.svg)![Red mana](/assets/mana/red.svg) less to cast. This effect reduces only the amount of colored mana you pay. *(For example, if you cast a Minotaur spell with mana cost ![2 generic mana](/assets/mana/colorless2.svg)![Red mana](/assets/mana/red.svg), it costs ![2 generic mana](/assets/mana/colorless2.svg) to cast.)*
 
 *   If you control more than one Ragemonger, the cost reduction is cumulative.
-*   You apply cost reduction effects after other cost modifiers, so Ragemonger can reduce additional costs or alternative costs of Minotaur spells if they include ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif) and/or ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif).
-*   If a spell has hybrid mana symbols in its mana cost, you choose which half you will be paying before determining the total cost. If you choose to pay such a cost with ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif) or ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif), Ragemonger can reduce that part of the cost.
+*   You apply cost reduction effects after other cost modifiers, so Ragemonger can reduce additional costs or alternative costs of Minotaur spells if they include ![Black mana](/assets/mana/black.svg) and/or ![Red mana](/assets/mana/red.svg).
+*   If a spell has hybrid mana symbols in its mana cost, you choose which half you will be paying before determining the total cost. If you choose to pay such a cost with ![Black mana](/assets/mana/black.svg) or ![Red mana](/assets/mana/red.svg), Ragemonger can reduce that part of the cost.
 
   
 
@@ -1018,7 +1018,7 @@ Under the previous rules, if there were two or more legendary permanents with th
   
 
 > ![](https://i.ormos.uk/e3/49/e34977edc0c9e6fb7fdde31aa824220ce9668033df3ea7f2101205054bfaaef7.jpg)Reap What Is Sown  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+> ![1 generic mana](/assets/mana/colorless1.svg)![Green mana](/assets/mana/green.svg)![White mana](/assets/mana/white.svg)  
 >  Instant  
 >  Put a +1/+1 counter on each of up to three target creatures.
 
@@ -1031,12 +1031,12 @@ Under the previous rules, if there were two or more legendary permanents with th
   
 
 > ![](https://i.ormos.uk/dc/91/dc91365f295a243a1b74694132552b3365fdc84e30603fb7f4399914ee738f3b.jpg)Scourge of Skola Vale  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+> ![2 generic mana](/assets/mana/colorless2.svg)![Green mana](/assets/mana/green.svg)  
 >  Creature — Hydra  
 >  0/0  
 >  Trample  
 >  Scourge of Skola Vale enters the battlefield with two +1/+1 counters on it.  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/tap.gif), Sacrifice another creature: Put a number of +1/+1 counters on Scourge of Skola Vale equal to the sacrificed creature's toughness.
+> ![Tap](/assets/mana/tap.svg), Sacrifice another creature: Put a number of +1/+1 counters on Scourge of Skola Vale equal to the sacrificed creature's toughness.
 
 *   Use the toughness of the sacrificed creature as it last existed on the battlefield to determine how many +1/+1 counters to put on Scourge of Skola Vale.
 
@@ -1047,7 +1047,7 @@ Under the previous rules, if there were two or more legendary permanents with th
   
 
 > ![](https://i.ormos.uk/9c/35/9c35b8270285c4a266935018398457ae7ba5a3ef4c86114f0b7b126eb2121a43.jpg)Searing Blood  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+> ![Red mana](/assets/mana/red.svg)![Red mana](/assets/mana/red.svg)  
 >  Instant  
 >  Searing Blood deals 2 damage to target creature. When that creature dies this turn, Searing Blood deals 3 damage to the creature's controller.
 
@@ -1060,11 +1060,11 @@ Under the previous rules, if there were two or more legendary permanents with th
   
 
 > ![](https://i.ormos.uk/1b/da/1bdaf775e2a7e13f5d24be5e961c425bbdc461327e37234d60866147282b0010.jpg)Servant of Tymaret  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+> ![2 generic mana](/assets/mana/colorless2.svg)![Black mana](/assets/mana/black.svg)  
 >  Creature — Zombie  
 >  1/3  
 > *Inspired* — Whenever Servant of Tymaret becomes untapped, each opponent loses 1 life. You gain life equal to the life lost this way.  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif): Regenerate Servant of Tymaret.
+> ![2 generic mana](/assets/mana/colorless2.svg)![Black mana](/assets/mana/black.svg): Regenerate Servant of Tymaret.
 
 *   A creature taps when its regeneration shield is used, not when the shield is created. Notably, you won't be able to use Servant of Tymaret's last ability to tap it so that its inspired ability will trigger unless Servant of Tymaret would be destroyed.
 
@@ -1075,7 +1075,7 @@ Under the previous rules, if there were two or more legendary permanents with th
   
 
 > ![](https://i.ormos.uk/76/7d/767dbd1b5313a201057a27edcf7e778d017798e67045af12b80ec8a80394015e.jpg)Shrike Harpy  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+> ![3 generic mana](/assets/mana/colorless3.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)  
 >  Creature — Harpy  
 >  2/2  
 >  Flying  
@@ -1091,7 +1091,7 @@ Under the previous rules, if there were two or more legendary permanents with th
   
 
 > ![](https://i.ormos.uk/3a/26/3a265b192c71063ce00f070197fcb80a7f012fc861646e74eb4158e17d74c88e.jpg)Silent Sentinel  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless5.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+> ![5 generic mana](/assets/mana/colorless5.svg)![White mana](/assets/mana/white.svg)![White mana](/assets/mana/white.svg)  
 >  Creature — Archon  
 >  4/6  
 >  Flying  
@@ -1107,7 +1107,7 @@ Under the previous rules, if there were two or more legendary permanents with th
   
 
 > ![](https://i.ormos.uk/18/c9/18c92d9bd4469fda7a9cff89e8b5b6c9f3f559f19f8c0c6b224ae25b032a22e7.jpg)Spirit of the Labyrinth  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+> ![1 generic mana](/assets/mana/colorless1.svg)![White mana](/assets/mana/white.svg)  
 >  Enchantment Creature — Spirit  
 >  3/1  
 >  Each player can't draw more than one card each turn.
@@ -1124,9 +1124,9 @@ Under the previous rules, if there were two or more legendary permanents with th
   
 
 > ![](https://i.ormos.uk/3b/ad/3bade90379089df44863a7bb201b82709d7b7b556526ac04be7d71ef539858b8.jpg)Springleaf Drum  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)  
+> ![1 generic mana](/assets/mana/colorless1.svg)  
 >  Artifact  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/tap.gif), Tap an untapped creature you control: Add one mana of any color to your mana pool.
+> ![Tap](/assets/mana/tap.svg), Tap an untapped creature you control: Add one mana of any color to your mana pool.
 
 *   You can tap a creature that hasn't been under your control since your most recent turn began to activate the ability.
 
@@ -1137,7 +1137,7 @@ Under the previous rules, if there were two or more legendary permanents with th
   
 
 > ![](https://i.ormos.uk/c7/0a/c70a116fb8b7890cf94b88894f5d68725f527c2fd98e418246ff508e54ed6e18.jpg)Sudden Storm  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+> ![3 generic mana](/assets/mana/colorless3.svg)![Blue mana](/assets/mana/blue.svg)  
 >  Instant  
 >  Tap up to two target creatures. Those creatures don't untap during their controllers' next untap steps. Scry 1. *(Look at the top card of your library. You may put that card on the bottom of your library.)*
 
@@ -1153,7 +1153,7 @@ Under the previous rules, if there were two or more legendary permanents with th
   
 
 > ![](https://i.ormos.uk/96/03/96035a4c62cc030334e4588d43968e5dc78c572aeb104f5a44fe5b60d787616e.jpg)Sunbond  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+> ![3 generic mana](/assets/mana/colorless3.svg)![White mana](/assets/mana/white.svg)  
 >  Enchantment — Aura  
 >  Enchant creature  
 >  Enchanted creature has "Whenever you gain life, put that many +1/+1 counters on this creature."
@@ -1168,7 +1168,7 @@ Under the previous rules, if there were two or more legendary permanents with th
   
 
 > ![](https://i.ormos.uk/61/8c/618cffdc99054d2378bf8786e4b56ff586d7ed489d28e9d16671909e4b329b1a.jpg)Tromokratis  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless5.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+> ![5 generic mana](/assets/mana/colorless5.svg)![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg)  
 >  Legendary Creature — Kraken  
 >  8/8  
 >  Tromokratis has hexproof unless it's attacking or blocking.  
@@ -1184,7 +1184,7 @@ Under the previous rules, if there were two or more legendary permanents with th
   
 
 > ![](https://i.ormos.uk/bb/3f/bb3fc22ad942e45a6b0409591d9a6741c54bade917bf2308bae2568d16b9295f.jpg)Unravel the Æther  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+> ![1 generic mana](/assets/mana/colorless1.svg)![Green mana](/assets/mana/green.svg)  
 >  Instant  
 >  Choose target artifact or enchantment. Its owner shuffles it into his or her library.
 
@@ -1198,11 +1198,11 @@ Under the previous rules, if there were two or more legendary permanents with th
   
 
 > ![](https://i.ormos.uk/c1/e0/c1e08364e0cfb33f45ab9f44c26ee0887ad993e61482c64a4777ff442517ef54.jpg)Vortex Elemental  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+> ![Blue mana](/assets/mana/blue.svg)  
 >  Creature — Elemental  
 >  0/1  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif): Put Vortex Elemental and each creature blocking or blocked by it on top of their owners' libraries, then those players shuffle their libraries.  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif): Target creature blocks Vortex Elemental this turn if able.
+> ![Blue mana](/assets/mana/blue.svg): Put Vortex Elemental and each creature blocking or blocked by it on top of their owners' libraries, then those players shuffle their libraries.  
+> ![3 generic mana](/assets/mana/colorless3.svg)![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg): Target creature blocks Vortex Elemental this turn if able.
 
 *   If no creature is blocking or being blocked by Vortex Elemental as its first ability resolves, it alone will be put on top of its owner's library, and that library will be shuffled. You can activate the first ability outside of combat.
 *   If Vortex Elemental isn't on the battlefield when its first ability resolves, any creatures blocking or blocked by it when it left the battlefield will be put on top of their owners' libraries and those libraries will be shuffled.
@@ -1215,7 +1215,7 @@ Under the previous rules, if there were two or more legendary permanents with th
   
 
 > ![](https://i.ormos.uk/15/30/153075cc4b119cd0db8e17b9e379c38009b5b083eb710e7c8b836562c22912a2.jpg)Whims of the Fates  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless5.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+> ![5 generic mana](/assets/mana/colorless5.svg)![Red mana](/assets/mana/red.svg)  
 >  Sorcery  
 >  Starting with you, each player separates all permanents he or she controls into three piles. Then each player chooses one of his or her piles at random and sacrifices those permanents. *(Piles can be empty.)*
 
@@ -1230,7 +1230,7 @@ Under the previous rules, if there were two or more legendary permanents with th
   
 
 > ![](https://i.ormos.uk/65/17/65177dec5cad904f5d7e6cec3eb70dc849652e4d3d11907edbae44c7bb585b61.jpg)Xenagos, God of Revels  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+> ![3 generic mana](/assets/mana/colorless3.svg)![Red mana](/assets/mana/red.svg)![Green mana](/assets/mana/green.svg)  
 >  Legendary Enchantment Creature — God  
 >  6/5  
 >  Indestructible  

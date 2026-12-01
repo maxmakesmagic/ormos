@@ -88,7 +88,7 @@ R&D spent a lot of time debating whether or not we wanted to print a card that c
 There was originally a card in *Torment* that made it a lot easier to draw the game:
 
 Slithering Stalker (later changed to Slithery Stalker)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)  
  Creature – Nightmare Horror  
  When CARDNAME comes into play, remove target green or white creature from the game. When CARDNAME leaves play, return the removed card to play under its owner’s control.  
  1/1

@@ -90,9 +90,9 @@ As I said, [Twincast](https://web.archive.org/web/20050622000000/https://gathere
 
 *The costs*
 
-One of the great boons of [Twincast](https://web.archive.org/web/20050622000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Twincast) is cost. You are investing a mere ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif) and getting back a copy of whatever spell someone decided to pay for. If that someone is you, you're talking about a bit more intensive mana investment. If that someone is your opponent, you're getting a bargain.
+One of the great boons of [Twincast](https://web.archive.org/web/20050622000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Twincast) is cost. You are investing a mere ![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg) and getting back a copy of whatever spell someone decided to pay for. If that someone is you, you're talking about a bit more intensive mana investment. If that someone is your opponent, you're getting a bargain.
 
-You don't need to pay any of the extra costs for anything you're copying. Whether it is kicker or buyback or a more painful cost (such as sacrificing an artifact to a [Shrapnel Blast](https://web.archive.org/web/20050622000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shrapnel+Blast)), you don't have to worry about that at all. ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif) is all the cost you'll be paying, and you get back all of the effect.
+You don't need to pay any of the extra costs for anything you're copying. Whether it is kicker or buyback or a more painful cost (such as sacrificing an artifact to a [Shrapnel Blast](https://web.archive.org/web/20050622000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shrapnel+Blast)), you don't have to worry about that at all. ![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg) is all the cost you'll be paying, and you get back all of the effect.
 
 ### Breaking the Cost/Effect Barrier
 
@@ -112,7 +112,7 @@ We can take a lesson from Brian Larson in another way as well. Take any big effe
 
 ### Making the Mana
 
-Unless you are monoblue, getting ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif) is a burden. If you want to copy a big effect that doesn't belong to your opponent, you are looking at yet more of a burden. You'll most likely be wanting to do something about that.
+Unless you are monoblue, getting ![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg) is a burden. If you want to copy a big effect that doesn't belong to your opponent, you are looking at yet more of a burden. You'll most likely be wanting to do something about that.
 
 ![Mirari's Wake](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mirari%27s+Wake)
 

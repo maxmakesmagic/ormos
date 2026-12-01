@@ -102,7 +102,7 @@ Here are some questions I think any deck with [Kamahl, Fist of Krosa](https://we
 
 *   Do I want to animate lands? If so, do I want to animate my lands, my opponent's lands, or both?
 *   Do I have enough other creatures to make Kamahl's built-in "[Overrun](https://web.archive.org/web/20030130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Overrun)" ability a legitimate threat?
-*   How do I load my deck with mana to reliably reach ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif) to cast Kamahl and to use his dual abilities each turn?
+*   How do I load my deck with mana to reliably reach ![4 generic mana](/assets/mana/colorless4.svg)![Green mana](/assets/mana/green.svg)![Green mana](/assets/mana/green.svg) to cast Kamahl and to use his dual abilities each turn?
 *   What do I do with extra copies of Kamahl that end up in my hand, since he is a Legend?
 
 These questions are Kamahl-specific, and should influence what kind of deck you make and what cards you eventually include in your deck. Other questions—for example, “Is my strategy aggressive, combo, or control-oriented?” “How do I deal with opposing creatures?” “How do I deal with opposing enchantments and/or artifacts?”—are a natural part of deckbuilding and should dictate your card choices as much if not more than the card-specific ones.

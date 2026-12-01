@@ -172,7 +172,7 @@ The final piece of advice I can give is to talk a little about what separates go
 Making interesting decisions for your opponent means giving them hard choices about what they want to give up (yes, good discard means making your opponent suffer – you're playing black after all). If your spell keeps these interesting decisions from happening then it tends to be a less interesting card. Can I give an example? Sure. Imagine this card:
 
 > **Big Man Down**  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+> ![Black mana](/assets/mana/black.svg)  
 > Sorcery  
 > Target player reveals his or her hand and discards the card in their hand with the highest converted mana cost. You choose if there are more than one cards tied.
 
@@ -181,7 +181,7 @@ While on the surface it might seem cool, it does exactly what I'm saying not to 
 **Impact** – Not only should the spell be interesting when played. It needs to have a ripple effect that has an honest to goodness effect on the game. Another problem with Big Man Down is that it does something that often might have zero impact on the game. To examine this, let's take a look at a similar spell:
 
 > **Little Man Down**  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+> ![Black mana](/assets/mana/black.svg)  
 > Sorcery  
 > Target player reveals his or her hand and discards the non-land card in their hand with the lowest converted mana cost. You choose if there are more than one cards tied.
 

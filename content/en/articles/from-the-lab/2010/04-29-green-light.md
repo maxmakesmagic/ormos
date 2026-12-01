@@ -180,7 +180,7 @@ Let me officially sign up for the [Momentous Fall](https://web.archive.org/web/2
 
 ![](https://i.ormos.uk/47/3c/473c28eab9e20143b3139f9afb229ef5959f8322731b5ee09679989a973b51e0.jpg)  
 
-While gaining life is great, drawing cards is often much more enjoyable. At ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif), I think I'm going to aim for creatures with power 4 or greater to outdo [Harmonize](https://web.archive.org/web/20100429000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Harmonize). 
+While gaining life is great, drawing cards is often much more enjoyable. At ![2 generic mana](/assets/mana/colorless2.svg)![Green mana](/assets/mana/green.svg)![Green mana](/assets/mana/green.svg), I think I'm going to aim for creatures with power 4 or greater to outdo [Harmonize](https://web.archive.org/web/20100429000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Harmonize). 
 
 ![Momentous Fall](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Momentous+Fall)
 

@@ -257,7 +257,7 @@ If you got this one, I'm impressed. This is an example where I liked one aspect 
 Staying Power started out as the following card:
 
 > **Extended Warranty**  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+> ![2 generic mana](/assets/mana/colorless2.svg)![Blue mana](/assets/mana/blue.svg)  
 > Enchantment  
 > Replace “Until end of turn” on all cards with “Until the end of next turn.”
 
@@ -371,7 +371,7 @@ No. I mean (fingers in ears) La la la la la la la la la.
 **You claim in the FAQ(TIWDAWCC) that Richard can only choose cards legal in the format he's playing. But [Booster Tutor](https://web.archive.org/web/20041129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Booster+Tutor) is legal in any format Richard is legal in and it allows you to play booster packs of any set. So doesn't that mean that Richard may in any format play any card as any card in existence?**  
 [Booster Tutor](https://web.archive.org/web/20041129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Booster+Tutor) is merely potential and thus does not enable Richard to name cards from anywhere. But note that once you use the [Booster Tutor](https://web.archive.org/web/20041129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Booster+Tutor) and bring an outside expansion card into the game you do enable Richard to name any card from that expansion for the remainder of the game.
 
-**If Richard is in play, can I play any card with a mana cost of ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif) as a [Cheatyface](https://web.archive.org/web/20041129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cheatyface) and sneak it into play?**  
+**If Richard is in play, can I play any card with a mana cost of ![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg) as a [Cheatyface](https://web.archive.org/web/20041129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cheatyface) and sneak it into play?**  
 Yes, you can. Announce what it is as soon as it's discovered.
 
 ### ![Side to Side](https://i.ormos.uk/0d/f2/0df21cfe37289b2c3580a05607284c09c972a86b2b7aa68cc764285b5cbe0d4b.jpg)

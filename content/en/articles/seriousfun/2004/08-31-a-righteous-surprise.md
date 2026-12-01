@@ -119,7 +119,7 @@ So do you wait for the perfect moment, keeping Hold the Line in your hand, letti
 
 First, smart players won't apply more pressure than they absolutely have to. If the [Hill Giant](https://web.archive.org/web/20040831000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hill+Giant)'s getting the job done, that's all you can expect to see until you deal with it. If you wait with Hold the Line, you'll never get to play it – or you'll play it with a disgusted look on your face for the same trade you could have had back when you were at 20 life instead of 4.
 
-Second, sometimes a spider card is best when it's *not* a spider. Put another way, if someone sees you play Hold the Line early, who's going to send their best army crashing into your blockers when you have ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif) showing? Here, Hold the Line acts less like a spider in your hand, and more like a rattlesnake in your graveyard.
+Second, sometimes a spider card is best when it's *not* a spider. Put another way, if someone sees you play Hold the Line early, who's going to send their best army crashing into your blockers when you have ![White mana](/assets/mana/white.svg)![White mana](/assets/mana/white.svg)![1 generic mana](/assets/mana/colorless1.svg) showing? Here, Hold the Line acts less like a spider in your hand, and more like a rattlesnake in your graveyard.
 
 So don't be afraid to play this card early. Let everyone else worry about whether you still have one late.
 

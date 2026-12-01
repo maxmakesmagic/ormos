@@ -208,7 +208,7 @@ Chandra is great in a red deck, but also capable of branching out into blue deck
 
 You want to have your mind completely blown?
 
-Turn four [Koth of the Hammer](https://web.archive.org/web/20110630000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Koth+of+the+Hammer), add ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif) with Koth's second ability: Chandra, the Firebrand.
+Turn four [Koth of the Hammer](https://web.archive.org/web/20110630000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Koth+of+the+Hammer), add ![Red mana](/assets/mana/red.svg)![Red mana](/assets/mana/red.svg)![Red mana](/assets/mana/red.svg)![Red mana](/assets/mana/red.svg) with Koth's second ability: Chandra, the Firebrand.
 
 ![](http://media.wizards.com/images/magic/daily/td/td149_destructiveForce.jpg)
 

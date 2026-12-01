@@ -131,9 +131,9 @@ So how does Slaughterhorn stack up in the versatility department?
 
 Quite well actually. Let's examine both modes of the 'horn and see how it does.
 
-1.  3/2 Beast for ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif). As we discussed before, this is solid. It's a fine three-drop for an aggressive green deck, and if left unchecked it can get in a lot of damage. The downside is the two toughness. If our opponent doesn't feel like taking a bunch of Beast beats, he or she can often trade a lesser creature for our Slaughterhorn. That is, unless we have a combat trick...
+1.  3/2 Beast for ![2 generic mana](/assets/mana/colorless2.svg)![Green mana](/assets/mana/green.svg). As we discussed before, this is solid. It's a fine three-drop for an aggressive green deck, and if left unchecked it can get in a lot of damage. The downside is the two toughness. If our opponent doesn't feel like taking a bunch of Beast beats, he or she can often trade a lesser creature for our Slaughterhorn. That is, unless we have a combat trick...
 
-2.  ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif), target attacking creature gets +3/+2 until end of turn. This is a playable spell in creature-heavy beatdown decks. In this form, it's not one of the best combat tricks ever printed, but it would make the cut often enough.
+2.  ![Green mana](/assets/mana/green.svg), target attacking creature gets +3/+2 until end of turn. This is a playable spell in creature-heavy beatdown decks. In this form, it's not one of the best combat tricks ever printed, but it would make the cut often enough.
 
 A mistake we shouldn't make is comparing the bloodrush ability on Slaughterhorn to [Giant Growth](https://web.archive.org/web/20130116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Giant+Growth).
 

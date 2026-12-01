@@ -107,7 +107,7 @@ But if this Stonehewer Giant survives long enough to get haste, all *sorts* of h
 
 ![](https://i.ormos.uk/6f/e9/6fe9ee9ee34451b4618551da763b7a4da467b6cbce7e688cc7304041e3afbc40.jpg)
 
-For a surprisingly affordable body—![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif) for a 4/4 with vigilance is about right—you get an enormously breakable effect: You can shortcut both the mana cost *and* the equip cost in one go.
+For a surprisingly affordable body—![3 generic mana](/assets/mana/colorless3.svg)![White mana](/assets/mana/white.svg)![White mana](/assets/mana/white.svg) for a 4/4 with vigilance is about right—you get an enormously breakable effect: You can shortcut both the mana cost *and* the equip cost in one go.
 
 [Tatsumasa, the Dragon's Fang](https://web.archive.org/web/20080108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tatsumasa%2C+the+Dragon%27s+Fang)? Oh, it was twelve mana *before*. The new hotness? One white and a colorless, straight from your deck to your opponent's face. All due to one pretty badass giant.
 
@@ -133,7 +133,7 @@ Or hey, the effect's pretty cool even on someone else's turn! You can warp in th
 
 And oh, it gets uglier. Note that the effect *does not target*. You simply choose *a* creature in play and an equipment simultaneously, *when the effect resolves*. By the time your opponents know exactly what equipment you'll fetch and what creature you're attaching it to, it's already *finished*—too late for them to do anything about it, since it all happens upon resolution!
 
-Oh, your opponents can respond to you paying the ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif) and signaling your intent. If you have three creatures, they can destroy one once Stonehewer Giant's effect goes on the stack—but which creature? After all, it all depends on what Equipment you were planning on getting, and they don't know what you have planned. Oh, it's the shell game all over again.
+Oh, your opponents can respond to you paying the ![1 generic mana](/assets/mana/colorless1.svg)![White mana](/assets/mana/white.svg) and signaling your intent. If you have three creatures, they can destroy one once Stonehewer Giant's effect goes on the stack—but which creature? After all, it all depends on what Equipment you were planning on getting, and they don't know what you have planned. Oh, it's the shell game all over again.
 
 (Plus, since the Giant has vigilance, you'll never have to worry about having someone around to attack, since in a pinch you can send him into the fray. But that's almost too obvious to mention, don'tcha think?)
 
@@ -149,7 +149,7 @@ There's also one other clause of interest taken from the FAQ:
 
 > \* If there is no legal creature for you to attach the Equipment to, it remains in play unattached.
 
-Even if they do manage to cack all of your men, you'll get an Equipment card for ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif), which in most cases is still a pretty good bargain. Not bad at all.
+Even if they do manage to cack all of your men, you'll get an Equipment card for ![1 generic mana](/assets/mana/colorless1.svg)![White mana](/assets/mana/white.svg), which in most cases is still a pretty good bargain. Not bad at all.
 
 The downside, of course, is that you have to have Stonehewer Giant stick around long enough to untap—but that's what cards like [Lightning Greaves](https://web.archive.org/web/20080108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Greaves) and the new amazingness of Obsidian Battle-Axe are for, amiright? And sure, there's the possibility that your best Equipments might get stuck in your hand, but that's a chance I'm willing to take.
 

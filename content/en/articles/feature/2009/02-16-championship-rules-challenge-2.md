@@ -100,7 +100,7 @@ No, The creature and the Retainer go to the graveyard simultaneously, and you ca
 
  
 
-6\. Player A attacks. Player B uses [Jandor's Saddlebags](https://web.archive.org/web/20090216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jandor%27s+Saddlebags) (![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif), ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/tap.gif): Untap target creature) to untap one of the attackers. Does it still deal damage? 
+6\. Player A attacks. Player B uses [Jandor's Saddlebags](https://web.archive.org/web/20090216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jandor%27s+Saddlebags) (![3 generic mana](/assets/mana/colorless3.svg), ![Tap](/assets/mana/tap.svg): Untap target creature) to untap one of the attackers. Does it still deal damage? 
 
 Yes. Untapping a creature does not remove it from the combat or prevent it from dealing damage unless the card says so.
 

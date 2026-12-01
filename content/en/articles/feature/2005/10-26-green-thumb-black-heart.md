@@ -101,9 +101,9 @@ Next we have the jealous trio of Gorgons Ludmilla, Lexya, and Lydya – the [Sis
 
 But that is not what is coolest about the sisters. My favorite thing about them is the way their flavor plays off of the mechanic of the card. Take a look:
 
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif): Target creature blocks Sisters of Stone Death this turn if able.  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif): Remove from the game target creature blocking or blocked by Sisters of Stone Death.  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif): Put a creature card removed from the game with Sisters of Stone Death into play under your control.
+> ![Green mana](/assets/mana/green.svg): Target creature blocks Sisters of Stone Death this turn if able.  
+> ![Black mana](/assets/mana/black.svg)![Green mana](/assets/mana/green.svg): Remove from the game target creature blocking or blocked by Sisters of Stone Death.  
+> ![2 generic mana](/assets/mana/colorless2.svg)![Black mana](/assets/mana/black.svg): Put a creature card removed from the game with Sisters of Stone Death into play under your control.
 
 Lydya screeches from the background, goading enemies into facing the Sisters in combat.  
  Lexya turns these poor saps to stone.  

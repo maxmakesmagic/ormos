@@ -98,19 +98,19 @@ Attached please find “Vapor Ops.” Vapor Ops is a collection of new cards and
 *White Uncommon*  
   
 **New World Angel**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+![4 generic mana](/assets/mana/colorless4.svg)![White mana](/assets/mana/white.svg)  
  Creature – Angel  
  2/3  
  Flying  
  Whenever New World Angel is put into a graveyard, return it to play and sacrifice a permanent.  
- Whenever New World Angel deals damage to a player, you may add ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif) to your mana pool.
+ Whenever New World Angel deals damage to a player, you may add ![White mana](/assets/mana/white.svg)![White mana](/assets/mana/white.svg) to your mana pool.
 
   
 
 *Blue Common*  
   
 **Twiddle Bug**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)![Blue mana](/assets/mana/blue.svg)  
  Creature - Insect  
  1/1  
  Flying  
@@ -121,7 +121,7 @@ Attached please find “Vapor Ops.” Vapor Ops is a collection of new cards and
 *Red Common*  
   
 **Lazy Goblin**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+![Red mana](/assets/mana/red.svg)  
  Creature – Goblin  
  2/1  
  Lazy Goblin can’t block.
@@ -131,7 +131,7 @@ Attached please find “Vapor Ops.” Vapor Ops is a collection of new cards and
 *Green Rare*  
   
 **Norwood Leprechaun**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)![Green mana](/assets/mana/green.svg)![Green mana](/assets/mana/green.svg)  
  Creature – Leprechaun  
  2/4  
  If Norwood Leprechaun could normally block a creature, it can’t block that creature.  
@@ -142,10 +142,10 @@ Attached please find “Vapor Ops.” Vapor Ops is a collection of new cards and
 *Gold Rare*  
   
 **Life Cycle**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)![Black mana](/assets/mana/black.svg)![Green mana](/assets/mana/green.svg)  
  Enchantment  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif): Put a wood counter on target creature.  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif): Put a sludge counter on target creature.  
+![1 generic mana](/assets/mana/colorless1.svg)![Green mana](/assets/mana/green.svg): Put a wood counter on target creature.  
+![1 generic mana](/assets/mana/colorless1.svg)![Black mana](/assets/mana/black.svg): Put a sludge counter on target creature.  
  Whenever a creature is put into a graveyard, for each wood and sludge counter on it, put a 2/3 green and black Fungoid token into play. For each excess wood counter on that creature, put a 0/3 green Woodling token into play. For each excess sludge counter on the creature, put a 2/1 black Sludgling token into play.
 
   
@@ -155,7 +155,7 @@ Attached please find “Vapor Ops.” Vapor Ops is a collection of new cards and
 **Heart of Argoth**  
  Legendary Land  
  When Heart of Argoth comes into play, you may play an additional land.  
-: Add ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif) to your mana pool.
+: Add ![Green mana](/assets/mana/green.svg) to your mana pool.
 
   
 

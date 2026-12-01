@@ -77,9 +77,9 @@ Aside from the "reminder text" (yes, it existed, albeit in a different form, eve
 
 Cyclone
 
-**Card text:** Put one chip on Cyclone each round during your upkeep, then pay ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif) for each chip or discard Cyclone. If not discarded, Cyclone immediately does 1 damage per chip to each player and each creature in play.
+**Card text:** Put one chip on Cyclone each round during your upkeep, then pay ![Green mana](/assets/mana/green.svg) for each chip or discard Cyclone. If not discarded, Cyclone immediately does 1 damage per chip to each player and each creature in play.
 
-**Oracle text:** Cumulative upkeep ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)*(At the beginning of your upkeep, put an age counter on this permanent, then sacrifice it unless you pay ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif) for each age counter on it.)*  
+**Oracle text:** Cumulative upkeep ![Green mana](/assets/mana/green.svg)*(At the beginning of your upkeep, put an age counter on this permanent, then sacrifice it unless you pay ![Green mana](/assets/mana/green.svg) for each age counter on it.)*  
  Whenever you pay Cyclone's cumulative upkeep, it deals damage equal to the number of age counters on Cyclone to each creature and player.
 
 Cumulative upkeep proper did not debut until *Ice Age*, six set after the release of *Arabian Nights*. But because the sets were designed at the same time, it's not surprising to see this borrowed mechanic show up in a rougher form. Cyclone has cumulative upkeep exactly, except without the benefit of a keyword. The Oracle puts that keyword in, and the card becomes easier to understand.

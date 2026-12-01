@@ -77,7 +77,7 @@ I loved [Concordant Crossroads](https://web.archive.org/web/20130128000000/https
 
  
 
-In *Weatherlight*, I made [Fervor](https://web.archive.org/web/20130128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fervor). I tried to make it ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif) but I got outvoted in development.
+In *Weatherlight*, I made [Fervor](https://web.archive.org/web/20130128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fervor). I tried to make it ![1 generic mana](/assets/mana/colorless1.svg)![Red mana](/assets/mana/red.svg) but I got outvoted in development.
 
 ![23180](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=23180)
 
@@ -197,9 +197,9 @@ Anyways, I am very happy with this design. I'm glad I got another Johnny build-a
 
 ![Psychic Strike](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Psychic+Strike)
 
-So, for a long time R&D has had a rule. If a card is a hard counter (defined as a counterspell that could counter any spell without any restriction) it has to have ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif) in the mana cost. The idea behind this rule is that counterspelling is very blue, so we don't want decks without enough commitment to blue playing hard counters.
+So, for a long time R&D has had a rule. If a card is a hard counter (defined as a counterspell that could counter any spell without any restriction) it has to have ![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg) in the mana cost. The idea behind this rule is that counterspelling is very blue, so we don't want decks without enough commitment to blue playing hard counters.
 
-During development, Erik Lauer came to me. The development team was interested in making [Psychic Strike](https://web.archive.org/web/20130128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychic+Strike) without ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif). He argued that it would still have two colored mana so it wouldn't be easy to splash outside of a dedicated blue-black deck. We talked about it and decided that we would try a hard counter with two colored mana that weren't ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif). So, depending on how this goes, it will influence the ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif) rule in the future. (Odds are it's going to help us start relaxing it a little—the new provisional rule is hard counters require at least two colored mana, one of which must be blue.)
+During development, Erik Lauer came to me. The development team was interested in making [Psychic Strike](https://web.archive.org/web/20130128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychic+Strike) without ![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg). He argued that it would still have two colored mana so it wouldn't be easy to splash outside of a dedicated blue-black deck. We talked about it and decided that we would try a hard counter with two colored mana that weren't ![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg). So, depending on how this goes, it will influence the ![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg) rule in the future. (Odds are it's going to help us start relaxing it a little—the new provisional rule is hard counters require at least two colored mana, one of which must be blue.)
 
 ![Rapid Hybridization](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rapid+Hybridization)
 
@@ -237,7 +237,7 @@ Time goes by and before you know it, we've made a handful of cards that have def
 
 ![Urban Evolution](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Urban+Evolution)
 
-In design, this card was called Science! and cost ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif). Okay, it only drew you two cards back then, but still it was a designer favorite in playtests. The rule was when you played it, you had to work the word "science" into the sentence. It would result in conversations like this.
+In design, this card was called Science! and cost ![1 generic mana](/assets/mana/colorless1.svg)![Green mana](/assets/mana/green.svg)![Blue mana](/assets/mana/blue.svg). Okay, it only drew you two cards back then, but still it was a designer favorite in playtests. The rule was when you played it, you had to work the word "science" into the sentence. It would result in conversations like this.
 
 > Me: Things are looking pretty bad for me.  
 > Opponent: Yes, they are.  

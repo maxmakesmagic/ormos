@@ -133,7 +133,7 @@ The funniest play, though? "I'll [Carrion](https://web.archive.org/web/200804080
 
 ![Sek'Kuar, Deathkeeper](https://i.ormos.uk/e4/de/e4dee206c15bdaff29e08aaf432ea16645aaaf0e99a69876743f02ffa11623ed.jpg)
 
-What about black-red creature tokens, then? Wouldn't it be better if you could make all of your guys black and red? Well, if Balduvian Dead didn't require you to pay ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif) per card or remove them at end of turn, it'd be a perfect fit.
+What about black-red creature tokens, then? Wouldn't it be better if you could make all of your guys black and red? Well, if Balduvian Dead didn't require you to pay ![2 generic mana](/assets/mana/colorless2.svg)![Red mana](/assets/mana/red.svg) per card or remove them at end of turn, it'd be a perfect fit.
 
 So instead, may I suggest [Sek'Kuar, Deathkeeper](https://web.archive.org/web/20080408000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sek%27Kuar%2C+Deathkeeper) are a good preventative measure in a deck that wants to abuse the Fireherd? After all, if someone drops the [Wrath of God](https://web.archive.org/web/20080408000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Wrath%2Bof%2BGod) effect, clearing the table, Sek'Kuar will leave you with a field full of red-black dudes just waiting for a Fireherd to shriek them into oblivion!
 

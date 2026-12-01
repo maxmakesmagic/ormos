@@ -67,7 +67,7 @@ render_recovery: []
 
 ![Offering to Asha](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Offering+to+Asha)
 
-**[Offering to Asha](https://web.archive.org/web/20100301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Offering+to+Asha)** – *Alara Reborn* common. [Offering to Asha](https://web.archive.org/web/20100301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Offering+to+Asha) is an exceedingly balanced card. The converted mana cost is four, the mana mentioned in the rules text is ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif), the spell gains the controller 4 life, and the flavor text is four lines.
+**[Offering to Asha](https://web.archive.org/web/20100301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Offering+to+Asha)** – *Alara Reborn* common. [Offering to Asha](https://web.archive.org/web/20100301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Offering+to+Asha) is an exceedingly balanced card. The converted mana cost is four, the mana mentioned in the rules text is ![4 generic mana](/assets/mana/colorless4.svg), the spell gains the controller 4 life, and the flavor text is four lines.
 
 ![Rise // Fall](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rise+%2F%2F+Fall)
 

@@ -105,7 +105,7 @@ At this point I am already forming my opinion on what direction my deck might go
 
 This is also a great time to look for traps.
 
-Imagine in our scenario above, that we have only eight blue cards in our entire pool, but one of them is a bomb. Since most bombs have a double-colored-mana cost requirement, we will assume that as well. (Let's say this bomb costs ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)). 
+Imagine in our scenario above, that we have only eight blue cards in our entire pool, but one of them is a bomb. Since most bombs have a double-colored-mana cost requirement, we will assume that as well. (Let's say this bomb costs ![4 generic mana](/assets/mana/colorless4.svg)![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg)). 
 
 Right away, we can see that it's unlikely—although still possible—that we end up with this bomb in our final forty. The reasoning is simple: We need enough playable in a given color just to be able to count it as a main color in our deck. Splashing for high-power-level cards is a nice way to fit in some cards from this category, but since most bombs have double colored-mana symbols, it's unlikely to work out for us.
 

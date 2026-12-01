@@ -192,7 +192,7 @@ KEN: What an efficient clock for a common. If your common red flyer hits as hard
 
 The revelation ability seems OK.
 
-I like trying this at ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif) without flying, syncs it up better.
+I like trying this at ![3 generic mana](/assets/mana/colorless3.svg)![Red mana](/assets/mana/red.svg) without flying, syncs it up better.
 
 MT: Ah, the mindbender. I wish I had more time to really think about this card, but the nature of our show means you get judged a lot on first impressions. And my first impression here is that we don't want to print things like this. It puts enormous pressure on "reveal" as a vocabulary word. The phrase "is revealed" should really be "becomes revealed." Let's start with the basics: will players understand that a discarded card is not "revealed," for example. Showdown sure looks like a reveal is involved somewhere. (It isn't.) Consider [Telepathy](https://web.archive.org/web/20101124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Telepathy). Swooping Thunderbird would trigger when [Telepathy](https://web.archive.org/web/20101124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Telepathy) entered the battlefield, and then what?
 
@@ -293,7 +293,7 @@ C17
  Gatling Volley deals 4 damage to target player.  
 *Revelation-* Whenever Gatling Volley is revealed from your hand, you may pay 1R. If you do, Gatling Volley deals 1 damage to target player.
 
-KEN: Feels like revelation should be ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif) to deal 1. If ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif) for 1 damage is the correct cost on revelation, how is it possible to make an appealing-looking Dragon with the mechanic?
+KEN: Feels like revelation should be ![Red mana](/assets/mana/red.svg) to deal 1. If ![1 generic mana](/assets/mana/colorless1.svg)![Red mana](/assets/mana/red.svg) for 1 damage is the correct cost on revelation, how is it possible to make an appealing-looking Dragon with the mechanic?
 
 MR: Assuming revelation cards can work (not a little if), I like this card.
 

@@ -64,19 +64,19 @@ render_recovery: []
 ---
 As I explained in my last post, no power/toughness/mana cost combination can win unless it had at least one third of the vote. As no one option achieved this level, we will have a run-off between the top three vote getters. From small to large (we don’t want to falsely influence anyone) they are:
 
-*   0/1 for ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)
-*   0/3 for ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)
-*   2/2 for ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)
+*   0/1 for ![Green mana](/assets/mana/green.svg)![Green mana](/assets/mana/green.svg)
+*   0/3 for ![1 generic mana](/assets/mana/colorless1.svg)![Green mana](/assets/mana/green.svg)![Green mana](/assets/mana/green.svg)
+*   2/2 for ![2 generic mana](/assets/mana/colorless2.svg)![Green mana](/assets/mana/green.svg)![Green mana](/assets/mana/green.svg)
 
 The remaining power/toughness/mana cost combinations fell as such:
 
-4) 0/2 for ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
- 5) 1/3 for ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
- 6) 0/4 for ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
- 7) 1/1 for ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
- 8) 3/1 for ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
- 9) 1/2 for ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
- 10) 2/1 for ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)
+4) 0/2 for ![2 generic mana](/assets/mana/colorless2.svg)![Green mana](/assets/mana/green.svg)  
+ 5) 1/3 for ![2 generic mana](/assets/mana/colorless2.svg)![Green mana](/assets/mana/green.svg)![Green mana](/assets/mana/green.svg)  
+ 6) 0/4 for ![3 generic mana](/assets/mana/colorless3.svg)![Green mana](/assets/mana/green.svg)  
+ 7) 1/1 for ![1 generic mana](/assets/mana/colorless1.svg)![Green mana](/assets/mana/green.svg)![Green mana](/assets/mana/green.svg)  
+ 8) 3/1 for ![1 generic mana](/assets/mana/colorless1.svg)![Green mana](/assets/mana/green.svg)![Green mana](/assets/mana/green.svg)![Green mana](/assets/mana/green.svg)  
+ 9) 1/2 for ![3 generic mana](/assets/mana/colorless3.svg)![Green mana](/assets/mana/green.svg)  
+ 10) 2/1 for ![3 generic mana](/assets/mana/colorless3.svg)![Green mana](/assets/mana/green.svg)
 
 We will show you the complete list of all the votes after the run-off vote. The run-off starts today and will end at midnight Monday, May 20th.
 

@@ -228,7 +228,7 @@ As I wandered the room searching for something worthy of my attention, I found m
 
 One match I watched featured what should have been one of the most pathetic duels in the game: [Puppet Conjurer](https://web.archive.org/web/20090216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Puppet+Conjurer) vs. [Puppet Conjurer](https://web.archive.org/web/20090216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Puppet+Conjurer) . With all the hot Homunculus action, I was a little surprised that Josh Ravitz didn’t drop by to join in on the fun. The fun little combos the Conjurers can power aren’t exactly news, but there were a few *Conflux* cards getting a workout in this game. Keep in mind that all of this happened in the same game.
 
-[Esperzoa](https://web.archive.org/web/20090216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Esperzoa) – Upkeep officially changed to ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif) .
+[Esperzoa](https://web.archive.org/web/20090216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Esperzoa) – Upkeep officially changed to ![Blue mana](/assets/mana/blue.svg) .
 
 ![Esperzoa](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Esperzoa)
 

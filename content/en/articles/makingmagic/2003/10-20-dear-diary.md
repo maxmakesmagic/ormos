@@ -223,7 +223,7 @@ Before I begin, I want to thank Mr. Rosewater for this opportunity. This whole e
 >   
 > Sacrifice CARDNAME: Regenerate target artifact.
 
-*I don't draw a card anymore and I only regenerate artifacts now but I did drop from a cost of ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif) to ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless0.gif). I am a bit sleeker, but numerous artifacts told me that having a ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless0.gif) cost was like having a target on my forehead.*
+*I don't draw a card anymore and I only regenerate artifacts now but I did drop from a cost of ![2 generic mana](/assets/mana/colorless2.svg) to ![0 generic mana](/assets/mana/colorless0.svg). I am a bit sleeker, but numerous artifacts told me that having a ![0 generic mana](/assets/mana/colorless0.svg) cost was like having a target on my forehead.*
 
 *I've decided to see it as a good thing. Rather than just dump me, the designers were willing to fine tune me. That seems okay. I'll keep you in the loop as more changes happen.*
 

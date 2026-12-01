@@ -172,7 +172,7 @@ Mike's score: 2.9
  Readers' score: 2.5  
  My score: 3.1
 
-Turian: “The only reason I didn't point this higher (and 2.9 was my original rating) is because of the ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif) in his casting cost. The tempo of being both a suspend card and a [Man-o'-War](https://web.archive.org/web/20061212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Man-o%27-War), and the goodness of flyers in Limited, make this guy an awesome Limited card.”
+Turian: “The only reason I didn't point this higher (and 2.9 was my original rating) is because of the ![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg) in his casting cost. The tempo of being both a suspend card and a [Man-o'-War](https://web.archive.org/web/20061212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Man-o%27-War), and the goodness of flyers in Limited, make this guy an awesome Limited card.”
 
 A few weeks ago I asked some pros their opinion on the number one blue uncommon in *Time Spiral*. Opinions were surprisingly varied. [Careful Consideration](https://web.archive.org/web/20061212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Careful+Consideration) was a popular answer, but [Fledgling Mawcor](https://web.archive.org/web/20061212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fledgling+Mawcor) and even [Brine Elemental](https://web.archive.org/web/20061212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brine+Elemental) had their supporters. My answer, and one some people agreed with, was our friend [Riftwing Cloudskate](https://web.archive.org/web/20061212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Riftwing+Cloudskate). Mike nailed all its benefits perfectly, emphasizing its true strength in relation to *Time Spiral* Limited. The final kicker is that these guys get even better in multiples (scarily so), making me want to draft them very highly indeed. 
 
@@ -262,7 +262,7 @@ Mike's score: 1.8
  Readers' score: 2.7  
  My score: 2.8
 
-Turian: “Much like [Draining Whelk](https://web.archive.org/web/20061212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Draining+Whelk) in that when it works it really works. On turn two and the turn where you get 7 mana (with ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)) it is amazing. Otherwise it is mediocre.” 
+Turian: “Much like [Draining Whelk](https://web.archive.org/web/20061212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Draining+Whelk) in that when it works it really works. On turn two and the turn where you get 7 mana (with ![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)) it is amazing. Otherwise it is mediocre.” 
 
 I've been told I like this card a little too much, and that might be true. If I do, though, the readers share that view. Quad-black is a very hefty price tag, but oy, what a swing. The suspend option is tricky to play correctly, but you can set up a very nice suppression effect if your timing is on. It's that flexible nature, plus the ability to provide a come-from-behind victory, that makes this card a big winner for me. 
 
@@ -276,7 +276,7 @@ Mike's score: 3.0
  Readers' score: 3.0  
  My score: 2.9
 
-Turian: “A last-minute addition to *Time Spiral* that is a Limited bomb. [Sudden Spoiling](https://web.archive.org/web/20061212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sudden+Spoiling) encourages a certain board state that devastates your opponent when it is achieved. Once again the ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif) in the casting cost hurts its pointing slightly, and the fact that if you don't have much else going on it is just a [Fog](https://web.archive.org/web/20061212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fog).”
+Turian: “A last-minute addition to *Time Spiral* that is a Limited bomb. [Sudden Spoiling](https://web.archive.org/web/20061212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sudden+Spoiling) encourages a certain board state that devastates your opponent when it is achieved. Once again the ![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg) in the casting cost hurts its pointing slightly, and the fact that if you don't have much else going on it is just a [Fog](https://web.archive.org/web/20061212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fog).”
 
 In sealed deck this is primo, one you're begging for every time you're in black. In draft it goes down a little bit, as you can pick up decks with so much removal that [Sudden Spoiling](https://web.archive.org/web/20061212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sudden+Spoiling) become superfluous. Don't get me wrong though, this card is amazing and can create incredibly bad situations for an opponent. These scores are well deserved. 
 
@@ -340,7 +340,7 @@ Mike's score: 1.8
  Readers' score: 1.9  
  My score: 1.8
 
-Turian: “A fine man. Nothing special but it along with the ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif) 2/2 Sliver are important for the green mana curve.”
+Turian: “A fine man. Nothing special but it along with the ![1 generic mana](/assets/mana/colorless1.svg)![Green mana](/assets/mana/green.svg) 2/2 Sliver are important for the green mana curve.”
 
 Looks like everyone is in agreement here. Roughly half of your green decks can sport Flashcoat Bear, sometimes providing a nice trick or fill a mana spot, sometimes just being average. I thought this card was pretty cool when the set first came out, then became disinterested. Now I'm back to being kind of fond of him, although he still easily hits the board.
 
@@ -354,7 +354,7 @@ Mike's score: 2.5
  Readers' score: 2.6  
  My score: 2.6
 
-Turian: “Even better if you are playing Thallids, a 4/4 for 4 mana is a great deal. The ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif) once again hurts its pointing slightly, but for a ground creature this is a very good rating.”
+Turian: “Even better if you are playing Thallids, a 4/4 for 4 mana is a great deal. The ![Green mana](/assets/mana/green.svg)![Green mana](/assets/mana/green.svg) once again hurts its pointing slightly, but for a ground creature this is a very good rating.”
 
 Again everyone seems to agree. He's got excellent stats, and his ability goes from decent to amazing depending on the green deck in question. Like [Riftwing Cloudskate](https://web.archive.org/web/20061212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Riftwing+Cloudskate), these get pretty scary in multiples. 
 
@@ -368,7 +368,7 @@ Mike's score: 1.2
  Readers' score: 1.8  
  My score: 1.3
 
-Turian: “Considering that being a creature gets you to about 0.7-0.8 for almost free with the way I point, a 1.2 isn't a great rating. A ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif) improved [Vampire Bats](https://web.archive.org/web/20061212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vampire+Bats) which is best in mono-green. The Bees probably don't even deserve this high a rating.”
+Turian: “Considering that being a creature gets you to about 0.7-0.8 for almost free with the way I point, a 1.2 isn't a great rating. A ![Green mana](/assets/mana/green.svg)![Green mana](/assets/mana/green.svg)![Green mana](/assets/mana/green.svg) improved [Vampire Bats](https://web.archive.org/web/20061212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vampire+Bats) which is best in mono-green. The Bees probably don't even deserve this high a rating.”
 
 They look good on paper and the design is cool, but the end execution just does not pan out. I actually had the same though as Mike, that the Bees do not deserve this high of a rating. The readers' score of 1.8 reveals some optimism, or that your Limited games are really slow.
 

@@ -1071,9 +1071,9 @@ The Limitsでは苦渋をなめた植田だが、ここでまたしても巨人�
 
 まずは、キーカードである《遺産のドルイド/[Heritage Druid](https://web.archive.org/web/20080309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heritage+Druid)》をキャスト。そして、《傲慢な完全者/[Imperious Perfect](https://web.archive.org/web/20080309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Imperious+Perfect)》からトークンを生みだす。
 
-この時点で、《遺産のドルイド》《ラノワールのエルフ》エルフトークンと、3体のエルフがいるのでこれらをタップして![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)を生みだす。
+この時点で、《遺産のドルイド》《ラノワールのエルフ》エルフトークンと、3体のエルフがいるのでこれらをタップして![Green mana](/assets/mana/green.svg)![Green mana](/assets/mana/green.svg)![Green mana](/assets/mana/green.svg)を生みだす。
 
-そして、残った土地もタップして、4マナから《三人組の狩り/[Hunting Triad](https://web.archive.org/web/20080309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hunting+Triad)》をキャスト。このエルフトークンからも![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)を生みだして、《エルフのチャンピオン/[Elvish Champion](https://web.archive.org/web/20080309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Champion)》をキャスト。
+そして、残った土地もタップして、4マナから《三人組の狩り/[Hunting Triad](https://web.archive.org/web/20080309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hunting+Triad)》をキャスト。このエルフトークンからも![Green mana](/assets/mana/green.svg)![Green mana](/assets/mana/green.svg)![Green mana](/assets/mana/green.svg)を生みだして、《エルフのチャンピオン/[Elvish Champion](https://web.archive.org/web/20080309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Champion)》をキャスト。
 
 4ターン目に《ガイアの頌歌/[Gaea's Anthem](https://web.archive.org/web/20080309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gaea%27s+Anthem)》をキャストすると...4/4のエルフがなんと8体！フルアタックで32点という次第である。
 

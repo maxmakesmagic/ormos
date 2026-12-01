@@ -69,7 +69,7 @@ These are the instructions given to the artist:
 
 "A dwarven mage, perhaps a cleric, doing his thing (not fire-related). This card should show a dwarven mage in his study intently studying some object there. The focus should be on the mage."
 
-The nifty thing about this art was that is was not originally for [Arcane Teachings](https://web.archive.org/web/20020812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcane+Teachings), and wasn't even for *Judgment*. The card this description was for was a *Torment* common called \[Dwarven Cleric\], a 1/1 for ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif) that had the text of [Pitchstone Wall](https://web.archive.org/web/20020812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pitchstone+Wall): "Whenever you discard a card from your hand, you may sacrifice CARDNAME. If you do, return the discarded card from your graveyard to your hand."
+The nifty thing about this art was that is was not originally for [Arcane Teachings](https://web.archive.org/web/20020812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcane+Teachings), and wasn't even for *Judgment*. The card this description was for was a *Torment* common called \[Dwarven Cleric\], a 1/1 for ![Red mana](/assets/mana/red.svg) that had the text of [Pitchstone Wall](https://web.archive.org/web/20020812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pitchstone+Wall): "Whenever you discard a card from your hand, you may sacrifice CARDNAME. If you do, return the discarded card from your graveyard to your hand."
 
 ### 2\. Sketch
 

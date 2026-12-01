@@ -83,7 +83,7 @@ As a result of this absolutely objective research, I learned at least four thing
 
 1.  **Women have no business being smarter than men.** I don't know how they do it, but they can read stuff like this on a regular basis and still outsmart us guys. Granted, *Maxim* isn't exactly the high water mark of intellectually satisfying literature – but at least they're smart enough to put less clothes on the models. Here's a disturbing thought: Maybe women are *way* smarter than us, so much so that they could not possibly relate to us without dumbing themselves down, and they use these magazines as a sort of handicapping tool. Very sporting of them.
 
-2.  **None of these people know a darn thing about collectible card games.** I'd love one of these four items to be something like, "women get a high level of insight on proper sealed deck builds from the regular 'Ask a [Serra Angel](https://web.archive.org/web/20051115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serra+Angel)' feature." But no dice. Just advice on how to get "revenge hair." Personally, I think Revenge Hair would make a fine Aura for ![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif) that would give the enchanted creature a bonus every time a creature you control died; but I think the magazine's editors had something else in mind. In any case, there simply can't be a lot of **Magic** content in this very long introduction. But bear with me – the *body* of the article talks about **Magic** tons. Though if you're looking for **Magic** *strategy*, you're still going to be in a dark, dark world of disappointment. Adjust your expectation seat belts now.
+2.  **None of these people know a darn thing about collectible card games.** I'd love one of these four items to be something like, "women get a high level of insight on proper sealed deck builds from the regular 'Ask a [Serra Angel](https://web.archive.org/web/20051115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serra+Angel)' feature." But no dice. Just advice on how to get "revenge hair." Personally, I think Revenge Hair would make a fine Aura for ![White mana](/assets/mana/white.svg)![Green mana](/assets/mana/green.svg) that would give the enchanted creature a bonus every time a creature you control died; but I think the magazine's editors had something else in mind. In any case, there simply can't be a lot of **Magic** content in this very long introduction. But bear with me – the *body* of the article talks about **Magic** tons. Though if you're looking for **Magic** *strategy*, you're still going to be in a dark, dark world of disappointment. Adjust your expectation seat belts now.
 
 3.  **Matthew McConaughey is surprisingly attractive.** According to one of these magazines, Mr. McConaughey is "so hot, we had to hose down the girl who interviewed him." This got me thumbing through the magazine, looking for the picture of the young woman with a wet t-shirt. But on the way, I met up with the thoughtful, gray gaze of America's most eligible bachelor. Then my beautiful but devious wife, who had acquired this magazine on a special shopping mission (as if *I'd* be caught dead buying it), walked by, caught sight of the article over my shoulder, tripped over her own feet, and called out "Matthew, save me!" on her way down. Some readers don't like articles where I discuss my personal life. Those readers may or may not still be with us this week; if they are, I'll bet if they took the time to study photographs of Matthew McConaughey, and I mean *really* study them…well, *their* wives and girlfriends would think they're pretty strange, too, before tripping on *their* feet and falling flat on *their* faces.
 
@@ -265,15 +265,15 @@ Get your pens ready…
 
 Now, don't read too much into the color designations here – they're just for, well, color.
 
-For each A answer, give yourself ![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif).
+For each A answer, give yourself ![1 generic mana](/assets/mana/colorless1.svg)![Blue mana](/assets/mana/blue.svg).
 
-For each B answer, give yourself ![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif).
+For each B answer, give yourself ![2 generic mana](/assets/mana/colorless2.svg)![Black mana](/assets/mana/black.svg).
 
-For each C answer, give yourself ![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif).
+For each C answer, give yourself ![3 generic mana](/assets/mana/colorless3.svg)![White mana](/assets/mana/white.svg).
 
-For each D answer, give yourself ![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif).
+For each D answer, give yourself ![4 generic mana](/assets/mana/colorless4.svg)![Green mana](/assets/mana/green.svg).
 
-For each E answer, give yourself ![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless5.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif).
+For each E answer, give yourself ![5 generic mana](/assets/mana/colorless5.svg)![Red mana](/assets/mana/red.svg).
 
 ### RATING YOUR PERFECT FORMAT
 

@@ -108,7 +108,7 @@ Like I said, Time Sieve is just one of those cards that is the perfect build-aro
 
 ![](https://i.ormos.uk/65/24/652404c8fff84ce9dc57aaf7ccd1c217c58af96b92306881b35779321f6f2485.jpg)
 
-Of course, ignoring the drawback, Time Sieve basically says, "![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/tap.gif): Take another turn after this one." This line of text is obviously busted, and so the quintuple artifact restraint was added to balance the card. Of course, my goal within this article is to do the impossible: come up with five new artifacts a turn to wind up with infinite turns!
+Of course, ignoring the drawback, Time Sieve basically says, "![Tap](/assets/mana/tap.svg): Take another turn after this one." This line of text is obviously busted, and so the quintuple artifact restraint was added to balance the card. Of course, my goal within this article is to do the impossible: come up with five new artifacts a turn to wind up with infinite turns!
 
 ### Sievetors
 

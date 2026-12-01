@@ -60,7 +60,7 @@ Every year the winner of the Invitational gets to submit a card concept to R&D f
 Here's Bob's card concept submission:
 
 **Asp's Grasp**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+![Green mana](/assets/mana/green.svg)  
  Sorcery  
  Target player gets nine poison counters.
 

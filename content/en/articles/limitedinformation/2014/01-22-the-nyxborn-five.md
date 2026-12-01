@@ -127,11 +127,11 @@ Let's look at each one individually.
 
   
 
-Right off the bat we see a challenge to what we know about bestow. The creature side of this card is bad. A 1/2 for ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif) isn't the end of the world, but it would never make the main deck of any respectable Limited deck. (See [Triton Shorethief](https://web.archive.org/web/20140122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Triton+Shorethief) as an example of this.) 
+Right off the bat we see a challenge to what we know about bestow. The creature side of this card is bad. A 1/2 for ![White mana](/assets/mana/white.svg) isn't the end of the world, but it would never make the main deck of any respectable Limited deck. (See [Triton Shorethief](https://web.archive.org/web/20140122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Triton+Shorethief) as an example of this.) 
 
 But, of course, this doesn't end there, as it has bestow, which changes everything. Keeping it simple, we have a low bestow cost that simply applies the power and toughness of this creature to the one it's bestowing. Giving a creature +1/+2 is pretty nice. Triggering heroic on the way is very nice. And only paying three mana for this is great.
 
-This is a card not unlike [Baleful Eidolon](https://web.archive.org/web/20140122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Baleful+Eidolon) in that you really only look at it from its bestow perspective. You will essentially never cast it as a 1/2 for ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif). It's a creature Aura first and foremost. And for three mana, it's a pretty darned good one. 
+This is a card not unlike [Baleful Eidolon](https://web.archive.org/web/20140122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Baleful+Eidolon) in that you really only look at it from its bestow perspective. You will essentially never cast it as a 1/2 for ![White mana](/assets/mana/white.svg). It's a creature Aura first and foremost. And for three mana, it's a pretty darned good one. 
 
 ![](http://media.wizards.com/images/magic/tcg/products/bng/KDJ%29D%28jk2m2389/74g2UAlKAD_EN.jpg)
 
@@ -139,7 +139,7 @@ This is a card not unlike [Baleful Eidolon](https://web.archive.org/web/20140122
 
 Again, we have a fairly straightforward card, but with one big difference: this one passes the [Vanilla Test](https://web.archive.org/web/20140122000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptrtr12/video15) on its own. My guess is that when we see a bestow creature pass the Vanilla Test, we should expect a healthy hike up on the bestow cost. 
 
-My guess is correct. Bestow cost of ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif) is very reasonable, however. We are used to bestow creatures that give power, toughness, and even other special abilities, but these simple power-and-toughness-boosting bestow creatures are deceptively powerful. Giving an evasive blue threat +2/+3 is a big tempo swing and can affect combat in a huge way. 
+My guess is correct. Bestow cost of ![4 generic mana](/assets/mana/colorless4.svg)![Blue mana](/assets/mana/blue.svg) is very reasonable, however. We are used to bestow creatures that give power, toughness, and even other special abilities, but these simple power-and-toughness-boosting bestow creatures are deceptively powerful. Giving an evasive blue threat +2/+3 is a big tempo swing and can affect combat in a huge way. 
 
 Playing both sides of the field, Nyxborn Triton seems like a perfectly balanced bestow creature.
 
@@ -147,7 +147,7 @@ Playing both sides of the field, Nyxborn Triton seems like a perfectly balanced 
 
   
 
-Nyxborn Eidolon is a lot like Nyxborn Triton. It passes the vanilla test as a 2/1 for ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif), and we see its bestow cost raised as a result. Casting this Eidolon on turn two or bestowing it on turn five both seem like reasonable options. Again, this card rewards evasion, as it boosts the power a full 2 notches. The toughness boost may not look like much, but even a bump of just 1 toughness can make a big difference. 
+Nyxborn Eidolon is a lot like Nyxborn Triton. It passes the vanilla test as a 2/1 for ![1 generic mana](/assets/mana/colorless1.svg)![Black mana](/assets/mana/black.svg), and we see its bestow cost raised as a result. Casting this Eidolon on turn two or bestowing it on turn five both seem like reasonable options. Again, this card rewards evasion, as it boosts the power a full 2 notches. The toughness boost may not look like much, but even a bump of just 1 toughness can make a big difference. 
 
 Getting a 2/1 body after your bestowed creature dies is quite nice as well.
 
@@ -155,7 +155,7 @@ Getting a 2/1 body after your bestowed creature dies is quite nice as well.
 
   
 
-Now we are pushing boundaries. A bestow cost of just ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif) is unheard of. Being this far on the end of the spectrum, we would expect to give up a lot on both the bestow bonus and the regular creature stats. And we do. A 1/1 for ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif) is not a card worth consideration in a powerful Limited environment like *Theros* block. This leaves us with the bestow aspect. 
+Now we are pushing boundaries. A bestow cost of just ![1 generic mana](/assets/mana/colorless1.svg)![Red mana](/assets/mana/red.svg) is unheard of. Being this far on the end of the spectrum, we would expect to give up a lot on both the bestow bonus and the regular creature stats. And we do. A 1/1 for ![Red mana](/assets/mana/red.svg) is not a card worth consideration in a powerful Limited environment like *Theros* block. This leaves us with the bestow aspect. 
 
 Can it be possible that it's worth it to run a card that affects the game in such a small way on both halves of its abilities? It's possible, but probably unlikely. The bestow part of this card is fine, and heavy heroic decks will want to run these. But the bare 1/1 that it leaves behind is pretty depressing.
 
@@ -169,9 +169,9 @@ This is the card I'll have my eye on the most out of the cycle. It's about the l
 
 Now we come to the green version of this cycle, Nyxborn Wolf. My guess would have been something like "4G, 4/4. Bestow 6G. Enchanted creature gets +4/+4." I kind of assumed they would just go with the big beef plan here, but the final product is actually quite different.
 
-First of all, a 3/1 for ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif) has been done before, but you don't see them too often. This one has no abilities other than being a 3/1 enchantment creature, but it can hold its ground pretty nicely. The downside is that 3/1s can be traded off for random tokens, or maybe even Nyxborn Rollickers hanging out on the battlefield. The upside is that they can often trade up for bigger, more important creatures when blocking. Additionally, if left unchecked, a 3-powered creature for three mana closes out games quickly. 
+First of all, a 3/1 for ![2 generic mana](/assets/mana/colorless2.svg)![Green mana](/assets/mana/green.svg) has been done before, but you don't see them too often. This one has no abilities other than being a 3/1 enchantment creature, but it can hold its ground pretty nicely. The downside is that 3/1s can be traded off for random tokens, or maybe even Nyxborn Rollickers hanging out on the battlefield. The upside is that they can often trade up for bigger, more important creatures when blocking. Additionally, if left unchecked, a 3-powered creature for three mana closes out games quickly. 
 
-And then we get to the bestow. The 3 power bonus is fantastic. It's a massive tempo swing and dramatically changes your clock (the amount of turns it's going to take you to kill your opponent). The 1 toughness boost isn't anything to scoff at either, but the true measure of this card is the bestow cost of ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif). If this had cost a mana less to bestow, it would probably be too good. At five mana, it's still great, and is going to close out many games quickly. 
+And then we get to the bestow. The 3 power bonus is fantastic. It's a massive tempo swing and dramatically changes your clock (the amount of turns it's going to take you to kill your opponent). The 1 toughness boost isn't anything to scoff at either, but the true measure of this card is the bestow cost of ![4 generic mana](/assets/mana/colorless4.svg)![Green mana](/assets/mana/green.svg). If this had cost a mana less to bestow, it would probably be too good. At five mana, it's still great, and is going to close out many games quickly. 
 
 Remember, if you just put this on a lowly 2/2 you have a 5/3 attacking right now! That's pretty insane, especially when you start slapping him on various evasive creatures. The 3/1 body that is left behind is also really good, and I think this is perhaps the most powerful of this cycle.
 

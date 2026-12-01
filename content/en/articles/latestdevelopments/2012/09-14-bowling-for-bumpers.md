@@ -123,7 +123,7 @@ There are three reasons for this mana cost. First, *Return to Ravnica* is a set 
 
 ### 2/2?
 
-This is about the size a ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif) card has needed to be to stay competitive in the past, and we went with it here too.
+This is about the size a ![Red mana](/assets/mana/red.svg)![Red mana](/assets/mana/red.svg) card has needed to be to stay competitive in the past, and we went with it here too.
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/ld/ld212_haste_dahewtzzct.jpg)  
 

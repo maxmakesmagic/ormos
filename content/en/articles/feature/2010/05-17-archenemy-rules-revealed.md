@@ -113,7 +113,7 @@ Some schemes may ask you to pay some amount of mana to reap their full benefits:
 
 ![](https://i.ormos.uk/8e/31/8e318093dd5b2fab01f64f2dbc81ac1c87f88d4fd53467e3ea33523621e10c12.jpg)  
 
-If a scheme's triggered ability has one or more targets, as this one does, you'll choose them when you put the triggered ability on the stack, as with any other triggered ability. You won't choose how much mana to pay for ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/x.gif), however, until the ability resolves. So your opponents will know *what's* going to take damage, but they won't know how much.
+If a scheme's triggered ability has one or more targets, as this one does, you'll choose them when you put the triggered ability on the stack, as with any other triggered ability. You won't choose how much mana to pay for ![X generic mana](/assets/mana/x.svg), however, until the ability resolves. So your opponents will know *what's* going to take damage, but they won't know how much.
 
 A few "hot seat" schemes let you put one of your opponents in a *very* awkward position by asking, "Self or others?"
 

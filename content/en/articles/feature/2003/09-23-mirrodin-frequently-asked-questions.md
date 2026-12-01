@@ -108,10 +108,10 @@ The following rule has been added the protection ability:
 Several other rules have been modified to cover Equipment cards; those rules are not listed here.
 
 **[Bonesplitter](https://web.archive.org/web/20030923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bonesplitter)**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)  
  Artifact -- Equipment  
  Equipped creature gets +2/+0.  
- Equip ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)*(![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif): Attach to target creature you control. Equip only as a sorcery. This card comes into play unattached and stays in play if the creature leaves play.)*
+ Equip ![1 generic mana](/assets/mana/colorless1.svg)*(![1 generic mana](/assets/mana/colorless1.svg): Attach to target creature you control. Equip only as a sorcery. This card comes into play unattached and stays in play if the creature leaves play.)*
 
 *   Equipment spells aren't targeted. An Equipment comes into play just like any other artifact -- it doesn't equip anything until you play its equip ability.
 
@@ -140,18 +140,18 @@ The official rules for the affinity ability are as follows:
 > 502.31c If a spell has multiple instances of affinity, each of them applies.
 
 **[Frogmite](https://web.archive.org/web/20030923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frogmite)**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif)  
+![4 generic mana](/assets/mana/colorless4.svg)  
  Artifact Creature  
  2/2  
- Affinity for artifacts *(This spell costs ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif) less to play for each artifact you control.)*
+ Affinity for artifacts *(This spell costs ![1 generic mana](/assets/mana/colorless1.svg) less to play for each artifact you control.)*
 
 *   The affinity ability reduces only the amount of generic mana you pay. It can't reduce how much colored mana you pay.
 
-*   Affinity can't reduce the cost to play a spell to less than ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless0.gif).
+*   Affinity can't reduce the cost to play a spell to less than ![0 generic mana](/assets/mana/colorless0.svg).
 
 *   Affinity doesn't change the spell's mana cost or converted mana cost. It just changes how much mana you pay to play the spell.
 
-*   Suppose you control five artifacts. A spell with a mana cost of ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless6.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif) and affinity for artifacts would cost you ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif) to play. A spell with a mana cost of ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif) and affinity for artifacts would cost ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless0.gif) to play.
+*   Suppose you control five artifacts. A spell with a mana cost of ![6 generic mana](/assets/mana/colorless6.svg)![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg) and affinity for artifacts would cost you ![1 generic mana](/assets/mana/colorless1.svg)![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg) to play. A spell with a mana cost of ![4 generic mana](/assets/mana/colorless4.svg) and affinity for artifacts would cost ![0 generic mana](/assets/mana/colorless0.svg) to play.
 
 *   The cost reduction is set before you have to pay any costs for the spell. If you sacrifice an artifact while paying the spell's costs, that artifact still counts toward the cost reduction.
 
@@ -168,7 +168,7 @@ Spells with the entwine ability are modal spells (that is, they say "Choose one 
 > 502.32b If the entwine cost was paid, follow the text of each of the modes in the order written on the card when the spell resolves.
 
 **[Betrayal of Flesh](https://web.archive.org/web/20030923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Betrayal+of+Flesh)**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless5.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+![5 generic mana](/assets/mana/colorless5.svg)![Black mana](/assets/mana/black.svg)  
  Instant  
  Choose one -- Destroy target creature; or return target creature card from your graveyard to play.  
  Entwine--Sacrifice three lands. *(Choose both if you pay the entwine cost.)*
@@ -194,10 +194,10 @@ A card with the imprint ability removes other cards from the game and then uses 
 > 502.34b The phrase "imprinted \[type\] card" means the card of that type that's currently imprinted on the permanent. If a permanent has more than one card of that type imprinted on it, each of those cards is an "imprinted \[type\] card."
 
 **[Chrome Mox](https://web.archive.org/web/20030923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chrome+Mox)**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless0.gif)  
+![0 generic mana](/assets/mana/colorless0.svg)  
  Artifact  
  Imprint -- When Chrome Mox comes into play, you may remove a nonartifact, nonland card in your hand from the game. *(The removed card is imprinted on this artifact.)*  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/tap.gif): Add one mana of any of the imprinted card's colors to your mana pool.
+![Tap](/assets/mana/tap.svg): Add one mana of any of the imprinted card's colors to your mana pool.
 
 *   Most imprint abilities, such as the one on **[Chrome Mox](https://web.archive.org/web/20030923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chrome+Mox)**, are optional. Some imprint abilities don't use "you may"; these abilities are not optional.
 
@@ -218,7 +218,7 @@ A cycle of five cards in the *Mirrodin* set have the types artifact and land: **
 **[Great Furnace](https://web.archive.org/web/20030923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Great+Furnace)**  
  Artifact Land  
 *(Great Furnace isn't a spell.)*  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/tap.gif): Add ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif) to your mana pool.
+![Tap](/assets/mana/tap.svg): Add ![Red mana](/assets/mana/red.svg) to your mana pool.
 
 *   An artifact land combines the characteristics of both the land and artifact types and is subject to spells and abilities that affect either or both types.
 
@@ -235,47 +235,47 @@ A cycle of five cards in the *Mirrodin* set have the types artifact and land: **
 *   A cycle of five cards in the *Mirrodin* set have activated abilities with two different costs: **[Crystal Shard](https://web.archive.org/web/20030923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crystal+Shard)**, **[Granite Shard](https://web.archive.org/web/20030923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Granite+Shard)**, **[Heartwood Shard](https://web.archive.org/web/20030923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heartwood+Shard)**, **[Pearl Shard](https://web.archive.org/web/20030923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pearl+Shard)**, and **[Skeleton Shard](https://web.archive.org/web/20030923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skeleton+Shard)**.
 
 **[Heartwood Shard](https://web.archive.org/web/20030923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heartwood+Shard)**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)  
  Artifact  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif), ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/tap.gif) or ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif), ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/tap.gif): Target creature gains trample until end of turn.
+![3 generic mana](/assets/mana/colorless3.svg), ![Tap](/assets/mana/tap.svg) or ![Green mana](/assets/mana/green.svg), ![Tap](/assets/mana/tap.svg): Target creature gains trample until end of turn.
 
 *   You can pay either of the costs to play an ability that has two different costs, separated by "or." For these *Mirrodin* cards, the options are to pay three colorless mana and tap the artifact, or pay one mana of the appropriate color and tap the artifact.
 
 ### CARD-SPECIFIC NOTES
 
 **[Altar of Shadows](https://web.archive.org/web/20030923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Altar+of+Shadows)**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless7.gif)  
+![7 generic mana](/assets/mana/colorless7.svg)  
  Artifact  
- At the beginning of your precombat main phase, add ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif) to your mana pool for each charge counter on Altar of Shadows.  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless7.gif), ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/tap.gif): Destroy target creature. Then put a charge counter on Altar of Shadows.
+ At the beginning of your precombat main phase, add ![Black mana](/assets/mana/black.svg) to your mana pool for each charge counter on Altar of Shadows.  
+![7 generic mana](/assets/mana/colorless7.svg), ![Tap](/assets/mana/tap.svg): Destroy target creature. Then put a charge counter on Altar of Shadows.
 
 *   You put the counter on Altar of Shadows even if the creature regenerates.
 
 *   The "precombat main phase" is the first main phase of the turn. All other main phases are "postcombat main phases."
 
 **[Banshee's Blade](https://web.archive.org/web/20030923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Banshee%27s+Blade)**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)  
  Artifact -- Equipment  
  Equipped creature gets +1/+1 for each charge counter on Banshee's Blade.  
  Whenever equipped creature deals combat damage, put a charge counter on this card.  
- Equip ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif) (![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif): Attach to target creature you control. Equip only as a sorcery. This card comes into play unattached and stays in play if the creature leaves play.)
+ Equip ![2 generic mana](/assets/mana/colorless2.svg) (![2 generic mana](/assets/mana/colorless2.svg): Attach to target creature you control. Equip only as a sorcery. This card comes into play unattached and stays in play if the creature leaves play.)
 
 *   The counters stay on Banshee's Blade even if it becomes unattached, or moves from one creature to another.
 
 **[Blinkmoth Urn](https://web.archive.org/web/20030923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blinkmoth+Urn)**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless5.gif)  
+![5 generic mana](/assets/mana/colorless5.svg)  
  Artifact  
- At the beginning of each player's precombat main phase, if Blinkmoth Urn is untapped, that player adds ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif) to his or her mana pool for each artifact he or she controls.
+ At the beginning of each player's precombat main phase, if Blinkmoth Urn is untapped, that player adds ![1 generic mana](/assets/mana/colorless1.svg) to his or her mana pool for each artifact he or she controls.
 
 *   The "precombat main phase" is the first main phase of the turn. All other main phases are "postcombat main phases."
 
 **[Chalice of the Void](https://web.archive.org/web/20030923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chalice+of+the+Void)**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/x.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/x.gif)  
+![X generic mana](/assets/mana/x.svg)![X generic mana](/assets/mana/x.svg)  
  Artifact  
  Chalice of the Void comes into play with X charge counters on it.  
  Whenever a player plays a spell with converted mana cost equal to the number of charge counters on Chalice of the Void, counter that spell.
 
-*   A mana cost of ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/x.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/x.gif) means that you pay twice X. If you want X to be 3, you pay six mana to play Chalice of the Void.
+*   A mana cost of ![X generic mana](/assets/mana/x.svg)![X generic mana](/assets/mana/x.svg) means that you pay twice X. If you want X to be 3, you pay six mana to play Chalice of the Void.
 
 *   The number of counters on Chalice of the Void matters only at the time the spell is played. Changing the number of charge counters on Chalice of the Void after a spell has been played won't change whether the ability counters the spell. If the Chalice had the correct number of counters when the spell was played, it counters the spell. If the Chalice had too many or too few counters when the spell was played, the Chalice's ability didn't trigger.
 
@@ -284,10 +284,10 @@ A cycle of five cards in the *Mirrodin* set have the types artifact and land: **
 *   Chalice of the Void has to be in play at the end of playing a spell for the ability to trigger. If you sacrifice Chalice of the Void as a cost to play a spell, its ability can't trigger.
 
 **[Chrome Mox](https://web.archive.org/web/20030923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chrome+Mox)**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless0.gif)  
+![0 generic mana](/assets/mana/colorless0.svg)  
  Artifact  
  Imprint -- When Chrome Mox comes into play, you may remove a nonartifact, nonland card in your hand from the game. *(The removed card is imprinted on this artifact.)*  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/tap.gif): Add one mana of any of the imprinted card's colors to your mana pool.
+![Tap](/assets/mana/tap.svg): Add one mana of any of the imprinted card's colors to your mana pool.
 
 *   If no card is imprinted on Chrome Mox, the Mox can't add mana to your mana pool. It can't add colorless mana to your mana pool.
 
@@ -296,7 +296,7 @@ A cycle of five cards in the *Mirrodin* set have the types artifact and land: **
 ![Confusion in the Ranks](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Confusion+in+the+Ranks)
 
 **[Confusion in the Ranks](https://web.archive.org/web/20030923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Confusion+in+the+Ranks)**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)![Red mana](/assets/mana/red.svg)![Red mana](/assets/mana/red.svg)  
  Enchantment  
  Whenever an artifact, creature, or enchantment comes into play, its controller chooses target permanent another player controls that shares a type with it. Exchange control of those permanents.
 
@@ -311,7 +311,7 @@ A cycle of five cards in the *Mirrodin* set have the types artifact and land: **
 *   Confusion in the Ranks triggers on itself coming into play. If an opponent controls an enchantment, exchange Confusion in the Ranks for that enchantment.
 
 **[Culling Scales](https://web.archive.org/web/20030923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Culling+Scales)**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)  
  Artifact  
  At the beginning of your upkeep, destroy target nonland permanent with the lowest converted mana cost among nonland permanents in play. *(If two or more permanents are tied for lowest cost, target any one of them.)*
 
@@ -324,14 +324,14 @@ A cycle of five cards in the *Mirrodin* set have the types artifact and land: **
 *   If the lowest converted mana cost is 3, Culling Scales can destroy itself.
 
 **[Disarm](https://web.archive.org/web/20030923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disarm)**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+![Blue mana](/assets/mana/blue.svg)  
  Instant  
  Unattach all Equipment from target creature.
 
 *   The Equipment remains in play under its controller's control, but is no longer attached to that creature.
 
 **[Domineer](https://web.archive.org/web/20030923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Domineer)**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg)  
  Enchant Artifact Creature  
  You control enchanted artifact creature.
 
@@ -342,7 +342,7 @@ A cycle of five cards in the *Mirrodin* set have the types artifact and land: **
 ![Duplicant](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Duplicant)
 
 **[Duplicant](https://web.archive.org/web/20030923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duplicant)**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless6.gif)  
+![6 generic mana](/assets/mana/colorless6.svg)  
  Artifact Creature -- Shapeshifter  
  2/4  
  Imprint -- When Duplicant comes into play, you may remove target nontoken creature from the game. *(The removed card is imprinted on this artifact.)*  
@@ -357,16 +357,16 @@ A cycle of five cards in the *Mirrodin* set have the types artifact and land: **
 *   Duplicant keeps all creature types it had when the card was imprinted, including any types that Duplicant had gained.
 
 **[Duskworker](https://web.archive.org/web/20030923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duskworker)**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif)  
+![4 generic mana](/assets/mana/colorless4.svg)  
  Artifact Creature  
  2/2  
  Whenever Duskworker becomes blocked, regenerate it.  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif): Duskworker gets +1/+0 until end of turn.
+![3 generic mana](/assets/mana/colorless3.svg): Duskworker gets +1/+0 until end of turn.
 
 *   Setting up the regeneration shield doesn't remove Duskworker from combat. However, Duskworker is removed from combat if it would be destroyed and then regenerates.
 
 **[Farsight Mask](https://web.archive.org/web/20030923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Farsight+Mask)**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless5.gif)  
+![5 generic mana](/assets/mana/colorless5.svg)  
  Artifact  
  Whenever a source an opponent controls deals damage to you, if Farsight Mask is untapped, you may draw a card.
 
@@ -379,7 +379,7 @@ A cycle of five cards in the *Mirrodin* set have the types artifact and land: **
 *   Each instance of each creature's combat damage is counted separately. If three creatures with double strike attack you and all of them are unblocked, you may draw up to six cards.
 
 **[Fatespinner](https://web.archive.org/web/20030923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fatespinner)**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg)  
  Creature -- Human Wizard  
  1/2  
  At the beginning of each opponent's upkeep, that player chooses draw step, main phase, or combat phase. The player skips each instance of the chosen step or phase this turn.
@@ -393,7 +393,7 @@ A cycle of five cards in the *Mirrodin* set have the types artifact and land: **
 ![Fiery Gambit](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fiery+Gambit)
 
 **[Fiery Gambit](https://web.archive.org/web/20030923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fiery+Gambit)**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)![Red mana](/assets/mana/red.svg)  
  Sorcery  
  Flip a coin until you lose a flip or choose to stop flipping. If you lose a flip, Fiery Gambit has no effect. If you win one or more flips, Fiery Gambit deals 3 damage to target creature. If you win two or more flips, Fiery Gambit deals 6 damage to each opponent. If you win three or more flips, draw nine cards and untap all lands you control.
 
@@ -406,28 +406,28 @@ A cycle of five cards in the *Mirrodin* set have the types artifact and land: **
 *   After each flip, you choose whether to continue flipping.
 
 **[Glissa Sunseeker](https://web.archive.org/web/20030923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glissa+Sunseeker)**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)![Green mana](/assets/mana/green.svg)![Green mana](/assets/mana/green.svg)  
  Creature -- Elf Legend  
  3/2  
  First strike  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/tap.gif): Destroy target artifact if its converted mana cost is equal to the amount of mana in your mana pool.
+![Tap](/assets/mana/tap.svg): Destroy target artifact if its converted mana cost is equal to the amount of mana in your mana pool.
 
 *   The artifact's converted mana cost must be exactly equal to the amount of mana in your mana pool when the ability resolves. If there's less mana or more mana, the artifact won't be destroyed.
 
 *   The mana has to be in your mana pool before the ability resolves. The ability doesn't allow you to play mana abilities while it's resolving.
 
 **[Grab the Reins](https://web.archive.org/web/20030923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grab+the+Reins)**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)![Red mana](/assets/mana/red.svg)  
  Instant  
  Choose one -- Until end of turn, you gain control of target creature and it gains haste; or sacrifice a creature, then Grab the Reins deals damage equal to that creature's power to target creature or player.  
- Entwine ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)*(Choose both if you pay the entwine cost.)*
+ Entwine ![2 generic mana](/assets/mana/colorless2.svg)![Red mana](/assets/mana/red.svg)*(Choose both if you pay the entwine cost.)*
 
 *   If you pay the entwine cost, you can sacrifice the creature you gain control of with Grab the Reins.
 
 *   If you choose the "sacrifice a creature" mode, you must sacrifice a creature when Grab the Reins resolves, even if you don't want to. If you don't control any creatures at that time, Grab the Reins deals no damage.
 
 **[Grid Monitor](https://web.archive.org/web/20030923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grid+Monitor)**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif)  
+![4 generic mana](/assets/mana/colorless4.svg)  
  Artifact Creature  
  4/6  
  You can't play creature spells.
@@ -437,10 +437,10 @@ A cycle of five cards in the *Mirrodin* set have the types artifact and land: **
 *   You can still put creature cards into play or create creature tokens.
 
 **[Isochron Scepter](https://web.archive.org/web/20030923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Isochron+Scepter)**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)  
  Artifact  
  Imprint -- When Isochron Scepter comes into play, you may remove an instant card with converted mana cost 2 or less in your hand from the game. *(The removed card is imprinted on this artifact.)*  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif), ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/tap.gif): You may copy the imprinted instant card and play the copy without paying its mana cost.
+![2 generic mana](/assets/mana/colorless2.svg), ![Tap](/assets/mana/tap.svg): You may copy the imprinted instant card and play the copy without paying its mana cost.
 
 *   Isochron Scepter's second ability creates a copy of the imprinted card in the removed-from-game zone (that's where the imprinted instant card is), then allows you to play it without paying its mana cost.
 
@@ -448,7 +448,7 @@ A cycle of five cards in the *Mirrodin* set have the types artifact and land: **
 
 *   You don't pay the spell's mana cost. If the spell has X in its mana cost, X is 0. You do pay any additional costs for that spell. You can't use any alternative costs.
 
-*   If the copied card is a split card, you may choose to play either side of the split card, but not both. (The split cards **[Fire/Ice](https://web.archive.org/web/20030923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fire%2FIce)**, **[Illusion/Reality](https://web.archive.org/web/20030923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Illusion%2FReality)**, **[Night/Day](https://web.archive.org/web/20030923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Night%2FDay)**, **[Stand/Deliver](https://web.archive.org/web/20030923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stand%2FDeliver)**, and **[Wax/Wane](https://web.archive.org/web/20030923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wax%2FWane)** all have at least one side with converted mana cost ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif) or less.)
+*   If the copied card is a split card, you may choose to play either side of the split card, but not both. (The split cards **[Fire/Ice](https://web.archive.org/web/20030923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fire%2FIce)**, **[Illusion/Reality](https://web.archive.org/web/20030923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Illusion%2FReality)**, **[Night/Day](https://web.archive.org/web/20030923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Night%2FDay)**, **[Stand/Deliver](https://web.archive.org/web/20030923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stand%2FDeliver)**, and **[Wax/Wane](https://web.archive.org/web/20030923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wax%2FWane)** all have at least one side with converted mana cost ![2 generic mana](/assets/mana/colorless2.svg) or less.)
 
 *   You can't play the copy if an effect prevents you from playing instants or from playing that particular instant.
 
@@ -457,20 +457,20 @@ A cycle of five cards in the *Mirrodin* set have the types artifact and land: **
 *   If you don't want to play the copy, you can choose not to; the copy ceases to exist the next time state-based effects are checked.
 
 **[Jinxed Choker](https://web.archive.org/web/20030923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jinxed+Choker)**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)  
  Artifact  
  At the end of your turn, target opponent gains control of Jinxed Choker and puts a charge counter on it.  
  At the beginning of your upkeep, Jinxed Choker deals damage to you equal to the number of charge counters on it.  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif): Put a charge counter on Jinxed Choker or remove one from it.
+![3 generic mana](/assets/mana/colorless3.svg): Put a charge counter on Jinxed Choker or remove one from it.
 
 *   "You" is always Jinxed Choker's current controller.
 
 *   If you play Jinxed Choker's activated ability, you choose to either add or remove a counter when the ability resolves.
 
 **[Liar's Pendulum](https://web.archive.org/web/20030923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liar%27s+Pendulum)**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)  
  Artifact  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif), ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/tap.gif): Name a card. Target opponent guesses whether a card with that name is in your hand. You may reveal your hand. If you do and your opponent guessed wrong, draw a card.
+![2 generic mana](/assets/mana/colorless2.svg), ![Tap](/assets/mana/tap.svg): Name a card. Target opponent guesses whether a card with that name is in your hand. You may reveal your hand. If you do and your opponent guessed wrong, draw a card.
 
 *   First you name a card. Then the targeted opponent guesses whether the card is in your hand.
 
@@ -481,7 +481,7 @@ A cycle of five cards in the *Mirrodin* set have the types artifact and land: **
 *   You can't draw a card if you don't reveal your hand.
 
 **[March of the Machines](https://web.archive.org/web/20030923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=March+of+the+Machines)**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)![Blue mana](/assets/mana/blue.svg)  
  Enchantment  
  Each noncreature artifact is an artifact creature with power and toughness each equal to its converted mana cost. *(Equipment that's a creature can't equip a creature.)*
 
@@ -489,10 +489,10 @@ A cycle of five cards in the *Mirrodin* set have the types artifact and land: **
 
 *   If an Equipment becomes a creature, it can no longer equip a creature. If it's currently attached to a creature, it becomes unattached (but remains in play). You can play the Equipment's equip ability, but it won't do anything.
 
-*   The five artifact lands each have a converted mana cost of ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless0.gif). March of the Machines makes them 0/0 creatures, which are put into the graveyard as a state-based effect.
+*   The five artifact lands each have a converted mana cost of ![0 generic mana](/assets/mana/colorless0.svg). March of the Machines makes them 0/0 creatures, which are put into the graveyard as a state-based effect.
 
 **[Mesmeric Orb](https://web.archive.org/web/20030923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mesmeric+Orb)**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)  
  Artifact  
  Whenever a permanent becomes untapped, that permanent's controller puts the top card of his or her library into his or her graveyard.
 
@@ -503,9 +503,9 @@ A cycle of five cards in the *Mirrodin* set have the types artifact and land: **
 ![Mindslaver](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mindslaver)
 
 **[Mindslaver](https://web.archive.org/web/20030923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mindslaver)**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless6.gif)  
+![6 generic mana](/assets/mana/colorless6.svg)  
  Legendary Artifact  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif), ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/tap.gif), Sacrifice Mindslaver: You control target player's next turn. *(You see all cards that player could see and make all decisions for the player. He or she doesn't lose life because of mana burn.)*
+![4 generic mana](/assets/mana/colorless4.svg), ![Tap](/assets/mana/tap.svg), Sacrifice Mindslaver: You control target player's next turn. *(You see all cards that player could see and make all decisions for the player. He or she doesn't lose life because of mana burn.)*
 
 *   You can see everything that player can see but you normally could not. This includes that player's hand, face-down creatures, and any cards in his or her library that he or she looks at.
 
@@ -566,7 +566,7 @@ The following section has been added to the Magic Comprehensive Rules to cover M
 > 507.4. A player doesn't lose life due to mana burn while another player controls his or her turn. (Unused mana in players' mana pools is still lost when a phase ends. See rule 300.3.)
 
 **[Mindstorm Crown](https://web.archive.org/web/20030923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mindstorm+Crown)**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)  
  Artifact  
  At the beginning of your upkeep, draw a card if you had no cards in hand at the beginning of this turn. If you had a card in hand, Mindstorm Crown deals 1 damage to you.
 
@@ -577,7 +577,7 @@ The following section has been added to the Magic Comprehensive Rules to cover M
 ![Platinum Angel](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Platinum+Angel)
 
 **[Platinum Angel](https://web.archive.org/web/20030923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Platinum+Angel)**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless7.gif)  
+![7 generic mana](/assets/mana/colorless7.svg)  
  Artifact Creature -- Angel  
  4/4  
  Flying  
@@ -596,20 +596,20 @@ The following section has been added to the Magic Comprehensive Rules to cover M
 *   In Magic Online play, Platinum Angel doesn't prevent you from losing if your game clock runs out.
 
 **[Promise of Power](https://web.archive.org/web/20030923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Promise+of+Power)**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)  
  Sorcery  
  Choose one -- You draw five cards and you lose 5 life; or put a black Demon creature token with flying into play with power and toughness each equal to the number of cards in your hand as the token comes into play.  
- Entwine ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif) (Choose both if you pay the entwine cost.)
+ Entwine ![4 generic mana](/assets/mana/colorless4.svg) (Choose both if you pay the entwine cost.)
 
 *   The power and toughness of the Demon token are set when Promise of Power resolves. They're unaffected if the number of cards in your hand changes later.
 
 *   If you pay the entwine cost, you draw five cards, then lose five life, then put the Demon token into play. The five cards you draw count toward the Demon's power and toughness.
 
 **[Quicksilver Elemental](https://web.archive.org/web/20030923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quicksilver+Elemental)**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg)  
  Creature -- Elemental  
  3/4  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif): Quicksilver Elemental gains all activated abilities of target creature until end of turn. (If any of the abilities use that creature's name, use this creature's name instead.)  
+![Blue mana](/assets/mana/blue.svg): Quicksilver Elemental gains all activated abilities of target creature until end of turn. (If any of the abilities use that creature's name, use this creature's name instead.)  
  You may spend blue mana as though it were mana of any color to pay the activation costs of Quicksilver Elemental's abilities.
 
 *   Quicksilver Elemental gains only activated abilities. It doesn't gain keyword abilities (unless those keyword abilities are activated), triggered abilities, or static abilities.
@@ -619,7 +619,7 @@ The following section has been added to the Magic Comprehensive Rules to cover M
 *   The granted abilities effectively use "this permanent," rather than "\*that card's name\*," so you treat the abilities as if they were printed on Quicksilver Elemental. For example, you treat an ability that says "Sacrifice a creature: **[Nantuko Husk](https://web.archive.org/web/20030923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nantuko+Husk)** gets +2/+2 until end of turn" as "Sacrifice a creature: Quicksilver Elemental gets +2/+2 until end of turn."
 
 **[Quicksilver Fountain](https://web.archive.org/web/20030923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quicksilver+Fountain)**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)  
  Artifact  
  At the beginning of each player's upkeep, that player puts a flood counter on target non-Island land he or she controls. That land is an Island as long as it has a flood counter on it.  
  At end of turn, if all lands in play are Islands, remove all flood counters from them.
@@ -629,7 +629,7 @@ The following section has been added to the Magic Comprehensive Rules to cover M
 *   The timestamp of the land-type-changing ability is set when the triggered ability resolves (so each one has a different timestamp).
 
 **[Rust Elemental](https://web.archive.org/web/20030923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rust+Elemental)**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif)  
+![4 generic mana](/assets/mana/colorless4.svg)  
  Artifact Creature -- Elemental  
  4/4  
  Flying  
@@ -638,11 +638,11 @@ The following section has been added to the Magic Comprehensive Rules to cover M
 *   Sacrificing an artifact isn't optional. If you control an artifact other than Rust Elemental, you must sacrifice it. Otherwise, you must tap Rust Elemental and lose 4 life.
 
 **[Scythe of the Wretched](https://web.archive.org/web/20030923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scythe+of+the+Wretched)**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)  
  Artifact -- Equipment  
  Equipped creature gets +2/+2.  
  Whenever a creature dealt damage by equipped creature this turn is put into a graveyard, return that card to play under your control. Attach Scythe of the Wretched to that creature.  
- Equip ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif)
+ Equip ![4 generic mana](/assets/mana/colorless4.svg)
 
 *   The Scythe's ability triggers even if something other than the damage dealt by the equipped creature causes the creature to be put into a graveyard that turn.
 
@@ -653,7 +653,7 @@ The following section has been added to the Magic Comprehensive Rules to cover M
 ![Shared Fate](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shared+Fate)
 
 **[Shared Fate](https://web.archive.org/web/20030923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shared+Fate)**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+![4 generic mana](/assets/mana/colorless4.svg)![Blue mana](/assets/mana/blue.svg)  
  Enchantment  
  If a player would draw a card, that player removes the top card of an opponent's library from the game face down instead.  
  Each player may look at and play cards he or she removed from the game with Shared Fate as though they were in his or her hand.
@@ -667,10 +667,10 @@ The following section has been added to the Magic Comprehensive Rules to cover M
 *   The cards are removed from the game, not put into players' hands. Players can look at and play the removed cards, but can't do anything else with them (the removed cards can't be discarded or cycled, for example).
 
 **[Soul Foundry](https://web.archive.org/web/20030923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soul+Foundry)**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif)  
+![4 generic mana](/assets/mana/colorless4.svg)  
  Artifact  
  Imprint -- When Soul Foundry comes into play, you may remove a creature card in your hand from the game. *(The removed card is imprinted on this artifact.)*  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/x.gif), ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/tap.gif): Put a creature token into play that's a copy of the imprinted creature card. X is the converted mana cost of that card.
+![X generic mana](/assets/mana/x.svg), ![Tap](/assets/mana/tap.svg): Put a creature token into play that's a copy of the imprinted creature card. X is the converted mana cost of that card.
 
 *   Soul Foundry puts a token copy of the imprinted card into play. The token is put into play, not played.
 
@@ -679,7 +679,7 @@ The following section has been added to the Magic Comprehensive Rules to cover M
 *   Most creature tokens have mana cost and converted mana cost 0, but a creature token put into play by Soul Foundry has the same mana cost and converted mana cost as the card it copies.
 
 **[Spellweaver Helix](https://web.archive.org/web/20030923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spellweaver+Helix)**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)  
  Artifact  
  Imprint -- When Spellweaver Helix comes into play, you may remove two target sorcery cards in a single graveyard from the game. *(The removed cards are imprinted on this artifact.)*  
  Whenever a card is played, if it has the same name as one of the imprinted sorcery cards, you may copy the other and play the copy without paying its mana cost.
@@ -703,9 +703,9 @@ The following section has been added to the Magic Comprehensive Rules to cover M
 *   If you don't want to play the copy, you can choose not to; the copy ceases to exist the next time state-based effects are checked.
 
 **[Tel-Jilad Stylus](https://web.archive.org/web/20030923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tel-Jilad+Stylus)**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)  
  Artifact  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/tap.gif): Put target permanent you own on the bottom of your library.
+![Tap](/assets/mana/tap.svg): Put target permanent you own on the bottom of your library.
 
 *   Tel-Jilad Stylus's ability may target a permanent you own but do not control.
 
@@ -714,14 +714,14 @@ The following section has been added to the Magic Comprehensive Rules to cover M
 *   You own all cards that started the game in your deck, and all cards that you "Wished" into the game (with one of the *Judgment* Wish cards or **[Ring of Maruf](https://web.archive.org/web/20030923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ring+of+Maruf)**). You also own all tokens created by spells and abilities you control.
 
 **[Thirst for Knowledge](https://web.archive.org/web/20030923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thirst+for+Knowledge)**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)![Blue mana](/assets/mana/blue.svg)  
  Instant  
  Draw three cards. Then discard two cards from your hand unless you discard an artifact card from your hand.
 
 *   You can discard either one artifact card or two cards which may or may not be artifacts. (If you really want to, you can discard two artifact cards.)
 
 **[Thought Prison](https://web.archive.org/web/20030923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thought+Prison)**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless5.gif)  
+![5 generic mana](/assets/mana/colorless5.svg)  
  Artifact  
  Imprint -- When Thought Prison comes into play, you may have target player reveal his or her hand. If you do, choose a nonland card from it and remove that card from the game. *(The removed card is imprinted on this artifact.)*  
  Whenever a player plays a spell that shares a color or converted mana cost with the imprinted card, Thought Prison deals 2 damage to that player.
@@ -729,7 +729,7 @@ The following section has been added to the Magic Comprehensive Rules to cover M
 *   The second ability triggers only once per spell. If the spell shares both a color and a converted mana cost with the imprinted card, Thought Prison deals 2 damage, not 4.
 
 **[Timesifter](https://web.archive.org/web/20030923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Timesifter)**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless5.gif)  
+![5 generic mana](/assets/mana/colorless5.svg)  
  Artifact  
  At the beginning of each player's upkeep, each player removes the top card of his or her library from the game. The player who removed the card with the highest converted mana cost takes an extra turn after this one. If two or more players' cards are tied for highest cost, the tied players repeat this process until the tie is broken.
 
@@ -750,7 +750,7 @@ The following section has been added to the Magic Comprehensive Rules to cover M
 ![Vulshok Battlemaster](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Vulshok+Battlemaster)
 
 **[Vulshok Battlemaster](https://web.archive.org/web/20030923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vulshok+Battlemaster)**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+![4 generic mana](/assets/mana/colorless4.svg)![Red mana](/assets/mana/red.svg)  
  Creature -- Human Warrior  
  2/2  
  Haste  
@@ -763,14 +763,14 @@ The following section has been added to the Magic Comprehensive Rules to cover M
 *   If an Equipment can't equip Vulshok Battlemaster, it isn't attached to the Battlemaster, and it doesn't become unattached (if it's attached to a creature).
 
 **[Wrench Mind](https://web.archive.org/web/20030923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wrench+Mind)**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)  
  Sorcery  
  Target player discards two cards from his or her hand unless he or she discards an artifact card from his or her hand.
 
 *   You can discard either one artifact card or two cards which may or may not be artifacts. (If you really want to, you can discard two artifact cards.)
 
 **[Yotian Soldier](https://web.archive.org/web/20030923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yotian+Soldier)**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)  
  Artifact Creature -- Soldier  
  1/4  
  Attacking doesn't cause Yotian Soldier to tap.

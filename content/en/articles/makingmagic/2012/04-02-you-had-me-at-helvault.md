@@ -128,7 +128,7 @@ I bring up *Tempest* because that set tried something new. During *Tempest* desi
 
 Spikes were 0/0 creatures that came into play with a certain number of +1/+1 counters. For two generic mana, you could move a +1/+1 counter from a Spike onto another creature. The Spikes were created in *Tempest* design but we ended up having more than we could use (it was a strong design team and for two of us, Mike Elliott and myself, it was our very first **Magic** design team) so we pushed back the Spike mechanic to *Stronghold*, the second set in the *Tempest* block.
 
-But then we got a silly idea. What if we gave a little preview of the Spikes in *Tempest*? Not a big card. In fact, the opposite: the smallest, least impressive card of the bunch—a 1/1 for ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif) called [Spike Drone](https://web.archive.org/web/20120402000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spike+Drone).
+But then we got a silly idea. What if we gave a little preview of the Spikes in *Tempest*? Not a big card. In fact, the opposite: the smallest, least impressive card of the bunch—a 1/1 for ![Green mana](/assets/mana/green.svg) called [Spike Drone](https://web.archive.org/web/20120402000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spike+Drone).
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Spike+Drone)](https://web.archive.org/web/20120402000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spike+Drone)
 

@@ -120,7 +120,7 @@ Nissa's first ability lets her summon up one of her own personal guard of elite 
 
 ![Nissa's Chosen](https://i.ormos.uk/d9/42/d94286d7af76858dd484de764a07b8aeff433dae195581bccb7ccc160775ed9b.jpg)  
 
-Nissa's Chosen is a common in *Zendikar*, so it'll be easy to pick up a full set. It's very similar to [Elvish Warrior](https://web.archive.org/web/20090907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Warrior), a 2/3 for an efficient ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif), except that Nissa's Chosen returns to the bottom of your library when it dies. That allows Nissa to search out her warrior again, even after it falls in battle!
+Nissa's Chosen is a common in *Zendikar*, so it'll be easy to pick up a full set. It's very similar to [Elvish Warrior](https://web.archive.org/web/20090907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Warrior), a 2/3 for an efficient ![Green mana](/assets/mana/green.svg)![Green mana](/assets/mana/green.svg), except that Nissa's Chosen returns to the bottom of your library when it dies. That allows Nissa to search out her warrior again, even after it falls in battle!
 
 ![](https://i.ormos.uk/a2/d7/a2d732f2323d1313bfdc808d4ec25a11f3ab557df102178631fb651084532364.jpg)  
 

@@ -240,7 +240,7 @@ Krakens and sea monsters aren't the only wonders you'll uncover in the *Theros* 
 
 ![](https://i.ormos.uk/9e/21/9e21e97ec59b6f485a42de7994caa1cc732dc2b3f979a5dd20ecb7187705e859.jpg)
 
-With the "Devotion to Darkness" deck, your primary goal is to assemble many black permanents to increase your devotion to black—the number of black mana symbols (![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)) in the mana costs of permanents you control.
+With the "Devotion to Darkness" deck, your primary goal is to assemble many black permanents to increase your devotion to black—the number of black mana symbols (![Black mana](/assets/mana/black.svg)) in the mana costs of permanents you control.
 
 You'll want to play defensively in the early game to keep your creatures alive and counting toward your devotion. Gray Merchant of Asphodel is one of the most powerful devotion effects in the deck, so it's a good strategy to hold it until you have many other black permanents on the battlefield. Abhorrent Overlord is a powerful way to turn your devotion into a game-winning army of fliers all by itself.
 

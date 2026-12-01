@@ -203,7 +203,7 @@ Even though it comes at a huge cost, [Vendetta](https://web.archive.org/web/2010
 
 Counterspells
 
-[Deprive](https://web.archive.org/web/20100504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deprive) is a very reasonably costed counterspell. It isn't too hard to leave up ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif), especially when you are very deep into the game. However, it is very hard to cast early on because it threatens to set you back a full turn. 
+[Deprive](https://web.archive.org/web/20100504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deprive) is a very reasonably costed counterspell. It isn't too hard to leave up ![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg), especially when you are very deep into the game. However, it is very hard to cast early on because it threatens to set you back a full turn. 
 
 <table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20100504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deprive"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Deprive"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20100504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lay+Bare"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Lay+Bare"></a></div></div></td></tr></tbody></table>
 

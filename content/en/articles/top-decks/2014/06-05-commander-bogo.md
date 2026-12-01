@@ -76,7 +76,7 @@ Everybody loves a good deal.
 What makes a good deal in **Magic** is getting something extra for the same cost as something else: 
 
 *   [Sakura-Tribe Elder](https://web.archive.org/web/20140605000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sakura-Tribe+Elder) gives a 1/1 Snake Shaman in addition to [Rampant Growth](https://web.archive.org/web/20140605000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rampant+Growth).
-*   [Wurmcoil Engine](https://web.archive.org/web/20140605000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wurmcoil+Engine), at just ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless6.gif), gives *another* 6 power and 6 toughness of creature when it dies.
+*   [Wurmcoil Engine](https://web.archive.org/web/20140605000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wurmcoil+Engine), at just ![6 generic mana](/assets/mana/colorless6.svg), gives *another* 6 power and 6 toughness of creature when it dies.
 *   [Indrik Stomphowler](https://web.archive.org/web/20140605000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Indrik+Stomphowler) gives [Naturalize](https://web.archive.org/web/20140605000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Naturalize) in addition to a reasonable body at uncommon.
 
 If we were talking about these creatures on Twitter (I'm [@the\_stybs](http://twitter.com/the_stybs)!) I'd be using the hashtag #Value. All three of those creatures are what I'd call "spell creatures"—each gives you something extra despite ample existing capability. It's this buy-one-and-get-one-free bargain that makes these kinds of creatures so valuable in Commander. 

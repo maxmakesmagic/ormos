@@ -187,7 +187,7 @@ It did, though, set us up with an interesting challenge. How do we get Rakdos to
 
 Unleash
 
-Through most of design, the Rakdos mechanic was this thing called paincast. The way paincast worked was that any spell with paincast was ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif) cheaper for each point of damage you had dealt to an opponent this turn. The mechanic was very flavorful but had a few problems:
+Through most of design, the Rakdos mechanic was this thing called paincast. The way paincast worked was that any spell with paincast was ![1 generic mana](/assets/mana/colorless1.svg) cheaper for each point of damage you had dealt to an opponent this turn. The mechanic was very flavorful but had a few problems:
 
 1.  The mechanic worried the development team. The quote I remember was this: "Paincast is the scary part of affinity."
 2.  It was what we call a "win when you're ahead" mechanic, which means that it is often very useless when you most need it and meaningless when you are able to use it.

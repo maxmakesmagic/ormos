@@ -172,7 +172,7 @@ A lot of responders enjoy the Rakdos feel, and part of that is that it hits all 
 
 There's a bit of unease about that this card doesn't have enough bang for its buck.
 
-Additionally, it feels more like a ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif) card than a ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif) card.
+Additionally, it feels more like a ![Black mana](/assets/mana/black.svg) card than a ![Black mana](/assets/mana/black.svg)![Red mana](/assets/mana/red.svg) card.
 
 Most developers believed Half Life was more and more likely to be cut from the set as time went on. (Heh.) It wasn't pulling its weight in the rare slot for its guild. As we've seen already, Rakdos cards were generally lower appeal at this point in the process. Unless something changed, its days were numbered.
 

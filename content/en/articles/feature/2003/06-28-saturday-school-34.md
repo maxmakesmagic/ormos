@@ -84,7 +84,7 @@ Can't find the answer to your question? Maybe he's already answered it! Try the 
 
 ![Twisted Abomination](https://i.ormos.uk/09/b5/09b5ea807574b0914648faa740253d77623582f42ad93927edad7016dfa40879.jpg)
 
-**Q:** My friend cycles his **[Twisted Abomination](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Twisted+Abomination)**, then regenerates it for ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif) to put it into play. That doesn't seem like it should work. Does it?
+**Q:** My friend cycles his **[Twisted Abomination](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Twisted+Abomination)**, then regenerates it for ![Black mana](/assets/mana/black.svg) to put it into play. That doesn't seem like it should work. Does it?
 
 **A:** No, it doesn't. You can only use the regeneration ability when the Abomination is in play, so you can't regenerate it when it's cycled. The regeneration ability does not bring creatures back from the graveyard; it only prevents them from dying while in play.
 
@@ -192,7 +192,7 @@ Rule 304.1 in the [Comprehensive Rulebook](https://web.archive.org/web/200306280
 
 It is also legal to spend all your mana on activating the Circle at the your opponent's turn so that you have no untapped lands at the beginning of your turn.
 
-**Q:** If I have a **[Crystal Quarry](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crystal+Quarry)** and **[Reflecting Pool](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reflecting+Pool)** in play, can I tap the Reflecting Pool to add ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif) to my mana pool without having to pay the 5 colorless mana cost of the Crystal Quarry?  
+**Q:** If I have a **[Crystal Quarry](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crystal+Quarry)** and **[Reflecting Pool](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reflecting+Pool)** in play, can I tap the Reflecting Pool to add ![White mana](/assets/mana/white.svg)![Blue mana](/assets/mana/blue.svg)![Black mana](/assets/mana/black.svg)![Red mana](/assets/mana/red.svg)![Green mana](/assets/mana/green.svg) to my mana pool without having to pay the 5 colorless mana cost of the Crystal Quarry?  
  --Thomas Wu
 
 **A:** Not quite. Reflecting Pool can add *one* mana to your pool, of any type another land can produce, which means that you can tap Reflecting Pool for one colored mana of your choice.

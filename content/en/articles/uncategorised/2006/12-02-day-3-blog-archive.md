@@ -121,7 +121,7 @@ render_recovery:
 
 **ヒュン・イル・ジャン（韓国代表チーム）**  
 **違反：不正行為－不正一般　／　ゲームの状態のごまかし、ジャッジへの虚偽**  
- これは実際には2つの問題が関連しています。1つめは、彼がゲームの状態を不正に操作していたことからです。![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)しかないときに![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)の呪文をプレイしようとし、土地を隠して状況を判りにくくした上で、プレイできるように土地をアンタップ状態にしてプレイしようとしました。それだけでなく、それについてジャッジが呼ばれた際に、調査に対して誠実に答えず、嘘をついたのです。
+ これは実際には2つの問題が関連しています。1つめは、彼がゲームの状態を不正に操作していたことからです。![Green mana](/assets/mana/green.svg)![Green mana](/assets/mana/green.svg)しかないときに![1 generic mana](/assets/mana/colorless1.svg)![White mana](/assets/mana/white.svg)の呪文をプレイしようとし、土地を隠して状況を判りにくくした上で、プレイできるように土地をアンタップ状態にしてプレイしようとしました。それだけでなく、それについてジャッジが呼ばれた際に、調査に対して誠実に答えず、嘘をついたのです。
 
 **鈴木貴大**  
 **違反：不正行為－不正一般　／　デッキの不正操作**  

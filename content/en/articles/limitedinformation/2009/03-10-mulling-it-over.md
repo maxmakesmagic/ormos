@@ -168,7 +168,7 @@ Do you keep or mulligan this hand?
 
 I mulligan the hand, and here's why. When a hand is missing a piece to become functional, you better be in great shape if you draw that piece. That isn't the case with this hand.
 
-This hand is basically a mulligan even if we draw a single island because we have that ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)[Cancel](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cancel) in our hand. Even if we draw the blue source that we need, we're going to be short a blue source to turn all of our cards online.
+This hand is basically a mulligan even if we draw a single island because we have that ![1 generic mana](/assets/mana/colorless1.svg)![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg)[Cancel](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cancel) in our hand. Even if we draw the blue source that we need, we're going to be short a blue source to turn all of our cards online.
 
 Because we don't have many creatures in our hand, even if we do draw a blue source, we're going to have to waste our [Agony Warp](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Agony+Warp)s in unprofitable situations.
 

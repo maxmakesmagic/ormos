@@ -150,10 +150,10 @@ This deck has no answer to [Worship](https://web.archive.org/web/20040108000000/
 Up to now, I've described Skullclamp as an excellent piece of Equipment that can enhance your combat step by making your creatures more dangerous and more resilient. Here's where it turns from useful to sick. Imagine this creature:
 
 ![](https://i.ormos.uk/73/70/7370fb569d5578b3987a9d495351169dafdde62a413428dc5b260de0a956a7f7.jpg)**Birds of Craziness**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+![Green mana](/assets/mana/green.svg)  
  Flying  
 : Add one mana of any color to your mana pool.  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif), Sacrifice Birds of Craziness: Draw 2 cards.  
+![1 generic mana](/assets/mana/colorless1.svg), Sacrifice Birds of Craziness: Draw 2 cards.  
  0/1
 
 That's what you've got now. When you equip a 1-toughness creature with Skullclamp, the Clamp immediately sends it to the graveyard... and since it was equipped when it bought the farm, the Clamp's ability triggers and you draw a pair of cards. Now you can recycle your weenies for twice the card investment! Now green has a card-drawing engine! (And so do white and red.) Weenie decks come out of the gates with guns a-blazin', but if they don't win with their initial push, they almost always peter out. Once the opponent stabilizes or clears the board, the weenie deck has no ammo left. Not anymore. Skullclamp is the kind of comeback tool that weenie players--er, I mean players with weenie decks--have sought for ten years.

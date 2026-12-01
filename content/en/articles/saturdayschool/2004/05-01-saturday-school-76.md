@@ -87,7 +87,7 @@ A: Yes, he is. Any untapped creature can be declared as a blocker when blockers 
 Q: Can you use [Stalking Stones](https://web.archive.org/web/20040501000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stalking+Stones)' ability over and over to prevent mana burn from cards such as [Blinkmoth Urn](https://web.archive.org/web/20040501000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blinkmoth+Urn)?  
  -- Mary Shannon Carver
 
-A: Yes, you can. You can activate the ability as many times as you can pay for it. Note that since the ability costs ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless6.gif), you must pay the full amount whenever you activate it, you can't make partial payments to get rid of 3 mana, for example.
+A: Yes, you can. You can activate the ability as many times as you can pay for it. Note that since the ability costs ![6 generic mana](/assets/mana/colorless6.svg), you must pay the full amount whenever you activate it, you can't make partial payments to get rid of 3 mana, for example.
 
 Q: If a modular creature, such as [Arcbound Worker](https://web.archive.org/web/20040501000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Worker), is removed from the game with a card like [Day of the Dragons](https://web.archive.org/web/20040501000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Day+of+the+Dragons) or [Altar's Light](https://web.archive.org/web/20040501000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Altar%27s+Light), what happens to the counters?  
  -- Robert Alper
@@ -146,7 +146,7 @@ Q: I have a 4/4 [Soulless One](https://web.archive.org/web/20040501000000/https:
 
 A: The [Soulless One](https://web.archive.org/web/20040501000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soulless+One) will be a 3/3 creature. When the Zombie token goes to the graveyard, it immediately ceases to exist. Also, [Soulless One](https://web.archive.org/web/20040501000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soulless+One) counts any Zombie creature in play, but only Zombie *cards* in the graveyard – and as tokens aren't cards, they wouldn't count even if they did stay in the graveyard.
 
-Q: If [Quicksilver Fountain](https://web.archive.org/web/20040501000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quicksilver+Fountain) puts a flood counter on a [Cloudpost](https://web.archive.org/web/20040501000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cloudpost), does it retain its "add ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif) to your mana pool for each Locus in play"-ability?
+Q: If [Quicksilver Fountain](https://web.archive.org/web/20040501000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quicksilver+Fountain) puts a flood counter on a [Cloudpost](https://web.archive.org/web/20040501000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cloudpost), does it retain its "add ![1 generic mana](/assets/mana/colorless1.svg) to your mana pool for each Locus in play"-ability?
 
 A: No, it doesn't. When a land is changed to a basic land type, and the effect doesn't say that it keeps its old types, the land will lose all its old abilities and will just have the default ability of an island – to tap for one blue mana.  
  This is explained in rule 212.6e in the Comprehensive Rulebook

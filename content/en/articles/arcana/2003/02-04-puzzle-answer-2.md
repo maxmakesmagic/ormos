@@ -55,7 +55,7 @@ render_recovery: []
 ---
 **Here is the answer to last week's [Magic Puzzle](/en/articles/arcana/2003/01-31-magic-puzzle-fixed-2).**
 
-1) Tap all your lands for ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif). Use [Misery Charm](https://web.archive.org/web/20030204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Misery+Charm) to destroy [Aven Soulgazer](https://web.archive.org/web/20030204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aven+Soulgazer).
+1) Tap all your lands for ![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)![Red mana](/assets/mana/red.svg)![Red mana](/assets/mana/red.svg)![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg). Use [Misery Charm](https://web.archive.org/web/20030204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Misery+Charm) to destroy [Aven Soulgazer](https://web.archive.org/web/20030204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aven+Soulgazer).
 
 2) Play Standardize to turn all creatures in play into Wizards for the rest of the turn. [Doubtless One](https://web.archive.org/web/20030204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doubtless+One) becomes 0/0 and is destroyed.
 
@@ -67,7 +67,7 @@ render_recovery: []
 
 6) Play [Crown of Suspicion](https://web.archive.org/web/20030204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crown+of+Suspicion) on your [Goblin Piledriver](https://web.archive.org/web/20030204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Piledriver). (Really, you could put it on any creature in play with toughness greater than 1 other than the Skirmisher.)
 
-7) Pay ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif) to change your [Mistform Stalker](https://web.archive.org/web/20030204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mistform+Stalker) into a Goblin.
+7) Pay ![Red mana](/assets/mana/red.svg) to change your [Mistform Stalker](https://web.archive.org/web/20030204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mistform+Stalker) into a Goblin.
 
 8) Tap your [Imagecrafter](https://web.archive.org/web/20030204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Imagecrafter), targeting Rorix.
 
@@ -83,7 +83,7 @@ render_recovery: []
 
 Another possible solution uses [Peer Pressure](https://web.archive.org/web/20030204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Peer+Pressure):
 
-1) Tap all your lands for ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif). Use [Misery Charm](https://web.archive.org/web/20030204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Misery+Charm) to destroy [Aven Soulgazer](https://web.archive.org/web/20030204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aven+Soulgazer).
+1) Tap all your lands for ![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)![Red mana](/assets/mana/red.svg)![Red mana](/assets/mana/red.svg)![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg). Use [Misery Charm](https://web.archive.org/web/20030204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Misery+Charm) to destroy [Aven Soulgazer](https://web.archive.org/web/20030204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aven+Soulgazer).
 
 2) Tap [Frightshroud Courier](https://web.archive.org/web/20030204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frightshroud+Courier) to deal 1 damage to Martin's [Imagecrafter](https://web.archive.org/web/20030204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Imagecrafter).
 

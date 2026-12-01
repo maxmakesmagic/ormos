@@ -156,7 +156,7 @@ We designed the Zeniths in one pass when they were added to the file during earl
 > EVL 1/27: DOUG! We chose white 2/2's. Cat Soldier is developer filler.  
 >  DB 1/28/2010: Okay, thanks. I believe SOM has 2/2 white Cat tokens. (Those Cats got no class. Daddy-o.)
 
-This version of the card started as an ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/x.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif) sorcery. Someone had the idea to try it as a slightly more expensive instant. Also, along the way, Zac Hill decided that cat festivals are awesome.
+This version of the card started as an ![X generic mana](/assets/mana/x.svg)![White mana](/assets/mana/white.svg)![White mana](/assets/mana/white.svg) sorcery. Someone had the idea to try it as a slightly more expensive instant. Also, along the way, Zac Hill decided that cat festivals are awesome.
 
 > ZH 2/1: YAY CAT FESTIVALS!  
 >  ZH 3/9: Should we be playing this as XWWW Instant?  

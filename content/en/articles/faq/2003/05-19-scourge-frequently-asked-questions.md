@@ -115,7 +115,7 @@ The official rules for the storm ability are as follows:
 ### CARD-SPECIFIC NOTES
 
 [Ageless Sentinels](https://web.archive.org/web/20030519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ageless+Sentinels)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)![White mana](/assets/mana/white.svg)  
  Creature -- Wall  
  4/4  
 *(Walls can't attack.)*  
@@ -125,23 +125,23 @@ The official rules for the storm ability are as follows:
 *   The triggered ability changes this creature's creature types to Giant and Bird. Ageless Sentinels loses all its old types, including Wall, so it is then able to attack.
 
 [Alpha Status](https://web.archive.org/web/20030519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Alpha+Status)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)![Green mana](/assets/mana/green.svg)  
  Enchant Creature  
  Enchanted creature gets +2/+2 for each other creature in play that shares a creature type with it.
 
 *   Alpha Status counts the number of creatures that share a type with the enchanted creature, not the number of **types** that those creatures share with it.
 
 [Ambush Commander](https://web.archive.org/web/20030519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ambush+Commander)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)![Green mana](/assets/mana/green.svg)![Green mana](/assets/mana/green.svg)  
  Creature -- Elf  
  2/2  
  Forests you control are 1/1 green Elf creatures that are still lands.  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif), Sacrifice an Elf: Target creature gets +3/+3 until end of turn.
+![1 generic mana](/assets/mana/colorless1.svg)![Green mana](/assets/mana/green.svg), Sacrifice an Elf: Target creature gets +3/+3 until end of turn.
 
 *   Ambush Commander gives the forests creature type Elf. They still have the land type forest, but they don't have the creature type forest. Land types and creature types are not interchangeable.
 
 [Ancient Ooze](https://web.archive.org/web/20030519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancient+Ooze)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless5.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+![5 generic mana](/assets/mana/colorless5.svg)![Green mana](/assets/mana/green.svg)![Green mana](/assets/mana/green.svg)  
  Creature -- Ooze  
  \*/\*  
  Ancient Ooze's power and toughness are each equal to the total converted mana cost of other creatures you control.
@@ -149,7 +149,7 @@ The official rules for the storm ability are as follows:
 *   Add up the converted mana costs of all other creatures you control to figure out Ancient Ooze's power and toughness. Remember that tokens and face-down creatures have converted mana cost 0.
 
 [Call to the Grave](https://web.archive.org/web/20030519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Call+to+the+Grave)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+![4 generic mana](/assets/mana/colorless4.svg)![Black mana](/assets/mana/black.svg)  
  Enchantment  
  At the beginning of each player's upkeep, that player sacrifices a non-Zombie creature.  
  At end of turn, if no creatures are in play, sacrifice Call to the Grave.
@@ -157,23 +157,23 @@ The official rules for the storm ability are as follows:
 *   You must sacrifice a non-Zombie creature if you have one.
 
 [Carbonize](https://web.archive.org/web/20030519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Carbonize)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)![Red mana](/assets/mana/red.svg)  
  Instant  
  Carbonize deals 3 damage to target creature or player. That creature can't be regenerated this turn. If the creature would be put into a graveyard this turn, remove it from the game instead.
 
 *   Even if Carbonize doesn't deal lethal damage to a creature, that creature can't be regenerated this turn and will be removed from the game if it would be put into a graveyard later this turn.
 
 [Consumptive Goo](https://web.archive.org/web/20030519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Consumptive+Goo)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)  
  Creature -- Ooze  
  1/1  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif): Target creature gets -1/-1 until end of turn. Put a +1/+1 counter on Consumptive Goo.
+![2 generic mana](/assets/mana/colorless2.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg): Target creature gets -1/-1 until end of turn. Put a +1/+1 counter on Consumptive Goo.
 
 *   If the target creature leaves play before the ability resolves, the ability is countered and the Goo doesn't get a +1/+1 counter.
 *   If you target Consumptive Goo with its own ability while it's a 1/1 creature, it gets -1/-1 and then it gets a +1/+1 counter. Since state-based effects such as a creature with 0 toughness being put into a graveyard aren't checked until after the Goo's ability finishes resolving, the Goo survives.
 
 [Day of the Dragons](https://web.archive.org/web/20030519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Day+of+the+Dragons)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+![4 generic mana](/assets/mana/colorless4.svg)![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg)  
  Enchantment  
  When Day of the Dragons comes into play, remove all creatures you control from the game. Then put that many 5/5 red Dragon creature tokens with flying into play.  
  When Day of the Dragons leaves play, sacrifice all Dragons you control. Then return the removed cards to play under your control.
@@ -182,17 +182,17 @@ The official rules for the storm ability are as follows:
 *   When Day of the Dragons leaves play, you sacrifice every creature you control with creature type Dragon. If an effect changes the creature type of your Dragons, you won't have to sacrifice them.
 
 [Decree of Justice](https://web.archive.org/web/20030519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Decree+of+Justice)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/x.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/x.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+![X generic mana](/assets/mana/x.svg)![X generic mana](/assets/mana/x.svg)![2 generic mana](/assets/mana/colorless2.svg)![White mana](/assets/mana/white.svg)![White mana](/assets/mana/white.svg)  
  Sorcery  
  Put X 4/4 white Angel creature tokens with flying into play.  
- Cycling ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
- When you cycle Decree of Justice, you may pay ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/x.gif). If you do, put X 1/1 white Soldier creature tokens into play.
+ Cycling ![2 generic mana](/assets/mana/colorless2.svg)![White mana](/assets/mana/white.svg)  
+ When you cycle Decree of Justice, you may pay ![X generic mana](/assets/mana/x.svg). If you do, put X 1/1 white Soldier creature tokens into play.
 
-*   The "![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/x.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/x.gif)" in the mana cost means that you pay two mana for each Angel you want to create, in addition to the ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif).
-*   When you cycle this card, you choose X and pay ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/x.gif) when the cycle trigger resolves.
+*   The "![X generic mana](/assets/mana/x.svg)![X generic mana](/assets/mana/x.svg)" in the mana cost means that you pay two mana for each Angel you want to create, in addition to the ![2 generic mana](/assets/mana/colorless2.svg)![White mana](/assets/mana/white.svg)![White mana](/assets/mana/white.svg).
+*   When you cycle this card, you choose X and pay ![X generic mana](/assets/mana/x.svg) when the cycle trigger resolves.
 
 [Dimensional Breach](https://web.archive.org/web/20030519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dimensional+Breach)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless5.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+![5 generic mana](/assets/mana/colorless5.svg)![White mana](/assets/mana/white.svg)![White mana](/assets/mana/white.svg)  
  Sorcery  
  Remove all permanents from the game. As long as any of those cards remain removed from the game, at the beginning of each player's upkeep, that player returns one of the removed cards he or she owns to play.
 
@@ -200,7 +200,7 @@ The official rules for the storm ability are as follows:
 *   A creature that returns to play this way won't be able to attack that turn unless it has haste.
 
 [Dragon Mage](https://web.archive.org/web/20030519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragon+Mage)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless5.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+![5 generic mana](/assets/mana/colorless5.svg)![Red mana](/assets/mana/red.svg)![Red mana](/assets/mana/red.svg)  
  Creature -- Dragon Wizard  
  5/5  
  Flying  
@@ -209,7 +209,7 @@ The official rules for the storm ability are as follows:
 *   All players discard their hands and draw seven cards, not just the player who was dealt damage.
 
 [Dragonstorm](https://web.archive.org/web/20030519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonstorm)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless8.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+![8 generic mana](/assets/mana/colorless8.svg)![Red mana](/assets/mana/red.svg)  
  Sorcery  
  Search your library for a Dragon card and put it into play. Then shuffle your library.  
  Storm *(When you play this spell, copy it for each spell played before it this turn.)*
@@ -217,27 +217,27 @@ The official rules for the storm ability are as follows:
 *   A Dragon card is a card with creature type Dragon. A card with "Dragon" in its name isn't a Dragon card unless it also has creature type Dragon.
 
 [Edgewalker](https://web.archive.org/web/20030519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Edgewalker)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)![White mana](/assets/mana/white.svg)![Black mana](/assets/mana/black.svg)  
  Creature -- Cleric  
  2/2  
- Cleric spells you play cost ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif) less to play. This effect reduces only the amount of colored mana you pay. *(For example, if you play a Cleric with mana cost ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif), it costs ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif) to play.)*
+ Cleric spells you play cost ![White mana](/assets/mana/white.svg)![Black mana](/assets/mana/black.svg) less to play. This effect reduces only the amount of colored mana you pay. *(For example, if you play a Cleric with mana cost ![1 generic mana](/assets/mana/colorless1.svg)![White mana](/assets/mana/white.svg), it costs ![1 generic mana](/assets/mana/colorless1.svg) to play.)*
 
-*   Edgewalker's ability reduces what you pay only if the total cost of the Cleric spell includes ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif) and/or ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif). Unlike previous cost reducers, it doesn't affect the generic mana portion of costs, even if you choose to pay that portion with white and/or black mana.
-*   If the cost to play a Cleric spell includes either ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif) or ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif), you don't pay that part. If a cost includes ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif) and ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif), you don't pay either of them.
-*   Multiple Edgewalkers are cumulative. If you control two of them, they reduce the amount you pay for Cleric spells by ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif).
+*   Edgewalker's ability reduces what you pay only if the total cost of the Cleric spell includes ![White mana](/assets/mana/white.svg) and/or ![Black mana](/assets/mana/black.svg). Unlike previous cost reducers, it doesn't affect the generic mana portion of costs, even if you choose to pay that portion with white and/or black mana.
+*   If the cost to play a Cleric spell includes either ![White mana](/assets/mana/white.svg) or ![Black mana](/assets/mana/black.svg), you don't pay that part. If a cost includes ![White mana](/assets/mana/white.svg) and ![Black mana](/assets/mana/black.svg), you don't pay either of them.
+*   Multiple Edgewalkers are cumulative. If you control two of them, they reduce the amount you pay for Cleric spells by ![White mana](/assets/mana/white.svg)![White mana](/assets/mana/white.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg).
 
 [Eternal Dragon](https://web.archive.org/web/20030519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eternal+Dragon)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless5.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+![5 generic mana](/assets/mana/colorless5.svg)![White mana](/assets/mana/white.svg)![White mana](/assets/mana/white.svg)  
  Creature -- Dragon Spirit  
  5/5  
  Flying  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif): Return Eternal Dragon from your graveyard to your hand. Play this ability only during your upkeep.  
- Plainscycling ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif) *(![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif), Discard this card from your hand: Search your library for a plains card, reveal it, and put it into your hand. Then shuffle your library.)*
+![3 generic mana](/assets/mana/colorless3.svg)![White mana](/assets/mana/white.svg)![White mana](/assets/mana/white.svg): Return Eternal Dragon from your graveyard to your hand. Play this ability only during your upkeep.  
+ Plainscycling ![2 generic mana](/assets/mana/colorless2.svg) *(![2 generic mana](/assets/mana/colorless2.svg), Discard this card from your hand: Search your library for a plains card, reveal it, and put it into your hand. Then shuffle your library.)*
 
 *   You can't play the Dragon's first activated ability unless it's in your graveyard.
 
 [Faces of the Past](https://web.archive.org/web/20030519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Faces+of+the+Past)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)![Blue mana](/assets/mana/blue.svg)  
  Enchantment  
  Whenever a creature is put into a graveyard from play, tap or untap all creatures that share a creature type with it.
 
@@ -245,7 +245,7 @@ The official rules for the storm ability are as follows:
 *   You choose whether to tap or untap the creatures when the ability resolves.
 
 [Final Punishment](https://web.archive.org/web/20030519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Final+Punishment)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)  
  Sorcery  
  Target player loses life equal to the damage already dealt to him or her this turn.
 
@@ -253,7 +253,7 @@ The official rules for the storm ability are as follows:
 *   The *Seventh Edition* card [Worship](https://web.archive.org/web/20030519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Worship) reads, "If you control a creature, damage that would reduce your life total to less than 1 reduces it to 1 instead." Worship doesn't prevent damage. If you control Worship, you'll lose life equal to the amount of damage dealt to you this turn, regardless of how much your life total changed.
 
 [Force Bubble](https://web.archive.org/web/20030519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+Bubble)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)![White mana](/assets/mana/white.svg)![White mana](/assets/mana/white.svg)  
  Enchantment  
  If damage would be dealt to you, put that many depletion counters on Force Bubble instead.  
  When there are four or more depletion counters on Force Bubble, sacrifice it.  
@@ -263,7 +263,7 @@ The official rules for the storm ability are as follows:
 *   Force Bubble can stop more than 4 damage at one time, but then its second ability will trigger and cause it to be sacrificed.
 
 [Forgotten Ancient](https://web.archive.org/web/20030519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forgotten+Ancient)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)![Green mana](/assets/mana/green.svg)  
  Creature -- Elemental  
  0/3  
  Whenever a player plays a spell, you may put a +1/+1 counter on Forgotten Ancient.  
@@ -275,7 +275,7 @@ The official rules for the storm ability are as follows:
 *   You can move some, none, or all of the counters. You don't have to decide how many to move, or to which creatures, until the ability resolves.
 
 [Form of the Dragon](https://web.archive.org/web/20030519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Form+of+the+Dragon)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+![4 generic mana](/assets/mana/colorless4.svg)![Red mana](/assets/mana/red.svg)![Red mana](/assets/mana/red.svg)![Red mana](/assets/mana/red.svg)  
  Enchantment  
  At the beginning of your upkeep, Form of the Dragon deals 5 damage to target creature or player.  
  At the end of each turn, your life total becomes 5.  
@@ -284,17 +284,17 @@ The official rules for the storm ability are as follows:
 *   If your life total was above 5 at the end of a turn, you lose life so that it becomes 5. If your life total was below 5 at the end of a turn, you gain life so that it becomes 5. This happens at the end of each player's turn.
 
 [Frontline Strategist](https://web.archive.org/web/20030519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frontline+Strategist)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+![White mana](/assets/mana/white.svg)  
  Creature -- Soldier  
  1/1  
- Morph ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif) *(You may play this face down as a 2/2 creature for ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif). Turn it face up any time for its morph cost.)*  
+ Morph ![White mana](/assets/mana/white.svg) *(You may play this face down as a 2/2 creature for ![3 generic mana](/assets/mana/colorless3.svg). Turn it face up any time for its morph cost.)*  
  When Frontline Strategist is turned face up, prevent all combat damage non-Soldiers would deal this turn.
 
 *   The ability waits until combat damage would actually be dealt and prevents damage from anything that's not a Soldier at that time.
 *   If a creature leaves play before its combat damage is dealt, use its creature type at the time it left play.
 
 [Goblin Psychopath](https://web.archive.org/web/20030519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Psychopath)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)![Red mana](/assets/mana/red.svg)  
  Creature -- Goblin Mutant  
  5/5  
  Whenever Goblin Psychopath attacks or blocks, flip a coin. If you lose the flip, the next time it would deal combat damage this turn, it deals that damage to you instead.
@@ -302,7 +302,7 @@ The official rules for the storm ability are as follows:
 *   The Psychopath's ability triggers when it attacks or blocks, not when it deals damage. You know the result of the coin flip before combat damage is put onto the stack.
 
 [Grip of Chaos](https://web.archive.org/web/20030519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grip+of+Chaos)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+![4 generic mana](/assets/mana/colorless4.svg)![Red mana](/assets/mana/red.svg)![Red mana](/assets/mana/red.svg)  
  Enchantment  
  Whenever a spell or ability is put onto the stack, reselect its target at random if it has a single target. *(Select from among all legal targets.)*
 
@@ -313,24 +313,24 @@ The official rules for the storm ability are as follows:
 *   Reselecting a target at random can be tricky. The simplest fair way to do it is to find a die with at least as many sides as the number of legal targets. Give each potential target a different number, and roll the die to choose the new target. Reroll any number that's higher than the number of legal targets. (Don't start counting again at the beginning or the selection will be biased toward the lower-numbered targets.)
 
 [Karona's Zealot](https://web.archive.org/web/20030519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Karona%27s+Zealot)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+![4 generic mana](/assets/mana/colorless4.svg)![White mana](/assets/mana/white.svg)  
  Creature -- Cleric  
  2/5  
- Morph ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif) *(You may play this face down as a 2/2 creature for ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif). Turn it face up any time for its morph cost.)*  
+ Morph ![3 generic mana](/assets/mana/colorless3.svg)![White mana](/assets/mana/white.svg)![White mana](/assets/mana/white.svg) *(You may play this face down as a 2/2 creature for ![3 generic mana](/assets/mana/colorless3.svg). Turn it face up any time for its morph cost.)*  
  When Karona's Zealot is turned face up, all damage that would be dealt to it this turn is dealt to target creature instead.
 
 *   The damage is redirected only if the targeted creature is still in play when damage would be dealt.
 *   All the damage that would be dealt to the Zealot this turn will be redirected as long as the targeted creature is still in play.
 
 [Lingering Death](https://web.archive.org/web/20030519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lingering+Death)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)![Black mana](/assets/mana/black.svg)  
  Enchant Creature  
  The controller of enchanted creature sacrifices it at the end of his or her turn.
 
 *   This is a triggered ability, even though it doesn't start with "when," "whenever," or "at."
 
 [Long-Term Plans](https://web.archive.org/web/20030519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Long-Term+Plans)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)![Blue mana](/assets/mana/blue.svg)  
  Instant  
  Search your library for a card, shuffle your library, then put that card third from the top.
 
@@ -338,7 +338,7 @@ The official rules for the storm ability are as follows:
 *   If there are fewer than three cards in your library, put the card you searched for on the bottom of your library.
 
 [Mind's Desire](https://web.archive.org/web/20030519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind%27s+Desire)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+![4 generic mana](/assets/mana/colorless4.svg)![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg)  
  Sorcery  
  Shuffle your library. Then remove the top card of your library from the game. Until end of turn, you may play it as though it were in your hand without paying its mana cost. *(If it has X in its mana cost, X is 0.)*  
  Storm *(When you play this spell, copy it for each spell played before it this turn.)*
@@ -351,7 +351,7 @@ The official rules for the storm ability are as follows:
 *   Playing a removed nonland card counts as playing a spell, so a storm card played later in the turn will count that spell. Playing a land never counts as playing a spell.
 
 [Parallel Thoughts](https://web.archive.org/web/20030519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Parallel+Thoughts)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg)  
  Enchantment  
  When Parallel Thoughts comes into play, search your library for seven cards, remove them from the game in a face-down pile, and shuffle that pile. Then shuffle your library.  
  If you would draw a card, you may instead put the top card of the pile you removed into your hand.
@@ -361,7 +361,7 @@ The official rules for the storm ability are as follows:
 *   You can choose to either draw a card or put the top card of the pile into your hand. You can choose to not draw a card even if no cards are left in the pile.
 
 [Primitive Etchings](https://web.archive.org/web/20030519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primitive+Etchings)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)![Green mana](/assets/mana/green.svg)![Green mana](/assets/mana/green.svg)  
  Enchantment  
  Reveal the first card you draw each turn. Whenever you reveal a creature card this way, draw a card.
 
@@ -369,16 +369,16 @@ The official rules for the storm ability are as follows:
 *   If you control more than one Primitive Etchings, each of them causes the same card to be revealed. If you reveal a creature card, the ability of each Primitive Etchings triggers.
 
 [Riptide Survivor](https://web.archive.org/web/20030519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Riptide+Survivor)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)![Blue mana](/assets/mana/blue.svg)  
  Creature -- Wizard  
  2/1  
- Morph ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif) *(You may play this face down as a 2/2 creature for ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif). Turn it face up any time for its morph cost.)*  
+ Morph ![1 generic mana](/assets/mana/colorless1.svg)![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg) *(You may play this face down as a 2/2 creature for ![3 generic mana](/assets/mana/colorless3.svg). Turn it face up any time for its morph cost.)*  
  When Riptide Survivor is turned face up, discard two cards from your hand, then draw three cards.
 
 *   Unlike many similar cards, Riptide Survivor's ability causes you to discard cards first and then draw cards. If you have fewer than two cards in hand, discard your entire hand and then draw three cards.
 
 [Rock Jockey](https://web.archive.org/web/20030519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rock+Jockey)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)![Red mana](/assets/mana/red.svg)  
  Creature -- Goblin  
  3/3  
  You can't play Rock Jockey if you played a land this turn.  
@@ -388,24 +388,24 @@ The official rules for the storm ability are as follows:
 *   Putting Rock Jockey into play without playing it as a spell won't stop you from playing lands. Putting lands into play without playing them won't stop you from playing Rock Jockey.
 
 [Soul Collector](https://web.archive.org/web/20030519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soul+Collector)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)  
  Creature -- Vampire  
  3/4  
  Flying  
  Whenever a creature dealt damage by Soul Collector this turn is put into a graveyard, return that card to play under your control.  
- Morph ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif) *(You may play this face down as a 2/2 creature for ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif). Turn it face up any time for its morph cost.)*
+ Morph ![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg) *(You may play this face down as a 2/2 creature for ![3 generic mana](/assets/mana/colorless3.svg). Turn it face up any time for its morph cost.)*
 
 *   For its ability to trigger, Soul Collector must be face up when the creature is put into a graveyard.
 
 [Stabilizer](https://web.archive.org/web/20030519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stabilizer)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)  
  Artifact  
  Players can't cycle cards.
 
 *   Nobody can play cycling or landcycling abilities while Stabilizer is in play.
 
 [Stifle](https://web.archive.org/web/20030519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stifle)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+![Blue mana](/assets/mana/blue.svg)  
  Instant  
  Counter target activated or triggered ability. *(Mana abilities can't be countered.)*
 
@@ -417,16 +417,16 @@ The official rules for the storm ability are as follows:
 *   You can't counter turning a face-down creature face up, but you can counter an ability that triggers on that creature being turned face up.
 
 [Trap Digger](https://web.archive.org/web/20030519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trap+Digger)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)![White mana](/assets/mana/white.svg)  
  Creature -- Soldier  
  1/3  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif), : Put a trap counter on target land you control.  
+![2 generic mana](/assets/mana/colorless2.svg)![White mana](/assets/mana/white.svg), : Put a trap counter on target land you control.  
  Sacrifice a land with a trap counter on it: Trap Digger deals 3 damage to target attacking creature without flying.
 
 *   Trap Digger has the "sacrifice a land" ability; if it leaves play, you can't use that ability again until you get another Trap Digger into play.
 
 [Uncontrolled Infestation](https://web.archive.org/web/20030519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Uncontrolled+Infestation)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)![Red mana](/assets/mana/red.svg)  
  Enchant Land  
  Uncontrolled Infestation can enchant only a nonbasic land.  
  When enchanted land becomes tapped, destroy it.
@@ -434,7 +434,7 @@ The official rules for the storm ability are as follows:
 *   The ability triggers only if the land **becomes** tapped while Uncontrolled Infestation is enchanting it. It doesn't destroy a land that's already tapped.
 
 [Upwelling](https://web.archive.org/web/20030519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Upwelling)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)![Green mana](/assets/mana/green.svg)  
  Enchantment  
  Mana pools don't empty at the end of phases or turns. *(This effect stops mana burn.)*
 

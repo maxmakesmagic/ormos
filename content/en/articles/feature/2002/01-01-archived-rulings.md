@@ -139,9 +139,9 @@ render_recovery: []
  "No. [Heartstone](https://web.archive.org/web/20020101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heartstone) only reduces the cost of creatures' activated abilities.
 
 **[Heartstone](https://web.archive.org/web/20020101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heartstone)**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)  
  Artifact  
- Creatures' activated abilities cost ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif) less to play. If this would make an ability cost 0 or less mana to play, it costs ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif), plus any nonmana costs.
+ Creatures' activated abilities cost ![1 generic mana](/assets/mana/colorless1.svg) less to play. If this would make an ability cost 0 or less mana to play, it costs ![1 generic mana](/assets/mana/colorless1.svg), plus any nonmana costs.
 
 "Morph isn't an activated ability, because it doesn't use a colon (':'). So, [Heartstone](https://web.archive.org/web/20020101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heartstone) won't change how much it costs to play a spell face down, and it won't change how much it costs to turn a face-down creature face up."
 
@@ -165,13 +165,13 @@ render_recovery: []
 
 *   : [Prodigal Sorcerer](https://web.archive.org/web/20020101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prodigal+Sorcerer) deals 1 damage to target creature or player.
 *   Discard a card from your hand: [Psychatog](https://web.archive.org/web/20020101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychatog) gets +1/+1 until end of turn.
-*   ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif): [Spiritmonger](https://web.archive.org/web/20020101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spiritmonger) becomes the color of your choice until end of turn.
+*   ![Green mana](/assets/mana/green.svg): [Spiritmonger](https://web.archive.org/web/20020101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spiritmonger) becomes the color of your choice until end of turn.
 
 "Triggered abilities start with 'When,' 'Whenever,' or 'At'. Examples of triggered abilities:
 
 *   When [Flametongue Kavu](https://web.archive.org/web/20020101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flametongue+Kavu) comes into play, it deals 4 damage to target creature.
 *   Whenever [Carrion Wurm](https://web.archive.org/web/20020101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Carrion+Wurm) attacks or blocks, any player may remove three cards in his or her graveyard from the game. If a player does, [Carrion Wurm](https://web.archive.org/web/20020101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Carrion+Wurm) deals no combat damage this turn.
-*   At the beginning of your upkeep, if [Genesis](https://web.archive.org/web/20020101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Genesis) is in your graveyard, you may pay ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif). If you do, return target creature card from your graveyard to your hand."
+*   At the beginning of your upkeep, if [Genesis](https://web.archive.org/web/20020101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Genesis) is in your graveyard, you may pay ![2 generic mana](/assets/mana/colorless2.svg)![Green mana](/assets/mana/green.svg). If you do, return target creature card from your graveyard to your hand."
 
 **Q:** "I was just reading the sortable cardlist of *Judgment*, when I realized that you could put the game into an infinite loop if your opponent chooses [Wormfang Crab](https://web.archive.org/web/20020101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wormfang+Crab) with its own ability. Is Wizards of the Coast going to do something to stop this loop?"  
 --Kim Fischels, Rock Island, IL
@@ -247,7 +247,7 @@ render_recovery: []
 **A:** From **Paul Barclay**, TCG Rules Creation & Writing:  
  "It wasn't that [False Dawn](https://web.archive.org/web/20020101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=False+Dawn) was broken. Rather, it was that you needed a large amount of rules knowledge to know exactly how it worked in every situation. The original wording had three effects, and it didn't do any of them in a sensible way.
 
-"1. It changed mana symbols in mana costs to ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif), which turned everything white. Well, almost everything. It didn't change artifacts (because they had no colored mana symbols in their mana costs), and it didn't change anything which had already had its color changed by some outside effect.
+"1. It changed mana symbols in mana costs to ![White mana](/assets/mana/white.svg), which turned everything white. Well, almost everything. It didn't change artifacts (because they had no colored mana symbols in their mana costs), and it didn't change anything which had already had its color changed by some outside effect.
 
 "2. It 'fixed' mana production to make everything produce white mana. Well, everything that used a mana symbol, at least. The *Urza's* and *Masques* block non-basic lands used color words, rather than mana symbols. Color words weren't changed, so these lands would still produce their normal color of mana. Of course, since all your spells now require white mana to play, this isn't particularly useful.
 
@@ -256,7 +256,7 @@ render_recovery: []
 "The current Oracle wording removes the first part (because it was an unclear side-effect of the printed wording), and made the second and third parts work correctly across the board. [False Dawn](https://web.archive.org/web/20020101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=False+Dawn) currently affects all colored mana production, and all cost payments, but doesn't change the color of any spells, cards or permanents.
 
 "[False Dawn](https://web.archive.org/web/20020101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=False+Dawn) (as printed)  
- Colored mana symbols on all permanents you control and on all cards you own that aren't in play become ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif) until end of turn.  
+ Colored mana symbols on all permanents you control and on all cards you own that aren't in play become ![White mana](/assets/mana/white.svg) until end of turn.  
  Draw a card.
 
 "[False Dawn](https://web.archive.org/web/20020101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=False+Dawn) (current Oracle wording)  

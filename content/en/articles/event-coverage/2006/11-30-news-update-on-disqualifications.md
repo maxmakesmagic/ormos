@@ -64,7 +64,7 @@ First, the details. As of the end of the second day of competition, six players 
 
 **Hyun-Il Jang (South Korean National Team)**  
  Infraction: Cheating (other) - Changing game state and lying to a judge  
- This one actually ran into two different issues. First, the player was accused of changing the game state. With ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif) open but badly needing to cast a ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif) spell, the player was accused of leaning over his lands to obscure them and then changing which of his lands were untapped so that he'd be able to cast the 1W spell. Worse, once the judges were called over, the player was found guilty of lying during the investigation. 
+ This one actually ran into two different issues. First, the player was accused of changing the game state. With ![Green mana](/assets/mana/green.svg)![Green mana](/assets/mana/green.svg) open but badly needing to cast a ![1 generic mana](/assets/mana/colorless1.svg)![White mana](/assets/mana/white.svg) spell, the player was accused of leaning over his lands to obscure them and then changing which of his lands were untapped so that he'd be able to cast the 1W spell. Worse, once the judges were called over, the player was found guilty of lying during the investigation. 
 
 **Takahiro Suzuki**  
  Infraction: Cheating (other) - Deck manipulation  

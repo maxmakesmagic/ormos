@@ -89,7 +89,7 @@ A couple of days after the *Mirrodin Besieged* Prerelease, our esteemed editor K
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/li/li133_strand.jpg)  
 
-After all, it takes a lot of mana to get an advantage out of them. Until then, you are just paying ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif) for a 2/2 flier, or ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless5.gif) for a 2/4 with reach. While these are reasonable prices indeed, they aren't anything special. If the living weapons were just creatures (rather than sticking around as Equipment), only [Bonehoard](https://web.archive.org/web/20110308000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bonehoard) would remain an early pick.
+After all, it takes a lot of mana to get an advantage out of them. Until then, you are just paying ![4 generic mana](/assets/mana/colorless4.svg) for a 2/2 flier, or ![5 generic mana](/assets/mana/colorless5.svg) for a 2/4 with reach. While these are reasonable prices indeed, they aren't anything special. If the living weapons were just creatures (rather than sticking around as Equipment), only [Bonehoard](https://web.archive.org/web/20110308000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bonehoard) would remain an early pick.
 
 There were a couple of things that I didn't understand (at that time) about *Mirrodin Besieged / Scars of Mirrodin* Limited that prevented me from recognizing just how good the living weapons are in this format.
 
@@ -197,7 +197,7 @@ So, while the living weapons might not seem that impressive at first glance, the
 
 ### What Gets Better
 
-The existence of living weapons makes cards like [Crush](https://web.archive.org/web/20110308000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crush) and [Tel-Jilad Defiance](https://web.archive.org/web/20110308000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tel-Jilad+Defiance) significantly better than they would be otherwise. [Tel-Jilad Defiance](https://web.archive.org/web/20110308000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tel-Jilad+Defiance) can kill a creature and draw you a card all for the low, low price ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif).
+The existence of living weapons makes cards like [Crush](https://web.archive.org/web/20110308000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crush) and [Tel-Jilad Defiance](https://web.archive.org/web/20110308000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tel-Jilad+Defiance) significantly better than they would be otherwise. [Tel-Jilad Defiance](https://web.archive.org/web/20110308000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tel-Jilad+Defiance) can kill a creature and draw you a card all for the low, low price ![1 generic mana](/assets/mana/colorless1.svg)![Green mana](/assets/mana/green.svg).
 
 <table><tbody><tr><td><div><div><img alt="Crush" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Crush"></div></div></td><td><div><div><img alt="Tel-Jilad Defiance" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Tel-Jilad+Defiance"></div></div></td></tr></tbody></table>
 

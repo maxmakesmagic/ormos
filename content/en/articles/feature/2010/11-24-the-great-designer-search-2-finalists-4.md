@@ -88,7 +88,7 @@ CG01
  0/1  
  Evolve - Whenever a creature with a power greater than CARDNAME's power enters the battlefield under your control, put a +1/+1 counter on CARDNAME.
 
-KEN: Creatures that grow with +1/+1 counters should be N/N if at all possible. However, making this a ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif) 1/1 somewhat impedes its ability to grow. It should be ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif) 1/1 in any case, whatever rarity that implies. The keyword here should be in parentheses. As is, it makes me think evolve is the just the first trigger and the bonus is different on other cards (like landfall).
+KEN: Creatures that grow with +1/+1 counters should be N/N if at all possible. However, making this a ![Green mana](/assets/mana/green.svg) 1/1 somewhat impedes its ability to grow. It should be ![Green mana](/assets/mana/green.svg) 1/1 in any case, whatever rarity that implies. The keyword here should be in parentheses. As is, it makes me think evolve is the just the first trigger and the bonus is different on other cards (like landfall).
 
 MT: Evolves existence as an ability word seems a little backwards to me, although this is not strictly a rules issue. I believe the common thread should be what causes the bonus (like with landfall and metalcraft), not with what the bonus is. This way is less visible, especially to opponents.
 
@@ -221,7 +221,7 @@ CG09
 
 KEN: WOW. So big! There's too much generosity in these commons somewhere.
 
-MR: I like the dinosaurs. They do a good job of helping to sell prehistoric. I wish there was a little more cohesion among the dinosaurs whose only link seems to be their size. This card does have nice flavor and is simple enough for common. Finally, while this is a little more development than design, you have to remember that a creature with an attack disadvantage still gets to block without any problem. Would we make a ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif) 6/4 creature with defender? Maybe. With additional upside, like, it's able to attack? Probably not.
+MR: I like the dinosaurs. They do a good job of helping to sell prehistoric. I wish there was a little more cohesion among the dinosaurs whose only link seems to be their size. This card does have nice flavor and is simple enough for common. Finally, while this is a little more development than design, you have to remember that a creature with an attack disadvantage still gets to block without any problem. Would we make a ![3 generic mana](/assets/mana/colorless3.svg)![Green mana](/assets/mana/green.svg) 6/4 creature with defender? Maybe. With additional upside, like, it's able to attack? Probably not.
 
 CG10  
  Velociraptor Pack  
@@ -286,7 +286,7 @@ CG14
  Instant  
  Put two +1/+1 counters on target creature.
 
-KEN: This is a total smashing of a combat trick. Would people still draft it at ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)? I argue yes.
+KEN: This is a total smashing of a combat trick. Would people still draft it at ![2 generic mana](/assets/mana/colorless2.svg)![Green mana](/assets/mana/green.svg)? I argue yes.
 
 MR: This is a much better use of getting your +1/+1 counters into a base effect that green wants.
 
@@ -300,13 +300,13 @@ CG15
  Enchanted creature can't be the target of spells and abilities your opponents control.  
  1G: Regenerate enchanted creature.
 
-KEN: I don't get the cost reduction here. You can make your guy worse first, then make it better. Maybe something more like: "CARDNAME costs ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif) less to cast for each counter on the creature it targets."
+KEN: I don't get the cost reduction here. You can make your guy worse first, then make it better. Maybe something more like: "CARDNAME costs ![1 generic mana](/assets/mana/colorless1.svg) less to cast for each counter on the creature it targets."
 
 While I love a [Canopy Cover](https://web.archive.org/web/20101124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Canopy+Cover) in my sets, [Troll Ascetic](https://web.archive.org/web/20101124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Troll+Ascetic)'s embrace isn't common.
 
 MT: And we have our first card that doesn't work. Congrats! Choosing to pay an alternative cost for a spell happens before you select a target. The game won't know whether the target has a +1/+1 counter on it by the time it needs to. You could have the +1/+1 counter be removed from a creature you control, just not the target. You may or may not take a flavor hit by doing this. I wouldn't know. (Wink.)
 
-MR: I talked about this lesson last time, but it's an important one so I'll repeat it. "The more complex the set-up the simpler the effect." This aura has an alternative cost, and a quirky one at that. That means that you want this aura to have as simple an effect as possible. You could choose either the "troll shroud" (R&D nickname) or regeneration but the card just doesn't need both. In fact, I'm underwhelmed by both options and would like to see something that might be worth shrinking the size of my creature to play for free. Also, only being worth ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif) makes the free alt cost less exciting.
+MR: I talked about this lesson last time, but it's an important one so I'll repeat it. "The more complex the set-up the simpler the effect." This aura has an alternative cost, and a quirky one at that. That means that you want this aura to have as simple an effect as possible. You could choose either the "troll shroud" (R&D nickname) or regeneration but the card just doesn't need both. In fact, I'm underwhelmed by both options and would like to see something that might be worth shrinking the size of my creature to play for free. Also, only being worth ![1 generic mana](/assets/mana/colorless1.svg)![Green mana](/assets/mana/green.svg) makes the free alt cost less exciting.
 
 This card uses up a bunch of the very valuable complexity points you get at common. Is it worth it? I'm concerned this card won't be played, let alone be one of the shining jewels of common. I get that you want to be able to spend your +1/+1 counters but this card is too muddled and not clean enough to be the one green common card to do this.
 

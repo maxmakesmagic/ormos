@@ -164,7 +164,7 @@ My other worry is that hold-out and revelation seem to be playing in space too c
  -----  
  -a fun Timmy/Johnny card that pumps out lots of tokens and serves as a powerful offense threat before and after it hits the battlefield
 
-KEN: What a killjoy. This card almost made it to cool, but it fell off the guiderail and crashed at the "last spell you cast this turn" part. How about one Insect? Possibly two Insects? Why not the ceiling of the median of converted mana costs of spells cast this game? I'd try ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif) for one Insect token.
+KEN: What a killjoy. This card almost made it to cool, but it fell off the guiderail and crashed at the "last spell you cast this turn" part. How about one Insect? Possibly two Insects? Why not the ceiling of the median of converted mana costs of spells cast this game? I'd try ![Green mana](/assets/mana/green.svg) for one Insect token.
 
 Why are revelation and hold-out different keywords? I seriously doubt we'd make two different "when you reveal this from your hand"-matters keyword mechanics.
 
@@ -198,7 +198,7 @@ KEN: I thought it was a cool [Fire Imp](https://web.archive.org/web/201011100000
 
 Then, I notcied it has deathtouch. Er ... ?? Why is a creature with deathtouch sometimes doing 2 direct damage? That makes no sense.
 
-I do wonder what the red one does so I can reveal my Ace of Ants and pay ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif) to get three Insects for double upside. That's the nature of cycles—they create anticapation, juxtaposition for contrast, saturation of a mechanic, and sometimes even a scapegoat ([Frost Titan](https://web.archive.org/web/20101110000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frost+Titan) is the *crappy* Titan! Wow those others are so great by comparison!).
+I do wonder what the red one does so I can reveal my Ace of Ants and pay ![1 generic mana](/assets/mana/colorless1.svg)![Green mana](/assets/mana/green.svg) to get three Insects for double upside. That's the nature of cycles—they create anticapation, juxtaposition for contrast, saturation of a mechanic, and sometimes even a scapegoat ([Frost Titan](https://web.archive.org/web/20101110000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frost+Titan) is the *crappy* Titan! Wow those others are so great by comparison!).
 
 The further I noticed this card was from [Fire Imp](https://web.archive.org/web/20101110000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fire+Imp), the less I liked it. This card would make a cool [Fire Imp](https://web.archive.org/web/20101110000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fire+Imp), though.
 
@@ -327,7 +327,7 @@ MR: I'll make the same note from the last retaliate card. I'd like the reataliat
 
 Next, let me ask you if you feel provoke is carrying its weight. Provoke is a great mechanic and the name clearly makes sense in the western genre. That said, what is it doing mechanically for you? I'm not saying there isn't an answer, but I haven't seen it yet.
 
-A note specifically on this card—I do not like instant moving of Equipment. We tried it in *Fifth Dawn* and I wasn't happy with the result. Instant moving for no mana seems even worse to me. I would tweak this card by making the card move it for ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif) and restricting it to "sorcery" speed.
+A note specifically on this card—I do not like instant moving of Equipment. We tried it in *Fifth Dawn* and I wasn't happy with the result. Instant moving for no mana seems even worse to me. I would tweak this card by making the card move it for ![1 generic mana](/assets/mana/colorless1.svg) and restricting it to "sorcery" speed.
 
 10\. Latest Developments  
  Mortician's Glee (Common)  
@@ -347,7 +347,7 @@ KD: This would be a reasonably good excuse to talk about the development of hold
 
 MR: We only tend to do graveyard removal in common in sets that the graveyard is relevant enough that we want to make sure players have access to it. Also, I feel that if you're going to use hold-out you're going to want to have effects a little more relevant than this one.
 
-KEN: I'm a fan of blunt, so I'll be blunt: I want this wild-west world to win. Unfortunately, these cards aren't going to get it there. I'm saddled up with food and ammo, but this designer's going to capsize the wagon in the river, the oxen dead from malaria. The design needs better execution. It would be very easy to win me over—just make a [Verdant Force](https://web.archive.org/web/20101110000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Verdant+Force) with revelation ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif) for a 1/1 and it'd be my favorite card this round. "Soon I'll have my Ace of Ants! But in the meantime its ant babies will gnaw on you ... !"
+KEN: I'm a fan of blunt, so I'll be blunt: I want this wild-west world to win. Unfortunately, these cards aren't going to get it there. I'm saddled up with food and ammo, but this designer's going to capsize the wagon in the river, the oxen dead from malaria. The design needs better execution. It would be very easy to win me over—just make a [Verdant Force](https://web.archive.org/web/20101110000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Verdant+Force) with revelation ![Green mana](/assets/mana/green.svg) for a 1/1 and it'd be my favorite card this round. "Soon I'll have my Ace of Ants! But in the meantime its ant babies will gnaw on you ... !"
 
 I feel compelled to push this designer out of the stagecoach into the river and take the reins. I'll get us down the Oregon Trail, cholera be damned!
 

@@ -69,7 +69,7 @@ The color blue has the enviable position of hogging the ability to counter spell
 
 ![Gaea's Herald](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gaea%27s+Herald)
 
-*Planeshift's* (and now *Eighth Edition's*) [Gaea's Herald](https://web.archive.org/web/20040224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gaea%27s+Herald) continued the charge of bringing uncounterability to creatures, though it is not uncounterable itself. It originally cost a mere ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif) (!) but R&D worried that that hosed blue's counterspell ability *too* much, and its cost was increased to ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif).
+*Planeshift's* (and now *Eighth Edition's*) [Gaea's Herald](https://web.archive.org/web/20040224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gaea%27s+Herald) continued the charge of bringing uncounterability to creatures, though it is not uncounterable itself. It originally cost a mere ![Green mana](/assets/mana/green.svg) (!) but R&D worried that that hosed blue's counterspell ability *too* much, and its cost was increased to ![1 generic mana](/assets/mana/colorless1.svg)![Green mana](/assets/mana/green.svg).
 
 ![Root Sliver](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Root+Sliver)
 

@@ -264,7 +264,7 @@ Iteration is an important part of development. Sometimes trying a sorcery as an 
 > **KEN 1/9/2011**: Do we want this to target?  
 > **Tabak 3/8**: No longer targets
 
-I've read a lot of people who thought this card would be better as a ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/x.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif) sorcery. Well, it was at one point, and the decision was made that it fit better as an instant for interactive control decks, rather than over-incentivizing tap-out control.
+I've read a lot of people who thought this card would be better as a ![X generic mana](/assets/mana/x.svg)![White mana](/assets/mana/white.svg)![Blue mana](/assets/mana/blue.svg) sorcery. Well, it was at one point, and the decision was made that it fit better as an instant for interactive control decks, rather than over-incentivizing tap-out control.
 
 ![Tower Drake](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tower+Drake)
 
@@ -282,7 +282,7 @@ I've read a lot of people who thought this card would be better as a ![](https:/
 > **EVL 12/7**: Wow you guys have great memories!  
 > **KEN 12/16/2011**: [Tower Drake](https://web.archive.org/web/20121026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tower+Drake) has found its proper plane! :)
 
-Sometimes things just work out. This began life as a 3/1, costing ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif), and over time migrated closer and closer to the card it was intending to mimic. Luckily, creative lead on the set Doug Beyer was able to step in and point out that sometimes a [Tower Drake](https://web.archive.org/web/20121026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tower+Drake) is just a [Tower Drake](https://web.archive.org/web/20121026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tower+Drake). No reason to reinvent the wheel when you don't need to. Hooray!
+Sometimes things just work out. This began life as a 3/1, costing ![3 generic mana](/assets/mana/colorless3.svg)![Blue mana](/assets/mana/blue.svg), and over time migrated closer and closer to the card it was intending to mimic. Luckily, creative lead on the set Doug Beyer was able to step in and point out that sometimes a [Tower Drake](https://web.archive.org/web/20121026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tower+Drake) is just a [Tower Drake](https://web.archive.org/web/20121026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tower+Drake). No reason to reinvent the wheel when you don't need to. Hooray!
 
 * * *
 

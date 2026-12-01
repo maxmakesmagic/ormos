@@ -145,7 +145,7 @@ If you are already in Orzhov, it's a pretty tough sell to take a Syndic over a P
 
 The interesting part to me is the "...it almost doesn't matter what the cards do."
 
-How crazy is that? This is the impetus behind [Basilica Screecher](https://web.archive.org/web/20130227000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Basilica+Screecher) being an integral part of the archetype. A 1/2 flier for ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif) is not a particularly good creature. Add extort to the mix and you have an archetype staple.
+How crazy is that? This is the impetus behind [Basilica Screecher](https://web.archive.org/web/20130227000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Basilica+Screecher) being an integral part of the archetype. A 1/2 flier for ![1 generic mana](/assets/mana/colorless1.svg)![Black mana](/assets/mana/black.svg) is not a particularly good creature. Add extort to the mix and you have an archetype staple.
 
 ![Basilica Screecher](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Basilica+Screecher)
 

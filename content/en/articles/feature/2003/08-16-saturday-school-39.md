@@ -171,14 +171,14 @@ Compare this with **[Edgewalker](https://web.archive.org/web/20030816000000/http
 
 **Q:** Regarding **[War Tax](https://web.archive.org/web/20030816000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=War+Tax)**: The errata states: 
 
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/x.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif): Creatures can't attack this turn unless their controller pays ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/x.gif) for each attacking creature. This cost is paid as attackers are declared.
+![X generic mana](/assets/mana/x.svg)![Blue mana](/assets/mana/blue.svg): Creatures can't attack this turn unless their controller pays ![X generic mana](/assets/mana/x.svg) for each attacking creature. This cost is paid as attackers are declared.
 
 Does this mean that the payment is on a per creature basis and a subset of the attacking creatures may be allowed to attack, OR that the TOTAL cost for all creatures must be paid for ANY of the creatures to attack?  
  --Fred Gallegos
 
 **A:** War Tax imposes an extra cost which must be paid while attackers are being declared. You seem to be talking about using War Tax *after* attackers have been declared; in that case it has no effect, since it's missed the chance to apply.
 
-Here's how it usually works: Your opponent uses War Tax. Then, later that turn, you declare attackers, paying ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/x.gif) for each creature you choose to attack with. If you can't pay that much mana, you'll just have to choose fewer attackers.
+Here's how it usually works: Your opponent uses War Tax. Then, later that turn, you declare attackers, paying ![X generic mana](/assets/mana/x.svg) for each creature you choose to attack with. If you can't pay that much mana, you'll just have to choose fewer attackers.
 
 **Q:** I've got a **[Covert Operative](https://web.archive.org/web/20030816000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Covert+Operative)** in play. On his turn, my opponent plays **[Lingering Death](https://web.archive.org/web/20030816000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lingering+Death)** on my Operative. If I play a **[Crown of Awe](https://web.archive.org/web/20030816000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crown+of+Awe)** on the Operative during my turn, will the protection from black prevent the triggered ability from causing me to sacrifice the operative at the end of my turn?
 
@@ -209,7 +209,7 @@ By the way, it's not possible for your opponent to unmorph his Crab before you c
 
 Also note that you can't combine effects that replace the mana cost of cards – madness is an alternate way of paying for a spell, and so is Aluren. You're only allowed to play the card from the removed-from-game zone by paying the madness cost, you can't use Aluren to play the removed cards.
 
-**Q:** I successfully activate **[Kamahl, Fist of Krosa](https://web.archive.org/web/20030816000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kamahl%2C+Fist+of+Krosa)**'s ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif) ability to give all of my creatures +3/+3 and trample until end of turn. My opponent allows it to resolve. He then plays **[Humble](https://web.archive.org/web/20030816000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Humble)** targeting my Kamahl. Is Kamahl's power and toughness 0/1 or 3/4? 
+**Q:** I successfully activate **[Kamahl, Fist of Krosa](https://web.archive.org/web/20030816000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kamahl%2C+Fist+of+Krosa)**'s ![2 generic mana](/assets/mana/colorless2.svg)![Green mana](/assets/mana/green.svg)![Green mana](/assets/mana/green.svg)![Green mana](/assets/mana/green.svg) ability to give all of my creatures +3/+3 and trample until end of turn. My opponent allows it to resolve. He then plays **[Humble](https://web.archive.org/web/20030816000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Humble)** targeting my Kamahl. Is Kamahl's power and toughness 0/1 or 3/4? 
 
 **A:** Kamahl is 0/1. To find Kamahl's power and toughness you apply the effects in the order they occurred: he started out 4/3, then became 7/6, then reverted to 0/1.
 

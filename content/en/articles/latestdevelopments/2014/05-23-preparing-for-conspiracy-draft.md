@@ -101,7 +101,7 @@ A four-mana 4/2 isn't much to look at, but a four mana 5/3 starts looking pretty
 
 ![](https://i.ormos.uk/9a/d8/9ad8670e04e01cd51939fa46cc13dd99d20ef2d341a3153bee6a4b5361545701.jpg)  
 
-Of course, this isn't the only card to help out that strategy—you can also make your [Lizard Warrior](https://web.archive.org/web/20140523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lizard+Warrior)s have haste, cost ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif) less, or have other powerful abilities. 
+Of course, this isn't the only card to help out that strategy—you can also make your [Lizard Warrior](https://web.archive.org/web/20140523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lizard+Warrior)s have haste, cost ![1 generic mana](/assets/mana/colorless1.svg) less, or have other powerful abilities. 
 
 The "draft 'em all" strategy doesn't just end with creatures, though. There are also rewards for drafting a lot of the same spell.
 

@@ -161,7 +161,7 @@ Karstenが3マナを使えるようになり、自分のターンの終了時に
 
 森は《よりよい品物》をプレイしてターンを返した。そしてKarstenのアップキープに《よりよい品物》へ《陽星》を捧げ、Karstenにさらなる足止めを迫る。
 
-Karstenはタップされようとする土地から![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)を出して、ドロー前に![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)を使って《師範の占い独楽》を起動。ようやく森が《よりよい品物》の解決に入ると…引いてきた5枚の中に、4枚目となる《陽星》がいた！
+Karstenはタップされようとする土地から![1 generic mana](/assets/mana/colorless1.svg)![Blue mana](/assets/mana/blue.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)![White mana](/assets/mana/white.svg)を出して、ドロー前に![1 generic mana](/assets/mana/colorless1.svg)を使って《師範の占い独楽》を起動。ようやく森が《よりよい品物》の解決に入ると…引いてきた5枚の中に、4枚目となる《陽星》がいた！
 
 Karstenは残したマナで《魂無き蘇生/[Soulless Revival](https://web.archive.org/web/20051204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soulless+Revival)》から《陽星》を拾うのだが、アンタップが飛ばされることが決まっている上に、森の4枚目《陽星》まで出てきては、最後の攻撃にカードを片付けるしかなかった。
 
@@ -187,7 +187,7 @@ Karstenの《師範の占い独楽/[Sensei's Divining Top](https://web.archive.o
 
 都合4枚の《陽星》を抱え、手つきにそれは出さないものの、どこかしら自信を感じさせる森は、《ラノワールのエルフ/[Llanowar Elves](https://web.archive.org/web/20051204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar+Elves)》をプレイしてターンを返す。
 
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)を払えるKarstenは森の終了フェイズに《けちな贈り物/[Gifts Ungiven](https://web.archive.org/web/20051204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gifts+Ungiven)》を…打たない。打てない。
+![3 generic mana](/assets/mana/colorless3.svg)![Blue mana](/assets/mana/blue.svg)を払えるKarstenは森の終了フェイズに《けちな贈り物/[Gifts Ungiven](https://web.archive.org/web/20051204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gifts+Ungiven)》を…打たない。打てない。
 
 ようやく《森/[Forest](https://web.archive.org/web/20051204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest)》をプレイできたKarstenは…「間に合った」といいつつも、実は何一つ間に合っていることはなく。森は豪華な手札を使わないまま、相手の投了を受けることになった。
 

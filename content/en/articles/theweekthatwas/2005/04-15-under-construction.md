@@ -107,7 +107,7 @@ Canali also let us in on an exclusive as he revealed the card he is going to tur
 
 > ![](https://i.ormos.uk/93/9e/939e6c31e16be2d669d6c30728e9c4dc3dd483d48850861279cd6b387a4b9dd3.jpg)*Pierre can teach you, Osyp.***Pedro, Crazy Salsa Master**  
 >  Dancer, Wizard  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+> ![2 generic mana](/assets/mana/colorless2.svg)![Blue mana](/assets/mana/blue.svg)  
 >  2/2  
 >  You can play Pedro, Crazy Salsa Master whenever you could play an instant.  
 >  When Pedro, Crazy Salsa Master comes in to play, you can put all the cards on the stack in any order you choose.  

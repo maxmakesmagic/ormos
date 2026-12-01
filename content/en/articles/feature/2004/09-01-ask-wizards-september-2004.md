@@ -275,11 +275,11 @@ The October 1 Oracle update will take care of all of these cards. Most just have
 For example, [Tsabo Tavoc](https://web.archive.org/web/20040901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tsabo+Tavoc)'s new Oracle wording looks like this:
 
 Tsabo Tavoc  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+![Black mana](/assets/mana/black.svg)![Red mana](/assets/mana/red.svg)  
  Legendary Creature  
  7/4  
  First strike, protection from legendary creatures  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif), ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/tap.gif): Destroy target legendary creature. It can't be regenerated.
+![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg), ![Tap](/assets/mana/tap.svg): Destroy target legendary creature. It can't be regenerated.
 
 If you have concerns about specific cards, you should check [Oracle](https://web.archive.org/web/20040901000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=dci/oracle) after the update is posted.
 

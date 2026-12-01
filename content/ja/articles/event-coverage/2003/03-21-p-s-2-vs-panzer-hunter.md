@@ -45,14 +45,14 @@ archive_source:
 render_recovery: []
 ---
 ![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptven03/a369.jpg)**P.S.2**  
- A:黒田正城 ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
- B:森勝洋 ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
- C:森田雅彦 ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)
+ A:黒田正城 ![White mana](/assets/mana/white.svg)![Black mana](/assets/mana/black.svg)  
+ B:森勝洋 ![Blue mana](/assets/mana/blue.svg)![Red mana](/assets/mana/red.svg)![White mana](/assets/mana/white.svg)  
+ C:森田雅彦 ![Green mana](/assets/mana/green.svg)![Red mana](/assets/mana/red.svg)
 
 **Panzer Hunter**  
- A:石田格 ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
- B:百瀬和之 ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
- C:安藤玲二 ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)
+ A:石田格 ![Blue mana](/assets/mana/blue.svg)![Black mana](/assets/mana/black.svg)  
+ B:百瀬和之 ![Green mana](/assets/mana/green.svg)![Black mana](/assets/mana/black.svg)  
+ C:安藤玲二 ![White mana](/assets/mana/white.svg)![Red mana](/assets/mana/red.svg)
 
 それは、...どこかのグランプリのワンシーンであるかのようだった。6人の日本人がチームロチェスターの卓を囲み、和気あいあいと談笑しているのである。
 
@@ -86,7 +86,7 @@ render_recovery: []
 
 好勝負を期待したいところだったが...見せ場らしい見せ場は、石田の《虚ろの死霊/[Hollow Specter](https://web.archive.org/web/20030321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hollow+Specter)》を黒田が《羽ばたく戦士/[Wingbeat Warrior](https://web.archive.org/web/20030321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wingbeat+Warrior)》のトリックによって討ち取ったシーンくらいのもの。
 
-最速7ターン目に![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless5.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)で石田が《霧衣の天空裂き/[Mistform Skyreaver](https://web.archive.org/web/20030321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mistform+Skyreaver)》を召喚し、黒田のライフはあっという間に削られてしまったのだった。
+最速7ターン目に![5 generic mana](/assets/mana/colorless5.svg)![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg)で石田が《霧衣の天空裂き/[Mistform Skyreaver](https://web.archive.org/web/20030321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mistform+Skyreaver)》を召喚し、黒田のライフはあっという間に削られてしまったのだった。
 
 Rare matters
 
@@ -94,7 +94,7 @@ Rare matters
 
 **Game 2**
 
-お互いが第3ターン目に《変異/Morph》を召喚しあうというたちあがりだったわけなのだが、この《変異/Morph》同士の攻防は先手の黒田が![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)でダメージスタック後に《斧のしもべ/[Liege of the Axe](https://web.archive.org/web/20030321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liege+of+the+Axe)》に変身させて一方的に勝利。このフォーマットで先手優位説が提唱されるゆえんである。
+お互いが第3ターン目に《変異/Morph》を召喚しあうというたちあがりだったわけなのだが、この《変異/Morph》同士の攻防は先手の黒田が![1 generic mana](/assets/mana/colorless1.svg)![White mana](/assets/mana/white.svg)でダメージスタック後に《斧のしもべ/[Liege of the Axe](https://web.archive.org/web/20030321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liege+of+the+Axe)》に変身させて一方的に勝利。このフォーマットで先手優位説が提唱されるゆえんである。
 
 そして、《変異/Morph》を失った石田格が第4ターンにとった行動は、土地をセットせずに《霧衣の壁/[Mistform Wall](https://web.archive.org/web/20030321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mistform+Wall)》をプレイするというだけのものだった。そう、漂う事故の気配。
 
@@ -111,7 +111,7 @@ Rare matters
 ただ、第6ターンに黒田が引き当てたカードもまた出来すぎだった。  
  《燻し/[Smother](https://web.archive.org/web/20030321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smother)》!!
 
-結局、ビートダウン路線を継続することがかなった黒田は、予定通りに続く石田の《変異/Morph》も裏向きのままの《殴り獣》で相打ちにしとめた。そして、第7ターンに《煙吐く発動者/[Smokespew Invoker](https://web.archive.org/web/20030321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smokespew+Invoker)》をトップデッキし、第8ターンには![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless7.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)を綺麗にそろえることとなった。
+結局、ビートダウン路線を継続することがかなった黒田は、予定通りに続く石田の《変異/Morph》も裏向きのままの《殴り獣》で相打ちにしとめた。そして、第7ターンに《煙吐く発動者/[Smokespew Invoker](https://web.archive.org/web/20030321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smokespew+Invoker)》をトップデッキし、第8ターンには![7 generic mana](/assets/mana/colorless7.svg)![Black mana](/assets/mana/black.svg)を綺麗にそろえることとなった。
 
 ![Smother](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Smother)
 

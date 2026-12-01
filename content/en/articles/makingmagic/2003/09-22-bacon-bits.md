@@ -84,7 +84,7 @@ One of the advantages of working on a set for over a year is that you collect a 
 Very early in *Mirrodin* design, I created the following card:
 
 **Malfunction**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+![Blue mana](/assets/mana/blue.svg)  
  Instant  
  Counter target artifact.
 

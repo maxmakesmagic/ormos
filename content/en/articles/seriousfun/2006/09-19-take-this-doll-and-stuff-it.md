@@ -115,7 +115,7 @@ You know what? I'm not bitter. Stuffy Doll's a great name. So is Wheel of Fate, 
 
 Nope, no bitterness at all. Where were we again? Right – Stuffy Doll, five mana, 0/1, looks like a stuffy doll. On we go.
 
-As you might deduce from the artwork, which features all five mana colors, Stuffy Doll is not tied to any one color. While your first guess on casting cost after receiving that information might be the coveted ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif), I'm here to tell you: it's not that hard.
+As you might deduce from the artwork, which features all five mana colors, Stuffy Doll is not tied to any one color. While your first guess on casting cost after receiving that information might be the coveted ![White mana](/assets/mana/white.svg)![Blue mana](/assets/mana/blue.svg)![Black mana](/assets/mana/black.svg)![Red mana](/assets/mana/red.svg)![Green mana](/assets/mana/green.svg), I'm here to tell you: it's not that hard.
 
 Stuffy Doll is an artifact creature – a *construct*, to be precise. Construct is just a simple creature type and doesn't have any additional rulings attached. I think it would be cool if Wizards threw some on there, down the line. What else could Mark Gottlieb possibly be doing with his time?
 

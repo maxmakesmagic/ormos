@@ -131,8 +131,8 @@ Before I start explaining why, let me first define some important terminology. W
 
 Also, here are some things that I consider tweaks and not reprints:
 
-**#1) Change in mana cost** – A card that is ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif) becomes ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif).  
-**#2) Change in color** – A card that costs ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif) becomes ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif).  
+**#1) Change in mana cost** – A card that is ![3 generic mana](/assets/mana/colorless3.svg)![Red mana](/assets/mana/red.svg) becomes ![2 generic mana](/assets/mana/colorless2.svg)![Red mana](/assets/mana/red.svg)![Red mana](/assets/mana/red.svg).  
+**#2) Change in color** – A card that costs ![3 generic mana](/assets/mana/colorless3.svg)![Green mana](/assets/mana/green.svg) becomes ![3 generic mana](/assets/mana/colorless3.svg)![Red mana](/assets/mana/red.svg).  
 **#3) Change in card type** – An instant becomes a sorcery.  
 **#4) Change in size of the effect** – Mana cost remains the same but the effect changes in size.  
 **#5) Addition of new mechanic** – A card gains additional rules text.  

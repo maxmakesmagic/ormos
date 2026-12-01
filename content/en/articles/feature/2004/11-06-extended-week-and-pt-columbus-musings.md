@@ -92,7 +92,7 @@ I'm fresh off the plane from [PT Columbus](/en/articles/event-coverage/undated/c
 
 **Q**: If I had an ability that cost blue and one colorless would [Heartstone](https://web.archive.org/web/20041106000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heartstone) make it cost blue? –Darkonus
 
-**A**: Yes. The “total cost” math is “mana cost” + additions – reductions. ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif) + nothing – ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif) = ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)
+**A**: Yes. The “total cost” math is “mana cost” + additions – reductions. ![1 generic mana](/assets/mana/colorless1.svg)![Blue mana](/assets/mana/blue.svg) + nothing – ![1 generic mana](/assets/mana/colorless1.svg) = ![Blue mana](/assets/mana/blue.svg)
 
 **Q**: I have a [Palinchron](https://web.archive.org/web/20041106000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Palinchron) in play and my opponent attacks with a [Molimo, Maro-Sorcerer](https://web.archive.org/web/20041106000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Molimo%2C+Maro-Sorcerer) that's an 8/8. I block the Molimo with the [Palinchron](https://web.archive.org/web/20041106000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Palinchron) and return it to my hand. Do I get 3, 8 or 0 damage? --Stian J.
 

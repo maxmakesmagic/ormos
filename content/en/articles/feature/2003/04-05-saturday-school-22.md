@@ -77,7 +77,7 @@ Can't find the answer to your question? Maybe he's already answered it! Try the 
 
 ![Northern Paladin](https://i.ormos.uk/e0/43/e043e7c63a547bd1cf19f3807f591cb8257d84bb105551328a4d82ad4dc9259d.jpg)
 
- **Q:** I was playing against a friend and he was using a **[Northern Paladin](https://web.archive.org/web/20030405000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Northern+Paladin)** against me. He used its effect — pay ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif) to destroy target black permanent — and his target was my swamp. Can he do that, or is a swamp not considered a black permanent? 
+ **Q:** I was playing against a friend and he was using a **[Northern Paladin](https://web.archive.org/web/20030405000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Northern+Paladin)** against me. He used its effect — pay ![White mana](/assets/mana/white.svg)![White mana](/assets/mana/white.svg) to destroy target black permanent — and his target was my swamp. Can he do that, or is a swamp not considered a black permanent? 
 
  **A:** He can't do this. Although lands do count as permanents, they don't have a color. A card's color is defined by the symbols in the mana cost, and since lands have no mana cost, they are colorless. Lands can be given a color by other effects, such as **[Deathlace](https://web.archive.org/web/20030405000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathlace)**, but by default, they have no color.
 

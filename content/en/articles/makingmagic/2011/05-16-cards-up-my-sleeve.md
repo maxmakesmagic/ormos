@@ -121,7 +121,7 @@ This was a very divisive card in design and development. One side disliked it be
 
 ![](https://i.ormos.uk/42/87/4287d096284ef017567d6bbcb7a90dba261dae8b20f5c6e9776cf463a294936d.jpg)![](http://media.wizards.com/images/magic/daily/mm/mm143_card06b.jpg)
 
-This card was originally -4/-4 for (P/![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif))(P/![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)), but the kill being free turned out to be too good so ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif) was added to the cost and the effect went up to -5/-5.
+This card was originally -4/-4 for (P/![Black mana](/assets/mana/black.svg))(P/![Black mana](/assets/mana/black.svg)), but the kill being free turned out to be too good so ![1 generic mana](/assets/mana/colorless1.svg) was added to the cost and the effect went up to -5/-5.
 
 For those who are curious how Ramp;D wrote Phyrexian mana in our design files, we used an exclamation point before the color. For example, [Dismember](https://web.archive.org/web/20110516000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dismember)'s mana cost would be 1!B!B.
 
@@ -196,7 +196,7 @@ This card, a Ken Nagle design, is my favorite "the Phyrexians not only beat you 
 
 This is the Phyrexian mana card I fought the most against. I liked the idea of free Phyrexian mana cards—it's one of the reasons I convinced Aaron to move the Phyrexian mana to the colored mana (see [my column](https://web.archive.org/web/20110516000000/http://archive.wizards.com/magic/Magazine/Article.aspx?x=mtg/daily/mm/140) on Phyrexian mana for more)—but I wanted those effects to be things that felt like the kind of bleeds we allow in artifacts. "[Counterspell](https://web.archive.org/web/20110516000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterspell)ing is one of the most unfun things in the game," I said to Aaron. "Why allow four other colors to do it?"
 
-Be aware that things were much more dire at the beginning of development, as this card began as a [Force Spike](https://web.archive.org/web/20110516000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+Spike) ("counter unless controller pays ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)"). Luckily, many developers and I convinced Aaron that it needed to change. I still don't like free countermagic that can be played by anyone, but at least it's very constrained in what it can do.
+Be aware that things were much more dire at the beginning of development, as this card began as a [Force Spike](https://web.archive.org/web/20110516000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+Spike) ("counter unless controller pays ![1 generic mana](/assets/mana/colorless1.svg)"). Luckily, many developers and I convinced Aaron that it needed to change. I still don't like free countermagic that can be played by anyone, but at least it's very constrained in what it can do.
 
 ![](https://i.ormos.uk/a6/dd/a6dd20fba52fb223a900e6f339910e98b045efa2f70737c948e35ed1673773ca.jpg)![](http://media.wizards.com/images/magic/daily/mm/mm143_card18b.jpg)
 

@@ -334,7 +334,7 @@ Paladin *en*-Vec is a card that has helped white. The card doesn't completely sh
 
 ![](http://wizards.com//mtg/images/daily/ld/ld45_mana.jpg)  
 
-We started off with a ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif) creature with protection from blue and protection from black. We soon realized that if the card could be countered, it would not be particularly hard for the blue-black deck to deal with, so the card should have "can't be countered" as its third ability.
+We started off with a ![1 generic mana](/assets/mana/colorless1.svg)![Green mana](/assets/mana/green.svg)![Green mana](/assets/mana/green.svg) creature with protection from blue and protection from black. We soon realized that if the card could be countered, it would not be particularly hard for the blue-black deck to deal with, so the card should have "can't be countered" as its third ability.
 
 ![](http://wizards.com//mtg/images/daily/ld/ld45_textBox.jpg)  
 

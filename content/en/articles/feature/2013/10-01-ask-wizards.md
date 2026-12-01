@@ -70,7 +70,7 @@ render_recovery:
 ---
 Ask Wizards is a weekly feature that allows you to ask us questions! If you'd like to submit your question please email it to AskWizards@wizards.com. We aren't able to answer every question we receive but if your question is good then it might show up in the coming weeks!
 
- **Q: With Warden of Evos Isle on the battlefield, can I bestow [Celestial Archon](https://web.archive.org/web/20131001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Celestial+Archon) for ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif) less colorless mana even though I am not casting it as a creature? —Jay** 
+ **Q: With Warden of Evos Isle on the battlefield, can I bestow [Celestial Archon](https://web.archive.org/web/20131001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Celestial+Archon) for ![1 generic mana](/assets/mana/colorless1.svg) less colorless mana even though I am not casting it as a creature? —Jay** 
 
 **A: Matt Tabak, rules manager:**
 

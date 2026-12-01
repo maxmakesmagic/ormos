@@ -73,7 +73,7 @@ render_recovery:
  "Oh, yes, we've thought of that -- it was one of the first cards that was thought up when we created the *Sixth Edition* rules system. Our version didn't involve changing targets. Here's a version of the card that was talked about at the time:
 
 > **Restack**  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+> ![1 generic mana](/assets/mana/colorless1.svg)![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg)  
 >  Instant  
 >  Change the order of all spells and abilities on the stack.
 
@@ -116,7 +116,7 @@ render_recovery:
 "This brings us to [Wing Shards](https://web.archive.org/web/20030501000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wing+Shards):
 
 > **Wing Shards**  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+> ![1 generic mana](/assets/mana/colorless1.svg)![White mana](/assets/mana/white.svg)![White mana](/assets/mana/white.svg)  
 >  Instant  
 >  Target player sacrifices an attacking creature.  
 >  Storm *(When you play this spell, copy it for each spell played before it this turn.)*
@@ -339,7 +339,7 @@ render_recovery:
 
 > Flying  
 >  Provoke *(When this attacks, you may have target creature defending player controls untap and block it if able.)*  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif): Swooping Talon loses flying until end of turn.
+> ![1 generic mana](/assets/mana/colorless1.svg): Swooping Talon loses flying until end of turn.
 
 "Listening to Bob's thoughts, we might hear this: 'Flying, provoke . . . Why would I ever make this guy lose flying?! I never have to think about that ability again.' Two turns later, Bob tries to provoke his opponent's [Flamewave Invoker](https://web.archive.org/web/20030501000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flamewave+Invoker)-and misses. Oops. Poor Bob. He managed to read the card without noticing that the Talon needs to be grounded to pick a fight. What can the templating do to stop Bob from being unhappy? Well, we could add reminder text to the flying ability . . .
 
@@ -348,7 +348,7 @@ render_recovery:
 ". . . but that doesn't seem like a good thing to print in an expert-level expansion. The easy fix is to reorder the abilities on the card.
 
 > Flying  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif): Swooping Talon loses flying until end of turn.  
+> ![1 generic mana](/assets/mana/colorless1.svg): Swooping Talon loses flying until end of turn.  
 >  Provoke *(When this attacks, you may have target creature defending player controls untap and block it if able.)*
 
 "Back inside our palindromic friend's brain: 'Flying . . . An activated ability that makes it lose flying?! Why on earth would I ever want to use that ability? . . . Provo- Aha!'"

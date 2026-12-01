@@ -159,7 +159,7 @@ Until now!
 
 ![](https://i.ormos.uk/55/91/559168972743606ebcd346eb051f7886f3a2fec9939855cfccd47aa91b0de82d.jpg)  
 
-Oh, is that a turn-three [Timely Reinforcements](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Timely+Reinforcements)? I'll pay ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif) and [Undermine](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Undermine) that with my Burn deck. "Thanks!" 
+Oh, is that a turn-three [Timely Reinforcements](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Timely+Reinforcements)? I'll pay ![1 generic mana](/assets/mana/colorless1.svg)![Red mana](/assets/mana/red.svg) and [Undermine](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Undermine) that with my Burn deck. "Thanks!" 
 
 Skullcrack is one of the better cards we've ever seen for decks dedicated to doming. The most streamlined post-*Gatecrash* Burn decks won't be caught out in the cold when they're confronted with hate. They'll simply crack their opponent in the skull and continue unloading burn at the opponent. 
 

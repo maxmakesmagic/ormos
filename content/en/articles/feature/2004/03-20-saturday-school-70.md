@@ -136,7 +136,7 @@ A: In general, yes, [Quicksilver Elemental](https://web.archive.org/web/20040320
 
 ![Abandon Hope](https://i.ormos.uk/b7/11/b711d3decd2ff4f3abb16c43d8236d71ac5fab79db6d764e87ca3d5f048a7716.jpg)
 
-Q: Can I play [Abandon Hope](https://web.archive.org/web/20040320000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abandon+Hope) paying 0 for ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/x.gif), just to get a 'free' peek at my opponent's hand?  
+Q: Can I play [Abandon Hope](https://web.archive.org/web/20040320000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abandon+Hope) paying 0 for ![X generic mana](/assets/mana/x.svg), just to get a 'free' peek at my opponent's hand?  
  -- Robert Gonzalez
 
 A: You can choose 0 for the X here, since it doesn't say that X must be greater than 0. Doing this means that you don't discard any cards, and you look at your opponent's hand and choose "no cards" to discard – you only get to look.

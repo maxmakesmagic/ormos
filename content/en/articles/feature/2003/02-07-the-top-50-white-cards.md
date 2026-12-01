@@ -150,7 +150,7 @@ This threshold-enabled [Crusade](https://web.archive.org/web/20030207000000/http
 
 (Ext, S, Block) 
 
-The first white card on the list that isn't primarily used in white decks. That's right, even though it's a white card, the single ![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif) flashback cost makes this enchantment remover a great option for decks running [Quiet Speculation](https://web.archive.org/web/20030207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quiet+Speculation) and/or [Wild Mongrel](https://web.archive.org/web/20030207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Mongrel)s.
+The first white card on the list that isn't primarily used in white decks. That's right, even though it's a white card, the single ![Green mana](/assets/mana/green.svg) flashback cost makes this enchantment remover a great option for decks running [Quiet Speculation](https://web.archive.org/web/20030207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quiet+Speculation) and/or [Wild Mongrel](https://web.archive.org/web/20030207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Mongrel)s.
 
 ### 44\. Equipoise
 
@@ -450,7 +450,7 @@ It's only fitting that a white weenie rises above all the white creatures to be 
 
 (T1, Ext, S) 
 
-Of the top ten white cards in **Magic**, only two are still in Standard-legal sets. ![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif), sorcery: Kill everything. Can it get any simpler than that? All creature sweepers are measured by this yardstick -- the signature white mass-removal spell. 
+Of the top ten white cards in **Magic**, only two are still in Standard-legal sets. ![2 generic mana](/assets/mana/colorless2.svg)![White mana](/assets/mana/white.svg)![White mana](/assets/mana/white.svg), sorcery: Kill everything. Can it get any simpler than that? All creature sweepers are measured by this yardstick -- the signature white mass-removal spell. 
 
 ### 7\. Disenchant
 

@@ -122,7 +122,7 @@ By grabbing and dragging the ends of a slider, you can create and adjust all the
 
 I also use the text search to navigate my card options while deck building, and there is a nice revision to the search functionality in this client update. In V3, the text search simply looks for that text string on the cards in your collection. You can still search this way in the beta client by putting quotes around any text string, but without quotes, spaces are treated like "and" for search purposes, much like any Internet search engine would do. So, if you type "wizard damage" (without the quotes) into the search field, you will find all cards containing both of those words instead of cards with the text string "wizard damage." This broadens the search potential in the beta client.
 
-We have also included recognition of "~" as "not" and "|" as "or." Combined with using curly brackets to express things like mana symbols, where {r} means ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif), you can search for something like this:
+We have also included recognition of "~" as "not" and "|" as "or." Combined with using curly brackets to express things like mana symbols, where {r} means ![Red mana](/assets/mana/red.svg), you can search for something like this:
 
 {r} ~{g} ~{u}
 

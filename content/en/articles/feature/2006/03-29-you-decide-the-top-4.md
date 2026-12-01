@@ -91,7 +91,7 @@ The Hammerheim first seed strolled straight to the Top 8, taking out [Hazezon Ta
 
 > **[Akroma, Angel of Wrath](https://web.archive.org/web/20060329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akroma%2C+Angel+of+Wrath)**  
 >  Set: *Legions* (2002)  
->  Casting Cost: ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless5.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+>  Casting Cost: ![5 generic mana](/assets/mana/colorless5.svg)![White mana](/assets/mana/white.svg)![White mana](/assets/mana/white.svg)![White mana](/assets/mana/white.svg)  
 >  Power/Toughness: 6/6  
 >  Creature Type: Angel  
 >  Flavor Text: *"No rest. No mercy. No matter what."*  
@@ -106,7 +106,7 @@ Top Seed [Sliver Queen](https://web.archive.org/web/20060329000000/https://gathe
 
 > **[Ink-Eyes, Servant of Oni](https://web.archive.org/web/20060329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ink-Eyes%2C+Servant+of+Oni)**  
 >  Set: *Betrayers of Kamigawa* (2005)  
->  Casting Cost: ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+>  Casting Cost: ![4 generic mana](/assets/mana/colorless4.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)  
 >  Power/Toughness: 5/4  
 >  Creature Type: Rat Ninja  
 >  Plane: Kamigawa  
@@ -122,7 +122,7 @@ The last remaining Pit Fighter in the competition started off by beating [Johan]
 
 > **[Visara the Dreadful](https://web.archive.org/web/20060329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Visara+the+Dreadful)**  
 >  Set: *Onslaught* (2002)  
->  Casting Cost: ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+>  Casting Cost: ![3 generic mana](/assets/mana/colorless3.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)  
 >  Power/Toughness: 5/5  
 >  Creature Type: Gorgon  
 >  Flavor Text: *"My eyes are my strongest feature."*  
@@ -137,7 +137,7 @@ Pendelhaven started off as the Region of Upsets, and it carried that tradition a
 
 > **[Reya Dawnbringer](https://web.archive.org/web/20060329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reya+Dawnbringer)**  
 >  Set: *Invasion* (2000)  
->  Casting Cost: ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless6.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+>  Casting Cost: ![6 generic mana](/assets/mana/colorless6.svg)![White mana](/assets/mana/white.svg)![White mana](/assets/mana/white.svg)![White mana](/assets/mana/white.svg)  
 >  Power/Toughness: 4/6  
 >  Creature Type: Angel  
 >  Plane: Serra's Realm/Dominaria  

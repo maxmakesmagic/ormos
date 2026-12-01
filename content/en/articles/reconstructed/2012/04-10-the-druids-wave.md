@@ -94,7 +94,7 @@ How much mana does a card that costs three have to generate to be playable?
 
 One mana? Two mana? *Four mana?!?*
 
-Today's preview card answers that question by offering an incredible surge in mana production for only ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)—provided you're willing to jump through some hoops to get there.
+Today's preview card answers that question by offering an incredible surge in mana production for only ![1 generic mana](/assets/mana/colorless1.svg)![Green mana](/assets/mana/green.svg)![Green mana](/assets/mana/green.svg)—provided you're willing to jump through some hoops to get there.
 
 Let's see what spices this particular chef is cooking with today.
 

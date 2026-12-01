@@ -155,17 +155,17 @@ Richard's earliest cards were all common. He chose effects that already existed 
 
 > cb22  
 > **Sliding Dark Ritual**  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+> ![3 generic mana](/assets/mana/colorless3.svg)![Black mana](/assets/mana/black.svg)  
 > Mana Source  
 > Black  
 > Artist  
 > Sliding (*When you draw card, reveal it to all players to put it on the bottom of your library and draw another card at the start of the next turn's upkeep* )  
-> Add ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif) to your mana pool.  
+> Add ![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg) to your mana pool.  
 > "For Timmy"
 > 
 > cr06  
 > **Sliding Dwarf**  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+> ![1 generic mana](/assets/mana/colorless1.svg)![Red mana](/assets/mana/red.svg)  
 > Summon Dwarf  
 > Red  
 > Artist  
@@ -175,7 +175,7 @@ Richard's earliest cards were all common. He chose effects that already existed 
 > 
 > cr18  
 > **Sliding Stone Rain**  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+> ![3 generic mana](/assets/mana/colorless3.svg)![Red mana](/assets/mana/red.svg)  
 > Sorcery  
 > Red  
 > Artist  
@@ -184,16 +184,16 @@ Richard's earliest cards were all common. He chose effects that already existed 
 > 
 > cg19  
 > **Sliding Wild Growth**  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+> ![Green mana](/assets/mana/green.svg)  
 > Enchant Land  
 > Green  
 > Artist  
 > Sliding (*When you draw card, reveal it to all players to put it on the bottom of your library and draw another card at the start of the next turn's upkeep* )  
-> Sliding Wild Growth adds ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif) to your mana pool each time enchanted land is tapped for mana.
+> Sliding Wild Growth adds ![Green mana](/assets/mana/green.svg) to your mana pool each time enchanted land is tapped for mana.
 > 
 > cg20  
 > **Sliding Tranquility**  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+> ![3 generic mana](/assets/mana/colorless3.svg)![Green mana](/assets/mana/green.svg)  
 > Sorcery  
 > Green  
 > Artist  
@@ -218,7 +218,7 @@ Why yes, it did. In *Urza's Legacy* design (Mike Elliot, Henry Stern & myself) w
 
 > CB09\_GU  
 > Minor Reanimation  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+> ![Black mana](/assets/mana/black.svg)  
 > Sorcery  
 > Black
 > 
@@ -226,11 +226,11 @@ Why yes, it did. In *Urza's Legacy* design (Mike Elliot, Henry Stern & myself) w
 > Sliding: 2 life  
 > reanimate  
 > sliding  
-> alt slide for mana and probably ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)
+> alt slide for mana and probably ![1 generic mana](/assets/mana/colorless1.svg)![Black mana](/assets/mana/black.svg)
 > 
 > UB04\_GU  
 > Black's Sucky Artifact Destruction  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+> ![3 generic mana](/assets/mana/colorless3.svg)![Black mana](/assets/mana/black.svg)  
 > Sorcery  
 > Black
 > 
@@ -242,35 +242,35 @@ Why yes, it did. In *Urza's Legacy* design (Mike Elliot, Henry Stern & myself) w
 Then in *Urza's Destiny*, the team (which was just me) tried a cycle of alt cost cycling cards:
 
 > **Saving Grace**  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+> ![1 generic mana](/assets/mana/colorless1.svg)![White mana](/assets/mana/white.svg)  
 > Instant  
 > White  
 > Cycling: Tap two white creatures  
 > Prevent 4 damage to target creature.
 > 
 > **Spell Pluck**  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+> ![1 generic mana](/assets/mana/colorless1.svg)![Blue mana](/assets/mana/blue.svg)  
 > Interrupt  
 > Blue  
 > Cycling: Return two islands you control to your hand  
 > Counter target spell with a casting cost of 3 or less.
 > 
 > **Lotta Diggin'**  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+> ![1 generic mana](/assets/mana/colorless1.svg)![Black mana](/assets/mana/black.svg)  
 > Sorcery  
 > Black  
 > Cycling: Pay 2 life  
 > Remove up to three target cards from any graveyard.
 > 
 > **Land Be-Gone**  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+> ![3 generic mana](/assets/mana/colorless3.svg)![Red mana](/assets/mana/red.svg)  
 > Sorcery  
 > Red  
 > Cycling: Sacrifice a land  
 > Destroy target land.
 > 
 > **Splendor in the Grass**  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+> ![1 generic mana](/assets/mana/colorless1.svg)![Green mana](/assets/mana/green.svg)  
 > Instant  
 > Cycling: return a creature you control to your hand  
 > Prevent all combat damage to creatures you control.
@@ -288,7 +288,7 @@ The twist was that these cards were permanents that you could “cycle” from p
 The early *Urza's Destiny* design had quite a number of these “cycling from play” cards. While doing my research for this article (yes, I actually do research – it's not called **R**&D for nothing) I came across an early file with a large number (19 if you're curious) of them. Here are a few that never saw print that I thought were interesting (along with a few notes about them). Remember that these are from a very early design file.
 
 > **Peaceful Afterlife**  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+> ![White mana](/assets/mana/white.svg)  
 > Enchantment  
 > White  
 > No effects are generated when cards are put into the graveyard.  
@@ -297,43 +297,43 @@ The early *Urza's Destiny* design had quite a number of these “cycling from pl
 One of the mechanics of *Urza's Destiny* block was leaves play effects. This worked well with echo and the “cycling from play” cards. This card was designed to hose the leaves play effects. The only problem is it doesn't quite work in the rules. (At least that's what the rules team said at the time.) ((I just asked Paul. It still doesn't work.))
 
 > **Bounce Field**  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+> ![Blue mana](/assets/mana/blue.svg)  
 > Enchant Creature  
 > Blue  
 > When CARDNAME is put into any graveyard from play, return target creature to owner's hand.  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif): Return enchanted creature to owner's hand.  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif), Sacrifice CARDNAME: Draw a card.
+> ![Blue mana](/assets/mana/blue.svg): Return enchanted creature to owner's hand.  
+> ![2 generic mana](/assets/mana/colorless2.svg), Sacrifice CARDNAME: Draw a card.
 
 In retrospect, I think this card is a better design if the blue activated ability was missing. Obviously, I was playing around with cycling from play cards with leaves play abilities. *Urza's Destiny* was turned in with a number of them, but development (who dubbed them “clever cards”) cut them down to the few they thought were the best.
 
 > **Phyrexian Sporespitter**  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+> ![2 generic mana](/assets/mana/colorless2.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)  
 > Summon Horror  
 > Black  
 > 3/3  
 > When CARDNAME is put into any graveyard from play, all creatures in play get -1/-1 until end of turn.  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif), Sacrifice CARDNAME: Draw a card.
+> ![2 generic mana](/assets/mana/colorless2.svg), Sacrifice CARDNAME: Draw a card.
 
 This card was a cross between the *Urza's Legacy* Phyrexian creatures and *Invasion's* [Plague Spitter](https://web.archive.org/web/20040322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plague+Spitter).
 
 > **Crazed Soldier**  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+> ![3 generic mana](/assets/mana/colorless3.svg)![Red mana](/assets/mana/red.svg)  
 > Summon Soldier  
 > Red  
 > 3/1  
 > CARDNAME cannot block.  
 > When CARDNAME is put into any graveyard, target creature gets +4/-4. That creature's toughness may not drop below 1.  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif), Sacrifice CARDNAME: Draw a card.
+> ![2 generic mana](/assets/mana/colorless2.svg), Sacrifice CARDNAME: Draw a card.
 
 I loved the idea of a bloodlusted soldier that gave [Blood Lust](https://web.archive.org/web/20040322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Lust) to another creature when it died. The idea being it passed on its emotional charge.
 
 > **Wild Emus**  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+> ![2 generic mana](/assets/mana/colorless2.svg)![Green mana](/assets/mana/green.svg)![Green mana](/assets/mana/green.svg)![Green mana](/assets/mana/green.svg)  
 > Summon Beast  
 > Green  
 > 3/3  
 > When CARDNAME leaves play, all your creatures get +2/+2 and trample until end of turn.  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif), Sacrifice CARDNAME: Draw a card.
+> ![2 generic mana](/assets/mana/colorless2.svg), Sacrifice CARDNAME: Draw a card.
 
 This was a rare card. The problem with it is that drawing a card is less interesting when the effect that happens along with it ends the game.
 
@@ -342,7 +342,7 @@ This was a rare card. The problem with it is that drawing a card is less interes
 > Artifact  
 > Artifact  
 > : Add 2 to your mana pool.  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif), Sacrifice CARDNAME: Draw a card.
+> ![2 generic mana](/assets/mana/colorless2.svg), Sacrifice CARDNAME: Draw a card.
 
 I wanted to show you this as proof that I was once insane! Sol Ring is beyond broken. So to fix it I add a mana. And give it a second ability! A good ability, no less. (One that can produce the mana it needs to sacrifice itself and draw the card, no less.) This is a little insight into perhaps why *Urza's Destiny's* power level goes to 11. I swear my development skills (development is more about recognizing power level than design) have improved in the last seven years.
 

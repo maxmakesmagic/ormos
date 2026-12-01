@@ -98,20 +98,20 @@ Most of my development stories usually involve how we took a really, really good
 This card was in the file *Fifth Dawn* design handed over to development:
 
 Verdant Collector  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless5.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+![5 generic mana](/assets/mana/colorless5.svg)![Green mana](/assets/mana/green.svg)  
  Creature - Elf Shaman  
  2/2  
  When CARDNAME comes into play, return target card from graveyard to your hand.
 
 Unimpressive, I suppose. It was made as one of those cards that would never rock the tournament scene, but would give creative players another toy to play with. It was costed in the same vein as Scrivener and Anarchist, which in retrospect was too conservative, since green is much better at regrowing cards than red or blue.
 
-His cost was lowered early in development to ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif), which probably would have made him a decent limited card. After that, he basically languished in the file for months in that incarnation.
+His cost was lowered early in development to ![3 generic mana](/assets/mana/colorless3.svg)![Green mana](/assets/mana/green.svg)![Green mana](/assets/mana/green.svg), which probably would have made him a decent limited card. After that, he basically languished in the file for months in that incarnation.
 
 ### Verdant Collector, You Win the Prize
 
 As development of *Fifth Dawn* wound down, the team reviewed each color to see if each was making valuable contributions to constructed formats. While four of the colors were relatively well represented, green was looking anemic. Granted, there are plenty of nice mana-fixing effects to help with the set's five-color theme, but outside of that there was nothing "sexy."
 
-I can remember the meeting during which lead developer Brian Schneider had everyone look for green cards that could be made better. It was Worth Wollpert, I believe, that suggested making Verdant Collector a 1/1 for ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif). Schneider then suggested ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif) for a 2/1, which seemed even better. We were all excited (yet nervous) about printing a [Regrowth](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Regrowth) variant this potent, but there was no denying that it gave green a great tool for constructed **Magic**.
+I can remember the meeting during which lead developer Brian Schneider had everyone look for green cards that could be made better. It was Worth Wollpert, I believe, that suggested making Verdant Collector a 1/1 for ![Green mana](/assets/mana/green.svg)![Green mana](/assets/mana/green.svg). Schneider then suggested ![1 generic mana](/assets/mana/colorless1.svg)![Green mana](/assets/mana/green.svg)![Green mana](/assets/mana/green.svg) for a 2/1, which seemed even better. We were all excited (yet nervous) about printing a [Regrowth](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Regrowth) variant this potent, but there was no denying that it gave green a great tool for constructed **Magic**.
 
 The card was given the name "Eternal Witness," changed from a "he" to a "she" and adorned with great art from Terese Neilsen. Voila!
 

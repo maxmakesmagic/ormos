@@ -69,7 +69,7 @@ archive_source:
   sha256: 530e24f30de36e65829e3d24b69ef9726a40535e1893432d672b1069edfd4559
 render_recovery: []
 ---
-With *Scars of Mirrodin*, there is finally a zero-cost 1/1 in **Magic**. And it's been a long time coming. Come with us now as we take a look at the rich history of ![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless0.gif)!
+With *Scars of Mirrodin*, there is finally a zero-cost 1/1 in **Magic**. And it's been a long time coming. Come with us now as we take a look at the rich history of ![0 generic mana](/assets/mana/colorless0.svg)!
 
 There are also cards [Shifting Wall](https://web.archive.org/web/20101118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shifting+Wall) and [Phyrexian Marauder](https://web.archive.org/web/20101118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Marauder), which could technically cost zero mana but go straight to the graveyard. They don't count. And neither do creatures with alternate ways of getting onto the battlefield, like [Allosaurus Rider](https://web.archive.org/web/20101118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Allosaurus+Rider) or [Spirit of the Night](https://web.archive.org/web/20101118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spirit+of+the+Night). Or [Cheatyface](https://web.archive.org/web/20101118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cheatyface). Looks, let's just do this, okay? Any creatures that aren't here were skipped on purpose.
 
@@ -85,11 +85,11 @@ The first free creature was the humble [Ornithopter](https://web.archive.org/web
 
   
 
-[Ornithopter](https://web.archive.org/web/20101118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ornithopter) went through a number of different looks, but we [already covered that](https://web.archive.org/web/20101118000000/http://magic.wizards.com/en/articles/archive/ornithopters-2010-05-06). The important thing today is that ![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless0.gif) could get you a 0/2 flyer.
+[Ornithopter](https://web.archive.org/web/20101118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ornithopter) went through a number of different looks, but we [already covered that](https://web.archive.org/web/20101118000000/http://magic.wizards.com/en/articles/archive/ornithopters-2010-05-06). The important thing today is that ![0 generic mana](/assets/mana/colorless0.svg) could get you a 0/2 flyer.
 
 ### *Legends*
 
-*Legends* introduced the first non-artifact creatures that cost zero mana. And there were three of them! In exchange for not being artifacts, they lost a point of toughness and the ability to fly. Frankly, even for ![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless0.gif), the Kobolds aren't a very good deal.
+*Legends* introduced the first non-artifact creatures that cost zero mana. And there were three of them! In exchange for not being artifacts, they lost a point of toughness and the ability to fly. Frankly, even for ![0 generic mana](/assets/mana/colorless0.svg), the Kobolds aren't a very good deal.
 
 ![](https://i.ormos.uk/6b/ef/6befa5fd0a898cb12d7adc0b933e97fd3f9faede514182c7cde2fced89328e2c.jpg)
 
@@ -137,7 +137,7 @@ With [Phyrexian Walker](https://web.archive.org/web/20101118000000/http://gather
 
 ### *Future Sight*
 
-Does [Dryad Arbor](https://web.archive.org/web/20101118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dryad+Arbor) count? It doesn't have a mana cost of ![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless0.gif), although it certainly costs zero mana to play. Just in case, here it is. 
+Does [Dryad Arbor](https://web.archive.org/web/20101118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dryad+Arbor) count? It doesn't have a mana cost of ![0 generic mana](/assets/mana/colorless0.svg), although it certainly costs zero mana to play. Just in case, here it is. 
 
 ![](https://i.ormos.uk/d8/9c/d89c40ee8b3949b1cbfa1a5735a9f4b298c5575807a8c56f60139d89edb5c3f1.jpg)
 

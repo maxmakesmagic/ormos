@@ -69,7 +69,7 @@ If you haven't already checked out **magicthegathering.com's** [*Guildpact* mini
 > 
 > *   First peeks at style guide art for the Izzet guild
 > 
-> *   Exclusive art preview for some kind of mysterious (but highly cool) ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)/![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif) card
+> *   Exclusive art preview for some kind of mysterious (but highly cool) ![Blue mana](/assets/mana/blue.svg)/![Red mana](/assets/mana/red.svg) card
 > 
 > *   Just in time for today's [Matt Cavotta preview](https://web.archive.org/web/20060111000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mc21) of the Izzet Parun, Niv-Mizzet
 

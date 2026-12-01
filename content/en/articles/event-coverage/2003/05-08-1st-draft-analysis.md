@@ -138,7 +138,7 @@ a)《ただれたゴブリン/[Festering Goblin](https://web.archive.org/web/200
 
 ともかく高速でのビートダウンを想定する以上、特にbの《アヌーリッド》は2マナ帯での3/3クリーチャーという重要な構成要素であり、これを二枚おさえることで強固なクリチャーベースを確立することができる。aも1マナ域での最高級カードであり、《ナントゥーコの鞘虫/[Nantuko Husk](https://web.archive.org/web/20030508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nantuko+Husk)》などとのシナジーで有名だ。
 
-一方、cのなだれは優秀な除去スペルだが、マナコストは![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)とやや重い。
+一方、cのなだれは優秀な除去スペルだが、マナコストは![3 generic mana](/assets/mana/colorless3.svg)![Red mana](/assets/mana/red.svg)![Red mana](/assets/mana/red.svg)とやや重い。
 
 ...それこそ制限時間いっぱいまで、藤田はこの3枚からどれをピックするべきか迷っているようだった。そして、結局ここで《狙いすましたなだれ/[Pinpoint Avalanche](https://web.archive.org/web/20030508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pinpoint+Avalanche)》を選択することとなった。
 

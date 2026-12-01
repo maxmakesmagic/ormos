@@ -141,7 +141,7 @@ The Shallow End
 
 ![](http://media.wizards.com/images/magic/daily/ftl/detrytfygbhsdf1.jpg)  
 
-First of all, Knowledge Pool costs ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless6.gif). Not exactly cheap, but plausible. With a single [Palladium Myr](https://web.archive.org/web/20110120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Palladium+Myr) on turn three, you could potentially plop the Pool down on turn four. 
+First of all, Knowledge Pool costs ![6 generic mana](/assets/mana/colorless6.svg). Not exactly cheap, but plausible. With a single [Palladium Myr](https://web.archive.org/web/20110120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Palladium+Myr) on turn three, you could potentially plop the Pool down on turn four. 
 
 ![](http://media.wizards.com/images/magic/daily/ftl/detrytfygbhsdf2.jpg)  
 

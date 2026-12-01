@@ -654,7 +654,7 @@ Bevandは力なく第8ターンをドロー・ゴー。小倉は2体の2/1クリ
 
 ![](https://i.ormos.uk/c8/22/c82249f28b02c25bf03d989b11c37c3d977d082e17812b553cfb55cf1342bd6d.jpg)
 
-ただ、勝利の凱歌があがっていたものばかりではなく、当然苦杯をなめさせられてしまったものたちもいる。鍛冶 友浩は![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)というマナベースのまま、ハンドに2枚の《腐食ナメクジ/[Molder Slug](https://web.archive.org/web/20040904000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Molder+Slug)》と《機械の行進/[March of the Machines](https://web.archive.org/web/20040904000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=March+of+the+Machines)》とを抱えながらAffinityにビートダウンを許してしまった。
+ただ、勝利の凱歌があがっていたものばかりではなく、当然苦杯をなめさせられてしまったものたちもいる。鍛冶 友浩は![Green mana](/assets/mana/green.svg)![Green mana](/assets/mana/green.svg)![Green mana](/assets/mana/green.svg)![Green mana](/assets/mana/green.svg)というマナベースのまま、ハンドに2枚の《腐食ナメクジ/[Molder Slug](https://web.archive.org/web/20040904000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Molder+Slug)》と《機械の行進/[March of the Machines](https://web.archive.org/web/20040904000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=March+of+the+Machines)》とを抱えながらAffinityにビートダウンを許してしまった。
 
 Affinityデッキの日本代表、中村 修平はフューチャーマッチでGabriel Nassifとマッチアップされ、
 

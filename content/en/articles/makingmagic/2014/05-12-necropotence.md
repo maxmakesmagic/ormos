@@ -323,7 +323,7 @@ Consider a spot like this:
 
 You are probably going to play your [Dark Ritual](https://web.archive.org/web/20140512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Ritual) and one of your big sorceries. But which one?
 
-[Dark Ritual](https://web.archive.org/web/20140512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Ritual) and four Swamps gives you ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif).
+[Dark Ritual](https://web.archive.org/web/20140512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Ritual) and four Swamps gives you ![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg).
 
 You can either [Drain Life](https://web.archive.org/web/20140512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drain+Life) for four or [Corrupt](https://web.archive.org/web/20140512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Corrupt) for four. Is there a difference?
 

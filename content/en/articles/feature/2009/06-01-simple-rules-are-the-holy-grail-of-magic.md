@@ -87,7 +87,7 @@ More importantly, *Revised Edition* rules included the timing system we still us
 
 These changes would remain in place for over a year. However, as the player base grew, the need for special-case rulings increased. It became a frequent joke among serious players that rulings and errata on certain cards ([Vesuvan Doppelganger](https://web.archive.org/web/20090601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vesuvan+Doppelganger) and [Chaos Orb](https://web.archive.org/web/20090601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chaos+Orb) being two major offenders) were longer than the rulebook.
 
-![](https://i.ormos.uk/ac/f3/acf35c70d764429a57f9ea2c98dfa88968ab915fce055bb517c41cfa7e925ac1.jpg)*These beta playtest cards (ca. 1992) still used the original casting cost mechanic, where ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif) meant you paid three mana, one of which had to be blue to cast the card.*  
+![](https://i.ormos.uk/ac/f3/acf35c70d764429a57f9ea2c98dfa88968ab915fce055bb517c41cfa7e925ac1.jpg)*These beta playtest cards (ca. 1992) still used the original casting cost mechanic, where ![3 generic mana](/assets/mana/colorless3.svg)![Blue mana](/assets/mana/blue.svg) meant you paid three mana, one of which had to be blue to cast the card.*  
   
 
 ### A Formal System Merges

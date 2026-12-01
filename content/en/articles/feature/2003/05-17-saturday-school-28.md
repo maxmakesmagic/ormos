@@ -157,10 +157,10 @@ Gigapede’s ability triggers if it’s in the graveyard at the beginning of the
 
 **A:** It destroys the land. When an effect describes a specific object (like “enchanted creature”, or “that artifact”), the description is just there to clarify what the effect refers to. The game doesn’t actually care whether the object still matches that description.
 
-**Q:** I have **[Nostalgic Dreams](https://web.archive.org/web/20030517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nostalgic+Dreams)** and three other cards in hand and a **[Mirari](https://web.archive.org/web/20030517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirari)** in play. There are three cards in my graveyard. Can I pay ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif) to end up with 6 cards in hand?  
+**Q:** I have **[Nostalgic Dreams](https://web.archive.org/web/20030517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nostalgic+Dreams)** and three other cards in hand and a **[Mirari](https://web.archive.org/web/20030517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirari)** in play. There are three cards in my graveyard. Can I pay ![3 generic mana](/assets/mana/colorless3.svg)![Green mana](/assets/mana/green.svg)![Green mana](/assets/mana/green.svg) to end up with 6 cards in hand?  
  --John Russell, Pittsburgh, PA
 
-**A:** Yes, you can. You play the Dreams, target the three cards in your graveyard, pay the costs ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif) and discard the three cards in your hand. Then Mirari triggers, and when you pay ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif), you put a copy of the Dreams on the stack with the costs paid for, and you can target three new cards, for example the three cards you discarded for the original Dreams spell.
+**A:** Yes, you can. You play the Dreams, target the three cards in your graveyard, pay the costs ![Green mana](/assets/mana/green.svg)![Green mana](/assets/mana/green.svg) and discard the three cards in your hand. Then Mirari triggers, and when you pay ![3 generic mana](/assets/mana/colorless3.svg), you put a copy of the Dreams on the stack with the costs paid for, and you can target three new cards, for example the three cards you discarded for the original Dreams spell.
 
 ![Nantuko Shrine](https://i.ormos.uk/2f/43/2f43fd6c2d111feaef34a8c32112b77cbfb73f49a5dd3188d8fde2e416a5c85f.jpg)
 
@@ -175,7 +175,7 @@ If you had first let the triggered ability from the Shrine resolve (producing no
 
 **A:** You are right. The Wretched’s ability doesn’t use the word ‘target’, so it doesn’t target the Knights, or in any other way stop the Knights from being affected by the ability, so you would gain control over them.
 
-**Q:** Can I use **[Questing Phelddagrif](https://web.archive.org/web/20030517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Questing+Phelddagrif+)** to deck an opponent? (pay ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif) as much as possible and let him draw all his library?) Or can the opponent chose if he wants to draw or not? Who makes the choice?  
+**Q:** Can I use **[Questing Phelddagrif](https://web.archive.org/web/20030517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Questing+Phelddagrif+)** to deck an opponent? (pay ![Blue mana](/assets/mana/blue.svg) as much as possible and let him draw all his library?) Or can the opponent chose if he wants to draw or not? Who makes the choice?  
  --Mark, Sydney
 
 **A:** You can’t deck your opponent like this unless your opponent wants to be decked. The ability says that the targeted player may draw a card, so your opponent has the choice of whether to draw or not. 
@@ -196,7 +196,7 @@ If you had first let the triggered ability from the Shrine resolve (producing no
 
 **A:** It stays in play as long as Coffin Queen is tapped. The ability only checks for legal target at two times – when you activate it, and right before it starts to resolve. At both of these times, the targeted creature is in the graveyard, and its protection is not active. Once the ability has resolved, it doesn’t matter if the creature has protection or not – it will still stay in play.
 
-**Q:** I have a **[Genesis](https://web.archive.org/web/20030517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Genesis)** in my graveyard. I pay ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif), and want to put Genesis back into my hand. My opponent says this doesn't work since that would take him out of my graveyard, and he needs to be in the graveyard in order to play the ability. Can Genesis return to my hand or not?
+**Q:** I have a **[Genesis](https://web.archive.org/web/20030517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Genesis)** in my graveyard. I pay ![2 generic mana](/assets/mana/colorless2.svg)![Green mana](/assets/mana/green.svg), and want to put Genesis back into my hand. My opponent says this doesn't work since that would take him out of my graveyard, and he needs to be in the graveyard in order to play the ability. Can Genesis return to my hand or not?
 
 **A:** Genesis can return to your hand. Genesis’ ability only checks if it’s in the graveyard when it triggers and when it starts resolving, after that, it doesn’t matter if it’s in the graveyard anymore, it’s allowed to return itself.
 
@@ -239,7 +239,7 @@ If you had first let the triggered ability from the Shrine resolve (producing no
 **Q:** Can **[Ixidor's Will](https://web.archive.org/web/20030517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ixidor%27s+Will)** be played when there are no Wizards in play?  
  --Ed Shumway, Three Rivers, Michigan
 
-**A:** It sure can, but it doesn’t do much. When it resolves, the controller of the spell may pay ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif) for each Wizard in play. If there are no Wizards in play, the controller can choose to pay zero mana (which can always be done), or that the spell is countered.
+**A:** It sure can, but it doesn’t do much. When it resolves, the controller of the spell may pay ![2 generic mana](/assets/mana/colorless2.svg) for each Wizard in play. If there are no Wizards in play, the controller can choose to pay zero mana (which can always be done), or that the spell is countered.
 
 **Q:** If I have a **[Crystalline Sliver](https://web.archive.org/web/20030517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crystalline+Sliver)** in play, do my other Slivers in play not "inherit" the abilities of each Sliver? Is the text "All Slivers get \[an ability\]" an ability and thus countered by the Crystalline Sliver?
 

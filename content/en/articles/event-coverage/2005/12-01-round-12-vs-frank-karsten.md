@@ -103,7 +103,7 @@ Karstenのデッキは青黒タッチ赤で、森勝洋のデッキは青黒タ�
 
 森は土地を出すのみで、エンドにKarstenは《ヴィーアシーノの牙尾》と《潮水の下僕》を使い森に２点のダメージを与える。Karstenは更に《潮水の下僕》を駆使しながら《屋根伝いのワイト》と《霊廟の牢番》にブロックされない効果を付けてアタックし、森のライフは１０。
 
-森は相手のライブラリーを数え、《ヴィダルケンの幻惑者》の起動マナ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)だけを残し、X=6で《精神の吸収/[Psychic Drain](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychic+Drain)》をKarstenに打ち込む。エンドに《ヴィーアシーノの牙尾》で森を狙撃し、メインで前のターンと同様に５点のダメージを与える。森のライフは９に落ち込む。
+森は相手のライブラリーを数え、《ヴィダルケンの幻惑者》の起動マナ![Blue mana](/assets/mana/blue.svg)だけを残し、X=6で《精神の吸収/[Psychic Drain](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychic+Drain)》をKarstenに打ち込む。エンドに《ヴィーアシーノの牙尾》で森を狙撃し、メインで前のターンと同様に５点のダメージを与える。森のライフは９に落ち込む。
 
 森のメインステップでKarstenのライブラリーは３枚。森は《ヴィダルケンの幻惑者》でKarstenのライブラリーを残り１枚にした状態で、墓地に落ちたすべてのカードをメモした後で、《喚起/[Recollect](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Recollect)》で《精神の吸収/[Psychic Drain](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychic+Drain)》を拾い、Karstenのライブラリーを０枚とし、Karstenは投了。
 

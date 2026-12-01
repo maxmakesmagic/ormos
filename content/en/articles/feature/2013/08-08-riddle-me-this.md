@@ -73,7 +73,7 @@ What will happen is you will be able to reveal hints in succession, one at a tim
 
 [Click here to reveal the first hint!](#)
 
-Hint 1: Its casting cost is ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif) - [Reveal the next hint](#)
+Hint 1: Its casting cost is ![1 generic mana](/assets/mana/colorless1.svg)![Red mana](/assets/mana/red.svg)![Red mana](/assets/mana/red.svg)![Red mana](/assets/mana/red.svg) - [Reveal the next hint](#)
 
 Hint 2: It's only been printed in ***Magic** 2014* - [Reveal the next hint](#)
 
@@ -107,7 +107,7 @@ Hint 4: It's an Elf Warrior. - Ready to guess?
 
 [Click here to reveal the first hint!](#)
 
-Hint 1: It costs ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif) - [Reveal the next hint](#)
+Hint 1: It costs ![2 generic mana](/assets/mana/colorless2.svg)![Black mana](/assets/mana/black.svg) - [Reveal the next hint](#)
 
 Hint 2: It was originally printed in *Weatherlight* and was last printed in the *Graveborn Premium Deck Series*.- [Reveal the next hint](#)
 
@@ -144,7 +144,7 @@ Now here's a *really* obscure one; let's see how you do!
 
 [Click here to reveal the first hint!](#)
 
-Hint 1: It's casting cost is ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif). - [Reveal the next hint](#)
+Hint 1: It's casting cost is ![2 generic mana](/assets/mana/colorless2.svg)![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg). - [Reveal the next hint](#)
 
 Hint 2: It's from *Homelands*. - [Reveal the next hint](#)
 

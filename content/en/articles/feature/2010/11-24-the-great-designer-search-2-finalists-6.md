@@ -95,7 +95,7 @@ CB02 - **Craven Imp**
  Flying  
  Forsake 2 (2, Sacrifice this: Draw a card.)
 
-KEN: This ability was on [Heart Warden](https://web.archive.org/web/20101124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heart+Warden) and friends in *Urza's Destiny*. I really liked [Heart Warden](https://web.archive.org/web/20101124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heart+Warden) because sometimes I needed a mana Elf and sometimes I didn't. I'm not sure I've ever really needed a [Bog Imp](https://web.archive.org/web/20101124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bog+Imp). Is the parameter necessary? Will there be forsake ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif), forsake ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif), and forsake ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif) in later sets of the block?
+KEN: This ability was on [Heart Warden](https://web.archive.org/web/20101124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heart+Warden) and friends in *Urza's Destiny*. I really liked [Heart Warden](https://web.archive.org/web/20101124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heart+Warden) because sometimes I needed a mana Elf and sometimes I didn't. I'm not sure I've ever really needed a [Bog Imp](https://web.archive.org/web/20101124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bog+Imp). Is the parameter necessary? Will there be forsake ![1 generic mana](/assets/mana/colorless1.svg), forsake ![3 generic mana](/assets/mana/colorless3.svg), and forsake ![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg) in later sets of the block?
 
 I like the link for bloodlust triggers, but there feels like too much "my creatures can kill themselves! That's so fun!" in this set.
 
@@ -135,7 +135,7 @@ CB05 - **Cowering Zombie**
  2/2  
  Forsake 2 (2, Sacrifice this: Draw a card.)
 
-KEN: I'm not sure what the saturation of forsaken creatures will bring. Is someone going to draft a "Forsaken" deck, going nuts with ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif) 2/2s and ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif) 1/1 flyers?
+KEN: I'm not sure what the saturation of forsaken creatures will bring. Is someone going to draft a "Forsaken" deck, going nuts with ![2 generic mana](/assets/mana/colorless2.svg)![Black mana](/assets/mana/black.svg) 2/2s and ![1 generic mana](/assets/mana/colorless1.svg)![Black mana](/assets/mana/black.svg) 1/1 flyers?
 
 MR: I'm not sure how many forsake creatures you want, but I definitely like a 2/2 better than a 1/1 flyer.
 
@@ -158,7 +158,7 @@ CB07 - **Maggotgut Buzzard**
  Flying  
  When Maggotgut Buzzard is put into a graveyard from the battlefield, put two 1/1 black Rat tokens onto the battlefield.
 
-KEN: This is an utter smashing of a [Symbiotic Elf](https://web.archive.org/web/20101124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Symbiotic+Elf). This is too generous by all my metrics. At the very least ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif) might help.
+KEN: This is an utter smashing of a [Symbiotic Elf](https://web.archive.org/web/20101124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Symbiotic+Elf). This is too generous by all my metrics. At the very least ![2 generic mana](/assets/mana/colorless2.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg) might help.
 
 MT: Don't forget to give them a card type—in this case, creature.
 
@@ -230,7 +230,7 @@ CB13 – **Spoil Soul**
 
 KEN: Great!
 
-MR: I personally don't like doing ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/x.gif) spells at common. We have a lot of data that shows that many players get confused by variables. As such I tend to keep them out of the lowest rarity. That said, there are others in R&D who feel different, which is why ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/x.gif) spells do show up from time to time in common.
+MR: I personally don't like doing ![X generic mana](/assets/mana/x.svg) spells at common. We have a lot of data that shows that many players get confused by variables. As such I tend to keep them out of the lowest rarity. That said, there are others in R&D who feel different, which is why ![X generic mana](/assets/mana/x.svg) spells do show up from time to time in common.
 
 When they do, they tend to be a big focal point of what the set is doing. I'm not sure this card clears that bar. I'd prefer to see this card care about something more in flavor. (The obvious choice flavor-wise is dead creatures, but your set isn't very graveyard focused right now.)
 

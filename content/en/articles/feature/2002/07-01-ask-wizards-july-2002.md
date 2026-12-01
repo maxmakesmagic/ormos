@@ -112,7 +112,7 @@ render_recovery:
 
 ### July 25
 
-**Q:** "How do you determine which cards should cost 2 (or more) colored mana and which should only cost 1? For example, why did [Worldgorger Dragon](https://web.archive.org/web/20020701000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Worldgorger+Dragon) cost ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif) and not ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif) or ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless5.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)?"  
+**Q:** "How do you determine which cards should cost 2 (or more) colored mana and which should only cost 1? For example, why did [Worldgorger Dragon](https://web.archive.org/web/20020701000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Worldgorger+Dragon) cost ![3 generic mana](/assets/mana/colorless3.svg)![Red mana](/assets/mana/red.svg)![Red mana](/assets/mana/red.svg)![Red mana](/assets/mana/red.svg) and not ![4 generic mana](/assets/mana/colorless4.svg)![Red mana](/assets/mana/red.svg)![Red mana](/assets/mana/red.svg) or ![5 generic mana](/assets/mana/colorless5.svg)![Red mana](/assets/mana/red.svg)?"  
  -- Jacky Au, Sydney, Australia
 
 **A:** From **Worth Wollpert**, Research & Development:  
@@ -155,7 +155,7 @@ render_recovery:
 
 **A:** From **Bill Rose**, head of Research & Development: "Colors have always had hosers against themselves. Landwalkers are colors hosing themselves. Black can't [Terror](https://web.archive.org/web/20020701000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terror) black creatures. We are rebalancing the color wheel (10% black, 10% red, 10% green, 70% blue, and white only playable Tuesday nights after 9pm). But we still view hosers, both hosers of enemy colors and in-color hosers, as part of **Magic**.
 
-"[Gainsay](https://web.archive.org/web/20020701000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gainsay) was designed as a blue-hose-blue card. (There also was a red card -- ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif), Destroy target Mountain. But the developers quickly nixed that idea.) The game theory behind the design is this: If blue is an average or weak color, no one plays [Gainsay](https://web.archive.org/web/20020701000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gainsay). If blue is a strong color, blue decks will need to have four [Gainsay](https://web.archive.org/web/20020701000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gainsay)s in their sideboards, reducing their sideboard potential against other deck types. Of course, non-blue tournament decks need to exist to properly test this theory."  
+"[Gainsay](https://web.archive.org/web/20020701000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gainsay) was designed as a blue-hose-blue card. (There also was a red card -- ![Red mana](/assets/mana/red.svg), Destroy target Mountain. But the developers quickly nixed that idea.) The game theory behind the design is this: If blue is an average or weak color, no one plays [Gainsay](https://web.archive.org/web/20020701000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gainsay). If blue is a strong color, blue decks will need to have four [Gainsay](https://web.archive.org/web/20020701000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gainsay)s in their sideboards, reducing their sideboard potential against other deck types. Of course, non-blue tournament decks need to exist to properly test this theory."  
 
 ### July 19
 
@@ -205,7 +205,7 @@ render_recovery:
 **Developer:** Of course.  
 **Me:** Should we make direct damage cards that aren't a no-brainer to play when you play red?  
 **Developer:** Of course.  
-**Me:** If you had a direct damage spell that dealt 3 damage for ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless5.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif), would you sometimes play it?  
+**Me:** If you had a direct damage spell that dealt 3 damage for ![5 generic mana](/assets/mana/colorless5.svg)![Red mana](/assets/mana/red.svg), would you sometimes play it?  
 **Developer:** (hesitant) I guess.  
 **Me:** So is there any reason why we shouldn't print that card?  
 **Developer:** (on verge of tears) Noooooooooooo!!!!!!!!
@@ -343,13 +343,13 @@ These reasons haven't changed with the departure of the *Ice Age* and *Mirage* b
 
 *   : [Prodigal Sorcerer](https://web.archive.org/web/20020701000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prodigal+Sorcerer) deals 1 damage to target creature or player.
 *   Discard a card from your hand: [Psychatog](https://web.archive.org/web/20020701000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychatog) gets +1/+1 until end of turn.
-*   ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif): [Spiritmonger](https://web.archive.org/web/20020701000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spiritmonger) becomes the color of your choice until end of turn.
+*   ![Green mana](/assets/mana/green.svg): [Spiritmonger](https://web.archive.org/web/20020701000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spiritmonger) becomes the color of your choice until end of turn.
 
 "Triggered abilities start with 'When,' 'Whenever,' or 'At'. Examples of triggered abilities:
 
 *   When [Flametongue Kavu](https://web.archive.org/web/20020701000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flametongue+Kavu) comes into play, it deals 4 damage to target creature.
 *   Whenever [Carrion Wurm](https://web.archive.org/web/20020701000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Carrion+Wurm) attacks or blocks, any player may remove three cards in his or her graveyard from the game. If a player does, [Carrion Wurm](https://web.archive.org/web/20020701000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Carrion+Wurm) deals no combat damage this turn.
-*   At the beginning of your upkeep, if [Genesis](https://web.archive.org/web/20020701000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Genesis) is in your graveyard, you may pay ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif). If you do, return target creature card from your graveyard to your hand."
+*   At the beginning of your upkeep, if [Genesis](https://web.archive.org/web/20020701000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Genesis) is in your graveyard, you may pay ![2 generic mana](/assets/mana/colorless2.svg)![Green mana](/assets/mana/green.svg). If you do, return target creature card from your graveyard to your hand."
 
   
 

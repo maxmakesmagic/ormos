@@ -125,7 +125,7 @@ Here is the actual text of the flashback mechanic, with all the rules baggage re
 
 > Draw a card.
 
-This is not a metaphor, by the way. I am not about to explain how getting to re-buy your spell is so similar to drawing another card that for all intents and purposes it might as well say "draw a card" or whatever. I mean literally that every card with flashback has no other text than the actual line "draw a card" on it. When you cast [Firebolt](https://web.archive.org/web/20111216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Firebolt), you are casting "![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif); Sorcery; Deal 2 damage to target creature or player. Draw a card."
+This is not a metaphor, by the way. I am not about to explain how getting to re-buy your spell is so similar to drawing another card that for all intents and purposes it might as well say "draw a card" or whatever. I mean literally that every card with flashback has no other text than the actual line "draw a card" on it. When you cast [Firebolt](https://web.archive.org/web/20111216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Firebolt), you are casting "![Red mana](/assets/mana/red.svg); Sorcery; Deal 2 damage to target creature or player. Draw a card."
 
 ![Firebolt](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Firebolt)
 
@@ -133,7 +133,7 @@ This is not a metaphor, by the way. I am not about to explain how getting to re-
 
 That's an insanely powerful spell that we would never print. How, then, did we print [Firebolt](https://web.archive.org/web/20111216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Firebolt) (which, by the way, we would never print at common nowadays)?
 
-The trick is that the card you're drawing off [Firebolt](https://web.archive.org/web/20111216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Firebolt) just happens to always be the following spell: "![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif); Sorcery; Deal 2 damage to target creature or player."
+The trick is that the card you're drawing off [Firebolt](https://web.archive.org/web/20111216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Firebolt) just happens to always be the following spell: "![4 generic mana](/assets/mana/colorless4.svg)![Red mana](/assets/mana/red.svg); Sorcery; Deal 2 damage to target creature or player."
 
 Look man. Beggars can't be choosers, alright. I'm letting you [Shock](https://web.archive.org/web/20111216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock) and draw a card for one mana, and all you can do is complain to me that the additional card you drew off that [Shock](https://web.archive.org/web/20111216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock) is so mediocre. *You're killing me, Smalls.* It's like complaining during the holidays that your grandma "only" gave you a $10 gift card.
 

@@ -107,7 +107,7 @@ render_recovery: []
 
 ![11](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=11)
 
-**[Cyclopean Tomb](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=11)** – *Limited Edition Alpha* rare. One of the more confusing cards in *Alpha* was [Cyclopean Tomb](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=11), which was printed without a mana cost. In its [*Beta* printing](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=306), it got its proper cost of ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif).
+**[Cyclopean Tomb](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=11)** – *Limited Edition Alpha* rare. One of the more confusing cards in *Alpha* was [Cyclopean Tomb](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=11), which was printed without a mana cost. In its [*Beta* printing](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=306), it got its proper cost of ![4 generic mana](/assets/mana/colorless4.svg).
 
 ![200694](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=200694)
 

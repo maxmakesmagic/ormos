@@ -120,7 +120,7 @@ Send your rules questions to Level Four Judge John Carter. Can't find the answer
 
 **Q**: If I've resolved the Izzet ability of the [Mizzium Transreliquat](https://web.archive.org/web/20060204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mizzium+Transreliquat), can I use the temporal change ability? --Francisco
 
-**A**: Once the Izzet ability is used, the ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif) ability is gone (unless the artifact copied was another Transreliquat.
+**A**: Once the Izzet ability is used, the ![3 generic mana](/assets/mana/colorless3.svg) ability is gone (unless the artifact copied was another Transreliquat.
 
 **Q**: If I have a [Gelectrode](https://web.archive.org/web/20060204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gelectrode) in play, could I keep untapping it and then re-tapping it each time I copy [Lava Spike](https://web.archive.org/web/20060204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lava+Spike) using the [Izzet Guildmage loop](https://web.archive.org/web/20060204000000/https://magic.wizards.com/en/articles/archive/days-are-just-pact-2006-01-21)? --Danny N.
 
@@ -160,7 +160,7 @@ Send your rules questions to Level Four Judge John Carter. Can't find the answer
 
 **Q**: Can I use [Disembowel](https://web.archive.org/web/20060204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disembowel) to destroy an animated land like [Svogthos, the Restless Tomb](https://web.archive.org/web/20060204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Svogthos%2C+the+Restless+Tomb)? --Christian L.
 
-**A**: Yes, once animated, Svogthos becomes a legal target for [Disembowel](https://web.archive.org/web/20060204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disembowel). You'll spend ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif) + ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless0.gif).
+**A**: Yes, once animated, Svogthos becomes a legal target for [Disembowel](https://web.archive.org/web/20060204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disembowel). You'll spend ![Black mana](/assets/mana/black.svg) + ![0 generic mana](/assets/mana/colorless0.svg).
 
 ![Tolarian Winds](https://i.ormos.uk/d5/51/d5519e22ddb90fec75a0eabfe6e7ea66ea2039b4cf898771add6420f616a224c.jpg)
 
@@ -178,7 +178,7 @@ Send your rules questions to Level Four Judge John Carter. Can't find the answer
 
 **Q**: Since [Sacred Foundry](https://web.archive.org/web/20060204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sacred+Foundry) and [Steam Vents](https://web.archive.org/web/20060204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steam+Vents) are already Mountains does [Blood Moon](https://web.archive.org/web/20060204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Moon) take away their other land type, or are you still able to tap them for the other color? --Tim F.
 
-**A**: Unless the land says "Basic Land" under the picture (or has errata for basic lands from before the word "basic" appeared on them), then the land will become a "Land —Mountain." Your [Sacred Foundry](https://web.archive.org/web/20060204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sacred+Foundry) will be a nonbasic Mountain named [Sacred Foundry](https://web.archive.org/web/20060204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sacred+Foundry) that taps for ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif).
+**A**: Unless the land says "Basic Land" under the picture (or has errata for basic lands from before the word "basic" appeared on them), then the land will become a "Land —Mountain." Your [Sacred Foundry](https://web.archive.org/web/20060204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sacred+Foundry) will be a nonbasic Mountain named [Sacred Foundry](https://web.archive.org/web/20060204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sacred+Foundry) that taps for ![Red mana](/assets/mana/red.svg).
 
 ![Brass Man](https://i.ormos.uk/4a/65/4a6551a3f7a4fd90fa5ec9b0442cf89c9b5c7163879b203ce5b040d631a4cbe1.jpg)
 

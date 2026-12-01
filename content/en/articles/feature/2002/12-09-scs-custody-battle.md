@@ -168,7 +168,7 @@ Also, several people thought there was a problem with my [Tombstone Stairwell](h
 
 If you read the Stairwell literally, [Artificial Evolution](https://web.archive.org/web/20021209000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Artificial+Evolution) can't work . . . but check out the Oracle wording of the card and you can work it:
 
-"Cumulative upkeep ![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+"Cumulative upkeep ![1 generic mana](/assets/mana/colorless1.svg)![Black mana](/assets/mana/black.svg)  
  At the beginning of each upkeep, if [Tombstone Stairwell](https://web.archive.org/web/20021209000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tombstone+Stairwell) is in play, each player puts into play a 2/2 black Tombspawn Zombie creature token with haste for each creature card in his or her graveyard. *(They may attack and the turn they come into play.)*  
  At end of turn or when [Tombstone Stairwell](https://web.archive.org/web/20021209000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tombstone+Stairwell) leaves play, destroy all Tombspawn Zombie tokens put into play with it. They can't be regenerated."
 

@@ -99,7 +99,7 @@ Building a Commander deck on **Magic Online** is a slightly different experience
 
 ### Details and B&R List
 
-Your commander resides in the command zone (where things like Planeswalker emblems also live), and may be cast at any time you have the mana. Whenever your commander would die or be exiled, you can send it to the command zone instead, but each time your commander returns to that zone its casting cost increases by ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif).
+Your commander resides in the command zone (where things like Planeswalker emblems also live), and may be cast at any time you have the mana. Whenever your commander would die or be exiled, you can send it to the command zone instead, but each time your commander returns to that zone its casting cost increases by ![2 generic mana](/assets/mana/colorless2.svg).
 
 Commander follows both the [Vintage](https://web.archive.org/web/20140311015251/http://www.wizards.com/Magic/TCG/Resources.aspx?x=judge/resources/sfrvintage) banned list and its own banned list.
 

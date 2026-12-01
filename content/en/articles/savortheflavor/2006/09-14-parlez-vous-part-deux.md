@@ -126,7 +126,7 @@ Flavor text is a great place to focus attention—since it and art are clearly n
 Again, way too in-game.
 
 > Cards with flavor text can't be countered.  
->  Cards cost ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif) less to play for each artist signature on it. (They have to be Magic(c) artists.)
+>  Cards cost ![1 generic mana](/assets/mana/colorless1.svg) less to play for each artist signature on it. (They have to be Magic(c) artists.)
 
 This one is an interesting departure from the “4: Do something” scheme. While I think it’s a great fit for the card, I think we should mind the Rosewater tradition of restrictions breeding creativity. We should stick to “4: Do something.”
 

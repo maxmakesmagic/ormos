@@ -264,7 +264,7 @@ This card was designed as an answer to [Rishadan Port](https://web.archive.org/w
 
 ### [Utopia Tree](https://web.archive.org/web/20050808000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Utopia+Tree)
 
-For a while this cost ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif).
+For a while this cost ![Green mana](/assets/mana/green.svg).
 
 ### [Void](https://web.archive.org/web/20050808000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Void)
 

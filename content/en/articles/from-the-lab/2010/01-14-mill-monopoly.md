@@ -115,9 +115,9 @@ In my first game, I play out various [Thoughtpicker Witch](https://web.archive.o
 
 He draws his card for the turn and pumps a fist. "Game over," he says, exasperated at the fight a mere mill deck had put up, as he casts [Moldervine Cloak](https://web.archive.org/web/20100114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moldervine+Cloak).
 
-I grin and show him an [Induce Paranoia](https://web.archive.org/web/20100114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Induce+Paranoia), with the ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif) payment. His smile darkens as he mills himself for three and bins the Cloak. He smacks me down to 3 with the Elf.
+I grin and show him an [Induce Paranoia](https://web.archive.org/web/20100114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Induce+Paranoia), with the ![Black mana](/assets/mana/black.svg) payment. His smile darkens as he mills himself for three and bins the Cloak. He smacks me down to 3 with the Elf.
 
-I do nothing of consequence on my turn, and on his turn he dredges [Moldervine Cloak](https://web.archive.org/web/20100114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moldervine+Cloak) to his hand (leaving him with 8 cards left). He casts the Cloak again. I show him *another*[Induce Paranoia](https://web.archive.org/web/20100114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Induce+Paranoia), again with ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif). This time his smile is downright evil. "OK," he mutters, milling three cards, and hits me to 2.
+I do nothing of consequence on my turn, and on his turn he dredges [Moldervine Cloak](https://web.archive.org/web/20100114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moldervine+Cloak) to his hand (leaving him with 8 cards left). He casts the Cloak again. I show him *another*[Induce Paranoia](https://web.archive.org/web/20100114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Induce+Paranoia), again with ![Black mana](/assets/mana/black.svg). This time his smile is downright evil. "OK," he mutters, milling three cards, and hits me to 2.
 
 ![](http://wizards.com//mtg/images/daily/ftl/ftl73_induce2.jpg)  
 

@@ -319,7 +319,7 @@ This question is from Tom LaPille, **Magic** developer and "[Latest Development]
 
  
 
-I remember playing with an early Searing Touch (from *Tempest*), called Poke in design, that only cost ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif) to buyback. The original costing assumed the mechanic was kind of like a cantrip. Our mistake was underestimating the fact that you always drew this card. One of my favorite goofy cards that actually made it to playtest was also in *Tempest* design. It was called Insecticide, a black sorcery that "Destroyed all insects, spiders and faeries."
+I remember playing with an early Searing Touch (from *Tempest*), called Poke in design, that only cost ![2 generic mana](/assets/mana/colorless2.svg) to buyback. The original costing assumed the mechanic was kind of like a cantrip. Our mistake was underestimating the fact that you always drew this card. One of my favorite goofy cards that actually made it to playtest was also in *Tempest* design. It was called Insecticide, a black sorcery that "Destroyed all insects, spiders and faeries."
 
 ![](https://i.ormos.uk/a3/64/a3648d04567eae30016b629f2c8a1524d550c205383cfd535cc6cc1ae0649472.jpg)*As seen in Duelist #20!*
 

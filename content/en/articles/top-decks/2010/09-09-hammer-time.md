@@ -152,7 +152,7 @@ Now let's mix it up just a little bit. What if you actually have *more* than fou
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/td/yta3243sdfysdfgdsgs.jpg)  
 
-For instance, you can play Koth of the Hammer on turn five, with five [Mountain](https://web.archive.org/web/20100909000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain)s in play, add ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif) with the -2 ability, and tap your last [Mountain](https://web.archive.org/web/20100909000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain) for six.
+For instance, you can play Koth of the Hammer on turn five, with five [Mountain](https://web.archive.org/web/20100909000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain)s in play, add ![Red mana](/assets/mana/red.svg)![Red mana](/assets/mana/red.svg)![Red mana](/assets/mana/red.svg)![Red mana](/assets/mana/red.svg)![Red mana](/assets/mana/red.svg) with the -2 ability, and tap your last [Mountain](https://web.archive.org/web/20100909000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain) for six.
 
 How insane is that?
 

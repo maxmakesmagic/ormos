@@ -101,7 +101,7 @@ Each card would be a creature with three different states. Most states would cha
 
 ![](https://i.ormos.uk/e3/2c/e32c8e4a70aa0e345dbd4570664ae2e77529d3e83c3a7e1cae600c3b78abc417.jpg)
 
-The way each creature would advance stages would be through the paying of mana. This payment could change from creature to creature but would be the same for each payment made by a particular creature. If it costs ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif) to go from level 1 to level 2, then it would also cost ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif) to go from level 2 to level 3.
+The way each creature would advance stages would be through the paying of mana. This payment could change from creature to creature but would be the same for each payment made by a particular creature. If it costs ![2 generic mana](/assets/mana/colorless2.svg) to go from level 1 to level 2, then it would also cost ![2 generic mana](/assets/mana/colorless2.svg) to go from level 2 to level 3.
 
 The different stages would be concurrent with different groupings of levels. The first stage would also be the level the creature starts at. The second stage would require at least one level up but possibly many more than one. The third stage always required leveling up higher than the second stage.
 

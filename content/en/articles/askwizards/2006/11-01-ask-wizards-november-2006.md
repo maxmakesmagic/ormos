@@ -345,7 +345,7 @@ Interesting question Matthew. This probably varies from person to person, but fo
 Hi Brad, fun question. Going through Gatherer, I got the following. (Though I'm sure we'll hear in the boards if I missed anything!)
 
 [Metallic Sliver](https://web.archive.org/web/20061101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Metallic+Sliver)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)  
  Artifact Creature - Sliver
 
 Flying. Shadow. Haste. First strike. Double Strike. Flanking. Trample. Provoke.
@@ -362,12 +362,12 @@ This creature can't be blocked except by two or more creatures.
  This creature can block as though it had flying.  
  This creature is colorless.
 
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif): This creature's type becomes the creature type of your choice in addition to its other types until end of turn.  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif): This creature gets +0/+1 until end of turn.  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif): This creature gets +1/+0 until end of turn.  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif): This creature gets +1/+1 until end of turn.  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif): Regenerate this creature.  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif): Regenerate this creature.  
+![1 generic mana](/assets/mana/colorless1.svg): This creature's type becomes the creature type of your choice in addition to its other types until end of turn.  
+![2 generic mana](/assets/mana/colorless2.svg): This creature gets +0/+1 until end of turn.  
+![2 generic mana](/assets/mana/colorless2.svg): This creature gets +1/+0 until end of turn.  
+![2 generic mana](/assets/mana/colorless2.svg): This creature gets +1/+1 until end of turn.  
+![2 generic mana](/assets/mana/colorless2.svg): Regenerate this creature.  
+![Black mana](/assets/mana/black.svg): Regenerate this creature.  
  Pay 2 life: Return this creature to its owner's hand.
 
 : Regenerate target Sliver.  

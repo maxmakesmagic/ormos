@@ -55,7 +55,7 @@ render_recovery: []
 ---
 Below are four artifacts from Richard Garfield's Alpha playtesting. You can click on each card to see the version that was printed.
 
-The two numbers in the top corner are mana cost and activation cost, respectively. Yes, early versions of [Gauntlet of Might](https://web.archive.org/web/20030410000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gauntlet+of+Might) cost ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif) to play, whereas the earliest [Black Vise](https://web.archive.org/web/20030410000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Black+Vise) cost ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif).
+The two numbers in the top corner are mana cost and activation cost, respectively. Yes, early versions of [Gauntlet of Might](https://web.archive.org/web/20030410000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gauntlet+of+Might) cost ![1 generic mana](/assets/mana/colorless1.svg) to play, whereas the earliest [Black Vise](https://web.archive.org/web/20030410000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Black+Vise) cost ![4 generic mana](/assets/mana/colorless4.svg).
 
 [Nevinyrral's Disk](https://web.archive.org/web/20030410000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Nevinyrral%2527s%2BDisk)  
 [Black Vise](https://web.archive.org/web/20030410000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Black%2BVise)

@@ -114,7 +114,7 @@ March of Souls will destroy all creatures; it doesn't care whether they're lands
 
 **A:** If you would draw a card, you may instead take a card from either pile, but not both piles. Each Parallel Thoughts has a separate pile if refers to, and if you would draw a card, the replacement effect from each wants to replace the “draw” with “put the top card from the removed pile into your hand”. Since you are the effected player, you choose which effect is applied first, effectively choosing which pile you take the card from. Once you have replaced the draw with a replacement effect, the second replacement effect can’t apply, since there is no draw to replace anymore.
 
-**Q:** I have a **[Parallel Thoughts](https://web.archive.org/web/20030607000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Parallel+Thoughts)** in play with 5 cards left. I cast **[Read the Runes](https://web.archive.org/web/20030607000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Read+the+Runes)** with 5 mana for ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/x.gif). Can I get all cards under Parallel Thoughts without any side effects? 
+**Q:** I have a **[Parallel Thoughts](https://web.archive.org/web/20030607000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Parallel+Thoughts)** in play with 5 cards left. I cast **[Read the Runes](https://web.archive.org/web/20030607000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Read+the+Runes)** with 5 mana for ![X generic mana](/assets/mana/x.svg). Can I get all cards under Parallel Thoughts without any side effects? 
 
 --Chok, Philippines
 
@@ -226,17 +226,17 @@ By contrast, consider the very similar ability on **[Tahngarth, Talruum Hero](ht
 
 ![Feroz's Ban](https://i.ormos.uk/53/24/5324f4dd10741d600ce0061e8c166b9d262762cf1bac5decf9d2454285df66bb.jpg)
 
-**Q:** If **[Feroz's Ban](https://web.archive.org/web/20030607000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Feroz%27s+Ban)** is in play, do morph creatures still cost ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif) to play?
+**Q:** If **[Feroz's Ban](https://web.archive.org/web/20030607000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Feroz%27s+Ban)** is in play, do morph creatures still cost ![3 generic mana](/assets/mana/colorless3.svg) to play?
 
-**A:** No, you have to pay ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless5.gif) to play morph creatures with Feroz’s Ban in play. Morph replaces the regular mana cost of the spell (which is zero for face down spells), but you still have to pay any additional costs that apply. Morph says you have to pay ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif), and then the Ban tells you to play ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif) extra.
+**A:** No, you have to pay ![5 generic mana](/assets/mana/colorless5.svg) to play morph creatures with Feroz’s Ban in play. Morph replaces the regular mana cost of the spell (which is zero for face down spells), but you still have to pay any additional costs that apply. Morph says you have to pay ![3 generic mana](/assets/mana/colorless3.svg), and then the Ban tells you to play ![2 generic mana](/assets/mana/colorless2.svg) extra.
 
 **Q:** Does **[Abeyance](https://web.archive.org/web/20030607000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abeyance)** cancel activation effects if the effect is already on the stack?
 
 **A:** No, it doesn’t. Abeyance just stops you from playing the spells or abilities (putting them on the stack), but it doesn’t affect anything that’s already on the stack.
 
-**Q:** Can lands that don’t normally tap for mana (like **[Maze of Ith](https://web.archive.org/web/20030607000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Maze+of+Ith)** and **[Wooded Foothills](https://web.archive.org/web/20030607000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wooded+Foothills)**) tap for ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif) or ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif) if there is a **[Riftstone Portal](https://web.archive.org/web/20030607000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Riftstone+Portal)** in the graveyard?
+**Q:** Can lands that don’t normally tap for mana (like **[Maze of Ith](https://web.archive.org/web/20030607000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Maze+of+Ith)** and **[Wooded Foothills](https://web.archive.org/web/20030607000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wooded+Foothills)**) tap for ![White mana](/assets/mana/white.svg) or ![Green mana](/assets/mana/green.svg) if there is a **[Riftstone Portal](https://web.archive.org/web/20030607000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Riftstone+Portal)** in the graveyard?
 
-**A:** Yes, they can. Riftstone Portal gives the mana ability to all lands you control, not just the ones that can tap for mana. All your lands will be able to tap for ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif) or ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif).
+**A:** Yes, they can. Riftstone Portal gives the mana ability to all lands you control, not just the ones that can tap for mana. All your lands will be able to tap for ![Green mana](/assets/mana/green.svg) or ![White mana](/assets/mana/white.svg).
 
 ![Oblation](https://i.ormos.uk/e4/a0/e4a02df0361b3d030ed0b729ea7b31a9194c9e3bf1a84fb12cfcd86d6b9b5764.jpg)
 

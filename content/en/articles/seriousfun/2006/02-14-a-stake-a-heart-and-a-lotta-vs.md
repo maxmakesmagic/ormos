@@ -109,7 +109,7 @@ Like the wine list at that fancy restaurant where you'll be taking your date ton
 
 **#1: THE SENGIR.** 
 
-What is this fellow all about – the 4/4 stats for ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)? They're fine, but hardly the stuff of a new format. The growth ability? Nice, but we can cover that elsewhere.
+What is this fellow all about – the 4/4 stats for ![3 generic mana](/assets/mana/colorless3.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)? They're fine, but hardly the stuff of a new format. The growth ability? Nice, but we can cover that elsewhere.
 
 No, this is all about the *name*. After all, I haven't even used the full card title yet, and all of you know which one I'm talking about. There are darn few cards **Magic** players know as well as [Sengir Vampire](https://web.archive.org/web/20060214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sengir+Vampire). Like [Serra Angel](https://web.archive.org/web/20060214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serra+Angel), this is a creature named after another character in **Magic** mythology – yet when you say "Sengir," far fewer people think of the good Baron than his numerous protégés.
 
@@ -127,11 +127,11 @@ While cards in hand is the obvious place to go, I thought I might propose someth
 
 *The format*: Start with any plain format your group is used to, as long as each deck contains at least 10 creatures each, without defender, and totaling at least 30 power. During play, any player may play the following abilities any time he or she could play an instant:
 
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif), *Discard a card*: Target creature you don't control gets +2/+2 and flying until end of turn. Then, if you have more than six cards in your hand, remove your hand from the game and remove all other copies of this ability from the stack.
+> ![2 generic mana](/assets/mana/colorless2.svg), *Discard a card*: Target creature you don't control gets +2/+2 and flying until end of turn. Then, if you have more than six cards in your hand, remove your hand from the game and remove all other copies of this ability from the stack.
 > 
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif), *Pay 5 life*: Target creature you don't control gets +2/+2 and trample until end of turn. Then, if your life total is greater than 20, reset your life total to 1 and remove all other copies of this ability from the stack.
+> ![2 generic mana](/assets/mana/colorless2.svg), *Pay 5 life*: Target creature you don't control gets +2/+2 and trample until end of turn. Then, if your life total is greater than 20, reset your life total to 1 and remove all other copies of this ability from the stack.
 > 
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif), *Put the top ten cards of your library into your graveyard*: Target creature you don't control gets +2/+2 and first strike until end of turn. Then, if you have more than 35 cards in your library, put all but the bottom five cards of your library into your graveyard.
+> ![2 generic mana](/assets/mana/colorless2.svg), *Put the top ten cards of your library into your graveyard*: Target creature you don't control gets +2/+2 and first strike until end of turn. Then, if you have more than 35 cards in your library, put all but the bottom five cards of your library into your graveyard.
 
 The "then, if you…" clauses are each there to prevent easier abuse of the abilities. The creature restrictions in the first paragraph are there to prevent people from playing creatureless or non-attacking decks. Adjust the parameters further if you need to.
 

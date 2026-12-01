@@ -51,7 +51,7 @@ It’s a unique chance to become even more a part of the game’s history, and m
 ### Osyp Lebedowicz
 
 **Ebony Lie-Spewer**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)![Black mana](/assets/mana/black.svg)  
  Creature - Human Wizard  
  2/1  
 *Fear*  
@@ -61,7 +61,7 @@ It’s a unique chance to become even more a part of the game’s history, and m
 ### Nicolai Herzog
 
 **Fanatical Crusader**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+![White mana](/assets/mana/white.svg)![White mana](/assets/mana/white.svg)  
  Creature - Human Soldier  
  2/2  
  Each creature other than Fanatical Crusader loses all abilities.
@@ -72,12 +72,12 @@ It’s a unique chance to become even more a part of the game’s history, and m
  Land  
  If you control fewer lands than an opponent, you may play Undiscovered Island during that player's turn as though it were your turn.  
  Undiscovered Island comes into play tapped.  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/tap.gif), Return Undiscovered Island to its owner's hand: Add ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif) to your mana pool.
+![Tap](/assets/mana/tap.svg), Return Undiscovered Island to its owner's hand: Add ![Blue mana](/assets/mana/blue.svg) to your mana pool.
 
 ### Jens Thoren
 
 **Mindwarp Demon**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)  
  Creature -Demon  
  6/6  
 *Trample*  
@@ -88,21 +88,21 @@ It’s a unique chance to become even more a part of the game’s history, and m
 
 **Guilt**  
  Instant  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)![White mana](/assets/mana/white.svg)  
  Target player sacrifices a permanent.
 
 ### Jon Finkel
 
 **Nojj Elf Kin**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+![Green mana](/assets/mana/green.svg)![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg)  
  Creature - Elf Wizard  
  1/3  
- Whenever you play a land, you may pay ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif). If you do, draw a card. 
+ Whenever you play a land, you may pay ![1 generic mana](/assets/mana/colorless1.svg). If you do, draw a card. 
 
 ### Mattias Jorstedt
 
 **Ojtam, Supreme Strategist**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)  
  Artifact Creature - Legend  
  2/2  
  When Ojtam, Supreme Strategist comes into play, you may search your library for up to four cards and remove them from the game, then shuffle that many cards you own from outside the game into your library.  
@@ -111,7 +111,7 @@ It’s a unique chance to become even more a part of the game’s history, and m
 ### Dirk Baberowski
 
 **Elf O' War**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg)  
  Creature - Elf Rogue  
  2/1  
  You may play Elf O' War any time you could play an instant.  
@@ -121,28 +121,28 @@ It’s a unique chance to become even more a part of the game’s history, and m
 
 Chock, o Matador  
  Creature - Dragon  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless5.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+![5 generic mana](/assets/mana/colorless5.svg)![Red mana](/assets/mana/red.svg)![Red mana](/assets/mana/red.svg)  
  6/6  
  When Chock, o Matador comes into play, remove all other permanents from the game. If you have less than seven cards in hand, remove Chock, o Matador and your hand from the game.
 
 ### Bob Maher
 
 **Asp's Grasp**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+![Green mana](/assets/mana/green.svg)  
  Sorcery  
  Target player gets nine poison counters.
 
 ### Kai Budde
 
 **Sanitize**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)![Red mana](/assets/mana/red.svg)![White mana](/assets/mana/white.svg)![White mana](/assets/mana/white.svg)  
  Sorcery  
  Destroy all artifacts and creatures.
 
 ### Jordan Berkowitz
 
 **Defender of the Skies**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)![Blue mana](/assets/mana/blue.svg)  
  Creature - Human Wizard  
  2/1  
 *Flying*  
@@ -151,7 +151,7 @@ Chock, o Matador
 ### Justin Gary
 
 **Druid Master**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)![Green mana](/assets/mana/green.svg)![Green mana](/assets/mana/green.svg)  
  Creature - Human Druid  
  3/3  
  At the beginning of each player's upkeep, if that player controls fewer creatures than an opponent, the player may reveal cards from the top of his or her library until he or she reveals a creature card. The player puts that card into play and the rest into his or her graveyard.  
@@ -162,7 +162,7 @@ Chock, o Matador
 ### Brian Kibler
 
 **Unilateral Disarmament**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)  
  Artifact  
  When Unilateral Disarmament comes into play, draw a card.  
  Activated abilities of equipment can't be played unless they're mana abilities
@@ -170,7 +170,7 @@ Chock, o Matador
 ### Masashi Ooiso
 
 **Nameless Researcher**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)![White mana](/assets/mana/white.svg)![Blue mana](/assets/mana/blue.svg)  
  Creature - Human Cleric  
  1/3  
  Sacrifice a permanent: You gain 1 life  
@@ -179,7 +179,7 @@ Chock, o Matador
 ### Jin Okamoto
 
 **Okamoto Djinn**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg)  
  Creature - Djinn  
  5/6  
 *Flying*  

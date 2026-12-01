@@ -63,6 +63,6 @@ render_recovery: []
 ---
 A few cards in Alpha were printed with what turned out to be incorrect casting costs (see this old [Magic Arcana](https://web.archive.org/web/20020515000000/http://archive.wizards.com/default.asp?x=mtgcom/arcana/38)), but one card was printed without a casting cost at all!
 
-Check out the Alpha [Cyclopean Tomb](https://web.archive.org/web/20020515000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cyclopean+Tomb) below. Nothing in the corner, not even a ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless0.gif) like [Black Lotus](https://web.archive.org/web/20020515000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Black+Lotus) had.
+Check out the Alpha [Cyclopean Tomb](https://web.archive.org/web/20020515000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cyclopean+Tomb) below. Nothing in the corner, not even a ![0 generic mana](/assets/mana/colorless0.svg) like [Black Lotus](https://web.archive.org/web/20020515000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Black+Lotus) had.
 
-The cost -- ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif) -- was added in the Beta printing.
+The cost -- ![4 generic mana](/assets/mana/colorless4.svg) -- was added in the Beta printing.

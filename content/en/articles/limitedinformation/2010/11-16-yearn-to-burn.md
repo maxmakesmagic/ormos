@@ -166,7 +166,7 @@ Next let's look at [Exsanguinate](https://web.archive.org/web/20101116000000/htt
 
 ![](http://media.wizards.com/images/magic/daily/li/li117_ex.jpg)  
 
-Have you ever drafted a [Fireball](https://web.archive.org/web/20101116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fireball), or a [Blaze](https://web.archive.org/web/20101116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blaze), or a [Demonfire,](https://web.archive.org/web/20101116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Demonfire%2C) or a [Consume Spirit,](https://web.archive.org/web/20101116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Consume+Spirit%2C) or some other ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/x.gif) spell and then felt extremely reluctant to ever use it to kill a creature? 
+Have you ever drafted a [Fireball](https://web.archive.org/web/20101116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fireball), or a [Blaze](https://web.archive.org/web/20101116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blaze), or a [Demonfire,](https://web.archive.org/web/20101116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Demonfire%2C) or a [Consume Spirit,](https://web.archive.org/web/20101116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Consume+Spirit%2C) or some other ![X generic mana](/assets/mana/x.svg) spell and then felt extremely reluctant to ever use it to kill a creature? 
 
 ![](http://media.wizards.com/images/magic/daily/li/li117_3Cards1.jpg)  
 
@@ -196,7 +196,7 @@ The lesson here is twofold:
 
 ![](http://media.wizards.com/images/magic/daily/li/li117_fireball.jpg)  
 
-Need a finisher? Then hold onto your ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/x.gif) spell until you can torch your opponent out of the room.
+Need a finisher? Then hold onto your ![X generic mana](/assets/mana/x.svg) spell until you can torch your opponent out of the room.
 
 Need a removal spell? Poof, your opponent's creature is gone.
 

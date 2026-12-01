@@ -57,17 +57,17 @@ With all that out of the way, we present the voting results:
 ### Tim Aten
 
 **Obsessive Necromancer**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)  
  Creature — Zombie Wizard  
  2/1  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif), Remove Obsessive Necromancer from the game: Target opponent removes three target cards of his or her choice in your graveyard from the game. You may play those cards this turn as though they were in your hand.
+![Black mana](/assets/mana/black.svg), Remove Obsessive Necromancer from the game: Target opponent removes three target cards of his or her choice in your graveyard from the game. You may play those cards this turn as though they were in your hand.
 
 ![](https://i.ormos.uk/8b/67/8b678bf926b3cfa631567302f8941dcb95e354133307c1ece8881c5353ac2384.jpg)
 
 ### Kai Budde
 
 **Savior of Wisdom**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg)  
  Creature — Spirit  
  3/1  
  Flying  
@@ -79,7 +79,7 @@ With all that out of the way, we present the voting results:
 ### Pierre Canali
 
 **Pedro, Salsa Master**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)![Blue mana](/assets/mana/blue.svg)  
  Creature — Wizard Dancer  
  2/2  
  You may play Pedro, Salsa Master any time you could play an instant.  
@@ -94,19 +94,19 @@ With all that out of the way, we present the voting results:
 
 Land  
  If Unluckyman's Paradise is in your opening hand and you're not playing first, you may begin the game with it in play. If you do, Unluckyman's Paradise comes into play with a luck counter on it.  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/tap.gif): Add 1 to your mana pool.  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/tap.gif): Add one mana of any color to your mana pool. Play this ability only if Unluckyman's Paradise has a luck counter on it.
+![Tap](/assets/mana/tap.svg): Add 1 to your mana pool.  
+![Tap](/assets/mana/tap.svg): Add one mana of any color to your mana pool. Play this ability only if Unluckyman's Paradise has a luck counter on it.
 
 ![](https://i.ormos.uk/7a/c8/7ac860618f90a235cfa83e58bf050ec71c89d1286cb6bca08d3746a65601bfc3.jpg)
 
 ### Sam Gomersall
 
 **The Shuffler**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)  
  Artifact Creature — Myr  
  1/1  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif), ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/tap.gif), Discard a nonland card: Search your library for a basic land card and put that card into play tapped. Then shuffle your library.  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif), ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/tap.gif), Discard a land card: Draw a card.  
+![2 generic mana](/assets/mana/colorless2.svg), ![Tap](/assets/mana/tap.svg), Discard a nonland card: Search your library for a basic land card and put that card into play tapped. Then shuffle your library.  
+![2 generic mana](/assets/mana/colorless2.svg), ![Tap](/assets/mana/tap.svg), Discard a land card: Draw a card.  
 *"I've never screwed anyone."*
 
 ![](https://i.ormos.uk/3e/d9/3ed9569589d8fe1d4f1022cbfd32f098da4381748929875b3e3aa1d08dd1cd4d.jpg)
@@ -114,7 +114,7 @@ Land
 ### Eugene Harvey
 
 **Adaptation**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)![Green mana](/assets/mana/green.svg)  
  Sorcery
 
 Search your library for a Forest card and put that card into play tapped. If you have fewer lands in play than an opponent, search your library for another Forest card and put it into play tapped. Then shuffle your library.  
@@ -125,22 +125,22 @@ Search your library for a Forest card and put that card into play tapped. If you
 ### Masashiro Kuroda
 
 **Lightning Bringer**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)![Red mana](/assets/mana/red.svg)  
  Creature — Human Shaman  
  2/1  
  As Lightning Bringer comes into play, choose a number.  
  Whenever a player plays a spell with converted mana cost equal to the chosen number, Lightning Bringer deals 2 damage to target creature or player.  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif): Lightning Bringer becomes colorless until end of turn.
+![1 generic mana](/assets/mana/colorless1.svg): Lightning Bringer becomes colorless until end of turn.
 
 ![](https://i.ormos.uk/7d/22/7d22e748a4c038158cf2b0d4924baca6e7ffc069b384a113e3c9856f47fa4bff.jpg)
 
 ### Osyp Lebedowicz
 
 **He Who Laughs Last**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)![Black mana](/assets/mana/black.svg)  
  Creature — Human Rogue  
  1/2  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/tap.gif), Pay 1 life: Draw a card.  
+![Tap](/assets/mana/tap.svg), Pay 1 life: Draw a card.  
  Whenever a creature an opponent controls is put into a graveyard from play, you may untap He Who Laughs Last.
 
 ![](https://i.ormos.uk/18/6b/186b58e90237568067e558a9f39f1f6c1149e89b0fc94ddfdb27f7931d033a9d.jpg)
@@ -148,7 +148,7 @@ Search your library for a Forest card and put that card into play tapped. If you
 ### Bob Maher
 
 **Threatening Dragon**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)![Red mana](/assets/mana/red.svg)![Red mana](/assets/mana/red.svg)  
  Creature — Dragon  
  3/1  
  Flying, haste  
@@ -159,7 +159,7 @@ Search your library for a Forest card and put that card into play tapped. If you
 ### Gabriel Nassif
 
 **Ebok, Son of Heimens**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)![Blue mana](/assets/mana/blue.svg)  
  Creature — Human Wizard  
  1/3  
  Whenever Ebok, Son of Heimens deals damage to a player, choose one — Draw a card; or draw three cards, then put three cards from your hand on top of your library in any order.
@@ -169,7 +169,7 @@ Search your library for a Forest card and put that card into play tapped. If you
 ### Julien Nuijten
 
 **Go Anan Card**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)  
  Artifact Creature — Entity  
  1/2  
  Discard a card: Draw a card. Play this ability only during your turn and only once each turn.  
@@ -181,7 +181,7 @@ Search your library for a Forest card and put that card into play tapped. If you
 ### Carlos Romao
 
 **Ca the Pirate**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg)  
  Creature — Pirate  
  2/2  
  Whenever Ca the Pirate deals damage to a player, you may draw a card.  
@@ -193,17 +193,17 @@ Search your library for a Forest card and put that card into play tapped. If you
 ### Jeroen Remie
 
 **Rock Beast**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)![Black mana](/assets/mana/black.svg)![Green mana](/assets/mana/green.svg)  
  Creature — Beast  
  4/3  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/x.gif), Sacrifice Rock Beast: Destroy each artifact, creature, and enchantment with converted mana cost ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/x.gif).
+![X generic mana](/assets/mana/x.svg), Sacrifice Rock Beast: Destroy each artifact, creature, and enchantment with converted mana cost ![X generic mana](/assets/mana/x.svg).
 
 ![](https://i.ormos.uk/6f/60/6f6009b9883d12fd0aa9784b951625bb3fcca4173a23ff2b71d7455fe9b0b281.jpg)
 
 ### Antoine Ruel
 
 **Toutounepif, Sexy Beast**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)![Green mana](/assets/mana/green.svg)  
  Legendary Creature — Elf  
  1/1  
  When Toutounepif, Sexy Beast is put into a graveyard from play, search your library for a creature card and put that card into play. Then shuffle your library.  
@@ -215,17 +215,17 @@ Search your library for a Forest card and put that card into play tapped. If you
 ### Olivier Ruel
 
 **Doppelganger Factory**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)  
  Legendary Artifact  
  You may choose not to untap Doppelganger Factory during your untap step.  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif), ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/tap.gif): Put a creature token into play that's a copy of target nonlegendary creature. Remove the creature token from the game when Doppelganger Factory becomes untapped.
+![2 generic mana](/assets/mana/colorless2.svg), ![Tap](/assets/mana/tap.svg): Put a creature token into play that's a copy of target nonlegendary creature. Remove the creature token from the game when Doppelganger Factory becomes untapped.
 
 ![](https://i.ormos.uk/d1/f1/d1f1bd5599fe9163b3b0b957b19a2c42dc4a78d5c7383fe26702a865612adf15.jpg)
 
 ### Terry Soh
 
 **Jin, Master of Disruption**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)  
  Creature – Zombie Wizard  
  2/2  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless0.gif): Reveal your hand. Target player chooses a card from it and you discard that card. If you do, that player reveals his or her hand. Choose a card from it. The player discards that card. Play this ability only any time you could play a sorcery and only once each turn.
+![0 generic mana](/assets/mana/colorless0.svg): Reveal your hand. Target player chooses a card from it and you discard that card. If you do, that player reveals his or her hand. Choose a card from it. The player discards that card. Play this ability only any time you could play a sorcery and only once each turn.

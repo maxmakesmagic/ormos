@@ -294,7 +294,7 @@ Hey, this is easy! Anyone can play with a set they don't know in a language they
 
 By the time I sat down to begin this strangest of exams I hadn't prepared for, I felt like I had a reasonable chance of knowing what at least most of the cards in my deck would do. I worked on the basis that if a card was costing a lot less than it 'should', then I was probably going to find a nasty surprise waiting for me when I finished the draft. You know the sort of thing:
 
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)![Green mana](/assets/mana/green.svg)![Green mana](/assets/mana/green.svg)  
 **Gigantithon Wurm**  
  9/9  
  Trample  

@@ -1055,7 +1055,7 @@ Morenoは《陰謀団式療法/ [Cabal Therapy](https://web.archive.org/web/2005
 
 ん、5点？
 
-Antoineのメロクは2体のトークンを呼び出し、《アクアミーバ》に《恐ろしい死/ [Ghastly Demise](https://web.archive.org/web/20051019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghastly+Demise) 》。Morenoはこれを《ヤヴィマヤの沿岸/ [Yavimaya Coast](https://web.archive.org/web/20051019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yavimaya+Coast) 》から ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif) を出してマッドネス《堂々巡り/ [Circular Logic](https://web.archive.org/web/20051019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Circular+Logic) 》でカウンターしようとするが、そこへ効果覿面の《魔力の乱れ/ [Force Spike](https://web.archive.org/web/20051019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+Spike) 》が。
+Antoineのメロクは2体のトークンを呼び出し、《アクアミーバ》に《恐ろしい死/ [Ghastly Demise](https://web.archive.org/web/20051019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghastly+Demise) 》。Morenoはこれを《ヤヴィマヤの沿岸/ [Yavimaya Coast](https://web.archive.org/web/20051019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yavimaya+Coast) 》から ![Blue mana](/assets/mana/blue.svg) を出してマッドネス《堂々巡り/ [Circular Logic](https://web.archive.org/web/20051019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Circular+Logic) 》でカウンターしようとするが、そこへ効果覿面の《魔力の乱れ/ [Force Spike](https://web.archive.org/web/20051019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+Spike) 》が。
 
 ![Force Spike](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Force+Spike)
 

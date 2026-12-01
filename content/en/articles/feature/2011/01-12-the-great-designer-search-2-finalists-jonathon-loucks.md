@@ -140,7 +140,7 @@ MR: Now we get to the opposite side of the spectrum. This is the kind of a card 
 
 Art: An elf with pale skin drawing dark energy from the ground.
 
-KEN: Here's that precious colorless mana. Why not ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif) 1/1 ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/tap.gif): ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)? I'd prefer clean [Boreal Druid](https://web.archive.org/web/20110112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boreal+Druid) here.
+KEN: Here's that precious colorless mana. Why not ![Green mana](/assets/mana/green.svg) 1/1 ![Tap](/assets/mana/tap.svg): ![1 generic mana](/assets/mana/colorless1.svg)? I'd prefer clean [Boreal Druid](https://web.archive.org/web/20110112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boreal+Druid) here.
 
 MJG: Nice. I like how this is good in existing ramp decks as well as working with @.
 
@@ -159,7 +159,7 @@ Also, note how @ mana forces you to warp the design around it. The big question 
 
 Art: A green beast, we see the impact of its back into the cave ceiling.
 
-KEN: I'd actually prefer ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif) +2/+2 or +4/+4 or a trample bonus, but I guess I shouldn't be too mean to my own card designs I've admitted to the public.
+KEN: I'd actually prefer ![Green mana](/assets/mana/green.svg) +2/+2 or +4/+4 or a trample bonus, but I guess I shouldn't be too mean to my own card designs I've admitted to the public.
 
 MJG: Sure. I would substitute this in for giant growths in mono-green decks.
 
@@ -179,7 +179,7 @@ MR: Using a design from one of the judges. Very savvy, I like it. Obviously, you
 
 Art: The defining features of a scorpion (pinchers, tail) can be seen in the darkness.
 
-KEN: Holy moly, the complexity goes up long before we go up in rarity. What a weirdo. I'd be happy with just ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif) 1/1 deathtouch, but there's an added layer of colorlessness on top of that.
+KEN: Holy moly, the complexity goes up long before we go up in rarity. What a weirdo. I'd be happy with just ![Black mana](/assets/mana/black.svg) 1/1 deathtouch, but there's an added layer of colorlessness on top of that.
 
 MJG: While @ is interesting to me, it isn't interesting to me on this card. Why do I care that this morph card could be cast for @? What makes it @ instead of just black? You need to do more to make me care about @.
 
@@ -201,7 +201,7 @@ In addition, there is one other problem crossing @ mana with morph. Morph has a 
 
 Art: Some kind of horror bound by very bright energy chains.
 
-KEN: This isn't the bonus I would give for colorlessness. Most [Pacifism](https://web.archive.org/web/20110112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pacifism)s sit on the battlefield for the rest of the game anyway. I'd rather see this be like a card I cut from *Worldwake*: "![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif) If enchanted creature is colorless, +2/+2. Otherwise, it can't attack or block."
+KEN: This isn't the bonus I would give for colorlessness. Most [Pacifism](https://web.archive.org/web/20110112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pacifism)s sit on the battlefield for the rest of the game anyway. I'd rather see this be like a card I cut from *Worldwake*: "![1 generic mana](/assets/mana/colorless1.svg)![White mana](/assets/mana/white.svg) If enchanted creature is colorless, +2/+2. Otherwise, it can't attack or block."
 
 MJG: I'm not a fan. While this is technically a strict upgrade of [Pacifism](https://web.archive.org/web/20110112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pacifism), in most cases it doesn't mean anything. I'd be more frustrated than excited to switch out [Pacifism](https://web.archive.org/web/20110112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pacifism)s in my decks for Brightcuffs. It also tells me to be nervous about playing my @ cards as there is common hate out there for them.
 
@@ -367,7 +367,7 @@ MR: Various rules managers have drummed into my head that you are not allowed to
 
 Art: A very bright elemental floating in the center of a large cavern.
 
-KEN: This would make a pretty cool ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif) creature, but as it stands I have trouble swallowing the card whole. I think this card has four line breaks, by the way.
+KEN: This would make a pretty cool ![White mana](/assets/mana/white.svg)![Blue mana](/assets/mana/blue.svg)![Black mana](/assets/mana/black.svg)![Red mana](/assets/mana/red.svg)![Green mana](/assets/mana/green.svg) creature, but as it stands I have trouble swallowing the card whole. I think this card has four line breaks, by the way.
 
 Coincidentally, Tariel is the name of one of the wedge legends in the Commander product coming out later this year.
 

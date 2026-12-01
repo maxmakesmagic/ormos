@@ -125,7 +125,7 @@ Attacking white's non-land permanents has proven a much stronger strategy than a
 
 To expand, this is why non-targeted white hosers have always performed better than targeted ones. [Massacre](https://web.archive.org/web/20020220000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Massacre) will kill a [White Knight](https://web.archive.org/web/20020220000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=White+Knight), while [Execute](https://web.archive.org/web/20020220000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Execute) or [Soul Rend](https://web.archive.org/web/20020220000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soul+Rend) will not. Red direct damage often proves futile against a [Warrior en-Kor](https://web.archive.org/web/20020220000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Warrior+en-Kor) or a creature enchanted with [Empyrial Armor](https://web.archive.org/web/20020220000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Empyrial+Armor), so [Anarchy](https://web.archive.org/web/20020220000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anarchy) provides the punch that [Lightning Dart](https://web.archive.org/web/20020220000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Dart) or [Shauku's Minion](https://web.archive.org/web/20020220000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shauku%27s+Minion) can't hope to achieve.
 
-Next week: ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)
+Next week: ![Red mana](/assets/mana/red.svg)
 
 ### Ben's Resource Guide To Annihilating White
 

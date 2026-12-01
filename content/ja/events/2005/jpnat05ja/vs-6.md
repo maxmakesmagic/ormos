@@ -112,7 +112,7 @@ render_recovery: []
 
 必殺の、もとい、おなじみの《歯と爪/[Tooth and Nail](https://web.archive.org/web/20050902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tooth+and+Nail)》にやられてしまった大礒だったが、この3本目で神通力を回復する。
 
-まあ、神通力なのか日ごろの行いが良いのかはわからないが、ともかく、三原の土地が5枚のカラーレス＝ランドでぴたりとストップしてしまった。三原としては手札のサーチ呪文から気持ちよく展開していきたかったのだろうが、いかんせん![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)も![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)も出ないのだ。《塔》、《魔力炉》、《魔力炉》、《塔》、《母聖樹》という具合である。
+まあ、神通力なのか日ごろの行いが良いのかはわからないが、ともかく、三原の土地が5枚のカラーレス＝ランドでぴたりとストップしてしまった。三原としては手札のサーチ呪文から気持ちよく展開していきたかったのだろうが、いかんせん![Blue mana](/assets/mana/blue.svg)も![Green mana](/assets/mana/green.svg)も出ないのだ。《塔》、《魔力炉》、《魔力炉》、《塔》、《母聖樹》という具合である。
 
 そんな中、大礒はサーチ呪文を連発しながら6ターン目に《精神隷属器/[Mindslaver](https://web.archive.org/web/20050902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mindslaver)》、7ターン目に《メムナーク/[Memnarch](https://web.archive.org/web/20050902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Memnarch)》。そして、《メムナーク》で三原の《ウルザの塔/[Urza's Tower](https://web.archive.org/web/20050902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urza%27s+Tower)》を奪い取っての聖なる三位一体を完成。
 
@@ -137,7 +137,7 @@ render_recovery: []
 
 そろそろ志岐ならぬ死期が見えてきた三原だったが、終盤になって《ヤヴィマヤの沿岸/Yavimaya Coast》をようやく引き当てる。ウルザ地形は腐るほど並べてあるだけに、ありあまるマナの使い道をじっくり考え込んだ。
 
-さて。残りライフは現在10点。ここで三原はペインランドを使用して《刈り取りと種まき/[Reap and Sow](https://web.archive.org/web/20050902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reap+and+Sow)》から《先祖の院、翁神社/[Okina, Temple to the Grandfathers](https://web.archive.org/web/20050902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Okina%2C+Temple+to+the+Grandfathers)》を場に出し、《師範の占い独楽》起動。さらに《翁神社》の![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)から《刈り取りと種まき》の2発目で《すべてを護るもの、母聖樹/[Boseiju, Who Shelters All](https://web.archive.org/web/20050902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boseiju%2C+Who+Shelters+All)》を場に出すという動きを選択した。その上で、《精神隷属器/[Mindslaver](https://web.archive.org/web/20050902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mindslaver)》をプレイして、レジェンドルールで対消滅させる。ダイナミックな動きだ。
+さて。残りライフは現在10点。ここで三原はペインランドを使用して《刈り取りと種まき/[Reap and Sow](https://web.archive.org/web/20050902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reap+and+Sow)》から《先祖の院、翁神社/[Okina, Temple to the Grandfathers](https://web.archive.org/web/20050902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Okina%2C+Temple+to+the+Grandfathers)》を場に出し、《師範の占い独楽》起動。さらに《翁神社》の![Green mana](/assets/mana/green.svg)から《刈り取りと種まき》の2発目で《すべてを護るもの、母聖樹/[Boseiju, Who Shelters All](https://web.archive.org/web/20050902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boseiju%2C+Who+Shelters+All)》を場に出すという動きを選択した。その上で、《精神隷属器/[Mindslaver](https://web.archive.org/web/20050902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mindslaver)》をプレイして、レジェンドルールで対消滅させる。ダイナミックな動きだ。
 
 しかし、返すターンの大礒の動きもまた凄い。温存してあった《母聖樹》をプレイ。対消滅。ここで対カウンター兵器を潰し、反撃の芽を摘んだ。
 
@@ -155,7 +155,7 @@ render_recovery: []
 
 と、ここで双呪の《歯と爪/[Tooth and Nail](https://web.archive.org/web/20050902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tooth+and+Nail)》を撃ち込む三原。《ヤヴィマヤの沿岸》のダメージで残り4ライフ。大礒側のクロックは《メロク》とトークン2体で…4点。
 
-大礒はこれを通す。というか、《無効》をプレイしたせいでアンタップしている![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)が1つしかないので、《巻き直し/[Rewind](https://web.archive.org/web/20050902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rewind)》は使えない。
+大礒はこれを通す。というか、《無効》をプレイしたせいでアンタップしている![Blue mana](/assets/mana/blue.svg)が1つしかないので、《巻き直し/[Rewind](https://web.archive.org/web/20050902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rewind)》は使えない。
 
 **三原**：…あ、《鏡割りのキキジキ/[Kiki-Jiki, Mirror Breaker](https://web.archive.org/web/20050902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kiki-Jiki%2C+Mirror+Breaker)》と《トリスケリオン/[Triskelion](https://web.archive.org/web/20050902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Triskelion)》って思ったけど、《トリスケリオン/[Triskelion](https://web.archive.org/web/20050902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Triskelion)》をサイドアウトしとったぁぁぁ！
 

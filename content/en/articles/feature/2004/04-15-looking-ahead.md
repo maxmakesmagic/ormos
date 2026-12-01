@@ -125,7 +125,7 @@ Last week's question:
 
 ![Aladdin's Lamp](https://i.ormos.uk/79/ae/79aed2ef100df424385d4849be6db9fac43f87a088830f28767e02a621a3c54a.jpg)
 
-It was [Aladdin's Lamp](https://web.archive.org/web/20040415000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aladdin%27s+Lamp) from *Arabian Nights*. This was in the days when Wizards of the Coast was still a very small company. Wizards' art designers did not have an icon for ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless0.gif) at the time, so it was someone's bright idea to put two ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless5.gif) mana icons instead. This caused plenty of confusion as players tried to figure out how to generate 55 mana, and once they did generate it, why they should spend it on a mediocre artifact.
+It was [Aladdin's Lamp](https://web.archive.org/web/20040415000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aladdin%27s+Lamp) from *Arabian Nights*. This was in the days when Wizards of the Coast was still a very small company. Wizards' art designers did not have an icon for ![1 generic mana](/assets/mana/colorless1.svg)![0 generic mana](/assets/mana/colorless0.svg) at the time, so it was someone's bright idea to put two ![5 generic mana](/assets/mana/colorless5.svg) mana icons instead. This caused plenty of confusion as players tried to figure out how to generate 55 mana, and once they did generate it, why they should spend it on a mediocre artifact.
 
 New question:
 

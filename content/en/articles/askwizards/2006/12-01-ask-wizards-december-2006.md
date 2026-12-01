@@ -257,7 +257,7 @@ Sometimes we do things in a different order, however, such as when there is a sp
 What a bizarre card to choose as an example! Look at the text on this guy:
 
 > Circu, Dimir Lobotomist  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+> ![2 generic mana](/assets/mana/colorless2.svg)![Blue mana](/assets/mana/blue.svg)![Black mana](/assets/mana/black.svg)  
 >  Legendary Creature - Human Wizard  
 >  2/3  
 >  Whenever you play a blue spell, remove the top card of target library from the game.  
@@ -272,7 +272,7 @@ Back to your question. Could we lessen the influence of card names on templating
 
 Replacing all instances of "CARDNAME" (as it appears on the playtest cards) with "this" doesn't remove a rule. It just makes "this" into a **Magic** game term. Unless it's followed by "turn" . . . . Hey, check out [Shield Dancer](https://web.archive.org/web/20061201000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shield+Dancer)'s ability:
 
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif): The next time target attacking creature would deal combat damage to this this turn, that creature deals that damage to itself instead.
+> ![2 generic mana](/assets/mana/colorless2.svg)![White mana](/assets/mana/white.svg): The next time target attacking creature would deal combat damage to this this turn, that creature deals that damage to itself instead.
 
 It took me three days to get this far, given everything else I'm working on this week. I guess I'll have to do what I would if a developer asked me this question: stick "this" on my list and get back to it for "Peanut" . . . . But again, the improvement would have to be worth the upheaval of a change, and it doesn't look to me as if that's the case here.
 

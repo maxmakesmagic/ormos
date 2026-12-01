@@ -310,7 +310,7 @@ Is it worth five mana to turn your forces into a brigade of [Troll Ascetic](http
 
 Blight Mamba is not obviously powerful. It is, however, potentially relentless.
 
-Imagine they reduced the regeneration cost to just ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif). Would this be better than [River Boa](https://web.archive.org/web/20100923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=River+Boa)? Would being better than [River Boa](https://web.archive.org/web/20100923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=River+Boa)—once the hands-down best offensive two-drop in **Magic**—mean Blight Mamba was good enough for Standard play?
+Imagine they reduced the regeneration cost to just ![Green mana](/assets/mana/green.svg). Would this be better than [River Boa](https://web.archive.org/web/20100923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=River+Boa)? Would being better than [River Boa](https://web.archive.org/web/20100923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=River+Boa)—once the hands-down best offensive two-drop in **Magic**—mean Blight Mamba was good enough for Standard play?
 
 Besides the poison clock, think about how a regenerating infect creature affects the battlefield. Blight Mamba will tear at bigger and more expensive threats, turn after turn, never itself going anywhere. Especially with other infect animals, Blight Mamba may prove a real threat. Just don't go running it into any unnecessary Carnifex Demons!
 
@@ -320,7 +320,7 @@ Besides the poison clock, think about how a regenerating infect creature affects
 
 [Overrun](https://web.archive.org/web/20100923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Overrun) on a stick?
 
-Playing Ezuri with ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif) open is going to be hilarious. 
+Playing Ezuri with ![Green mana](/assets/mana/green.svg) open is going to be hilarious. 
 
 Very Elves-focused, obviously.
 

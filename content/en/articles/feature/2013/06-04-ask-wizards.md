@@ -88,7 +88,7 @@ Ask Wizards is a weekly feature that allows you to ask us questions! If you'd li
 
 Up until the *Innistrad* block, there were only two ways for a card to be colored. First was, of course, the mana in its casting cost. Was there white mana? Then it was a white spell. Was there blue and red mana? Then it was both a blue and a red spell.
 
-Occasionally we did spells that broke this rule. [Summoner's Pact](https://web.archive.org/web/20130604000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Summoner%27s+Pact) has a casting cost of ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless0.gif) but is a green spell, and so when it was originally printed it included a line in the rules text that defined the spell as a green spell.
+Occasionally we did spells that broke this rule. [Summoner's Pact](https://web.archive.org/web/20130604000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Summoner%27s+Pact) has a casting cost of ![0 generic mana](/assets/mana/colorless0.svg) but is a green spell, and so when it was originally printed it included a line in the rules text that defined the spell as a green spell.
 
 ![130706](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=130706)
 

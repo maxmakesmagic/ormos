@@ -194,7 +194,7 @@ It's almost a certainty that development will kill this card (not necessarily a 
  Instant  
  Search your library for an Aura card and reveal it, then shuffle your library and put the card third from the top. Draw a card.
 
-KEN: I would appreciate just ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif) search your library for an Aura and put it on top of your library. Less weirdness and still allows favored + whatever the set's [Eldrazi Conscription](https://web.archive.org/web/20101110000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eldrazi+Conscription) shenanigans might be. A fine card for this set.
+KEN: I would appreciate just ![White mana](/assets/mana/white.svg) search your library for an Aura and put it on top of your library. Less weirdness and still allows favored + whatever the set's [Eldrazi Conscription](https://web.archive.org/web/20101110000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eldrazi+Conscription) shenanigans might be. A fine card for this set.
 
 AJ: I understand the "third from the top" clause and truly appreciate your goals here. It's just a little too fiddly and mechanical when followed by "draw a card," and hard to correct when a player inevitably mixes the steps up.
 
@@ -226,7 +226,7 @@ MR: A Treefolk planeswalker, I like. I'm also quite happy with this design. All 
  Legendary Artifact  
  Whenever an Aura is put into your graveyard from the battlefield, you may return it to your hand.
 
-KEN: Is it legendary to remove appeal from the card? Why not a ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif) enchantment? Oh yeah, design challenge contraints. It would be nice if a must-be-an-artifact card was sitting here. Other designers were more deft at hiding their obtuse design constraints. The card itself is fine enough, if a little too [Treachery](https://web.archive.org/web/20101110000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treachery)-matters for my tastes.
+KEN: Is it legendary to remove appeal from the card? Why not a ![4 generic mana](/assets/mana/colorless4.svg)![White mana](/assets/mana/white.svg) enchantment? Oh yeah, design challenge contraints. It would be nice if a must-be-an-artifact card was sitting here. Other designers were more deft at hiding their obtuse design constraints. The card itself is fine enough, if a little too [Treachery](https://web.archive.org/web/20101110000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treachery)-matters for my tastes.
 
 AJ: Why is this an artifact? Everything about this card's (and your set's) flavor says it should be an enchantment. I'm also not convinced it needs to be legendary. This does make me more interested in playing favored and incarnate.
 

@@ -163,7 +163,7 @@ Coming into development Warriors had the mini-theme of "I like to be a solitary 
 
 Ken was correct; I did love the old version of [Countryside Crusher](https://web.archive.org/web/20080215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Countryside+Crusher). I went to find a card I would love more.
 
-The original version of [Countryside Crusher](https://web.archive.org/web/20080215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Countryside+Crusher) would start milling a land as soon as it came into play. Often it would come out as a ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif) 5/5. That was until Paul Barclay built a deck.
+The original version of [Countryside Crusher](https://web.archive.org/web/20080215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Countryside+Crusher) would start milling a land as soon as it came into play. Often it would come out as a ![1 generic mana](/assets/mana/colorless1.svg)![Red mana](/assets/mana/red.svg)![Red mana](/assets/mana/red.svg) 5/5. That was until Paul Barclay built a deck.
 
 Before the all-knowing Mark Gottlieb was rules manager, John Carter was rules manager, and before John, Paul Barclay was the man. When Paul Barclay built a deck, it could only mean one thing.
 
@@ -206,7 +206,7 @@ The good news was that the new version of [Countryside Crusher](https://web.arch
 
 ![Kinsbaile Borderguard](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kinsbaile+Borderguard)
 
-Kithkin lovers, I hope you appreciated the fight to get this card made. A lot of people were insisting it should cost an extra mana, going up to ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif).
+Kithkin lovers, I hope you appreciated the fight to get this card made. A lot of people were insisting it should cost an extra mana, going up to ![2 generic mana](/assets/mana/colorless2.svg)![White mana](/assets/mana/white.svg)![White mana](/assets/mana/white.svg).
 
 Personally, I was a Kithkin player. I have always loved beatdown decks and white beatdown is one of my favorite archetypes. 
 
@@ -214,7 +214,7 @@ Every creature lover in **Magic** would tell you that [Wrath of God](https://web
 
 So many anti-[Wrath of God](https://web.archive.org/web/20080215000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Wrath%2Bof%2BGod) cards end up best in decks with [Wrath of God](https://web.archive.org/web/20080215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wrath+of+God). Walk with me in trying to make an anti-[Wrath of God](https://web.archive.org/web/20080215000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Wrath%2Bof%2BGod) card.
 
-First, we want to make a card that won't die to a [Wrath of God](https://web.archive.org/web/20080215000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Wrath%2Bof%2BGod) effect. Let's choose land. Next, we want to have the land make creatures since we aren't only trying to hose [Wrath of God](https://web.archive.org/web/20080215000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Wrath%2Bof%2BGod), but also promote creatures. So let's have the land create 2/2s for a fair cost, say ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless7.gif), ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/tap.gif).
+First, we want to make a card that won't die to a [Wrath of God](https://web.archive.org/web/20080215000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Wrath%2Bof%2BGod) effect. Let's choose land. Next, we want to have the land make creatures since we aren't only trying to hose [Wrath of God](https://web.archive.org/web/20080215000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Wrath%2Bof%2BGod), but also promote creatures. So let's have the land create 2/2s for a fair cost, say ![7 generic mana](/assets/mana/colorless7.svg), ![Tap](/assets/mana/tap.svg).
 
 We have done it! [Urza's Factory](https://web.archive.org/web/20080215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urza%27s+Factory)! An awesome card in the most popular deck of recent Standard history that played [Damnation](https://web.archive.org/web/20080215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Damnation)! 
 
@@ -234,7 +234,7 @@ Each card in the cycle came from a different starting spot, but they are tied to
 
 We wanted to maximize fun but quickly discovered that this effect was quite powerful. Development had their hands full with this cycle. Unlike traditional lords like [Imperious Perfect](https://web.archive.org/web/20080215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Imperious+Perfect), when you kill a *Morningtide* race lord, the power and toughness bonus they gave out remained.
 
-Development moved their effects farther away from one another so that they could each be more unique. We tried out [Cenn's Tactician](https://web.archive.org/web/20080215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cenn%27s+Tactician) as a vanilla ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif) 1/1 that gave a +1/+1 counters to Soldiers, but needed to back away from that version. 
+Development moved their effects farther away from one another so that they could each be more unique. We tried out [Cenn's Tactician](https://web.archive.org/web/20080215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cenn%27s+Tactician) as a vanilla ![White mana](/assets/mana/white.svg) 1/1 that gave a +1/+1 counters to Soldiers, but needed to back away from that version. 
 
 [Oona's Blackguard](https://web.archive.org/web/20080215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oona%27s+Blackguard) looked scary to many of us, but survived the process unchanged. It had a great flavor from the start. I loved the artwork—it reminded me to make sure I don't let any pumped up Rogues through for damage.
 

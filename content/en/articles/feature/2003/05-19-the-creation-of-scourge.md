@@ -134,7 +134,7 @@ I don't care what anyone else thinks -- I like to pretend I'm a wizard when I pl
 
 Other top-down designs include [Thundercloud Elemental](https://web.archive.org/web/20030519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thundercloud+Elemental), [Frozen Solid](https://web.archive.org/web/20030519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frozen+Solid), and [Day of the Dragons](https://web.archive.org/web/20030519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Day+of+the+Dragons). 
 
-As the design phase began to come to an end, we weeded out the clunky card designs and put in a number of Worth's excellent cards, such as [Siege-Gang Commander](https://web.archive.org/web/20030519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege-Gang+Commander). Worth also contributed the tribal Warchiefs (nicknamed the "minibosses") that each reduce the cost to play a certain type of creature by ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif) and help power them up. Randy Buehler provided extensive feedback that was invaluable in cleaning up the set as well. The *Scourge* set was the first set in which I had real design freedom, but before I sound like it was all me, be assured it was really a group effort of the design and development teams. 
+As the design phase began to come to an end, we weeded out the clunky card designs and put in a number of Worth's excellent cards, such as [Siege-Gang Commander](https://web.archive.org/web/20030519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege-Gang+Commander). Worth also contributed the tribal Warchiefs (nicknamed the "minibosses") that each reduce the cost to play a certain type of creature by ![1 generic mana](/assets/mana/colorless1.svg) and help power them up. Randy Buehler provided extensive feedback that was invaluable in cleaning up the set as well. The *Scourge* set was the first set in which I had real design freedom, but before I sound like it was all me, be assured it was really a group effort of the design and development teams. 
 
 Surprisingly, the Dragon theme arose inductively rather than deductively. The development team felt the set needed more support for the tribal mechanics and were looking for a new high profile race to promote. At the same time they noticed all the Dragons in the set. They put two and two together, threw in a few more Dragon-related cards, and suddenly the set had an even stronger theme. 
 
@@ -143,10 +143,10 @@ In closing my first article for **MagicTheGathering.com**, I'd like to say that 
 Just for kicks, here's a secret bonus card that never made it into the set: 
 
 **Mongo**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless5.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+![5 generic mana](/assets/mana/colorless5.svg)![Red mana](/assets/mana/red.svg)![Red mana](/assets/mana/red.svg)  
 Creature -- Goblin Mutant  
 7/7  
-Goblincycling ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)*(![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif), Discard this card from your hand: Search your library for a Goblin card, reveal it, and put it into your hand. Then shuffle your library.)* 
+Goblincycling ![Red mana](/assets/mana/red.svg)![Red mana](/assets/mana/red.svg)*(![Red mana](/assets/mana/red.svg)![Red mana](/assets/mana/red.svg), Discard this card from your hand: Search your library for a Goblin card, reveal it, and put it into your hand. Then shuffle your library.)* 
 
 Maybe we'll do something like that some day, and you can say you saw it here first!
 

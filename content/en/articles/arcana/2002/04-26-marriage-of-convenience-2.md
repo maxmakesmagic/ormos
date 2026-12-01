@@ -54,7 +54,7 @@ archive_source:
 render_recovery: []
 ---
 Marriage of Convenience  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)![White mana](/assets/mana/white.svg)  
  Instant  
  Remove target non-white attacking creature from the game. Gain life equal to that creature’s toughness.
 

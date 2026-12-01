@@ -52,7 +52,7 @@ render_recovery: []
 
 **Game 1**
 
-　先手を取った石田だったが、予想外のマナトラブルでハンドを思うように展開できない。3ターン目に《卑劣なアヌーリッド/[Wretched Anurid](https://web.archive.org/web/20030117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wretched+Anurid)》、4ターン目に《変異/Morph》と展開するも、![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)というマナベース。
+　先手を取った石田だったが、予想外のマナトラブルでハンドを思うように展開できない。3ターン目に《卑劣なアヌーリッド/[Wretched Anurid](https://web.archive.org/web/20030117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wretched+Anurid)》、4ターン目に《変異/Morph》と展開するも、![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)というマナベース。
 
 　一方のBruckerは3ターン目に《霧衣の夢幻/[Mistform Dreamer](https://web.archive.org/web/20030117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mistform+Dreamer)》、4ターン目に相打ち要員の《変異/Morph》、5ターン目に《霧衣の金切り魔/[Mistform Shrieker](https://web.archive.org/web/20030117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mistform+Shrieker)》と順調にクリーチャーを展開し、6ターン目にも《変異/Morph》を展開しつつ《戦争の言葉/[Words of War](https://web.archive.org/web/20030117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Words+of+War)》をエンチャントするという完璧な展開。
 

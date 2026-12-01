@@ -73,7 +73,7 @@ Freedom! Glorious, glorious freedom! Like most preview weeks, I was assigned a s
 
 ![Lightning Coils](https://i.ormos.uk/5e/bb/5ebb0c59fea1e3ade6e6dad6ac38a44f5b19ba437628953aa05494a42bb00f6c.jpg)
 
-How amazingly cool is that? How awesome is that artwork? How sweet is it that when Lightning Coils spits out a swarm of Elementals, the artifact doesn't go away? (I had to reread it, because I was *sure* you'd have to sacrifice the Coils when it triggered.) How splendiferous is it that it only costs ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif) to put out, and absolutely no mana at all after that? How frumpunctious is it (and yes, I'm so excited I had to start making up words) that multiple copies of Lightning Coils build up counters at the same time whenever one of your critters croaks?
+How amazingly cool is that? How awesome is that artwork? How sweet is it that when Lightning Coils spits out a swarm of Elementals, the artifact doesn't go away? (I had to reread it, because I was *sure* you'd have to sacrifice the Coils when it triggered.) How splendiferous is it that it only costs ![3 generic mana](/assets/mana/colorless3.svg) to put out, and absolutely no mana at all after that? How frumpunctious is it (and yes, I'm so excited I had to start making up words) that multiple copies of Lightning Coils build up counters at the same time whenever one of your critters croaks?
 
 The answer to all of those questions is VERY!
 

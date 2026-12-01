@@ -129,7 +129,7 @@ Now that you know how to read a plane card, it's time to learn about planeswalki
 
 ![](https://i.ormos.uk/85/3a/853a32e3f1904df008e042b1670d8a720cdfb4db434fa08f626a7c3ab27f9cda.jpg)  
 
-During your turn, any time you could cast a sorcery, you may roll the planar die. You can do this multiple times in the same turn. To roll the die, you must pay an amount of mana equal to the number of times you've already rolled the die this turn. So the first roll is free, the second roll costs ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif), the third roll costs ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif), and so on. Rolling the die happens immediately (no one can respond to it), but any ability that triggers as a result goes on the stack, and can be responded to like other triggered abilities.
+During your turn, any time you could cast a sorcery, you may roll the planar die. You can do this multiple times in the same turn. To roll the die, you must pay an amount of mana equal to the number of times you've already rolled the die this turn. So the first roll is free, the second roll costs ![1 generic mana](/assets/mana/colorless1.svg), the third roll costs ![2 generic mana](/assets/mana/colorless2.svg), and so on. Rolling the die happens immediately (no one can respond to it), but any ability that triggers as a result goes on the stack, and can be responded to like other triggered abilities.
 
 Why might you want to reroll the die? Rolling the die could have three results:
 

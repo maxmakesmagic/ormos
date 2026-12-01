@@ -175,7 +175,7 @@ Why a pigeon? Because a pigeon is sociable. It thrives in urban environments. Al
 
 The magical words you're looking to see on the face of a scalable card are "an opponent." Not "target opponent," but rather "an opponent." You want something that hits everyone, granting you some sort of benefit in the process.
 
-But—and to paraphrase Nemo, this is a big but—you want something that's triggered at no mana cost to you. I mean, a card like "Whenever an opponent draws a card, gain 2 life" would be awesome! Yet it gets less awesome if it's "Whenever an opponent draws a card, you may pay ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif) to gain 2 life," because then you tie up all your mana on triggered abilities and don't have any left over for defense of creatures. 
+But—and to paraphrase Nemo, this is a big but—you want something that's triggered at no mana cost to you. I mean, a card like "Whenever an opponent draws a card, gain 2 life" would be awesome! Yet it gets less awesome if it's "Whenever an opponent draws a card, you may pay ![1 generic mana](/assets/mana/colorless1.svg) to gain 2 life," because then you tie up all your mana on triggered abilities and don't have any left over for defense of creatures. 
 
 (The one notable exception? [Mind's Eye](https://web.archive.org/web/20080506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind%27s+Eye), which gets you cards. Cards are worth a single mana, and you'll recoup your five-mana investment quickly if it sticks.) 
 

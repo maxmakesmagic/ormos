@@ -134,7 +134,7 @@ I have the lovely distinction of having designed more banned and restricted card
 **[Crop Rotation](https://web.archive.org/web/20030217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crop+Rotation) (restricted in Vintage)** – I came up with this card during *Urza’s Legacy* design. Here is the submitted version:
 
 Rampant Folly  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+![Green mana](/assets/mana/green.svg)  
 Instant  
 At the time you play CARDNAME, sacrifice a land.  
 Search your library for a land card and put that land into play. Shuffle your library afterwards.
@@ -144,7 +144,7 @@ At the time, I had a discussion with Bill Rose on whether this card would ever g
 **[Dream Halls](https://web.archive.org/web/20030217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dream+Halls) (banned in Extended, restricted in Vintage)** – This card was inspired by the “pitch spells” from *Alliances*. The card as turned in during design:
 
 Pitch World  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg)  
 Enchant World  
 Instead of paying the casting cost for any spell, any player may choose a card of the same color in his or her hand and remove it from the game.
 
@@ -153,7 +153,7 @@ I talked a great deal about the design of this card in my article “[Mistakes? 
 **[Earthcraft](https://web.archive.org/web/20030217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Earthcraft) (banned in Extended)** – This card started as a simple idea. [Ley Druid](https://web.archive.org/web/20030217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ley+Druid) was an interesting green creature. How about an enchantment that gives the [Ley Druid](https://web.archive.org/web/20030217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ley+Druid) ability to all your creatures? The original card looked like this:
 
 Earthcraft  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)![Green mana](/assets/mana/green.svg)  
 Enchantment  
 Each creature you control gains “: Untap target basic land.”
 
@@ -175,7 +175,7 @@ As we started playing around with the mechanic, we realized that it could go on 
 [Frantic Search](https://web.archive.org/web/20030217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frantic+Search), on the other hand, was created during design (I don’t remember if it was during *Urza’s Saga* design and pushed off or during *Urza’s Legacy* design). Here is how it appeared when it was turned into *Urza’s Legacy* development:
 
 Free Filter  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)![Blue mana](/assets/mana/blue.svg)  
 Sorcery  
 When you play CARDNAME, untap up to two lands.  
 Draw three cards, then choose and discard two cards.
@@ -189,7 +189,7 @@ Someday I’ll do an article on the worst mechanics in **Magic**. The “free”
 **[Memory Jar](https://web.archive.org/web/20030217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Memory+Jar) (banned in Extended, restricted in Vintage)** – The original version of this card had one key difference:
 
 Magic Wand  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless5.gif)  
+![5 generic mana](/assets/mana/colorless5.svg)  
 Artifact  
 , Sacrifice Magic Wand: Each player sets aside his or her hand and draws a new hand of as many cards as he or she set aside. At end of turn, each player discards his or her hand and returns each card set aside this way to his or her hand.
 
@@ -200,11 +200,11 @@ Rather than draw seven cards, you drew cards equal to the number of cards you ha
 **[Replenish](https://web.archive.org/web/20030217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Replenish+) (banned in Extended)** – This card was heavily influenced by [Living Death](https://web.archive.org/web/20030217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Living+Death) (designed by Mike Elliott in *Tempest*). Why didn’t I make the card symmetrical like [Living Death](https://web.archive.org/web/20030217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Living+Death)? I honestly don’t know. In retrospect I wish I did. When I created this card I thought I was making a fun Johnny card with possible fringe use by Spike. Anyway, here’s how the card appeared in it’s earliest version:
 
 Spirit Syphon  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)![White mana](/assets/mana/white.svg)![White mana](/assets/mana/white.svg)  
 Sorcery  
 Return all enchantments in your graveyard to play.
 
-Only two things changed in development. The cost was dropped to ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif) and the card was properly templated to say “enchantment cards.”
+Only two things changed in development. The cost was dropped to ![3 generic mana](/assets/mana/colorless3.svg)![White mana](/assets/mana/white.svg) and the card was properly templated to say “enchantment cards.”
 
 **[Tinker](https://web.archive.org/web/20030217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tinker) (restricted in Vintage)** – For a long time, my favorite expansion was *Antiquities*. For those not around at the time it was released, it was very picked on in its day. I’m not sure why, but it was the first “worst expansion ever.” (Technically, I guess *Arabian Nights* must have been called that by someone, but it wasn’t until *Antiquities* that the public en masse made this cry.) I used to constantly defend the set. One reason is that I had a number of very fun artifact decks. As such, one of my favorite cards was [Transmute Artifact](https://web.archive.org/web/20030217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Transmute+Artifact).
 
@@ -217,7 +217,7 @@ Years later while designing *Urza’s Saga* (and yes, the card didn’t end up i
 With that in mind, I set out to create a [Jandor's Saddlebags](https://web.archive.org/web/20030217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jandor%27s+Saddlebags) for artifacts. Here’s the card that I turned in during *Urza’s Saga* design:
 
 Urza’s Wand  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)  
 Artifact  
 : Untap target artifact.
 
@@ -226,7 +226,7 @@ The current version, I believe, is weaker than this as the original was more man
 **[Yawgmoth's Bargain](https://web.archive.org/web/20030217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yawgmoth%27s+Bargain) (banned in Extended, restricted in Vintage)** – This card was created not to be a weaker [Necropotence](https://web.archive.org/web/20030217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Necropotence) (which it isn’t) but to be a better [Greed](https://web.archive.org/web/20030217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Greed). I always liked the card [Greed](https://web.archive.org/web/20030217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Greed) but felt it was just too weak to ever play. So during *Urza’s Destiny*, I designed the following card:
 
 Intolerance  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)  
 Enchantment  
 Skip your draw phase.  
 Pay 2 life: Draw a card.

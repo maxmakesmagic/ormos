@@ -89,12 +89,12 @@ Welcometo Tempo Week! Now I'm probably the biggest fan of theme weeks of all the
 
 Then it dawned on me that perhaps I could write an article on the difference between instants and sorceries that functioned very differently from those two articles. Yes, this week I will teach through the use of pop quiz (a grossly underused genre). A surprise pop quiz, as I didn't warn anyone they were supposed to study. Worry not. All you need to do well on this quiz is to have been paying attention to your **Magic** cards. Here's how it's going to work. I will show you a number of potential cards that could show up in a design file. Your job is to figure out whether R&D would make the spell an instant or a sorcery.
 
-A few guidelines before I start. First, I am not going to include the mana cost, as that wouldn't be decided until after we know the card type of the spell. I will simply write it as follows: (assume I'm doing a red card) ?![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif). This means some amount of mana as yet unknown which will include at least one red mana symbol. Two, I am looking for the answer R&D is most likely to give. Yes, there are exceptions. Yes, many of the tournament quality cards tend to be the exceptions. Yes, we break our own rules. The point of today is to look at general trends in design. I am not looking for the exception today, but rather the rule. Three, I'll do my best to get the template as close to real as I can, but please be aware that most design files try to get the gist of the spell rather than the exact text. Four, have fun. (I mean, if you can't have fun with a pop quiz…)
+A few guidelines before I start. First, I am not going to include the mana cost, as that wouldn't be decided until after we know the card type of the spell. I will simply write it as follows: (assume I'm doing a red card) ?![Red mana](/assets/mana/red.svg). This means some amount of mana as yet unknown which will include at least one red mana symbol. Two, I am looking for the answer R&D is most likely to give. Yes, there are exceptions. Yes, many of the tournament quality cards tend to be the exceptions. Yes, we break our own rules. The point of today is to look at general trends in design. I am not looking for the exception today, but rather the rule. Three, I'll do my best to get the template as close to real as I can, but please be aware that most design files try to get the gist of the spell rather than the exact text. Four, have fun. (I mean, if you can't have fun with a pop quiz…)
 
 ### Card #1
 
 **Brain Surgery**  
-?![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+?![Black mana](/assets/mana/black.svg)  
 \_\_\_\_\_\_\_?
 
 As an additional cost to play CARDNAME, sacrifice a creature.  
@@ -109,7 +109,7 @@ Make your guess andclick here.
 ### Card #2
 
 **Scorch**  
-?![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+?![Red mana](/assets/mana/red.svg)  
 \_\_\_\_\_\_\_?
 
 Destroy target land. CARDNAME deals 3 damage to that land's controller.
@@ -121,7 +121,7 @@ Instant or sorcery?
 ### Cards #3
 
 **Divine Action**  
-?![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+?![White mana](/assets/mana/white.svg)  
 \_\_\_\_\_\_\_?
 
 Target creature you control gains protection from the two colors of your choice until end of turn.
@@ -133,7 +133,7 @@ Instant or sorcery?
 ### Card #4
 
 **Toughen**  
-?![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+?![Green mana](/assets/mana/green.svg)  
 \_\_\_\_\_\_\_?
 
 Target attacking creature gets +4/+4.
@@ -145,7 +145,7 @@ Instant or sorcery?
 ### Card #5
 
 **Investigate**  
-?![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+?![Blue mana](/assets/mana/blue.svg)  
 \_\_\_\_\_\_\_?
 
 Look at the top four cards of your library. Put two of those cards on the bottom of the library in any order and put the other two cards in your hand.
@@ -157,7 +157,7 @@ Instant or sorcery?
 ### Card #6
 
 **Start Over**  
-?![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+?![White mana](/assets/mana/white.svg)  
 \_\_\_\_\_\_\_?
 
 All players sacrifice all creatures and lands.
@@ -169,7 +169,7 @@ Instant or sorcery?
 ### Card #7
 
 **Postpone**  
-?![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+?![White mana](/assets/mana/white.svg)  
 \_\_\_\_\_\_\_?
 
 Target player cannot play spells for the remainder of the turn. Gain 3 life.
@@ -181,7 +181,7 @@ Instant or sorcery?
 ### Card #8
 
 **Fry**  
-?![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+?![Red mana](/assets/mana/red.svg)  
 \_\_\_\_\_\_\_?
 
 CARDNAME deals 6 damage to target blue creature.
@@ -193,7 +193,7 @@ Instant or sorcery?
 ### Card #9
 
 **Double Your Pleasure**  
-?![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/x.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+?![X generic mana](/assets/mana/x.svg)![Blue mana](/assets/mana/blue.svg)  
 \_\_\_\_\_\_\_?
 
 Copy every instant or sorcery spell on the stack. You may choose new targets for the copies.
@@ -205,7 +205,7 @@ Instant or sorcery?
 ### Card #10
 
 **Power Grab**  
-?![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+?![Red mana](/assets/mana/red.svg)  
 \_\_\_\_\_\_\_?
 
 At the start of your next upkeep, gain control of all permanents controlled by target player until end of turn.
@@ -217,7 +217,7 @@ Instant or sorcery?
 ### Card #11
 
 **Block Me Not**  
-?![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+?![Red mana](/assets/mana/red.svg)  
 \_\_\_\_\_\_\_?
 
 Up to two target creatures cannot block this turn.
@@ -229,7 +229,7 @@ Instant or sorcery?
 ### Card #12
 
 **Friends Forever**  
-?![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+?![Black mana](/assets/mana/black.svg)  
 \_\_\_\_\_\_\_?
 
 Put two target creatures that share a color from the graveyard into play.
@@ -241,7 +241,7 @@ Instant or sorcery?
 ### Card #13
 
 **One More Time**  
-?![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+?![Green mana](/assets/mana/green.svg)  
 \_\_\_\_\_\_\_?
 
 Return up to two instants from your graveyard to your hand.
@@ -253,7 +253,7 @@ Instant or sorcery?
 ### Card #14
 
 **Upgrade**  
-?![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+?![Green mana](/assets/mana/green.svg)  
 \_\_\_\_\_\_\_?
 
 As an additional cost to play CARDNAME, sacrifice two lands.  
@@ -266,7 +266,7 @@ Instant or sorcery?
 ### Card #15
 
 **Persuade**  
-?![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+?![Red mana](/assets/mana/red.svg)  
 \_\_\_\_\_\_\_?
 
 Untap target creature with a power of three or less and gain control of it until end of turn. That creature gains haste until end of turn.
@@ -278,7 +278,7 @@ Instant or sorcery?
 ### Card #16
 
 **Look Within**  
-?![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+?![White mana](/assets/mana/white.svg)  
 \_\_\_\_\_\_\_?
 
 Do not draw a card for the current turn. Instead gain 10 life.
@@ -290,7 +290,7 @@ Instant or sorcery?
 ### Card #17
 
 **Final Jeopardy**  
-?![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+?![Red mana](/assets/mana/red.svg)  
 \_\_\_\_\_\_\_?
 
 Take an extra turn after this one. At the end of that turn, you lose the game. Draw a card.
@@ -302,7 +302,7 @@ Instant or sorcery?
 ### Card #18
 
 **Learned Tutor**  
-?![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+?![Blue mana](/assets/mana/blue.svg)  
 \_\_\_\_\_\_\_?
 
 Search your library for a blue card and reveal that card. Shuffle your library, then put the card on top of it.
@@ -314,7 +314,7 @@ Instant or sorcery?
 ### Card #19
 
 **Dark Conversion**  
-?![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+?![Black mana](/assets/mana/black.svg)  
 \_\_\_\_\_\_\_?
 
 As you play CARDNAME choose two creature types. All creatures of the first creature type become the second creature type. (This effect does not end at end of turn.)
@@ -326,7 +326,7 @@ Instant or sorcery?
 ### Card #20
 
 **Absorb Aura**  
-?![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+?![Green mana](/assets/mana/green.svg)  
 \_\_\_\_\_\_\_?
 
 Destroy target enchantment. Gain 5 life.

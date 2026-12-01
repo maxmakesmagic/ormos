@@ -362,7 +362,7 @@ Very few effects are "interesting" done twice in sequence, compared to simply af
 >  3/3  
 >  Whenever you play an instant or sorcery spell, sacrifice Jokul Hopper. For each red mana spent on that spell, each player sacrifices a permanent.
 
-Effects must be fair but interesting at a range of sizes. My devious side wanted "spells cost you an additional ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif) to play" as a "benefit". Common seems obvious with "firebreathing", so I went splashy rare. It's intentional you can play multiple instants; mandatory sacrifice keeps it distinct from Braids.
+Effects must be fair but interesting at a range of sizes. My devious side wanted "spells cost you an additional ![Red mana](/assets/mana/red.svg) to play" as a "benefit". Common seems obvious with "firebreathing", so I went splashy rare. It's intentional you can play multiple instants; mandatory sacrifice keeps it distinct from Braids.
 
 **Card #3 (Christopher Jablonski) - Aura that moves** 
 
@@ -415,7 +415,7 @@ Not every pyre card needs graveyard-related effects- sometimes pyre would just b
 >  Whenever a creature or spell deals damage to a player, that player may pay 1. If that player does, he or she draws a card.  
 >  2: Awenyedd, Truth Incarnate becomes an enchantment. (It's no longer a creature. This effect doesn't end at end of turn.)
 
-Random thought- A tap activation could be more interesting than just adding mana on some other cards. The ability can't rely on it being a creature, but the best ones will still interact with it as a creature. I think this card could also be ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif), with a different flavor.
+Random thought- A tap activation could be more interesting than just adding mana on some other cards. The ability can't rely on it being a creature, but the best ones will still interact with it as a creature. I think this card could also be ![Black mana](/assets/mana/black.svg)![Red mana](/assets/mana/red.svg), with a different flavor.
 
 **Card #8 (Landon Winkler) - Card that subtly plays well with auratide** 
 
@@ -575,7 +575,7 @@ Strangest task. The rules do allow you to begin playing a spell whose 'stack' ef
 >  Put one or more target creature cards from your graveyard on top of your library in a hidden order. Target opponent names a card, then reveals the top card of your library. If it's the named card, put it into your graveyard. Otherwise, put it into play.
 
 (Operation: Bone Harvest)  
- I'm a proponent of this mechanic in white (my Strategic Retreat): militaristic strategy involving planned attacks and reserve troops. Retemplating to "For each creature card - mind game" makes it saucier, but less parallel to Infernal Contest. I flipflopped amongst ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif) / ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif) / Instant / Sorcery.
+ I'm a proponent of this mechanic in white (my Strategic Retreat): militaristic strategy involving planned attacks and reserve troops. Retemplating to "For each creature card - mind game" makes it saucier, but less parallel to Infernal Contest. I flipflopped amongst ![2 generic mana](/assets/mana/colorless2.svg)![White mana](/assets/mana/white.svg) / ![1 generic mana](/assets/mana/colorless1.svg)![White mana](/assets/mana/white.svg) / Instant / Sorcery.
 
 **Card #6 (Noah Weil) – Uncommon "Build around me" spell with pyre** 
 
@@ -635,7 +635,7 @@ Originally, I created this as a [Victimize](https://web.archive.org/web/20061130
 >  2/2  
 >  Whenever you play a creature, for each RRR you spent on that spell, Skritano Weredragon gains +3/+3, flying and is a Dragon until end of turn.
 
-The statement I wanted to make with this card was: Werewolves are pansies. Wanting the rare Skritano to be reminiscent of [Shivan Dragon](https://web.archive.org/web/20061130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shivan+Dragon) when he changed over, the first three mana invested match Shivan's stats. From there his firebreathing is mimicked by each additional ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif) pumping his power by three.
+The statement I wanted to make with this card was: Werewolves are pansies. Wanting the rare Skritano to be reminiscent of [Shivan Dragon](https://web.archive.org/web/20061130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shivan+Dragon) when he changed over, the first three mana invested match Shivan's stats. From there his firebreathing is mimicked by each additional ![Red mana](/assets/mana/red.svg)![Red mana](/assets/mana/red.svg)![Red mana](/assets/mana/red.svg) pumping his power by three.
 
 **Card #3 (Christopher Jablonski) Aura that moves** 
 

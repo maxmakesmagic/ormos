@@ -164,7 +164,7 @@ Another admission: I had to look up the current rules text for [Hazezon Tamar](h
 
 <table><tbody><tr><td>&#10;						<div><div><img alt="Pristine Talisman" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Pristine+Talisman"></div></div>&#10;					</td>&#10;					<td>&#10;						<div><div><img alt="Oloro, Ageless Ascetic" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Oloro%2C+Ageless+Ascetic"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
 
-Tap Talisman to add ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif) to your mana pool and gain 1 life; use ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif) to pay for [Oloro, Ageless Ascetic](https://web.archive.org/web/20131205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oloro%2C+Ageless+Ascetic)'s triggered ability. *Why did I not see this before?* (This is awesome, by the way.) 
+Tap Talisman to add ![1 generic mana](/assets/mana/colorless1.svg) to your mana pool and gain 1 life; use ![1 generic mana](/assets/mana/colorless1.svg) to pay for [Oloro, Ageless Ascetic](https://web.archive.org/web/20131205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oloro%2C+Ageless+Ascetic)'s triggered ability. *Why did I not see this before?* (This is awesome, by the way.) 
 
 ### If You Could Only See
 

@@ -92,8 +92,8 @@ Actually, though, that wasn't Tiago's original submission. This was his first re
 > ![](https://i.ormos.uk/a3/e2/a3e21890cd0586c9ecc4746763d1c7c710589eced1f9cb9c4c66dc3347958d8c.jpg)**Tiago Chan**  
 >  Denying Channel  
 >  Land  
-> ![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/tap.gif): Add ![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif) to your mana pool.  
-> ![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif), Discard Denying Channel: Counter target spell.
+> ![Tap](/assets/mana/tap.svg): Add ![1 generic mana](/assets/mana/colorless1.svg) to your mana pool.  
+> ![2 generic mana](/assets/mana/colorless2.svg)![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg), Discard Denying Channel: Counter target spell.
 
 R&D tried this card out, but they decided that a land that could also be an uncounterable counterspell was too strong to print. So they asked Tiago for another version. And that turned into [Snapcaster Mage](https://web.archive.org/web/20111024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapcaster+Mage)!
 

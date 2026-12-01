@@ -92,15 +92,15 @@ render_recovery: []
 
 Since **Magic** is written about frequently and not everyone has access to the spiffy mana symbols in their text, a shorthand version was created for referring to colors. It looks like this:
 
-W = White mana = ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
- U = Blue mana = ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
- B = Black mana = ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
- R = Red mana = ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
- G = Green mana = ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)
+W = White mana = ![White mana](/assets/mana/white.svg)  
+ U = Blue mana = ![Blue mana](/assets/mana/blue.svg)  
+ B = Black mana = ![Black mana](/assets/mana/black.svg)  
+ R = Red mana = ![Red mana](/assets/mana/red.svg)  
+ G = Green mana = ![Green mana](/assets/mana/green.svg)
 
 Saying you are playing a G/W deck means you are playing a Green/White deck. When it comes to decks, players will sometimes use upper and lower case to show how one color may make up most of the deck, while another color may just be a "splash". So, if you see a deck described as G/w you'll know the deck is mostly green, but with a little white thrown in as well. Lastly, players and writers tend to use slashes and hyphens interchangeably. So, "G/W" and "G-W" mean the same thing.
 
-The shorthand letters are also used for costs, or anything else with mana symbols. So, a creature with a cost of 1UBR has a converted mana cost of 4, and needs one generic mana plus one each of blue, black, and red mana in order to hit play. Using actual symbols, it would be listed as ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif).
+The shorthand letters are also used for costs, or anything else with mana symbols. So, a creature with a cost of 1UBR has a converted mana cost of 4, and needs one generic mana plus one each of blue, black, and red mana in order to hit play. Using actual symbols, it would be listed as ![1 generic mana](/assets/mana/colorless1.svg)![Blue mana](/assets/mana/blue.svg)![Black mana](/assets/mana/black.svg)![Red mana](/assets/mana/red.svg).
 
 ### Definitions
 

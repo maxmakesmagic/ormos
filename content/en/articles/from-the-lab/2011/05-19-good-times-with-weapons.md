@@ -327,7 +327,7 @@ I just adore five-card combos. Of course, they need a bit of set up. [Stoneforge
 
 *   Hey Batter, Batter, Batter(skull)
 
-Speaking of living weapon, the craziest one yet is turning heads. And then battering them. [Batterskull](https://web.archive.org/web/20110519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Batterskull) starts out as essentially a 4/4 with vigilance and lifelink for ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless5.gif). Pretty sweet. And if the Germ bites the bullet, you can attach it to something else. If there isn't anything else, promptly pay ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif) and return it to your hand!
+Speaking of living weapon, the craziest one yet is turning heads. And then battering them. [Batterskull](https://web.archive.org/web/20110519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Batterskull) starts out as essentially a 4/4 with vigilance and lifelink for ![5 generic mana](/assets/mana/colorless5.svg). Pretty sweet. And if the Germ bites the bullet, you can attach it to something else. If there isn't anything else, promptly pay ![3 generic mana](/assets/mana/colorless3.svg) and return it to your hand!
 
 ![](http://media.wizards.com/images/magic/daily/ftl/ftl143_batterskull.jpg)
 

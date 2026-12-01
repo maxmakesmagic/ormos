@@ -130,6 +130,6 @@ Once [Proteus Staff](https://web.archive.org/web/20050813000000/https://gatherer
 
 Other than *that.* Justin also has [Twincast](https://web.archive.org/web/20050813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Twincast) in his sideboard, and can bring in a [Mephidross Vampire](https://web.archive.org/web/20050813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mephidross+Vampire)/Uyo combination for [Tooth and Nail](https://web.archive.org/web/20050813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tooth+and+Nail).
 
-"They're hard counters against a control deck… For ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif), you counter their counter."
+"They're hard counters against a control deck… For ![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg), you counter their counter."
 
 Good luck to Justin and all the 3-0s. It will be interesting to see how these players pick up their superb constructed records after Round 10 for the grueling last four before we cut to the Top 8 of this year's U.S. National Championship!

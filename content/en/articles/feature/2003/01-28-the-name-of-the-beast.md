@@ -101,9 +101,9 @@ It may surprise you to learn that the set was not originally all creatures. The 
 One of the interesting cycles that didn’t make the cut was a cycle of enchant land cards that turned the land into a “Mishra” land. Here is an example:
 
 > **\[White Soulland\]**  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+> ![White mana](/assets/mana/white.svg)  
 >  Enchant Land  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless0.gif): Enchanted land becomes a 1/4 creature until end of turn. Play this ability only once per turn.  
+> ![0 generic mana](/assets/mana/colorless0.svg): Enchanted land becomes a 1/4 creature until end of turn. Play this ability only once per turn.  
 >  If CARDNAME would be put into a graveyard from play, return it to owner’s hand instead.
 
 Many of the spells actually got moved up into *Onslaught* during the implementation of the all creature set, but this was one of the ones I was sad to see miss the cut. Who knows, maybe you'll see it in a future set.

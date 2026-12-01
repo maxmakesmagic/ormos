@@ -81,7 +81,7 @@ The new annihilator keyword is found on colorless Eldrazi creatures. It's a trig
 
 As you'd imagine, creatures as big as the colorless Eldrazi—and they're all really, really big—tend toward the expensive. Believe it or not, Ulamog's Crusher is actually one of the cheaper ones! Fortunately, when it comes to paying for them, they're going to have some help from the rest of their brood.
 
-Below the colorless Eldrazi on the food chain are smaller Eldrazi Drones that are aligned with colored mana. Many of these Eldrazi Drones, as well as some spells, produce Eldrazi Spawn creature tokens. These 0/1 colorless creatures can be sacrificed to add ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif) to your mana pool—perfect for casting those enormous Eldrazi.
+Below the colorless Eldrazi on the food chain are smaller Eldrazi Drones that are aligned with colored mana. Many of these Eldrazi Drones, as well as some spells, produce Eldrazi Spawn creature tokens. These 0/1 colorless creatures can be sacrificed to add ![1 generic mana](/assets/mana/colorless1.svg) to your mana pool—perfect for casting those enormous Eldrazi.
 
 Here's one such Eldrazi Drone:
 
@@ -103,7 +103,7 @@ For example:
 
 ![Knight of Cliffhaven](https://i.ormos.uk/fd/93/fd93e164bfa8b92a4f1cf040c441ea670f4b19384651062ab42b4c3239350595.jpg)  
 
-Let's take a look at Knight of Cliffhaven, which enters the battlefield as a simple 2/2 Kor Knight for two mana. Like all level up creatures, it starts with no level up counters on it at all—it's "level 0," you might say—and so it doesn't have any of the abilities, or the power and toughness, associated with higher levels. As soon as you've paid its level up cost of ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif) once, which you can do any time you could cast a sorcery, Knight of Cliffhaven is level 1, which means it's "leveled up" into a 2/3 flyer. And if you can get it up to level 4, this little common becomes a potent threat.
+Let's take a look at Knight of Cliffhaven, which enters the battlefield as a simple 2/2 Kor Knight for two mana. Like all level up creatures, it starts with no level up counters on it at all—it's "level 0," you might say—and so it doesn't have any of the abilities, or the power and toughness, associated with higher levels. As soon as you've paid its level up cost of ![3 generic mana](/assets/mana/colorless3.svg) once, which you can do any time you could cast a sorcery, Knight of Cliffhaven is level 1, which means it's "leveled up" into a 2/3 flyer. And if you can get it up to level 4, this little common becomes a potent threat.
 
 Now let's take a look at another level up creature:
 

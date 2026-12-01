@@ -65,7 +65,7 @@ render_recovery: []
 
 ![](https://i.ormos.uk/f9/81/f981953d36b915a9cd1c8802ec9c405a7f320a18910dc1c6a84470afdd69f878.jpg)
 
-The **Magic** game has five colors of spells and five types of basic lands. For example, red spells have ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif) in their costs, and tapping (turning) a Mountain gives you ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif) that you can spend to play spells. Each color specializes in certain kinds of effects. It's up to you whether to master one color or all five.
+The **Magic** game has five colors of spells and five types of basic lands. For example, red spells have ![Red mana](/assets/mana/red.svg) in their costs, and tapping (turning) a Mountain gives you ![Red mana](/assets/mana/red.svg) that you can spend to play spells. Each color specializes in certain kinds of effects. It's up to you whether to master one color or all five.
 
 ### Card Types
 
@@ -98,7 +98,7 @@ Some artifacts are Equipment. You can pay to attach an Equipment to a creature y
 **Creature**  
  Creatures fight for you. They’re permanents, but unlike any other kind of permanent, creatures can attack and block. Each creature has power and toughness. Its power (the first number) is how much damage it deals in combat. Its toughness (the second number) is how much damage must be dealt to it in a single turn to destroy it. Creatures attack and block during the combat phase.
 
-Unlike other types of permanents, creatures enter the battlefield with “summoning sickness”: a creature can’t attack, or use an ability that has ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/tap.gif) in its cost, until it has started your turn on the battlefield under your control. You can block with a creature or activate its other abilities no matter how long it’s been on the battlefield.
+Unlike other types of permanents, creatures enter the battlefield with “summoning sickness”: a creature can’t attack, or use an ability that has ![Tap](/assets/mana/tap.svg) in its cost, until it has started your turn on the battlefield under your control. You can block with a creature or activate its other abilities no matter how long it’s been on the battlefield.
 
 Artifact creatures are both artifacts and creatures. They’re usually colorless like other artifacts, and they can attack and block like other creatures. An artifact creature can be affected by anything that affects artifacts, as well as anything that affects creatures.
 
@@ -107,7 +107,7 @@ Artifact creatures are both artifacts and creatures. They’re usually colorless
 **Land**  
  Although lands are permanents, they aren’t cast as spells. To play a land, just put it onto the battlefield. This happens immediately, so no player can do anything else in response. You can play a land only during one of your main phases while the stack is empty. You can’t play more than one land a turn. Most lands have abilities that make mana. You’ll use lands to make the mana you need to pay for spells and abilities.
 
-Each basic land has a mana ability that makes one mana of a particular color. Plains make white mana ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif), Islands make blue mana ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif), Swamps make black mana ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif), Mountains make red mana ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif), and Forests make green mana ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif). Any land other than these five is a nonbasic land.
+Each basic land has a mana ability that makes one mana of a particular color. Plains make white mana ![White mana](/assets/mana/white.svg), Islands make blue mana ![Blue mana](/assets/mana/blue.svg), Swamps make black mana ![Black mana](/assets/mana/black.svg), Mountains make red mana ![Red mana](/assets/mana/red.svg), and Forests make green mana ![Green mana](/assets/mana/green.svg). Any land other than these five is a nonbasic land.
 
 ![Liliana Vess](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Liliana+Vess)
 

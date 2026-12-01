@@ -289,7 +289,7 @@ If you have an irrational vendetta against Jace artwork, fear not—you can also
 
 **[Path to Exile](https://web.archive.org/web/20120605000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Path+to+Exile)**
 
-While you do have [Temporal Isolation](https://web.archive.org/web/20120605000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Temporal+Isolation) for removal, [Path to Exile](https://web.archive.org/web/20120605000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Path+to+Exile) is powerful and works as a good removal spell in this deck. Clearing out Geist blockers for only ![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif) is excellent for pushing damage through, and the land you provide your opponent often isn't too relevant. I'm willing to play the full four copies.
+While you do have [Temporal Isolation](https://web.archive.org/web/20120605000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Temporal+Isolation) for removal, [Path to Exile](https://web.archive.org/web/20120605000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Path+to+Exile) is powerful and works as a good removal spell in this deck. Clearing out Geist blockers for only ![White mana](/assets/mana/white.svg) is excellent for pushing damage through, and the land you provide your opponent often isn't too relevant. I'm willing to play the full four copies.
 
 **Countermagic**
 

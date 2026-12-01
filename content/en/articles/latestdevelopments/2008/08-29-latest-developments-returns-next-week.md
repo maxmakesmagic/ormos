@@ -164,7 +164,7 @@ But a funny thing happened while *Eventide* was getting designed. *Shadowmoor* w
 
 <table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Nurturer Initiate" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Nurturer+Initiate"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Safehold Duo" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Safehold+Duo"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
 
-In particular, the Initiate cycle from *Shadowmoor* trigger when a spell of the appropriate color is played and let you pay ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif) for a reward. The reward of the green [Nurturer Initiate](https://web.archive.org/web/20080829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nurturer+Initiate) is even to give a creature +1/+1. There was also too much similarity between Growing Elf and *Shadowmoor*'s Duo cycle, with [Safehold Duo](https://web.archive.org/web/20080829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Safehold+Duo) getting +1/+1 until end of turn whenever you play a green spell.
+In particular, the Initiate cycle from *Shadowmoor* trigger when a spell of the appropriate color is played and let you pay ![1 generic mana](/assets/mana/colorless1.svg) for a reward. The reward of the green [Nurturer Initiate](https://web.archive.org/web/20080829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nurturer+Initiate) is even to give a creature +1/+1. There was also too much similarity between Growing Elf and *Shadowmoor*'s Duo cycle, with [Safehold Duo](https://web.archive.org/web/20080829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Safehold+Duo) getting +1/+1 until end of turn whenever you play a green spell.
 
 It was time for a new "color-matters" design. Growing Elf #2 turned into this:
 
@@ -279,9 +279,9 @@ The *Eventide* development liked the card overall, but there were still issues t
 
 Hybrid activation costs play great on that cycle of Shades and [Firebreathing](https://web.archive.org/web/20080829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Firebreathing) variants, since the hybrid activation cost lets you pour all your mana into that ability in a two-color deck, which you normally can't do for Shades or firebreathers in two-color decks. But since Rootwalla Elf #5 had a "Play this ability only once per turn" clause from its [Rootwalla](https://web.archive.org/web/20080829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rootwalla) ancestors, you couldn't pour all your mana into it even if it did have a hybrid activation cost.
 
-*Eventide* also had tons of ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black-green.gif) activation costs already, including [Creakwood Ghoul](https://web.archive.org/web/20080829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Creakwood+Ghoul), [Quillspike](https://web.archive.org/web/20080829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quillspike), [Deity of Scars](https://web.archive.org/web/20080829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deity+of+Scars), and [Odious Trow](https://web.archive.org/web/20080829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Odious+Trow). It didn't need a fifth ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black-green.gif) activation cost, especially when it did fit very well.
+*Eventide* also had tons of ![Black or green mana](/assets/mana/black-green.svg) activation costs already, including [Creakwood Ghoul](https://web.archive.org/web/20080829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Creakwood+Ghoul), [Quillspike](https://web.archive.org/web/20080829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quillspike), [Deity of Scars](https://web.archive.org/web/20080829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deity+of+Scars), and [Odious Trow](https://web.archive.org/web/20080829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Odious+Trow). It didn't need a fifth ![Black or green mana](/assets/mana/black-green.svg) activation cost, especially when it did fit very well.
 
-The final reason the developers took off the ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black-green.gif) activation cost? Because they wanted this gutsy weenie to be an Elf, and in the world of *Shadowmoor*, Elves aren't black-green!
+The final reason the developers took off the ![Black or green mana](/assets/mana/black-green.svg) activation cost? Because they wanted this gutsy weenie to be an Elf, and in the world of *Shadowmoor*, Elves aren't black-green!
 
 The developers changed the card into this version:
 
@@ -308,7 +308,7 @@ And that's the card you know in *Eventide* boosters today:
 >  3/3  
 >  CARDNAME can't be played as the first spell during a turn.
 
-Sometimes this kind of design reminds me of Rosewater's previews of upcoming sets in the old *Duelist* magazine: "Coming up next set... a 3/3 Elf creature... that costs just ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)!"
+Sometimes this kind of design reminds me of Rosewater's previews of upcoming sets in the old *Duelist* magazine: "Coming up next set... a 3/3 Elf creature... that costs just ![Green mana](/assets/mana/green.svg)![Green mana](/assets/mana/green.svg)!"
 
 *Eventide* co-designer Ken Nagle suggested tying the card into the color-matters theme. Rosewater agreed and pumped up the power:
 

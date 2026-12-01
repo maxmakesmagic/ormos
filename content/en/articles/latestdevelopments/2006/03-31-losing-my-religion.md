@@ -195,7 +195,7 @@ In closing, here are some of the comments from the development of Orzhov cards l
 
 ![Agent of Masks](https://i.ormos.uk/eb/62/eb62075c46aa781ab6fc972ee4f74950653d2e4b1366d7053779db408f5b4de8.jpg)
 
-**[Agent of Masks](https://web.archive.org/web/20060331000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Agent+of+Masks)** was a common 1/1 for ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif) in design, and was called “Goth Sniper.” He got bigger and moved to uncommon.
+**[Agent of Masks](https://web.archive.org/web/20060331000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Agent+of+Masks)** was a common 1/1 for ![1 generic mana](/assets/mana/colorless1.svg)![White mana](/assets/mana/white.svg)![Black mana](/assets/mana/black.svg) in design, and was called “Goth Sniper.” He got bigger and moved to uncommon.
 
 > AF 12/20: This guy was common, and could go back if the bleeder thing needs more support.  
 >  MR (12/21/04): This guy (along with Mummy's Wrap[](#footnote)) are the two gold cards that best define W/B. I agree that this could be moved to common if we need the W/B stronger in limited.  

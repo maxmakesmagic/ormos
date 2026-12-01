@@ -118,10 +118,10 @@ The classic example of this story is from the design of the card [Door to Nothin
 Aaron Forsythe and I designed the card. The original had slightly different text. Here's how the card was first submitted:
 
 > **Killing Machine**  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif)  
+> ![4 generic mana](/assets/mana/colorless4.svg)  
 > Artifact  
 > CARDNAME comes into play tapped.  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif), ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/tap.gif), Sacrifice CARDNAME: Destroy target creature or player.
+> ![White mana](/assets/mana/white.svg)![White mana](/assets/mana/white.svg)![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)![Red mana](/assets/mana/red.svg)![Red mana](/assets/mana/red.svg)![Green mana](/assets/mana/green.svg)![Green mana](/assets/mana/green.svg), ![Tap](/assets/mana/tap.svg), Sacrifice CARDNAME: Destroy target creature or player.
 
 Aaron and I were tickled pink by the templating. The card was able to suck the life out of any living thing. *Any* living thing! The Rules Manager at the time was Mark Gottlieb and Gottlieb stressed that the text we submitted was unacceptable. We had a template for making players lose and it was "Target player loses the game."
 

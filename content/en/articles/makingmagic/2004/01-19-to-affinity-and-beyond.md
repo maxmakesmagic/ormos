@@ -118,12 +118,12 @@ When I checked out the old file I found that my memory had served me well. In it
 And to be honest, things got a little nutty. Here’s my favorite attempt at a wacky affinity condition:
 
 **Refill**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless7.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+![7 generic mana](/assets/mana/colorless7.svg)![Blue mana](/assets/mana/blue.svg)  
 Sorcery  
 Affinity for cards in your hand  
 Draw cards until you have a hand of seven cards.
 
-I still have no idea if this card is amazing or horrible. My favorite trick with it was to get a hand of seven cards and then play the spell for ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif). Once the spell was on the stack but before it resolved, you discarded all seven cards for some positive effect (like making your [Wild Mongrel](https://web.archive.org/web/20040119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Mongrel) bigger) and then got to draw seven new cards.
+I still have no idea if this card is amazing or horrible. My favorite trick with it was to get a hand of seven cards and then play the spell for ![Blue mana](/assets/mana/blue.svg). Once the spell was on the stack but before it resolved, you discarded all seven cards for some positive effect (like making your [Wild Mongrel](https://web.archive.org/web/20040119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Mongrel) bigger) and then got to draw seven new cards.
 
 Anyway, the point is that we explored many facets of affinity. And we found numerous interesting uses. So many, in fact, that we realized that the mechanic was bigger than *Mirrodin* could properly plumb. This meant that we needed to use design conservation. We needed to figure out what section of affinity was enough. Affinity from artifacts made the most sense in an artifact block, so the team tried focusing the mechanic down to just the one condition. And you know what? It was pretty interesting all by its lonesome. We realized that *Mirrodin* didn’t need any affinity other than affinity for artifacts. (We also came to the conclusion that it was okay to limit it to blue and artifacts – although *Darksteel* does break this limitation.)
 

@@ -145,7 +145,7 @@ When a creature with infect deals damage to a player, the player doesn't lose an
 
 When a creature with infect deals damage to another creature, the -1/-1 counters remain on the creature indefinitely. They're not removed if the creature regenerates or the turn ends. A creature with 0 or less toughness is put into the graveyard, even if it's indestructible or can regenerate.
 
-Infect applies to any damage, not just combat damage—so if you can somehow give your [Prodigal Pyromancer](https://web.archive.org/web/20110110000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prodigal+Pyromancer) infect, its ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/tap.gif) ability will deal damage to creatures in the form of -1/-1 counters and to players in the form of poison counters.
+Infect applies to any damage, not just combat damage—so if you can somehow give your [Prodigal Pyromancer](https://web.archive.org/web/20110110000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prodigal+Pyromancer) infect, its ![Tap](/assets/mana/tap.svg) ability will deal damage to creatures in the form of -1/-1 counters and to players in the form of poison counters.
 
 Damage from a source with infect is damage, even though it does something different from other damage. Lifelink, deathtouch, and abilities that trigger when a creature deals damage will all work as normal, and the damage can be prevented or redirected just like any other damage.
 

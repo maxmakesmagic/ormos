@@ -172,7 +172,7 @@ The rules for tokens can be found in section 216 in the Comprehensive Rulebook.
 
 **A:** **[Smother](https://web.archive.org/web/20031227000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smother)** looks at the converted mana cost (CMC) of the target, you get the CMC by adding up all the numbers and symbols in the mana cost in the top right corner of the card. The converted mana cost is never affected by effects that increase or reduce the cost to play spell.
 
-An ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/x.gif) is counted as zero when the card isn’t on the stack, so **[Ivy Elemental](https://web.archive.org/web/20031227000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ivy+Elemental)** has a CMC of 1 while in play, and can be destroyed.
+An ![X generic mana](/assets/mana/x.svg) is counted as zero when the card isn’t on the stack, so **[Ivy Elemental](https://web.archive.org/web/20031227000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ivy+Elemental)** has a CMC of 1 while in play, and can be destroyed.
 
 **[Kavu Titan](https://web.archive.org/web/20031227000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kavu+Titan)** has a CMC of 2, this doesn’t change even if the kicker has been paid, so it can be destroyed.
 

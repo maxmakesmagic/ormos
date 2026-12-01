@@ -45,14 +45,14 @@ archive_source:
 render_recovery: []
 ---
 ![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptven03/a378.jpg)**Phoenix Foundation**  
- A:Marco Blume ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
- B:Dirk Baberowski ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
- C:Kai Budde ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)
+ A:Marco Blume ![Blue mana](/assets/mana/blue.svg)![Red mana](/assets/mana/red.svg)  
+ B:Dirk Baberowski ![White mana](/assets/mana/white.svg)![Black mana](/assets/mana/black.svg)  
+ C:Kai Budde ![Red mana](/assets/mana/red.svg)![Green mana](/assets/mana/green.svg)
 
 **Panzer Hunter**  
- A:石田格 ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
- B:百瀬和之 ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
- C:安藤玲二 ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)
+ A:石田格 ![Blue mana](/assets/mana/blue.svg)![Black mana](/assets/mana/black.svg)  
+ B:百瀬和之 ![Red mana](/assets/mana/red.svg)![Green mana](/assets/mana/green.svg)  
+ C:安藤玲二 ![White mana](/assets/mana/white.svg)![Red mana](/assets/mana/red.svg)
 
 7+3+2=12。  
  つまり、通算でツアー12勝という偉業を成し遂げているのがこの不死鳥財団である。もちろん、このマスターズ・ヴェニスでも絶対的な本命チームといえるだろう。

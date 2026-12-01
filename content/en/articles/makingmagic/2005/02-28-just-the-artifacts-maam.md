@@ -137,7 +137,7 @@ But there's more to artifacts than just how they're concepted on cards. In fact,
 
 ### #1 – Artifacts Have Generic Mana Costs
 
-It's always good to start with the obvious because it's interesting how unobvious the obvious can sometimes become. Just because artifacts have always had a generic mana cost does not mean that rules-wise they have to. For instance, we could create an artifact that cost ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif). That would make the card red (card's colors are defined by the colored mana in their mana cost), but it wouldn't keep it from also being an artifact. The *Mirrodin* Team felt strongly that artifacts needed their generic mana cost identity. Partially for flavor, but more importantly for the following second quality of artifacts.
+It's always good to start with the obvious because it's interesting how unobvious the obvious can sometimes become. Just because artifacts have always had a generic mana cost does not mean that rules-wise they have to. For instance, we could create an artifact that cost ![Red mana](/assets/mana/red.svg). That would make the card red (card's colors are defined by the colored mana in their mana cost), but it wouldn't keep it from also being an artifact. The *Mirrodin* Team felt strongly that artifacts needed their generic mana cost identity. Partially for flavor, but more importantly for the following second quality of artifacts.
 
 ### #2 – Any Mage Can Play Any Artifact
 

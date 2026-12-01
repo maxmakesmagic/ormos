@@ -143,9 +143,9 @@ We should start by talking about the mana curve we're trying to achieve here. No
 
 I want this deck to play burn spells too. One of the scariest things in the new Standard is the red deck's burn package. This deck pushes the relevance and power level of the burn spells to a whole new level.
 
-> ![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif): 3 damage  
-> ![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif): 3 damage  
-> ![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif): 5 damage
+> ![1 generic mana](/assets/mana/colorless1.svg)![Red mana](/assets/mana/red.svg): 3 damage  
+> ![Red mana](/assets/mana/red.svg): 3 damage  
+> ![Red mana](/assets/mana/red.svg): 5 damage
 
 Having access to [Incinerate](https://web.archive.org/web/20110720000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Incinerate), [Lightning Bolt](https://web.archive.org/web/20110720000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt), and [Goblin Grenade](https://web.archive.org/web/20110720000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Grenade) seems terrifying. Your opponent will be forced to make questionable blocks in the early turns of the game because they will simply get burned out if they let you take too big a chunk out of their life total.
 

@@ -91,7 +91,7 @@ And while I can't share everything that Mark told me (yet), he did key me in to 
 
 Games Will Go Longer; Plan Accordingly
 
-> "The environment of *Rise of the Eldrazi* is much slower than an average environment and significantly slower than the *Zendikar / Worldwake* environment. Strategies that win quickly will find endless obstacles woven into the set. For example, [Glory Seeker](https://web.archive.org/web/20100330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glory+Seeker) (a 2/2 for ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)) is a reasonably good attacker in most environments. It is not one in *Rise of the Eldrazi*."  
+> "The environment of *Rise of the Eldrazi* is much slower than an average environment and significantly slower than the *Zendikar / Worldwake* environment. Strategies that win quickly will find endless obstacles woven into the set. For example, [Glory Seeker](https://web.archive.org/web/20100330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glory+Seeker) (a 2/2 for ![1 generic mana](/assets/mana/colorless1.svg)![White mana](/assets/mana/white.svg)) is a reasonably good attacker in most environments. It is not one in *Rise of the Eldrazi*."  
 >  —Mark Rosewater
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Glory+Seeker)](https://web.archive.org/web/20100330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glory+Seeker)

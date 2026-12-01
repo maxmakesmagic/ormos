@@ -95,7 +95,7 @@ Normally when you design a card, you start with the mechanic. Then the designer 
 
 To give you a clearer idea of how this works, lets walk through an example. Let’s say I design the following card:
 
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+> ![1 generic mana](/assets/mana/colorless1.svg)![Red mana](/assets/mana/red.svg)![Red mana](/assets/mana/red.svg)  
 > Instant  
 > CARDNAME deals 4 damage to target creature or 2 damage to target player.
 
@@ -137,7 +137,7 @@ But cold and ice have always been in blue’s domain. Temperature is a key part 
 So how do we connect a red mechanic with a blue flavor? Well, we have a couple of options. First, we could consider a multicolored card. Ice Blast is the perfect opportunity to do a blue/red card. This would allow us access to all the pieces we need:
 
 > **Ice Blast**  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+> ![Blue mana](/assets/mana/blue.svg)![Red mana](/assets/mana/red.svg)  
 > Instant  
 > Tap target creature. CARDNAME deals 3 damage to it.
 
@@ -148,7 +148,7 @@ But *Scourge* originally didn’t have any multicolored cards, so the gold optio
 The next obvious place to go is setting. If the entire world is made of snow and ice (much as the setting for *Ice Age* was), then it’s much easier to make a red card with an icy flavor:
 
 > **Icicle Barrage**  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+> ![1 generic mana](/assets/mana/colorless1.svg)![Red mana](/assets/mana/red.svg)![Red mana](/assets/mana/red.svg)  
 > Instant  
 > CARDNAME deals 4 damage to target creature or 2 damage to target creature.
 

@@ -147,7 +147,7 @@ Then, later in the game, it's unlikely that I'm going to have that many artifact
 
 [Dispense Justice](https://web.archive.org/web/20110111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dispense+Justice) is a great card if your opponent isn't playing around it, but against savvy foes it isn't all too special. So for players who typically do battle against bull-headed opponents, [Dispense Justice](https://web.archive.org/web/20110111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dispense+Justice) is a great card. But for players who typically play against more timid and/or cerebral types, [Dispense Justice](https://web.archive.org/web/20110111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dispense+Justice) isn't going to seem all that special.
 
-[Kuldotha Phoenix](https://web.archive.org/web/20110111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kuldotha+Phoenix) is considered to be an absolute slam-dunk first-pick by many. Then there are others who see the ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif) in its casting cost and look for any other competitive option in the pack.
+[Kuldotha Phoenix](https://web.archive.org/web/20110111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kuldotha+Phoenix) is considered to be an absolute slam-dunk first-pick by many. Then there are others who see the ![Red mana](/assets/mana/red.svg)![Red mana](/assets/mana/red.svg)![Red mana](/assets/mana/red.svg) in its casting cost and look for any other competitive option in the pack.
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/li/li125_vs.jpg)  
 
@@ -199,7 +199,7 @@ At first I favored Equipment-based decks—and I found myself suiting up [Sunspe
 
   
 
-Then I was all about white metalcraft. [Auriok Sunchaser](https://web.archive.org/web/20110111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Auriok+Sunchaser)s were (and still are) easy to come by and pack quite the wallop for the low cost of ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif). 
+Then I was all about white metalcraft. [Auriok Sunchaser](https://web.archive.org/web/20110111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Auriok+Sunchaser)s were (and still are) easy to come by and pack quite the wallop for the low cost of ![1 generic mana](/assets/mana/colorless1.svg)![White mana](/assets/mana/white.svg). 
 
 Now I'm all over white-blue evasion-based beatdown ... 
 

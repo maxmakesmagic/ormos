@@ -129,7 +129,7 @@ When it rains, it pours baby and Stormtide Leviathan literally floods the world.
 
 But there's a special little treat in store for anyone who loves rules intricacies: you can't stop the flow of water. Right from the rules notes:
 
-> If Stormtide Leviathan loses its abilities, all lands on the battlefield (including those that enter the battlefield later on) will still be [Island](https://web.archive.org/web/20100706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island)s in addition to their other types and will still be able to tap to produce ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif). The way continuous effects work, Stormtide Leviathan's type-changing ability is applied before the effect that removes that ability is applied.
+> If Stormtide Leviathan loses its abilities, all lands on the battlefield (including those that enter the battlefield later on) will still be [Island](https://web.archive.org/web/20100706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island)s in addition to their other types and will still be able to tap to produce ![Blue mana](/assets/mana/blue.svg). The way continuous effects work, Stormtide Leviathan's type-changing ability is applied before the effect that removes that ability is applied.
 
 ![](http://media.wizards.com/images/magic/daily/sf/sf98_2Cards1.jpg)  
 

@@ -245,7 +245,7 @@ This was followed by a bonus observation from Aaron.
 >  AF 5/22: I'll recommend X: +X/+0 like on [Demonspine Whip](https://web.archive.org/web/20100319000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Demonspine+Whip). X reads so powerfully!  
 >  MT 5/22: Just for you.
 
-I'm glad we decided to go with ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/x.gif), both for Aaron's reason and because it has already saved me tons of clicks on **Magic Online** even though *Worldwake* has only been out there for a few weeks! This changes how the card interacts with things like [Rosheen Meanderer](https://web.archive.org/web/20100319000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rosheen+Meanderer) and [Ceaseless Searblades](https://web.archive.org/web/20100319000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ceaseless+Searblades), but more importantly, it makes the card play better under ordinary circumstances.
+I'm glad we decided to go with ![X generic mana](/assets/mana/x.svg), both for Aaron's reason and because it has already saved me tons of clicks on **Magic Online** even though *Worldwake* has only been out there for a few weeks! This changes how the card interacts with things like [Rosheen Meanderer](https://web.archive.org/web/20100319000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rosheen+Meanderer) and [Ceaseless Searblades](https://web.archive.org/web/20100319000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ceaseless+Searblades), but more importantly, it makes the card play better under ordinary circumstances.
 
 ![](https://i.ormos.uk/29/9a/299aa98abcd7f97eeeda275af486d8239de5cec52b07d3bd74abecf7b5e151fa.jpg)
 

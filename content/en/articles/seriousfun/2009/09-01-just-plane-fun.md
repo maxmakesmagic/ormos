@@ -91,11 +91,11 @@ In addition to a normal deck, each player has a planar deck composed of a minimu
 
 ![](https://i.ormos.uk/1d/2c/1d2ceea0753090d3ac816b97535ac2b647b408b36489a30337339fa40c77d51d.jpg)  
 
-Each plane card has two abilities: one that's always on, and one that triggers "when you roll ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/chaos.gif)." What you're rolling there is the planar die, which has four blank faces, one face with the planeswalker symbol, and one face with that other thing, called the chaos symbol. When you roll the chaos symbol, the current plane's "chaos ability" triggers. When you roll the planeswalker symbol, you put the current plane on the bottom of its owner's planar deck and reveal a new plane from the top of yours. There's only ever one plane card face-up at a time.
+Each plane card has two abilities: one that's always on, and one that triggers "when you roll ![Chaos](/assets/mana/chaos.svg)." What you're rolling there is the planar die, which has four blank faces, one face with the planeswalker symbol, and one face with that other thing, called the chaos symbol. When you roll the chaos symbol, the current plane's "chaos ability" triggers. When you roll the planeswalker symbol, you put the current plane on the bottom of its owner's planar deck and reveal a new plane from the top of yours. There's only ever one plane card face-up at a time.
 
 ![](https://i.ormos.uk/a3/58/a358ad1dadde1d316f7d7bcfcccc71d56f7c9f234252af4727db1bf62da6a25f.jpg)  
 
-You can roll the die on your turn whenever you could cast a sorcery. The first roll each turn is free; each roll after that costs ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif) more for each time you've rolled the die already that turn. Oh, and when it's your turn, you control the current plane even if it's not from your planar deck, so when it says "you," that means, yes, you.
+You can roll the die on your turn whenever you could cast a sorcery. The first roll each turn is free; each roll after that costs ![1 generic mana](/assets/mana/colorless1.svg) more for each time you've rolled the die already that turn. Oh, and when it's your turn, you control the current plane even if it's not from your planar deck, so when it says "you," that means, yes, you.
 
 And ... that's it, really. Beyond that, it's a normal game of **Magic** ... played on a chaotic, ever-shifting, multiplanar battlefield.
 

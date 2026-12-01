@@ -241,7 +241,7 @@ A few weeks ago, I wrote about a [Terraformer](https://web.archive.org/web/20060
 At the time, I was working on a similar deck, so I decided to merge the two. My version of the deck played this card:
 
 > **Scourge of the Casual Room**  
-> ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)  
+> ![1 generic mana](/assets/mana/colorless1.svg)  
 >  Artifact  
 > , Destroy target land.
 

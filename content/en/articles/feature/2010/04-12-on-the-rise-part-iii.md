@@ -117,7 +117,7 @@ That B and C overlap in two different areas shows that there is synergy between 
 
 (As a quick aside, this is why cards like [Glory Seeker](https://web.archive.org/web/20100412000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glory+Seeker) are lower powered in *Rise* Limited than in the average Limited environment. When the cards that come down on turns one and two can evolve into larger creatures, they quickly overshadow the early drops that never change.)
 
-While all this was happening, another piece of the design was spreading in its own direction. While the Eldrazi were slowing down the environment, they were also speeding up mana production. The designers wanted the players to be able to cast their giant monsters, so they needed to come up with some ways to do this. This is the avenue that led to the Eldrazi Spawn creature tokens (0/1 colorless creatures that can sacrifice themselves to add ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif) to your mana pool). This desire to speed up mana is Thing D.
+While all this was happening, another piece of the design was spreading in its own direction. While the Eldrazi were slowing down the environment, they were also speeding up mana production. The designers wanted the players to be able to cast their giant monsters, so they needed to come up with some ways to do this. This is the avenue that led to the Eldrazi Spawn creature tokens (0/1 colorless creatures that can sacrifice themselves to add ![1 generic mana](/assets/mana/colorless1.svg) to your mana pool). This desire to speed up mana is Thing D.
 
 ![](https://i.ormos.uk/7b/ea/7bea4801b1a330f23e680a1b3cfce5e6a1f9adef55dbb34021c06169bf9ad393.jpg)
 

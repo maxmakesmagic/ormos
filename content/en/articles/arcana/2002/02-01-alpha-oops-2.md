@@ -53,10 +53,10 @@ archive_source:
   sha256: 34341a5f9288f10ef299ccae38b8a3f88bef602efec567ad379dcbfea12af81c
 render_recovery: []
 ---
-In **Magic** "shorthand," letters often refer to mana symbols. For example, if a person says "R," he often means ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif). Similarly, "XWB" really means ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/x.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif).
+In **Magic** "shorthand," letters often refer to mana symbols. For example, if a person says "R," he often means ![Red mana](/assets/mana/red.svg). Similarly, "XWB" really means ![X generic mana](/assets/mana/x.svg)![White mana](/assets/mana/white.svg)![Black mana](/assets/mana/black.svg).
 
 I guess someone forgot to tell that to the people that typeset *Alpha*. Look at the two cards below – [Phantasmal Forces](https://web.archive.org/web/20020201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phantasmal+Forces) and [Force of Nature](https://web.archive.org/web/20020201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+of+Nature). See anything weird in the text boxes?
 
-I know [Forest](https://web.archive.org/web/20020201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest)s tap for ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif), but what taps for "G"? As with most errors in *Alpha*, these were fixed in *Beta*.
+I know [Forest](https://web.archive.org/web/20020201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest)s tap for ![Green mana](/assets/mana/green.svg), but what taps for "G"? As with most errors in *Alpha*, these were fixed in *Beta*.
 
 Oh, and artist Douglas Shuler's name is misspelled on the Force.

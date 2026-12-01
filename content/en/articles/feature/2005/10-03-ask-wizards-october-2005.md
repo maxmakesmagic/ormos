@@ -136,7 +136,7 @@ render_recovery:
 
 "Shawn,
 
-"There have been two cards turned in that were rejected for being too powerful (in a way that development couldn't adjust for). Olle Rade, after turning in a red enchant world for ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif) called World of Bums with no rules text that we rejected (as enchant worlds had been retired), submitted this card:
+"There have been two cards turned in that were rejected for being too powerful (in a way that development couldn't adjust for). Olle Rade, after turning in a red enchant world for ![Red mana](/assets/mana/red.svg) called World of Bums with no rules text that we rejected (as enchant worlds had been retired), submitted this card:
 
 > Crazy Counterspell  
 >  1UU  

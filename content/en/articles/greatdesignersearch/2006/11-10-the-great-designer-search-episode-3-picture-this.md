@@ -247,7 +247,7 @@ Your common cycle used the dispersion mechanic. It's a good mechanic that I coul
 My biggest issue with the mechanic was that you chose the wrong effects. I believe this mechanic can be used at common, but both effects have to be acceptable for common. In addition, I think you want most of the dispersion costs, especially at common, to be colorless mana because it lessens color screw. Finally, you want to have some dispersion costs that are a little cheaper. An example of what I would want to see is something like this:
 
 Dispersive Boost  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+![White mana](/assets/mana/white.svg)  
  Instant  
  Target creature gets +1/+1 until end of turn.  
  Dispersion 2
@@ -303,7 +303,7 @@ Your common cycle is a perfect example. My initial impression was one of boredom
 Upon further examination I realized the problem. You wanted to create a feeling of spells that could be used little by little but made what I believe to be a fundamental flaw. These spells wanted to have small effects that could be coupled together. For example, you say you were going after a Seal (the cycle from *Nemesis* of enchantments that could sacrifice for spell like effects) feel. Imagine if this were the red one (note that I would go with three uses rather than four to make it feel more disposable:
 
 Effusion of Flame  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)![Red mana](/assets/mana/red.svg)  
  Enchantment  
  CARDNAME comes into play with 4 burst counters on it.  
  Remove a burst counter: CARDNAME deals 1 damage to target creature or player.
@@ -327,11 +327,11 @@ Let's start with the commons. You and Alexis went down a similar path with a rew
 I recognize the solidness of the craftsmanship. These cards are quite solid. My issue is that they don't have much going for them other than that. The cards aren't particularly flavorful. Alexis, for example, added a lot more flavor in her execution. The effects seem chosen because they are good one mana effects in the chosen color rather than because you were trying to create an overall effect. Also, the effects have no connection with one another. If I was trying to jazz up the cycle, I might have tried something like:
 
 **Devotee of BLAH**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/chaos.gif)  
+![Chaos](/assets/mana/chaos.svg)  
  Creature - Human Shaman  
  1/1  
  KEYWORD  
- Release ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif) (possible ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)): Target creature gains KEYWORD until end of turn.
+ Release ![Red mana](/assets/mana/red.svg) (possible ![1 generic mana](/assets/mana/colorless1.svg)![Red mana](/assets/mana/red.svg)): Target creature gains KEYWORD until end of turn.
 
 This version both adds some flavor (the guy in death can give what he had in life) and better ties the five guys together as a cycle.
 
@@ -353,9 +353,9 @@ Aaron, let me start by saying that I think you did a good job of listening to wh
 
 Let's start with your best cycle, the commons. I like the persistent mechanic (creatures with global effects that can turn into enchantments) quite a bit. So much so that there's a good chance you'll see something like this in future **Magic** (and by future **Magic** I don't specifically mean *Future Sight*).
 
-That said, I do have some issues with it. First, it's not a common mechanic. Particularly not a common cycle. Changing card types is complex enough that we tend to do it at uncommon and rare (yes, there are exceptions - as always). Second, we don't do "![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless0.gif):" anymore. If you wanted to keep current functionality you would probably have them turn into enchantments as a replacement ability to being put into the graveyard from play. But I wouldn't do it that way.
+That said, I do have some issues with it. First, it's not a common mechanic. Particularly not a common cycle. Changing card types is complex enough that we tend to do it at uncommon and rare (yes, there are exceptions - as always). Second, we don't do "![0 generic mana](/assets/mana/colorless0.svg):" anymore. If you wanted to keep current functionality you would probably have them turn into enchantments as a replacement ability to being put into the graveyard from play. But I wouldn't do it that way.
 
-I would add mana to the activation, probably just ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif). Why? Because **Magic** is a better game when there are decisions to be made. Zero cost activations remove decisions. Barring split second, you'll just use it in response to the effect that will destroy it. Add one mana to the activation and all of a sudden there is much more play to the cards. Tap out and they become vulnerable. Sometimes you might have to preemptively change them. It's just better **Magic**.
+I would add mana to the activation, probably just ![1 generic mana](/assets/mana/colorless1.svg). Why? Because **Magic** is a better game when there are decisions to be made. Zero cost activations remove decisions. Barring split second, you'll just use it in response to the effect that will destroy it. Add one mana to the activation and all of a sudden there is much more play to the cards. Tap out and they become vulnerable. Sometimes you might have to preemptively change them. It's just better **Magic**.
 
 While your uncommon cycle had some interesting individual cards, it didn't hold well to me as a cycle. Yes, technically it connects, but it doesn't "feel" like a cycle. I know this must be annoying feedback as I can't easily explain why the feel is off. I think the cycle would be greatly helped by syncing up the template. If all the cards read closer, it would help. Also, I might sync up the effects that come with the "get into play" effect.
 
@@ -543,28 +543,28 @@ In short, these challenges are intentionally enormously, well, challenging. All 
 
 ![](https://i.ormos.uk/32/3a/323a6a90872f756defcb00df86e1736b50dd4024341c70c64715769ecea5ac8d.jpg) Wolfbound Hero (uncommon)  
  Picture #8 (Flag)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+![White mana](/assets/mana/white.svg)![White mana](/assets/mana/white.svg)  
  Creature - Human Soldier  
  2/2  
 : Target token creature gets +3/+3 until end of turn.  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif): Destroy target token creature with power 4 or greater.
+![2 generic mana](/assets/mana/colorless2.svg)![White mana](/assets/mana/white.svg): Destroy target token creature with power 4 or greater.
 
 Soldiers' Aurapact (rare)  
  Picture #4 (Cauldron)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)![White mana](/assets/mana/white.svg)  
  Enchantment  
  Whenever a creature attacks, put a pact counter on Soldier's Aurapact.  
  Remove X pact counters from Soldier's Aurapact: Put an enchantment card with converted mana cost X from your hand into play.
 
 Daedali Hazebomb (common)  
  Picture #2 (Rings)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)![Blue mana](/assets/mana/blue.svg)  
  Sorcery  
  Choose a color. Creatures of the chosen color get -4/-0 until end of turn.
 
 Iceglade Infiltrator (rare)  
  Picture #1 (Spear)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg)  
  Creature - Human Wizard  
  3/3  
  Iceglade Infiltrator is unblockable.  
@@ -572,33 +572,33 @@ Iceglade Infiltrator (rare)
 
 Coggoth's Deceit (uncommon)  
  Picture #10 (Child)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)  
  Enchantment - Aura  
  Enchant nonblack creature.  
  Enchanted creature gets +2/-2, has fear and is colorless.
 
 Tandalat's Desperation (rare)  
  Picture #3 (Pike)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)![Black mana](/assets/mana/black.svg)  
  Sorcery  
  Name a nonland card. Target opponent reveals the top seven cards of his or her library and removes all copies of the named card from the game. Put the rest on top of that player's library in any order you choose.
 
 Kaatan Ambush (common)  
  Picture #5 (Sword)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)![Red mana](/assets/mana/red.svg)  
  Instant  
  Target blocked creature gets +X/+0 and gains first strike until end of turn where X is the number of attacking creatures you control.
 
 Skritano Tumbler (uncommon)  
  Picture #6 (Cape)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)![Red mana](/assets/mana/red.svg)  
  Creature - Human Nomad Shaman  
  2/1  
  Whenever you play an instant or sorcery spell, for each red mana spent on that spell, Skritano Tumbler deals 1 damage to target creature.
 
 Metalgnosh Grumblar (common)  
  Picture #9 (Monster)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+![4 generic mana](/assets/mana/colorless4.svg)![Green mana](/assets/mana/green.svg)![Green mana](/assets/mana/green.svg)  
  Creature - Beast  
  4/4  
  Metalgnosh Grumblar can't be the target of spells or abilities.  
@@ -606,7 +606,7 @@ Metalgnosh Grumblar (common)
 
 Portal of the Archdruids (rare)  
  Picture #7 (Staff)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)![Green mana](/assets/mana/green.svg)![Green mana](/assets/mana/green.svg)  
  Sorcery  
  Starting with you, each player may put an artifact, creature, enchantment, or land card that has been removed from the game into play. Repeat this process until no one puts a card into play.
 
@@ -638,33 +638,33 @@ But take a step back and you realize that Andrew missed on the task at hand. Fir
 
 ![](https://i.ormos.uk/9f/d2/9fd2ba18706ebf441f475c2a24561df2a95e22a9cf621dfd9db9334f22fd2802.jpg) The Child Within (uncommon)  
  Picture #10 (Child)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)![White mana](/assets/mana/white.svg)  
  Enchantment - Aura  
  Enchant Creature  
  Creature becomes 0/X where X is the casting cost of the creature. If CARDNAME goes to the graveyard from play, return it to owner's hand.
 
 Unexpected Extravagance (rare)  
  Picture #5 (Sword)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)![White mana](/assets/mana/white.svg)![White mana](/assets/mana/white.svg)  
  Enchantment  
  At the beginning of your upkeep, attach any number of target auras in play or in any graveyards to target creature.
 
 Touch of Frost (common)  
  Picture #1 (Spear)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)![Blue mana](/assets/mana/blue.svg)  
  Sorcery  
  Creatures do not untap during target player's next untap step.
 
 Replicator (rare)  
  Picture #4 (Cauldron)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+![4 generic mana](/assets/mana/colorless4.svg)![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg)  
  Creature - Replicant  
  5/5  
 : Put a token creature into play that is a copy of CARDNAME.
 
 Death's Laughter (uncommon)  
  Picture #3 (Pike)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)![Black mana](/assets/mana/black.svg)  
  Enchantment - Aura  
  Enchant Creature  
  Whenever a creature is put into the graveyard from play, enchanted creature gains the following ability until end of turn:  
@@ -672,20 +672,20 @@ Death's Laughter (uncommon)
 
 Corrupted Ideals (rare)  
  Picture #8 (Flag)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)  
  Enchantment - Aura  
  Enchant Player  
  At the beginning of your upkeep, place a corruption counter on CARDNAME. Then, enchanted players loses X life where X is the number of corruption counters on CARDNAME.
 
 Bucking Authority (common)  
  Picture #7 (Staff)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)![Red mana](/assets/mana/red.svg)  
  Sorcery  
  Until end of turn, creatures of converted mana cost 3 or less cannot block.
 
 Thran Blaster (uncommon)  
  Picture #2 (Rings)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)![Red mana](/assets/mana/red.svg)  
  Creature - Construct  
  2/2  
  Whenever an token creature comes into play under your control, put a charge counter on CARDNAME.  
@@ -693,18 +693,18 @@ Thran Blaster (uncommon)
 
 Ravager of Thran (common)  
  Picture #9 (Monster)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)![Green mana](/assets/mana/green.svg)![Green mana](/assets/mana/green.svg)  
  Creature - Beast  
  3/3  
  When CARDNAME comes into play, destroy target artifact. If you do, put a +1/+1 counter on CARDNAME.
 
 Living Cape (rare)  
  Picture #6 (Cape)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)![Green mana](/assets/mana/green.svg)  
  Enchantment - Aura  
  Enchant Creature  
  Enchanted creature gets +3/+3.  
- Morph ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)
+ Morph ![Green mana](/assets/mana/green.svg)
 
 These cards were designed to fit the block, and feel as if they belonged together. As it was given that the block has a token theme, many of the cards presented here work with that: The Child Within, Replicator, Thran Blaster and even Bucking Authority interact with tokens to varying degrees. Additionally, all of the cards were designed to be fun for as many people as possible, and be uninteresting to no one.
 
@@ -722,25 +722,25 @@ My biggest criticism of Mark's submission is that he only did a fair job of desi
 
 ![](https://i.ormos.uk/1c/b6/1cb650edf3801367b5eb73e98cc84c08ede467dd8d2b1cabe1e1a0c9e686ec78.jpg) Pull Rank (uncommon)  
  Picture #8(Flag)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)![White mana](/assets/mana/white.svg)![White mana](/assets/mana/white.svg)  
  Sorcery  
  Each creature's power and toughness become equal to its converted mana cost until end of turn.
 
 Astral Council (rare)  
  Picture #7(Staff)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)![White mana](/assets/mana/white.svg)  
  Enchantment  
  Tap X untapped creatures you control: Search your library for an enchantment card with converted mana cost X or less and put that card into play. Then shuffle your library.
 
 Seeker Trails (common)  
  Picture #1(Spear)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)![Blue mana](/assets/mana/blue.svg)  
  Sorcery  
  Blue creatures are unblockable this turn.
 
 Prophetic Medium (rare)  
  Picture #4(Cauldron)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg)  
  Creature  
  3/3  
  Play with the top card of your library revealed.  
@@ -748,14 +748,14 @@ Prophetic Medium (rare)
 
 Fool's Promise (uncommon)  
  Picture #10(Child)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)![Black mana](/assets/mana/black.svg)  
  Enchantment - Aura  
  Enchant creature  
  Enchanted creature gets +2/+1 and has "Sacrifice this creature: return target creature card from your graveyard to your hand."
 
 Soulthief (rare)  
  Picture #6(Cape)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)  
  Creature - Spirit Assassin  
  1/1  
  Flash  
@@ -764,13 +764,13 @@ Soulthief (rare)
 
 Beguilement (common)  
  Picture #3(Pike)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)![Red mana](/assets/mana/red.svg)  
  Sorcery  
  Creatures with power 2 or less can't block this turn.
 
 Furnace-belly (uncommon)  
  Picture #9 (Monster)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)![Red mana](/assets/mana/red.svg)![Red mana](/assets/mana/red.svg)  
  Creature - Beast  
  2/2  
  Trample  
@@ -778,14 +778,14 @@ Furnace-belly (uncommon)
 
 Ur'Wood Champion (common)  
  Picture #5(Sword)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)![Green mana](/assets/mana/green.svg)  
  Creature - Human Ranger  
  3/2  
  Whenever Ur'Wood Champion attacks, it gets +1/+1 until end of turn for each untapped creature defending player controls.
 
 Brethren's Call (rare)  
  Picture #2(Rings)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)![Green mana](/assets/mana/green.svg)  
  Enchantment  
  Whenever a creature you control is put into a graveyard from play, you may search your library for a creature card that shares a color with that creature and reveal it. If you do, shuffle your library and put that card on top of it.
 
@@ -811,7 +811,7 @@ ACHTUNG: I do hope this isn't counting against my 150 word count.
 
 Overtly Ceremonial Uniform (uncommon)  
  Picture #5 (Sword)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)![White mana](/assets/mana/white.svg)![White mana](/assets/mana/white.svg)  
  Enchantment - Aura  
  Enchant Creature  
  Enchanted creature can't attack or block. Creatures with the same converted mana cost as enchanted creature can't attack or block.  
@@ -819,7 +819,7 @@ Overtly Ceremonial Uniform (uncommon)
 
 Diversity Day \[Ragtag Army\] (rare)  
  Picture #8 (Flag)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)![White mana](/assets/mana/white.svg)![White mana](/assets/mana/white.svg)  
  Enchantment  
  When CARDNAME comes into play, put a 1/1 white creature token into play of a single creature type of your choice.  
  As long as there are six or more different creature types among creatures you control, creatures you control get +2/+2.  
@@ -827,25 +827,25 @@ Diversity Day \[Ragtag Army\] (rare)
 
 Preventive **Magic** (common)  
  Picture #1 (Spear)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg)  
  Sorcery  
  Counter the first spell target player plays on his or her next turn.  
  /Canadaria's powerful physician-mages can project potent antimagic beams far into the future, but they won't make house calls./
 
 The Real Grotzor - Or Is It? \[Apprentice Clonemage\] (rare)  
  Picture #4 (Cauldron)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+![4 generic mana](/assets/mana/colorless4.svg)![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg)  
  Creature - Human Duplimancer  
  2/2  
  Haste  
 : Draw a card.  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif): put a creature token into play that's a copy of CARDNAME.  
+![4 generic mana](/assets/mana/colorless4.svg)![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg): put a creature token into play that's a copy of CARDNAME.  
  At the end of each player's turn, sacrifice all but one Duplimancer.  
  /"Oh, it's an incredible likeness. But it lacks... substance."/
 
 Pants of the Dead \[Macabre Pants--I mean Dance\] (uncommon)  
  Picture #3 (Pike)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)  
  Enchantment - Aura  
  Enchant black creature  
  Enchanted creature gets +1/+1.  
@@ -856,7 +856,7 @@ Pants of the Dead \[Macabre Pants--I mean Dance\] (uncommon)
 
 Creepy Old Man and Boy \[Subvert the Innocent\] (rare)  
  Picture #10 (Child)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+![Black mana](/assets/mana/black.svg)  
  Instant  
  Until end of turn, target nonblack creature that came into play this turn  
  becomes black, gains haste, and has ": destroy target creature."  
@@ -864,7 +864,7 @@ Creepy Old Man and Boy \[Subvert the Innocent\] (rare)
 
 Confusion Effusion (common)  
  Picture #7 (Staff)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+![4 generic mana](/assets/mana/colorless4.svg)![Red mana](/assets/mana/red.svg)  
  Sorcery  
  Up to four target creatures each get +2/+0 until end of turn. Those  
  creatures can't block this turn.  
@@ -872,7 +872,7 @@ Confusion Effusion (common)
 
 Cyborgg \[Orgg of Insight maybe? Okay, fine, Silverblood Orgg\] (uncommon)  
  Picture #9 (Monster)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)![Red mana](/assets/mana/red.svg)![Red mana](/assets/mana/red.svg)  
  Creature - Orgg  
  2/2  
  Trample  
@@ -881,23 +881,23 @@ Cyborgg \[Orgg of Insight maybe? Okay, fine, Silverblood Orgg\] (uncommon)
 
 Overzealous Harmonizer (common)  
  Picture #6 (Cape)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)![Green mana](/assets/mana/green.svg)![Green mana](/assets/mana/green.svg)  
  Creature - Human Monk  
  3/1  
  When Overzealous Harmonizer is put into a graveyard from play, destroy  
  target artifact or enchantment.  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif), sacrifice Overzealous Harmonizer: return target artifact or enchantment  
+![2 generic mana](/assets/mana/colorless2.svg)![Green mana](/assets/mana/green.svg), sacrifice Overzealous Harmonizer: return target artifact or enchantment  
  card from your graveyard to your hand.  
  /"Harold, one of these days you'll work yourself to death."/
 
 Technicolor Dreamcoat \[Polychromatic Transcendence\] (rare)  
  Picture #2 (Rings)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+![4 generic mana](/assets/mana/colorless4.svg)![Green mana](/assets/mana/green.svg)  
  Enchantment - Avatar Aura  
  10/10  
  Enchant creature  
  Enchanted creature has +5/+5 and trample.  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif): Sacrifice enchanted creature. CARDNAME becomes a creature with flying named \[and then here's where you mentally insert the name of some flavorful legend\]. It is all colors.  
+![White mana](/assets/mana/white.svg)![Blue mana](/assets/mana/blue.svg)![Black mana](/assets/mana/black.svg)![Red mana](/assets/mana/red.svg)![Green mana](/assets/mana/green.svg): Sacrifice enchanted creature. CARDNAME becomes a creature with flying named \[and then here's where you mentally insert the name of some flavorful legend\]. It is all colors.  
  /Dear art department: please crop out the spaceship. I know, I know, but it's on the ground./
 
 A lot of the difficulty in this challenge came about because some of the card colors and types simply weren't well-represented in the art. There is no obvious Green creature. At least four of the pictures would seem to default to White. Rings is rather obviously an artifact (with sunburst, no less).
@@ -926,26 +926,26 @@ Creepy Old Man and Boy does not feel like a rare card and Overzealous Harmonizer
 
 ![](https://i.ormos.uk/61/32/61320ceca9b7ef1e88939b33ec5b76b33cab011e8036f6b7d578de718ab783e2.jpg) Perimeter Defense (uncommon)  
  Picture #2 (Rings)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)![White mana](/assets/mana/white.svg)  
  Enchantment  
  Flash  
  Whenever a creature attacks you and isn't blocked, Perimeter Defense deals 1 damage to that creature.
 
 Elder Edification (rare)  
  Picture #10 (Child)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)![White mana](/assets/mana/white.svg)![White mana](/assets/mana/white.svg)  
  Enchantment  
  Whenever you play a creature spell, you may search your library for an Aura card with the same mana cost and put it into play. If you do, shuffle your library. (Mana cost includes color.)
 
 Turn Around (common)  
  Picture #8 (Flag)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)![Blue mana](/assets/mana/blue.svg)  
  Sorcery  
  Simultaneously tap all untapped creatures and untap all tapped creatures.
 
 Shifting Infiltrator (rare)  
  Picture #4 (Cauldron)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg)  
  Creature - Shapeshifter Rogue  
  1/4  
  At the end of your turn, choose a creature controlled by another player.  
@@ -953,7 +953,7 @@ Shifting Infiltrator (rare)
 
 Mutiny (uncommon)  
  Picture #5 (Sword)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)![Black mana](/assets/mana/black.svg)  
  Enchantment - Aura  
  Enchant creature  
  Enchanted creature is black.  
@@ -961,7 +961,7 @@ Mutiny (uncommon)
 
 Gruesome Bard (rare)  
  Picture #3 (Pike)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)  
  Creature - Zombie Bard  
  2/3  
  When Gruesome Bard comes into play, remove all nonland cards in target opponent's graveyard from the game.  
@@ -970,29 +970,29 @@ Gruesome Bard (rare)
 
 Dawn of Fury (common)  
  Picture #7 (Staff)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)![Red mana](/assets/mana/red.svg)  
  Instant  
  All creatures attack this turn if able.  
  Until end of turn, when a creature attacks, untap it at end of turn.
 
 Manabomber (uncommon)  
  Picture #6 (Cape)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)![Red mana](/assets/mana/red.svg)![Red mana](/assets/mana/red.svg)  
  Creature - Human Rogue Shaman  
  3/3  
  Whenever you play a spell with at least RR in its mana cost, Manabomber deals two damage to target creature or player.
 
 Aeromancer (common)  
  Picture #1 (Spear)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)![Green mana](/assets/mana/green.svg)  
  Creature - Elf Shaman  
  2/2  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif): Target attacking creature loses flying until end of turn.  
+![Green mana](/assets/mana/green.svg): Target attacking creature loses flying until end of turn.  
 : Aeromancer deals 1 damage to target creature with flying.
 
 Pervasive Mutation (rare)  
  Picture #9 (Monster)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)![Green mana](/assets/mana/green.svg)![Green mana](/assets/mana/green.svg)  
  Enchantment  
  When Pervasive Mutation comes into play, search your library for a creature card and remove it from the game, then shuffle your library.  
  Creatures you control have all activated and triggered abilities of the creature card removed by Pervasive Mutation.
@@ -1013,33 +1013,33 @@ On the plus side, there was much innovation. Elder Edification, Shifting Infiltr
 
 ![](https://i.ormos.uk/56/09/56096b9818cde394f966839b062c662cd691b1f991f379130ead1630943bd5bc.jpg) Encapsulated Reality (Uncommon)  
  Picture #2 (Rings)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)![White mana](/assets/mana/white.svg)![White mana](/assets/mana/white.svg)  
  Enchantment  
  Whenever a creature would come into play remove it from the game instead if it wasn't cast from a player's hand.
 
 Pooled Resources (Rare)  
  Picture #4 (Cauldron)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)![White mana](/assets/mana/white.svg)![White mana](/assets/mana/white.svg)  
  Enchantment  
  Spells can't be played unless their converted mana costs are different from the converted mana costs of all spells in all graveyards.  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif): Remove target card in a graveyard from the game. Any player may play this ability.
+![2 generic mana](/assets/mana/colorless2.svg): Remove target card in a graveyard from the game. Any player may play this ability.
 
 Thaumaturgic Tempest (Common)  
  Picture #7 (Staff)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+![Blue mana](/assets/mana/blue.svg)  
  Sorcery  
  Tap all lands.
 
 Brenne, Chill Mistress (Rare)  
  Picture #1 (Spear)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless5.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+![5 generic mana](/assets/mana/colorless5.svg)![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg)  
  Legendary Creature - Human Wizard  
  6/6  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif): Tap target permanent. It doesn't untap as long as Brenne, [Chill](https://web.archive.org/web/20061110000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chill) Mistress is in play.
+![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg): Tap target permanent. It doesn't untap as long as Brenne, [Chill](https://web.archive.org/web/20061110000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chill) Mistress is in play.
 
 Sick Sense of Humor (Uncommon)  
  Picture #3 (Pike)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)![Black mana](/assets/mana/black.svg)  
  Enchantment - Aura  
  Enchant Creature  
  Whenever enchanted creature becomes blocked by a creature, destroy that creature at the end of combat.  
@@ -1047,37 +1047,37 @@ Sick Sense of Humor (Uncommon)
 
 Soul-devourer  
  Picture #9 (Monster)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)  
  1/1  
  Creature - Demon  
  Trample  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif): Place a -1/-1 counter on target creature and a +1/+1 counter on Soul-devourer.
+![2 generic mana](/assets/mana/colorless2.svg)![Black mana](/assets/mana/black.svg): Place a -1/-1 counter on target creature and a +1/+1 counter on Soul-devourer.
 
 Better Part of Valor (Common)  
  Picture #5 (Sword)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)![Red mana](/assets/mana/red.svg)  
  Instant  
  Each creature blocked by more than one creature is removed from combat.  
  Draw a Card
 
 Mob Agitator (Uncommon)  
  Picture #8 (Flag)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)![Red mana](/assets/mana/red.svg)  
  2/1  
  Creature - Human Rogue  
  As long as you control four or more creatures with converted mana cost 2 or less, they all get +1/+0 and double strike.
 
 Saltating Canopy Warden (Common)  
  Picture #6 (Cape)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)![Green mana](/assets/mana/green.svg)  
  3/3  
  Creature - Human Druid  
  Protection from creatures with flying.  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif): Saltating Canopy Warden can block as though it had flying until end of turn.
+![Green mana](/assets/mana/green.svg): Saltating Canopy Warden can block as though it had flying until end of turn.
 
 Match the Mightiest (Rare)  
  Picture #10 (Child)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+![4 generic mana](/assets/mana/colorless4.svg)![Green mana](/assets/mana/green.svg)![Green mana](/assets/mana/green.svg)  
  Enchantment - Aura  
  Enchant Creature  
  The power and toughness of all creatures you control are equal to the power and toughness of enchanted creature.
@@ -1108,34 +1108,34 @@ Like several of the other designers, Chris also made cards very close to existin
 
 Power to the Meek (Uncommon)  
  Picture #5 (Sword)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+![White mana](/assets/mana/white.svg)  
  Instant  
  Destroy target creature with power greater than its converted mana cost.
 
 Banner of Peasantry (Rare)  
  Picture #8 (Flag)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)![White mana](/assets/mana/white.svg)  
  Enchantment  
  Non-token creatures you control with no abilities get +2/+2.
 
 Dramatic Entrance (Common)  
  Picture #6 (Cape)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)![Blue mana](/assets/mana/blue.svg)  
  Sorcery  
  Put a creature card from your hand into play as a 2/2 facedown creature. You may turn it face up at any time by paying its mana cost.  
  Draw a card.
 
 Frostreaver (Rare)  
  Picture #1 (Spear)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+![4 generic mana](/assets/mana/colorless4.svg)![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg)  
  4/4  
  Creature - Human Wizard  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif), : Tap all creatures.  
+![3 generic mana](/assets/mana/colorless3.svg)![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg), : Tap all creatures.  
  Frostreaver gets +1/+1 for each tapped creature an opponent controls.
 
 Cruel Tutelage (Uncommon)  
  Picture #10 (Child)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)![Black mana](/assets/mana/black.svg)  
  Enchantment - Aura  
  Enchant creature  
  When Cruel Tutelage comes into play, target player discards a card.  
@@ -1143,35 +1143,35 @@ Cruel Tutelage (Uncommon)
 
 Twinmortality (Rare)  
  Picture #4 (Cauldron)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)  
  Sorcery  
  Put two target creature cards with the same name from among graveyards into play under your control.
 
 Anger Management (Common)  
  Picture #7 (Staff)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)![Red mana](/assets/mana/red.svg)  
  Instant  
  Target creature gets +3/+0 until end of turn. That creature must attack this turn if able.
 
 Metal-Crazed Hulk (Uncommon)  
  Picture # 9 (Monster)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)![Red mana](/assets/mana/red.svg)![Red mana](/assets/mana/red.svg)  
  4/4  
  Creature - Goblin Mutant  
  While an opponent controls an artifact, Metal-Crazed Hulk has haste.  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif), sacrifice an artifact: Return Metal-Crazed Hulk from your graveyard to play. Play this ability only during your upkeep.
+![2 generic mana](/assets/mana/colorless2.svg)![Red mana](/assets/mana/red.svg), sacrifice an artifact: Return Metal-Crazed Hulk from your graveyard to play. Play this ability only during your upkeep.
 
 Marauding Madcap (Common)  
  Picture #3 (Pike)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+![4 generic mana](/assets/mana/colorless4.svg)![Green mana](/assets/mana/green.svg)  
  4/1  
  Creature - Human Shaman  
  Haste  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif), sacrifice a creature: Creatures able to block Marauding Madcap this turn do so.
+![2 generic mana](/assets/mana/colorless2.svg)![Green mana](/assets/mana/green.svg), sacrifice a creature: Creatures able to block Marauding Madcap this turn do so.
 
 Manaclasm (Rare)  
  Picture #2 (Rings)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+![4 generic mana](/assets/mana/colorless4.svg)![Green mana](/assets/mana/green.svg)  
  Sorcery  
  Manaclasm is the color or colors of mana used to play it.  
  Destroy target permanent if it is colorless or shares a color with Manaclasm.
@@ -1202,57 +1202,57 @@ I also liked that Kenneth purposely made his cards short enough to allow flavor 
 ### Andrew Probasco
 
 ![](https://i.ormos.uk/fa/3b/fa3b9006724c263d128e4432c15b3f3a4a334995a24d600f96f297ff182be054.jpg) Stratification (uncommon) (art 4)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)![White mana](/assets/mana/white.svg)![White mana](/assets/mana/white.svg)  
  Sorcery  
  Until end of turn, all creatures lose all abilities and become creatures with power and toughness equal to their converted mana cost.
 
 Lifepact (rare) (art 10)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)![White mana](/assets/mana/white.svg)  
  Enchantment  
  During your upkeep, pay 2 life or sacrifice \[CARDNAME\].  
  Prevent all damage that would be dealt to creatures and players.
 
 Aether Squall (common) (art 7)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)![Blue mana](/assets/mana/blue.svg)  
  Sorcery  
  Target player skips his or her next upkeep step.
 
 Rym, Unstable Prodigy (rare) (art 1)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg)  
  Legendary Creature - Wizard  
  2/3  
  Whenever any player plays a sorcery or instant spell, they may copy it.
 
 Sinister Dance (uncommon) (art 3)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)  
  Enchantment - Aura  
  Enchant Creature  
  When \[CARDNAME\] is put into a graveyard from play, return enchanted creature to owner's hand, and return \[CARDNAME\] to play.
 
 Touch of Oblivion (rare) (art 2)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)  
  Instant  
  Remove target creature from the game. Search it's controller's library for a card of each of its colors and remove them from the game. That player then shuffles his or her library.
 
 Bully(common) (art 5)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)![Red mana](/assets/mana/red.svg)  
  Sorcery  
  As an additional cost to play \[CARDNAME\], reveal any number of cards from your hand. For each card type revealed, target creature can't block this turn. *(The card types are artifact, creature, enchantment, instant, land, and sorcery.)*
 
 Feral Riftcaller (uncommon) (art 6)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)![Red mana](/assets/mana/red.svg)  
  Creature -- Barbarian Shaman  
  1/1  
  Whenever another barbarian comes into play, destroy target land.
 
 Steelskin Behemoth (common) (art 9)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+![4 generic mana](/assets/mana/colorless4.svg)![Green mana](/assets/mana/green.svg)  
  Creature - Beast  
  4/4  
  Protection from spells and abilities.
 
 Form of Many (rare) (art 8)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+![4 generic mana](/assets/mana/colorless4.svg)![Green mana](/assets/mana/green.svg)![Green mana](/assets/mana/green.svg)  
  Enchantment  
  Your life total is equal to the combined toughness of all creatures you control.  
  If you would lose life, deal that much damage divided any way you chose among creatures you control instead.  
@@ -1269,34 +1269,34 @@ Form of Many (rare) (art 8)
 ### Ryan Sutherland
 
 ![](https://i.ormos.uk/b7/8e/b78e7b125ba59b82812262e0fbd79714b6a1bd753f186f2182d1fcc11a9ca071.jpg) Wayward Crusader (Uncommon)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)![White mana](/assets/mana/white.svg)![White mana](/assets/mana/white.svg)  
  Creature - Human Soldier  
  2/2  
  Whenever Wayward Crusader comes into play remove all non-white creatures from the game. At end of turn, return those creatures to play under their owners' control with a +1/+1 counter on them.  
  Picture #8 - Flag
 
 Protection Racket (Rare)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)![White mana](/assets/mana/white.svg)  
  Enchantment  
  When Protection Racket comes into play, choose a color.  
  As long as you control more creatures than all opponents, you gain protection from the chosen color. (You can't be targeted, dealt damage or enchanted by anything of the chosen color.)  
  Picture #5 - Sword
 
 Whirl Rend (Common)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)![Blue mana](/assets/mana/blue.svg)  
  Sorcery  
  Tap two target permanents and remove a counter from each of those permanents.  
  Picture # 1 - Spear
 
 Polyjuice Brewer (Rare)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg)  
  Creature - Human Wizard  
  2/2  
  At the beginning of your upkeep, reveal cards from the top of your library until you reveal a creature card. Creatures you control become a copy of that creature until end of turn. Then shuffle your library.  
  Picture #4 - Cauldron
 
 Sigil of the Corrupt (Uncommon)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)![Black mana](/assets/mana/black.svg)  
  Enchantment - Aura  
  Enchant creature  
  Enchanted creature gains +3/+1.  
@@ -1304,7 +1304,7 @@ Sigil of the Corrupt (Uncommon)
  Picture #10 - Child
 
 Morbid Jokester (Rare)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)![Black mana](/assets/mana/black.svg)  
  Creature - Zombie Townsfolk  
  3/2  
  Whenever a source deals damage to Morbid Jokester, that source's controller may search your library for that many cards and remove them from the game.  
@@ -1313,31 +1313,31 @@ Morbid Jokester (Rare)
  Picture #3 - Pike
 
 Pyrebreak Horizon (Common)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)![Red mana](/assets/mana/red.svg)  
  Instant  
- Add ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif) to all players' mana pools.  
+ Add ![Red mana](/assets/mana/red.svg)![Red mana](/assets/mana/red.svg)![Red mana](/assets/mana/red.svg) to all players' mana pools.  
  Picture #7 - Staff
 
 Flamewake Shaman (Uncommon)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)![Red mana](/assets/mana/red.svg)  
  Creature - Human Shaman  
  2/2  
  Whenever you play a spell with converted mana cost one, Flamewake Shaman deals 3 damage to target creature or player.  
  Picture #6 - Cape
 
 Raving Amalgaroth (Common)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)![Green mana](/assets/mana/green.svg)![Green mana](/assets/mana/green.svg)  
  Creature - Beast  
  4/4  
  Whenever Raving Amalgaroth becomes blocked, defending player sacrifices an Aura or Equipment.  
  Picture #9 - Monster
 
 Chromatic Pulsing (Rare)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+![Green mana](/assets/mana/green.svg)  
  Enchantment - Aura  
  Enchant artifact or enchantment  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif): Destroy enchanted permanent.  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif): Destroy all enchanted permanents.  
+![1 generic mana](/assets/mana/colorless1.svg): Destroy enchanted permanent.  
+![White mana](/assets/mana/white.svg)![Blue mana](/assets/mana/blue.svg)![Black mana](/assets/mana/black.svg)![Red mana](/assets/mana/red.svg)![Green mana](/assets/mana/green.svg): Destroy all enchanted permanents.  
  Picture #2 - Rings
 
 Initially I thought about choosing to put pictures into colors that weren't the obvious choice. Eventually, I came to the conclusion that I would be better off if I chose to put my creativity into making interesting card designs rather than interesting and ultimately incorrect art direction decisions. Like my group of preliminary cards, I wanted there to be an interesting mix of abilities. Of course the restrictions helped to ensure the diversity of card designs. Protection Racket explores an area of design space that I noted in my essays about extending protection to players. I tried to realign my cards to the proper rarity after trailing off a bit last week, but beyond that I just followed my instincts. Anyways, thanks again.
@@ -1353,62 +1353,62 @@ Initially I thought about choosing to put pictures into colors that weren't the 
 ### Scott Van Essen
 
 ![](https://i.ormos.uk/a0/37/a03717ebea4049ebddbeddbabba3335c2a190a95c3793cd0b51b431c3b7123d2.jpg) Rallying Hero (Uncommon)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)![White mana](/assets/mana/white.svg)  
  Creature - Human Soldier  
  2/1  
  First Strike  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/x.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/x.gif), : Destroy target attacking creature with converted mana cost X.  
+![X generic mana](/assets/mana/x.svg)![X generic mana](/assets/mana/x.svg), : Destroy target attacking creature with converted mana cost X.  
  Picture #8 (Flag)
 
 Army of Stone (Rare)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)![White mana](/assets/mana/white.svg)  
  Enchantment  
  Creatures you control are indestructible and can't attack, block, or use activated abilities.  
  Picture #3 (Pike)
 
 Rite of Energy  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+![Blue mana](/assets/mana/blue.svg)  
  Sorcery  
  Ritual X - as an additional cost to playing this spell, tap X creatures.  
  Tap or untap X target creatures.  
  Picture #7 (Staff)
 
 Oppressive Icemaster (Rare)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+![4 generic mana](/assets/mana/colorless4.svg)![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg)  
  Legendary Creature - Human Wizard  
  2/3  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif), : Tap target creature and put an ice counter on it.  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/tap.gif), Sacrifice CARDNAME: Gain control of all creatures with ice counters on them.  
+![Blue mana](/assets/mana/blue.svg), : Tap target creature and put an ice counter on it.  
+![Tap](/assets/mana/tap.svg), Sacrifice CARDNAME: Gain control of all creatures with ice counters on them.  
  Picture #1 (Spear)
 
 Memories of the Master (Uncommon)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+![Black mana](/assets/mana/black.svg)  
  Enchantment - Aura  
  Enchant Creature  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif): Until end of turn, enchanted creature gains the abilities of target creature in your graveyard.  
+![2 generic mana](/assets/mana/colorless2.svg)![Black mana](/assets/mana/black.svg): Until end of turn, enchanted creature gains the abilities of target creature in your graveyard.  
  Picture #10 (Child)
 
 Test of Will (Rare)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)  
  Enchantment  
  At the beginning of each player's upkeep, that player may lose two life. If they don't, sacrifice CARDNAME and that player sacrifices three permanents.  
  Picture #4 (Cauldron)
 
 Explosive Exit (Common)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)![Red mana](/assets/mana/red.svg)  
  Instant  
  Turn target face-down creature you control face up. Until end of turn it gains haste and flying. Sacrifice it at the end of the turn.  
  Picture #6 (Cape)
 
 Hapless Barbarian (Uncommon)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)![Red mana](/assets/mana/red.svg)  
  Creature - Human Barbarian  
  5/5  
  CARDNAME gets -2/-2 for each creature blocking it beyond the first.  
  Picture #5 (Sword)
 
 Ferrivorous Beast (Common)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+![4 generic mana](/assets/mana/colorless4.svg)![Green mana](/assets/mana/green.svg)  
  Creature - Beast  
  4/4  
  Trample  
@@ -1416,7 +1416,7 @@ Ferrivorous Beast (Common)
  Picture #9 (Monster)
 
 Energy Circle (Rare)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)![Green mana](/assets/mana/green.svg)![Green mana](/assets/mana/green.svg)  
  Enchantment  
  Sacrifice an enchantment: Add W to your mana pool.  
  Discard a card: Add U to your mana pool.  
@@ -1452,7 +1452,7 @@ In addition, I feel Scott merely did okay at matching art and development needs.
 
      > Gravity Break (uncommon)
      >  Picture #7 (Staff)
-     > ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)
+     > ![2 generic mana](/assets/mana/colorless2.svg)![White mana](/assets/mana/white.svg)![White mana](/assets/mana/white.svg)
      >  Enchantment
      >  Creatures don't untap as normal during their controller's untap step.
      >  At the beginning of each player's upkeep, that player may return a creature they control to its owner's hand.
@@ -1461,7 +1461,7 @@ In addition, I feel Scott merely did okay at matching art and development needs.
 
      > Paragon Quest (rare)
      >  Picture #10 (Child)
-     > ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)
+     > ![3 generic mana](/assets/mana/colorless3.svg)![White mana](/assets/mana/white.svg)![White mana](/assets/mana/white.svg)![White mana](/assets/mana/white.svg)
      >  Enchantment
      >  If you would draw a card, you may instead search your library for a card and remove it from the game.
      >  Sacrifice Paragon Quest: Play all cards removed from the game by Paragon Quest without paying their mana cost. Use this ability only if you have removed a land, creature, artifact, enchantment, sorcery, and instant with Paragon Quest.
@@ -1470,7 +1470,7 @@ In addition, I feel Scott merely did okay at matching art and development needs.
 
      > Pierce the Din (common)
      >  Picture #1 (Spear)
-     > ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)
+     > ![2 generic mana](/assets/mana/colorless2.svg)![Blue mana](/assets/mana/blue.svg)
      >  Sorcery
      >  As an additional cost to play Pierce the Din, tap an untapped creature you control.
      >  Up to two target creatures are unblockable this turn.
@@ -1479,7 +1479,7 @@ In addition, I feel Scott merely did okay at matching art and development needs.
 
      > Zalorm the Far Reaching (rare)
      >  Picture #4 (Cauldon)
-     > ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless5.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)
+     > ![5 generic mana](/assets/mana/colorless5.svg)![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg)
      >  0/0
      >  Legendary Creature-Shapeshifter
      >  As Zalorm the Far Reaching comes into play, you may choose a creature card in play, in a graveyard, or outside the game with converted mana cost 6 or less. If you do, Zalorm the Far Reaching comes into play as a copy of that creature.
@@ -1488,7 +1488,7 @@ In addition, I feel Scott merely did okay at matching art and development needs.
 
      > Dance of the Jester (uncommon)
      >  Picture #3 (Pike)
-     > ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)
+     > ![1 generic mana](/assets/mana/colorless1.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)
      >  Enchantment-Aura
      >
      >  Enchant Creature
@@ -1498,7 +1498,7 @@ In addition, I feel Scott merely did okay at matching art and development needs.
 
      > Shattered Hope (rare)
      >  Picture #5 (Sword)
-     > ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)
+     > ![2 generic mana](/assets/mana/colorless2.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)
      >  Sorcery
      >  Destroy all creatures target player controls. That player controls your next turn.
 
@@ -1506,7 +1506,7 @@ In addition, I feel Scott merely did okay at matching art and development needs.
 
      > Ragewave (common)
      >  Picture #8 (Flag)
-     > ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)
+     > ![1 generic mana](/assets/mana/colorless1.svg)![Red mana](/assets/mana/red.svg)
      >  Instant
      >  All creatures target player controls attacks this turn if able. Those creatures get +1/+0 until end of turn.
 
@@ -1514,17 +1514,17 @@ In addition, I feel Scott merely did okay at matching art and development needs.
 
      > Crazed Metallurgist (uncommon)
      >  Picture #9 (Monster)
-     > ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)
+     > ![3 generic mana](/assets/mana/colorless3.svg)![Red mana](/assets/mana/red.svg)![Red mana](/assets/mana/red.svg)
      >  4/3
      >  Creature-[Orgg](https://web.archive.org/web/20061110000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Orgg) Artificer
      >  Whenever Crazed Metallurgist attacks, it gets +X/+X until end of turn, where X is the number of artifacts you control.
-     > ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif), Sacrifice an artifact: Crazed Metallurgist deals two damage to target creature or player.
+     > ![Red mana](/assets/mana/red.svg)![Red mana](/assets/mana/red.svg), Sacrifice an artifact: Crazed Metallurgist deals two damage to target creature or player.
 
 9.   *Green Common. Creature that costs four or more mana.*
 
      > Nature's Advocate (common)
      >  Picture #6 (Cape)
-     > ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)
+     > ![3 generic mana](/assets/mana/colorless3.svg)![Green mana](/assets/mana/green.svg)
      >  3/3
      >  Creature-Human Monk
      >  Protection from colorless.
@@ -1533,7 +1533,7 @@ In addition, I feel Scott merely did okay at matching art and development needs.
 
      > Kaleidoscopic Rendering (rare)
      >  Picture #2 (Rings)
-     > ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)
+     > ![Green mana](/assets/mana/green.svg)
      >  Sorcery
      >  Destroy target permanent if you control a permanent of each color.
      >  Draw a card.
@@ -1561,13 +1561,13 @@ Overall good work and keep it up - try to go into newer territory in future week
 
 ![](https://i.ormos.uk/8e/4b/8e4b3baedb0a3b1fb8f9fc5bd65fb2f1a131fc23397e49e7e060764f761755d1.jpg) Impede (uncommon)  
  Picture #5 (Sword)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)![White mana](/assets/mana/white.svg)![White mana](/assets/mana/white.svg)  
  Enchantment  
  Whenever a creature attacks you, its controller may pay its mana cost. If he or she doesn't, put 2 1/1 white Soldier creature tokens into play. Sacrifice them at end of turn.
 
 Vivipotence (rare)  
  Picture #1 (Spear)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+![White mana](/assets/mana/white.svg)![White mana](/assets/mana/white.svg)  
  Enchantment  
  As long as your life total is even, creatures you control get +1/+0 and have first strike. (An even number is exactly double any other number.)  
  Pay 2 life: Gain 1 life.
@@ -1583,41 +1583,41 @@ Infused Clone (rare)
  6U  
  Creature-Shapeshifter  
  0/0  
- As Infused Clone comes into play, choose a creature. Infused Clone comes into play as a copy of that creature and gains "![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif): This creature gets +2/+1 until end of turn," "W: This creature gains first strike and vigilance until end of turn," and "![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif): Change a target of target spell or ability to another target with the same name."
+ As Infused Clone comes into play, choose a creature. Infused Clone comes into play as a copy of that creature and gains "![Black mana](/assets/mana/black.svg): This creature gets +2/+1 until end of turn," "W: This creature gains first strike and vigilance until end of turn," and "![Blue mana](/assets/mana/blue.svg): Change a target of target spell or ability to another target with the same name."
 
 Corrupt Standard (uncommon)  
  Picture #8 (Flag)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)![Black mana](/assets/mana/black.svg)  
  Enchantment-Aura  
  Enchanted creature is a Lord in addition to its types. If a spell or ability could target a non-Lord, it can't target a Lord.
 
 Mocking Deserter (rare)  
  Picture #3 (Pike)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+![Black mana](/assets/mana/black.svg)  
  Creature-Zombie Soldier Knight  
  3/3  
  Soldiers get -1/-1.  
  Knights get -1/-1.  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif): Until end of turn, Mocking Deserter isn't a Soldier and has fear.  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif): Until end of turn, Mocking Deserter isn't a Knight.  
+![Black mana](/assets/mana/black.svg): Until end of turn, Mocking Deserter isn't a Soldier and has fear.  
+![Black mana](/assets/mana/black.svg): Until end of turn, Mocking Deserter isn't a Knight.  
  Regenerate it.
 
 Prismatic Liberation (common)  
  Picture #2 (Rings)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)![Red mana](/assets/mana/red.svg)  
  Sorcery  
  For each other spell played this turn, add 2 mana to your mana pool of each of that spell's colors. (For example, add UURR to your mana pool for each blue-red spell played this turn.)
 
 Liberation Mage (uncommon)  
  Picture #6 (Cape)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)![Red mana](/assets/mana/red.svg)  
  Creature-Human Wizard  
  1/1  
  Whenever a spell is played, Liberation Mage becomes that spell's colors until end of turn and deals X damage to target creature or player, where X is the number of colors that spell has.
 
 Vigorous Metaloth (common)  
  Picture #9 (Monster)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)![Green mana](/assets/mana/green.svg)  
  Creature-Beast Shaman  
  3/3  
 : Add 1 to your mana pool.  
@@ -1625,7 +1625,7 @@ Vigorous Metaloth (common)
 
 Tromp the Aether (rare)  
  Picture #7 (Staff)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless5.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+![5 generic mana](/assets/mana/colorless5.svg)![Green mana](/assets/mana/green.svg)![Green mana](/assets/mana/green.svg)  
  Sorcery  
  When you play Tromp the Aether, put 4 charge counters on it.  
  If Tromp the Aether would be countered, remove a charge counter from it instead.  

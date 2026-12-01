@@ -252,7 +252,7 @@ KEN: A nicely placed rare for a deck full of blighting your opponent's creatures
 
 GTH: At first I was a little confused from having both "whenever a creature is put into an opponent's graveyard" and "whenever another creature is put into a graveyard" at the same time. I also was a little sad that all my "whenever this card is put into a graveyard" cards didn't trigger my fancy rare. Once the blight got rolling, it was pretty fun spitting out horrors. With 5 power I wish its toughness were raised a bit so it was encouraged to attack also.
 
-TML: "You may pay ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)" is fidgety to me. I understand that you don't want it to happen every time, but I would want the mana cost phrase to read like upside rather than downside. I would do this like Kazuul instead. Make your opponent pay for you to not have a guy! That way, you win either way.
+TML: "You may pay ![Black mana](/assets/mana/black.svg)" is fidgety to me. I understand that you don't want it to happen every time, but I would want the mana cost phrase to read like upside rather than downside. I would do this like Kazuul instead. Make your opponent pay for you to not have a guy! That way, you win either way.
 
 MR: This card both fits the set well and is an exciting Intro Deck rare. It feels pretty demon-y and played well in the deck. My one complaint is the same that Ken and Graeme bring up which is you have to pick what deaths you care about and then be consistent.
 
@@ -312,11 +312,11 @@ Worldedge Sentinel (Common)
 
 KEN: Vigilance + size is a great combo.
 
-GTH: I like it when green has a ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif) common creature that strongly rewards you for going green. In this deck the Giant Warrior seems a bit odd, but it plays a few roles. It's a strong card that players could enjoy even though it has nothing to do with the deck. Or, it could be an easy choice to replace with another blight card.
+GTH: I like it when green has a ![Green mana](/assets/mana/green.svg)![Green mana](/assets/mana/green.svg) common creature that strongly rewards you for going green. In this deck the Giant Warrior seems a bit odd, but it plays a few roles. It's a strong card that players could enjoy even though it has nothing to do with the deck. Or, it could be an easy choice to replace with another blight card.
 
 TML: This is a **Magic** card. It played kind of board-dominating for a common, but I don't mind it if this is one of green's best commons in a set.
 
-My favorite part of this card is the ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif) in the mana cost. If I'm going to make this card, I want it to be for green players. Two green mana in the mana cost is a great way to do that.
+My favorite part of this card is the ![Green mana](/assets/mana/green.svg)![Green mana](/assets/mana/green.svg) in the mana cost. If I'm going to make this card, I want it to be for green players. Two green mana in the mana cost is a great way to do that.
 
 MR: While your green cards fit okay, they don't give me much of a sense of what void green fills in your world. You've done a great job fleshing out blight mechanically, but I really want to get a better sense of who is in your world that's being eaten by the blight.
 
@@ -327,7 +327,7 @@ Agonizing Fate (Common)
 
 KEN: Is this a place to make more blighted things matter? Count every blighted thing's toughness? Another card was trying to do this—how about piling on the [Soul Bleed](https://web.archive.org/web/20110209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soul+Bleed)s so the blight counter matters more? After all, the blight mechanic removes +1/+1 counter design space for this set.
 
-GTH: Does the life loss work when you target a creature with a blight counter already on it? I'd have to ask someone to be sure. It felt odd to end of turn cast this ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif) instant [Lava Axe](https://web.archive.org/web/20110209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lava+Axe) + [Terminate](https://web.archive.org/web/20110209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terminate), especially since it strangely left the targeted creature still around. I wonder what this would be like as an Aura with "When this enters the battlefield blight enchanted creature. When enchanted creature is put into a graveyard from the battlefield, its controller loses life equal to its toughness."
+GTH: Does the life loss work when you target a creature with a blight counter already on it? I'd have to ask someone to be sure. It felt odd to end of turn cast this ![2 generic mana](/assets/mana/colorless2.svg)![Black mana](/assets/mana/black.svg) instant [Lava Axe](https://web.archive.org/web/20110209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lava+Axe) + [Terminate](https://web.archive.org/web/20110209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terminate), especially since it strangely left the targeted creature still around. I wonder what this would be like as an Aura with "When this enters the battlefield blight enchanted creature. When enchanted creature is put into a graveyard from the battlefield, its controller loses life equal to its toughness."
 
 TML: This reads, and plays, to me like "Destroy target creature. Just kidding, actually don't. Maybe next turn." It made me wish I just had [Doom Blade](https://web.archive.org/web/20110209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doom+Blade).
 
@@ -443,7 +443,7 @@ Savage Victory (Uncommon)
  Enchantment  
  Whenever a creature is put into an opponent's graveyard from the battlefield, you may pay G. If you do, draw a card.
 
-KEN: Hah, bonus for killing opponent's stuff! In general, I've come to like paying ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif) on effects like this (Mind's Eye) than paying C (a colored mana) since this effect can happen multiple times. ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif) and pay ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif) is what I'd do to reward a green player but not overly reward the mono-green player.
+KEN: Hah, bonus for killing opponent's stuff! In general, I've come to like paying ![1 generic mana](/assets/mana/colorless1.svg) on effects like this (Mind's Eye) than paying C (a colored mana) since this effect can happen multiple times. ![2 generic mana](/assets/mana/colorless2.svg)![Green mana](/assets/mana/green.svg)![Green mana](/assets/mana/green.svg) and pay ![1 generic mana](/assets/mana/colorless1.svg) is what I'd do to reward a green player but not overly reward the mono-green player.
 
 GTH: I had to keep blighting aggressively to keep up, so it was difficult to find a time to cast this card. I do think it's exciting, so I'd push the cost down to where it's played and see what happens. I like the idea of playing this in a Big Green deck against another creature deck.
 

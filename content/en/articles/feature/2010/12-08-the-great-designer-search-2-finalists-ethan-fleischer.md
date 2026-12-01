@@ -211,7 +211,7 @@ CU07
 
 KEN: I would normally just let a card like this slide, but this designer is displaying such strong instincts that I'm going to tighten the screws likewise. Why not a "Docile Ankylosaurus" concept here?
 
-MG: We've never done a 1/5 vanilla blue creature, and the only ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif) vanilla is Giant Octopus, which is 3/3. Nice get.
+MG: We've never done a 1/5 vanilla blue creature, and the only ![3 generic mana](/assets/mana/colorless3.svg)![Blue mana](/assets/mana/blue.svg) vanilla is Giant Octopus, which is 3/3. Nice get.
 
 ZH: Good. I was wondering when I'd see a way to solidify my defense while my flyers hit in the air, and this creature accomplishes that goal nicely.
 
@@ -303,11 +303,11 @@ CU12
  Instant  
  Tap target creature. It doesn't untap during its controller's next untap step.
 
-KEN: I'd be nicer to this card and charge ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif). Aggressive-rewarding blue cards basically never backfire on us. We can print powerful [Sleep](https://web.archive.org/web/20101208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sleep) and [Coralhelm Commander](https://web.archive.org/web/20101208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Coralhelm+Commander)-like cards and they are still fun even when powerful. The designer probably saw an oversaturation of ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)-cost spells in blue common, though.
+KEN: I'd be nicer to this card and charge ![Blue mana](/assets/mana/blue.svg). Aggressive-rewarding blue cards basically never backfire on us. We can print powerful [Sleep](https://web.archive.org/web/20101208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sleep) and [Coralhelm Commander](https://web.archive.org/web/20101208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Coralhelm+Commander)-like cards and they are still fun even when powerful. The designer probably saw an oversaturation of ![Blue mana](/assets/mana/blue.svg)-cost spells in blue common, though.
 
 MG: Cool. I'm kind of amazed we've never printed this, so that's a nice find by Toby or Not Toby, and a nice pickup by you.
 
-ZH: This could probably cost ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif), which would solve your "I want cheap spells" problem and allow you to get rid of one of the cantrips (probably Now and Then). I like what you're doing with the slot, though.
+ZH: This could probably cost ![Blue mana](/assets/mana/blue.svg), which would solve your "I want cheap spells" problem and allow you to get rid of one of the cantrips (probably Now and Then). I like what you're doing with the slot, though.
 
 MR: For a long time, blue's piece of the color pie was enchantments that locked permanents down and white and green had spells and abilities that tapped things and locked them down. But then ***Magic** 2011* started playing around with the flavor of blue freezing things and that ability started bleeding into blue. You kept the cold flavor so I guess this card is fine. My biggest strike against it is that I'm not sure how much play value it has, but hey, we can let development worry about it.
 
@@ -369,7 +369,7 @@ CU16
  Instant  
  Choose one - Counter target creature spell; or tap up to two target creatures.
 
-KEN: Not my favorite combination of abilities ever, feels stapled together from two blue spell effects not yet used at common. The ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif) cost should almost certainly just be ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif). Double color costs have profound effects on Limited, and they should be spent very wisely. Most cards in **Magic** are single-colored, and it's that way for a good reason.
+KEN: Not my favorite combination of abilities ever, feels stapled together from two blue spell effects not yet used at common. The ![1 generic mana](/assets/mana/colorless1.svg)![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg) cost should almost certainly just be ![2 generic mana](/assets/mana/colorless2.svg)![Blue mana](/assets/mana/blue.svg). Double color costs have profound effects on Limited, and they should be spent very wisely. Most cards in **Magic** are single-colored, and it's that way for a good reason.
 
 MG: Modal spells are not particularly simple, and this is the second one to show up at common. At least one of them shouldn't be here.
 

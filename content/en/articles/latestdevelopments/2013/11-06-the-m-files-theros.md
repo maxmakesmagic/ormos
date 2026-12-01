@@ -215,7 +215,7 @@ Oh, the long and crazy history of [Mistcutter Hydra](https://web.archive.org/web
 
 EEF 8/17/11: New card.
 
-The card began as a ![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif) 12/12 with "cannot attack unless you control at least twelve permanents" as a nod to Hercules. Creative was unhappy with the largest creature in *Theros* being a human, and so it became a ![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif) Hydra with that text. 
+The card began as a ![2 generic mana](/assets/mana/colorless2.svg)![Red mana](/assets/mana/red.svg)![Red mana](/assets/mana/red.svg) 12/12 with "cannot attack unless you control at least twelve permanents" as a nod to Hercules. Creative was unhappy with the largest creature in *Theros* being a human, and so it became a ![2 generic mana](/assets/mana/colorless2.svg)![Green mana](/assets/mana/green.svg)![Green mana](/assets/mana/green.svg) Hydra with that text. 
 
 ID 8/30: Not in love with this, seems like it would be a frustrating experience to try to turn this on.  
  DH 9/4: Like it in green better with ramp, fight, and possibly tokens.  
@@ -248,7 +248,7 @@ The card then changed to:
   
 MR 1/03/13: Card feels very inelegant. I know it's serving a development purpose but I wonder if it can be made a little less Frankenstein looking.
 
-Besides just looking weird, one problem with being able to cast a Hydra from your graveyard meant that death or "enters the battlefield" triggers suddenly became live on just paying ![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif). That was not okay. 
+Besides just looking weird, one problem with being able to cast a Hydra from your graveyard meant that death or "enters the battlefield" triggers suddenly became live on just paying ![Green mana](/assets/mana/green.svg). That was not okay. 
 
 EVL 1/10: New text.  
   
@@ -320,7 +320,7 @@ EEF 5/24/12: 5R 2/3 -gt; 2R 3/1. Common -gt; uncommon.
  DH 11/26: Can this be a 4/2 ? As uncommon I'd rather this not be completely trumped by the 2/4 Devotion Drainer in black.  
  EVL 11/26: OK, 4/2 if creative approves. 
 
-Devotion was a hard mechanic to get right, and we quickly found that a lot of cards with devotion were stronger than we were expecting. For [Fanatic of Mogis](https://web.archive.org/web/20131106000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fanatic+of+Mogis), this was mostly due to the powerful ![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif) cards like [Burning-Tree Emissary](https://web.archive.org/web/20131106000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Burning-Tree+Emissary), [Ash Zealot](https://web.archive.org/web/20131106000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ash+Zealot), and [Boros Reckoner](https://web.archive.org/web/20131106000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boros+Reckoner). Moving the cost on this to four mana meant that you could no longer curve out at one- two- three-drop and have your opponent at 8 life (or less) the beginning of his or her fourth turn. Upping the cost gave the opponent much more of an opportunity to interact with the board before Fanatic hit the table. 
+Devotion was a hard mechanic to get right, and we quickly found that a lot of cards with devotion were stronger than we were expecting. For [Fanatic of Mogis](https://web.archive.org/web/20131106000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fanatic+of+Mogis), this was mostly due to the powerful ![Red mana](/assets/mana/red.svg)![Red mana](/assets/mana/red.svg) cards like [Burning-Tree Emissary](https://web.archive.org/web/20131106000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Burning-Tree+Emissary), [Ash Zealot](https://web.archive.org/web/20131106000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ash+Zealot), and [Boros Reckoner](https://web.archive.org/web/20131106000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boros+Reckoner). Moving the cost on this to four mana meant that you could no longer curve out at one- two- three-drop and have your opponent at 8 life (or less) the beginning of his or her fourth turn. Upping the cost gave the opponent much more of an opportunity to interact with the board before Fanatic hit the table. 
 
 That's it for this edition of the M Files.
 

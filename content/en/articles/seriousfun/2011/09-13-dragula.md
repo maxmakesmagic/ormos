@@ -120,7 +120,7 @@ So let's try showing this off again:
 
 [Double-Faced Card Rules](https://web.archive.org/web/20110913000000/http://archive.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/innistrad/dfcrules)
 
-Yes, this card is one of those newfangled transforming cards. All transform means is that when you satisfy the transform requirement (in our case, spending ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif) when you have at least five Vampires), you turn the card over to reveal its other face. There's [a little more to it](https://web.archive.org/web/20110913000000/http://archive.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/innistrad/dfcrules), but once you've gotten the hang of things it will feel natural.
+Yes, this card is one of those newfangled transforming cards. All transform means is that when you satisfy the transform requirement (in our case, spending ![Black mana](/assets/mana/black.svg) when you have at least five Vampires), you turn the card over to reveal its other face. There's [a little more to it](https://web.archive.org/web/20110913000000/http://archive.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/innistrad/dfcrules), but once you've gotten the hang of things it will feel natural.
 
 ![](http://media.wizards.com/images/magic/daily/sf/terdbfnmujkhfbsthfdcvbnmdogjhsdh.jpg)
 
@@ -322,7 +322,7 @@ Variety is the spice of life and we're dishing it out in droves here. With Blood
 
 Lord of Lineage | Art by [Jason Chan](https://web.archive.org/web/20110913000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Jason+Chan%22%5D)
 
-Once we've revved the board up with relatively unfrightening things we can activate our combo. First, we drop [Conspiracy](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Conspiracy) set to Vampire, then follow with Bloodline Keeper. A quick dab of ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif) after that and our army will go from fluffy to ferocious.
+Once we've revved the board up with relatively unfrightening things we can activate our combo. First, we drop [Conspiracy](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Conspiracy) set to Vampire, then follow with Bloodline Keeper. A quick dab of ![Black mana](/assets/mana/black.svg) after that and our army will go from fluffy to ferocious.
 
 Once online, Lord of Lineage lets us upgrade some of our troops further:
 

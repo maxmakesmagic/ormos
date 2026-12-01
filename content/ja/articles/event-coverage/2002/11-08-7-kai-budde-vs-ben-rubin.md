@@ -78,7 +78,7 @@ Reanimater 対《サイカトグ/[Psychatog](https://web.archive.org/web/2002110
 
 　しかし、Ben Rubinは慌てない。そう、《悪魔の布告/[Diabolic Edict](https://web.archive.org/web/20021108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Diabolic+Edict)》をトップデッキすればいいだけのことなのだ。あのBuddeに喧嘩を売ったわけだから、トップデッキ合戦で負けるわけにはいかないのだ。
 
-　そして、Ben Rubinがおもむろにタップしたのは![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)。ハンドからはBuddeが確認したときにはなかった《悪魔の布告/[Diabolic Edict](https://web.archive.org/web/20021108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Diabolic+Edict)》が公開された。そう、Rubinはちゃんと必要牌をノータイムでドローできている。
+　そして、Ben Rubinがおもむろにタップしたのは![1 generic mana](/assets/mana/colorless1.svg)![Black mana](/assets/mana/black.svg)。ハンドからはBuddeが確認したときにはなかった《悪魔の布告/[Diabolic Edict](https://web.archive.org/web/20021108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Diabolic+Edict)》が公開された。そう、Rubinはちゃんと必要牌をノータイムでドローできている。
 
 　しかし、敵はBudde。
 

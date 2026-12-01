@@ -165,7 +165,7 @@ Unfortunately, we soon discovered that it wasn't fun for everyone.
 
 ### Blocky the Troll
 
-For most of the set's design and development we had a common called Blocky the Troll. It was a ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif) 2/2 that could regenerate for ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif). If you're familiar with *Rise of the Eldrazi* you can see that its role was to block 3/3s until you could cast your eight-mana 8/8 annihilator creatures. We even gave it the playtest name "Blocky" as a hint. It regenerates with colorless mana so you can even use your Eldrazi Spawn to save it when you're tapped out. However, it's not a win condition. It's a means to reach your finishers.
+For most of the set's design and development we had a common called Blocky the Troll. It was a ![2 generic mana](/assets/mana/colorless2.svg)![Green mana](/assets/mana/green.svg) 2/2 that could regenerate for ![2 generic mana](/assets/mana/colorless2.svg). If you're familiar with *Rise of the Eldrazi* you can see that its role was to block 3/3s until you could cast your eight-mana 8/8 annihilator creatures. We even gave it the playtest name "Blocky" as a hint. It regenerates with colorless mana so you can even use your Eldrazi Spawn to save it when you're tapped out. However, it's not a win condition. It's a means to reach your finishers.
 
 ![](https://i.ormos.uk/df/ef/dfef93fb1691dc5b41b7049a6eb3fcc6d421c47d5aaed55550ef36a9368edce5.jpg)  
 
@@ -175,7 +175,7 @@ Blocky is utterly nullified by countless commons in *Rise of the Eldrazi*. These
 
 I have to admit I was secretly delighted to see the callow Timmies and casual playtesters have no hesitation about playing eight-mana creatures and then slapping around the more experienced players who were "too smart" to run those giant fatties. Nevertheless, those experienced players are also important to us. They need to have fun too. We decided to go easier on them.
 
-Matt Place and his development team selectively powered-down a number of attractive-looking but frequently misplayed cards. Poor little Blocky the Troll wasn't a bad card. It just led people to the wrong conclusions about deckbuilding and resulted in lots of unfun experiences. We changed it to the ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif) 2/2 deathtouch [Daggerback Basilisk](https://web.archive.org/web/20100426000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Daggerback+Basilisk), and it became much less tempting.
+Matt Place and his development team selectively powered-down a number of attractive-looking but frequently misplayed cards. Poor little Blocky the Troll wasn't a bad card. It just led people to the wrong conclusions about deckbuilding and resulted in lots of unfun experiences. We changed it to the ![2 generic mana](/assets/mana/colorless2.svg)![Green mana](/assets/mana/green.svg) 2/2 deathtouch [Daggerback Basilisk](https://web.archive.org/web/20100426000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Daggerback+Basilisk), and it became much less tempting.
 
 ![Daggerback Basilisk](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Daggerback+Basilisk)
 

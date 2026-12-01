@@ -104,35 +104,35 @@ The tribal theme started with a small cycle of blue cards in *Onslaught* design,
 <table><tbody><tr><td><br><i>Some mid-development versions of the &quot;mimics.&quot;</i></td></tr></tbody></table>
 
 **Little Mimic**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+![Blue mana](/assets/mana/blue.svg)  
 Creature - RACE2  
 1/1  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif): CARDNAME is the type of your choice until end of turn.
+![1 generic mana](/assets/mana/colorless1.svg): CARDNAME is the type of your choice until end of turn.
 
 **Small Mimic**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)![Blue mana](/assets/mana/blue.svg)  
 Creature - RACE2  
 2/2  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif): CARDNAME is the type of your choice until end of turn.
+![1 generic mana](/assets/mana/colorless1.svg): CARDNAME is the type of your choice until end of turn.
 
 **Medium Mimic**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)![Blue mana](/assets/mana/blue.svg)  
 Creature -  
 0/4  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif): CARDNAME is the type of your choice until end of turn.
+![1 generic mana](/assets/mana/colorless1.svg): CARDNAME is the type of your choice until end of turn.
 
 **Big Flying Mimic**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg)  
 Creature -  
 4/4  
 Flying  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif): CARDNAME is the type of your choice until end of turn.
+![1 generic mana](/assets/mana/colorless1.svg): CARDNAME is the type of your choice until end of turn.
 
 **Mimic Maker**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+![Blue mana](/assets/mana/blue.svg)  
 Creature - RACE2  
 1/1  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/x.gif),: X target creatures become the creature type of your choice until end of turn.
+![X generic mana](/assets/mana/x.svg),: X target creatures become the creature type of your choice until end of turn.
 
 Mike Elliott, the lead designer of *Onslaught*, was trying to find a small mechanic for blue. Blue has long had a flavor of creatures that are able to change some aspect of themselves. This began way back in Alpha with cards like [Vesuvan Doppelganger](https://web.archive.org/web/20020923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vesuvan+Doppelganger) that could change its shape every turn. This trend continued up until *Invasion* where we had cards like [Tidal Visionary](https://web.archive.org/web/20020923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tidal+Visionary) that could change its color. If shape and color were okay, why not creature type thought Mike. And thus, the mimics were born.
 

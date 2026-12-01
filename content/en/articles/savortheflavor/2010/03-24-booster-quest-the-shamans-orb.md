@@ -309,7 +309,7 @@ The dragonmaster's staff is separated from her, and probably destroyed—but the
 As your creatures clash into one another, it's time to go for the throat—to defeat this evil dragonmaster once and for all. You call on all the forces of Zendikar to come to your aid. The ground trembles, and then *rises up* as a force of elementals to answer your call. The time to end this is now.
 
 *   To succeed at this challenge, roll a 6 or greater on your d6.
-*   If your booster contains an Elemental and/or a card with an activated ability (one with a colon in it, such as "![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/tap.gif): Untap target Forest."), get a +2 on your roll.
+*   If your booster contains an Elemental and/or a card with an activated ability (one with a colon in it, such as "![Tap](/assets/mana/tap.svg): Untap target Forest."), get a +2 on your roll.
 *   If your booster contains a nonbasic land, a card with the word "becomes" in its rules text, or an Aura that can target a land, get an additional +2 on your roll.
 *   *Special:* If you have failed no challenges during this quest, get an additional +2 on your roll.
 

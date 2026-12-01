@@ -81,12 +81,12 @@ render_recovery: []
 ### White Uncommon
 
 **New World Angel**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+![4 generic mana](/assets/mana/colorless4.svg)![White mana](/assets/mana/white.svg)  
  Creature - Angel  
  2/3  
  Flying  
  Whenever New World Angel is put into a graveyard, return it to play and sacrifice a permanent.  
- Whenever New World Angel deals damage to a player, you may add ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif) to your mana pool.
+ Whenever New World Angel deals damage to a player, you may add ![White mana](/assets/mana/white.svg)![White mana](/assets/mana/white.svg) to your mana pool.
 
 **JAGVGR**  
  New World Angel seems like it is simply too easy to abuse in some kind of mana combo, be it by having it deal damage to the opponent, then abusing the white mana with Celestial Dawn or some other effect, or by using its "deathback" ability combined with something like Ashnod's Altar. I will grant that the ability to return upon death seems quite cool, and if it were simply granted a mana cost as an additional cost, then it would probably be balanced. The damage dealing ability is nice, but overall I'm not really sure how well it fits in with white's themes.
@@ -127,7 +127,7 @@ render_recovery: []
 ### Blue Common
 
 **Twiddle Bug**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)![Blue mana](/assets/mana/blue.svg)  
  Creature - Insect  
  1/1  
  Flying  
@@ -163,7 +163,7 @@ render_recovery: []
 ### Red Common
 
 **Lazy Goblin**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+![Red mana](/assets/mana/red.svg)  
  Creature - Goblin  
  2/1  
  Lazy Goblin can't block.
@@ -201,7 +201,7 @@ render_recovery: []
 ### Green Rare
 
 **Norwood Leprechaun**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)![Green mana](/assets/mana/green.svg)![Green mana](/assets/mana/green.svg)  
  Creature - Leprechaun  
  2/4  
  If Norwood Leprechaun could normally block a creature, it can't block that creature.  
@@ -258,10 +258,10 @@ render_recovery: []
 ### Gold Rare
 
 **Life Cycle**  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)![Black mana](/assets/mana/black.svg)![Green mana](/assets/mana/green.svg)  
  Enchantment  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif): Put a wood counter on target creature.  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif): Put a sludge counter on target creature.  
+![1 generic mana](/assets/mana/colorless1.svg)![Green mana](/assets/mana/green.svg): Put a wood counter on target creature.  
+![1 generic mana](/assets/mana/colorless1.svg)![Black mana](/assets/mana/black.svg): Put a sludge counter on target creature.  
  Whenever a creature is put into a graveyard, for each wood and sludge counter on it, put a 2/3 green and black Fungoid token into play. For each excess wood counter on that creature, put a 0/3 green Woodling token into play. For each excess sludge counter on the creature, put a 2/1 black Sludgling token into play.
 
 **Alpha Kitten**  
@@ -317,7 +317,7 @@ render_recovery: []
 **Heart of Argoth**  
  Legendary Land  
  When Heart of Argoth comes into play, you may play an additional land.  
-: Add ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif) to your mana pool.
+: Add ![Green mana](/assets/mana/green.svg) to your mana pool.
 
 **RacerX2186**  
  The land isn't bad, but it's certainly not as impressive as it could be. It's the legendary part that kills the deal. But I suppose if one was playing aggressively, the tempo boost might be a great plus. Maybe too great. I'd watch that one real carefully in playtesting.

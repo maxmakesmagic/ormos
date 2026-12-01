@@ -90,7 +90,7 @@ Besides birthing the creepiest token creatures in **Magic** history, [Puppet Con
 
 That's a lot to consider, and there are many angles of approach we can take, so why don't we look at these parts and properties (i.e. read the friendly card) a little more closely.
 
-> ***![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif), ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/tap.gif): Put a 0/1 blue Homunculus artifact creature token into play.***
+> ***![Blue mana](/assets/mana/blue.svg), ![Tap](/assets/mana/tap.svg): Put a 0/1 blue Homunculus artifact creature token into play.***
 
 ![Thousand-Year Elixir](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thousand-Year+Elixir)
 

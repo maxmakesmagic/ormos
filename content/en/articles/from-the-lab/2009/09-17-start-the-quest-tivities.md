@@ -116,7 +116,7 @@ These enchantments, however, acquire quest counters based on different commitmen
 
 ![](http://wizards.com//mtg/images/daily/ftl/ftl56_1Card2.jpg)  
 
-My preview card today is one of these quest counter cards. It, along with the ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif): 4/4 Angel token maker, hints at a five card cycle of rare Ascension quests. I wonder what color I'll get .... What else? Red.
+My preview card today is one of these quest counter cards. It, along with the ![1 generic mana](/assets/mana/colorless1.svg)![White mana](/assets/mana/white.svg): 4/4 Angel token maker, hints at a five card cycle of rare Ascension quests. I wonder what color I'll get .... What else? Red.
 
 Click here for some superior pyromancy.
 

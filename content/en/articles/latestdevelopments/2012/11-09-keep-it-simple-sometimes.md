@@ -141,7 +141,7 @@ Scavenge captures one of the Golgari guild's less glamorous roles—it is *Ravni
 
 I argued for a version of Scavenge that looked like this:
 
-> Scavenge 1—![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif) (![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif), *exile CARDNAME from your graveyard: Put a +1/+1 counter on target creature.*)
+> Scavenge 1—![1 generic mana](/assets/mana/colorless1.svg)![Green mana](/assets/mana/green.svg) (![1 generic mana](/assets/mana/colorless1.svg)![Green mana](/assets/mana/green.svg), *exile CARDNAME from your graveyard: Put a +1/+1 counter on target creature.*)
 
 Because the numbers and costs could be changed from card to card, this version would have afforded us plenty of flexibility to tweak individual creatures while still conveying the Golgari ethos. Unfortunately, like so much excessively processed meat byproduct, these scavenge creatures would probably lack the variety of flavors and textures that make life (and death) worth savoring.
 

@@ -157,10 +157,10 @@ See the [***Onslaught* FAQ**](https://web.archive.org/web/20030203000000/http://
 \* Many *Legions* cards have abilities that trigger when the cards are turned face up. These abilities work like normal triggered abilities.
 
 [Defender of the Order](https://web.archive.org/web/20030203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Defender+of+the+Order)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)![White mana](/assets/mana/white.svg)  
  Creature -- Cleric  
  2/4  
- Morph ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)*(You may play this face down as a 2/2 creature for ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif). Turn it face up any time for its morph cost.)*  
+ Morph ![White mana](/assets/mana/white.svg)![White mana](/assets/mana/white.svg)*(You may play this face down as a 2/2 creature for ![3 generic mana](/assets/mana/colorless3.svg). Turn it face up any time for its morph cost.)*  
  When Defender of the Order is turned face up, creatures you control get +0/+2 until end of turn.
 
 \* Morph triggers will trigger when the card is turned face up either by an effect or if its morph cost is paid.
@@ -180,7 +180,7 @@ See the [***Onslaught* FAQ**](https://web.archive.org/web/20030203000000/http://
 ### CARD-SPECIFIC NOTES
 
 [Akroma's Devoted](https://web.archive.org/web/20030203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akroma%27s+Devoted)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)![White mana](/assets/mana/white.svg)  
  Creature -- Cleric  
  2/4  
  Attacking doesn't cause Clerics to tap.
@@ -188,7 +188,7 @@ See the [***Onslaught* FAQ**](https://web.archive.org/web/20030203000000/http://
 \* This affects your Clerics and all other players' Clerics.
 
 [Aven Warhawk](https://web.archive.org/web/20030203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aven+Warhawk+)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+![4 generic mana](/assets/mana/colorless4.svg)![White mana](/assets/mana/white.svg)  
  Creature -- Bird Soldier  
  2/2  
  Amplify 1 *(As this card comes into play, put a +1/+1 counter on it for each Bird and/or Soldier card you reveal in your hand.)*  
@@ -197,7 +197,7 @@ See the [***Onslaught* FAQ**](https://web.archive.org/web/20030203000000/http://
 \* The Warhawk has two creature types, so you can reveal cards that share either or both of its types.
 
 Brood Sliver  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+![4 generic mana](/assets/mana/colorless4.svg)![Green mana](/assets/mana/green.svg)  
  Creature -- Sliver  
  3/3  
  Whenever a Sliver deals combat damage to a player, its controller may put a 1/1 colorless Sliver creature token into play.
@@ -205,16 +205,16 @@ Brood Sliver
 \* The triggered ability is controlled by Brood Sliver's controller, but the controller of the Sliver that dealt damage chooses whether to put the token into play (under his or her control).
 
 [Canopy Crawler](https://web.archive.org/web/20030203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Canopy+Crawler)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)![Green mana](/assets/mana/green.svg)  
  Creature -- Beast  
  2/2  
  Amplify 1 *(As this card comes into play, put a +1/+1 counter on it for each Beast card you reveal in your hand.)*  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/tap.gif): Target creature gets +1/+1 until end of turn for each +1/+1 counter on Canopy Crawler.
+![Tap](/assets/mana/tap.svg): Target creature gets +1/+1 until end of turn for each +1/+1 counter on Canopy Crawler.
 
 \* The second ability counts the number of +1/+1 counters on the Crawler when the ability resolves. If that number changes afterward, the bonus granted won't change.
 
 [Celestial Gatekeeper](https://web.archive.org/web/20030203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Celestial+Gatekeeper)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)![White mana](/assets/mana/white.svg)![White mana](/assets/mana/white.svg)  
  Creature -- Bird Cleric  
  2/2  
  Flying  
@@ -223,10 +223,10 @@ Brood Sliver
 \* You can target the Gatekeeper in your graveyard with its own ability, but it will be removed from the game before it can be returned to play. The other target will still be returned to play.
 
 [Chromeshell Crab](https://web.archive.org/web/20030203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chromeshell+Crab)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+![4 generic mana](/assets/mana/colorless4.svg)![Blue mana](/assets/mana/blue.svg)  
  Creature -- Beast  
  3/3  
- Morph ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)*(You may play this face down as a 2/2 creature for ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif). Turn it face up any time for its morph cost.)*  
+ Morph ![4 generic mana](/assets/mana/colorless4.svg)![Blue mana](/assets/mana/blue.svg)*(You may play this face down as a 2/2 creature for ![3 generic mana](/assets/mana/colorless3.svg). Turn it face up any time for its morph cost.)*  
  When Chromeshell Crab is turned face up, you may exchange control of target creature you control and target creature an opponent controls.
 
 \* You don't have to exchange control of the Crab with your opponent's creature. You can exchange one of your other creatures with your opponent's creature.
@@ -234,28 +234,28 @@ Brood Sliver
 \* Choose whether or not to make the exchange when the ability resolves.
 
 [Dark Supplicant](https://web.archive.org/web/20030203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Supplicant)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+![Black mana](/assets/mana/black.svg)  
  Creature -- Cleric  
  1/1  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/tap.gif), Sacrifice three Clerics: Search your graveyard, hand, and/or library for a card named Scion of Darkness and put it into play. If you search your library this way, shuffle it.
+![Tap](/assets/mana/tap.svg), Sacrifice three Clerics: Search your graveyard, hand, and/or library for a card named Scion of Darkness and put it into play. If you search your library this way, shuffle it.
 
 \* You don't have to search your library if you don't want to. You can just search the other zones. If you don't search your library, you don't have to shuffle.
 
 [Daru Stinger](https://web.archive.org/web/20030203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Daru+Stinger)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)![White mana](/assets/mana/white.svg)  
  Creature -- Soldier  
  1/1  
  Amplify 1 *(As this card comes into play, put a +1/+1 counter on it for each Soldier card you reveal in your hand.)*  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/tap.gif): Daru Stinger deals damage equal to the number of +1/+1 counters on it to target attacking or blocking creature.
+![Tap](/assets/mana/tap.svg): Daru Stinger deals damage equal to the number of +1/+1 counters on it to target attacking or blocking creature.
 
 \* The second ability counts the number of +1/+1 counters on the Stinger when the ability resolves.
 
 [Dermoplasm](https://web.archive.org/web/20030203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dermoplasm)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)![Blue mana](/assets/mana/blue.svg)  
  Creature -- Shapeshifter  
  1/1  
  Flying  
- Morph ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)*(You may play this face down as a 2/2 creature for ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif). Turn it face up any time for its morph cost.)*  
+ Morph ![2 generic mana](/assets/mana/colorless2.svg)![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg)*(You may play this face down as a 2/2 creature for ![3 generic mana](/assets/mana/colorless3.svg). Turn it face up any time for its morph cost.)*  
  When Dermoplasm is turned face up, you may put a creature card with morph from your hand into play face up. If you do, return Dermoplasm to its owner's hand.
 
 \* The new creature comes into play face up, which doesn't count as turning that creature face up.
@@ -263,7 +263,7 @@ Brood Sliver
 \* Dermoplasm returns to your hand only if you put a creature into play.
 
 [Drinker of Sorrow](https://web.archive.org/web/20030203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drinker+of+Sorrow)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)![Black mana](/assets/mana/black.svg)  
  Creature -- Horror  
  5/3  
  Drinker of Sorrow can't block.  
@@ -274,7 +274,7 @@ Brood Sliver
 \* You only sacrifice one permanent, no matter how many things the Drinker deals combat damage to at once.
 
 [Embalmed Brawler](https://web.archive.org/web/20030203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Embalmed+Brawler)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)![Black mana](/assets/mana/black.svg)  
  Creature -- Zombie  
  2/2  
  Amplify 1 *(As this card comes into play, put a +1/+1 counter on it for each Zombie card you reveal in your hand.)*  
@@ -283,7 +283,7 @@ Brood Sliver
 \* The second ability counts the number of +1/+1 counters on the Brawler when the ability resolves.
 
 [Essence Sliver](https://web.archive.org/web/20030203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Essence+Sliver)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)![White mana](/assets/mana/white.svg)  
  Creature -- Sliver  
  3/3  
  Whenever a Sliver deals damage, its controller gains that much life.
@@ -291,7 +291,7 @@ Brood Sliver
 \* The triggered ability is controlled by Essence Sliver's controller, but it gives life to the controller of the Sliver that dealt damage.
 
 [Frenetic Raptor](https://web.archive.org/web/20030203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frenetic+Raptor)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless5.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+![5 generic mana](/assets/mana/colorless5.svg)![Red mana](/assets/mana/red.svg)  
  Creature -- Beast  
  6/6  
  Beasts can't block.
@@ -299,24 +299,24 @@ Brood Sliver
 \* This affects your Beasts and all other players' Beasts.
 
 [Goblin Clearcutter](https://web.archive.org/web/20030203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Clearcutter)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)![Red mana](/assets/mana/red.svg)  
  Creature -- Goblin  
  3/3  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/tap.gif), Sacrifice a forest: Add three mana in any combination of red and/or green to your mana pool.
+![Tap](/assets/mana/tap.svg), Sacrifice a forest: Add three mana in any combination of red and/or green to your mana pool.
 
-\* You can get ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif), ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif), ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif), or ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif).
+\* You can get ![Green mana](/assets/mana/green.svg)![Green mana](/assets/mana/green.svg)![Green mana](/assets/mana/green.svg), ![Red mana](/assets/mana/red.svg)![Green mana](/assets/mana/green.svg)![Green mana](/assets/mana/green.svg), ![Red mana](/assets/mana/red.svg)![Red mana](/assets/mana/red.svg)![Green mana](/assets/mana/green.svg), or ![Red mana](/assets/mana/red.svg)![Red mana](/assets/mana/red.svg)![Red mana](/assets/mana/red.svg).
 
 [Hollow Specter](https://web.archive.org/web/20030203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hollow+Specter)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)  
  Creature -- Specter  
  2/2  
  Flying  
- Whenever Hollow Specter deals combat damage to a player, you may pay ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/x.gif). If you do, that player reveals X cards from his or her hand and you choose one of them. That player discards that card.
+ Whenever Hollow Specter deals combat damage to a player, you may pay ![X generic mana](/assets/mana/x.svg). If you do, that player reveals X cards from his or her hand and you choose one of them. That player discards that card.
 
 \* You choose a value for X and pay for it when the triggered ability resolves. The damaged player chooses X cards to reveal, then you choose one of those cards for that player to discard.
 
 [Hunter Sliver](https://web.archive.org/web/20030203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hunter+Sliver)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)![Red mana](/assets/mana/red.svg)  
  Creature -- Sliver  
  1/1  
  All Slivers have provoke. *(When a Sliver attacks, its controller may have target creature defending player controls untap and block it if able.)*
@@ -324,26 +324,26 @@ Brood Sliver
 \* This Sliver gives the ability to your Slivers and all other players' Slivers.
 
 Infernal Caretaker  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)![Black mana](/assets/mana/black.svg)  
  Creature -- Cleric  
  2/2  
- Morph ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)*(You may play this face down as a 2/2 creature for ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif). Turn it face up any time for its morph cost.)*  
+ Morph ![3 generic mana](/assets/mana/colorless3.svg)![Black mana](/assets/mana/black.svg)*(You may play this face down as a 2/2 creature for ![3 generic mana](/assets/mana/colorless3.svg). Turn it face up any time for its morph cost.)*  
  When Infernal Caretaker is turned face up, return all Zombie cards from all graveyards to their owners' hands.
 
 \* The Caretaker's triggered ability isn't optional, and it works for all players.
 
 [Kilnmouth Dragon](https://web.archive.org/web/20030203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kilnmouth+Dragon)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless5.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+![5 generic mana](/assets/mana/colorless5.svg)![Red mana](/assets/mana/red.svg)![Red mana](/assets/mana/red.svg)  
  Creature -- Dragon  
  5/5  
  Amplify 3 *(As this card comes into play, put three +1/+1 counters on it for each Dragon card you reveal in your hand.)*  
  Flying  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/tap.gif): Kilnmouth Dragon deals damage equal to the number of +1/+1 counters on it to target creature or player.
+![Tap](/assets/mana/tap.svg): Kilnmouth Dragon deals damage equal to the number of +1/+1 counters on it to target creature or player.
 
 \* The second ability counts the number of +1/+1 counters on the Dragon when the ability resolves.
 
 [Krosan Vorine](https://web.archive.org/web/20030203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krosan+Vorine)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)![Green mana](/assets/mana/green.svg)  
  Creature -- Cat Beast  
  3/2  
  Provoke *(When this attacks, you may have target creature defending player controls untap and block it if able.)*  
@@ -352,7 +352,7 @@ Infernal Caretaker
 \* If you use the Vorine's provoke ability to force a creature to block it, that creature must block it, and no other creature can.
 
 [Lavaborn Muse](https://web.archive.org/web/20030203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lavaborn+Muse)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)![Red mana](/assets/mana/red.svg)  
  Creature -- Spirit  
  3/3  
  At the beginning of each opponent's upkeep, if that player has two or fewer cards in hand, Lavaborn Muse deals 3 damage to him or her.
@@ -360,29 +360,29 @@ Infernal Caretaker
 \* The player must have two or fewer cards in hand both when the ability triggers and when it resolves.
 
 [Magma Sliver](https://web.archive.org/web/20030203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magma+Sliver)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)![Red mana](/assets/mana/red.svg)  
  Creature -- Sliver  
  3/3  
- All Slivers have "![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/tap.gif): Target Sliver gets +X/+0 until end of turn, where X is the number of Slivers in play."
+ All Slivers have "![Tap](/assets/mana/tap.svg): Target Sliver gets +X/+0 until end of turn, where X is the number of Slivers in play."
 
 \* This Sliver gives the ability to your Slivers and all other players' Slivers.
 
 \* Count the number of Slivers in play when the ability resolves. 
 
 [Master of the Veil](https://web.archive.org/web/20030203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Master+of+the+Veil)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg)  
  Creature -- Wizard  
  2/3  
- Morph ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)*(You may play this face down as a 2/2 creature for ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif). Turn it face up any time for its morph cost.)*  
+ Morph ![2 generic mana](/assets/mana/colorless2.svg)![Blue mana](/assets/mana/blue.svg)*(You may play this face down as a 2/2 creature for ![3 generic mana](/assets/mana/colorless3.svg). Turn it face up any time for its morph cost.)*  
  When Master of the Veil is turned face up, you may turn target creature with morph face down.
 
 \* Master of the Veil can turn itself face down with its own morph triggered ability.
 
 [Mistform Sliver](https://web.archive.org/web/20030203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mistform+Sliver)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)![Blue mana](/assets/mana/blue.svg)  
  Creature -- Illusion Sliver  
  1/1  
- All Slivers have "![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif): This creature's type becomes the creature type of your choice in addition to its other types until end of turn."
+ All Slivers have "![1 generic mana](/assets/mana/colorless1.svg): This creature's type becomes the creature type of your choice in addition to its other types until end of turn."
 
 \* This Sliver gives the ability to your Slivers and all other players' Slivers.
 
@@ -391,7 +391,7 @@ Infernal Caretaker
 \* Any number of types may be added by playing this ability multiple times. But if the creature's type is later changed by another spell or ability that replaces rather than adds types, that spell or ability will replace all the creature's previous types, including added types. ([Artificial Evolution](https://web.archive.org/web/20030203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Artificial+Evolution) would not replace all types this way, however. It replaces only one creature type.)
 
 [Mistform Ultimus](https://web.archive.org/web/20030203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mistform+Ultimus)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)![Blue mana](/assets/mana/blue.svg)  
  Creature -- Illusion Legend  
  3/3  
  Mistform Ultimus is every creature type (even if this card isn't in play).  
@@ -408,7 +408,7 @@ Infernal Caretaker
 \* The Ultimus is currently a "Creature -- Abomination Aboroth Advisor Aladdin Albatross Alchemist Ali-Baba Ali-from-Cairo Alligator Ambush-Party Ancestor Angel Ant Antelope Ape Archaeologist Asp Assassin Assembly-Worker Atog Aurochs Avatar Avenger Avizoa Badger Ball-Lightning Bandit Banshee Barbarian Barishi Basilisk Bat Bear Beast Bee Beeble Behemoth Being Berserker Bird Boar Bodyguard Brother Brownie Brushwagg Bull Bureaucrat Butterfly Camarid Camel Caravan Caribou Carnivore Carriage Carrier Cat Cavalry Cave-People Centaur Cephalid Cheetah Chicken Chimera Citizen Clamfolk Cleric Clone Cobra Cockatrice Constable Cow Crab Crocodile Crusader Dandan Demon Dervish Deserter Devil Devouring-Deep Dinosaur Djinn Dog Doppelganger Dragon Dragonfly Drake Drill-Sergeant Druid Dryad Dwarf Eater Eel Effigy Efreet Egg Elder Elemental Elephant Elf El-Hajjaj Enchantress Entity Erne Essence Exorcist Faerie Fallen Farmer Ferret Fiend Fish Flagbearer Flying-Men Force Fox Frog Frostbeast Fungus Fungusaur Gaea's-Avenger Gaea's-Liege Gargoyle Gatekeeper General Ghost Ghoul Giant Gnome Goat Goblin Golem Gorgon Graveborn Gremlin Griffin Guardian Gus Gypsy Hag Harlequin Hell's-Caretaker Heretic Hero Hipparion Hippo Homarid Hornet Horror Horse Horseman Hound Hunter Hydra Hyena Illusion Imp Incarnation Infernal-Denizen Inquisitor Insect Island-Fish Jackal Jellyfish Kavu Keeper Kelp King Kithkin Knight Kobold Kraken Lady-of-Proper-Etiquette Leech Legend Legionnaire Lemure Leper Leviathan Lhurgoyf Lichenthrope Licid Lion Lizard Lord Lurker Lycanthrope Mage Maggot Maiden Mammoth Manticore Mantis Marid Martyr Master Medusa Meerkat Mercenary Merchant Merfolk Mindsucker Minion Minor Minotaur Miracle-Worker Mist Mistfolk Mob Mold-Demon Monger Mongoose Monkey Monster Mosquito Mummy Murk-Dwellers Mutant Mystic Nameless-Race Narwhal Necrosavant Nekrataal Niall-Silvain Nightmare Nightstalker Noble Nomad Octopus Ogre Ooze Orb Orc Orgg Ouphe Ox Oyster Paladin Peacekeeper Pegasus People-of-the-Woods Phantasm Phelddagrif Phoenix Pig Pikemen Pirate Pixie-Queen Plant Poison-Snake Poltergeist Pony Preacher Priest Prism Pyknite Rabbit Raider Ranger Rat Rebel Reflection Rhino Robber Roc Rock-Sled Rooster Rukh Sage Salamander Sand Saproling Satyr Scavenger Scorpion Scout Serf Serpent Shade Shapeshifter Shark Sheep Ship Shyft Sindbad Singing-Tree Sister Skeleton Sliver Slug Smith Snake Soldier Sorceress Spawn Speaker Specter Spellshaper Sphinx Spider Spike Spirit Sponge Sprite Spuzzem Spy Squire Squirrel Stangg-Twin Starfish Stone Strider Survivor Swarm Tactician Tarpan Taskmaster Tetravite The-Biggest-Baddest-Nastiest-Scariest-Creature-You'll-Ever-See Thopter Thrull Thundermare Tiger Titan Toad Tombspawn Tortoise Townsfolk Tracker Treefolk Troll Turtle Uncle-Istvan Undead Unicorn Vampire Viashino Villain Viper Volver Vulture Walking-Dead Wall War-Rider Warrior Warthog Wasp Wave Whale Whippoorwill Wight Wiitigo Wildebeest Will-o'-the-Wisp Witch Wizard Wolf Wolverine Wolverine-Pack Wolves-of-the-Hunt Wombat Wood Worm Wraith Wretched Wurm Yeti Zombie"
 
 [Phage the Untouchable](https://web.archive.org/web/20030203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phage+the+Untouchable)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)  
  Creature -- Minion Legend  
  4/4  
  When Phage the Untouchable comes into play, if you didn't play it from your hand, you lose the game.  
@@ -422,10 +422,10 @@ Infernal Caretaker
 \* For the second and third abilities, if the combat damage is prevented, the ability won't trigger.
 
 [Planar Guide](https://web.archive.org/web/20030203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Planar+Guide)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+![White mana](/assets/mana/white.svg)  
  Creature -- Cleric  
  1/1  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif), Remove Planar Guide from the game: Remove all creatures from the game. At end of turn, return those cards to play under their owners' control.
+![3 generic mana](/assets/mana/colorless3.svg)![White mana](/assets/mana/white.svg), Remove Planar Guide from the game: Remove all creatures from the game. At end of turn, return those cards to play under their owners' control.
 
 \* When the creatures leave play, all enchantments on them are put into their owners' graveyards and any counters on them are removed.
 
@@ -438,7 +438,7 @@ Infernal Caretaker
 \* If the ability is played during the end of turn step, the creatures are returned to play at the end of the next turn.
 
 [Quick Sliver](https://web.archive.org/web/20030203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quick+Sliver)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)![Green mana](/assets/mana/green.svg)  
  Creature -- Sliver  
  1/1  
  You may play Quick Sliver any time you could play an instant. Any player may play Sliver cards any time he or she could play an instant.
@@ -448,7 +448,7 @@ Infernal Caretaker
 \* The second ability applies while Quick Sliver is in play. It applies to other Sliver cards that are in zones from which they can be played.
 
 [Ridgetop Raptor](https://web.archive.org/web/20030203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ridgetop+Raptor)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)![Red mana](/assets/mana/red.svg)  
  Creature -- Beast  
  2/1  
  Double strike *(This creature deals both first-strike and regular combat damage.)*
@@ -456,10 +456,10 @@ Infernal Caretaker
 \* See the rules for double strike in the General Notes section.
 
 [Riptide Mangler](https://web.archive.org/web/20030203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Riptide+Mangler)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)![Blue mana](/assets/mana/blue.svg)  
  Creature -- Beast  
  0/3  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif): Change Riptide Mangler's power to target creature's power. *(It doesn't change back at end of turn.)*
+![1 generic mana](/assets/mana/colorless1.svg)![Blue mana](/assets/mana/blue.svg): Change Riptide Mangler's power to target creature's power. *(It doesn't change back at end of turn.)*
 
 \* The change to the Mangler's power doesn't end at the end of the turn.
 
@@ -468,16 +468,16 @@ Infernal Caretaker
 \* The effect of this power change is applied after the effect of any power-adjusting counters (such as +1/+1 counters), so if the ability has ever been played, counters on the Mangler won't change its power in any way.
 
 [Rockshard Elemental](https://web.archive.org/web/20030203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rockshard+Elemental)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless5.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+![5 generic mana](/assets/mana/colorless5.svg)![Red mana](/assets/mana/red.svg)![Red mana](/assets/mana/red.svg)  
  Creature -- Elemental  
  4/3  
  Double strike *(This creature deals both first-strike and regular combat damage.)*  
- Morph ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)*(You may play this face down as a 2/2 creature for ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif). Turn it face up any time for its morph cost.)*
+ Morph ![4 generic mana](/assets/mana/colorless4.svg)![Red mana](/assets/mana/red.svg)![Red mana](/assets/mana/red.svg)*(You may play this face down as a 2/2 creature for ![3 generic mana](/assets/mana/colorless3.svg). Turn it face up any time for its morph cost.)*
 
 \* See the rules for double strike in the General Notes section.
 
 [Root Sliver](https://web.archive.org/web/20030203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Root+Sliver)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)![Green mana](/assets/mana/green.svg)  
  Creature -- Sliver  
  2/2  
  Root Sliver can't be countered.  
@@ -488,7 +488,7 @@ Infernal Caretaker
 \* The second ability applies while Root Sliver is in play and any other Sliver spells are on the stack.
 
 [Seedborn Muse](https://web.archive.org/web/20030203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seedborn+Muse)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)![Green mana](/assets/mana/green.svg)![Green mana](/assets/mana/green.svg)  
  Creature -- Spirit  
  2/4  
  Untap all permanents you control during each other player's untap step.
@@ -498,7 +498,7 @@ Infernal Caretaker
 \* During each other player's untap step, effects that would otherwise cause your permanents to stay tapped don't apply because they only apply during *your* untap step. For example, [Static Orb](https://web.archive.org/web/20030203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Static+Orb) doesn't apply, and the Couriers from Onslaught will untap.
 
 [Shifting Sliver](https://web.archive.org/web/20030203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shifting+Sliver)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)![Blue mana](/assets/mana/blue.svg)  
  Creature -- Sliver  
  2/2  
  Slivers can't be blocked except by Slivers.
@@ -506,18 +506,18 @@ Infernal Caretaker
 \* The "can't be blocked" ability applies to your Slivers and all other players' Slivers.
 
 [Skirk Alarmist](https://web.archive.org/web/20030203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skirk+Alarmist)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)![Red mana](/assets/mana/red.svg)  
  Creature -- Wizard  
  1/2  
  Haste  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/tap.gif): Turn target face-down creature you control face up. At end of turn, sacrifice it.
+![Tap](/assets/mana/tap.svg): Turn target face-down creature you control face up. At end of turn, sacrifice it.
 
 \* Any morph triggered abilities of the target creature will trigger.
 
 \* If the creature is turned face up during the end of turn step, it will be sacrificed at the end of the next turn.
 
 [Warped Researcher](https://web.archive.org/web/20030203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Warped+Researcher)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+![4 generic mana](/assets/mana/colorless4.svg)![Blue mana](/assets/mana/blue.svg)  
  Creature -- Wizard Mutant  
  3/4  
  Whenever a player cycles a card, Warped Researcher gains flying until end of turn and can't be the target of spells or abilities this turn.
@@ -525,21 +525,21 @@ Infernal Caretaker
 \* On your turn, an opponent can cycle a card that has a cycling triggered ability (such as [Gempalm Incinerator](https://web.archive.org/web/20030203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gempalm+Incinerator)) and target the Researcher with that ability. This works on your turn because your triggered abilities go on the stack first, so your opponent's ability will resolve before yours. This situation is reversed on your opponent's turn.
 
 [Whipgrass Entangler](https://web.archive.org/web/20030203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whipgrass+Entangler)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)![White mana](/assets/mana/white.svg)  
  Creature -- Cleric  
  1/3  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif): Until end of turn, target creature gains "This creature can't attack or block unless its controller pays ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif) for each Cleric in play. *(This cost is paid as attackers or blockers are declared.)*"
+![1 generic mana](/assets/mana/colorless1.svg)![White mana](/assets/mana/white.svg): Until end of turn, target creature gains "This creature can't attack or block unless its controller pays ![1 generic mana](/assets/mana/colorless1.svg) for each Cleric in play. *(This cost is paid as attackers or blockers are declared.)*"
 
 \* If you play the Entangler's ability multiple times on the same creature, the costs are cumulative.
 
 \* The number of Clerics in play is counted when attackers or blockers are declared (as appropriate).
 
 [Windborn Muse](https://web.archive.org/web/20030203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Windborn+Muse)  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)![White mana](/assets/mana/white.svg)  
  Creature -- Spirit  
  2/3  
  Flying  
- Creatures can't attack you unless their controller pays ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif) for each creature attacking you. *(This cost is paid as attackers are declared.)*
+ Creatures can't attack you unless their controller pays ![2 generic mana](/assets/mana/colorless2.svg) for each creature attacking you. *(This cost is paid as attackers are declared.)*
 
 \* If you control multiple Windborn Muses, your opponent must pay for all of them.
 

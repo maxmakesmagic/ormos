@@ -94,14 +94,14 @@ I got to Wizards very early in *Invasion* development, and I’ve been on the de
 The *Torment* (then called "Vendetta") design file came in with a seemingly innocuous card hiding among the white rares:
 
 \[Polarity Reverser\]  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)![White mana](/assets/mana/white.svg)  
  Enchantment  
  If damage would be dealt to you, instead you gain that much life.  
  If your life total is 20 or more, you lose the game.
 
 At first glance, it looks like a cool rare. Everyone likes cards that change the rules of the game, and losing the game at 20 life instead of 0 is pretty neat. If you play it when you’re at 1 life, it effectively says “you gain 38 life,” but in a new way. In addition, a timely [Disenchant](https://web.archive.org/web/20020104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disenchant) can save you before you hit 20, and later you can play another copy to start your life total swinging back the other way.
 
-Henry Stern “broke” that version of the card in the very first sealed deck playtest we had: He simply used mana burn to keep his life total below 20. Since mana burn is loss of life, not damage, he could keep his life total between 20 and 0 forever. Imagine ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif), Enchantment, “Your opponents can’t win the game with damage.”
+Henry Stern “broke” that version of the card in the very first sealed deck playtest we had: He simply used mana burn to keep his life total below 20. Since mana burn is loss of life, not damage, he could keep his life total between 20 and 0 forever. Imagine ![3 generic mana](/assets/mana/colorless3.svg)![White mana](/assets/mana/white.svg), Enchantment, “Your opponents can’t win the game with damage.”
 
 Oops.
 
@@ -110,7 +110,7 @@ Oops.
 At the first opportunity, the card gained an additional ability (and a first attempt at a real name):
 
 Rapture  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)![White mana](/assets/mana/white.svg)  
  Enchantment  
  If damage would be dealt to you, instead you gain that much life.  
  Whenever you lose life, you gain twice that much life.  

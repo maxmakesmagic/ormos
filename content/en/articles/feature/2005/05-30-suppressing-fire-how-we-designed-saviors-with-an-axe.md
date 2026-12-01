@@ -115,17 +115,17 @@ We need a white common creature. Which one do we keep?
 ### A
 
 \[Battle Trumpeteer\]  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)![White mana](/assets/mana/white.svg)![White mana](/assets/mana/white.svg)  
  Creature - Soldier  
  0/2  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/tap.gif), Put a music counter onto CARDNAME.  
+![Tap](/assets/mana/tap.svg), Put a music counter onto CARDNAME.  
  Remove a music counter from CARDNAME: Regenerate target creature.  
  For each music counter on CARDNAME, white creatures get +1/+1.
 
 ### B
 
 \[Spirit Guard\]  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+![4 generic mana](/assets/mana/colorless4.svg)![White mana](/assets/mana/white.svg)  
  Creature - Spirit  
  2/4  
  Soulshift 4  
@@ -134,7 +134,7 @@ We need a white common creature. Which one do we keep?
 ### C
 
 \[Squee's Ugly Cousin\]  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)![White mana](/assets/mana/white.svg)  
  Creature - Spirit  
  2/2  
  At the beginning of your upkeep, if CARDNAME is in your graveyard, you may return CARDNAME to your hand. If you do, you can't play spells or attack until your next upkeep.
@@ -158,7 +158,7 @@ We need a ‘hand size matters' card. Which one do we keep?
 ### A
 
 \[Growing Guy\]  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)![Green mana](/assets/mana/green.svg)  
  Creature – Human Shaman  
  1/1  
  At the beginning of your upkeep, if you have more cards than your opponent, put a +1/+1 counter on CARDNAME.
@@ -166,7 +166,7 @@ We need a ‘hand size matters' card. Which one do we keep?
 ### B
 
 \[Guess What I'll Do Next\]  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)  
  Artifact  
  At the beginning of your upkeep, if you have more cards than your opponent, CARDNAME deals damage to that opponent equal to the difference.  
  At the beginning of your upkeep, if you have fewer cards than an opponent, CARDNAME deals damage to that opponent equal to the difference.
@@ -174,7 +174,7 @@ We need a ‘hand size matters' card. Which one do we keep?
 ### C
 
 \[Dummy's Delight\]  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg)  
  Enchantment  
  During your upkeep, if any player has fewer cards than all other players, that player draws a card.
 
@@ -201,21 +201,21 @@ We need a blue rare. Which one do we keep?
 ### A
 
 \[Minds Into Balance\]  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg)  
  Sorcery  
  Each player who has more cards in his or her library than another player puts cards from the top of that library into his or her graveyard until all players have the same number.
 
 ### B
 
 \[Equal and Opposite\]  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg)  
  Enchantment  
  Whenever a permanent an opponent controls becomes tapped, you may untap a permanent you control.
 
 ### C
 
 \[Twins Convention\]  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg)  
  Sorcery  
  For each creature in play, put a token creature that's a copy of it into play under your control. Sacrifice those tokens at end of turn.
 
@@ -238,7 +238,7 @@ We need a black uncommon creature. Which one do we keep?
 ### A
 
 \[Killdebeest\]  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)![Black mana](/assets/mana/black.svg)  
  Creature - Spirit  
  3/3  
  During your upkeep, return a black creature you control to owner's hand.
@@ -246,7 +246,7 @@ We need a black uncommon creature. Which one do we keep?
 ### B
 
 \[Who's Who\]  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)  
  Creature – Demon Spirit  
  2/2  
  When CARDNAME comes into play, target opponent names a card. If that card is in your hand, sacrifice CARDNAME. If not you may reveal another card and put two +1/+1 counters on CARDNAME.
@@ -254,7 +254,7 @@ We need a black uncommon creature. Which one do we keep?
 ### C
 
 \[Evil Ratfolk\]  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)![Black mana](/assets/mana/black.svg)  
  Creature — Rat Rogue  
  2/1  
  Target opponent loses 1 life for each damage dealt to CARDNAME.
@@ -280,22 +280,22 @@ Which one do we keep?
 ### A
 
 \[Mr. Burn\]  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)![Red mana](/assets/mana/red.svg)![Red mana](/assets/mana/red.svg)  
  1/1  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/x.gif), ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/tap.gif): Deal X to target creature or player, where X is equal to the number of cards in your hand.
+![X generic mana](/assets/mana/x.svg), ![Tap](/assets/mana/tap.svg): Deal X to target creature or player, where X is equal to the number of cards in your hand.
 
 ### B
 
 \[Garden of Good and Evil\]  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)  
  Artifact  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif): Target player draws a card. Any player may use this ability.  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif): Target player discards a card. Any player may use this ability.
+![2 generic mana](/assets/mana/colorless2.svg): Target player draws a card. Any player may use this ability.  
+![2 generic mana](/assets/mana/colorless2.svg): Target player discards a card. Any player may use this ability.
 
 ### C
 
 \[Corpse Tango\]  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+![Black mana](/assets/mana/black.svg)  
  Sorcery — Arcane  
  Return target creature in your graveyard to play. Sacrifice it at end of turn.
 
@@ -322,28 +322,28 @@ We need a keyworded card. Which one do we keep?
 ### A
 
 \[Sucker of the Blood\]  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)  
  Creature - Human Ninja  
  1/3  
- Ninjutsu ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+ Ninjutsu ![1 generic mana](/assets/mana/colorless1.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)  
  Whenever CARDNAME deals combat damage to a player, that player loses 3 life and you gain 3 life.
 
 ### B
 
 \[Purge Sinker\]  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)![Blue mana](/assets/mana/blue.svg)  
  Creature — Spirit  
  1/1  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/tap.gif): Counter target spell unless its controller pays ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif).  
- Purge — ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif), Discard CARDNAME: Counter target spell unless its controller pays ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif).
+![Tap](/assets/mana/tap.svg): Counter target spell unless its controller pays ![1 generic mana](/assets/mana/colorless1.svg).  
+ Purge — ![2 generic mana](/assets/mana/colorless2.svg)![Blue mana](/assets/mana/blue.svg), Discard CARDNAME: Counter target spell unless its controller pays ![3 generic mana](/assets/mana/colorless3.svg).
 
 ### C
 
 \[Possessing Demon\]  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)  
  Creature - Demon Spirit  
  2/2  
- Possess ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif): (Pay ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif): Target creature becomes possessed. CARDNAME can't attack, block, or activate abilities until its target leaves play.)  
+ Possess ![1 generic mana](/assets/mana/colorless1.svg)![Black mana](/assets/mana/black.svg): (Pay ![1 generic mana](/assets/mana/colorless1.svg)![Black mana](/assets/mana/black.svg): Target creature becomes possessed. CARDNAME can't attack, block, or activate abilities until its target leaves play.)  
  Possessed creature deals 3 damage to its controller during your upkeep.
 
 Correct answer: \[reveal answer\]
@@ -361,17 +361,17 @@ Which one do we keep?
 ### A
 
 \[Super Maro Brothers\]  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)  
+![4 generic mana](/assets/mana/colorless4.svg)![Red mana](/assets/mana/red.svg)![Red mana](/assets/mana/red.svg)![Green mana](/assets/mana/green.svg)![Green mana](/assets/mana/green.svg)  
  Creature – Spirit  
  \*/\*  
  CARDNAME has power and toughness equal to the number of cards in your hand.  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif), return a permanent you control to owner's hand: CARDNAME gains one of the following - trample, or can't be the target of spells and abilities until end of turn.  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif), discard a card: CARDNAME gets one of the following - first strike or haste until end of turn.
+![2 generic mana](/assets/mana/colorless2.svg), return a permanent you control to owner's hand: CARDNAME gains one of the following - trample, or can't be the target of spells and abilities until end of turn.  
+![2 generic mana](/assets/mana/colorless2.svg), discard a card: CARDNAME gets one of the following - first strike or haste until end of turn.
 
 ### B
 
 \[Ultimate Army of the North\]  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless4.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+![4 generic mana](/assets/mana/colorless4.svg)![Red mana](/assets/mana/red.svg)![Red mana](/assets/mana/red.svg)  
  Sorcery  
  Remove the top 3 cards of your library from the game. If the last card removed is not a land, repeat this until the last card removed is a land.  
  Put a red 1/1 barbarian creature token into play for each card removed from the game this way.
@@ -379,7 +379,7 @@ Which one do we keep?
 ### C
 
 \[Binding Eternity\]  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/x.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+![X generic mana](/assets/mana/x.svg)![3 generic mana](/assets/mana/colorless3.svg)![Red mana](/assets/mana/red.svg)![Red mana](/assets/mana/red.svg)  
  Legendary Sorcery  
  Skip X turns.  
  CARDNAME deals X damage to each creature target player controls. CARDNAME deals X damage to that player for each creature damaged this way.  
@@ -406,24 +406,24 @@ We need a ‘hand size matters' card. Which one do we keep?
 ### A
 
 \[Fiery Ritual\]  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless3.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)  
+![3 generic mana](/assets/mana/colorless3.svg)![Red mana](/assets/mana/red.svg)  
  Sorcery  
- Add ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif) to your mana pool for each card in your hand.
+ Add ![Red mana](/assets/mana/red.svg) to your mana pool for each card in your hand.
 
 ### B
 
 \[Wrath of Alexandria\]  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)![White mana](/assets/mana/white.svg)![White mana](/assets/mana/white.svg)  
  Sorcery  
  If you have seven cards in your hand, destroy all creatures.
 
 ### C
 
 \[Temporal Inept\]  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)![Blue mana](/assets/mana/blue.svg)  
  Creature  
  1/2  
- If you have more cards in hand than an opponent, CARDNAME has “![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/tap.gif), ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif): return target permanent to owner's hand.”
+ If you have more cards in hand than an opponent, CARDNAME has “![Tap](/assets/mana/tap.svg), ![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg): return target permanent to owner's hand.”
 
 Correct answer: \[reveal answer\]
 
@@ -448,23 +448,23 @@ We need a “bad rare”. Which one do we keep?
 ### A
 
 \[Narrowhead\]  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+![Black mana](/assets/mana/black.svg)  
  Sorcery  
  Discard your hand.
 
 ### B
 
 \[Unwelcome Guests\]  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+![2 generic mana](/assets/mana/colorless2.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)  
  Sorcery  
  Whenever you play a creature this turn, each player discards a card.
 
 ### C
 
 \[Power Siphon\]  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)  
+![1 generic mana](/assets/mana/colorless1.svg)![Black mana](/assets/mana/black.svg)  
  Enchantment  
- Whenever an opponent splices a card, add ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif) to your mana pool.
+ Whenever an opponent splices a card, add ![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg) to your mana pool.
 
 Correct answer: \[reveal answer\]
 

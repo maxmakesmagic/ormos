@@ -302,7 +302,7 @@ Of course, this deck is serviceable as a midrange positional deck as well. It ha
 
  
 
-One of my favorite strategies in this format is this Timmy take on green-white (in certain cases essentially *all* green and only incidentally white) made available by the hybrid ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green-white.gif) cards out of *Shadowmoor*.
+One of my favorite strategies in this format is this Timmy take on green-white (in certain cases essentially *all* green and only incidentally white) made available by the hybrid ![Green or white mana](/assets/mana/green-white.svg) cards out of *Shadowmoor*.
 
 <table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Shield of the Oversoul" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Shield+of+the+Oversoul"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Wilt-Leaf Liege" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Wilt-Leaf+Liege"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
 

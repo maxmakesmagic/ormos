@@ -119,7 +119,7 @@ When Vanguard debuts, what will Ink-Eyes do? Well, her stats are as follows:
 **Starting life**: 17  
 **Ability**:  
  “At the beginning of the game, look at target opponent's hand and discard a non-land card from it.  
-![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/x.gif), pay X life: Return target creature from an opponent's graveyard to play under your control, where X is that creature's converted mana cost.”
+![X generic mana](/assets/mana/x.svg), pay X life: Return target creature from an opponent's graveyard to play under your control, where X is that creature's converted mana cost.”
 
 The deckbuilding mind just spins, doesn't it?
 

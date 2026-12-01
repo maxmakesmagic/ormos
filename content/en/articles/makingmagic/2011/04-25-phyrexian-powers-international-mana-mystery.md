@@ -213,7 +213,7 @@ Flash forward several months. We are now at the end of devign (the process betwe
 > 
 > As I talked about [last week](https://web.archive.org/web/20110425000000/http://archive.wizards.com/magic/Magazine/Article.aspx?x=mtg/daily/mm/139), a set's theme has to live in its commons. They make up two-thirds of every booster pack, so they share the lion's share of conveying what the set is about. If this mechanic was going to fill that role, it needed to be able to work at common. This meant a lot of things. It couldn't be too complex. It couldn't be too wordy. It had to be easily grokable. In short, it had a *lot* of restrictions.
 
-One of the parts of design I don't talk about too much is the feeling of dread when you have a long list of restrictions for some component of a set with no idea how to meet them all. The design team had been banging its head against this problem for months. The answer to our problem ended up coming from Aaron. What if, he proposed, we had a new type of mana: Phyrexian mana. Phyrexian mana would be mana that you could pay either one generic mana (![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)) or 2 life for.
+One of the parts of design I don't talk about too much is the feeling of dread when you have a long list of restrictions for some component of a set with no idea how to meet them all. The design team had been banging its head against this problem for months. The answer to our problem ended up coming from Aaron. What if, he proposed, we had a new type of mana: Phyrexian mana. Phyrexian mana would be mana that you could pay either one generic mana (![1 generic mana](/assets/mana/colorless1.svg)) or 2 life for.
 
 I remember distinctly Aaron telling me his idea for Phyrexian mana just before lunch. Moments after he got in the elevator to go downstairs, I realized that Aaron had solved my colored artifact problem. I ran down the stairs to catch him in the lobby. "It has to be colored mana!" I shouted at him as he was walking out the front door.
 
@@ -227,7 +227,7 @@ After catching my breath, I explained to Aaron how we could combined Phyrexian m
 > 
 > **2\. It was cleaner in presentation and to read.**
 > 
-> Imagine there was a mana symbol that meant ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif) or 2 life. It would be very hard to combine that symbol with other generic mana. This restriction would cause all sorts of constraints on what cards you could do and how you could cost them. Colored Phyrexian mana did force you to make all colored mana on that card into Phyrexian mana, but that restriction was far less restrictive.
+> Imagine there was a mana symbol that meant ![1 generic mana](/assets/mana/colorless1.svg) or 2 life. It would be very hard to combine that symbol with other generic mana. This restriction would cause all sorts of constraints on what cards you could do and how you could cost them. Colored Phyrexian mana did force you to make all colored mana on that card into Phyrexian mana, but that restriction was far less restrictive.
 > 
 > **3\. It allowed us to make colored artifacts.**
 > 

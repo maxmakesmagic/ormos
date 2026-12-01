@@ -191,7 +191,7 @@ The ruling is saying that you don’t have to count how many requirements you’
 
 ![Rootwater Mystic](https://i.ormos.uk/2d/9d/2d9d3d869acd19026df557ec78e8b1c20cd4f2fe1b22be90e9c96ca73484febd.jpg)
 
- **Q:** Can I use the **[Rootwater Mystic](https://web.archive.org/web/20030308000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rootwater+Mystic)**'s ability to look at more than one card in a library? If I spend ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif), do I get to look at the top two cards of your library?  
+ **Q:** Can I use the **[Rootwater Mystic](https://web.archive.org/web/20030308000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rootwater+Mystic)**'s ability to look at more than one card in a library? If I spend ![2 generic mana](/assets/mana/colorless2.svg)![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg), do I get to look at the top two cards of your library?  
  --Pete Bradshaw 
 
  **A:** No, you can’t. The Mystic lets you look at the top card, but the card doesn’t move from the library when you look at it. If you activate the ability again, you get to look at the same card. 

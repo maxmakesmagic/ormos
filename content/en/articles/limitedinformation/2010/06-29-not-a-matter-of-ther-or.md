@@ -83,7 +83,7 @@ render_recovery:
 ---
 Regardless of the format, you need to find productive ways to live long enough to win a race with your evasion creatures, dominate the game with incredibly powerful spells, or simply swarm your opponent. 
 
-Unlike black, or red, or sometimes even white, blue rarely has the ability to flat out destroy creatures. Sometimes blue is fortunate enough to get a card like [Narcolepsy](https://web.archive.org/web/20100629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Narcolepsy) that can permanently deal with a top threat for the bargain basement price of ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif), but cards like [Narcolepsy](https://web.archive.org/web/20100629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Narcolepsy) simply don't come along every day for blue. 
+Unlike black, or red, or sometimes even white, blue rarely has the ability to flat out destroy creatures. Sometimes blue is fortunate enough to get a card like [Narcolepsy](https://web.archive.org/web/20100629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Narcolepsy) that can permanently deal with a top threat for the bargain basement price of ![1 generic mana](/assets/mana/colorless1.svg)![Blue mana](/assets/mana/blue.svg), but cards like [Narcolepsy](https://web.archive.org/web/20100629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Narcolepsy) simply don't come along every day for blue. 
 
 ![](http://media.wizards.com/images/magic/daily/li/li97_narc.jpg)  
 
@@ -99,7 +99,7 @@ Other times, players are unhappy to spend three, two, or even a single blue mana
 
 ![](http://media.wizards.com/images/magic/daily/li/li97_3Cards1.jpg)  
 
-In some formats, you have to pay a lot of mana to bounce even a single permanent. While players are happy to spend ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif) on a [Regress](https://web.archive.org/web/20100629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Regress) in *Rise of the Eldrazi* Limited that can bounce [Ulamog's Crusher](https://web.archive.org/web/20100629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ulamog%27s+Crusher) and permanently deal with [Mammoth Umbra](https://web.archive.org/web/20100629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mammoth+Umbra), not all formats present such juicy targets to bounce.
+In some formats, you have to pay a lot of mana to bounce even a single permanent. While players are happy to spend ![2 generic mana](/assets/mana/colorless2.svg)![Blue mana](/assets/mana/blue.svg) on a [Regress](https://web.archive.org/web/20100629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Regress) in *Rise of the Eldrazi* Limited that can bounce [Ulamog's Crusher](https://web.archive.org/web/20100629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ulamog%27s+Crusher) and permanently deal with [Mammoth Umbra](https://web.archive.org/web/20100629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mammoth+Umbra), not all formats present such juicy targets to bounce.
 
 Fortunately, even if you aren't dealing with powerful totem armor Auras, there are still times when your bounce spells do a lot more for you than simply "return target creature to its owner's hand."
 
@@ -111,7 +111,7 @@ Click to reveal...
 
 ![](http://media.wizards.com/images/magic/daily/li/li97_hgjnmpobidrsyvgfcx.jpg)  
 
-Æther Adept might not be quite as easy to cast as its predecessor [Man-o'-War,](https://web.archive.org/web/20100629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Man-o%27-War%2C) which came in at the splashable bargain price of ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif). Æther Adept still offers a very powerful effect for a very low price for anyone who can use it.
+Æther Adept might not be quite as easy to cast as its predecessor [Man-o'-War,](https://web.archive.org/web/20100629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Man-o%27-War%2C) which came in at the splashable bargain price of ![2 generic mana](/assets/mana/colorless2.svg)![Blue mana](/assets/mana/blue.svg). Æther Adept still offers a very powerful effect for a very low price for anyone who can use it.
 
 If you have the blue to support Æther Adept, then it is going to be a must play in any sealed deck and a very early pick in any draft deck.
 
@@ -135,7 +135,7 @@ If you are behind, Æther Adept will buy you a bunch of time to get back into th
 
 During the early-middle stages of the game, a 2/2 body can make a large impact on the board. If you've started out ahead, casting a [Silvercoat Lion](https://web.archive.org/web/20100629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silvercoat+Lion) and a [Wild Griffin](https://web.archive.org/web/20100629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Griffin) before your opponent has had the chance to cast anything, and you are able to bounce his or her first creature with an Æther Adept, you are going to be a pretty huge favorite to win. If you are able to throw an [Elite Vanguard](https://web.archive.org/web/20100629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elite+Vanguard) into that kind of start, things are going to be stacked even further in your favor.
 
-Even if you don't get off to a blazing start that gets topped off with an Æther Adept, your ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif) Human Wizard is still in a good position to deliver some final nails in your opponent's coffin. 
+Even if you don't get off to a blazing start that gets topped off with an Æther Adept, your ![1 generic mana](/assets/mana/colorless1.svg)![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg) Human Wizard is still in a good position to deliver some final nails in your opponent's coffin. 
 
 Later on, you will likely be able to bounce a higher impact creature (get out of there Ancient Hellkite!) and Æther Adept's 2/2 body can still act as a key roadblock in a close race that you will eventually win with an evasion creature.
 
@@ -157,7 +157,7 @@ There probably aren't going to be enough Auras in the set to be able to realisti
 
 Sure, you should wait to cast your Æther Adept if you have other, better plays to make. Also wait to cast if bouncing your opponent's best creature won't make much of a difference to the board and you are already in a comfortable position. Or if you are already ahead and you know that you would rather have your Æther Adept on hand in case your opponent did something powerful that you need a temporary answer for.
 
-Just be careful. A lot of the time, if you are trying to get more than you bargained for with your Æther Adept, you will actually get much less than you could have. If only you had simply acted at a point where you could pick up a lot of key time and gotten in a really good attack by plopping down your ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif) Human Wizard.
+Just be careful. A lot of the time, if you are trying to get more than you bargained for with your Æther Adept, you will actually get much less than you could have. If only you had simply acted at a point where you could pick up a lot of key time and gotten in a really good attack by plopping down your ![1 generic mana](/assets/mana/colorless1.svg)![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg) Human Wizard.
 
 Where It's Best
 

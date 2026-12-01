@@ -222,9 +222,9 @@ Color requirements of note:
 
 >  
 > 
-> *   We run 12 accelerants require ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif) on turn one to be useful.
-> *   Akroma requires ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif) by, often, turn four in order to be unmorphed.
-> *   Sek'Kuar requires ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif) by, often, Turn 3.
+> *   We run 12 accelerants require ![Green mana](/assets/mana/green.svg) on turn one to be useful.
+> *   Akroma requires ![Red mana](/assets/mana/red.svg)![Red mana](/assets/mana/red.svg)![Red mana](/assets/mana/red.svg) by, often, turn four in order to be unmorphed.
+> *   Sek'Kuar requires ![Black mana](/assets/mana/black.svg)![Red mana](/assets/mana/red.svg)![Green mana](/assets/mana/green.svg) by, often, Turn 3.
 
 Our other requirements are fairly basic and are likely to be satisfied by satisfying these.
 

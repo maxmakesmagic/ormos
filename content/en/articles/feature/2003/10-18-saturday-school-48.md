@@ -114,7 +114,7 @@ Can't find the answer to your question? Maybe he's already answered it! Try the 
 
 **A:** No, you can't. March of the Machines' effect immediately turns the land into a 0/0 creature when it's in play, and the game rules will cause the land to be put into the graveyard right away (as a state-based effect) before you can use it.
 
-**Q:** Let's say I have a **[Chalice of the Void](https://web.archive.org/web/20031018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chalice+of+the+Void)** with two counters on it and a **[Power Conduit](https://web.archive.org/web/20031018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Power+Conduit)**. My opponent plays a spell with casting cost of ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif). Can I remove a counter on the Chalice with my Power Conduit to counter his spell?
+**Q:** Let's say I have a **[Chalice of the Void](https://web.archive.org/web/20031018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chalice+of+the+Void)** with two counters on it and a **[Power Conduit](https://web.archive.org/web/20031018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Power+Conduit)**. My opponent plays a spell with casting cost of ![1 generic mana](/assets/mana/colorless1.svg). Can I remove a counter on the Chalice with my Power Conduit to counter his spell?
 
 **A:** No, you can't. Chalice of the Void only triggers exactly when a spell is played, and only if its converted mana cost matches the number of counters on the Chalice. Responding with removing counters from it won't affect the spell that has already been played.
 
