@@ -103,6 +103,7 @@ h3 { font-size: 1.33rem; }
 }
 .article-body :where(figure, img, video) { max-width: 100%; }
 .article-body img { height: auto; }
+.article-body img[src^="/assets/mana/"] { width: auto; height: .9em; vertical-align: -.08em; }
 .article-body .image-reveals {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));

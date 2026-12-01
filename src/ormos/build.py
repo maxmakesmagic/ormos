@@ -7,7 +7,7 @@ from dataclasses import dataclass
 from itertools import chain
 from multiprocessing import get_context
 from pathlib import Path
-from shutil import copyfile
+from shutil import copyfile, copytree
 from tempfile import TemporaryDirectory
 
 from .card_links import CARD_PREVIEW_SCRIPT, CardLinks
@@ -212,6 +212,7 @@ class ArchiveBuilder:
         )
         for name in names:
             copyfile(ASSETS / name, destination / name)
+        copytree(ASSETS / "mana", destination / "mana")
         if flash.items:
             copyfile(ASSETS / FLASH_SCRIPT, destination / FLASH_SCRIPT)
             flash.write_assets(
