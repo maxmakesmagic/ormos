@@ -63,7 +63,7 @@ If the deployment matches `inventory.ndjson`, use that file as the next baseline
 
 Pushes to `main` build and deploy the site in the `production` environment. The deploy uploads new and changed files first. It then deletes files in the deployment inventory that the new build omits.
 
-Pull requests build the site and produce a dry upload plan. Pull requests from forks and Dependabot build without R2 credentials. A follow-up workflow on `main` compares their build inventory using read-only credentials. It saves the upload list and logs the removal count.
+Pull requests run lint and tests. Changes to archive content, data, source code, build scripts, or dependencies also trigger a site build. The build calculates a dry upload plan for pull requests from branches in this repository. Dependabot builds skip the plan.
 
 1. Create a private R2 bucket for deployment state. Upload `deployment.zip` to its root. The ZIP must contain `inventory.ndjson` from the last verified deployment.
 2. Set the repository variables `ORMOS_R2_ACCOUNT_ID` and `ORMOS_R2_STATE_BUCKET`. Set `ORMOS_R2_SITE_BUCKET` if the site bucket name differs from `ormos-site`.
