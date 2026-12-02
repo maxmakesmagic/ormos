@@ -14,7 +14,7 @@ from ormos.url_lookup import write_url_lookup
 
 def _lookup(output: Path, url: str) -> str:
     key = sha1(url.encode("utf-8"), usedforsecurity=False).hexdigest()
-    path = output / "lookup" / "hashes" / f"{key[:2]}.json"
+    path = output / "assets" / "url-lookup" / f"{key[:2]}.json"
     bucket: dict[str, str] = json.loads(path.read_text(encoding="utf-8"))
     return bucket[key[2:]]
 
@@ -108,3 +108,14 @@ def test_build_expands_and_indexes_the_compressed_url_map(tmp_path: Path) -> Non
 
     assert (output / "wizards-urls.csv").read_bytes() == csv_bytes
     assert _lookup(output, url) == "/id/en1"
+    shards = output / "assets" / "url-lookup"
+    assert {path.name for path in shards.iterdir()} == {
+        f"{prefix:02x}.json" for prefix in range(256)
+    }
+    assert (
+        sum(
+            len(json.loads(path.read_text(encoding="utf-8")))
+            for path in shards.iterdir()
+        )
+        == 1
+    )
