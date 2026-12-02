@@ -5,15 +5,19 @@ from __future__ import annotations
 import json
 import logging
 import os
+import platform
 import re
 import shutil
 import subprocess
 from collections import defaultdict
 from collections.abc import Iterable, Iterator
 from concurrent.futures import ThreadPoolExecutor
+from hashlib import sha256
 from itertools import islice
 from pathlib import Path
+from tempfile import TemporaryDirectory
 from typing import TYPE_CHECKING, TypedDict
+from zipfile import BadZipFile, ZipFile
 
 from .paths import component, site_file, write_new
 
@@ -42,9 +46,10 @@ class TitleRecord(TypedDict):
 class SearchIndex:
     """Index the canonical documents already rendered in a site directory."""
 
-    def __init__(self, output: Path) -> None:
-        """Use the site output directory for search input and output."""
+    def __init__(self, output: Path, cache: Path | None = None) -> None:
+        """Use the site output directory and an optional cache for full-text shards."""
         self.output = output
+        self.cache = cache
 
     def build(
         self, documents: Iterable[Document], plan_path: Path | None = None
@@ -221,6 +226,17 @@ class SearchIndex:
     def _build_shard(
         self, index: Path, sources: list[str] | list[TitleRecord], threads: int
     ) -> list[str]:
+        driver = Path(__file__).with_name("pagefind.mjs").read_text(encoding="utf-8")
+        inputs = json.dumps(sources)
+        cache, key = self._shard_cache(index, sources, threads, driver, inputs)
+        if (
+            cache is not None
+            and (languages := self._restore_shard(cache, key, index, len(sources)))
+            is not None
+        ):
+            logger.info("Reused Pagefind shard %s", index.name)
+            return languages
+
         index.mkdir()
         environment = {**os.environ, "RAYON_NUM_THREADS": str(threads)}
         # Keep the selected executable and index settings tied to the lockfile.
@@ -231,7 +247,6 @@ class SearchIndex:
             "npm_config_arch",
         ):
             environment.pop(override, None)
-        driver = Path(__file__).with_name("pagefind.mjs")
         # Resolve the locked Node package from the checkout, even when the
         # Python package is installed into a virtual environment elsewhere.
         result = subprocess.run(
@@ -239,13 +254,13 @@ class SearchIndex:
                 "node",
                 "--input-type=module",
                 "--eval",
-                driver.read_text(encoding="utf-8"),
+                driver,
                 "--",
                 str(self.output),
                 str(index),
             ],
             env=environment,
-            input=json.dumps(sources),
+            input=inputs,
             stdout=subprocess.PIPE,
             stderr=subprocess.STDOUT,
             encoding="utf-8",
@@ -260,15 +275,86 @@ class SearchIndex:
                 f"Pagefind failed for {index.name} (exit {result.returncode})"
             )
 
+        languages = self._shard_languages(index, len(sources))
+        if cache is not None:
+            self._save_shard(cache, key, index)
+        return languages
+
+    def _shard_cache(
+        self,
+        index: Path,
+        sources: list[str] | list[TitleRecord],
+        threads: int,
+        driver: str,
+        inputs: str,
+    ) -> tuple[Path | None, bytes]:
+        if self.cache is None or not sources or not isinstance(sources[0], str):
+            return None, b""
+        digest = sha256(
+            f"{PAGEFIND_VERSION}\0{platform.system()}\0{platform.machine()}\0{threads}\0".encode()
+        )
+        digest.update(driver.encode())
+        digest.update(b"\0")
+        digest.update(inputs.encode())
+        for source in sources:
+            if isinstance(source, str):
+                digest.update(sha256((self.output / source).read_bytes()).digest())
+        return self.cache / f"{index.name}.zip", digest.digest()
+
+    @staticmethod
+    def _restore_shard(
+        cache: Path, key: bytes, index: Path, count: int
+    ) -> list[str] | None:
+        if not cache.is_file():
+            return None
+        try:
+            with ZipFile(cache) as archive:
+                if archive.comment != key:
+                    return None
+                archive.extractall(index)
+            return SearchIndex._shard_languages(index, count)
+        except (
+            BadZipFile,
+            KeyError,
+            OSError,
+            RuntimeError,
+            TypeError,
+            ValueError,
+        ) as error:
+            shutil.rmtree(index, ignore_errors=True)
+            logger.warning("Could not restore Pagefind shard %s: %s", index.name, error)
+            return None
+
+    @staticmethod
+    def _save_shard(cache: Path, key: bytes, index: Path) -> None:
+        try:
+            cache.parent.mkdir(parents=True, exist_ok=True)
+            with TemporaryDirectory(dir=cache.parent) as temp:
+                pending = Path(temp) / cache.name
+                with ZipFile(pending, "x") as archive:
+                    archive.comment = key
+                    for file in index.rglob("*"):
+                        if file.is_file():
+                            archive.write(file, file.relative_to(index))
+                pending.replace(cache)
+        except OSError as error:
+            logger.warning("Could not save Pagefind shard %s: %s", index.name, error)
+
+    @staticmethod
+    def _shard_languages(index: Path, count: int) -> list[str]:
         entry = json.loads((index / "pagefind-entry.json").read_text(encoding="utf-8"))
         if entry["version"] != PAGEFIND_VERSION:
             raise ValueError(
                 f"Search shard {index.name} used Pagefind {entry['version']}"
             )
         languages = entry["languages"]
+        if not isinstance(languages, dict):
+            raise ValueError(  # noqa: TRY004
+                f"Invalid language metadata for Pagefind shard {index.name}"
+            )
         indexed = sum(language["page_count"] for language in languages.values())
-        if indexed != len(sources):
+        if indexed != count:
             raise ValueError(
-                f"Search shard {index.name} indexed {indexed} of {len(sources)} documents"
+                f"Search shard {index.name} indexed {indexed} of {count} documents"
             )
         return list(languages)

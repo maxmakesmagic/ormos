@@ -25,6 +25,12 @@ _WARNING = (
     '<span class="visually-hidden"> (Media not found)</span>'
 )
 _WIZARDS = re.compile(r"wizards\.com", re.IGNORECASE)
+# Consume entire tags so angle brackets in quoted attributes stay inside them.
+_HTML_TAG = re.compile(
+    r"""<(?:(?P<anchor>/?a)(?=[\s/>])|/?[a-z])"""
+    r"""[^"'<>]*(?:(?:"[^"]*"|'[^']*')[^"'<>]*)*>""",
+    re.IGNORECASE,
+)
 _WAYBACK_SOURCE = re.compile(
     r"https?://web\.archive\.org/web/[0-9]{1,14}(?:[a-z]{1,8}_)?/(https?://.+)",
     re.IGNORECASE,
@@ -147,10 +153,7 @@ class MediaLinks:
         """Rewrite anchors in sanitized HTML while preserving everything around them."""
         if not (self.missing or self.recovered or cards) or not _WIZARDS.search(body):
             return body
-        parser = _ArchiveAnchorRewriter(self, body, cards)
-        parser.feed(body)
-        parser.close()
-        return parser.result()
+        return _ArchiveAnchorRewriter(self, body, cards).rewrite()
 
 
 class _ArchiveAnchorRewriter(HTMLParser):
@@ -159,13 +162,9 @@ class _ArchiveAnchorRewriter(HTMLParser):
         self.links = links
         self.cards = cards
         self.body = body
-        self.line_offsets = [0, *(newline.end() for newline in re.finditer("\n", body))]
+        self.tag_offset = 0
         self.edits: list[tuple[int, int, str]] = []
         self.warn = False
-
-    def _offset(self) -> int:
-        line, column = self.getpos()
-        return self.line_offsets[line - 1] + column
 
     def handle_starttag(self, tag: str, attrs: list[tuple[str, str | None]]) -> None:
         if tag != "a":
@@ -183,7 +182,7 @@ class _ArchiveAnchorRewriter(HTMLParser):
             target, self.warn = card.href, False
         if target is None:
             return
-        start = self._offset()
+        start = self.tag_offset
         opening = self.get_starttag_text()
         if opening is not None:
             markup = [
@@ -198,11 +197,17 @@ class _ArchiveAnchorRewriter(HTMLParser):
 
     def handle_endtag(self, tag: str) -> None:
         if tag == "a" and self.warn:
-            offset = self._offset()
-            self.edits.append((offset, offset, _WARNING))
+            self.edits.append((self.tag_offset, self.tag_offset, _WARNING))
             self.warn = False
 
-    def result(self) -> str:
+    def rewrite(self) -> str:
+        for token in _HTML_TAG.finditer(self.body):
+            anchor = token["anchor"]
+            if anchor is not None and (not anchor.startswith("/") or self.warn):
+                self.tag_offset = token.start()
+                self.feed(token[0])
+        self.close()
+
         output = []
         cursor = 0
         for start, end, value in self.edits:

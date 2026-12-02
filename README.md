@@ -16,6 +16,8 @@ uv run --locked python -m http.server 8000 --directory ../ormos-site
 
 Open http://localhost:8000/. Choose a new output directory for each build.
 
+To reuse full-text Pagefind shards across local builds, pass `--pagefind-cache <directory>`. The builder reads the cache when the page order, HTML bytes, and indexing settings match.
+
 The builder reads redirects, Wizards URL mappings, the search shard list, and video transcripts from `data/`. The checkout contains these files.
 
 If the archived credit differs from the author name, add `byline` to the author entry in the article header. The article displays that credit. Author listings use `slug` and `name`.

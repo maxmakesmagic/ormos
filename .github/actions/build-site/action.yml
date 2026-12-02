@@ -28,6 +28,24 @@ runs:
     - name: Install Pagefind
       run: npm ci --ignore-scripts --no-audit --no-fund
       shell: bash
+    - name: Restore Pagefind cache
+      id: pagefind-cache
+      uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+      continue-on-error: true
+      with:
+        path: ${{ runner.temp }}/pagefind-cache
+        key: pagefind-v1-${{ runner.os }}-${{ runner.arch }}-${{ hashFiles('package-lock.json') }}-${{ github.sha }}
+        restore-keys: pagefind-v1-${{ runner.os }}-${{ runner.arch }}-${{ hashFiles('package-lock.json') }}-
     - name: Render and index the archive
-      run: uv run --locked --no-sync ormos-build --output "$RUNNER_TEMP/site"
+      run: uv run --locked --no-sync ormos-build --output "$RUNNER_TEMP/site" --pagefind-cache "$RUNNER_TEMP/pagefind-cache"
       shell: bash
+    - name: Save Pagefind cache
+      if: >-
+        ${{ success() && github.event_name == 'push' && github.ref == 'refs/heads/main'
+        && steps.pagefind-cache.outputs.cache-hit != 'true'
+        && steps.pagefind-cache.outputs.cache-primary-key != '' }}
+      uses: actions/cache/save@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+      continue-on-error: true
+      with:
+        path: ${{ runner.temp }}/pagefind-cache
+        key: ${{ steps.pagefind-cache.outputs.cache-primary-key }}
