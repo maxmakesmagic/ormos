@@ -1,0 +1,17 @@
+{% extends "page.html" %}
+{% from "components.html" import link %}
+
+{% block metadata %}<meta name="referrer" content="no-referrer">
+{% endblock %}
+{% block content %}
+<h1>{{ title | escape_html }}</h1>
+<form id="url-lookup" action="{{ path | escape_html }}" hidden>
+  <label for="lookup-address">Original article or event URL</label>
+  <div class="search-input">
+    <input id="lookup-address" name="url" type="url" required autocomplete="off" spellcheck="false">
+    <button type="submit">Find page</button>
+  </div>
+</form>
+<p id="url-lookup-status" role="status">The URL lookup needs JavaScript.</p>
+<p>{{ link("/search", "Search by title or text") }}</p>
+{% endblock %}

@@ -1,13 +1,14 @@
 """Build a static archive site from Markdown and its companion data."""
 
 import argparse
+import gzip
 import logging
 import os
 from dataclasses import dataclass
 from itertools import chain
 from multiprocessing import get_context
 from pathlib import Path
-from shutil import copyfile, copytree
+from shutil import copyfile, copyfileobj, copytree
 from tempfile import TemporaryDirectory
 
 from .card_links import CARD_PREVIEW_SCRIPT, CardLinks
@@ -26,6 +27,7 @@ from .podcasts import PodcastLibrary
 from .search import SearchIndex
 from .site import Site
 from .sitemap import Sitemap
+from .url_lookup import URL_LOOKUP_ROUTE, URL_LOOKUP_SCRIPT, write_url_lookup
 from .videos import VIDEO_SCRIPT, VideoLibrary
 
 ASSETS = Path(__file__).with_name("assets")
@@ -37,8 +39,9 @@ SITE_ASSETS = (
     MEDIA_NOT_FOUND_SCRIPT,
     CARD_PREVIEW_SCRIPT,
     SAMPLE_HAND_SCRIPT,
+    URL_LOOKUP_SCRIPT,
 )
-URL_MAPS = ("wizards-urls.csv", "wizards-urls.jsonl")
+URL_MAPS = ("wizards-urls.csv.gz", "wizards-urls.csv", "wizards-urls.jsonl")
 logger = logging.getLogger(__name__)
 _worker_flash: FlashReferences | None = None
 _worker_media_links: MediaLinks | None = None
@@ -151,10 +154,10 @@ class ArchiveBuilder:
                 ),
             )
             self._add_redirects(site, data)
-            self._copy_url_map(site.output, data)
+            self._add_url_lookup(site, data)
             Sitemap(site.output).write(
                 chain(
-                    ("/", MEDIA_ROUTE),
+                    ("/", MEDIA_ROUTE, URL_LOOKUP_ROUTE),
                     (document.path for document in site.entries.values()),
                     (video.path for video in library.videos),
                     (FLASH_ROUTE,) if flash.items else (),
@@ -232,12 +235,29 @@ class ArchiveBuilder:
         site.write_redirects(site.output / "redirects.jsonl")
 
     @staticmethod
-    def _copy_url_map(output: Path, data: Path) -> None:
+    def _add_url_lookup(site: Site, data: Path) -> None:
         maps = [data / name for name in URL_MAPS if (data / name).is_file()]
         if len(maps) > 1:
             raise ValueError("The archive data directory has multiple Wizards URL maps")
-        for mapping in maps:
-            copyfile(mapping, output / mapping.name)
+        published = None
+        if maps:
+            mapping = maps[0]
+            published = site.output / mapping.name.removesuffix(".gz")
+            if mapping.suffix == ".gz":
+                with gzip.open(mapping, "rb") as source, published.open("xb") as output:
+                    copyfileobj(source, output)
+            else:
+                copyfile(mapping, published)
+        site.page(
+            URL_LOOKUP_ROUTE,
+            render_page(
+                "url-lookup.html",
+                "Find by URL",
+                URL_LOOKUP_ROUTE,
+                script=f"/assets/{URL_LOOKUP_SCRIPT}",
+            ),
+        )
+        write_url_lookup(site, published)
 
 
 def main() -> None:
