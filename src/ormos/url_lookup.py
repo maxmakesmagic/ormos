@@ -83,13 +83,13 @@ def write_url_lookup(site: Site, source: Path | None) -> None:
     for key, document_id in captured.items():
         buckets[key[:2]][key[2:]] = document_id
 
-    directory = site.output / URL_LOOKUP_ROUTE.lstrip("/") / "hashes"
-    count = 0
-    for prefix, bucket in sorted(buckets.items()):
-        if not bucket:
-            continue
+    # The public host serves /assets/ directly and rewrites page paths to HTML.
+    directory = site.output / "assets" / "url-lookup"
+    for code in range(256):
+        prefix = f"{code:02x}"
+        bucket = buckets.get(prefix, {})
         values = {key: f"/id/{document_id}" for key, document_id in bucket.items()}
         contents = json.dumps(values, sort_keys=True, separators=(",", ":"))
         write_new(directory / f"{prefix}.json", contents + "\n")
-        count += len(bucket)
+    count = sum(map(len, buckets.values()))
     logger.info("Indexed %s source URLs for permalink lookup", f"{count:,}")

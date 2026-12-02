@@ -29,8 +29,7 @@ async function hashUrl(url) {
 }
 
 async function loadShard(prefix) {
-  const response = await fetch(`/lookup/hashes/${prefix}.json`);
-  if (response.status === 404) return {};
+  const response = await fetch(`/assets/url-lookup/${prefix}.json`);
   if (!response.ok) throw new Error("Could not load the URL index.");
   return response.json();
 }
