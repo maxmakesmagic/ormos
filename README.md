@@ -46,6 +46,14 @@ When you add a canonical page, append its path to a shard or add a shard for it.
 
 The builder uses the media map to repair historical links and prefers Ormos copies to verified Wizards or Wayback destinations. When you add a working destination, remove its original URL from `data/missing-media.jsonl`.
 
+## Find a page by its old URL
+
+Paste the original article or event URL at `/lookup`. The lookup opens a matching permalink. If several pages match, it prefers English.
+
+To share a lookup, use `/lookup?url=<encoded-url>` or `/lookup?hash=<sha1>`. Compute the SHA-1 hash from the exact URL in UTF-8.
+
+The builder expands `data/wizards-urls.csv.gz` to `/wizards-urls.csv` and uses it to build the lookup. It also reads source URLs in document headers.
+
 ## Plan an upload
 
 Compare a completed build with the inventory from the last verified deployment.

@@ -274,6 +274,7 @@ class Document:
     associated_aliases: tuple[str, ...] = ()
     reprint_of: Reprint | None = None
     display_title: str = ""
+    source_urls: tuple[str, ...] = ()
 
     @classmethod
     def read(cls, metadata: dict[str, Any]) -> Document:
@@ -294,6 +295,11 @@ class Document:
         if _plain_title(display_title) != title:
             msg = f"Display title text differs from title for {metadata['id']}"
             raise ValueError(msg)
+        sources = (
+            metadata.get("source"),
+            metadata.get("archive_source"),
+            *(metadata.get("sources") or ()),
+        )
         return cls(
             id=component(metadata["id"]),
             kind=component(metadata["kind"]),
@@ -315,6 +321,15 @@ class Document:
             if original_publication
             else None,
             display_title=display_title if display_title != title else "",
+            source_urls=tuple(
+                dict.fromkeys(
+                    url
+                    for source in sources
+                    if isinstance(source, dict)
+                    and isinstance(url := source.get("url"), str)
+                    and url
+                )
+            ),
         )
 
     @property

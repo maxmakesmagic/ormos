@@ -1,7 +1,9 @@
 {% extends "page.html" %}
+{% from "components.html" import link %}
 
 {% block content -%}
 <h1>Search the archive</h1>
+<p>{{ link("/lookup", "Find an article by its old URL") }}</p>
 <form id="search" role="search" action="{{ path }}"{% if has_local_transcripts %} data-media-search{% endif %}>
 <div class="search-options">
   <div>
