@@ -82,12 +82,16 @@ class ArchiveBuilder:
     data: Path
     output: Path
     jobs: int
+    pagefind_cache: Path | None = None
 
     def build(self) -> BuildResult:
         """Render the archive and publish the output after indexing succeeds."""
         source = self.source.resolve()
         data = self.data.resolve()
         output = self.output.resolve()
+        cache = (
+            self.pagefind_cache.resolve() if self.pagefind_cache is not None else None
+        )
         content = source / "content"
         if not content.is_dir():
             raise ValueError(f"Expected a content directory in {source}")
@@ -106,6 +110,8 @@ class ArchiveBuilder:
                 )
         if output.exists() or self.output.is_symlink():
             raise FileExistsError(f"Destination already exists: {self.output}")
+        if cache is not None and (cache == output or output in cache.parents):
+            raise ValueError("The Pagefind cache must be outside the site destination")
 
         files = sorted(content.rglob("*.md"))
         if not files:
@@ -167,7 +173,7 @@ class ArchiveBuilder:
                 )
             )
             plan = data / "search-plan.json"
-            SearchIndex(site.output).build(
+            SearchIndex(site.output, cache).build(
                 site.entries.values(), plan if plan.is_file() else None
             )
             if media_records:
@@ -277,9 +283,12 @@ def main() -> None:
     )
     parser.add_argument("--output", type=Path, required=True, help="New site directory")
     parser.add_argument(
+        "--pagefind-cache", type=Path, help="Directory for reusable Pagefind shards"
+    )
+    parser.add_argument(
         "--jobs",
         type=int,
-        default=min(8, max(1, (os.cpu_count() or 1) // 2)),
+        default=min(8, os.cpu_count() or 1),
         help="Number of rendering processes",
     )
     args = parser.parse_args()
@@ -289,7 +298,11 @@ def main() -> None:
         datefmt="%Y-%m-%dT%H:%M:%S%z",
     )
     builder = ArchiveBuilder(
-        args.source, args.data or args.source / "data", args.output, args.jobs
+        args.source,
+        args.data or args.source / "data",
+        args.output,
+        args.jobs,
+        args.pagefind_cache,
     )
     try:
         result = builder.build()

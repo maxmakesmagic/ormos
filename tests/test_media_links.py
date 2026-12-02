@@ -4,13 +4,15 @@ from __future__ import annotations
 
 import json
 import re
-from html import unescape
+from html import escape, unescape
 from typing import TYPE_CHECKING
-from urllib.parse import parse_qs, urlsplit
+from urllib.parse import parse_qs, urlencode, urlsplit
 
 import pytest
 
 from ormos.build import ArchiveBuilder
+from ormos.card_links import CardLink, CardLinks
+from ormos.content import render_body
 from ormos.media_links import MediaLinks
 from ormos.paths import site_file, write_new
 
@@ -88,6 +90,42 @@ def test_archive_build_routes_known_missing_links(tmp_path: Path) -> None:
     assert "Fblthp took a wrong turn." in page
     assert 'src="/assets/media-not-found.js"' in page
     assert (output / "assets" / "media-not-found.js").is_file()
+
+
+def test_rewriting_only_touches_real_media_and_card_anchors() -> None:
+    """Keep quoted markup intact and edit the expected links in sanitized HTML."""
+    card_source = (
+        "https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Black+Lotus"
+    )
+    card = CardLink(
+        "Black Lotus",
+        "https://scryfall.com/card/lea/232/black-lotus",
+        "https://cards.scryfall.io/normal/front/b/l/lotus.jpg",
+    )
+    cards = CardLinks({"black lotus": card}, {}, {})
+    links = MediaLinks(
+        frozenset({_MISSING}), {("wizards.com", "/sideboard/match.zip", ""): _TARGET}
+    )
+    quoted = f'<abbr title="See > <a href={escape(_MISSING)}>fake</a>">Example</abbr>'
+    missing_label = '<abbr title="Fake </a> then >">Missing</abbr>'
+    unchanged = '<a href="/unchanged">Unchanged</a>'
+    body = render_body(
+        f"{quoted}\n\n"
+        f'<a title="archived &gt; old" href="{_RECOVERED}">Recovered</a> '
+        f'<a href="{_MISSING}">{missing_label}</a> '
+        f'<a href="{card_source}">Lotus</a> {unchanged}\n'
+    )
+    expected = (
+        f"<p>{quoted}</p>\n<p>"
+        f'<a title="archived &gt; old" href="{_TARGET}">Recovered</a> '
+        f'<a href="/media-not-found?{urlencode({"url": _MISSING})}">{missing_label}'
+        '<span class="missing-media-warning" aria-hidden="true">⚠</span>'
+        '<span class="visually-hidden"> (Media not found)</span></a> '
+        f'<a href="{card.href}" data-card-name="{card.name}" data-card-image="{card.image}">'
+        f"Lotus</a> {unchanged}</p>\n"
+    )
+
+    assert links.rewrite(body, cards=cards) == expected
 
 
 @pytest.mark.parametrize(

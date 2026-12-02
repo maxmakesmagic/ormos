@@ -1,9 +1,11 @@
 """Check the Pagefind bundle produced for the archive."""
 
 import json
+import logging
 from gzip import decompress
 from hashlib import sha256
 from pathlib import Path
+from zipfile import ZipFile
 
 import pytest
 
@@ -50,6 +52,7 @@ def _build(
     *,
     reverse: bool = False,
     changed_body: str | None = None,
+    cache: Path | None = None,
 ) -> Path:
     documents = []
     for lang, slug, title, body in reversed(ARTICLES) if reverse else ARTICLES:
@@ -67,7 +70,7 @@ def _build(
         article = ArticleSource(document, body)
         write_new(site_file(site, document.path), article.render())
         documents.append(document)
-    SearchIndex(site).build(documents, plan)
+    SearchIndex(site, cache).build(documents, plan)
     return site / "pagefind"
 
 
@@ -117,15 +120,50 @@ def test_changed_article_only_changes_its_shard(
 
 def test_search_uses_the_planned_page_order(tmp_path: Path, search_plan: Path) -> None:
     """Changing only the planned page order changes the shard's page numbers."""
-    before = _build(tmp_path / "before", search_plan)
+    cache = tmp_path / "cache"
+    before = _build(tmp_path / "before", search_plan, cache=cache)
     plan = json.loads(search_plan.read_text(encoding="utf-8"))
     plan["shards"][0]["paths"].reverse()
     search_plan.write_text(json.dumps(plan), encoding="utf-8")
-    after = _build(tmp_path / "after", search_plan)
+    after = _build(tmp_path / "after", search_plan, cache=cache)
 
     entry = "part-001/pagefind-entry.json"
     assert (before / entry).read_bytes() != (after / entry).read_bytes()
     assert _bundle_files(before / "titles") == _bundle_files(after / "titles")
+
+
+def test_search_reuses_only_unchanged_full_text_shards(
+    tmp_path: Path, search_plan: Path, caplog: pytest.LogCaptureFixture
+) -> None:
+    """Reuse matching inputs and reproduce the files from a fresh build."""
+    cache = tmp_path / "cache"
+    _build(tmp_path / "seed", search_plan, cache=cache)
+    body = "An artifact taps for mana."
+    with caplog.at_level(logging.INFO, logger="ormos.search"):
+        reused = _build(tmp_path / "reuse", search_plan, changed_body=body, cache=cache)
+    assert [msg for msg in caplog.messages if "Reused Pagefind shard" in msg] == [
+        "Reused Pagefind shard part-002"
+    ]
+    fresh = _build(tmp_path / "fresh", search_plan, changed_body=body)
+    assert _bundle_files(reused) == _bundle_files(fresh)
+
+    damaged = cache / "part-002.zip"
+    with ZipFile(damaged) as archive:
+        key = archive.comment
+    with ZipFile(damaged, "w") as archive:
+        archive.comment = key
+        archive.writestr(
+            "pagefind-entry.json",
+            json.dumps({"version": PAGEFIND_VERSION, "languages": []}),
+        )
+    caplog.clear()
+    recovered = _build(
+        tmp_path / "recovered", search_plan, changed_body=body, cache=cache
+    )
+    assert any(
+        "Could not restore Pagefind shard part-002" in msg for msg in caplog.messages
+    )
+    assert _bundle_files(recovered) == _bundle_files(fresh)
 
 
 def test_title_index_has_only_article_titles_and_filter_values(tmp_path: Path) -> None:
