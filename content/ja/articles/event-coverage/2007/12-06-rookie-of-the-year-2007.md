@@ -54,7 +54,7 @@ render_recovery: []
 
 **渡辺**　「ルーキーとかプロツアーとか、それまではまったく意識していませんでした。でも、京都で権利がいただけて、それがすべてのはじまりでしたね」
 
-[グランプリ京都2007](/en/events/2007/gpkyo07ja/live-coverage-of-2007-grand-prixkyoto)
+[グランプリ京都2007](/ja/events/2007/gpkyo07ja/live-coverage-of-2007-grand-prixkyoto)
 
 日本が、世界が、渡辺を知ったのがグランプリ京都。当時、発売されたばかりの最新セットであった「次元の混乱」から《硫黄の精霊/[Sulfur Elemental](https://web.archive.org/web/20071206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sulfur+Elemental)》をメインボードに投入した新しいイゼットロンを仕上げ、渡辺は見事に優勝を飾ったのだ。そして、プロツアー参加権を得た彼は、地元神奈川で行われるプロツアー横浜に出場することになった。
 

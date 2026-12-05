@@ -234,7 +234,7 @@ Antoine Ruel, 3-2
 
     *by Brian David-Marshall*
 
-*   [Draft 4 Report](/nob/articles/event-coverage/2004/05-15-draft-4-report-antoine-ruel): Antoine Ruel
+*   [Draft 4 Report](/en/articles/event-coverage/2004/05-15-draft-4-report-antoine-ruel): Antoine Ruel
 
     *by Toby Wachter*
 
@@ -250,7 +250,7 @@ Antoine Ruel, 3-2
 
     *by Brian David-Marshall*
 
-*   [Round 8](/nob/articles/event-coverage/2004/05-15-round-8-feature-match-william-baby-huey-jensen-vs-kamiel-cornelissen): William Jensen vs. Kamiel Cornelissen
+*   [Round 8](/en/articles/event-coverage/2004/05-15-round-8-feature-match-william-baby-huey-jensen-vs-kamiel-cornelissen): William Jensen vs. Kamiel Cornelissen
 
     *by Aaron Forsythe*
 
@@ -262,7 +262,7 @@ Antoine Ruel, 3-2
 
     *by Toby Wachter*
 
-*   [Draft 3 Report](/dan/articles/event-coverage/2004/05-15-draft-3-report-antoine-ruel): Antoine Ruel
+*   [Draft 3 Report](/en/articles/event-coverage/2004/05-15-draft-3-report-antoine-ruel): Antoine Ruel
 
     *by Paul Sottosanti*
 

@@ -56,7 +56,7 @@ render_recovery: []
 
 **プロツアー**
 
-[Boston](/en/articles/event-coverage/undated/live-coverage-of-2003-pro-tour-boston) (Sep. 12-14, 2003) - Team Limited
+[Boston](/ja/articles/event-coverage/undated/live-coverage-of-2003-pro-tour-boston) (Sep. 12-14, 2003) - Team Limited
 
  
 
@@ -64,7 +64,7 @@ render_recovery: []
 
 [Genova, Italy](/en/articles/event-coverage/2003/09-13-live-coverage-of-2003-grand-prix-genova) (Sep. 13-14, 2003) - Block Constructed
 
-[Yokohama, Japan](/it/events/2003/gpyok03ja/live-coverage-of-2003-grand-prix-yokohama) (August 22-24, 2003) - Block Constructed
+[Yokohama, Japan](/ja/events/2003/gpyok03ja/live-coverage-of-2003-grand-prix-yokohama) (August 22-24, 2003) - Block Constructed
 
 [London, England](/en/articles/event-coverage/2003/08-23-live-coverage-of-2003-grand-prix-london) (August 22-24, 2003) - Block Constructed
 
@@ -74,7 +74,7 @@ render_recovery: []
 
 **チャンピオンシップ** 
 
-[World Championships](/afr/events/2003/worlds03/live-coverage-of-2003-world-championship-japanese) (Berlin, Germany - August 6-10, 2003)
+[World Championships](/ja/events/2003/worlds03/live-coverage-of-2003-world-championship-japanese) (Berlin, Germany - August 6-10, 2003)
 
 [European Championship](/en/articles/event-coverage/2003/07-05-live-coverage-of-2003-european-championship) (July 4-6, 2003)
 
@@ -98,25 +98,25 @@ render_recovery: []
 
 **プロツアー**
 
-[Yokohama](/swe/events/2003/ptyok03/live-coverage-of-2003-pro-tour-yokohama) (May 9-11, 2003) - Booster Draft
+[Yokohama](/ja/events/2003/ptyok03/live-coverage-of-2003-pro-tour-yokohama) (May 9-11, 2003) - Booster Draft
 
-[Venice](/cat/events/2003/ptven03/live-coverage-of-2003-pro-tour-venice) (March 21-23, 2003) - Onslaught Block Constructed
+[Venice](/ja/events/2003/ptven03/live-coverage-of-2003-pro-tour-venice) (March 21-23, 2003) - Onslaught Block Constructed
 
-[Chicago](/dan/events/2003/ptchi03/live-coverage-of-2003-pro-tour-chicago) (January 17-19, 2003) - Rochester
+[Chicago](/ja/events/2003/ptchi03/live-coverage-of-2003-pro-tour-chicago-2) (January 17-19, 2003) - Rochester
 
-[Houston](/en/events/2002/pthou02/live-coverage-of-2002-pro-tour-houston) (November 8-10, 2002) - Extended
+[Houston](/ja/events/2002/pthou02/live-coverage-of-2002-pro-tour-houston) (November 8-10, 2002) - Extended
 
-[Boston](/en/events/2002/ptbos02/2002-pro-tour-boston-japanese-coverage) (Sep. 27-29, 2002) - Team Limited
+[Boston](/ja/events/2002/ptbos02/2002-pro-tour-boston-japanese-coverage) (Sep. 27-29, 2002) - Team Limited
 
  
 
 **マスターズ** 
 
-[Yokohama](/en/events/2003/mastersyok03/live-coverage-of-2003-yokohama-masters) (May 8-11, 2003) - Extended
+[Yokohama](/ja/events/2003/mastersyok03/live-coverage-of-2003-yokohama-masters) (May 8-11, 2003) - Extended
 
-[Venice](/dan/events/2003/mastersven03/live-coverage-of-2003-venice-masters) (March 20-23, 2003) - Team Limited
+[Venice](/ja/events/2003/mastersven03/live-coverage-of-2003-venice-masters) (March 20-23, 2003) - Team Limited
 
-[Chicago](/en/events/2003/masterschi03/live-coverage-of-2003-masters-chicago) (January 16-19, 2003) - Standard
+[Chicago](/ja/events/2003/masterschi03/live-coverage-of-2003-masters-chicago) (January 16-19, 2003) - Standard
 
 [Houston](/en/articles/event-coverage/2002/11-08-live-coverage-of-2002-houston-masters) (November 7-10, 2002) - Booster Draft
 
@@ -136,7 +136,7 @@ render_recovery: []
 
 [Singapore](/en/articles/event-coverage/2003/03-28-live-coverage-of-2003-grand-prix-singapore) (March 29-30, 2003) - Sealed/Booster
 
-[Kyoto, Japan](/nl/events/2003/gpkyo03/live-coverage-of-2003-grand-prix-kyoto) (March 29-30, 2003) - Sealed/Booster
+[Kyoto, Japan](/ja/events/2003/gpkyo03/live-coverage-of-2003-grand-prix-kyoto) (March 29-30, 2003) - Sealed/Booster
 
 [Boston, USA](/en/articles/event-coverage/2003/02-22-live-coverage-of-2003-grand-prix-boston) (February 22-23, 2003) - Sealed/Booster
 
@@ -146,7 +146,7 @@ render_recovery: []
 
 [New Orleans, USA](/en/articles/event-coverage/2003/01-04-live-coverage-of-2003-grand-prix-new-orleans) (Jan. 3-4, 2003) - Extended
 
-[Reims, France](/afr/articles/event-coverage/2002/11-30-live-coverage-of-2002-grand-prix-reims) (Nov. 30-Dec. 1, 2002) - Extended
+[Reims, France](/en/articles/event-coverage/2002/11-30-live-coverage-of-2002-grand-prix-reims) (Nov. 30-Dec. 1, 2002) - Extended
 
 [Los Angeles, USA](/en/articles/event-coverage/2002/11-23-live-coverage-of-2002-grand-prix-los-angeles) (Nov. 23-24, 2002) - Rochester
 
@@ -158,23 +158,23 @@ render_recovery: []
 
 [Utsunomiya, Japan](/ja/events/2002/gputs02/2002-grand-prix-utsunomiya-coverage) (Oct. 12-13, 2002) - Rochester
 
-[Hamburg, Germany](/de/articles/event-coverage/2002/09-28-live-coverage-of-2002-grand-prix-hamburg) (Sep. 28-29, 2002) - Block Constructed 
+[Hamburg, Germany](/en/articles/event-coverage/2002/09-28-live-coverage-of-2002-grand-prix-hamburg) (Sep. 28-29, 2002) - Block Constructed 
 
 [Cleveland, USA](/en/articles/event-coverage/2002/09-06-live-coverage-of-2002-grand-prix-cleveland) (Sep. 7-8, 2002) - Block Constructed
 
 [London, England](/en/articles/event-coverage/2002/08-31-2002-grand-prix-london-coverage) (Aug. 31-Sep. 1, 2002) - Block Constructed
 
-[Sapporo, Japan](/en/events/2002/gpsap02/2002-grand-prix-sapporo-coverage) (Aug. 24-25, 2002) - Block Constructed
+[Sapporo, Japan](/ja/events/2002/gpsap02/2002-grand-prix-sapporo-coverage) (Aug. 24-25, 2002) - Block Constructed
 
 ![](https://www.wizards.com/sideboard/images/EN2001_2002_season.jpg)
 
 **チャンピオンシップ** 
 
-[World Championships](/en/events/2002/worlds02/2002) (Sydney, Australia - Aug., 2002)
+[World Championships](/ja/events/2002/worlds02/2002) (Sydney, Australia - Aug., 2002)
 
-[European Championship](/nl/articles/event-coverage/2002/06-28-2002-european-championship-coverage) (June 28-30, 2002)
+[European Championship](/en/articles/event-coverage/2002/06-28-2002-european-championship-coverage) (June 28-30, 2002)
 
-[Canada National Championship](/dan/articles/event-coverage/2002/06-14-2002-canada-national-championship-coverage) (June 13-15, 2002)
+[Canada National Championship](/en/articles/event-coverage/2002/06-14-2002-canada-national-championship-coverage) (June 13-15, 2002)
 
 [Japan National Championship](/tgl/articles/event-coverage/undated/2002-japan-nationals) (May 31-June 2, 2002)
 
@@ -230,7 +230,7 @@ render_recovery: []
 
 [Barcelona, Spain](/nl/articles/event-coverage/2002/03-23-grand-prix-barcelona-coverage) (Mar. 23-24, 2002)
 
-[Antwerp, Belgium](/nl/articles/event-coverage/2002/03-02-grand-prix-antwerp-coverage) (Mar. 2-3, 2002)
+[Antwerp, Belgium](/en/articles/event-coverage/2002/03-02-grand-prix-antwerp-coverage) (Mar. 2-3, 2002)
 
 [Tampa, Florida](/en/articles/event-coverage/2002/02-23-grand-prix-tampa-coverage) (Feb. 23-24, 2002)
 

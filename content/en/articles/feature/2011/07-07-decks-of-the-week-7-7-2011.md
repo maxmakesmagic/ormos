@@ -73,7 +73,7 @@ The first results from the post-Jace/Stoneforge Standard metagame are in! Congra
 
 *   **China National Championship (Standard)**
 
-*   [Top 8 Decks](/en/articles/event-coverage/2011/07-03-2011)
+*   [Top 8 Decks](/zh/articles/event-coverage/2011/07-03-2011)
 *   [Last-Chance Qualifier Winning Decks](/en/articles/event-coverage/2011/07-02-china-national-championship-day-1-coverage)
 
 *   **Pro Tour Philadelphia Qualifier Season (Standard)**

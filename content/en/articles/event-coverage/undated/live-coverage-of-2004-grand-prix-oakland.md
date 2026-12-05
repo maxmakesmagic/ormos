@@ -192,7 +192,7 @@ David Humpherys, 2-0
 
     *by Brian David-Marshall*
 
-*   [Round Seven](/nob/articles/event-coverage/2004/02-07-round-seven-feature-match): Jon Sonne vs. Nate Heiss
+*   [Round Seven](/en/articles/event-coverage/2004/02-07-round-seven-feature-match): Jon Sonne vs. Nate Heiss
 
     *by Brian David-Marshall*
 

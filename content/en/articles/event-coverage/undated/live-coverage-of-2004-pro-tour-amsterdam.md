@@ -118,7 +118,7 @@ render_recovery:
 ---
 * * *
 
-[日本語の取材へ](/pt/articles/event-coverage/undated/live-coverage-of-2004-pro-tour-amsterdam)
+[日本語の取材へ](/ja/articles/event-coverage/undated/live-coverage-of-2004-pro-tour-amsterdam)
 
 ![](https://i.ormos.uk/8f/b1/8fb12d20f1b758b922ca9d212d9e9dcc66b929d512c0f3bd696d8088ebf8159e.jpg) Nicolai Herzog is the **Pro Tour - Amsterdam** champion! After fifteen rounds of competition he and seven others got to draft one more time for all the marbles. Herzog was in first seat, and his prayers were answered when he saw Molder Slug staring back at him from his pack. He never looked back.
 

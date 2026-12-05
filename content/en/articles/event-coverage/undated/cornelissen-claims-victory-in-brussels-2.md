@@ -179,7 +179,7 @@ Nassif, Gabriel 2-1
 
     *by Event Coverage Staff*
 
-*   [Info](/de/articles/event-coverage/2008/05-04-day-1-blog-archive): Day 1 Blog Archive - Featured match coverage, photo post cards, and how **not** to play [Isleback Spawn](https://web.archive.org/web/20220808202327/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Isleback+Spawn) 2nd turn.
+*   [Info](/en/articles/event-coverage/2008/05-04-day-1-blog-archive): Day 1 Blog Archive - Featured match coverage, photo post cards, and how **not** to play [Isleback Spawn](https://web.archive.org/web/20220808202327/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Isleback+Spawn) 2nd turn.
 
     *by Event Coverage Staff*
 
@@ -223,7 +223,7 @@ Pairings
 
 Results
 
-[15](/afr/articles/event-coverage/2008/05-04-round-15-results) [14](/de/articles/event-coverage/2008/05-04-round-14-results) [13](/de/articles/event-coverage/2008/05-04-round-13-results) [12](/de/articles/event-coverage/2008/05-04-round-12-results) [11](/de/articles/event-coverage/2008/05-04-round-11-results) [10](/de/articles/event-coverage/2008/05-04-round-10-results)
+[15](/en/articles/event-coverage/2008/05-04-round-15-results) [14](/de/articles/event-coverage/2008/05-04-round-14-results) [13](/de/articles/event-coverage/2008/05-04-round-13-results) [12](/de/articles/event-coverage/2008/05-04-round-12-results) [11](/de/articles/event-coverage/2008/05-04-round-11-results) [10](/de/articles/event-coverage/2008/05-04-round-10-results)
 
 Standings
 

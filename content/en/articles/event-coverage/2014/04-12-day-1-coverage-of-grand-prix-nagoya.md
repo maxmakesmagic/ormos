@@ -59,7 +59,7 @@ In fact, only three of the six Top 25 Ranked Players managed to make it to the d
 
   
 
-[Top 8 Coverage](/en/articles/event-coverage/undated/kasuga-drops-the-hammer-in-nagoya) [Day 2 Coverage](/dan/articles/event-coverage/2014/04-13-day-2-coverage-of-grand-prix-nagoya) 
+[Top 8 Coverage](/en/articles/event-coverage/undated/kasuga-drops-the-hammer-in-nagoya) [Day 2 Coverage](/en/articles/event-coverage/2014/04-13-day-2-coverage-of-grand-prix-nagoya) 
 
   
 [![](https://i.ormos.uk/6e/1a/6e1a6c4a4a51e7091c75586653c1bcf6f95bf6c22b16d8f65932c2acb46489c2.png)](https://twitter.com/search?q=%23gpnagoya)  

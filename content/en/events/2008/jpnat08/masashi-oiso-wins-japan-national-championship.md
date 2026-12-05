@@ -201,7 +201,7 @@ render_recovery:
   reason: The preview omitted this legacy embedded object.
   occurrences: 1
 ---
-[日本語の取材へ](/en/events/2008/jpnat08/coverage-of-2008-japan-national-championship) 
+[日本語の取材へ](/ja/events/2008/jpnat08/coverage-of-2008-japan-national-championship) 
 
 ![](https://i.ormos.uk/fe/92/fe921e774a202ac2ba46ba80bf141e66f5423888a4928540172c8a5bd28ebcea.jpg) 
 

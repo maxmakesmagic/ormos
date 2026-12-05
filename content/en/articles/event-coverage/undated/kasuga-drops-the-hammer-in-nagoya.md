@@ -85,7 +85,7 @@ Takashi Boku, 2-1
 
 **Ryousuke Kasuga, 2-0**
 
-[Day 2 Coverage](/dan/articles/event-coverage/2014/04-13-day-2-coverage-of-grand-prix-nagoya) [Day 1 Coverage](/en/articles/event-coverage/2014/04-12-day-1-coverage-of-grand-prix-nagoya) 
+[Day 2 Coverage](/en/articles/event-coverage/2014/04-13-day-2-coverage-of-grand-prix-nagoya) [Day 1 Coverage](/en/articles/event-coverage/2014/04-12-day-1-coverage-of-grand-prix-nagoya) 
 
  
 
@@ -146,7 +146,7 @@ Takashi Boku, 2-1
 
 *   *by Event Coverage Staff*
 
-    [Day 2 Blog](/dan/articles/event-coverage/2014/04-13-day-2-coverage-of-grand-prix-nagoya)
+    [Day 2 Blog](/en/articles/event-coverage/2014/04-13-day-2-coverage-of-grand-prix-nagoya)
 *   *by Event Coverage Staff*
 
     [Day 1 Blog](/en/articles/event-coverage/2014/04-12-day-1-coverage-of-grand-prix-nagoya)

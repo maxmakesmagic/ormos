@@ -66,7 +66,7 @@ Qualifiers for Pro Tour *Dark Ascension* start October 1 and run until December 
 
 **Magic Online** Pro Tour Qualifiers will be run as well, so if you can't make it to an event near you, there's still a chance for you to qualify! Complete information on **Magic Online** Qualifiers can be found [here](https://web.archive.org/web/20130706081656/http://www.wizards.com/Magic/TCG/Article.aspx?x=mtg/tcg/events/ptqmtgo/honolulu/12).
 
-*   [Invitation List for Pro Tour *Dark Ascension*](/cat/events/2012/honolulu12-invitations/invitation-list-for-pro-tour-dark-ascension-2012)
+*   [Invitation List for Pro Tour *Dark Ascension*](/en/events/2012/honolulu12-invitations/invitation-list-for-pro-tour-dark-ascension-2012)
 
 ### Entry Fee
 

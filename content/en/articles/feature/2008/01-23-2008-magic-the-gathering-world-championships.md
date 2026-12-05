@@ -70,7 +70,7 @@ render_recovery:
 ---
 ![](https://i.ormos.uk/17/2b/172b70681388cd39f8670316cff5d2157df70a1a5f812c01e63ea7e8de8aa7c0.jpg)
 
-*   [Complete Coverage of the 2008 World Championships](/it/articles/event-coverage/2008/12-11-japanese-coverage-of-the-2008-magic-world-championships)
+*   [Complete Coverage of the 2008 World Championships](/ja/articles/event-coverage/2008/12-11-japanese-coverage-of-the-2008-magic-world-championships)
 
 <table><tbody><tr><td>&#10;							<img src="https://i.ormos.uk/9b/ec/9becf3187fcf03a71e27737975a226f72943bc35ecb82df564842824a6fe6649.jpg"></td></tr><tr><td>Get a full rundown of all the happenings at 2008 Worlds by downloading The Gazetteer! This full-color handout contains public event details, venue information, hall activities, lists of nearby Wizards Play Network locations, and a coupon for Super Friday Night <b>Magic</b>!<br><ul><li><a href="https://web.archive.org/web/20080123000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/images/daily/events/worlds08/gazetteer2008.pdf">PDF (1.5 MB)</a></li>&#10;							</ul></td></tr></tbody></table>
 

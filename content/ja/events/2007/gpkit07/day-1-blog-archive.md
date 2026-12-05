@@ -1730,7 +1730,7 @@ render_recovery:
 「きっと、このGP北九州は語り継がれる伝説のイベントとなるだろう」
 
 Grandprix Kitakyushu 05:  
-[http://www.wizards.com/default.asp?x=mtgevent/gpkita05ja/welcome](/en/events/2006/gpkita05ja/best-top-8-ever)
+[http://www.wizards.com/default.asp?x=mtgevent/gpkita05ja/welcome](/ja/events/2006/gpkita05ja/best-top-8-ever)
 
 ### 九州という土地でのグランプリ
 

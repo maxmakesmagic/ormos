@@ -46,7 +46,7 @@ archive_source:
 render_recovery:
 - code: broad_content_selector
 ---
-[日本語の取材へ](/en/articles/event-coverage/2006/06-12-kajiharu80-puts-the-char-in-charleston)
+[日本語の取材へ](/ja/articles/event-coverage/2006/06-12-kajiharu80-puts-the-char-in-charleston)
 
 ![](https://i.ormos.uk/30/69/3069787a7b4a907370096ccc3f08be2c4846ed0360b0f0d0f6f059d5857af762.jpg)
 

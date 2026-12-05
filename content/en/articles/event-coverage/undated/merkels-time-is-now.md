@@ -61,7 +61,7 @@ render_recovery:
   - Errant Ephemeron
   occurrences: 1
 ---
-[日本語の取材へ](/nl/events/2006/ptkob06ja/merkels-time-is-now) 
+[日本語の取材へ](/ja/events/2006/ptkob06ja/merkels-time-is-now) 
 
 ![](https://i.ormos.uk/ea/08/ea084d2532f6a1fa517985c2d16303e7bca3fd615ca1c9fbdc58f09d0c0a7d1e.jpg) 
 

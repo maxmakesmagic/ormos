@@ -459,7 +459,7 @@ render_recovery:
   - Urza's Mine
   occurrences: 1
 ---
-[日本語の取材へ](/it/events/2005/jpnat05ja/morofuji-oiso-shimura-form-team-japan) 
+[日本語の取材へ](/ja/events/2005/jpnat05ja/morofuji-oiso-shimura-form-team-japan-2) 
 
 ![](https://i.ormos.uk/cc/09/cc0976e3e15a8b5573b5d8bfef7dcfcd883c8c89c9c396e53b73433333bd10b3.jpg) 
 

@@ -149,7 +149,7 @@ Laurent Pagorek 2-0
 *   [Top 8 Decklists](/en/articles/event-coverage/2001/03-05-top-8-decklists)
 *   [More Decks](/en/articles/event-coverage/undated/more-decks)
 *   [Two Decks](/en/articles/event-coverage/2001/03-05-two-decks)
-*   [Deck Breakdown](/en/articles/event-coverage/undated/deck-breakdown-2)
+*   [Deck Breakdown](/fr/articles/event-coverage/undated/deck-breakdown-2)
 *   [Day 1 Recap](https://web.archive.org/web/20220524224302/https://magic.wizards.com/en/articles/archive/event-coverage/day-1-recap-2015-10-13-11)
 *   [Draft 2](https://web.archive.org/web/20220524224302/https://magic.wizards.com/en/articles/archive/event-coverage/draft-2-2015-10-13)
 *   [Lucien Bui's Draft](https://web.archive.org/web/20220524224302/https://magic.wizards.com/en/articles/archive/event-coverage/lucien-buis-draft-2015-10-13)

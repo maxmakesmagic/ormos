@@ -128,11 +128,11 @@ Harada, Satoshi, 2-0
 
     *by Brian David-Marshall*
 
-*   [Round 14](/afr/articles/event-coverage/2003/11-08-round-14-feature-match-tetsuya-kitano-vs-satoshi-harada): Tetsuya Kitano vs. Satoshi Harada
+*   [Round 14](/en/articles/event-coverage/2003/11-08-round-14-feature-match-tetsuya-kitano-vs-satoshi-harada): Tetsuya Kitano vs. Satoshi Harada
 
     *by Brian David-Marshall*
 
-*   [Round 12](/dan/articles/event-coverage/2003/11-08-round-12-feature-match-tomohide-sasagawa-vs-satoshi-harada): Tomohide Sasagawa vs. Satoshi Harada
+*   [Round 12](/en/articles/event-coverage/2003/11-08-round-12-feature-match-tomohide-sasagawa-vs-satoshi-harada): Tomohide Sasagawa vs. Satoshi Harada
 
     *by Brian David-Marshall*
 
@@ -144,7 +144,7 @@ Harada, Satoshi, 2-0
 
     *by Sideboard Staff*
 
-*   [Round 11](/nob/articles/event-coverage/2003/11-08-round-11-feature-match-katsuhiro-mori-vs-shuuzou-iwano): Katsuhiro Mori vs. Shuuzou Iwano
+*   [Round 11](/en/articles/event-coverage/2003/11-08-round-11-feature-match-katsuhiro-mori-vs-shuuzou-iwano): Katsuhiro Mori vs. Shuuzou Iwano
 
     *by Brian David-Marshall*
 
@@ -176,7 +176,7 @@ Harada, Satoshi, 2-0
 
     *by Brian David-Marshall*
 
-*   [Round 7](/nob/articles/event-coverage/2003/11-08-round-7-feature-match-royce-chai-vs-kouichirou-maki): Royce Chai vs. Kouichirou Maki
+*   [Round 7](/en/articles/event-coverage/2003/11-08-round-7-feature-match-royce-chai-vs-kouichirou-maki): Royce Chai vs. Kouichirou Maki
 
     *by Brian David-Marshall*
 
@@ -192,7 +192,7 @@ Harada, Satoshi, 2-0
 
     *by Brian David-Marshall*
 
-*   [Round 3](/nob/articles/event-coverage/2003/11-07-round-3-feature-match-takao-higaki-vs-yuuki-murakami): Takao Higaki vs. Yuuki Murakami
+*   [Round 3](/en/articles/event-coverage/2003/11-07-round-3-feature-match-takao-higaki-vs-yuuki-murakami): Takao Higaki vs. Yuuki Murakami
 
     *by Brian David-Marshall*
 

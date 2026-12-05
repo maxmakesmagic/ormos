@@ -60,7 +60,7 @@ archive_source:
   sha256: 624d4cb7984042b3930493f633401039c3c15491bbdcf79c5d4775d6b8eda681
 render_recovery: []
 ---
-Welcome to Decks of the Week, 2008 World Championships edition! We've got all sorts of exciting decklists coming to you from the World Championships in Memphis, which you can read more about [here](/it/articles/event-coverage/2008/12-11-japanese-coverage-of-the-2008-magic-world-championships). In fact, Top 8 competitor Frank Karsten even built his deck using some complicated math and information he received from Decks of the Week! Read about [how he did it](/en/articles/event-coverage/2008/12-11-2008-worlds-blog-day-2).
+Welcome to Decks of the Week, 2008 World Championships edition! We've got all sorts of exciting decklists coming to you from the World Championships in Memphis, which you can read more about [here](/ja/articles/event-coverage/2008/12-11-japanese-coverage-of-the-2008-magic-world-championships). In fact, Top 8 competitor Frank Karsten even built his deck using some complicated math and information he received from Decks of the Week! Read about [how he did it](/en/articles/event-coverage/2008/12-11-2008-worlds-blog-day-2).
 
 Of course, it's not a Decks of the Week without the usual suspects. We've got more PTQ-Kyoto Top 8 lists (and of course, there are a few more PTQs left, which you can find out about [here](https://web.archive.org/web/20081218000000/https://magic.wizards.com/en/node/640906). And as always, the Top 8s from this past weeks **Magic Online** premier events. So read up on the 2008 Worlds Coverage, then find out what all the latest tech is about!
 

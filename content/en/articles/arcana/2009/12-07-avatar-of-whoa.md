@@ -65,7 +65,7 @@ We showed off the 2010 Pro Tour card on [the **Magic** Pro Tour Facebook page](h
 
 ![](https://i.ormos.uk/86/b1/86b166df6dfd45e24a2f981efcb0c5f1fdb27737bc88e9c955273666036dac51.jpg)  
 
-This handsome (and shiny!) card was given to attendees at the [2009 World Championships](/en/articles/event-coverage/2009/11-12-coverage-of-2009-world-championships), and it will be given to all attendees at 2010 Pro Tour events, whether they play in the main event or not. But this is Magic Arcana, so we'd like to call your attention to the art. This, of course, is new art for the venerable [Avatar of Woe](https://web.archive.org/web/20091207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Avatar+of+Woe), which originally looked like this.
+This handsome (and shiny!) card was given to attendees at the [2009 World Championships](/it/articles/event-coverage/2009/11-12-coverage-of-2009-world-championships), and it will be given to all attendees at 2010 Pro Tour events, whether they play in the main event or not. But this is Magic Arcana, so we'd like to call your attention to the art. This, of course, is new art for the venerable [Avatar of Woe](https://web.archive.org/web/20091207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Avatar+of+Woe), which originally looked like this.
 
 ![Avatar of Woe](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Avatar+of+Woe)
 

@@ -159,7 +159,7 @@ Standings
 
  
 
-[![](https://i.ormos.uk/c2/23/c22349702cf68f1d500e9fa4c687de1da732844f111db29a39d9e9cb55672ac2.jpg)](/afr/articles/event-coverage/2007/10-18-the-professors-field-journal-2007-magic-invitational)
+[![](https://i.ormos.uk/c2/23/c22349702cf68f1d500e9fa4c687de1da732844f111db29a39d9e9cb55672ac2.jpg)](/en/articles/event-coverage/2007/10-18-the-professors-field-journal-2007-magic-invitational)
 
 **Last Updated: Saturday, 6:59 p.m.**
 

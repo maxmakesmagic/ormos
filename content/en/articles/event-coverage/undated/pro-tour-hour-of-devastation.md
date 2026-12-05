@@ -90,15 +90,15 @@ As the curtains close in Kyoto, we'd like to refresh your memories on the top st
 
 [Learn More](/en/events/2017/pthou/top-stories-of-pro-tour-hour-of-devastation)
 
-[Article](/dan/events/2017/pthou/finals-7-paulo-vitor-damo-da-rosa-vs-21-samuel-pardee)
+[Article](/en/events/2017/pthou/finals-7-paulo-vitor-damo-da-rosa-vs-21-samuel-pardee)
 
 July 30 2017 
 
-[Finals: (7) Paulo Vitor Damo da Rosa vs. (21) Samuel Pardee](/dan/events/2017/pthou/finals-7-paulo-vitor-damo-da-rosa-vs-21-samuel-pardee) [by Chapman Sim](/dan/events/2017/pthou/finals-7-paulo-vitor-damo-da-rosa-vs-21-samuel-pardee)
+[Finals: (7) Paulo Vitor Damo da Rosa vs. (21) Samuel Pardee](/en/events/2017/pthou/finals-7-paulo-vitor-damo-da-rosa-vs-21-samuel-pardee) [by Chapman Sim](/en/events/2017/pthou/finals-7-paulo-vitor-damo-da-rosa-vs-21-samuel-pardee)
 
 Both players have played eighteen matches of Magic this weekend, and now they progressed into their nineteenth. It was also the final match of Pro Tour Hour of Devastation, and there were only two...
 
-[Learn More](/dan/events/2017/pthou/finals-7-paulo-vitor-damo-da-rosa-vs-21-samuel-pardee)
+[Learn More](/en/events/2017/pthou/finals-7-paulo-vitor-damo-da-rosa-vs-21-samuel-pardee)
 
 [Article](https://web.archive.org/web/20210927075728/https://magic.wizards.com/en/events/coverage/pthou/top-8-decklists-2017-07-29)
 
@@ -582,13 +582,13 @@ Live Blog Pro Tour Hour of Devastation
 
 ## Full Coverage Archive
 
-[](/dan/events/2017/pthou/finals-7-paulo-vitor-damo-da-rosa-vs-21-samuel-pardee) 
+[](/en/events/2017/pthou/finals-7-paulo-vitor-damo-da-rosa-vs-21-samuel-pardee) 
 
-[article Pro Tour Hour of Devastation](/dan/events/2017/pthou/finals-7-paulo-vitor-damo-da-rosa-vs-21-samuel-pardee) July 30, 2017 
+[article Pro Tour Hour of Devastation](/en/events/2017/pthou/finals-7-paulo-vitor-damo-da-rosa-vs-21-samuel-pardee) July 30, 2017 
 
-[Finals: (7) Paulo Vitor Damo da Rosa vs. (21) Samuel Pardee](/dan/events/2017/pthou/finals-7-paulo-vitor-damo-da-rosa-vs-21-samuel-pardee) 
+[Finals: (7) Paulo Vitor Damo da Rosa vs. (21) Samuel Pardee](/en/events/2017/pthou/finals-7-paulo-vitor-damo-da-rosa-vs-21-samuel-pardee) 
 
-[by Chapman Sim](/dan/events/2017/pthou/finals-7-paulo-vitor-damo-da-rosa-vs-21-samuel-pardee)
+[by Chapman Sim](/en/events/2017/pthou/finals-7-paulo-vitor-damo-da-rosa-vs-21-samuel-pardee)
 
 Both players have played eighteen matches of Magic this weekend, and now they progressed into their nineteenth. It was also the final match of Pro Tour Hour of Devastation, and there were only two...
 
@@ -642,13 +642,13 @@ Madison, Wisconsin native Samuel Black is one of the most recognizable names in 
 
 The second quarterfinals of Pro Tour Hour of Devastation featured two players from Asia in their very first Pro Tour Top 8. One of those players was Hong Kong's Yam Wing Chun, a lifelong friend...
 
-[](/dan/events/2017/pthou/quarterfinals-7-paulo-vitor-damo-da-rosa-vs-9-seth-manfield) 
+[](/en/events/2017/pthou/quarterfinals-7-paulo-vitor-damo-da-rosa-vs-9-seth-manfield) 
 
-[article Pro Tour Hour of Devastation](/dan/events/2017/pthou/quarterfinals-7-paulo-vitor-damo-da-rosa-vs-9-seth-manfield) July 30, 2017 
+[article Pro Tour Hour of Devastation](/en/events/2017/pthou/quarterfinals-7-paulo-vitor-damo-da-rosa-vs-9-seth-manfield) July 30, 2017 
 
-[Quarterfinals: (7) Paulo Vitor Damo da Rosa vs. (9) Seth Manfield](/dan/events/2017/pthou/quarterfinals-7-paulo-vitor-damo-da-rosa-vs-9-seth-manfield) 
+[Quarterfinals: (7) Paulo Vitor Damo da Rosa vs. (9) Seth Manfield](/en/events/2017/pthou/quarterfinals-7-paulo-vitor-damo-da-rosa-vs-9-seth-manfield) 
 
-[by Chapman Sim](/dan/events/2017/pthou/quarterfinals-7-paulo-vitor-damo-da-rosa-vs-9-seth-manfield)
+[by Chapman Sim](/en/events/2017/pthou/quarterfinals-7-paulo-vitor-damo-da-rosa-vs-9-seth-manfield)
 
 Two of the most experienced players in the Top 8 clashed in the first quarterfinals of the day. With World Championship seats already guaranteed for both players, (7) Paulo Vitor Damo da Rosa and...
 

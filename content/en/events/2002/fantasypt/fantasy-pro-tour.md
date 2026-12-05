@@ -49,7 +49,7 @@ render_recovery: []
 
 ![](https://i.ormos.uk/8a/7f/8a7fc7498bd247e794796d8771cafc3d4bab10e15f0312d98a0d4bc3861c702b.jpg)  
 
-[Fantasy Pro Tour: World Championships results now up!](/de/articles/event-coverage/2003/08-13-fantasy-pro-tour-worlds-results)
+[Fantasy Pro Tour: World Championships results now up!](/en/articles/event-coverage/2003/08-13-fantasy-pro-tour-worlds-results)
 
 Each owner will select an eight-player team worth 100 Pro Tour Points, based on the Professional Standings that led to that event. If a single Pro Player has more than 100 points, the team point limit will be raised to that Pro Player's total (for Fantasy Pro Tour Nice, Kai Budde had 128 points, so that was the limit for teams).
 
@@ -69,9 +69,9 @@ The person whose team wins the most money at the event will be the winner. The w
 
 ![](http://www.wizards.com/sideboard/images/EN2002_2003season.jpg)
 
-*   [World Championships Results](/de/articles/event-coverage/2003/08-13-fantasy-pro-tour-worlds-results)
+*   [World Championships Results](/en/articles/event-coverage/2003/08-13-fantasy-pro-tour-worlds-results)
 *   [Pro Tour Yokohama Results](/en/articles/event-coverage/undated/fantasy-pro-tour-yokohama-results-2)
-*   [Pro Tour Venice Results](/de/articles/event-coverage/2003/03-26-fantasy-pro-tour-venice-results)
+*   [Pro Tour Venice Results](/en/articles/event-coverage/2003/03-26-fantasy-pro-tour-venice-results)
 *   [Pro Tour Chicago Results](/en/events/2003/ptchi03/fantasy-pro-tour-chicago-results)
 *   [Pro Tour Houston Results](/en/articles/event-coverage/2002/11-14-fantasy-pro-tour-houston-results)
 

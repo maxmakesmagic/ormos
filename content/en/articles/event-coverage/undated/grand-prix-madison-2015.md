@@ -167,13 +167,13 @@ The first that comes to mind is Nettle Drone. The category? It's not best common
   
   
 
-[![](https://i.ormos.uk/8b/82/8b823d35ca4a2bbb6773022ac50d86dd6bf4678ac4d49740d61050ba077c1838.jpg)](/nob/events/2015/gpwis15/drafting-with-paul-rietzl) 
+[![](https://i.ormos.uk/8b/82/8b823d35ca4a2bbb6773022ac50d86dd6bf4678ac4d49740d61050ba077c1838.jpg)](/en/events/2015/gpwis15/drafting-with-paul-rietzl) 
 
-[Article](/nob/events/2015/gpwis15/drafting-with-paul-rietzl) October 11, 2015 
+[Article](/en/events/2015/gpwis15/drafting-with-paul-rietzl) October 11, 2015 
 
-[Drafting With… Paul Rietzl](/nob/events/2015/gpwis15/drafting-with-paul-rietzl)
+[Drafting With… Paul Rietzl](/en/events/2015/gpwis15/drafting-with-paul-rietzl)
 
-[by Corbin Hosler](/nob/events/2015/gpwis15/drafting-with-paul-rietzl)
+[by Corbin Hosler](/en/events/2015/gpwis15/drafting-with-paul-rietzl)
 
 “This is my first time drafting this. Can I have extra time to read the cards?” Sorry, fourth-ranked player in the world and hall of famer Paul Rietzl, that's not quite how it works here on...
 
@@ -1134,13 +1134,13 @@ It began across the world. The Battle for Zendikar was joined, with Zendikari an
 
 The first that comes to mind is Nettle Drone. The category? It's not best common, or best red card, or even ugliest Eldrazi in the set. Instead, Nettle Drone is an example of a card that is much...
 
-[![](https://i.ormos.uk/8b/82/8b823d35ca4a2bbb6773022ac50d86dd6bf4678ac4d49740d61050ba077c1838.jpg)](/nob/events/2015/gpwis15/drafting-with-paul-rietzl) 
+[![](https://i.ormos.uk/8b/82/8b823d35ca4a2bbb6773022ac50d86dd6bf4678ac4d49740d61050ba077c1838.jpg)](/en/events/2015/gpwis15/drafting-with-paul-rietzl) 
 
-[article GRAND PRIX MADISON 2015](/nob/events/2015/gpwis15/drafting-with-paul-rietzl) October 11, 2015 
+[article GRAND PRIX MADISON 2015](/en/events/2015/gpwis15/drafting-with-paul-rietzl) October 11, 2015 
 
-[Drafting With… Paul Rietzl](/nob/events/2015/gpwis15/drafting-with-paul-rietzl) 
+[Drafting With… Paul Rietzl](/en/events/2015/gpwis15/drafting-with-paul-rietzl) 
 
-[by Corbin Hosler](/nob/events/2015/gpwis15/drafting-with-paul-rietzl)
+[by Corbin Hosler](/en/events/2015/gpwis15/drafting-with-paul-rietzl)
 
 “This is my first time drafting this. Can I have extra time to read the cards?” Sorry, fourth-ranked player in the world and hall of famer Paul Rietzl, that's not quite how it works here on...
 

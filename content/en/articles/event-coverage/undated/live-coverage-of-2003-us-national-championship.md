@@ -216,7 +216,7 @@ Gabe Walls, 3-1
 
     *by Brian David-Marshall*
 
-*   [Round 8](/nob/articles/event-coverage/2003/06-28-round-8-neil-reeves-vs-mike-turian): Neil Reeves vs. Mike Turian
+*   [Round 8](/en/articles/event-coverage/2003/06-28-round-8-neil-reeves-vs-mike-turian): Neil Reeves vs. Mike Turian
 
     *by Toby Wachter*
 

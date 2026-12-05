@@ -99,15 +99,15 @@ After 16 rounds, only eight players remain. Here are your top 8 decklists for P
 
 [Learn More](https://web.archive.org/web/20220818045508/https://magic.wizards.com/en/events/coverage/ptdom/top-8-decklists-2018-06-02)
 
-[Article](/dan/events/2018/ptdom/finals-wyatt-darby-vs-goncalo-pinto)
+[Article](/en/events/2018/ptdom/finals-wyatt-darby-vs-goncalo-pinto)
 
 June 3 2018 
 
-[Finals: Wyatt Darby vs Gonçalo Pinto](/dan/events/2018/ptdom/finals-wyatt-darby-vs-goncalo-pinto) [by Adam Styborski](/dan/events/2018/ptdom/finals-wyatt-darby-vs-goncalo-pinto)
+[Finals: Wyatt Darby vs Gonçalo Pinto](/en/events/2018/ptdom/finals-wyatt-darby-vs-goncalo-pinto) [by Adam Styborski](/en/events/2018/ptdom/finals-wyatt-darby-vs-goncalo-pinto)
 
 Gonçalo Pinto was the last Portugese player standing. After defeating countryman Márcio Carvalho twice—once at the very start the tournament and then earlier today to knock him out in the...
 
-[Learn More](/dan/events/2018/ptdom/finals-wyatt-darby-vs-goncalo-pinto)
+[Learn More](/en/events/2018/ptdom/finals-wyatt-darby-vs-goncalo-pinto)
 
 [Jun 03 2018 
 

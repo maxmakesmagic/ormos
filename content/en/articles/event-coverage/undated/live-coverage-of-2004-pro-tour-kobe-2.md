@@ -46,7 +46,7 @@ archive_source:
 render_recovery:
 - code: broad_content_selector
 ---
-[日本語の取材へ](/en/articles/event-coverage/2004/02-23-live-coverage-of-2004-pro-tour-kobe)
+[日本語の取材へ](/ja/articles/event-coverage/2004/02-23-live-coverage-of-2004-pro-tour-kobe)
 
 ![](https://i.ormos.uk/53/76/5376adf6f08f5e485527fd44d6d7312c4e1c41e9a595e89b7a95339f498ac78e.jpg)
 

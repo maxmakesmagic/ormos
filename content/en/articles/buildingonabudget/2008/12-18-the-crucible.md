@@ -77,7 +77,7 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
-*Due to unforeseen circumstances, Building on a Budget is celebrating Rerun Week more literally than intended. What appears below is last week's article from this slot for those who missed it. Also be sure to check out [Mike Flores's analysis](https://web.archive.org/web/20081218000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/td/17) of the top Constructed decks from the World Championships, and the [complete Worlds coverage](/it/articles/event-coverage/2008/12-11-japanese-coverage-of-the-2008-magic-world-championships) from Memphis.*  
+*Due to unforeseen circumstances, Building on a Budget is celebrating Rerun Week more literally than intended. What appears below is last week's article from this slot for those who missed it. Also be sure to check out [Mike Flores's analysis](https://web.archive.org/web/20081218000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/td/17) of the top Constructed decks from the World Championships, and the [complete Worlds coverage](/ja/articles/event-coverage/2008/12-11-japanese-coverage-of-the-2008-magic-world-championships) from Memphis.*  
 *–Kelly Digges, **magicthegathering.com** editor*
 
 > *"Dragon creatures you control get +3/+3."*

@@ -92,7 +92,7 @@ Illuminati, 2-1
 
     *by Brian David-Marshall*
 
-*   [Top 4 Draft: Lovespell vs. The Jokas](/nob/articles/event-coverage/2002/06-30-top-4-draft-lovespell-vs-the-jokas)
+*   [Top 4 Draft: Lovespell vs. The Jokas](/en/articles/event-coverage/2002/06-30-top-4-draft-lovespell-vs-the-jokas)
 
     *by Toby Wachter*
 
@@ -120,7 +120,7 @@ Illuminati, 2-1
 
     *by Toby Wachter*
 
-*   [Deck Construction: Illuminati](/nl/articles/event-coverage/2002/06-29-deck-construction-illuminati)
+*   [Deck Construction: Illuminati](/en/articles/event-coverage/2002/06-29-deck-construction-illuminati)
 
     *by Ben Bleiweiss*
 
@@ -145,7 +145,7 @@ Illuminati, 2-1
 
 ## MATCH COVERAGE
 
-*   [Finals: Zvi Mowshowitz vs. Kyle Rose](/nob/articles/event-coverage/2002/06-30-finals-zvi-mowshowitz-vs-kyle-rose)
+*   [Finals: Zvi Mowshowitz vs. Kyle Rose](/en/articles/event-coverage/2002/06-30-finals-zvi-mowshowitz-vs-kyle-rose)
 
     *by Zev Gurwitz*
 
@@ -161,7 +161,7 @@ Illuminati, 2-1
 
     *by Ben Bleiweiss*
 
-*   [Semifinals: Lovespell vs. The Jokas](/nob/articles/event-coverage/2002/06-30-semifinals-lovespell-vs-the-jokas)
+*   [Semifinals: Lovespell vs. The Jokas](/en/articles/event-coverage/2002/06-30-semifinals-lovespell-vs-the-jokas)
 
     *by Zev Gurwitz*
 
@@ -201,7 +201,7 @@ Illuminati, 2-1
 
     *by Toby Wachter*
 
-*   [Round 3: Raw Dogs vs. yourmovegames.com](/nob/articles/event-coverage/2002/06-29-round-3-feature-match-raw-dogs-vs-yourmovegames-com)
+*   [Round 3: Raw Dogs vs. yourmovegames.com](/en/articles/event-coverage/2002/06-29-round-3-feature-match-raw-dogs-vs-yourmovegames-com)
 
     *by David Bartholow*
 

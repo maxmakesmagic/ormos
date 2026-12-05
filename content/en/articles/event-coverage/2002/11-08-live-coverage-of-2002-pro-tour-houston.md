@@ -60,7 +60,7 @@ archive_source:
   sha256: f1d4d4189f3d68c7e88c8f52fe0004d0a096a3f3b04451e76d06cc900a03d912
 render_recovery: []
 ---
-[日本語の取材へ](/en/events/2002/pthou02/live-coverage-of-2002-pro-tour-houston) 
+[日本語の取材へ](/ja/events/2002/pthou02/live-coverage-of-2002-pro-tour-houston) 
 
 "Ach, Rob, run! It's the Lhurgoyf!"
 

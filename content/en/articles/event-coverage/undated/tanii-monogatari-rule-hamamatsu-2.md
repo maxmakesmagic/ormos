@@ -38,7 +38,7 @@ archive_source:
 render_recovery:
 - code: broad_content_selector
 ---
-[日本語の取材へ](/en/articles/uncategorised/2006/04-07-tanii-monogatari-rule-hamamatsu)
+[日本語の取材へ](/ja/articles/uncategorised/2006/04-07-tanii-monogatari-rule-hamamatsu)
 
 ![](https://i.ormos.uk/c6/c8/c6c8d99d7326ccf4c8aa6cd192d59ad72ec0fae577f22da8223da91414dadc21.jpg)
 

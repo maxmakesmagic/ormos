@@ -79,7 +79,7 @@ render_recovery: []
 ---
 *It's that time of year: flu season. There's a nasty bug going around R&D, and this week's Latest Developments was one of the casualties. Here's the article that ran in this slot last week for those who missed it. Latest Developments will return next week with an explanation of the December 1 and December 20 Banned and Restricted List changes.*
 
-*Of course, in the realm of **Magic**, "that time of year" means something else: the World Championships! Don't miss the [official coverage](/it/articles/event-coverage/2008/12-11-japanese-coverage-of-the-2008-magic-world-championships), live from Memphis, all weekend here on **magicthegathering.com**.*
+*Of course, in the realm of **Magic**, "that time of year" means something else: the World Championships! Don't miss the [official coverage](/ja/articles/event-coverage/2008/12-11-japanese-coverage-of-the-2008-magic-world-championships), live from Memphis, all weekend here on **magicthegathering.com**.*
 
 In this article I'm going to go over some of the back story of Jund. I will talk about how it changed its major mechanic twice during development and reveal some of the comments we made to shed some light on why we did what we did. 
 

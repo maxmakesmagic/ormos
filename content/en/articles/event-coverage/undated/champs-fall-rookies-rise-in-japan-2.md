@@ -149,7 +149,7 @@ Ren Ishikawa, 3-0
 
     *by Staff*
 
-*   [Day 2 Blog Archive](/tgl/articles/event-coverage/2007/09-02-day-2-blog-archive): Draft Reports, Feature Match Coverage, The Magic Cafe, and More!
+*   [Day 2 Blog Archive](/en/articles/event-coverage/2007/09-02-day-2-blog-archive): Draft Reports, Feature Match Coverage, The Magic Cafe, and More!
 
     *by Brian David-Marshall and Eli Kaplan*
 

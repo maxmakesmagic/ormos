@@ -86,7 +86,7 @@ Just looking at the Top 8 results from the past two Rochester Draft Pro Tours tu
  7. Farid Meraghni (France) $7,500  
  8. Michael Turian (USA) $6,500
 
-### [Pro Tour–Chicago 2003](/nl/articles/event-coverage/2003/01-17-live-coverage-of-2003-pro-tour-chicago)
+### [Pro Tour–Chicago 2003](/en/articles/event-coverage/2003/01-17-live-coverage-of-2003-pro-tour-chicago-2)
 
 1\. Kai Budde (Germany) $30,000  
  2. Nicolai Herzog (Norway) $20,000  

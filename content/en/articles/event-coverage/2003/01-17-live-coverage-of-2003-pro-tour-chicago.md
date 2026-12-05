@@ -44,7 +44,7 @@ archive_source:
   sha256: ae832fa1a503223f297b15a6e514d7d9095c28f2b33ea46e59e2432000d38b87
 render_recovery: []
 ---
-[日本語の取材へ](/dan/events/2003/ptchi03/live-coverage-of-2003-pro-tour-chicago)
+[日本語の取材へ](/ja/events/2003/ptchi03/live-coverage-of-2003-pro-tour-chicago-2)
 
 ![](https://i.ormos.uk/c9/c3/c9c379c072878f95eb91d62816969b4181c444fcdd82d861ac960783d33b46fd.jpg)
 

@@ -39,7 +39,7 @@ render_recovery: []
 ---
 ### 
 
-[日本語の取材へ](/en/events/2002/pthou02/live-coverage-of-2002-pro-tour-houston)
+[日本語の取材へ](/ja/events/2002/pthou02/live-coverage-of-2002-pro-tour-houston)
 
 "Ach, Rob, run! It's the Lhurgoyf!"
 

@@ -148,7 +148,7 @@ Shenanigans, 2-0
 
     *by Michael Thicke*
 
-*   [Draft Report](/dan/articles/event-coverage/2004/04-18-draft-report-re-elect-gore-vs-aquamoebas-anonymous): Re-Elect Gore vs. Aquamoebas Anonymous
+*   [Draft Report](/en/articles/event-coverage/2004/04-18-draft-report-re-elect-gore-vs-aquamoebas-anonymous): Re-Elect Gore vs. Aquamoebas Anonymous
 
     *by Michael Thicke*
 
@@ -164,7 +164,7 @@ Shenanigans, 2-0
 
     *by Event Coverage Staff*
 
-*   [Round 8](/nob/articles/event-coverage/2004/04-17-round-8-your-move-game-vs-aquamoebas-anonymous): Your Move Game vs. Aquamoebas Anonymous
+*   [Round 8](/en/articles/event-coverage/2004/04-17-round-8-your-move-game-vs-aquamoebas-anonymous): Your Move Game vs. Aquamoebas Anonymous
 
     *by Brian David-Marshall*
 
@@ -172,7 +172,7 @@ Shenanigans, 2-0
 
     *by Brian David-Marshall*
 
-*   [Round 6](/nob/articles/event-coverage/2004/04-17-round-6-zabutan-nemonaut-vs-truly-lazy-men): Zabutan Nemonaut vs. Truly Lazy Men
+*   [Round 6](/en/articles/event-coverage/2004/04-17-round-6-zabutan-nemonaut-vs-truly-lazy-men): Zabutan Nemonaut vs. Truly Lazy Men
 
     *by Brian David-Marshall*
 

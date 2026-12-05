@@ -101,7 +101,7 @@ Oscar Almgren 2-1
 
  
 
-[Day 2 Coverage](https://web.archive.org/web/20210516180504/http://magic.wizards.com/en/events/coverage/gpmal12/grand-prix-malmo-day-2-coverage-2012-05-20) [Day 1 Coverage](/fr/events/2012/gpmal12/grand-prix-malmo-day-1-coverage) 
+[Day 2 Coverage](https://web.archive.org/web/20210516180504/http://magic.wizards.com/en/events/coverage/gpmal12/grand-prix-malmo-day-2-coverage-2012-05-20) [Day 1 Coverage](/en/events/2012/gpmal12/grand-prix-malmo-day-1-coverage-2) 
 
 ![](https://magic.wizards.com/sites/all/modules/custom/wiz_legacy_migration/images/Inline_GSSLIVE_Foreground.png)
 

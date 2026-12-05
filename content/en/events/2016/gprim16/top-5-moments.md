@@ -92,7 +92,7 @@ Other brilliant card choices came from visionaries who foresaw the rise of Blue-
 
 Among the field of 881 competitors, there were three players who were also on the invitation list for the [2016 World Championship](https://web.archive.org/web/20160814000000/http://magic.wizards.com/en/protour/2016WC/event-information): (3) Lukas Blohon, (11) Shota Yasooka, and (12) Andrea Mengucci. Blohon was on Blue-Red Fevered Burn as already mentioned, Yasooka picked Bant Company because he was tired after spending several days sightseeing in nearby Venice, and Mengucci registered Bant Company because that's what he always does.
 
-They not only took some time off of their World Championship preparation to play in this Grand Prix, but they all had stunning performances: Blohon and Yasooka made the Top 8—their seventh and 20th of their respective carreers—and Mengucci finished 11th because, well, he [lost to Yasooka along the way](/fr/events/2016/gprim16/round-13-when-worlds-competitors-collide).
+They not only took some time off of their World Championship preparation to play in this Grand Prix, but they all had stunning performances: Blohon and Yasooka made the Top 8—their seventh and 20th of their respective carreers—and Mengucci finished 11th because, well, he [lost to Yasooka along the way](/en/events/2016/gprim16/round-13-when-worlds-competitors-collide).
 
 All in all, the excellence showcased by this trio should bode well for the World Championship, the most exclusive event of the year to be held in just under three weeks.
 

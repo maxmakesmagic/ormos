@@ -95,7 +95,7 @@ I caught up with a handful of the players to find out more about what they playe
 > 
 > ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/twtw/twtw244_david.jpg)
 > 
-> Austria's **David Reitbauer**, who was a [World Championship finalist in 2009](/en/articles/event-coverage/2009/11-12-coverage-of-2009-world-championships).
+> Austria's **David Reitbauer**, who was a [World Championship finalist in 2009](/it/articles/event-coverage/2009/11-12-coverage-of-2009-world-championships).
 > 
 > ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/twtw/twtw244_joel.jpg)
 > 

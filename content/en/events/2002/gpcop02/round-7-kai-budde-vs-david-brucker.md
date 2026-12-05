@@ -85,7 +85,7 @@ render_recovery:
 ---
 ![](http://www.wizards.com/sideboard/images/gpcop02/a947.jpg)
 
-If you don't know who Kai Budde is you probably shouldn't be reading this right now. David Brucker, on the other hand, might be unknown to you if you somehow missed the [European Championships](/nl/articles/event-coverage/2002/06-28-2002-european-championship-coverage) this year. Current European Champion, David doesn't have many accomplishments to boast about yet but this 6-0 might lead to another high profile finish to put on his resume.
+If you don't know who Kai Budde is you probably shouldn't be reading this right now. David Brucker, on the other hand, might be unknown to you if you somehow missed the [European Championships](/en/articles/event-coverage/2002/06-28-2002-european-championship-coverage) this year. Current European Champion, David doesn't have many accomplishments to boast about yet but this 6-0 might lead to another high profile finish to put on his resume.
 
 Before Game 1 Kai and David discussed the jankiness of David's deck and Kai wondered how he got this far... We'll see if David's pile can take down the best player in the world.
 

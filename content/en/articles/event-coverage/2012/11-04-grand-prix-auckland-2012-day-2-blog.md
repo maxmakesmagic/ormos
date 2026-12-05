@@ -137,7 +137,7 @@ render_recovery:
 
 *   *by Event Coverage Staff*
 
-    [Day 1 Blog](/dan/articles/event-coverage/2012/11-03-grand-prix-auckland-2012-day-1-blog)
+    [Day 1 Blog](/en/articles/event-coverage/2012/11-03-grand-prix-auckland-2012-day-1-blog)
 *   *by Event Coverage Staff*
 
     [Info](/en/articles/feature/2012/07-05-grand-prix-auckland-event-information): Fact Sheet

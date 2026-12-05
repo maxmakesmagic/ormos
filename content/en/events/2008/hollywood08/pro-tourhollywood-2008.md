@@ -71,7 +71,7 @@ Hollywood, USA is the second stop in the 2008 Pro Tour season. But the pros won'
 Pro Tour–Hollywood is a Standard format event that runs May 23-25, 2008. The Last-Chance Qualifier will be held Thursday at 4 p.m. at the Hyatt Regency Century Plaza. For more information, visit the complete [Public Events schedule](/en/events/2008/hollywood08-public/pro-tourhollywood-2008-public-events-schedule).
 
 *   [Pro Tour–Hollywood Qualifier Season](/en/events/2007/hollywood08-qualifiers/pro-tourhollywood-2008-qualifiers)
-*   [Pro Tour–Hollywood Invitation List](/it/events/2008/hollywood08-invitations/pro-tourhollywood-2008)
+*   [Pro Tour–Hollywood Invitation List](/en/events/2008/hollywood08-invitations/pro-tourhollywood-2008-2)
 
 ### Tournament Location
 

@@ -1411,12 +1411,12 @@ Eugeneが勝ったので、どちらかが"レアが多過ぎてちょっと負�
 
 <figure class="card-frame"><img alt="Misery Charm" src="https://i.ormos.uk/44/18/4418f474a68287d797bedab9e26986d89a114819bd61c7058081260241259f13.jpg"></figure>
 
-準々決勝：Wiliam Jensen、白赤、[サイドボードカヴァレージ](/en/events/2003/ptchi03/kai-budde-vs-william-jensen)  
+準々決勝：Wiliam Jensen、白赤、[サイドボードカヴァレージ](/ja/events/2003/ptchi03/kai-budde-vs-william-jensen)  
  試合は全部カヴァレージに詳細に載っている、だからそれについてはあまり詳しく書かない。ただ4戦目のナイスドローだけは言及しなくちゃいけない。初手には4枚の土地と、《苦難の魔除け/Misery Charm》、《ショック/Shock》、後確か《焼けつく肉体/Searing Flesh》。１ターン目に２枚目の《苦難の魔除け/Misery Charm》を引いた。それに対して‘Huey’は2ターン目に《戦場の衛生兵/Battlefield Medic》を召還。3ターン目の僕のドローは《腐れ肺の再生術師/Rotlung Reanimater》だった。僕はそいつを4ターン目に呼び、彼の《戦場の衛生兵/Battlefield Medic》を殺してゾンビを１体手に入れた。‘Huey’が5マナをタップした時、僕は《圧倒する防衛者/Daunting Defender》だってわかった。手札の2枚目の《苦難の魔除け/Misery Charm》はにやにやしながらやつの登場を待ってたね。![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif)だけの《恐怖/Terror》で、おまけに2/2クリーチャーが出てくるってのはいいね。彼はそこから巻き返す事は出来なかったよ。
 
 3-1
 
-![](http://www.wizards.com/sideboard/images/ptchi03/655.jpg)準決勝：Jon Finkel、青赤、[サイドボードカヴァレージ](/en/events/2003/ptchi03/jon-finkel-vs-kai-budde)  
+![](http://www.wizards.com/sideboard/images/ptchi03/655.jpg)準決勝：Jon Finkel、青赤、[サイドボードカヴァレージ](/ja/events/2003/ptchi03/jon-finkel-vs-kai-budde)  
  もし決勝であたっていたら、本当に面白かったんだけど。もしWotC-Fixみたいな物があったら、当然まさにこの試合が適応されるべきだった。ま、残念な事にそんな物はなくって、僕らは準決勝で当たる事になった。試合が始まる前に、JonがDustin Sternに拳をかざして"USA！"って叫んだんだ。Nicoと僕はお互いに顔を見合わせて、肩をすくめて席についた。  
  1戦目は彼の引きが良く、5ターン目の《脅迫するオーガ/Menacing Ogre》を含めて次々とクリーチャーを展開された。それに対して僕は14枚の基本地形中10枚を引いて、ろくにスペルをキャストできなかったもんで投了した。でも僕はいまだ良い状態だったし、Jonのデックより僕のデックの方が優れている自信もあった。そしてそれは次の3戦で証明された。Jonはこの3戦中ずっと土地を引き過ぎていたようで、たとえ  
  《非凡な虚空魔道士/Voidmage Prodigy》でも彼を助ける事は出来なかったようだね。
@@ -1427,7 +1427,7 @@ Eugeneが勝ったので、どちらかが"レアが多過ぎてちょっと負�
 
 <figure class="card-frame"><img alt="Shepherd of Rot" src="https://i.ormos.uk/a5/81/a5810a25756f1ca482268caf1c54a3fa73087c88a557b9497938af4dadbc8198.jpg"></figure>
 
-決勝：Nicolai Herzog、緑タッチ黒、[サイドボードカヴァレージ](/en/events/2003/ptchi03/kai-budde-vs-nicorai-herzog)  
+決勝：Nicolai Herzog、緑タッチ黒、[サイドボードカヴァレージ](/ja/events/2003/ptchi03/kai-budde-vs-nicorai-herzog)  
  今回はデックリストが配布されなかったため、僕はNicolaiのデックは僕のデックに対してもっとずっと強力だと思っていた。彼はもっとデカ物をたくさん取ってたと思っていたのだけれど、実際には彼のクリーチャーは小さく、僕のデックにとってさして苦にならなかった。１戦目は神経のすり減る試合だった。お互いよく土地を引き、ゲームを決める強力なカード待ちとなった。結局Nicoは大量のエルフの下で強力無比な《終末の大砲/Doom Cannon》を引き当てた。彼には《幸運を祈る者/Wellwisher》がいて、僕の《腐敗を導く者/Shepherd of Rot》が彼を倒すまでにはまだ数ターンかかる状況だ。最終的に僕のライフは4になり、彼は僕のターンで１発大砲を僕に打ちこみ、アンタップしてもう１発打てば勝ちとなった。僕はゆっくりとカードを引き・・・そいつは《焼けつく肉体/Searing Flesh》だった！イエイ！  
  正直言うと、引いていいカードはたくさんあった。2匹目の《陰謀団の執政官/Cabal Archon》でも勝ちだし、2枚ある《ショック/Shock》か《苦難の魔除け/Misery Charm》なら《腐敗を導く者/Shepherd of Rot》で引き分けにできた。でも《焼けつく肉体/Searing Flesh》はまさに適切、的確なドローだ。  
  2戦目は惨殺といってよかった。僕は1ターン目に《ただれたゴブリン/Festering Goblin》、2ターン目に《火花鍛冶/Sparksmith》を呼んだんだ。Nicoはクリーチャーを少なめにスペルを多く引いているとよかったのだけれども、結局最後までゴブリンをどうすることもできなかった。3戦目の彼のドローは極めてかみ合わないもので、非常に重要な局面で5枚目の土地を置くことができなかった。それに対して僕のドローはかなり攻撃的なもので、《腐敗を導く者/Shepherd of Rot》、《切り刻まれた軍勢/Severed Legion》、《陰謀団の執政官/Cabal Archon》と展開して、《戦慄の葬送歌/Dirge of Dread》で片をつけた。

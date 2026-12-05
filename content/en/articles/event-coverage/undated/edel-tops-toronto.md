@@ -115,7 +115,7 @@ Sam Pardee 2-0
 
 [SEE NOW](http://www.ggslive.com/)
 
-[Day 2 Coverage](/en/events/2012/gptor12/grand-prix-toronto-day-2-blog-2) [Day 1 Coverage](/nob/events/2012/gptor12/grand-prix-toronto-day-1-blog) 
+[Day 2 Coverage](/en/events/2012/gptor12/grand-prix-toronto-day-2-blog-2) [Day 1 Coverage](/en/events/2012/gptor12/grand-prix-toronto-day-1-blog-2) 
 
 ## EVENT COVERAGE
 

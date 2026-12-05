@@ -204,7 +204,7 @@ render_recovery:
   - Beast
   occurrences: 297
 ---
-[日本語の記事へ](/jav/events/2013/gpyok13jp/2013) 
+[日本語の記事へ](/ja/events/2013/gpyok13jp/2013) 
 
 ![](https://i.ormos.uk/50/1a/501ae630c8a15a830f42fc0b1c239d24b5ca96098c147ee373201067815e64c7.jpg) 
 

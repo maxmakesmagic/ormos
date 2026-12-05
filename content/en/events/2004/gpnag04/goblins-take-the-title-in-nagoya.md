@@ -178,7 +178,7 @@ render_recovery:
   - Dwarven Blastminer
   occurrences: 456
 ---
-[日本語の取材へ](/en/events/2004/gpnag04ja/grand-prix-nagoya-live-coverage-3) 
+[日本語の取材へ](/ja/events/2004/gpnag04ja/grand-prix-nagoya-live-coverage-3) 
 
 ![](https://i.ormos.uk/41/18/4118b854ab66647bbff4bce9936c379a259f2bf59f0026a1f2afe3a019071782.jpg)
 

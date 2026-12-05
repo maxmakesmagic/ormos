@@ -213,7 +213,7 @@ Michihisa Onoda, 3-1
 
     *by Sideboard Staff*
 
-*   [Round 12 Feature Match: Tsuyoshi Ikeda vs. Katsuhiro Mori](/en/articles/uncategorised/2002/06-01-feature-match-round-12-vs)
+*   [Round 12 Feature Match: Tsuyoshi Ikeda vs. Katsuhiro Mori](/ja/articles/uncategorised/2002/06-01-feature-match-round-12-vs)
 
     *by Sideboard Staff*
 

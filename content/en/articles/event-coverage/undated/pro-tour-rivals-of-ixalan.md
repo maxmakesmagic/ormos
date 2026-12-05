@@ -469,15 +469,15 @@ Spain is a country that continually transforms itself by building on its past. I
 
 [Learn More](/en/events/2018/ptrix/viva-espana)
 
-[Article](/nob/events/2018/ptrix/3-0-draft-analysis)
+[Article](/en/events/2018/ptrix/3-0-draft-analysis)
 
 February 2 2018 
 
-[3-0 Draft Analysis](/nob/events/2018/ptrix/3-0-draft-analysis) [by Chapman Sim](/nob/events/2018/ptrix/3-0-draft-analysis)
+[3-0 Draft Analysis](/en/events/2018/ptrix/3-0-draft-analysis) [by Chapman Sim](/en/events/2018/ptrix/3-0-draft-analysis)
 
 Pro Tour Rivals of Ixalan kicked off with three rounds of booster draft, where 58 players achieved the perfect 3-0 record! That's better than waking up to bacon and coffee in the morning—though...
 
-[Learn More](/nob/events/2018/ptrix/3-0-draft-analysis)
+[Learn More](/en/events/2018/ptrix/3-0-draft-analysis)
 
 [Feb 02 2018 
 

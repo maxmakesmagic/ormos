@@ -182,7 +182,7 @@ render_recovery:
   - Void
   occurrences: 498
 ---
-[日本語の取材へ](/en/events/2006/gpkita05ja/best-top-8-ever) 
+[日本語の取材へ](/ja/events/2006/gpkita05ja/best-top-8-ever) 
 
 ![](https://i.ormos.uk/83/58/8358e06612fff10e96727b048ade302e8d1babb933c6d5349b16783b7100346b.jpg)
 

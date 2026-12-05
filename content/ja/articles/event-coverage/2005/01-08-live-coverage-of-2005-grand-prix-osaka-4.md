@@ -44,7 +44,7 @@ archive_source:
   sha256: b7949dee83d367a13eec9a5c702f5b4e4a540c25251e27bc9202319e7b3863ad
 render_recovery: []
 ---
-　ロチェスター考察は[こちらを](/en/articles/event-coverage/2005/01-08-live-coverage-of-2005-grand-prix-osaka-14)。
+　ロチェスター考察は[こちらを](/ja/articles/event-coverage/2005/01-08-live-coverage-of-2005-grand-prix-osaka-14)。
 
 　初日のチームシールド 7 回戦を終え、二日目に進出したプレイヤー達を待つのがチームロチェスタードラフト。個人戦で行われるドラフトとは違い、こちらはチームワークが重要なレギュレーションとなっている。そんな彼らの中でも、初日を優秀な成績で抜けたチームを二日目一発目の記事としてお伝えしようと思う。  
  　  

@@ -62,7 +62,7 @@ render_recovery: []
 
 <table><tbody><tr><td><img src="https://i.ormos.uk/ea/b7/eab7cf445270160b92f6b258f6fc02f4958bd999dc6e7c97f238a77726508e29.jpg"><br><i>Pro Tour Seattle Team-Finalist, www.shop-fireball.com2</i></td></tr></tbody></table>
 
-日本でもっともこのフォーマットのドラフティングに通じているであろう男、**石田 格**が采配をふるうチームがこの**www.shop-fireball.com2**だ。石田は**百瀬 和之**（東京）と**安藤 玲二**（東京）を率いた**Panzer Hunter**でマスターズ二大会連続準優勝という大偉業を成し遂げ、このフォーマットにおける日本の先駆けとなった。そんな石田が、国際舞台で共闘してきた**岡本 尋**（愛知）と**池田 剛**（福岡）をパートナーとして**www.shop-fireball.com2**を結成し、[2004年のプロツアーシアトルで準優勝を果たした](/en/events/2004/ptsea04ja/live-coverage-of-2004-pro-tour-seattle)というわけだ。そう、チーム・フォーマットにおける石田の実力が世界でも有数のものであることは再確認されたのだ。
+日本でもっともこのフォーマットのドラフティングに通じているであろう男、**石田 格**が采配をふるうチームがこの**www.shop-fireball.com2**だ。石田は**百瀬 和之**（東京）と**安藤 玲二**（東京）を率いた**Panzer Hunter**でマスターズ二大会連続準優勝という大偉業を成し遂げ、このフォーマットにおける日本の先駆けとなった。そんな石田が、国際舞台で共闘してきた**岡本 尋**（愛知）と**池田 剛**（福岡）をパートナーとして**www.shop-fireball.com2**を結成し、[2004年のプロツアーシアトルで準優勝を果たした](/ja/events/2004/ptsea04ja/live-coverage-of-2004-pro-tour-seattle-12)というわけだ。そう、チーム・フォーマットにおける石田の実力が世界でも有数のものであることは再確認されたのだ。
 
 もちろん、**www.shop-fireball.com2**は石田だけのチームというわけではない。**岡本** 尋は[世界選手権ベルリン大会で準優勝を果たしている](/en/articles/event-coverage/2003/08-07-live-coverage-of-2003-world-championship)愛知の強豪で、ニックネームである「ラストエンペラー」というのは[最後のアジア選手権を制した](https://web.archive.org/web/20051127133548/http://www.wizards.com/sideboard/event.asp?event=APAC01)ことによるものだ。**池田 剛**もホビーショップFireballを九州中心に  
  チェーン展開している人物で、[プロツアー横浜で  
@@ -81,7 +81,7 @@ render_recovery: []
 
 そして、そればかりでなく、このグランプリ名古屋に懸けられていた「マスターズ参戦権」を活用してヴェニスへと遠征した彼らは･･･なんとそこでも鮮やかに[タイトル奪取](/en/articles/event-coverage/2003/03-23-live-coverage-of-2003-venice-masters)をなしとげてしまった。そんなわけで、日本で最初に「世界のタイトル」を獲得したチームとして語り継がれる存在となっているのが**PS2**だ。
 
-ご存知のとおり、**黒田 正城**（大阪）は2004年の[プロツアー神戸で優勝を飾り、日本人初のプロツアーチャンピオンに輝いた男だ](/it/events/2004/ptkob04ja/live-coverage-of-2004-pro-tour-kobe)。森田 雅彦（大阪）も2004年の[グランプリクアラルンプール](/en/events/2004/gpkl04/morita-captures-grand-prix-kuala-lumpur-title)で優勝を飾っているプレイヤーで、グランプリで[決勝ラウンドに勝ち上がること通算11回](/en/articles/event-coverage/undated/grand-prix-top-8-lists)という「ミスター・グランプリ」ぶりでも知られている。また、**森 勝洋**（東京）も2000-2001シーズンに日本人としてはじめて[新人王（Rookie of the Year）に輝いた](https://web.archive.org/web/20051127133548/http://www.wizards.com/default.asp?x=)プレイヤーで、世界選手権トロント大会で10位入賞に輝いたタレントだ。
+ご存知のとおり、**黒田 正城**（大阪）は2004年の[プロツアー神戸で優勝を飾り、日本人初のプロツアーチャンピオンに輝いた男だ](/ja/events/2004/ptkob04ja/live-coverage-of-2004-pro-tour-kobe)。森田 雅彦（大阪）も2004年の[グランプリクアラルンプール](/en/events/2004/gpkl04/morita-captures-grand-prix-kuala-lumpur-title)で優勝を飾っているプレイヤーで、グランプリで[決勝ラウンドに勝ち上がること通算11回](/en/articles/event-coverage/undated/grand-prix-top-8-lists)という「ミスター・グランプリ」ぶりでも知られている。また、**森 勝洋**（東京）も2000-2001シーズンに日本人としてはじめて[新人王（Rookie of the Year）に輝いた](https://web.archive.org/web/20051127133548/http://www.wizards.com/default.asp?x=)プレイヤーで、世界選手権トロント大会で10位入賞に輝いたタレントだ。
 
 「大舞台での強さ」という得がたい武器をもつこのチームが目指すのは、もちろん日本のチーム・グランプリで連覇を果たすことだ。
 

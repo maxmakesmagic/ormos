@@ -46,7 +46,7 @@ archive_source:
 render_recovery:
 - code: broad_content_selector
 ---
-[日本語の取材へ](/en/articles/uncategorised/2005/01-27-komuro-finishes-the-rochester)
+[日本語の取材へ](/ja/articles/uncategorised/2005/01-27-komuro-finishes-the-rochester)
 
 ![](https://i.ormos.uk/63/9d/639def9b2b05f9a179fe341fa73a12aad93da36d12421986e4e4190b84415611.jpg)
 

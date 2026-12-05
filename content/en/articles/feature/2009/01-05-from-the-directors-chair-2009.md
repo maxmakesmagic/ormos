@@ -81,7 +81,7 @@ Welcome to 2009! It has been a long arduous road to get here but, man, am I glad
 
 ![](https://i.ormos.uk/82/78/8278d3d3b9126d01297f5587879ac82ed5f5971e4990a3c81efa129c99bbf184.jpg)
 
-When I left the office on December 10th for the [**Magic** World Championships](/it/articles/event-coverage/2008/12-11-japanese-coverage-of-the-2008-magic-world-championships), I was desperately in need of a break. While the day-to-day part of my job that involves overseeing the creation of **Magic** sets is as fun as ever, the "business side" of the job has been getting progressively more sobering as the world's economic state worsens. I'm sure our situation at Wizards of the Coast is no different than that at any other entertainment or consumer goods company, but constant talk of reforecasting and restructuring can put a drain on one's soul and take the shine off of what should be a super-fun job.
+When I left the office on December 10th for the [**Magic** World Championships](/ja/articles/event-coverage/2008/12-11-japanese-coverage-of-the-2008-magic-world-championships), I was desperately in need of a break. While the day-to-day part of my job that involves overseeing the creation of **Magic** sets is as fun as ever, the "business side" of the job has been getting progressively more sobering as the world's economic state worsens. I'm sure our situation at Wizards of the Coast is no different than that at any other entertainment or consumer goods company, but constant talk of reforecasting and restructuring can put a drain on one's soul and take the shine off of what should be a super-fun job.
 
 As I was saying: as I boarded the plane for Memphis, I needed a break from all that—something to put **Magic** back into perspective for me as a *game*.
 

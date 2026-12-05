@@ -61,7 +61,7 @@ render_recovery:
   - Deliver
   occurrences: 2
 ---
-[日本語の取材へ](/pt/events/2006/worlds05ja/worlds-2005-japans-crowning-achievement) 
+[日本語の取材へ](/ja/events/2006/worlds05ja/worlds-2005-japans-crowning-achievement) 
 
 <table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/a3/d7/a3d77e69baeda988ec5fbefd80a03adf462946b65db1ab4db866b49105f0811e.jpg">&#10;        </div>&#10;        <div>&#10;          <i>The best in the world shared the stage, but the week belonged to Japan.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 

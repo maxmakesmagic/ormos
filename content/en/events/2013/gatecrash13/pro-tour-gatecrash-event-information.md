@@ -71,7 +71,7 @@ render_recovery:
 
 The Pro Tour returns to Canada for the first time in more than 10 years and features the debut of the [new *Gatecrash* set](https://web.archive.org/web/20130514044850/http://www.wizards.com/Magic/TCG/Products.aspx?x=mtg/tcg/products/gatecrash) on the premier-play stage. The top players from around the world will be in Montreal to battle for fame, glory, and $250,000 in cash prizes in the Standard Constructed and *Gatecrash* Booster Draft formats. Tune in for the three-day live webcast starting Friday morning for complete access to the Pro Tour: live match coverage, deck techs, behind-the-scenes interviews with R&D members, and much more!
 
-*   [Pro Tour *Gatecrash* Invitation List](/it/events/2013/gatecrash13-invitations/invitation-list-for-pro-tour-gatecrash-2013)
+*   [Pro Tour *Gatecrash* Invitation List](/en/events/2013/gatecrash13-invitations/invitation-list-for-pro-tour-gatecrash-2013)
 *   [Where to buy **Magic: The Gathering** in Montreal](https://web.archive.org/web/20131203214746/http://locator.wizards.com/#brand=magic&a=search&p=Montreal,+QC,+Canada&c=45.5086699,-73.55399249999999&et=FM,MGD,PR,MLP,GP,GT,QT,WPNP,WPNPQ,CAS,MUL,MGC,MGNS,JPFC5,JPLMT,JPLMR,JPFC6,JPFQ6,JPLS5,JPLMC,JPFQ5,M1&pm=D13&massmarket=no)
 *   [How to Earn a Pro Tour Invitation](/en/events/2010/howtoqualify/how-to-qualify-for-the-magic-the-gathering-pro-tour)
 

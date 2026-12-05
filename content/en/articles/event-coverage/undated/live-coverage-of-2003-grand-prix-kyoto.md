@@ -158,7 +158,7 @@ Hisaya Tanaka,2-0
 
     *by Josh Bennett*
 
-*   [Draft 1](/cat/articles/event-coverage/2003/03-29-draft-1-masashiro-kuroda): Masashiro Kuroda
+*   [Draft 1](/en/articles/event-coverage/2003/03-29-draft-1-masashiro-kuroda): Masashiro Kuroda
 
     *by Josh Bennett*
 

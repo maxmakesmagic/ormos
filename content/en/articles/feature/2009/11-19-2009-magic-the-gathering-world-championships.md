@@ -84,7 +84,7 @@ render_recovery:
 *   [The Road to Worlds](#road)
 *   [World Championships History](#history)
 
-*   [**Live Coverage of the 2009 World Championships**](/en/articles/event-coverage/2009/11-12-coverage-of-2009-world-championships)
+*   [**Live Coverage of the 2009 World Championships**](/it/articles/event-coverage/2009/11-12-coverage-of-2009-world-championships)
 
 The 2009 **Magic: The Gathering** World Championships is the culmination of the **Magic** year. Players from more than 50 countries will come together in Rome, Italy for the pinnacle of international **Magic** competition. National Champions, Pro Tour winners, the highest-ranked DCI players, and more will square off to earn the coveted title of "World Champion."
 
@@ -236,7 +236,7 @@ Ready to take the first steps on the Road to Worlds? Here's how you can qualify 
 
 Dive in to volumes of **Magic** history by reading in-depth coverage from past World Championships.
 
-*   [2008](/it/articles/event-coverage/2008/12-11-japanese-coverage-of-the-2008-magic-world-championships): Malin, USA Crowned Kings of **Magic**
+*   [2008](/ja/articles/event-coverage/2008/12-11-japanese-coverage-of-the-2008-magic-world-championships): Malin, USA Crowned Kings of **Magic**
 *   [2007](/en/articles/event-coverage/undated/historic-wins-for-peleg-swiss-at-worlds-2): Peleg, Swiss Take Home World Titles
 *   [2006](https://web.archive.org/web/20091119000000/http://magic.wizards.com/en/events/coverage/mihara-dutch-crowned-world-champions): Mihara, Dutch Crowned World Champions
 *   [2005](https://web.archive.org/web/20091119000000/http://magic.wizards.com/en/events/coverage/worlds-2005-japans-crowning-achievement): Japan's Crowning Achievement

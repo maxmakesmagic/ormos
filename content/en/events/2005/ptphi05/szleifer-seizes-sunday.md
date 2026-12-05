@@ -61,7 +61,7 @@ render_recovery:
   - Sensei's Divining Top
   occurrences: 2
 ---
-[日本語の取材へ](/en/events/2005/ptphi05ja/szleifer-seizes-sunday) 
+[日本語の取材へ](/ja/events/2005/ptphi05ja/szleifer-seizes-sunday) 
 
 ![](https://i.ormos.uk/aa/02/aa02793e5364b05f084255df6b2cd5b2b609c97471aa570126d6bcd915e7d046.jpg) 
 

@@ -461,7 +461,7 @@ render_recovery:
   - Adarkar Wastes
   occurrences: 1
 ---
-[日本語の取材へ](/sna/events/2007/jpnat06ja/world-champion-leads-the-way) 
+[日本語の取材へ](/ja/events/2007/jpnat06ja/world-champion-leads-the-way) 
 
 ![](https://i.ormos.uk/cc/6b/cc6b4b0b02915cebfbad7a18e020a4f2ad9c8c88161ef69ef9fead89f5765274.jpg)
 

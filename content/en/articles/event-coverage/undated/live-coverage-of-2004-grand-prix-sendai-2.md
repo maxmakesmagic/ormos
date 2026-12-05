@@ -46,7 +46,7 @@ archive_source:
 render_recovery:
 - code: broad_content_selector
 ---
-[日本語の取材へ](/en/articles/event-coverage/2004/03-19-live-coverage-of-2004-grand-prix-sendai)
+[日本語の取材へ](/ja/articles/event-coverage/2004/03-19-live-coverage-of-2004-grand-prix-sendai)
 
 ![](https://i.ormos.uk/7a/59/7a596662bfca7c8ac2621e594abdfc38dc48d7167d8e744ffc7f8c5f0613cbe4.jpg) After bouncing around the Pro Tour without much success, Ichiro Shimura has finally made his presence felt, winning Grand Prix Sendai. Shimura, a twenty-one year old university student, took his lumps at three Pro Tours and focused on improving his game. Many who know Shimura expected him to have a breakthrough tournament, and it happened this weekend. Shimura admitted that much of his success could be attributed to the notorious [Loxodon Warhammer](https://web.archive.org/web/20211209122653/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loxodon+Warhammer), which was in his sealed deck yesterday, as well as his first draft deck and Top 8 deck today. In the final draft of the weekend, Shimura even got a Grab the Reins to go with the powerful piece of hardware.
 

@@ -518,7 +518,7 @@ render_recovery:
 マジック人生初のフィーチャーマッチ。少し緊張して席へ。  
  耳にペン、口に爪楊枝という見た目と実年齢がずいぶん離れてそうな少年。結果はサイドボードに載っているのでそちらを。
 
-　[ラウンド 12: 鹿島彰浩 vs. Jordan Berkowitz](/en/events/2003/ptven03/12-vs-jordan-berkowitz)
+　[ラウンド 12: 鹿島彰浩 vs. Jordan Berkowitz](/ja/events/2003/ptven03/12-vs-jordan-berkowitz)
 
 13回戦　Alessandro　Torresan　赤緑ビースト  
  2-0　（通算 10-3）
@@ -539,7 +539,7 @@ render_recovery:
 
 さあ泣いても笑っても今日が最後です。三日目の結果はもう皆さんご存知の通り、初戦で負けてしまいました。結果はサイドボードに載っているのでそちらを。
 
-[準々決勝: 鹿島彰浩 vs. Osyp Lebedowicz](/en/events/2003/ptven03/vs-osyp-lebedowicz)
+[準々決勝: 鹿島彰浩 vs. Osyp Lebedowicz](/ja/events/2003/ptven03/vs-osyp-lebedowicz)
 
 そんなわけで最終結果は7位でした。初プロツアーにしては出来過ぎた成績ですね。これも色んな人の協力があってこそだと思うし、運もあったのだと思います。
 

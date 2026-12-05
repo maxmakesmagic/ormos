@@ -80,7 +80,7 @@ That brings us to the latest in **Magic Online**. We have all the Premier Event 
 
 *   [Top 8 Decks](/en/articles/event-coverage/2009/02-28-deck-lists-top-8-standard)
 *   [Top Standard Lists](/en/articles/event-coverage/2009/03-01-deck-lists-top-standard-lists)
-*   [Public Events](/en/articles/event-coverage/2009/02-28-friday-side-events-winning-decks-ipod-standard-legacy-open-ptq-honolulu)
+*   [Public Events](/ja/articles/event-coverage/2009/02-28-friday-side-events-winning-decks-ipod-standard-legacy-open-ptq-honolulu)
 
 *   **Pro Tour Qualifier - Honolulu**
 

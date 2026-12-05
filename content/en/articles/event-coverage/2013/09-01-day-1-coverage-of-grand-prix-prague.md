@@ -55,7 +55,7 @@ Day one has finally come to an end at Grand Prix Prague. 1505 brave competitors 
 
   
 
-[Top 8 Coverage](https://web.archive.org/web/20130901000000/http://magic.wizards.com/en/events/coverage/anatoly-beats-them-black-and-blue-prague) [Day 2 Coverage](/dan/articles/event-coverage/2013/09-01-day-2-coverage-of-grand-prix-prague) 
+[Top 8 Coverage](https://web.archive.org/web/20130901000000/http://magic.wizards.com/en/events/coverage/anatoly-beats-them-black-and-blue-prague) [Day 2 Coverage](/en/articles/event-coverage/2013/09-01-day-2-coverage-of-grand-prix-prague) 
 
 *   *by Olle Råde*
 

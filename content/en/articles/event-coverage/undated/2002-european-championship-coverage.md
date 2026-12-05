@@ -176,7 +176,7 @@ Christophe Haim
 
     *by Ruud Warmenhoven*
 
-*   [Draft 2: Tom van de Logt](/dan/articles/event-coverage/2002/06-29-draft-2-tom-van-de-logt)
+*   [Draft 2: Tom van de Logt](/en/articles/event-coverage/2002/06-29-draft-2-tom-van-de-logt)
 
     *by Friedrich Rademacher*
 
@@ -358,7 +358,7 @@ Christophe Haim
 
     *by Friedrich Rademacher*
 
-*   [Round 5: Wessel Oomens vs. Alexander Witt](/dan/articles/event-coverage/2002/06-29-round-5-wessel-oomens-vs-alexander-witt)
+*   [Round 5: Wessel Oomens vs. Alexander Witt](/en/articles/event-coverage/2002/06-29-round-5-wessel-oomens-vs-alexander-witt)
 
     *by Guy Van Damme*
 

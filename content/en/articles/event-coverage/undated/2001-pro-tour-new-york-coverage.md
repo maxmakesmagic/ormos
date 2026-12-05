@@ -104,7 +104,7 @@ Les Plus Class, 2-1
 *   [Semifinals: Illuminati vs. Les Plus Class](https://web.archive.org/web/20170721051901/http://magic.wizards.com/en/articles/archive/event-coverage/semifinals-illuminati-vs-les-plus-class-2015-10-13-0)
 *   [Semifinals: Marco Blume (Phoenix Foundation) vs. Aaron Forsythe (Car Acrobatic Team)](/en/articles/event-coverage/2001/09-09-semifinals-marco-blume-phoenix-foundation-vs-aaron-forsythe-car-acrobatic-team)
 *   [Semifinals: Kai Budde (Phoenix Foundation) vs. Andrew Johnson (Car Acrobatic Team)](/en/articles/event-coverage/undated/semifinals-kai-budde-phoenix-foundation-vs-andrew-johnson-car-acrobatic-team)
-*   [Semifinals: Dirk Baberowski (Phoenix Foundation) vs. Andrew Cuneo (Car Acrobatic Team)](/dan/articles/event-coverage/undated/semifinals-dirk-baberowski-phoenix-foundation-vs-andrew-cuneo-car-acrobatic-team-2)
+*   [Semifinals: Dirk Baberowski (Phoenix Foundation) vs. Andrew Cuneo (Car Acrobatic Team)](/en/articles/event-coverage/undated/semifinals-dirk-baberowski-phoenix-foundation-vs-andrew-cuneo-car-acrobatic-team-2)
 *   [準決勝: Illuminati vs. Les Plus Class](https://web.archive.org/web/20170721051901/http://magic.wizards.com/en/articles/archive/event-coverage/%E6%BA%96%E6%B1%BA%E5%8B%9D-illuminati-vs-les-plus-class-2015-10-13-0)
 *   [準決勝: Phoenix Foundation vs. Car Acrobatic Team](https://web.archive.org/web/20170721051901/http://magic.wizards.com/en/articles/archive/event-coverage/%E6%BA%96%E6%B1%BA%E5%8B%9D-phoenix-foundation-vs-car-acrobatic-team-2015-10-13-0)
 *   [Round 12: Phoenix Foundation vs. A Little Too Sick](https://web.archive.org/web/20170721051901/http://magic.wizards.com/en/articles/archive/event-coverage/round-12-phoenix-foundation-vs-little-too-sick-2015-10-13-1)

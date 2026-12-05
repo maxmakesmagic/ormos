@@ -85,7 +85,7 @@ Congratulations to Antti Malin, your 2008 **Magic** World Champion!
 
 Here are links to a few key stories from the weekend, in case you missed them:
 
-*   [Main Coverage Section](/it/articles/event-coverage/2008/12-11-japanese-coverage-of-the-2008-magic-world-championships)
+*   [Main Coverage Section](/ja/articles/event-coverage/2008/12-11-japanese-coverage-of-the-2008-magic-world-championships)
 *   [Top 8 Deck Lists (Standard)](/en/articles/event-coverage/2008/12-13-2008-worlds-decklists-top-8-decklists)
 *   [National Team Top 4 Deck Lists (Standard, Extended, Legacy)](/en/articles/event-coverage/2008/12-13-2008-worlds-decklists-national-team-top-4)
 *   [2008 Player of the Year: Shuhei Nakamura](/en/articles/event-coverage/2008/12-13-2008-worlds-feature-player-of-the-year-shuhei-nakamura)

@@ -421,7 +421,7 @@ render_recovery:
   - Ethereal Haze
   occurrences: 1
 ---
-[日本語の取材へ](/en/events/2005/gposaka05ja/p-s-2-repeats-in-osaka) 
+[日本語の取材へ](/ja/events/2005/gposaka05ja/p-s-2-repeats-in-osaka) 
 
 ![](https://i.ormos.uk/cb/8d/cb8d211eb65bb78ed627fc65fef7278e28b5d2ead9205bbbc9225519f09a444d.jpg)
 

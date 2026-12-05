@@ -46,7 +46,7 @@ archive_source:
 render_recovery:
 - code: broad_content_selector
 ---
-[日本語の取材へ](/en/articles/event-coverage/2005/05-03-szleifer-seizes-sunday)
+[日本語の取材へ](/ja/articles/event-coverage/2005/05-03-szleifer-seizes-sunday)
 
 ![](https://i.ormos.uk/aa/02/aa02793e5364b05f084255df6b2cd5b2b609c97471aa570126d6bcd915e7d046.jpg)
 

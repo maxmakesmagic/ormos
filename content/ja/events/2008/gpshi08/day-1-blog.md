@@ -1218,7 +1218,7 @@ Winner – 山田屋 耕平
 **■GP Shizuoka (2003 Nov 8-9)**
 
 *フォーマット : ロチェスター*  
- カバレージ : [http://www.wizards.com/default.asp?x=sideboard/events/gpshi03ja](/ron/articles/event-coverage/2003/11-08-live-coverage-of-2003-grand-prix-shizuoka)
+ カバレージ : [http://www.wizards.com/default.asp?x=sideboard/events/gpshi03ja](/ja/articles/event-coverage/2003/11-08-live-coverage-of-2003-grand-prix-shizuoka)
 
 <table><tbody><tr><td>Rank</td>&#10;<td>Player</td>&#10;<td>Winnings</td>&#10;</tr>&#10;<tr><td>1</td>&#10;<td>Katou, Kazuki</td>&#10;<td>$2,400 </td>&#10;</tr>&#10;<tr><td>2</td>&#10;<td>Harada, Satoshi</td>&#10;<td>$1,700 </td>&#10;</tr>&#10;<tr><td>3</td>&#10;<td>Maki, Koichiro</td>&#10;<td>$1,200 </td>&#10;</tr>&#10;<tr><td>4</td>&#10;<td>Sawagawa, Tomohide</td>&#10;<td>$1,000 </td>&#10;</tr>&#10;<tr><td>5</td>&#10;<td>Ikeda, Kei</td>&#10;<td>$800 </td>&#10;</tr>&#10;<tr><td>6</td>&#10;<td>Fujita, Ken'Ichi</td>&#10;<td>$800 </td>&#10;</tr>&#10;<tr><td>7</td>&#10;<td>Shiozu, Ryouma</td>&#10;<td>$800 </td>&#10;</tr>&#10;<tr><td>8</td>&#10;<td>Sasaki, Yusuke</td>&#10;<td>$800</td>&#10;</tr>&#10;</tbody></table>
 
@@ -1333,7 +1333,7 @@ GP静岡前日のことだが、中村 修平(大阪)はこんな事を言って
 確か、GP京都は次元の混乱の発売直後におこなわれた。直後と言っても、次元の混乱の発売からは、約一月半たっていた。しかし、実際に公認のトーナメントで使用できるようになってからは一ヶ月たっていない時期であり、そういう意味では、多くのカードの実力がまだまだ未知数であった。
 
 **GP京都**  
-[http://www.wizards.com/default.asp?x=mtgevent/gpkyo07ja/welcome](/en/events/2007/gpkyo07ja/live-coverage-of-2007-grand-prixkyoto)
+[http://www.wizards.com/default.asp?x=mtgevent/gpkyo07ja/welcome](/ja/events/2007/gpkyo07ja/live-coverage-of-2007-grand-prixkyoto)
 
 当時の観戦記事を読み返してみても、多くのプレイヤーが、様々なカードの価値を見極めかねていた事がよくわかる。この年の正月にWizards社トップページで印象的に発表された黒い《神の怒り/Wrath of God》こと《滅び/Damnation》が圧倒的なパワーカードであると目された一方で、実際の所、ほとんどトップ8のデックには採用されていなかった事からもそれがよくわかる。
 

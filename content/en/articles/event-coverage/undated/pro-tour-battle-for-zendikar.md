@@ -1246,7 +1246,7 @@ Select a Deck
 
 [](https://web.archive.org/web/20210503164243/https://magic.wizards.com/en/events/coverage/ptbfz/top-8-decklists-2015-10-17#finkel) 
 
-[Article Coverage](/nob/events/2015/ptbfz/quarterfinals-18-paulo-vitor-damo-da-rosa-atarka-red-vs-jon-finkel-dark-jeskai) [Video Coverage](https://youtu.be/P7QqEouWNlY) 
+[Article Coverage](/en/events/2015/ptbfz/quarterfinals-18-paulo-vitor-damo-da-rosa-atarka-red-vs-jon-finkel-dark-jeskai) [Video Coverage](https://youtu.be/P7QqEouWNlY) 
 
 [2 Ricky Chin](/en/events/2015/ptbfz/top-8-profiles#chin) 
 
@@ -1806,13 +1806,13 @@ Paul Dean has experienced the full range of emotions this weekend. After an incr
 
 Silver pro Kazuyuki Takimura is competing in his first Pro Tour Top 8 this weekend. Since meeting his fiancé, he has promised her that he would, someday, make it to the Sunday stage at the Pro...
 
-[](/nob/events/2015/ptbfz/quarterfinals-18-paulo-vitor-damo-da-rosa-atarka-red-vs-jon-finkel-dark-jeskai) 
+[](/en/events/2015/ptbfz/quarterfinals-18-paulo-vitor-damo-da-rosa-atarka-red-vs-jon-finkel-dark-jeskai) 
 
-[article Pro Tour Battle for Zendikar](/nob/events/2015/ptbfz/quarterfinals-18-paulo-vitor-damo-da-rosa-atarka-red-vs-jon-finkel-dark-jeskai) October 18, 2015 
+[article Pro Tour Battle for Zendikar](/en/events/2015/ptbfz/quarterfinals-18-paulo-vitor-damo-da-rosa-atarka-red-vs-jon-finkel-dark-jeskai) October 18, 2015 
 
-[Quarterfinals: (18) Paulo Vitor Damo da Rosa (Atarka Red) vs. Jon Finkel (Dark Jeskai)](/nob/events/2015/ptbfz/quarterfinals-18-paulo-vitor-damo-da-rosa-atarka-red-vs-jon-finkel-dark-jeskai) 
+[Quarterfinals: (18) Paulo Vitor Damo da Rosa (Atarka Red) vs. Jon Finkel (Dark Jeskai)](/en/events/2015/ptbfz/quarterfinals-18-paulo-vitor-damo-da-rosa-atarka-red-vs-jon-finkel-dark-jeskai) 
 
-[by Adam Styborski](/nob/events/2015/ptbfz/quarterfinals-18-paulo-vitor-damo-da-rosa-atarka-red-vs-jon-finkel-dark-jeskai)
+[by Adam Styborski](/en/events/2015/ptbfz/quarterfinals-18-paulo-vitor-damo-da-rosa-atarka-red-vs-jon-finkel-dark-jeskai)
 
 "Heh." Jon Finkel's answer to the prompt for "Previous Magic accomplishments" in his Top 8 profile wasn't a fluke of wit. The Pro Tour Hall of Fame member notched his fifteenth Pro Tour Sunday...
 

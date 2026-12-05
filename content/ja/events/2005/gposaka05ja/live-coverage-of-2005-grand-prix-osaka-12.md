@@ -99,7 +99,7 @@ render_recovery: []
 
 苦笑しながら、**池田 剛**は偉大なるチームメイトのことを讃え、岡本も静かに、そしてにっこりと頷く。ともあれ、彼らの長すぎるプロフィールを整理しておこう。
 
-石田は、**百瀬 和之**（東京）と**安藤 玲二**（東京）を率いての**Panzer Hunter**というユニットでマスターズ二大会連続準優勝という大偉業を成し遂げ、このフォーマットにおける日本の先駆けとなった人材だ。そんな彼が、**岡本 尋**（愛知）と**池田 剛**（福岡）をパートナーとしてこのチームを結成し、[2004年のプロツアー・シアトルで準優勝を果たした](/en/events/2004/ptsea04ja/live-coverage-of-2004-pro-tour-seattle)。石田を支える両翼も国内屈指のスタープレイヤーで、**岡本 尋**は[世界選手権ベルリン大会で準優勝](/en/articles/event-coverage/2003/08-07-live-coverage-of-2003-world-championship)という愛知勢。ニックネームである「ラストエンペラー」というのは[最後のアジア選手権を制した](https://web.archive.org/web/20090604065058/https://www.wizards.com/Magic/Magazine/Article.aspx?x=%20/sideboard/event.asp?event=apac01)ことによるものだ。**池田 剛**もゲームショップFireballを展開している人物で、[プロツアー横浜でベスト4に入賞](/en/articles/event-coverage/2003/05-08-live-coverage-of-2003-pro-tour-yokohama)という素晴らしい実績がある。
+石田は、**百瀬 和之**（東京）と**安藤 玲二**（東京）を率いての**Panzer Hunter**というユニットでマスターズ二大会連続準優勝という大偉業を成し遂げ、このフォーマットにおける日本の先駆けとなった人材だ。そんな彼が、**岡本 尋**（愛知）と**池田 剛**（福岡）をパートナーとしてこのチームを結成し、[2004年のプロツアー・シアトルで準優勝を果たした](/ja/events/2004/ptsea04ja/live-coverage-of-2004-pro-tour-seattle-12)。石田を支える両翼も国内屈指のスタープレイヤーで、**岡本 尋**は[世界選手権ベルリン大会で準優勝](/en/articles/event-coverage/2003/08-07-live-coverage-of-2003-world-championship)という愛知勢。ニックネームである「ラストエンペラー」というのは[最後のアジア選手権を制した](https://web.archive.org/web/20090604065058/https://www.wizards.com/Magic/Magazine/Article.aspx?x=%20/sideboard/event.asp?event=apac01)ことによるものだ。**池田 剛**もゲームショップFireballを展開している人物で、[プロツアー横浜でベスト4に入賞](/en/articles/event-coverage/2003/05-08-live-coverage-of-2003-pro-tour-yokohama)という素晴らしい実績がある。
 
 言うなれば優勝候補の最右翼。堂々の大本命がベスト4に勝ち上がった。
 

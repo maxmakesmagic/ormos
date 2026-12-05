@@ -48,7 +48,7 @@ render_recovery: []
 
 There's just something about Canadian Jeffs. Not only are Gerstl and Cunningham enjoying the fruits of their skill with records that sent them to the Feature Match Area again and again, the same is true of Jeff Fung. Gerstl is a strong Ontario player on the road to his breakout performance, while Cunningham's fresh face smiles from portraits in every Canadian elementary school. Both are looking for 5-1 performances to secure their place in the final day.
 
-Read about Jeff Cunningham's draft [here](/nob/articles/event-coverage/2002/06-15-draft-1-jeff-cunningham).
+Read about Jeff Cunningham's draft [here](/en/articles/event-coverage/2002/06-15-draft-1-jeff-cunningham).
 
 Cunningham brought early beats with [Ironshell Beetle](https://web.archive.org/web/20020615000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ironshell+Beetle), but whatever joy he felt was short lived. He passed his third turn without playing a land. He could only shake his head. "One of those days.", he said. Gerstl wished aloud that he could better capitalize, having no play to go with his three land.
 

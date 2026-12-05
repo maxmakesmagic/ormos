@@ -92,15 +92,15 @@ Tomorrow is the first crack at Draft—and we'll see if Black can continue his s
 
 See you then!
 
-[Article](/fr/events/2018/gpmex18/gp-mexico-city-2018-day-1-highlights)
+[Article](/en/events/2018/gpmex18/gp-mexico-city-2018-day-1-highlights)
 
 October 7 2018 
 
-[GP Mexico City 2018 Day 1 Highlights](/fr/events/2018/gpmex18/gp-mexico-city-2018-day-1-highlights) [by Marc Calderaro](/fr/events/2018/gpmex18/gp-mexico-city-2018-day-1-highlights)
+[GP Mexico City 2018 Day 1 Highlights](/en/events/2018/gpmex18/gp-mexico-city-2018-day-1-highlights) [by Marc Calderaro](/en/events/2018/gpmex18/gp-mexico-city-2018-day-1-highlights)
 
 There were 416 players today at Grand Prix Mexico City. It was a small tournament, but it was large on stories. It's the release weekend for Guilds of Ravnica and by all accounts it's a fantastic...
 
-[Learn More](/fr/events/2018/gpmex18/gp-mexico-city-2018-day-1-highlights)
+[Learn More](/en/events/2018/gpmex18/gp-mexico-city-2018-day-1-highlights)
 
 [Article](https://web.archive.org/web/20221005222333/https://magic.wizards.com/en/events/coverage/gpmex18/fact-sheet)
 

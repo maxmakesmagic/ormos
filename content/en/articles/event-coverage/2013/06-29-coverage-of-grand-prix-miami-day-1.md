@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 13
 ---
-[Top 8 Coverage](https://web.archive.org/web/20130629000000/http://magic.wizards.com/en/events/coverage/duke-draws-blood-miami) [Day 2 Coverage](/nl/articles/event-coverage/2013/06-29-coverage-of-grand-prix-miami-day-2) 
+[Top 8 Coverage](https://web.archive.org/web/20130629000000/http://magic.wizards.com/en/events/coverage/duke-draws-blood-miami) [Day 2 Coverage](/en/articles/event-coverage/2013/06-29-coverage-of-grand-prix-miami-day-2) 
 
 *   *by Nate Price*
 

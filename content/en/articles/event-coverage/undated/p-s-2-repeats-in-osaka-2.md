@@ -38,7 +38,7 @@ archive_source:
 render_recovery:
 - code: broad_content_selector
 ---
-[日本語の取材へ](/en/articles/uncategorised/2005/01-07-p-s-2-repeats-in-osaka)
+[日本語の取材へ](/ja/articles/uncategorised/2005/01-07-p-s-2-repeats-in-osaka)
 
 ![](https://i.ormos.uk/cb/8d/cb8d211eb65bb78ed627fc65fef7278e28b5d2ead9205bbbc9225519f09a444d.jpg)
 
@@ -70,7 +70,7 @@ FireBall.Pros, 2-1
 
 ## EVENT COVERAGE
 
-*   [Decklists](/en/articles/event-coverage/2005/01-09-live-coverage-of-2005-grand-prix-osaka-6): Finals Match Decklist
+*   [Decklists](/ja/articles/event-coverage/2005/01-09-live-coverage-of-2005-grand-prix-osaka-6): Finals Match Decklist
 
     *by Event Coverage Staff*
 

@@ -85,7 +85,7 @@ render_recovery:
   reason: The preview omitted this legacy embedded object.
   occurrences: 1
 ---
-[日本語の取材へ](/ind/events/2009/ptkyo09/2009-pro-tourkyoto-coverage) 
+[日本語の取材へ](/ja/events/2009/ptkyo09/2009-pro-tourkyoto-coverage) 
 
   
 

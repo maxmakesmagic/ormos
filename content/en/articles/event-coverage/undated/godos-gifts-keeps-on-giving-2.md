@@ -38,7 +38,7 @@ archive_source:
 render_recovery:
 - code: broad_content_selector
 ---
-[日本語の取材へ](/en/articles/event-coverage/2005/07-22-gifts-ungiven-keeps-on-giving)
+[日本語の取材へ](/ja/articles/event-coverage/2005/07-22-gifts-ungiven-keeps-on-giving)
 
 ![](https://i.ormos.uk/8e/24/8e24289536c47e5788799cdca7fb8967a0154099b6cccb14cffde0280468a906.jpg)
 

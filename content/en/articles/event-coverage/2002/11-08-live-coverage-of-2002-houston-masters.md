@@ -72,7 +72,7 @@ render_recovery:
   - Discombobulate
   occurrences: 6
 ---
-[日本語の取材へ](/en/events/2002/mastershou02/live-coverage-of-2002-masters-houston) 
+[日本語の取材へ](/ja/events/2002/mastershou02/live-coverage-of-2002-masters-houston) 
 
 ![](https://i.ormos.uk/80/41/8041faa29aeff077fd7dfed93400456d9a75a354bf44ab9cfb42af0761254431.jpg)
 

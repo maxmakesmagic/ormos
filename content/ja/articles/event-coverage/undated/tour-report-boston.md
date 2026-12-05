@@ -66,7 +66,7 @@ render_recovery:
 では、そんなこんなで第一回：Pro Tour Boston編を。
 
 [Link: English Coverage](/en/articles/event-coverage/2002/09-27-live-coverage-of-2002-pro-tour-boston)  
-[Link: Japanese Coverage](/en/events/2002/ptbos02/2002-pro-tour-boston-japanese-coverage)
+[Link: Japanese Coverage](/ja/events/2002/ptbos02/2002-pro-tour-boston-japanese-coverage)
 
 ### ■Event Recap –top 4 profile-
 
@@ -117,7 +117,7 @@ render_recovery:
 
 あの巨躯からは想像もつかないほど温和なキャラであること、そして何よりもBuddeにBabrowskiという圧倒的な個性で知られる僚友との比較効果で･･･どちらかというと地味目な印象のMarco Blume。しかし･･･やはり彼も非凡なるプロツアー二冠王者であるわけです。おそらく、**食う・寝る・マジック・EQ**という絶妙の時間配分で日々を過ごすことによって、現在のBlume氏が形成されたのでしょう。非凡です。
 
-　[Link:決勝戦(Kai Budde vs. David Rood)](/en/events/2002/ptbos02/phoenix-foundation-vs-2020)
+　[Link:決勝戦(Kai Budde vs. David Rood)](/ja/events/2002/ptbos02/phoenix-foundation-vs-2020)
 
 ### -Finalist: 2020-
 
@@ -137,7 +137,7 @@ render_recovery:
 **B:Neil Reeves**  
 **C:Robert Maher**
 
-　[垢落としをすませてきた](/ja/events/2002/jpnews/q46bvr37)Robert(Bob) Maherの快進撃の第一話目となったのが今回のTop 4進出でした。ダークホースである2020に[準決勝](/en/events/2002/ptbos02/courtneys-boys-vs-2020)で敗れてしまったものの、予選ラウンドはまさしくブッチギリの強さで駆け抜けており、Gary Wiseは執筆活動だけでなくプレイヤーとしても最近は復調してきたようです。
+　[垢落としをすませてきた](/ja/events/2002/jpnews/q46bvr37)Robert(Bob) Maherの快進撃の第一話目となったのが今回のTop 4進出でした。ダークホースである2020に[準決勝](/ja/events/2002/ptbos02/courtneys-boys-vs-2020)で敗れてしまったものの、予選ラウンドはまさしくブッチギリの強さで駆け抜けており、Gary Wiseは執筆活動だけでなくプレイヤーとしても最近は復調してきたようです。
 
 ちなみに、CourtneyというのはMaher夫人の名前。べっぴんさんです。で、まだまだ新婚の域を出ていないハズのMaher宅に押しかけていったWiseとReevesを快く歓待してくれた彼女の優しさ、寛容さに彼らはすっかりメロメロで･･･チームの名前も自然と決まったのだとか。転じて、最近ではCourtney’s Boysというのはこのトリオだけでなく「Maher一味」という意味で用いられるようになったみたいですね。ともあれ、Courtney夫人のご利益は相当なものであるようで、Maherは続く[Grandprix Copenhagen](/en/articles/event-coverage/2002/10-12-live-coverage-of-2002-grand-prix-copenhagen)でも優勝を飾っています。
 
@@ -159,7 +159,7 @@ render_recovery:
 
 　チームが再編成を繰り返すのは万国共通の出来事。Panzer HunterがThe Beautiful Worldに化けたり、ExecutionersがUnchainに変わったりしたように･･･Slay Pillage **Massacre**(SPM)がSlay Pillage **Gerard**(SPG)となったのだそうです。ちなみに、Massacreのころから強豪チームとして「それなりに」知られていました。で、今回の彼らの快挙をささえたのは、Phoenix Foundationの項でもとりあげた「最新のドラフト理論」へ到達していたことと、新参のGerard Fabianoの奮闘でした。
 
-なかでも特筆ものだったのはFabianoの力戦ぶり。[準決勝](/en/events/2002/ptbos02/phoenix-foundation-vs-slay-pillage-gerard)では惜しくも敗れてしまいましたが、中央席に配された「エースキラー」として敵チームの大将を次々となぎ倒していったのです。そう、Masters Osakaでの安藤玲二（Panzer Hunters）がそうだったように、BostonでのFabianoは『特攻隊長』でした。大抵の場合**「コンビ+傭兵」**というパターンは失敗してしまっていることが多いように記憶していますが、SPGに関しては大当たりだったみたいですね。
+なかでも特筆ものだったのはFabianoの力戦ぶり。[準決勝](/ja/events/2002/ptbos02/phoenix-foundation-vs-slay-pillage-gerard)では惜しくも敗れてしまいましたが、中央席に配された「エースキラー」として敵チームの大将を次々となぎ倒していったのです。そう、Masters Osakaでの安藤玲二（Panzer Hunters）がそうだったように、BostonでのFabianoは『特攻隊長』でした。大抵の場合**「コンビ+傭兵」**というパターンは失敗してしまっていることが多いように記憶していますが、SPGに関しては大当たりだったみたいですね。
 
 ちなみに、Fabianoは財団のボスであるBuddeを「次にあのカードをトップできれば倒せるのだ！」というところまで追い詰めたのですが、やはりBuddeはBuddeなのでした。これを予定調和といってしまったらおしまいなのですが、やはりオカルトめいた強さを遺憾なく発揮してくれました。
 

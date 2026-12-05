@@ -86,7 +86,7 @@ render_recovery:
   - Decklist
   occurrences: 11
 ---
-I would have liked to have done a write-up of the Top Decks from the [World Championships](/en/articles/event-coverage/2009/11-12-coverage-of-2009-world-championships) (especially considering how they turned out—Go Andre!), but the Thanksgiving holiday interposed itself between me and the column ... and now we have the "[2009s State Championships](http://www.the2009s.com/)"\* this weekend. So in that Spike-iest of activities, tournament preparation, we will "merely" look back at Worlds as a kind of lens, focusing a little bit differently, on what you should expect during weekend's long brawls between Standard powerhouses. Let's go!
+I would have liked to have done a write-up of the Top Decks from the [World Championships](/it/articles/event-coverage/2009/11-12-coverage-of-2009-world-championships) (especially considering how they turned out—Go Andre!), but the Thanksgiving holiday interposed itself between me and the column ... and now we have the "[2009s State Championships](http://www.the2009s.com/)"\* this weekend. So in that Spike-iest of activities, tournament preparation, we will "merely" look back at Worlds as a kind of lens, focusing a little bit differently, on what you should expect during weekend's long brawls between Standard powerhouses. Let's go!
 
 ### Still King of the Mountain
 

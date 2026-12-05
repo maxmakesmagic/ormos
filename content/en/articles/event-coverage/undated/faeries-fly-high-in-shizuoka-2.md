@@ -46,7 +46,7 @@ archive_source:
 render_recovery:
 - code: broad_content_selector
 ---
-[日本語の取材へ](/en/articles/event-coverage/2008/03-06-japanese-coverage-of-grand-prix-shizuoka-2008)
+[日本語の取材へ](/ja/articles/event-coverage/2008/03-06-japanese-coverage-of-grand-prix-shizuoka-2008)
 
 ![](https://i.ormos.uk/1c/cc/1ccce835767abc780b9054cf337edac8f40321f3378de8b5653a7bd62f609061.jpg) Under the shadow of Mount Fuji, over 800 players came from all around Japan to compete in the only Standard Grand Prix prior to Pro Tour-Hollywood. Only one pro traveled from further afield, and that pro, Olivier Ruel rode his Faerie deck all the way to the finals. In a field packed with good players causing trouble with [Reveillark](https://web.archive.org/web/20211128124047/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reveillark) decks, faeries were a good metagame call that dealt with the deck handily. While Olivier has now dethroned Alex Shvartsman as the player with the most GP Top 8s ever, he did not prevail here in Shizuoka.
 

@@ -350,7 +350,7 @@ Note: The 2012 events are separated into the 2012 and 2012-13 seasons based on w
 [England National Championship](/en/events/2007/ennat06/a-final-champion-crowned) (July 29-30, 2006)  
 [Italy National Championship](/it/events/2007/itnat06/alvisi-wins-italian-championship) (July 29-30, 2006)  
 [Australia National Championship](/en/events/2007/aunat06/australian-champ-repeats) (July 22-23, 2006)  
-[France National Championship](/en/events/2006/frnat06/championnat-de-france-2006) (July 22-23, 2006)  
+[France National Championship](/fr/events/2006/frnat06/championnat-de-france-2006) (July 22-23, 2006)  
 [Magic Invitational](/en/events/2006/mi06/ruel-invokes-invitationalists-for-victory) (May 10-12, 2006)  
    
 **Pro Tours**  
@@ -508,7 +508,7 @@ Note: The 2012 events are separated into the 2012 and 2012-13 seasons based on w
 **Pro Tours**  
 [Yokohama](/en/articles/event-coverage/2003/05-08-live-coverage-of-2003-pro-tour-yokohama) (May 9-11, 2003) - Booster Draft  
 [Venice](/en/articles/event-coverage/2003/03-23-live-coverage-of-2003-pro-tour-venice) (March 21-23, 2003) - Onslaught Block Constructed  
-[Chicago](/nl/articles/event-coverage/2003/01-17-live-coverage-of-2003-pro-tour-chicago) (January 17-19, 2003) - Rochester  
+[Chicago](/en/articles/event-coverage/2003/01-17-live-coverage-of-2003-pro-tour-chicago-2) (January 17-19, 2003) - Rochester  
 [Houston](/en/articles/event-coverage/2002/11-08-live-coverage-of-2002-pro-tour-houston) (November 8-10, 2002) - Extended  
 [Boston](/en/articles/event-coverage/2002/09-27-live-coverage-of-2002-pro-tour-boston) (Sep. 27-29, 2002) - Team Limited  
    
@@ -530,13 +530,13 @@ Note: The 2012 events are separated into the 2012 and 2012-13 seasons based on w
 [Sevilla, Spain](/en/articles/event-coverage/2003/02-22-live-coverage-of-2003-grand-prix-sevilla) (February 22-23, 2003) - Sealed/Booster  
 [Hiroshima, Japan](/en/articles/event-coverage/2003/01-24-live-coverage-of-2003-grand-prix-hiroshima) (January 25-26, 2003) - Extended  
 [New Orleans, USA](/en/articles/event-coverage/2003/01-04-live-coverage-of-2003-grand-prix-new-orleans) (Jan. 3-4, 2003) - Extended  
-[Reims, France](/afr/articles/event-coverage/2002/11-30-live-coverage-of-2002-grand-prix-reims) (Nov. 30-Dec. 1, 2002) - Extended  
+[Reims, France](/en/articles/event-coverage/2002/11-30-live-coverage-of-2002-grand-prix-reims) (Nov. 30-Dec. 1, 2002) - Extended  
 [Los Angeles, USA](/en/articles/event-coverage/2002/11-23-live-coverage-of-2002-grand-prix-los-angeles) (Nov. 23-24, 2002) - Rochester  
 [Melbourne, Australia](/en/articles/event-coverage/2002/11-22-live-coverage-of-2002-grand-prix-melbourne) (Nov. 23-24, 2002) - Rochester  
 [Philadelphia, USA](/en/articles/event-coverage/2002/10-26-live-coverage-of-2002-grand-prix-philadelphia) (Oct. 26-27, 2002) - Rochester  
 [Copenhagen, Denmark](/en/articles/event-coverage/2002/10-12-live-coverage-of-2002-grand-prix-copenhagen) (Oct. 12-13, 2002) - Rochester  
 [Utsunomiya, Japan](/en/articles/event-coverage/2002/10-11-live-coverage-of-2002-grand-prix-utsunomiya) (Oct. 12-13, 2002) - Rochester  
-[Hamburg, Germany](/de/articles/event-coverage/2002/09-28-live-coverage-of-2002-grand-prix-hamburg) (Sep. 28-29, 2002) - Block Constructed  
+[Hamburg, Germany](/en/articles/event-coverage/2002/09-28-live-coverage-of-2002-grand-prix-hamburg) (Sep. 28-29, 2002) - Block Constructed  
 [Cleveland, USA](/en/articles/event-coverage/2002/09-06-live-coverage-of-2002-grand-prix-cleveland) (Sep. 7-8, 2002) - Block Constructed  
 [London, England](/en/articles/event-coverage/2002/08-31-2002-grand-prix-london-coverage) (Aug. 31-Sep. 1, 2002) - Block Constructed  
 [Sapporo, Japan](/en/articles/event-coverage/2002/08-23-2002-grand-prix-sapporo-coverage) (Aug. 24-25, 2002) - Block Constructed  
@@ -545,8 +545,8 @@ Note: The 2012 events are separated into the 2012 and 2012-13 seasons based on w
 
 **Championships**  
 [World Championships](/en/articles/event-coverage/2002/08-18-2002-world-championships-coverage) (Sydney, Australia - Aug., 2002)  
-[European Championship](/nl/articles/event-coverage/2002/06-28-2002-european-championship-coverage) (June 28-30, 2002)  
-[Canada National Championship](/dan/articles/event-coverage/2002/06-14-2002-canada-national-championship-coverage) (June 13-15, 2002)  
+[European Championship](/en/articles/event-coverage/2002/06-28-2002-european-championship-coverage) (June 28-30, 2002)  
+[Canada National Championship](/en/articles/event-coverage/2002/06-14-2002-canada-national-championship-coverage) (June 13-15, 2002)  
 [Japan National Championship](/uzb/articles/event-coverage/2002/05-30-2002-japan-nationals) (May 31-June 2, 2002)  
 [US National Championship](/en/articles/event-coverage/2002/05-31-2002-us-national-championship-coverage) (May 31-June 2, 2002)  
 [Junior Super Series Championship](/en/articles/event-coverage/2002/05-31-2002-junior-super-series-coverage) (May 31-June 2, 2002)  
@@ -574,7 +574,7 @@ Note: The 2012 events are separated into the 2012 and 2012-13 seasons based on w
 [Naples, Italy](/en/articles/event-coverage/2002/04-06-grand-prix-naples-coverage) (Apr. 6-7, 2002)  
 [Kuala Lumpur, Malaysia](/en/articles/event-coverage/2002/03-29-grand-prix-kuala-lumpur-coverage) (Mar. 30-31, 2002)  
 [Barcelona, Spain](/nl/articles/event-coverage/2002/03-23-grand-prix-barcelona-coverage) (Mar. 23-24, 2002)  
-[Antwerp, Belgium](/nl/articles/event-coverage/2002/03-02-grand-prix-antwerp-coverage) (Mar. 2-3, 2002)  
+[Antwerp, Belgium](/en/articles/event-coverage/2002/03-02-grand-prix-antwerp-coverage) (Mar. 2-3, 2002)  
 [Tampa, Florida](/en/articles/event-coverage/2002/02-23-grand-prix-tampa-coverage) (Feb. 23-24, 2002)  
 [Fukuoka, Japan](/en/articles/event-coverage/2002/02-15-grand-prix-fukuoka-coverage) (Feb. 16-17, 2002)  
 [Heidelberg, Germany](/en/articles/event-coverage/2002/02-09-grand-prix-heidelberg-coverage) (Feb. 9-10, 2002)  

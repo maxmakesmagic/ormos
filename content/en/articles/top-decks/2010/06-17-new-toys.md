@@ -183,7 +183,7 @@ Linvala is pretty cool at proactive disruption, as well. She can stop [Knight of
 
 ![](https://i.ormos.uk/c9/32/c932eb365a427cf9434d2c976d49dfe105a2b208239c7f4a59befd949ef4d2a0.jpg)
 
-The good Master was a card that saw heavy play around the time of the [2009 World Championships](/en/articles/event-coverage/2009/11-12-coverage-of-2009-world-championships) , first in Eldrazi Green and later in Jund ... Well, now it's back!
+The good Master was a card that saw heavy play around the time of the [2009 World Championships](/it/articles/event-coverage/2009/11-12-coverage-of-2009-world-championships) , first in Eldrazi Green and later in Jund ... Well, now it's back!
 
 <section class="archive-deck" data-deck id="yuuta_takahashis_jund">
 <h2>Yuuta Takahashi's Jund</h2>

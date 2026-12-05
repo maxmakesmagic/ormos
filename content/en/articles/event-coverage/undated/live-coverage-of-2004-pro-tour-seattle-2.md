@@ -46,7 +46,7 @@ archive_source:
 render_recovery:
 - code: broad_content_selector
 ---
-[日本語の取材へ](/en/articles/event-coverage/2004/07-09-live-coverage-of-2004-pro-tour-seattle-22)
+[日本語の取材へ](/ja/articles/event-coverage/2004/07-09-live-coverage-of-2004-pro-tour-seattle-22)
 
 ![](https://i.ormos.uk/4e/2b/4e2b7d2e9aa35431e10b30aea886a1bdc38b8087ba81b911b1bf22cdfc7335df.jpg)
 

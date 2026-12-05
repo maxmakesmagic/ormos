@@ -60,7 +60,7 @@ render_recovery:
   - Tornado Elemental
   occurrences: 1
 ---
-[日本語の取材へ](/en/events/2004/ptsea04ja/live-coverage-of-2004-pro-tour-seattle) 
+[日本語の取材へ](/ja/events/2004/ptsea04ja/live-coverage-of-2004-pro-tour-seattle-12) 
 
 ![](https://i.ormos.uk/4e/2b/4e2b7d2e9aa35431e10b30aea886a1bdc38b8087ba81b911b1bf22cdfc7335df.jpg)
 *   **[Day 3 Video Wrap-Up](https://media.ormos.uk/55/09/55098ba93c8c418b462f308822c34f9e05d77d7224ca55e9248bacc4eda01055.mp4)**

@@ -219,7 +219,7 @@ Osamu Fujita, 3-2
 
     *by Toby Wachter*
 
-*   [Round Fourteen](/nob/articles/event-coverage/2004/01-17-round-14-feature-match): Osyp Lebedowicz vs. Mike Turian
+*   [Round Fourteen](/en/articles/event-coverage/2004/01-17-round-14-feature-match): Osyp Lebedowicz vs. Mike Turian
 
     *by Paul Sottosanti*
 
@@ -227,7 +227,7 @@ Osamu Fujita, 3-2
 
     *by Brian David-Marshall*
 
-*   [Draft Report](/nob/articles/event-coverage/2004/01-17-draft-report): Mike Turian, Osyp Lebedowicz, and Kai Budde
+*   [Draft Report](/en/articles/event-coverage/2004/01-17-draft-report-5): Mike Turian, Osyp Lebedowicz, and Kai Budde
 
     *by Brian David-Marshall*
 
@@ -259,7 +259,7 @@ Osamu Fujita, 3-2
 
     *by Toby Wachter*
 
-*   [Round Ten](/dan/articles/event-coverage/2004/01-17-round-10-feature-match): Mark Zajdner vs Andrew Cuneo
+*   [Round Ten](/en/articles/event-coverage/2004/01-17-round-10-feature-match): Mark Zajdner vs Andrew Cuneo
 
     *by Brian David-Marshall*
 

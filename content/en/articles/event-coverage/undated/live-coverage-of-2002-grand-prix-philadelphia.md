@@ -276,7 +276,7 @@ Shaun Doran, 2-0
 
     *by Matt Urban*
 
-*   [Round 2](/nob/articles/event-coverage/2002/10-26-round-2-josh-bennett-vs-steve-horowitz): Josh Bennett vs. Steve Horowitz
+*   [Round 2](/en/articles/event-coverage/2002/10-26-round-2-josh-bennett-vs-steve-horowitz): Josh Bennett vs. Steve Horowitz
 
     *by Aaron Forsythe*
 

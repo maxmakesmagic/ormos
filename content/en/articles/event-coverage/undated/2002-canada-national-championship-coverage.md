@@ -134,7 +134,7 @@ Jon Stern, 3-2
 
     *by Aaron Forsythe*
 
-*   [Draft 1: Jeff Cunningham](/nob/articles/event-coverage/2002/06-15-draft-1-jeff-cunningham)
+*   [Draft 1: Jeff Cunningham](/en/articles/event-coverage/2002/06-15-draft-1-jeff-cunningham)
 
     *by Josh Bennett*
 

@@ -71,9 +71,9 @@ render_recovery:
 ---
 　《Force of Will》なき後のエクステンデッドの世界には、実に様々なデッキタイプが登場したものだ。そして、7ラウンドにわたる激戦の果てに証明されたこと、それは《破滅的な行為/Pernicious Deed》は偉大であるということだ。順位表の最上段を飾ったYMGの「静かなる Hill Giant」Darwin Kastleも、そして新鋭のTomas Krejsaも「The Rock」(Malka Death)をプレイしていたのである。6勝1敗までの16名からデータをとるならば、実に5名がこのアーキタイプでの快挙なのだ。ちなみに、ここには九州の石原準（暫定11位）の名前も刻まれている。
 
-　そして、The Rockに次ぐ勝利をおさめているのが「Hermit Ghoul」。これは[Japanese Playtest Team](/en/events/2002/pthou02/japanese-playtest-team)の項で紹介されている小宮山のデッキと同カテゴリーのものである。Kamiel CornelissenやBob Maherがこのデッキタイプによって上位16名に食い込んでいるわけだが･･･それにしてもCoutney夫人のご利益はホンモノだということだろう。また、日本勢で唯一このカテゴリーで戦っている小宮山も無事に初日を突破しているわけなので、彼の活躍にも期待したい。
+　そして、The Rockに次ぐ勝利をおさめているのが「Hermit Ghoul」。これは[Japanese Playtest Team](/ja/events/2002/pthou02/japanese-playtest-team-2)の項で紹介されている小宮山のデッキと同カテゴリーのものである。Kamiel CornelissenやBob Maherがこのデッキタイプによって上位16名に食い込んでいるわけだが･･･それにしてもCoutney夫人のご利益はホンモノだということだろう。また、日本勢で唯一このカテゴリーで戦っている小宮山も無事に初日を突破しているわけなので、彼の活躍にも期待したい。
 
-**■** [**Budde and Finkel**](/en/events/2002/pthou02/1-kai-budde-vs-jon-finkel) 
+**■** [**Budde and Finkel**](/ja/events/2002/pthou02/1-kai-budde-vs-jon-finkel) 
 
 　緒戦のフューチャーマッチを見た限りではBuddeはまたしてもエクステンデッドを席巻してしまいそうな勢いだった。対照的に、Jon Finkelの落日もまた強調されてしまったことだろう。
 

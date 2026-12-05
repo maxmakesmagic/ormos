@@ -110,7 +110,7 @@ render_recovery:
   reason: The preview omitted this legacy embedded object.
   occurrences: 1
 ---
-[日本語の取材へ](/en/events/2007/worlds07/dkaa5sch) 
+[日本語の取材へ](/ja/events/2007/worlds07/dkaa5sch) 
 
 ![](https://i.ormos.uk/57/3b/573b96174e807fc4ee2f963fb13aaf013449cb62b69835266695a5ab0eb4fcaa.jpg)
 

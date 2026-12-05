@@ -60,7 +60,7 @@ archive_source:
   sha256: 897fe13928f1ab9748ea2be737cfefa99cae4f9be9a467d13ceb347f6492bfdb
 render_recovery: []
 ---
-[日本語の取材へ](/en/events/2002/ptbos02/2002-pro-tour-boston-japanese-coverage) 
+[日本語の取材へ](/ja/events/2002/ptbos02/2002-pro-tour-boston-japanese-coverage) 
 
 ![](https://i.ormos.uk/65/c2/65c2df95fc5a03d58b9df137d769ef1614afa6806b948c326008d5c76ef5ff6a.jpg)
 

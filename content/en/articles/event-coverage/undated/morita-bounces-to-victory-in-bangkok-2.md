@@ -112,7 +112,7 @@ Kurihara, Shingou, 2-1
 
     *by Event Coverage Staff*
 
-*   [Day 2 Blog Archive](/pt/articles/event-coverage/2007/10-28-day-2-blog-archive): Read all the stories from Day 2 here!
+*   [Day 2 Blog Archive](/en/articles/event-coverage/2007/10-28-day-2-blog-archive): Read all the stories from Day 2 here!
 
     *by Ray "blisterguy" Walkinshaw, André Coimbra*
 

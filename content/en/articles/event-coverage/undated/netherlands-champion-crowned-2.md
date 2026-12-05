@@ -157,7 +157,7 @@ Pairings
 
 Results
 
-[12](/nl/articles/event-coverage/2006/09-09-round-12-results) [11](/afr/articles/event-coverage/2006/09-09-round-11-results) [10](/nl/articles/event-coverage/2006/09-09-round-10-results) [9](/nl/articles/event-coverage/2006/09-09-round-9-results) [8](/nl/articles/event-coverage/2006/09-09-round-8-results) [7](/nl/articles/event-coverage/2006/09-09-round-7-results) [6](/nl/articles/event-coverage/2006/09-09-round-6-results)
+[12](/nl/articles/event-coverage/2006/09-09-round-12-results) [11](/en/articles/event-coverage/2006/09-09-round-11-results) [10](/nl/articles/event-coverage/2006/09-09-round-10-results) [9](/nl/articles/event-coverage/2006/09-09-round-9-results) [8](/nl/articles/event-coverage/2006/09-09-round-8-results) [7](/nl/articles/event-coverage/2006/09-09-round-7-results) [6](/nl/articles/event-coverage/2006/09-09-round-6-results)
 
 [5](/nl/articles/event-coverage/2006/09-09-round-5-results) [4](/nl/articles/event-coverage/2006/09-09-round-4-results) [3](/nl/articles/event-coverage/2006/09-09-round-3-results) [2](/nl/articles/event-coverage/2006/09-09-round-2-results) [1](/nl/articles/event-coverage/2006/09-09-round-1-results)
 

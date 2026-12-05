@@ -44,7 +44,7 @@ archive_source:
   sha256: 218ba36eb60966bd39b3fd08733397b69efb45d0c0cdd04d1432a2fd2ee13ee3
 render_recovery: []
 ---
-[日本語の取材へ](/en/events/2007/jpnat06ja/world-champion-leads-the-way)
+[日本語の取材へ](/ja/events/2007/jpnat06ja/world-champion-leads-the-way-2)
 
 ![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/jpnat06/day1.jpg)
 

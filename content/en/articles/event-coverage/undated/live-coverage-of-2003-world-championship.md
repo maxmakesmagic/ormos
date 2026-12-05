@@ -202,7 +202,7 @@ Team Finland
 
     *by Toby Wachter*
 
-*   [Team Draft 3](/dan/articles/event-coverage/2003/08-09-team-draft-3-usa-vs-japan): USA vs. Japan
+*   [Team Draft 3](/en/articles/event-coverage/2003/08-09-team-draft-3-usa-vs-japan): USA vs. Japan
 
     *by Brian David-Marshall*
 
@@ -346,7 +346,7 @@ Team Finland
 
     *by Toby Wachter*
 
-*   [Draft 1](/nob/articles/event-coverage/2003/08-07-draft-1-table-5): Table 5 (Brian Kibler, Dirk Baberowski, and William Jensen)
+*   [Draft 1](/en/articles/event-coverage/2003/08-07-draft-1-table-5): Table 5 (Brian Kibler, Dirk Baberowski, and William Jensen)
 
     *by Brian David-Marshall*
 

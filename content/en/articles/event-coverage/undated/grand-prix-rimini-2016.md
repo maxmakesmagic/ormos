@@ -144,15 +144,15 @@ Welcome back to Rimini for Day 2 of the first Standard Grand Prix to follow Pro 
 
 So far Bant Company, Red-Green Ramp, and Blue-Red Fevered Visions had appeared to be the most successful decks here in Italy, with a surprisingly weak showing of Temur Emerge, the breakout deck of last week's Pro Tour. We'd have more data later in the day, of course. Check back for a full metagame breakdown of the Day 2 field, further deck tech articles, and many decklists!
 
-[Article](/fr/events/2016/gprim16/round-13-when-worlds-competitors-collide)
+[Article](/en/events/2016/gprim16/round-13-when-worlds-competitors-collide)
 
 August 14 2016 
 
-[Round 13: When Worlds (Competitors) Collide](/fr/events/2016/gprim16/round-13-when-worlds-competitors-collide) [by Tobi Henke](/fr/events/2016/gprim16/round-13-when-worlds-competitors-collide)
+[Round 13: When Worlds (Competitors) Collide](/en/events/2016/gprim16/round-13-when-worlds-competitors-collide) [by Tobi Henke](/en/events/2016/gprim16/round-13-when-worlds-competitors-collide)
 
 This round two players squared off in the feature match area who, less than a month from now, would meet again at the 2016 World Championship. Japanese Hall of Famer Shota Yasooka had qualified...
 
-[Learn More](/fr/events/2016/gprim16/round-13-when-worlds-competitors-collide)
+[Learn More](/en/events/2016/gprim16/round-13-when-worlds-competitors-collide)
 
 [Article](/en/events/2016/gprim16/deck-tech-esper-control-with-eliott-boussaud)
 
@@ -1022,13 +1022,13 @@ With six Bant Company decks in the Top 8, it didn't come as a surprise that one 
 
 After 15 rounds of Standard, with a total of 881 others eliminated, only eight players remained in the running for the fame and the fortune, the title and the trophy. Find out more about these...
 
-[![](https://i.ormos.uk/73/16/7316a792164c6f73c9a2cbfc93021c875fb91de55dd0bf72265ea550e29272e3.jpg)](/fr/events/2016/gprim16/round-13-when-worlds-competitors-collide) 
+[![](https://i.ormos.uk/73/16/7316a792164c6f73c9a2cbfc93021c875fb91de55dd0bf72265ea550e29272e3.jpg)](/en/events/2016/gprim16/round-13-when-worlds-competitors-collide) 
 
-[article Grand Prix Rimini 2016](/fr/events/2016/gprim16/round-13-when-worlds-competitors-collide) August 14, 2016 
+[article Grand Prix Rimini 2016](/en/events/2016/gprim16/round-13-when-worlds-competitors-collide) August 14, 2016 
 
-[Round 13: When Worlds (Competitors) Collide](/fr/events/2016/gprim16/round-13-when-worlds-competitors-collide) 
+[Round 13: When Worlds (Competitors) Collide](/en/events/2016/gprim16/round-13-when-worlds-competitors-collide) 
 
-[by Tobi Henke](/fr/events/2016/gprim16/round-13-when-worlds-competitors-collide)
+[by Tobi Henke](/en/events/2016/gprim16/round-13-when-worlds-competitors-collide)
 
 This round two players squared off in the feature match area who, less than a month from now, would meet again at the 2016 World Championship. Japanese Hall of Famer Shota Yasooka had qualified...
 

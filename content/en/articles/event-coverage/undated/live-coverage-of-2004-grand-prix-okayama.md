@@ -61,7 +61,7 @@ render_recovery:
   - Spellweaver Helix
   occurrences: 1
 ---
-[日本語の取材へ](/en/articles/event-coverage/undated/live-coverage-of-2004-grand-prix-okayama-2) 
+[日本語の取材へ](/ja/articles/event-coverage/undated/live-coverage-of-2004-grand-prix-okayama-2) 
 
 ![](https://i.ormos.uk/33/2d/332dd358811a87ec209bd5d103af971cd8503e3569f2f13d4f72a593da0269c7.jpg) 401 Magic players came to Okayama this weekend, not quite sure what to expect from the new Extended environment. This was the first major tournament to feature the format after the new bannings went into effect, making the power level a little less steep. After two days of competition, it was Kazumasa Shiki who came out on top with Goblin Bidding, beating Itaru Ishida in an exciting final match where he managed to overcome a second turn Phantom Nishoba. Shiki has emerged as a major force as of late, coming in the Top 8 of Japanese Nationals, and missing Top 8 of Pro Tour New Orleans by one match. New Orleans was also an Extended event, so Shiki's talent in the format should be noted. Following New Orleans, he said that his aim was to win Rookie of the Year, and with the six Pro Tour Points that this championship has provided, he's well on his way to reaching his goal. If he's successful, he will follow in the footsteps of past Japanese rookie sensations Katsuhiro Mori and Masashi Oiso. 
 

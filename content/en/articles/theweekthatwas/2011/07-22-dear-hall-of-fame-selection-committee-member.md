@@ -158,7 +158,7 @@ Had that last match in Austin between Kibler and Tsuyoshi Ikeda played out diffe
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/twtw/twtw152_players07.jpg)*Tsuyoshi Ikeda and Paulo Vitor Damo da Rosa*
 
-Rounding out the stragglers from that class are [**Magic Online** Championship Series](/en/articles/event-coverage/2009/11-22-feature-magic-online-championships-enter-home-stretch) competitor Robert Jurkovic, who just crossed the 100-point threshold this past season and is in his first year of eligibility. [Worlds 2008](/it/articles/event-coverage/2008/12-11-japanese-coverage-of-the-2008-magic-world-championships) finalist Jamie Parke and World Series of Poker finalist David Williams are the others and are both likely a big finish or two away from being very much in the mix.
+Rounding out the stragglers from that class are [**Magic Online** Championship Series](/en/articles/event-coverage/2009/11-22-feature-magic-online-championships-enter-home-stretch) competitor Robert Jurkovic, who just crossed the 100-point threshold this past season and is in his first year of eligibility. [Worlds 2008](/ja/articles/event-coverage/2008/12-11-japanese-coverage-of-the-2008-magic-world-championships) finalist Jamie Parke and World Series of Poker finalist David Williams are the others and are both likely a big finish or two away from being very much in the mix.
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/twtw/twtw152_players08.jpg)*Robert Jurkovic, Jamie Parke, and David Williams*
 

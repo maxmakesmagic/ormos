@@ -64,7 +64,7 @@ render_recovery:
   - Fecundity
   occurrences: 7
 ---
-[日本語の取材へ](/en/events/2006/worlds06ja/live-coverage-of-the-2006-magic-world-championships) | [Français](/fr/events/2007/worlds06fr/live-coverage-of-the-2006-magic-world-championships)
+[日本語の取材へ](/ja/events/2006/worlds06ja/live-coverage-of-the-2006-magic-world-championships) | [Français](/fr/events/2007/worlds06fr/live-coverage-of-the-2006-magic-world-championships)
 
 ![](https://i.ormos.uk/65/9a/659a3ba79cf7e9b929c0c821e08cef48f7cd34b75addf963b3f2d4c365aa6261.jpg) 
 

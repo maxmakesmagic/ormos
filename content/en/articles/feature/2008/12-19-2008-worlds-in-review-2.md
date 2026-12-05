@@ -57,7 +57,7 @@ render_recovery:
   reason: The preview omitted the image because it had no usable source address.
   occurrences: 5
 ---
-T he 2008 **Magic** season came to a close at the [2008 World Championships](/it/articles/event-coverage/2008/12-11-japanese-coverage-of-the-2008-magic-world-championships) last weekend in Memphis, Tennessee, but that doesn't mean the analysis is over. The individual portion of Worlds showcased both Standard and Extended. Did Elves! continue its dominace from Pro Tour–Berlin? Is Faeries still the top dog in Standard? Paul Jordan crunched the numbers for all the major deck archetypes. If you're looking for the hard numbers on what beat what, you won't want to miss it.
+T he 2008 **Magic** season came to a close at the [2008 World Championships](/ja/articles/event-coverage/2008/12-11-japanese-coverage-of-the-2008-magic-world-championships) last weekend in Memphis, Tennessee, but that doesn't mean the analysis is over. The individual portion of Worlds showcased both Standard and Extended. Did Elves! continue its dominace from Pro Tour–Berlin? Is Faeries still the top dog in Standard? Paul Jordan crunched the numbers for all the major deck archetypes. If you're looking for the hard numbers on what beat what, you won't want to miss it.
 
 *   [Feature: 2008 Worlds Metagame Analysis](https://web.archive.org/web/20081219000000/https://magic.wizards.com/en/articles/archive/2008-worlds-metagame-analysis-2008-12-19-0)
 

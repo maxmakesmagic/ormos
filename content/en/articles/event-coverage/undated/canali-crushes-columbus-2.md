@@ -46,7 +46,7 @@ archive_source:
 render_recovery:
 - code: broad_content_selector
 ---
-[日本語の取材へ](/en/articles/uncategorised/2004/10-29-canali-crushes-columbus)
+[日本語の取材へ](/ja/articles/uncategorised/2004/10-29-canali-crushes-columbus)
 
 ![](https://i.ormos.uk/20/0d/200dbf4e2d475bbd7d01bd9d703f6ce8782276597cbc15ff9e8d2da43e021029.jpg)
 

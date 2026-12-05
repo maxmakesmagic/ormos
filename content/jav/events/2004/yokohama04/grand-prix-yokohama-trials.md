@@ -45,7 +45,7 @@ archive_source:
   sha256: a5b25267728b0c9e7b826d689f2edf21ac104ef72d8e11dd12cd0a077983f79c
 render_recovery: []
 ---
-[グランプリ横浜トライアルの案内](/en/events/2004/yokohama04/grand-prix-yokohama-trials)  
+[グランプリ横浜トライアルの案内](/ja/events/2004/yokohama04/grand-prix-yokohama-trials)  
 [グランプリ横浜の案内](/ja/events/2004/yokohama04/grand-prix-yokohama)
 
 *   All trials for Grand Prix—Yokohama are Sealed Deck with Rochester Draft finals. Tournaments held during September will be run using *Mirrodin* Block Sealed; events after October 1 will use *Champions of Kamigaw*a.

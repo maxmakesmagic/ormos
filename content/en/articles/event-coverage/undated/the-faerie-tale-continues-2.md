@@ -45,7 +45,7 @@ render_recovery:
   occurrences: 4
 - code: broad_content_selector
 ---
-[日本語の取材へ](/en/articles/event-coverage/2008/07-30-japanese-coverage-of-2008-grand-prixkobe)
+[日本語の取材へ](/ja/articles/event-coverage/2008/07-30-japanese-coverage-of-2008-grand-prixkobe)
 
 ![](https://i.ormos.uk/90/3f/903f6d91851e61602291c2666fac2abe41a43616dd8632eb2f1260f932b32c8b.jpg) Yuuta Takahashi and the Fae, it’s a match that can’t be beat. Quite literally, it turns out. After taking home the title in Shizuoka earlier this year, Takahashi has once again come out on top, with what practically amounts to the same deck. Showing an incredible aptitude with the archetype, he bested Katsuya Ueda in the mirror to take the quarterfinals, Masaya Tanahashi with Kithkin, also known as The Other best Deck in the semifinals, and Takayuki Takagi and his Doran, the Siege Tower deck in the finals. Congratulations to Yuuta Takahashi, the first back to back Japanese Grand Prix Champion!
 

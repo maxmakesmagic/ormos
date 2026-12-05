@@ -154,7 +154,7 @@ render_recovery:
     [Round 10 Player List](https://web.archive.org/web/20090523000000/http://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-barcelona-round-10-player-list-2009-05-23)
 *   *by Event Coverage Staff*
 
-    [Day One Blog](/es/articles/event-coverage/2009/05-23-day-one-coverage-of-grand-prixbarcelona): All of our fantastic coverage from day one of GP-Barcelona!
+    [Day One Blog](/en/articles/event-coverage/2009/05-23-day-one-coverage-of-grand-prixbarcelona): All of our fantastic coverage from day one of GP-Barcelona!
 
 ## Sunday, 8:45 a.m.: Foggy dew
 

@@ -59,7 +59,7 @@ render_recovery:
   - Decklist
   occurrences: 8
 ---
-[Top 8 Coverage](/en/articles/event-coverage/undated/edel-tops-toronto) [Day 1 Coverage](/nob/events/2012/gptor12/grand-prix-toronto-day-1-blog) 
+[Top 8 Coverage](/en/articles/event-coverage/undated/edel-tops-toronto) [Day 1 Coverage](/en/events/2012/gptor12/grand-prix-toronto-day-1-blog-2) 
 
 ## EVENT COVERAGE
 
