@@ -336,7 +336,7 @@ Nassif went on to win the game, but Chapin took the match.
 
 I didn't get to witness this match, though, because I was busy having my personal favorite memory of the event. I don't want to take the space here to spell it all out as I did so very elegantly in a previous column ([Seeing the](/en/articles/makingmagic/2007/12-17-seeing-the-forest-for-the-treefolk) [Forest](https://web.archive.org/web/20091116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest) for the Treefolk). The story involves attacking with a 27,648/27,642 creature and gaining 55,296 life.
 
-[**2008 World Championships**](/it/articles/event-coverage/2008/12-11-japanese-coverage-of-the-2008-magic-world-championships)  
+[**2008 World Championships**](/ja/articles/event-coverage/2008/12-11-japanese-coverage-of-the-2008-magic-world-championships)  
 **Location:** Memphis, United States  
 **Champion:** Antti Malin  
 **Champion's Home Country:** Finland  

@@ -75,7 +75,7 @@ Qualifiers for Pro Tour *Gatecrash* start August 25, 2012 and run until December
 *   [Pro Tour Players Club - Silver Level Magic Online Pro Tour Qualifier: *Gatecrash* (December 16)](/en/events/2012/gatecrash13-qualifiers/pro-tour-players-club-silver-level-magic-online-pro-tour-qualifiers-gatecrash-in)
 *   [Pro Tour Players Club - Gold Level Magic Online Pro Tour Qualifier: *Gatecrash* (December 16)](/en/events/2012/gatecrash13-qualifiers/pro-tour-players-club-gold-level-magic-online-pro-tour-qualifiers-gatecrash-in)
 
-*   [Invitation List for Pro Tour *Gatecrash*](/it/events/2013/gatecrash13-invitations/invitation-list-for-pro-tour-gatecrash-2013)
+*   [Invitation List for Pro Tour *Gatecrash*](/en/events/2013/gatecrash13-invitations/invitation-list-for-pro-tour-gatecrash-2013)
 *   [Deck Lists from Pro Tour Qualifier Season](/en/events/2012/gatecrash13ptq/pro-tour-gatecrash-qualifier-season-top-8-booster-draft-decklists)
 
 If you have won a qualifier for Pro Tour *Gatecrash*, information about your travel award can be [found here](/en/events/2004/default/ptq-travel-award-information). 

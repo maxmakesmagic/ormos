@@ -118,7 +118,7 @@ Alex Shvartsman, 2-1
 *   [Round 13: Ricardo Barros vs. Damian Brown-Santirso](/en/articles/event-coverage/undated/round-13-feature-match-ricardo-barros-brazil-vs-damian-brown-santirso-uruguay)
 *   [Round 11: Rafael dos Santos vs. Ricardo de Barros](https://web.archive.org/web/20170721051942/http://magic.wizards.com/en/articles/archive/event-coverage/round-11-feature-match-rafael-dos-santos-vs-ricardo-de-barros-2015)
 *   [Ronda 11: Carlos Mao vs. Julio Cesar Maciel (Espanol)](https://web.archive.org/web/20170721051942/http://magic.wizards.com/en/articles/archive/event-coverage/ronda-11-feature-match-carlos-mao-vs-julio-cesar-maciel-2015-10-15)
-*   [Draft 2: Carlos Huarapil (Espanol)](/en/articles/event-coverage/2001/03-11-draft-2-carlos-huarapil)
+*   [Draft 2: Carlos Huarapil (Espanol)](/es/articles/event-coverage/2001/03-11-draft-2-carlos-huarapil)
 *   [Draft 2: Alex Shvartsman](/en/articles/event-coverage/2001/03-11-draft-2-table-1-alex-shvartsman)
 *   [Round 10: Dave Williams vs. Carlos Huarapil](/en/articles/event-coverage/undated/round-10-feature-match-dave-williams-usa-vs-carlos-huarapil-chile)
 *   [Round 10: Carlos Mao vs. Eduardo Simao Teixeira (Portuguese)](https://web.archive.org/web/20170721051942/http://magic.wizards.com/en/articles/archive/event-coverage/round-10-carlos-mao-vs-eduardo-simao-teixeira-2015-10-15)

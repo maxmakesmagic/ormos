@@ -152,7 +152,7 @@ Frank Karsten
 
     *by Event Coverage Staff*
 
-*   [Day 1 Coverage](/nl/articles/event-coverage/2008/08-16-day-1-coverage): Miss something? Check this page out for all of the Day 1 Coverage.
+*   [Day 1 Coverage](/en/articles/event-coverage/2008/08-16-day-1-coverage-2): Miss something? Check this page out for all of the Day 1 Coverage.
 
     *by Event Coverage Staff*
 

@@ -68,7 +68,7 @@ render_recovery:
   - Horn of Greed
   occurrences: 9
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;    </td><td>&#10;      <p>&#10;        <a href="/en/events/2004/columbus05/pro-tour-columbus-preview-extended-format-before-kamigawa">Columbus preview<br>in Japanese</a>&#10;      </p>&#10;      <p>&#10;        <a href="/en/events/2004/columbus05/2005-pro-tourcolumbus">Fact sheet for <br>Pro Tour–Columbus</a>&#10;      </p>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;    </td><td>&#10;      <p>&#10;        <a href="/ja/events/2004/columbus05/pro-tour-columbus-preview-extended-format-before-kamigawa">Columbus preview<br>in Japanese</a>&#10;      </p>&#10;      <p>&#10;        <a href="/en/events/2004/columbus05/2005-pro-tourcolumbus">Fact sheet for <br>Pro Tour–Columbus</a>&#10;      </p>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 This weekend is the kickoff for another exciting season of Professional **Magic**. Columbus, Ohio -- one of the United States' true hotbeds of **Magic** -- will play host to the Pro Tour on Halloween weekend. The game’s best and brightest will explore the mysteries of the Extended format, with their eyes firmly fixed on a share of the $200,000 prize purse. Even if you weren't fortunate enough to earn a spot in the main event, there are plenty of **Magic** activities to keep you busy.
 

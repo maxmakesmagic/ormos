@@ -161,7 +161,7 @@ Andrew Gordon 2-1
 
     *by Dan Gow*
 
-*   [Draft 1](/nob/articles/event-coverage/2003/10-04-draft-1-lenny-collins): Lenny Collins
+*   [Draft 1](/en/articles/event-coverage/2003/10-04-draft-1-lenny-collins): Lenny Collins
 
     *by Liam Coltman*
 

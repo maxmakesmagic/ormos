@@ -75,7 +75,7 @@ There continents, three **Magic** champions. Last weekend showcased top players 
 
 *   [Top 8 Decks](https://web.archive.org/web/20110825000000/https://magic.wizards.com/en/events/coverage/watanabe-wins-showdown-shanghai)
 *   [Day One Undefeated Sealed Decks](/en/articles/event-coverage/2011/08-20-grand-prix-shanghai-2011-day-2-blog)
-*   [Grand Prix Trial Winning Decks](/ron/articles/event-coverage/2011/08-20-grand-prix-shanghai-2011-day-1-blog)
+*   [Grand Prix Trial Winning Decks](/en/articles/event-coverage/2011/08-20-grand-prix-shanghai-2011-day-1-blog)
 
 *   **Canada Nationals (Standard)**
 

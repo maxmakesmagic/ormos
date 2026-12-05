@@ -37,7 +37,7 @@ archive_source:
   sha256: 0d21e51dc99d2870ba01cb218412102be1c409bb7e05e93fed2af8714c65fd89
 render_recovery: []
 ---
-[日本語の取材へ](/en/events/2004/worlds04ja/live-coverage-of-the-2004-world-championships) 
+[日本語の取材へ](/ja/events/2004/worlds04ja/live-coverage-of-the-2004-world-championships) 
 
 ![](https://i.ormos.uk/1f/63/1f63f25528881b368b7a0cc3e343fa24cf39013dab3977af6200c46a5c5ef134.jpg) 
 

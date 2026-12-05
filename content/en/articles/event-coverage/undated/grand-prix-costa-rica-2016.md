@@ -161,13 +161,13 @@ There were no 9-0 finishers to end the first day, but that's OK! Because we have
 
 You know what's better than surging Crush of Tentacles? Surging Crush of Tentacles every turn.That's exactly what Allen Sun's doing here at Grand Prix Costa Rica. The Alexandria, Virginia native...
 
-[![](https://i.ormos.uk/fd/60/fd60de89a3bac290d2c50c45358032c61974a71265f7421af462e7c477434122.jpg)](/fr/events/2016/gpcos16/bant-companys-death-was-greatly-exaggerated) 
+[![](https://i.ormos.uk/fd/60/fd60de89a3bac290d2c50c45358032c61974a71265f7421af462e7c477434122.jpg)](/en/events/2016/gpcos16/bant-companys-death-was-greatly-exaggerated) 
 
-[Article](/fr/events/2016/gpcos16/bant-companys-death-was-greatly-exaggerated) June 5, 2016 
+[Article](/en/events/2016/gpcos16/bant-companys-death-was-greatly-exaggerated) June 5, 2016 
 
-[Bant Company’s Death was Greatly Exaggerated](/fr/events/2016/gpcos16/bant-companys-death-was-greatly-exaggerated)
+[Bant Company’s Death was Greatly Exaggerated](/en/events/2016/gpcos16/bant-companys-death-was-greatly-exaggerated)
 
-[by Marc Calderaro](/fr/events/2016/gpcos16/bant-companys-death-was-greatly-exaggerated)
+[by Marc Calderaro](/en/events/2016/gpcos16/bant-companys-death-was-greatly-exaggerated)
 
 Sometimes Brad Nelson and Brian Braun-Duin can seem attached at the hip. This weekend was only further proof. We flew together; we slept in the same King-size bed together; we win together. This...
 
@@ -1029,13 +1029,13 @@ There were no 9-0 finishers to end the first day, but that's OK! Because we have
 
 You know what's better than surging Crush of Tentacles? Surging Crush of Tentacles every turn. That's exactly what Allen Sun's doing here at Grand Prix Costa Rica. The Alexandria, Virginia native...
 
-[![](https://i.ormos.uk/fd/60/fd60de89a3bac290d2c50c45358032c61974a71265f7421af462e7c477434122.jpg)](/fr/events/2016/gpcos16/bant-companys-death-was-greatly-exaggerated) 
+[![](https://i.ormos.uk/fd/60/fd60de89a3bac290d2c50c45358032c61974a71265f7421af462e7c477434122.jpg)](/en/events/2016/gpcos16/bant-companys-death-was-greatly-exaggerated) 
 
-[article GRAND PRIX COSTA RICA 2016](/fr/events/2016/gpcos16/bant-companys-death-was-greatly-exaggerated) June 5, 2016 
+[article GRAND PRIX COSTA RICA 2016](/en/events/2016/gpcos16/bant-companys-death-was-greatly-exaggerated) June 5, 2016 
 
-[Bant Company’s Death was Greatly Exaggerated](/fr/events/2016/gpcos16/bant-companys-death-was-greatly-exaggerated) 
+[Bant Company’s Death was Greatly Exaggerated](/en/events/2016/gpcos16/bant-companys-death-was-greatly-exaggerated) 
 
-[by Marc Calderaro](/fr/events/2016/gpcos16/bant-companys-death-was-greatly-exaggerated)
+[by Marc Calderaro](/en/events/2016/gpcos16/bant-companys-death-was-greatly-exaggerated)
 
 Sometimes Brad Nelson and Brian Braun-Duin can seem attached at the hip. This weekend was only further proof. “We flew together; we slept in the same King-size bed together; we win together.”...
 

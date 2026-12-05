@@ -37,7 +37,7 @@ archive_source:
   sha256: d46d9765feeae6215c3b7c5872c1069e11fe30112ab138e6170db309becd29ae
 render_recovery: []
 ---
-[日本語の取材へ](/en/events/2005/ptatl05ja/live-coverage-of-2005-pro-tour-atlanta) 
+[日本語の取材へ](/ja/events/2005/ptatl05ja/live-coverage-of-2005-pro-tour-atlanta) 
 
 ![](https://i.ormos.uk/28/4f/284f4267ea56de08fc1c98ddfefa8675f0189ce80faaa6078aece65235090087.jpg) 
 

@@ -195,7 +195,7 @@ render_recovery: []
 
 [Australia National Championship](/en/events/2007/aunat06/australian-champ-repeats) (July 22-23, 2006)
 
-[France National Championship](/en/events/2006/frnat06/championnat-de-france-2006) (July 22-23, 2006)
+[France National Championship](/fr/events/2006/frnat06/championnat-de-france-2006) (July 22-23, 2006)
 
 [Magic Invitational](/en/events/2006/mi06/ruel-invokes-invitationalists-for-victory) (May 10-12, 2006)
 
@@ -496,7 +496,7 @@ render_recovery: []
 
 [Venice](/en/articles/event-coverage/2003/03-23-live-coverage-of-2003-pro-tour-venice) (March 21-23, 2003) - Onslaught Block Constructed
 
-[Chicago](/nl/articles/event-coverage/2003/01-17-live-coverage-of-2003-pro-tour-chicago) (January 17-19, 2003) - Rochester
+[Chicago](/en/articles/event-coverage/2003/01-17-live-coverage-of-2003-pro-tour-chicago-2) (January 17-19, 2003) - Rochester
 
 [Houston](/en/articles/event-coverage/2002/11-08-live-coverage-of-2002-pro-tour-houston) (November 8-10, 2002) - Extended
 
@@ -540,7 +540,7 @@ render_recovery: []
 
 [New Orleans, USA](/en/articles/event-coverage/2003/01-04-live-coverage-of-2003-grand-prix-new-orleans) (Jan. 3-4, 2003) - Extended
 
-[Reims, France](/afr/articles/event-coverage/2002/11-30-live-coverage-of-2002-grand-prix-reims) (Nov. 30-Dec. 1, 2002) - Extended
+[Reims, France](/en/articles/event-coverage/2002/11-30-live-coverage-of-2002-grand-prix-reims) (Nov. 30-Dec. 1, 2002) - Extended
 
 [Los Angeles, USA](/en/articles/event-coverage/2002/11-23-live-coverage-of-2002-grand-prix-los-angeles) (Nov. 23-24, 2002) - Rochester
 
@@ -552,7 +552,7 @@ render_recovery: []
 
 [Utsunomiya, Japan](/en/articles/event-coverage/2002/10-11-live-coverage-of-2002-grand-prix-utsunomiya) (Oct. 12-13, 2002) - Rochester
 
-[Hamburg, Germany](/de/articles/event-coverage/2002/09-28-live-coverage-of-2002-grand-prix-hamburg) (Sep. 28-29, 2002) - Block Constructed 
+[Hamburg, Germany](/en/articles/event-coverage/2002/09-28-live-coverage-of-2002-grand-prix-hamburg) (Sep. 28-29, 2002) - Block Constructed 
 
 [Cleveland, USA](/en/articles/event-coverage/2002/09-06-live-coverage-of-2002-grand-prix-cleveland) (Sep. 7-8, 2002) - Block Constructed
 
@@ -566,9 +566,9 @@ render_recovery: []
 
  [World Championships](/en/articles/event-coverage/2002/08-18-2002-world-championships-coverage) (Sydney, Australia - Aug., 2002)
 
-[European Championship](/nl/articles/event-coverage/2002/06-28-2002-european-championship-coverage) (June 28-30, 2002)
+[European Championship](/en/articles/event-coverage/2002/06-28-2002-european-championship-coverage) (June 28-30, 2002)
 
-[Canada National Championship](/dan/articles/event-coverage/2002/06-14-2002-canada-national-championship-coverage) (June 13-15, 2002)
+[Canada National Championship](/en/articles/event-coverage/2002/06-14-2002-canada-national-championship-coverage) (June 13-15, 2002)
 
 [Japan National Championship](/uzb/articles/event-coverage/2002/05-30-2002-japan-nationals) (May 31-June 2, 2002)
 
@@ -624,7 +624,7 @@ render_recovery: []
 
 [Barcelona, Spain](/nl/articles/event-coverage/2002/03-23-grand-prix-barcelona-coverage) (Mar. 23-24, 2002)
 
-[Antwerp, Belgium](/nl/articles/event-coverage/2002/03-02-grand-prix-antwerp-coverage) (Mar. 2-3, 2002)
+[Antwerp, Belgium](/en/articles/event-coverage/2002/03-02-grand-prix-antwerp-coverage) (Mar. 2-3, 2002)
 
 [Tampa, Florida](/en/articles/event-coverage/2002/02-23-grand-prix-tampa-coverage) (Feb. 23-24, 2002)
 

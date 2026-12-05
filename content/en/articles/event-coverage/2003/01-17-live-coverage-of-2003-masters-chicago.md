@@ -60,7 +60,7 @@ archive_source:
   sha256: 37a7b5682d90cb829d8dab7c3c817d076f4a6ea69bd4bd359dae45306410ed69
 render_recovery: []
 ---
-[日本語の取材へ](/en/events/2003/masterschi03/live-coverage-of-2003-masters-chicago) 
+[日本語の取材へ](/ja/events/2003/masterschi03/live-coverage-of-2003-masters-chicago) 
 
 ![](https://i.ormos.uk/12/28/1228e08a3253848709d342515b60e971c4615153262ea3df545b0309d2f4bfae.jpg)
 
@@ -70,7 +70,7 @@ Franck Canu has won the Chicago Masters! Using an innovative blue-green Oppositi
 
 Follow all the action on the [Bracket](/de/events/2003/masterschi03/2003-chicago-masters-bracket)
 
-[Pro Tour Chicago Coverage](/nl/articles/event-coverage/2003/01-17-live-coverage-of-2003-pro-tour-chicago) 
+[Pro Tour Chicago Coverage](/en/articles/event-coverage/2003/01-17-live-coverage-of-2003-pro-tour-chicago-2) 
 
   
   

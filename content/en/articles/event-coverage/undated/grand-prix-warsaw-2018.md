@@ -56,15 +56,15 @@ Also joining them in the Top 8 were Ukrainian Iurii Babych, Belgian Pascal Viere
 
 After a long weekend of Magic, what else is there to do but look forward to the next one. Until then - congratulations to Eduardo Sajgalik - champion of Grand Prix Warsaw 2018!
 
-[Article](/nob/events/2018/gpwar18/top-stories-of-grand-prix-warsaw-2018)
+[Article](/en/events/2018/gpwar18/top-stories-of-grand-prix-warsaw-2018)
 
 November 25 2018 
 
-[Top Stories of Grand Prix Warsaw 2018](/nob/events/2018/gpwar18/top-stories-of-grand-prix-warsaw-2018) [by Olle Rade](/nob/events/2018/gpwar18/top-stories-of-grand-prix-warsaw-2018)
+[Top Stories of Grand Prix Warsaw 2018](/en/events/2018/gpwar18/top-stories-of-grand-prix-warsaw-2018) [by Olle Rade](/en/events/2018/gpwar18/top-stories-of-grand-prix-warsaw-2018)
 
 This Grand Prix was HUGE Ok, you might have seen the numbers already. You've heard that this Grand Prix had 1,836 players, which by a far margin made it Poland's largest Magic tournament ever....
 
-[Learn More](/nob/events/2018/gpwar18/top-stories-of-grand-prix-warsaw-2018)
+[Learn More](/en/events/2018/gpwar18/top-stories-of-grand-prix-warsaw-2018)
 
 [Article](https://web.archive.org/web/20200527200439/https://magic.wizards.com/en/events/coverage/gpwar18/top-8-decklists-2018-11-25)
 

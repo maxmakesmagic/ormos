@@ -466,7 +466,7 @@ When the Pro Tour returns to Amsterdam later this year, I plan to spend a couple
 
 **BDM:** What can you tell us about your player base? Any notable Pro Tour competitors? Any up-and-coming players we should be on the lookout for?
 
-**Teun:** Historically Amsterdam has had some of the best players of the world. Right now we don't—that is, our players don't have any big finishes. We haven't had an Dutch National Champion from Amsterdam in the past few years. But let's look at the future. We have qualified some very good players for the Pro Tour lately. Johan van der Beek wins a lot of our first prizes .... Geert Bosch can go 12-0 at the upcoming PT if he's paying close attention to his game .... Of course we have [Worlds](/en/articles/event-coverage/2009/11-12-coverage-of-2009-world-championships) quarterfinalist Bram Snepvangers, who is a regular in Twee Klaveren as well - as a TO and judge. I suppose we could include that .... yeah, yes we could.
+**Teun:** Historically Amsterdam has had some of the best players of the world. Right now we don't—that is, our players don't have any big finishes. We haven't had an Dutch National Champion from Amsterdam in the past few years. But let's look at the future. We have qualified some very good players for the Pro Tour lately. Johan van der Beek wins a lot of our first prizes .... Geert Bosch can go 12-0 at the upcoming PT if he's paying close attention to his game .... Of course we have [Worlds](/it/articles/event-coverage/2009/11-12-coverage-of-2009-world-championships) quarterfinalist Bram Snepvangers, who is a regular in Twee Klaveren as well - as a TO and judge. I suppose we could include that .... yeah, yes we could.
 
 **BDM:** Anything else you want to share about running events?
 

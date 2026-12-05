@@ -96,7 +96,7 @@ But there are a ton of relevant decisions that were made in the process of putti
 
 ### The Best of the Best
 
-During [one of the quick questions segments](/de/articles/event-coverage/2008/05-04-day-1-blog-archive), Andre Coimbra asked top pros Tomoharo Saito, Antoine Ruel, Bernardo da Costa Cabral, Rasmus Sibast, and Bram Snepvangers what they thought was the best card at each rarity for Sealed play.
+During [one of the quick questions segments](/en/articles/event-coverage/2008/05-04-day-1-blog-archive), Andre Coimbra asked top pros Tomoharo Saito, Antoine Ruel, Bernardo da Costa Cabral, Rasmus Sibast, and Bram Snepvangers what they thought was the best card at each rarity for Sealed play.
 
 Aside from Bram, who is famous for his incredibly unconventional but successful approaches to Limited, each player chose [Oona, Queen of the Fae](https://web.archive.org/web/20080506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oona%2C+Queen+of+the+Fae) as the best rare and [Incremental Blight](https://web.archive.org/web/20080506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Incremental+Blight) as the best uncommon.
 

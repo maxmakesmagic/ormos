@@ -43,7 +43,7 @@ render_recovery:
 ### Seasonal Titles
 
 *   [2017-18 Premier Play Leaderboard](https://web.archive.org/web/20201025164218/https://magic.wizards.com/en/events/coverage/top-players/statistics/2017-18-leaderboard)
-*   [2017-18 Rookie of the Year Standings](/de/articles/event-coverage/undated/rookie-of-the-year-standings-2017-18)
+*   [2017-18 Rookie of the Year Standings](/en/articles/event-coverage/undated/rookie-of-the-year-standings-2017-18)
 *   [2017-18 Constructed Master Standings](/en/articles/event-coverage/undated/constructed-master-standings-2017-18)
 *   [2017-18 Draft Master Standings](/en/articles/event-coverage/undated/draft-master-standings-2017-18)
 *   [Season-by-Season Winners](https://web.archive.org/web/20200625102006/https://magic.wizards.com/node/238486)

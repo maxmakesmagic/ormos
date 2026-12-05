@@ -215,7 +215,7 @@ render_recovery:
 ---
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/jpnat06/R1_Oiso.jpg">&#10;      <i>大礒 正嗣</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
-[昨年度の日本代表](/en/events/2005/jpnat05ja/feature-2005)は、本当にすごかった。
+[昨年度の日本代表](/ja/events/2005/jpnat05ja/feature-2005)は、本当にすごかった。
 
 この話の賞味期限が切れるのも今大会までで、今後の新しい物語はこの週末に選ばれる新たなる日本代表によって紡がれることだろう。だからこそ、ここでなおさら強調しておきたい。
 

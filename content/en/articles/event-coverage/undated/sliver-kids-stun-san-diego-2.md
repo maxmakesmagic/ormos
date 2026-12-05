@@ -46,7 +46,7 @@ archive_source:
 render_recovery:
 - code: broad_content_selector
 ---
-[日本語の取材へ](/en/articles/uncategorised/2007/06-21-2007-pro-tour-san-diego)
+[日本語の取材へ](/ja/articles/uncategorised/2007/06-21-2007-pro-tour-san-diego)
 
 ![](https://i.ormos.uk/1c/ee/1cee4c959f62fbdaa1e7f2fbf2b63c8fbc717840e0988b30d538249edb200b78.jpg)
 
@@ -110,7 +110,7 @@ Yamamoto / Takahashi
 
     *by Bill Stark*
 
-*   [準決勝](/en/articles/uncategorised/2007/07-01-vs-chris-lachmannjacob-van-lunen): 高橋優太・山本賢太郎　vs　Chris Lachmann・Jacob van Lunen
+*   [準決勝](/ja/articles/uncategorised/2007/07-01-vs-chris-lachmannjacob-van-lunen): 高橋優太・山本賢太郎　vs　Chris Lachmann・Jacob van Lunen
 
     *by Naoki Shimizu*
 
@@ -124,7 +124,7 @@ Yamamoto / Takahashi
 
     *by Devin Low*
 
-*   [準決勝](/en/articles/uncategorised/2007/07-01-vs-eugene-harveyjoho-fiorillo): 高橋優太・山本賢太郎　vs. Eugene Harvey・Joho Fiorillo
+*   [準決勝](/ja/articles/uncategorised/2007/07-01-vs-eugene-harveyjoho-fiorillo): 高橋優太・山本賢太郎　vs. Eugene Harvey・Joho Fiorillo
 
     *by Naoki Shimizu*
 
@@ -140,7 +140,7 @@ Yamamoto / Takahashi
 
     *by Craig Jones*
 
-*   [Feature](/en/articles/uncategorised/2007/07-01-feature): 決勝ドラフト観戦レポート
+*   [Feature](/ja/articles/uncategorised/2007/07-01-feature): 決勝ドラフト観戦レポート
 
     *by Naoki Shimizu*
 
@@ -265,7 +265,7 @@ Pairings
 
 [12](/dan/articles/event-coverage/2007/06-30-round-12-pairings) [11](/dan/articles/event-coverage/2007/06-30-round-11-pairings) [10](/dan/articles/event-coverage/2007/06-30-round-10-pairings) [9](/dan/articles/event-coverage/2007/06-30-round-9-pairings) [8](/dan/articles/event-coverage/2007/06-30-round-8-pairings) [7](/dan/articles/event-coverage/2007/06-30-round-7-pairings)
 
-[6](/de/articles/event-coverage/2007/06-29-round-6-pairings) [5](/de/articles/event-coverage/2007/06-29-round-5-pairings) [4](/de/articles/event-coverage/2007/06-29-round-4-pairings) [3](/afr/articles/event-coverage/2007/06-29-round-3-pairings) [2](/afr/articles/event-coverage/2007/06-29-round-2-pairings) [1](/afr/articles/event-coverage/2007/06-29-round-1-pairings)
+[6](/de/articles/event-coverage/2007/06-29-round-6-pairings) [5](/de/articles/event-coverage/2007/06-29-round-5-pairings) [4](/de/articles/event-coverage/2007/06-29-round-4-pairings) [3](/en/articles/event-coverage/2007/06-29-round-3-pairings) [2](/en/articles/event-coverage/2007/06-29-round-2-pairings) [1](/en/articles/event-coverage/2007/06-29-round-1-pairings)
 
 Results
 
@@ -273,7 +273,7 @@ Results
 
 [12](/nob/articles/event-coverage/2007/06-30-round-12-results) [11](/dan/articles/event-coverage/2007/06-30-round-11-results) [10](/dan/articles/event-coverage/2007/06-30-round-10-results) [9](/dan/articles/event-coverage/2007/06-30-round-9-results) [8](https://web.archive.org/web/20211028135155/https://magic.wizards.com/en/articles/archive/event-coverage/round-8-results-2007-06-30) [7](/dan/articles/event-coverage/2007/06-30-round-7-results)
 
-[6](/de/articles/event-coverage/2007/06-29-round-6-results) [5](/de/articles/event-coverage/2007/06-29-round-5-results) [4](/de/articles/event-coverage/2007/06-29-round-4-results) [3](/afr/articles/event-coverage/2007/06-29-round-3-results) [2](/afr/articles/event-coverage/2007/06-29-round-2-results) [1](/afr/articles/event-coverage/2007/06-29-round-1-results)
+[6](/de/articles/event-coverage/2007/06-29-round-6-results) [5](/de/articles/event-coverage/2007/06-29-round-5-results) [4](/de/articles/event-coverage/2007/06-29-round-4-results) [3](/en/articles/event-coverage/2007/06-29-round-3-results) [2](/en/articles/event-coverage/2007/06-29-round-2-results) [1](/en/articles/event-coverage/2007/06-29-round-1-results)
 
 Standings
 

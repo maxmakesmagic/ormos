@@ -154,7 +154,7 @@ Robert Maher, 2-1
 
     *by Ben Bleiweiss*
 
-*   [Round 10](/nob/articles/event-coverage/2002/11-24-round-10-trevor-blackwell-versus-ken-krouner): Trevor Blackwell vs. Ken Krouner
+*   [Round 10](/en/articles/event-coverage/2002/11-24-round-10-trevor-blackwell-versus-ken-krouner): Trevor Blackwell vs. Ken Krouner
 
     *by Ben Bleiweiss*
 
@@ -166,7 +166,7 @@ Robert Maher, 2-1
 
     *by Josh Bennett*
 
-*   [Round 9](/dan/articles/event-coverage/2002/11-24-round-9-zvi-mowshowitz-vs-alex-shvartsman): Zvi Mowshowitz vs. Alex Shvartsman
+*   [Round 9](/en/articles/event-coverage/2002/11-24-round-9-zvi-mowshowitz-vs-alex-shvartsman): Zvi Mowshowitz vs. Alex Shvartsman
 
     *by Ben Bleiweiss*
 

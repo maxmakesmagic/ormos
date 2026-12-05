@@ -86,7 +86,7 @@ render_recovery:
 ---
 * * *
 
-[日本語の取材へ](/en/events/2002/worlds02/2002)
+[日本語の取材へ](/ja/events/2002/worlds02/2002)
 
 ![](https://i.ormos.uk/f5/4e/f54e29457aad6604a4182510c28b0c210df1fbfde6dc037a906f24d21c8941eb.jpg)
 

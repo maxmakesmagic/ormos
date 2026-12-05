@@ -1069,7 +1069,7 @@ render_recovery:
   - Sudden Shock
   occurrences: 1
 ---
-[日本語の取材へ](/en/events/2007/gpyam06ja/suzuki-defeats-world-champ-yasooka-still-leads) 
+[日本語の取材へ](/ja/events/2007/gpyam06ja/suzuki-defeats-world-champ-yasooka-still-leads) 
 
 ![](https://i.ormos.uk/7e/b7/7eb7531852999d8c37d321673abc9780538c0f9cf41a76f864e658863ad30fe5.jpg)
 

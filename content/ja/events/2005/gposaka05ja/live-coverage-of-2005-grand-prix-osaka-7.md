@@ -221,7 +221,7 @@ render_recovery:
   - Sideswipe
   occurrences: 1
 ---
-　ロチェスター考察は[こちらを](/nob/events/2005/gposaka05ja/live-coverage-of-2005-grand-prix-osaka)。
+　ロチェスター考察は[こちらを](/ja/events/2005/gposaka05ja/live-coverage-of-2005-grand-prix-osaka-20)。
 
 　初日のチームシールド 7 回戦を終え、二日目に進出したプレイヤー達を待つのがチームロチェスタードラフト。個人戦で行われるドラフトとは違い、こちらはチームワークが重要なレギュレーションとなっている。そんな彼らの中でも、初日を優秀な成績で抜けたチームを二日目一発目の記事としてお伝えしようと思う。  
  　  

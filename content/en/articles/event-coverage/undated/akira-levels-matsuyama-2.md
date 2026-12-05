@@ -40,7 +40,7 @@ render_recovery:
 ---
 ## Grand Prix Matsuyama 2005
 
-[日本語の取材へ](/en/articles/uncategorised/2005/05-13-akira-levels-matsuyama)
+[日本語の取材へ](/ja/articles/uncategorised/2005/05-13-akira-levels-matsuyama)
 
 ![](https://i.ormos.uk/51/ba/51ba200adbcbf3b42eacaed514b4b7951f1d629f81227f40ffaaf21cd48947bd.jpg)
 

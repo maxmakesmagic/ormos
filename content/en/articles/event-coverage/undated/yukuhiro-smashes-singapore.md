@@ -95,7 +95,7 @@ Chapman Sim, 2-0
 
 **Ken Yukuhiro, 2-1**
 
-[Day 2 Coverage](/tgl/events/2013/gpsin13/coverage-of-grand-prix-singapore-day-2) [Day 1 Coverage](/en/events/2013/gpsin13/coverage-of-grand-prix-singapore-day-1-2) 
+[Day 2 Coverage](/en/events/2013/gpsin13/coverage-of-grand-prix-singapore-day-2-2) [Day 1 Coverage](/en/events/2013/gpsin13/coverage-of-grand-prix-singapore-day-1-2) 
 
 ## EVENT COVERAGE
 
@@ -159,7 +159,7 @@ Chapman Sim, 2-0
 
 *   *by Event Coverage Staff*
 
-    [Day 2 Blog](/tgl/events/2013/gpsin13/coverage-of-grand-prix-singapore-day-2)
+    [Day 2 Blog](/en/events/2013/gpsin13/coverage-of-grand-prix-singapore-day-2-2)
 *   *by Event Coverage Staff*
 
     [Day 1 Blog](/en/events/2013/gpsin13/coverage-of-grand-prix-singapore-day-1-2)

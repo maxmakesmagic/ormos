@@ -61,7 +61,7 @@ archive_source:
   sha256: 445e094ea19fced8c8c99e367644f9ab46c21bd9d156a56ed00a6131f1a859cb
 render_recovery: []
 ---
-Let Richard Hagon be your guide through the [2009 World Championships](/en/articles/event-coverage/2009/11-12-coverage-of-2009-world-championships), the crowning event of the 2009 season. If you're not a regular reader of event coverage, this is a great starting place to learn the top players and storylines that have shaped this season. With exclusive player interviews, analysis of deckbuilding strategies, explanations of formats and the PT season, and much more, it's a cornucopia of information. 
+Let Richard Hagon be your guide through the [2009 World Championships](/it/articles/event-coverage/2009/11-12-coverage-of-2009-world-championships), the crowning event of the 2009 season. If you're not a regular reader of event coverage, this is a great starting place to learn the top players and storylines that have shaped this season. With exclusive player interviews, analysis of deckbuilding strategies, explanations of formats and the PT season, and much more, it's a cornucopia of information. 
 
 **2009 WORLD CHAMPIONSHIPS**
 

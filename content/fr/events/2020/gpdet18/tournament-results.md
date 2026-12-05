@@ -61,7 +61,7 @@ Note: final standings reflect the number of players participating in the event, 
 
 PAIRINGS
 
-DAY ONE:  [1](/nob/events/2020/gpdet18/round-1-pairings)    [2](/nob/events/2020/gpdet18/round-2-pairings)    [3](/nob/events/2020/gpdet18/round-3-pairings)    [4](/nob/events/2020/gpdet18/round-4-pairings)    [5](/en/events/2020/gpdet18/round-5-pairings)    [6](/nob/events/2020/gpdet18/round-6-pairings)    [7](/nob/events/2020/gpdet18/round-7-pairings)    [8](/afr/events/2020/gpdet18/round-8-pairings) 
+DAY ONE:  [1](/nob/events/2020/gpdet18/round-1-pairings)    [2](/nob/events/2020/gpdet18/round-2-pairings)    [3](/nob/events/2020/gpdet18/round-3-pairings)    [4](/nob/events/2020/gpdet18/round-4-pairings)    [5](/en/events/2020/gpdet18/round-5-pairings)    [6](/nob/events/2020/gpdet18/round-6-pairings)    [7](/nob/events/2020/gpdet18/round-7-pairings)    [8](/en/events/2020/gpdet18/round-8-pairings) 
 
 DAY TWO:  [9](/en/events/2020/gpdet18/round-9-pairings)    [10](/en/events/2020/gpdet18/round-10-pairings)    [11](/en/events/2020/gpdet18/round-11-pairings)    [12](/en/events/2020/gpdet18/round-12-pairings)    [13](/en/events/2020/gpdet18/round-13-pairings)    [14](/en/events/2020/gpdet18/round-14-pairings) 
 

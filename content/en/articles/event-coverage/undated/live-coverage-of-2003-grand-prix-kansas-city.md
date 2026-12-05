@@ -164,7 +164,7 @@ Nathan Heiss
 
     *by John Stephens*
 
-*   [Round 12](/dan/articles/event-coverage/2003/10-19-round-twelve-feature-match-aaron-estrin-vs-brian-kibler): Aaron Estrin vs. Brian Kibler
+*   [Round 12](/en/articles/event-coverage/2003/10-19-round-twelve-feature-match-aaron-estrin-vs-brian-kibler): Aaron Estrin vs. Brian Kibler
 
     *by Brian David-Marshall*
 
@@ -280,7 +280,7 @@ Nathan Heiss
 
     *by Sideboard Staff*
 
-*   [Decks](/nob/articles/event-coverage/2003/10-18-gp-trial-top-8-decklists): GP Trial Top 8 Deck Lists
+*   [Decks](/en/articles/event-coverage/2003/10-18-gp-trial-top-8-decklists): GP Trial Top 8 Deck Lists
 
     *by Sideboard Staff*
 

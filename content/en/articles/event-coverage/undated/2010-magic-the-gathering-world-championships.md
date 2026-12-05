@@ -101,7 +101,7 @@ The 2010 World Championships main event is a four-day tournament featuring Stand
 
 *   [Main Event Format, Schedule, and Registration](/en/articles/event-coverage/undated/2010-magic-world-championships-tournament-format)
 *   [Main Event Prize Payout](/en/articles/event-coverage/undated/2010-world-championships-prize-payout)
-*   [2010 World Championships Invitation List](/es/articles/event-coverage/undated/2010-world-championships-invitation-list)
+*   [2010 World Championships Invitation List](/en/articles/event-coverage/undated/2010-world-championships-invitation-list)
 
 ### Pro Tour Facebook Page
 

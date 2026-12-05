@@ -55,7 +55,7 @@ render_recovery: []
 **・[www.shop-fireball.com2](http://www.shop-fireball.com2/)  
  （石田 格、岡本 尋、池田 剛）**
 
-![](https://i.ormos.uk/ea/b7/eab7cf445270160b92f6b258f6fc02f4958bd999dc6e7c97f238a77726508e29.jpg)*Pro Tour Seattle Team-Finalist, [www.shop-fireball.com2](http://www.shop-fireball.com2/)*日本でもっともこのフォーマットのドラフティングに通じているであろう男、**石田 格**が采配をふるうチームがこの**[www.shop-fireball.com2](http://www.shop-fireball.com2/)**だ。石田は**百瀬 和之**（東京）と**安藤 玲二**（東京）を率いた**Panzer Hunter**でマスターズ二大会連続準優勝という大偉業を成し遂げ、このフォーマットにおける日本の先駆けとなった。そんな石田が、国際舞台で共闘してきた**岡本 尋**（愛知）と**池田 剛**（福岡）をパートナーとして**[www.shop-fireball.com2](http://www.shop-fireball.com2/)**を結成し、[2004年のプロツアーシアトルで準優勝を果たした](/en/articles/event-coverage/2004/07-09-live-coverage-of-2004-pro-tour-seattle-22)というわけだ。そう、チーム・フォーマットにおける石田の実力が世界でも有数のものであることは再確認されたのだ。
+![](https://i.ormos.uk/ea/b7/eab7cf445270160b92f6b258f6fc02f4958bd999dc6e7c97f238a77726508e29.jpg)*Pro Tour Seattle Team-Finalist, [www.shop-fireball.com2](http://www.shop-fireball.com2/)*日本でもっともこのフォーマットのドラフティングに通じているであろう男、**石田 格**が采配をふるうチームがこの**[www.shop-fireball.com2](http://www.shop-fireball.com2/)**だ。石田は**百瀬 和之**（東京）と**安藤 玲二**（東京）を率いた**Panzer Hunter**でマスターズ二大会連続準優勝という大偉業を成し遂げ、このフォーマットにおける日本の先駆けとなった。そんな石田が、国際舞台で共闘してきた**岡本 尋**（愛知）と**池田 剛**（福岡）をパートナーとして**[www.shop-fireball.com2](http://www.shop-fireball.com2/)**を結成し、[2004年のプロツアーシアトルで準優勝を果たした](/ja/articles/event-coverage/2004/07-09-live-coverage-of-2004-pro-tour-seattle-22)というわけだ。そう、チーム・フォーマットにおける石田の実力が世界でも有数のものであることは再確認されたのだ。
 
 もちろん、**[www.shop-fireball.com2](http://www.shop-fireball.com2/)**は石田だけのチームというわけではない。**岡本** 尋は[世界選手権ベルリン大会で準優勝を果たしている](https://web.archive.org/web/20050106000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/events/worlds03)愛知の強豪で、ニックネームである「ラストエンペラー」というのは[最後のアジア選手権を制した](https://web.archive.org/web/20050106000000/http://archive.wizards.com/sideboard/event.asp?event=APAC01)ことによるものだ。**池田 剛**もホビーショップFireballを九州中心に  
  チェーン展開している人物で、[プロツアー横浜で  
@@ -72,7 +72,7 @@ render_recovery: []
 
 そして、そればかりでなく、このグランプリ名古屋に懸けられていた「マスターズ参戦権」を活用してヴェニスへと遠征した彼らは･･･なんとそこでも鮮やかに[タイトル奪取](https://web.archive.org/web/20050106000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/events/mastersven03)をなしとげてしまった。そんなわけで、日本で最初に「世界のタイトル」を獲得したチームとして語り継がれる存在となっているのが**PS2**だ。
 
-ご存知のとおり、**黒田 正城**（大阪）は2004年の[プロツアー神戸で優勝を飾り、日本人初のプロツアーチャンピオンに輝いた男だ](/en/articles/event-coverage/2004/02-23-live-coverage-of-2004-pro-tour-kobe)。森田 雅彦（大阪）も2004年の[グランプリクアラルンプール](https://web.archive.org/web/20050106000000/https://magic.wizards.com/en/events/coverage/morita-captures-grand-prix-kuala-lumpur-title)で優勝を飾っているプレイヤーで、グランプリで[決勝ラウンドに勝ち上がること通算11回](https://web.archive.org/web/20050106000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/facts/top8gp)という「ミスター・グランプリ」ぶりでも知られている。また、**森 勝洋**（東京）も2000-2001シーズンに日本人としてはじめて新人王（Rookie of the Year）に輝いたプレイヤーで、世界選手権トロント大会で10位入賞に輝いたタレントだ。
+ご存知のとおり、**黒田 正城**（大阪）は2004年の[プロツアー神戸で優勝を飾り、日本人初のプロツアーチャンピオンに輝いた男だ](/ja/articles/event-coverage/2004/02-23-live-coverage-of-2004-pro-tour-kobe)。森田 雅彦（大阪）も2004年の[グランプリクアラルンプール](https://web.archive.org/web/20050106000000/https://magic.wizards.com/en/events/coverage/morita-captures-grand-prix-kuala-lumpur-title)で優勝を飾っているプレイヤーで、グランプリで[決勝ラウンドに勝ち上がること通算11回](https://web.archive.org/web/20050106000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/facts/top8gp)という「ミスター・グランプリ」ぶりでも知られている。また、**森 勝洋**（東京）も2000-2001シーズンに日本人としてはじめて新人王（Rookie of the Year）に輝いたプレイヤーで、世界選手権トロント大会で10位入賞に輝いたタレントだ。
 
 「大舞台での強さ」という得がたい武器をもつこのチームが目指すのは、もちろん日本のチーム・グランプリで連覇を果たすことだ。
 
@@ -89,7 +89,7 @@ render_recovery: []
 
 ### 蓋を開けてのお楽しみ
 
-もちろん、ここで紹介した3チーム以外にも、魅力的なチームが多数参戦してくることになるはずだ。2004年の日本王者である**藤田 剛史**（大阪）は長年来の友人である**藤田 修**（京都）と**東野 将幸**（大阪）を相棒にしたチームを組むことになりそう、という話だし、「日本のご意見番」**真木 孝一郎**（東京）が[プロツアーコロンバスで準優勝を果たした](/en/articles/uncategorised/2004/10-29-canali-crushes-columbus)ばかりの**中村 修平**（大阪）とチームを組み、そこには日本選手権ベスト8経験者である現役高校生の**熱田 直央**（東京）が加わるという話だ。また、プロツアーベスト4チームである**S.A.I**は、**射場本 正巳**（東京）が参戦できないため、**志村 一郎**（茨城）と**有田 隆一**（東京）が別々にチームを作ってこのイベントに挑戦するという可能性も大きいとのこと。ほかにも、あっと驚くような組み合わせのトリオが私たちの前に出現するかもしれない。
+もちろん、ここで紹介した3チーム以外にも、魅力的なチームが多数参戦してくることになるはずだ。2004年の日本王者である**藤田 剛史**（大阪）は長年来の友人である**藤田 修**（京都）と**東野 将幸**（大阪）を相棒にしたチームを組むことになりそう、という話だし、「日本のご意見番」**真木 孝一郎**（東京）が[プロツアーコロンバスで準優勝を果たした](/ja/articles/uncategorised/2004/10-29-canali-crushes-columbus)ばかりの**中村 修平**（大阪）とチームを組み、そこには日本選手権ベスト8経験者である現役高校生の**熱田 直央**（東京）が加わるという話だ。また、プロツアーベスト4チームである**S.A.I**は、**射場本 正巳**（東京）が参戦できないため、**志村 一郎**（茨城）と**有田 隆一**（東京）が別々にチームを作ってこのイベントに挑戦するという可能性も大きいとのこと。ほかにも、あっと驚くような組み合わせのトリオが私たちの前に出現するかもしれない。
 
 ともあれ、チーム・グランプリの楽しみ方の一つが「どのような人間模様のチームが出てくるか」を見ることであることは疑いない。是非とも、今週末に行われる二年半ぶりのチーム・リミテッドを皆さんにお楽しみいただきたいものだ。
 

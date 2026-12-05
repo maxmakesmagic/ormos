@@ -218,7 +218,7 @@ Damien Reaubourg
 
     *by Event Coverage Staff*
 
-*   [Feature](/en/articles/event-coverage/2004/07-17-live-coverage-of-2004-france-nationals-5): L'avis des Joueurs: Pierre Malherbaud
+*   [Feature](/fr/articles/event-coverage/2004/07-17-live-coverage-of-2004-france-nationals-5): L'avis des Joueurs: Pierre Malherbaud
 
     *by Emilie Goldberg*
 
@@ -274,7 +274,7 @@ Damien Reaubourg
 
     *by Mark Wraith*
 
-*   [Feature](/en/articles/event-coverage/2004/07-17-live-coverage-of-2004-france-nationals-8): Olivier Ruel
+*   [Feature](/fr/articles/event-coverage/2004/07-17-live-coverage-of-2004-france-nationals-8): Olivier Ruel
 
     *by Emilie Goldberg*
 

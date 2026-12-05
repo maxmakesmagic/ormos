@@ -53,7 +53,7 @@ archive_source:
   sha256: 844c2fd1d4f85d14489816d528adbe7410f3329802e131a19cb1ef522618a468
 render_recovery: []
 ---
-[日本語の取材へ](/cat/events/2005/ptnag05ja/komuro-finishes-the-rochester) 
+[日本語の取材へ](/ja/events/2005/ptnag05ja/komuro-finishes-the-rochester) 
 
 ![](https://i.ormos.uk/63/9d/639def9b2b05f9a179fe341fa73a12aad93da36d12421986e4e4190b84415611.jpg) 
 

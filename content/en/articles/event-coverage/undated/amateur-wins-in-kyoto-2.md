@@ -53,7 +53,7 @@ render_recovery:
   occurrences: 8
 - code: broad_content_selector
 ---
-[日本語の取材へ](/en/articles/uncategorised/2007/03-16-live-coverage-of-2007-grand-prixkyoto)
+[日本語の取材へ](/ja/articles/uncategorised/2007/03-16-live-coverage-of-2007-grand-prixkyoto)
 
 ![](https://i.ormos.uk/8b/8f/8b8f621c665e1aaf35101fefa1d38cef6449cf8b21a100bfea6462178e5f76f8.jpg)
 

@@ -203,7 +203,7 @@ render_recovery:
   - Dragonstorm
   occurrences: 315
 ---
-[日本語の取材へ](/en/events/2007/gpkyo07ja/live-coverage-of-2007-grand-prixkyoto) 
+[日本語の取材へ](/ja/events/2007/gpkyo07ja/live-coverage-of-2007-grand-prixkyoto) 
 
 ![](https://i.ormos.uk/8b/8f/8b8f621c665e1aaf35101fefa1d38cef6449cf8b21a100bfea6462178e5f76f8.jpg)
 

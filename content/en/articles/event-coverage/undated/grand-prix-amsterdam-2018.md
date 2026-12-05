@@ -92,15 +92,15 @@ After the first day's eight rounds of Sealed Deck play, only two teams remained 
 
 It was definitely going to be an exciting race to the top tomorrow. Check back then for six more rounds of Team Sealed, for the Top 4 Team Booster Draft playoffs, and for the epic conclusion of Grand Prix Amsterdam 2018!
 
-[Article](/dan/events/2020/gpams18/day-1-highlights-of-grand-prix-amsterdam-2018)
+[Article](/en/events/2020/gpams18/day-1-highlights-of-grand-prix-amsterdam-2018)
 
 March 31 2018 
 
-[Day 1 Highlights of Grand Prix Amsterdam 2018](/dan/events/2020/gpams18/day-1-highlights-of-grand-prix-amsterdam-2018) [by Tobi Henke](/dan/events/2020/gpams18/day-1-highlights-of-grand-prix-amsterdam-2018)
+[Day 1 Highlights of Grand Prix Amsterdam 2018](/en/events/2020/gpams18/day-1-highlights-of-grand-prix-amsterdam-2018) [by Tobi Henke](/en/events/2020/gpams18/day-1-highlights-of-grand-prix-amsterdam-2018)
 
 Team Limited has always been a fan favorite. For one thing, constructing the optimal three 40-card decks from twelve booster packs poses a unique puzzle to solve, and Magic players do love a...
 
-[Learn More](/dan/events/2020/gpams18/day-1-highlights-of-grand-prix-amsterdam-2018)
+[Learn More](/en/events/2020/gpams18/day-1-highlights-of-grand-prix-amsterdam-2018)
 
 [Article](https://web.archive.org/web/20220927232242/https://magic.wizards.com/en/events/coverage/gpams18/fact-sheet)
 

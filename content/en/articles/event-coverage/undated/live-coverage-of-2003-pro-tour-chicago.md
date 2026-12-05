@@ -334,7 +334,7 @@ Nicolai Herzog, 3-1
 
     *by Ben Bleiweiss*
 
-*   [Draft 1](/nob/articles/event-coverage/2003/01-17-draft-1-zvi-mowshowitz): Zvi Mowshowitz
+*   [Draft 1](/en/articles/event-coverage/2003/01-17-draft-1-zvi-mowshowitz): Zvi Mowshowitz
 
     *by Randy Buehler*
 

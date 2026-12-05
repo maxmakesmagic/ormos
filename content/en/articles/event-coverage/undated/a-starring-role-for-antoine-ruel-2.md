@@ -46,7 +46,7 @@ archive_source:
 render_recovery:
 - code: broad_content_selector
 ---
-[日本語の取材へ](/en/articles/event-coverage/2005/10-19-live-coverage-of-2005-pro-tour-los-angeles)
+[日本語の取材へ](/ja/articles/event-coverage/2005/10-19-live-coverage-of-2005-pro-tour-los-angeles)
 
 ![](https://i.ormos.uk/fe/36/fe36de5543c261b64457b114bdec78e62d84291aa5713b6643adb5a5d8247234.jpg)
 

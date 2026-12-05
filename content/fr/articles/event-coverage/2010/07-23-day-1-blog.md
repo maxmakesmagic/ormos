@@ -67,7 +67,7 @@ A la fin de cette longue journée, Lucas Florent et Teddy Gabriel sont en tête 
 
 *   *by Emilien Wild*
 
-    [Samedi, 19h30](/en/articles/event-coverage/2010/07-23-le-top-8-du-ptq-amsterdam)
+    [Samedi, 19h30](/fr/articles/event-coverage/2010/07-23-le-top-8-du-ptq-amsterdam)
 
     Le top 8 du PTQ Amsterdam
 

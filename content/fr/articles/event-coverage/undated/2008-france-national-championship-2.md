@@ -110,11 +110,11 @@ Olivier Ruel, 2-1
 
     *by Event Coverage Staff*
 
-*   [Deck Tech](/en/articles/event-coverage/2008/08-09-deck-tech-noir-bleu-controle-avec-guillaume-wafo-tapa): Noir Bleu Contrôle avec Guillaume Wafo-Tapa
+*   [Deck Tech](/fr/articles/event-coverage/2008/08-09-deck-tech-noir-bleu-controle-avec-guillaume-wafo-tapa): Noir Bleu Contrôle avec Guillaume Wafo-Tapa
 
     *by Event Coverage Staff*
 
-*   [Deck Tech](/en/articles/event-coverage/2008/08-09-deck-tech-swans-avec-guillaume-matignon): Swans avec Guillaume Matignon
+*   [Deck Tech](/fr/articles/event-coverage/2008/08-09-deck-tech-swans-avec-guillaume-matignon): Swans avec Guillaume Matignon
 
     *by Event Coverage Staff*
 

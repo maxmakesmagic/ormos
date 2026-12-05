@@ -223,13 +223,13 @@ Follow live streaming video coverage of the **Magic Online** Community Cup at [t
 
 ## SATURDAY
 
-*   [Cube Draft](/afr/events/2013/mtgoccup13/cube-draft-results)
-*   ["Ironroot" Chef](/afr/events/2013/mtgoccup13/ironroot-chef-results)
+*   [Cube Draft](/en/events/2013/mtgoccup13/cube-draft-results)
+*   ["Ironroot" Chef](/en/events/2013/mtgoccup13/ironroot-chef-results)
 
 ## FRIDAY
 
-*   [Wacky Draft](/afr/events/2013/mtgoccup13/wacky-draft-results)
-*   [Modern Masters Draft](/afr/events/2013/mtgoccup13/modern-masters-results)
+*   [Wacky Draft](/en/events/2013/mtgoccup13/wacky-draft-results)
+*   [Modern Masters Draft](/en/events/2013/mtgoccup13/modern-masters-results)
 
 ## COMMUNITY CHALLENGE
 

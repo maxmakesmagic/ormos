@@ -112,7 +112,7 @@ Courtney's Boys
 
     *by Josh Bennett*
 
-*   [Finals](/nob/articles/event-coverage/2003/03-23-finals-ps2-vs-2020): PS2 (Katsuhiro Mori) vs. 2020 (Steven Wolfman)
+*   [Finals](/en/articles/event-coverage/2003/03-23-finals-ps2-vs-2020-2): PS2 (Katsuhiro Mori) vs. 2020 (Steven Wolfman)
 
     *by Brian David-Marshall*
 

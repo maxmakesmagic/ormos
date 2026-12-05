@@ -46,7 +46,7 @@ render_recovery: []
 ---
 The Pro Tour is happy to welcome back the talented One Man Crowd himself, Josh Bennett. He's prowling the floor at Pro Tour-San Diego to bring you an assortment of hijinks, chicanery, tomfoolery, and anything else his thesaurus can dig up.
 
-Looking for [yesterday's stories](/nob/articles/event-coverage/2007/06-29-2007-pro-tour-san-diego-blog)?
+Looking for [yesterday's stories](/en/articles/event-coverage/2007/06-29-2007-pro-tour-san-diego-blog)?
 
  
 

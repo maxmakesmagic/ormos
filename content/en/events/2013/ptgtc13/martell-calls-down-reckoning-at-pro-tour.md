@@ -95,7 +95,7 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
-[日本語の記事へ](/en/events/2013/ptgtc13jp/2013) 
+[日本語の記事へ](/ja/events/2013/ptgtc13jp/2013) 
 
   
   

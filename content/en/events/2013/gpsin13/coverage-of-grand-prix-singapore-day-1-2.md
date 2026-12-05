@@ -67,7 +67,7 @@ render_recovery:
   - Decklist
   occurrences: 8
 ---
-[Top 8 Coverage](/en/articles/event-coverage/undated/yukuhiro-smashes-singapore) [Day 2 Coverage](/tgl/events/2013/gpsin13/coverage-of-grand-prix-singapore-day-2) 
+[Top 8 Coverage](/en/articles/event-coverage/undated/yukuhiro-smashes-singapore) [Day 2 Coverage](/en/events/2013/gpsin13/coverage-of-grand-prix-singapore-day-2-2) 
 
 ## EVENT COVERAGE
 

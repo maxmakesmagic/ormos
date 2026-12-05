@@ -92,7 +92,7 @@ render_recovery:
   reason: The preview omitted this legacy embedded object.
   occurrences: 1
 ---
-[日本語の記事へ](/it/events/2012/ptrtr12jp/2012) 
+[日本語の記事へ](/ja/events/2012/ptrtr12jp/2012) 
 
 ![](https://i.ormos.uk/0d/01/0d01b643448dffab3f97359f6f1579d8eceb5acb7badfdf5e41d018001762fbb.jpg) 
 

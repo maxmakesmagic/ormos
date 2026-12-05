@@ -126,7 +126,7 @@ Original Slackers, 2-0
 
     *by Geordie Tait*
 
-*   [Semifinals Draft](/nob/articles/event-coverage/2003/09-14-semifinals-draft-phoenix-foundation-vs-the-brockafellars): Phoenix Foundation vs. The Brockafellars
+*   [Semifinals Draft](/en/articles/event-coverage/2003/09-14-semifinals-draft-phoenix-foundation-vs-the-brockafellars): Phoenix Foundation vs. The Brockafellars
 
     *by Brian David-Marshall*
 
@@ -198,7 +198,7 @@ Original Slackers, 2-0
 
     *by Toby Wachter*
 
-*   [Round 7 Draft](/dan/articles/event-coverage/2003/09-13-round-7-draft-zabuton-nemonaut-vs-mount-cleverest): Mount Cleverest vs. Zabutan Nemonaut
+*   [Round 7 Draft](/en/articles/event-coverage/2003/09-13-round-7-draft-zabuton-nemonaut-vs-mount-cleverest): Mount Cleverest vs. Zabutan Nemonaut
 
     *by Brian David-Marshall*
 

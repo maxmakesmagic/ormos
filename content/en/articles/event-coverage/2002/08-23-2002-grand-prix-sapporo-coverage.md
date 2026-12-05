@@ -67,7 +67,7 @@ render_recovery:
   - Bearscape
   occurrences: 1
 ---
-[日本語の取材へ](/en/events/2002/gpsap02/2002-grand-prix-sapporo-coverage) 
+[日本語の取材へ](/ja/events/2002/gpsap02/2002-grand-prix-sapporo-coverage) 
 
 ![](https://i.ormos.uk/0c/d0/0cd0c475b69cb238c745c3aa46ccbdfb9e830e807a3c4d283e8d55e167ec3c31.jpg)
 

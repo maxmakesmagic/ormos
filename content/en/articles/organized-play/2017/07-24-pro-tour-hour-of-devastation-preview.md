@@ -104,7 +104,7 @@ Like almost every year, the Rookie of the Year title comes down to the last Pro 
 
 * * *
 
-### Click [here](/de/articles/event-coverage/undated/rookie-of-the-year-standings-2016-17) to view the Rookie of the Year leaderboard
+### Click [here](/en/articles/event-coverage/undated/rookie-of-the-year-standings-2016-17) to view the Rookie of the Year leaderboard
 
 * * *
 

@@ -322,7 +322,7 @@ Ben Zoz
 
     *by Doug Beyer*
 
-*   [Draft Report](/dan/articles/event-coverage/2006/07-28-draft-report-antonino-de-rosa): Antonino DeRosa
+*   [Draft Report](/en/articles/event-coverage/2006/07-28-draft-report-antonino-de-rosa): Antonino DeRosa
 
     *by Rich Hoaen*
 

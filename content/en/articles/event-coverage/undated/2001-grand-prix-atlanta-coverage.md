@@ -141,7 +141,7 @@ Andrew Johnson, 2-0
 *   [Draft 2: Team CMU](/en/articles/event-coverage/2015/12-18-draft-2-team-cmu)
 *   [Draft 2: Mike Pustilnik](/en/articles/event-coverage/2015/12-18-draft-2-mike-pustilnik)
 *   [Draft 1: Rob Dougherty](/en/articles/event-coverage/2015/12-18-draft-1-rob-dougherty)
-*   [Draft 1: Eugene Harvey](/nob/articles/event-coverage/2015/12-18-draft-1-eugene-harvey)
+*   [Draft 1: Eugene Harvey](/en/articles/event-coverage/2015/12-18-draft-1-eugene-harvey)
 *   [Draft 1: Trevor Blackwell](https://web.archive.org/web/20171030132640/https://magic.wizards.com/en/articles/archive/event-coverage/draft-1-trevor-blackwell-2015-12-18)
 *   [Undefeated Sealed Decks and Short Analysis](/en/articles/event-coverage/2015/12-18-undefeated-sealed-decks-and-short-analysis)
 *   [Day 1 Recap](/en/articles/event-coverage/2015/12-18-grand-prix-atlanta-day-1-recap)

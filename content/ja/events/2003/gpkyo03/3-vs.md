@@ -209,7 +209,7 @@ render_recovery:
 
 　Venice Top 8 プレイヤー鹿島がいよいよ出陣。彼のデッキ構築内容については、別記事で取り上げているのでそちらを参照下さい。
 
-[Sealed Deck 構築　鹿島彰浩](/en/events/2003/gpkyo03/sealed-deck)
+[Sealed Deck 構築　鹿島彰浩](/ja/events/2003/gpkyo03/sealed-deck)
 
 　初日の今日は八回戦。まだまだ長き道程だ。予想される通過ラインは二敗の上位まで、3 Bye メンバーの存在を考えると、
 

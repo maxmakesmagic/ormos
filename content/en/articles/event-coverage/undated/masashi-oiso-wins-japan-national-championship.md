@@ -201,13 +201,13 @@ Kurihara Shingou
 
 *   *by Event Coverage Staff*
 
-    [Info](/en/articles/event-coverage/2008/09-18-day-2-blog-archive-3): Day 2 Blog Archive, Undefeated Draft Players, Featured Matches and More!
+    [Info](/ja/articles/event-coverage/2008/09-18-day-2-blog-archive-3): Day 2 Blog Archive, Undefeated Draft Players, Featured Matches and More!
 
      
 
 *   *by Event Coverage Staff*
 
-    [Info](/en/articles/event-coverage/2008/09-18-day-1-blog-archive-2): Day 1 Blog Archive, Featured Matches, Qualifier Desklists and More!
+    [Info](/ja/articles/event-coverage/2008/09-18-day-1-blog-archive-2): Day 1 Blog Archive, Featured Matches, Qualifier Desklists and More!
 
      
 

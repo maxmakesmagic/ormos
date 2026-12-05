@@ -82,7 +82,7 @@ render_recovery:
   - Melancholy
   occurrences: 5
 ---
-[日本語の取材へ](/en/events/2007/ptgen07ja/hrons-victory-years-in-the-making) | [Français](/fr/events/2007/ptgen07fr/live-coverage-of-pro-tour-geneva)
+[日本語の取材へ](/ja/events/2007/ptgen07ja/hrons-victory-years-in-the-making) | [Français](/fr/events/2007/ptgen07fr/live-coverage-of-pro-tour-geneva)
 
 ![](https://i.ormos.uk/46/c1/46c14496b6e02658f579f0cb707ff49ae85560729007b59865e8299aa3619ac7.jpg)
 

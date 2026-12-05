@@ -1287,13 +1287,13 @@ Duelo entre el que por resultados es el mejor jugador español de todos los tiem
 
 1) ¿Qué mazo juegas en Estándar? 2) ¿Cuál es tu estrategia de draft preferida en Magic 2012? 3) ¿Qué te parece el actual formato Estandar tras las prohibiciones y el lanzamiento de...
 
-[](/en/articles/event-coverage/2011/08-13-sabado-8-35-drafting-with-joel-calafell) 
+[](/es/articles/event-coverage/2011/08-13-sabado-8-35-drafting-with-joel-calafell) 
 
-[article 2011 Spain National Championship](/en/articles/event-coverage/2011/08-13-sabado-8-35-drafting-with-joel-calafell) August 13, 2011 
+[article 2011 Spain National Championship](/es/articles/event-coverage/2011/08-13-sabado-8-35-drafting-with-joel-calafell) August 13, 2011 
 
-[Sábado, 8:35 - Drafting With Joel Calafell](/en/articles/event-coverage/2011/08-13-sabado-8-35-drafting-with-joel-calafell) 
+[Sábado, 8:35 - Drafting With Joel Calafell](/es/articles/event-coverage/2011/08-13-sabado-8-35-drafting-with-joel-calafell) 
 
-[by Event Coverage Staff](/en/articles/event-coverage/2011/08-13-sabado-8-35-drafting-with-joel-calafell)
+[by Event Coverage Staff](/es/articles/event-coverage/2011/08-13-sabado-8-35-drafting-with-joel-calafell)
 
 A pesar de no encontrarse en el primer pod de este segundo draft Joel sigue siendo uno de los jugadores a seguir en el Campeonato de España. Sus logros a nivel internacional son grandes y solo...
 
@@ -1337,13 +1337,13 @@ Estaba claro que estos dos iban a hacer 2-0 y a enfrentarse en la "final" de su 
 
 El ilicitano Ginés Valera se enfrenta a David González, de Móstoles (Madrid). Ambos van 4-0 y buscan seguir con su "perfect". En esta ocasión, ninguno de los dos ha podido o querido draftear...
 
-[](/dan/articles/event-coverage/2011/08-13-drafteando-con-david-garcia-copete) 
+[](/es/articles/event-coverage/2011/08-13-drafteando-con-david-garcia-copete) 
 
-[article 2011 Spain National Championship](/dan/articles/event-coverage/2011/08-13-drafteando-con-david-garcia-copete) August 13, 2011 
+[article 2011 Spain National Championship](/es/articles/event-coverage/2011/08-13-drafteando-con-david-garcia-copete) August 13, 2011 
 
-[Drafteando con: David García Copete](/dan/articles/event-coverage/2011/08-13-drafteando-con-david-garcia-copete) 
+[Drafteando con: David García Copete](/es/articles/event-coverage/2011/08-13-drafteando-con-david-garcia-copete) 
 
-[by Event Coverage Staff](/dan/articles/event-coverage/2011/08-13-drafteando-con-david-garcia-copete)
+[by Event Coverage Staff](/es/articles/event-coverage/2011/08-13-drafteando-con-david-garcia-copete)
 
 Tras las tres primeras rondas de Estándar son varios los jugadores que lucen un record perfecto. Uno de los que disfruta de una privilegiada posición en los Standings es David García Copete....
 

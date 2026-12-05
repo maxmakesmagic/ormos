@@ -46,7 +46,7 @@ archive_source:
 render_recovery:
 - code: broad_content_selector
 ---
-[日本語の取材へ](/en/articles/event-coverage/2006/04-28-osawas-wurms-flog-prague)
+[日本語の取材へ](/ja/articles/event-coverage/2006/04-28-osawas-wurms-flog-prague)
 
 ![](https://i.ormos.uk/36/6a/366a9884e4ba520832cf0280b18664f6b591b04b1f9a8902a67995e874442e0c.jpg)
 
@@ -354,7 +354,7 @@ Aaron Brackmann, 3-0
 
     *by Tim Willoughby*
 
-*   [Draft Recap](/nob/articles/event-coverage/2006/05-05-draft-recap-hoaens-pimp-hand-is-way-strong): Hoaen's Pimp Hand is Way Strong
+*   [Draft Recap](/en/articles/event-coverage/2006/05-05-draft-recap-hoaens-pimp-hand-is-way-strong): Hoaen's Pimp Hand is Way Strong
 
     *by Ted Knutson*
 

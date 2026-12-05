@@ -67,7 +67,7 @@ Enjoy!
 *   **Pro Tour–San Diego Qualifier (*Zendikar* Booster Draft)**
 
 *   [All](https://web.archive.org/web/20091217000000/https://magic.wizards.com/en/events/coverage/pro-tour%E2%80%93san-diego-qualifying-season-top-8-decklists)
-*   [Orlando](/afr/articles/event-coverage/2009/12-16-pro-toursan-diego-qualifying-season-top-8-decklists)
+*   [Orlando](/en/articles/event-coverage/2009/12-16-pro-toursan-diego-qualifying-season-top-8-decklists-2)
 *   [Rochester](/en/articles/event-coverage/2009/12-09-pro-toursan-diego-qualifying-season-top-8-decklists)
 *   [Roswell](/en/articles/event-coverage/2009/12-16-pro-toursan-diego-qualifying-season-top-8-decklists)
 

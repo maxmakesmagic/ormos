@@ -160,7 +160,7 @@ Itaru Ishida, 2-1
 
     *by Brian David-Marshall*
 
-*   [Round 10](/en/articles/event-coverage/2003/07-13-round-10-fujita-osamu-v-s-noppadol-srirattana): Fujita Osamu V.S. Noppadol Srirattana *(Thai Coverage)*
+*   [Round 10](/th/articles/event-coverage/2003/07-13-round-10-fujita-osamu-v-s-noppadol-srirattana): Fujita Osamu V.S. Noppadol Srirattana *(Thai Coverage)*
 
     *by Card Z staff*
 

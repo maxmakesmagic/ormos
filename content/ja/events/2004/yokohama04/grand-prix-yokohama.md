@@ -50,7 +50,7 @@ render_recovery: []
 2004 年 11 月 20-21 日
 
 [English Fact Sheet](/en/events/2004/yokohama04/grand-prix-yokohama)  
-[グランプリ横浜トライアル日程](/en/events/2004/yokohama04/grand-prix-yokohama-trials)
+[グランプリ横浜トライアル日程](/ja/events/2004/yokohama04/grand-prix-yokohama-trials)
 
 **マジック：ザ・ギャザリング**のグランプリ・トーナメント・シリーズは、プロツアーへの招待権と多額の賞金が獲得できる、国際的で大規模な予選大会です。
 

@@ -186,7 +186,7 @@ render_recovery:
   - Torpor Orb
   occurrences: 352
 ---
-[中文活动报导![](https://i.ormos.uk/14/17/141723ff2e8715386aebf5aa9a0433fc92c477e711c2f314c79b7e64b5b474e1.jpg)](/en/events/2011/chnat11/2011) 
+[中文活动报导![](https://i.ormos.uk/14/17/141723ff2e8715386aebf5aa9a0433fc92c477e711c2f314c79b7e64b5b474e1.jpg)](/zh/events/2011/chnat11/2011) 
 
   
 

@@ -313,7 +313,7 @@ Merkelのデッキは、青緑＋《荊景学院の戦闘魔道士/Thornscape Ba
 
 数字でもアルファベットでもない日本語表記。「優勝」の二文字が書き込まれるべきなのだから。
 
-参照記事：[決勝ドラフト―齋藤 友晴 by 中村 修平](/en/events/2006/ptkob06ja/draft-report-2)
+参照記事：[決勝ドラフト―齋藤 友晴 by 中村 修平](/ja/events/2006/ptkob06ja/draft-report-2)
 
 ### Game 1
 

@@ -67,7 +67,7 @@ render_recovery:
   - Ogre Savant
   occurrences: 8
 ---
-[日本語の取材へ](/en/events/2006/ptpra06ja/osawas-wurms-flog-prague) 
+[日本語の取材へ](/ja/events/2006/ptpra06ja/osawas-wurms-flog-prague) 
 
 ![](https://i.ormos.uk/36/6a/366a9884e4ba520832cf0280b18664f6b591b04b1f9a8902a67995e874442e0c.jpg) 
 

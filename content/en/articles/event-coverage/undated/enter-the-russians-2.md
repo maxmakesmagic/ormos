@@ -133,7 +133,7 @@ Andre Mueller, 2-0
 
     *by Tim Willoughby*
 
-*   [Day 2 Blog Archive](/nl/articles/event-coverage/2007/05-06-day-2-blog-archive): Feature Match Mayhem, Drafting at the Bottom, 9-0 Decklists, and More!
+*   [Day 2 Blog Archive](/en/articles/event-coverage/2007/05-06-day-2-blog-archive): Feature Match Mayhem, Drafting at the Bottom, 9-0 Decklists, and More!
 
     *by Tim Willoughby & Julien Nuijten*
 

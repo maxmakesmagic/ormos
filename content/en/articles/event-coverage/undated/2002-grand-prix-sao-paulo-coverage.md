@@ -100,7 +100,7 @@ Felipe Desiderati, 2-1
 
     *by Olivier Ruel*
 
-*   [Olivier Ruel's Report](/en/articles/event-coverage/2002/07-14-olivier-ruels-report) (in French)
+*   [Olivier Ruel's Report](/fr/articles/event-coverage/2002/07-14-olivier-ruels-report) (in French)
 
     *by Olivier Ruel*
 

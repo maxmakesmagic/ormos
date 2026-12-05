@@ -118,7 +118,7 @@ Farid Meraghni,2-0
 
     *by Mark Wraith*
 
-*   [3rd/4th Playoff en Français](/en/articles/uncategorised/2003/05-04-3rd-4th-playoff-olivier-ruel-vs-wilfried-ranque): Olivier Ruel vs. Wilfried Ranque
+*   [3rd/4th Playoff en Français](/fr/articles/uncategorised/2003/05-04-3rd-4th-playoff-olivier-ruel-vs-wilfried-ranque): Olivier Ruel vs. Wilfried Ranque
 
     *by Julien Silverstone*
 
@@ -126,11 +126,11 @@ Farid Meraghni,2-0
 
     *by Mark Wraith*
 
-*   [Quarterfinals en Français](/en/articles/uncategorised/2003/05-04-quarterfinals-stephane-damizet-vs-yann-hamon): Stéphane Damizet vs. Yann Hamon
+*   [Quarterfinals en Français](/fr/articles/uncategorised/2003/05-04-quarterfinals-stephane-damizet-vs-yann-hamon): Stéphane Damizet vs. Yann Hamon
 
     *by Thomas Shaw*
 
-*   [Quarterfinals en Français](/en/articles/uncategorised/2003/05-04-quarterfinals-karim-aouidad-vs-wilfried-ranque): Karim Aouidad vs. Wilfried Ranque
+*   [Quarterfinals en Français](/fr/articles/uncategorised/2003/05-04-quarterfinals-karim-aouidad-vs-wilfried-ranque): Karim Aouidad vs. Wilfried Ranque
 
     *by Pierre Malherbaud*
 

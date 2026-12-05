@@ -61,7 +61,7 @@ render_recovery:
   - Lightning Helix
   occurrences: 2
 ---
-[日本語の取材へ](/en/events/2006/pthon06ja/living-on-heezy-street) 
+[日本語の取材へ](/ja/events/2006/pthon06ja/living-on-heezy-street-2) 
 
 ![](https://i.ormos.uk/c6/95/c69514b017cfb257483bca5773ebc766c2f749b066cd29a49cb2a7c0b8617cee.jpg) 
 

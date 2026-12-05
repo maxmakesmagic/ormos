@@ -111,7 +111,7 @@ Yuuya Watanabe 2-1
 
 **Yuuya Watanabe 2-0**
 
-[Day 2 Coverage](/en/articles/event-coverage/2011/08-20-grand-prix-shanghai-2011-day-2-blog) [Day 1 Coverage](/ron/articles/event-coverage/2011/08-20-grand-prix-shanghai-2011-day-1-blog) 
+[Day 2 Coverage](/en/articles/event-coverage/2011/08-20-grand-prix-shanghai-2011-day-2-blog) [Day 1 Coverage](/en/articles/event-coverage/2011/08-20-grand-prix-shanghai-2011-day-1-blog) 
 
 ## EVENT COVERAGE
 
@@ -175,7 +175,7 @@ Yuuya Watanabe 2-1
     [Day 2 Blog](/en/articles/event-coverage/2011/08-20-grand-prix-shanghai-2011-day-2-blog)
 *   *by Event Coverage Staff*
 
-    [Day 1 Blog](/ron/articles/event-coverage/2011/08-20-grand-prix-shanghai-2011-day-1-blog)
+    [Day 1 Blog](/en/articles/event-coverage/2011/08-20-grand-prix-shanghai-2011-day-1-blog)
 *   *by Event Coverage Staff*
 
     [Info](/en/articles/feature/2011/06-14-grand-prix-shanghai-event-information): Fact Sheet

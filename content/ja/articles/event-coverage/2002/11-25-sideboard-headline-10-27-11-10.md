@@ -302,7 +302,7 @@ render_recovery:
 
 　Kai つながりでもう一つ。
 
-　[Round 1 Kai Budde vs Jon Finkel](/en/events/2002/pthou02/1-kai-budde-vs-jon-finkel)
+　[Round 1 Kai Budde vs Jon Finkel](/ja/events/2002/pthou02/1-kai-budde-vs-jon-finkel)
 
 　最近の Finkel 、Invitational といい、なんか**新たな小宇宙と聖衣**を身に纏いつつあります。いい感じです。
 

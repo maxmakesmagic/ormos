@@ -45,7 +45,7 @@ render_recovery:
   occurrences: 8
 - code: broad_content_selector
 ---
-[日本語の取材へ](/en/events/2006/gphiro06ja/live-coverage-of-2006-grand-prix-hiroshima)
+[日本語の取材へ](/ja/events/2006/gphiro06ja/live-coverage-of-2006-grand-prix-hiroshima)
 
 ![](https://i.ormos.uk/84/e8/84e802a219e7949c50d965d1687bae466e9bd42d78b6fe1a252b33978f0c5721.jpg)
 

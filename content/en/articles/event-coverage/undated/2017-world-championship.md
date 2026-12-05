@@ -873,13 +873,13 @@ With 24 of the world's best players packed into a single tournament, we saw top-
 
 Red players rejoice and control players despair, because according to Donald Smith, his new take on Mono-Red breaks some of the fundamental rules of Magic, very much to its advantage. Donald...
 
-[](/nob/events/2017/2017wc/the-keys-to-fridays-3-0-drafters) 
+[](/en/events/2017/2017wc/the-keys-to-fridays-3-0-drafters) 
 
-[article 2017 Magic World Championship](/nob/events/2017/2017wc/the-keys-to-fridays-3-0-drafters) October 6, 2017 
+[article 2017 Magic World Championship](/en/events/2017/2017wc/the-keys-to-fridays-3-0-drafters) October 6, 2017 
 
-[The keys to Friday's 3-0 drafters](/nob/events/2017/2017wc/the-keys-to-fridays-3-0-drafters) 
+[The keys to Friday's 3-0 drafters](/en/events/2017/2017wc/the-keys-to-fridays-3-0-drafters) 
 
-[by Frank Karsten](/nob/events/2017/2017wc/the-keys-to-fridays-3-0-drafters)
+[by Frank Karsten](/en/events/2017/2017wc/the-keys-to-fridays-3-0-drafters)
 
 The 2017 World Championship kicked off with the 24 competitors splitting into three pods for Ixalan Booster Draft. As each pod yielded one 3-0 player, the draft portion concluded with three...
 

@@ -136,7 +136,7 @@
 {"code": "gphar18", "name": "Grand Prix Hartford 2018", "source": "/en/articles/event-coverage/undated/grand-prix-hartford-2018"}
 {"code": "gphir03", "name": "Grand Prix Hiroshima 2003", "source": "/en/articles/event-coverage/undated/live-coverage-of-2003-grand-prix-hiroshima"}
 {"code": "gphir11", "name": "Grand Prix Hiroshima 2011", "source": "/en/events/2011/gphir11/grand-prix-hiroshima-day-1-blog"}
-{"code": "gphiro06ja", "name": "Grand Prix Hiroshima 2006", "source": "/en/events/2006/gphiro06ja/live-coverage-of-2006-grand-prix-hiroshima"}
+{"code": "gphiro06ja", "name": "Grand Prix Hiroshima 2006", "source": "/ja/events/2006/gphiro06ja/live-coverage-of-2006-grand-prix-hiroshima"}
 {"code": "gphk04", "name": "Grand Prix Hong Kong 2004", "source": "/en/articles/event-coverage/undated/live-coverage-of-2004-grand-prix-hong-kong-2"}
 {"code": "gphk13", "name": "Grand Prix Hong Kong 2013", "source": "/en/events/2013/gphk13/grand-prix-hong-kong-2013-day-1-coverage"}
 {"code": "gphk15", "name": "Grand Prix Hong Kong 2015", "source": "/en/articles/event-coverage/undated/grand-prix-hong-kong-2015"}
@@ -167,7 +167,7 @@
 {"code": "gpkob17", "name": "Grand Prix Kobe 2017", "source": "/en/articles/event-coverage/undated/grand-prix-kobe-2017"}
 {"code": "gpkra15", "name": "Grand Prix Kraków 2015", "source": "/en/articles/event-coverage/undated/grand-prix-krakow-2015"}
 {"code": "gpkyo03", "name": "Grand Prix Kyoto 2003", "source": "/en/articles/event-coverage/undated/live-coverage-of-2003-grand-prix-kyoto"}
-{"code": "gpkyo07ja", "name": "Grand Prix Kyoto 2007", "source": "/en/events/2007/gpkyo07ja/live-coverage-of-2007-grand-prixkyoto"}
+{"code": "gpkyo07ja", "name": "Grand Prix Kyoto 2007", "source": "/ja/events/2007/gpkyo07ja/live-coverage-of-2007-grand-prixkyoto"}
 {"code": "gpkyo15", "name": "Grand Prix Kyōto 2015", "source": "/en/articles/event-coverage/undated/grand-prix-kyoto-2015"}
 {"code": "gpkyo16", "name": "Grand Prix Kyoto 2016", "source": "/en/articles/event-coverage/undated/grand-prix-kyoto-2016"}
 {"code": "gpkyo17", "name": "Grand Prix Kyoto 2017", "source": "/en/articles/event-coverage/undated/grand-prix-kyoto-2017"}
@@ -346,7 +346,7 @@
 {"code": "gpsea12", "name": "Grand Prix Seattle 2012", "source": "/en/events/2012/gpsea12/grand-prix-seattle-day-1-blog"}
 {"code": "gpsea15", "name": "Grand Prix Seattle-Tacoma 2015", "source": "/en/articles/event-coverage/undated/grand-prix-seattle-tacoma-2015"}
 {"code": "gpsen04", "name": "Grand Prix Sendai 2004", "source": "/en/articles/event-coverage/undated/live-coverage-of-2004-grand-prix-sendai-2"}
-{"code": "gpsen04ja", "name": "Grand Prix Sendai 2004", "source": "/en/events/2004/gpsen04ja/live-coverage-of-2004-grand-prix-sendai"}
+{"code": "gpsen04ja", "name": "Grand Prix Sendai 2004", "source": "/ja/events/2004/gpsen04ja/live-coverage-of-2004-grand-prix-sendai"}
 {"code": "gpsev03", "name": "Grand Prix Sevilla 2003", "source": "/en/articles/event-coverage/undated/live-coverage-of-2003-grand-prix-sevilla"}
 {"code": "gpsev15", "name": "Grand Prix Seville 2015", "source": "/en/articles/event-coverage/undated/grand-prix-seville-2015"}
 {"code": "gpsha11", "name": "Grand Prix Shanghai 2011", "source": "/en/events/2011/gpsha11/grand-prix-shanghai-2011-day-1-blog"}
@@ -424,7 +424,7 @@
 {"code": "gpwas10", "name": "Grand Prix Washington DC 2010", "source": "/en/events/2010/gpwas10/grand-prixwashington-dc-day-1-coverage"}
 {"code": "gpwas13", "name": "Grand Prix Washington D.C. 2013", "source": "/en/events/2013/gpwas13/grand-prix-washington-d-c-2013-round-1-results"}
 {"code": "gpwis15", "name": "Grand Prix Madison 2015", "source": "/en/articles/event-coverage/undated/grand-prix-madison-2015"}
-{"code": "gpyok03ja", "name": "Grand Prix Yokohama 2003", "source": "/it/events/2003/gpyok03ja/live-coverage-of-2003-grand-prix-yokohama"}
+{"code": "gpyok03ja", "name": "Grand Prix Yokohama 2003", "source": "/ja/events/2003/gpyok03ja/live-coverage-of-2003-grand-prix-yokohama"}
 {"code": "gpyok10", "name": "Grand Prix Yokohama 2010", "source": "/en/events/2010/gpyok10/grand-prixyokohama-top-8-decklists"}
 {"code": "gpyok12", "name": "Grand Prix Yokohama 2012", "source": "/en/events/2012/gpyok12/grand-prix-yokohama-day-1-coverage"}
 {"code": "gpyok13", "name": "Grand Prix Yokohama 2013", "source": "/en/events/2013/gpyok13/grand-prix-yokohama-2013-day-1-coverage"}
@@ -441,7 +441,7 @@
 {"code": "ptams04", "name": "Pro Tour Amsterdam 2004", "source": "/en/articles/event-coverage/undated/live-coverage-of-2004-pro-tour-amsterdam-3"}
 {"code": "ptams10", "name": "Pro Tour Amsterdam 2010", "source": "/en/events/2010/ptams10/pro-tour-amsterdam-2010-standings-by-format"}
 {"code": "ptatl05", "name": "Pro Tour Atlanta 2005", "source": "/en/events/2005/ptatl05/nova-burns-brightest-in-atlanta"}
-{"code": "ptatl05ja", "name": "Pro Tour Atlanta 2005", "source": "/en/events/2005/ptatl05ja/live-coverage-of-2005-pro-tour-atlanta"}
+{"code": "ptatl05ja", "name": "Pro Tour Atlanta 2005", "source": "/ja/events/2005/ptatl05ja/live-coverage-of-2005-pro-tour-atlanta"}
 {"code": "ptaus09", "name": "Pro Tour Austin 2009", "source": "/en/events/2009/ptaus09/pro-touraustin-quarterfinals-entrapment"}
 {"code": "ptavr12", "name": "Pro Tour Avacyn Restored 2012", "source": "/en/events/2012/ptavr12/pro-tour-avacyn-restored-top-8-decklists"}
 {"code": "ptbng", "name": "Pro Tour Born of the Gods 2014", "source": "/en/events/2015/ptbng/pro-tour-born-of-the-gods-event-information"}
@@ -453,9 +453,9 @@
 {"code": "pthon09", "name": "Pro Tour Honolulu 2009", "source": "/en/events/2009/pthon09/pro-tourhonolulu-round-1-getting-ffreaky"}
 {"code": "pthou02", "name": "Pro Tour Houston 2002", "source": "/en/articles/event-coverage/undated/live-coverage-of-2002-pro-tour-houston-2"}
 {"code": "ptkob04", "name": "Pro Tour Kobe 2004", "source": "/en/events/2004/ptkob04/live-coverage-of-2004-pro-tour-kobe"}
-{"code": "ptkob04ja", "name": "Pro Tour Kobe 2004", "source": "/cat/events/2004/ptkob04ja/live-coverage-of-2004-pro-tour-kobe"}
-{"code": "ptkyo09", "name": "Pro Tour Kyoto 2009", "source": "/ind/events/2009/ptkyo09/2009-pro-tourkyoto-coverage"}
-{"code": "ptla05ja", "name": "Pro Tour Los Angeles 2005", "source": "/en/events/2006/ptla05ja/live-coverage-of-2005-pro-tour-los-angeles"}
+{"code": "ptkob04ja", "name": "Pro Tour Kobe 2004", "source": "/ja/events/2004/ptkob04ja/live-coverage-of-2004-pro-tour-kobe-2"}
+{"code": "ptkyo09", "name": "Pro Tour Kyoto 2009", "source": "/ja/events/2009/ptkyo09/2009-pro-tourkyoto-coverage"}
+{"code": "ptla05ja", "name": "Pro Tour Los Angeles 2005", "source": "/ja/events/2006/ptla05ja/live-coverage-of-2005-pro-tour-los-angeles"}
 {"code": "ptla96", "name": "Pro Tour Los Angeles 1996", "source": "/en/articles/event-coverage/1996/01-01-pro-tour-los-angeles-1996"}
 {"code": "ptm15", "name": "Pro Tour Magic 2015 (Portland) 2014", "source": "/en/articles/event-coverage/undated/pro-tour-magic-2015-coverage-events"}
 {"code": "ptno03", "name": "Pro Tour New Orleans 2003", "source": "/en/articles/event-coverage/undated/live-coverage-of-2003-pro-tour-new-orleans"}
@@ -463,10 +463,10 @@
 {"code": "ptpar11", "name": "Pro Tour Paris 2011", "source": "/en/events/2011/ptpar11/pro-tour-paris-round-10-pairings"}
 {"code": "ptrtr12", "name": "Pro Tour Return to Ravnica 2012", "source": "/en/events/2012/ptrtr12/pro-tour-return-to-ravnica-round-10-pairings"}
 {"code": "ptsd04", "name": "Pro Tour San Diego 2004", "source": "/en/events/2004/ptsd04/live-coverage-of-2004-pro-tour-san-diego"}
-{"code": "ptsd04ja", "name": "Pro Tour San Diego 2004", "source": "/en/events/2004/ptsd04ja/live-coverage-of-2004-pro-tour-san-diego"}
+{"code": "ptsd04ja", "name": "Pro Tour San Diego 2004", "source": "/ja/events/2004/ptsd04ja/live-coverage-of-2004-pro-tour-san-diego"}
 {"code": "ptsdg07", "name": "Pro Tour San Diego 2007", "source": "/de/events/2007/ptsdg07/pro-tour-san-diego-2007-pairings"}
 {"code": "ptsea04", "name": "Pro Tour Seattle 2004", "source": "/en/articles/event-coverage/undated/live-coverage-of-2004-pro-tour-seattle-2"}
-{"code": "ptsea04ja", "name": "Pro Tour Seattle 2004", "source": "/en/events/2004/ptsea04ja/live-coverage-of-2004-pro-tour-seattle"}
+{"code": "ptsea04ja", "name": "Pro Tour Seattle 2004", "source": "/ja/events/2004/ptsea04ja/live-coverage-of-2004-pro-tour-seattle-12"}
 {"code": "ptthe", "name": "Pro Tour Theros 2013", "source": "/en/articles/event-coverage/undated/pro-tour-theros-2013-coverage"}
 {"code": "ptval07", "name": "Pro Tour Valencia 2007", "source": "/it/events/2007/ptval07/pro-tour-valencia-2007-pairings"}
 {"code": "ptven03", "name": "Pro Tour Venice 2003", "source": "/en/articles/event-coverage/undated/live-coverage-of-2003-pro-tour-venice"}
@@ -477,6 +477,6 @@
 {"code": "usnat02", "name": "2002 US National Championship", "source": "/en/articles/event-coverage/undated/2002-us-national-championship-coverage"}
 {"code": "usnat04", "name": "2004 United States National Championship", "source": "/en/articles/event-coverage/undated/live-coverage-of-2004-united-states-national-championship-2"}
 {"code": "usnat11", "name": "2011 United States National Championship", "source": "/en/articles/event-coverage/undated/2011-united-states-national-championship-2"}
-{"code": "worlds04ja", "name": "2004 World Championships", "source": "/en/events/2004/worlds04ja/live-coverage-of-the-2004-world-championships"}
+{"code": "worlds04ja", "name": "2004 World Championships", "source": "/ja/events/2004/worlds04ja/live-coverage-of-the-2004-world-championships"}
 {"code": "worlds06fr", "name": "2006 Magic World Championships", "source": "/fr/events/2007/worlds06fr/live-coverage-of-the-2006-magic-world-championships"}
-{"code": "worlds06ja", "name": "2006 Magic World Championships", "source": "/en/events/2006/worlds06ja/live-coverage-of-the-2006-magic-world-championships"}
+{"code": "worlds06ja", "name": "2006 Magic World Championships", "source": "/ja/events/2006/worlds06ja/live-coverage-of-the-2006-magic-world-championships"}

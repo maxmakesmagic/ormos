@@ -154,7 +154,7 @@ Olivier Ruel, 2-1
 
     *by Brian David-Marshall*
 
-*   [Round 9](/nob/articles/event-coverage/2004/03-06-round-9-feature-match): Osamu Fujita vs. Jens Thoren
+*   [Round 9](/en/articles/event-coverage/2004/03-06-round-9-feature-match): Osamu Fujita vs. Jens Thoren
 
     *by Brian David-Marshall*
 
@@ -194,7 +194,7 @@ Olivier Ruel, 2-1
 
     *by Brian David-Marshall*
 
-*   [Round 4](/dan/articles/event-coverage/2004/03-06-round-4-feature-match): Antonino DeRosa vs. Gabe Walls
+*   [Round 4](/en/articles/event-coverage/2004/03-06-round-4-feature-match): Antonino DeRosa vs. Gabe Walls
 
     *by Brian David-Marshall*
 

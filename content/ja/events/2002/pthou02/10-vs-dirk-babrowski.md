@@ -471,7 +471,7 @@ render_recovery:
 
 　9戦終えて6勝2敗1分け。いわゆる崖っぷちラインで因縁の対決が実現した。石田格とDirk Babrowski･･･すなわちPanzer HunterとPhoenix Foundationである。
 
-　しかも、昨シーズンの[Masters大阪の決勝戦](/fr/articles/event-coverage/undated/pro-tour-osaka-masters-coverage)において、石田とBabrowskiはスコアカウント1-1という状態での優勝決定戦を戦った間柄である。そして、Dirk Babrowskiが石田を撃破し･･･タイトルをドイツに持ち帰っている。
+　しかも、昨シーズンの[Masters大阪の決勝戦](/ja/articles/event-coverage/undated/pro-tour-osaka-masters-coverage)において、石田とBabrowskiはスコアカウント1-1という状態での優勝決定戦を戦った間柄である。そして、Dirk Babrowskiが石田を撃破し･･･タイトルをドイツに持ち帰っている。
 
 　今回はチームとしてではなくシングルプレイヤーとしての戦いとなってしまったわけだが、BabrowskiはFoundationの面々とプレイテストしたデッキをプレイするわけで、一方の石田もPanzer Huntersの安藤玲二とともに仕上げたデッキをここでシャッフルしている。
 

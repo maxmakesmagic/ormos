@@ -85,7 +85,7 @@ Actually, Cifka would have been a pretty reasonable pick to do well at this even
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/twtw/twtw218_ochoa_2.jpg)*David Ochoa* 
 
-Pro Tour *Return to Ravnica* semifinalist David Ochoa is another player with a Top 16—back at [Worlds in 2009](/en/articles/event-coverage/2009/11-12-coverage-of-2009-world-championships)—on his resume and elite status in the Player's Club on the strength of three Grand Prix Top 8s last season. With this finish, he finally got himself off the list of the game's top players without a Pro Tour Top 8. One of the ways players get themselves onto that list is by virtue of close calls like Ochoa's performance at Worlds or Cifka's showing in Barcelona. 
+Pro Tour *Return to Ravnica* semifinalist David Ochoa is another player with a Top 16—back at [Worlds in 2009](/it/articles/event-coverage/2009/11-12-coverage-of-2009-world-championships)—on his resume and elite status in the Player's Club on the strength of three Grand Prix Top 8s last season. With this finish, he finally got himself off the list of the game's top players without a Pro Tour Top 8. One of the ways players get themselves onto that list is by virtue of close calls like Ochoa's performance at Worlds or Cifka's showing in Barcelona. 
 
 I like to pay some attention to those Top 8 near misses so when the players finally do come out on the right side of the tiebreakers it is not a total surprise. Let's take a look at the next tier of the standings from Pro Tour *Return to Ravnica*. 
 

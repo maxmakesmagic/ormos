@@ -38,7 +38,7 @@ archive_source:
 render_recovery:
 - code: broad_content_selector
 ---
-[日本語の取材へ](/en/articles/event-coverage/2005/09-02-morofuji-oiso-shimura-form-team-japan)
+[日本語の取材へ](/ja/articles/event-coverage/2005/09-02-morofuji-oiso-shimura-form-team-japan)
 
 ![](https://i.ormos.uk/cc/09/cc0976e3e15a8b5573b5d8bfef7dcfcd883c8c89c9c396e53b73433333bd10b3.jpg)
 

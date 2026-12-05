@@ -63,7 +63,7 @@ render_recovery:
   - Granite Shard
   occurrences: 5
 ---
-[日本語の取材へ](/en/events/2004/ptsd04ja/live-coverage-of-2004-pro-tour-san-diego) 
+[日本語の取材へ](/ja/events/2004/ptsd04ja/live-coverage-of-2004-pro-tour-san-diego) 
 
 ![](https://i.ormos.uk/e3/42/e34210bb31228b601eeb8bc5c969f7bc48df9218dd98b8cea01ece95f5afed88.jpg)
 

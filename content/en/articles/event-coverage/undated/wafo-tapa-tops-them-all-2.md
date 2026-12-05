@@ -46,7 +46,7 @@ archive_source:
 render_recovery:
 - code: broad_content_selector
 ---
-[日本語の取材へ](/en/articles/uncategorised/2007/04-11-wafo-tapa-tops-them-all)
+[日本語の取材へ](/ja/articles/uncategorised/2007/04-11-wafo-tapa-tops-them-all)
 
 ![](https://i.ormos.uk/9b/f8/9bf84da7fc6db938f66a32d9cdde43e6240f7bfa6757a3ad47c3a46fa1ba178d.jpg)
 

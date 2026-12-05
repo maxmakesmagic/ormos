@@ -215,7 +215,7 @@ render_recovery:
   - Dispeller’s Capsule
   occurrences: 378
 ---
-[日本語の取材へ](/en/events/2008/gpoka08/grand-prixokayama-coverage) 
+[日本語の取材へ](/ja/events/2008/gpoka08/grand-prixokayama-coverage-4) 
 
 ![](https://i.ormos.uk/b4/34/b4343dfa796a6bef2e0bdc735a12206401a4ba755a9aa745e7b5879e6cebcd16.jpg) 2006 World Champion Makihito Mihara won Grand Prix Okayama with an Esper deck that boasted three copies of Sanctum Gargoyle and a pair of the Tower variety. He was one of only two Esper drafters in a Top 8 that was stretched thin for green, white, and red playables as evidenced by his finals opponent, Kazuya Mitamura’s decision to play Ooze Garden and Keeper of Progenitus in his main deck. 
 

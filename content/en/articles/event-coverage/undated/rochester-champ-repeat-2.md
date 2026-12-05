@@ -38,7 +38,7 @@ archive_source:
 render_recovery:
 - code: broad_content_selector
 ---
-[日本語の取材へ](/en/articles/uncategorised/2004/11-19-kazuki-claims-yokohama)
+[日本語の取材へ](/ja/articles/uncategorised/2004/11-19-kazuki-claims-yokohama)
 
 ![](https://i.ormos.uk/f9/cc/f9cc8795736dd6acc0cc14abc75ceafcf8d267ac17f608be5182d6290d2bc6b4.jpg)
 

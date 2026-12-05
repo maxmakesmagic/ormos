@@ -1013,7 +1013,7 @@ render_recovery:
 
 **藤田**　「…やっぱり、強いデッキはリストが短くなるものなんやね」
 
-[Pro Tour Kobe 2004](/cat/events/2004/ptkob04ja/live-coverage-of-2004-pro-tour-kobe) 
+[Pro Tour Kobe 2004](/ja/events/2004/ptkob04ja/live-coverage-of-2004-pro-tour-kobe-2) 
 
 <section class="archive-deck" data-deck>
 <h2>Kuroda Masashiro</h2>

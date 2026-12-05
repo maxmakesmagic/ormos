@@ -53,9 +53,9 @@ archive_source:
   sha256: b8aaf8bbb60634ca1fed93523e7bd307eab0e15602ca60732e43206ee0e5bb57
 render_recovery: []
 ---
-[![](https://i.ormos.uk/a7/30/a73034315d35d3a27dd1b414b7b2ea14250d83b623ce2e124d79721c4c057074.jpg)](/en/articles/event-coverage/2009/11-12-coverage-of-2009-world-championships)
+[![](https://i.ormos.uk/a7/30/a73034315d35d3a27dd1b414b7b2ea14250d83b623ce2e124d79721c4c057074.jpg)](/it/articles/event-coverage/2009/11-12-coverage-of-2009-world-championships)
 
-The 2009 **Magic** Pro Tour season concluded in [Rome at the World Championships](/en/articles/event-coverage/2009/11-12-coverage-of-2009-world-championships), and now it's time to see how the dust has settled. Worlds showcased the best players in Standard, Extended, and *Zendikar* Booster Draft. What Standard and Extended decks did the best against the field? Was Jund the juggernaut everyone thought it would be in Standard? Did Rubin Zoo continue its run from Pro Tour-Austin in the Extended rounds? Paul Jordan crunched the numbers for all the major deck archetypes. If you're looking for the hard numbers on what beat what, you won't want to miss it.
+The 2009 **Magic** Pro Tour season concluded in [Rome at the World Championships](/it/articles/event-coverage/2009/11-12-coverage-of-2009-world-championships), and now it's time to see how the dust has settled. Worlds showcased the best players in Standard, Extended, and *Zendikar* Booster Draft. What Standard and Extended decks did the best against the field? Was Jund the juggernaut everyone thought it would be in Standard? Did Rubin Zoo continue its run from Pro Tour-Austin in the Extended rounds? Paul Jordan crunched the numbers for all the major deck archetypes. If you're looking for the hard numbers on what beat what, you won't want to miss it.
 
 *   **[Feature: 2009 Worlds Metagame Analysis](/en/articles/feature/2009/12-07-2009-world-championships-metagame)**
 

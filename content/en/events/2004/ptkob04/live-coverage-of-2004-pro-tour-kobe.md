@@ -61,7 +61,7 @@ render_recovery:
   - Platinum Angel
   occurrences: 2
 ---
-[日本語の取材へ](/cat/events/2004/ptkob04ja/live-coverage-of-2004-pro-tour-kobe) 
+[日本語の取材へ](/ja/events/2004/ptkob04ja/live-coverage-of-2004-pro-tour-kobe-2) 
 
 ![](https://i.ormos.uk/53/76/5376adf6f08f5e485527fd44d6d7312c4e1c41e9a595e89b7a95339f498ac78e.jpg) When the final match of the weekend ended there were cheers, tears and smiles all over the exhibition center, as Masashiro Kuroda held his wife, his Pro Tour Championship trophy, and the $30,000 check in victory. Kuroda almost didn't make it to this point, following his career trend of slipping a bit after an undefeated day one performance. But, he pulled it back together and fought his way into the Top 8, where his burn heavy deck dominated the competition. After his Fireball dealt the final points of damage to win the tournament, the hall erupted in emotion from the Japanese Magic players, who had been waiting so long to have their own Pro Tour Champion. Even the non-Japanese players stood up in applause and respect. Kuroda dedicated his win to the Japanese Magic players who had made it to the finals of past events, and said that he felt the championship belonged to them and the Japanese Magic community just as much as it belonged to him. 
 

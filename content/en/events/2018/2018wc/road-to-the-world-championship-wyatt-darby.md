@@ -97,7 +97,7 @@ Darby didn't stop there. He threw himself into testing on *Magic Online*. He tes
 
 "The dedication I had preparing for that tournament just wasn't there the first time," he explained simply.
 
-The rest is history. Darby ripped his way through the tournament, and when he needed a perfect topdeck to steal victory in the [finals of the Pro Tour](/dan/events/2018/ptdom/finals-wyatt-darby-vs-goncalo-pinto), the card that awaited him was fitting.
+The rest is history. Darby ripped his way through the tournament, and when he needed a perfect topdeck to steal victory in the [finals of the Pro Tour](/en/events/2018/ptdom/finals-wyatt-darby-vs-goncalo-pinto), the card that awaited him was fitting.
 
 [Glorybringer](https://web.archive.org/web/20180921000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glorybringer).
 

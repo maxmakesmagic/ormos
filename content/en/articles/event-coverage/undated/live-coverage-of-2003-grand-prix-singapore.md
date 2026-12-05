@@ -158,7 +158,7 @@ Terry Soh, 2-1
 
     *by Dan Gow*
 
-*   [Draft 1](/dan/articles/event-coverage/2003/03-29-draft-1-wei-ren-khoo): Wei Ren Khoo
+*   [Draft 1](/en/articles/event-coverage/2003/03-29-draft-1-wei-ren-khoo): Wei Ren Khoo
 
     *by Dan Gow*
 
@@ -202,7 +202,7 @@ Terry Soh, 2-1
 
     *by Dan Gow*
 
-*   [Sealed Deck](/nob/articles/event-coverage/2003/03-28-sealed-deck-antonino-de-rosa): Antonino De Rosa
+*   [Sealed Deck](/en/articles/event-coverage/2003/03-28-sealed-deck-antonino-de-rosa): Antonino De Rosa
 
     *by Liam Coltman*
 

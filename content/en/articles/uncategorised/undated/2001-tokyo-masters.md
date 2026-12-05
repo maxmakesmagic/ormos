@@ -97,7 +97,7 @@ Panzer Hunter
 
 [English Coverage](https://web.archive.org/web/20171029120947/http://archive.wizards.com/event.asp?event=MASTERSTOK01)
 
-[プロツアー"結・](/en/articles/uncategorised/undated/8kn8sm02)
+[プロツアー"結・](/ja/articles/uncategorised/undated/8kn8sm02)
 
 写真記事： [日時別](https://web.archive.org/web/20171029120947/http://archive.wizards.com/sideboard/JPphotos.asp?event=MASTERSTOK01&sort=byday) / [項目別](https://web.archive.org/web/20171029120947/http://archive.wizards.com/sideboard/JPphotos.asp?event=MASTERSTOK01&sort=bysubject)  
 

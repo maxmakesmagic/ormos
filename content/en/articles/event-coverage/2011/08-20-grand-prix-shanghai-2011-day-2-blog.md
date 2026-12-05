@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
-[Day 3 Coverage](https://web.archive.org/web/20110820000000/http://magic.wizards.com/en/events/coverage/watanabe-wins-showdown-shanghai) [Day 1 Coverage](/ron/articles/event-coverage/2011/08-20-grand-prix-shanghai-2011-day-1-blog) 
+[Day 3 Coverage](https://web.archive.org/web/20110820000000/http://magic.wizards.com/en/events/coverage/watanabe-wins-showdown-shanghai) [Day 1 Coverage](/en/articles/event-coverage/2011/08-20-grand-prix-shanghai-2011-day-1-blog) 
 
 *   [Sunday, 3:34 p.m.](#7): Quick Questions
      Best sealed card

@@ -77,7 +77,7 @@ The 2009 World Championships is a four-day event featuring Standard, *Zendikar* 
 
 *   [Format and Schedule](/en/articles/event-coverage/undated/2009-magic-world-championships-tournament-format)
 *   [Prize Payout](/en/articles/event-coverage/undated/2009-world-championships-prize-payout)
-*   [Invitation List](/es/articles/event-coverage/undated/2009-world-championships-invitation-list)
+*   [Invitation List](/en/articles/event-coverage/undated/2009-world-championships-invitation-list)
 
 ### Tournament Location
 

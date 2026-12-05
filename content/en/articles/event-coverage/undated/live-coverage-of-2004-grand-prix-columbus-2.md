@@ -156,7 +156,7 @@ Craig Krempels, 2-0
 
     *by Ted Knutson*
 
-*   [Round 13](/dan/articles/event-coverage/2004/03-28-round-13-feature-match): Bob Maher vs. Steven Wolfman
+*   [Round 13](/en/articles/event-coverage/2004/03-28-round-13-feature-match-3): Bob Maher vs. Steven Wolfman
 
     *by Brian David-Marshall*
 
@@ -180,7 +180,7 @@ Craig Krempels, 2-0
 
     *by Duncan McGregor*
 
-*   [Round 11](/afr/articles/event-coverage/2004/03-28-round-11-feature-match): Bob Maher vs. Brian Kibler
+*   [Round 11](/en/articles/event-coverage/2004/03-28-round-11-feature-match-3): Bob Maher vs. Brian Kibler
 
     *by Brian David-Marshall*
 
@@ -188,7 +188,7 @@ Craig Krempels, 2-0
 
     *by Duncan McGregor*
 
-*   [Round 10](/dan/articles/event-coverage/2004/03-28-round-10-feature-match): Ben Rubin vs. Nathan Heiss
+*   [Round 10](/en/articles/event-coverage/2004/03-28-round-10-feature-match-3): Ben Rubin vs. Nathan Heiss
 
     *by Brian David-Marshall*
 

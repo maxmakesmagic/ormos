@@ -109,7 +109,7 @@ One of my goals with Daily Decks was to make it a rotating post among **Magic**'
 
 Sam Black!
 
-Sam's a Platinum-level pro, the [2008 World's Team Champion](/it/articles/event-coverage/2008/12-11-japanese-coverage-of-the-2008-magic-world-championships) (alongside Paul Cheon and Michael Jacob), and a well-known deck builder at the highest levels of **Magic**. While continuing to write for StarCityGames, he'll provide the Daily Decks for DailyMTG.com. We're very excited to have him aboard! 
+Sam's a Platinum-level pro, the [2008 World's Team Champion](/ja/articles/event-coverage/2008/12-11-japanese-coverage-of-the-2008-magic-world-championships) (alongside Paul Cheon and Michael Jacob), and a well-known deck builder at the highest levels of **Magic**. While continuing to write for StarCityGames, he'll provide the Daily Decks for DailyMTG.com. We're very excited to have him aboard! 
 
 ### Next Week's Content
 

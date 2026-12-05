@@ -69,4 +69,4 @@ If you were wondering why the [*Tempest* archive from last month](https://web.ar
 
 ### Also This Week
 
-*   **December 14, 2008:** [Antti Malin is the 2008 World Champion](/it/articles/event-coverage/2008/12-11-japanese-coverage-of-the-2008-magic-world-championships) and Team United States takes the team championship.
+*   **December 14, 2008:** [Antti Malin is the 2008 World Champion](/ja/articles/event-coverage/2008/12-11-japanese-coverage-of-the-2008-magic-world-championships) and Team United States takes the team championship.

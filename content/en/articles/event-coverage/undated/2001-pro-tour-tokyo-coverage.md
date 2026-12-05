@@ -96,7 +96,7 @@ Tsuyoshi Fujita, 3-1
 
  
 
-[Japanese Coverage](/en/articles/uncategorised/undated/8kn8sm02)
+[Japanese Coverage](/ja/articles/uncategorised/undated/8kn8sm02)
 
 [Masters Series Coverage](/en/articles/event-coverage/undated/2001-tokyo-masters-coverage)
 
