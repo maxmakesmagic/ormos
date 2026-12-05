@@ -1,8 +1,6 @@
 name: Archive site
 
 on:
-  push:
-    branches: [main]
   pull_request:
 
 permissions:
@@ -10,7 +8,7 @@ permissions:
 
 concurrency:
   group: ormos-site-${{ github.ref }}
-  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+  cancel-in-progress: true
 
 env:
   ORMOS_R2_ACCOUNT_ID: ${{ vars.ORMOS_R2_ACCOUNT_ID }}
@@ -18,107 +16,40 @@ env:
   ORMOS_R2_SITE_BUCKET: ${{ vars.ORMOS_R2_SITE_BUCKET || 'ormos-site' }}
 
 jobs:
-  lint:
-    name: Lint
-    runs-on: ubuntu-26.04
-    outputs:
-      build_changed: ${{ steps.changes.outputs.build_changed }}
-    steps:
-      - name: Check out Python sources
-        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-        with:
-          fetch-depth: ${{ github.event_name == 'pull_request' && 2 || 1 }}
-          sparse-checkout: |
-            .github
-            src
-            stubs
-            tests
-          persist-credentials: false
-      - name: Detect archive build changes
-        id: changes
-        if: ${{ github.event_name == 'pull_request' }}
-        run: python3 .github/scripts/detect-build-changes.py >> "$GITHUB_OUTPUT"
-      - name: Set up uv
-        uses: astral-sh/setup-uv@2a39bcff78b189a5800d31cfcf0205c7a3e8381e # v10.4.1
-        with:
-          version: '0.13.12'
-          python-version: '3.10'
-          enable-cache: false
-      - name: Install locked dependencies
-        run: uv sync --locked
-      - name: Check lint rules
-        run: uv run --locked --no-sync ruff check
-      - name: Check formatting
-        run: uv run --locked --no-sync ruff format --check
-      - name: Check types
-        run: uv run --locked --no-sync mypy
-
-  test:
-    name: Test
-    runs-on: ubuntu-26.04
-    steps:
-      - name: Check out Python sources
-        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-        with:
-          sparse-checkout: |
-            src
-            tests
-          persist-credentials: false
-      - name: Set up Node.js
-        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
-        with:
-          node-version: '26.14.0'
-          package-manager-cache: false
-      - name: Set up uv
-        uses: astral-sh/setup-uv@2a39bcff78b189a5800d31cfcf0205c7a3e8381e # v10.4.1
-        with:
-          version: '0.13.12'
-          python-version: '3.10'
-          enable-cache: false
-      - name: Install locked dependencies
-        run: uv sync --locked --group deploy
-      - name: Install Pagefind
-        run: npm ci --ignore-scripts --no-audit --no-fund
-      - name: Run pytest
-        env:
-          ORMOS_R2_LIST_TOKEN: >-
-            ${{
-              github.repository == 'maxmakesmagic/ormos' &&
-              ((github.event_name == 'push' && github.ref == 'refs/heads/main') ||
-                (github.event_name == 'pull_request' &&
-                 github.event.pull_request.head.repo.full_name == github.repository &&
-                 github.event.pull_request.user.login == 'maxmakesmagic')) &&
-              secrets.R2_LIST_API_TOKEN || ''
-            }}
-        run: uv run --locked --no-sync pytest
+  checks:
+    name: Checks
+    uses: ./.github/workflows/archive-checks.yml
+    secrets:
+      R2_LIST_API_TOKEN: ${{ secrets.R2_LIST_API_TOKEN }}
 
   plan:
     name: Build pull request
-    needs: [lint, test]
-    if: >-
-      ${{
-        github.repository == 'maxmakesmagic/ormos' &&
-        github.event_name == 'pull_request' &&
-        needs.lint.outputs.build_changed == 'true'
-      }}
+    needs: checks
     runs-on: >-
       ${{
-        (github.event.pull_request.head.repo.full_name == github.repository &&
+        (github.repository == 'maxmakesmagic/ormos' &&
+        needs.checks.outputs.build_changed == 'true' &&
+        github.event.pull_request.head.repo.full_name == github.repository &&
         github.event.pull_request.user.login != 'dependabot[bot]' &&
         vars.ORMOS_RUNNER) || 'ubuntu-24.04'
       }}
+    env:
+      BUILD_ARCHIVE: ${{ github.repository == 'maxmakesmagic/ormos' && needs.checks.outputs.build_changed == 'true' }}
     steps:
       - name: Check out workflow files
+        if: ${{ env.BUILD_ARCHIVE == 'true' }}
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           sparse-checkout: .github
           persist-credentials: false
       - name: Build archive site
+        if: ${{ env.BUILD_ARCHIVE == 'true' }}
         uses: ./.github/actions/build-site
       - name: Calculate upload plan
         id: plan
         if: >-
           ${{
+            env.BUILD_ARCHIVE == 'true' &&
             github.event.pull_request.head.repo.full_name == github.repository &&
             github.event.pull_request.user.login != 'dependabot[bot]'
           }}
@@ -134,7 +65,7 @@ jobs:
           python3 .github/scripts/summarize-upload-plan.py "$RUNNER_TEMP/upload-plan"
           >> "$GITHUB_STEP_SUMMARY"
       - name: Save upload plan
-        if: ${{ !cancelled() && steps.plan.outcome != 'skipped' }}
+        if: ${{ !cancelled() && env.BUILD_ARCHIVE == 'true' && steps.plan.outcome != 'skipped' }}
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: upload-plan-${{ github.run_attempt }}
@@ -144,52 +75,16 @@ jobs:
           if-no-files-found: ignore
           retention-days: 7
 
-  deploy:
-    name: Build and deploy archive
-    needs: [lint, test]
-    if: >-
-      ${{
-        github.repository == 'maxmakesmagic/ormos' &&
-        github.event_name == 'push' && github.event.deleted != true &&
-        github.ref == 'refs/heads/main'
-      }}
-    runs-on: ${{ vars.ORMOS_RUNNER || 'ubuntu-24.04' }}
-    environment:
-      name: production
-      url: https://archive.ormos.uk
+  success:
+    name: Success
+    needs: [checks, plan]
+    if: ${{ always() }}
+    runs-on: ubuntu-24.04
     steps:
-      - name: Check out workflow files
-        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-        with:
-          sparse-checkout: .github
-          persist-credentials: false
-      - name: Build archive site
-        uses: ./.github/actions/build-site
-      - name: Check current main commit
+      - name: Check lint, test, and build results
         env:
-          GH_TOKEN: ${{ github.token }}
-        run: bash .github/scripts/check-main.sh
-      - name: Apply site plan
-        id: deploy
-        env:
-          AWS_ACCESS_KEY_ID: ${{ secrets.R2_DEPLOY_ACCESS_KEY_ID }}
-          AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_DEPLOY_SECRET_ACCESS_KEY }}
-          ORMOS_R2_LIST_TOKEN: ${{ secrets.R2_LIST_API_TOKEN }}
-        run: >-
-          uv run --locked --no-sync ormos-deploy
-          --site "$RUNNER_TEMP/site" --output "$RUNNER_TEMP/upload-plan" --apply
-      - name: Summarize R2 upload plan
-        if: ${{ steps.deploy.outcome == 'success' }}
-        run: >-
-          python3 .github/scripts/summarize-upload-plan.py "$RUNNER_TEMP/upload-plan"
-          >> "$GITHUB_STEP_SUMMARY"
-      - name: Save upload plan
-        if: ${{ !cancelled() && steps.deploy.outcome != 'skipped' }}
-        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
-        with:
-          name: upload-plan-${{ github.run_attempt }}
-          path: |
-            ${{ runner.temp }}/upload-plan/upload.ndjson
-            ${{ runner.temp }}/upload-plan/removed.ndjson
-          if-no-files-found: ignore
-          retention-days: 7
+          CHECKS_RESULT: ${{ needs.checks.result }}
+          BUILD_RESULT: ${{ needs.plan.result }}
+        run: |
+          printf 'Lint and tests: %s\nArchive build: %s\n' "$CHECKS_RESULT" "$BUILD_RESULT"
+          [[ "$CHECKS_RESULT" == success && "$BUILD_RESULT" == success ]]
