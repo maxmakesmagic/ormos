@@ -1,0 +1,91 @@
+name: Archive checks
+
+on:
+  workflow_call:
+    outputs:
+      build_changed:
+        description: Whether the pull request changes archive build inputs.
+        value: ${{ jobs.lint.outputs.build_changed }}
+    secrets:
+      R2_LIST_API_TOKEN:
+        required: false
+
+permissions:
+  contents: read
+
+jobs:
+  lint:
+    name: Lint
+    runs-on: ubuntu-26.04
+    outputs:
+      build_changed: ${{ steps.changes.outputs.build_changed }}
+    steps:
+      - name: Check out Python sources
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: ${{ github.event_name == 'pull_request' && 2 || 1 }}
+          sparse-checkout: |
+            .github
+            src
+            stubs
+            tests
+          persist-credentials: false
+      - name: Detect archive build changes
+        id: changes
+        if: ${{ github.event_name == 'pull_request' }}
+        run: python3 .github/scripts/detect-build-changes.py >> "$GITHUB_OUTPUT"
+      - name: Set up uv
+        uses: astral-sh/setup-uv@2a39bcff78b189a5800d31cfcf0205c7a3e8381e # v10.4.1
+        with:
+          version: '0.13.12'
+          python-version: '3.10'
+          enable-cache: false
+      - name: Install locked dependencies
+        run: uv sync --locked
+      - name: Check lint rules
+        run: uv run --locked --no-sync ruff check
+      - name: Check formatting
+        run: uv run --locked --no-sync ruff format --check
+      - name: Check types
+        run: uv run --locked --no-sync mypy
+
+  test:
+    name: Test
+    runs-on: ubuntu-26.04
+    steps:
+      - name: Check out Python sources
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          sparse-checkout: |
+            src
+            tests
+          persist-credentials: false
+      - name: Set up Node.js
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: '26.14.0'
+          package-manager-cache: false
+      - name: Set up uv
+        uses: astral-sh/setup-uv@2a39bcff78b189a5800d31cfcf0205c7a3e8381e # v10.4.1
+        with:
+          version: '0.13.12'
+          python-version: '3.10'
+          enable-cache: false
+      - name: Install locked dependencies
+        run: uv sync --locked --group deploy
+      - name: Install Pagefind
+        run: npm ci --ignore-scripts --no-audit --no-fund
+      - name: Run pytest
+        env:
+          ORMOS_R2_ACCOUNT_ID: ${{ vars.ORMOS_R2_ACCOUNT_ID }}
+          ORMOS_R2_SITE_BUCKET: ${{ vars.ORMOS_R2_SITE_BUCKET || 'ormos-site' }}
+          ORMOS_R2_LIST_TOKEN: >-
+            ${{
+              github.repository == 'maxmakesmagic/ormos' &&
+              ((github.event_name == 'push' && github.ref == 'refs/heads/main') ||
+                (github.event_name == 'pull_request' &&
+                 github.event.pull_request.head.repo.full_name == github.repository &&
+                 github.event.pull_request.user.login == 'maxmakesmagic')) &&
+              secrets.R2_LIST_API_TOKEN || ''
+            }}
+        run: uv run --locked --no-sync pytest

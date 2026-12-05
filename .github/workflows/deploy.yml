@@ -1,0 +1,78 @@
+name: Deploy archive site
+
+on:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ormos-site-${{ github.ref }}
+
+env:
+  ORMOS_R2_ACCOUNT_ID: ${{ vars.ORMOS_R2_ACCOUNT_ID }}
+  ORMOS_R2_STATE_BUCKET: ${{ vars.ORMOS_R2_STATE_BUCKET }}
+  ORMOS_R2_SITE_BUCKET: ${{ vars.ORMOS_R2_SITE_BUCKET || 'ormos-site' }}
+
+jobs:
+  checks:
+    name: Checks
+    uses: ./.github/workflows/archive-checks.yml
+    secrets:
+      R2_LIST_API_TOKEN: ${{ secrets.R2_LIST_API_TOKEN }}
+
+  deploy:
+    name: Build and deploy archive
+    needs: checks
+    runs-on: >-
+      ${{
+        (github.repository == 'maxmakesmagic/ormos' && github.event.deleted != true && vars.ORMOS_RUNNER)
+        || 'ubuntu-24.04'
+      }}
+    environment:
+      name: production
+      url: https://archive.ormos.uk
+      deployment: ${{ github.repository == 'maxmakesmagic/ormos' && github.event.deleted != true }}
+    env:
+      DEPLOY_ARCHIVE: ${{ github.repository == 'maxmakesmagic/ormos' && github.event.deleted != true }}
+    steps:
+      - name: Check out workflow files
+        if: ${{ env.DEPLOY_ARCHIVE == 'true' }}
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          sparse-checkout: .github
+          persist-credentials: false
+      - name: Build archive site
+        if: ${{ env.DEPLOY_ARCHIVE == 'true' }}
+        uses: ./.github/actions/build-site
+      - name: Check current main commit
+        if: ${{ env.DEPLOY_ARCHIVE == 'true' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: bash .github/scripts/check-main.sh
+      - name: Apply site plan
+        id: deploy
+        if: ${{ env.DEPLOY_ARCHIVE == 'true' }}
+        env:
+          AWS_ACCESS_KEY_ID: ${{ secrets.R2_DEPLOY_ACCESS_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_DEPLOY_SECRET_ACCESS_KEY }}
+          ORMOS_R2_LIST_TOKEN: ${{ secrets.R2_LIST_API_TOKEN }}
+        run: >-
+          uv run --locked --no-sync ormos-deploy
+          --site "$RUNNER_TEMP/site" --output "$RUNNER_TEMP/upload-plan" --apply
+      - name: Summarize R2 upload plan
+        if: ${{ steps.deploy.outcome == 'success' }}
+        run: >-
+          python3 .github/scripts/summarize-upload-plan.py "$RUNNER_TEMP/upload-plan"
+          >> "$GITHUB_STEP_SUMMARY"
+      - name: Save upload plan
+        if: ${{ !cancelled() && env.DEPLOY_ARCHIVE == 'true' && steps.deploy.outcome != 'skipped' }}
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: upload-plan-${{ github.run_attempt }}
+          path: |
+            ${{ runner.temp }}/upload-plan/upload.ndjson
+            ${{ runner.temp }}/upload-plan/removed.ndjson
+          if-no-files-found: ignore
+          retention-days: 7
