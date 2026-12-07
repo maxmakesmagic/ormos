@@ -37,7 +37,7 @@ jobs:
       - name: Set up uv
         uses: astral-sh/setup-uv@2a39bcff78b189a5800d31cfcf0205c7a3e8381e # v10.4.1
         with:
-          version: '0.13.12'
+          version: '0.13.13'
           python-version: '3.10'
           enable-cache: false
       - name: Install locked dependencies
@@ -68,7 +68,7 @@ jobs:
       - name: Set up uv
         uses: astral-sh/setup-uv@2a39bcff78b189a5800d31cfcf0205c7a3e8381e # v10.4.1
         with:
-          version: '0.13.12'
+          version: '0.13.13'
           python-version: '3.10'
           enable-cache: false
       - name: Install locked dependencies
