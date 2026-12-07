@@ -58,6 +58,11 @@ def test_article_template_renders_metadata_and_clean_body(tmp_path: Path) -> Non
         ---
         Some **article text**.
 
+        | Rank | Name |
+        | ---- | ---- |
+        | 1    | Alice |
+        | 2    | Bob |
+
         <script>discard this block</script>
 
         <div class="image-reveals">
@@ -72,6 +77,7 @@ def test_article_template_renders_metadata_and_clean_body(tmp_path: Path) -> Non
     url = PUBLIC_ARCHIVE_ORIGIN + "/fr/articles/feature/2024/example"
 
     assert '<html lang="fr">' in page
+    assert '<script type="module" src="/assets/column-sort.js"></script>' in head
     assert '<link rel="canonical" href="/fr/articles/feature/2024/example">' in head
     assert '<meta property="og:type" content="article">' in head
     assert '<meta property="og:site_name" content="Ormos">' in head
