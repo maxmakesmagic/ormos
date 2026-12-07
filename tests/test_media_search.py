@@ -97,7 +97,8 @@ def _article_index(site: Path) -> dict[Path, str]:
     return {
         path.relative_to(bundle): sha256(path.read_bytes()).hexdigest()
         for path in bundle.rglob("*")
-        if path.is_file() and path.relative_to(bundle).parts[0] != "media"
+        if path.is_file()
+        and path.relative_to(bundle).parts[0] not in {"media", "order"}
     }
 
 
@@ -188,6 +189,14 @@ def test_media_search_keeps_the_planned_article_index(tmp_path: Path) -> None:
         (fragment,) = index_path.glob("fragment/*.pf_fragment")
         payload = decompress(fragment.read_bytes()).removeprefix(b"pagefind_dcd")
         assert json.loads(payload)["filters"] == expected_filters[language]
+        order = json.loads((site / f"pagefind/order/{language}.json").read_bytes())
+        assert (
+            order[fragment.stem]
+            == {
+                "en": ["Drive to Work", "2014-05-05"],
+                "ja": ["Pro Tour Kobe (2004) · Finals", ""],
+            }[language]
+        )
     assert not site_file(site, "/media/search").exists()
     media = site_file(site, "/media").read_text(encoding="utf-8")
     assert 'href="/search"' in media
@@ -197,6 +206,11 @@ def test_media_search_keeps_the_planned_article_index(tmp_path: Path) -> None:
         panel = site_file(site, route).read_text(encoding="utf-8")
         assert '<form id="search"' in panel
         assert 'id="query"' in panel
+        assert (
+            panel.index("</form>")
+            < panel.index('id="search-sort"')
+            < panel.index('id="search-results"')
+        )
         assert 'href="/media/search"' not in panel
         assert "/assets/search.js" in panel
         if locale == "en":

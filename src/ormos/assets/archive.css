@@ -330,9 +330,12 @@ th { background: #f0e9dc; }
 }
 .search-input { margin-block: .3rem 1rem; }
 #search label[for="query"] { display: block; margin-top: .65rem; }
-#search select { max-width: 100%; padding: .45rem .65rem; border: 1px solid var(--muted); border-radius: .2rem; font: inherit; }
+#search select, #search-sort { max-width: 100%; padding: .45rem .65rem; border: 1px solid var(--muted); border-radius: .2rem; font: inherit; }
 .search-options { display: flex; flex-wrap: wrap; gap: .65rem 1rem; margin-bottom: 1rem; }
 .search-options > div { display: grid; gap: .25rem; max-width: 100%; }
+.search-results-toolbar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .4rem 1rem; }
+.search-results-toolbar p { margin: 0; }
+.search-results-sort:not([hidden]) { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem .65rem; }
 #search-filters {
   flex-wrap: wrap;
   gap: .65rem 1rem;

@@ -33,7 +33,7 @@ class MediaSearchRecord:
     kind: Literal["podcast", "video"]
     language: str
     content: str
-    year: str = ""
+    published: str = ""
     event: str = ""
 
     @classmethod
@@ -44,18 +44,21 @@ class MediaSearchRecord:
         kind: Literal["podcast", "video"],
         transcript: VideoTranscript,
         *,
-        year: str = "",
+        published: str = "",
         event: str = "",
     ) -> MediaSearchRecord:
         """Use the primary language subtag from the transcript locale."""
         language = transcript.locale.partition("-")[0].lower()
-        return cls(url, title, kind, language, transcript.text.strip(), year, event)
+        return cls(
+            url, title, kind, language, transcript.text.strip(), published, event
+        )
 
     @property
     def search_filters(self) -> dict[str, dict[str, str]]:
         """Return the filter values and display labels for this transcript."""
         if self.kind == "podcast":
-            return {"year": {self.year or "undated": self.year or "Undated"}}
+            year = self.published[:4]
+            return {"year": {year or "undated": year or "Undated"}}
         return {"event": {self.event or "unknown": self.event or "Unknown event"}}
 
 
@@ -85,7 +88,7 @@ class MediaSearchIndex:
                 episode.title,
                 "podcast",
                 episode.transcript,
-                year=episode.date[:4],
+                published=episode.date,
             )
             for episode in podcasts.episodes
             if episode.transcript.text.strip()

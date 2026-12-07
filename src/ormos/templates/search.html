@@ -44,7 +44,19 @@
   {% endfor -%}
 </fieldset>
 </form>
-<p id="search-status" role="status"></p>
+<div class="search-results-toolbar">
+  <p id="search-status" role="status"></p>
+  <label class="search-results-sort" for="search-sort" hidden>
+    Sort by
+    <select id="search-sort" name="sort">
+      <option value="relevance">Relevance</option>
+      <option value="newest">Newest first</option>
+      <option value="oldest">Oldest first</option>
+      <option value="title-asc">Title A–Z</option>
+      <option value="title-desc">Title Z–A</option>
+    </select>
+  </label>
+</div>
 <ol id="search-results" class="records" aria-label="Search results"></ol>
 <noscript><p>Enable JavaScript to search the archive.</p></noscript>
 {% endblock %}

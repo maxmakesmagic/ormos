@@ -12,6 +12,7 @@ import pytest
 from ormos.content import ArticleSource, Document
 from ormos.paths import site_file, write_new
 from ormos.search import PAGEFIND_VERSION, SearchIndex
+from ormos.search_order import write_search_order
 
 ARTICLES = (
     ("en", "mox", "Mox Sapphire", "The sapphire artifact adds blue mana."),
@@ -238,3 +239,12 @@ def test_search_indexes_have_document_filters(tmp_path: Path) -> None:
         undated.path: {"year": ["undated"]},
         event.path: {"year": ["2006"]},
     }
+
+    dates = {article.path: article.published, event.path: event.published}
+    write_search_order(tmp_path, dates)
+    orders = json.loads((bundle.parent / "order/en.json").read_bytes())
+    for path in bundle.parent.rglob("*.pf_fragment"):
+        payload = decompress(path.read_bytes()).removeprefix(b"pagefind_dcd")
+        fragment = json.loads(payload)
+        url = fragment["url"].removesuffix("/index.html").rstrip("/")
+        assert orders[path.stem] == [fragment["meta"]["title"], dates.get(url, "")]

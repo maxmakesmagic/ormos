@@ -25,6 +25,7 @@ from .media_search import MediaSearchIndex
 from .paths import read_json_lines
 from .podcasts import PodcastLibrary
 from .search import SearchIndex
+from .search_order import write_search_order
 from .site import Site
 from .sitemap import Sitemap
 from .url_lookup import URL_LOOKUP_ROUTE, URL_LOOKUP_SCRIPT, write_url_lookup
@@ -176,6 +177,17 @@ class ArchiveBuilder:
             )
             if media_records:
                 media_search.build(media_records)
+            dates = {
+                document.path: day.isoformat()
+                for document in site.entries.values()
+                if (day := document.day) is not None
+            }
+            dates.update(
+                (record.url, record.published)
+                for record in media_records
+                if record.published
+            )
+            write_search_order(site.output, dates)
             if output.exists() or output.is_symlink():
                 raise FileExistsError(f"Destination already exists: {output}")
             site.output.rename(output)
