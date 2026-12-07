@@ -31,13 +31,13 @@
 <div class="search-input"><input type="search" id="query" name="q">
 <button type="submit">Search</button></div>
 <fieldset id="search-filters" hidden>
-  <legend>Filter articles</legend>
+  <legend>Filter results</legend>
   {% for name, label, options in filter_options -%}
   <label for="search-{{ name }}">{{ label }}
     <select id="search-{{ name }}" name="{{ name }}">
       <option value="">All</option>
-      {% for value, text in options -%}
-      <option value="{{ value }}">{{ text }}</option>
+      {% for value, text, scopes in options -%}
+      <option value="{{ value }}" data-scopes="{{ scopes }}">{{ text }}</option>
       {% endfor -%}
     </select>
   </label>

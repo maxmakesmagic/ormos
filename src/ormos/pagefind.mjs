@@ -20,16 +20,27 @@ if (!Array.isArray(sources)) {
   throw new Error("Pass an array of HTML paths or title records on standard input.");
 }
 
+function filterMetadata(filters) {
+  return Object.entries(filters).flatMap(([name, values]) =>
+    values.map((value) => {
+      const escaped = value.replaceAll("&", "&amp;").replaceAll('"', "&quot;").replaceAll("<", "&lt;");
+      return `<meta data-pagefind-filter="${name}[content]" content="${escaped}">`;
+    }),
+  ).join("");
+}
+
 try {
   const created = await createIndex();
   checkErrors(created, "Create Pagefind index");
   const { index } = created;
 
   for (const source of sources) {
-    if (typeof source === "string") {
-      const content = await readFile(join(siteRoot, source), "utf8");
-      const added = await index.addHTMLFile({ sourcePath: source, content });
-      checkErrors(added, `Index ${source}`);
+    if ("source_path" in source) {
+      const sourcePath = source.source_path;
+      const html = await readFile(join(siteRoot, sourcePath), "utf8");
+      const content = html.replace("</head>", () => filterMetadata(source.filters) + "</head>");
+      const added = await index.addHTMLFile({ sourcePath, content });
+      checkErrors(added, `Index ${sourcePath}`);
     } else {
       const added = await index.addCustomRecord(source);
       checkErrors(added, `Index title at ${source.url}`);

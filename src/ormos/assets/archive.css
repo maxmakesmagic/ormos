@@ -341,7 +341,7 @@ th { background: #f0e9dc; }
   border: 1px solid var(--line);
 }
 #search-filters:not([hidden]) { display: flex; }
-#search-filters label { display: grid; gap: .25rem; max-width: 100%; min-width: 0; }
+#search-filters label:not([hidden]) { display: grid; gap: .25rem; max-width: 100%; min-width: 0; }
 #query, #lookup-address { flex: 1; min-width: min(10rem, 100%); }
 #query, #video-query, #lookup-address { border: 1px solid var(--muted); }
 button, #query, #video-query, #lookup-address { padding: .45rem .65rem; border-radius: .2rem; }

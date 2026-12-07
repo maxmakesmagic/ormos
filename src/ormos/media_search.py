@@ -33,6 +33,8 @@ class MediaSearchRecord:
     kind: Literal["podcast", "video"]
     language: str
     content: str
+    year: str = ""
+    event: str = ""
 
     @classmethod
     def from_transcript(
@@ -41,10 +43,20 @@ class MediaSearchRecord:
         title: str,
         kind: Literal["podcast", "video"],
         transcript: VideoTranscript,
+        *,
+        year: str = "",
+        event: str = "",
     ) -> MediaSearchRecord:
         """Use the primary language subtag from the transcript locale."""
         language = transcript.locale.partition("-")[0].lower()
-        return cls(url, title, kind, language, transcript.text.strip())
+        return cls(url, title, kind, language, transcript.text.strip(), year, event)
+
+    @property
+    def search_filters(self) -> dict[str, dict[str, str]]:
+        """Return the filter values and display labels for this transcript."""
+        if self.kind == "podcast":
+            return {"year": {self.year or "undated": self.year or "Undated"}}
+        return {"event": {self.event or "unknown": self.event or "Unknown event"}}
 
 
 class MediaSearchIndex:
@@ -61,7 +73,7 @@ class MediaSearchIndex:
         """Collect media with searchable transcript text in a deterministic order."""
         records = [
             MediaSearchRecord.from_transcript(
-                video.path, video.display_title, "video", transcript
+                video.path, video.display_title, "video", transcript, event=video.event
             )
             for video in videos.videos
             if (transcript := videos.transcripts.get(video.url))
@@ -69,7 +81,11 @@ class MediaSearchIndex:
         ]
         records.extend(
             MediaSearchRecord.from_transcript(
-                episode.path, episode.title, "podcast", episode.transcript
+                episode.path,
+                episode.title,
+                "podcast",
+                episode.transcript,
+                year=episode.date[:4],
             )
             for episode in podcasts.episodes
             if episode.transcript.text.strip()
@@ -141,7 +157,13 @@ class MediaSearchIndex:
                         "content": f"{record.title}\n{record.content}",
                         "language": record.language,
                         "meta": {"title": record.title, "kind": record.kind},
-                        "filters": {"media": [record.kind]},
+                        "filters": {
+                            **{
+                                field: list(options)
+                                for field, options in record.search_filters.items()
+                            },
+                            "media": [record.kind],
+                        },
                     }
                     for record in records
                 ],

@@ -166,8 +166,8 @@ def test_search_reuses_only_unchanged_full_text_shards(
     assert _bundle_files(recovered) == _bundle_files(fresh)
 
 
-def test_title_index_has_only_article_titles_and_filter_values(tmp_path: Path) -> None:
-    """Keep body text and searchable author names out of the title index."""
+def test_search_indexes_have_document_filters(tmp_path: Path) -> None:
+    """Index filters for articles and events, and keep title search article-only."""
     article = Document.read(
         {
             "id": "lotus",
@@ -198,6 +198,7 @@ def test_title_index_has_only_article_titles_and_filter_values(tmp_path: Path) -
             "kind": "event",
             "path": "/en/events/finals",
             "title": "Finals",
+            "published": "2006-10-08",
         }
     )
     for document in (article, undated, event):
@@ -225,3 +226,15 @@ def test_title_index_has_only_article_titles_and_filter_values(tmp_path: Path) -
         "year": ["2004"],
     }
     assert fragments[undated.path]["filters"]["year"] == ["undated"]
+
+    full_text_filters = {}
+    for path in bundle.parent.glob("part-*/fragment/*.pf_fragment"):
+        payload = decompress(path.read_bytes()).removeprefix(b"pagefind_dcd")
+        fragment = json.loads(payload)
+        url = fragment["url"].removesuffix("/index.html").rstrip("/")
+        full_text_filters[url] = fragment["filters"]
+    assert full_text_filters == {
+        article.path: indexed["filters"],
+        undated.path: {"year": ["undated"]},
+        event.path: {"year": ["2006"]},
+    }

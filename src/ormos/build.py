@@ -146,9 +146,7 @@ class ArchiveBuilder:
                 library,
                 flash,
                 podcasts,
-                transcript_languages=frozenset(
-                    record.language for record in media_records
-                ),
+                media_records=media_records,
             )
             site.page(
                 MEDIA_NOT_FOUND_ROUTE,

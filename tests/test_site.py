@@ -251,8 +251,8 @@ def test_articles_landing_page(tmp_path: Path) -> None:
     assert "<script" not in landing
 
 
-def test_search_filters_use_local_article_metadata(tmp_path: Path) -> None:
-    """Offer distinct article filters for each language and retain undated articles."""
+def test_search_filters_use_local_document_metadata(tmp_path: Path) -> None:
+    """Offer localized filters for article and event scopes, including undated pages."""
     dated = replace(
         _document("article", "2024-05-15"),
         authors=(Person("markrosewater", "Mark Rosewater"),),
@@ -280,15 +280,18 @@ def test_search_filters_use_local_article_metadata(tmp_path: Path) -> None:
     assert '<option value="titles">Article titles</option>' in english
     assert '<input type="search" id="query" name="q">' in english
     assert '<fieldset id="search-filters" hidden>' in english
-    assert english.count('<option value="markrosewater">Mark Rosewater</option>') == 1
-    assert '<option value="makingmagic">Making Magic</option>' in english
-    assert '<option value="2024">2024</option>' in english
-    assert '<option value="undated">Undated</option>' in english
+    assert english.count('value="markrosewater" data-scopes="article text titles"') == 1
+    assert 'value="makingmagic" data-scopes="article text titles"' in english
+    assert 'value="2024" data-scopes="article text titles"' in english
+    assert 'value="undated" data-scopes="article text titles"' in english
     assert 'value="1970"' not in english
-    assert 'value="2025"' not in english
-    assert 'value="event-author"' not in english
+    assert 'value="2025" data-scopes="article text"' in english
+    assert 'value="event-author" data-scopes="article text"' in english
     assert 'value="author-fr"' not in english
-    assert '<option value="author-fr">Auteur français</option>' in translated
+    assert (
+        'value="author-fr" data-scopes="article text titles">Auteur français'
+        in translated
+    )
     assert 'value="markrosewater"' not in translated
     assert 'value="2023"' in translated
 

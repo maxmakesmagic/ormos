@@ -2,6 +2,7 @@
 
 import json
 import re
+from gzip import decompress
 from hashlib import sha256
 from pathlib import Path
 
@@ -174,13 +175,19 @@ def test_media_search_keeps_the_planned_article_index(tmp_path: Path) -> None:
     assert _article_index(site) == _article_index(baseline)
     manifest = json.loads((site / "pagefind/media/shards.json").read_bytes())
     assert manifest == {"en": ["/pagefind/media/en/"], "ja": ["/pagefind/media/ja/"]}
+    expected_filters = {
+        "en": {"media": ["podcast"], "year": ["2014"]},
+        "ja": {"media": ["video"], "event": ["Pro Tour Kobe (2004)"]},
+    }
     for language, (directory,) in manifest.items():
-        entry = json.loads(
-            (site / directory.lstrip("/") / "pagefind-entry.json").read_bytes()
-        )
+        index_path = site / directory.lstrip("/")
+        entry = json.loads((index_path / "pagefind-entry.json").read_bytes())
         assert {
             code: details["page_count"] for code, details in entry["languages"].items()
         } == {language: 1}
+        (fragment,) = index_path.glob("fragment/*.pf_fragment")
+        payload = decompress(fragment.read_bytes()).removeprefix(b"pagefind_dcd")
+        assert json.loads(payload)["filters"] == expected_filters[language]
     assert not site_file(site, "/media/search").exists()
     media = site_file(site, "/media").read_text(encoding="utf-8")
     assert 'href="/search"' in media
@@ -192,6 +199,12 @@ def test_media_search_keeps_the_planned_article_index(tmp_path: Path) -> None:
         assert 'id="query"' in panel
         assert 'href="/media/search"' not in panel
         assert "/assets/search.js" in panel
+        if locale == "en":
+            assert 'value="2014" data-scopes="podcast text">2014</option>' in panel
+            assert 'id="search-event"' not in panel
+        else:
+            assert 'value="Pro Tour Kobe (2004)" data-scopes="text video"' in panel
+            assert 'value="2014"' not in panel
         scope = _select(panel, "search-scope")
         assert 'name="scope"' in scope[1]
         assert re.findall(r'<option\b[^>]*\bvalue="([^"]*)"', scope[2]) == [

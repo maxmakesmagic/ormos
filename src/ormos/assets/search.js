@@ -21,10 +21,13 @@ const manifests = {
   titles: "/pagefind/titles/shards.json",
   media: "/pagefind/media/shards.json",
 };
+const filterOptions = new Map(
+  filterInputs.map((select) => [select, [...select.options]]),
+);
 const facetLabels = Object.fromEntries(
-  filterInputs.map((select) => [
+  [...filterOptions].map(([select, options]) => [
     select.name,
-    new Map([...select.options].map((option) => [option.value, option.textContent])),
+    new Map(options.map((option) => [option.value, option.textContent])),
   ]),
 );
 let searchVersion = 0;
@@ -124,17 +127,26 @@ function engineFor(source) {
 }
 
 function activeFilters() {
-  if (scope?.value !== "titles") return {};
   return Object.fromEntries(
-    filterInputs.filter((select) => select.value).map((select) => [select.name, select.value]),
+    filterInputs
+      .filter((select) => !select.disabled && select.value)
+      .map((select) => [select.name, select.value]),
   );
 }
 
 function showFilters() {
   if (!filterPanel) return;
-  const titlesOnly = scope?.value === "titles";
-  filterPanel.hidden = !titlesOnly;
-  filterPanel.disabled = !titlesOnly;
+  for (const [select, options] of filterOptions) {
+    const value = select.value;
+    const available = options.filter((option) =>
+      !option.value || (option.dataset.scopes || "titles").split(" ").includes(scope.value)
+    );
+    select.replaceChildren(...available);
+    select.value = available.some((option) => option.value === value) ? value : "";
+    select.disabled = available.length < 2;
+    select.parentElement.hidden = select.disabled;
+  }
+  filterPanel.hidden = filterInputs.every((select) => select.disabled);
 }
 
 async function search() {
@@ -161,10 +173,10 @@ async function search() {
       searchMedia && engineFor("media"),
     ]);
     if (version !== searchVersion) return;
-    const mediaFilters = mediaType ? { media: mediaType } : {};
+    const mediaFilters = mediaType ? { ...filters, media: mediaType } : filters;
     const responses = await Promise.all([
       articles && articles.search(term || null, { filters }),
-      media && media.search(term, { filters: mediaFilters }),
+      media && media.search(term || null, { filters: mediaFilters }),
     ]);
     if (version !== searchVersion) return;
     matches = responses.flatMap((response) => response?.results || []);
@@ -185,16 +197,15 @@ function restoreQuery() {
   const selected = query.get("scope");
   scope.value = [...scope.options].some((option) => option.value === selected) ? selected : "text";
   language.value = document.documentElement.lang.toLowerCase();
+  showFilters();
   for (const select of filterInputs) {
     const value = query.get(select.name);
-    select.value = facetLabels[select.name].has(value) ? value : "";
+    select.value = [...select.options].some((option) => option.value === value) ? value : "";
   }
-  showFilters();
   search();
 }
 
 function updateQuery() {
-  showFilters();
   const local = language.value === document.documentElement.lang.toLowerCase();
   const query = new URLSearchParams(activeFilters());
   if (scope.value !== "text") query.set("scope", scope.value);
@@ -219,7 +230,10 @@ for (const option of language.options) {
   const name = languageNames.of(option.value);
   if (name !== option.value) option.textContent = name;
 }
-scope.addEventListener("change", updateQuery);
+scope.addEventListener("change", () => {
+  showFilters();
+  updateQuery();
+});
 language.addEventListener("change", updateQuery);
 filterPanel?.addEventListener("change", updateQuery);
 more.addEventListener("click", () => showMore(searchVersion));
