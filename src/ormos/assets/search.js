@@ -2,6 +2,8 @@ const form = document.querySelector("#search");
 const input = document.querySelector("#query");
 const scope = form.elements.namedItem("scope");
 const language = document.querySelector("#search-language");
+const sortControl = document.querySelector("#search-sort");
+const sortLabel = sortControl?.parentElement;
 const filterPanel = document.querySelector("#search-filters");
 const filterInputs = [...(filterPanel?.querySelectorAll("select") || [])];
 const status = document.querySelector("#search-status");
@@ -14,6 +16,7 @@ more.hidden = true;
 results.after(more);
 
 const batchSize = 25;
+const locale = document.documentElement.lang.toLowerCase();
 const engines = new Map();
 const mediaLabels = new Map([["podcast", "Podcast"], ["video", "Video"]]);
 const manifests = {
@@ -21,15 +24,19 @@ const manifests = {
   titles: "/pagefind/titles/shards.json",
   media: "/pagefind/media/shards.json",
 };
+const filterOptions = new Map(
+  filterInputs.map((select) => [select, [...select.options]]),
+);
 const facetLabels = Object.fromEntries(
-  filterInputs.map((select) => [
+  [...filterOptions].map(([select, options]) => [
     select.name,
-    new Map([...select.options].map((option) => [option.value, option.textContent])),
+    new Map(options.map((option) => [option.value, option.textContent])),
   ]),
 );
 let searchVersion = 0;
 let matches = [];
 let rendered = 0;
+let orderRequest;
 
 function excerpt(html) {
   const source = document.createElement("template");
@@ -47,7 +54,7 @@ function excerpt(html) {
   return summary;
 }
 
-function resultRow(documentResult, titlesOnly) {
+function resultRow(documentResult, titlesOnly, date) {
   const { url, meta, filters, excerpt: snippet } = documentResult;
   const destination = new URL(url, location.origin);
   if (destination.origin !== location.origin) return null;
@@ -62,6 +69,13 @@ function resultRow(documentResult, titlesOnly) {
     label.className = "count";
     label.textContent = mediaLabel;
     item.append(" · ", label);
+  }
+  if (date !== undefined) {
+    const publication = document.createElement(date ? "time" : "span");
+    if (date) publication.dateTime = date;
+    publication.className = "count";
+    publication.textContent = date || "Undated";
+    item.append(" · ", publication);
   }
   if (titlesOnly) {
     const details = ["author", "column", "year"].flatMap((field) =>
@@ -83,9 +97,12 @@ async function showMore(version) {
   more.disabled = true;
   const batchEnd = Math.min(matches.length, rendered + batchSize);
   try {
-    const pages = await Promise.all(matches.slice(rendered, batchEnd).map((result) => result.data()));
+    const batch = matches.slice(rendered, batchEnd);
+    const pages = await Promise.all(batch.map((result) => result.data()));
     if (version !== searchVersion) return;
-    const rows = pages.map((page) => resultRow(page, scope?.value === "titles")).filter(Boolean);
+    const rows = pages.map((page, index) =>
+      resultRow(page, scope?.value === "titles", batch[index].date)
+    ).filter(Boolean);
     results.append(...rows);
     rendered = batchEnd;
     status.textContent = `Showing ${rendered.toLocaleString()} of ${matches.length.toLocaleString()} results.`;
@@ -101,7 +118,6 @@ async function loadEngine(source) {
   const response = await fetch(manifests[source]);
   if (!response.ok) throw new Error("Search index unavailable");
   const shards = await response.json();
-  const locale = document.documentElement.lang.toLowerCase();
   const paths = shards[locale];
   if (!paths?.length) return null;
   const [primary, ...remaining] = paths;
@@ -123,24 +139,71 @@ function engineFor(source) {
   return engines.get(source);
 }
 
+function loadSortKeys() {
+  if (!orderRequest) {
+    orderRequest = fetch(`/pagefind/order/${locale}.json`).then((response) => {
+      if (!response.ok) throw new Error("Search sort index unavailable");
+      return response.json();
+    }).catch((error) => {
+      orderRequest = null;
+      throw error;
+    });
+  }
+  return orderRequest;
+}
+
+async function sortMatches(results, order) {
+  const keys = await loadSortKeys();
+  const entries = results.map((result) => ({ result, key: keys[result.id] }));
+  await Promise.all(entries.filter(({ key }) => !Array.isArray(key)).map(async (entry) => {
+    const { url, meta } = await entry.result.data();
+    entry.key = entry.key?.[url] || [meta.title || "Archived document", ""];
+  }));
+  const byDate = order === "newest" || order === "oldest";
+  const dateDirection = order === "newest" ? -1 : 1;
+  const titleDirection = order === "title-desc" ? -1 : 1;
+  const collator = new Intl.Collator(locale, { sensitivity: "base", numeric: true });
+  entries.sort((a, b) => {
+    const [titleA, dateA] = a.key;
+    const [titleB, dateB] = b.key;
+    if (byDate && dateA !== dateB) {
+      if (!dateA) return 1;
+      if (!dateB) return -1;
+      return (dateA < dateB ? -1 : 1) * dateDirection;
+    }
+    return collator.compare(titleA, titleB) * titleDirection;
+  });
+  return entries.map(({ result, key }) => byDate ? { ...result, date: key[1] } : result);
+}
+
 function activeFilters() {
-  if (scope?.value !== "titles") return {};
   return Object.fromEntries(
-    filterInputs.filter((select) => select.value).map((select) => [select.name, select.value]),
+    filterInputs
+      .filter((select) => !select.disabled && select.value)
+      .map((select) => [select.name, select.value]),
   );
 }
 
 function showFilters() {
   if (!filterPanel) return;
-  const titlesOnly = scope?.value === "titles";
-  filterPanel.hidden = !titlesOnly;
-  filterPanel.disabled = !titlesOnly;
+  for (const [select, options] of filterOptions) {
+    const value = select.value;
+    const available = options.filter((option) =>
+      !option.value || (option.dataset.scopes || "titles").split(" ").includes(scope.value)
+    );
+    select.replaceChildren(...available);
+    select.value = available.some((option) => option.value === value) ? value : "";
+    select.disabled = available.length < 2;
+    select.parentElement.hidden = select.disabled;
+  }
+  filterPanel.hidden = filterInputs.every((select) => select.disabled);
 }
 
 async function search() {
   const version = ++searchVersion;
   const term = input.value.trim();
   const selected = scope.value;
+  const order = sortControl?.value || "relevance";
   const titlesOnly = selected === "titles";
   const filters = activeFilters();
   results.replaceChildren();
@@ -149,6 +212,7 @@ async function search() {
   rendered = 0;
   if (!term && !Object.keys(filters).length) {
     status.textContent = "";
+    if (sortLabel) sortLabel.hidden = true;
     return;
   }
   status.textContent = "Searching…";
@@ -161,14 +225,21 @@ async function search() {
       searchMedia && engineFor("media"),
     ]);
     if (version !== searchVersion) return;
-    const mediaFilters = mediaType ? { media: mediaType } : {};
+    const mediaFilters = mediaType ? { ...filters, media: mediaType } : filters;
     const responses = await Promise.all([
       articles && articles.search(term || null, { filters }),
-      media && media.search(term, { filters: mediaFilters }),
+      media && media.search(term || null, { filters: mediaFilters }),
     ]);
     if (version !== searchVersion) return;
-    matches = responses.flatMap((response) => response?.results || []);
-    if (articles && media) matches.sort((a, b) => b.score - a.score);
+    let found = responses.flatMap((response) => response?.results || []);
+    if (sortLabel) sortLabel.hidden = found.length === 0;
+    if (order !== "relevance" && found.length) {
+      found = await sortMatches(found, order);
+    } else if (articles && media) {
+      found.sort((a, b) => b.score - a.score);
+    }
+    if (version !== searchVersion) return;
+    matches = found;
     if (matches.length) {
       await showMore(version);
     } else {
@@ -184,20 +255,25 @@ function restoreQuery() {
   input.value = query.get("q") || "";
   const selected = query.get("scope");
   scope.value = [...scope.options].some((option) => option.value === selected) ? selected : "text";
-  language.value = document.documentElement.lang.toLowerCase();
+  if (sortControl) {
+    const order = query.get("sort");
+    sortControl.value = [...sortControl.options].some((option) => option.value === order)
+      ? order : "relevance";
+  }
+  language.value = locale;
+  showFilters();
   for (const select of filterInputs) {
     const value = query.get(select.name);
-    select.value = facetLabels[select.name].has(value) ? value : "";
+    select.value = [...select.options].some((option) => option.value === value) ? value : "";
   }
-  showFilters();
   search();
 }
 
 function updateQuery() {
-  showFilters();
-  const local = language.value === document.documentElement.lang.toLowerCase();
+  const local = language.value === locale;
   const query = new URLSearchParams(activeFilters());
   if (scope.value !== "text") query.set("scope", scope.value);
+  if (sortControl && sortControl.value !== "relevance") query.set("sort", sortControl.value);
   const term = input.value.trim();
   if (term) query.set("q", term);
   const url = new URL(language.selectedOptions[0].dataset.path, location.origin);
@@ -219,8 +295,12 @@ for (const option of language.options) {
   const name = languageNames.of(option.value);
   if (name !== option.value) option.textContent = name;
 }
-scope.addEventListener("change", updateQuery);
+scope.addEventListener("change", () => {
+  showFilters();
+  updateQuery();
+});
 language.addEventListener("change", updateQuery);
+sortControl?.addEventListener("change", updateQuery);
 filterPanel?.addEventListener("change", updateQuery);
 more.addEventListener("click", () => showMore(searchVersion));
 window.addEventListener("popstate", restoreQuery);

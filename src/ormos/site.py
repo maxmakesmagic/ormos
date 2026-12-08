@@ -3,7 +3,7 @@
 import json
 import re
 from collections import defaultdict
-from collections.abc import Mapping, Sequence
+from collections.abc import Iterable, Mapping, Sequence
 from dataclasses import asdict, dataclass
 from datetime import date
 from pathlib import Path
@@ -20,8 +20,10 @@ from .html import (
     render_page,
     render_template,
 )
+from .media_search import MediaSearchRecord
 from .paths import component, route, site_file, write_new
 from .podcasts import PodcastLibrary
+from .search import SearchIndex
 from .videos import VideoLibrary
 
 PAGE_SIZE = 200
@@ -489,7 +491,7 @@ class Site:
         flash: FlashLibrary | None = None,
         podcasts: PodcastLibrary | None = None,
         *,
-        transcript_languages: frozenset[str] = frozenset(),
+        media_records: Sequence[MediaSearchRecord] = (),
     ) -> None:
         """Write the home page, archive directories, and search pages."""
         videos = library.videos
@@ -544,11 +546,11 @@ class Site:
                 table_column="column",
                 paginate=False,
             )
-        for (lang, slug), records in localized_authors.items():
+        for (lang, slug), author_records in localized_authors.items():
             self.entries_page(
                 f"/{lang}/authors/{slug}",
                 author_names[slug],
-                self._grouped_rows(records),
+                self._grouped_rows(author_records),
                 lang=lang,
                 table_column="column",
                 paginate=False,
@@ -564,8 +566,8 @@ class Site:
                 for year, records in sorted(years.items(), reverse=True)
             ],
         )
-        for year, records in years.items():
-            self.entries_page(f"/years/{year}", year, records)
+        for year, year_records in years.items():
+            self.entries_page(f"/years/{year}", year, year_records)
 
         choices = [
             ("/articles", "Articles", len(articles)),
@@ -590,53 +592,65 @@ class Site:
         if media:
             choices.append((MEDIA_ROUTE, "Media", sum(count for _, _, count in media)))
         self.groups_page("/", SITE_NAME, choices)
-        self.search_navigation(articles, transcript_languages)
+        self.search_navigation(records, media_records)
 
     def search_navigation(
-        self, articles: list[Document], transcript_languages: frozenset[str]
+        self, records: Iterable[Document], media_records: Sequence[MediaSearchRecord]
     ) -> None:
-        """Write localized search pages with filters for archived articles."""
-        columns: defaultdict[str, dict[str, str]] = defaultdict(dict)
-        authors: defaultdict[str, dict[str, str]] = defaultdict(dict)
-        years: defaultdict[str, set[int | None]] = defaultdict(set)
-        for article in articles:
-            if article.kind != "article":
-                continue
-            lang = article.lang.lower()
-            if article.column_slug:
-                columns[lang].setdefault(article.column_slug, article.column)
-            for author in article.authors:
-                authors[lang].setdefault(author.slug, author.name)
-            day = article.day
-            years[lang].add(day.year if day else None)
+        """Write localized search pages with filter options for each scope."""
+        options: defaultdict[str, dict[tuple[str, str], tuple[str, set[str]]]]
+        options = defaultdict(dict)
 
+        def add_options(
+            lang: str, fields: dict[str, dict[str, str]], *scopes: str
+        ) -> None:
+            for field, values in fields.items():
+                for value, label in values.items():
+                    _, available = options[lang].setdefault(
+                        (field, value), (label, set())
+                    )
+                    available.update(scopes)
+
+        for document in records:
+            scopes = (
+                ("text", "article", "titles")
+                if document.kind == "article"
+                else ("text", "article")
+            )
+            add_options(
+                document.lang.lower(), SearchIndex.document_filters(document), *scopes
+            )
+        for record in media_records:
+            add_options(record.language, record.search_filters, "text", record.kind)
+
+        transcript_languages = {record.language for record in media_records}
         languages = {component(entry.lang).lower() for entry in self.entries.values()}
         search_pages = {
             lang: ("/search" if lang == "en" else f"/search/{lang}")
             for lang in sorted(languages | transcript_languages | {"en"})
         }
         for language, path in search_pages.items():
-            known_years = sorted(
-                (year for year in years[language] if year is not None), reverse=True
-            )
-            year_options = [(str(year), str(year)) for year in known_years]
-            if None in years[language]:
-                year_options.append(("undated", "Undated"))
-            filter_options = [
-                (
-                    name,
-                    label,
-                    sorted(
-                        values[language].items(),
-                        key=lambda option: (option[1].casefold(), option[0]),
-                    ),
-                )
-                for name, label, values in (
-                    ("column", "Column", columns),
-                    ("author", "Author", authors),
-                )
-            ]
-            filter_options.append(("year", "Publication year", year_options))
+            filter_options = []
+            for name, label in (
+                ("column", "Column"),
+                ("author", "Author"),
+                ("year", "Publication year"),
+                ("event", "Video event"),
+            ):
+                choices = [
+                    (value, text, " ".join(sorted(scopes)))
+                    for (field, value), (text, scopes) in options[language].items()
+                    if field == name
+                ]
+                if name == "year":
+                    choices.sort(
+                        key=lambda choice: int(choice[0]) if choice[0].isdigit() else 0,
+                        reverse=True,
+                    )
+                else:
+                    choices.sort(key=lambda choice: (choice[1].casefold(), choice[0]))
+                if choices:
+                    filter_options.append((name, label, choices))
             self.page(
                 path,
                 render_page(

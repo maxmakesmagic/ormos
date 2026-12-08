@@ -43,6 +43,13 @@ class TitleRecord(TypedDict):
     filters: dict[str, list[str]]
 
 
+class HTMLRecord(TypedDict):
+    """A rendered page and the filters to add when indexing it."""
+
+    source_path: str
+    filters: dict[str, list[str]]
+
+
 class SearchIndex:
     """Index the canonical documents already rendered in a site directory."""
 
@@ -56,6 +63,9 @@ class SearchIndex:
     ) -> None:
         """Build full-text and article-title indexes for each language."""
         documents = tuple(documents)
+        by_file = {
+            site_file(self.output, document.path): document for document in documents
+        }
         search = self.output / "pagefind"
         html_shards = (
             self._planned_shards(documents, plan_path)
@@ -65,7 +75,16 @@ class SearchIndex:
         self._build_bundle(
             search,
             (
-                (name, [path.relative_to(self.output).as_posix() for path in files])
+                (
+                    name,
+                    [
+                        HTMLRecord(
+                            source_path=path.relative_to(self.output).as_posix(),
+                            filters=self._filter_values(by_file[path]),
+                        )
+                        for path in files
+                    ],
+                )
                 for name, files in html_shards
             ),
             copy_runtime=True,
@@ -75,7 +94,7 @@ class SearchIndex:
     def _build_bundle(
         self,
         directory: Path,
-        shards: Iterable[tuple[str, list[str] | list[TitleRecord]]],
+        shards: Iterable[tuple[str, list[HTMLRecord] | list[TitleRecord]]],
         *,
         copy_runtime: bool = False,
     ) -> None:
@@ -114,6 +133,26 @@ class SearchIndex:
         )
 
     @staticmethod
+    def document_filters(document: Document) -> dict[str, dict[str, str]]:
+        """Return the filter values and display labels for an archived document."""
+        day = document.day
+        year = str(day.year) if day else "undated"
+        filters = {
+            "author": {person.slug: person.name for person in document.authors},
+            "year": {year: year if day else "Undated"},
+        }
+        if document.column_slug:
+            filters["column"] = {document.column_slug: document.column}
+        return filters
+
+    @staticmethod
+    def _filter_values(document: Document) -> dict[str, list[str]]:
+        return {
+            field: list(options)
+            for field, options in SearchIndex.document_filters(document).items()
+        }
+
+    @staticmethod
     def _title_shards(
         documents: Iterable[Document],
     ) -> Iterator[tuple[str, list[TitleRecord]]]:
@@ -127,20 +166,13 @@ class SearchIndex:
             while batch := list(islice(ordered, SEARCH_SHARD_PAGES)):
                 title_records: list[TitleRecord] = []
                 for document in batch:
-                    day = document.day
-                    filters = {
-                        "author": list(dict.fromkeys(p.slug for p in document.authors)),
-                        "year": [str(day.year) if day else "undated"],
-                    }
-                    if document.column_slug:
-                        filters["column"] = [document.column_slug]
                     title_records.append(
                         {
                             "url": document.path,
                             "content": document.title,
                             "language": language,
                             "meta": {"title": document.title},
-                            "filters": filters,
+                            "filters": SearchIndex._filter_values(document),
                         }
                     )
                 yield f"{language}-{number:03}", title_records
@@ -224,7 +256,7 @@ class SearchIndex:
             yield name, [site_file(self.output, member) for member in members]
 
     def _build_shard(
-        self, index: Path, sources: list[str] | list[TitleRecord], threads: int
+        self, index: Path, sources: list[HTMLRecord] | list[TitleRecord], threads: int
     ) -> list[str]:
         driver = Path(__file__).with_name("pagefind.mjs").read_text(encoding="utf-8")
         inputs = json.dumps(sources)
@@ -283,12 +315,12 @@ class SearchIndex:
     def _shard_cache(
         self,
         index: Path,
-        sources: list[str] | list[TitleRecord],
+        sources: list[HTMLRecord] | list[TitleRecord],
         threads: int,
         driver: str,
         inputs: str,
     ) -> tuple[Path | None, bytes]:
-        if self.cache is None or not sources or not isinstance(sources[0], str):
+        if self.cache is None or not sources or "source_path" not in sources[0]:
             return None, b""
         digest = sha256(
             f"{PAGEFIND_VERSION}\0{platform.system()}\0{platform.machine()}\0{threads}\0".encode()
@@ -297,8 +329,8 @@ class SearchIndex:
         digest.update(b"\0")
         digest.update(inputs.encode())
         for source in sources:
-            if isinstance(source, str):
-                digest.update(sha256((self.output / source).read_bytes()).digest())
+            if isinstance(path := source.get("source_path"), str):
+                digest.update(sha256((self.output / path).read_bytes()).digest())
         return self.cache / f"{index.name}.zip", digest.digest()
 
     @staticmethod

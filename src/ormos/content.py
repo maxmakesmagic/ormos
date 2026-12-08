@@ -475,6 +475,7 @@ class ArticleSource:
             sample_hand_script=f"/assets/{SAMPLE_HAND_SCRIPT}"
             if 'data-deck="' in body
             else "",
+            table_sort=(document.kind in {"article", "event"} and "<table" in body),
             script=f"/assets/{ASSOCIATED_PAGES_SCRIPT}" if random_branches else "",
         )
 
