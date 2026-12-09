@@ -71,7 +71,7 @@ render_recovery: []
 ---
 [![](https://edit.magic.wizards.com/sites/mtg/files/sGSEdJOXgj_2.jpg)](https://web.archive.org/web/20181212000000/https://magic.wizards.com/en/story)
 
-It's here, *Magic* Story fans. Brandon Sanderson, creator of the Cosmere universe and steward of *The Wheel of Time*, has made his first entry in the *Magic: The Gathering* Multiverse. Set on Innistrad, [*Children of the Nameless*](https://web.archive.org/web/20181212000000/https://magic.wizards.com/en/story) introduces Davriel, a new Planeswalker designed by Sanderson, in a story that—well, we don't want to spoil anything, so you'll just have to download the free novella yourself and find out.
+It's here, *Magic* Story fans. Brandon Sanderson, creator of the Cosmere universe and steward of *The Wheel of Time*, has made his first entry in the *Magic: The Gathering* Multiverse. Set on Innistrad, [*Children of the Nameless*](/children-of-the-nameless) introduces Davriel, a new Planeswalker designed by Sanderson, in a story that—well, we don't want to spoil anything, so you'll just have to download the free novella yourself and find out.
 
 We spoke with Brandon Sanderson about his love of *Magic*, the process of designing a character together with the *Magic* Creative team, his recommendation for the best tea pairing for *Children of the Nameless*, and more.
 
