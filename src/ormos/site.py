@@ -9,7 +9,9 @@ from datetime import date
 from pathlib import Path
 from typing import Literal
 
-from .content import Document
+from markupsafe import Markup
+
+from .content import Document, render_body
 from .flash import FlashLibrary
 from .html import (
     FLASH_ROUTE,
@@ -224,6 +226,22 @@ class Site:
         path = route(path)
         self._record_path(path)
         write_new(site_file(self.output, path), html)
+
+    def standalone_pages(self, directory: Path) -> list[str]:
+        """Build standalone pages and return their canonical paths."""
+        paths = []
+        for source in sorted(directory.glob("*.md")):
+            heading, _, markdown = source.read_text(encoding="utf-8").partition("\n")
+            title = heading.removeprefix("# ").strip()
+            if not heading.startswith("# ") or not title:
+                raise ValueError(
+                    f"Expected a Markdown title on the first line of {source}"
+                )
+            path = f"/{component(source.stem)}"
+            body = Markup(render_body(markdown))
+            self.page(path, render_page("standalone.html", title, path, body=body))
+            paths.append(path)
+        return paths
 
     def add_document(self, document: Document) -> None:
         """Register a document after its page is written."""

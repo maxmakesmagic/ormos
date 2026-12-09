@@ -48,6 +48,12 @@ When you add a canonical page, append its path to a shard or add a shard for it.
 
 The builder uses the media map to repair historical links and prefers Ormos copies to verified Wizards or Wayback destinations. When you add a working destination, remove its original URL from `data/missing-media.jsonl`.
 
+## Add a standalone page
+
+Save the page as `sites/<slug>.md`.
+Start the first line with `# ` and the page title.
+The archive builder publishes the page at `/<slug>` with the shared archive layout and adds it to the sitemap.
+
 ## Find a page by its old URL
 
 Paste the original article or event URL at `/lookup`. The lookup opens a matching permalink. If several pages match, it prefers English.

@@ -149,6 +149,7 @@ class ArchiveBuilder:
                 podcasts,
                 media_records=media_records,
             )
+            standalone_paths = site.standalone_pages(source / "sites")
             site.page(
                 MEDIA_NOT_FOUND_ROUTE,
                 render_page(
@@ -163,6 +164,7 @@ class ArchiveBuilder:
             Sitemap(site.output).write(
                 chain(
                     ("/", MEDIA_ROUTE, URL_LOOKUP_ROUTE),
+                    standalone_paths,
                     (document.path for document in site.entries.values()),
                     (video.path for video in library.videos),
                     (FLASH_ROUTE,) if flash.items else (),

@@ -1,0 +1,33 @@
+"""Check that the archive build discovers standalone pages."""
+
+from pathlib import Path
+
+from ormos.build import ArchiveBuilder
+from ormos.paths import site_file, write_new
+
+
+def test_build_standalone_sites(tmp_path: Path) -> None:
+    """Publish each Markdown page under its filename."""
+    source = tmp_path / "source"
+    data = tmp_path / "data"
+    data.mkdir()
+    write_new(
+        source / "content" / "sample.md",
+        "---\nid: sample\npath: /en/articles/sample\nkind: article\ntitle: Sample\n---\n",
+    )
+    for slug, title in (("first", "First & Second"), ("another", "Another page")):
+        write_new(source / "sites" / f"{slug}.md", f"# {title}\n\n**Page body**\n")
+
+    output = tmp_path / "site"
+    ArchiveBuilder(source, data, output, 1).build()
+
+    first = site_file(output, "/first").read_text(encoding="utf-8")
+    assert "<h1>First &amp; Second</h1>" in first
+    assert '<link rel="canonical" href="/first">' in first
+    assert 'class="site-header"' in first
+    assert "<strong>Page body</strong>" in first
+    another = site_file(output, "/another").read_text(encoding="utf-8")
+    assert "<h1>Another page</h1>" in another
+    sitemap = (output / "sitemap-001.xml").read_text(encoding="utf-8")
+    assert "<loc>https://archive.ormos.uk/first</loc>" in sitemap
+    assert "<loc>https://archive.ormos.uk/another</loc>" in sitemap
