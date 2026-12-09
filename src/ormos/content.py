@@ -102,8 +102,8 @@ _BODY_CLEANER = nh3.Cleaner(
         "li": {"data-quantity"},
         "ol": {"start"},
         "section": {"data-deck"},
-        "td": {"align", "colspan", "rowspan"},
-        "th": {"align", "colspan", "rowspan", "scope"},
+        "td": {"colspan", "rowspan"},
+        "th": {"colspan", "rowspan", "scope"},
     },
     tag_attribute_values={
         "a": {"class": {"archive-deck-card-name"}},
