@@ -116,9 +116,11 @@ def test_rewriting_only_touches_real_media_and_card_anchors() -> None:
         f'<a href="{card_source}">Lotus</a> {unchanged}\n'
     )
     expected = (
-        f"<p>{quoted}</p>\n<p>"
+        f'<p><abbr title="See &gt; &lt;a href={escape(_MISSING)}'
+        '&gt;fake&lt;/a&gt;">Example</abbr></p>\n<p>'
         f'<a title="archived &gt; old" href="{_TARGET}">Recovered</a> '
-        f'<a href="/media-not-found?{urlencode({"url": _MISSING})}">{missing_label}'
+        f'<a href="/media-not-found?{urlencode({"url": _MISSING})}">'
+        '<abbr title="Fake &lt;/a&gt; then &gt;">Missing</abbr>'
         '<span class="missing-media-warning" aria-hidden="true">⚠</span>'
         '<span class="visually-hidden"> (Media not found)</span></a> '
         f'<a href="{card.href}" data-card-name="{card.name}" data-card-image="{card.image}">'
