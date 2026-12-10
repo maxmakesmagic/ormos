@@ -118,7 +118,7 @@ _BODY_CLEANER = nh3.Cleaner(
                 "image-reveals",
             }
         },
-        "figure": {"class": {"card-frame"}},
+        "figure": {"class": {"archive-banner", "card-frame"}},
         "p": {"class": {"archive-deck-subtitle"}},
         "section": {"class": {"archive-deck"}},
         "span": {"class": {"archive-deck-quantity"}},

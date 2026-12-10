@@ -104,6 +104,16 @@ h3 { font-size: 1.33rem; }
 .article-body :where(figure, img, video) { max-width: 100%; }
 .article-body img { height: auto; }
 .article-body img[src^="/assets/mana/"] { width: auto; height: .9em; vertical-align: -.08em; }
+.archive-banner {
+  display: grid;
+  grid-template: minmax(0, 1fr) / minmax(0, 1fr);
+  place-items: center;
+  aspect-ratio: 3 / 1;
+  background: var(--header);
+}
+.archive-banner > img { grid-area: 1 / 1; }
+.archive-banner > img:first-child { width: 100%; height: 100%; object-fit: cover; }
+.archive-banner > img + img { width: min(58%, 24rem); }
 .article-body .image-reveals {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));

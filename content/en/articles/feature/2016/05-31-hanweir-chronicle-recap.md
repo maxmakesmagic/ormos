@@ -83,13 +83,15 @@ render_recovery:
 ---
 Through the story of *Shadows over Innistrad*, we can see how the madness of Innistrad has affected its most prominent residents, but how are the average citizens of Innistrad affected by the creep of delirium? How does one town in particular cope with the changes in the world around them?
 
+[Read the original Hanweir Chronicle posts in publication order.](/hanweir-chronicle)
+
 Throughout *Shadows over Innistrad* block, the Hanweir Chronicle uses social media as a medium for storytelling. We've learned of recent developments in Hanweir through fictional newspaper articles posted to our social media channels as well as through physical artifacts mailed to *Magic* fans around the world. These mailed items have encouraged fans to work across language barriers to put the pieces together. The following is a collection of every entry so far in the Hanweir Chronicle.
 
 I'd also like to give a special shout-out to Dan Mumford, who did all of the illustrations for the Hanweir Chronicle.
 
 # February 29:
 
-[Town of Hanweir Declares Itself Sovereign Province](http://hanweirchronicle.com/post/140219922586)
+[Town of Hanweir Declares Itself Sovereign Province](/hanweir-chronicle#post-140219922586)
 
 By Oliver Hayfield
 
@@ -115,7 +117,7 @@ When approached for comment Councilwoman Larssen refused to speak to the Hanweir
 
 ![](http://media.wizards.com/2016/images/daily/FEAT20160531_watch.jpg) ![](http://media.wizards.com/2016/images/daily/FEAT20160531_candlestick.jpg)
 
-[Note attached](http://hanweirchronicle.com/post/140334857281/deben-ser-fundidos-el-armero-necesita-plata-para) reads "For the smith —Oliver Hayfield"
+[Note attached](/hanweir-chronicle#post-140334857281) reads "For the smith —Oliver Hayfield"
 
 Decree attached reads "By order of the town of Hanweir, all silver munitions must be moved to the top of the village wall."
 
@@ -125,7 +127,7 @@ Decree attached reads "By order of the town of Hanweir, all silver munitions mus
 
 Clue Token | Art by [Noah Bradley](https://web.archive.org/web/20160531000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Noah%20Bradley%22)
 
-[Irregular Activity Continues Outside the Walls of Hanweir](http://hanweirchronicle.com/post/140401338661)
+[Irregular Activity Continues Outside the Walls of Hanweir](/hanweir-chronicle#post-140401338661)
 
 By Oliver Hayfield
 
@@ -141,7 +143,7 @@ The reason for Avacyn's resolute quickness is unknown.
 
 # March 7:
 
-[Strangely Productive Town Hall Meeting](http://hanweirchronicle.com/post/140634108241)
+[Strangely Productive Town Hall Meeting](/hanweir-chronicle#post-140634108241)
 
 By Oliver Hayfield
 
@@ -195,7 +197,7 @@ I am left confused. Where did this vampire come from? Why was she so poorly dres
 
 # March 15:
 
-[Construction of the Hanweir Wall Finished](http://hanweirchronicle.com/post/141096043741)
+[Construction of the Hanweir Wall Finished](/hanweir-chronicle#post-141096043741)
 
 By Oliver Hayfield
 
@@ -209,7 +211,7 @@ May our wall safely guard us from the blood-drenched tyrant Avacyn and her magni
 
 # March 21:
 
-[Turmoil at Town Hall](http://hanweirchronicle.com/post/141436421106)  
+[Turmoil at Town Hall](/hanweir-chronicle#post-141436421106)
  By Oliver Hayfield
 
 The town hall meeting turned into a brawl this morning, as Councilwoman Blackwell took it upon herself to castigate the rest of the Council for their decision to construct the Hanweir wall.
@@ -294,7 +296,7 @@ Oliver Hayfield
 
 # April 8:
 
-[Decree Passed for Mandatory Communal Meals](http://hanweirchronicle.com/post/142463676431)
+[Decree Passed for Mandatory Communal Meals](/hanweir-chronicle#post-142463676431)
 
 By Oliver Hayfield
 
@@ -314,4 +316,4 @@ Elleanor and Bear Garrensun, born to Gillian last full.
 
 # May 18:
 
-[This hat does not fit us anymore...](http://hanweirchronicle.com/post/144558341916/%E8%BF%99%E9%A1%B6%E5%B8%BD%E5%AD%90%E4%B8%8D%E5%A4%AA%E9%80%82%E5%90%88%E6%88%91%E4%BB%AC%E4%BA%86)
+[This hat does not fit us anymore...](/hanweir-chronicle#post-144558341916)
