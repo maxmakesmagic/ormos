@@ -29,6 +29,7 @@ from .search import SearchIndex
 from .videos import VideoLibrary
 
 PAGE_SIZE = 200
+MINISITES_ROUTE = "/minisites"
 CountedLink = tuple[str, str, int]
 
 
@@ -227,9 +228,9 @@ class Site:
         self._record_path(path)
         write_new(site_file(self.output, path), html)
 
-    def standalone_pages(self, directory: Path) -> list[str]:
-        """Build standalone pages and return their canonical paths."""
-        paths = []
+    def standalone_pages(self, directory: Path) -> list[tuple[str, str]]:
+        """Build standalone pages and return links to them."""
+        links = []
         for source in sorted(directory.glob("*.md")):
             heading, _, markdown = source.read_text(encoding="utf-8").partition("\n")
             title = heading.removeprefix("# ").strip()
@@ -240,8 +241,8 @@ class Site:
             path = f"/{component(source.stem)}"
             body = Markup(render_body(markdown))
             self.page(path, render_page("standalone.html", title, path, body=body))
-            paths.append(path)
-        return paths
+            links.append((path, title))
+        return links
 
     def add_document(self, document: Document) -> None:
         """Register a document after its page is written."""
@@ -510,6 +511,7 @@ class Site:
         podcasts: PodcastLibrary | None = None,
         *,
         media_records: Sequence[MediaSearchRecord] = (),
+        minisites: Sequence[tuple[str, str]] = (),
     ) -> None:
         """Write the home page, archive directories, and search pages."""
         videos = library.videos
@@ -609,6 +611,14 @@ class Site:
         self.groups_page(MEDIA_ROUTE, "Media", media)
         if media:
             choices.append((MEDIA_ROUTE, "Media", sum(count for _, _, count in media)))
+        self.page(
+            MINISITES_ROUTE,
+            render_page(
+                "minisites.html", "Minisites", MINISITES_ROUTE, links=minisites
+            ),
+        )
+        if minisites:
+            choices.append((MINISITES_ROUTE, "Minisites", len(minisites)))
         self.groups_page("/", SITE_NAME, choices)
         self.search_navigation(records, media_records)
 

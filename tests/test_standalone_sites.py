@@ -21,6 +21,16 @@ def test_build_standalone_sites(tmp_path: Path) -> None:
     output = tmp_path / "site"
     ArchiveBuilder(source, data, output, 1).build()
 
+    home = site_file(output, "/").read_text(encoding="utf-8")
+    assert '<li><a href="/minisites">Minisites</a></li>' in home
+    assert '<a href="/minisites">Minisites</a> <span class="count">2</span>' in home
+
+    minisites = site_file(output, "/minisites").read_text(encoding="utf-8")
+    assert "<h1>Minisites</h1>" in minisites
+    assert '<a href="/minisites" aria-current="page">Minisites</a>' in minisites
+    assert '<a href="/first">First &amp; Second</a>' in minisites
+    assert '<a href="/another">Another page</a>' in minisites
+
     first = site_file(output, "/first").read_text(encoding="utf-8")
     assert "<h1>First &amp; Second</h1>" in first
     assert '<link rel="canonical" href="/first">' in first
@@ -29,5 +39,6 @@ def test_build_standalone_sites(tmp_path: Path) -> None:
     another = site_file(output, "/another").read_text(encoding="utf-8")
     assert "<h1>Another page</h1>" in another
     sitemap = (output / "sitemap-001.xml").read_text(encoding="utf-8")
+    assert "<loc>https://archive.ormos.uk/minisites</loc>" in sitemap
     assert "<loc>https://archive.ormos.uk/first</loc>" in sitemap
     assert "<loc>https://archive.ormos.uk/another</loc>" in sitemap
