@@ -3,8 +3,28 @@
 {% from "listings.html" import counted_links %}
 
 {% block content -%}
+{% if path == "/" -%}
+<div class="archive-home-masthead">
+  <header class="archive-home-brand">
+    <h1><img class="archive-home-wordmark" src="/assets/ormos-wordmark.svg" alt="{{ title | escape_html }}" width="2974" height="519" fetchpriority="high"></h1>
+    <img class="archive-home-mark" src="/assets/ormos-mark.svg" alt="" width="100" height="100">
+    {{ home_description() }}
+  </header>
+  <section class="archive-home-search" aria-labelledby="archive-search-heading">
+    <h2 id="archive-search-heading">Search the archive</h2>
+    <form action="/search" method="get" role="search">
+      <input type="search" name="q" aria-labelledby="archive-search-heading" placeholder="Title or keyword" required>
+      <button type="submit">Search</button>
+    </form>
+  </section>
+</div>
+<section class="archive-home-index" aria-labelledby="archive-directory-heading">
+  <h2 id="archive-directory-heading">Browse the archive</h2>
+  {{ counted_links(groups, "directory") }}
+</section>
+<div class="archive-home-supporters">{{ home_supporters() }}</div>
+{%- else -%}
 <h1>{{ title | escape_html }}</h1>
-{%- if path == "/" %}{{ home_description() }}{% endif -%}
-{{ counted_links(groups, "directory column-directory" if column_directory else "directory") }}
-{%- if path == "/" %}{{ home_supporters() }}{% endif -%}
+{{- counted_links(groups, "directory column-directory" if column_directory else "directory") }}
+{%- endif %}
 {% endblock %}

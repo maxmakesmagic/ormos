@@ -15,11 +15,12 @@
 <script src="{{ flash_script | escape_html }}" defer></script>
 {% endif -%}
 </head>
-<body>
+<body{% if path == "/" %} class="archive-home"{% endif %}>
 <a class="skip" href="#main">Skip to content</a>
+{% if path != "/" -%}
 <header class="site-header">
 <div class="site-header-inner">
-{{ link("/", config.site.name, {"class": "site-name"}) }}
+<a href="/" class="site-name"><img src="/assets/ormos-wordmark.svg" alt="{{ config.site.name | escape_html }}" width="2974" height="519"></a>
 <nav aria-label="Archive"><ul>
 {%- for item in config.navigation -%}
 <li>{{ link(item.path, item.label, {"aria-current": "page" if item.path == path else "location"} if item.path == section_path else {}) }}</li>
@@ -27,6 +28,7 @@
 </ul></nav>
 </div>
 </header>
+{% endif -%}
 <main id="main" tabindex="-1">{% block content %}{% endblock %}</main>
 {{ footer(report_url) }}
 </body>

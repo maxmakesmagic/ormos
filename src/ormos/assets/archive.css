@@ -1,3 +1,43 @@
+@font-face {
+  font-family: Spectral;
+  src: url("/assets/spectral/Spectral-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: Spectral;
+  src: url("/assets/spectral/Spectral-Italic.woff2") format("woff2");
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: Spectral;
+  src: url("/assets/spectral/Spectral-SemiBold.woff2") format("woff2");
+  font-weight: 600;
+  font-display: swap;
+}
+@font-face {
+  font-family: Spectral;
+  src: url("/assets/spectral/Spectral-SemiBoldItalic.woff2") format("woff2");
+  font-style: italic;
+  font-weight: 600;
+  font-display: swap;
+}
+@font-face {
+  font-family: Spectral;
+  src: url("/assets/spectral/Spectral-Bold.woff2") format("woff2");
+  font-weight: 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: Spectral;
+  src: url("/assets/spectral/Spectral-BoldItalic.woff2") format("woff2");
+  font-style: italic;
+  font-weight: 700;
+  font-display: swap;
+}
+
 :root {
   color-scheme: light;
   --paper: #f8f5ee;
@@ -6,7 +46,7 @@
   --line: #d5cab8;
   --accent: #862f31;
   --header: #29231e;
-  --serif: Georgia, "Times New Roman", serif;
+  --serif: Spectral, Georgia, "Times New Roman", serif;
   --sans: system-ui, sans-serif;
   font: 100%/1.6 var(--sans);
   color: var(--ink);
@@ -43,7 +83,8 @@ button { cursor: pointer; }
   align-items: center;
 }
 .site-header a { color: inherit; }
-.site-name { font: 700 1.5rem/1.15 var(--serif); }
+.site-name { display: inline-flex; min-height: 2.75rem; align-items: center; }
+.site-name img { display: block; width: 6rem; height: auto; }
 .site-header ul, .inline-links {
   display: flex;
   flex-wrap: wrap;
@@ -94,13 +135,7 @@ h3 { font-size: 1.33rem; }
 }
 .reprint-note { margin: .75rem 0 0; color: var(--muted); }
 .article-body { font: 1.17rem/1.67 var(--serif); overflow-wrap: anywhere; }
-@supports (-webkit-text-stroke: .02em currentColor) {
-  .article-body :where(b, strong) {
-    font-weight: 500;
-    /* Add weight when the system font has only regular and bold faces. */
-    -webkit-text-stroke: .02em currentColor;
-  }
-}
+.article-body :where(b, strong) { font-weight: 600; }
 .article-body :where(figure, img, video) { max-width: 100%; }
 .article-body img { height: auto; }
 .article-body img[src^="/assets/mana/"] { width: auto; height: .9em; vertical-align: -.08em; }
@@ -421,4 +456,106 @@ button:disabled { opacity: .72; cursor: wait; }
   display: block;
   max-width: min(15.25rem, calc(100vw - 1rem));
   border-radius: inherit;
+}
+
+html:has(> body.archive-home), body.archive-home { overflow-x: clip; }
+
+.archive-home {
+  --home-cover: #12100d;
+  --home-gilt: #e0b661;
+  --home-caption: #c9bc9f;
+  --home-measure: min(calc(100% - 2.5rem), 64rem);
+}
+.archive-home main {
+  width: 100%;
+  padding-block: 0 clamp(2rem, 5vw, 3.5rem);
+}
+.archive-home :is(.archive-home-brand, .archive-home-search, .archive-home-index, .archive-home-supporters) {
+  width: var(--home-measure);
+  margin-inline: auto;
+}
+.archive-home-masthead {
+  padding-block: clamp(1.5rem, 4vw, 3rem) clamp(2.25rem, 5vw, 4rem);
+  background: var(--home-cover);
+  color: var(--paper);
+}
+.archive-home-brand {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: .75rem clamp(1rem, 5vw, 4rem);
+  padding-block-start: clamp(1.75rem, 4vw, 3.25rem);
+  border-block-start: 1px solid var(--home-gilt);
+}
+.archive-home-brand h1 { margin: 0; min-width: 0; overflow-wrap: break-word; }
+.archive-home-wordmark, .archive-home-mark { display: block; height: auto; }
+.archive-home-wordmark { width: min(100%, clamp(11rem, 32vw, 25rem)); }
+.archive-home-mark {
+  grid-area: 1 / 2 / 3;
+  width: clamp(3.25rem, 11vw, 8rem);
+}
+.archive-home-brand .home-description { margin: 0; color: var(--home-caption); }
+.archive-home-search { margin-block-start: clamp(1.5rem, 4vw, 2.5rem); }
+.archive-home-search h2 { margin: 0 0 .65rem; font-size: clamp(1.35rem, 3vw, 1.7rem); }
+.archive-home-search form { display: flex; max-width: 36rem; }
+.archive-home-search input {
+  flex: 1;
+  min-width: 0;
+  min-height: 3rem;
+  padding: .65rem .8rem;
+  border: 1px solid var(--home-caption);
+  border-radius: .2rem 0 0 .2rem;
+  background: var(--paper);
+  color: var(--ink);
+}
+.archive-home-search input::placeholder { color: var(--muted); opacity: 1; }
+.archive-home-search button {
+  padding-inline: 1rem;
+  border-color: var(--home-gilt);
+  border-radius: 0 .2rem .2rem 0;
+  background: var(--home-gilt);
+  color: var(--home-cover);
+  font-weight: 600;
+}
+.archive-home-search button:hover { border-color: var(--paper); background: var(--paper); }
+.archive-home-search button:active { text-decoration: underline; }
+.archive-home-search :is(input, button):focus-visible { z-index: 1; outline-color: var(--home-gilt); }
+.archive-home-index { margin-block: clamp(2rem, 5vw, 3.5rem); }
+.archive-home-index h2 {
+  margin: 0 0 1rem;
+  font-size: clamp(1.65rem, 4vw, 2.5rem);
+  overflow-wrap: break-word;
+  min-width: 0;
+}
+.archive-home-index .directory {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 clamp(1.5rem, 6vw, 4rem);
+  margin: 0;
+}
+.archive-home-index .directory > li { padding-block: 0; }
+.archive-home-index .directory > li > a {
+  flex: 1;
+  min-width: 0;
+  padding-block: .65rem;
+  color: var(--ink);
+  font: 700 clamp(1.125rem, 2.3vw, 1.35rem)/1.35 var(--serif);
+  text-decoration-color: var(--accent);
+  overflow-wrap: break-word;
+}
+.archive-home-supporters { color: var(--muted); }
+.archive-home-supporters h2 { margin: 0; font-size: 1.4rem; color: var(--ink); }
+.archive-home-supporters :is(p, ul) { margin-block: .5rem 0; }
+
+@media (max-width: 34rem) {
+  .archive-home-mark { grid-row: 1; }
+  .archive-home-brand .home-description { grid-column: 1 / -1; }
+  .archive-home-index .directory { grid-template-columns: minmax(0, 1fr); }
+}
+
+@media print {
+  .archive-home main { padding-block: 0; }
+  .archive-home-masthead { background: none; }
+  .archive-home-search { display: none; }
+  .archive-home-wordmark, .archive-home-mark { filter: brightness(0); }
+  .archive-home-brand .home-description { color: var(--ink); }
 }
