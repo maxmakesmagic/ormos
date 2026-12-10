@@ -49,5 +49,9 @@ path = "/media"
 label = "Media"
 
 [[navigation]]
+path = "/minisites"
+label = "Minisites"
+
+[[navigation]]
 path = "/search"
 label = "Search"

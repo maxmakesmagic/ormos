@@ -26,7 +26,7 @@ from .paths import read_json_lines
 from .podcasts import PodcastLibrary
 from .search import SearchIndex
 from .search_order import write_search_order
-from .site import Site
+from .site import MINISITES_ROUTE, Site
 from .sitemap import Sitemap
 from .url_lookup import URL_LOOKUP_ROUTE, URL_LOOKUP_SCRIPT, write_url_lookup
 from .videos import VIDEO_SCRIPT, VideoLibrary
@@ -143,13 +143,14 @@ class ArchiveBuilder:
                 media_links,
                 card_links,
             )
+            minisites = site.standalone_pages(source / "sites")
             site.navigation(
                 library,
                 flash,
                 podcasts,
                 media_records=media_records,
+                minisites=minisites,
             )
-            standalone_paths = site.standalone_pages(source / "sites")
             site.page(
                 MEDIA_NOT_FOUND_ROUTE,
                 render_page(
@@ -163,8 +164,8 @@ class ArchiveBuilder:
             self._add_url_lookup(site, data)
             Sitemap(site.output).write(
                 chain(
-                    ("/", MEDIA_ROUTE, URL_LOOKUP_ROUTE),
-                    standalone_paths,
+                    ("/", MEDIA_ROUTE, MINISITES_ROUTE, URL_LOOKUP_ROUTE),
+                    (path for path, _ in minisites),
                     (document.path for document in site.entries.values()),
                     (video.path for video in library.videos),
                     (FLASH_ROUTE,) if flash.items else (),
