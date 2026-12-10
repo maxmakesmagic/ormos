@@ -35,6 +35,8 @@ ASSETS = Path(__file__).with_name("assets")
 SITE_ASSETS = (
     "archive.css",
     "column-sort.js",
+    "ormos-mark.svg",
+    "ormos-wordmark.svg",
     "search.js",
     ASSOCIATED_PAGES_SCRIPT,
     MEDIA_NOT_FOUND_SCRIPT,
@@ -235,6 +237,7 @@ class ArchiveBuilder:
         for name in names:
             copyfile(ASSETS / name, destination / name)
         copytree(ASSETS / "mana", destination / "mana")
+        copytree(ASSETS / "spectral", destination / "spectral")
         if flash.items:
             copyfile(ASSETS / FLASH_SCRIPT, destination / FLASH_SCRIPT)
             flash.write_assets(

@@ -22,7 +22,7 @@ flash_route = "/flash"
 podcast_route = "/podcasts"
 
 [security]
-content_security_policy = "default-src 'none'; style-src 'self'; script-src 'self' 'wasm-unsafe-eval'; connect-src 'self'; img-src 'self' https: http:; base-uri 'none'; form-action 'self'"
+content_security_policy = "default-src 'none'; style-src 'self'; font-src 'self'; script-src 'self' 'wasm-unsafe-eval'; connect-src 'self'; img-src 'self' https: http:; base-uri 'none'; form-action 'self'"
 
 [[navigation]]
 path = "/articles"

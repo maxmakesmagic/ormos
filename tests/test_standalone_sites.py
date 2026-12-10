@@ -22,7 +22,7 @@ def test_build_standalone_sites(tmp_path: Path) -> None:
     ArchiveBuilder(source, data, output, 1).build()
 
     home = site_file(output, "/").read_text(encoding="utf-8")
-    assert '<li><a href="/minisites">Minisites</a></li>' in home
+    assert 'class="site-header"' not in home
     assert '<a href="/minisites">Minisites</a> <span class="count">2</span>' in home
 
     minisites = site_file(output, "/minisites").read_text(encoding="utf-8")
@@ -35,6 +35,7 @@ def test_build_standalone_sites(tmp_path: Path) -> None:
     assert "<h1>First &amp; Second</h1>" in first
     assert '<link rel="canonical" href="/first">' in first
     assert 'class="site-header"' in first
+    assert '<li><a href="/minisites">Minisites</a></li>' in first
     assert "<strong>Page body</strong>" in first
     another = site_file(output, "/another").read_text(encoding="utf-8")
     assert "<h1>Another page</h1>" in another
