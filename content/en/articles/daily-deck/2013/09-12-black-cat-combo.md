@@ -67,6 +67,14 @@ sources:
   captured_at: '2016-10-23 03:32:10+00'
   capture_id: 273724
   wayback_url: https://web.archive.org/web/20161023033210id_/http://magic.wizards.com/en/articles/archive/daily-deck/black-cat-combo-2013-09-05
+- document_id: e2nqm58q
+  url: https://magic.wizards.com/en/articles/archive/feature/black-cat-combo-2013-09-12
+  page_key: magic.wizards.com/en/articles/archive/feature/black-cat-combo-2013-09-12
+  lang: en
+  template: drupal
+  captured_at: '2020-11-11 23:55:53+00'
+  capture_id: 610026
+  wayback_url: https://web.archive.org/web/20201111235553id_/https://magic.wizards.com/en/articles/archive/feature/black-cat-combo-2013-09-12
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: n4cpzc1f
@@ -117,7 +125,7 @@ Grisly Salvage and Forbidden Alchemy help stock up the graveyard, and each also 
 
 Rounding out the deck are a few removal spells to keep you alive, and some Bloodthrone Vampires to make sure all your creatures head to the graveyard when appropriate. The sideboard provides more disruption, with every card being a reactive card of some sort. 
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="vcravalanches_immortal_servitude">
 <h2>vcravalanche's Immortal Servitude</h2>
 <p class="archive-deck-subtitle">Standard – 3–1, Magic Online Daily Event</p>
 <div class="archive-deck-lists">

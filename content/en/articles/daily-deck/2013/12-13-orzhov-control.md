@@ -59,6 +59,14 @@ sources:
   captured_at: '2022-06-28 10:15:27+00'
   capture_id: 279914
   wayback_url: https://web.archive.org/web/20220628101527id_/https://magic.wizards.com/en/articles/archive/daily-deck/orzhov-control-2013-12-10
+- document_id: kw6a0qep
+  url: https://magic.wizards.com/en/articles/archive/feature/orzhov-control-2013-12-13
+  page_key: magic.wizards.com/en/articles/archive/feature/orzhov-control-2013-12-13
+  lang: en
+  template: drupal
+  captured_at: '2022-08-14 01:36:18+00'
+  capture_id: 651460
+  wayback_url: https://web.archive.org/web/20220814013618id_/https://magic.wizards.com/en/articles/archive/feature/orzhov-control-2013-12-13
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: fv15de64
@@ -111,7 +119,7 @@ Between Temple of Silence and Godless Shrine, most of the mana requirements are 
 
 When a deck is extremely popular, even a slight modification can pay huge dividends. Andreas identified a powerful card (Baron) that only requires a small cost in consistency, and by keeping most of the important parts of the proven Mono-Black deck, he gets to play the card in a very strong shell.
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="andreas_ganzs_orzhov_control">
 <h2>Andreas Ganz's Orzhov Control</h2>
 <p class="archive-deck-subtitle">Standard – Top 16, Grand Prix Vienna</p>
 <div class="archive-deck-lists">

@@ -59,6 +59,14 @@ sources:
   captured_at: '2021-10-25 20:21:59+00'
   capture_id: 277163
   wayback_url: https://web.archive.org/web/20211025202159id_/https://magic.wizards.com/en/articles/archive/daily-deck/gw-hexless-2013-08-08
+- document_id: 04mw8kh8
+  url: https://magic.wizards.com/en/articles/archive/feature/gw-hexless-2013-08-09
+  page_key: magic.wizards.com/en/articles/archive/feature/gw-hexless-2013-08-09
+  lang: en
+  template: drupal
+  captured_at: '2022-08-09 13:40:26+00'
+  capture_id: 633646
+  wayback_url: https://web.archive.org/web/20220809134026id_/https://magic.wizards.com/en/articles/archive/feature/gw-hexless-2013-08-09
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: kfk2fy5a
@@ -113,7 +121,7 @@ The rest of the creatures range from three to five, including heavy hitters like
 
 As you'd expect, the spells are all pump spells, although Selesnya Charm does double up as removal for Angel of Serenity or Olivia Voldaren, two cards which would otherwise be very problematic. Rancor in particular does a ton of damage, and is instrumental in letting this deck beat past Supreme Verdict. I even watched Gabor get hit by a Supreme Verdict and attack for more damage on the next turn than he would have otherwise! Strangleroot Geist came back larger, Voice of Resurgence put a token into play, Rancor came back, and Mutavault got activated. We've come a long way since Wrath of God spelled the end of GW midrange decks. 
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="gabor_kocsis">
 <h2>Gabor Kocsis</h2>
 <p class="archive-deck-subtitle">Standard – Top 8, World Magic Cup</p>
 <div class="archive-deck-lists">

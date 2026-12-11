@@ -59,6 +59,14 @@ sources:
   captured_at: '2014-04-10 12:23:55+00'
   capture_id: 386156
   wayback_url: https://web.archive.org/web/20140410122355id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1276
+- document_id: rczcb3jy
+  url: https://magic.wizards.com/en/articles/archive/feature/mono-black-rises-again-2013-07-15
+  page_key: magic.wizards.com/en/articles/archive/feature/mono-black-rises-again-2013-07-15
+  lang: en
+  template: drupal
+  captured_at: '2022-05-23 11:06:25+00'
+  capture_id: 648755
+  wayback_url: https://web.archive.org/web/20220523110625id_/https://magic.wizards.com/en/articles/archive/feature/mono-black-rises-again-2013-07-15
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: b2f0t3vn

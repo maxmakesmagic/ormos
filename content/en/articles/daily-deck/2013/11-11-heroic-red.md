@@ -49,6 +49,14 @@ sources:
   captured_at: '2014-02-19 06:52:33+00'
   capture_id: 386759
   wayback_url: https://web.archive.org/web/20140219065233id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1361
+- document_id: by592kep
+  url: https://magic.wizards.com/en/articles/archive/feature/heroic-red-2013-11-11
+  page_key: magic.wizards.com/en/articles/archive/feature/heroic-red-2013-11-11
+  lang: en
+  template: drupal
+  captured_at: '2020-05-31 08:20:39+00'
+  capture_id: 633851
+  wayback_url: https://web.archive.org/web/20200531082039id_/https://magic.wizards.com/en/articles/archive/feature/heroic-red-2013-11-11
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: xmxk0413
@@ -104,7 +112,7 @@ All I know is that I got double–Titan's Strengthed out, making the deck look p
 
   
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="tom_rosss_heroic_red">
 <h2>Tom Ross's Heroic Red</h2>
 <p class="archive-deck-subtitle">Standard – Winner, StarCityGames.com Invitational Qualifier</p>
 <div class="archive-deck-lists">

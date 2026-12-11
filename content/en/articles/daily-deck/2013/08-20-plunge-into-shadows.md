@@ -59,6 +59,14 @@ sources:
   captured_at: '2021-10-18 06:53:06+00'
   capture_id: 280067
   wayback_url: https://web.archive.org/web/20211018065306id_/https://magic.wizards.com/en/articles/archive/daily-deck/plunge-shadows-2013-08-19
+- document_id: 8tcxx14y
+  url: http://magic.wizards.com/en/articles/archive/feature/plunge-shadows-2013-08-20
+  page_key: magic.wizards.com/en/articles/archive/feature/plunge-shadows-2013-08-20
+  lang: en
+  template: drupal
+  captured_at: '2017-07-16 05:24:36+00'
+  capture_id: 656871
+  wayback_url: https://web.archive.org/web/20170716052436id_/http://magic.wizards.com/en/articles/archive/feature/plunge-shadows-2013-08-20
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: 0btffks4
@@ -112,7 +120,7 @@ The rest of the deck helps protect you and your combo. Faith's Shield, Spellskit
 
 This deck looks really neat, and definitely tricky to play. Managing your life total is surely the hardest and most important part about playing the deck, as you need to be low for your cards to work, but that clearly puts you in the danger zone. Knowing when to go for it with the Angel's Grace/Rite of Consumption combo is also a big one, although Inquisition of Kozilek, Thoughtseize, and Faith's Shield all offer a good amount of protection there. 
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="kahleyas_bw_life_loss">
 <h2>Kahleya's BW Life Loss</h2>
 <p class="archive-deck-subtitle">Modern – 4–0, Magic Online Daily Event</p>
 <div class="archive-deck-lists">

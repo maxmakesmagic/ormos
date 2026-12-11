@@ -49,6 +49,14 @@ sources:
   captured_at: '2017-07-09 16:34:08+00'
   capture_id: 280059
   wayback_url: https://web.archive.org/web/20170709163408id_/http://magic.wizards.com/en/articles/archive/daily-deck/persecuting-enemy-2013-11-14
+- document_id: 0ytvkedh
+  url: http://magic.wizards.com/en/articles/archive/feature/persecuting-enemy-2013-11-20
+  page_key: magic.wizards.com/en/articles/archive/feature/persecuting-enemy-2013-11-20
+  lang: en
+  template: drupal
+  captured_at: '2017-07-15 20:33:58+00'
+  capture_id: 654762
+  wayback_url: https://web.archive.org/web/20170715203358id_/http://magic.wizards.com/en/articles/archive/feature/persecuting-enemy-2013-11-20
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: d9fbbnzs

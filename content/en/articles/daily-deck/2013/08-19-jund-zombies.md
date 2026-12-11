@@ -49,6 +49,14 @@ sources:
   captured_at: '2016-10-29 21:20:15+00'
   capture_id: 277472
   wayback_url: https://web.archive.org/web/20161029212015id_/http://magic.wizards.com/en/articles/archive/daily-deck/jund-zombies-2013-08-09
+- document_id: hhv9k6ag
+  url: https://magic.wizards.com/en/articles/archive/feature/jund-zombies-2013-08-19
+  page_key: magic.wizards.com/en/articles/archive/feature/jund-zombies-2013-08-19
+  lang: en
+  template: drupal
+  captured_at: '2022-08-17 23:31:16+00'
+  capture_id: 637255
+  wayback_url: https://web.archive.org/web/20220817233116id_/https://magic.wizards.com/en/articles/archive/feature/jund-zombies-2013-08-19
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: jmcdkkxm

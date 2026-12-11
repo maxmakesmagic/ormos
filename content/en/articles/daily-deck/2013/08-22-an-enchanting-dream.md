@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-12-05 17:18:44+00'
   capture_id: 386410
   wayback_url: https://web.archive.org/web/20131205171844id_/http://www.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/deck/1304
+- document_id: 21w21bvy
+  url: https://magic.wizards.com/en/articles/archive/feature/enchanting-dream-2013-08-22
+  page_key: magic.wizards.com/en/articles/archive/feature/enchanting-dream-2013-08-22
+  lang: en
+  template: drupal
+  captured_at: '2022-08-12 18:51:11+00'
+  capture_id: 622861
+  wayback_url: https://web.archive.org/web/20220812185111id_/https://magic.wizards.com/en/articles/archive/feature/enchanting-dream-2013-08-22
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: vqq8ek43
@@ -105,7 +113,7 @@ This deck plays a good suite of creatures with ETB effects as well, with Lone Mi
 
 Once again, I highly recommend Pauper, and decks like this give me hope that the metagame has a good amount of variety available.
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="smhs_uw_auras">
 <h2>smh's UW Auras</h2>
 <p class="archive-deck-subtitle">Pauper – 3–1,Magic Online Daily Event</p>
 <div class="archive-deck-lists">

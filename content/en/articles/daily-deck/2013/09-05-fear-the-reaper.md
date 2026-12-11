@@ -49,6 +49,14 @@ sources:
   captured_at: '2014-04-10 06:36:22+00'
   capture_id: 386494
   wayback_url: https://web.archive.org/web/20140410063622id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1314
+- document_id: v93wf912
+  url: https://magic.wizards.com/en/articles/archive/feature/fear-reaper-2013-09-05
+  page_key: magic.wizards.com/en/articles/archive/feature/fear-reaper-2013-09-05
+  lang: en
+  template: drupal
+  captured_at: '2022-08-19 17:35:39+00'
+  capture_id: 626141
+  wayback_url: https://web.archive.org/web/20220819173539id_/https://magic.wizards.com/en/articles/archive/feature/fear-reaper-2013-09-05
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 8pfhb5ds
@@ -180,7 +188,7 @@ It does sound like this costs a ton of mana, but Reaper King has your back. Betw
 
 You could also easily customize this by adding more Scarecrow synergies, either with graveyard recursion effects (Unburial Rites springs to mind) or ways to tutor up specific creatures. I also wouldn't mind a few more card-drawing spells, although the creator of this deck opted for the Howling Mine/Temple Bell route, which may play better in multiplayer. 
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="hatriarchs_reaper_king">
 <h2>hatriarch's Reaper King</h2>
 <p class="archive-deck-subtitle">Commander - Reaper King</p>
 <div class="archive-deck-lists">

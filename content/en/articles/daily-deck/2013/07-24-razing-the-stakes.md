@@ -49,6 +49,14 @@ sources:
   captured_at: '2021-10-25 17:37:37+00'
   capture_id: 280565
   wayback_url: https://web.archive.org/web/20211025173737id_/https://magic.wizards.com/en/articles/archive/daily-deck/razing-stakes-2013-07-18
+- document_id: qy2qp0wh
+  url: https://magic.wizards.com/en/articles/archive/feature/razing-stakes-2013-07-24
+  page_key: magic.wizards.com/en/articles/archive/feature/razing-stakes-2013-07-24
+  lang: en
+  template: drupal
+  captured_at: '2022-05-26 02:16:14+00'
+  capture_id: 661610
+  wayback_url: https://web.archive.org/web/20220526021614id_/https://magic.wizards.com/en/articles/archive/feature/razing-stakes-2013-07-24
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: wevze48b

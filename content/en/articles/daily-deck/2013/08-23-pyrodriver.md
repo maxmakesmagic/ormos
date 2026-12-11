@@ -49,6 +49,22 @@ sources:
   captured_at: '2014-02-19 06:25:24+00'
   capture_id: 386418
   wayback_url: https://web.archive.org/web/20140219062524id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1305
+- document_id: 0f65q86k
+  url: https://magic.wizards.com/en/articles/archive/daily-deck/pyrodriver-2013-08-19
+  page_key: magic.wizards.com/en/articles/archive/daily-deck/pyrodriver-2013-08-19
+  lang: en
+  template: drupal
+  captured_at: '2021-10-16 01:41:15+00'
+  capture_id: 280291
+  wayback_url: https://web.archive.org/web/20211016014115id_/https://magic.wizards.com/en/articles/archive/daily-deck/pyrodriver-2013-08-19
+- document_id: 0f65q86k
+  url: https://magic.wizards.com/en/articles/archive/feature/pyrodriver-2013-08-23
+  page_key: magic.wizards.com/en/articles/archive/feature/pyrodriver-2013-08-23
+  lang: en
+  template: drupal
+  captured_at: '2020-11-11 22:04:26+00'
+  capture_id: 661107
+  wayback_url: https://web.archive.org/web/20201111220426id_/https://magic.wizards.com/en/articles/archive/feature/pyrodriver-2013-08-23
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 4mfdz31a
@@ -98,7 +114,7 @@ Besides all the engine cards, Faithless Looting and Pillar of Flame round out th
 
 I like the idea of dealing a million damage (again, 50) in a single turn, and combining a bunch of solid cards into a machine like this appeals to me.
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="travis_woos_pyrodriver">
 <h2>Travis Woo's Pyrodriver</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">

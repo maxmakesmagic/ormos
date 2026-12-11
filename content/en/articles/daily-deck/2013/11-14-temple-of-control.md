@@ -49,6 +49,14 @@ sources:
   captured_at: '2021-10-17 22:05:10+00'
   capture_id: 282637
   wayback_url: https://web.archive.org/web/20211017220510id_/https://magic.wizards.com/en/articles/archive/daily-deck/temple-control-2013-11-07
+- document_id: x5jsd191
+  url: https://magic.wizards.com/en/articles/archive/feature/temple-control-2013-11-14
+  page_key: magic.wizards.com/en/articles/archive/feature/temple-control-2013-11-14
+  lang: en
+  template: drupal
+  captured_at: '2022-08-17 16:28:44+00'
+  capture_id: 686199
+  wayback_url: https://web.archive.org/web/20220817162844id_/https://magic.wizards.com/en/articles/archive/feature/temple-control-2013-11-14
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: pn5thx3e

@@ -59,6 +59,14 @@ sources:
   captured_at: '2022-01-19 08:54:13+00'
   capture_id: 1205388
   wayback_url: https://web.archive.org/web/20220119085413id_/https://magic.wizards.com/en/articles/archive/top-decks/black-new-black-2014-04-04
+- document_id: v3p6skpv
+  url: https://magic.wizards.com/en/articles/archive/black-new-black-2014-04-03
+  page_key: magic.wizards.com/en/articles/archive/black-new-black-2014-04-03
+  lang: en
+  template: drupal
+  captured_at: '2021-10-27 16:29:44+00'
+  capture_id: 229881
+  wayback_url: https://web.archive.org/web/20211027162944id_/https://magic.wizards.com/en/articles/archive/black-new-black-2014-04-03
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: nw2vg7wa
@@ -149,7 +157,7 @@ Both Shuhei and Yuuya came to the event fully staffed with solutions to the Burn
 
 Here's their Devotion deck:
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="yuuya_watanabe_grand_prix_beijing___top_">
 <h2>Yuuya Watanabe Grand Prix Beijing 2014 – Top 8</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -232,7 +240,7 @@ The WB decks can still play Gray Merchant without incident, and usually only tou
 
 The WB Midrange deck looks something like this:
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="jared_boettcher">
 <h2>Jared Boettcher</h2>
 <p class="archive-deck-subtitle">Grand Prix Cincinnati 2014 – Standard - Top 8</p>
 <div class="archive-deck-lists">
@@ -343,7 +351,7 @@ Where Ashiok isn't great is against Monsters and Burn decks, and honestly isn't 
 
 Besides Ashiok, splashing blue gives you the Notion Thiefs that are apparently Nam Sung-Wook's lucky charm. Not only did he win [Grand Prix Melbourne](/en/events/2014/gpmel14/nam-annihilates-melbourne) last month, he just made Top 8 at GP Beijing, and both times he had one Notion Thief in his sideboard. 
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="nam_sung-wook_grand_prix_beijing___top_">
 <h2>Nam Sung-Wook Grand Prix Beijing 2014 – Top 8</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

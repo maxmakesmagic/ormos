@@ -49,6 +49,14 @@ sources:
   captured_at: '2022-01-20 00:20:46+00'
   capture_id: 275197
   wayback_url: https://web.archive.org/web/20220120002046id_/https://magic.wizards.com/en/articles/archive/daily-deck/five-color-obliterator-pod-2013-09-25
+- document_id: 9ystfwes
+  url: https://magic.wizards.com/en/articles/archive/feature/five-color-obliterator-pod-2013-10-03
+  page_key: magic.wizards.com/en/articles/archive/feature/five-color-obliterator-pod-2013-10-03
+  lang: en
+  template: drupal
+  captured_at: '2022-08-16 03:14:24+00'
+  capture_id: 626992
+  wayback_url: https://web.archive.org/web/20220816031424id_/https://magic.wizards.com/en/articles/archive/feature/five-color-obliterator-pod-2013-10-03
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: mrs32mm6

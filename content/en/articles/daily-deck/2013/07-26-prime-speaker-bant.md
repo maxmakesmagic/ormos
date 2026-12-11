@@ -59,6 +59,14 @@ sources:
   captured_at: '2014-02-16 12:32:43+00'
   capture_id: 386251
   wayback_url: https://web.archive.org/web/20140216123243id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1285
+- document_id: 85sse919
+  url: https://magic.wizards.com/en/articles/archive/feature/prime-speaker-bant-2013-07-26
+  page_key: magic.wizards.com/en/articles/archive/feature/prime-speaker-bant-2013-07-26
+  lang: en
+  template: drupal
+  captured_at: '2022-08-08 09:30:32+00'
+  capture_id: 657296
+  wayback_url: https://web.archive.org/web/20220808093032id_/https://magic.wizards.com/en/articles/archive/feature/prime-speaker-bant-2013-07-26
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: p87hxde1

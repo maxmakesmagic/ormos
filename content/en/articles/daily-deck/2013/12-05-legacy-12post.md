@@ -49,6 +49,14 @@ sources:
   captured_at: '2014-02-19 08:56:18+00'
   capture_id: 386832
   wayback_url: https://web.archive.org/web/20140219085618id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1379
+- document_id: re14dqjf
+  url: http://magic.wizards.com/en/articles/archive/feature/legacy-12post-2013-12-05
+  page_key: magic.wizards.com/en/articles/archive/feature/legacy-12post-2013-12-05
+  lang: en
+  template: drupal
+  captured_at: '2017-08-16 20:37:18+00'
+  capture_id: 640366
+  wayback_url: https://web.archive.org/web/20170816203718id_/http://magic.wizards.com/en/articles/archive/feature/legacy-12post-2013-12-05
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 1vh4c4jk
@@ -115,7 +123,7 @@ The sideboard for the deck is pretty sweet, too, with the full twelve counterspe
 
 I've never played this deck in a tournament, but I imagine that landing a fast Eldrazi is very satisfying, and there's nothing better than Bonfireing someone out (or worse than getting Bonfired out, as I can also attest to).
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="jeremiah_rudolphs_post">
 <h2>Jeremiah Rudolph's 12Post</h2>
 <p class="archive-deck-subtitle">Legacy – 11th Place, StarCityGames.com Open</p>
 <div class="archive-deck-lists">

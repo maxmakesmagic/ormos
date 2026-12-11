@@ -49,6 +49,14 @@ sources:
   captured_at: '2014-06-14 03:04:57+00'
   capture_id: 386865
   wayback_url: https://web.archive.org/web/20140614030457id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1382
+- document_id: sttpta8q
+  url: https://magic.wizards.com/en/articles/archive/feature/renewed-devotion-white-2013-12-10
+  page_key: magic.wizards.com/en/articles/archive/feature/renewed-devotion-white-2013-12-10
+  lang: en
+  template: drupal
+  captured_at: '2022-01-17 05:31:55+00'
+  capture_id: 663610
+  wayback_url: https://web.archive.org/web/20220117053155id_/https://magic.wizards.com/en/articles/archive/feature/renewed-devotion-white-2013-12-10
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 8ydv0tes
@@ -101,7 +109,7 @@ This deck even has shades of a WW beatdown deck, with four Brave the Elements ma
 
 Lastly, the four main-deck Blood Barons are a nod to the popularity of mono-black, and certainly can't hurt to have in this format. 
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="dennis_bogdanovs_devotion_to_white">
 <h2>Dennis Bogdanov's Devotion to White</h2>
 <p class="archive-deck-subtitle">Winner – Grand Prix Trial, Albuquerque</p>
 <div class="archive-deck-lists">

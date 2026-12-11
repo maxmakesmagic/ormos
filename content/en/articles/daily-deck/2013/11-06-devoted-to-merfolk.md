@@ -49,6 +49,14 @@ sources:
   captured_at: '2021-10-25 04:58:39+00'
   capture_id: 274916
   wayback_url: https://web.archive.org/web/20211025045839id_/https://magic.wizards.com/en/articles/archive/daily-deck/devoted-merfolk-2013-11-04
+- document_id: hb0q04zg
+  url: http://magic.wizards.com/en/articles/archive/feature/devoted-merfolk-2013-11-06
+  page_key: magic.wizards.com/en/articles/archive/feature/devoted-merfolk-2013-11-06
+  lang: en
+  template: drupal
+  captured_at: '2017-08-16 05:56:37+00'
+  capture_id: 619211
+  wayback_url: https://web.archive.org/web/20170816055637id_/http://magic.wizards.com/en/articles/archive/feature/devoted-merfolk-2013-11-06
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 5trkfr9m

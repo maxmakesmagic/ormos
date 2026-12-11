@@ -49,6 +49,14 @@ sources:
   captured_at: '2014-02-17 09:43:53+00'
   capture_id: 386465
   wayback_url: https://web.archive.org/web/20140217094353id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1310
+- document_id: 6h1fq798
+  url: https://magic.wizards.com/en/articles/archive/feature/elves-2013-08-30
+  page_key: magic.wizards.com/en/articles/archive/feature/elves-2013-08-30
+  lang: en
+  template: drupal
+  captured_at: '2022-08-12 14:35:09+00'
+  capture_id: 622791
+  wayback_url: https://web.archive.org/web/20220812143509id_/https://magic.wizards.com/en/articles/archive/feature/elves-2013-08-30
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 4ywgavmm
@@ -101,7 +109,7 @@ Even if Timberwatch is hiding out on the bottom of the deck, between Rancor, Net
 
 I would be concerned about combo decks, and the sideboard doesn't really address them, so some way to disrupt the Ghostly Flicker decks may be worth investigating. I like the anti-beatdown answers and the additional ways to protect your Elves, as well as Gleeful Sabotage against Affinity, so most of the sideboard options look sweet. 
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="bibbobs_elves">
 <h2>bibbob's ELVES!</h2>
 <p class="archive-deck-subtitle">Pauper – 3–1, Magic Online Daily Event</p>
 <div class="archive-deck-lists">

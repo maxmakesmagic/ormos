@@ -49,6 +49,22 @@ sources:
   captured_at: '2014-02-16 23:20:15+00'
   capture_id: 386363
   wayback_url: https://web.archive.org/web/20140216232015id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1298
+- document_id: q8xptrrv
+  url: https://magic.wizards.com/en/articles/archive/feature/alliance-2013-08-14
+  page_key: magic.wizards.com/en/articles/archive/feature/alliance-2013-08-14
+  lang: en
+  template: drupal
+  captured_at: '2021-10-26 11:49:21+00'
+  capture_id: 603771
+  wayback_url: https://web.archive.org/web/20211026114921id_/https://magic.wizards.com/en/articles/archive/feature/alliance-2013-08-14
+- document_id: q8xptrrv
+  url: https://magic.wizards.com/en/articles/archive/daily-deck/alliance-2013-08-09
+  page_key: magic.wizards.com/en/articles/archive/daily-deck/alliance-2013-08-09
+  lang: en
+  template: drupal
+  captured_at: '2021-10-22 15:06:35+00'
+  capture_id: 273298
+  wayback_url: https://web.archive.org/web/20211022150635id_/https://magic.wizards.com/en/articles/archive/daily-deck/alliance-2013-08-09
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: bqywqqrr
@@ -105,7 +121,7 @@ There are only two spells in the deck, Path to Exile and Æther Vial, and both p
 
 Sequencing can be a little tricky in this deck, especially if you draw Akoum Battlesingers and any of the Clones (Jwari Shapeshifter or Phantasmal Image). In general, priority is given to the Allies that grow permanently, with Battlesinger only becoming more desirable when you think the game is going to end within two turns (or if you have a ton of Allies already in play). Other than that, this deck mostly just plays out a horde of creatures, and hopes to overwhelm the opponent, which is certainly simpler than many of the decks in Modern. 
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="tobbbbs_-color_allies">
 <h2>Tobbbb8's 5-Color Allies</h2>
 <p class="archive-deck-subtitle">Modern – 3–1, Magic Online Daily Event</p>
 <div class="archive-deck-lists">

@@ -49,6 +49,22 @@ sources:
   captured_at: '2014-05-11 07:29:29+00'
   capture_id: 386707
   wayback_url: https://web.archive.org/web/20140511072929id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1354
+- document_id: mzx7vmqb
+  url: https://magic.wizards.com/en/articles/archive/feature/golgari-hexproof-2013-10-31
+  page_key: magic.wizards.com/en/articles/archive/feature/golgari-hexproof-2013-10-31
+  lang: en
+  template: drupal
+  captured_at: '2021-10-27 09:56:40+00'
+  capture_id: 628865
+  wayback_url: https://web.archive.org/web/20211027095640id_/https://magic.wizards.com/en/articles/archive/feature/golgari-hexproof-2013-10-31
+- document_id: mzx7vmqb
+  url: https://magic.wizards.com/en/articles/archive/daily-deck/golgari-hexproof-2013-10-23
+  page_key: magic.wizards.com/en/articles/archive/daily-deck/golgari-hexproof-2013-10-23
+  lang: en
+  template: drupal
+  captured_at: '2021-10-25 21:20:03+00'
+  capture_id: 275340
+  wayback_url: https://web.archive.org/web/20211025212003id_/https://magic.wizards.com/en/articles/archive/daily-deck/golgari-hexproof-2013-10-23
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: ps9j5f00
@@ -100,7 +116,7 @@ Dreg Mangler and Deathrite Shaman provide additional pressure, along with a full
 
 One card whose stock has dramatically risen lately is Lotleth Troll. There aren't that many Azorius Charms running around, it dodges both Doom Blade and Ultimate Price, and it doesn't die in creature combat unless things get strange. I'd definitely try adding Trolls to this deck, especially given that Troll can play defense pretty well if needed. It's a great Gift target, and just a really good card overall. 
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="dichs_golgari_hexproof">
 <h2>dich4690's Golgari Hexproof</h2>
 <p class="archive-deck-subtitle">Standard – 4–0, Magic Online Daily Event</p>
 <div class="archive-deck-lists">

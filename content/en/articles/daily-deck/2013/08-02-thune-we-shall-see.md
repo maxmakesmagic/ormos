@@ -59,6 +59,14 @@ sources:
   captured_at: '2021-10-19 20:52:43+00'
   capture_id: 282735
   wayback_url: https://web.archive.org/web/20211019205243id_/https://magic.wizards.com/en/articles/archive/daily-deck/thune-we-shall-see-2013-08-01
+- document_id: hzf147hz
+  url: https://magic.wizards.com/en/articles/archive/feature/thune-we-shall-see-2013-08-02
+  page_key: magic.wizards.com/en/articles/archive/feature/thune-we-shall-see-2013-08-02
+  lang: en
+  template: drupal
+  captured_at: '2022-05-21 21:47:46+00'
+  capture_id: 686810
+  wayback_url: https://web.archive.org/web/20220521214746id_/https://magic.wizards.com/en/articles/archive/feature/thune-we-shall-see-2013-08-02
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: 21crnshz
@@ -110,7 +118,7 @@ Speaking of Archangel of Thune, it's a big reason that the deck seems sweet. Wit
 
 The sideboard is basically all removal, either for creatures or graveyards, which shores up the weaknesses that GW traditionally suffers from. Especially in a wide-open metagame, I like that this deck has game against any point on the aggro-control spectrum, although I can see it having trouble with some of the token decks that have become much more popular. Craterhoof Behemoth could be a consideration, especially in tandem with another Garruk, Caller of Beasts , who can cheat the Behemoth into play early. 
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="james_newmans_gw_midrange">
 <h2>James Newman's GW Midrange</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">

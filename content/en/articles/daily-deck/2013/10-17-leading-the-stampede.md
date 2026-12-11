@@ -49,6 +49,14 @@ sources:
   captured_at: '2022-01-16 10:46:59+00'
   capture_id: 277612
   wayback_url: https://web.archive.org/web/20220116104659id_/https://magic.wizards.com/en/articles/archive/daily-deck/leading-stampede-2013-10-16
+- document_id: 3ynzj6mk
+  url: https://magic.wizards.com/en/articles/archive/feature/leading-stampede-2013-10-17
+  page_key: magic.wizards.com/en/articles/archive/feature/leading-stampede-2013-10-17
+  lang: en
+  template: drupal
+  captured_at: '2022-08-08 13:51:33+00'
+  capture_id: 640317
+  wayback_url: https://web.archive.org/web/20220808135133id_/https://magic.wizards.com/en/articles/archive/feature/leading-stampede-2013-10-17
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 9k1afm8x

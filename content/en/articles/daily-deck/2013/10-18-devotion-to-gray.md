@@ -49,6 +49,14 @@ sources:
   captured_at: '2014-04-24 02:54:20+00'
   capture_id: 386644
   wayback_url: https://web.archive.org/web/20140424025420id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1345
+- document_id: efe8nd22
+  url: http://magic.wizards.com/en/articles/archive/feature/devotion-gray-2013-10-18
+  page_key: magic.wizards.com/en/articles/archive/feature/devotion-gray-2013-10-18
+  lang: en
+  template: drupal
+  captured_at: '2017-08-16 19:06:46+00'
+  capture_id: 619221
+  wayback_url: https://web.archive.org/web/20170816190646id_/http://magic.wizards.com/en/articles/archive/feature/devotion-gray-2013-10-18
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: fa2w1gc7
@@ -95,7 +103,7 @@ Besides the actual devotion cards, Kentarou's deck plays much like a midrange bl
 
 I expect to see this deck or versions very close to it continue to compete in Standard, starting with Grand Prix Louisville this weekend!
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="kentarou_yamamoto">
 <h2>Kentarou Yamamoto</h2>
 <p class="archive-deck-subtitle">Top 8 Pro Tour Theros—Standard</p>
 <div class="archive-deck-lists">

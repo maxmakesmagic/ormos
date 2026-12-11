@@ -49,6 +49,14 @@ sources:
   captured_at: '2021-10-15 22:42:32+00'
   capture_id: 275168
   wayback_url: https://web.archive.org/web/20211015224232id_/https://magic.wizards.com/en/articles/archive/daily-deck/feeling-stangg-2013-08-23
+- document_id: zfkfhzry
+  url: https://magic.wizards.com/en/articles/archive/feature/feeling-stangg-2013-08-29
+  page_key: magic.wizards.com/en/articles/archive/feature/feeling-stangg-2013-08-29
+  lang: en
+  template: drupal
+  captured_at: '2022-08-09 18:04:45+00'
+  capture_id: 626386
+  wayback_url: https://web.archive.org/web/20220809180445id_/https://magic.wizards.com/en/articles/archive/feature/feeling-stangg-2013-08-29
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 51megtdh

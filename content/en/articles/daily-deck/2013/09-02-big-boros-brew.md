@@ -49,6 +49,14 @@ sources:
   captured_at: '2014-02-18 21:51:29+00'
   capture_id: 386473
   wayback_url: https://web.archive.org/web/20140218215129id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1311
+- document_id: k8rw7s1g
+  url: https://magic.wizards.com/en/articles/archive/feature/big-boros-brew-2013-09-02
+  page_key: magic.wizards.com/en/articles/archive/feature/big-boros-brew-2013-09-02
+  lang: en
+  template: drupal
+  captured_at: '2022-08-17 10:47:45+00'
+  capture_id: 609986
+  wayback_url: https://web.archive.org/web/20220817104745id_/https://magic.wizards.com/en/articles/archive/feature/big-boros-brew-2013-09-02
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: r1yaf5r7
@@ -99,7 +107,7 @@ On the flip side, five sweepers, cheap burn spells, defensive Reckoners, and the
 
 The sideboard allows the deck to emphasize whichever role it's trying to play in any given matchup. Against control, siding in Burning Earth and Zealous Conscripts keeps the pressure on, and against aggro, a full package of Rolling Temblor, Ratchet Bomb, and Blind Obedience lets Big Boros protect itself. Blind Obedience is especially good at slowing down the opponent's offense while presenting a threat and increasing pressure, which is a good fit with the deck's entire philosophy. 
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="chris_vanmeters_big_boros">
 <h2>Chris VanMeter's Big Boros</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">

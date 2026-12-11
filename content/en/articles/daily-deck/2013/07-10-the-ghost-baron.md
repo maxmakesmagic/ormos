@@ -49,6 +49,14 @@ sources:
   captured_at: '2014-04-24 03:32:40+00'
   capture_id: 386119
   wayback_url: https://web.archive.org/web/20140424033240id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1273
+- document_id: 2bg8cb3f
+  url: https://magic.wizards.com/en/articles/archive/feature/ghost-baron-2013-07-10
+  page_key: magic.wizards.com/en/articles/archive/feature/ghost-baron-2013-07-10
+  lang: en
+  template: drupal
+  captured_at: '2022-05-26 20:32:12+00'
+  capture_id: 628507
+  wayback_url: https://web.archive.org/web/20220526203212id_/https://magic.wizards.com/en/articles/archive/feature/ghost-baron-2013-07-10
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: hawz1sj1
@@ -105,7 +113,7 @@ The deck even has some nice cheap threats in Boros Reckoner and Vampire Nighthaw
 
 I could see fitting in a couple Blasphemous Acts in order to fight aggro and combo with Reckoner, and I don't hate one or two more Curse of Death's Hold in the sideboard. 
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="jacob_van_lunens_wbr_control">
 <h2>Jacob Van Lunen's WBR Control</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">

@@ -49,6 +49,14 @@ sources:
   captured_at: '2022-01-19 22:44:49+00'
   capture_id: 275272
   wayback_url: https://web.archive.org/web/20220119224449id_/https://magic.wizards.com/en/articles/archive/daily-deck/getting-heart-things-2013-09-20
+- document_id: z3ka71je
+  url: https://magic.wizards.com/en/articles/archive/feature/getting-heart-things-2013-09-23
+  page_key: magic.wizards.com/en/articles/archive/feature/getting-heart-things-2013-09-23
+  lang: en
+  template: drupal
+  captured_at: '2022-08-17 19:02:22+00'
+  capture_id: 628501
+  wayback_url: https://web.archive.org/web/20220817190222id_/https://magic.wizards.com/en/articles/archive/feature/getting-heart-things-2013-09-23
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: v0e4c3k0

@@ -49,6 +49,14 @@ sources:
   captured_at: '2014-02-17 23:14:57+00'
   capture_id: 386189
   wayback_url: https://web.archive.org/web/20140217231457id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1279
+- document_id: yhh047zf
+  url: https://magic.wizards.com/en/articles/archive/feature/izzet-blitz-budget-2013-07-18
+  page_key: magic.wizards.com/en/articles/archive/feature/izzet-blitz-budget-2013-07-18
+  lang: en
+  template: drupal
+  captured_at: '2022-01-28 20:05:03+00'
+  capture_id: 636761
+  wayback_url: https://web.archive.org/web/20220128200503id_/https://magic.wizards.com/en/articles/archive/feature/izzet-blitz-budget-2013-07-18
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: jv2hw3kn
@@ -93,7 +101,7 @@ Armed & Dangerous + Artful Dodge on a Nivix Cyclops will almost always just end 
 
 The biggest weakness of the deck is removal, since as long as the opponent can keep Nivix Cyclops and Guttersnipe off the board, you don't end up actually doing much. Burning Vengeance helps, but assembling ten triggers isn't the easiest, so you will usually need to have one of your creatures survive for at least a turn. Guttersnipe does have haste (essentially), and waiting until six mana to play a Snipe and three spells isn't the worst idea. As Travis says in his article, if you want to de-budget the deck, adding white Ravnica shocklands and Boros Charm is a good step, as it offers much more protection and versatility than Armed & Dangerous. 
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="travis_woos_budget_izzet_blitz">
 <h2>Travis Woo's Budget Izzet Blitz</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">

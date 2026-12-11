@@ -49,6 +49,14 @@ sources:
   captured_at: '2021-10-27 23:11:21+00'
   capture_id: 277520
   wayback_url: https://web.archive.org/web/20211027231121id_/https://magic.wizards.com/en/articles/archive/daily-deck/kiki-jiki-mirror-breaker-2013-08-09
+- document_id: 1t3dvhda
+  url: https://magic.wizards.com/en/articles/archive/feature/kiki-jiki-mirror-breaker-2013-08-15
+  page_key: magic.wizards.com/en/articles/archive/feature/kiki-jiki-mirror-breaker-2013-08-15
+  lang: en
+  template: drupal
+  captured_at: '2022-08-15 09:24:09+00'
+  capture_id: 640037
+  wayback_url: https://web.archive.org/web/20220815092409id_/https://magic.wizards.com/en/articles/archive/feature/kiki-jiki-mirror-breaker-2013-08-15
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 4n3nge9v

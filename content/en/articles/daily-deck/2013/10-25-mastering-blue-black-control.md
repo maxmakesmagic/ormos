@@ -49,6 +49,14 @@ sources:
   captured_at: '2014-05-04 13:28:26+00'
   capture_id: 386695
   wayback_url: https://web.archive.org/web/20140504132826id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1350
+- document_id: xsz31mwk
+  url: http://magic.wizards.com/en/articles/archive/feature/mastering-blue-black-control-2013-10-25
+  page_key: magic.wizards.com/en/articles/archive/feature/mastering-blue-black-control-2013-10-25
+  lang: en
+  template: drupal
+  captured_at: '2017-08-16 18:57:53+00'
+  capture_id: 644650
+  wayback_url: https://web.archive.org/web/20170816185753id_/http://magic.wizards.com/en/articles/archive/feature/mastering-blue-black-control-2013-10-25
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: hpfpetvn
@@ -106,7 +114,7 @@ I also like the sideboard, with Wall of Frost and Tidebinder Mage adding more bl
 
 Even though Shuhei Nakamura reported that Shouta made his deck the night before the Pro Tour, he knows what he's doing, and the deck looks like a solid piece of work.
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="shouta_yasookas_ub_control">
 <h2>Shouta Yasooka's UB Control</h2>
 <p class="archive-deck-subtitle">Standard – 46th, Pro Tour Theros</p>
 <div class="archive-deck-lists">
