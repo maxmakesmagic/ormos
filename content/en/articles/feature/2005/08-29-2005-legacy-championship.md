@@ -58,6 +58,14 @@ sources:
   captured_at: '2007-05-17 14:56:14+00'
   capture_id: 2016076
   wayback_url: https://web.archive.org/web/20070517145614id_/http://www.wizards.com/default.asp?x=mtgcom/feature/282
+- document_id: p1yc9q6v
+  url: http://magic.wizards.com/en/articles/archive/2005-legacy-championship-2005-08-29
+  page_key: magic.wizards.com/en/articles/archive/2005-legacy-championship-2005-08-29
+  lang: en
+  template: drupal
+  captured_at: '2016-05-25 10:44:19+00'
+  capture_id: 137911
+  wayback_url: https://web.archive.org/web/20160525104419id_/http://magic.wizards.com/en/articles/archive/2005-legacy-championship-2005-08-29
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: 8rg2ynem

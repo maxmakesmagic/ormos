@@ -50,6 +50,22 @@ sources:
   captured_at: '2016-07-25 14:03:07+00'
   capture_id: 734642
   wayback_url: https://web.archive.org/web/20160725140307id_/http://magic.wizards.com/en/articles/archive/latest-developments/skeletons-rds-closet-part-2-2011-03-25
+- document_id: qacv2a6v
+  url: https://magic.wizards.com/en/articles/archive/latest-developments/skeletons-r%1Ads-closet-part-2-2011-03-24
+  page_key: magic.wizards.com/en/articles/archive/latest-developments/skeletons-r%1Ads-closet-part-2-2011-03-24
+  lang: en
+  template: drupal
+  captured_at: '2022-08-11 17:11:23+00'
+  capture_id: 734576
+  wayback_url: https://web.archive.org/web/20220811171123id_/https://magic.wizards.com/en/articles/archive/latest-developments/skeletons-r%1Ads-closet-part-2-2011-03-24
+- document_id: sxqmp8gg
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/ld/135
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/ld/135
+  lang: en
+  template: aspx
+  captured_at: '2013-07-07 20:25:00+00'
+  capture_id: 613097
+  wayback_url: https://web.archive.org/web/20130707202500id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/ld/135
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 4ygnwfvr

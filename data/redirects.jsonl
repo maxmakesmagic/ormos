@@ -2541,7 +2541,7 @@
 {"path": "/en/articles/latestdevelopments/2011/01-21-development-under-siege-3", "target": "/en/articles/latestdevelopments/2011/01-21-development-under-siege", "kind": "path-history"}
 {"path": "/en/articles/latestdevelopments/2011/03-04-spellslinging-2", "target": "/en/articles/latestdevelopments/2011/03-04-spellslinging", "kind": "path-history"}
 {"path": "/en/articles/latestdevelopments/2011/03-04-spellslinging-3", "target": "/en/articles/latestdevelopments/2011/03-04-spellslinging", "kind": "path-history"}
-{"path": "/en/articles/latestdevelopments/2011/03-25-skeletons-in-r-ds-closet-part-2-2", "target": "/en/articles/latestdevelopments/2011/03-25-skeletons-in-r-ds-closet-part-2", "kind": "path-history"}
+{"path": "/en/articles/latestdevelopments/2011/03-25-skeletons-in-r-ds-closet-part-2-2", "target": "/en/articles/latestdevelopments/2011/03-25-skeletons-in-r-amp-ds-closet-part-2", "kind": "path-history"}
 {"path": "/en/articles/latestdevelopments/2011/04-01-announcing-duet-decks-liliana-with-gideon-2", "target": "/en/articles/latestdevelopments/2011/04-01-announcing-duet-decks-liliana-with-gideon", "kind": "path-history"}
 {"path": "/en/articles/latestdevelopments/2011/05-20-winchester-draft-2", "target": "/en/articles/latestdevelopments/2011/05-20-winchester-draft", "kind": "path-history"}
 {"path": "/en/articles/latestdevelopments/2011/05-20-winchester-draft-3", "target": "/en/articles/latestdevelopments/2011/05-20-winchester-draft", "kind": "path-history"}
@@ -123270,7 +123270,7 @@
 {"path": "/id/p1y6p0f3", "target": "/en/events/2016/gpdc16/quick-questions-1-whats-your-teams-third-deck", "kind": "permanent-id"}
 {"path": "/id/p1ybkn7t", "target": "/en/articles/feature/2011/05-05-dark-discoveries-part-i-3", "kind": "permanent-id"}
 {"path": "/id/p1ybqyqa", "target": "/es/events/2009/austin09-latinamerica/pro-tour-austin-2009-qualifiers", "kind": "permanent-id"}
-{"path": "/id/p1yc9q6v", "target": "/en/articles/uncategorised/2005/08-29-2005-legacy-championship", "kind": "permanent-id"}
+{"path": "/id/p1yc9q6v", "target": "/en/articles/feature/2005/08-29-2005-legacy-championship", "kind": "retired-id"}
 {"path": "/id/p1ydx3jf", "target": "/ja/events/2002/ptnice02/quick-interview-archive", "kind": "permanent-id"}
 {"path": "/id/p1yyke14", "target": "/en/articles/arcana/2007/10-03-lorwyn-tribe-posters-2-of-2-2", "kind": "permanent-id"}
 {"path": "/id/p1zyb8by", "target": "/nl/events/2011/gplon11/grand-prix-london-round-9-green-results", "kind": "permanent-id"}
@@ -130223,7 +130223,7 @@
 {"path": "/id/qacag9ch", "target": "/en/events/2014/gppor14/round-12-results", "kind": "permanent-id"}
 {"path": "/id/qacasxbv", "target": "/sna/events/2010/jpnat10/round-8-pairings", "kind": "permanent-id"}
 {"path": "/id/qacm8q2v", "target": "/de/events/2013/gpant13/grand-prix-antwerp-2013-round-8-results", "kind": "permanent-id"}
-{"path": "/id/qacv2a6v", "target": "/en/articles/latestdevelopments/2011/03-25-skeletons-in-r-ds-closet-part-2", "kind": "permanent-id"}
+{"path": "/id/qacv2a6v", "target": "/en/articles/latestdevelopments/2011/03-25-skeletons-in-r-amp-ds-closet-part-2", "kind": "retired-id"}
 {"path": "/id/qaczqm79", "target": "/en/events/2002/worlds02/team-draft-round-1-germany-vs-argentina", "kind": "permanent-id"}
 {"path": "/id/qadbentf", "target": "/en/articles/event-coverage/2008/07-19-round-7-pairings", "kind": "permanent-id"}
 {"path": "/id/qadehy02", "target": "/en/articles/card-preview/2017/11-21-ask-urza", "kind": "permanent-id"}
@@ -144170,7 +144170,7 @@
 {"path": "/id/sxqhaq1d", "target": "/en/articles/feature/2000/01-01-round-4-nicolai-herzog-vs-erno-ekebom-stompy-vs-ponza", "kind": "permanent-id"}
 {"path": "/id/sxqjyxff", "target": "/en/events/2010/ptsj10/round-3-nothing-nothing-nothing-nothing-nothing", "kind": "permanent-id"}
 {"path": "/id/sxqm1q02", "target": "/en/articles/arcana/2007/10-31-announcing-duel-decks-elves-vs-goblins", "kind": "retired-id"}
-{"path": "/id/sxqmp8gg", "target": "/en/articles/latestdevelopments/2011/03-25-skeletons-in-r-ds-closet-part-2", "kind": "retired-id"}
+{"path": "/id/sxqmp8gg", "target": "/en/articles/latestdevelopments/2011/03-25-skeletons-in-r-amp-ds-closet-part-2", "kind": "retired-id"}
 {"path": "/id/sxqtghmx", "target": "/es/events/2012/gplis12/grand-prix-lisbon-round-9-green-results", "kind": "permanent-id"}
 {"path": "/id/sxqwwx6h", "target": "/en/events/2016/competitive-modern-constructed-league-2016-08-25/competitive-modern-constructed-league", "kind": "permanent-id"}
 {"path": "/id/sxre13ej", "target": "/en/articles/magiconline/2011/03-10-magic-online-championship-series-2011-season-3", "kind": "permanent-id"}
@@ -159956,7 +159956,7 @@
 {"path": "/id/wv74h9c6", "target": "/en/articles/houseofcards/2006/10-11-steal-this-combo", "kind": "retired-id"}
 {"path": "/id/wv75m0v7", "target": "/de/events/2011/gernat11/2011-germany-national-championship-round-8-pairings", "kind": "permanent-id"}
 {"path": "/id/wv77jras", "target": "/es/events/2006/gpbilb05/round-9-pairings-green-bracket", "kind": "permanent-id"}
-{"path": "/id/wv7a0b0g", "target": "/en/articles/arcana/2013/07-11-sympathy-for-the-minotaur-part-3-2", "kind": "permanent-id"}
+{"path": "/id/wv7a0b0g", "target": "/en/articles/arcana/2013/07-11-sympathy-for-the-minotaur-part-3", "kind": "retired-id"}
 {"path": "/id/wv7gsvmr", "target": "/nl/articles/event-coverage/2008/06-21-round-4-results", "kind": "permanent-id"}
 {"path": "/id/wv7gwz8a", "target": "/en/articles/event-coverage/2012/05-30-pro-tour-return-to-ravnica-qualifier-season-top-8-standard-decklists-7", "kind": "permanent-id"}
 {"path": "/id/wv83sd0n", "target": "/en/events/2022/pauper-league-2022-05-18/pauper-league", "kind": "permanent-id"}
@@ -181206,3 +181206,6 @@
 {"path": "/en/articles/seriousfun/undated/how-to-sling-the-blues", "target": "/en/articles/seriousfun/2008/06-10-how-to-sling-the-blues", "kind": "path-history"}
 {"path": "/en/articles/uncategorised/2002/09-06-morph-onslaught-s-new-ability", "target": "/en/articles/feature/2002/09-06-morph-s-new-ability", "kind": "path-history"}
 {"path": "/en/articles/uncategorised/2016/05-17-an-introduction-to-canadian-highlander", "target": "/en/articles/feature/2016/05-17-an-introduction-to-canadian-highlander", "kind": "path-history"}
+{"path": "/en/articles/arcana/2013/07-11-sympathy-for-the-minotaur-part-3-2", "target": "/en/articles/arcana/2013/07-11-sympathy-for-the-minotaur-part-3", "kind": "path-history"}
+{"path": "/en/articles/latestdevelopments/2011/03-25-skeletons-in-r-ds-closet-part-2", "target": "/en/articles/latestdevelopments/2011/03-25-skeletons-in-r-amp-ds-closet-part-2", "kind": "path-history"}
+{"path": "/en/articles/uncategorised/2005/08-29-2005-legacy-championship", "target": "/en/articles/feature/2005/08-29-2005-legacy-championship", "kind": "path-history"}
