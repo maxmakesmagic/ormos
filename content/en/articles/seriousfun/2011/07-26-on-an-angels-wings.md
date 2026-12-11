@@ -58,366 +58,449 @@ sources:
   captured_at: '2022-05-18 05:55:48+00'
   capture_id: 1172004
   wayback_url: https://web.archive.org/web/20220518055548id_/https://magic.wizards.com/en/articles/archive/serious-fun/angels-wings-2011-07-26
-source_selection: The catalog's primary source rendered.
+- document_id: syx6a8fp
+  url: https://www.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/sf/153
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/sf/153
+  lang: en
+  template: aspx
+  captured_at: '2013-07-04 02:35:48+00'
+  capture_id: 677782
+  wayback_url: https://web.archive.org/web/20130704023548id_/https://www.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/sf/153
+source_selection: Combined matching captures and kept their sources.
 archive_source:
-  document_id: 64s03vt4
-  capture_id: 1172002
-  url: https://magic.wizards.com/en/articles/archive/serious-fun/angels-wings-2011-07-25
-  wayback_url: https://web.archive.org/web/20220628180442id_/https://magic.wizards.com/en/articles/archive/serious-fun/angels-wings-2011-07-25
-  captured_at: '2022-06-28 18:04:42+00'
-  template: drupal
-  sha256: 142a4d9e25e8963529281b7af18d6c86fea687fabd2cc7ac7b2bb39a3f768147
+  document_id: syx6a8fp
+  capture_id: 677782
+  url: https://www.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/sf/153
+  wayback_url: https://web.archive.org/web/20130704023548id_/https://www.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/sf/153
+  captured_at: '2013-07-04 02:35:48+00'
+  template: aspx
+  sha256: f00549eecf8c4364d553709e6c9e01ff924b39d22d7bf333841ed48a4b4fe424
 render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
-- code: deck_widget_requires_review
+- code: unsupported_link
   element: a
-  reason: The archived deck widget has no visible card rows. The source capture may
-    contain data to recover it.
+  target: javascript:void()
+  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
   labels:
-  - Decklist
-  occurrences: 2
+  - Basandra, Battle Seraph
+  - Auriok Windwalker
+  - Aven Liberator
+  - Beloved Chaplain
+  - Boros Guildmage
+  - Brass Squire
+  - Commander Eesha
+  - Exalted Angel
+  - Ironfist Crusher
+  - Kazuul, Tyrant of the Cliffs
+  - Kemba, Kha Regent
+  - Kemba's Legion
+  - Leonin Shikari
+  - Stoneforge Mystic
+  - Stonehewer Giant
+  - Sunweb
+  - Taj-Nar Swordsmith
+  - Vulshok Battlemaster
+  - Wall of Reverence
+  - Warbreak Trumpeter
+  - Weathered Bodyguards
+  - Woolly Razorback
+  - Crawlspace
+  - Crescendo of War
+  - Darksteel Plate
+  - Lightning Greaves
+  - Shield of Kaldra
+  - Vow of Duty
+  - Whispersilk Cloak
+  - Sword of Light and Shadow
+  - Sword of Fire and Ice
+  - Sword of Feast and Famine
+  - Sword of Body and Mind
+  - Sword of War and Peace
+  - Umezawa's Jitte
+  - Batterskull
+  - Manriki-Gusari
+  - Champion's Helm
+  - Sunforger
+  - Grab the Reins
+  - Master Warcraft
+  - Order // Chaos
+  - Into the Core
+  - Return to Dust
+  - Wild Ricochet
+  - Reiterate
+  - Reverberate
+  - Cancel
+  - Mind's Eye
+  - Dreamstone Hedron
+  - Skullclamp
+  - Liar's Pendulum
+  - Crystal Ball
+  - Expedition Map
+  - Journeyer's Kite
+  - Jareth, Leonine Titan
+  - Brion Stoutarm
+  - Lifelink
+  - Fling
+  - Jor Kadeen, the Prevailer
+  - Mana-Charged Dragon
+  - White Sun's Zenith
+  - Decree of Justice
+  - Junk Diver
+  - Myr Retriever
+  - Jareth
+  - Arid Mesa
+  - Battlefield Forge
+  - Boros Garrison
+  - Drifting Meadow
+  - Forgotten Cave
+  - Keldon Necropolis
+  - Mistveil Plains
+  - Mountain
+  - Plains
+  - Plateau
+  - Sacred Foundry
+  - Secluded Steppe
+  - Sejiri Steppe
+  - Smoldering Crater
+  - Breath of Life
+  - False Defeat
+  - Sol Ring
+  - Darksteel Colossus
+  - Blightsteel Colossus
+  - Ulamog, the Infinite Gyre
+  - Carnifex Demon
+  - Hallowed Burial
+  - Final Judgment
+  - Swords to Plowshares
+  - Path to Exile
+  - Iona's Judgment
+  - Exile
+  - Boom // Bust
+  - Armageddon
+  - Obliterate
+  - Land Tax
+  - Weathered Wayfarer
+  - Tithe
+  - Boros Signet
+  - Everflowing Chalice
+  - Beacon of Tomorrows
+  - Time Stretch
+  - Riftsweeper
+  - Stranglehold
+  - Red Elemental Blast
+  - Pyroblast
+  - Frantic Search
+  - Entomb
+  - Living Death
+  - Tortured Existence
+  - Genesis
+  - Relic of Progenitus
+  - Bojuka Bog
+  occurrences: 227
 ---
-Of all the legendary creatures presented when ***Magic: The Gathering** Commander* was released a few weeks ago, it was an Angel that stole my heart. [Basandra, Battle Seraph](https://web.archive.org/web/20110726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Basandra%2C+Battle+Seraph) brought together a mix of colors and ideas in ways that delighted me, and we spent an entire article [showing off some of her potential](https://web.archive.org/web/20110726000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/sf/147).
+Of all the legendary creatures presented when ***Magic: The Gathering** Commander* was released a few weeks ago, it was an Angel that stole my heart. Basandra, Battle Seraph brought together a mix of colors and ideas in ways that delighted me, and we spent an entire article [showing off some of her potential](/en/articles/seriousfun/2011/06-14-go-away-or-i-shall-taunt-you-again-a-second-time).
 
-![](http://media.wizards.com/images/magic/daily/sf/sf153_basandra.jpg)  
+![](http://media.wizards.com/images/magic/daily/sf/sf153_basandra.jpg)
+
+
 
 Today, I'd like to revisit where we left off, complete a deck list, share some experiences from playing it, and open the floor to making final improvements. It sounds simple, but nothing's easy when dealing with 100-card singleton and a world of "anything can happen" gaming.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Basandra%2C+Battle+Seraph)](https://web.archive.org/web/20110726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Basandra%2C+Battle+Seraph)
+ ![Basandra, Battle Seraph](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Basandra,%20Battle%20Seraph&options=)
 
   
 
 I hope you're up for a wild ride.
 
-Barely Legal
+### Barely Legal
 
 By putting together all of the modules discussed last time, we end up with a skeleton deck that looks something like this:
 
 <section class="archive-deck" data-deck id="basandra_battle_seraph">
 <h2>Basandra, Battle Seraph</h2>
+<p class="archive-deck-subtitle">Commander Deck Skeleton</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (28)</h3>
 <div class="archive-deck-groups">
 <div class="archive-deck-group">
-<h4>Creature (21)</h4>
+<h4>21 creatures</h4>
 <ul>
-<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWoolly%5D+%5BRazorback%5D">Woolly Razorback</a></li>
-<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BGuildmage%5D">Boros Guildmage</a></li>
-<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAven%5D+%5BLiberator%5D">Aven Liberator</a></li>
-<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExalted%5D+%5BAngel%5D">Exalted Angel</a></li>
-<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIronfist%5D+%5BCrusher%5D">Ironfist Crusher</a></li>
-<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWeathered%5D+%5BBodyguards%5D">Weathered Bodyguards</a></li>
-<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarbreak%5D+%5BTrumpeter%5D">Warbreak Trumpeter</a></li>
-<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunweb%5D">Sunweb</a></li>
-<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeloved%5D+%5BChaplain%5D">Beloved Chaplain</a></li>
-<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCommander%5D+%5BEesha%5D">Commander Eesha</a></li>
-<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BReverence%5D">Wall of Reverence</a></li>
-<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKazuul,%5D+%5BTyrant%5D+%5Bof%5D+%5Bthe%5D+%5BCliffs%5D">Kazuul, Tyrant of the Cliffs</a></li>
-<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrass%5D+%5BSquire%5D">Brass Squire</a></li>
-<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAuriok%5D+%5BWindwalker%5D">Auriok Windwalker</a></li>
-<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeonin%5D+%5BShikari%5D">Leonin Shikari</a></li>
-<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKemba%5D+%5BLegion%5D">Kemba's Legion</a></li>
-<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKemba,%5D+%5BKha%5D+%5BRegent%5D">Kemba, Kha Regent</a></li>
-<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStoneforge%5D+%5BMystic%5D">Stoneforge Mystic</a></li>
-<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStonehewer%5D+%5BGiant%5D">Stonehewer Giant</a></li>
-<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTaj-Nar%5D+%5BSwordsmith%5D">Taj-Nar Swordsmith</a></li>
-<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVulshok%5D+%5BBattlemaster%5D">Vulshok Battlemaster</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Auriok+Windwalker">Auriok Windwalker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Aven+Liberator">Aven Liberator</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Beloved+Chaplain">Beloved Chaplain</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Boros+Guildmage">Boros Guildmage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Brass+Squire">Brass Squire</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Commander+Eesha">Commander Eesha</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Exalted+Angel">Exalted Angel</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ironfist+Crusher">Ironfist Crusher</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kazuul%2C+Tyrant+of+the+Cliffs">Kazuul, Tyrant of the Cliffs</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kemba%2C+Kha+Regent">Kemba, Kha Regent</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kemba%27s+Legion">Kemba's Legion</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Leonin+Shikari">Leonin Shikari</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Stoneforge+Mystic">Stoneforge Mystic</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Stonehewer+Giant">Stonehewer Giant</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sunweb">Sunweb</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Taj-Nar+Swordsmith">Taj-Nar Swordsmith</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vulshok+Battlemaster">Vulshok Battlemaster</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wall+of+Reverence">Wall of Reverence</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Warbreak+Trumpeter">Warbreak Trumpeter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Weathered+Bodyguards">Weathered Bodyguards</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Woolly+Razorback">Woolly Razorback</a></li>
 </ul>
 </div>
 <div class="archive-deck-group">
-<h4>Artifact (5)</h4>
+<h4>7 other spells</h4>
 <ul>
-<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhispersilk%5D+%5BCloak%5D">Whispersilk Cloak</a></li>
-<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrawlspace%5D">Crawlspace</a></li>
-<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarksteel%5D+%5BPlate%5D">Darksteel Plate</a></li>
-<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShield%5D+%5Bof%5D+%5BKaldra%5D">Shield of Kaldra</a></li>
-<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BGreaves%5D">Lightning Greaves</a></li>
-</ul>
-</div>
-<div class="archive-deck-group">
-<h4>Enchantment (2)</h4>
-<ul>
-<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrescendo%5D+%5Bof%5D+%5BWar%5D">Crescendo of War</a></li>
-<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVow%5D+%5Bof%5D+%5BDuty%5D">Vow of Duty</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Crawlspace">Crawlspace</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Crescendo+of+War">Crescendo of War</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Darksteel+Plate">Darksteel Plate</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lightning+Greaves">Lightning Greaves</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Shield+of+Kaldra">Shield of Kaldra</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vow+of+Duty">Vow of Duty</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Whispersilk+Cloak">Whispersilk Cloak</a></li>
 </ul>
 </div>
 </div>
 </div>
 </div>
+<p><a href="https://www.wizards.com/magic/mtgdailysf153x1.dek?x=mtg/daily/sf/153&amp;decknum=1">Download Magic Online deck</a></p>
 </section>
+
+
+
 
 Obviously, just 28 cards are a few too few for a Commander-format deck. The first module we should visit is building out a sweet Equipment suite.
 
-<table><tbody><tr><td>Card</td><td>Effect(s) </td></tr><tr><td><a href="https://web.archive.org/web/20110726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sword+of+Light+and+Shadow">Sword of Light and Shadow</a>, <a href="https://web.archive.org/web/20110726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sword+of+Fire+and+Ice">Sword of Fire and Ice</a>, <a href="https://web.archive.org/web/20110726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sword+of+Feast+and+Famine">Sword of Feast and Famine</a>, <a href="https://web.archive.org/web/20110726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sword+of+Body+and+Mind">Sword of Body and Mind</a>, <a href="https://web.archive.org/web/20110726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sword+of+War+and+Peace">Sword of War and Peace</a></td><td>Protective swords to strike down our enemies. Powerful weapons to shield our best. </td></tr><tr><td><a href="https://web.archive.org/web/20110726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Umezawa%27s+Jitte">Umezawa's Jitte</a></td><td>It's a legendary weapon for legendary encounters. </td></tr><tr><td><a href="https://web.archive.org/web/20110726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Batterskull">Batterskull</a>, <a href="https://web.archive.org/web/20110726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Manriki-Gusari">Manriki-Gusari</a></td><td>Breaking the game and board while bringing the pain and power. </td></tr><tr><td><a href="https://web.archive.org/web/20110726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Champion%27s+Helm">Champion's Helm</a></td><td>Protects our most stalwart of heroes! </td></tr><tr><td><a href="https://web.archive.org/web/20110726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sunforger">Sunforger</a></td><td>This is the <i>Inception</i> of shenanigans: a shenanigan within a shenanigan.</td></tr></tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>Card</td>&#10;    <td>Effect(s) </td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <a>Sword of Light and Shadow</a>, <a>Sword of Fire and Ice</a>, <a>Sword of Feast and Famine</a>, <a>Sword of Body and Mind</a>, <a>Sword of War and Peace</a></td>&#10;    <td>Protective swords to strike down our enemies. Powerful weapons to shield our best. </td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <a>Umezawa's Jitte</a>&#10;    </td>&#10;    <td>It's a legendary weapon for legendary encounters. </td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <a>Batterskull</a>, <a>Manriki-Gusari</a></td>&#10;    <td>Breaking the game and board while bringing the pain and power. </td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <a>Champion's Helm</a>&#10;    </td>&#10;    <td>Protects our most stalwart of heroes! </td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <a>Sunforger</a>&#10;    </td>&#10;    <td>This is the <i>Inception</i> of shenanigans: a shenanigan within a shenanigan.</td>&#10;  </tr>&#10;</tbody></table>
 
   
 
-The entire family of Sword of *Noun* and *Noun* is probably an overused group, but if we're going to play defense I'd like to have the most protection available. Similarly, [Umezawa's Jitte](https://web.archive.org/web/20110726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Umezawa%27s+Jitte) and [Batterskull](https://web.archive.org/web/20110726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Batterskull) provide some heavy lifting, gaining life and otherwise keeping you going a little longer.
+The entire family of Sword of *Noun* and *Noun* is probably an overused group, but if we're going to play defense I'd like to have the most protection available. Similarly, Umezawa's Jitte and Batterskull provide some heavy lifting, gaining life and otherwise keeping you going a little longer.
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20110726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sword+of+Fire+and+Ice"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Sword+of+Fire+and+Ice"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20110726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Batterskull"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Batterskull"></a></div></div></td></tr></tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Sword of Fire and Ice" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Sword%20of%20Fire%20and%20Ice&amp;options=">&#10;          </a>&#10;        </div>&#10;      </div>&#10;    </td>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Batterskull" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Batterskull&amp;options=">&#10;          </a>&#10;        </div>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
-[Manriki-Gusari](https://web.archive.org/web/20110726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Manriki-Gusari) is the first really interesting Equipment here. I've found that there is already something lying around to be broken, and sometimes you really want to just bust up a Sword. Since I didn't want to face one myself I thought it appropriate to add one here.
+Manriki-Gusari is the first really interesting Equipment here. I've found that there is already something lying around to be broken, and sometimes you really want to just bust up a Sword. Since I didn't want to face one myself I thought it appropriate to add one here.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Manriki-Gusari)](https://web.archive.org/web/20110726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Manriki-Gusari)
-
-  
-
-Finally, [Sunforger](https://web.archive.org/web/20110726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sunforger) is a fun little number straight off the plane of Ravnica. It's a long-time favorite card of mine, and I knew that adding it in would let me add a small set of effects to toy around with. While it doesn't circumvent the usual spell-stoppage of Basandra, finding a spell we want to cast before or after combat (on anyone's turn!) is still on the order of epic.
-
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sunforger)](https://web.archive.org/web/20110726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sunforger)
+ ![Manriki-Gusari](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Manriki-Gusari&options=)
 
   
 
-<table><tbody><tr><td>Card</td><td>Effect(s) </td></tr><tr><td><a href="https://web.archive.org/web/20110726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grab+the+Reins">Grab the Reins</a></td><td>Borrow from opponents bringing their A-game to the B-table. (The &quot;B&quot; is for Basandra.) </td></tr><tr><td><a href="https://web.archive.org/web/20110726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Master+Warcraft">Master Warcraft</a></td><td>Setting up combat just got easier. </td></tr><tr><td><a href="https://web.archive.org/web/20110726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Order+%2F%2F+Chaos">Order // Chaos</a></td><td>Two sides of the same coin: awesome. Take one out or take them all down. </td></tr><tr><td><a href="https://web.archive.org/web/20110726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Into+the+Core">Into the Core</a>, <a href="https://web.archive.org/web/20110726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Return+to+Dust">Return to Dust</a></td><td>Sometimes, certain things just need to go away. These make that happen. </td></tr><tr><td><a href="https://web.archive.org/web/20110726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Ricochet">Wild Ricochet</a></td><td>Aikido for spellcraft and laying down the law. </td></tr><tr><td><a href="https://web.archive.org/web/20110726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reiterate">Reiterate</a>, <a href="https://web.archive.org/web/20110726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reverberate">Reverberate</a></td><td>While some players will use <a href="https://web.archive.org/web/20110726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cancel">Cancel</a> and friends to counter spells, it's often twice and tricky to just copy them instead.</td></tr></tbody></table>
+Finally, Sunforger is a fun little number straight off the plane of Ravnica. It's a long-time favorite card of mine, and I knew that adding it in would let me add a small set of effects to toy around with. While it doesn't circumvent the usual spell-stoppage of Basandra, finding a spell we want to cast before or after combat (on anyone's turn!) is still on the order of epic.
+
+ ![Sunforger](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Sunforger&options=)
 
   
 
-Welcome to beautiful Shenanigan City! During your stay, let [Sunforger](https://web.archive.org/web/20110726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sunforger) find all sorts of in-the-moment amenities. [Grab the Reins](https://web.archive.org/web/20110726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grab+the+Reins) lets you taste a sample of what everyone in the game has to offer, while [Master Warcraft](https://web.archive.org/web/20110726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Master+Warcraft) lets you play the role of an executive chef, cooking up exactly what you want most. [Order // Chaos](https://web.archive.org/web/20110726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Order+%2F%2F+Chaos) even lets you season that to taste.
+<table>&#10;  <tbody><tr>&#10;    <td>Card</td>&#10;    <td>Effect(s) </td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <a>Grab the Reins</a>&#10;    </td>&#10;    <td>Borrow from opponents bringing their A-game to the B-table. (The &quot;B&quot; is for Basandra.) </td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <a>Master Warcraft</a>&#10;    </td>&#10;    <td>Setting up combat just got easier. </td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <a>Order // Chaos</a>&#10;    </td>&#10;    <td>Two sides of the same coin: awesome. Take one out or take them all down. </td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <a>Into the Core</a>, <a>Return to Dust</a></td>&#10;    <td>Sometimes, certain things just need to go away. These make that happen. </td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <a>Wild Ricochet</a>&#10;    </td>&#10;    <td>Aikido for spellcraft and laying down the law. </td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <a>Reiterate</a>, <a>Reverberate</a></td>&#10;    <td>While some players will use <a>Cancel</a> and friends to counter spells, it's often twice and tricky to just copy them instead.</td>&#10;  </tr>&#10;</tbody></table>
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20110726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grab+the+Reins"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Grab+the+Reins"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20110726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Master+Warcraft"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Master+Warcraft"></a></div></div></td></tr></tbody></table>
+  
 
-Security is a high priority here, and Shenanigan City is proud to offer some of the best. [Into the Core](https://web.archive.org/web/20110726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Into+the+Core) and [Return to Dust](https://web.archive.org/web/20110726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Return+to+Dust) put artifacts or enchantments into exile–no repeat offenders here! [Reiterate](https://web.archive.org/web/20110726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reiterate) and [Reverberate](https://web.archive.org/web/20110726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reverberate) ensure that no one player has all the fun to themselves. And our guest sheriff, Hollywood actor and celebrity [Wild Ricochet](https://web.archive.org/web/20110726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Ricochet), is a high-level black belt in martial spell arts.
+Welcome to beautiful Shenanigan City! During your stay, let Sunforger find all sorts of in-the-moment amenities. Grab the Reins lets you taste a sample of what everyone in the game has to offer, while Master Warcraft lets you play the role of an executive chef, cooking up exactly what you want most. Order // Chaos even lets you season that to taste.
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20110726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Into+the+Core"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Into+the+Core"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20110726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Return+to+Dust"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Return+to+Dust"></a></div></div></td></tr></tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Grab the Reins" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Grab%20the%20Reins&amp;options=">&#10;          </a>&#10;        </div>&#10;      </div>&#10;    </td>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Master Warcraft" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Master%20Warcraft&amp;options=">&#10;          </a>&#10;        </div>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+
+Security is a high priority here, and Shenanigan City is proud to offer some of the best. Into the Core and Return to Dust put artifacts or enchantments into exile–no repeat offenders here! Reiterate and Reverberate ensure that no one player has all the fun to themselves. And our guest sheriff, Hollywood actor and celebrity Wild Ricochet, is a high-level black belt in martial spell arts.
+
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Into the Core" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Into%20the%20Core&amp;options=">&#10;          </a>&#10;        </div>&#10;      </div>&#10;    </td>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Return to Dust" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Return%20to%20Dust&amp;options=">&#10;          </a>&#10;        </div>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 And that's not all! You can find all sorts of unique landmarks are you tour the city:
 
-<table><tbody><tr><td>Card</td><td>Effect(s) </td></tr><tr><td><a href="https://web.archive.org/web/20110726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind%27s+Eye">Mind's Eye</a></td><td>If other players take objection to your blades, a <a href="https://web.archive.org/web/20110726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind%27s+Eye">Mind's Eye</a> should help keep your in-hand options open. </td></tr><tr><td><a href="https://web.archive.org/web/20110726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dreamstone+Hedron">Dreamstone Hedron</a></td><td>Making big mana or big card draw happen. </td></tr><tr><td><a href="https://web.archive.org/web/20110726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skullclamp">Skullclamp</a></td><td>We're going for broke, and this was already broken. </td></tr><tr><td><a href="https://web.archive.org/web/20110726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liar%27s+Pendulum">Liar's Pendulum</a>, <a href="https://web.archive.org/web/20110726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crystal+Ball">Crystal Ball</a></td><td>These cards are a little more subtle, but definitely help us get where we're going. </td></tr><tr><td><a href="https://web.archive.org/web/20110726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Expedition+Map">Expedition Map</a>, <a href="https://web.archive.org/web/20110726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Journeyer%27s+Kite">Journeyer's Kite</a></td><td>We can continue building Shenanigan City one parcel at a time.</td></tr></tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>Card</td>&#10;    <td>Effect(s) </td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <a>Mind's Eye</a>&#10;    </td>&#10;    <td>If other players take objection to your blades, a <a>Mind's Eye</a> should help keep your in-hand options open. </td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <a>Dreamstone Hedron</a>&#10;    </td>&#10;    <td>Making big mana or big card draw happen. </td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <a>Skullclamp</a>&#10;    </td>&#10;    <td>We're going for broke, and this was already broken. </td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <a>Liar's Pendulum</a>, <a>Crystal Ball</a></td>&#10;    <td>These cards are a little more subtle, but definitely help us get where we're going. </td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <a>Expedition Map</a>, <a>Journeyer's Kite</a></td>&#10;    <td>We can continue building Shenanigan City one parcel at a time.</td>&#10;  </tr>&#10;</tbody></table>
 
   
 
 Everywhere you go it's a pleasant surprise! Of course, visiting the city should put you in touch with a few more of our fulltime residents:
 
-<table><tbody><tr><td>Card</td><td>Effect(s) </td></tr><tr><td><a href="https://web.archive.org/web/20110726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jareth%2C+Leonine+Titan">Jareth, Leonine Titan</a></td><td>Constable of combat, and a ferocious defender of all things silly. </td></tr><tr><td><a href="https://web.archive.org/web/20110726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brion+Stoutarm">Brion Stoutarm</a></td><td><a href="https://web.archive.org/web/20110726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lifelink">Lifelink</a> and <a href="https://web.archive.org/web/20110726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fling">Fling</a>, giddy up! </td></tr><tr><td><a href="https://web.archive.org/web/20110726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jor+Kadeen%2C+the+Prevailer">Jor Kadeen, the Prevailer</a></td><td>This is a man who can wield some swords! </td></tr><tr><td><a href="https://web.archive.org/web/20110726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana-Charged+Dragon">Mana-Charged Dragon</a></td><td>The new dragon in town, looking to rally voters to the cause. </td></tr><tr><td><a href="https://web.archive.org/web/20110726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=White+Sun%27s+Zenith">White Sun's Zenith</a>, <a href="https://web.archive.org/web/20110726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Decree+of+Justice">Decree of Justice</a></td><td>You can populate your town with tokens of various types. </td></tr><tr><td><a href="https://web.archive.org/web/20110726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Junk+Diver">Junk Diver</a>, <a href="https://web.archive.org/web/20110726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Myr+Retriever">Myr Retriever</a></td><td> Your clean-up crew focused on recycling the town's treasures.</td></tr></tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>Card</td>&#10;    <td>Effect(s) </td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <a>Jareth, Leonine Titan</a>&#10;    </td>&#10;    <td>Constable of combat, and a ferocious defender of all things silly. </td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <a>Brion Stoutarm</a>&#10;    </td>&#10;    <td>&#10;      <a>Lifelink</a> and <a>Fling</a>, giddy up! </td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <a>Jor Kadeen, the Prevailer</a>&#10;    </td>&#10;    <td>This is a man who can wield some swords! </td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <a>Mana-Charged Dragon</a>&#10;    </td>&#10;    <td>The new dragon in town, looking to rally voters to the cause. </td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <a>White Sun's Zenith</a>, <a>Decree of Justice</a></td>&#10;    <td>You can populate your town with tokens of various types. </td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <a>Junk Diver</a>, <a>Myr Retriever</a></td>&#10;    <td> Your clean-up crew focused on recycling the town's treasures.</td>&#10;  </tr>&#10;</tbody></table>
 
   
 
-[Brion Stoutarm](https://web.archive.org/web/20110726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brion+Stoutarm) and Jor Kadeen serve wonderful purposes, the most important of which is that they can double as a substitute commander is the need arises. [Jareth](https://web.archive.org/web/20110726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jareth%2C+Leonine+Titan) and the [Mana-Charged Dragon](https://web.archive.org/web/20110726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana-Charged+Dragon) (a great name for a children's book, I must say) are heavy hitters that can do double duty on both offense and defense. [White Sun's Zenith](https://web.archive.org/web/20110726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=White+Sun%27s+Zenith) and [Decree of Justice](https://web.archive.org/web/20110726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Decree+of+Justice) fill the spaces between, and [Junk Diver](https://web.archive.org/web/20110726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Junk+Diver) and [Myr Retriever](https://web.archive.org/web/20110726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Myr+Retriever) will ensure that anyone actively disarming our police force will have to work hard to make that happen.
+Brion Stoutarm and Jor Kadeen serve wonderful purposes, the most important of which is that they can double as a substitute commander is the need arises. Jareth and the Mana-Charged Dragon (a great name for a children's book, I must say) are heavy hitters that can do double duty on both offense and defense. White Sun's Zenith and Decree of Justice fill the spaces between, and Junk Diver and Myr Retriever will ensure that anyone actively disarming our police force will have to work hard to make that happen.
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20110726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brion+Stoutarm"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Brion+Stoutarm"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20110726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jor+Kadeen%2C+the+Prevailer"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Jor+Kadeen%2C+the+Prevailer"></a></div></div></td></tr></tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Brion Stoutarm" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Brion%20Stoutarm&amp;options=">&#10;          </a>&#10;        </div>&#10;      </div>&#10;    </td>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Jor Kadeen, the Prevailer" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Jor%20Kadeen,%20the%20Prevailer&amp;options=">&#10;          </a>&#10;        </div>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
-Take It or Leave It
+### Take It or Leave It
 
 With the final modules filled out, this is the deck list I finally came to:
 
-<section class="archive-deck" data-deck id="basandra_battle_seraph">
+<section class="archive-deck" data-deck>
 <h2>Basandra, Battle Seraph</h2>
+<p class="archive-deck-subtitle">Commander</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (99)</h3>
 <div class="archive-deck-groups">
 <div class="archive-deck-group">
-<h4>Creature (27)</h4>
+<h4>35 lands</h4>
 <ul>
-<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWoolly%5D+%5BRazorback%5D">Woolly Razorback</a></li>
-<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BGuildmage%5D">Boros Guildmage</a></li>
-<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAven%5D+%5BLiberator%5D">Aven Liberator</a></li>
-<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExalted%5D+%5BAngel%5D">Exalted Angel</a></li>
-<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIronfist%5D+%5BCrusher%5D">Ironfist Crusher</a></li>
-<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWeathered%5D+%5BBodyguards%5D">Weathered Bodyguards</a></li>
-<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarbreak%5D+%5BTrumpeter%5D">Warbreak Trumpeter</a></li>
-<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunweb%5D">Sunweb</a></li>
-<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeloved%5D+%5BChaplain%5D">Beloved Chaplain</a></li>
-<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCommander%5D+%5BEesha%5D">Commander Eesha</a></li>
-<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BReverence%5D">Wall of Reverence</a></li>
-<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKazuul,%5D+%5BTyrant%5D+%5Bof%5D+%5Bthe%5D+%5BCliffs%5D">Kazuul, Tyrant of the Cliffs</a></li>
-<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrass%5D+%5BSquire%5D">Brass Squire</a></li>
-<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAuriok%5D+%5BWindwalker%5D">Auriok Windwalker</a></li>
-<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeonin%5D+%5BShikari%5D">Leonin Shikari</a></li>
-<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKemba%5D+%5BLegion%5D">Kemba's Legion</a></li>
-<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKemba,%5D+%5BKha%5D+%5BRegent%5D">Kemba, Kha Regent</a></li>
-<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStoneforge%5D+%5BMystic%5D">Stoneforge Mystic</a></li>
-<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStonehewer%5D+%5BGiant%5D">Stonehewer Giant</a></li>
-<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTaj-Nar%5D+%5BSwordsmith%5D">Taj-Nar Swordsmith</a></li>
-<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVulshok%5D+%5BBattlemaster%5D">Vulshok Battlemaster</a></li>
-<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJareth,%5D+%5BLeonine%5D+%5BTitan%5D">Jareth, Leonine Titan</a></li>
-<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrion%5D+%5BStoutarm%5D">Brion Stoutarm</a></li>
-<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJor%5D+%5BKadeen,%5D+%5Bthe%5D+%5BPrevailer%5D">Jor Kadeen, the Prevailer</a></li>
-<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana-Charged%5D+%5BDragon%5D">Mana-Charged Dragon</a></li>
-<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJunk%5D+%5BDiver%5D">Junk Diver</a></li>
-<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyr%5D+%5BRetriever%5D">Myr Retriever</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Arid+Mesa">Arid Mesa</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Battlefield+Forge">Battlefield Forge</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Boros+Garrison">Boros Garrison</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Drifting+Meadow">Drifting Meadow</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forgotten+Cave">Forgotten Cave</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Keldon+Necropolis">Keldon Necropolis</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mistveil+Plains">Mistveil Plains</a></li>
+<li data-quantity="12"><span class="archive-deck-quantity">12</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+<li data-quantity="11"><span class="archive-deck-quantity">11</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plains">Plains</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plateau">Plateau</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sacred+Foundry">Sacred Foundry</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Secluded+Steppe">Secluded Steppe</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sejiri+Steppe">Sejiri Steppe</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Smoldering+Crater">Smoldering Crater</a></li>
 </ul>
 </div>
 <div class="archive-deck-group">
-<h4>Sorcery (3)</h4>
+<h4>27 creatures</h4>
 <ul>
-<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDecree%5D+%5Bof%5D+%5BJustice%5D">Decree of Justice</a></li>
-<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreath%5D+%5Bof%5D+%5BLife%5D">Breath of Life</a></li>
-<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFalse%5D+%5BDefeat%5D">False Defeat</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Auriok+Windwalker">Auriok Windwalker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Aven+Liberator">Aven Liberator</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Beloved+Chaplain">Beloved Chaplain</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Boros+Guildmage">Boros Guildmage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Brass+Squire">Brass Squire</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Brion+Stoutarm">Brion Stoutarm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Commander+Eesha">Commander Eesha</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Exalted+Angel">Exalted Angel</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ironfist+Crusher">Ironfist Crusher</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Jareth%2C+Leonine+Titan">Jareth, Leonine Titan</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Jor+Kadeen%2C+the+Prevailer">Jor Kadeen, the Prevailer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Junk+Diver">Junk Diver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kazuul%2C+Tyrant+of+the+Cliffs">Kazuul, Tyrant of the Cliffs</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kemba%2C+Kha+Regent">Kemba, Kha Regent</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kemba%27s+Legion">Kemba's Legion</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Leonin+Shikari">Leonin Shikari</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mana-Charged+Dragon">Mana-Charged Dragon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Myr+Retriever">Myr Retriever</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Stoneforge+Mystic">Stoneforge Mystic</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Stonehewer+Giant">Stonehewer Giant</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sunweb">Sunweb</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Taj-Nar+Swordsmith">Taj-Nar Swordsmith</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vulshok+Battlemaster">Vulshok Battlemaster</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wall+of+Reverence">Wall of Reverence</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Warbreak+Trumpeter">Warbreak Trumpeter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Weathered+Bodyguards">Weathered Bodyguards</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Woolly+Razorback">Woolly Razorback</a></li>
 </ul>
 </div>
 <div class="archive-deck-group">
-<h4>Instant (9)</h4>
+<h4>37 other spells</h4>
 <ul>
-<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BRicochet%5D">Wild Ricochet</a></li>
-<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrab%5D+%5Bthe%5D+%5BReins%5D">Grab the Reins</a></li>
-<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaster%5D+%5BWarcraft%5D">Master Warcraft</a></li>
-<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrder%5D+%5B&amp;%5D+%5BChaos%5D">Order // Chaos</a></li>
-<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInto%5D+%5Bthe%5D+%5BCore%5D">Into the Core</a></li>
-<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReturn%5D+%5Bto%5D+%5BDust%5D">Return to Dust</a></li>
-<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReiterate%5D">Reiterate</a></li>
-<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReverberate%5D">Reverberate</a></li>
-<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhite%5D+%5BSun%5D+%5BZenith%5D">White Sun's Zenith</a></li>
-</ul>
-</div>
-<div class="archive-deck-group">
-<h4>Artifact (23)</h4>
-<ul>
-<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhispersilk%5D+%5BCloak%5D">Whispersilk Cloak</a></li>
-<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrawlspace%5D">Crawlspace</a></li>
-<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarksteel%5D+%5BPlate%5D">Darksteel Plate</a></li>
-<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShield%5D+%5Bof%5D+%5BKaldra%5D">Shield of Kaldra</a></li>
-<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BGreaves%5D">Lightning Greaves</a></li>
-<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSword%5D+%5Bof%5D+%5BWar%5D+%5Band%5D+%5BPeace%5D">Sword of War and Peace</a></li>
-<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSword%5D+%5Bof%5D+%5BFeast%5D+%5Band%5D+%5BFamine%5D">Sword of Feast and Famine</a></li>
-<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSword%5D+%5Bof%5D+%5BBody%5D+%5Band%5D+%5BMind%5D">Sword of Body and Mind</a></li>
-<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSword%5D+%5Bof%5D+%5BLight%5D+%5Band%5D+%5BShadow%5D">Sword of Light and Shadow</a></li>
-<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSword%5D+%5Bof%5D+%5BFire%5D+%5Band%5D+%5BIce%5D">Sword of Fire and Ice</a></li>
-<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUmezawa%5D+%5BJitte%5D">Umezawa's Jitte</a></li>
-<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBatterskull%5D">Batterskull</a></li>
-<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManriki-Gusari%5D">Manriki-Gusari</a></li>
-<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunforger%5D">Sunforger</a></li>
-<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BEye%5D">Mind's Eye</a></li>
-<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDreamstone%5D+%5BHedron%5D">Dreamstone Hedron</a></li>
-<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkullclamp%5D">Skullclamp</a></li>
-<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiar%5D+%5BPendulum%5D">Liar's Pendulum</a></li>
-<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrystal%5D+%5BBall%5D">Crystal Ball</a></li>
-<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExpedition%5D+%5BMap%5D">Expedition Map</a></li>
-<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJourneyer%5D+%5BKite%5D">Journeyer's Kite</a></li>
-<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChampion%5D+%5BHelm%5D">Champion's Helm</a></li>
-<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSol%5D+%5BRing%5D">Sol Ring</a></li>
-</ul>
-</div>
-<div class="archive-deck-group">
-<h4>Enchantment (2)</h4>
-<ul>
-<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrescendo%5D+%5Bof%5D+%5BWar%5D">Crescendo of War</a></li>
-<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVow%5D+%5Bof%5D+%5BDuty%5D">Vow of Duty</a></li>
-</ul>
-</div>
-<div class="archive-deck-group">
-<h4>Land (35)</h4>
-<ul>
-<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMistveil%5D+%5BPlains%5D">Mistveil Plains</a></li>
-<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrifting%5D+%5BMeadow%5D">Drifting Meadow</a></li>
-<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForgotten%5D+%5BCave%5D">Forgotten Cave</a></li>
-<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSecluded%5D+%5BSteppe%5D">Secluded Steppe</a></li>
-<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmoldering%5D+%5BCrater%5D">Smoldering Crater</a></li>
-<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlateau%5D">Plateau</a></li>
-<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSacred%5D+%5BFoundry%5D">Sacred Foundry</a></li>
-<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArid%5D+%5BMesa%5D">Arid Mesa</a></li>
-<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BGarrison%5D">Boros Garrison</a></li>
-<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlefield%5D+%5BForge%5D">Battlefield Forge</a></li>
-<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSejiri%5D+%5BSteppe%5D">Sejiri Steppe</a></li>
-<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKeldon%5D+%5BNecropolis%5D">Keldon Necropolis</a></li>
-<li data-quantity="12"><span class="archive-deck-quantity">12</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
-<li data-quantity="11"><span class="archive-deck-quantity">11</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Batterskull">Batterskull</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Breath+of+Life">Breath of Life</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Champion%27s+Helm">Champion's Helm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Crawlspace">Crawlspace</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Crescendo+of+War">Crescendo of War</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Crystal+Ball">Crystal Ball</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Darksteel+Plate">Darksteel Plate</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Decree+of+Justice">Decree of Justice</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dreamstone+Hedron">Dreamstone Hedron</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Expedition+Map">Expedition Map</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=False+Defeat">False Defeat</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Grab+the+Reins">Grab the Reins</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Into+the+Core">Into the Core</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Journeyer%27s+Kite">Journeyer's Kite</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Liar%27s+Pendulum">Liar's Pendulum</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lightning+Greaves">Lightning Greaves</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Manriki-Gusari">Manriki-Gusari</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Master+Warcraft">Master Warcraft</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mind%27s+Eye">Mind's Eye</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Order+%2F%2F+Chaos">Order // Chaos</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Reiterate">Reiterate</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Return+to+Dust">Return to Dust</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Reverberate">Reverberate</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Shield+of+Kaldra">Shield of Kaldra</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Skullclamp">Skullclamp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sol+Ring">Sol Ring</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sunforger">Sunforger</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sword+of+Body+and+Mind">Sword of Body and Mind</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sword+of+Feast+and+Famine">Sword of Feast and Famine</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sword+of+Fire+and+Ice">Sword of Fire and Ice</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sword+of+Light+and+Shadow">Sword of Light and Shadow</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sword+of+War+and+Peace">Sword of War and Peace</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Umezawa%27s+Jitte">Umezawa's Jitte</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vow+of+Duty">Vow of Duty</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Whispersilk+Cloak">Whispersilk Cloak</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=White+Sun%27s+Zenith">White Sun's Zenith</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wild+Ricochet">Wild Ricochet</a></li>
 </ul>
 </div>
 </div>
 </div>
 </div>
+<p><a href="https://www.wizards.com/magic/mtgdailysf153x2.dek?x=mtg/daily/sf/153&amp;decknum=2">Download Magic Online deck</a></p>
 </section>
+
+  
+
 
   
 
 Since this was my first draft, and full of awesome but untested ideas, I thought it would be good to run it through several games to see how things would play out. Instead of a focus on the upside of things, the follow modules look at handling something when it doesn't go quite to plan.
 
-**Situation 1: Power Overwhelming**
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <table>&#10;        <tbody><tr>&#10;          <td>&#10;                 <b>Situation 1: Power Overwhelming</b></td>&#10;          <td> </td>&#10;          <td>&#10;            <img alt="" src="https://i.ormos.uk/7d/ea/7deab367d2187ba6dc0e8758afb21d975578affe86883947e65fa45de83cb2e0.jpg">&#10;          </td>&#10;        </tr>&#10;        <tr>&#10;          <td colspan="3">&#10;            <table>&#10;              <tbody><tr>&#10;                <td>&#10;                  <p>In many of the games I played, there was a moment where something exceptional entered the battlefield. Sometimes it was a <a>Darksteel Colossus</a> or <a>Blightsteel Colossus</a>. Sometimes it was <a>Ulamog, the Infinite Gyre</a> or <a>Carnifex Demon</a>. In any case, a creature that overpowers our defenders leaves up very vulnerable to a punishing blow.</p>&#10;                  <table>&#10;                    <tbody><tr>&#10;                      <td>&#10;                        <div>&#10;                          <div>&#10;                            <a>&#10;                              <img alt="Darksteel Colossus" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Darksteel%20Colossus&amp;options=">&#10;                            </a>&#10;                          </div>&#10;                        </div>&#10;                      </td>&#10;                      <td>&#10;                        <div>&#10;                          <div>&#10;                            <a>&#10;                              <img alt="Carnifex Demon" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Carnifex%20Demon&amp;options=">&#10;                            </a>&#10;                          </div>&#10;                        </div>&#10;                      </td>&#10;                    </tr>&#10;                  </tbody></table>&#10;                  <p>Should we change something just to handle these creatures?</p>&#10;                </td>&#10;              </tr>&#10;            </tbody></table>&#10;          </td>&#10;        </tr>&#10;      </tbody></table>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
-In many of the games I played, there was a moment where something exceptional entered the battlefield. Sometimes it was a [Darksteel Colossus](https://web.archive.org/web/20110726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darksteel+Colossus) or [Blightsteel Colossus](https://web.archive.org/web/20110726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blightsteel+Colossus). Sometimes it was [Ulamog, the Infinite Gyre](https://web.archive.org/web/20110726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ulamog%2C+the+Infinite+Gyre) or [Carnifex Demon](https://web.archive.org/web/20110726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Carnifex+Demon). In any case, a creature that overpowers our defenders leaves up very vulnerable to a punishing blow.
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20110726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darksteel+Colossus"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Darksteel+Colossus"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20110726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Carnifex+Demon"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Carnifex+Demon"></a></div></div></td></tr></tbody></table>
 
-Should we change something just to handle these creatures?
+Since our goal is to get these giant colossi of combat pointed at *other* players, I'm not sure that we would want to try something like Hallowed Burial or Final Judgment. After all, we like our own creatures and need them to stick around too!
 
-  
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Hallowed Burial" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Hallowed%20Burial&amp;options=">&#10;          </a>&#10;        </div>&#10;      </div>&#10;    </td>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Final Judgment" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Final%20Judgment&amp;options=">&#10;          </a>&#10;        </div>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
-Since our goal is to get these giant colossi of combat pointed at *other* players, I'm not sure that we would want to try something like [Hallowed Burial](https://web.archive.org/web/20110726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hallowed+Burial) or [Final Judgment](https://web.archive.org/web/20110726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Final+Judgment). After all, we like our own creatures and need them to stick around too!
+A common card type that I didn't find exciting for our deck are those descended from Swords to Plowshares. Path to Exile, Iona's Judgment, and Exile are all ways to keep something ginormous in check without breaking up our defensive plan. If you find that there are just too many big creatures around, these cards can help you push back.
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20110726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hallowed+Burial"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Hallowed+Burial"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20110726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Final+Judgment"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Final+Judgment"></a></div></div></td></tr></tbody></table>
-
-A common card type that I didn't find exciting for our deck are those descended from [Swords to Plowshares](https://web.archive.org/web/20110726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swords+to+Plowshares). [Path to Exile](https://web.archive.org/web/20110726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Path+to+Exile), [Iona's Judgment](https://web.archive.org/web/20110726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Iona%27s+Judgment), and [Exile](https://web.archive.org/web/20110726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Exile) are all ways to keep something ginormous in check without breaking up our defensive plan. If you find that there are just too many big creatures around, these cards can help you push back.
-
-**Situation 2: Boom Goes the Dynamite**
-
-Playing big guys and splashy spells isn't everyone's plan when it comes to Commander. Occasionally, decks with [Boom // Bust](https://web.archive.org/web/20110726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boom+%2F%2F+Bust), [Armageddon](https://web.archive.org/web/20110726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Armageddon), and [Obliterate](https://web.archive.org/web/20110726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Obliterate) hit the big reset button on gaming. Without faster mana sources, our games may end up in a funk.
-
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20110726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Armageddon"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Armageddon"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20110726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Obliterate"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Obliterate"></a></div></div></td></tr></tbody></table>
-
-Should we change something just to handle when the world falls apart?
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <table>&#10;        <tbody><tr>&#10;          <td>&#10;                 <b>Situation 2: Boom Goes the Dynamite</b></td>&#10;          <td> </td>&#10;          <td>&#10;            <img alt="" src="https://i.ormos.uk/7d/ea/7deab367d2187ba6dc0e8758afb21d975578affe86883947e65fa45de83cb2e0.jpg">&#10;          </td>&#10;        </tr>&#10;        <tr>&#10;          <td colspan="3">&#10;            <table>&#10;              <tbody><tr>&#10;                <td>&#10;                  <p>Playing big guys and splashy spells isn't everyone's plan when it comes to Commander. Occasionally, decks with <a>Boom // Bust</a>, <a>Armageddon</a>, and <a>Obliterate</a> hit the big reset button on gaming. Without faster mana sources, our games may end up in a funk.</p>&#10;                  <table>&#10;                    <tbody><tr>&#10;                      <td>&#10;                        <div>&#10;                          <div>&#10;                            <a>&#10;                              <img alt="Armageddon" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Armageddon&amp;options=">&#10;                            </a>&#10;                          </div>&#10;                        </div>&#10;                      </td>&#10;                      <td>&#10;                        <div>&#10;                          <div>&#10;                            <a>&#10;                              <img alt="Obliterate" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Obliterate&amp;options=">&#10;                            </a>&#10;                          </div>&#10;                        </div>&#10;                      </td>&#10;                    </tr>&#10;                  </tbody></table>&#10;                  <p>Should we change something just to handle when the world falls apart?</p>&#10;                </td>&#10;              </tr>&#10;            </tbody></table>&#10;          </td>&#10;        </tr>&#10;      </tbody></table>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
   
 
 In general, our deck came out of the gates pretty slow. Sometimes this worked to our advantage as other players ignored us while we set out our front line. Quite frequently, thought, it felt like we aren't able to drop haymakers when the others started. We could still do most of what we wanted, but feeling like you're one mana short, and a day late, can be frustrating.
 
-White has a few effects that can let us come tearing out of the gate faster, or at least keep us from falling too far behind everyone. [Land Tax](https://web.archive.org/web/20110726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Land+Tax) and [Weathered Wayfarer](https://web.archive.org/web/20110726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Weathered+Wayfarer) both provide some heavy lifting in the land department, and cards like [Tithe](https://web.archive.org/web/20110726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tithe) let us keep our land-get agenda hidden. [Boros Signet](https://web.archive.org/web/20110726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boros+Signet) and [Everflowing Chalice](https://web.archive.org/web/20110726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Everflowing+Chalice) can help us have mana even if all the lands fall away.
+White has a few effects that can let us come tearing out of the gate faster, or at least keep us from falling too far behind everyone. Land Tax and Weathered Wayfarer both provide some heavy lifting in the land department, and cards like Tithe let us keep our land-get agenda hidden. Boros Signet and Everflowing Chalice can help us have mana even if all the lands fall away.
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20110726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boros+Signet"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Boros+Signet"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20110726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Everflowing+Chalice"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Everflowing+Chalice"></a></div></div></td></tr></tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Boros Signet" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Boros%20Signet&amp;options=">&#10;          </a>&#10;        </div>&#10;      </div>&#10;    </td>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Everflowing Chalice" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Everflowing%20Chalice&amp;options=">&#10;          </a>&#10;        </div>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 If you feel like your mana needs a little more oomph, those are the kinds of cards to consider.
 
-**Situation 3: As the World Turns**
-
-While I'm not the biggest fan of it personally, there are many players out there who like taking extra turns. [Beacon of Tomorrows](https://web.archive.org/web/20110726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Beacon+of+Tomorrows) is the classic example of this type of card, and [Time Stretch](https://web.archive.org/web/20110726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time+Stretch) is the flagship way to do it. I rarely mind waiting for someone to take an additional turn, but there are several decks out there that will take *every* turn in the game as one, constantly looping [Beacon of Tomorrows](https://web.archive.org/web/20110726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Beacon+of+Tomorrows) or [Time Stretch](https://web.archive.org/web/20110726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time+Stretch) to their own ends.
-
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20110726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Beacon+of+Tomorrows"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Beacon+of+Tomorrows"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20110726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time+Stretch"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Time+Stretch"></a></div></div></td></tr></tbody></table>
-
-Should we change something just to handle those who take all the turns to themselves?
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <table>&#10;        <tbody><tr>&#10;          <td>&#10;                 <b>Situation 3: As the World Turns</b></td>&#10;          <td> </td>&#10;          <td>&#10;            <img alt="" src="https://i.ormos.uk/7d/ea/7deab367d2187ba6dc0e8758afb21d975578affe86883947e65fa45de83cb2e0.jpg">&#10;          </td>&#10;        </tr>&#10;        <tr>&#10;          <td colspan="3">&#10;            <table>&#10;              <tbody><tr>&#10;                <td>&#10;                  <p> While I'm not the biggest fan of it personally, there are many players out there who like taking extra turns. <a>Beacon of Tomorrows</a> is the classic example of this type of card, and <a>Time Stretch</a> is the flagship way to do it. I rarely mind waiting for someone to take an additional turn, but there are several decks out there that will take <i>every</i> turn in the game as one, constantly looping <a>Beacon of Tomorrows</a> or <a>Time Stretch</a> to their own ends.</p>&#10;                  <table>&#10;                    <tbody><tr>&#10;                      <td>&#10;                        <div>&#10;                          <div>&#10;                            <a>&#10;                              <img alt="Beacon of Tomorrows" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Beacon%20of%20Tomorrows&amp;options=">&#10;                            </a>&#10;                          </div>&#10;                        </div>&#10;                      </td>&#10;                      <td>&#10;                        <div>&#10;                          <div>&#10;                            <a>&#10;                              <img alt="Time Stretch" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Time%20Stretch&amp;options=">&#10;                            </a>&#10;                          </div>&#10;                        </div>&#10;                      </td>&#10;                    </tr>&#10;                  </tbody></table>&#10;                  <p>Should we change something just to handle those who take all the turns to themselves?</p>&#10;                </td>&#10;              </tr>&#10;            </tbody></table>&#10;          </td>&#10;        </tr>&#10;      </tbody></table>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
   
 
-Compared to some other decks I've played, ours was able to break up combos reasonably well thanks to [Return to Dust](https://web.archive.org/web/20110726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Return+to+Dust) and [Into the Core](https://web.archive.org/web/20110726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Into+the+Core). The act of exiling something made it very difficult to bring back again, though one tricky green-blue deck had [Riftsweeper](https://web.archive.org/web/20110726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Riftsweeper) for just such a circumstance.
+Compared to some other decks I've played, ours was able to break up combos reasonably well thanks to Return to Dust and Into the Core. The act of exiling something made it very difficult to bring back again, though one tricky green-blue deck had Riftsweeper for just such a circumstance.
 
-One of the new cards featured in ***Magic: The Gathering** Commander* is [Stranglehold](https://web.archive.org/web/20110726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stranglehold), an enchantment built specifically to stop this type of activity. It can be the right type of card if you find too few of the turns taken are yours. Additionally, [Red Elemental Blast](https://web.archive.org/web/20110726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Red+Elemental+Blast) and [Pyroblast](https://web.archive.org/web/20110726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyroblast) can put an immediate halt to something blue that's creating the extra turns. I think we're okay in our case.
+One of the new cards featured in ***Magic: The Gathering** Commander* is Stranglehold, an enchantment built specifically to stop this type of activity. It can be the right type of card if you find too few of the turns taken are yours. Additionally, Red Elemental Blast and Pyroblast can put an immediate halt to something blue that's creating the extra turns. I think we're okay in our case.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Stranglehold)](https://web.archive.org/web/20110726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stranglehold)
-
-  
-
-**Situation 4: Night of the Living Dead**
-
-Buying back creatures from the graveyard is a common sight in Commander. I included [Breath of Life](https://web.archive.org/web/20110726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Breath+of+Life) and [False Defeat](https://web.archive.org/web/20110726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=False+Defeat) to join in on that approach. Sometimes, things went a little beyond what I expected. I would see a few spells cast, like [Frantic Search](https://web.archive.org/web/20110726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frantic+Search) and [Entomb](https://web.archive.org/web/20110726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Entomb), then [Living Death](https://web.archive.org/web/20110726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Living+Death) would hop out to play, flipping the living and dead sides of the battlefield. And that doesn't scratch the surface of graveyard-based hijinks: flashback, [Tortured Existence](https://web.archive.org/web/20110726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tortured+Existence), [Genesis](https://web.archive.org/web/20110726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Genesis), and many more effects can make the graveyard a very rich place for opponents.
-
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Living+Death)](https://web.archive.org/web/20110726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Living+Death)
+ ![Stranglehold](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Stranglehold&options=)
 
   
 
-Should we change something just to handle those who dig too deeply into the graveyard?
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <table>&#10;        <tbody><tr>&#10;          <td>&#10;                 <b>Situation 4: Night of the Living Dead</b></td>&#10;          <td> </td>&#10;          <td>&#10;            <img alt="" src="https://i.ormos.uk/7d/ea/7deab367d2187ba6dc0e8758afb21d975578affe86883947e65fa45de83cb2e0.jpg">&#10;          </td>&#10;        </tr>&#10;        <tr>&#10;          <td colspan="3">&#10;            <table>&#10;              <tbody><tr>&#10;                <td>&#10;                  <p> Buying back creatures from the graveyard is a common sight in Commander. I included <a>Breath of Life</a> and <a>False Defeat</a> to join in on that approach. Sometimes, things went a little beyond what I expected. I would see a few spells cast, like <a>Frantic Search</a> and <a>Entomb</a>, then <a>Living Death</a> would hop out to play, flipping the living and dead sides of the battlefield. And that doesn't scratch the surface of graveyard-based hijinks: flashback, <a>Tortured Existence</a>, <a>Genesis</a>, and many more effects can make the graveyard a very rich place for opponents.</p>&#10;                  <div>&#10;                    <div>&#10;                      <a>&#10;                        <img alt="Living Death" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Living%20Death&amp;options=">&#10;                      </a>&#10;                    </div>&#10;                  </div>&#10;                  <br>&#10;                  <p>Should we change something just to handle those who dig too deeply into the graveyard?</p>&#10;                </td>&#10;              </tr>&#10;            </tbody></table>&#10;          </td>&#10;        </tr>&#10;      </tbody></table>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
   
 
-As much as it's disappointing to have the world flip ends, I've seen some pretty gnarly results from [Living Death](https://web.archive.org/web/20110726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Living+Death), and it usually means the game is ending sooner. I guess I have a soft spot for games that go quick.
+As much as it's disappointing to have the world flip ends, I've seen some pretty gnarly results from Living Death, and it usually means the game is ending sooner. I guess I have a soft spot for games that go quick.
 
-Many players like to use catch-all anti-graveyard cards, like [Relic of Progenitus](https://web.archive.org/web/20110726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Relic+of+Progenitus) and [Bojuka Bog](https://web.archive.org/web/20110726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bojuka+Bog), since a well-stocked graveyard can be a much richer source of strength than a library full of stuff. We didn't include any of these types of cards, but if the graveyard seems to be a place of treasure and terror more than where things go to die then switching in a graveyard reset or two can make sense.
+Many players like to use catch-all anti-graveyard cards, like Relic of Progenitus and Bojuka Bog, since a well-stocked graveyard can be a much richer source of strength than a library full of stuff. We didn't include any of these types of cards, but if the graveyard seems to be a place of treasure and terror more than where things go to die then switching in a graveyard reset or two can make sense.
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20110726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Relic+of+Progenitus"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Relic+of+Progenitus"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20110726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bojuka+Bog"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Bojuka+Bog"></a></div></div></td></tr></tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Relic of Progenitus" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Relic%20of%20Progenitus&amp;options=">&#10;          </a>&#10;        </div>&#10;      </div>&#10;    </td>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Bojuka Bog" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Bojuka%20Bog&amp;options=">&#10;          </a>&#10;        </div>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
-Automatic Stop
+### Automatic Stop
 
 So where does that leave us? Well we have a deck that can be adapted to suit how you see things, and it's a charmer of theme: combat chaos. What do you see? How would you change things up? I've given you all of my thoughts and insight, now it's time for me to see more of yours! Share your "module updates" in the forums or by email and I'll be sure to show off the best of alternatives out there!
 
 This week's poll is related to the two you voted on last week.
 
-<table><tbody><tr><td colspan="3"><b> What's your favorite way to jump into the latest set? </b></td></tr><tr><td>Sealed</td><td>329</td><td>49.4%</td></tr><tr><td>Draft</td><td>170</td><td>25.5%</td></tr><tr><td>Just rip them packs open!</td><td>142</td><td>21.3%</td></tr><tr><td>Pack Wars/Mini-Master</td><td>15</td><td>2.3%</td></tr><tr><td>Something else</td><td>10</td><td>1.5%</td></tr><tr><td><b>Total</b></td><td><b>666</b></td><td><b>100.0%</b></td></tr></tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td colspan="3">&#10;      <b> What's your favorite way to jump into the latest set? </b>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>Sealed</td>&#10;    <td>329</td>&#10;    <td>49.4%</td>&#10;  </tr>&#10;  <tr>&#10;    <td>Draft</td>&#10;    <td>170</td>&#10;    <td>25.5%</td>&#10;  </tr>&#10;  <tr>&#10;    <td>Just rip them packs open!</td>&#10;    <td>142</td>&#10;    <td>21.3%</td>&#10;  </tr>&#10;  <tr>&#10;    <td>Pack Wars/Mini-Master</td>&#10;    <td>15</td>&#10;    <td>2.3%</td>&#10;  </tr>&#10;  <tr>&#10;    <td>Something else</td>&#10;    <td>10</td>&#10;    <td>1.5%</td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <b>Total</b>&#10;    </td>&#10;    <td>&#10;      <b>666</b>&#10;    </td>&#10;    <td>&#10;      <b>100.0%</b>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
   
 
-<table><tbody><tr><td colspan="3"><b> Would you like to see more updated &quot;Share Magic&quot; decks, like &quot;Still in the Black&quot; above? </b></td></tr><tr><td>Yes, for every other color</td><td>320</td><td>64.5%</td></tr><tr><td>Yes, but for just one or two colors</td><td>42</td><td>8.5%</td></tr><tr><td>No</td><td>134</td><td>27.0%</td></tr><tr><td><b>Total</b></td><td><b>496</b></td><td><b>100.0%</b></td></tr></tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td colspan="3">&#10;      <b> Would you like to see more updated &quot;Share Magic&quot; decks, like &quot;Still in the Black&quot; above? </b>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>Yes, for every other color</td>&#10;    <td>320</td>&#10;    <td>64.5%</td>&#10;  </tr>&#10;  <tr>&#10;    <td>Yes, but for just one or two colors</td>&#10;    <td>42</td>&#10;    <td>8.5%</td>&#10;  </tr>&#10;  <tr>&#10;    <td>No</td>&#10;    <td>134</td>&#10;    <td>27.0%</td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <b>Total</b>&#10;    </td>&#10;    <td>&#10;      <b>496</b>&#10;    </td>&#10;    <td>&#10;      <b>100.0%</b>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
   
 
-Sealed is how most of you break out the latest set, but Draft and plain ol' pack busting is running a neck-and-neck tie for second. I've been playing a lot of [Winchester Draft](https://web.archive.org/web/20110726000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/ld/143) for ***Magic** 2012*, and I find it's a good compromise between wanting to open as many packs as fast as possible (the classic way I used to satiate my set excitement), wanting to engage in a little Limited battling, and only having a friend or two handy at any given moment. I recommend trying it!
+Sealed is how most of you break out the latest set, but Draft and plain ol' pack busting is running a neck-and-neck tie for second. I've been playing a lot of [Winchester Draft](/en/articles/latestdevelopments/2011/05-20-winchester-draft) for ***Magic** 2012*, and I find it's a good compromise between wanting to open as many packs as fast as possible (the classic way I used to satiate my set excitement), wanting to engage in a little Limited battling, and only having a friend or two handy at any given moment. I recommend trying it!
 
 I was also pleasantly surprised to see how well received the "share **Magic**" decks were. I definitely heard from those of you who weren't interested or didn't need that type of information, but rest assured that aside from the promised complete set of lists, this overview won't be a regular feature.
 
 The poll this week is a hybrid of the two ideas:
 
-**Do you believe that Sealed is a good or bad way to share **Magic**?**Yes, it's a great way.It depends upon the player.No, Sealed isn't how most players should start.
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <table>&#10;        <tbody><tr>&#10;          <td>&#10;                 <b>Do you believe that Sealed is a good or bad way to share <b>Magic</b>?</b></td>&#10;          <td> </td>&#10;          <td>&#10;            <img alt="" src="https://i.ormos.uk/7d/ea/7deab367d2187ba6dc0e8758afb21d975578affe86883947e65fa45de83cb2e0.jpg">&#10;          </td>&#10;        </tr>&#10;        <tr>&#10;          <td colspan="3">&#10;            <table>&#10;              <tbody><tr>&#10;                <td>&#10;                  <div id="pollmtg_daily_sf_153_poll1">&#10;                    <div>&#10;                      &#10;                      Yes, it's a great way.<br>It depends upon the player.<br>No, Sealed isn't how most players should start.<br></div>&#10;                    <div>&#10;                      &#10;                    </div>&#10;                    <div></div>&#10;                  </div>&#10;                </td>&#10;              </tr>&#10;            </tbody></table>&#10;          </td>&#10;        </tr>&#10;      </tbody></table>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
   
 
@@ -427,4 +510,4 @@ Join us next week when others get a little thirsty!
 
 * * *
 
-![](http://wizards.com//mtg/images/daily/features/M12_ArticleFooter_MTGO_top_ver1.jpg)[![](http://wizards.com//mtg/images/daily/features/M12_ArticleFooter_MTGO_button_Static.jpg)](https://web.archive.org/web/20110726000000/http://archive.wizards.com/magic/Digital/MagicOnline.aspx)![](http://wizards.com//mtg/images/daily/features/M12_ArticleFooter_MTGO_BottomRight_ver1.jpg)
+![](https://i.ormos.uk/c6/17/c617e5598e47128480771c97136f8761ad6b126cdefb862c25340baf8c4de470.jpg) [![](https://i.ormos.uk/b3/cd/b3cdcfe51cee2ee7bfe9cf66f0d9db4d2dc779ceb7f9a5579e3d9285b8412185.jpg)](https://web.archive.org/web/20130704115926/http://www.wizards.com/magic/Digital/MagicOnline.aspx) ![](https://i.ormos.uk/e8/2f/e82f4a9d74b7161dee79b5d9e81ed2ee7dc7376b8bc1b871be37586dac6b7fe7.jpg)

@@ -59,7 +59,15 @@ sources:
   captured_at: '2016-11-30 00:46:12+00'
   capture_id: 268262
   wayback_url: https://web.archive.org/web/20161130004612id_/http://magic.wizards.com/en/articles/archive/command-tower/heroes-and-monsters-ravnica-2013-07-24
-source_selection: Kept this article's selected capture and recorded the matching captures.
+- document_id: b00xpzp9
+  url: https://magic.wizards.com/en/articles/archive/top-decks/heroes-and-monsters-ravnica-2013-07-25
+  page_key: magic.wizards.com/en/articles/archive/top-decks/heroes-and-monsters-ravnica-2013-07-25
+  lang: en
+  template: drupal
+  captured_at: '2022-08-08 07:35:59+00'
+  capture_id: 1207401
+  wayback_url: https://web.archive.org/web/20220808073559id_/https://magic.wizards.com/en/articles/archive/top-decks/heroes-and-monsters-ravnica-2013-07-25
+source_selection: Combined matching captures and kept their sources.
 archive_source:
   document_id: fwf4fwvc
   capture_id: 383198
@@ -778,7 +786,7 @@ When you're ready, click on the guild of your choice to jump to a sample deck (o
 
 Lavinia of the Tenth is a proactive choice of commander. Locking down powerful Equipment, Planeswalkers, and small creatures can create order within the chaos of multiplayer. Cole provided a deck that maximized this potential: 
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="azorius">
 <h2>Azorius</h2>
 <p class="archive-deck-subtitle">Commander – Lavinia of the Tenth</p>
 <div class="archive-deck-lists">
@@ -910,7 +918,7 @@ Unlike Isperia, Supreme Judge, Lavinia lends herself to a deck that wants to tak
 
 Of all the guild mechanics, extort is the most impressive in multiplayer. Scaling with each opponent, extort gets better the more enemies you're facing down. Obzedat, Ghost Council may be more exciting for competitive play than Commander, but the colors it carries are far more fearsome in a group, as Andrus explains. 
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="orzhov">
 <h2>Orzhov</h2>
 <p class="archive-deck-subtitle">Commander – Obzedat, Ghost Council</p>
 <div class="archive-deck-lists">
@@ -1035,7 +1043,7 @@ I recently built a Teysa, Envoy of Ghosts Commander deck that focuses on drainin
 
 Copying creatures is a classic Commander tactic for blue. In a world of Dragons and fatties, those that cost less (Clone) work great. The new leader of the Dimir, Lazav, Dimir Mastermind, plays right into the copy-paste world of blue, and Chris jumped right into the action: 
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="dimir">
 <h2>Dimir</h2>
 <p class="archive-deck-subtitle">Commander – Lazav, Dimir Mastermind</p>
 <div class="archive-deck-lists">
@@ -1167,7 +1175,7 @@ Copy, kill, bounce, repeat. It's a solid foundation for blue-black to build on, 
 
 It doesn't take a Dracogenius to figure out that the Izzet are a strange bunch. Trying every angle and cranking the power up as high it can go is par for the course. Michael took this to heart to build a deck that wins in a way you usually don't find in the format: 
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="izzet">
 <h2>Izzet</h2>
 <p class="archive-deck-subtitle">Commander – Niv-Mizzet, Dracogenius</p>
 <div class="archive-deck-lists">
@@ -1290,7 +1298,7 @@ It's not quite control, and it's certainly not quite conventional. While our Mel
 
 Sometimes, accidents happen. Unsigned emails, missing cards, and more have all come through in the feedback I ask for each week. This time, a Rakdos, Lord of Riots deck rolled in without a name and without explanation. 
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="rakdos">
 <h2>Rakdos</h2>
 <p class="archive-deck-subtitle">Commander – Rakdos, Lord of Riots</p>
 <div class="archive-deck-lists">

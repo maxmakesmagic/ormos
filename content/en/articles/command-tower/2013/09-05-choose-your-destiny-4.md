@@ -49,7 +49,15 @@ sources:
   captured_at: '2014-05-05 01:35:16+00'
   capture_id: 383252
   wayback_url: https://web.archive.org/web/20140505013516id_/http://www.wizards.com/Magic/magazine/Article.aspx?x=mtg/daily/ct/263
-source_selection: The catalog's primary source rendered.
+- document_id: n9jtbexh
+  url: https://magic.wizards.com/en/articles/archive/top-decks/choose-your-destiny-2013-09-05
+  page_key: magic.wizards.com/en/articles/archive/top-decks/choose-your-destiny-2013-09-05
+  lang: en
+  template: drupal
+  captured_at: '2021-10-27 20:39:01+00'
+  capture_id: 1205615
+  wayback_url: https://web.archive.org/web/20211027203901id_/https://magic.wizards.com/en/articles/archive/top-decks/choose-your-destiny-2013-09-05
+source_selection: Kept the more complete capture and recorded the matching sources.
 archive_source:
   document_id: zq84qcxw
   capture_id: 383252

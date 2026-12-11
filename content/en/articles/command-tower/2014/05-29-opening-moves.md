@@ -49,7 +49,31 @@ sources:
   captured_at: '2014-06-04 01:20:46+00'
   capture_id: 383432
   wayback_url: https://web.archive.org/web/20140604012046id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/ct/301
-source_selection: The catalog's primary source rendered.
+- document_id: q1wx677m
+  url: https://magic.wizards.com/en/articles/archive/command-tower/opening-moves-2014-05-29
+  page_key: magic.wizards.com/en/articles/archive/command-tower/opening-moves-2014-05-29
+  lang: en
+  template: drupal
+  captured_at: '2022-01-22 06:00:24+00'
+  capture_id: 268506
+  wayback_url: https://web.archive.org/web/20220122060024id_/https://magic.wizards.com/en/articles/archive/command-tower/opening-moves-2014-05-29
+- document_id: q1wx677m
+  url: http://magic.wizards.com/en/articles/archive/opening-moves-2014-05-29
+  page_key: magic.wizards.com/en/articles/archive/opening-moves-2014-05-29
+  lang: en
+  template: drupal
+  captured_at: '2014-09-16 09:59:27+00'
+  capture_id: 1122839
+  wayback_url: https://web.archive.org/web/20140916095927id_/http://magic.wizards.com/en/articles/archive/opening-moves-2014-05-29
+- document_id: m75zqhf2
+  url: https://magic.wizards.com/en/articles/archive/top-decks/opening-moves-2014-05-29
+  page_key: magic.wizards.com/en/articles/archive/top-decks/opening-moves-2014-05-29
+  lang: en
+  template: drupal
+  captured_at: '2022-06-26 00:08:59+00'
+  capture_id: 1208214
+  wayback_url: https://web.archive.org/web/20220626000859id_/https://magic.wizards.com/en/articles/archive/top-decks/opening-moves-2014-05-29
+source_selection: Combined matching captures and kept their sources.
 archive_source:
   document_id: 3s1akvpr
   capture_id: 383432
@@ -468,7 +492,7 @@ Mana fixing and land searching still get added to the pile when I'm building a d
 > 
 > The answer is no different for my own version on the theme, which I call "Equip Fuzzy, Get Kitties," a Kemba, Kha Regent Equipment deck with a lifegain twist.
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="michaels_kemba">
 <h2>Michael's Kemba</h2>
 <p class="archive-deck-subtitle">Commander: Kemba, Kha Regent</p>
 <div class="archive-deck-lists">
@@ -569,6 +593,14 @@ Mana fixing and land searching still get added to the pile when I'm building a d
 </div>
 </div>
 </div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Commander</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kemba%2C+Kha+Regent">Kemba, Kha Regent</a></li>
+</ul>
+</div>
+</div>
 </div>
 <p><a href="http://www.wizards.com/magic/mtgdailyct301x1.dek?x=mtg/daily/ct/301&amp;decknum=1">Download Magic Online deck</a></p>
 </section>
@@ -604,7 +636,7 @@ There are other types of commanders that lead to interesting early action, even 
 > 
 > —Murphy
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="murphys_mimeoplasm">
 <h2>Murphy's Mimeoplasm</h2>
 <p class="archive-deck-subtitle">Commander: The Mimeoplasm</p>
 <div class="archive-deck-lists">
@@ -732,6 +764,14 @@ There are other types of commanders that lead to interesting early action, even 
 </div>
 </div>
 </div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Commander</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=The+Mimeoplasm">The Mimeoplasm</a></li>
+</ul>
+</div>
+</div>
 </div>
 <p><a href="http://www.wizards.com/magic/mtgdailyct301x2.dek?x=mtg/daily/ct/301&amp;decknum=2">Download Magic Online deck</a></p>
 </section>
@@ -761,7 +801,7 @@ Using cards that help other players while helping yourself is a great way to do 
 > 
 > —Westin
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="westins_kaalia">
 <h2>Westin's Kaalia</h2>
 <p class="archive-deck-subtitle">Commander: Kaalia of the Vast</p>
 <div class="archive-deck-lists">
@@ -885,6 +925,14 @@ Using cards that help other players while helping yourself is a great way to do 
 </div>
 </div>
 </div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Commander</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kaalia+of+the+Vast">Kaalia of the Vast</a></li>
+</ul>
+</div>
+</div>
 </div>
 <p><a href="http://www.wizards.com/magic/mtgdailyct301x3.dek?x=mtg/daily/ct/301&amp;decknum=3">Download Magic Online deck</a></p>
 </section>
@@ -914,7 +962,7 @@ It certainly doesn't scare anyone like a Sword normally would. Another way to se
 > 
 > —Mike
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="mikes_vorosh">
 <h2>Mike's Vorosh</h2>
 <p class="archive-deck-subtitle">Commander: Vorosh, the Hunter</p>
 <div class="archive-deck-lists">
@@ -1033,6 +1081,14 @@ It certainly doesn't scare anyone like a Sword normally would. Another way to se
 <li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vraska+the+Unseen">Vraska the Unseen</a></li>
 </ul>
 </div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Commander</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vorosh%2C+the+Hunter">Vorosh, the Hunter</a></li>
+</ul>
 </div>
 </div>
 </div>

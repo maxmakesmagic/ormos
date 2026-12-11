@@ -57,7 +57,23 @@ sources:
   captured_at: '2014-12-01 07:22:35+00'
   capture_id: 142063
   wayback_url: https://web.archive.org/web/20141201072235id_/http://magic.wizards.com/en/articles/archive/always-be-closing-2014-03-06
-source_selection: The catalog's primary source rendered.
+- document_id: 9enqzanh
+  url: https://magic.wizards.com/en/articles/archive/command-tower/always-be-closing-2014-03-05
+  page_key: magic.wizards.com/en/articles/archive/command-tower/always-be-closing-2014-03-05
+  lang: en
+  template: drupal
+  captured_at: '2022-08-18 10:59:16+00'
+  capture_id: 267907
+  wayback_url: https://web.archive.org/web/20220818105916id_/https://magic.wizards.com/en/articles/archive/command-tower/always-be-closing-2014-03-05
+- document_id: 9enqzanh
+  url: https://magic.wizards.com/en/articles/archive/top-decks/always-be-closing-2014-03-06
+  page_key: magic.wizards.com/en/articles/archive/top-decks/always-be-closing-2014-03-06
+  lang: en
+  template: drupal
+  captured_at: '2022-08-08 11:11:06+00'
+  capture_id: 1203457
+  wayback_url: https://web.archive.org/web/20220808111106id_/https://magic.wizards.com/en/articles/archive/top-decks/always-be-closing-2014-03-06
+source_selection: Kept the more complete capture and recorded the matching sources.
 archive_source:
   document_id: kzazj78d
   capture_id: 267909
