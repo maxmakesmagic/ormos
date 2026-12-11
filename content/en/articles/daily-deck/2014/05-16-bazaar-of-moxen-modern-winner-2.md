@@ -49,6 +49,14 @@ sources:
   captured_at: '2014-05-20 08:25:00+00'
   capture_id: 387241
   wayback_url: https://web.archive.org/web/20140520082500id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1495
+- document_id: yev2dfmt
+  url: https://magic.wizards.com/en/articles/archive/feature/bazaar-moxen-modern-winner-2014-05-16
+  page_key: magic.wizards.com/en/articles/archive/feature/bazaar-moxen-modern-winner-2014-05-16
+  lang: en
+  template: drupal
+  captured_at: '2022-08-12 21:12:17+00'
+  capture_id: 609645
+  wayback_url: https://web.archive.org/web/20220812211217id_/https://magic.wizards.com/en/articles/archive/feature/bazaar-moxen-modern-winner-2014-05-16
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 9z20z9jd
@@ -104,7 +112,7 @@ The core of this deck uses Leonin Arbiter and Thalia, Guardian of Thraben to res
   
 
 <section class="archive-deck" data-deck>
-<h2>Serafin Wellinger's Green-White Hate Bears</h2>
+<a id="serafin_wellingers_green-white_hate_bears"></a><h2>Serafin Wellinger's Green-White Hate Bears</h2>
 <p class="archive-deck-subtitle">Modern</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

@@ -49,6 +49,14 @@ sources:
   captured_at: '2022-01-17 04:34:46+00'
   capture_id: 285142
   wayback_url: https://web.archive.org/web/20220117043446id_/https://magic.wizards.com/en/articles/archive/daily-deck/winning-bazaar-moxen-2014-05-14
+- document_id: gkwtmnd5
+  url: https://magic.wizards.com/en/articles/archive/feature/winning-bazaar-moxen-2014-05-14
+  page_key: magic.wizards.com/en/articles/archive/feature/winning-bazaar-moxen-2014-05-14
+  lang: en
+  template: drupal
+  captured_at: '2022-08-09 04:48:36+00'
+  capture_id: 693157
+  wayback_url: https://web.archive.org/web/20220809044836id_/https://magic.wizards.com/en/articles/archive/feature/winning-bazaar-moxen-2014-05-14
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: shhv2msf

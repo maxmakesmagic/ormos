@@ -49,6 +49,14 @@ sources:
   captured_at: '2022-01-17 19:07:26+00'
   capture_id: 275032
   wayback_url: https://web.archive.org/web/20220117190726id_/https://magic.wizards.com/en/articles/archive/daily-deck/emerging-hero-2014-05-26
+- document_id: c91xsm8r
+  url: https://magic.wizards.com/en/articles/archive/feature/emerging-hero-2014-05-26
+  page_key: magic.wizards.com/en/articles/archive/feature/emerging-hero-2014-05-26
+  lang: en
+  template: drupal
+  captured_at: '2022-08-15 04:46:46+00'
+  capture_id: 622818
+  wayback_url: https://web.archive.org/web/20220815044646id_/https://magic.wizards.com/en/articles/archive/feature/emerging-hero-2014-05-26
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: mn4pt8tz

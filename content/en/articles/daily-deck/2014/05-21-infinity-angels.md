@@ -49,6 +49,14 @@ sources:
   captured_at: '2022-01-20 23:16:22+00'
   capture_id: 277207
   wayback_url: https://web.archive.org/web/20220120231622id_/https://magic.wizards.com/en/articles/archive/daily-deck/infinity-angels-2014-05-21
+- document_id: ascf7ag8
+  url: https://magic.wizards.com/en/articles/archive/feature/infinity-angels-2014-05-21
+  page_key: magic.wizards.com/en/articles/archive/feature/infinity-angels-2014-05-21
+  lang: en
+  template: drupal
+  captured_at: '2022-08-08 22:54:24+00'
+  capture_id: 634819
+  wayback_url: https://web.archive.org/web/20220808225424id_/https://magic.wizards.com/en/articles/archive/feature/infinity-angels-2014-05-21
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: gxck7gq1

@@ -49,6 +49,14 @@ sources:
   captured_at: '2022-08-19 20:52:24+00'
   capture_id: 280656
   wayback_url: https://web.archive.org/web/20220819205224id_/https://magic.wizards.com/en/articles/archive/daily-deck/rescuing-overlords-2014-04-28
+- document_id: 56hz097g
+  url: https://magic.wizards.com/en/articles/archive/feature/rescuing-overlords-2014-04-28
+  page_key: magic.wizards.com/en/articles/archive/feature/rescuing-overlords-2014-04-28
+  lang: en
+  template: drupal
+  captured_at: '2022-08-14 19:14:19+00'
+  capture_id: 663612
+  wayback_url: https://web.archive.org/web/20220814191419id_/https://magic.wizards.com/en/articles/archive/feature/rescuing-overlords-2014-04-28
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: fh51m8c1

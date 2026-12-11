@@ -49,6 +49,22 @@ sources:
   captured_at: '2014-05-05 01:41:58+00'
   capture_id: 201317
   wayback_url: https://web.archive.org/web/20140505014158id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1484&print=true
+- document_id: 1sggqpqq
+  url: https://magic.wizards.com/en/articles/archive/daily-deck/walk-wild-side-2014-05-01
+  page_key: magic.wizards.com/en/articles/archive/daily-deck/walk-wild-side-2014-05-01
+  lang: en
+  template: drupal
+  captured_at: '2022-08-14 18:18:14+00'
+  capture_id: 285006
+  wayback_url: https://web.archive.org/web/20220814181814id_/https://magic.wizards.com/en/articles/archive/daily-deck/walk-wild-side-2014-05-01
+- document_id: 1sggqpqq
+  url: https://magic.wizards.com/en/articles/archive/feature/walk-wild-side-2014-05-01
+  page_key: magic.wizards.com/en/articles/archive/feature/walk-wild-side-2014-05-01
+  lang: en
+  template: drupal
+  captured_at: '2022-08-12 23:49:55+00'
+  capture_id: 689943
+  wayback_url: https://web.archive.org/web/20220812234955id_/https://magic.wizards.com/en/articles/archive/feature/walk-wild-side-2014-05-01
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 9ykhyfxj
@@ -97,7 +113,7 @@ Havik917 apparently doesn't like losing to Mono-Blue Devotion and has dedicated 
   
 
 <section class="archive-deck" data-deck>
-<h2>Havik917's Mono-Green Beatdown</h2>
+<a id="haviks_mono-green_beatdown"></a><h2>Havik917's Mono-Green Beatdown</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

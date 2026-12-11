@@ -59,6 +59,14 @@ sources:
   captured_at: '2022-01-29 07:59:09+00'
   capture_id: 274805
   wayback_url: https://web.archive.org/web/20220129075909id_/https://magic.wizards.com/en/articles/archive/daily-deck/control-block-constructed-2014-05-27
+- document_id: 28mj0qh8
+  url: https://magic.wizards.com/en/articles/archive/feature/control-block-constructed-2014-05-27
+  page_key: magic.wizards.com/en/articles/archive/feature/control-block-constructed-2014-05-27
+  lang: en
+  template: drupal
+  captured_at: '2022-08-13 15:35:46+00'
+  capture_id: 616261
+  wayback_url: https://web.archive.org/web/20220813153546id_/https://magic.wizards.com/en/articles/archive/feature/control-block-constructed-2014-05-27
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: eerbcxcr
@@ -113,7 +121,7 @@ Stu Somers's finished in 12th place at [Pro Tour *Journey into Nyx*](/en/events/
   
 
 <section class="archive-deck" data-deck>
-<h2>Stu Somers's Esper Control</h2>
+<a id="stu_somerss_esper_control"></a><h2>Stu Somers's Esper Control</h2>
 <p class="archive-deck-subtitle">Theros Block Constructed</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

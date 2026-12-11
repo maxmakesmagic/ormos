@@ -49,6 +49,14 @@ sources:
   captured_at: '2022-01-28 12:50:01+00'
   capture_id: 274012
   wayback_url: https://web.archive.org/web/20220128125001id_/https://magic.wizards.com/en/articles/archive/daily-deck/braving-standard-2014-06-10
+- document_id: 53ff8bsf
+  url: https://magic.wizards.com/en/articles/archive/feature/braving-standard-2014-06-09
+  page_key: magic.wizards.com/en/articles/archive/feature/braving-standard-2014-06-09
+  lang: en
+  template: drupal
+  captured_at: '2022-01-24 10:16:49+00'
+  capture_id: 611436
+  wayback_url: https://web.archive.org/web/20220124101649id_/https://magic.wizards.com/en/articles/archive/feature/braving-standard-2014-06-09
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 9qnjb93c

@@ -59,6 +59,14 @@ sources:
   captured_at: '2014-06-04 01:29:07+00'
   capture_id: 387284
   wayback_url: https://web.archive.org/web/20140604012907id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1505
+- document_id: cm322hwx
+  url: https://magic.wizards.com/en/articles/archive/feature/king-hill-2014-05-30
+  page_key: magic.wizards.com/en/articles/archive/feature/king-hill-2014-05-30
+  lang: en
+  template: drupal
+  captured_at: '2021-10-25 05:42:04+00'
+  capture_id: 640042
+  wayback_url: https://web.archive.org/web/20211025054204id_/https://magic.wizards.com/en/articles/archive/feature/king-hill-2014-05-30
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: 602g7n6t

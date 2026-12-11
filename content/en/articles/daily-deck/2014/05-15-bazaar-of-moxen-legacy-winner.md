@@ -59,6 +59,14 @@ sources:
   captured_at: '2022-01-25 08:19:35+00'
   capture_id: 273672
   wayback_url: https://web.archive.org/web/20220125081935id_/https://magic.wizards.com/en/articles/archive/daily-deck/bazaar-moxen-legacy-winner-2014-05-15
+- document_id: m1xv7brr
+  url: https://magic.wizards.com/en/articles/archive/feature/bazaar-moxen-legacy-winner-2014-05-15
+  page_key: magic.wizards.com/en/articles/archive/feature/bazaar-moxen-legacy-winner-2014-05-15
+  lang: en
+  template: drupal
+  captured_at: '2022-08-07 22:52:58+00'
+  capture_id: 609644
+  wayback_url: https://web.archive.org/web/20220807225258id_/https://magic.wizards.com/en/articles/archive/feature/bazaar-moxen-legacy-winner-2014-05-15
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: 5rnqnxc1
@@ -120,7 +128,7 @@ Niklas's deck focuses on the power of its lands. Between Life from the Loam and 
   
 
 <section class="archive-deck" data-deck>
-<h2>Bazaar of Moxen Legacy Winner</h2>
+<a id="bazaar_of_moxen_legacy_winner"></a><h2>Bazaar of Moxen Legacy Winner</h2>
 <p class="archive-deck-subtitle">Legacy</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
