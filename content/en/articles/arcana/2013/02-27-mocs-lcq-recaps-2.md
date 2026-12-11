@@ -50,6 +50,14 @@ sources:
   captured_at: '2013-05-21 09:24:02+00'
   capture_id: 336716
   wayback_url: https://web.archive.org/web/20130521092402id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1178
+- document_id: adwrgq49
+  url: https://magic.wizards.com/en/articles/archive/arcana/mocs-lcq-recaps-2013-02-27
+  page_key: magic.wizards.com/en/articles/archive/arcana/mocs-lcq-recaps-2013-02-27
+  lang: en
+  template: drupal
+  captured_at: '2022-07-02 09:28:40+00'
+  capture_id: 183351
+  wayback_url: https://web.archive.org/web/20220702092840id_/https://magic.wizards.com/en/articles/archive/arcana/mocs-lcq-recaps-2013-02-27
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: qp9bxyzy

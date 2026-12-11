@@ -50,6 +50,14 @@ sources:
   captured_at: '2014-04-28 19:14:24+00'
   capture_id: 376578
   wayback_url: https://web.archive.org/web/20140428191424id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/877
+- document_id: 2yp05bt7
+  url: https://magic.wizards.com/en/articles/archive/arcana/announcing-2012-01-03
+  page_key: magic.wizards.com/en/articles/archive/arcana/announcing-2012-01-03
+  lang: en
+  template: drupal
+  captured_at: '2021-12-09 13:59:34+00'
+  capture_id: 148235
+  wayback_url: https://web.archive.org/web/20211209135934id_/https://magic.wizards.com/en/articles/archive/arcana/announcing-2012-01-03
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: v4h00f2b

@@ -50,6 +50,14 @@ sources:
   captured_at: '2013-05-07 08:44:55+00'
   capture_id: 374946
   wayback_url: https://web.archive.org/web/20130507084455id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/809
+- document_id: tnw7ccm0
+  url: https://magic.wizards.com/en/articles/archive/arcana/symbol-avacyn-2011-09-29
+  page_key: magic.wizards.com/en/articles/archive/arcana/symbol-avacyn-2011-09-29
+  lang: en
+  template: drupal
+  captured_at: '2022-09-30 22:51:01+00'
+  capture_id: 215633
+  wayback_url: https://web.archive.org/web/20220930225101id_/https://magic.wizards.com/en/articles/archive/arcana/symbol-avacyn-2011-09-29
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: b06t0ym3

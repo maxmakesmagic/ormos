@@ -50,6 +50,14 @@ sources:
   captured_at: '2012-02-29 18:35:35+00'
   capture_id: 370605
   wayback_url: https://web.archive.org/web/20120229183535id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/657
+- document_id: yy390xpg
+  url: https://magic.wizards.com/en/articles/archive/arcana/new-deck-builders-toolkit-2011-03-01
+  page_key: magic.wizards.com/en/articles/archive/arcana/new-deck-builders-toolkit-2011-03-01
+  lang: en
+  template: drupal
+  captured_at: '2022-07-03 08:47:00+00'
+  capture_id: 185860
+  wayback_url: https://web.archive.org/web/20220703084700id_/https://magic.wizards.com/en/articles/archive/arcana/new-deck-builders-toolkit-2011-03-01
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: p1qj6s26

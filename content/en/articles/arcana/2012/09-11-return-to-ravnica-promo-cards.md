@@ -50,6 +50,14 @@ sources:
   captured_at: '2013-05-21 18:26:42+00'
   capture_id: 333698
   wayback_url: https://web.archive.org/web/20130521182642id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/1057
+- document_id: 2y1gcydk
+  url: https://magic.wizards.com/en/articles/archive/promo-cards-2012-09-11
+  page_key: magic.wizards.com/en/articles/archive/promo-cards-2012-09-11
+  lang: en
+  template: drupal
+  captured_at: '2022-05-22 13:14:09+00'
+  capture_id: 997569
+  wayback_url: https://web.archive.org/web/20220522131409id_/https://magic.wizards.com/en/articles/archive/promo-cards-2012-09-11
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: em020gb4

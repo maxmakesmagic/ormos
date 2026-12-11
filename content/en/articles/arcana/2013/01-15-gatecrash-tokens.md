@@ -50,6 +50,14 @@ sources:
   captured_at: '2013-05-16 05:34:32+00'
   capture_id: 335176
   wayback_url: https://web.archive.org/web/20130516053432id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1147
+- document_id: e3x4gvty
+  url: https://magic.wizards.com/en/articles/archive/arcana/tokens-2013-01-15
+  page_key: magic.wizards.com/en/articles/archive/arcana/tokens-2013-01-15
+  lang: en
+  template: drupal
+  captured_at: '2022-08-10 20:34:03+00'
+  capture_id: 216244
+  wayback_url: https://web.archive.org/web/20220810203403id_/https://magic.wizards.com/en/articles/archive/arcana/tokens-2013-01-15
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: bgjpn92r

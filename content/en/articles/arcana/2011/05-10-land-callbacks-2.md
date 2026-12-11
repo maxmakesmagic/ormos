@@ -50,6 +50,14 @@ sources:
   captured_at: '2011-09-15 04:20:57+00'
   capture_id: 198910
   wayback_url: https://web.archive.org/web/20110915042057id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/707&print=true
+- document_id: 7dg5cmsa
+  url: https://magic.wizards.com/en/articles/archive/arcana/land-callbacks-2011-05-10
+  page_key: magic.wizards.com/en/articles/archive/arcana/land-callbacks-2011-05-10
+  lang: en
+  template: drupal
+  captured_at: '2022-09-27 16:38:25+00'
+  capture_id: 173232
+  wayback_url: https://web.archive.org/web/20220927163825id_/https://magic.wizards.com/en/articles/archive/arcana/land-callbacks-2011-05-10
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: hpvt143n

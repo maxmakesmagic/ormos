@@ -50,6 +50,14 @@ sources:
   captured_at: '2010-12-24 16:47:49+00'
   capture_id: 363142
   wayback_url: https://web.archive.org/web/20101224164749id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/563
+- document_id: rmhrj1dy
+  url: https://magic.wizards.com/en/articles/archive/arcana/latest-spellbombs-2010-10-20
+  page_key: magic.wizards.com/en/articles/archive/arcana/latest-spellbombs-2010-10-20
+  lang: en
+  template: drupal
+  captured_at: '2022-06-29 06:42:20+00'
+  capture_id: 173247
+  wayback_url: https://web.archive.org/web/20220629064220id_/https://magic.wizards.com/en/articles/archive/arcana/latest-spellbombs-2010-10-20
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 8w42mww0

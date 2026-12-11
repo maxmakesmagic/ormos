@@ -50,6 +50,14 @@ sources:
   captured_at: '2022-01-25 03:24:17+00'
   capture_id: 692901
   wayback_url: https://web.archive.org/web/20220125032417id_/https://magic.wizards.com/en/articles/archive/feature/whos-stage-2013-12-23
+- document_id: 8525h7mw
+  url: https://magic.wizards.com/en/articles/archive/daily-deck/whos-stage-2013-12-19
+  page_key: magic.wizards.com/en/articles/archive/daily-deck/whos-stage-2013-12-19
+  lang: en
+  template: drupal
+  captured_at: '2022-06-27 20:32:58+00'
+  capture_id: 285140
+  wayback_url: https://web.archive.org/web/20220627203258id_/https://magic.wizards.com/en/articles/archive/daily-deck/whos-stage-2013-12-19
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: ht7sz937

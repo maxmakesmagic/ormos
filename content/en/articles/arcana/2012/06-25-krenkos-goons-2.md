@@ -50,6 +50,14 @@ sources:
   captured_at: '2013-05-19 14:31:47+00'
   capture_id: 331656
   wayback_url: https://web.archive.org/web/20130519143147id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1001
+- document_id: gs9fq1pf
+  url: https://magic.wizards.com/en/articles/archive/arcana/krenkos-goons-2012-06-25
+  page_key: magic.wizards.com/en/articles/archive/arcana/krenkos-goons-2012-06-25
+  lang: en
+  template: drupal
+  captured_at: '2022-08-09 11:44:04+00'
+  capture_id: 173204
+  wayback_url: https://web.archive.org/web/20220809114404id_/https://magic.wizards.com/en/articles/archive/arcana/krenkos-goons-2012-06-25
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: v0c6ay01

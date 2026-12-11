@@ -50,6 +50,14 @@ sources:
   captured_at: '2013-05-19 17:21:49+00'
   capture_id: 334300
   wayback_url: https://web.archive.org/web/20130519172149id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1091
+- document_id: 9d50h9af
+  url: https://magic.wizards.com/en/articles/archive/arcana/isperia-then-and-now-2012-10-29
+  page_key: magic.wizards.com/en/articles/archive/arcana/isperia-then-and-now-2012-10-29
+  lang: en
+  template: drupal
+  captured_at: '2021-12-04 11:44:14+00'
+  capture_id: 171346
+  wayback_url: https://web.archive.org/web/20211204114414id_/https://magic.wizards.com/en/articles/archive/arcana/isperia-then-and-now-2012-10-29
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 3vaeqp8b

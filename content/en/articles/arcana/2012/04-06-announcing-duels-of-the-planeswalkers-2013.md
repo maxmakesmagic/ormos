@@ -50,6 +50,22 @@ sources:
   captured_at: '2021-12-09 15:23:39+00'
   capture_id: 149916
   wayback_url: https://web.archive.org/web/20211209152339id_/https://magic.wizards.com/en/articles/archive/arcana/announcing-duels-planeswalkers-2013-2012-04-06
+- document_id: 9rqt3wgv
+  url: https://magic.wizards.com/en/articles/archive/announcing-duels-planeswalkers-2013-2014-02-13
+  page_key: magic.wizards.com/en/articles/archive/announcing-duels-planeswalkers-2013-2014-02-13
+  lang: en
+  template: drupal
+  captured_at: '2021-10-28 20:03:41+00'
+  capture_id: 142219
+  wayback_url: https://web.archive.org/web/20211028200341id_/https://magic.wizards.com/en/articles/archive/announcing-duels-planeswalkers-2013-2014-02-13
+- document_id: 9rqt3wgv
+  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/945
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/945
+  lang: en
+  template: aspx
+  captured_at: '2014-04-28 19:20:03+00'
+  capture_id: 378127
+  wayback_url: https://web.archive.org/web/20140428192003id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/945
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: pn5sb9vj

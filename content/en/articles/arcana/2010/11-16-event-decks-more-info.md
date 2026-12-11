@@ -50,6 +50,14 @@ sources:
   captured_at: '2012-02-29 07:33:51+00'
   capture_id: 198395
   wayback_url: https://web.archive.org/web/20120229073351id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/582&print=true
+- document_id: bg29n2dd
+  url: https://magic.wizards.com/en/articles/archive/arcana/event-decks-more-info-2010-11-16
+  page_key: magic.wizards.com/en/articles/archive/arcana/event-decks-more-info-2010-11-16
+  lang: en
+  template: drupal
+  captured_at: '2022-08-08 07:44:11+00'
+  capture_id: 162697
+  wayback_url: https://web.archive.org/web/20220808074411id_/https://magic.wizards.com/en/articles/archive/arcana/event-decks-more-info-2010-11-16
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 589hqnkh

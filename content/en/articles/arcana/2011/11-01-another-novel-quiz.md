@@ -50,6 +50,14 @@ sources:
   captured_at: '2012-12-21 10:17:28+00'
   capture_id: 375517
   wayback_url: https://web.archive.org/web/20121221101728id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/832
+- document_id: qhh7egab
+  url: https://magic.wizards.com/en/articles/archive/arcana/another-novel-quiz-2011-11-01
+  page_key: magic.wizards.com/en/articles/archive/arcana/another-novel-quiz-2011-11-01
+  lang: en
+  template: drupal
+  captured_at: '2022-08-16 01:59:36+00'
+  capture_id: 151622
+  wayback_url: https://web.archive.org/web/20220816015936id_/https://magic.wizards.com/en/articles/archive/arcana/another-novel-quiz-2011-11-01
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 8dtqwks9

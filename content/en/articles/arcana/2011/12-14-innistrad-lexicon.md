@@ -50,6 +50,14 @@ sources:
   captured_at: '2012-12-21 08:47:37+00'
   capture_id: 376240
   wayback_url: https://web.archive.org/web/20121221084737id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/863
+- document_id: n5bmpzt5
+  url: https://magic.wizards.com/en/articles/archive/arcana/innistrad-lexicon-2011-12-14
+  page_key: magic.wizards.com/en/articles/archive/arcana/innistrad-lexicon-2011-12-14
+  lang: en
+  template: drupal
+  captured_at: '2022-09-27 18:49:11+00'
+  capture_id: 171100
+  wayback_url: https://web.archive.org/web/20220927184911id_/https://magic.wizards.com/en/articles/archive/arcana/innistrad-lexicon-2011-12-14
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 8jhc0wfb

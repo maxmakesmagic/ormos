@@ -50,6 +50,14 @@ sources:
   captured_at: '2013-05-16 06:11:26+00'
   capture_id: 377195
   wayback_url: https://web.archive.org/web/20130516061126id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/898
+- document_id: 1b553df4
+  url: https://magic.wizards.com/en/articles/archive/arcana/dark-ascension-event-decks-2012-02-01
+  page_key: magic.wizards.com/en/articles/archive/arcana/dark-ascension-event-decks-2012-02-01
+  lang: en
+  template: drupal
+  captured_at: '2022-05-26 05:29:33+00'
+  capture_id: 155496
+  wayback_url: https://web.archive.org/web/20220526052933id_/https://magic.wizards.com/en/articles/archive/arcana/dark-ascension-event-decks-2012-02-01
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 2fp2yqev

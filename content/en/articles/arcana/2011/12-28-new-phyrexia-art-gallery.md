@@ -50,6 +50,14 @@ sources:
   captured_at: '2013-06-05 10:06:49+00'
   capture_id: 376507
   wayback_url: https://web.archive.org/web/20130605100649id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/873
+- document_id: amfz0vwa
+  url: http://magic.wizards.com/en/articles/archive/arcana/new-phyrexia-art-gallery-2011-12-28
+  page_key: magic.wizards.com/en/articles/archive/arcana/new-phyrexia-art-gallery-2011-12-28
+  lang: en
+  template: drupal
+  captured_at: '2017-08-30 23:38:49+00'
+  capture_id: 185904
+  wayback_url: https://web.archive.org/web/20170830233849id_/http://magic.wizards.com/en/articles/archive/arcana/new-phyrexia-art-gallery-2011-12-28
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 2xv5gyaa

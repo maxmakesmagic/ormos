@@ -50,6 +50,14 @@ sources:
   captured_at: '2013-02-20 09:38:53+00'
   capture_id: 197697
   wayback_url: https://web.archive.org/web/20130220093853id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/456&print=true
+- document_id: n2yy4psx
+  url: https://magic.wizards.com/en/articles/archive/arcana/magic-2011-boosters-2010-05-24
+  page_key: magic.wizards.com/en/articles/archive/arcana/magic-2011-boosters-2010-05-24
+  lang: en
+  template: drupal
+  captured_at: '2022-01-17 19:15:05+00'
+  capture_id: 174770
+  wayback_url: https://web.archive.org/web/20220117191505id_/https://magic.wizards.com/en/articles/archive/arcana/magic-2011-boosters-2010-05-24
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: x189g2vz

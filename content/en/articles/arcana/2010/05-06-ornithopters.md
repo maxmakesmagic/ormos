@@ -50,6 +50,14 @@ sources:
   captured_at: '2010-11-23 05:46:27+00'
   capture_id: 359776
   wayback_url: https://web.archive.org/web/20101123054627id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/444
+- document_id: yjkpqdhk
+  url: https://magic.wizards.com/en/articles/archive/arcana/ornithopters-2010-05-06
+  page_key: magic.wizards.com/en/articles/archive/arcana/ornithopters-2010-05-06
+  lang: en
+  template: drupal
+  captured_at: '2022-01-18 15:11:05+00'
+  capture_id: 187640
+  wayback_url: https://web.archive.org/web/20220118151105id_/https://magic.wizards.com/en/articles/archive/arcana/ornithopters-2010-05-06
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: tkfaka2f

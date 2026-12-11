@@ -50,6 +50,14 @@ sources:
   captured_at: '2014-02-18 10:33:45+00'
   capture_id: 334895
   wayback_url: https://web.archive.org/web/20140218103345id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1134
+- document_id: htz2pmn4
+  url: https://magic.wizards.com/en/articles/archive/feature/signed-beta-set-2012-12-27
+  page_key: magic.wizards.com/en/articles/archive/feature/signed-beta-set-2012-12-27
+  lang: en
+  template: drupal
+  captured_at: '2022-01-23 16:53:22+00'
+  capture_id: 670184
+  wayback_url: https://web.archive.org/web/20220123165322id_/https://magic.wizards.com/en/articles/archive/feature/signed-beta-set-2012-12-27
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 5h7kxb8a

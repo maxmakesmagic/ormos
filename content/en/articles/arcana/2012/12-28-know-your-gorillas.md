@@ -50,6 +50,14 @@ sources:
   captured_at: '2013-05-17 22:05:09+00'
   capture_id: 334903
   wayback_url: https://web.archive.org/web/20130517220509id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1135
+- document_id: kke6a6j0
+  url: https://magic.wizards.com/en/articles/archive/feature/know-your-gorillas-2012-12-28
+  page_key: magic.wizards.com/en/articles/archive/feature/know-your-gorillas-2012-12-28
+  lang: en
+  template: drupal
+  captured_at: '2022-06-30 14:51:18+00'
+  capture_id: 640081
+  wayback_url: https://web.archive.org/web/20220630145118id_/https://magic.wizards.com/en/articles/archive/feature/know-your-gorillas-2012-12-28
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: th9kyzh6

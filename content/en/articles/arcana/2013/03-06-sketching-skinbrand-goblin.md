@@ -50,6 +50,14 @@ sources:
   captured_at: '2014-05-09 22:05:30+00'
   capture_id: 336776
   wayback_url: https://web.archive.org/web/20140509220530id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1183
+- document_id: 3p7ty66h
+  url: https://magic.wizards.com/en/articles/archive/feature/sketching-skinbrand-goblin-2013-03-06
+  page_key: magic.wizards.com/en/articles/archive/feature/sketching-skinbrand-goblin-2013-03-06
+  lang: en
+  template: drupal
+  captured_at: '2022-06-25 11:35:08+00'
+  capture_id: 681358
+  wayback_url: https://web.archive.org/web/20220625113508id_/https://magic.wizards.com/en/articles/archive/feature/sketching-skinbrand-goblin-2013-03-06
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: ydp0r1c4

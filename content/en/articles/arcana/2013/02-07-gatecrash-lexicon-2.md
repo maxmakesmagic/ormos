@@ -50,6 +50,14 @@ sources:
   captured_at: '2014-02-17 10:36:55+00'
   capture_id: 336537
   wayback_url: https://web.archive.org/web/20140217103655id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1164
+- document_id: 9vytgzdh
+  url: https://magic.wizards.com/en/articles/archive/arcana/gatecrash-lexicon-2013-02-07
+  page_key: magic.wizards.com/en/articles/archive/arcana/gatecrash-lexicon-2013-02-07
+  lang: en
+  template: drupal
+  captured_at: '2022-06-25 17:09:22+00'
+  capture_id: 167808
+  wayback_url: https://web.archive.org/web/20220625170922id_/https://magic.wizards.com/en/articles/archive/arcana/gatecrash-lexicon-2013-02-07
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: fxg8mstf

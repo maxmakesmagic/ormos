@@ -50,6 +50,14 @@ sources:
   captured_at: '2013-05-21 04:24:47+00'
   capture_id: 334649
   wayback_url: https://web.archive.org/web/20130521042447id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1116
+- document_id: qr8bavey
+  url: https://magic.wizards.com/en/articles/archive/arcana/looking-jarad-2012-12-03
+  page_key: magic.wizards.com/en/articles/archive/arcana/looking-jarad-2012-12-03
+  lang: en
+  template: drupal
+  captured_at: '2022-09-30 22:13:10+00'
+  capture_id: 173668
+  wayback_url: https://web.archive.org/web/20220930221310id_/https://magic.wizards.com/en/articles/archive/arcana/looking-jarad-2012-12-03
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: gjtptvzb

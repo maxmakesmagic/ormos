@@ -50,6 +50,14 @@ sources:
   captured_at: '2014-04-28 18:37:21+00'
   capture_id: 368819
   wayback_url: https://web.archive.org/web/20140428183721id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/616
+- document_id: 96kx74at
+  url: https://magic.wizards.com/en/articles/archive/announcing-magic-2012-2011-01-03
+  page_key: magic.wizards.com/en/articles/archive/announcing-magic-2012-2011-01-03
+  lang: en
+  template: drupal
+  captured_at: '2021-12-04 10:53:08+00'
+  capture_id: 142281
+  wayback_url: https://web.archive.org/web/20211204105308id_/https://magic.wizards.com/en/articles/archive/announcing-magic-2012-2011-01-03
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: a0rtq2ee

@@ -50,6 +50,14 @@ sources:
   captured_at: '2011-04-18 11:00:16+00'
   capture_id: 370275
   wayback_url: https://web.archive.org/web/20110418110016id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/644
+- document_id: 52271rgk
+  url: https://magic.wizards.com/en/articles/archive/arcana/phyrexian-rager-20-2011-02-10
+  page_key: magic.wizards.com/en/articles/archive/arcana/phyrexian-rager-20-2011-02-10
+  lang: en
+  template: drupal
+  captured_at: '2022-01-27 21:45:55+00'
+  capture_id: 188049
+  wayback_url: https://web.archive.org/web/20220127214555id_/https://magic.wizards.com/en/articles/archive/arcana/phyrexian-rager-20-2011-02-10
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 56m9abrf

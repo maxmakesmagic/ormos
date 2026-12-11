@@ -50,6 +50,14 @@ sources:
   captured_at: '2011-09-13 11:29:42+00'
   capture_id: 368751
   wayback_url: https://web.archive.org/web/20110913112942id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/607
+- document_id: dd0t5qvf
+  url: https://magic.wizards.com/en/articles/archive/arcana/bannedrestricted-icons-2010-12-21
+  page_key: magic.wizards.com/en/articles/archive/arcana/bannedrestricted-icons-2010-12-21
+  lang: en
+  template: drupal
+  captured_at: '2022-08-19 13:46:53+00'
+  capture_id: 152930
+  wayback_url: https://web.archive.org/web/20220819134653id_/https://magic.wizards.com/en/articles/archive/arcana/bannedrestricted-icons-2010-12-21
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: vxw7fq5a

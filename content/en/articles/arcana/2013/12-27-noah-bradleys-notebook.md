@@ -50,6 +50,14 @@ sources:
   captured_at: '2021-10-26 03:19:24+00'
   capture_id: 186169
   wayback_url: https://web.archive.org/web/20211026031924id_/https://magic.wizards.com/en/articles/archive/arcana/noah-bradleys-notebook-2013-12-27
+- document_id: r4qh2srp
+  url: https://magic.wizards.com/en/articles/archive/daily-deck/noah-bradleys-notebook-2013-12-19
+  page_key: magic.wizards.com/en/articles/archive/daily-deck/noah-bradleys-notebook-2013-12-19
+  lang: en
+  template: drupal
+  captured_at: '2022-07-02 17:42:44+00'
+  capture_id: 279776
+  wayback_url: https://web.archive.org/web/20220702174244id_/https://magic.wizards.com/en/articles/archive/daily-deck/noah-bradleys-notebook-2013-12-19
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 3b91xava

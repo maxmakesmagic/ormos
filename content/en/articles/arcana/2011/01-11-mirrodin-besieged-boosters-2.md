@@ -50,6 +50,14 @@ sources:
   captured_at: '2013-07-02 03:51:17+00'
   capture_id: 368957
   wayback_url: https://web.archive.org/web/20130702035117id_/https://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/622
+- document_id: b44p8x00
+  url: https://magic.wizards.com/en/articles/archive/arcana/mirrodin-besieged-boosters-2011-01-11
+  page_key: magic.wizards.com/en/articles/archive/arcana/mirrodin-besieged-boosters-2011-01-11
+  lang: en
+  template: drupal
+  captured_at: '2022-07-03 08:33:10+00'
+  capture_id: 182309
+  wayback_url: https://web.archive.org/web/20220703083310id_/https://magic.wizards.com/en/articles/archive/arcana/mirrodin-besieged-boosters-2011-01-11
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: d1nrppzy

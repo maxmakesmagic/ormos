@@ -50,6 +50,14 @@ sources:
   captured_at: '2013-05-20 18:39:46+00'
   capture_id: 334347
   wayback_url: https://web.archive.org/web/20130520183946id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1096
+- document_id: b40g08mf
+  url: https://magic.wizards.com/en/articles/archive/feature/hidden-guild-2012-11-05
+  page_key: magic.wizards.com/en/articles/archive/feature/hidden-guild-2012-11-05
+  lang: en
+  template: drupal
+  captured_at: '2022-07-06 22:46:01+00'
+  capture_id: 633866
+  wayback_url: https://web.archive.org/web/20220706224601id_/https://magic.wizards.com/en/articles/archive/feature/hidden-guild-2012-11-05
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: y3b8mdmt

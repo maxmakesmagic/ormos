@@ -50,6 +50,14 @@ sources:
   captured_at: '2013-05-14 07:31:12+00'
   capture_id: 375043
   wayback_url: https://web.archive.org/web/20130514073112id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/813
+- document_id: 3j7nvppf
+  url: https://magic.wizards.com/en/articles/archive/arcana/innistrad-live-chat-2011-10-05
+  page_key: magic.wizards.com/en/articles/archive/arcana/innistrad-live-chat-2011-10-05
+  lang: en
+  template: drupal
+  captured_at: '2022-07-03 06:54:40+00'
+  capture_id: 171101
+  wayback_url: https://web.archive.org/web/20220703065440id_/https://magic.wizards.com/en/articles/archive/arcana/innistrad-live-chat-2011-10-05
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: f4b7964f

@@ -50,6 +50,14 @@ sources:
   captured_at: '2013-05-18 08:56:06+00'
   capture_id: 378722
   wayback_url: https://web.archive.org/web/20130518085606id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/968
+- document_id: qqs1qmq5
+  url: https://magic.wizards.com/en/articles/archive/arcana/dual-lands-magic-online-cube-2012-05-09
+  page_key: magic.wizards.com/en/articles/archive/arcana/dual-lands-magic-online-cube-2012-05-09
+  lang: en
+  template: drupal
+  captured_at: '2022-05-24 13:33:23+00'
+  capture_id: 159222
+  wayback_url: https://web.archive.org/web/20220524133323id_/https://magic.wizards.com/en/articles/archive/arcana/dual-lands-magic-online-cube-2012-05-09
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: ec6qfdnz

@@ -50,6 +50,14 @@ sources:
   captured_at: '2012-12-21 08:22:11+00'
   capture_id: 376365
   wayback_url: https://web.archive.org/web/20121221082211id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/866
+- document_id: dva8f2a7
+  url: https://magic.wizards.com/en/articles/archive/arcana/heron-moon-2011-12-19
+  page_key: magic.wizards.com/en/articles/archive/arcana/heron-moon-2011-12-19
+  lang: en
+  template: drupal
+  captured_at: '2022-07-06 15:24:37+00'
+  capture_id: 170667
+  wayback_url: https://web.archive.org/web/20220706152437id_/https://magic.wizards.com/en/articles/archive/arcana/heron-moon-2011-12-19
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 3a3eqg8f

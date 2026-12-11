@@ -58,6 +58,14 @@ sources:
   captured_at: '2011-11-27 18:19:34+00'
   capture_id: 374473
   wayback_url: https://web.archive.org/web/20111127181934id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg%2Fdaily%2Farcana%2F782
+- document_id: m9pxtyma
+  url: https://magic.wizards.com/en/articles/archive/arcana/magic-korean-2011-08-23
+  page_key: magic.wizards.com/en/articles/archive/arcana/magic-korean-2011-08-23
+  lang: en
+  template: drupal
+  captured_at: '2022-10-02 05:43:19+00'
+  capture_id: 178831
+  wayback_url: https://web.archive.org/web/20221002054319id_/https://magic.wizards.com/en/articles/archive/arcana/magic-korean-2011-08-23
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: yyk0xpnw

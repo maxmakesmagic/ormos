@@ -50,6 +50,14 @@ sources:
   captured_at: '2013-04-11 20:39:29+00'
   capture_id: 373668
   wayback_url: https://web.archive.org/web/20130411203929id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/734
+- document_id: 26ejp1ax
+  url: https://magic.wizards.com/en/articles/archive/arcana/magic-2012-core-set-boosters-2011-06-16
+  page_key: magic.wizards.com/en/articles/archive/arcana/magic-2012-core-set-boosters-2011-06-16
+  lang: en
+  template: drupal
+  captured_at: '2022-08-10 06:04:19+00'
+  capture_id: 174872
+  wayback_url: https://web.archive.org/web/20220810060419id_/https://magic.wizards.com/en/articles/archive/arcana/magic-2012-core-set-boosters-2011-06-16
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 9c1a66vy

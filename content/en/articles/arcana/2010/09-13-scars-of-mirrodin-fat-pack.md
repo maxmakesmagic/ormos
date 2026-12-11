@@ -50,6 +50,14 @@ sources:
   captured_at: '2010-12-13 09:26:03+00'
   capture_id: 362397
   wayback_url: https://web.archive.org/web/20101213092603id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/536
+- document_id: a91sgx78
+  url: https://magic.wizards.com/en/articles/archive/arcana/scars-mirrodin-fat-pack-2010-09-13
+  page_key: magic.wizards.com/en/articles/archive/arcana/scars-mirrodin-fat-pack-2010-09-13
+  lang: en
+  template: drupal
+  captured_at: '2022-05-20 02:07:09+00'
+  capture_id: 191149
+  wayback_url: https://web.archive.org/web/20220520020709id_/https://magic.wizards.com/en/articles/archive/arcana/scars-mirrodin-fat-pack-2010-09-13
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 4nzmb65y

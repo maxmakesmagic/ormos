@@ -50,6 +50,14 @@ sources:
   captured_at: '2013-05-19 00:45:34+00'
   capture_id: 334656
   wayback_url: https://web.archive.org/web/20130519004534id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1117
+- document_id: v1xwwtyr
+  url: https://magic.wizards.com/en/articles/archive/arcana/guild-symbols-are-still-everywhere-2012-12-04
+  page_key: magic.wizards.com/en/articles/archive/arcana/guild-symbols-are-still-everywhere-2012-12-04
+  lang: en
+  template: drupal
+  captured_at: '2022-07-01 05:24:32+00'
+  capture_id: 168429
+  wayback_url: https://web.archive.org/web/20220701052432id_/https://magic.wizards.com/en/articles/archive/arcana/guild-symbols-are-still-everywhere-2012-12-04
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 5cnym1jr

@@ -50,6 +50,14 @@ sources:
   captured_at: '2013-05-22 16:46:54+00'
   capture_id: 375242
   wayback_url: https://web.archive.org/web/20130522164654id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/822
+- document_id: w7rqh4qd
+  url: https://magic.wizards.com/en/articles/archive/arcana/what-kinder-caught-2011-10-18
+  page_key: magic.wizards.com/en/articles/archive/arcana/what-kinder-caught-2011-10-18
+  lang: en
+  template: drupal
+  captured_at: '2022-07-01 22:56:32+00'
+  capture_id: 220012
+  wayback_url: https://web.archive.org/web/20220701225632id_/https://magic.wizards.com/en/articles/archive/arcana/what-kinder-caught-2011-10-18
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: w5nw0r8p
