@@ -58,6 +58,14 @@ sources:
   captured_at: '2005-05-12 07:33:44+00'
   capture_id: 1939544
   wayback_url: https://web.archive.org/web/20050512073344id_/http://www.wizards.com/default.asp?x=mtgcom/daily/bd125
+- document_id: 36sdbf3g
+  url: https://magic.wizards.com/en/articles/archive/pentabulous-2004-05-26
+  page_key: magic.wizards.com/en/articles/archive/pentabulous-2004-05-26
+  lang: en
+  template: drupal
+  captured_at: '2022-08-12 11:42:37+00'
+  capture_id: 1130511
+  wayback_url: https://web.archive.org/web/20220812114237id_/https://magic.wizards.com/en/articles/archive/pentabulous-2004-05-26
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: vh7qgcrg
@@ -1087,7 +1095,7 @@ I was so focused on building the deck around the possibility of a five-mana Brin
 Here are all the cards I played as well as the ones I did not.
 
 <section class="archive-deck" data-deck>
-<h2>Fifth Dawn Prerelease Deck</h2>
+<a id="fifth_dawn_prerelease_deck"></a><h2>Fifth Dawn Prerelease Deck</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (40)</h3>
@@ -1233,7 +1241,7 @@ I can't recall the details of the first game I won but our final game involved m
 I won a handful of *Fifth Dawn* packs and a newfound appreciation for the Prism. The only other **Magic** I could play over the weekend was one 5/5/5 draft on Sunday. I opened a Bringer of the Blue Dawn and my second pick was a Pentad Prism. I took a Skyreach Manta third and ended up with three each of the flier and the Prism. I managed to snag a Vedalken Mastermind pretty late in one pack and I can't imagine that will happen ever again. The card is akin to Crystal Shard except that it only targets your permanents. But that is permanents and not just creatures so it might be a fair trade off. My one regret as far as the build was not playing the Baton of Courage. With Vedalken Mastermind it could have been a Giant Growth on a stick
 
 <section class="archive-deck" data-deck>
-<h2>Prerelease Draft Deck</h2>
+<a id="prerelease_draft_deck"></a><h2>Prerelease Draft Deck</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (40)</h3>

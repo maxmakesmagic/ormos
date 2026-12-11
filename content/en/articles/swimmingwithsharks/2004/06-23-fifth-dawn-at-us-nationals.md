@@ -50,6 +50,14 @@ sources:
   captured_at: '2005-04-04 06:37:27+00'
   capture_id: 1939807
   wayback_url: https://web.archive.org/web/20050404063727id_/http://www.wizards.com/default.asp?x=mtgcom/daily/bd129,,fr
+- document_id: n8bs4x11
+  url: https://magic.wizards.com/en/articles/archive/learning-curve/fifth-dawn-us-nationals-2004-06-23
+  page_key: magic.wizards.com/en/articles/archive/learning-curve/fifth-dawn-us-nationals-2004-06-23
+  lang: en
+  template: drupal
+  captured_at: '2022-08-18 01:31:46+00'
+  capture_id: 738139
+  wayback_url: https://web.archive.org/web/20220818013146id_/https://magic.wizards.com/en/articles/archive/learning-curve/fifth-dawn-us-nationals-2004-06-23
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: xby2pxey
@@ -1214,7 +1222,7 @@ Congratulations to Jeff Garza on winning the JSS Championships. Jeff won with a 
 Jeff finished high in the money at last year's event and took the same approach with his Mirari's Wake deck; playing it constantly until its workings became second nature to him. Many people felt Jeff should have made the Top 8 last year but he has more than made up for it in his final appearance on the junior circuit. The decks below are the Top 5 after sixteen rounds of Swiss and the top finisher in each age group. The tournament did not cut to a Top 8, rather it relied on the standings after sixteen rounds to determine a winner. Jeff won on a clean break in the points as the only player with 40 points at 13-2-1.
 
 <section class="archive-deck" data-deck>
-<h2>Jeff Garza</h2>
+<a id="jeff_garza"></a><h2>Jeff Garza</h2>
 <p class="archive-deck-subtitle">Mono Green Tooth - JSS Champion</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1275,7 +1283,7 @@ Jeff finished high in the money at last year's event and took the same approach 
 
 
 <section class="archive-deck" data-deck>
-<h2>Kyle Goodman</h2>
+<a id="kyle_goodman"></a><h2>Kyle Goodman</h2>
 <p class="archive-deck-subtitle">Elf and Nail - JSS Championships 2nd place finisher</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1336,7 +1344,7 @@ Jeff finished high in the money at last year's event and took the same approach 
 Kristian Browne's deck is pretty interesting and like Jeff's is not adversely affected by the banning of Skullclamp. Kristian was right near the top of the standings all weekend long and it will be interesting to see if his five color approach translates into the new environment. 
 
 <section class="archive-deck" data-deck>
-<h2>Kristian Browne</h2>
+<a id="kristian_browne"></a><h2>Kristian Browne</h2>
 <p class="archive-deck-subtitle">Five-Color Green - JSS Championships 3rd place finisher</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1393,7 +1401,7 @@ Kristian Browne's deck is pretty interesting and like Jeff's is not adversely af
 Marshall Putnam's deck on the other hand… The question about the future of this deck has to be in regards to how Skullclamp compares to Cranial Plating in the new environment. We will find the answer to that when we hit the post rotation decks in a few hundred words. Be patient.
 
 <section class="archive-deck" data-deck>
-<h2>Marshall Putnam</h2>
+<a id="marshall_putnam"></a><h2>Marshall Putnam</h2>
 <p class="archive-deck-subtitle">Fantastical Sunshine - JSS Championships 4th place finisher</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1450,7 +1458,7 @@ Marshall Putnam's deck on the other hand… The question about the future of thi
 Jonathan Watson was the last player in the standings with thirty-seven points or better. All of the Top 5 players were in the fifteen or older age category. The winner's decklists in each of the age categories follow beneath this one.
 
 <section class="archive-deck" data-deck>
-<h2>Jonathan Watson</h2>
+<a id="jonathan_watson"></a><h2>Jonathan Watson</h2>
 <p class="archive-deck-subtitle">Ravager Affinity - JSS Championships 5th place finisher</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1504,7 +1512,7 @@ Jonathan Watson was the last player in the standings with thirty-seven points or
 </section>
 
 <section class="archive-deck" data-deck>
-<h2>Anthony Izzo</h2>
+<a id="anthony_izzo"></a><h2>Anthony Izzo</h2>
 <p class="archive-deck-subtitle">Rage Against the Machine - JSS Championships 13 Year Old Champion (17th overall)</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1562,7 +1570,7 @@ Jonathan Watson was the last player in the standings with thirty-seven points or
 
 
 <section class="archive-deck" data-deck>
-<h2>Justin Ling</h2>
+<a id="justin_ling"></a><h2>Justin Ling</h2>
 <p class="archive-deck-subtitle">March of the Machines - JSS Championships 14 Year Old Champion (23rd overall)</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1614,7 +1622,7 @@ Jonathan Watson was the last player in the standings with thirty-seven points or
 
 
 <section class="archive-deck" data-deck>
-<h2>Sam Berse</h2>
+<a id="sam_berse"></a><h2>Sam Berse</h2>
 <p class="archive-deck-subtitle">Uncle Istvan's Destiny - JSS Championships 12 Year Old and Under Champion (77th overall)</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1677,7 +1685,7 @@ With the old Standard now a couple of days behind us let's take a look at the ne
 I was particularly happy to see the Eternal Slide deck do well as I have been championing in this column and in print since I first got a peek at Eternal Witness. The fact that Cranial Plating quite likely up to the task of replacing Skullclamp in Affinity should come as a surprise to no one, least of all readers of my column. I mentioned just last week that I thought no harm would come to the archetype with the banning of the clamp. Now I would like to see if anyone can have any success squeezing Pentad Prism into the main deck to free up the Seething Song slots in the sideboard.
 
 <section class="archive-deck" data-deck>
-<h2>Jameson Jones</h2>
+<a id="jameson_jones"></a><h2>Jameson Jones</h2>
 <p class="archive-deck-subtitle">Ravager Affinity - Standard Winner</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1734,7 +1742,7 @@ I was particularly happy to see the Eternal Slide deck do well as I have been ch
 
 
 <section class="archive-deck" data-deck>
-<h2>Tony Pascasio</h2>
+<a id="tony_pascasio"></a><h2>Tony Pascasio</h2>
 <p class="archive-deck-subtitle">Eternal Slide - Standard Finalist</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1794,7 +1802,7 @@ I was particularly happy to see the Eternal Slide deck do well as I have been ch
 There were only four players in the tournament with 4-1 records or better. The next two spots also went to Ravager Affinity.
 
 <section class="archive-deck" data-deck>
-<h2>Doug Prosak</h2>
+<a id="doug_prosak"></a><h2>Doug Prosak</h2>
 <p class="archive-deck-subtitle">Ravager Affinity - Sunday Standard Tournament 3rd Place</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1854,7 +1862,7 @@ There were only four players in the tournament with 4-1 records or better. The n
 
 
 <section class="archive-deck" data-deck>
-<h2>Dylan Clinkenbeard</h2>
+<a id="dylan_clinkenbeard"></a><h2>Dylan Clinkenbeard</h2>
 <p class="archive-deck-subtitle">Plate of Affinity - Sunday Standard Tournament 4th Place</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1919,7 +1927,7 @@ This was a good old-fashioned tournament with Swiss rounds and then a cut to Top
 This Trial was a two-slotter and the winner was technically Gim Chu. Taylor Blazek had to jet as soon as he made the Top 2 and dropped before they could play the finals. I don't know who would have won but I would have loved to have seen the match-up. Gim was playing Gabriel Nassif's deck from Kobe with no *Fifth Dawn* assistance. Blazek, on the other hand, was playing the most feared deck of the new format—Krark-Clan Ironworks. 
 
 <section class="archive-deck" data-deck>
-<h2>Gim “Duck” Chu</h2>
+<a id="gim_duck_chu"></a><h2>Gim “Duck” Chu</h2>
 <p class="archive-deck-subtitle">Tooth and Fire - Grand Prix New Jersey Trial (Block Constructed) Winner</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1976,7 +1984,7 @@ This Trial was a two-slotter and the winner was technically Gim Chu. Taylor Blaz
 Taylor's version is capable of a lethal Fireball in the early turns. With only one Fireball in the deck that is clearly not its primary win condition. Rather than rely on having Incubator and Charbelcher or two Myr Retrievers and a Disciple as many lists have hypothesized, this deck relies on attacking with a lethal number of Myr early in the game. It is a solid consistent list that deserves your attention.
 
 <section class="archive-deck" data-deck>
-<h2>Taylor Blazek</h2>
+<a id="taylor_blazek"></a><h2>Taylor Blazek</h2>
 <p class="archive-deck-subtitle">KCI - Grand Prix New Jersey Trial (Block Constructed) Finalist</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -2027,7 +2035,7 @@ Taylor's version is capable of a lethal Fireball in the early turns. With only o
 “Duck” Chu defeated Domenic Minicucci in the semi-finals while Taylor was dispatching Chris Rogers in similar fashion. Domenic recently made the finals of the [NAC](/en/articles/feature/2004/06-14-the-2004-north-american-challenge) and played an unexpected mono-green deck this weekend. The East Coast may have found itself a rising star.
 
 <section class="archive-deck" data-deck>
-<h2>Domenic Minicucci</h2>
+<a id="domenic_minicucci"></a><h2>Domenic Minicucci</h2>
 <p class="archive-deck-subtitle">Beacon Green - Grand Prix New Jersey Trial (Block Constructed) Semifinalist</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -2081,7 +2089,7 @@ Taylor's version is capable of a lethal Fireball in the early turns. With only o
 
 
 <section class="archive-deck" data-deck>
-<h2>Chris Rogers</h2>
+<a id="chris_rogers"></a><h2>Chris Rogers</h2>
 <p class="archive-deck-subtitle">Ravager Affinity - Grand Prix New Jersey Trial (Block Constructed) Semifinalist</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

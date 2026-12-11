@@ -57,6 +57,14 @@ sources:
   captured_at: '2004-08-15 18:33:13+00'
   capture_id: 2019519
   wayback_url: https://web.archive.org/web/20040815183313id_/http://www.wizards.com/default.asp?x=mtgcom/feature/44,,en
+- document_id: cr6h1cwf
+  url: http://magic.wizards.com/en/articles/archive/feature/deconstructing-greenwhite-prison-2002-05-06
+  page_key: magic.wizards.com/en/articles/archive/feature/deconstructing-greenwhite-prison-2002-05-06
+  lang: en
+  template: drupal
+  captured_at: '2017-06-02 14:16:58+00'
+  capture_id: 617635
+  wayback_url: https://web.archive.org/web/20170602141658id_/http://magic.wizards.com/en/articles/archive/feature/deconstructing-greenwhite-prison-2002-05-06
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: w0hs8c7w
@@ -171,7 +179,7 @@ Speaking of **Magic**’s Dark Ages… In the months leading up to US Nationals 
 Enter George Baxter and his green/white (with just a tiny dash of blue for sideboard cards) Prison deck. Baxter’s build had more than enough offensive threats to kill his opponents in the required amount of time. His build had the Winter Orb/Icy Manipulator duo which was good against both Necro and Stasis. Main deck Divine Offering and Disenchant were great cards against both decks respectively. Creature decks would fair little better with plenty of creature removal at Baxter’s disposal. We’ll cover all of this in more detail below. First, let’s get a look at Baxter’s creation.
 
 <section class="archive-deck" data-deck>
-<h2>Green/White Prison</h2>
+<a id="greenwhite_prison"></a><h2>Green/White Prison</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (61)</h3>
@@ -299,7 +307,7 @@ In the end, Baxter settled for second place, a slot on the US Nationals team wit
 Prison decks have taken many different forms over the years. One of my favorite decks was a G/W deck that kept casting Abeyance and Gaea's Blessing effectively handcuffing an opponent after blowing up all of his creatures and lands. I had been trying to build a similar deck around Orim's Chant for quite some time but until *Odyssey* was released I could not find an effective build.
 
 <section class="archive-deck" data-deck>
-<h2>Prison Reform</h2>
+<a id="prison_reform"></a><h2>Prison Reform</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>

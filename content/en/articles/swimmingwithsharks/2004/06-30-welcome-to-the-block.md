@@ -50,6 +50,14 @@ sources:
   captured_at: '2005-04-04 05:33:54+00'
   capture_id: 1939834
   wayback_url: https://web.archive.org/web/20050404053354id_/http://www.wizards.com/default.asp?x=mtgcom/daily/bd130
+- document_id: 8j1h4ay3
+  url: https://magic.wizards.com/en/articles/archive/welcome-block-2004-06-30
+  page_key: magic.wizards.com/en/articles/archive/welcome-block-2004-06-30
+  lang: en
+  template: drupal
+  captured_at: '2022-08-09 05:44:50+00'
+  capture_id: 1242011
+  wayback_url: https://web.archive.org/web/20220809054450id_/https://magic.wizards.com/en/articles/archive/welcome-block-2004-06-30
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 6njwn30d
@@ -1422,7 +1430,7 @@ Last week I managed to snag the decklists from a Grand Prix Trial that was held 
 The most interesting development over the weekend was the second place deck from Grand Prix Zurich—a blue-green concoction with some countermagic and Crystal Shard. The deck plays like a block version of the green-white slide deck from Standard. It can cast Shaman every turn, Witness up anything at will, dig out all the land in the deck with Solemn Simulacrum, and ping with Triskelion all the live long day. 
 
 <section class="archive-deck" data-deck>
-<h2>Matteo Cirigliano</h2>
+<a id="matteo_cirigliano"></a><h2>Matteo Cirigliano</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -1480,7 +1488,7 @@ Tooth and Nail was the winner of the event but the blue-green list was all anyon
 Blue and green were the big colors this weekend with many players taking advantage of the new counterspell Condescend and the previously underused Annul. In addition to Matteo's deck there was also a blue-red March of the Machines deck that made the Top 8 with Annul and Condescend. There were also two Affinity decks with Cranial Plating as well as two mono-Green Beacon decks. The final deck was almost mono-green but it touched blue for Thirst for Knowledge and the startlingly potent Echoing Truth. All in all a much more varied metagame than was originally anticipated. Note that there was not a single Ironworks deck in the Top 8—a theme that continues through the two PTQ Top 8s that follow. (One quick note, a few of the decks I'll be covering today are still missing a card or two. Even as is I feel those lists are still well worth including, but I'm hopeful we can still complete the lists.) 
 
 <section class="archive-deck" data-deck>
-<h2>Adam Fronsee</h2>
+<a id="adam_fronsee"></a><h2>Adam Fronsee</h2>
 <p class="archive-deck-subtitle">GFC Freshmaker - PTQ Columbus 6/25/04 (top 2)</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1532,12 +1540,12 @@ Blue and green were the big colors this weekend with many players taking advanta
 
   
 
-<table><tbody><tr><td><img src="https://i.ormos.uk/dc/12/dc12b9c1e939289f6bee35666f67243cf213e7e463c41a5b1bfaaf30fa343ae2.jpg"></td><td><img src="https://i.ormos.uk/38/ff/38ffb626620d9bd97eb2e5a38f393ef8df8f46f3dea283a2c2e2f94cc092773f.jpg"></td><td><img src="https://i.ormos.uk/32/5e/325e174c0225ae0d3af86e47ee0fb571531bf284ace88b2b896e9599fd027c27.jpg"></td></tr>&#10;<tr><td><img src="https://i.ormos.uk/0a/72/0a72a998d97c36b5cf4d1301f2d7ccefceef07606590bfea8079f36a75eb5f74.jpg"></td><td>&#10;<table>&#10;<tbody><tr>&#10;<td colspan="3">&#10;<p><b>JD House</b><br> Mono-Green - PTQ Columbus 6/25/04 (top 2)</p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td colspan="3"></td>&#10;</tr>&#10;<tr><td colspan="2"><b>Main Deck</b><br>61 cards&#10;</td><td><b>Sideboard</b></td></tr>&#10;<tr>&#10;<td>4 &#10;	<a>Blinkmoth Nexus</a><br>22 &#10;	<a>Forest</a><br><hr>26 land<br><br>4 &#10;	<a>Tel-Jilad Chosen</a><br>3 &#10;	<a>Viridian Zealot</a><br>4 &#10;	<a>Troll Ascetic</a><br>1 &#10;	<a>Glissa Sunseeker</a><br>3 &#10;	<a>Eternal Witness</a><br>4 &#10;	<a>Viridian Shaman</a><br>4 &#10;	<a>Fangren Firstborn</a><br>4 &#10;	<a>Molder Slug</a><br><hr>27 creatures</td>&#10;<td>4 &#10;	<a>Oxidize</a><br>4 &#10;	<a>Predator's Strike</a><br><hr>8 other spells</td>&#10;<td>2 &#10;	<a>Sword of Light and Shadow</a><br>2 &#10;	<a>Sword of Fire and Ice</a><br>3 &#10;	<a>Sculpting Steel</a><br>4 &#10;	<a>Karstoderm</a><br>2 &#10;	<a>Ouphe Vandals</a><br>2 &#10;	Unknown<br><hr>15 sideboard cards</td>&#10;</tr>&#10;</tbody></table>&#10;</td><td><img src="https://i.ormos.uk/67/d9/67d900e12213f689bdf605cf2c381fa91a32dd523050b5c0578e97908ada0ef8.jpg"></td></tr>&#10;<tr><td><img src="https://i.ormos.uk/c6/f8/c6f8d56b8b03dc3f42dd27f8009b8f96f45c517be16c894ba2ba4ed7f5fa26bb.jpg"></td><td><img src="https://i.ormos.uk/cf/28/cf28ee9cfec87fd7f73e406189f200b43515c2fe9faf07bc50acdde49dbd2bbe.jpg"></td><td><img src="https://i.ormos.uk/74/06/740650ba45b3ea48732dd5a4f68e29e4cdf7d6deead7ed98425e1ccdd08bc023.jpg"></td></tr>&#10;</tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/dc/12/dc12b9c1e939289f6bee35666f67243cf213e7e463c41a5b1bfaaf30fa343ae2.jpg"></td><td><img src="https://i.ormos.uk/38/ff/38ffb626620d9bd97eb2e5a38f393ef8df8f46f3dea283a2c2e2f94cc092773f.jpg"></td><td><img src="https://i.ormos.uk/32/5e/325e174c0225ae0d3af86e47ee0fb571531bf284ace88b2b896e9599fd027c27.jpg"></td></tr>&#10;<tr><td><img src="https://i.ormos.uk/0a/72/0a72a998d97c36b5cf4d1301f2d7ccefceef07606590bfea8079f36a75eb5f74.jpg"></td><td>&#10;<table>&#10;<tbody><tr>&#10;<td colspan="3">&#10;<p><a id="jd_house"></a><b>JD House</b><br> Mono-Green - PTQ Columbus 6/25/04 (top 2)</p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td colspan="3"></td>&#10;</tr>&#10;<tr><td colspan="2"><b>Main Deck</b><br>61 cards&#10;</td><td><b>Sideboard</b></td></tr>&#10;<tr>&#10;<td>4 &#10;	<a>Blinkmoth Nexus</a><br>22 &#10;	<a>Forest</a><br><hr>26 land<br><br>4 &#10;	<a>Tel-Jilad Chosen</a><br>3 &#10;	<a>Viridian Zealot</a><br>4 &#10;	<a>Troll Ascetic</a><br>1 &#10;	<a>Glissa Sunseeker</a><br>3 &#10;	<a>Eternal Witness</a><br>4 &#10;	<a>Viridian Shaman</a><br>4 &#10;	<a>Fangren Firstborn</a><br>4 &#10;	<a>Molder Slug</a><br><hr>27 creatures</td>&#10;<td>4 &#10;	<a>Oxidize</a><br>4 &#10;	<a>Predator's Strike</a><br><hr>8 other spells</td>&#10;<td>2 &#10;	<a>Sword of Light and Shadow</a><br>2 &#10;	<a>Sword of Fire and Ice</a><br>3 &#10;	<a>Sculpting Steel</a><br>4 &#10;	<a>Karstoderm</a><br>2 &#10;	<a>Ouphe Vandals</a><br>2 &#10;	Unknown<br><hr>15 sideboard cards</td>&#10;</tr>&#10;</tbody></table>&#10;</td><td><img src="https://i.ormos.uk/67/d9/67d900e12213f689bdf605cf2c381fa91a32dd523050b5c0578e97908ada0ef8.jpg"></td></tr>&#10;<tr><td><img src="https://i.ormos.uk/c6/f8/c6f8d56b8b03dc3f42dd27f8009b8f96f45c517be16c894ba2ba4ed7f5fa26bb.jpg"></td><td><img src="https://i.ormos.uk/cf/28/cf28ee9cfec87fd7f73e406189f200b43515c2fe9faf07bc50acdde49dbd2bbe.jpg"></td><td><img src="https://i.ormos.uk/74/06/740650ba45b3ea48732dd5a4f68e29e4cdf7d6deead7ed98425e1ccdd08bc023.jpg"></td></tr>&#10;</tbody></table>
 
   
 
 <section class="archive-deck" data-deck>
-<h2>Greg Kelly</h2>
+<a id="greg_kelly"></a><h2>Greg Kelly</h2>
 <p class="archive-deck-subtitle">Affinity - PTQ Columbus 6/25/04 (top 4)</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1593,12 +1601,12 @@ Blue and green were the big colors this weekend with many players taking advanta
 
   
 
-<table><tbody><tr><td><img src="https://i.ormos.uk/dc/12/dc12b9c1e939289f6bee35666f67243cf213e7e463c41a5b1bfaaf30fa343ae2.jpg"></td><td><img src="https://i.ormos.uk/38/ff/38ffb626620d9bd97eb2e5a38f393ef8df8f46f3dea283a2c2e2f94cc092773f.jpg"></td><td><img src="https://i.ormos.uk/32/5e/325e174c0225ae0d3af86e47ee0fb571531bf284ace88b2b896e9599fd027c27.jpg"></td></tr>&#10;<tr><td><img src="https://i.ormos.uk/0a/72/0a72a998d97c36b5cf4d1301f2d7ccefceef07606590bfea8079f36a75eb5f74.jpg"></td><td>&#10;<table>&#10;<tbody><tr>&#10;<td colspan="3">&#10;<p><b>Kyle Smith</b><br> U/W Control - PTQ Columbus 6/25/04 (top 4)</p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td colspan="3"></td>&#10;</tr>&#10;<tr><td colspan="2"><b>Main Deck</b><br>60 cards&#10;</td><td><b>Sideboard</b></td></tr>&#10;<tr>&#10;<td>6 &#10;	<a>Plains</a><br>16 &#10;	<a>Island</a><br><hr>22 land<br><br>4 &#10;	<a>Solemn Simulacrum</a><br>3 &#10;	<a>Pristine Angel</a><br>3 &#10;	<a>Leonin Abunas</a><br><hr>10 creatures</td>&#10;<td>4 &#10;	<a>Vedalken Shackles</a><br>4 &#10;	<a>March of the Machines</a><br>3 &#10;	<a>Thirst for Knowledge</a><br>3 &#10;	<a>Echoing Truth</a><br>4 &#10;	<a>Condescend</a><br>3 &#10;	<a>Annul</a><br>3 &#10;	<a>Talisman of Progress</a><br>4 &#10;	<a>Wayfarer's Bauble</a><br><hr>28 other spells</td>&#10;<td>1 &#10;	<a>Last Word</a><br>2 &#10;	<a>Vex</a><br>1 &#10;	<a>Thirst for Knowledge</a><br>1 &#10;	<a>Annul</a><br>1 &#10;	<a>Leonin Abunas</a><br>1 &#10;	<a>Pristine Angel</a><br>3 &#10;	<a>Hallow</a><br>4 &#10;	<a>Purge</a><br>1 &#10;	Unknown<br><hr>15 sideboard cards</td>&#10;</tr>&#10;</tbody></table>&#10;</td><td><img src="https://i.ormos.uk/67/d9/67d900e12213f689bdf605cf2c381fa91a32dd523050b5c0578e97908ada0ef8.jpg"></td></tr>&#10;<tr><td><img src="https://i.ormos.uk/c6/f8/c6f8d56b8b03dc3f42dd27f8009b8f96f45c517be16c894ba2ba4ed7f5fa26bb.jpg"></td><td><img src="https://i.ormos.uk/cf/28/cf28ee9cfec87fd7f73e406189f200b43515c2fe9faf07bc50acdde49dbd2bbe.jpg"></td><td><img src="https://i.ormos.uk/74/06/740650ba45b3ea48732dd5a4f68e29e4cdf7d6deead7ed98425e1ccdd08bc023.jpg"></td></tr>&#10;</tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/dc/12/dc12b9c1e939289f6bee35666f67243cf213e7e463c41a5b1bfaaf30fa343ae2.jpg"></td><td><img src="https://i.ormos.uk/38/ff/38ffb626620d9bd97eb2e5a38f393ef8df8f46f3dea283a2c2e2f94cc092773f.jpg"></td><td><img src="https://i.ormos.uk/32/5e/325e174c0225ae0d3af86e47ee0fb571531bf284ace88b2b896e9599fd027c27.jpg"></td></tr>&#10;<tr><td><img src="https://i.ormos.uk/0a/72/0a72a998d97c36b5cf4d1301f2d7ccefceef07606590bfea8079f36a75eb5f74.jpg"></td><td>&#10;<table>&#10;<tbody><tr>&#10;<td colspan="3">&#10;<p><a id="kyle_smith"></a><b>Kyle Smith</b><br> U/W Control - PTQ Columbus 6/25/04 (top 4)</p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td colspan="3"></td>&#10;</tr>&#10;<tr><td colspan="2"><b>Main Deck</b><br>60 cards&#10;</td><td><b>Sideboard</b></td></tr>&#10;<tr>&#10;<td>6 &#10;	<a>Plains</a><br>16 &#10;	<a>Island</a><br><hr>22 land<br><br>4 &#10;	<a>Solemn Simulacrum</a><br>3 &#10;	<a>Pristine Angel</a><br>3 &#10;	<a>Leonin Abunas</a><br><hr>10 creatures</td>&#10;<td>4 &#10;	<a>Vedalken Shackles</a><br>4 &#10;	<a>March of the Machines</a><br>3 &#10;	<a>Thirst for Knowledge</a><br>3 &#10;	<a>Echoing Truth</a><br>4 &#10;	<a>Condescend</a><br>3 &#10;	<a>Annul</a><br>3 &#10;	<a>Talisman of Progress</a><br>4 &#10;	<a>Wayfarer's Bauble</a><br><hr>28 other spells</td>&#10;<td>1 &#10;	<a>Last Word</a><br>2 &#10;	<a>Vex</a><br>1 &#10;	<a>Thirst for Knowledge</a><br>1 &#10;	<a>Annul</a><br>1 &#10;	<a>Leonin Abunas</a><br>1 &#10;	<a>Pristine Angel</a><br>3 &#10;	<a>Hallow</a><br>4 &#10;	<a>Purge</a><br>1 &#10;	Unknown<br><hr>15 sideboard cards</td>&#10;</tr>&#10;</tbody></table>&#10;</td><td><img src="https://i.ormos.uk/67/d9/67d900e12213f689bdf605cf2c381fa91a32dd523050b5c0578e97908ada0ef8.jpg"></td></tr>&#10;<tr><td><img src="https://i.ormos.uk/c6/f8/c6f8d56b8b03dc3f42dd27f8009b8f96f45c517be16c894ba2ba4ed7f5fa26bb.jpg"></td><td><img src="https://i.ormos.uk/cf/28/cf28ee9cfec87fd7f73e406189f200b43515c2fe9faf07bc50acdde49dbd2bbe.jpg"></td><td><img src="https://i.ormos.uk/74/06/740650ba45b3ea48732dd5a4f68e29e4cdf7d6deead7ed98425e1ccdd08bc023.jpg"></td></tr>&#10;</tbody></table>
 
   
 
 <section class="archive-deck" data-deck>
-<h2>Justin George</h2>
+<a id="justin_george"></a><h2>Justin George</h2>
 <p class="archive-deck-subtitle">GFC Freshmaker - PTQ Columbus 6/25/04 (top 8)</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1650,7 +1658,7 @@ Blue and green were the big colors this weekend with many players taking advanta
 
 
 <section class="archive-deck" data-deck>
-<h2>Kyle Boddy</h2>
+<a id="kyle_boddy"></a><h2>Kyle Boddy</h2>
 <p class="archive-deck-subtitle">GFC Freshmaker - PTQ Columbus 6/25/04 (top 8)</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1703,7 +1711,7 @@ Blue and green were the big colors this weekend with many players taking advanta
 
 
 <section class="archive-deck" data-deck>
-<h2>Ervin Tormos</h2>
+<a id="ervin_tormos"></a><h2>Ervin Tormos</h2>
 <p class="archive-deck-subtitle">Mono-Black - PTQ Columbus 6/25/04 (top 8)</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1755,7 +1763,7 @@ Blue and green were the big colors this weekend with many players taking advanta
 
 
 <section class="archive-deck" data-deck>
-<h2>Tom LaPille</h2>
+<a id="tom_lapille"></a><h2>Tom LaPille</h2>
 <p class="archive-deck-subtitle">Affinity - PTQ Columbus 6/25/04 (top 8)</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1822,7 +1830,7 @@ The other card that has intrigued me is Grim Reminder from the sideboard of Ervi
 Somehow, despite every deck hating—loathing even—artifacts, Affinity continued to place multiple decks in the Top 8. None of these decks chose to play Cranial Plating, with Night's Whisper taking up those four spots. It is really a testament to the raw power of the Affinity decks that they continue to do well with all the obstacles that are thrown in their path. It also took multiple spots in the second PTQ of the weekend and picked up the moniker Hatless Affinity for the lack of Cranial Platings. It finished second to blue-white and a deck with Plating also top 8'd.
 
 <section class="archive-deck" data-deck>
-<h2>Chris Faesi</h2>
+<a id="chris_faesi"></a><h2>Chris Faesi</h2>
 <p class="archive-deck-subtitle">Real Men Wear Tights - PTQ Columbus 6/26/04 (Winner)</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1935,7 +1943,7 @@ Somehow, despite every deck hating—loathing even—artifacts, Affinity continu
 
 
 <section class="archive-deck" data-deck>
-<h2>Craig Frost</h2>
+<a id="craig_frost"></a><h2>Craig Frost</h2>
 <p class="archive-deck-subtitle">Green-Black - PTQ Columbus 6/26/04 (Top 4)</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1991,7 +1999,7 @@ Somehow, despite every deck hating—loathing even—artifacts, Affinity continu
 
 
 <section class="archive-deck" data-deck>
-<h2>Dylan Austin</h2>
+<a id="dylan_austin"></a><h2>Dylan Austin</h2>
 <p class="archive-deck-subtitle">Mono-Green - PTQ Columbus 6/26/04 (Top 4)</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -2095,7 +2103,7 @@ Somehow, despite every deck hating—loathing even—artifacts, Affinity continu
 
 
 <section class="archive-deck" data-deck>
-<h2>Tony Chopcinski</h2>
+<a id="tony_chopcinski"></a><h2>Tony Chopcinski</h2>
 <p class="archive-deck-subtitle">Affinity - PTQ Columbus 6/26/04 (Top 8)</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -2153,7 +2161,7 @@ Somehow, despite every deck hating—loathing even—artifacts, Affinity continu
 
 
 <section class="archive-deck" data-deck>
-<h2>Peter Rollenhagen</h2>
+<a id="peter_rollenhagen"></a><h2>Peter Rollenhagen</h2>
 <p class="archive-deck-subtitle">Green-Red - PTQ Columbus 6/26/04 (Top 8)</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -2204,7 +2212,7 @@ Somehow, despite every deck hating—loathing even—artifacts, Affinity continu
 
 
 <section class="archive-deck" data-deck>
-<h2>Eric Taylor</h2>
+<a id="eric_taylor"></a><h2>Eric Taylor</h2>
 <p class="archive-deck-subtitle">Tooth and Nail - PTQ Columbus 6/26/04 (Top 8)</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -2273,7 +2281,7 @@ As you can see there are quite a few decks and strategies to choose from for thi
 Bonus Standard decklists: Top 8 from Amateur Championships at Origins
 
 <section class="archive-deck" data-deck>
-<h2>Nick Harry</h2>
+<a id="nick_harry"></a><h2>Nick Harry</h2>
 <p class="archive-deck-subtitle">Amateur Championships 6/25/04 (1st Place)</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

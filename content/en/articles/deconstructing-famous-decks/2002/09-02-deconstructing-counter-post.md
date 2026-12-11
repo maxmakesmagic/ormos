@@ -49,6 +49,14 @@ sources:
   captured_at: '2004-08-15 18:38:22+00'
   capture_id: 2023245
   wayback_url: https://web.archive.org/web/20040815183822id_/http://www.wizards.com/default.asp?x=mtgcom/feature/86,,ja
+- document_id: vjm67kwa
+  url: https://magic.wizards.com/en/articles/archive/feature/deconstructing-counter-post-2002-09-02
+  page_key: magic.wizards.com/en/articles/archive/feature/deconstructing-counter-post-2002-09-02
+  lang: en
+  template: drupal
+  captured_at: '2021-02-07 15:28:55+00'
+  capture_id: 617614
+  wayback_url: https://web.archive.org/web/20210207152855id_/https://magic.wizards.com/en/articles/archive/feature/deconstructing-counter-post-2002-09-02
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: sw3vn6hv
@@ -635,7 +643,7 @@ A typical blue-white control deck has answers for every situation. You play Arma
 We're going to take a look at a deck that relied on Kjeldoran Outpost--or "The Dude Ranch" as it was known at the time--as its win condition (although its primary win condition may have been the man who played it--Jon Finkel). In 1997, Finkel went to Nationals unqualified to compete, hoping to win that opportunity through a grueling Open tournament prior to the main event. He won that tournament with the following deck and then went on to pilot it to a Top 8 finish at Nationals.
 
 <section class="archive-deck" data-deck>
-<h2>&quot;Finkel-Post&quot; Deck</h2>
+<a id="finkel-post_deck"></a><h2>&quot;Finkel-Post&quot; Deck</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -713,7 +721,7 @@ Kjeldoran Outpost was Finkel's primary win condition--although he could deck an 
 While working on this article, I was also working on an *Odyssey* Block Constructed Solitary Confinement deck for the ongoing Pro Tour Qualifier season. Although a version had won a Qualifier in Harrisburg, and Matt Linde had reasonable success with his at Worlds, I was unhappy with both decks and looked to Finkel's creation from 1997 for inspiration.
 
 <section class="archive-deck" data-deck>
-<h2>Confinement-Post</h2>
+<a id="confinement-post"></a><h2>Confinement-Post</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>

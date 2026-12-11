@@ -57,6 +57,14 @@ sources:
   captured_at: '2005-05-01 09:17:26+00'
   capture_id: 2006511
   wayback_url: https://web.archive.org/web/20050501091726id_/http://www.wizards.com/default.asp?x=mtgcom/feature/111,,pt
+- document_id: tmp65f93
+  url: https://magic.wizards.com/en/articles/archive/feature/deconstructing-angry-hermit-2002-12-13
+  page_key: magic.wizards.com/en/articles/archive/feature/deconstructing-angry-hermit-2002-12-13
+  lang: en
+  template: drupal
+  captured_at: '2021-01-16 08:35:45+00'
+  capture_id: 617613
+  wayback_url: https://web.archive.org/web/20210116083545id_/https://magic.wizards.com/en/articles/archive/feature/deconstructing-angry-hermit-2002-12-13
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: vmxwjs8d
@@ -826,7 +834,7 @@ One of the most exciting decks to come out of Pro Tour Houston was a reanimation
 Long before Aaron Forsythe became the venerable editor of this very site, he was a **Magic** player with an invite to Nationals. Aaron was associated with some pretty good players in the Pittsburgh area but had yet to achieve any notoriety on the national stage. That would change with his Top 8 performance and his rogue Standard deck, Angry Hermit.
 
 <section class="archive-deck" data-deck>
-<h2>Angry Hermit</h2>
+<a id="angry_hermit"></a><h2>Angry Hermit</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -911,7 +919,7 @@ Aaron posted an eight-place finish, lost in the quarter-finals to Jon Finkel, an
 I have attempted to capture the fun of Aaron’s deck with the current pool of Standard cards, but I fear that I can’t match the raw power. Think of this as a fun deck with a more serious attempt at a similar deck that veers away from Aaron’s original to follow.
 
 <section class="archive-deck" data-deck>
-<h2>Angry Townsfolk</h2>
+<a id="angry_townsfolk"></a><h2>Angry Townsfolk</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -973,7 +981,7 @@ The deck is a lot of fun but probably not tournament worthy. There are a number 
 I was talking about various builds of Astral Slide decks with some members of my playtest group and almost universally they dismissed any build because it could not beat any of the Mirari's Wake decks that are popular in my area. That got me to thinking about using the Astral Slide’s ability with Nightmare creatures—specifically Mesmeric Fiend. The result is the following deck:
 
 <section class="archive-deck" data-deck>
-<h2>Fiendish Slide</h2>
+<a id="fiendish_slide"></a><h2>Fiendish Slide</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
