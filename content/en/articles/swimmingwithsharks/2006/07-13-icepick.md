@@ -68,6 +68,14 @@ sources:
   captured_at: '2006-07-17 19:42:23+00'
   capture_id: 1261501
   wayback_url: https://web.archive.org/web/20060717194223id_/http://www.wizards.com/default.asp?x=mtgcom/daily/mf102&=RSS-MTGCOM
+- document_id: 79febcas
+  url: https://magic.wizards.com/en/articles/archive/feature/icepick-2006-07-13
+  page_key: magic.wizards.com/en/articles/archive/feature/icepick-2006-07-13
+  lang: en
+  template: drupal
+  captured_at: '2021-11-28 06:34:39+00'
+  capture_id: 634483
+  wayback_url: https://web.archive.org/web/20211128063439id_/https://magic.wizards.com/en/articles/archive/feature/icepick-2006-07-13
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: 40k6b1ws
@@ -1134,7 +1142,7 @@ Even without a viable Illusions of Grandeur deck until Extended 2000, when *Ice 
 ### Sean Fleischman
 
 <section class="archive-deck" data-deck>
-<h2>Sean Fleischman</h2>
+<a id="sean_fleischman"></a><h2>Sean Fleischman</h2>
 <p class="archive-deck-subtitle">Pro Tour-Columbus 1996 Masters</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1191,7 +1199,7 @@ While R/W Ivory Gargoyle/Jokulhaups decks were quite common and certainly known 
 Today, we build decks with philosophies coming out of Fleischman's all the time. Just look at the modern Heartbeat of Spring deck:
 
 <section class="archive-deck" data-deck>
-<h2>Maximilian Bracht - Heartbeat</h2>
+<a id="maximilian_bracht_-_heartbeat"></a><h2>Maximilian Bracht - Heartbeat</h2>
 <p class="archive-deck-subtitle">Pro Tour-Honolulu 2006</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1256,7 +1264,7 @@ While most of the Heartbeat of Spring decks that we saw in the past had Maga kil
 On the other side of the tournament in the Juniors division, the uncrowned best player in the world was just tuning up, slaying sixteen year olds left and right… But Jon Finkel was an innovative **Magic** genius even in his early years, declaring innovation with his deck list that would weather the ice and stay with us a decade later.
 
 <section class="archive-deck" data-deck>
-<h2>Jon Finkel</h2>
+<a id="jon_finkel"></a><h2>Jon Finkel</h2>
 <p class="archive-deck-subtitle">Pro Tour-Columbus 1996 Juniors</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1332,7 +1340,7 @@ That's it.
 That's clearly not the whole story… *Ice Age* / *Alliances* was all about special lands. We had not just Kjeldoran Outpost but the arguably more important Thawing Glaciers. Blue mages supplemented their Browses with Soldevi Excavations, and Black mages cast frighteningly large Soul Burns with the mighty Lake of the Dead. But yes, the reason that Stone Rain was ingenious for a deck with permission spells and strong interactive elements was that when it came down to a U/W-on-U/W shootout, Outpost was often an inexorable threat. Just as in Standard, where many a control deck can try to race Vitu-Ghazi, the City-Tree with Wrath of God or Wildfire, but going long that seemingly slow long game card will portent the death knell ten turns early, *Ice Age* era U/W players had few options in their traditional colors besides drawing more Outposts – and sufficient lands to power them – when faced with angry dude ranch.
 
 <section class="archive-deck" data-deck>
-<h2>Osyp Lebedowicz – Izzetron</h2>
+<a id="osyp_lebedowicz__izzetron"></a><h2>Osyp Lebedowicz – Izzetron</h2>
 <p class="archive-deck-subtitle">Pro Tour-Honolulu 2006</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1398,7 +1406,7 @@ Annex-Wildfire was itself an archetype going into Pro Tour--Honolulu, but while 
 ### Olle Rade
 
 <section class="archive-deck" data-deck>
-<h2>Olle Rade</h2>
+<a id="olle_rade"></a><h2>Olle Rade</h2>
 <p class="archive-deck-subtitle">Pro Tour-Columbus 1996 Masters</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1472,7 +1480,7 @@ Alongside Pyroclasm as the main sweeper, another important tool for a long game 
 In total, this particular combination of threats, strange and slow as they might seem for the beatdown, was about more than just playing good cards, more than just playing *different* (read “pet,” “rogue,” “janky,” or “tech”) cards. When there are various reasonable cards of similar power level, the most impressive tuning implementations are those that take the opponents' potential strategies into account when making difficult cut decisions. Olle's deck is an attack. Its cards might not look like much, but they are blatantly offensive to opponents with straightforward and predictable strategies. Ten years later, the modern Gruul, a destructive G/R philosophy that is quite obviously lower on the power curve than many other *Ravnica* Guilds, took up Rade's banner to win the Pro Tour using much the same philosophy.
 
 <section class="archive-deck" data-deck>
-<h2>Mark Herberholz – Gruul Beats</h2>
+<a id="mark_herberholz__gruul_beats"></a><h2>Mark Herberholz – Gruul Beats</h2>
 <p class="archive-deck-subtitle">Pro Tour-Honolulu 2006</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

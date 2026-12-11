@@ -49,6 +49,38 @@ sources:
   captured_at: '2014-05-08 20:31:13+00'
   capture_id: 232106
   wayback_url: https://web.archive.org/web/20140508203113id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/lo/285&print=true
+- document_id: 47tg6295
+  url: https://magic.wizards.com/en/articles/archive/daily-deck/strategies-2014-01-30
+  page_key: magic.wizards.com/en/articles/archive/daily-deck/strategies-2014-01-30
+  lang: en
+  template: drupal
+  captured_at: '2021-10-19 14:56:13+00'
+  capture_id: 282538
+  wayback_url: https://web.archive.org/web/20211019145613id_/https://magic.wizards.com/en/articles/archive/daily-deck/strategies-2014-01-30
+- document_id: 0jjg2kdz
+  url: https://magic.wizards.com/en/articles/archive/feature/strategies-2014-02-03
+  page_key: magic.wizards.com/en/articles/archive/feature/strategies-2014-02-03
+  lang: en
+  template: drupal
+  captured_at: '2022-05-23 17:08:06+00'
+  capture_id: 682469
+  wayback_url: https://web.archive.org/web/20220523170806id_/https://magic.wizards.com/en/articles/archive/feature/strategies-2014-02-03
+- document_id: 3k5e8w8r
+  url: https://magic.wizards.com/en/news/making-magic/strategies-2014-02-03
+  page_key: magic.wizards.com/en/news/making-magic/strategies-2014-02-03
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 03:38:39+00'
+  capture_id: 230657
+  wayback_url: https://web.archive.org/web/20240518033839id_/https://magic.wizards.com/en/news/making-magic/strategies-2014-02-03
+- document_id: nq8w8sdk
+  url: https://magic.wizards.com/en/articles/archive/making-magic/strategies-2014-02-03
+  page_key: magic.wizards.com/en/articles/archive/making-magic/strategies-2014-02-03
+  lang: en
+  template: drupal
+  captured_at: '2021-06-22 21:13:54+00'
+  capture_id: 926695
+  wayback_url: https://web.archive.org/web/20210622211354id_/https://magic.wizards.com/en/articles/archive/making-magic/strategies-2014-02-03
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: esxqbj6h
@@ -123,7 +155,7 @@ To start off this week, I'd like to talk about a hand I had recently playing ***
 I was playing the Goblin Gangland deck against the Into the Mine encounter. The Into the Mine encounter mostly just plays cards like Howling Mine (which can just feed the offense of a leanly costed Red Deck) and Fog Banks (which don't kill you at all). Into the Mine has 100+ cards and tries to exhaust your library with Howling Mine; it's great, illustratively, because a deck like Goblin Gangland can just come out and do its thing and try to focus on taking the best proactive approach. 
 
 <section class="archive-deck" data-deck>
-<h2>Krenko, Mob Boss's Goblin Gangland</h2>
+<a id="krenko_mob_bosss_goblin_gangland"></a><h2>Krenko, Mob Boss's Goblin Gangland</h2>
 <p class="archive-deck-subtitle">Duels of the Planeswalkers 2013</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

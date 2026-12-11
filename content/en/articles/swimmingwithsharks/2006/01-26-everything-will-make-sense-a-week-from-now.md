@@ -68,6 +68,14 @@ sources:
   captured_at: '2009-06-03 20:03:03+00'
   capture_id: 255330
   wayback_url: https://web.archive.org/web/20090603200303id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mf78&print=true
+- document_id: x4azxmpj
+  url: https://magic.wizards.com/en/articles/archive/feature/everything-will-make-sense-week-now-2006-01-26
+  page_key: magic.wizards.com/en/articles/archive/feature/everything-will-make-sense-week-now-2006-01-26
+  lang: en
+  template: drupal
+  captured_at: '2021-12-08 13:40:53+00'
+  capture_id: 625119
+  wayback_url: https://web.archive.org/web/20211208134053id_/https://magic.wizards.com/en/articles/archive/feature/everything-will-make-sense-week-now-2006-01-26
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: 7nfc8n23
@@ -852,7 +860,7 @@ render_recovery:
 Before he became the producer of **magicthegathering.com**, our fearless leader Scott Johns was a professional **Magic** player, a champion of no mean ability. As a member of the Pacific Coast Legends, Scott was on the leading edge of early **Magic** strategy, while later in his career, he joined up with the innovative Mogg Squad, a team distinguished by some of the most impressive deck designers of all time, Alan Comer and Zvi Mowshowitz... not to mention a couple of World Champions. Over the years, Scott played a number of impressive decks that even today illustrate a number of **Magic's** most salient principles. 
 
 <section class="archive-deck" data-deck>
-<h2>Scott Johns</h2>
+<a id="scott_johns"></a><h2>Scott Johns</h2>
 <p class="archive-deck-subtitle">The Zoo - 1996 Type 1 Championship</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1073,7 +1081,7 @@ The whole "I can topdeck better than anyone else in the room" was not a new thin
 Aaron Forsythe, lately of Latest Developments, won a spot at U.S. Nationals 2000 with an innovative Regionals deck that was originally just for fun... but became what teammate Mike Turian called the best deck in the format:
 
 <section class="archive-deck" data-deck>
-<h2>Aaron Forsythe</h2>
+<a id="aaron_forsythe"></a><h2>Aaron Forsythe</h2>
 <p class="archive-deck-subtitle">Angry Hermit - 2000 U.S. Regionals</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

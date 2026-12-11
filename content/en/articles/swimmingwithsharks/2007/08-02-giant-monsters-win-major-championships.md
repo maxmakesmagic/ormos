@@ -68,6 +68,14 @@ sources:
   captured_at: '2009-06-03 19:47:40+00'
   capture_id: 255177
   wayback_url: https://web.archive.org/web/20090603194740id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mf157&print=true
+- document_id: e8x7wm0x
+  url: https://magic.wizards.com/en/articles/archive/feature/giant-monsters-win-major-championships-2007-08-02
+  page_key: magic.wizards.com/en/articles/archive/feature/giant-monsters-win-major-championships-2007-08-02
+  lang: en
+  template: drupal
+  captured_at: '2021-11-29 02:29:23+00'
+  capture_id: 628510
+  wayback_url: https://web.archive.org/web/20211129022923id_/https://magic.wizards.com/en/articles/archive/feature/giant-monsters-win-major-championships-2007-08-02
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: askg28s9
@@ -1879,7 +1887,7 @@ The Onslaught doesn't begin this week, but after seeing the finishes from both U
 The most appropriate fit is of course the deck played by US National Team member-turned-US National Champion Luis Scott-Vargas. 
 
 <section class="archive-deck" data-deck>
-<h2>Luis Scott-Vargas</h2>
+<a id="luis_scott-vargas"></a><h2>Luis Scott-Vargas</h2>
 <p class="archive-deck-subtitle">2007 U.S. Nationals Top 8</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1955,7 +1963,7 @@ While these singletons are flashy, situationally advantageous, and potentially d
 If you want to talk about giant idiots ruining games, it is hard to imagine a more gigantic idiot -- or more idiotic giant -- than Greater Gargadon. 
 
 <section class="archive-deck" data-deck>
-<h2>Greg Poverelli</h2>
+<a id="greg_poverelli"></a><h2>Greg Poverelli</h2>
 <p class="archive-deck-subtitle">2007 Magic Scholarship Series Top 8</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -2017,7 +2025,7 @@ Greater Gargadon, despite being probably the most gigantic giant idiot to define
 This site's own The Professor, Craig Jones, won the top spot in Great Britain with a similar deck, albeit slower and composed of ostensibly -- some would say *obviously* -- better cards.
 
 <section class="archive-deck" data-deck>
-<h2>'The Professor' Craig Jones's Red Deck Wins</h2>
+<a id="the_professor_craig_joness_red_deck_wins"></a><h2>'The Professor' Craig Jones's Red Deck Wins</h2>
 <p class="archive-deck-subtitle">2007 GB Nationals Top 8</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -2080,7 +2088,7 @@ While Craig still played two Gargadons, it's probably not fair to say that his d
 **Thomas Drake:**
 
 <section class="archive-deck" data-deck>
-<h2>Thomas Drake</h2>
+<a id="thomas_drake"></a><h2>Thomas Drake</h2>
 <p class="archive-deck-subtitle">2007 U.S. Nationals Top 8</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -2148,7 +2156,7 @@ Drake's deck has numerous cute synergies. For example he can play Grand Arbiter 
 **Michael Bennett:**
 
 <section class="archive-deck" data-deck>
-<h2>Michael Bennett</h2>
+<a id="michael_bennett"></a><h2>Michael Bennett</h2>
 <p class="archive-deck-subtitle">2007 U.S. Nationals Top 8</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -2226,7 +2234,7 @@ This doesn't have to do with Bennett's listing specifically, but is something I 
 **Michael Jacob:**
 
 <section class="archive-deck" data-deck>
-<h2>Michael Jacob</h2>
+<a id="michael_jacob"></a><h2>Michael Jacob</h2>
 <p class="archive-deck-subtitle">2007 U.S. Nationals Top 8</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -2285,7 +2293,7 @@ Besides a strong palette of efficient creatures at essentially every drop, Jacob
 **Craig Krempels:**
 
 <section class="archive-deck" data-deck>
-<h2>Craig Krempels</h2>
+<a id="craig_krempels"></a><h2>Craig Krempels</h2>
 <p class="archive-deck-subtitle">2007 U.S. Nationals Top 8</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -2351,7 +2359,7 @@ The former US National Champion came to play with last year's deck of choice, So
 **Conrad Kolos:**
 
 <section class="archive-deck" data-deck>
-<h2>Conrad Kolos</h2>
+<a id="conrad_kolos"></a><h2>Conrad Kolos</h2>
 <p class="archive-deck-subtitle">2007 U.S. Nationals Top 8</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -2430,7 +2438,7 @@ The Kolos take on B/U can answer essentially anything, and can get ahead with Ha
 **Thomas Huteson:**
 
 <section class="archive-deck" data-deck>
-<h2>Thomas Huteson</h2>
+<a id="thomas_huteson"></a><h2>Thomas Huteson</h2>
 <p class="archive-deck-subtitle">2007 U.S. Nationals Top 8</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -2489,7 +2497,7 @@ Huteson's deck is a half-step between vanilla Gruul and the Sadin Gargadon build
 **Antonino De Rosa**
 
 <section class="archive-deck" data-deck>
-<h2>Antonino De Rosa</h2>
+<a id="antonino_de_rosa"></a><h2>Antonino De Rosa</h2>
 <p class="archive-deck-subtitle">2007 U.S. Nationals Top 8</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

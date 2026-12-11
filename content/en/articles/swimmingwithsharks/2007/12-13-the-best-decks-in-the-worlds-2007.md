@@ -76,6 +76,14 @@ sources:
   captured_at: '2017-10-29 12:04:08+00'
   capture_id: 226354
   wayback_url: https://web.archive.org/web/20171029120408id_/https://magic.wizards.com/en/articles/archive/best-decks-worlds-%E2%80%93-2007-2007-12-13
+- document_id: 1daw8qnv
+  url: http://magic.wizards.com/en/articles/archive/top-decks/best-decks-worlds-%E2%80%93-2007-2007-12-31
+  page_key: magic.wizards.com/en/articles/archive/top-decks/best-decks-worlds-%E2%80%93-2007-2007-12-31
+  lang: en
+  template: drupal
+  captured_at: '2017-06-23 03:14:17+00'
+  capture_id: 1205273
+  wayback_url: https://web.archive.org/web/20170623031417id_/http://magic.wizards.com/en/articles/archive/top-decks/best-decks-worlds-%E2%80%93-2007-2007-12-31
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: 3kq06346

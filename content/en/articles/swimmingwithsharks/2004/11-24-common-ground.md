@@ -58,6 +58,14 @@ sources:
   captured_at: '2005-04-04 19:47:52+00'
   capture_id: 1960448
   wayback_url: https://web.archive.org/web/20050404194752id_/http://www.wizards.com/default.asp?x=mtgcom/daily/mf17,,ja,0
+- document_id: qzj0cfb5
+  url: https://magic.wizards.com/en/articles/archive/feature/common-ground-2004-11-24
+  page_key: magic.wizards.com/en/articles/archive/feature/common-ground-2004-11-24
+  lang: en
+  template: drupal
+  captured_at: '2021-12-08 09:31:59+00'
+  capture_id: 615943
+  wayback_url: https://web.archive.org/web/20211208093159id_/https://magic.wizards.com/en/articles/archive/feature/common-ground-2004-11-24
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 2sg9vsgh
@@ -920,7 +928,7 @@ What do these decks have in common? Look closely:
   
 
 <section class="archive-deck" data-deck>
-<h2>Michael Strunk</h2>
+<a id="michael_strunk"></a><h2>Michael Strunk</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -974,7 +982,7 @@ What do these decks have in common? Look closely:
 
 
 <section class="archive-deck" data-deck>
-<h2>Kris Goding</h2>
+<a id="kris_goding"></a><h2>Kris Goding</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -1030,7 +1038,7 @@ What do these decks have in common? Look closely:
 
 
 <section class="archive-deck" data-deck>
-<h2>Alex Nastetsky</h2>
+<a id="alex_nastetsky"></a><h2>Alex Nastetsky</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -1084,7 +1092,7 @@ What do these decks have in common? Look closely:
 
 
 <section class="archive-deck" data-deck>
-<h2>Adrian Sullivan</h2>
+<a id="adrian_sullivan"></a><h2>Adrian Sullivan</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -1142,7 +1150,7 @@ What do these decks have in common? Look closely:
 
 
 <section class="archive-deck" data-deck>
-<h2>Bryn Kenney</h2>
+<a id="bryn_kenney"></a><h2>Bryn Kenney</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>

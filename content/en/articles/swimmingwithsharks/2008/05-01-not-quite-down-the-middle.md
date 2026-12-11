@@ -66,6 +66,14 @@ sources:
   captured_at: '2008-05-18 03:09:46+00'
   capture_id: 1960840
   wayback_url: https://web.archive.org/web/20080518030946id_/http://www.wizards.com/default.asp?x=mtgcom/daily/mf196
+- document_id: f4hxjps9
+  url: https://magic.wizards.com/en/articles/archive/feature/not-quite-down-middle-2008-05-01
+  page_key: magic.wizards.com/en/articles/archive/feature/not-quite-down-middle-2008-05-01
+  lang: en
+  template: drupal
+  captured_at: '2021-12-01 21:43:33+00'
+  capture_id: 650903
+  wayback_url: https://web.archive.org/web/20211201214333id_/https://magic.wizards.com/en/articles/archive/feature/not-quite-down-middle-2008-05-01
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: 76sgjctx
@@ -892,7 +900,7 @@ Demigod of Revenge is perfectly packaged for a fast offense with Seething Song, 
 This card is not sexy. Yet sexy does not always lead us to the path to victory. Speaking of three-mana black (more or less) enchantments, as there ever been an uglier deck than Dennis Bentley's black-red Necropotence deck from U.S. Nationals 1996?
 
 <section class="archive-deck" data-deck>
-<h2>Bentley Necro</h2>
+<a id="bentley_necro"></a><h2>Bentley Necro</h2>
 <p class="archive-deck-subtitle">U.S. Nationals 1996</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

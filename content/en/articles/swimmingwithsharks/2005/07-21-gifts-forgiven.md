@@ -58,6 +58,14 @@ sources:
   captured_at: '2008-05-27 20:37:01+00'
   capture_id: 1962048
   wayback_url: https://web.archive.org/web/20080527203701id_/http://www.wizards.com/default.asp?x=mtgcom/daily/mf51
+- document_id: at4smqx4
+  url: https://magic.wizards.com/en/articles/archive/feature/gifts-forgiven-2005-07-21
+  page_key: magic.wizards.com/en/articles/archive/feature/gifts-forgiven-2005-07-21
+  lang: en
+  template: drupal
+  captured_at: '2022-06-21 02:47:39+00'
+  capture_id: 628527
+  wayback_url: https://web.archive.org/web/20220621024739id_/https://magic.wizards.com/en/articles/archive/feature/gifts-forgiven-2005-07-21
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: e9abja2e
@@ -482,7 +490,7 @@ At the same time, the top archetype of the Pro Tour, the one that put more playe
 Though Gary Wise's [Grand Prix Minneapolis coverage](/en/events/2005/gpmin05/comeback-kid-controls-minneapolis) focused primarily on the return of Alex Lieberman, we cannot minimize the return to Top 8 dominance of one of the Gifts deck's primary architects, PT Philadelphia quarterfinalist, Mark Herberholz. Contrast the finalsts' deck lists:
 
 <section class="archive-deck" data-deck>
-<h2>Alex Lieberman</h2>
+<a id="alex_lieberman"></a><h2>Alex Lieberman</h2>
 <p class="archive-deck-subtitle">GP Minneapolis Top 8</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -550,7 +558,7 @@ Though Gary Wise's [Grand Prix Minneapolis coverage](/en/events/2005/gpmin05/com
 
 
 <section class="archive-deck" data-deck>
-<h2>Mark Herberholz</h2>
+<a id="mark_herberholz"></a><h2>Mark Herberholz</h2>
 <p class="archive-deck-subtitle">GP Minneapolis Top 8</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

@@ -58,6 +58,14 @@ sources:
   captured_at: '2007-03-15 03:07:15+00'
   capture_id: 1962393
   wayback_url: https://web.archive.org/web/20070315030715id_/http://www.wizards.com/default.asp?x=mtgcom/daily/mf86
+- document_id: d6ds7t7x
+  url: http://magic.wizards.com/en/articles/archive/feature/home-where-you-hang-your-hat-2006-03-23
+  page_key: magic.wizards.com/en/articles/archive/feature/home-where-you-hang-your-hat-2006-03-23
+  lang: en
+  template: drupal
+  captured_at: '2017-08-11 14:16:47+00'
+  capture_id: 633976
+  wayback_url: https://web.archive.org/web/20170811141647id_/http://magic.wizards.com/en/articles/archive/feature/home-where-you-hang-your-hat-2006-03-23
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: k9rngde6
@@ -1192,7 +1200,7 @@ Once upon a time I thought I was *so clever*. I played two Dimir Aqueducts in [m
 In any case, the first step in Karoo understanding was the overall inclusion of this land type. Landmark in the wholesale inclusion of Karoos was of course the Worlds Ghazi-Glare that packed a full four Selesnya Sanctuaries:
 
 <section class="archive-deck" data-deck>
-<h2>Katsuhiro Mori</h2>
+<a id="katsuhiro_mori"></a><h2>Katsuhiro Mori</h2>
 <p class="archive-deck-subtitle">2005 Worlds Top 8 - Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1261,7 +1269,7 @@ Mori wasn't trying to be cute, wasn't trying to get his lands to play a particul
 Long game, the Karoos, which represent a little-less-than-break-even mana in the short term, provide a queer sort of acceleration, and convenient colors to say the least. In the case of Ghazi-Glare, Selesnya Sanctuary is a natural mana engine to power up sister land Vitu-Ghazi, the City-Tree. This is a natural inclusion, as we've said; I predict the next step will be *splashing* off-color Karoos for the same purpose. Check out Kamiel Cornelissen's deck from Pro Tour Hawaii:
 
 <section class="archive-deck" data-deck>
-<h2>Kamiel Cornelissen</h2>
+<a id="kamiel_cornelissen"></a><h2>Kamiel Cornelissen</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>

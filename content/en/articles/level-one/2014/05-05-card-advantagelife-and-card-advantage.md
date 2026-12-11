@@ -59,6 +59,22 @@ sources:
   captured_at: '2016-05-02 23:57:39+00'
   capture_id: 740453
   wayback_url: https://web.archive.org/web/20160502235739id_/http://magic.wizards.com/en/articles/archive/level-one/card-advantage%E2%80%94life-and-card-advantage-2014-05-05
+- document_id: rwaqgx6g
+  url: https://magic.wizards.com/en/news/making-magic/card-advantage-life-and-card-advantage-2014-05-05
+  page_key: magic.wizards.com/en/news/making-magic/card-advantage-life-and-card-advantage-2014-05-05
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 03:36:22+00'
+  capture_id: 212835
+  wayback_url: https://web.archive.org/web/20240518033622id_/https://magic.wizards.com/en/news/making-magic/card-advantage-life-and-card-advantage-2014-05-05
+- document_id: t0aamyr7
+  url: https://magic.wizards.com/en/articles/archive/making-magic/card-advantage%E2%80%94life-and-card-advantage-2014-05-05
+  page_key: magic.wizards.com/en/articles/archive/making-magic/card-advantage%E2%80%94life-and-card-advantage-2014-05-05
+  lang: en
+  template: drupal
+  captured_at: '2021-09-17 22:46:11+00'
+  capture_id: 870046
+  wayback_url: https://web.archive.org/web/20210917224611id_/https://magic.wizards.com/en/articles/archive/making-magic/card-advantage%E2%80%94life-and-card-advantage-2014-05-05
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: j3eq8zmq
@@ -152,7 +168,7 @@ When we left last Level One's restatement of the [Philosophy of Fire](https://we
 For a little more context, Staff of the Death Magus was a "surprise" four-of in the sideboard of Yuuya Watanabe's [Grand Prix Beijing](/en/events/2014/gpbei14/watanabe-does-wonders)–winning deck: 
 
 <section class="archive-deck" data-deck>
-<h2>Yuuya Watanabe</h2>
+<a id="yuuya_watanabe"></a><h2>Yuuya Watanabe</h2>
 <p class="archive-deck-subtitle">Grand Prix Beijing 2014 – Top 8</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -237,7 +253,7 @@ For purposes of Staff of the Death Magus, let's piggyback on that for a moment. 
 A Red-White Burn deck, *à la* Watanabe's Beijing semifinals and finals opponents, could theoretically end games of **Magic** fairly quickly. Imagine one of these decks on the play, especially in a [Temples](https://web.archive.org/web/20140505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&format=+[%22Theros+Block%22]&type=+[%22Land%22]&name=+[Temple])-rich field like Standard, where many of the opponent's lands will be entering the battlefield tapped: 
 
 <section class="archive-deck" data-deck>
-<h2>Ben Ge</h2>
+<a id="ben_ge"></a><h2>Ben Ge</h2>
 <p class="archive-deck-subtitle">Grand Prix Beijing 2014 – Top 8</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

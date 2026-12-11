@@ -58,6 +58,14 @@ sources:
   captured_at: '2008-05-27 20:36:31+00'
   capture_id: 1961879
   wayback_url: https://web.archive.org/web/20080527203631id_/http://www.wizards.com/default.asp?x=mtgcom/daily/mf45
+- document_id: 33cp53wa
+  url: https://magic.wizards.com/en/articles/archive/feature/try-not-get-wrecked-2005-06-09
+  page_key: magic.wizards.com/en/articles/archive/feature/try-not-get-wrecked-2005-06-09
+  lang: en
+  template: drupal
+  captured_at: '2021-11-28 02:06:52+00'
+  capture_id: 687503
+  wayback_url: https://web.archive.org/web/20211128020652id_/https://magic.wizards.com/en/articles/archive/feature/try-not-get-wrecked-2005-06-09
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: 0gedj1eh
@@ -1046,7 +1054,7 @@ So what does this mean?
 Well if you are situating yourself as the beatdown Red Deck, you have to make your early game mana as consistent as possible. If you are going to beat the slower Red Deck with the better long game, you had better stake yourself an awfully good first couple of turns. Contrast the “original” French Red deck, Benjamin Claudel's list from Limousin Auverg Regionals with Star Wars Kid's deck. 
 
 <section class="archive-deck" data-deck>
-<h2>Benjamin Claudel</h2>
+<a id="benjamin_claudel"></a><h2>Benjamin Claudel</h2>
 <p class="archive-deck-subtitle">Finalist: Limousin Auverg, France</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1103,7 +1111,7 @@ Well if you are situating yourself as the beatdown Red Deck, you have to make yo
 
 
 <section class="archive-deck" data-deck>
-<h2>Chris &quot;StrWrsKid&quot; McDaniel - Qualified</h2>
+<a id="chris_strwrskid_mcdaniel_-_qualified"></a><h2>Chris &quot;StrWrsKid&quot; McDaniel - Qualified</h2>
 <p class="archive-deck-subtitle">Red Deck Wins</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1175,7 +1183,7 @@ The Solution?
 Given the various themes we've talked about in this article, I'd like to present a version of French Red advocated by my friend Josh Ravitz. Josh's deck, like SWK's, is a variant on Claudel's, but making different compromises:
 
 <section class="archive-deck" data-deck>
-<h2>Josh Ravitz</h2>
+<a id="josh_ravitz"></a><h2>Josh Ravitz</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -1233,7 +1241,7 @@ Josh is one of the most talented burn players I know, and has used the above lis
 For more explicit choices about playing the metagame, check out Kai Budde and Mark Herberholz's lists from the recent PT Philadelphia:
 
 <section class="archive-deck" data-deck>
-<h2>Kai Budde</h2>
+<a id="kai_budde"></a><h2>Kai Budde</h2>
 <p class="archive-deck-subtitle">Kite Engine Control</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1293,7 +1301,7 @@ For more explicit choices about playing the metagame, check out Kai Budde and Ma
 
 
 <section class="archive-deck" data-deck>
-<h2>Mark Herberholz</h2>
+<a id="mark_herberholz"></a><h2>Mark Herberholz</h2>
 <p class="archive-deck-subtitle">Spice.dec</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

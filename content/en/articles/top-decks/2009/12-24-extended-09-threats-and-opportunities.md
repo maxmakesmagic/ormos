@@ -104,7 +104,7 @@ render_recovery:
   reason: The preview omitted this legacy embedded object.
   occurrences: 1
 reprint_of:
-  path: /en/articles/feature/2009/01-08-extended-09-threats-and-opportunities
+  path: /en/articles/top-decks/2009/01-08-extended-09-threats-and-opportunities
   published: '2009-01-08'
   evidence: This article originally ran on January 8, 2009.
 ---

@@ -59,6 +59,30 @@ sources:
   captured_at: '2015-09-09 06:43:48+00'
   capture_id: 742142
   wayback_url: https://web.archive.org/web/20150909064348id_/http://magic.wizards.com/en/articles/archive/level-one/redundancy-2014-03-10
+- document_id: b1k5h2v1
+  url: https://magic.wizards.com/en/news/making-magic/redundancy-2014-03-10
+  page_key: magic.wizards.com/en/news/making-magic/redundancy-2014-03-10
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 03:37:58+00'
+  capture_id: 228800
+  wayback_url: https://web.archive.org/web/20240518033758id_/https://magic.wizards.com/en/news/making-magic/redundancy-2014-03-10
+- document_id: mtcvbksy
+  url: https://magic.wizards.com/en/articles/archive/making-magic/redundancy-2014-03-10
+  page_key: magic.wizards.com/en/articles/archive/making-magic/redundancy-2014-03-10
+  lang: en
+  template: drupal
+  captured_at: '2021-05-03 07:53:03+00'
+  capture_id: 906273
+  wayback_url: https://web.archive.org/web/20210503075303id_/https://magic.wizards.com/en/articles/archive/making-magic/redundancy-2014-03-10
+- document_id: mtcvbksy
+  url: https://magic.wizards.com/en/articles/archive/daily-deck/redundancy-2014-03-07
+  page_key: magic.wizards.com/en/articles/archive/daily-deck/redundancy-2014-03-07
+  lang: en
+  template: drupal
+  captured_at: '2021-05-02 10:14:33+00'
+  capture_id: 280650
+  wayback_url: https://web.archive.org/web/20210502101433id_/https://magic.wizards.com/en/articles/archive/daily-deck/redundancy-2014-03-07
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: 245t88fn
@@ -262,7 +286,7 @@ Volcanic Hammer...
 Here's one example:
 
 <section class="archive-deck" data-deck>
-<h2>Andy Burden</h2>
+<a id="andy_burden"></a><h2>Andy Burden</h2>
 <p class="archive-deck-subtitle">1st Place - Kentucky - Louisville - 2/18</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -350,7 +374,7 @@ In competitive Constructed **Magic** we have what is called The Rule of Four.
 That is, excepting particular rule-breaker cards (e.g., Relentless Rats) you can only play a maximum total of four cards of any particular name. But who hasn't wanted to play a deck of "all" Lightning Bolts? 
 
 <section class="archive-deck" data-deck>
-<h2>Lightning Bolt Dream Deck</h2>
+<a id="lightning_bolt_dream_deck"></a><h2>Lightning Bolt Dream Deck</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -387,7 +411,7 @@ Here's a different, and maybe even more surprising look at the same idea:
 > —Brian David-Marshall, "Next Year is Now"
 
 <section class="archive-deck" data-deck>
-<h2>Jon Finkel's Mono-Red Burn (&quot;The Lightning Bolt Deck&quot;)</h2>
+<a id="jon_finkels_mono-red_burn_the_lightning_bolt_deck"></a><h2>Jon Finkel's Mono-Red Burn (&quot;The Lightning Bolt Deck&quot;)</h2>
 <p class="archive-deck-subtitle">Extended - 2008 World Championships</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -451,7 +475,7 @@ Spark Elemental, Lava Spike, and Rift Bolt would all have been cards that tried 
 Redundancy isn't a concept that works exclusively with burn cards. Where there is a function on a **Magic** card, there is a possible avenue for finding similar cards, presuming you want more than four copies. Check out this deck that Hall of Famer Huey Jensen played a few months back... 
 
 <section class="archive-deck" data-deck>
-<h2>William Jensen's GW Elves</h2>
+<a id="william_jensens_gw_elves"></a><h2>William Jensen's GW Elves</h2>
 <p class="archive-deck-subtitle">Standard—2nd Place, StarCityGames.com Standard Open</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -534,7 +558,7 @@ As such, Huey's deck accommodated for that as well. Playing four copies of Gavon
 Huey's was a Standard-format deck. Given the opportunity to choose from a longer range of acceleration creatures for ![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif), he might have picked different ones. Check out an eternal-format look (Legacy) by Huey's Peach Garden Oath brother Reid Duke: 
 
 <section class="archive-deck" data-deck>
-<h2>Reid Duke's Elves</h2>
+<a id="reid_dukes_elves"></a><h2>Reid Duke's Elves</h2>
 <p class="archive-deck-subtitle">Legacy—1st Place, StarCityGames.com Legacy Open</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -619,7 +643,7 @@ How much do you think this card usually costs?
 Back in the mid-1990s, Andrew Cuneo crafted one of the most influential deck archetypes in history... and he did so incorporating Power Sink. 
 
 <section class="archive-deck" data-deck>
-<h2>&quot;Draw-Go!&quot; by A. Cuneo</h2>
+<a id="draw-go_by_a_cuneo"></a><h2>&quot;Draw-Go!&quot; by A. Cuneo</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -688,7 +712,7 @@ About one in four of Andrew's cards was some kind of counterspell (including fou
 Andrew decided he wanted to play not only four Counterspells, but that *he wanted to be able to counter the opponent's play on turn two.* Counterspell might be the most obvious way to do that... but he was still constrained by the Rule of Four. However, by adding those two Power Sinks, he was able to increase the redundancy by which he could counter on turn two... when the opponent tapped out, Power Sink could do much the same thing. 
 
 <section class="archive-deck" data-deck>
-<h2>Anssi Alkio - UR Twin</h2>
+<a id="anssi_alkio_-_ur_twin"></a><h2>Anssi Alkio - UR Twin</h2>
 <p class="archive-deck-subtitle">Pro Tour Born of the Gods - Modern - Top 8</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

@@ -58,6 +58,14 @@ sources:
   captured_at: '2008-05-27 20:35:31+00'
   capture_id: 1961615
   wayback_url: https://web.archive.org/web/20080527203531id_/http://www.wizards.com/default.asp?x=mtgcom/daily/mf32
+- document_id: rq69mnng
+  url: https://magic.wizards.com/en/articles/archive/feature/revenge-urza%E2%80%99s-block-2005-03-09
+  page_key: magic.wizards.com/en/articles/archive/feature/revenge-urza%E2%80%99s-block-2005-03-09
+  lang: en
+  template: drupal
+  captured_at: '2022-01-18 23:25:43+00'
+  capture_id: 663950
+  wayback_url: https://web.archive.org/web/20220118232543id_/https://magic.wizards.com/en/articles/archive/feature/revenge-urza%E2%80%99s-block-2005-03-09
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: byrntm1q
@@ -1182,7 +1190,7 @@ However I believe that Wasteland is one of the best parts of Extended. It is a p
 Just look at the difference between Bas Postema's Top 8 deck from GP Eindoven and John Ripley's Top 8 deck from GP Seattle:
 
 <section class="archive-deck" data-deck>
-<h2>Bas Postema</h2>
+<a id="bas_postema"></a><h2>Bas Postema</h2>
 <p class="archive-deck-subtitle">GP Eindhoven Top 8</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1241,7 +1249,7 @@ Just look at the difference between Bas Postema's Top 8 deck from GP Eindoven an
 
 
 <section class="archive-deck" data-deck>
-<h2>John Ripley / Goblins</h2>
+<a id="john_ripley__goblins"></a><h2>John Ripley / Goblins</h2>
 <p class="archive-deck-subtitle">Top 8 - Grand Prix Seattle - 3/06/05</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1315,7 +1323,7 @@ What is more surprising is the performance of The Rock. The Rock finished right 
 The differences between the two decks in the Top 8 of Grand Prix Seattle might look at first glance like a blow for Sol Malka's favorite deck, but they actually highlight two different decks that rose out of the 1999 qualifiers for Bob Maher's PT Chicago. We think of G/B decks in general as "The Rock" but Sol's then-teammate, Bill Macey, actually won a PTQ during that season (as did the mighty [Jelger Wiegersma](https://web.archive.org/web/20050309000000/http://www.wizards.com/leaving.asp?url=http://web.archive.org/web/20001116215000/www.thedojo.com/t992/ptq.991012jwi.shtml&origin=mtgcom_daily_mf32), whom [Malka credits](http://64.233.161.104/search?q=cache:lCoau38PmJ4J:www.neutralground.net/Forums/ForumItem.asp%3FNewsID%3D872%26BackupLink%3DSiteMap.asp+macey+rancor+plaguelord&hl=en&lr=&strip=1) with the board control idea of Hermit/Servitude). I point out the Macey deck only because it was so fundamentally different than the deck that Sol was playing at the time. Rather than a control deck that sought board advantage, the Macey deck was a beatdown deck that can be seen as a parallel predecessor to the many Rancor decks we've seen cropping up this season. Here is the list Bill used to win a late qualifier:
 
 <section class="archive-deck" data-deck>
-<h2>Bill Macey</h2>
+<a id="bill_macey"></a><h2>Bill Macey</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -1356,7 +1364,7 @@ The differences between the two decks in the Top 8 of Grand Prix Seattle might l
 Now check out Grant Struck's list from the Top 8 of GP Seattle:
 
 <section class="archive-deck" data-deck>
-<h2>Macey Rock / Grant Struck</h2>
+<a id="macey_rock__grant_struck"></a><h2>Macey Rock / Grant Struck</h2>
 <p class="archive-deck-subtitle">Top 8 - Grand Prix Seattle - 3/06/05</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1425,7 +1433,7 @@ Overall, the story this week is the rise of Urza's Block decks. While the differ
 The most exciting is of course Tsyoshi Fujita's list:
 
 <section class="archive-deck" data-deck>
-<h2>Tsuyoshi Fujita / Sneaky Go</h2>
+<a id="tsuyoshi_fujita__sneaky_go"></a><h2>Tsuyoshi Fujita / Sneaky Go</h2>
 <p class="archive-deck-subtitle">Top 8 - Grand Prix Seattle - 3/06/05</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1488,7 +1496,7 @@ Fujita's deck is much more powerful than its Urza's Block predecessor. Not only 
 Back on the PTQ circuit, the other Urza's Block update of note is Trinity Green:
 
 <section class="archive-deck" data-deck>
-<h2>Zac Hill / Trinity</h2>
+<a id="zac_hill__trinity"></a><h2>Zac Hill / Trinity</h2>
 <p class="archive-deck-subtitle">1st Place - Arkansas - Little Rock - 3/5</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1563,7 +1571,7 @@ Enter Chalice of the Void. This card is quite useful against a deck like Mind's 
 Lastly, let's check out Shaheen Soorani's PTQ Richmond winner:
 
 <section class="archive-deck" data-deck>
-<h2>Shaheen Soorani / Blue-white Control</h2>
+<a id="shaheen_soorani__blue-white_control"></a><h2>Shaheen Soorani / Blue-white Control</h2>
 <p class="archive-deck-subtitle">1st Place - Virginia - Richmond - 3/5</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

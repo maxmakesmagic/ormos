@@ -50,6 +50,14 @@ sources:
   captured_at: '2008-05-27 20:29:44+00'
   capture_id: 1959407
   wayback_url: https://web.archive.org/web/20080527202944id_/http://www.wizards.com/default.asp?x=mtgcom/daily/mf117
+- document_id: 236webrd
+  url: https://magic.wizards.com/en/articles/archive/feature/set-target-be-man-2006-10-26
+  page_key: magic.wizards.com/en/articles/archive/feature/set-target-be-man-2006-10-26
+  lang: en
+  template: drupal
+  captured_at: '2022-05-16 04:52:51+00'
+  capture_id: 667960
+  wayback_url: https://web.archive.org/web/20220516045251id_/https://magic.wizards.com/en/articles/archive/feature/set-target-be-man-2006-10-26
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: fvs2gt95
@@ -1628,7 +1636,7 @@ For most players, Champs is not just the opportunity to defend their local turf 
 You may have caught a blog entry in the Kobe coverage that contained what Ted Knutson called "this season's debutantes." Here they are again:
 
 <section class="archive-deck" data-deck>
-<h2>Hiroki Otsuka</h2>
+<a id="hiroki_otsuka"></a><h2>Hiroki Otsuka</h2>
 <p class="archive-deck-subtitle">King’s Games Standard Top 8</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1697,7 +1705,7 @@ This is a hybrid beatdown deck somewhat reminiscent of 8StoneRain.dec. The diffe
 Loxodon Warhammer seems an odd choice, but with sufficient mana, it can turn almost any creature into a legitimate threat. One thing to remember with this deck is that with the white splash, Thornscape Battlemage can kill Signets, not just bears, so that the card is useful both against little beaters and as a semi-redundancy on the mana control theme.
 
 <section class="archive-deck" data-deck>
-<h2>Toshihumi Hanaoka</h2>
+<a id="toshihumi_hanaoka"></a><h2>Toshihumi Hanaoka</h2>
 <p class="archive-deck-subtitle">King’s Games Standard Top 8</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1755,7 +1763,7 @@ This deck takes the typical Blue Snow theme and splashes Red for Skred, a card t
 The Skred splash makes the deck much stronger against opponents like Zoo than most decks of this stripe, but even with Repeal and quick Phyrexian Ironfoot, this deck isn't looking for the aggro matchup. The fact that it can stick and protect a Teferi, Mage of Zhalfir helps to resolve Rimefeather Owl, a sure game winner... if quite expensive.
 
 <section class="archive-deck" data-deck>
-<h2>Kunihiro Yano</h2>
+<a id="kunihiro_yano"></a><h2>Kunihiro Yano</h2>
 <p class="archive-deck-subtitle">King’s Games Standard Top 8</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1817,7 +1825,7 @@ This is a fairly straightforward Firemane Angel control deck, albeit focused on 
 While it does not play permission or lock elements, the Yano deck has tons of card drawing and even more creature kill. Between Condemn, Lightning Helix, Faith's Fetters, and Wrath of God, beatdown decks are in a lot of trouble. Story Circle can force the opponent to overcommit... and then BAM! Wrath of God gets card advantage. Evangelize (with two in the sideboard) give this deck a nice out to Akroma, Angel of Wrath, which is ironic from a flavor point of view but delicious otherwise.
 
 <section class="archive-deck" data-deck>
-<h2>Ken’ichi Abe</h2>
+<a id="kenichi_abe"></a><h2>Ken’ichi Abe</h2>
 <p class="archive-deck-subtitle">King’s Games Standard Top 8</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1875,7 +1883,7 @@ While it does not play permission or lock elements, the Yano deck has tons of ca
 This may be the first look at Boros Deck Wins I've ever seen that has more burn spells than creatures... And what an unusual creature mix we have! I actually don't really understand the numbers on Leonin Skyhunter (2) versus Skyknight Legionnaire (3) or the absence of Boros Garrison, but besides these individual tweaks and odd balance on the proactive elements side, Abe's deck is a straightforward implementation. The Lions and two-drops (and three three-drops) soften the opponent up, then you put the scoundrel out of business with one or a flurry of those 23 burn spells. Threaten and Demonfire are particularly suited to the job, Threaten because it invalidates the control "tap out for a monolith" defensive strategy and Demonfire because, hell, *it's Demonfire*, and not even Honorable Passage or Circle of Protection: Red will save you.
 
 <section class="archive-deck" data-deck>
-<h2>Ryosuke Adachi</h2>
+<a id="ryosuke_adachi"></a><h2>Ryosuke Adachi</h2>
 <p class="archive-deck-subtitle">King’s Games Standard Top 8</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1936,7 +1944,7 @@ Welcome to The Rack! The Rack helps to cut down the number of turns the opponent
 In previous formats, and for about the past seven years even through Extended, beatdown decks - certainly the kind like we have in Standard with 3/3 creatures for two and a lot of card advantage and efficient burn spells - could race because the discard creatures suck(ed) in comparison, but The Rack really changes that math.
 
 <section class="archive-deck" data-deck>
-<h2>Nobuhito Ohmichi</h2>
+<a id="nobuhito_ohmichi"></a><h2>Nobuhito Ohmichi</h2>
 <p class="archive-deck-subtitle">King’s Games Standard Top 8</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1993,7 +2001,7 @@ In previous formats, and for about the past seven years even through Extended, b
 Ohmichi's is pretty close to the default Rakdos 60 for Standard. This archetype is hell on anything relying on Birds of Paradise and Llanowar Elves due to Shadow Guildmage, and can burn out decks that deploy turn four Akroma, Angel of Wrath with surprising defiance. I think that Nobuhito's deck is short maybe 1-2 lands (probably the fourth Rakdos Carnarium should be there), and I personally have had no luck whatsoever with Gemstone Caverns, which, by the by, is atrocious in multiples. You really want to hit ![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif) on turn one and ![1 Mana](https://i.ormos.uk/6b/4c/6b4cf558eab279fb9414f146ebdd0e0705ec92984fec530597dd2a3bce43ce24.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif) on turn two, because that is what your vital early game drops cost to play. Shadow Guildmage gets worse as the game progresses but really retards a green deck's game plan if you can hit it on the first. 
 
 <section class="archive-deck" data-deck>
-<h2>Makoto Shiotani</h2>
+<a id="makoto_shiotani"></a><h2>Makoto Shiotani</h2>
 <p class="archive-deck-subtitle">King’s Games Standard Top 8</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -2051,7 +2059,7 @@ Shiotani's deck is almost Heezy Street, but with Avalanche Riders on haste four 
 The switch of Frenzied Goblin and Scorched Rusalka into Llanowar Elves gave Shiotani an excuse to cuts lands (specifically the Rage Pits) and also a more explosive Burning-Tree Shaman and Call of the Herd early game. Otherwise, this deck echoes the PT - Honolulu Champion's deck (efficient beatdown drops in the early-to-middle turns), but with a greater emphasis on burn cards to improve the control matchup Game One.
 
 <section class="archive-deck" data-deck>
-<h2>Tsubasa Kai</h2>
+<a id="tsubasa_kai"></a><h2>Tsubasa Kai</h2>
 <p class="archive-deck-subtitle">King's Games Standard Winner</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -2116,7 +2124,7 @@ Overall this deck is straightforward Glare of Subdual with no dedicated search (
 Meanwhile, at the Mother to Presidents, Star City Games held a pre-Champs cash tournament that may be more influential, especially for American players aiming for the tournaments formerly known as States.
 
 <section class="archive-deck" data-deck>
-<h2>Nathan Twigg – Zoo</h2>
+<a id="nathan_twigg__zoo"></a><h2>Nathan Twigg – Zoo</h2>
 <p class="archive-deck-subtitle">Star City Games Standard Top 8</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -2175,7 +2183,7 @@ Meanwhile, at the Mother to Presidents, Star City Games held a pre-Champs cash t
 We have been saying for some time that even if Zoo isn't The Deck to Beat, it is the deck THAT beats. Make sure you test against decks that can go first turn Kird Ape, second turn Watchwolf if you want to be a Champs winner. Giant Growth may not be that exciting in the abstract, but there are few ways to get a more realistic idea of how good your deck is than battling against the red, white, and *green* monsters backed up by burn.
 
 <section class="archive-deck" data-deck>
-<h2>Brian Smith – U/W Control</h2>
+<a id="brian_smith__uw_control"></a><h2>Brian Smith – U/W Control</h2>
 <p class="archive-deck-subtitle">Star City Games Standard Top 8</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -2236,7 +2244,7 @@ We have been saying for some time that even if Zoo isn't The Deck to Beat, it is
 Here is an example of what classic U/W control might look like in *Time Spiral* Standard. The defense robust with Faith's Fetters, Condemn, Wrath of God, and copious permission. The endgame is simply the best in the format, albeit requiring eight main phase mana, in Akroma, Angel of Wrath. The innovation, or alternate kill at least, is Sacred Mesa. With this down, Smith's deck can overwhelm another control player or run a frustrating defense for creatures that forces over-commitment into Wrath of God.
 
 <section class="archive-deck" data-deck>
-<h2>Chris Woltereck – G/R LD</h2>
+<a id="chris_woltereck__gr_ld"></a><h2>Chris Woltereck – G/R LD</h2>
 <p class="archive-deck-subtitle">Star City Games Standard Top 8</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -2293,7 +2301,7 @@ Here is an example of what classic U/W control might look like in *Time Spiral* 
 This is a solid look at a post-Kamigawa, *Time Spiral*-legal version of the deck Frank talked about in [My Babykiller, Part 1](/en/articles/onlinetech/2006/10-04-my-babykiller-part-1) and other articles. The interesting delta to me is removing Into the North and sideboarding Skred for main-deck Stormbind and Rumbling Slum. I actually quite liked Into the North because it allowed the deck to play only one Mouth of Ronom and increased the frequency of hitting Scrying Sheets (which Woltereck has reduced to three copies). Like the U/R deck we saw above, this one runs a de-emphasized Scrying *Cheats* engine but can benefit over many games whenever it has spare mana (Boreal Druid, Ohran Viper, and Stalking Yeti bolster the mana base).
 
 <section class="archive-deck" data-deck>
-<h2>Mike Mihealsick – B/W/r Firemane</h2>
+<a id="mike_mihealsick__bwr_firemane"></a><h2>Mike Mihealsick – B/W/r Firemane</h2>
 <p class="archive-deck-subtitle">Star City Games Standard Top 8</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -2369,7 +2377,7 @@ Void is a card Mark Herberholz and I have been trying to break for close to a mo
 Yeah, yeah. I think Mike just wanted to hit both sides of Hide // Seek, too.
 
 <section class="archive-deck" data-deck>
-<h2>Adam Bowles – Fader</h2>
+<a id="adam_bowles__fader"></a><h2>Adam Bowles – Fader</h2>
 <p class="archive-deck-subtitle">Star City Games Standard Top 8</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -2435,7 +2443,7 @@ Yeah, yeah. I think Mike just wanted to hit both sides of Hide // Seek, too.
 We have seen Dimir House Guard engines many times in the past. Adam's features Plague Sliver, Faith's Fetters, Persecute, the underrated Bottled Cloister, and of course Wrath of God as key targets. Otherwise this is a straightforward B/W control deck that plans to win a long game after generating incremental card advantage in the middle turns. Along with another deck in this Top 8, the only deck that was expressly more successful given Bowles's second place finish, Fader features *Ravnica* Block Constructed superstar Skeletal Vampire in what is sure to be an illustrious Standard career over the next twelve or so months.
 
 <section class="archive-deck" data-deck>
-<h2>Chris Huff – U/G Beats</h2>
+<a id="chris_huff__ug_beats"></a><h2>Chris Huff – U/G Beats</h2>
 <p class="archive-deck-subtitle">Star City Games Standard Top 8</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -2492,7 +2500,7 @@ We have seen Dimir House Guard engines many times in the past. Adam's features P
 
 
 <section class="archive-deck" data-deck>
-<h2>James Dostie – U/G Beats</h2>
+<a id="james_dostie__ug_beats"></a><h2>James Dostie – U/G Beats</h2>
 <p class="archive-deck-subtitle">Star City Games Standard Top 8</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -2552,7 +2560,7 @@ Arguably the most significant archetype of the Star City Games tournament was th
 This style of specifically this archetype is the control killer. Stock Solar Flare is less than 30% to beat it starting, and while it is weak against particular utility permanents out of other creature decks (most notably Shadow Guildmage and Glare of Subdual), U/G aggro can beat "anything" given the right draw. This is a deck to watch for Saturday, and a short list option to *play* .
 
 <section class="archive-deck" data-deck>
-<h2>Ken Adams – Solar Pox</h2>
+<a id="ken_adams__solar_pox"></a><h2>Ken Adams – Solar Pox</h2>
 <p class="archive-deck-subtitle">Star City Games Standard Winner</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

@@ -49,6 +49,22 @@ sources:
   captured_at: '2016-04-27 21:39:09+00'
   capture_id: 741356
   wayback_url: https://web.archive.org/web/20160427213909id_/http://magic.wizards.com/en/articles/archive/level-one/life-and-cards-i-philosophy-fire-2014-04-28
+- document_id: 7fk42kb0
+  url: https://magic.wizards.com/en/news/making-magic/life-and-cards-i-philosophy-fire-2014-04-28
+  page_key: magic.wizards.com/en/news/making-magic/life-and-cards-i-philosophy-fire-2014-04-28
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 03:36:26+00'
+  capture_id: 222622
+  wayback_url: https://web.archive.org/web/20240518033626id_/https://magic.wizards.com/en/news/making-magic/life-and-cards-i-philosophy-fire-2014-04-28
+- document_id: v8byemf4
+  url: https://magic.wizards.com/en/articles/archive/making-magic/life-and-cards-i-philosophy-fire-2014-04-28
+  page_key: magic.wizards.com/en/articles/archive/making-magic/life-and-cards-i-philosophy-fire-2014-04-28
+  lang: en
+  template: drupal
+  captured_at: '2018-11-14 06:47:33+00'
+  capture_id: 891924
+  wayback_url: https://web.archive.org/web/20181114064733id_/https://magic.wizards.com/en/articles/archive/making-magic/life-and-cards-i-philosophy-fire-2014-04-28
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: xs45jvcv

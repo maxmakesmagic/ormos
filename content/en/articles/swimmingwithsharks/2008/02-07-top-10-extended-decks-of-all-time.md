@@ -66,6 +66,22 @@ sources:
   captured_at: '2008-05-01 01:37:34+00'
   capture_id: 1960684
   wayback_url: https://web.archive.org/web/20080501013734id_/http://www.wizards.com/default.asp?x=mtgcom/daily/mf184
+- document_id: 8y5m0r6w
+  url: https://magic.wizards.com/en/articles/archive/feature/top-10-extended-decks-all-time-2008-02-07
+  page_key: magic.wizards.com/en/articles/archive/feature/top-10-extended-decks-all-time-2008-02-07
+  lang: en
+  template: drupal
+  captured_at: '2019-08-21 05:01:49+00'
+  capture_id: 687176
+  wayback_url: https://web.archive.org/web/20190821050149id_/https://magic.wizards.com/en/articles/archive/feature/top-10-extended-decks-all-time-2008-02-07
+- document_id: qvbpwaav
+  url: https://magic.wizards.com/en/news/feature/top-10-extended-decks-all-time-2008-02-07
+  page_key: magic.wizards.com/en/news/feature/top-10-extended-decks-all-time-2008-02-07
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 04:12:45+00'
+  capture_id: 194805
+  wayback_url: https://web.archive.org/web/20240518041245id_/https://magic.wizards.com/en/news/feature/top-10-extended-decks-all-time-2008-02-07
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: fkx9v0n7
@@ -1770,7 +1786,7 @@ Enjoy.
 ### #10. Miracle Grow – Alan Comer, 9th Place GP–Las Vegas 2001
 
 <section class="archive-deck" data-deck>
-<h2>Alan Comer's Miracle Grow</h2>
+<a id="alan_comers_miracle_grow"></a><h2>Alan Comer's Miracle Grow</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -1843,7 +1859,7 @@ I really wanted to include Brian Schneider's Suicide King as one of the Top 10 E
 Witt's Masters deck:
 
 <section class="archive-deck" data-deck>
-<h2>Alexander Witt's Miracle Grow</h2>
+<a id="alexander_witts_miracle_grow"></a><h2>Alexander Witt's Miracle Grow</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -1903,7 +1919,7 @@ Witt's Masters deck:
 ### #9. Affinity – Pierre Canali, 1st Place PT–Columbus 2005
 
 <section class="archive-deck" data-deck>
-<h2>Pierre Canali's Affinity</h2>
+<a id="pierre_canalis_affinity"></a><h2>Pierre Canali's Affinity</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -1976,7 +1992,7 @@ I think that the greater legacy of Affinity, and Pierre in particular, is the tr
 ### #8. Tax Rack – Randy Buehler, 1st Place North American Extended Championship
 
 <section class="archive-deck" data-deck>
-<h2>Randy Buehler's Tax Rack</h2>
+<a id="randy_buehlers_tax_rack"></a><h2>Randy Buehler's Tax Rack</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -2049,7 +2065,7 @@ Land Tax was the kind of card that turned "mulligan to four" into "automatic win
 Before the rest of the world recognized his sheer perfection at **Magic: The Gathering**, Jon Finkel flew himself down to Rio de Janeiro (site of that year's **Magic** Invitational) and won the concurrent Grand Prix with a similar Land Tax strategy. Note the offense of Empyrial Armor (nice combo with Land Tax!) over the controlled elegance of Buehler's mana costs emphasizing his engine:
 
 <section class="archive-deck" data-deck>
-<h2>Jon Finkel's Tax Rack</h2>
+<a id="jon_finkels_tax_rack"></a><h2>Jon Finkel's Tax Rack</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -2100,7 +2116,7 @@ It was perhaps the greatest tragedy in the history of PTQ **Magic**. Dr. Ped Bun
 Ped's creation didn't die with that tragic PTQ finish. Far from it. Bob Maher, who had made Top 8 of Grand Prix–Kansas City 1999 with the deck a week earlier, chose to make it his memorable Weapon of Choice in Extended. Of his numerous memorable Extended finishes, the win at PT–Chicago is probably the *most* memorable; Bob followed up with a win with essentially the same deck at Grand Prix–Seattle the same year, on the way to his Player of the Year title.
 
 <section class="archive-deck" data-deck>
-<h2>Bob Maher's Oath</h2>
+<a id="bob_mahers_oath"></a><h2>Bob Maher's Oath</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -2185,7 +2201,7 @@ Maher's win in Chicago was just *magical* **Magic**. Maher v. Davis remains my 
 ### #6. Blue-Red-White Midrange – David Mills, 2nd Place PT–Chicago 1997
 
 <section class="archive-deck" data-deck>
-<h2>David Mills' Blue-Red-White Midrange</h2>
+<a id="david_mills_blue-red-white_midrange"></a><h2>David Mills' Blue-Red-White Midrange</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -2264,7 +2280,7 @@ At Chicago 1997, many players with pre-Cursed Scroll / pre-PT Jank "Gun" decks t
 ### #5. Broken Jar – Buehler and Lauer, 3rd and 4th, GP–Vienna 1999
 
 <section class="archive-deck" data-deck>
-<h2>Randy Buehler and Erik Lauer's Megrim Jar</h2>
+<a id="randy_buehler_and_erik_lauers_megrim_jar"></a><h2>Randy Buehler and Erik Lauer's Megrim Jar</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -2319,7 +2335,7 @@ That said, it isn't even clear that it was better than High Tide. Kai Budde actu
 ### #4. CMU Academy – Erik Lauer, 5-8 PT–Rome 1998
 
 <section class="archive-deck" data-deck>
-<h2>Erik Lauer's CMU Academy</h2>
+<a id="erik_lauers_cmu_academy"></a><h2>Erik Lauer's CMU Academy</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -2385,7 +2401,7 @@ The deck has a strange history... Apparently Andrew Cuneo was the first team mem
 Contrast CMU Academy with Hovi's deck, which gave him his second PT win:
 
 <section class="archive-deck" data-deck>
-<h2>Tommi Hovi's Academy</h2>
+<a id="tommi_hovis_academy"></a><h2>Tommi Hovi's Academy</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -2447,7 +2463,7 @@ The glory of that tutor setup is the sideboard... a Vampiric Tutor into a Perish
 ### #3. High Tide – Kai Budde, 1st Place GP–Vienna 1998
 
 <section class="archive-deck" data-deck>
-<h2>Kai Budde's High Tide</h2>
+<a id="kai_buddes_high_tide"></a><h2>Kai Budde's High Tide</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -2515,7 +2531,7 @@ High Tide, properly tuned, was and probably remains the purest and most beautifu
 *Legacy:* Like Academy and Jar from the same era, High Tide didn't last. A series of bannings took it out of tournament consideration... But there are numerous parallels to be made with future Extended superstar Trix. Look at how similarly Kai crafted his Blue-Red Trix deck from PT–New Orleans:
 
 <section class="archive-deck" data-deck>
-<h2>Kai Budde's Blue-Red Trix</h2>
+<a id="kai_buddes_blue-red_trix"></a><h2>Kai Budde's Blue-Red Trix</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -2568,7 +2584,7 @@ High Tide, properly tuned, was and probably remains the purest and most beautifu
 ### #2. Full-on Trix – Scott McCord, 2nd Place GP–Philadelphia 2000
 
 <section class="archive-deck" data-deck>
-<h2>Scott McCord's Trix</h2>
+<a id="scott_mccords_trix"></a><h2>Scott McCord's Trix</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -2643,7 +2659,7 @@ Head-to-head, this one would have shredded High Tide, and High Tide was the comb
 ### #1. LauerPotence – Randy Buehler, 1st Place PT–Chicago 1997
 
 <section class="archive-deck" data-deck>
-<h2>Randy Buehler's LauerPotence</h2>
+<a id="randy_buehlers_lauerpotence"></a><h2>Randy Buehler's LauerPotence</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>

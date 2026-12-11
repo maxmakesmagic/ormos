@@ -58,6 +58,14 @@ sources:
   captured_at: '2008-05-27 20:40:20+00'
   capture_id: 1962549
   wayback_url: https://web.archive.org/web/20080527204020id_/http://www.wizards.com/default.asp?x=mtgcom/daily/mf99
+- document_id: 4pv688yb
+  url: https://magic.wizards.com/en/articles/archive/feature/rewards-nonconformity-2006-06-22
+  page_key: magic.wizards.com/en/articles/archive/feature/rewards-nonconformity-2006-06-22
+  lang: en
+  template: drupal
+  captured_at: '2021-12-03 00:47:43+00'
+  capture_id: 664011
+  wayback_url: https://web.archive.org/web/20211203004743id_/https://magic.wizards.com/en/articles/archive/feature/rewards-nonconformity-2006-06-22
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: vc9jvfyn
@@ -1146,7 +1154,7 @@ render_recovery:
 Before the Pro Tour, many of us joked that no team was going to post fewer than four copies of Loxodon Hierarch unless they somehow couldn't get their hands on a set for some reason (no friends, no barns, they blew all their money on pachinko, whatever). I had no idea that Pro Tour--Atlanta Top 4 competitors Tomohiro Kaji and Tomoharu Saito, along with their Player of the Year replacement Shota Yasooka were so hard up for cards...
 
 <section class="archive-deck" data-deck>
-<h2>Tomohiro Kaji – Seat A, Kajiharu80</h2>
+<a id="tomohiro_kaji__seat_a_kajiharu"></a><h2>Tomohiro Kaji – Seat A, Kajiharu80</h2>
 <p class="archive-deck-subtitle">Pro Tour-Charleston Top 4</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1204,7 +1212,7 @@ Before the Pro Tour, many of us joked that no team was going to post fewer than 
 </section>
 
 <section class="archive-deck" data-deck>
-<h2>Shota Yasooka – Seat B, Kajiharu80</h2>
+<a id="shota_yasooka__seat_b_kajiharu"></a><h2>Shota Yasooka – Seat B, Kajiharu80</h2>
 <p class="archive-deck-subtitle">Pro Tour-Charleston Top 4</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1266,7 +1274,7 @@ Before the Pro Tour, many of us joked that no team was going to post fewer than 
 </section>
 
 <section class="archive-deck" data-deck>
-<h2>Tomoharu Saito – Seat C, Kajiharu80</h2>
+<a id="tomoharu_saito__seat_c_kajiharu"></a><h2>Tomoharu Saito – Seat C, Kajiharu80</h2>
 <p class="archive-deck-subtitle">Pro Tour-Charleston Top 4</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1332,7 +1340,7 @@ Playing a deck like this one, especially in the context of a team with no Loxodo
 Personally, I thought that at least Day One was going to be a ton of beatdown decks running into one another, but that was not, by in large, indicative of the metagame over either Friday or Saturday. Because beatdown was (mostly) missing, making up not even one third of the decks in the room, the plodding Hierarchs - normally so good against aggressive decks - were not *as* valuable as they might have been had the dice rolled a little bit differently at 2AM on Thursday night. Oddly, the imbalance away from beatdown in the format equilibrium actually made the discrete beatdown/burn decks that *did* show up a more effective strategy as teams advanced. Instead of going with popular opinion, Kajiharu80 played against the decks they thought would crush the decks built to beat the defaults, rather than the defaults themselves. There isn't much liability to a deck like Saito's when you no longer believe that the Panacea Pachyderm is the be all and end all to the format.
 
 <section class="archive-deck" data-deck>
-<h2>Johan Sadeghpour- Why Would You Do Zis?</h2>
+<a id="johan_sadeghpour-_why_would_you_do_zis"></a><h2>Johan Sadeghpour- Why Would You Do Zis?</h2>
 <p class="archive-deck-subtitle">Pro Tour-Charleston Team Ravnica Block Constructed</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1390,7 +1398,7 @@ Johan's deck is perhaps even more burn-oriented than Saito's, with many of the s
 The one card I really wanted to highlight in Johan's deck is Rise // Fall. Anyone could see how effective certain split cards would be in this format… Hit // Run was blatantly destined to achieve mass adoption in *Ravnica* Block Constructed – it is, after all, one of the few consistent ways to kill a Simic Sky Swallower – but Rise // Fall? Johan's deck, sadly, can't produce the Blue mana necessary to run the Rise side, but believe me, this split is a potent way to deal a few more points of damage in a Giant Solifuge deck. Rise // Fall shines on six or more mana, when you can force the opponent to pick up his blocker (let's say a freshly cast Firemane Angel he just tapped out for) and recoup your lost Solifuge. From that spot, you can attack immediately, and likely avoid retribution (having likely just moved a ton of the opponent's mana and a potent creature away from any useful position)… My teammate Steve Sadin was on the receiving end of this non-burn blast “combination” any number of times during his match against legendary Japanese technician Jin Okamoto.
 
 <section class="archive-deck" data-deck>
-<h2>Jin Okamoto -- Vanilla Ice</h2>
+<a id="jin_okamoto_--_vanilla_ice"></a><h2>Jin Okamoto -- Vanilla Ice</h2>
 <p class="archive-deck-subtitle">Pro Tour-Charleston Team Ravnica Block Constructed</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1463,7 +1471,7 @@ An unusual card that was employed both by Jin in his “burn” deck and by even
 Generally speaking, Rolling Spoil was considered to be the top spell in the format going into Pro Tour--Charleston. This was the case for any number of reasons… Players were mostly going three colors so you could screw up their mana with even one land destruction spell; it doubled as a sweeper for Saprolings, Bats, Spirits or actual creature cards like Birds of Paradise and Dryad Sophisticate; it fell into the right colors as a default, complementing Farseek and Angel of Despair in the B/G/W “***Magic** Online*” default deck. If you peruse the decks played team to team, you will see nearly as many Rolling Spoils as Loxodon Hierarchs, I'd wager… so the way some successful teams approach the question of land destruction is an interesting topic because you basically always know it is coming.
 
 <section class="archive-deck" data-deck>
-<h2>Chikara Nakajima – Seat A, D-25</h2>
+<a id="chikara_nakajima__seat_a_d-"></a><h2>Chikara Nakajima – Seat A, D-25</h2>
 <p class="archive-deck-subtitle">Pro Tour-Charleston Top 4</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1532,7 +1540,7 @@ Helldozer is a card I am very hot and cold on, but in this deck it obviously mak
 On the subject of clever decks, my friend Josh Ravitz (of Punting Baxter) says that the team of Rubin, Cunningham, and Douglass takes the prize for best prepared sideboards, and probably best decks overall. Check out Ben's …
 
 <section class="archive-deck" data-deck>
-<h2>Ben Rubin – Shows up with dips. Dips</h2>
+<a id="ben_rubin__shows_up_with_dips_dips"></a><h2>Ben Rubin – Shows up with dips. Dips</h2>
 <p class="archive-deck-subtitle">Pro Tour-Charleston Team Ravnica Block Constructed</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1605,7 +1613,7 @@ In the main, Rubin's is a fairly straightforward four-color Sky Swallower contro
 As for single most creative sideboard *in the tournament*, I think that Invitational finalist Jeff Cunningham has to take the prize.
 
 <section class="archive-deck" data-deck>
-<h2>Jeff Cunningham – Shows up with dips. Dips</h2>
+<a id="jeff_cunningham__shows_up_with_dips_dips"></a><h2>Jeff Cunningham – Shows up with dips. Dips</h2>
 <p class="archive-deck-subtitle">Pro Tour-Charleston Team Ravnica Block Constructed</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1672,7 +1680,7 @@ Jeff transforms a more-or-less stock U/G/W Glare of Subdual deck into a Chord of
 The even more creative spell, though, was Netherborn Phalanx. A card that most people considered unplayable in 60-card decks served multiple purposes in Jeff's deck. With his Birds of Paradise or Utopia Sprawls online, Cunningham could use this card to fetch Dovescape. More importantly, in stalled games – such as token-on-token or once he already had the Archon down – Cunningham could just run out the Horror as a kill card. Many games came down to board positions with literally *dozens* of creatures on both sides as both players amassed Saprolings via Selesnya Guildmage… What's a tiny twenty?
 
 <section class="archive-deck" data-deck>
-<h2>Morgan Douglass – Shows up with dips. Dips</h2>
+<a id="morgan_douglass__shows_up_with_dips_dips"></a><h2>Morgan Douglass – Shows up with dips. Dips</h2>
 <p class="archive-deck-subtitle">Pro Tour-Charleston Team Ravnica Block Constructed</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1731,7 +1739,7 @@ The even more creative spell, though, was Netherborn Phalanx. A card that most p
 Josh says that Morgan's Bat deck was better than either the one he played or the one I played (“because it's not ‘confused'”); I agree with roughly half that position. Because you are probably curious about my deck as well, here it is so you can compare it with Morgan's, Bat-to-Bat and decide for yourself:
 
 <section class="archive-deck" data-deck>
-<h2>Mike Flores – Two-Headed Giant</h2>
+<a id="mike_flores__two-headed_giant"></a><h2>Mike Flores – Two-Headed Giant</h2>
 <p class="archive-deck-subtitle">Pro Tour-Charleston Team Ravnica Block Constructed</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

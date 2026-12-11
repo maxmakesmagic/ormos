@@ -58,6 +58,14 @@ sources:
   captured_at: '2005-04-04 05:25:13+00'
   capture_id: 1960862
   wayback_url: https://web.archive.org/web/20050404052513id_/http://www.wizards.com/default.asp?x=mtgcom/daily/mf2
+- document_id: tzpyv21x
+  url: https://magic.wizards.com/en/articles/archive/feature/havoc-harrisburg-2004-08-11
+  page_key: magic.wizards.com/en/articles/archive/feature/havoc-harrisburg-2004-08-11
+  lang: en
+  template: drupal
+  captured_at: '2022-01-16 22:46:18+00'
+  capture_id: 633770
+  wayback_url: https://web.archive.org/web/20220116224618id_/https://magic.wizards.com/en/articles/archive/feature/havoc-harrisburg-2004-08-11
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 1s6y22zk
@@ -780,7 +788,7 @@ Before he handed the reins of [Swimming with Sharks](https://web.archive.org/web
 The Top 8, in seed order:
 
 <section class="archive-deck" data-deck>
-<h2>Roman, Nick J</h2>
+<a id="roman_nick_j"></a><h2>Roman, Nick J</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -834,7 +842,7 @@ The Top 8, in seed order:
 
 
 <section class="archive-deck" data-deck>
-<h2>Bezrukov, Semion S</h2>
+<a id="bezrukov_semion_s"></a><h2>Bezrukov, Semion S</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -893,7 +901,7 @@ The Top 8, in seed order:
 
 
 <section class="archive-deck" data-deck>
-<h2>Mellert, Frank J</h2>
+<a id="mellert_frank_j"></a><h2>Mellert, Frank J</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -945,7 +953,7 @@ The Top 8, in seed order:
 
 
 <section class="archive-deck" data-deck>
-<h2>Szutar, Ben C</h2>
+<a id="szutar_ben_c"></a><h2>Szutar, Ben C</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -1004,7 +1012,7 @@ The Top 8, in seed order:
 
 
 <section class="archive-deck" data-deck>
-<h2>Jackson, Allen S</h2>
+<a id="jackson_allen_s"></a><h2>Jackson, Allen S</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -1056,7 +1064,7 @@ The Top 8, in seed order:
 
 
 <section class="archive-deck" data-deck>
-<h2>Materewicz, Christoper J</h2>
+<a id="materewicz_christoper_j"></a><h2>Materewicz, Christoper J</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (61)</h3>
@@ -1112,7 +1120,7 @@ The Top 8, in seed order:
 
 
 <section class="archive-deck" data-deck>
-<h2>Helwig, Jared</h2>
+<a id="helwig_jared"></a><h2>Helwig, Jared</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -1163,7 +1171,7 @@ The Top 8, in seed order:
 
 
 <section class="archive-deck" data-deck>
-<h2>Murphy, Matt</h2>
+<a id="murphy_matt"></a><h2>Murphy, Matt</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -1238,7 +1246,7 @@ Last, but in this case, first, is Allen Jackson's G/R Land Destruction deck. Jac
 The biggest name in the PTQ came within a hair's breadth of Top 8. Dr. Michael Pustilnik -- MikeyP to his friends and fans -- has a stack of titles taller than the Empire State Building: GP Champion, PT Champion, Masters Champion, other GP Champion... but this time around, MikeyP was going for PTQ Champion. Here's his deck:
 
 <section class="archive-deck" data-deck>
-<h2>Pustilnik, Michael M</h2>
+<a id="pustilnik_michael_m"></a><h2>Pustilnik, Michael M</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>

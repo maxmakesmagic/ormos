@@ -58,6 +58,14 @@ sources:
   captured_at: '2007-10-23 00:40:11+00'
   capture_id: 1959956
   wayback_url: https://web.archive.org/web/20071023004011id_/http://wizards.com/default.asp?x=mtgcom/daily/mf146
+- document_id: nkt3jqwe
+  url: https://magic.wizards.com/en/articles/archive/feature/if-first-you-dont-td-scry-scry-again-2007-05-17
+  page_key: magic.wizards.com/en/articles/archive/feature/if-first-you-dont-td-scry-scry-again-2007-05-17
+  lang: en
+  template: drupal
+  captured_at: '2021-11-30 10:12:23+00'
+  capture_id: 634517
+  wayback_url: https://web.archive.org/web/20211130101223id_/https://magic.wizards.com/en/articles/archive/feature/if-first-you-dont-td-scry-scry-again-2007-05-17
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: v8yf17j1
@@ -1138,7 +1146,7 @@ With Lose Hope we finally hit the Constructed-quality *Fifth Dawn* Scry spells a
 Peter Nguyen won Kansas Champs using Lose Hope to help set up his Death Cloud deck:
 
 <section class="archive-deck" data-deck>
-<h2>Peter Nguyen</h2>
+<a id="peter_nguyen"></a><h2>Peter Nguyen</h2>
 <p class="archive-deck-subtitle">1st Place - Kansas</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1197,7 +1205,7 @@ Peter Nguyen won Kansas Champs using Lose Hope to help set up his Death Cloud de
 Gabriel Nassif won the 2004 Player of the Year race in large part to his Top 8 finish in the World Championships; he got there in large part thanks to a 4-1-1 *Mirrodin* Block performance with this unanticipated green deck:
 
 <section class="archive-deck" data-deck>
-<h2>Bloodbath</h2>
+<a id="bloodbath"></a><h2>Bloodbath</h2>
 <p class="archive-deck-subtitle">by Gabriel Nassif - Block Portion Worlds 2004</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1254,7 +1262,7 @@ Again, note that we need to see a working "Shatter" before we will consider the 
 Serum Visions is actually a fair selection option for a combo deck, and awfully cheap. Its scry combines very naturally with Predict as a redundancy over Brainstorm in threshold decks (you can put your worst card on top and use Predict to get rid of it, draw two, and put two cards into the graveyard).
 
 <section class="archive-deck" data-deck>
-<h2>Summersberger, Helmut</h2>
+<a id="summersberger_helmut"></a><h2>Summersberger, Helmut</h2>
 <p class="archive-deck-subtitle">UGW Threshold</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1315,7 +1323,7 @@ Serum Visions is actually a fair selection option for a combo deck, and awfully 
 Basically any card that says some variant of "counter target..." is Constructed playable in some format. Condescend was obviously a powerhouse in its Block (or what passed for a powerhouse in non-Affinity decks), contributing to blue-green card advantage decks as well as some Tooth and Nail variants. Built on a Power Sink template, Condescend was actually so strong that players would run it for too little just to get the scry for a cheap cost in a pinch (![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif) with X = 0 was not uncommon). The card likely hit its high point winning the U.S. National Championship:
 
 <section class="archive-deck" data-deck>
-<h2>Antonino De Rosa</h2>
+<a id="antonino_de_rosa"></a><h2>Antonino De Rosa</h2>
 <p class="archive-deck-subtitle">2005 U.S. Nationals Top 8</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1387,7 +1395,7 @@ The main tension for Magma Jet was between it and Volcanic Hammer at the two-man
   
 
 <section class="archive-deck" data-deck>
-<h2>Shuhei Nakamura</h2>
+<a id="shuhei_nakamura"></a><h2>Shuhei Nakamura</h2>
 <p class="archive-deck-subtitle">6th -- Red Deck Wins</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

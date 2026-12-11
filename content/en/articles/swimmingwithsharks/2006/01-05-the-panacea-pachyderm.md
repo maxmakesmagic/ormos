@@ -58,6 +58,14 @@ sources:
   captured_at: '2008-05-27 20:38:39+00'
   capture_id: 1962289
   wayback_url: https://web.archive.org/web/20080527203839id_/http://www.wizards.com/default.asp?x=mtgcom/daily/mf75
+- document_id: 9eywxhw9
+  url: https://magic.wizards.com/en/articles/archive/feature/panacea-pachyderm-2006-01-05
+  page_key: magic.wizards.com/en/articles/archive/feature/panacea-pachyderm-2006-01-05
+  lang: en
+  template: drupal
+  captured_at: '2021-11-27 06:38:39+00'
+  capture_id: 651667
+  wayback_url: https://web.archive.org/web/20211127063839id_/https://magic.wizards.com/en/articles/archive/feature/panacea-pachyderm-2006-01-05
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: r70p9re8
@@ -864,7 +872,7 @@ It is not surprising, therefore, that many practitioners of The Rock – a deck 
 But what about a different four drop? Sam Atkinson posted a Top 8 at Grand Prix Melbourne with a Levy-inspired Aggro-Rock that played Iwamori, sure, but added two main-deck copies of the Elephant in question. 
 
 <section class="archive-deck" data-deck>
-<h2>Sam Atkinson - B/W/G Aggro</h2>
+<a id="sam_atkinson_-_bwg_aggro"></a><h2>Sam Atkinson - B/W/G Aggro</h2>
 <p class="archive-deck-subtitle">2005 GP Melbourne Top 8 Deck</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -937,7 +945,7 @@ The sideboard strategy on both parts would of course put a lot of pressure on th
 To show what a spectacular cure-all Loxodon Hierarch is, it is important to talk about what kind of deck Slide is. Rift/Slide is anything but offensive. Its way to win is largely passive – card drawing and creature kill – *and Loxodon Hierarch is an ideal swap*. As we said in the previous section, the Hierarch is ideal against an offensive deck like Boros Deck Wins: a big blocker that demands two or more non-Goblin Legionnaire cards, an answer to the opponent's cards in hand, and ultimately a way to win. That it is effective and disruptive against a non-proactive deck is a huge testament to the Hierarch's cure-all status.
 
 <section class="archive-deck" data-deck>
-<h2>Olivier Ruel - CAL</h2>
+<a id="olivier_ruel_-_cal"></a><h2>Olivier Ruel - CAL</h2>
 <p class="archive-deck-subtitle">GP Bilbao 05 Top 8 Deck</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1019,7 +1027,7 @@ And he was probably right. I have been contextualizing Loxodon Hierarch as this 
 Josh Ravitz played a version of the deck at Worlds this year, just missing out on Top 8 (and taking a loss to the mirror in the process). He later wrote that he was quite pleased with the deck and would play it again in a heartbeat. Here's the listing for his deck, which has the Hierarchs in the board:
 
 <section class="archive-deck" data-deck>
-<h2>Josh Ravitz's Top 16 Extended deck from Worlds</h2>
+<a id="josh_ravitzs_top__extended_deck_from_worlds"></a><h2>Josh Ravitz's Top 16 Extended deck from Worlds</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -1083,7 +1091,7 @@ Josh Ravitz played a version of the deck at Worlds this year, just missing out o
 Not surprisingly, Loxodon Hierarch has shaken the earth in Standard as well as Extended. Check out World Champion Katsuhiro Mori's Standard deck:
 
 <section class="archive-deck" data-deck>
-<h2>Katsuhiro Mori</h2>
+<a id="katsuhiro_mori"></a><h2>Katsuhiro Mori</h2>
 <p class="archive-deck-subtitle">2005 Worlds Top 8 - Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

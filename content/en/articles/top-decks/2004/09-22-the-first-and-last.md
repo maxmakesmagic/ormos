@@ -49,6 +49,14 @@ sources:
   captured_at: '2009-06-03 19:52:19+00'
   capture_id: 255333
   wayback_url: https://web.archive.org/web/20090603195219id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mf8/copy&print=true
+- document_id: rk2rxd1p
+  url: https://magic.wizards.com/en/articles/archive/first-and-last-2004-09-22
+  page_key: magic.wizards.com/en/articles/archive/first-and-last-2004-09-22
+  lang: en
+  template: drupal
+  captured_at: '2021-11-28 21:47:50+00'
+  capture_id: 697779
+  wayback_url: https://web.archive.org/web/20211128214750id_/https://magic.wizards.com/en/articles/archive/first-and-last-2004-09-22
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: kf44pm2w
@@ -669,7 +677,7 @@ In honor of Combo Week, I thought that we'd go over some of history's most iconi
 Now many legends of the game have been successful with decks that at least LOOK like combo decks and kind of function that way. Marc Hernandez nearly won the World Championships with an Icy Manipulator + Winter Orb lock and the 1996 US National Championships was dominated by a number of familiar names all piloting a deck that fed its Stasis with multiple Howling Mine draws per turn; but to my mind, these decks were control decks that could lock the board. That they did it in a certain way doesn't distinguish that plan from Brian Weissman's locking an opponent down with Moat and Disrupting Scepter in my mind. To me, the first great combination deck is this one:
 
 <section class="archive-deck" data-deck>
-<h2>ProsBloom</h2>
+<a id="prosbloom"></a><h2>ProsBloom</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -735,7 +743,7 @@ Cadaverous Bloom wasn't a particularly difficult deck to play, but it rewarded m
 Now Mike's deck was notorious because it required so many parts to function. Most combinations work with just three components. For some reason, three is a magic number in **Magic**, from Icy Manipulator + Icy Manipulator + Winter Orb to Kismet + Stasis + Time Elemental to this deck:
 
 <section class="archive-deck" data-deck>
-<h2>Dred Panda Roberts</h2>
+<a id="dred_panda_roberts"></a><h2>Dred Panda Roberts</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -786,7 +794,7 @@ Easily the best deck ever built by my Wednesday co-columnist [Adrian Sullivan](h
 Now what makes this deck really innovative is the use of Necropotence. Mike's deck may have taught sharks that they had another real option besides U/W control decks and single-minded aggression, but Adrian's deck took combination theory to a new place. Necropotence is widely considered the most powerful card-drawing engine of all time, and it is near its best in this deck. Adrian would often burn resources, from Demonic Consultation to Dark Ritual, just to get Necropotence into play. He would then calculate how much damage his opponent could do the next turn, and then Necropotence for just enough to leave himself at one life, factoring in that potential damage. He would invariably have a huge hand and have to discard down to seven... but those seven cards would almost always have some way to win. Those cards would be heavy with combination pieces, or ways to find them the next turn. They would, for example, incorporate a Mana Vault to play the expensive Pandemonium and a Demonic Consultation to find the missing Reanimate. Adrian finished only Top 32 at PT Rome with this work of genius, but his innovation contributed to perhaps the most hated deck in recent memory:
 
 <section class="archive-deck" data-deck>
-<h2>Trix</h2>
+<a id="trix"></a><h2>Trix</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>

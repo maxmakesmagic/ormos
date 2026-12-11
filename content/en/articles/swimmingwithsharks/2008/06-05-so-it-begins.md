@@ -66,6 +66,14 @@ sources:
   captured_at: '2008-06-08 08:25:54+00'
   capture_id: 1960922
   wayback_url: https://web.archive.org/web/20080608082554id_/http://www.wizards.com/default.asp?x=mtgcom/daily/mf201,0
+- document_id: 6gdyfgj6
+  url: https://magic.wizards.com/en/articles/archive/so-it-begins-2008-06-05
+  page_key: magic.wizards.com/en/articles/archive/so-it-begins-2008-06-05
+  lang: en
+  template: drupal
+  captured_at: '2021-12-05 04:49:54+00'
+  capture_id: 1195672
+  wayback_url: https://web.archive.org/web/20211205044954id_/https://magic.wizards.com/en/articles/archive/so-it-begins-2008-06-05
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: z2tsmrjz
@@ -768,7 +776,7 @@ As kind of an echo to Standard—and it makes a lot of sense given the heavily B
 Kithkin had some nice pedigree in Birmingham. In addition to tournament winner Lee Shin Tian, superhuman [Pro Tour–Seattle](/en/events/2004/ptsea04/live-coverage-of-2004-pro-tour-seattle-19) Champion Jelger Wiegersma racked up yet another top finish with the so-called "Mirror Master" deck.
 
 <section class="archive-deck" data-deck>
-<h2>Lee Shin Tian</h2>
+<a id="lee_shin_tian"></a><h2>Lee Shin Tian</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -825,7 +833,7 @@ Kithkin had some nice pedigree in Birmingham. In addition to tournament winner L
 
 
 <section class="archive-deck" data-deck>
-<h2>Jonathan Randle</h2>
+<a id="jonathan_randle"></a><h2>Jonathan Randle</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -879,7 +887,7 @@ Kithkin had some nice pedigree in Birmingham. In addition to tournament winner L
 
 
 <section class="archive-deck" data-deck>
-<h2>Jelger Wiegersma</h2>
+<a id="jelger_wiegersma"></a><h2>Jelger Wiegersma</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -947,7 +955,7 @@ The Kithkin deck is a robust aggressive deck even when it is not combo-ing off w
 ### Faeries
 
 <section class="archive-deck" data-deck>
-<h2>Remi Fortier</h2>
+<a id="remi_fortier"></a><h2>Remi Fortier</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -1003,7 +1011,7 @@ The Kithkin deck is a robust aggressive deck even when it is not combo-ing off w
 
 
 <section class="archive-deck" data-deck>
-<h2>Antti Malin</h2>
+<a id="antti_malin"></a><h2>Antti Malin</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -1059,7 +1067,7 @@ The Kithkin deck is a robust aggressive deck even when it is not combo-ing off w
 
 
 <section class="archive-deck" data-deck>
-<h2>Matthias Künzler</h2>
+<a id="matthias_knzler"></a><h2>Matthias Künzler</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -1123,7 +1131,7 @@ The rest of the main deck, barring Faerie Conclave from *Tenth Edition*, is esse
 ### Quick 'n Toast
 
 <section class="archive-deck" data-deck>
-<h2>Manuel Bucher</h2>
+<a id="manuel_bucher"></a><h2>Manuel Bucher</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -1197,7 +1205,7 @@ The cool thing about this deck, as with its Standard predecessor, is that Quick 
 ### Elementals
 
 <section class="archive-deck" data-deck>
-<h2>Raphael Levy</h2>
+<a id="raphael_levy"></a><h2>Raphael Levy</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>

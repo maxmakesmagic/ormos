@@ -58,6 +58,22 @@ sources:
   captured_at: '2008-08-26 06:31:36+00'
   capture_id: 1961143
   wayback_url: https://web.archive.org/web/20080826063136id_/http://www.wizards.com/default.asp?x=mtgcom/daily/mf209
+- document_id: gf3qyfkg
+  url: https://magic.wizards.com/en/articles/archive/closer-look-kithkin-2008-07-31
+  page_key: magic.wizards.com/en/articles/archive/closer-look-kithkin-2008-07-31
+  lang: en
+  template: drupal
+  captured_at: '2021-12-09 11:52:38+00'
+  capture_id: 267621
+  wayback_url: https://web.archive.org/web/20211209115238id_/https://magic.wizards.com/en/articles/archive/closer-look-kithkin-2008-07-31
+- document_id: 567gm92r
+  url: https://magic.wizards.com/en/articles/archive/top-decks/closer-look-kithkin-2008-07-31
+  page_key: magic.wizards.com/en/articles/archive/top-decks/closer-look-kithkin-2008-07-31
+  lang: en
+  template: drupal
+  captured_at: '2021-09-27 04:09:03+00'
+  capture_id: 1205629
+  wayback_url: https://web.archive.org/web/20210927040903id_/https://magic.wizards.com/en/articles/archive/top-decks/closer-look-kithkin-2008-07-31
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: 71vw5ff3
@@ -626,7 +642,7 @@ As usual, the White boxes indicate an appearance in the Top 8 whereas that lonel
 Here is Andy Vick's winning configuration:
 
 <section class="archive-deck" data-deck>
-<h2>Andy Vick</h2>
+<a id="andy_vick"></a><h2>Andy Vick</h2>
 <p class="archive-deck-subtitle">1st Place - Missouri - Springfield - 7/26</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -721,7 +737,7 @@ The newest step in the Faeries arms race seems to be... *hybridizing with Elves?
 Popular Internet columnist Richard Feldman scored a Top 8 with this B/U/G deck, combining elements of Faeries and Elves:
 
 <section class="archive-deck" data-deck>
-<h2>Richard Feldman</h2>
+<a id="richard_feldman"></a><h2>Richard Feldman</h2>
 <p class="archive-deck-subtitle">5th Place - Missouri - Springfield - 7/26</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -790,7 +806,7 @@ Like many decks in the post-*Shadowmoor* era, this one relies on the combination
 The latest in the line of Mono-Red decks (you know, the decks justifying those main-deck Burrenton Forge-Tenders) is Matt Rader's.
 
 <section class="archive-deck" data-deck>
-<h2>Matt Rader</h2>
+<a id="matt_rader"></a><h2>Matt Rader</h2>
 <p class="archive-deck-subtitle">7th Place - Missouri - Springfield - 7/26</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

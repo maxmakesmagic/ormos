@@ -68,6 +68,14 @@ sources:
   captured_at: '2013-02-20 04:20:26+00'
   capture_id: 793253
   wayback_url: https://web.archive.org/web/20130220042026id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mf109
+- document_id: hf57h7e0
+  url: http://magic.wizards.com/en/articles/archive/feature/legacy-white-lightning-2006-08-31
+  page_key: magic.wizards.com/en/articles/archive/feature/legacy-white-lightning-2006-08-31
+  lang: en
+  template: drupal
+  captured_at: '2016-05-30 03:08:01+00'
+  capture_id: 640389
+  wayback_url: https://web.archive.org/web/20160530030801id_/http://magic.wizards.com/en/articles/archive/feature/legacy-white-lightning-2006-08-31
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: 986qa6b8
@@ -652,7 +660,7 @@ The next part is just boring rules text. If you want to advance directly to the 
 You see Waylay, which contained the *at* end of turn language, featured a triggered effect *that went on the stack at the beginning of the end of turn step began*. Because of this, a rules lawyer bent on perverting the intention of a card and the game itself in favor of the clearly insufficient letter of the law so as to gain an advantage could play Waylay at end of turn, after all “at end of turn” abilities had already gone on the stack. His Knight tokens would *not* leave play as if they were subject to *until* end of turn triggers. Therefore the Knights would start play on his side for this next turn, and because of that, be ready to attack. The tokens would disappear at the end of the *next* turn, sure, but by then they would have already served as an essentially six-power, nigh-hasty White analogue to Ball Lightning for the bargain price of ![2 Mana](https://i.ormos.uk/f9/cc/f9cc8a15b009997919d58ad79964384351495d1b6c9231f938316577453038a8.gif)![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif), and Waylay would become the core of the short-lived White Lightning archetype.
 
 <section class="archive-deck" data-deck>
-<h2>White Lightning; Kyle Rose</h2>
+<a id="white_lightning_kyle_rose"></a><h2>White Lightning; Kyle Rose</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -707,7 +715,7 @@ You see Waylay, which contained the *at* end of turn language, featured a trigge
 
 
 <section class="archive-deck" data-deck>
-<h2>White Lightning; Stephen McArthur</h2>
+<a id="white_lightning_stephen_mcarthur"></a><h2>White Lightning; Stephen McArthur</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -770,7 +778,7 @@ You know from the opening salvo of this \[End of Turn\] \[W\]eek's article what 
 At the crowning event of the **Magic** year, former World Champion Jakub Slemr ran the perfect Day One (tied with Randy Buehler) with another deck built to abuse the end step via vintage syntax. Three days later, Slemr would be joined by Gary Wise (12 points on Day One), playing a similar deck.
 
 <section class="archive-deck" data-deck>
-<h2>Jakub Slemr (Czech Republic)</h2>
+<a id="jakub_slemr_czech_republic"></a><h2>Jakub Slemr (Czech Republic)</h2>
 <p class="archive-deck-subtitle">1999 World Championships Top 8 Overall</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -835,7 +843,7 @@ At the crowning event of the **Magic** year, former World Champion Jakub Slemr r
 
 
 <section class="archive-deck" data-deck>
-<h2>Gary Wise (Canada)</h2>
+<a id="gary_wise_canada"></a><h2>Gary Wise (Canada)</h2>
 <p class="archive-deck-subtitle">1999 World Championships Top 8 Overall</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

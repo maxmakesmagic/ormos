@@ -68,6 +68,14 @@ sources:
   captured_at: '2007-10-22 09:52:03+00'
   capture_id: 1261513
   wayback_url: https://web.archive.org/web/20071022095203id_/http://wizards.com/default.asp?x=mtgcom/daily/mf168&=RSS-MTGCOM
+- document_id: pxn51r34
+  url: https://magic.wizards.com/en/articles/archive/feature/unveiling-extended-and-other-stories-2007-10-18
+  page_key: magic.wizards.com/en/articles/archive/feature/unveiling-extended-and-other-stories-2007-10-18
+  lang: en
+  template: drupal
+  captured_at: '2021-12-05 15:04:29+00'
+  capture_id: 688122
+  wayback_url: https://web.archive.org/web/20211205150429id_/https://magic.wizards.com/en/articles/archive/feature/unveiling-extended-and-other-stories-2007-10-18
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: 2b29h4vy
@@ -1636,7 +1644,7 @@ It turns out that while Dredge was one of the most popular decks in the tourname
 At the end of the abridged two day tournament, the top deck was a tuned look at CounterTopGoyf, one of the most popular decks on **Magic Online**, "first place" in more than one week of online analysis.
 
 <section class="archive-deck" data-deck>
-<h2>Remi Fortier</h2>
+<a id="remi_fortier"></a><h2>Remi Fortier</h2>
 <p class="archive-deck-subtitle">Pro Tour-Valencia Top 8</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1716,7 +1724,7 @@ Main deck: 3 Trinket Mage + 1 Tormod's Crypt; Crypt recursion via Academy Ruins
 Another popular archetype in the tournament was Enduring Ideal. Most Enduring Ideal decks seen in Extended over the past year have been hybrid decks including the Draco + Erratic Explosion combination or Balancing Act, but finalist Andre Müller ran pure, straight acceleration-into-enchantments.
 
 <section class="archive-deck" data-deck>
-<h2>Andre Mueller</h2>
+<a id="andre_mueller"></a><h2>Andre Mueller</h2>
 <p class="archive-deck-subtitle">Pro Tour-Valencia Top 8</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1791,7 +1799,7 @@ Main deck: 4 Enduring Ideal for 1 Morningtide and conditionally 1 Cranial Extrac
 The darling of Raphael Levy's last Extended Grand Prix season showed up in Valencia as a hybrid of effective elements, merging the full domain of Gaea's Might Get There with numerous elements of Pat Chapin's four-color version (the one Mark Herberholz used to make a Grand Prix Top 8 in Dallas... losing, ironically, to eventual winner Levy).
 
 <section class="archive-deck" data-deck>
-<h2>Takayuki Koike</h2>
+<a id="takayuki_koike"></a><h2>Takayuki Koike</h2>
 <p class="archive-deck-subtitle">Pro Tour-Valencia Top 8</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1867,7 +1875,7 @@ Main deck: Arguably 3 Mogg Fanatic
 It's The Rock; he plays Gifts Ungiven! Midrange control plus one of the best card drawing / selection instants in the history of the game makes for a deck capable of dealing with basically any type of opponent. The addition of Collective Restraint is a powerful one. On a fast draw, Rus can hit that enchantment on the third turn, flat out winning numerous matchups, and at least slowing Dredge down.
 
 <section class="archive-deck" data-deck>
-<h2>Tine Rus</h2>
+<a id="tine_rus"></a><h2>Tine Rus</h2>
 <p class="archive-deck-subtitle">Pro Tour-Valencia Top 8</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1953,7 +1961,7 @@ Main deck: 1 Extirpate, 2 Living Wish for 1 Yixlid Jailer and 1 Withered Wretch
 ### The Rock – Giulio Barra
 
 <section class="archive-deck" data-deck>
-<h2>Giulio Barra</h2>
+<a id="giulio_barra"></a><h2>Giulio Barra</h2>
 <p class="archive-deck-subtitle">Pro Tour-Valencia Top 8</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -2023,7 +2031,7 @@ Main deck: arguably 4 Sakura Tribe Elder and 4 Loxodon Hierarch (but not really)
 ### Ravager Affinity – Sam Stein
 
 <section class="archive-deck" data-deck>
-<h2>Sam Stein</h2>
+<a id="sam_stein"></a><h2>Sam Stein</h2>
 <p class="archive-deck-subtitle">Pro Tour-Valencia Top 8</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -2095,7 +2103,7 @@ Tormod's Crypt is pretty good against Dredge and Cephalid Breakfast... But in Af
 ### Blue-White 'Tron decks – Shuhei Nakamura and Makihito Mihara
 
 <section class="archive-deck" data-deck>
-<h2>Makihito Mihara</h2>
+<a id="makihito_mihara"></a><h2>Makihito Mihara</h2>
 <p class="archive-deck-subtitle">Pro Tour-Valencia Top 8</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -2164,7 +2172,7 @@ Tormod's Crypt is pretty good against Dredge and Cephalid Breakfast... But in Af
 
 
 <section class="archive-deck" data-deck>
-<h2>Shuhei Nakamura</h2>
+<a id="shuhei_nakamura"></a><h2>Shuhei Nakamura</h2>
 <p class="archive-deck-subtitle">Pro Tour-Valencia Top 8</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -2237,7 +2245,7 @@ Here's something interesting... I have been lamenting the lack of good life gain
 Last week's fifth place in the metagame chart by Solar Flare came largely on the back of this deck, by t\_shrk. It must be good; t\_shrk and his deck were present in the first *three* PE Top 8s that I tallied for last week's article. See anything interesting, clever, or out of place for the archetype?
 
 <section class="archive-deck" data-deck>
-<h2>Solar Flare</h2>
+<a id="solar_flare"></a><h2>Solar Flare</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -2306,7 +2314,7 @@ Last week's fifth place in the metagame chart by Solar Flare came largely on the
 Not a lot of data to work with this week... but we do have a Worlds QT winner:
 
 <section class="archive-deck" data-deck>
-<h2>Ace King Suited's Blue-Red-White Blink</h2>
+<a id="ace_king_suiteds_blue-red-white_blink"></a><h2>Ace King Suited's Blue-Red-White Blink</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>

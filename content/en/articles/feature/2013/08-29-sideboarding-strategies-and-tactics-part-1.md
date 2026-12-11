@@ -50,6 +50,22 @@ sources:
   captured_at: '2014-06-09 07:15:38+00'
   capture_id: 597800
   wayback_url: https://web.archive.org/web/20140609071538id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/262e
+- document_id: 58zfvve9
+  url: https://magic.wizards.com/en/news/making-magic/sideboarding-strategies-and-tactics-part-1-2013-08-29
+  page_key: magic.wizards.com/en/news/making-magic/sideboarding-strategies-and-tactics-part-1-2013-08-29
+  lang: en
+  template: contentful
+  captured_at: '2024-05-20 19:25:57+00'
+  capture_id: 229080
+  wayback_url: https://web.archive.org/web/20240520192557id_/https://magic.wizards.com/en/news/making-magic/sideboarding-strategies-and-tactics-part-1-2013-08-29
+- document_id: 9g8a9cf5
+  url: https://magic.wizards.com/en/articles/archive/making-magic/sideboarding-strategies-and-tactics-part-1-2013-08-29
+  page_key: magic.wizards.com/en/articles/archive/making-magic/sideboarding-strategies-and-tactics-part-1-2013-08-29
+  lang: en
+  template: drupal
+  captured_at: '2021-09-24 03:44:46+00'
+  capture_id: 908045
+  wayback_url: https://web.archive.org/web/20210924034446id_/https://magic.wizards.com/en/articles/archive/making-magic/sideboarding-strategies-and-tactics-part-1-2013-08-29
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: dg4fa2h0
@@ -332,7 +348,7 @@ They just had *so* many cards that were *so* good against Red Decks.
 [Josh Ravitz's sideboard](/en/events/2005/usnat05/decklists-the-top-8-decks) from the US National Championships Top 8 exemplifies the concept of never making the opponent's cards good. 
 
 <section class="archive-deck" data-deck>
-<h2>Josh Ravitz</h2>
+<a id="josh_ravitz"></a><h2>Josh Ravitz</h2>
 <p class="archive-deck-subtitle">2005 U.S. Nationals Top 8</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -461,7 +477,7 @@ Remember what we said about good sideboarding having an eye to speed?
 What do you see, special, about this sideboard?
 
 <section class="archive-deck" data-deck>
-<h2>Zvi Mowshowitz</h2>
+<a id="zvi_mowshowitz"></a><h2>Zvi Mowshowitz</h2>
 <p class="archive-deck-subtitle">Top 32, Pro Tour Venice 2003</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -544,7 +560,7 @@ His strategy was to lay two-drops, buff them, and get in with haste creatures. A
 Check out this showstopper by Hall of Famer Paulo Vitor Damo da Rosa:
 
 <section class="archive-deck" data-deck>
-<h2>Paulo Vitor Dama da Rosa</h2>
+<a id="paulo_vitor_dama_da_rosa"></a><h2>Paulo Vitor Dama da Rosa</h2>
 <p class="archive-deck-subtitle">Pro Tour–Austin Top 8, Extended</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -645,7 +661,7 @@ The strategies and tactics above speak largely to siding against the opponent's 
 But what should be clear by this point is that decks in sideboarded configurations often play quite differently than they did in Game 1. There are extreme examples (transformations and repositionings) that we will go over... but there is also the simple realization that if the opponent looks different... you might want to, too.
 
 <section class="archive-deck" data-deck>
-<h2>Osyp Lebedowicz</h2>
+<a id="osyp_lebedowicz"></a><h2>Osyp Lebedowicz</h2>
 <p class="archive-deck-subtitle">Vial Affinity</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -758,7 +774,7 @@ Sped Red could get great tempo draws and would absolutely wipe the floor with Su
 All these decks, although starting in similar places, interacted in wildly different ways with the other decks of the format. One was a swarm beatdown deck with no way to win outside of attacking; one was a disruptive demi-combo deck; and one was a beatdown/burn deck with a resource-denying sub-theme. Which one(s) would you want to play against if you were a combo deck? Which would you run and hide from?
 
 <section class="archive-deck" data-deck>
-<h2>Mark Gordon</h2>
+<a id="mark_gordon"></a><h2>Mark Gordon</h2>
 <p class="archive-deck-subtitle">Winner, Grand Prix Kansas City 1999</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -828,7 +844,7 @@ But after boards, Gordon could take out his Cursed Scroll (*way* the heck too sl
 It is simple-minded to reduce this to color-specific sideboarding. He isn't just moving to trade a 'Blast with any old blue card. He is literally *rebuilding his archetype*. This isn't a Red Deck any more. He has transformed himself into a Suicide Black deck!... that happens to tap Mountains. He is now a tempo/disruption deck. His starting configuration was not fast enough offensively to race High Tide, but adding eight—count 'em, *eight*—one-mana laser-accurate permission cards allows him to slow down the opponent. Every one he draws is like a free turn. Because he plays Goblin Lackey, he never has to tap mana on his own turn again if he doesn't want to. He hasn't gotten any slower... but he can slow the usually faster opponent long enough to win the race. 
 
 <section class="archive-deck" data-deck>
-<h2>Ben Stark</h2>
+<a id="ben_stark"></a><h2>Ben Stark</h2>
 <p class="archive-deck-subtitle">Pro Tour Paris Top 8, Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -922,7 +938,7 @@ Surprise! sideboards put many of these elements together. You make the opponent'
 Surprise! sideboards tend to create the splashiest swings in win percentage... at least as long as they remain surprising. On balance, they tend to require tons of sideboard space, so they can cost you flexibility, especially if you have to play a third game.
 
 <section class="archive-deck" data-deck>
-<h2>Jon Finkel</h2>
+<a id="jon_finkel"></a><h2>Jon Finkel</h2>
 <p class="archive-deck-subtitle">Pro Tour Chicago, 1997</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

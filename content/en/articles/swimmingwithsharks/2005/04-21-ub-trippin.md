@@ -58,6 +58,14 @@ sources:
   captured_at: '2008-05-27 20:36:01+00'
   capture_id: 1961721
   wayback_url: https://web.archive.org/web/20080527203601id_/http://www.wizards.com/default.asp?x=mtgcom/daily/mf38
+- document_id: 3xkmr9ss
+  url: https://magic.wizards.com/en/articles/archive/feature/ub-trippin%E2%80%99-2005-04-21
+  page_key: magic.wizards.com/en/articles/archive/feature/ub-trippin%E2%80%99-2005-04-21
+  lang: en
+  template: drupal
+  captured_at: '2021-12-04 11:50:39+00'
+  capture_id: 687681
+  wayback_url: https://web.archive.org/web/20211204115039id_/https://magic.wizards.com/en/articles/archive/feature/ub-trippin%E2%80%99-2005-04-21
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: stytx3xn
@@ -766,7 +774,7 @@ Even though most archetypes need at least 24 lands to operate correctly, players
 Consider this innovative deck:
 
 <section class="archive-deck" data-deck>
-<h2>Turbo Xerox - Alan Comer</h2>
+<a id="turbo_xerox_-_alan_comer"></a><h2>Turbo Xerox - Alan Comer</h2>
 <p class="archive-deck-subtitle">1997 Southern California Regional Finalist</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -823,7 +831,7 @@ The principle of the original Xerox deck is that for every four 1-2 mana cantrip
 By contrast, here is a monoblue deck from the same era as Alan's SoCal finalist:
 
 <section class="archive-deck" data-deck>
-<h2>Elliot Fertik</h2>
+<a id="elliot_fertik"></a><h2>Elliot Fertik</h2>
 <p class="archive-deck-subtitle">1997 Mid-Atlantic Regional Champion</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -888,7 +896,7 @@ Earlier in this article we mentioned Demonic Consultation, a card that can defin
 Consider these two *Odyssey* Block decks:
 
 <section class="archive-deck" data-deck>
-<h2>Rob Dougherty</h2>
+<a id="rob_dougherty"></a><h2>Rob Dougherty</h2>
 <p class="archive-deck-subtitle">First Place Swiss, Pro Tour-Osaka 2002</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -942,7 +950,7 @@ Consider these two *Odyssey* Block decks:
 
 
 <section class="archive-deck" data-deck>
-<h2>Gary Wise</h2>
+<a id="gary_wise"></a><h2>Gary Wise</h2>
 <p class="archive-deck-subtitle">Undefeated 6-0, Worlds 2002</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

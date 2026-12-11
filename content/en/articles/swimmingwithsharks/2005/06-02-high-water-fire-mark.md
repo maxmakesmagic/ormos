@@ -58,6 +58,14 @@ sources:
   captured_at: '2007-03-17 14:51:00+00'
   capture_id: 1961869
   wayback_url: https://web.archive.org/web/20070317145100id_/http://www.wizards.com/default.asp?x=mtgcom/daily/mf44
+- document_id: 2eqnvx8w
+  url: https://magic.wizards.com/en/articles/archive/feature/high-water-fire-mark-2005-06-02
+  page_key: magic.wizards.com/en/articles/archive/feature/high-water-fire-mark-2005-06-02
+  lang: en
+  template: drupal
+  captured_at: '2022-05-26 06:10:33+00'
+  capture_id: 633877
+  wayback_url: https://web.archive.org/web/20220526061033id_/https://magic.wizards.com/en/articles/archive/feature/high-water-fire-mark-2005-06-02
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: 644eby8g
@@ -900,7 +908,7 @@ From the other end of the spectrum, we have creatures like Kiki-Jiki, Mirror Bre
 But everyone knows the basics. In this day and age of **magicthegathering.com** weekly Extended lists or ***Magic** Online*, a single Champs or Regionals down, and even the most roguish concoctions become commonplace. What differentiates the innovator from everyone else copying the same creatures? One unspoken mark of the savvy designer is that silent creature choice based at least partially on *toughness*. Consider this deck:
 
 <section class="archive-deck" data-deck>
-<h2>Olle Rade</h2>
+<a id="olle_rade"></a><h2>Olle Rade</h2>
 <p class="archive-deck-subtitle">Pro Tour Columbus '96 (61 cards) - Ice Age/Alliances Constructed</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -976,7 +984,7 @@ Unlike a White Wrath of God variant, Pyroclasm did a set two damage. Armed with 
 A couple of Pro Tours later, most players knew that Necropotence was one of the best strategies. But of all the different Necropotence decks that showed up in Dallas, from Black-Red hybrids splashing fire to Bad Moon beatdown decks running only two Skulls main, this one was the deck that ended up on top:
 
 <section class="archive-deck" data-deck>
-<h2>The Toronto Deck – Paul McCabe, PT Dallas 1996</h2>
+<a id="the_toronto_deck__paul_mccabe_pt_dallas_"></a><h2>The Toronto Deck – Paul McCabe, PT Dallas 1996</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (61)</h3>
@@ -1051,7 +1059,7 @@ Though his deck was technically short on creatures, McCabe's ability to recogniz
 Today, consideration of the high-water mark is perhaps at an all-time low. Up until very recently, our Standard was defined by a 1/1 two-drop that won every fight and dealt geometrically increasing amounts of damage and life loss. We defend ourselves with cards like Molder Slug and Oxidize, Vedalken Shackles and Duplicant, destructive effects that ignore how tough an opposing permanent might be almost entirely. Strange as it might seem, differentiation in a format with such powerful defensive measures may be even more important a consideration than it was in the past. Around the world, Regional Championships are lining up, or have in some cases, have already happened. Take a cue from one of my favorite writers, and his successful deck from last year's Regionals. Look at what he has to say about the selection of a particular creature, all but forgotten by the time his Regionals rolled along, and why it was so effective, even in the wake of a one mana removal spell that ranks among fire's best and quickest defenders ever.
 
 <section class="archive-deck" data-deck>
-<h2>Sitting Dead Red – Dan Paskins, Regionals 2004</h2>
+<a id="sitting_dead_red__dan_paskins_regionals_"></a><h2>Sitting Dead Red – Dan Paskins, Regionals 2004</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>

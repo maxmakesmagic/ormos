@@ -50,6 +50,14 @@ sources:
   captured_at: '2008-05-27 20:30:28+00'
   capture_id: 1959538
   wayback_url: https://web.archive.org/web/20080527203028id_/http://www.wizards.com/default.asp?x=mtgcom/daily/mf126
+- document_id: vwpm3dke
+  url: https://magic.wizards.com/en/articles/archive/feature/craft-sideboarding-2006-12-28
+  page_key: magic.wizards.com/en/articles/archive/feature/craft-sideboarding-2006-12-28
+  lang: en
+  template: drupal
+  captured_at: '2021-12-03 17:26:00+00'
+  capture_id: 616600
+  wayback_url: https://web.archive.org/web/20211203172600id_/https://magic.wizards.com/en/articles/archive/feature/craft-sideboarding-2006-12-28
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: m60j0wx7
@@ -2275,7 +2283,7 @@ I recently discussed a Rakdos beatdown / burn deck that was posting awesome numb
 One of the best examples of a deck that deftly uses color- and strategy-specific sideboard cards is Jon Finkel's 2000 US National Championship deck, Napster:
 
 <section class="archive-deck" data-deck>
-<h2>Jon Finkel</h2>
+<a id="jon_finkel"></a><h2>Jon Finkel</h2>
 <p class="archive-deck-subtitle">Napster 2000 U.S. Nationals</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -2360,7 +2368,7 @@ This style of sideboarding is wild with variation, and highly (and obviously) fo
 Look at Gerard Fabiano's sideboard from the Top 8 of Grand Prix – Mexico City:
 
 <section class="archive-deck" data-deck>
-<h2>Gerard Fabiano – Critical Mass</h2>
+<a id="gerard_fabiano__critical_mass"></a><h2>Gerard Fabiano – Critical Mass</h2>
 <p class="archive-deck-subtitle">Grand Prix – Mexico City Top 8</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -2521,7 +2529,7 @@ Sometimes the meaning behind a sideboard strategy goes beyond the obvious swaps 
 Consider the true People's Champion, Mark Gordon, and his deck from Grand Prix Kansas City 1999:
 
 <section class="archive-deck" data-deck>
-<h2>Mark Gordon</h2>
+<a id="mark_gordon"></a><h2>Mark Gordon</h2>
 <p class="archive-deck-subtitle">Grand Prix – Kansas City, 1999</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -2583,7 +2591,7 @@ Obviously he brought in the full eight-pack of Blasts, but even though they show
 I don't know that Goblins was going to get very far if it hung back to play Draw-Go, even with eight optimal Counterspells (High Tide still had *more* counters, more card advantage with Thawing Glaciers, and all the breakers to steal mana, ramp mana, and refill). However, Mark could create a short term lead in the first couple of turns, and unlike a maindeck Red Deck, actually *protect* its tempo, CounterSliver style (nothing was stopping Goblins from taking an early lead in more than 50% of game one games… It's just that High Tide would take a single massive turn about one turn before red could go nova). Mark couldn't run with all the advantages that High Tide could present, but he could certainly point eight Blasts at, say, all High Tide's card drawing, or plan to levy each and every Blast fed to him by providence and Time Spiral, singularly, at the (proposed) lethal Stroke of Genius: pull one leg out of the tripod that is combo, and the whole contraption topples. Perhaps most ironic is how Gordon could play his permission like High Tide played its Force of Wills. Rather than using its respectable suite to control the board like a Draw-Go deck, High Tide mostly just forced in the combo thanks to Force of Will... Similarly, there was a lot of "floating ![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)" prior to sacrificing the last two Mountains for the Fireblast kill in Gordon's sideboarded games.
 
 <section class="archive-deck" data-deck>
-<h2>U/W Control</h2>
+<a id="uw_control"></a><h2>U/W Control</h2>
 <p class="archive-deck-subtitle">Zvi Mowshowitz and Scott Johns</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -2642,7 +2650,7 @@ Overload strategies stack the extra fifteen with like cards, generally a class o
 Consider this potential post–*Time Spiral* rebuild of KarstenBot BabyKiller:
 
 <section class="archive-deck" data-deck>
-<h2>Post-Time Spiral KarstenBot BabyKiller</h2>
+<a id="post-_karstenbot_babykiller"></a><h2>Post-Time Spiral KarstenBot BabyKiller</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -2708,7 +2716,7 @@ As with any mana denial strategy, the goal is to attack a single square on the S
 One thing to note about overloads in general, whether as massive shifts out of the sideboard or the main deck focus of a deck, is that while there are definitely better and worse, more and less effective, members of the team (Cryoclasm is alternately the most devastating and least useful land destruction spell; Wreak Havoc is actually better against some Blue decks because it can't be stopped in its relentless hunt for Azorius Chancery), the sheer volume of like cards makes all copies better when they are drawn together, down to the point that they are no longer doing anything because they have completely eliminated some resource or other (lands, hand, and so forth). For example, Cry of Contrition and Blackmail are poor discard spells in the abstract despite being one mana. However, *after* and thanks to a relentless string of Ravenous Rats and kicked Shrieking Grotesques, Blackmail is actually *better* than Duress and Cabal Therapy assuming the opponent's grip has been softened up down to three cards. In this sense, it is not simply justifiable but perfectly reasonable to run multiple sub-optimal cards so long as they Voltron together like good little communists. What kind of crazy person pays eight mana over two turns for Demolish + Gray Ogre? Yet Avalanche Riders is a contributing member of a relentless cadre of LD overload, and has been a featured component of numerous mid-range tempo control strategies (Sped Red, Angry Hermit, Son of Hermit), reprising his Standard viability in decks like the KarstenBot BabyKiller update.
 
 <section class="archive-deck" data-deck>
-<h2>Draw, Go</h2>
+<a id="draw_go"></a><h2>Draw, Go</h2>
 <p class="archive-deck-subtitle">Randy Buehler - 1998 World Championships Standard Deck</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -2771,7 +2779,7 @@ I'd go so far as to say that *most* sideboarding actually works like this, with 
 There are, of course, extreme examples where some main deck cards are just flat-out awful and you never want to see them in a matchup.
 
 <section class="archive-deck" data-deck>
-<h2>Kuroda-Style Red</h2>
+<a id="kuroda-style_red"></a><h2>Kuroda-Style Red</h2>
 <p class="archive-deck-subtitle">Josh Ravitz, 2005 U.S. Nationals Top 8</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -2836,7 +2844,7 @@ The absolute best sideboards work to suppress or trump the strategies of any opp
 It takes a keen mix of anticipation and sifting paradigms, a dash of transformation, all ultimately suppressing or flat-out exceeding the opponent's strategy to pull that off! The implementations are rare, but when they work, they hit with the power of a thousand exploding suns.
 
 <section class="archive-deck" data-deck>
-<h2>Troll and Nail</h2>
+<a id="troll_and_nail"></a><h2>Troll and Nail</h2>
 <p class="archive-deck-subtitle">Terry Soh, 2005 Magic Invitational</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -2899,7 +2907,7 @@ This is the version of Tooth and Nail that Terry Soh used to win the 2005 **Magi
 We started the techniques with what was once the default most common sideboard strategy (filling your sideboard with color-hosers and methods of specific permanent or strategy destruction); we will finish with what is probably the most common method of determining at least the first couple of cards of most sideboards today.
 
 <section class="archive-deck" data-deck>
-<h2>Proposed White Control – 2004 Standard</h2>
+<a id="proposed_white_control___standard"></a><h2>Proposed White Control – 2004 Standard</h2>
 <p class="archive-deck-subtitle">Antonino De Rosa</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -2957,7 +2965,7 @@ What do you notice about this sideboard? Ant played three Exalted Angels startin
 The fact of the matter is, few main decks are perfect, so everybody does the exact same thing. See?
 
 <section class="archive-deck" data-deck>
-<h2>Batman – Ravnica Block Constructed</h2>
+<a id="batman__ravnica_block_constructed"></a><h2>Batman – Ravnica Block Constructed</h2>
 <p class="archive-deck-subtitle">Mike Flores, Pro Tour – Charleston, 2006</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

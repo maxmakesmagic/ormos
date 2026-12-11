@@ -68,6 +68,14 @@ sources:
   captured_at: '2009-06-03 19:51:11+00'
   capture_id: 255194
   wayback_url: https://web.archive.org/web/20090603195111id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mf167&print=true
+- document_id: tvbe0rng
+  url: https://magic.wizards.com/en/articles/archive/feature/something-tribal-2007-10-11
+  page_key: magic.wizards.com/en/articles/archive/feature/something-tribal-2007-10-11
+  lang: en
+  template: drupal
+  captured_at: '2021-12-03 16:39:08+00'
+  capture_id: 681681
+  wayback_url: https://web.archive.org/web/20211203163908id_/https://magic.wizards.com/en/articles/archive/feature/something-tribal-2007-10-11
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: f8e6t1n4
@@ -812,7 +820,7 @@ render_recovery:
 It's Tribal Week here on **magicthegathering.com**, and just to celebrate, the Extended metagame decided to sync up with the site. Check out that new first place archetype! With less than 24 hours until the [Pro Tour](/en/events/2007/valencia07/pro-tourvalencia-2007), Goblins jumps three percentage points from second to first; meanwhile last week's darling, CounterTopTog (CounterTopGoyf), falls 17%, a long way from its previous seat in first position.
 
 <section class="archive-deck" data-deck>
-<h2>Lucindo's Sample Goblins Update</h2>
+<a id="lucindos_sample_goblins_update"></a><h2>Lucindo's Sample Goblins Update</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -888,7 +896,7 @@ Standard is slated for a huge shakeup when *Lorwyn* becomes tournament legal and
 The biggest mover of the clump did not feature a great story. On again-off again metagame it girl Dredge lost 23% between this past week and Frank's [last installment of Online Tech](/en/articles/onlinetech/2007/09-26-the-final-analysis). Here is an alternate look at the same style of deck, "PeeblesDredge" (after noted deck designer and Internet columnist Ben Peebles-Mundy). This is a PeeblesDredge deck that Bard\_Taliesin used in the PEs last week:
 
 <section class="archive-deck" data-deck>
-<h2>Bard_Taliesin's PeeblesDredge</h2>
+<a id="bard_taliesins_peeblesdredge"></a><h2>Bard_Taliesin's PeeblesDredge</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -953,7 +961,7 @@ Blazing Archon out of the sideboard is a great utility tool. There are many alle
 Have you ever not known what to play in an upcoming event? Would you be willing to take a little advice? Here is what one Level Six mage would run (same format):
 
 <section class="archive-deck" data-deck>
-<h2>PVDDR's Dralnu</h2>
+<a id="pvddrs_dralnu"></a><h2>PVDDR's Dralnu</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -1029,7 +1037,7 @@ Dralnu, Lich Lord
 Quite near the subject of great Extended Pro Tours (like the one we anticipate having this weekend), this is Brian Davis's deck from the finals of Bob Maher's Pro Tour–Chicago:
 
 <section class="archive-deck" data-deck>
-<h2>Brian Davis's Free Spell Necro</h2>
+<a id="brian_daviss_free_spell_necro"></a><h2>Brian Davis's Free Spell Necro</h2>
 <p class="archive-deck-subtitle">Pro Tour-Chicago 1999</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

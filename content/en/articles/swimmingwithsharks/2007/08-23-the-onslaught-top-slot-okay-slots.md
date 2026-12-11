@@ -58,6 +58,14 @@ sources:
   captured_at: '2008-05-27 20:33:05+00'
   capture_id: 1960296
   wayback_url: https://web.archive.org/web/20080527203305id_/http://www.wizards.com/default.asp?x=mtgcom/daily/mf160
+- document_id: hdwgndm7
+  url: https://magic.wizards.com/en/articles/archive/feature/onslaught-top-slot-okay-slots-2007-08-23
+  page_key: magic.wizards.com/en/articles/archive/feature/onslaught-top-slot-okay-slots-2007-08-23
+  lang: en
+  template: drupal
+  captured_at: '2021-12-04 02:40:44+00'
+  capture_id: 651339
+  wayback_url: https://web.archive.org/web/20211204024044id_/https://magic.wizards.com/en/articles/archive/feature/onslaught-top-slot-okay-slots-2007-08-23
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: bjetb91z
@@ -2140,7 +2148,7 @@ Runner-up: Exalted Angel
 Bob Maher once told me he thought this was the best overall *Limited* card in *Onslaught*. The edge on this card over Visara, Rorix, or one of the other incredible six-drop threats was that while Exalted Angel was a six-drop, it wasn't really. You could pay *seven* mana but have it fully online on turn *four.* The combinations with Astral Slide were of course fantastic. I found it very difficult to beat tuned red-white decks with, say, Goblins because this card was so good at racing. Unlike certain other Block or linear superstars, Exalted Angel has had a fine career in Extended, making a Pro Tour Top 8 in Nick West's NO Stick and beating people up in a variety of roles to this day.
 
 <section class="archive-deck" data-deck>
-<h2>Eugene Harvey</h2>
+<a id="eugene_harvey"></a><h2>Eugene Harvey</h2>
 <p class="archive-deck-subtitle">Slide</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -2219,7 +2227,7 @@ If you compare *Onslaught*'s top blue cards with the top cards from other colors
 Is this really it? I looked over the list of blue *Onslaught* cards and checked it twice, scratched out my initial picks, wrote and re-wrote... and I think this minor singleton / sideboard card is the best that blue had to offer to the set. I guess somebody has to be the worst in every set, and blue usually gets to be the best.
 
 <section class="archive-deck" data-deck>
-<h2>Jelger Wiegersma, 5-1</h2>
+<a id="jelger_wiegersma_-"></a><h2>Jelger Wiegersma, 5-1</h2>
 <p class="archive-deck-subtitle">Extended – 2006 World Championships</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -2288,7 +2296,7 @@ This card is very interesting. I think that sometime before it rotates out of Ex
 In the right deck, Future Sight is like a personal Howling Mine, albeit much more powerful given a favorable top of a deck. Its only downside -- and it isn't that much of a downside considering the fact that without Future Sight you don't get *anything* extra -- is that Future Sight is not particularly synergistic with reactive cards, limiting its usefulness in non-explosive combo decks.
 
 <section class="archive-deck" data-deck>
-<h2>Andrew Cuneo's Psychatog</h2>
+<a id="andrew_cuneos_psychatog"></a><h2>Andrew Cuneo's Psychatog</h2>
 <p class="archive-deck-subtitle">MTGO Worlds Qualifier, 2003</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -2354,7 +2362,7 @@ When I first saw Annex, I thought of it as "a Control Magic for lands," which ac
 In the red-and-white world of *Onslaught* Block, this card was never popular.
 
 <section class="archive-deck" data-deck>
-<h2>Masashiro Kuroda – Annex Wildfire</h2>
+<a id="masashiro_kuroda__annex_wildfire"></a><h2>Masashiro Kuroda – Annex Wildfire</h2>
 <p class="archive-deck-subtitle">The Finals Champion 2005</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -2432,7 +2440,7 @@ Black was the precise Jan Brady of *Onslaught*, right in the middle, but still w
 This card is elegant and brutal at the same time... It is sort of like a fatal car crash involving a newly shined classic European sports coupe. Bidding decks have served Beats, Goblins, Zombies, and even Elementals! The most famous sort of Bidding deck is of course a Goblin deck, which generates critical mass with Skirk Prospectors and Goblin Sharpshooters, jacking mana, dealing damage, untapping, eventually playing the Bidding (getting back Goblin Warchief, of course) and doing it again until the opponent is dead. The masters of Goblin Bidding could win seemingly out of nowhere, starting with a single Goblin Matron but ending the game the very same turn.
 
 <section class="archive-deck" data-deck>
-<h2>Greg Weiss - Elemental Bidding</h2>
+<a id="greg_weiss_-_elemental_bidding"></a><h2>Greg Weiss - Elemental Bidding</h2>
 <p class="archive-deck-subtitle">Pro Tour-Los Angeles 2005</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -2499,7 +2507,7 @@ This is Greg Weiss's Elemental Bidding deck, which made Day Two of Antoine Ruel'
 It pained me to give Visara a sub-first place rating, but as much as I personally like her, the statistics were overwhelmingly in favor of Patriarch's Bidding. Visara was mostly played in variants of The Rock or reanimation decks. Here is one that finished second in a Pro Tour:
 
 <section class="archive-deck" data-deck>
-<h2>Mono Black Reanimator</h2>
+<a id="mono_black_reanimator"></a><h2>Mono Black Reanimator</h2>
 <p class="archive-deck-subtitle">Rob Dougherty</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -2575,7 +2583,7 @@ Red was superb in *Onslaught*. Some players will disagree that white was the str
 I think that second-turn Lightning Rift decided more games in the *Onslaught* Block Constructed PTQ season than any other factor. Though Akroma's Vengeance was an almost incomparable staple, to my recollection, Lightning Rift was the actual best card in the format. Consider "Bad Form":
 
 <section class="archive-deck" data-deck>
-<h2>Alex Shvartsman</h2>
+<a id="alex_shvartsman"></a><h2>Alex Shvartsman</h2>
 <p class="archive-deck-subtitle">Mono-Red Control, &quot;Bad Form&quot;</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -2631,7 +2639,7 @@ Alex didn't play white *at all* in his Top 8 deck! This deck had 24 cycling card
 Now we're talking. The best of the Pit Fighter Legends for Constructed, Rorix Bladewing was played in a variety of decks, from a sideboard card in Goblins for the mirror, to a go-to creature for numerous cheaters. Though Rorix is usually behind Akroma in the combo deck pecking order, it is still consistently on the list, making the cut essentially always. Rorix headlined Tsuyoshi Fujita's Sneak Attack, one of history's few straight red combo decks.
 
 <section class="archive-deck" data-deck>
-<h2>Tsuyoshi Fujita / Sneaky Go</h2>
+<a id="tsuyoshi_fujita__sneaky_go"></a><h2>Tsuyoshi Fujita / Sneaky Go</h2>
 <p class="archive-deck-subtitle">Top 8 - Grand Prix Seattle - 3/06/05</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -2706,7 +2714,7 @@ I was torn as to which *Onslaught* Goblin should get the nod. If you take all of
 As popular as Skirk Prospector has been in this and related archetypes, the All-Star has to be Goblin Piledriver. People kind of forget that the only third-turn kill in Block (second turn Goblin Warchief, third turn three or even four Piledrivers) needed a Prospector assist... To them, it is a trinity of 7/2s striking them in the face while they are tapped for Astral Slide or Explosive Vegetation. Goblin Piledriver has raced second-turn Akroma and cemented Goblins as *the* deck of Legacy. It is the icon of offense, and, as far as I can remember, has only been cut once, when the metagame was all Goblins mirrors and Affinity. There are countless successful decks with one Sharpshooter, one Sparksmith, four Prospectors, and four Piledrivers... Just for kicks, Tsuyoshi's winner winner from the 2004 Japan National Championships is the reverse:
 
 <section class="archive-deck" data-deck>
-<h2>Tsuyoshi Fujita</h2>
+<a id="tsuyoshi_fujita"></a><h2>Tsuyoshi Fujita</h2>
 <p class="archive-deck-subtitle">Go Anan Deck</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -2772,7 +2780,7 @@ Look at how far green 4/4 creatures have come!
 Loxodon Hierarch has marginalized Ravenous Baloth somewhat in Extended (*Ravnica* lands make the white splash too easy), but Ravenous Baloth still sees play as a redundant four-drop and is preferable in Beasts themed or sub-themed decks, helping to give those decks additional value on Spiritmongers, Indrik Stomphowlers, etc.
 
 <section class="archive-deck" data-deck>
-<h2>William Jensen</h2>
+<a id="william_jensen"></a><h2>William Jensen</h2>
 <p class="archive-deck-subtitle">Green-White Vegetation</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -2833,7 +2841,7 @@ This is Baby Huey's deck from the Top 8 of Pro Tour–Venice. He lost a match ag
 It took a couple of years, but Weird Harvest ended up a key component in one of the most successful decks in recent memory, Standard Heartbeat. In this deck, one Weird Harvest was enough (Muddle the Mixture could proxy for four more copies thanks to transmute). While many combo decks over the years could "fizzle," Heartbeat wouldn't, not if it stuck Weird Harvest. Nabbing a ton of Drifts would allow Heartbeat sufficient mana to transmute for Heartbeat of Spring and Early Harvest.
 
 <section class="archive-deck" data-deck>
-<h2>Maximilian Bracht - Heartbeat</h2>
+<a id="maximilian_bracht_-_heartbeat"></a><h2>Maximilian Bracht - Heartbeat</h2>
 <p class="archive-deck-subtitle">Pro Tour-Honolulu 2006</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -2896,7 +2904,7 @@ It took a couple of years, but Weird Harvest ended up a key component in one of 
 Surprised? In the right circumstances, this card will allow you to draw your deck for essentially no mana! Cavern Harpy is a beast. I mean sure, Cavern Harpy was awesome in *Invasion* Limited, but she is *also* actually a *Beast*. You can play Cavern Harpy as many times as you want. She has to return a blue or black creature when she comes into play... Why not herself? With Aluren out, she comes down for free. So Aluren + Cavern Harpy + Wirewood Savage allows you to draw your deck without any mana cost... Once you've done that, you have by definition seen all your toys and you should probably be able to win. Might I suggest gaining infinite life with Soul Warden, then dealing 20 (or however much) to both players with Maggot Carrier?
 
 <section class="archive-deck" data-deck>
-<h2>Aluren</h2>
+<a id="aluren"></a><h2>Aluren</h2>
 <p class="archive-deck-subtitle">Mattias Jorstedt</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
