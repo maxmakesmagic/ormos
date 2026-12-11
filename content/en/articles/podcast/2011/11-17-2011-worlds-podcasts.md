@@ -42,6 +42,14 @@ sources:
   captured_at: '2013-07-06 01:54:19+00'
   capture_id: 239239
   wayback_url: https://web.archive.org/web/20130706015419id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/podcast/42&print=true
+- document_id: 949555qg
+  url: https://magic.wizards.com/en/articles/archive/feature/2011-worlds-podcasts-2011-11-17
+  page_key: magic.wizards.com/en/articles/archive/feature/2011-worlds-podcasts-2011-11-17
+  lang: en
+  template: drupal
+  captured_at: '2022-05-19 17:47:44+00'
+  capture_id: 600809
+  wayback_url: https://web.archive.org/web/20220519174744id_/https://magic.wizards.com/en/articles/archive/feature/2011-worlds-podcasts-2011-11-17
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: x13ak45n

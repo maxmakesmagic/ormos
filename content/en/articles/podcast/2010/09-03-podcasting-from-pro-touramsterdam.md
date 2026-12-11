@@ -42,6 +42,14 @@ sources:
   captured_at: '2014-02-19 00:01:41+00'
   capture_id: 669126
   wayback_url: https://web.archive.org/web/20140219000141id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/podcast/37
+- document_id: 4w32wt0v
+  url: https://magic.wizards.com/en/articles/archive/feature/podcasting-pro-tour%E2%80%93amsterdam-2010-09-03
+  page_key: magic.wizards.com/en/articles/archive/feature/podcasting-pro-tour%E2%80%93amsterdam-2010-09-03
+  lang: en
+  template: drupal
+  captured_at: '2022-05-25 05:56:44+00'
+  capture_id: 656888
+  wayback_url: https://web.archive.org/web/20220525055644id_/https://magic.wizards.com/en/articles/archive/feature/podcasting-pro-tour%E2%80%93amsterdam-2010-09-03
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: m2nv65qw

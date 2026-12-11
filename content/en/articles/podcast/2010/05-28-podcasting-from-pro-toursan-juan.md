@@ -42,6 +42,14 @@ sources:
   captured_at: '2013-06-28 19:58:03+00'
   capture_id: 239180
   wayback_url: https://web.archive.org/web/20130628195803id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/podcast/36&print=true
+- document_id: r939zge9
+  url: https://magic.wizards.com/en/articles/archive/feature/podcasting-pro-tour%E2%80%93san-juan-2010-05-28
+  page_key: magic.wizards.com/en/articles/archive/feature/podcasting-pro-tour%E2%80%93san-juan-2010-05-28
+  lang: en
+  template: drupal
+  captured_at: '2021-10-16 06:00:53+00'
+  capture_id: 656892
+  wayback_url: https://web.archive.org/web/20211016060053id_/https://magic.wizards.com/en/articles/archive/feature/podcasting-pro-tour%E2%80%93san-juan-2010-05-28
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: n6cegf4d

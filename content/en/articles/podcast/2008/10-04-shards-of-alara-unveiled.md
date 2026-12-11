@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-07-07 12:02:01+00'
   capture_id: 667796
   wayback_url: https://web.archive.org/web/20130707120201id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/podcast/28
+- document_id: gkrthj11
+  url: https://magic.wizards.com/en/articles/archive/shards-alara-unveiled-2008-10-04
+  page_key: magic.wizards.com/en/articles/archive/shards-alara-unveiled-2008-10-04
+  lang: en
+  template: drupal
+  captured_at: '2022-05-21 13:11:50+00'
+  capture_id: 1186175
+  wayback_url: https://web.archive.org/web/20220521131150id_/https://magic.wizards.com/en/articles/archive/shards-alara-unveiled-2008-10-04
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 2esj89e4
