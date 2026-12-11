@@ -58,7 +58,15 @@ sources:
   captured_at: '2013-06-30 17:36:01+00'
   capture_id: 683158
   wayback_url: https://web.archive.org/web/20130630173601id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/sf/212
-source_selection: The catalog's primary source rendered.
+- document_id: ykxfjdqx
+  url: http://magic.wizards.com/en/articles/archive/serious-fun/izzet-strike-back-2012-09-08
+  page_key: magic.wizards.com/en/articles/archive/serious-fun/izzet-strike-back-2012-09-08
+  lang: en
+  template: drupal
+  captured_at: '2016-05-04 17:51:24+00'
+  capture_id: 1175993
+  wayback_url: https://web.archive.org/web/20160504175124id_/http://magic.wizards.com/en/articles/archive/serious-fun/izzet-strike-back-2012-09-08
+source_selection: Kept the more complete capture and recorded the matching sources.
 archive_source:
   document_id: qxz84pn8
   capture_id: 1175995

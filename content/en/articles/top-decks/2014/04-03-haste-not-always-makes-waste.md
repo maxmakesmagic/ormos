@@ -49,7 +49,15 @@ sources:
   captured_at: '2021-07-07 09:21:03+00'
   capture_id: 1207377
   wayback_url: https://web.archive.org/web/20210707092103id_/https://magic.wizards.com/en/articles/archive/top-decks/haste-not-always-makes-waste-2014-04-03
-source_selection: The catalog's primary source rendered.
+- document_id: 0vajx573
+  url: http://magic.wizards.com/en/articles/archive/haste-not-always-makes-waste-2014-04-02
+  page_key: magic.wizards.com/en/articles/archive/haste-not-always-makes-waste-2014-04-02
+  lang: en
+  template: drupal
+  captured_at: '2015-09-10 07:05:04+00'
+  capture_id: 704259
+  wayback_url: https://web.archive.org/web/20150910070504id_/http://magic.wizards.com/en/articles/archive/haste-not-always-makes-waste-2014-04-02
+source_selection: Kept the more complete capture and recorded the matching sources.
 archive_source:
   document_id: 5e11kz0e
   capture_id: 1207377

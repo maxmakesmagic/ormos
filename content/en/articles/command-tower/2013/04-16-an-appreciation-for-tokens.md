@@ -4,7 +4,7 @@ kind: article
 lang: en
 path: /en/articles/command-tower/2013/04-16-an-appreciation-for-tokens
 title: An Appreciation for Tokens
-published: '2013-04-16'
+published: '2013-04-18'
 column_slug: command-tower
 column: Command Tower
 authors:
@@ -20,12 +20,12 @@ metadata_evidence:
     captured_at: '2015-02-03 05:02:47+00'
     rule: meta.og_title
   published:
-    page_key: magic.wizards.com/en/articles/archive/command-tower/appreciation-tokens-2013-04-16
+    page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/ct/243
     lang_detected: en
-    capture_id: 267941
-    url: http://magic.wizards.com/en/articles/archive/command-tower/appreciation-tokens-2013-04-16
-    captured_at: '2015-02-03 05:02:47+00'
-    rule: drupal.posted_in_date
+    capture_id: 383034
+    url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/ct/243
+    captured_at: '2014-02-26 00:21:57+00'
+    rule: aspx.byline_date
   authors:
     page_key: magic.wizards.com/en/articles/archive/command-tower/appreciation-tokens-2013-04-16
     lang_detected: en
@@ -49,7 +49,31 @@ sources:
   captured_at: '2015-02-03 05:02:47+00'
   capture_id: 267941
   wayback_url: https://web.archive.org/web/20150203050247id_/http://magic.wizards.com/en/articles/archive/command-tower/appreciation-tokens-2013-04-16
-source_selection: The catalog's primary source rendered.
+- document_id: 7v44g774
+  url: https://magic.wizards.com/en/news/feature/appreciation-tokens-2013-04-18
+  page_key: magic.wizards.com/en/news/feature/appreciation-tokens-2013-04-18
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 03:46:41+00'
+  capture_id: 165624
+  wayback_url: https://web.archive.org/web/20240518034641id_/https://magic.wizards.com/en/news/feature/appreciation-tokens-2013-04-18
+- document_id: 7v44g774
+  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/ct/243
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/ct/243
+  lang: en
+  template: aspx
+  captured_at: '2014-02-26 00:21:57+00'
+  capture_id: 383034
+  wayback_url: https://web.archive.org/web/20140226002157id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/ct/243
+- document_id: 7v44g774
+  url: http://magic.wizards.com/en/articles/archive/top-decks/appreciation-tokens-2013-04-18
+  page_key: magic.wizards.com/en/articles/archive/top-decks/appreciation-tokens-2013-04-18
+  lang: en
+  template: drupal
+  captured_at: '2017-09-06 14:21:06+00'
+  capture_id: 1203621
+  wayback_url: https://web.archive.org/web/20170906142106id_/http://magic.wizards.com/en/articles/archive/top-decks/appreciation-tokens-2013-04-18
+source_selection: Combined matching captures and kept their sources.
 archive_source:
   document_id: t1j0mvb4
   capture_id: 267941
@@ -68,7 +92,7 @@ It's no secret the Selesnya are the top of the token-making food chain. While [C
 
 If you aren't checking out the (updated daily) [Card Image Gallery for Dragons' Maze](https://web.archive.org/web/20130416000000/http://archive.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/dragonsmaze/cig) you may have missed Advent of the Wurm and Trostani's Summoner. Making creature tokens, powerful ones at that, will be easier than ever in just a few weeks. 
 
-  
+<table><tbody><tr><td><img src="https://i.ormos.uk/1f/c8/1fc88f1db58944e077176abd0a39d0d770b9415b8e747bfb0f888ad300d67f69.jpg"></td><td><img src="https://media.magic.wizards.com/image_legacy_migration/images/magic/tcg/products/dgm/tiwoirwiixix/umkvddtl19_EN.jpg"></td></tr></tbody></table>
 
 Since creating tokens is the typical activity of the guild, leading these tokens well is what it takes to rise in the ranks. *Return to Ravnica*'s [Trostani, Selesnya's Voice](https://web.archive.org/web/20130416000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trostani%2C+Selesnya%27s+Voice) rewards you upon creating the tokens, and helps you create a few more along the way. If you've played with the Dryad you know how quickly this can get out of hand. 
 
@@ -219,7 +243,7 @@ Emmara Tandris | Art by [Mark Winters](https://web.archive.org/web/2013041600000
 
 The Deck Selesnya Built
 
-With the net of token-making awesomeness collected, that leaves us with most of what we'd need for an Emmara Tandris deck. Like the [Varolz, the Scar-Striped prompt last week](https://web.archive.org/web/20130416000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/ct/242), I'd like to give everyone the same chance to add six cards of their choice to an Emmara Tandris Commander deck.
+With the net of token-making awesomeness collected, that leaves us with most of what we'd need for an Emmara Tandris deck. Like the [Varolz, the Scar-Striped prompt last week](/en/articles/command-tower/2013/04-11-do-you-know-the-mushroom-man), I'd like to give everyone the same chance to add six cards of their choice to an Emmara Tandris Commander deck.
 
 **Which six cards *that don't produce any tokens* would you absolutely include in an Emmara Tandris deck if you were building it?**
 

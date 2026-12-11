@@ -50,7 +50,23 @@ sources:
   captured_at: '2013-07-07 19:47:57+00'
   capture_id: 684970
   wayback_url: https://web.archive.org/web/20130707194757id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/sf/78
-source_selection: The catalog's primary source rendered.
+- document_id: datqpt61
+  url: https://magic.wizards.com/en/articles/archive/serious-fun/long-live-emperor-2010-02-16
+  page_key: magic.wizards.com/en/articles/archive/serious-fun/long-live-emperor-2010-02-16
+  lang: en
+  template: drupal
+  captured_at: '2021-10-18 08:21:45+00'
+  capture_id: 1176243
+  wayback_url: https://web.archive.org/web/20211018082145id_/https://magic.wizards.com/en/articles/archive/serious-fun/long-live-emperor-2010-02-16
+- document_id: datqpt61
+  url: http://magic.wizards.com/en/articles/archive/serious-fun/long-live-emperor-2010-02-15
+  page_key: magic.wizards.com/en/articles/archive/serious-fun/long-live-emperor-2010-02-15
+  lang: en
+  template: drupal
+  captured_at: '2017-08-09 12:04:23+00'
+  capture_id: 1176238
+  wayback_url: https://web.archive.org/web/20170809120423id_/http://magic.wizards.com/en/articles/archive/serious-fun/long-live-emperor-2010-02-15
+source_selection: Combined matching captures and kept their sources.
 archive_source:
   document_id: a45a5rjk
   capture_id: 684970
@@ -185,7 +201,7 @@ Additionally, I had missed the link to the updated Emperor variant rules (despit
 
 Here were the decks piloted by Team One:
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="mins_emperor_deck">
 <h2>Min's Emperor Deck</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -231,7 +247,7 @@ Here were the decks piloted by Team One:
 <p><a href="http://www.wizards.com/magic/mtgdailysf78x1.dek?x=mtg/daily/sf/78&amp;decknum=1">Download Magic Online deck</a></p>
 </section>
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="tims_shield_lieutenant_deck">
 <h2>Tim's Shield Lieutenant Deck</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -274,7 +290,7 @@ Here were the decks piloted by Team One:
 <p><a href="http://www.wizards.com/magic/mtgdailysf78x2.dek?x=mtg/daily/sf/78&amp;decknum=2">Download Magic Online deck</a></p>
 </section>
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="russells_sword_lieutenant_deck">
 <h2>Russell's Sword Lieutenant Deck</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -327,7 +343,7 @@ As you can see, the decks utilize the best of both worlds in terms of availabili
 
 Team Two had some similarities in their approach, but with a dramatically different Emperor deck.
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="shawns_emperor_deck">
 <h2>Shawn's Emperor Deck</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -370,7 +386,7 @@ Team Two had some similarities in their approach, but with a dramatically differ
 <p><a href="http://www.wizards.com/magic/mtgdailysf78x4.dek?x=mtg/daily/sf/78&amp;decknum=4">Download Magic Online deck</a></p>
 </section>
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="gregs_shield_lieutenant_deck">
 <h2>Greg's Shield Lieutenant Deck</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -413,7 +429,7 @@ Team Two had some similarities in their approach, but with a dramatically differ
 <p><a href="http://www.wizards.com/magic/mtgdailysf78x5.dek?x=mtg/daily/sf/78&amp;decknum=5">Download Magic Online deck</a></p>
 </section>
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="dans_sword_lieutenant_deck">
 <h2>Dan's Sword Lieutenant Deck</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

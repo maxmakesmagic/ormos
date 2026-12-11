@@ -57,7 +57,15 @@ sources:
   captured_at: '2022-07-03 17:06:52+00'
   capture_id: 1205691
   wayback_url: https://web.archive.org/web/20220703170652id_/https://magic.wizards.com/en/articles/archive/top-decks/cowardice-2013-07-04
-source_selection: The catalog's primary source rendered.
+- document_id: c5ecgty4
+  url: http://magic.wizards.com/en/articles/archive/command-tower/cowardice-2013-07-03
+  page_key: magic.wizards.com/en/articles/archive/command-tower/cowardice-2013-07-03
+  lang: en
+  template: drupal
+  captured_at: '2015-09-16 16:55:00+00'
+  capture_id: 268071
+  wayback_url: https://web.archive.org/web/20150916165500id_/http://magic.wizards.com/en/articles/archive/command-tower/cowardice-2013-07-03
+source_selection: Combined matching captures and kept their sources.
 archive_source:
   document_id: e0qqp7nh
   capture_id: 383153
@@ -175,26 +183,26 @@ render_recovery:
   - Urban Evolution
   occurrences: 124
 ---
-I like Cowardice. 
+I like [Cowardice](https://web.archive.org/web/20130703000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cowardice).
 
   
   
 
 ![](http://media.wizards.com/images/magic/daily/ct/ct254_1_3nwjp7xcli.jpg) 
 
-Cowardice | Art by [Scott M. Fischer](https://web.archive.org/web/20130704000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22scott%20m.%20fischer%22])
+[Cowardice](https://web.archive.org/web/20130703000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cowardice) | Art by [Scott M. Fischer](https://web.archive.org/web/20130704000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22scott%20m.%20fischer%22])
 
-I don't mean cowardice, the concept itself or the whole "Cowards can't block Warriors." shtick of Boldwyr Intimidator. I mean Cowardice, the blue enchantment originally from *Mercadian Masques* last seen as a reprint in *Ninth Edition* some eight years ago. 
+I don't mean cowardice, the concept itself or the whole "Cowards can't block Warriors." shtick of [Boldwyr Intimidator](https://web.archive.org/web/20130703000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boldwyr+Intimidator). I mean [Cowardice](https://web.archive.org/web/20130703000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cowardice), the blue enchantment originally from *Mercadian Masques* last seen as a reprint in *Ninth Edition* some eight years ago.
 
-Cowardice is an enchantment I really enjoy in Commander. 
+[Cowardice](https://web.archive.org/web/20130703000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cowardice) is an enchantment I really enjoy in Commander.
 
 Whenever a creature becomes the target of a spell or ability, return that creature to its owner's hand. *(It won't be affected by the spell or ability.)*
 
   
 
-Cowardice is a flexible enchantment. It can do a lot for a deck built around it: 
+[Cowardice](https://web.archive.org/web/20130703000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cowardice) is a flexible enchantment. It can do a lot for a deck built around it:
 
-*   Recycle creatures with "enters the battlefield" abilities, such as Mulldrifter.
+*   Recycle creatures with "enters the battlefield" abilities, such as [Mulldrifter](https://web.archive.org/web/20130703000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mulldrifter).
 *   Protect your own creatures from most removal spells.
 *   Rescue your own creatures from nearly everything else.
 
@@ -204,9 +212,9 @@ But there's another angle to Cowardice that I like: Its effect on opponents. Mos
 *   Cowardice makes it difficult for anyone to use targeted removal spells, meaning everyone's creatures stick around long.
 *   While Cowardice can be annoying for opponents, it often isn't powerful enough to turn a whole table against the player.
 
-Cowardice creates some randomness in games and helps break up some powerful combinations and Equipment. It rides the line of pseudo-removal for blue without breaking other players' creatures. 
+[Cowardice](https://web.archive.org/web/20130703000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cowardice) creates some randomness in games and helps break up some powerful combinations and Equipment. It rides the line of pseudo-removal for blue without breaking other players' creatures.
 
-That's its own downfall. Sometimes, you really want something stronger, that can tilt the entire game in your favor. ***Magic** 2014* is about to update Cowardice in a big way. Meet Dismiss into Dream: 
+That's its own downfall. Sometimes, you really want something stronger, that can tilt the entire game in your favor. ***Magic** 2014* is about to update [Cowardice](https://web.archive.org/web/20130703000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cowardice) in a big way. Meet Dismiss into Dream:
 
 ![](http://media.wizards.com/images/magic/tcg/products/m14/poi798sjkasd/yUoe1btHjH_EN.jpg) 
 
@@ -225,7 +233,7 @@ Dismiss into Dream turns off opponents' Equipment and Aura in an even more sever
 
 In short, it's powerful in obvious ways that give blue indirect access to something it rarely has: a surefire way to kill a creature. All it takes is a little targeting.
 
-Take, for example, the humble and ancient Fylamarid. It's from *Tempest*, a set most of you have never seen. It's also a strange creature that doesn't find many practical uses today. Its ability to make creatures blue is cute since it can't be blocked by blue creatures. But combining its activated ability with Dismiss into Dream turns the humble Squid Beast into the visage of death itself. 
+Take, for example, the humble and ancient [Fylamarid](https://web.archive.org/web/20130703000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fylamarid). It's from *Tempest*, a set most of you have never seen. It's also a strange creature that doesn't find many practical uses today. Its ability to make creatures blue is cute since it can't be blocked by blue creatures. But combining its activated ability with Dismiss into Dream turns the humble Squid Beast into the visage of death itself.
 
 ![](http://media.wizards.com/images/magic/daily/ct/ct254_3_aokqttajdk.jpg) 
 
@@ -233,7 +241,7 @@ Take, for example, the humble and ancient Fylamarid. It's from *Tempest*, a set 
 
   
 
-While I have a hard time envisioning Fylamarid (or Indigo Faerie, for a modern twist) fitting into a Commander deck (that was not a challenge!), there are plenty of cards that can be activated repeatedly but could find a home on their own: 
+While I have a hard time envisioning [Fylamarid](https://web.archive.org/web/20130703000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fylamarid) (or [Indigo Faerie](https://web.archive.org/web/20130703000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Indigo+Faerie), for a modern twist) fitting into a Commander deck (that was not a challenge!), there are plenty of cards that can be activated repeatedly but could find a home on their own:
 
 *   Govern the Guildless can kill on the upkeep, or steal a creature without Dismiss into Dream.
 *   Mind Over Matter turns every cards in your hand into a free kill spell.
@@ -251,7 +259,7 @@ Dismiss into Dream isn't a clever card filled with hidden uses. It does exactly 
 
 So why is this card for Commander?
 
-Let's ignore the "obvious" of mana cost. I'm not a believer in the idea that cards useful (or made particularly for) Commander are inherently more expensive. In fact, most of my favorite cards for the format either have no mana cost (lands!) or are cheap, flexible cards that quietly do work throughout a game (Treasure Trove, Oversold Cemetery). How much Dismiss into Dream costs isn't dependent on being "for Commander" or not. (At least, as a player, I don't speak for **Magic** development!) 
+Let's ignore the "obvious" of mana cost. I'm not a believer in the idea that cards useful (or made particularly for) Commander are inherently more expensive. In fact, most of my favorite cards for the format either have no mana cost (lands!) or are cheap, flexible cards that quietly do work throughout a game ([Treasure Trove](https://web.archive.org/web/20130703000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treasure+Trove), [Oversold Cemetery](https://web.archive.org/web/20130703000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oversold+Cemetery)). How much Dismiss into Dream costs isn't dependent on being "for Commander" or not. (At least, as a player, I don't speak for **Magic** development!)
 
 Dismiss into Dream is a Commander card because it fills a unique role, and does it in a flavorfully elegant way. Let's look again: 
 
@@ -265,7 +273,7 @@ In Commander, everyone is your opponent according to the rules. Dismiss into Dre
 
 But it's still a great card to use.
 
-While the finer points of multiplayer are lost on Dismiss into Dream in Commander, what it does provide is a tool that some commanders will thrive on. Niv-Mizzet, Dracogenius isn't what I have in mind. 
+While the finer points of multiplayer are lost on Dismiss into Dream in Commander, what it does provide is a tool that some commanders will thrive on. [Niv-Mizzet, Dracogenius](https://web.archive.org/web/20130703000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Niv-Mizzet%2C+Dracogenius) isn't what I have in mind.
 
 Blind Seer and Barrin, Master Wizard aren't the splashiest of commander picks. Barrin ostensibly has some use in sacrificing things as well as saving creatures, but adding in the ability to trade one-for-one with opponents' creatures isn't shabby. Blind Seer takes some serious work to stand out as a leader, but the color-changing ability is another machine gun with Dismiss into Dream. 
 
@@ -275,9 +283,9 @@ Blind Seer and Barrin, Master Wizard aren't the splashiest of commander picks. B
 
 Gwafa Hazid, Profiteer is a fun commander to work with. The political power of giving out card draws or Pacifism is a potent tool that doesn't immediately make enemies with the table. What Dismiss into Dream does is transform his card-cum-Pacifism into straight-up destruction: Since the card drawing is part of the resolution of his ability, Dismiss into Dream's sacrifice effect will have resolved first and the creature Gwafa was targeting is gone and the ability will fizzle, including the part that draws a card. How's that's for a profit? 
 
-Alexi, Zephyr Mage is a different choice for Commander. Pitching two cards and spending a bunch of mana just to bounce some creatures would take some work to make the most of. But Dismiss into Dreams changes that. Trading two cards and a bunch of mana to *kill off everyone else's creatures is a fabulous deal*. 
+[Alexi, Zephyr Mage](https://web.archive.org/web/20130703000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Alexi%2C+Zephyr+Mage) is a different choice for Commander. Pitching two cards and spending a bunch of mana just to bounce some creatures would take some work to make the most of. But Dismiss into Dreams changes that. Trading two cards and a bunch of mana to *kill off everyone else's creatures is a fabulous deal*.
 
-If you're into new cards, then you've probably seen Vorel of the Hull Clade. His ability screams for cards like Darksteel Reactor and Fathom Mage, but it's an ability that's rarely powerful against opponents. Dismiss into Dream adds a new dimension to Vorel, allowing his ability to not only add to a stock pile of counts on most permanents but also snipe away a creature if needed. 
+If you're into new cards, then you've probably seen [Vorel of the Hull Clade](https://web.archive.org/web/20130703000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vorel+of+the+Hull+Clade). His ability screams for cards like [Darksteel Reactor](https://web.archive.org/web/20130703000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darksteel+Reactor) and [Fathom Mage](https://web.archive.org/web/20130703000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fathom+Mage), but it's an ability that's rarely powerful against opponents. Dismiss into Dream adds a new dimension to Vorel, allowing his ability to not only add to a stock pile of counts on most permanents but also snipe away a creature if needed.
 
 <section class="archive-deck" data-deck>
 <a id="vorel_of_the_hull_clade_sample_deck"></a><h2>Vorel of the Hull Clade Sample Deck</h2>
@@ -383,6 +391,14 @@ If you're into new cards, then you've probably seen Vorel of the Hull Clade. His
 </div>
 </div>
 </div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Commander</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vorel+of+the+Hull+Clade">Vorel of the Hull Clade</a></li>
+</ul>
+</div>
+</div>
 </div>
 <p><a href="http://www.wizards.com/magic/mtgdailyct254x1.dek?x=mtg/daily/ct/254&amp;decknum=1">Download Magic Online deck</a></p>
 </section>
@@ -402,7 +418,7 @@ Dismiss into Dream | Art by [Sam Wolfe Connelly](https://web.archive.org/web/201
 
 ### Sunny Sides Up
 
-There is one downside to Dismiss into Dream, but it can be a big one if you forget about it in the heat of the game: You can't target your opponents' things anymore. While normally you'd be fine just forcing your opponent to sacrifice awesome things, you also remove the possibility to kick a Rite of Replication on an opponent's Solemn Simulacrum, or maximize the power of Memnarch. 
+There is one downside to Dismiss into Dream, but it can be a big one if you forget about it in the heat of the game: You can't target your opponents' things anymore. While normally you'd be fine just forcing your opponent to sacrifice awesome things, you also remove the possibility to kick a [Rite of Replication](https://web.archive.org/web/20130703000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rite+of+Replication) on an opponent's [Solemn Simulacrum](https://web.archive.org/web/20130703000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Solemn+Simulacrum), or maximize the power of [Memnarch](https://web.archive.org/web/20130703000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Memnarch).
 
 Pointing this out won't save you, politically (it might actually make your enemies angrier!), but it is something to keep in mind if you choose to dismiss your opponents' creatures into their dreams. Speaking of dreams, it's in the [***Magic** 2014* Card Image Gallery](https://web.archive.org/web/20140218214856/http://www.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/magic2014coreset/cig) that you'll find a few new toys to tool around with in Commander. I want to know what they are. **Which card or two from *Magic 2014* are you most excited to use in Commander, and why?** 
 

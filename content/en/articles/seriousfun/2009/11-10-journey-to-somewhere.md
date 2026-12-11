@@ -60,7 +60,15 @@ sources:
   captured_at: '2021-05-15 14:39:33+00'
   capture_id: 1176054
   wayback_url: https://web.archive.org/web/20210515143933id_/https://magic.wizards.com/en/articles/archive/serious-fun/journey-somewhere-2009-11-09
-source_selection: Kept this article's selected capture and recorded the matching captures.
+- document_id: zasma2y7
+  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/sf/64
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/sf/64
+  lang: en
+  template: aspx
+  captured_at: '2013-11-12 02:42:21+00'
+  capture_id: 684809
+  wayback_url: https://web.archive.org/web/20131112024221id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/sf/64
+source_selection: Combined matching captures and kept their sources.
 archive_source:
   document_id: 8mm5t70h
   capture_id: 1176056
@@ -78,7 +86,9 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
-Everyone seems to have a great "first time" story about **Magic**. Whether it's in somewhere around school, a friend who wanted you to try it out, or even [on a whim at 30,000 feet](https://web.archive.org/web/20091110000000/https://magic.wizards.com/en/articles/archive/got-there-2009-11-02), our first memory of **Magic** is something that many of us hold dear. However, like many things in my life, I don't have an epic story about when I discovered **Magic**. I know that my buddy showed me at lunch one day and that, somehow, I ended up walking away with a [Kjeldoran Dead](https://web.archive.org/web/20091110000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kjeldoran+Dead) card (I still have it).
+Everyone seems to have a great "first time" story about **Magic**. Whether it's in somewhere around school, a friend who wanted you to try it out, or even [on a whim at 30,000 feet](/en/articles/feature/2009/11-02-got-there), our first memory of **Magic** is something that many of us hold dear. However, like many things in my life, I don't have an epic story about when I discovered **Magic**. I know that my buddy showed me at lunch one day and that, somehow, I ended up walking away with a [Kjeldoran Dead](https://web.archive.org/web/20091110000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kjeldoran+Dead) card (I still have it).
+
+![sf64 cardsIOwned](/flash/7913ac740aa4b0377126b86e805c0df0469d9912b11f64e28219811c89a3756a)
 
 I more clearly recall sharing cards, which I soon inherited outright, with another friend, as well as buying a *Tempest* Starter Pack, a bit expensive for me at the time, and finding that one of my rares was [Duplicity](https://web.archive.org/web/20091110000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duplicity) (which I don't have anymore). From there the story is a relatively boring mish mash of "got out of it but kept my cards" and "came back to entirely new sets of cards" and, eventually, "found a home to play **Magic** every week." It's a touching, if clichéd and common, story.
 
@@ -240,6 +250,8 @@ I could spend every article talking about distinct **Magic** formats and probabl
 
  **Format: Peasant Magic** 
 
+![](https://i.ormos.uk/7d/ea/7deab367d2187ba6dc0e8758afb21d975578affe86883947e65fa45de83cb2e0.jpg)
+
 **In Brief:** You build a deck without rares and mythic rares, and only up to five uncommons.
 
 **Rules Rundown:** The brief pretty much sums it up: commons make up the bulk of your deck, with only five uncommons total.
@@ -387,6 +399,8 @@ I read this question from Gabe in the response forum thread for last week's arti
  
 
 > *Dude. I just got my first Planechase cards today and they. are. AWESOME. I know Kelly Digges wrote, like, [one article about it](/en/articles/seriousfun/2009/09-01-just-plane-fun), but Planechase seems right up the alley for 'Serious Fun.' If you happen to play any Planechase games I'd love to hear your take on it. Good article, by the way! I look forward to reading more from you.*
+
+![](http://www.wizards.com/mtg/images/daily/sf/sf64_planechaseProduct.jpg)
 
  
 

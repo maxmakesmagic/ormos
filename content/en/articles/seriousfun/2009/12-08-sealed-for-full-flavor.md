@@ -50,7 +50,23 @@ sources:
   captured_at: '2013-07-07 07:15:21+00'
   capture_id: 684856
   wayback_url: https://web.archive.org/web/20130707071521id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/sf/68
-source_selection: The catalog's primary source rendered.
+- document_id: qe5zfv2k
+  url: https://magic.wizards.com/en/articles/archive/serious-fun/sealed-full-flavor-2009-12-07
+  page_key: magic.wizards.com/en/articles/archive/serious-fun/sealed-full-flavor-2009-12-07
+  lang: en
+  template: drupal
+  captured_at: '2022-08-10 23:52:20+00'
+  capture_id: 1179928
+  wayback_url: https://web.archive.org/web/20220810235220id_/https://magic.wizards.com/en/articles/archive/serious-fun/sealed-full-flavor-2009-12-07
+- document_id: qe5zfv2k
+  url: https://magic.wizards.com/en/articles/archive/serious-fun/sealed-full-flavor-2009-12-08
+  page_key: magic.wizards.com/en/articles/archive/serious-fun/sealed-full-flavor-2009-12-08
+  lang: en
+  template: drupal
+  captured_at: '2022-05-27 05:41:28+00'
+  capture_id: 1179930
+  wayback_url: https://web.archive.org/web/20220527054128id_/https://magic.wizards.com/en/articles/archive/serious-fun/sealed-full-flavor-2009-12-08
+source_selection: Combined matching captures and kept their sources.
 archive_source:
   document_id: p44z7zaz
   capture_id: 684856
@@ -189,7 +205,7 @@ While this two-month adventure is just getting started (and having a few final k
 
 Here's my five-pack *Zendikar* card pool for the first two weeks (we're adding a pack on the third, fifth, seventh, and ninth weeks).
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="styborskis_sealed_pool">
 <h2>Styborski's Sealed Pool</h2>
 <p class="archive-deck-subtitle">Zendikar Sealed</p>
 <div class="archive-deck-lists">
@@ -314,7 +330,7 @@ Now that is a pretty nice pool to work with! There are awesome control cards in 
 
 There are a lot of potential decks with this pool. Here's some of what I've cooked up so far:
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="aggro_deck_for_duels">
 <h2>Aggro Deck for Duels</h2>
 <p class="archive-deck-subtitle">Zendikar Sealed</p>
 <div class="archive-deck-lists">
@@ -376,7 +392,7 @@ Boring.
 
 I've been itching to get Emperor games going. With the powerful control cards I opened I should be able to sit back as an Emperor and run with something like this.
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="control_deck_for_emperor">
 <h2>Control Deck for Emperor</h2>
 <p class="archive-deck-subtitle">Zendikar Sealed</p>
 <div class="archive-deck-lists">
@@ -442,7 +458,7 @@ This deck certainly doesn't come out the gates quick but does provide some late-
 
 General multiplayer presents a bevy of options, with strong picks in every color. I generally favor green for the rarely short supply of creatures with sizeable girth to work with and blue for the many options it invariably presents ... which is why I'll be packing this for my multiplayer games.
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="multiplayer_madness_for_sealed">
 <h2>Multiplayer Madness for Sealed</h2>
 <p class="archive-deck-subtitle">Zendikar Sealed</p>
 <div class="archive-deck-lists">

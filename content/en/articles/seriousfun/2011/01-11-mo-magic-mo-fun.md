@@ -50,7 +50,23 @@ sources:
   captured_at: '2022-01-28 18:37:11+00'
   capture_id: 1176543
   wayback_url: https://web.archive.org/web/20220128183711id_/https://magic.wizards.com/en/articles/archive/serious-fun/mo-magic-mo-fun-2011-01-11
-source_selection: The catalog's primary source rendered.
+- document_id: dwagh3pf
+  url: https://magic.wizards.com/en/articles/archive/serious-fun/mo-magic-mo-fun-2011-01-10
+  page_key: magic.wizards.com/en/articles/archive/serious-fun/mo-magic-mo-fun-2011-01-10
+  lang: en
+  template: drupal
+  captured_at: '2022-06-25 20:34:45+00'
+  capture_id: 1176542
+  wayback_url: https://web.archive.org/web/20220625203445id_/https://magic.wizards.com/en/articles/archive/serious-fun/mo-magic-mo-fun-2011-01-10
+- document_id: dwagh3pf
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/sf/125
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/sf/125
+  lang: en
+  template: aspx
+  captured_at: '2013-06-30 21:03:46+00'
+  capture_id: 676464
+  wayback_url: https://web.archive.org/web/20130630210346id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/sf/125
+source_selection: Combined matching captures and kept their sources.
 archive_source:
   document_id: ah596rgv
   capture_id: 1176543
@@ -70,6 +86,8 @@ So what do we do in the meantime? Perhaps a quick draft or two isn't something y
 To say that I play a lot of **Magic** is a fair assessment. But it's how I play that **Magic** that may surprise you: I almost always play with paper cards. Whether it's a product of my fascination with the smell of freshly opened booster packs, the comfort of using the cards I'd carried by hand for so long, or the dynamic environment of sitting down socially with friends, paper **Magic** is just how I do it.
 
 But I put the "almost" in there because I'm on an adventure. I want to try more **Magic** than I have ever before and the biggest piece I'm missing is the digital kind: **Magic Online**.
+
+### Better Gaming Through Science
 
 There's a lot of ways to get into **Magic Online** and it's up to you to find the way that works for you. I'll share a few over the coming months but today I have the most hilariously awesome ways to play in the digital age. It's something that despite being popular and hilariously random is almost impossible to replicate outside **Magic Online**.
 
@@ -104,6 +122,8 @@ In sum, [Momir Vig, Simic Visionary Avatar](https://web.archive.org/web/20110111
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/sf/sf125_02.jpg)  
 
+### Rand(Critter)=Awesome
+
 While you get a sense of what [Momir Vig, Simic Visionary Avatar](https://web.archive.org/web/20110111000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Momir%2BVig%252C%2BSimic%2BVisionary%2BAvatar) Basic is all about from the details above, let's dive into what these games actually feel like.
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/sf/sf125_match1Headera.jpg)  
@@ -121,6 +141,14 @@ A mistake was made. Of course, my mind didn't process seeing the [Shard Phoenix]
 A click later and I missed my chance to activate [Krosan Warchief](https://web.archive.org/web/20110111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krosan+Warchief)'s regeneration ability.
 
   
+
+**An Aside About Playing Online**
+
+In the world of paper cards and physically present friends, backing things up is easy. Everyone makes mistakes and in the all-too-often chaotic games I, and many of you, get into, it's a reassuring thought that if something breaks it can be restored just as quick.
+
+It isn't that way in the digital world. Mistakes happen, but there is no way to turn back time. A click, for the most part, is a final statement. One of the biggest lessons I'm taking away is that once you did or didn't do something you really do have to live with it online. There are no take-backs in the world of zeroes and ones.
+
+Tread with more care than you might otherwise.
 
 With the boards missing many creatures I was still in a tight spot: [Storm Spirit](https://web.archive.org/web/20110111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Storm+Spirit) was what felt like a huge creature while I didn't have my own with flying. After I dropped the [Anti-Bob](https://web.archive.org/web/20110111000000/https://magic.wizards.com/en/articles/archive/orgg-vs-bob-accounting-2004-12-02) ([Trained Orgg](https://web.archive.org/web/20110111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trained+Orgg)) I was dismayed to see futant's follow up turn yield the *actually huge* [Devouring Strossus](https://web.archive.org/web/20110111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Devouring+Strossus).
 
@@ -167,6 +195,16 @@ After trading my [Siege Wurm](https://web.archive.org/web/20110111000000/https:/
 Finally! Something for a truly back-and-forth tussle!
 
 So what happened? Technology. I think.
+
+**Another Aside About Playing Online**
+
+Friends come and go. Each of us have duties, responsibilities, and needs to attend to. I'd wager that the number of gaming sessions put on pause for things is something in the neighborhood of infinity. You can never really fault a player who just has to step away for a bit: it happens.
+
+The digital world is a bit different here, too. I had no indication that Neremos could have disconnected until the chat box updated when he signed back in. And then, well, Neremos left the game on my following turn.
+
+Behind the walls of text and lack of general chattiness of the players I played against, I know there are great reasons to step away from a computer. It's a very different sense of social interaction when a new game is only seconds away from any given game you're in!
+
+Keep this, too, in mind if you give **Magic Online** a try!
 
   
 

@@ -50,7 +50,23 @@ sources:
   captured_at: '2013-07-07 11:14:40+00'
   capture_id: 680331
   wayback_url: https://web.archive.org/web/20130707111440id_/https://www.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/sf/171
-source_selection: The catalog's primary source rendered.
+- document_id: krcp42aw
+  url: https://magic.wizards.com/en/articles/archive/serious-fun/one-million-fifty-one-thousand-two-hundred-minutes-2011-11-29
+  page_key: magic.wizards.com/en/articles/archive/serious-fun/one-million-fifty-one-thousand-two-hundred-minutes-2011-11-29
+  lang: en
+  template: drupal
+  captured_at: '2022-01-28 11:37:11+00'
+  capture_id: 1176826
+  wayback_url: https://web.archive.org/web/20220128113711id_/https://magic.wizards.com/en/articles/archive/serious-fun/one-million-fifty-one-thousand-two-hundred-minutes-2011-11-29
+- document_id: zx2814yr
+  url: https://magic.wizards.com/en/articles/archive/serious-fun/one-million-fifty-one-thousand-two-hundred-minutes-2011-11-28
+  page_key: magic.wizards.com/en/articles/archive/serious-fun/one-million-fifty-one-thousand-two-hundred-minutes-2011-11-28
+  lang: en
+  template: drupal
+  captured_at: '2022-07-05 21:47:57+00'
+  capture_id: 1176825
+  wayback_url: https://web.archive.org/web/20220705214757id_/https://magic.wizards.com/en/articles/archive/serious-fun/one-million-fifty-one-thousand-two-hundred-minutes-2011-11-28
+source_selection: Combined matching captures and kept their sources.
 archive_source:
   document_id: 0j4naz96
   capture_id: 680331
@@ -275,7 +291,7 @@ Preparing for Worlds was a whirlwind of work. I had decks to pull together, a ne
 
 I love Commander and other Singleton formats, and getting the chance to flex some of those muscles in the Modern world seems like fun. For example, this deck is what Mr. Looter himself was packing to play in San Francisco.
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="naya_aggro-loam">
 <h2>Naya Aggro-Loam</h2>
 <p class="archive-deck-subtitle">Filth Casserole</p>
 <div class="archive-deck-lists">

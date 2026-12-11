@@ -57,7 +57,15 @@ sources:
   captured_at: '2017-08-11 13:22:40+00'
   capture_id: 1207118
   wayback_url: https://web.archive.org/web/20170811132240id_/http://magic.wizards.com/en/articles/archive/top-decks/going-big-and-going-home-2013-04-25
-source_selection: The catalog's primary source rendered.
+- document_id: 4xtf5rnz
+  url: http://magic.wizards.com/en/articles/archive/command-tower/going-big-and-going-home-2013-04-24
+  page_key: magic.wizards.com/en/articles/archive/command-tower/going-big-and-going-home-2013-04-24
+  lang: en
+  template: drupal
+  captured_at: '2015-02-04 07:37:40+00'
+  capture_id: 268249
+  wayback_url: https://web.archive.org/web/20150204073740id_/http://magic.wizards.com/en/articles/archive/command-tower/going-big-and-going-home-2013-04-24
+source_selection: Combined matching captures and kept their sources.
 archive_source:
   document_id: 55nv3yxt
   capture_id: 383047
@@ -173,17 +181,17 @@ render_recovery:
   - Skullclamp
   occurrences: 215
 ---
-Everybody loves Varolz, the Scar-Striped, or at least that's [what I gathered from you](/en/articles/command-tower/2013/04-11-do-you-know-the-mushroom-man). His flourishing body fungus (and likely halitosis) didn't deter a landslide of feedback about cards that work with him, and the palpable excitement about *Dragon's Maze* in general was clear as well. 
+Everybody loves [Varolz, the Scar-Striped](https://web.archive.org/web/20130424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Varolz%2C+the+Scar-Striped), or at least that's [what I gathered from you](/en/articles/command-tower/2013/04-11-do-you-know-the-mushroom-man). His flourishing body fungus (and likely halitosis) didn't deter a landslide of feedback about cards that work with him, and the palpable excitement about *Dragon's Maze* in general was clear as well.
 
 ![](http://media.wizards.com/images/magic/daily/ct/ct244_varolz.jpg) 
 
-Varolz, the Scar-Striped | Art by [Adam Paquette](https://web.archive.org/web/20130425000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22adam%20paquette%22])
+[Varolz, the Scar-Striped](https://web.archive.org/web/20130424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Varolz%2C+the+Scar-Striped+) | Art by [Adam Paquette](https://web.archive.org/web/20130425000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22adam%20paquette%22])
 
 We'll get to *Dragon's Maze* proper later (you'll want to jump to the end if Varolz isn't your cup of Commander tea), but it's time to look over what Varolz means to you and which six cards you felt were indispensable for the legendary Troll Warrior. 
 
 ### Theme Versus Value
 
-When [we first looked at](/en/articles/command-tower/2013/04-11-do-you-know-the-mushroom-man) Varolz, the Scar-Striped, we ended with a recap of the many angles of cards we could take with him: 
+When [we first looked at](/en/articles/command-tower/2013/04-11-do-you-know-the-mushroom-man) [Varolz, the Scar-Striped](https://web.archive.org/web/20130424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Varolz%2C+the+Scar-Striped), we ended with a recap of the many angles of cards we could take with him:
 
 *   Creatures you want to scavenge
 *   Creatures that put themselves into the graveyard while giving us effects
@@ -195,19 +203,19 @@ When [we first looked at](/en/articles/command-tower/2013/04-11-do-you-know-the-
 
 The fact we can easily list this many options for approaching him led to diverse feedback, except for a handful of cards that appears in most of your lists:
 
-*   Phyrexian Dreadnought and Death's Shadow
-*   Lightning Greaves and Swiftfoot Boots
-*   Corpsejack Menace and Riftsweeper
+*   [Phyrexian Dreadnought](https://web.archive.org/web/20130424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Dreadnought) and [Death's Shadow](https://web.archive.org/web/20130424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Death%27s+Shadow)
+*   [Lightning Greaves](https://web.archive.org/web/20130424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Greaves) and [Swiftfoot Boots](https://web.archive.org/web/20130424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swiftfoot+Boots)
+*   [Corpsejack Menace](https://web.archive.org/web/20130424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Corpsejack+Menace) and [Riftsweeper](https://web.archive.org/web/20130424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Riftsweeper)
 
 At least one of these six cards appeared in most of the lists you sent in, and they all serve different, valuable purposes.
 
-Death's Shadow, and its distant relative Phyrexian Dreadnought, are the epitome of getting bang for your granting-scavenge buck. Generally, casting either card will let you move your creature to the graveyard immediately, where spending just one more mana will put a pile of +1/+1 counters on something. Maximizing your counters to mana spent is an easy idea to follow, but it comes at a price. 
+[Death's Shadow](https://web.archive.org/web/20130424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Death%27s+Shadow), and its distant relative [Phyrexian Dreadnought](https://web.archive.org/web/20130424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Dreadnought), are the epitome of getting bang for your granting-scavenge buck. Generally, casting either card will let you move your creature to the graveyard immediately, where spending just one more mana will put a pile of +1/+1 counters on something. Maximizing your counters to mana spent is an easy idea to follow, but it comes at a price.
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Death's Shadow" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Death%27s%20Shadow&amp;options=">&#10;          </a>&#10;        </div>&#10;      </div>&#10;    </td>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Phyrexian Dreadnought" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Phyrexian%20Dreadnought&amp;options=">&#10;          </a>&#10;        </div>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
   
 
-Consider Lightning Greaves and Swiftfoot Boots, which grant haste and protection when equipped. This is certainly helpful for Varolz, but these Equipment are staples in Commander that enhance nearly any deck. Supporting your best creatures with Greaves or Boots is helpful at any point in the game. Cards like Death's Shadow are best *only* with Varolz doing his thing. This means that when Varolz is otherwise unavailable, that titanic Phyrexian Dreadnought is going to seem pretty weak. 
+Consider [Lightning Greaves](https://web.archive.org/web/20130424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Greaves) and [Swiftfoot Boots](https://web.archive.org/web/20130424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swiftfoot+Boots), which grant haste and protection when equipped. This is certainly helpful for Varolz, but these Equipment are staples in Commander that enhance nearly any deck. Supporting your best creatures with Greaves or Boots is helpful at any point in the game. Cards like [Death's Shadow](https://web.archive.org/web/20130424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Death%27s+Shadow) are best *only* with Varolz doing his thing. This means that when Varolz is otherwise unavailable, that titanic [Phyrexian Dreadnought](https://web.archive.org/web/20130424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Dreadnought) is going to seem pretty weak.
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Lightning Greaves" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Lightning%20Greaves&amp;options=">&#10;          </a>&#10;        </div>&#10;      </div>&#10;    </td>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Swiftfoot Boots" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Swiftfoot%20Boots&amp;options=">&#10;          </a>&#10;        </div>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
@@ -221,14 +229,14 @@ It's the same drawback for Corpsejack Menace and Riftsweeper: If you put too man
 
 Many of you naturally picked up on this balance with your suggestions, like Angus:
 
-*   Death's Shadow—Insane to scavenge
-*   Phyrexian Dreadnought—Insane to scavenge
-*   Thought Gorger—Draw all the cards
-*   Mindless Automaton—Draw all the cards
-*   Triskelion—Scavenging you the best fireballs ever
-*   Troll Ascetic—Suit up with counters
+*   [Death's Shadow](https://web.archive.org/web/20130424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Death%27s+Shadow)—Insane to scavenge
+*   [Phyrexian Dreadnought](https://web.archive.org/web/20130424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Dreadnought)—Insane to scavenge
+*   [Thought Gorger](https://web.archive.org/web/20130424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thought+Gorger)—Draw all the cards
+*   [Mindless Automaton](https://web.archive.org/web/20130424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mindless+Automaton)—Draw all the cards
+*   [Triskelion](https://web.archive.org/web/20130424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Triskelion)—Scavenging you the best fireballs ever
+*   [Troll Ascetic](https://web.archive.org/web/20130424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Troll+Ascetic)—Suit up with counters
 
-Thought Gorger and Mindless Automaton are clever ways to make the most of +1/+1 counters. Drawing cards is always powerful, but without Varolz around you'd still be happy to use them. Triskelion and Troll Ascetic are offensive ways to apply counters but still do some work without any extras. 
+[Thought Gorger](https://web.archive.org/web/20130424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thought+Gorger) and [Mindless Automaton](https://web.archive.org/web/20130424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mindless+Automaton) are clever ways to make the most of +1/+1 counters. Drawing cards is always powerful, but without Varolz around you'd still be happy to use them. [Triskelion](https://web.archive.org/web/20130424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Triskelion) and [Troll Ascetic](https://web.archive.org/web/20130424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Troll+Ascetic) are offensive ways to apply counters but still do some work without any extras.
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Thought Gorger" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Thought%20Gorger&amp;options=">&#10;          </a>&#10;        </div>&#10;      </div>&#10;    </td>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Troll Ascetic" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Troll%20Ascetic&amp;options=">&#10;          </a>&#10;        </div>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
@@ -238,29 +246,29 @@ Joshua had similar thoughts:
 
 *   Phyrexian Dreadnought/Death's Shadow—Both serve the same purpose: die upon coming into play and immediately provide 12 or 13 counters for one mana with scavenge.
 *   Slaughterhorn/\[any bloodrush creature\]—Use bloodrush to pump something and then scavenge it back out of the graveyard.
-*   Death's Presence—Now you get double +1/+1 counters; Dreadnought becomes two mana for 24 counters.
-*   Wild Beastmaster—Why put counters on another solitary creature when she can pump them all?
-*   Primordial Hydra—24 counters from the Dreadnought? Make that 48 next go—with trample.
-*   Thrun, the Last Troll—Sick of spending all your mana scavenging huge creatures to see them removed? Here, have someone who can't be targeted or killed.
+*   [Death's Presence](https://web.archive.org/web/20130424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Death%27s+Presence)—Now you get double +1/+1 counters; Dreadnought becomes two mana for 24 counters.
+*   [Wild Beastmaster](https://web.archive.org/web/20130424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Beastmaster)—Why put counters on another solitary creature when she can pump them all?
+*   [Primordial Hydra](https://web.archive.org/web/20130424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primordial+Hydra)—24 counters from the Dreadnought? Make that 48 next go—with trample.
+*   [Thrun, the Last Troll](https://web.archive.org/web/20130424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thrun%2C+the+Last+Troll)—Sick of spending all your mana scavenging huge creatures to see them removed? Here, have someone who can't be targeted or killed.
 
-Slaughterhorn, and the green half of the bloodrush family, work wonderfully with Varolz just as described. The pump-all Wild Beastmaster and legendary Ascetic himself, Thrun, the Last Troll, have obvious uses with +1/+1 counters, but are otherwise serviceable (particularly alongside bloodrush). 
+[Slaughterhorn](https://web.archive.org/web/20130424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slaughterhorn), and the green half of the bloodrush family, work wonderfully with Varolz just as described. The pump-all [Wild Beastmaster](https://web.archive.org/web/20130424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Beastmaster) and legendary Ascetic himself, [Thrun, the Last Troll](https://web.archive.org/web/20130424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thrun%2C+the+Last+Troll), have obvious uses with +1/+1 counters, but are otherwise serviceable (particularly alongside bloodrush).
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Slaughterhorn" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Slaughterhorn&amp;options=">&#10;          </a>&#10;        </div>&#10;      </div>&#10;    </td>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Wild Beastmaster" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Wild%20Beastmaster&amp;options=">&#10;          </a>&#10;        </div>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
   
 
-The self-doubling power of Primordial Hydra was another running theme, such as in Alan's suggestions: 
+The self-doubling power of [Primordial Hydra](https://web.archive.org/web/20130424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primordial+Hydra) was another running theme, such as in Alan's suggestions:
 
-*   Hell's Caretaker—For getting back some of those "comes into play" creatures and sacrificing a creature you want to scavenge.
-*   Bramblewood Paragon—So that chump blocking isn't an option for your opponent.
-*   Death's Presence—Get counters when you sacrifice as well as when you scavenge.
-*   Fertilid—Scavenge onto him to get more and more land fetch.
-*   Primordial Hydra—Put him down cheap, grow him fast with scavenge and counter doubling.
-*   Bone Splinters—Destruction and sacrifice.
+*   [Hell's Caretaker](https://web.archive.org/web/20130424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hell%27s+Caretaker)—For getting back some of those "comes into play" creatures and sacrificing a creature you want to scavenge.
+*   [Bramblewood Paragon](https://web.archive.org/web/20130424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bramblewood+Paragon)—So that chump blocking isn't an option for your opponent.
+*   [Death's Presence](https://web.archive.org/web/20130424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Death%27s+Presence)—Get counters when you sacrifice as well as when you scavenge.
+*   [Fertilid](https://web.archive.org/web/20130424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fertilid)—Scavenge onto him to get more and more land fetch.
+*   [Primordial Hydra](https://web.archive.org/web/20130424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primordial+Hydra)—Put him down cheap, grow him fast with scavenge and counter doubling.
+*   [Bone Splinters](https://web.archive.org/web/20130424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bone+Splinters)—Destruction and sacrifice.
 
-Alan focused in on the idea of using creatures with "when this enters the battlefield" effects (Viridian Shaman, Nekrataal, and friends) as a way to build a bigger backbone. Bone Splinters plays off the fact we *want* to have extra creatures in the graveyard, and Hell's Caretaker is a great way to play switcheroo for effects on creatures who have passed on. The *Return to Ravnica* counter-maker Death's Presence is a way to double up counters that won't startle opponents the way Doubling Season would—at least until you start using it. 
+Alan focused in on the idea of using creatures with "when this enters the battlefield" effects ([Viridian Shaman](https://web.archive.org/web/20130424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Viridian+Shaman), [Nekrataal](https://web.archive.org/web/20130424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nekrataal), and friends) as a way to build a bigger backbone. [Bone Splinters](https://web.archive.org/web/20130424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bone+Splinters) plays off the fact we *want* to have extra creatures in the graveyard, and [Hell's Caretaker](https://web.archive.org/web/20130424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hell%27s+Caretaker) is a great way to play switcheroo for effects on creatures who have passed on. The *Return to Ravnica* counter-maker [Death's Presence](https://web.archive.org/web/20130424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Death%27s+Presence) is a way to double up counters that won't startle opponents the way [Doubling Season](https://web.archive.org/web/20130424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doubling+Season) would—at least until you start using it.
 
-The card I like most in Alan's list is Fertilid. Having enough mana to scavenge, or scavenge and go on to do other stuff during the turn, is certainly something to keep in mind. As a rule, I try to include plenty of mana sources—and ways to get them—in my Commander decks. 
+The card I like most in Alan's list is [Fertilid](https://web.archive.org/web/20130424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fertilid). Having enough mana to scavenge, or scavenge and go on to do other stuff during the turn, is certainly something to keep in mind. As a rule, I try to include plenty of mana sources—and ways to get them—in my Commander decks.
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Fertilid" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Fertilid&amp;options=">&#10;          </a>&#10;        </div>&#10;      </div>&#10;    </td>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Death's Presence" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Death%27s%20Presence&amp;options=">&#10;          </a>&#10;        </div>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
@@ -268,23 +276,23 @@ The card I like most in Alan's list is Fertilid. Having enough mana to scavenge,
 
 Two groups of cards play well with this approach. First, Dio's chosen six:
 
-*   Viridian Emissary
-*   Dawntreader Elk
-*   Diligent Farmhand
-*   Yavimaya Granger
-*   Ondu Giant
-*   Seedguide Ash
+*   [Viridian Emissary](https://web.archive.org/web/20130424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Viridian+Emissary)
+*   [Dawntreader Elk](https://web.archive.org/web/20130424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dawntreader+Elk)
+*   [Diligent Farmhand](https://web.archive.org/web/20130424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Diligent+Farmhand)
+*   [Yavimaya Granger](https://web.archive.org/web/20130424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yavimaya+Granger)
+*   [Ondu Giant](https://web.archive.org/web/20130424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ondu+Giant)
+*   [Seedguide Ash](https://web.archive.org/web/20130424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seedguide+Ash)
 
 As well as Rob's:
 
-*   Death's Shadow
-*   Phyrexian Dreadnought
-*   Shizo, Death's Storehouse
-*   Rogue's Passage
-*   Sewers of Estark (OK, this was going to be Trailblazer's Boots, which are almost definitely better, but come on, Sewers is obviously the more hilarious choice)
-*   Fireshrieker
+*   [Death's Shadow](https://web.archive.org/web/20130424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Death%27s+Shadow)
+*   [Phyrexian Dreadnought](https://web.archive.org/web/20130424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Dreadnought)
+*   [Shizo, Death's Storehouse](https://web.archive.org/web/20130424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shizo%2C+Death%27s+Storehouse)
+*   [Rogue's Passage](https://web.archive.org/web/20130424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rogue%27s+Passage)
+*   [Sewers of Estark](https://web.archive.org/web/20130424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sewers+of+Estark) (OK, this was going to be [Trailblazer's Boots](https://web.archive.org/web/20130424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trailblazer%27s+Boots), which are almost definitely better, but come on, Sewers is obviously the more hilarious choice)
+*   [Fireshrieker](https://web.archive.org/web/20130424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fireshrieker)
 
-Many of Dio's choices lined up with my suggestions for creatures that come with spells stapled onto them, but the point is clear: Keep the mana flowing, then make the most of it with scavenge. While finding enough lands to do whatever you'd like is effective, another way is to use lands that double up as spells, such as Rob's selection of Rogue's Passage and Shizo, Death's Storehouse. Making a massive, +1/+1-counter-enhanced fatty difficult to block can go a long way toward dealing damage, and works well with targets for counters (like Troll Ascetic). 
+Many of Dio's choices lined up with my suggestions for creatures that come with spells stapled onto them, but the point is clear: Keep the mana flowing, then make the most of it with scavenge. While finding enough lands to do whatever you'd like is effective, another way is to use lands that double up as spells, such as Rob's selection of [Rogue's Passage](https://web.archive.org/web/20130424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rogue%27s+Passage) and [Shizo, Death's Storehouse](https://web.archive.org/web/20130424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shizo%2C+Death%27s+Storehouse). Making a massive, +1/+1-counter-enhanced fatty difficult to block can go a long way toward dealing damage, and works well with targets for counters (like [Troll Ascetic](https://web.archive.org/web/20130424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Troll+Ascetic)).
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Rogue's Passage" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Rogue%27s%20Passage&amp;options=">&#10;          </a>&#10;        </div>&#10;      </div>&#10;    </td>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Shizo, Death's Storehouse" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Shizo,%20Death%27s%20Storehouse&amp;options=">&#10;          </a>&#10;        </div>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
@@ -292,12 +300,12 @@ Many of Dio's choices lined up with my suggestions for creatures that come with 
 
 Of course, Phineas went a little further:
 
-*   Woodland Cemetery—the second-best GB dual land.
-*   Golgari Rot Farm—the best GB dual land, with a small synergy with Varolz if played on turn 2.
-*   Twilight Mire—fantastic for color-fixing, if a bit pricey given the Modern price jump.
-*   Overgrown Tomb—there's no excuse for not owning one anymore.
-*   Swamp—so good I'd include it in multiples.
-*   Forest—one of the best cards in Commander; I'd also include it in multiples.
+*   [Woodland Cemetery](https://web.archive.org/web/20130424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Woodland+Cemetery)—the second-best GB dual land.
+*   [Golgari Rot Farm](https://web.archive.org/web/20130424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Golgari+Rot+Farm)—the best GB dual land, with a small synergy with Varolz if played on turn 2.
+*   [Twilight Mire](https://web.archive.org/web/20130424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Twilight+Mire)—fantastic for color-fixing, if a bit pricey given the Modern price jump.
+*   [Overgrown Tomb](https://web.archive.org/web/20130424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Overgrown+Tomb)—there's no excuse for not owning one anymore.
+*   [Swamp](https://web.archive.org/web/20130424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swamp)—so good I'd include it in multiples.
+*   [Forest](https://web.archive.org/web/20130424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest)—one of the best cards in Commander; I'd also include it in multiples.
 
 Please let me know if anyone else was enough of a wise guy to send you a response like this.
 
@@ -307,17 +315,17 @@ No one did, Phineas, but you did give me an easy way to show off basic lands are
 
   
 
-Going back to Varolz, the Scar-Striped, piling the counters up onto one creature is a risky proposition. Some of you, like Mark, looked wider for placing the +1/+1 counters: 
+Going back to [Varolz, the Scar-Striped](https://web.archive.org/web/20130424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Varolz%2C+the+Scar-Striped), piling the counters up onto one creature is a risky proposition. Some of you, like Mark, looked wider for placing the +1/+1 counters:
 
-*   Cauldron of Souls—Persist is strictly better when +1/+1s are readily available
-*   Puppeteer Clique—+1/+1 x Persist + steal + targeted graveyard removal = awesomeness
-*   Forgotten Ancient—+1/+1 counters for everyone
-*   Contagion Engine—Even more +1/+1 counters
-*   Deity of Scars—Beasty and great scavenge value
+*   [Cauldron of Souls](https://web.archive.org/web/20130424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cauldron+of+Souls)—Persist is strictly better when +1/+1s are readily available
+*   [Puppeteer Clique](https://web.archive.org/web/20130424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Puppeteer+Clique)—+1/+1 x Persist + steal + targeted graveyard removal = awesomeness
+*   [Forgotten Ancient](https://web.archive.org/web/20130424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forgotten+Ancient)—+1/+1 counters for everyone
+*   [Contagion Engine](https://web.archive.org/web/20130424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Contagion+Engine)—Even more +1/+1 counters
+*   [Deity of Scars](https://web.archive.org/web/20130424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deity+of+Scars)—Beasty and great scavenge value
 
-Honorable Mention: Because I'm a Timmy, Armor Thrull. Knowing the faces people would make for playing it, let alone sacking it for the +1/+2 to scavenge it. Priceless. 
+Honorable Mention: Because I'm a Timmy, [Armor Thrull](https://web.archive.org/web/20130424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Armor+Thrull). Knowing the faces people would make for playing it, let alone sacking it for the +1/+2 to scavenge it. Priceless.
 
-Armor Thrull is cute, and certainly won't scare anyone, but everything else in Mark's list is solid. Since [+1/+1 and -1/-1 counters cancel each other out](/en/articles/askwizards/2008/04-01-ask-wizards-april-2008#040708), using Cauldron of Souls and Puppeteer Clique (among any other creatures with persist) can get silly quickly. Forgotten Ancient, the [first creation from You Make the Card](/en/articles/youmakethecard/2002/12-06-you-make-the-card-wrapup), lets you move +1/+1 counters around from it as you see fit when you start your turn, which is ideal when Contagion Engine is around to proliferate. Deity of Scars is a fine fit if you'd prefer to see more Spiritmonger and Ant Queen–type creatures that work well on their own and are dandy to scavenge later. 
+[Armor Thrull](https://web.archive.org/web/20130424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Armor+Thrull) is cute, and certainly won't scare anyone, but everything else in Mark's list is solid. Since [+1/+1 and -1/-1 counters cancel each other out](/en/articles/askwizards/2008/04-01-ask-wizards-april-2008#040708), using [Cauldron of Souls](https://web.archive.org/web/20130424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cauldron+of+Souls) and [Puppeteer Clique](https://web.archive.org/web/20130424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Puppeteer+Clique) (among any other creatures with persist) can get silly quickly. [Forgotten Ancient](https://web.archive.org/web/20130424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forgotten+Ancient), the [first creation from You Make the Card](/en/articles/youmakethecard/2002/12-06-you-make-the-card-wrapup), lets you move +1/+1 counters around from it as you see fit when you start your turn, which is ideal when [Contagion Engine](https://web.archive.org/web/20130424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Contagion+Engine) is around to proliferate. [Deity of Scars](https://web.archive.org/web/20130424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deity+of+Scars) is a fine fit if you'd prefer to see more [Spiritmonger](https://web.archive.org/web/20130424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spiritmonger) and [Ant Queen](https://web.archive.org/web/20130424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ant+Queen)–type creatures that work well on their own and are dandy to scavenge later.
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Cauldron of Souls" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Cauldron%20of%20Souls&amp;options=">&#10;          </a>&#10;        </div>&#10;      </div>&#10;    </td>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Puppeteer Clique" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Puppeteer%20Clique&amp;options=">&#10;          </a>&#10;        </div>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
@@ -325,16 +333,16 @@ Armor Thrull is cute, and certainly won't scare anyone, but everything else in M
 
 Yet through all these looks there are a few tacks we didn't yet take, such as (another) Rob's tribal choices:
 
-*   Bramblewood Paragon
-*   Sosuke, Son of Seshiro
-*   Obsidian Battle-Axe
-*   Reassembling Skeleton
-*   Nacatl War-Pride
-*   Drumhunter
+*   [Bramblewood Paragon](https://web.archive.org/web/20130424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bramblewood+Paragon)
+*   [Sosuke, Son of Seshiro](https://web.archive.org/web/20130424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sosuke%2C+Son+of+Seshiro)
+*   [Obsidian Battle-Axe](https://web.archive.org/web/20130424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Obsidian+Battle-Axe)
+*   [Reassembling Skeleton](https://web.archive.org/web/20130424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reassembling+Skeleton)
+*   [Nacatl War-Pride](https://web.archive.org/web/20130424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nacatl+War-Pride)
+*   [Drumhunter](https://web.archive.org/web/20130424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drumhunter)
 
-Tribal always pulls on me harder than any other in Commander, and though Varolz's tribes don't provide much, one is quite potent: Warriors. All six of the cards here have the subtype; the first three are specifically capable of helping said subtype as well. Reassembling Skeleton and Drumhunter are more utility cards that should aid Varolz even without the tribe setting up. Nacatl War-Pride mostly has the opportunity to make a ton of Warriors quite suddenly, and allows Varolz through easier. Bramblewood Paragon, though, is the star, playing in both the Tribal angle and the built-in +1/+1 counter theme Varolz brings with scavenge. 
+Tribal always pulls on me harder than any other in Commander, and though Varolz's tribes don't provide much, one is quite potent: Warriors. All six of the cards here have the subtype; the first three are specifically capable of helping said subtype as well. [Reassembling Skeleton](https://web.archive.org/web/20130424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reassembling+Skeleton) and [Drumhunter](https://web.archive.org/web/20130424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drumhunter) are more utility cards that should aid Varolz even without the tribe setting up. [Nacatl War-Pride](https://web.archive.org/web/20130424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nacatl+War-Pride) mostly has the opportunity to make a ton of Warriors quite suddenly, and allows Varolz through easier. [Bramblewood Paragon](https://web.archive.org/web/20130424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bramblewood+Paragon), though, is the star, playing in both the Tribal angle and the built-in +1/+1 counter theme Varolz brings with scavenge.
 
-When you look at Varolz you can immediately see that he's a Troll. Rob's Warrior angle is a compelling way to edge our fearless leader into combat. Obsidian Battle-Axe is a free way to grant haste when we bring Varolz to the battlefield, and Bramblewood Paragon ensures he hits hard on the attack. Everything else is gravy, and that's okay too. 
+When you look at Varolz you can immediately see that he's a Troll. Rob's Warrior angle is a compelling way to edge our fearless leader into combat. [Obsidian Battle-Axe](https://web.archive.org/web/20130424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Obsidian+Battle-Axe) is a free way to grant haste when we bring Varolz to the battlefield, and [Bramblewood Paragon](https://web.archive.org/web/20130424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bramblewood+Paragon) ensures he hits hard on the attack. Everything else is gravy, and that's okay too.
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Bramblewood Paragon" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Bramblewood%20Paragon&amp;options=">&#10;          </a>&#10;        </div>&#10;      </div>&#10;    </td>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Obsidian Battle-Axe" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Obsidian%20Battle-Axe&amp;options=">&#10;          </a>&#10;        </div>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
@@ -342,18 +350,18 @@ When you look at Varolz you can immediately see that he's a Troll. Rob's Warrior
 
 Philipp had another way to play victory with Varolz:
 
-*   Morality Shift
-*   Living Death
-*   Living End
-*   Tombstone Stairwell
-*   Time of Need
-*   Eldrazi Monument
+*   [Morality Shift](https://web.archive.org/web/20130424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Morality+Shift)
+*   [Living Death](https://web.archive.org/web/20130424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Living+Death)
+*   [Living End](https://web.archive.org/web/20130424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Living+End)
+*   [Tombstone Stairwell](https://web.archive.org/web/20130424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tombstone+Stairwell)
+*   [Time of Need](https://web.archive.org/web/20130424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time+of+Need)
+*   [Eldrazi Monument](https://web.archive.org/web/20130424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eldrazi+Monument)
 
 Ever since my opponents started tucking my commanders—most of them central pieces of their decks—I started to put alternate win conditions into my decks, or at least ways to get the key components back. My opponents always go for the commander with the most impacting rules text—Varolz basically has a huge target painted on him.
 
 My choice of cards not only protects your Commander, but adds useful tools that under the right circumstances can win the game on their own.
 
-Tucking—putting an opponent's card into his or her library—is a strong way to fight against powerful commanders. Philip's options let him play on despite the potent move by maximizing the idea of a graveyard full of creatures. Morality Shift can dump them all there in one shot, while Living Death and Living End can put them onto the battlefield instead. Tombstone Stairwell is one way to leave creatures in the graveyard but get something for putting them there without Varolz around. Time of Need is the foil to tuck effects, and Eldrazi Monument will stop all but the most powerful of ways to remove creatures from the battlefield. 
+Tucking—putting an opponent's card into his or her library—is a strong way to fight against powerful commanders. Philip's options let him play on despite the potent move by maximizing the idea of a graveyard full of creatures. [Morality Shift](https://web.archive.org/web/20130424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Morality+Shift) can dump them all there in one shot, while [Living Death](https://web.archive.org/web/20130424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Living+Death) and [Living End](https://web.archive.org/web/20130424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Living+End) can put them onto the battlefield instead. [Tombstone Stairwell](https://web.archive.org/web/20130424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tombstone+Stairwell) is one way to leave creatures in the graveyard but get something for putting them there without Varolz around. [Time of Need](https://web.archive.org/web/20130424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time+of+Need) is the foil to tuck effects, and [Eldrazi Monument](https://web.archive.org/web/20130424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eldrazi+Monument) will stop all but the most powerful of ways to remove creatures from the battlefield.
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Morality Shift" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Morality%20Shift&amp;options=">&#10;          </a>&#10;        </div>&#10;      </div>&#10;    </td>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Tombstone Stairwell" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Tombstone%20Stairwell&amp;options=">&#10;          </a>&#10;        </div>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
@@ -469,7 +477,7 @@ So where do we end up? Between our first encounter and today's cross-section of 
 
   
 
-I focused in on creatures that hit the battlefield firing, then turn into delicious Troll-food later in the game. Living Death and Cauldron of Souls make appearances, as do Mindless Automaton, Thought Gorger and Hell's Caretaker. The creativity you brought to the table is stunning, and once *Dragon's Maze* is released on **Magic Online** [in a few weeks](/en/articles/feature/2013/04-23-dragons-maze-prerelease-release-events-and-wide-beta-spotlight), I'll be sure to give this a test drive. 
+I focused in on creatures that hit the battlefield firing, then turn into delicious Troll-food later in the game. [Living Death](https://web.archive.org/web/20130424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Living+Death) and [Cauldron of Souls](https://web.archive.org/web/20130424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cauldron+of+Souls) make appearances, as do [Mindless Automaton](https://web.archive.org/web/20130424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mindless+Automaton), [Thought Gorger](https://web.archive.org/web/20130424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thought+Gorger) and [Hell's Caretaker](https://web.archive.org/web/20130424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hell%27s+Caretaker). The creativity you brought to the table is stunning, and once *Dragon's Maze* is released on **Magic Online** [in a few weeks](/en/articles/feature/2013/04-23-dragons-maze-prerelease-release-events-and-wide-beta-spotlight), I'll be sure to give this a test drive.
 
 Of course, *Dragon's Maze* in its first form will be available [at this weekend's Prerelease events](/en/events/2008/prerelease-facts/worldwide-prerelease-tournaments), so now's a great time to check out [the Gatherer](https://web.archive.org/web/20130425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?sort=cn+&action=advanced&set=[%22Dragon%27s%20Maze%22]) and [*Dragon's Maze* Card Image Gallery](https://web.archive.org/web/20140218013900/http://www.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/dragonsmaze/cig) to see everything the set has to offer. 
 

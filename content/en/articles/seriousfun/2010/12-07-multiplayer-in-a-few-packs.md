@@ -50,7 +50,23 @@ sources:
   captured_at: '2011-03-11 02:44:54+00'
   capture_id: 676418
   wayback_url: https://web.archive.org/web/20110311024454id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/sf/120
-source_selection: The catalog's primary source rendered.
+- document_id: z3vry6vv
+  url: https://magic.wizards.com/en/articles/archive/serious-fun/multiplayer-few-packs-2010-12-06
+  page_key: magic.wizards.com/en/articles/archive/serious-fun/multiplayer-few-packs-2010-12-06
+  lang: en
+  template: drupal
+  captured_at: '2022-08-13 13:42:20+00'
+  capture_id: 1176652
+  wayback_url: https://web.archive.org/web/20220813134220id_/https://magic.wizards.com/en/articles/archive/serious-fun/multiplayer-few-packs-2010-12-06
+- document_id: z3vry6vv
+  url: https://magic.wizards.com/en/articles/archive/serious-fun/multiplayer-few-packs-2010-12-07
+  page_key: magic.wizards.com/en/articles/archive/serious-fun/multiplayer-few-packs-2010-12-07
+  lang: en
+  template: drupal
+  captured_at: '2022-05-20 16:27:46+00'
+  capture_id: 1176653
+  wayback_url: https://web.archive.org/web/20220520162746id_/https://magic.wizards.com/en/articles/archive/serious-fun/multiplayer-few-packs-2010-12-07
+source_selection: Combined matching captures and kept their sources.
 archive_source:
   document_id: na35sx4p
   capture_id: 676418
@@ -802,7 +818,7 @@ Finally, the past few years have brought many sets focused on more restrictive i
 
 While reading about how the possibilities in *Scars of Mirrodin* are diverse can be fine, let's get our hands dirty and dive into some deck building. Here is my starting sealed pool for my league. Build the multiplayer deck you would want then click on the reveal link below to see what I had brewed up.
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="adams_sealed_league_pool">
 <h2>Adam's Sealed League Pool</h2>
 <p class="archive-deck-subtitle">Scars of Mirrodin Sealed</p>
 <div class="archive-deck-lists">
@@ -918,7 +934,7 @@ While reading about how the possibilities in *Scars of Mirrodin* are diverse can
 
 Reveal the rest of the story! (Pro Tip: Write your deck list down and post it on the forum! I'd love to see how you thought about everything!)
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="adams_multiplayer_sealed_deck">
 <h2>Adam's Multiplayer Sealed Deck</h2>
 <p class="archive-deck-subtitle">Scars of Mirrodin Sealed</p>
 <div class="archive-deck-lists">
