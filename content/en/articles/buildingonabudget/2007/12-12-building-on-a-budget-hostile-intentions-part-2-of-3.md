@@ -50,6 +50,30 @@ sources:
   captured_at: '2007-12-14 05:53:37+00'
   capture_id: 1260927
   wayback_url: https://web.archive.org/web/20071214055337id_/http://www.wizards.com/default.asp?x=mtgcom/daily/bb142&=RSS-MTGCOM
+- document_id: aq8ymm4m
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/bb142
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtgcom/daily/bb142
+  lang: en
+  template: aspx
+  captured_at: '2013-07-07 18:01:41+00'
+  capture_id: 781731
+  wayback_url: https://web.archive.org/web/20130707180141id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/bb142
+- document_id: aq8ymm4m
+  url: http://www.wizards.com/default.asp?x=mtgcom/daily/bb142
+  page_key: wizards.com/default.asp?x=mtgcom/daily/bb142
+  lang: en
+  template: classic_asp
+  captured_at: '2008-06-24 03:39:19+00'
+  capture_id: 1933932
+  wayback_url: https://web.archive.org/web/20080624033919id_/http://www.wizards.com/default.asp?x=mtgcom/daily/bb142
+- document_id: nxw0nbx9
+  url: https://magic.wizards.com/en/articles/archive/building-budget/hostile-intentions-part-2-3-2007-12-12
+  page_key: magic.wizards.com/en/articles/archive/building-budget/hostile-intentions-part-2-3-2007-12-12
+  lang: en
+  template: drupal
+  captured_at: '2021-10-26 19:29:28+00'
+  capture_id: 235069
+  wayback_url: https://web.archive.org/web/20211026192928id_/https://magic.wizards.com/en/articles/archive/building-budget/hostile-intentions-part-2-3-2007-12-12
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 2qs9ed4e
@@ -1550,7 +1574,7 @@ Before we get to that – originally this week's column was going to focus on on
 
 Wow, Classic and Singleton finished neck and neck! Because there was so little variance here, I'm going to have a revote with just three options:
 
-<table>&#10;<tbody><tr>&#10;<td>&#10;<table>&#10;<tbody><tr>&#10;<td>&#10;                 <b> Which format would you like to see Ben explore on a budget?</b></td>&#10;<td> </td>&#10;<td><img alt="" src="https://i.ormos.uk/7d/ea/7deab367d2187ba6dc0e8758afb21d975578affe86883947e65fa45de83cb2e0.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td colspan="3">&#10;<table>&#10;<tbody><tr>&#10;<td>&#10;Classic, where most cards are legal.<br> Highlander, where there can only be one!<br> Classic Highlander – I like them both!<br><div></div>&#10;&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>
+<table>&#10;<tbody><tr>&#10;<td>&#10;<table>&#10;<tbody><tr>&#10;<td>&#10;                 <a id="pollmtgcom_bb141_poll1"></a><b> Which format would you like to see Ben explore on a budget?</b></td>&#10;<td> </td>&#10;<td><img alt="" src="https://i.ormos.uk/7d/ea/7deab367d2187ba6dc0e8758afb21d975578affe86883947e65fa45de83cb2e0.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td colspan="3">&#10;<table>&#10;<tbody><tr>&#10;<td>&#10;Classic, where most cards are legal.<br> Highlander, where there can only be one!<br> Classic Highlander – I like them both!<br><div></div>&#10;&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>
 
 The winning choice from this poll will be featured in a future column!
 

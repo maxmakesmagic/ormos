@@ -58,6 +58,14 @@ sources:
   captured_at: '2005-04-15 06:28:40+00'
   capture_id: 1936600
   wayback_url: https://web.archive.org/web/20050415062840id_/http://www.wizards.com/default.asp?x=mtgcom/daily/bb43
+- document_id: 908xv0e7
+  url: https://magic.wizards.com/en/articles/archive/feature/nature-and-nurture-2002-10-23
+  page_key: magic.wizards.com/en/articles/archive/feature/nature-and-nurture-2002-10-23
+  lang: en
+  template: drupal
+  captured_at: '2022-08-08 23:31:18+00'
+  capture_id: 649467
+  wayback_url: https://web.archive.org/web/20220808233118id_/https://magic.wizards.com/en/articles/archive/feature/nature-and-nurture-2002-10-23
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: me9knvn3
@@ -249,7 +257,7 @@ Let’s get down to business, shall we?
 *   "187" creature (meaning it kills something when it comes into play) Uktabi Orangutan terrorized artifacts for years. Stampeding Wildebeests gave green a way to recur said monkey, along with Wall of Blossoms, Spikes, and other creatures that might want to be replayed.
 *   Natural Order played an integral part of the Secret Force deck.
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="secret_force">
 <h2>Secret Force</h2>
 <p class="archive-deck-subtitle">Jamie Wakefield</p>
 <div class="archive-deck-lists">
@@ -308,7 +316,7 @@ Let’s get down to business, shall we?
 *   Priest of Titania was so good with Elves that it had to be stricken from *Onslaught*. Elf-Ball was a deck that took advantage of the Priest and Gaea's Cradle to deliver truly massive (read: 10+ damage) Fireballs starting on turn four.
 *   Exploration found a home in Zvi Mowshowitz’s Turbo Land deck:
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="turbo_land_plan_b">
 <h2>Turbo Land: Plan B</h2>
 <p class="archive-deck-subtitle">Zvi Mowshowitz</p>
 <div class="archive-deck-lists">

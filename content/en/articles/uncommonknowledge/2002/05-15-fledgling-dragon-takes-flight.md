@@ -50,6 +50,14 @@ sources:
   captured_at: '2004-08-13 08:44:06+00'
   capture_id: 1934927
   wayback_url: https://web.archive.org/web/20040813084406id_/http://www.wizards.com/default.asp?x=mtgcom/daily/bb20
+- document_id: r15kfeyt
+  url: https://magic.wizards.com/en/articles/archive/feature/fledgling-dragon-takes-flight-2002-05-15
+  page_key: magic.wizards.com/en/articles/archive/feature/fledgling-dragon-takes-flight-2002-05-15
+  lang: en
+  template: drupal
+  captured_at: '2021-10-24 19:39:55+00'
+  capture_id: 627129
+  wayback_url: https://web.archive.org/web/20211024193955id_/https://magic.wizards.com/en/articles/archive/feature/fledgling-dragon-takes-flight-2002-05-15
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 97fkvv42
@@ -521,7 +529,7 @@ So with Shivan Dragon readily available in *7th Edition*, why would you want to 
 
 I’m not the deck building guy for this site -- that’d be Jay (or Anthony for group), but I couldn’t help but notice that this guy works really well in a red/blue deck. While many blue/green decks were adding white for Mystic Enforcer as the kill card, I believe that taking out both the white and the green (Alas! Anti-*Judgment* theme deck here!) might make a neat little number like this:
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="the_incredible_growing_dragon">
 <h2>The Incredible Growing Dragon!</h2>
 <p class="archive-deck-subtitle">by Ben Bleiweiss</p>
 <div class="archive-deck-lists">

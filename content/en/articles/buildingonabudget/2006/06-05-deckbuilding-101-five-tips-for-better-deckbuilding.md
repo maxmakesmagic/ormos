@@ -68,6 +68,14 @@ sources:
   captured_at: '2019-01-06 18:36:55+00'
   capture_id: 234432
   wayback_url: https://web.archive.org/web/20190106183655id_/https://magic.wizards.com/en/articles/archive/building-budget/deckbuilding-101-five-tips-better-deckbuilding-2006-06-05
+- document_id: k72138rz
+  url: https://magic.wizards.com/en/news/feature/deckbuilding-101-five-tips-better-deckbuilding-2006-06-05
+  page_key: magic.wizards.com/en/news/feature/deckbuilding-101-five-tips-better-deckbuilding-2006-06-05
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 04:15:45+00'
+  capture_id: 170181
+  wayback_url: https://web.archive.org/web/20240518041545id_/https://magic.wizards.com/en/news/feature/deckbuilding-101-five-tips-better-deckbuilding-2006-06-05
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: 8zxzypgg
@@ -1261,7 +1269,7 @@ Anyhow, on to the rules!
 
 The mana base in your deck serves a very important purpose – it enables you to cast your spells for the game. Without a good mana base, your deck will not perform Let's look at three separate decks that were submitted in the forums.
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="goodship_gw_angels">
 <h2>Goodship01 G/W Angels</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1318,7 +1326,7 @@ Make sure you deck has enough lands and mana sources to support the spells you w
 
 The flip side of not enough mana sources is too many mana sources.
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="cheddercommando_rakdos">
 <h2>ChedderCommando: Rakdos</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1364,7 +1372,7 @@ Too much mana will limit your options in the deck, and will subject you to mana 
 
 The last example involves having too few colored lands in your deck.
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="zamm_ub_nim">
 <h2>Zamm: U/B Nim</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1428,7 +1436,7 @@ Let's say you're running four Shocks in a deck.
 
 In a sixty-card deck, you have pretty decent odds of seeing Shock before the game is over. It's not guaranteed that you'll see a Shock, but your odds are much better than if you're packing one-hundred cards.
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="yesterdays_fate">
 <h2>Yesterdays Fate</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1487,7 +1495,7 @@ We might be seeing more of this deck again soon….
 
 ### RULE #3: Focus your goals, but don't be a slave to your theme
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="hyperwebman">
 <h2>hyperwebman</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1552,7 +1560,7 @@ In this deck's case, I would definitely bring the mana-acceleration cards up in 
 
 On the flip side, don't be a slave to your theme. Just because you're focusing on a certain theme does not mean that you have to include suboptimal cards to meet that theme.
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="toshi_umezawa">
 <h2>Toshi Umezawa</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1599,7 +1607,7 @@ Doubling Season will come down after most of the creatures in the deck are alrea
 
 As a general rule of thumb, the higher the mana-cost, the more powerful the effect. You're going to get more out of Decree of Pain or Plague Wind than you are out of Terror or Rend Flesh. However, if your deck runs too many high-cost cards, you run the risk of being unable to cast any spells before you get run over. You need to make sure that your deck is capable of either casting spells all throughout the game, or surviving until late enough to cast your business spells. 
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="diablowong">
 <h2>DiabloWong</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
