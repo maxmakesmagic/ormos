@@ -49,6 +49,14 @@ sources:
   captured_at: '2019-05-19 02:24:15+00'
   capture_id: 756483
   wayback_url: https://web.archive.org/web/20190519022415id_/https://magic.wizards.com/en/articles/archive/lo/control-decks-2014-10-06
+- document_id: va5g675x
+  url: https://magic.wizards.com/en/news/feature/control-decks-2014-10-06
+  page_key: magic.wizards.com/en/news/feature/control-decks-2014-10-06
+  lang: en
+  template: contentful
+  captured_at: '2024-05-21 16:16:36+00'
+  capture_id: 169908
+  wayback_url: https://web.archive.org/web/20240521161636id_/https://magic.wizards.com/en/news/feature/control-decks-2014-10-06
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: qwh84cdh

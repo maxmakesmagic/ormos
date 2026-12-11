@@ -49,6 +49,14 @@ sources:
   captured_at: '2021-09-28 16:09:17+00'
   capture_id: 741043
   wayback_url: https://web.archive.org/web/20210928160917id_/https://magic.wizards.com/en/articles/archive/level-one/inevitability-2014-12-08
+- document_id: 7q5n9qae
+  url: https://magic.wizards.com/en/news/feature/inevitability-2014-12-08
+  page_key: magic.wizards.com/en/news/feature/inevitability-2014-12-08
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 22:46:17+00'
+  capture_id: 184542
+  wayback_url: https://web.archive.org/web/20240518224617id_/https://magic.wizards.com/en/news/feature/inevitability-2014-12-08
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: yff51ynj

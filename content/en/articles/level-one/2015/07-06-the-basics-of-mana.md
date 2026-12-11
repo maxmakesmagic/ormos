@@ -49,6 +49,14 @@ sources:
   captured_at: '2022-03-25 06:12:53+00'
   capture_id: 740180
   wayback_url: https://web.archive.org/web/20220325061253id_/https://magic.wizards.com/en/articles/archive/level-one/basics-mana-2015-07-06
+- document_id: 4y9pkw6r
+  url: https://magic.wizards.com/en/news/feature/basics-mana-2015-07-06
+  page_key: magic.wizards.com/en/news/feature/basics-mana-2015-07-06
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 03:08:44+00'
+  capture_id: 165937
+  wayback_url: https://web.archive.org/web/20240518030844id_/https://magic.wizards.com/en/news/feature/basics-mana-2015-07-06
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 2re9390b

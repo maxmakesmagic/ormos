@@ -49,6 +49,14 @@ sources:
   captured_at: '2015-12-17 18:26:04+00'
   capture_id: 741388
   wayback_url: https://web.archive.org/web/20151217182604id_/http://magic.wizards.com/en/articles/archive/level-one/line-theory-2015-03-23
+- document_id: hwracpnz
+  url: https://magic.wizards.com/en/news/feature/line-theory-2015-03-23
+  page_key: magic.wizards.com/en/news/feature/line-theory-2015-03-23
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 03:15:50+00'
+  capture_id: 186954
+  wayback_url: https://web.archive.org/web/20240518031550id_/https://magic.wizards.com/en/news/feature/line-theory-2015-03-23
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: pzmvy6dc

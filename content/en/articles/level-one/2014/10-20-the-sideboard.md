@@ -49,6 +49,14 @@ sources:
   captured_at: '2022-01-23 12:35:53+00'
   capture_id: 757564
   wayback_url: https://web.archive.org/web/20220123123553id_/https://magic.wizards.com/en/articles/archive/lo/sideboard-2014-10-20
+- document_id: 1m7r0jx7
+  url: https://magic.wizards.com/en/news/feature/sideboard-2014-10-20
+  page_key: magic.wizards.com/en/news/feature/sideboard-2014-10-20
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 03:24:58+00'
+  capture_id: 192065
+  wayback_url: https://web.archive.org/web/20240518032458id_/https://magic.wizards.com/en/news/feature/sideboard-2014-10-20
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: k700rs7p
