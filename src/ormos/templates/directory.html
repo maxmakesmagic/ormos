@@ -2,6 +2,22 @@
 {% from "components.html" import home_description, home_supporters %}
 {% from "listings.html" import counted_links %}
 
+{% block metadata -%}
+{% if path == "/" -%}
+<meta property="og:title" content="{{ browser_title | escape_html }}">
+<meta property="og:type" content="website">
+<meta property="og:url" content="{{ (config.site.archive_origin ~ path) | escape_html }}">
+<meta property="og:site_name" content="{{ config.site.name | escape_html }}">
+<meta property="og:description" content="{{ config.home.description | escape_html }}">
+<meta property="og:image" content="{{ (config.site.archive_origin ~ '/assets/ormos-home-preview.png') | escape_html }}">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Ormos wordmark and gold emblem above Magic: The Gathering Archive">
+<meta name="twitter:card" content="summary_large_image">
+{% endif -%}
+{% endblock %}
+
 {% block content -%}
 {% if path == "/" -%}
 <div class="archive-home-masthead">
