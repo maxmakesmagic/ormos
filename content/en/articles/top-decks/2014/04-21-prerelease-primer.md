@@ -49,6 +49,30 @@ sources:
   captured_at: '2022-05-23 19:41:35+00'
   capture_id: 1208356
   wayback_url: https://web.archive.org/web/20220523194135id_/https://magic.wizards.com/en/articles/archive/top-decks/prerelease-primer-2014-04-21
+- document_id: f0brsd08
+  url: https://magic.wizards.com/en/news/feature/journey-into-nyx-prerelease-primer
+  page_key: magic.wizards.com/en/news/feature/journey-into-nyx-prerelease-primer
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 03:36:43+00'
+  capture_id: 186579
+  wayback_url: https://web.archive.org/web/20240518033643id_/https://magic.wizards.com/en/news/feature/journey-into-nyx-prerelease-primer
+- document_id: f0brsd08
+  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/296
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/296
+  lang: en
+  template: aspx
+  captured_at: '2014-05-12 03:26:30+00'
+  capture_id: 601485
+  wayback_url: https://web.archive.org/web/20140512032630id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/296
+- document_id: f0brsd08
+  url: https://magic.wizards.com/en/articles/archive/feature/journey-nyx-prerelease-primer-2014-04-21
+  page_key: magic.wizards.com/en/articles/archive/feature/journey-nyx-prerelease-primer-2014-04-21
+  lang: en
+  template: drupal
+  captured_at: '2022-08-11 09:11:45+00'
+  capture_id: 637033
+  wayback_url: https://web.archive.org/web/20220811091145id_/https://magic.wizards.com/en/articles/archive/feature/journey-nyx-prerelease-primer-2014-04-21
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: fbzbkzbj

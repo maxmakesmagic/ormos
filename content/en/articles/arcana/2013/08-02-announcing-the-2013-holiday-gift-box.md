@@ -50,6 +50,14 @@ sources:
   captured_at: '2014-02-18 11:41:23+00'
   capture_id: 341065
   wayback_url: https://web.archive.org/web/20140218114123id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/1290
+- document_id: k0hq9pn8
+  url: http://magic.wizards.com/en/articles/archive/arcana/announcing-2013-holiday-gift-box-2013-08-02-0
+  page_key: magic.wizards.com/en/articles/archive/arcana/announcing-2013-holiday-gift-box-2013-08-02-0
+  lang: en
+  template: drupal
+  captured_at: '2017-08-17 16:58:17+00'
+  capture_id: 148253
+  wayback_url: https://web.archive.org/web/20170817165817id_/http://magic.wizards.com/en/articles/archive/arcana/announcing-2013-holiday-gift-box-2013-08-02-0
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: hq4ehcjt

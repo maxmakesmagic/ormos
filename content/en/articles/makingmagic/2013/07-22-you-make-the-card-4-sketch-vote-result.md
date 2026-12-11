@@ -50,6 +50,14 @@ sources:
   captured_at: '2022-09-30 06:40:20+00'
   capture_id: 938609
   wayback_url: https://web.archive.org/web/20220930064020id_/https://magic.wizards.com/en/articles/archive/making-magic/you-make-card-4-sketch-vote-result-2013-07-22
+- document_id: vmexsmjj
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/257
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/257
+  lang: en
+  template: aspx
+  captured_at: '2014-02-19 05:28:36+00'
+  capture_id: 595985
+  wayback_url: https://web.archive.org/web/20140219052836id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/257
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: k466t0rs

@@ -50,6 +50,14 @@ sources:
   captured_at: '2022-06-26 08:26:53+00'
   capture_id: 217973
   wayback_url: https://web.archive.org/web/20220626082653id_/https://magic.wizards.com/en/articles/archive/arcana/verbs-gods-2014-03-27
+- document_id: w2aw3x5x
+  url: https://magic.wizards.com/en/articles/archive/verbs-gods-2014-03-26
+  page_key: magic.wizards.com/en/articles/archive/verbs-gods-2014-03-26
+  lang: en
+  template: drupal
+  captured_at: '2022-07-03 00:04:22+00'
+  capture_id: 1226593
+  wayback_url: https://web.archive.org/web/20220703000422id_/https://magic.wizards.com/en/articles/archive/verbs-gods-2014-03-26
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: aekx3jnj
