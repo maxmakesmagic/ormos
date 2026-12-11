@@ -35,6 +35,7 @@ ASSETS = Path(__file__).with_name("assets")
 SITE_ASSETS = (
     "archive.css",
     "column-sort.js",
+    "ormos-home-preview.png",
     "ormos-mark.svg",
     "ormos-wordmark.svg",
     "search.js",
