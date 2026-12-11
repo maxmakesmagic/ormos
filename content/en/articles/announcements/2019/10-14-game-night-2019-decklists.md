@@ -49,6 +49,14 @@ sources:
   captured_at: '2024-05-18 02:28:06+00'
   capture_id: 130229
   wayback_url: https://web.archive.org/web/20240518022806id_/https://magic.wizards.com/en/news/announcements/game-night-decklists-2019-10-14
+- document_id: qphaqtrq
+  url: https://magic.wizards.com/en/articles/archive/news/game-night-decklists-2019-10-14
+  page_key: magic.wizards.com/en/articles/archive/news/game-night-decklists-2019-10-14
+  lang: en
+  template: drupal
+  captured_at: '2021-12-06 09:39:17+00'
+  capture_id: 1097340
+  wayback_url: https://web.archive.org/web/20211206093917id_/https://magic.wizards.com/en/articles/archive/news/game-night-decklists-2019-10-14
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: xg2dz7tc

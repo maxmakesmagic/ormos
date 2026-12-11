@@ -50,6 +50,14 @@ sources:
   captured_at: '2024-05-18 03:21:38+00'
   capture_id: 183718
   wayback_url: https://web.archive.org/web/20240518032138id_/https://magic.wizards.com/en/news/feature/fetching-look-fate-reforged-2014-12-24
+- document_id: 87r1xbd4
+  url: http://magic.wizards.com/en/articles/archive/feature/fetching-look-fate-reforged-2014-12-24
+  page_key: magic.wizards.com/en/articles/archive/feature/fetching-look-fate-reforged-2014-12-24
+  lang: en
+  template: drupal
+  captured_at: '2016-04-16 18:41:52+00'
+  capture_id: 626417
+  wayback_url: https://web.archive.org/web/20160416184152id_/http://magic.wizards.com/en/articles/archive/feature/fetching-look-fate-reforged-2014-12-24
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 7nhq78f1

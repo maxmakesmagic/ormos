@@ -49,6 +49,14 @@ sources:
   captured_at: '2024-05-18 02:40:51+00'
   capture_id: 144236
   wayback_url: https://web.archive.org/web/20240518024051id_/https://magic.wizards.com/en/news/announcements/war-spark-mythic-edition-2019-04-18
+- document_id: 05yxex4e
+  url: https://magic.wizards.com/en/articles/archive/news/war-spark-mythic-edition-2019-04-18
+  page_key: magic.wizards.com/en/articles/archive/news/war-spark-mythic-edition-2019-04-18
+  lang: en
+  template: drupal
+  captured_at: '2022-09-02 13:28:15+00'
+  capture_id: 1121462
+  wayback_url: https://web.archive.org/web/20220902132815id_/https://magic.wizards.com/en/articles/archive/news/war-spark-mythic-edition-2019-04-18
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: hnt4p78c

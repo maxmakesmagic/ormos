@@ -49,6 +49,14 @@ sources:
   captured_at: '2022-06-28 17:55:39+00'
   capture_id: 281506
   wayback_url: https://web.archive.org/web/20220628175539id_/https://magic.wizards.com/en/articles/archive/daily-deck/spains-joel-calafell-pro-tour-2014-02-21
+- document_id: c2rdb3q3
+  url: https://magic.wizards.com/en/articles/archive/spains-joe-calafell-pro-tour-2014-02-21
+  page_key: magic.wizards.com/en/articles/archive/spains-joe-calafell-pro-tour-2014-02-21
+  lang: en
+  template: drupal
+  captured_at: '2022-07-06 17:02:07+00'
+  capture_id: 1195774
+  wayback_url: https://web.archive.org/web/20220706170207id_/https://magic.wizards.com/en/articles/archive/spains-joe-calafell-pro-tour-2014-02-21
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: x7j85mc4

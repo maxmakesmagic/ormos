@@ -49,6 +49,22 @@ sources:
   captured_at: '2024-05-18 02:59:47+00'
   capture_id: 129902
   wayback_url: https://web.archive.org/web/20240518025947id_/https://magic.wizards.com/en/news/announcements/eldritch-moon-intro-pack-decklists-2016-07-13
+- document_id: 2667953t
+  url: https://magic.wizards.com/en/articles/archive/news/eldritch-moon-intro-pack-decklists-2016-07-13
+  page_key: magic.wizards.com/en/articles/archive/news/eldritch-moon-intro-pack-decklists-2016-07-13
+  lang: en
+  template: drupal
+  captured_at: '2022-01-28 09:20:57+00'
+  capture_id: 1096471
+  wayback_url: https://web.archive.org/web/20220128092057id_/https://magic.wizards.com/en/articles/archive/news/eldritch-moon-intro-pack-decklists-2016-07-13
+- document_id: fcm146yt
+  url: http://magic.wizards.com/en/articles/archive/news/eldritch-moon-intro-pack-decklists-2016-07-13?tags=Daily%20MTG&lang=en
+  page_key: magic.wizards.com/en/articles/archive/news/eldritch-moon-intro-pack-decklists-2016-07-13?lang=en&tags=Daily%20MTG
+  lang: en
+  template: drupal
+  captured_at: '2016-07-19 09:10:52+00'
+  capture_id: 1096476
+  wayback_url: https://web.archive.org/web/20160719091052id_/http://magic.wizards.com/en/articles/archive/news/eldritch-moon-intro-pack-decklists-2016-07-13?tags=Daily%20MTG&lang=en
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: k91dbpmj

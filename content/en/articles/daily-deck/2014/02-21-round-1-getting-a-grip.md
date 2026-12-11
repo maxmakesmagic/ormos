@@ -49,6 +49,14 @@ sources:
   captured_at: '2022-07-05 16:07:14+00'
   capture_id: 280728
   wayback_url: https://web.archive.org/web/20220705160714id_/https://magic.wizards.com/en/articles/archive/daily-deck/round-1-getting-grip-2014-02-21
+- document_id: 09es08k6
+  url: https://magic.wizards.com/en/articles/archive/round-1-feature-match-olle-rade-vs-craig-wescoe-2014-02-21
+  page_key: magic.wizards.com/en/articles/archive/round-1-feature-match-olle-rade-vs-craig-wescoe-2014-02-21
+  lang: en
+  template: drupal
+  captured_at: '2022-07-07 13:52:37+00'
+  capture_id: 1151337
+  wayback_url: https://web.archive.org/web/20220707135237id_/https://magic.wizards.com/en/articles/archive/round-1-feature-match-olle-rade-vs-craig-wescoe-2014-02-21
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: pcy0y5t0

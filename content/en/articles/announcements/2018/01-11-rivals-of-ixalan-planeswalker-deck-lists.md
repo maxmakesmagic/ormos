@@ -49,6 +49,14 @@ sources:
   captured_at: '2024-05-18 02:42:56+00'
   capture_id: 142926
   wayback_url: https://web.archive.org/web/20240518024256id_/https://magic.wizards.com/en/news/announcements/rivals-ixalan-planeswalker-deck-lists-2018-01-11
+- document_id: f6y8c132
+  url: https://magic.wizards.com/en/articles/archive/news/rivals-ixalan-planeswalker-deck-lists-2018-01-11
+  page_key: magic.wizards.com/en/articles/archive/news/rivals-ixalan-planeswalker-deck-lists-2018-01-11
+  lang: en
+  template: drupal
+  captured_at: '2021-12-06 18:51:22+00'
+  capture_id: 1106982
+  wayback_url: https://web.archive.org/web/20211206185122id_/https://magic.wizards.com/en/articles/archive/news/rivals-ixalan-planeswalker-deck-lists-2018-01-11
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: qeb7xvpb

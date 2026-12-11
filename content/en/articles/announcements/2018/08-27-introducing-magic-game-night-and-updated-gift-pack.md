@@ -49,6 +49,22 @@ sources:
   captured_at: '2024-05-18 02:36:54+00'
   capture_id: 130508
   wayback_url: https://web.archive.org/web/20240518023654id_/https://magic.wizards.com/en/news/announcements/introducing-magic-game-night-and-updated-gift-pack-2018-08-27
+- document_id: d31wz3ze
+  url: https://magic.wizards.com/en/articles/archive/news/introducing-magic-game-night-and-updated-gift-pack-2018-08-27
+  page_key: magic.wizards.com/en/articles/archive/news/introducing-magic-game-night-and-updated-gift-pack-2018-08-27
+  lang: en
+  template: drupal
+  captured_at: '2020-05-31 07:08:48+00'
+  capture_id: 1098024
+  wayback_url: https://web.archive.org/web/20200531070848id_/https://magic.wizards.com/en/articles/archive/news/introducing-magic-game-night-and-updated-gift-pack-2018-08-27
+- document_id: ke980vdw
+  url: https://magic.wizards.com/en/articles/archive/news/introducing-magic-game-night-and-updated-gift-pack-2018-08-27?c
+  page_key: magic.wizards.com/en/articles/archive/news/introducing-magic-game-night-and-updated-gift-pack-2018-08-27?c
+  lang: en
+  template: drupal
+  captured_at: '2022-09-05 23:49:18+00'
+  capture_id: 1098037
+  wayback_url: https://web.archive.org/web/20220905234918id_/https://magic.wizards.com/en/articles/archive/news/introducing-magic-game-night-and-updated-gift-pack-2018-08-27?c
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 4kjy74dq

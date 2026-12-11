@@ -49,6 +49,22 @@ sources:
   captured_at: '2024-05-18 02:41:02+00'
   capture_id: 130521
   wayback_url: https://web.archive.org/web/20240518024102id_/https://magic.wizards.com/en/news/announcements/introducing-spellslinger-starter-kit-2018-08-13
+- document_id: p1pk0wzv
+  url: https://magic.wizards.com/en/articles/archive/news/introducing-spellslinger-starter-kit-2018-08-13
+  page_key: magic.wizards.com/en/articles/archive/news/introducing-spellslinger-starter-kit-2018-08-13
+  lang: en
+  template: drupal
+  captured_at: '2021-12-18 06:02:13+00'
+  capture_id: 1098091
+  wayback_url: https://web.archive.org/web/20211218060213id_/https://magic.wizards.com/en/articles/archive/news/introducing-spellslinger-starter-kit-2018-08-13
+- document_id: p1pk0wzv
+  url: https://magic.wizards.com/en/articles/archive/news/introducing-spellslinger-starter-kit-2018-08-13?&partner=CardsRealm&utm_source=CardsRealm&utm_medium=affiliate&utm_campaign=CardsRealm
+  page_key: magic.wizards.com/en/articles/archive/news/introducing-spellslinger-starter-kit-2018-08-13?partner=CardsRealm
+  lang: en
+  template: drupal
+  captured_at: '2021-05-14 11:00:53+00'
+  capture_id: 1098094
+  wayback_url: https://web.archive.org/web/20210514110053id_/https://magic.wizards.com/en/articles/archive/news/introducing-spellslinger-starter-kit-2018-08-13?&partner=CardsRealm&utm_source=CardsRealm&utm_medium=affiliate&utm_campaign=CardsRealm
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: brqp760n
