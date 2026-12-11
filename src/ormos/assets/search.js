@@ -9,13 +9,17 @@ const filterInputs = [...(filterPanel?.querySelectorAll("select") || [])];
 const status = document.querySelector("#search-status");
 const results = document.querySelector("#search-results");
 
+const pagingStatus = document.createElement("p");
+pagingStatus.setAttribute("role", "status");
+pagingStatus.hidden = true;
 const more = document.createElement("button");
 more.type = "button";
 more.textContent = "Show more results";
 more.hidden = true;
-results.after(more);
+results.after(pagingStatus, more);
 
 const batchSize = 25;
+const resultTimeout = 15_000;
 const locale = document.documentElement.lang.toLowerCase();
 const engines = new Map();
 const mediaLabels = new Map([["podcast", "Podcast"], ["video", "Video"]]);
@@ -35,7 +39,8 @@ const facetLabels = Object.fromEntries(
 );
 let searchVersion = 0;
 let matches = [];
-let rendered = 0;
+let processed = 0;
+let unavailable = 0;
 let orderRequest;
 
 function excerpt(html) {
@@ -55,6 +60,7 @@ function excerpt(html) {
 }
 
 function resultRow(documentResult, titlesOnly, date) {
+  if (typeof documentResult?.url !== "string" || !documentResult.url.trim()) return null;
   const { url, meta, filters, excerpt: snippet } = documentResult;
   const destination = new URL(url, location.origin);
   if (destination.origin !== location.origin) return null;
@@ -93,22 +99,47 @@ function resultRow(documentResult, titlesOnly, date) {
   return item;
 }
 
-async function showMore(version) {
-  more.disabled = true;
-  const batchEnd = Math.min(matches.length, rendered + batchSize);
+async function loadResult(result) {
+  const data = Promise.resolve()
+    .then(() => result.data())
+    .catch(() => result.data());
+  let timeout;
   try {
-    const batch = matches.slice(rendered, batchEnd);
-    const pages = await Promise.all(batch.map((result) => result.data()));
+    return await Promise.race([
+      data,
+      new Promise((_, reject) => {
+        timeout = setTimeout(() => reject(new Error("Search result timed out")), resultTimeout);
+      }),
+    ]);
+  } finally {
+    clearTimeout(timeout);
+  }
+}
+
+async function showMore(version) {
+  if (version !== searchVersion || more.disabled || processed >= matches.length) return;
+  const batch = matches.slice(processed, processed + batchSize);
+  const titlesOnly = scope.value === "titles";
+  more.disabled = true;
+  try {
+    const loaded = await Promise.allSettled(batch.map(async (result) =>
+      resultRow(await loadResult(result), titlesOnly, result.date)
+    ));
     if (version !== searchVersion) return;
-    const rows = pages.map((page, index) =>
-      resultRow(page, scope?.value === "titles", batch[index].date)
-    ).filter(Boolean);
+    const rows = loaded.flatMap(({ status, value }) =>
+      status === "fulfilled" && value ? [value] : []
+    );
+    const failed = batch.length - rows.length;
     results.append(...rows);
-    rendered = batchEnd;
-    status.textContent = `Showing ${rendered.toLocaleString()} of ${matches.length.toLocaleString()} results.`;
-    more.hidden = rendered >= matches.length;
-  } catch {
-    if (version === searchVersion) status.textContent = "These search results could not load. Please retry.";
+    processed += batch.length;
+    unavailable += failed;
+    status.textContent = `Showing ${(processed - unavailable).toLocaleString()} of ${matches.length.toLocaleString()} results.`;
+    if (failed) {
+      const label = unavailable === 1 ? "result" : "results";
+      pagingStatus.hidden = false;
+      pagingStatus.textContent = `${unavailable.toLocaleString()} ${label} could not load. Reload the page to retry.`;
+    }
+    more.hidden = processed >= matches.length;
   } finally {
     if (version === searchVersion) more.disabled = false;
   }
@@ -156,8 +187,8 @@ async function sortMatches(results, order) {
   const keys = await loadSortKeys();
   const entries = results.map((result) => ({ result, key: keys[result.id] }));
   await Promise.all(entries.filter(({ key }) => !Array.isArray(key)).map(async (entry) => {
-    const { url, meta } = await entry.result.data();
-    entry.key = entry.key?.[url] || [meta.title || "Archived document", ""];
+    const page = await loadResult(entry.result).catch(() => null);
+    entry.key = entry.key?.[page?.url] || [page?.meta?.title || "Archived document", ""];
   }));
   const byDate = order === "newest" || order === "oldest";
   const dateDirection = order === "newest" ? -1 : 1;
@@ -173,7 +204,11 @@ async function sortMatches(results, order) {
     }
     return collator.compare(titleA, titleB) * titleDirection;
   });
-  return entries.map(({ result, key }) => byDate ? { ...result, date: key[1] } : result);
+  return entries.map(({ result, key }) => {
+    // Pagefind releases data callbacks when the original results are collected.
+    if (byDate) result.date = key[1];
+    return result;
+  });
 }
 
 function activeFilters() {
@@ -208,8 +243,12 @@ async function search() {
   const filters = activeFilters();
   results.replaceChildren();
   more.hidden = true;
+  more.disabled = false;
+  pagingStatus.hidden = true;
+  pagingStatus.textContent = "";
   matches = [];
-  rendered = 0;
+  processed = 0;
+  unavailable = 0;
   if (!term && !Object.keys(filters).length) {
     status.textContent = "";
     if (sortLabel) sortLabel.hidden = true;
