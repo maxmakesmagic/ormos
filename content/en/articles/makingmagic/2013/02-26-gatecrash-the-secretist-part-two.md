@@ -58,6 +58,14 @@ sources:
   captured_at: '2014-02-19 08:34:25+00'
   capture_id: 594560
   wayback_url: https://web.archive.org/web/20140219083425id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/236
+- document_id: 3pbxcyry
+  url: https://magic.wizards.com/en/news/making-magic/gatecrash-secretist-part-two-2013-02-26
+  page_key: magic.wizards.com/en/news/making-magic/gatecrash-secretist-part-two-2013-02-26
+  lang: en
+  template: contentful
+  captured_at: '2024-05-21 13:01:06+00'
+  capture_id: 220590
+  wayback_url: https://web.archive.org/web/20240521130106id_/https://magic.wizards.com/en/news/making-magic/gatecrash-secretist-part-two-2013-02-26
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: n421ms4f

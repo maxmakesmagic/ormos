@@ -58,6 +58,22 @@ sources:
   captured_at: '2008-05-17 15:33:57+00'
   capture_id: 1948647
   wayback_url: https://web.archive.org/web/20080517153357id_/http://www.wizards.com/default.asp?x=mtgcom/daily/db36,0
+- document_id: 32df9fpc
+  url: https://magic.wizards.com/en/articles/archive/feature/tasty-buffet-1-1-counters-2008-05-14
+  page_key: magic.wizards.com/en/articles/archive/feature/tasty-buffet-1-1-counters-2008-05-14
+  lang: en
+  template: drupal
+  captured_at: '2022-08-15 01:30:51+00'
+  capture_id: 685967
+  wayback_url: https://web.archive.org/web/20220815013051id_/https://magic.wizards.com/en/articles/archive/feature/tasty-buffet-1-1-counters-2008-05-14
+- document_id: 32df9fpc
+  url: http://www.wizards.com/default.asp?x=mtgcom/daily/db36&=RSS-MTGCOM
+  page_key: wizards.com/default.asp?=RSS-MTGCOM&x=mtgcom/daily/db36
+  lang: en
+  template: classic_asp
+  captured_at: '2008-05-16 10:14:38+00'
+  capture_id: 1261293
+  wayback_url: https://web.archive.org/web/20080516101438id_/http://www.wizards.com/default.asp?x=mtgcom/daily/db36&=RSS-MTGCOM
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: 9qfas3ha
