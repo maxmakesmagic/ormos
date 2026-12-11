@@ -49,6 +49,22 @@ sources:
   captured_at: '2014-04-20 03:55:08+00'
   capture_id: 387155
   wayback_url: https://web.archive.org/web/20140420035508id_/http://www.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/deck/1473
+- document_id: q8mcf8k0
+  url: https://magic.wizards.com/en/articles/archive/daily-deck/devotion-mogis-2014-04-16
+  page_key: magic.wizards.com/en/articles/archive/daily-deck/devotion-mogis-2014-04-16
+  lang: en
+  template: drupal
+  captured_at: '2022-10-03 11:59:51+00'
+  capture_id: 274918
+  wayback_url: https://web.archive.org/web/20221003115951id_/https://magic.wizards.com/en/articles/archive/daily-deck/devotion-mogis-2014-04-16
+- document_id: q8mcf8k0
+  url: https://magic.wizards.com/en/articles/archive/feature/devotion-mogis-2014-04-16
+  page_key: magic.wizards.com/en/articles/archive/feature/devotion-mogis-2014-04-16
+  lang: en
+  template: drupal
+  captured_at: '2022-08-13 13:37:05+00'
+  capture_id: 619224
+  wayback_url: https://web.archive.org/web/20220813133705id_/https://magic.wizards.com/en/articles/archive/feature/devotion-mogis-2014-04-16
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 1e1dmjn3
@@ -102,7 +118,7 @@ Clearly, Supreme Verdict is an issue, which is why Duress is in the sideboard. I
 We've seen all flavors of devotion decks with nearly all flavors of splashes to boot, but this one looks like a winning combination. It fixes its problems with the splash, as any good splash should do, but still maintains its aggressive stance and consistency.
 
 <section class="archive-deck" data-deck>
-<h2>Xsarq's BR</h2>
+<a id="xsarqs_br"></a><h2>Xsarq's BR</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

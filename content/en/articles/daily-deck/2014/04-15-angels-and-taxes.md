@@ -57,6 +57,14 @@ sources:
   captured_at: '2014-09-01 01:46:59+00'
   capture_id: 142105
   wayback_url: https://web.archive.org/web/20140901014659id_/http://magic.wizards.com/en/articles/archive/angels-and-taxes-2014-04-15
+- document_id: pa8snbr9
+  url: https://magic.wizards.com/en/articles/archive/feature/angels-and-taxes-2014-04-15
+  page_key: magic.wizards.com/en/articles/archive/feature/angels-and-taxes-2014-04-15
+  lang: en
+  template: drupal
+  captured_at: '2022-08-11 21:03:21+00'
+  capture_id: 604219
+  wayback_url: https://web.archive.org/web/20220811210321id_/https://magic.wizards.com/en/articles/archive/feature/angels-and-taxes-2014-04-15
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: hfxrywj2

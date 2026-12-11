@@ -57,6 +57,14 @@ sources:
   captured_at: '2021-10-18 17:51:29+00'
   capture_id: 280673
   wayback_url: https://web.archive.org/web/20211018175129id_/https://magic.wizards.com/en/articles/archive/daily-deck/return-old-favorite-2014-02-26
+- document_id: ab2gyzvp
+  url: https://magic.wizards.com/en/articles/archive/feature/return-old-favorite-2014-02-27
+  page_key: magic.wizards.com/en/articles/archive/feature/return-old-favorite-2014-02-27
+  lang: en
+  template: drupal
+  captured_at: '2022-08-16 17:07:23+00'
+  capture_id: 663696
+  wayback_url: https://web.archive.org/web/20220816170723id_/https://magic.wizards.com/en/articles/archive/feature/return-old-favorite-2014-02-27
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: cnh4dww0

@@ -49,6 +49,14 @@ sources:
   captured_at: '2022-05-21 04:10:07+00'
   capture_id: 284829
   wayback_url: https://web.archive.org/web/20220521041007id_/https://magic.wizards.com/en/articles/archive/daily-deck/twist-maze-2014-01-20
+- document_id: 7ayd00tj
+  url: https://magic.wizards.com/en/articles/archive/feature/twist-maze-2014-01-20
+  page_key: magic.wizards.com/en/articles/archive/feature/twist-maze-2014-01-20
+  lang: en
+  template: drupal
+  captured_at: '2022-08-19 20:25:04+00'
+  capture_id: 687620
+  wayback_url: https://web.archive.org/web/20220819202504id_/https://magic.wizards.com/en/articles/archive/feature/twist-maze-2014-01-20
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 5nzj9nsg

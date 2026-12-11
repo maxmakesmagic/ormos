@@ -59,6 +59,14 @@ sources:
   captured_at: '2022-07-01 01:00:36+00'
   capture_id: 274966
   wayback_url: https://web.archive.org/web/20220701010036id_/https://magic.wizards.com/en/articles/archive/daily-deck/doeszzet-resolve-2014-02-24
+- document_id: enfjgg76
+  url: https://magic.wizards.com/en/articles/archive/feature/doeszzet-resolve-2014-02-25
+  page_key: magic.wizards.com/en/articles/archive/feature/doeszzet-resolve-2014-02-25
+  lang: en
+  template: drupal
+  captured_at: '2022-08-07 21:43:32+00'
+  capture_id: 619418
+  wayback_url: https://web.archive.org/web/20220807214332id_/https://magic.wizards.com/en/articles/archive/feature/doeszzet-resolve-2014-02-25
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: 2qhsg2q5
@@ -120,7 +128,7 @@ One thing I love about Chris's deck is the use of Brimaz, King of Oreskos alongs
 As far as WUx Control decks go, this version looks to be among the best in *Born of the Gods* Standard. 
 
 <section class="archive-deck" data-deck>
-<h2>Chris Yarbrough's RWU Control</h2>
+<a id="chris_yarbroughs_rwu_control"></a><h2>Chris Yarbrough's RWU Control</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

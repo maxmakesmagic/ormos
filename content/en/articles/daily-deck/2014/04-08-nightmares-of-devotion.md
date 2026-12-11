@@ -67,6 +67,14 @@ sources:
   captured_at: '2014-04-12 05:32:34+00'
   capture_id: 387126
   wayback_url: https://web.archive.org/web/20140412053234id_/http://www.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/deck/1467
+- document_id: k9qfgbhn
+  url: https://magic.wizards.com/en/articles/archive/feature/nightmares-devotion-2014-04-08
+  page_key: magic.wizards.com/en/articles/archive/feature/nightmares-devotion-2014-04-08
+  lang: en
+  template: drupal
+  captured_at: '2022-08-16 23:16:07+00'
+  capture_id: 650873
+  wayback_url: https://web.archive.org/web/20220816231607id_/https://magic.wizards.com/en/articles/archive/feature/nightmares-devotion-2014-04-08
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: 33db5rf1

@@ -49,6 +49,22 @@ sources:
   captured_at: '2014-06-01 01:39:16+00'
   capture_id: 387022
   wayback_url: https://web.archive.org/web/20140601013916id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1438
+- document_id: 9rtrnnyy
+  url: https://magic.wizards.com/en/articles/archive/feature/mistbind-menace-2014-02-26
+  page_key: magic.wizards.com/en/articles/archive/feature/mistbind-menace-2014-02-26
+  lang: en
+  template: drupal
+  captured_at: '2022-08-18 10:10:50+00'
+  capture_id: 648304
+  wayback_url: https://web.archive.org/web/20220818101050id_/https://magic.wizards.com/en/articles/archive/feature/mistbind-menace-2014-02-26
+- document_id: 9rtrnnyy
+  url: https://magic.wizards.com/en/articles/archive/daily-deck/mistbind-menace-2014-02-25
+  page_key: magic.wizards.com/en/articles/archive/daily-deck/mistbind-menace-2014-02-25
+  lang: en
+  template: drupal
+  captured_at: '2022-07-03 12:28:06+00'
+  capture_id: 278160
+  wayback_url: https://web.archive.org/web/20220703122806id_/https://magic.wizards.com/en/articles/archive/daily-deck/mistbind-menace-2014-02-25
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 69dhhwjc
@@ -105,7 +121,7 @@ Two of the biggest reasons why Faeries will succeed in Modern is because of Spel
 One of Faeries's biggest weaknesses was maintaining board parity until its powerful four-drops, Mistbind Clique and Cryptic Command, could come online, but now that may no longer be an issue. Everyone thinks the real villain is Bitterblossom, but cut Mistbind Clique from the deck and see how many matches you win! Bitterblossom is powerful, but the Clique is what you really need to watch out for. 
 
 <section class="archive-deck" data-deck>
-<h2>osmanozguney's Faeries</h2>
+<a id="osmanozguneys_faeries"></a><h2>osmanozguney's Faeries</h2>
 <p class="archive-deck-subtitle">Modern</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

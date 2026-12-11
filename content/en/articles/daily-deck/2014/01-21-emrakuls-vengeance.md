@@ -49,6 +49,14 @@ sources:
   captured_at: '2022-05-22 20:17:06+00'
   capture_id: 275036
   wayback_url: https://web.archive.org/web/20220522201706id_/https://magic.wizards.com/en/articles/archive/daily-deck/emrakuls-vengeance-2014-01-21
+- document_id: vtvynbyz
+  url: http://magic.wizards.com/en/articles/archive/feature/emrakuls-vengeance-2014-01-21
+  page_key: magic.wizards.com/en/articles/archive/feature/emrakuls-vengeance-2014-01-21
+  lang: en
+  template: drupal
+  captured_at: '2017-05-14 19:30:19+00'
+  capture_id: 622822
+  wayback_url: https://web.archive.org/web/20170514193019id_/http://magic.wizards.com/en/articles/archive/feature/emrakuls-vengeance-2014-01-21
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 6yjwjtsq

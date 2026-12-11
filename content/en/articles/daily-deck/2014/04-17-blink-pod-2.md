@@ -49,6 +49,14 @@ sources:
   captured_at: '2022-06-27 21:19:59+00'
   capture_id: 273788
   wayback_url: https://web.archive.org/web/20220627211959id_/https://magic.wizards.com/en/articles/archive/daily-deck/blink-pod-2014-04-17
+- document_id: vk0f91kd
+  url: https://magic.wizards.com/en/articles/archive/feature/blink-pod-2014-04-17
+  page_key: magic.wizards.com/en/articles/archive/feature/blink-pod-2014-04-17
+  lang: en
+  template: drupal
+  captured_at: '2021-10-27 07:18:56+00'
+  capture_id: 610091
+  wayback_url: https://web.archive.org/web/20211027071856id_/https://magic.wizards.com/en/articles/archive/feature/blink-pod-2014-04-17
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: snvn9nn9

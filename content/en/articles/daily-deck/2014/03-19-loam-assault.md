@@ -59,6 +59,14 @@ sources:
   captured_at: '2021-10-23 14:05:01+00'
   capture_id: 277908
   wayback_url: https://web.archive.org/web/20211023140501id_/https://magic.wizards.com/en/articles/archive/daily-deck/loam-assault-2014-03-19
+- document_id: tp4sefps
+  url: https://magic.wizards.com/en/articles/archive/feature/loam-assault-2014-03-19
+  page_key: magic.wizards.com/en/articles/archive/feature/loam-assault-2014-03-19
+  lang: en
+  template: drupal
+  captured_at: '2022-08-18 18:15:59+00'
+  capture_id: 640710
+  wayback_url: https://web.archive.org/web/20220818181559id_/https://magic.wizards.com/en/articles/archive/feature/loam-assault-2014-03-19
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: 8sdn1wm5
@@ -129,7 +137,7 @@ When you've got it all, the deck is close to unbeatable, though.
   
 
 <section class="archive-deck" data-deck>
-<h2>NextLinkGaming's Jund Loam</h2>
+<a id="nextlinkgamings_jund_loam"></a><h2>NextLinkGaming's Jund Loam</h2>
 <p class="archive-deck-subtitle">Modern</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

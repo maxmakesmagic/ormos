@@ -49,6 +49,14 @@ sources:
   captured_at: '2021-10-20 18:01:09+00'
   capture_id: 273666
   wayback_url: https://web.archive.org/web/20211020180109id_/https://magic.wizards.com/en/articles/archive/daily-deck/bant-legions-2014-01-30
+- document_id: dzg0xfhv
+  url: https://magic.wizards.com/en/articles/archive/feature/bant-legions-2014-02-07
+  page_key: magic.wizards.com/en/articles/archive/feature/bant-legions-2014-02-07
+  lang: en
+  template: drupal
+  captured_at: '2022-01-18 02:17:40+00'
+  capture_id: 608258
+  wayback_url: https://web.archive.org/web/20220118021740id_/https://magic.wizards.com/en/articles/archive/feature/bant-legions-2014-02-07
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 8yx720wh

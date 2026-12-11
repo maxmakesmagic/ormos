@@ -49,6 +49,22 @@ sources:
   captured_at: '2022-06-28 19:22:13+00'
   capture_id: 273694
   wayback_url: https://web.archive.org/web/20220628192213id_/https://magic.wizards.com/en/articles/archive/daily-deck/best-2013-delving-legacy-2014-01-10
+- document_id: sktwaavw
+  url: https://magic.wizards.com/en/articles/archive/feature/best-2013-delving-legacy-2014-01-15
+  page_key: magic.wizards.com/en/articles/archive/feature/best-2013-delving-legacy-2014-01-15
+  lang: en
+  template: drupal
+  captured_at: '2022-08-18 14:14:31+00'
+  capture_id: 609853
+  wayback_url: https://web.archive.org/web/20220818141431id_/https://magic.wizards.com/en/articles/archive/feature/best-2013-delving-legacy-2014-01-15
+- document_id: sktwaavw
+  url: https://magic.wizards.com/en/articles/archive/daily-deck/best-2013-delving-legacy-2014-01-15
+  page_key: magic.wizards.com/en/articles/archive/daily-deck/best-2013-delving-legacy-2014-01-15
+  lang: en
+  template: drupal
+  captured_at: '2022-05-17 15:47:46+00'
+  capture_id: 273696
+  wayback_url: https://web.archive.org/web/20220517154746id_/https://magic.wizards.com/en/articles/archive/daily-deck/best-2013-delving-legacy-2014-01-15
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: t3d27nm8
