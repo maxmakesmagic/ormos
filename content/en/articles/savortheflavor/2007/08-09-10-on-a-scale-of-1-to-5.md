@@ -58,6 +58,14 @@ sources:
   captured_at: '2007-10-21 02:22:45+00'
   capture_id: 1957926
   wayback_url: https://web.archive.org/web/20071021022245id_/http://wizards.com/default.asp?x=mtgcom/daily/mc102
+- document_id: 3d8k2615
+  url: https://magic.wizards.com/en/articles/archive/10-scale-1-5-2007-08-09
+  page_key: magic.wizards.com/en/articles/archive/10-scale-1-5-2007-08-09
+  lang: en
+  template: drupal
+  captured_at: '2022-05-18 04:48:54+00'
+  capture_id: 129062
+  wayback_url: https://web.archive.org/web/20220518044854id_/https://magic.wizards.com/en/articles/archive/10-scale-1-5-2007-08-09
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: gz3shqtr

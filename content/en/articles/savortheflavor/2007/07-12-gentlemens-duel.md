@@ -58,6 +58,14 @@ sources:
   captured_at: '2007-10-21 02:29:54+00'
   capture_id: 1959078
   wayback_url: https://web.archive.org/web/20071021022954id_/http://wizards.com/default.asp?x=mtgcom/daily/mc98
+- document_id: pv4dertx
+  url: https://magic.wizards.com/en/articles/archive/gentlemens-duel-2007-07-12
+  page_key: magic.wizards.com/en/articles/archive/gentlemens-duel-2007-07-12
+  lang: en
+  template: drupal
+  captured_at: '2021-06-25 10:31:23+00'
+  capture_id: 699847
+  wayback_url: https://web.archive.org/web/20210625103123id_/https://magic.wizards.com/en/articles/archive/gentlemens-duel-2007-07-12
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: 95r28b2s
@@ -1340,7 +1348,7 @@ Tessebik motioned to his right then took in a long, exaggerated sniff. "I think 
 Off they went, one following the other's trace through the blind eternities to who-knows-where. They arrived on a sprawling city-plane, in a vast urban wasteland. 
 
 <section class="archive-deck" data-deck>
-<h2>Masrath's Three-Day Findings</h2>
+<a id="masraths_three-day_findings"></a><h2>Masrath's Three-Day Findings</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (105)</h3>
@@ -1448,7 +1456,7 @@ Off they went, one following the other's trace through the blind eternities to w
 
 
 <section class="archive-deck" data-deck>
-<h2>Tessebik's Three-Day Findings</h2>
+<a id="tessebiks_three-day_findings"></a><h2>Tessebik's Three-Day Findings</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (105)</h3>

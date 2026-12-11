@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-05-21 12:18:33+00'
   capture_id: 384985
   wayback_url: https://web.archive.org/web/20130521121833id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/deck/1162
+- document_id: tgv1msse
+  url: http://magic.wizards.com/en/articles/archive/feature/infinite-humanity-2013-02-05
+  page_key: magic.wizards.com/en/articles/archive/feature/infinite-humanity-2013-02-05
+  lang: en
+  template: drupal
+  captured_at: '2017-08-11 12:38:00+00'
+  capture_id: 634814
+  wayback_url: https://web.archive.org/web/20170811123800id_/http://magic.wizards.com/en/articles/archive/feature/infinite-humanity-2013-02-05
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: jw03mb75
@@ -103,7 +111,7 @@ If you are playing in events this weekend, you may want to make sure your sidebo
   
 
 <section class="archive-deck" data-deck>
-<h2>Brian Braun-Duin's Human Reanimator</h2>
+<a id="brian_braun-duins_human_reanimator"></a><h2>Brian Braun-Duin's Human Reanimator</h2>
 <p class="archive-deck-subtitle">Standard – 2nd place, StarCityGames Open, Atlanta</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

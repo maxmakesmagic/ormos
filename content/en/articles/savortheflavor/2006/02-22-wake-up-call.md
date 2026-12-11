@@ -66,6 +66,14 @@ sources:
   captured_at: '2007-10-21 02:24:31+00'
   capture_id: 1958118
   wayback_url: https://web.archive.org/web/20071021022431id_/http://wizards.com/default.asp?x=mtgcom/daily/mc27
+- document_id: 90981r04
+  url: https://magic.wizards.com/en/articles/archive/feature/wake-call-2006-02-22
+  page_key: magic.wizards.com/en/articles/archive/feature/wake-call-2006-02-22
+  lang: en
+  template: drupal
+  captured_at: '2022-08-17 13:32:37+00'
+  capture_id: 689938
+  wayback_url: https://web.archive.org/web/20220817133237id_/https://magic.wizards.com/en/articles/archive/feature/wake-call-2006-02-22
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 6nx4md7z

@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-12-08 05:21:05+00'
   capture_id: 385036
   wayback_url: https://web.archive.org/web/20131208052105id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1165
+- document_id: scb23zv8
+  url: https://magic.wizards.com/en/articles/archive/feature/experiment-jund-2013-02-08
+  page_key: magic.wizards.com/en/articles/archive/feature/experiment-jund-2013-02-08
+  lang: en
+  template: drupal
+  captured_at: '2022-05-21 18:57:49+00'
+  capture_id: 625240
+  wayback_url: https://web.archive.org/web/20220521185749id_/https://magic.wizards.com/en/articles/archive/feature/experiment-jund-2013-02-08
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: wb2rdtcr
@@ -103,7 +111,7 @@ Ghor-Clan Rampager is another important addition. Its creature mode is able to r
   
 
 <section class="archive-deck" data-deck>
-<h2>Tyler Lindsey's Jund Aggro</h2>
+<a id="tyler_lindseys_jund_aggro"></a><h2>Tyler Lindsey's Jund Aggro</h2>
 <p class="archive-deck-subtitle">Standard – Top 8, StarCityGames.com Open, Atlanta</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

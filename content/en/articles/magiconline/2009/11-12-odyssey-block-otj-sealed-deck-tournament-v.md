@@ -50,6 +50,14 @@ sources:
   captured_at: '2022-01-27 08:01:30+00'
   capture_id: 803142
   wayback_url: https://web.archive.org/web/20220127080130id_/https://magic.wizards.com/en/articles/archive/magic-online/odyssey-block-otj-sealed-deck-tournament-v-2009-11-12
+- document_id: k4mk3j59
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/111209f
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/other/111209f
+  lang: en
+  template: aspx
+  captured_at: '2009-11-22 16:31:17+00'
+  capture_id: 666623
+  wayback_url: https://web.archive.org/web/20091122163117id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/111209f
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 81za45tm

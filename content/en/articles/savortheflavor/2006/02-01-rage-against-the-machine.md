@@ -66,6 +66,14 @@ sources:
   captured_at: '2007-12-21 08:59:16+00'
   capture_id: 1958081
   wayback_url: https://web.archive.org/web/20071221085916id_/http://www.wizards.com/default.asp?x=mtgcom/daily/mc24
+- document_id: fvjxw2xp
+  url: https://magic.wizards.com/en/articles/archive/feature/rage-against-machine-2006-02-01
+  page_key: magic.wizards.com/en/articles/archive/feature/rage-against-machine-2006-02-01
+  lang: en
+  template: drupal
+  captured_at: '2022-08-17 14:05:50+00'
+  capture_id: 661235
+  wayback_url: https://web.archive.org/web/20220817140550id_/https://magic.wizards.com/en/articles/archive/feature/rage-against-machine-2006-02-01
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: fhamxa74
