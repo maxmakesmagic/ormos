@@ -49,6 +49,22 @@ sources:
   captured_at: '2024-05-18 01:45:51+00'
   capture_id: 130146
   wayback_url: https://web.archive.org/web/20240518014551id_/https://magic.wizards.com/en/news/announcements/first-look-commander-legends-battle-baldurs-gate-2022-03-24
+- document_id: fqhxkqb4
+  url: https://magic.wizards.com/en/articles/archive/news/first-look-commander-legends-battle-baldurs-gate-2022-03-24
+  page_key: magic.wizards.com/en/articles/archive/news/first-look-commander-legends-battle-baldurs-gate-2022-03-24
+  lang: en
+  template: drupal
+  captured_at: '2022-04-22 06:29:10+00'
+  capture_id: 1097108
+  wayback_url: https://web.archive.org/web/20220422062910id_/https://magic.wizards.com/en/articles/archive/news/first-look-commander-legends-battle-baldurs-gate-2022-03-24
+- document_id: fqhxkqb4
+  url: https://magic.wizards.com//en/articles/archive/news/first-look-commander-legends-battle-baldurs-gate-2022-03-24
+  page_key: magic.wizards.com//en/articles/archive/news/first-look-commander-legends-battle-baldurs-gate-2022-03-24
+  lang: en
+  template: drupal
+  captured_at: '2022-03-25 09:44:50+00'
+  capture_id: 1097103
+  wayback_url: https://web.archive.org/web/20220325094450id_/https://magic.wizards.com//en/articles/archive/news/first-look-commander-legends-battle-baldurs-gate-2022-03-24
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 51gv1d2f

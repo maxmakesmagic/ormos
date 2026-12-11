@@ -49,6 +49,14 @@ sources:
   captured_at: '2022-05-21 01:51:16+00'
   capture_id: 270006
   wayback_url: https://web.archive.org/web/20220521015116id_/https://magic.wizards.com/en/articles/archive/command-tower/vintage-mastery-2014-06-12
+- document_id: xxxq6n51
+  url: https://magic.wizards.com/en/articles/archive/top-decks/vintage-mastery-2014-06-12
+  page_key: magic.wizards.com/en/articles/archive/top-decks/vintage-mastery-2014-06-12
+  lang: en
+  template: drupal
+  captured_at: '2022-06-25 13:58:14+00'
+  capture_id: 1210670
+  wayback_url: https://web.archive.org/web/20220625135814id_/https://magic.wizards.com/en/articles/archive/top-decks/vintage-mastery-2014-06-12
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: r6jb664g

@@ -49,6 +49,14 @@ sources:
   captured_at: '2014-04-28 09:05:06+00'
   capture_id: 383153
   wayback_url: https://web.archive.org/web/20140428090506id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/ct/254
+- document_id: 1vd04afj
+  url: https://magic.wizards.com/en/articles/archive/top-decks/cowardice-2013-07-04
+  page_key: magic.wizards.com/en/articles/archive/top-decks/cowardice-2013-07-04
+  lang: en
+  template: drupal
+  captured_at: '2022-07-03 17:06:52+00'
+  capture_id: 1205691
+  wayback_url: https://web.archive.org/web/20220703170652id_/https://magic.wizards.com/en/articles/archive/top-decks/cowardice-2013-07-04
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: e0qqp7nh
@@ -272,7 +280,7 @@ Alexi, Zephyr Mage is a different choice for Commander. Pitching two cards and s
 If you're into new cards, then you've probably seen Vorel of the Hull Clade. His ability screams for cards like Darksteel Reactor and Fathom Mage, but it's an ability that's rarely powerful against opponents. Dismiss into Dream adds a new dimension to Vorel, allowing his ability to not only add to a stock pile of counts on most permanents but also snipe away a creature if needed. 
 
 <section class="archive-deck" data-deck>
-<h2>Vorel of the Hull Clade Sample Deck</h2>
+<a id="vorel_of_the_hull_clade_sample_deck"></a><h2>Vorel of the Hull Clade Sample Deck</h2>
 <p class="archive-deck-subtitle">Commander – Vorel of the Hull Clade</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

@@ -59,6 +59,14 @@ sources:
   captured_at: '2021-10-16 00:40:13+00'
   capture_id: 270090
   wayback_url: https://web.archive.org/web/20211016004013id_/https://magic.wizards.com/en/articles/archive/command-tower/your-destiny-has-been-chosen-2013-09-11
+- document_id: 05vk4f9b
+  url: https://magic.wizards.com/en/articles/archive/top-decks/your-destiny-has-been-chosen-2013-09-12
+  page_key: magic.wizards.com/en/articles/archive/top-decks/your-destiny-has-been-chosen-2013-09-12
+  lang: en
+  template: drupal
+  captured_at: '2022-06-28 16:29:56+00'
+  capture_id: 1210990
+  wayback_url: https://web.archive.org/web/20220628162956id_/https://magic.wizards.com/en/articles/archive/top-decks/your-destiny-has-been-chosen-2013-09-12
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: fchsdqmg
@@ -340,7 +348,7 @@ While the fate of individuals can be the source of stories, the Fates also overs
 All said, following the flavor of the function of fate led me to combine your favorite Orzhov cards with my singular, focused theme.
 
 <section class="archive-deck" data-deck>
-<h2>Styborski's Triad of Fates</h2>
+<a id="styborskis_triad_of_fates"></a><h2>Styborski's Triad of Fates</h2>
 <p class="archive-deck-subtitle">Commander</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
