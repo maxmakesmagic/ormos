@@ -49,6 +49,14 @@ sources:
   captured_at: '2009-06-04 07:45:30+00'
   capture_id: 388883
   wayback_url: https://web.archive.org/web/20090604074530id_/http://www.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/deck/39
+- document_id: z6b5e4hb
+  url: https://magic.wizards.com/en/articles/archive/feature/chad-meyer-state-champ-2008-10-16
+  page_key: magic.wizards.com/en/articles/archive/feature/chad-meyer-state-champ-2008-10-16
+  lang: en
+  template: drupal
+  captured_at: '2021-10-25 17:26:00+00'
+  capture_id: 613617
+  wayback_url: https://web.archive.org/web/20211025172600id_/https://magic.wizards.com/en/articles/archive/feature/chad-meyer-state-champ-2008-10-16
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: bhfwpmqb
@@ -205,7 +213,7 @@ render_recovery:
   occurrences: 1
 ---
 <section class="archive-deck" data-deck>
-<h2>Chad Meyer's Skred Red</h2>
+<a id="chad_meyers_skred_red"></a><h2>Chad Meyer's Skred Red</h2>
 <p class="archive-deck-subtitle">2007 State Championships 1st Place - Nebraska</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

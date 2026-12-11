@@ -50,6 +50,14 @@ sources:
   captured_at: '2012-02-29 15:50:30+00'
   capture_id: 347575
   wayback_url: https://web.archive.org/web/20120229155030id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/162
+- document_id: ce2h9xa8
+  url: https://magic.wizards.com/en/articles/archive/feature/nicol-bolas-conflux-2009-04-07
+  page_key: magic.wizards.com/en/articles/archive/feature/nicol-bolas-conflux-2009-04-07
+  lang: en
+  template: drupal
+  captured_at: '2021-10-28 00:19:07+00'
+  capture_id: 650849
+  wayback_url: https://web.archive.org/web/20211028001907id_/https://magic.wizards.com/en/articles/archive/feature/nicol-bolas-conflux-2009-04-07
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: v4xrkgpg

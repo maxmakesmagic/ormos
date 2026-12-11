@@ -50,6 +50,14 @@ sources:
   captured_at: '2010-01-19 07:12:13+00'
   capture_id: 344434
   wayback_url: https://web.archive.org/web/20100119071213id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/144
+- document_id: 5pm98v1a
+  url: https://magic.wizards.com/en/articles/archive/arcana/alara-reborn-fat-packaging-2009-03-12
+  page_key: magic.wizards.com/en/articles/archive/arcana/alara-reborn-fat-packaging-2009-03-12
+  lang: en
+  template: drupal
+  captured_at: '2022-06-25 16:54:18+00'
+  capture_id: 147671
+  wayback_url: https://web.archive.org/web/20220625165418id_/https://magic.wizards.com/en/articles/archive/arcana/alara-reborn-fat-packaging-2009-03-12
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 47xn6184

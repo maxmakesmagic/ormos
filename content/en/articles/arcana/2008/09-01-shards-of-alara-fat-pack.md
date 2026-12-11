@@ -50,6 +50,14 @@ sources:
   captured_at: '2009-06-04 07:39:35+00'
   capture_id: 347816
   wayback_url: https://web.archive.org/web/20090604073935id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1667
+- document_id: w71ftpjc
+  url: https://magic.wizards.com/en/articles/archive/arcana/shards-alara-fat-pack-2008-09-01
+  page_key: magic.wizards.com/en/articles/archive/arcana/shards-alara-fat-pack-2008-09-01
+  lang: en
+  template: drupal
+  captured_at: '2021-09-25 13:16:24+00'
+  capture_id: 191701
+  wayback_url: https://web.archive.org/web/20210925131624id_/https://magic.wizards.com/en/articles/archive/arcana/shards-alara-fat-pack-2008-09-01
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: d70b1bht

@@ -49,6 +49,22 @@ sources:
   captured_at: '2024-05-21 06:31:47+00'
   capture_id: 237376
   wayback_url: https://web.archive.org/web/20240521063147id_/https://magic.wizards.com/en/news/mtg-arena/jump-packets-update-kamigawa-neon-dynasty-2022-02-11
+- document_id: 0czqdrw7
+  url: https://magic.wizards.com/en/articles/archive/magic-digital/jump-packets-update-kamigawa-neon-dynasty-2022-02-11
+  page_key: magic.wizards.com/en/articles/archive/magic-digital/jump-packets-update-kamigawa-neon-dynasty-2022-02-11
+  lang: en
+  template: drupal
+  captured_at: '2022-11-10 04:49:27+00'
+  capture_id: 764582
+  wayback_url: https://web.archive.org/web/20221110044927id_/https://magic.wizards.com/en/articles/archive/magic-digital/jump-packets-update-kamigawa-neon-dynasty-2022-02-11
+- document_id: 0czqdrw7
+  url: https://magic.wizards.com//en/articles/archive/magic-digital/jump-packets-update-kamigawa-neon-dynasty-2022-02-11
+  page_key: magic.wizards.com//en/articles/archive/magic-digital/jump-packets-update-kamigawa-neon-dynasty-2022-02-11
+  lang: en
+  template: drupal
+  captured_at: '2022-02-12 11:38:52+00'
+  capture_id: 764580
+  wayback_url: https://web.archive.org/web/20220212113852id_/https://magic.wizards.com//en/articles/archive/magic-digital/jump-packets-update-kamigawa-neon-dynasty-2022-02-11
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: h76tk9eq

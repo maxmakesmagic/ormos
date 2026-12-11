@@ -58,6 +58,14 @@ sources:
   captured_at: '2008-05-03 20:42:15+00'
   capture_id: 1908839
   wayback_url: https://web.archive.org/web/20080503204215id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/998
+- document_id: pnpx1zw2
+  url: https://magic.wizards.com/en/articles/archive/feature/borborygmoss-orders-2006-01-23
+  page_key: magic.wizards.com/en/articles/archive/feature/borborygmoss-orders-2006-01-23
+  lang: en
+  template: drupal
+  captured_at: '2021-12-01 01:24:44+00'
+  capture_id: 610321
+  wayback_url: https://web.archive.org/web/20211201012444id_/https://magic.wizards.com/en/articles/archive/feature/borborygmoss-orders-2006-01-23
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: r3n96e90

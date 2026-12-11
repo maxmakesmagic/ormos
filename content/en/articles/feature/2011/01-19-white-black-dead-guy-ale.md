@@ -50,6 +50,14 @@ sources:
   captured_at: '2024-05-18 04:00:23+00'
   capture_id: 196258
   wayback_url: https://web.archive.org/web/20240518040023id_/https://magic.wizards.com/en/news/feature/white-black-dead-guy-ale-2011-01-19
+- document_id: v2gz2srr
+  url: https://magic.wizards.com/en/articles/archive/feature/white-black-dead-guy-ale-2011-01-19
+  page_key: magic.wizards.com/en/articles/archive/feature/white-black-dead-guy-ale-2011-01-19
+  lang: en
+  template: drupal
+  captured_at: '2021-10-16 13:22:45+00'
+  capture_id: 692744
+  wayback_url: https://web.archive.org/web/20211016132245id_/https://magic.wizards.com/en/articles/archive/feature/white-black-dead-guy-ale-2011-01-19
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: ts2f8j28

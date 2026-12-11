@@ -58,15 +58,23 @@ sources:
   captured_at: '2008-05-03 18:48:07+00'
   capture_id: 1856580
   wayback_url: https://web.archive.org/web/20080503184807id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1435
-source_selection: The catalog's primary source rendered.
+- document_id: 520vtwwg
+  url: https://magic.wizards.com/en/articles/archive/arcana/lorwyn-release-tv-spots-1-3-2007-10-08
+  page_key: magic.wizards.com/en/articles/archive/arcana/lorwyn-release-tv-spots-1-3-2007-10-08
+  lang: en
+  template: drupal
+  captured_at: '2021-10-16 03:07:18+00'
+  capture_id: 174559
+  wayback_url: https://web.archive.org/web/20211016030718id_/https://magic.wizards.com/en/articles/archive/arcana/lorwyn-release-tv-spots-1-3-2007-10-08
+source_selection: Use the archived capture with more complete content and retain the matching sources.
 archive_source:
-  document_id: wt7d58mv
-  capture_id: 744719
-  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/1435
-  wayback_url: https://web.archive.org/web/20120229140045id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/1435
-  captured_at: '2012-02-29 14:00:45+00'
-  template: aspx
-  sha256: a6b52d5678f134d519c133d4d6ac222c399560a29de94ff4737a95b2e55f23f4
+  document_id: 520vtwwg
+  capture_id: 174559
+  url: https://magic.wizards.com/en/articles/archive/arcana/lorwyn-release-tv-spots-1-3-2007-10-08
+  wayback_url: https://web.archive.org/web/20211016030718id_/https://magic.wizards.com/en/articles/archive/arcana/lorwyn-release-tv-spots-1-3-2007-10-08
+  captured_at: '2021-10-16 03:07:18+00'
+  template: drupal
+  sha256: 8fdd38721544561da163927f1cb043b7a13794de6310fa7b700144440cc127ea
 render_recovery:
 - code: unsupported_embedded_media
   element: object
@@ -94,23 +102,25 @@ render_recovery:
   reason: The preview omitted this legacy embedded object.
   occurrences: 1
 ---
-[](/en/articles/event-coverage/undated/magic-the-gathering-launch-parties-4)We wanted to make sure you knew that [*Lorwyn* release events](/en/articles/event-coverage/undated/magic-the-gathering-launch-parties-4) are this *weekend* at a store near you. Furthermore, [*Lorwyn* release events](/en/articles/event-coverage/undated/magic-the-gathering-launch-parties-4) are *this* weekend at a *store* near you. In summary, [*Lorwyn release events*](/en/articles/event-coverage/undated/magic-the-gathering-launch-parties-4) are this weekend at a store *near you*. 
+[![Lorwyn release events are this weekend at a store near you.](https://i.ormos.uk/28/9d/289d3e594c1bd9ff63c1f3357d1f17eb4578745efc398e8492e26e9ccca7177c.jpg)](https://web.archive.org/web/20071008000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/events/releases)
+
+We wanted to make sure you knew that [*Lorwyn* release events](https://web.archive.org/web/20071008000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/events/releases) are this *weekend* at a store near you. Furthermore, [*Lorwyn* release events](https://web.archive.org/web/20071008000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/events/releases) are *this* weekend at a *store* near you. In summary, [*Lorwyn release events*](https://web.archive.org/web/20071008000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/events/releases) are this weekend at a store *near you*. 
 
 To celebrate, this week we're showing off some of the TV spots we've been running on Comedy Central and Adult Swim. Most of them are irreverent and funny jabs at the *Lorwyn* tribes combined with our usual "call to action" to go to the release events. (The video quality is the best we could get out of YouTube—if you want to see them in better resolution, you might set your TiVo to try to pull them down off the airwaves.) Anyway, check them out!
 
   
-*Shriekmaw*
+*[Shriekmaw](https://web.archive.org/web/20071008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shriekmaw)*
 
   
-*Imperious Perfect*
+*[Imperious Perfect](https://web.archive.org/web/20071008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Imperious+Perfect)*
 
   
-*Chandra Nalaar*
+*[Chandra Nalaar](https://web.archive.org/web/20071008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra+Nalaar)*
 
   
-*Oaken Brawler*
+*[Oaken Brawler](https://web.archive.org/web/20071008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oaken+Brawler)*
 
   
-*Crush Underfoot*
+*[Crush Underfoot](https://web.archive.org/web/20071008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crush+Underfoot)*
 
-In conclusion, *[Lorwyn release events](/en/articles/event-coverage/undated/magic-the-gathering-launch-parties-4) are this weekend at a store near you!*
+In conclusion, *[Lorwyn release events](https://web.archive.org/web/20071008000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/events/releases) are this weekend at a store near you!*

@@ -50,6 +50,14 @@ sources:
   captured_at: '2011-09-16 02:27:23+00'
   capture_id: 347783
   wayback_url: https://web.archive.org/web/20110916022723id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/1665
+- document_id: b8ed2nk4
+  url: https://magic.wizards.com/en/articles/archive/feature/alpha-playtest-art-2008-08-28
+  page_key: magic.wizards.com/en/articles/archive/feature/alpha-playtest-art-2008-08-28
+  lang: en
+  template: drupal
+  captured_at: '2021-11-30 07:08:37+00'
+  capture_id: 603816
+  wayback_url: https://web.archive.org/web/20211130070837id_/https://magic.wizards.com/en/articles/archive/feature/alpha-playtest-art-2008-08-28
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: ngt2g5wf

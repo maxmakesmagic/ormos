@@ -58,6 +58,14 @@ sources:
   captured_at: '2008-06-16 00:52:53+00'
   capture_id: 1856386
   wayback_url: https://web.archive.org/web/20080616005253id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1427
+- document_id: gkgf2web
+  url: https://magic.wizards.com/en/articles/archive/arcana/lorwyn-prerelease-card-2007-09-26
+  page_key: magic.wizards.com/en/articles/archive/arcana/lorwyn-prerelease-card-2007-09-26
+  lang: en
+  template: drupal
+  captured_at: '2022-01-19 12:13:37+00'
+  capture_id: 174555
+  wayback_url: https://web.archive.org/web/20220119121337id_/https://magic.wizards.com/en/articles/archive/arcana/lorwyn-prerelease-card-2007-09-26
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: r54hbq30

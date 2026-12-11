@@ -49,6 +49,22 @@ sources:
   captured_at: '2024-05-18 02:17:37+00'
   capture_id: 236145
   wayback_url: https://web.archive.org/web/20240518021737id_/https://magic.wizards.com/en/news/mtg-arena/happy-yargle-day
+- document_id: 9j6bjf6c
+  url: https://magic.wizards.com/en/articles/archive/happy-yargle-day-2020-09-02
+  page_key: magic.wizards.com/en/articles/archive/happy-yargle-day-2020-09-02
+  lang: en
+  template: drupal
+  captured_at: '2022-08-13 18:08:37+00'
+  capture_id: 704251
+  wayback_url: https://web.archive.org/web/20220813180837id_/https://magic.wizards.com/en/articles/archive/happy-yargle-day-2020-09-02
+- document_id: 9j6bjf6c
+  url: https://magic.wizards.com/en/articles/archive/happy-yargle-day-2020-09-02?src=NewsGrid
+  page_key: magic.wizards.com/en/articles/archive/happy-yargle-day-2020-09-02?src=NewsGrid
+  lang: en
+  template: drupal
+  captured_at: '2020-09-09 18:37:27+00'
+  capture_id: 704253
+  wayback_url: https://web.archive.org/web/20200909183727id_/https://magic.wizards.com/en/articles/archive/happy-yargle-day-2020-09-02?src=NewsGrid
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: fj7hdfaj

@@ -58,6 +58,14 @@ sources:
   captured_at: '2008-05-03 19:03:49+00'
   capture_id: 1869145
   wayback_url: https://web.archive.org/web/20080503190349id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/25
+- document_id: zrfbzbqe
+  url: https://magic.wizards.com/en/articles/archive/arcana/treasure-trove-2002-02-06
+  page_key: magic.wizards.com/en/articles/archive/arcana/treasure-trove-2002-02-06
+  lang: en
+  template: drupal
+  captured_at: '2022-10-05 08:35:44+00'
+  capture_id: 217220
+  wayback_url: https://web.archive.org/web/20221005083544id_/https://magic.wizards.com/en/articles/archive/arcana/treasure-trove-2002-02-06
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: g33v2cer

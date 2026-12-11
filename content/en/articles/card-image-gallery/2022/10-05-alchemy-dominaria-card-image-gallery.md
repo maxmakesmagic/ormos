@@ -57,6 +57,14 @@ sources:
   captured_at: '2022-10-06 10:40:21+00'
   capture_id: 241156
   wayback_url: https://web.archive.org/web/20221006104021id_/https://magic.wizards.com//en/articles/archive/card-image-gallery/alchemy-dominaria
+- document_id: z6vn9k8j
+  url: https://magic.wizards.com/en/news/card-image-gallery/alchemy-dominaria
+  page_key: magic.wizards.com/en/news/card-image-gallery/alchemy-dominaria
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 01:32:07+00'
+  capture_id: 156863
+  wayback_url: https://web.archive.org/web/20240518013207id_/https://magic.wizards.com/en/news/card-image-gallery/alchemy-dominaria
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: rb4624qh

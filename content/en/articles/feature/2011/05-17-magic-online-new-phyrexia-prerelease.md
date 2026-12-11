@@ -50,6 +50,14 @@ sources:
   captured_at: '2013-07-06 10:22:17+00'
   capture_id: 661835
   wayback_url: https://web.archive.org/web/20130706102217id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/05162011d
+- document_id: ng2p4ekm
+  url: https://magic.wizards.com/en/articles/archive/feature/magic-onlinenew-phyrexia-prerelease-2011-05-17
+  page_key: magic.wizards.com/en/articles/archive/feature/magic-onlinenew-phyrexia-prerelease-2011-05-17
+  lang: en
+  template: drupal
+  captured_at: '2022-05-28 23:17:04+00'
+  capture_id: 642473
+  wayback_url: https://web.archive.org/web/20220528231704id_/https://magic.wizards.com/en/articles/archive/feature/magic-onlinenew-phyrexia-prerelease-2011-05-17
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 559jpprz

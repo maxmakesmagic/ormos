@@ -58,6 +58,14 @@ sources:
   captured_at: '2008-05-03 18:20:00+00'
   capture_id: 1848043
   wayback_url: https://web.archive.org/web/20080503182000id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1015
+- document_id: n75ph3dw
+  url: https://magic.wizards.com/en/articles/archive/arcana/crovax-cursed-2006-02-15
+  page_key: magic.wizards.com/en/articles/archive/arcana/crovax-cursed-2006-02-15
+  lang: en
+  template: drupal
+  captured_at: '2021-09-27 07:38:06+00'
+  capture_id: 155415
+  wayback_url: https://web.archive.org/web/20210927073806id_/https://magic.wizards.com/en/articles/archive/arcana/crovax-cursed-2006-02-15
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 2yp9vrzf

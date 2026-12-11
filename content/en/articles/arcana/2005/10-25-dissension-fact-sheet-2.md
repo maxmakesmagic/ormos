@@ -58,6 +58,14 @@ sources:
   captured_at: '2008-06-21 11:12:12+00'
   capture_id: 1907887
   wayback_url: https://web.archive.org/web/20080621111212id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/934
+- document_id: 615tg66q
+  url: https://magic.wizards.com/en/articles/archive/arcana/dissension-fact-sheet-2005-10-25
+  page_key: magic.wizards.com/en/articles/archive/arcana/dissension-fact-sheet-2005-10-25
+  lang: en
+  template: drupal
+  captured_at: '2022-05-24 23:04:17+00'
+  capture_id: 158275
+  wayback_url: https://web.archive.org/web/20220524230417id_/https://magic.wizards.com/en/articles/archive/arcana/dissension-fact-sheet-2005-10-25
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: hps34a4a

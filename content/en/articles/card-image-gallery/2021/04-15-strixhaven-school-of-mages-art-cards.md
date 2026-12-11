@@ -57,6 +57,14 @@ sources:
   captured_at: '2021-04-16 00:37:37+00'
   capture_id: 252244
   wayback_url: https://web.archive.org/web/20210416003737id_/https://magic.wizards.com//en/articles/archive/card-image-gallery/strixhaven-school-mages-art-cards-2021-04-15
+- document_id: qzj19vs5
+  url: https://magic.wizards.com/en/news/card-image-gallery/strixhaven-school-mages-art-cards-2021-04-15
+  page_key: magic.wizards.com/en/news/card-image-gallery/strixhaven-school-mages-art-cards-2021-04-15
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 02:06:58+00'
+  capture_id: 159831
+  wayback_url: https://web.archive.org/web/20240518020658id_/https://magic.wizards.com/en/news/card-image-gallery/strixhaven-school-mages-art-cards-2021-04-15
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 1brx1x25

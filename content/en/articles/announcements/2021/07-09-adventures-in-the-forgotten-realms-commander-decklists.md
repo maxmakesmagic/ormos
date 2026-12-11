@@ -49,6 +49,22 @@ sources:
   captured_at: '2024-07-12 22:51:11+00'
   capture_id: 373113
   wayback_url: https://web.archive.org/web/20240712225111id_/https://magic.wizards.com/en/news/announcements/adventures-forgotten-realms-commander-decklists-2021-07-09
+- document_id: hfhvanwd
+  url: https://magic.wizards.com/en/articles/archive/news/adventures-forgotten-realms-commander-decklists-2021-07-09
+  page_key: magic.wizards.com/en/articles/archive/news/adventures-forgotten-realms-commander-decklists-2021-07-09
+  lang: en
+  template: drupal
+  captured_at: '2021-11-29 02:35:27+00'
+  capture_id: 1083099
+  wayback_url: https://web.archive.org/web/20211129023527id_/https://magic.wizards.com/en/articles/archive/news/adventures-forgotten-realms-commander-decklists-2021-07-09
+- document_id: hfhvanwd
+  url: https://magic.wizards.com//en/articles/archive/news/adventures-forgotten-realms-commander-decklists-2021-07-09
+  page_key: magic.wizards.com//en/articles/archive/news/adventures-forgotten-realms-commander-decklists-2021-07-09
+  lang: en
+  template: drupal
+  captured_at: '2021-07-10 05:36:28+00'
+  capture_id: 1083087
+  wayback_url: https://web.archive.org/web/20210710053628id_/https://magic.wizards.com//en/articles/archive/news/adventures-forgotten-realms-commander-decklists-2021-07-09
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: k9j4qdq6

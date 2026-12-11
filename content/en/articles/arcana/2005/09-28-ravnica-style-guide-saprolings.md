@@ -58,6 +58,14 @@ sources:
   captured_at: '2008-05-03 20:35:12+00'
   capture_id: 1907545
   wayback_url: https://web.archive.org/web/20080503203512id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/915
+- document_id: n4bbf2hg
+  url: https://magic.wizards.com/en/articles/archive/feature/ravnica-style-guide-saprolings-2005-09-28
+  page_key: magic.wizards.com/en/articles/archive/feature/ravnica-style-guide-saprolings-2005-09-28
+  lang: en
+  template: drupal
+  captured_at: '2022-08-16 15:22:31+00'
+  capture_id: 661524
+  wayback_url: https://web.archive.org/web/20220816152231id_/https://magic.wizards.com/en/articles/archive/feature/ravnica-style-guide-saprolings-2005-09-28
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: 2kpm9kd1

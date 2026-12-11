@@ -50,6 +50,14 @@ sources:
   captured_at: '2011-08-09 23:54:07+00'
   capture_id: 352760
   wayback_url: https://web.archive.org/web/20110809235407id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/218
+- document_id: ye7knng7
+  url: https://magic.wizards.com/en/articles/archive/feature/alpha-cards-didnt-make-it-2009-06-24
+  page_key: magic.wizards.com/en/articles/archive/feature/alpha-cards-didnt-make-it-2009-06-24
+  lang: en
+  template: drupal
+  captured_at: '2021-12-04 11:14:55+00'
+  capture_id: 603810
+  wayback_url: https://web.archive.org/web/20211204111455id_/https://magic.wizards.com/en/articles/archive/feature/alpha-cards-didnt-make-it-2009-06-24
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: rs52s4nj

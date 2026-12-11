@@ -50,6 +50,14 @@ sources:
   captured_at: '2009-12-30 15:54:09+00'
   capture_id: 356830
   wayback_url: https://web.archive.org/web/20091230155409id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/333
+- document_id: pvkx7bnd
+  url: https://magic.wizards.com/en/articles/archive/arcana/watching-panopticon-2009-12-02
+  page_key: magic.wizards.com/en/articles/archive/arcana/watching-panopticon-2009-12-02
+  lang: en
+  template: drupal
+  captured_at: '2021-11-27 02:09:42+00'
+  capture_id: 219857
+  wayback_url: https://web.archive.org/web/20211127020942id_/https://magic.wizards.com/en/articles/archive/arcana/watching-panopticon-2009-12-02
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: k378vnc0

@@ -50,6 +50,22 @@ sources:
   captured_at: '2021-11-28 22:05:17+00'
   capture_id: 149792
   wayback_url: https://web.archive.org/web/20211128220517id_/https://magic.wizards.com/en/articles/archive/arcana/announcing-duel-decks-jace-vs-chandra-2008-06-10
+- document_id: smb6ds6v
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/1608
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtgcom/arcana/1608
+  lang: en
+  template: aspx
+  captured_at: '2012-10-23 08:26:51+00'
+  capture_id: 749244
+  wayback_url: https://web.archive.org/web/20121023082651id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/1608
+- document_id: smb6ds6v
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/1608,0
+  page_key: wizards.com/default.asp?x=mtgcom/arcana/1608
+  lang: en
+  template: classic_asp
+  captured_at: '2008-07-04 11:31:17+00'
+  capture_id: 1859732
+  wayback_url: https://web.archive.org/web/20080704113117id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1608,0
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: jchgcmcm

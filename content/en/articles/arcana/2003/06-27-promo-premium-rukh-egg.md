@@ -58,6 +58,14 @@ sources:
   captured_at: '2008-05-03 18:13:47+00'
   capture_id: 1879798
   wayback_url: https://web.archive.org/web/20080503181347id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/378
+- document_id: s5fky1hw
+  url: https://magic.wizards.com/en/articles/archive/arcana/promo-premium-rukh-egg-2003-06-27
+  page_key: magic.wizards.com/en/articles/archive/arcana/promo-premium-rukh-egg-2003-06-27
+  lang: en
+  template: drupal
+  captured_at: '2022-06-27 14:40:50+00'
+  capture_id: 188809
+  wayback_url: https://web.archive.org/web/20220627144050id_/https://magic.wizards.com/en/articles/archive/arcana/promo-premium-rukh-egg-2003-06-27
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 52tbt1p7

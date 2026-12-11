@@ -50,6 +50,14 @@ sources:
   captured_at: '2021-12-09 15:07:07+00'
   capture_id: 621977
   wayback_url: https://web.archive.org/web/20211209150707id_/https://magic.wizards.com/en/articles/archive/feature/duels-planeswalkers-promotion-info-2011-06-06
+- document_id: rswwthfx
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/06062011&print=true
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/other/06062011
+  lang: en
+  template: aspx
+  captured_at: '2013-07-06 03:11:58+00'
+  capture_id: 233189
+  wayback_url: https://web.archive.org/web/20130706031158id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/06062011&print=true
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 7h17pdwf

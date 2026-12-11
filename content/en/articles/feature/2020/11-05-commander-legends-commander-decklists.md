@@ -50,6 +50,30 @@ sources:
   captured_at: '2022-05-21 00:16:41+00'
   capture_id: 615859
   wayback_url: https://web.archive.org/web/20220521001641id_/https://magic.wizards.com/en/articles/archive/feature/commander-legends-commander-decklists-2020-11-05?%22
+- document_id: f1nhjp1t
+  url: https://magic.wizards.com/en/articles/archive/feature/commander-legends-commander-decklists-2020-11-05
+  page_key: magic.wizards.com/en/articles/archive/feature/commander-legends-commander-decklists-2020-11-05
+  lang: en
+  template: drupal
+  captured_at: '2021-05-09 16:47:46+00'
+  capture_id: 615854
+  wayback_url: https://web.archive.org/web/20210509164746id_/https://magic.wizards.com/en/articles/archive/feature/commander-legends-commander-decklists-2020-11-05
+- document_id: f1nhjp1t
+  url: https://magic.wizards.com//en/articles/archive/feature/commander-legends-commander-decklists-2020-11-05
+  page_key: magic.wizards.com//en/articles/archive/feature/commander-legends-commander-decklists-2020-11-05
+  lang: en
+  template: drupal
+  captured_at: '2020-11-06 10:35:58+00'
+  capture_id: 615847
+  wayback_url: https://web.archive.org/web/20201106103558id_/https://magic.wizards.com//en/articles/archive/feature/commander-legends-commander-decklists-2020-11-05
+- document_id: gwcbkqgn
+  url: https://magic.wizards.com/en/news/feature/commander-legends-commander-decklists-2020-11-05
+  page_key: magic.wizards.com/en/news/feature/commander-legends-commander-decklists-2020-11-05
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 02:13:44+00'
+  capture_id: 169731
+  wayback_url: https://web.archive.org/web/20240518021344id_/https://magic.wizards.com/en/news/feature/commander-legends-commander-decklists-2020-11-05
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 0qq08z9b

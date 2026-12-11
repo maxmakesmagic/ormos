@@ -58,6 +58,14 @@ sources:
   captured_at: '2008-06-16 11:52:52+00'
   capture_id: 1851833
   wayback_url: https://web.archive.org/web/20080616115252id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1226
+- document_id: 563n7dm3
+  url: https://magic.wizards.com/en/articles/archive/arcana/unwrap-theme-decks-2006-12-14
+  page_key: magic.wizards.com/en/articles/archive/arcana/unwrap-theme-decks-2006-12-14
+  lang: en
+  template: drupal
+  captured_at: '2021-11-30 10:14:19+00'
+  capture_id: 217782
+  wayback_url: https://web.archive.org/web/20211130101419id_/https://magic.wizards.com/en/articles/archive/arcana/unwrap-theme-decks-2006-12-14
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: qn2jn12k

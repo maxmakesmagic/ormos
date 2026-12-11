@@ -50,6 +50,14 @@ sources:
   captured_at: '2013-07-03 12:44:50+00'
   capture_id: 353489
   wayback_url: https://web.archive.org/web/20130703124450id_/https://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/254
+- document_id: k6v0bge3
+  url: https://magic.wizards.com/en/articles/archive/arcana/zendikar-mountains-2009-08-13-0
+  page_key: magic.wizards.com/en/articles/archive/arcana/zendikar-mountains-2009-08-13-0
+  lang: en
+  template: drupal
+  captured_at: '2022-06-30 14:59:26+00'
+  capture_id: 221564
+  wayback_url: https://web.archive.org/web/20220630145926id_/https://magic.wizards.com/en/articles/archive/arcana/zendikar-mountains-2009-08-13-0
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: qqkgb40t

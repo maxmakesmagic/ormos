@@ -49,6 +49,14 @@ sources:
   captured_at: '2010-02-17 05:29:27+00'
   capture_id: 202616
   wayback_url: https://web.archive.org/web/20100217052927id_/http://www.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/deck/379&print=true
+- document_id: p8x8tx8m
+  url: https://magic.wizards.com/en/articles/archive/feature/green-white-blue-allies-2010-02-04
+  page_key: magic.wizards.com/en/articles/archive/feature/green-white-blue-allies-2010-02-04
+  lang: en
+  template: drupal
+  captured_at: '2022-08-19 04:34:08+00'
+  capture_id: 633405
+  wayback_url: https://web.archive.org/web/20220819043408id_/https://magic.wizards.com/en/articles/archive/feature/green-white-blue-allies-2010-02-04
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: epctq633
@@ -295,7 +303,7 @@ render_recovery:
 All this week at Daily Decks, we're featuring fresh deck lists played by Wizards of the Coast R&D members at various *Worldwake* Regional Prereleases. Here's what Dave Guskin played at the Seattle, Washington event:
 
 <section class="archive-deck" data-deck>
-<h2>Dave Guskin's Green-White-Blue Allies</h2>
+<a id="dave_guskins_green-white-blue_allies"></a><h2>Dave Guskin's Green-White-Blue Allies</h2>
 <p class="archive-deck-subtitle">Standard with Worldwake</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

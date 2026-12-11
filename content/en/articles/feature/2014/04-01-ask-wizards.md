@@ -50,6 +50,14 @@ sources:
   captured_at: '2022-01-21 17:01:28+00'
   capture_id: 607532
   wayback_url: https://web.archive.org/web/20220121170128id_/https://magic.wizards.com/en/articles/archive/feature/ask-wizards-2014-04-01
+- document_id: jy7ce89z
+  url: https://magic.wizards.com/en/articles/archive/ask-wizards-2014-04-01
+  page_key: magic.wizards.com/en/articles/archive/ask-wizards-2014-04-01
+  lang: en
+  template: drupal
+  captured_at: '2022-07-05 09:24:32+00'
+  capture_id: 222010
+  wayback_url: https://web.archive.org/web/20220705092432id_/https://magic.wizards.com/en/articles/archive/ask-wizards-2014-04-01
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: fmgr082e

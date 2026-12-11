@@ -50,6 +50,14 @@ sources:
   captured_at: '2010-01-15 15:23:16+00'
   capture_id: 352863
   wayback_url: https://web.archive.org/web/20100115152316id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/229
+- document_id: 5zwayp2g
+  url: https://magic.wizards.com/en/articles/archive/feature/just-right-angel-2009-07-09
+  page_key: magic.wizards.com/en/articles/archive/feature/just-right-angel-2009-07-09
+  lang: en
+  template: drupal
+  captured_at: '2021-12-09 14:09:06+00'
+  capture_id: 637441
+  wayback_url: https://web.archive.org/web/20211209140906id_/https://magic.wizards.com/en/articles/archive/feature/just-right-angel-2009-07-09
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 0hc84yg3

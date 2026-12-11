@@ -58,6 +58,14 @@ sources:
   captured_at: '2008-05-07 18:50:26+00'
   capture_id: 1858476
   wayback_url: https://web.archive.org/web/20080507185026id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1530,0
+- document_id: v0s8xmcg
+  url: https://magic.wizards.com/en/articles/archive/arcana/tribal-wars-results-2008-02-20
+  page_key: magic.wizards.com/en/articles/archive/arcana/tribal-wars-results-2008-02-20
+  lang: en
+  template: drupal
+  captured_at: '2022-06-25 14:09:33+00'
+  capture_id: 217225
+  wayback_url: https://web.archive.org/web/20220625140933id_/https://magic.wizards.com/en/articles/archive/arcana/tribal-wars-results-2008-02-20
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 0drm4rgm

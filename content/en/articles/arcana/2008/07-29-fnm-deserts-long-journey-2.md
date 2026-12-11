@@ -58,6 +58,14 @@ sources:
   captured_at: '2008-08-26 16:47:59+00'
   capture_id: 1860945
   wayback_url: https://web.archive.org/web/20080826164759id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1643
+- document_id: 4dj37mkz
+  url: https://magic.wizards.com/en/articles/archive/arcana/fnm-desert%E2%80%99s-long-journey-2008-07-29
+  page_key: magic.wizards.com/en/articles/archive/arcana/fnm-desert%E2%80%99s-long-journey-2008-07-29
+  lang: en
+  template: drupal
+  captured_at: '2021-12-05 00:17:03+00'
+  capture_id: 167050
+  wayback_url: https://web.archive.org/web/20211205001703id_/https://magic.wizards.com/en/articles/archive/arcana/fnm-desert%E2%80%99s-long-journey-2008-07-29
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: fb1kft5f

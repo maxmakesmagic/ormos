@@ -50,6 +50,14 @@ sources:
   captured_at: '2024-05-18 03:16:16+00'
   capture_id: 187529
   wayback_url: https://web.archive.org/web/20240518031616id_/https://magic.wizards.com/en/news/feature/mike-mcartor-memorial
+- document_id: px9vbhyv
+  url: http://magic.wizards.com/en/articles/archive/feature/mike-mcartor-2015-03-24
+  page_key: magic.wizards.com/en/articles/archive/feature/mike-mcartor-2015-03-24
+  lang: en
+  template: drupal
+  captured_at: '2016-09-10 17:46:10+00'
+  capture_id: 646903
+  wayback_url: https://web.archive.org/web/20160910174610id_/http://magic.wizards.com/en/articles/archive/feature/mike-mcartor-2015-03-24
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 80px2yh3

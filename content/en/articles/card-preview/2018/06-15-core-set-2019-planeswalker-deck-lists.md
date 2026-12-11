@@ -49,6 +49,14 @@ sources:
   captured_at: '2020-12-02 19:47:36+00'
   capture_id: 254504
   wayback_url: https://web.archive.org/web/20201202194736id_/https://magic.wizards.com/en/articles/archive/card-preview/core-set-2019-planeswalker-deck-lists-2018-06-15
+- document_id: v31x3wfq
+  url: https://magic.wizards.com/en/news/card-preview/core-set-2019-planeswalker-deck-lists-2018-06-15
+  page_key: magic.wizards.com/en/news/card-preview/core-set-2019-planeswalker-deck-lists-2018-06-15
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 02:38:29+00'
+  capture_id: 160808
+  wayback_url: https://web.archive.org/web/20240518023829id_/https://magic.wizards.com/en/news/card-preview/core-set-2019-planeswalker-deck-lists-2018-06-15
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: dm95xj8w

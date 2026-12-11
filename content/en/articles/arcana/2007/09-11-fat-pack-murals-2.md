@@ -58,6 +58,14 @@ sources:
   captured_at: '2008-06-19 14:37:01+00'
   capture_id: 1856219
   wayback_url: https://web.archive.org/web/20080619143701id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1416
+- document_id: wxdwyte9
+  url: https://magic.wizards.com/en/articles/archive/arcana/fat-pack-murals-2-2007-09-11
+  page_key: magic.wizards.com/en/articles/archive/arcana/fat-pack-murals-2-2007-09-11
+  lang: en
+  template: drupal
+  captured_at: '2022-06-25 17:48:01+00'
+  capture_id: 163204
+  wayback_url: https://web.archive.org/web/20220625174801id_/https://magic.wizards.com/en/articles/archive/arcana/fat-pack-murals-2-2007-09-11
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: vsa5py9w

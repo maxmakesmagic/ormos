@@ -72,6 +72,14 @@ sources:
   captured_at: '2005-05-01 09:18:11+00'
   capture_id: 1807373
   wayback_url: https://web.archive.org/web/20050501091811id_/http://www.wizards.com/default.asp?x=magic/cardlist/scourge,0
+- document_id: jprb5503
+  url: http://www.wizards.com/default.asp?x=magic/cardlist/scourge,0&amp;tablesort=8
+  page_key: wizards.com/default.asp?x=magic/cardlist/scourge,0
+  lang: en
+  template: classic_asp
+  captured_at: '2005-11-11 17:09:40+00'
+  capture_id: 1356059
+  wayback_url: https://web.archive.org/web/20051111170940id_/http://www.wizards.com/default.asp?x=magic/cardlist/scourge,0&amp;tablesort=8
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: f8vp9azk

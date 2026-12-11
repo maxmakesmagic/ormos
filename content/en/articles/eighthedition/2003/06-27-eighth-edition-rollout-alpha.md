@@ -50,6 +50,14 @@ sources:
   captured_at: '2005-04-15 05:26:18+00'
   capture_id: 1845464
   wayback_url: https://web.archive.org/web/20050415052618id_/http://wizards.com/default.asp?x=mtgcom/8erollout/alpha,0
+- document_id: x1b1ygqe
+  url: https://magic.wizards.com/en/articles/archive/eighth-edition-rollout-alpha-2003-06-27
+  page_key: magic.wizards.com/en/articles/archive/eighth-edition-rollout-alpha-2003-06-27
+  lang: en
+  template: drupal
+  captured_at: '2022-01-24 03:13:23+00'
+  capture_id: 305040
+  wayback_url: https://web.archive.org/web/20220124031323id_/https://magic.wizards.com/en/articles/archive/eighth-edition-rollout-alpha-2003-06-27
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: s4rr17zw

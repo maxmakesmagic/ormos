@@ -58,6 +58,14 @@ sources:
   captured_at: '2008-06-07 00:16:19+00'
   capture_id: 1855790
   wayback_url: https://web.archive.org/web/20080607001619id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1392
+- document_id: xg6ndvbh
+  url: https://magic.wizards.com/en/articles/archive/tenth-edition%E2%80%99s-preview-lorwyn-2007-08-07
+  page_key: magic.wizards.com/en/articles/archive/tenth-edition%E2%80%99s-preview-lorwyn-2007-08-07
+  lang: en
+  template: drupal
+  captured_at: '2022-05-29 02:44:42+00'
+  capture_id: 1198362
+  wayback_url: https://web.archive.org/web/20220529024442id_/https://magic.wizards.com/en/articles/archive/tenth-edition%E2%80%99s-preview-lorwyn-2007-08-07
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 86xg4cse

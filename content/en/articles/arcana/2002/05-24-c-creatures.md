@@ -58,6 +58,14 @@ sources:
   captured_at: '2008-05-03 18:20:11+00'
   capture_id: 1848116
   wayback_url: https://web.archive.org/web/20080503182011id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/102
+- document_id: kz9v4640
+  url: https://magic.wizards.com/en/articles/archive/arcana/c-creatures-2002-05-24
+  page_key: magic.wizards.com/en/articles/archive/arcana/c-creatures-2002-05-24
+  lang: en
+  template: drupal
+  captured_at: '2021-11-28 23:43:03+00'
+  capture_id: 154222
+  wayback_url: https://web.archive.org/web/20211128234303id_/https://magic.wizards.com/en/articles/archive/arcana/c-creatures-2002-05-24
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: d9t8qs53

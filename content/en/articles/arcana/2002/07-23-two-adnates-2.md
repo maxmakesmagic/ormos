@@ -58,6 +58,14 @@ sources:
   captured_at: '2008-05-03 18:48:28+00'
   capture_id: 1856652
   wayback_url: https://web.archive.org/web/20080503184828id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/144
+- document_id: 3qyfjkxz
+  url: https://magic.wizards.com/en/articles/archive/arcana/two-adnates-2002-07-23
+  page_key: magic.wizards.com/en/articles/archive/arcana/two-adnates-2002-07-23
+  lang: en
+  template: drupal
+  captured_at: '2022-10-05 10:18:35+00'
+  capture_id: 217328
+  wayback_url: https://web.archive.org/web/20221005101835id_/https://magic.wizards.com/en/articles/archive/arcana/two-adnates-2002-07-23
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 6g40d6zs

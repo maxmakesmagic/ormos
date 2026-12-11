@@ -58,6 +58,14 @@ sources:
   captured_at: '2008-05-03 20:26:59+00'
   capture_id: 1905458
   wayback_url: https://web.archive.org/web/20080503202659id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/80
+- document_id: 9crggftv
+  url: https://magic.wizards.com/en/articles/archive/arcana/stronghold-biomachine-2002-04-24
+  page_key: magic.wizards.com/en/articles/archive/arcana/stronghold-biomachine-2002-04-24
+  lang: en
+  template: drupal
+  captured_at: '2022-10-05 10:22:21+00'
+  capture_id: 215516
+  wayback_url: https://web.archive.org/web/20221005102221id_/https://magic.wizards.com/en/articles/archive/arcana/stronghold-biomachine-2002-04-24
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: p03784xh

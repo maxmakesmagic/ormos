@@ -58,6 +58,14 @@ sources:
   captured_at: '2010-10-05 15:00:58+00'
   capture_id: 165268
   wayback_url: https://web.archive.org/web/20101005150058id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/other/031810a&;dcmp=ilc-mtgrss
+- document_id: kgnhdkrp
+  url: https://magic.wizards.com/en/articles/archive/feature/revised-reprint-policy-2010-03-18
+  page_key: magic.wizards.com/en/articles/archive/feature/revised-reprint-policy-2010-03-18
+  lang: en
+  template: drupal
+  captured_at: '2022-10-04 16:31:59+00'
+  capture_id: 664004
+  wayback_url: https://web.archive.org/web/20221004163159id_/https://magic.wizards.com/en/articles/archive/feature/revised-reprint-policy-2010-03-18
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: jvy7gta7

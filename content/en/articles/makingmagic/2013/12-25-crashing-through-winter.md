@@ -50,6 +50,22 @@ sources:
   captured_at: '2022-05-19 19:48:47+00'
   capture_id: 872358
   wayback_url: https://web.archive.org/web/20220519194847id_/https://magic.wizards.com/en/articles/archive/making-magic/crashing-through-winter-2013-12-25
+- document_id: c6g09bmj
+  url: https://magic.wizards.com/en/articles/archive/daily-deck/crashing-through-winter-2013-12-19
+  page_key: magic.wizards.com/en/articles/archive/daily-deck/crashing-through-winter-2013-12-19
+  lang: en
+  template: drupal
+  captured_at: '2022-06-25 02:18:19+00'
+  capture_id: 274819
+  wayback_url: https://web.archive.org/web/20220625021819id_/https://magic.wizards.com/en/articles/archive/daily-deck/crashing-through-winter-2013-12-19
+- document_id: n9gvhes9
+  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/279
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/279
+  lang: en
+  template: aspx
+  captured_at: '2014-05-01 21:35:23+00'
+  capture_id: 599015
+  wayback_url: https://web.archive.org/web/20140501213523id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/279
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: xjm5jjfm

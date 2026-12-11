@@ -50,6 +50,14 @@ sources:
   captured_at: '2013-04-08 05:39:34+00'
   capture_id: 352743
   wayback_url: https://web.archive.org/web/20130408053934id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/216
+- document_id: tndadgft
+  url: https://magic.wizards.com/en/articles/archive/feature/magic-2010-intro-packs-2009-06-22
+  page_key: magic.wizards.com/en/articles/archive/feature/magic-2010-intro-packs-2009-06-22
+  lang: en
+  template: drupal
+  captured_at: '2021-07-24 04:34:26+00'
+  capture_id: 641337
+  wayback_url: https://web.archive.org/web/20210724043426id_/https://magic.wizards.com/en/articles/archive/feature/magic-2010-intro-packs-2009-06-22
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: xqd7k7k9

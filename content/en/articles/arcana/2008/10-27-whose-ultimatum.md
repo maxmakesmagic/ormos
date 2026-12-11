@@ -50,6 +50,14 @@ sources:
   captured_at: '2010-05-12 18:22:49+00'
   capture_id: 350970
   wayback_url: https://web.archive.org/web/20100512182249id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1707
+- document_id: xrmtbrjk
+  url: https://magic.wizards.com/en/articles/archive/feature/whose-ultimatum-2008-10-27
+  page_key: magic.wizards.com/en/articles/archive/feature/whose-ultimatum-2008-10-27
+  lang: en
+  template: drupal
+  captured_at: '2021-09-25 12:17:59+00'
+  capture_id: 692917
+  wayback_url: https://web.archive.org/web/20210925121759id_/https://magic.wizards.com/en/articles/archive/feature/whose-ultimatum-2008-10-27
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 0ads62jb

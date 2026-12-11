@@ -50,6 +50,14 @@ sources:
   captured_at: '2013-10-05 14:56:23+00'
   capture_id: 167862
   wayback_url: https://web.archive.org/web/20131005145623id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/255&dcmp=ilc-mtgrss
+- document_id: fdvg1dc4
+  url: https://magic.wizards.com/en/articles/archive/feature/zendikar-forests-and-wallpaper-week-2009-08-14
+  page_key: magic.wizards.com/en/articles/archive/feature/zendikar-forests-and-wallpaper-week-2009-08-14
+  lang: en
+  template: drupal
+  captured_at: '2022-06-30 14:43:19+00'
+  capture_id: 696172
+  wayback_url: https://web.archive.org/web/20220630144319id_/https://magic.wizards.com/en/articles/archive/feature/zendikar-forests-and-wallpaper-week-2009-08-14
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: nqtx3vzr

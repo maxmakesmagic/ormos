@@ -49,6 +49,14 @@ sources:
   captured_at: '2021-10-26 16:03:10+00'
   capture_id: 285144
   wayback_url: https://web.archive.org/web/20211026160310id_/https://magic.wizards.com/en/articles/archive/daily-deck/world-magic-cup-winning-decklist-2013-08-05
+- document_id: th9vvr6z
+  url: https://magic.wizards.com/en/articles/archive/feature/world-magic-cup-winning-decklist-2013-08-06
+  page_key: magic.wizards.com/en/articles/archive/feature/world-magic-cup-winning-decklist-2013-08-06
+  lang: en
+  template: drupal
+  captured_at: '2022-06-25 18:33:00+00'
+  capture_id: 693709
+  wayback_url: https://web.archive.org/web/20220625183300id_/https://magic.wizards.com/en/articles/archive/feature/world-magic-cup-winning-decklist-2013-08-06
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: bg1r06z3

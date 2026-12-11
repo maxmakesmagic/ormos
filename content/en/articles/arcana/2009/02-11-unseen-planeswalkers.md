@@ -50,6 +50,14 @@ sources:
   captured_at: '2010-01-15 01:55:39+00'
   capture_id: 338616
   wayback_url: https://web.archive.org/web/20100115015539id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/123
+- document_id: ptyzdrc7
+  url: https://magic.wizards.com/en/articles/archive/arcana/unseen-planeswalkers-2009-02-11
+  page_key: magic.wizards.com/en/articles/archive/arcana/unseen-planeswalkers-2009-02-11
+  lang: en
+  template: drupal
+  captured_at: '2022-07-06 13:47:43+00'
+  capture_id: 217757
+  wayback_url: https://web.archive.org/web/20220706134743id_/https://magic.wizards.com/en/articles/archive/arcana/unseen-planeswalkers-2009-02-11
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 198e7x41

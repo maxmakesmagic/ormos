@@ -50,6 +50,14 @@ sources:
   captured_at: '2022-05-22 20:01:24+00'
   capture_id: 688261
   wayback_url: https://web.archive.org/web/20220522200124id_/https://magic.wizards.com/en/articles/archive/feature/urzas-saga-prerelease-events-2010-03-16
+- document_id: cnxkt1cm
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/031610e
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/other/031610e
+  lang: en
+  template: aspx
+  captured_at: '2013-06-29 19:24:01+00'
+  capture_id: 659886
+  wayback_url: https://web.archive.org/web/20130629192401id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/031610e
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: kgdzfmkc

@@ -50,6 +50,14 @@ sources:
   captured_at: '2014-04-29 16:21:08+00'
   capture_id: 356685
   wayback_url: https://web.archive.org/web/20140429162108id_/http://www.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/arcana/321
+- document_id: hq212g53
+  url: https://magic.wizards.com/en/articles/archive/arcana/announcing-rise-eldrazi-2009-11-16
+  page_key: magic.wizards.com/en/articles/archive/arcana/announcing-rise-eldrazi-2009-11-16
+  lang: en
+  template: drupal
+  captured_at: '2021-12-05 13:42:46+00'
+  capture_id: 150479
+  wayback_url: https://web.archive.org/web/20211205134246id_/https://magic.wizards.com/en/articles/archive/arcana/announcing-rise-eldrazi-2009-11-16
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: zy5e5dkc

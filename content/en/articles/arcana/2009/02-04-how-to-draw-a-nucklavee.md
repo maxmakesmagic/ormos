@@ -50,6 +50,14 @@ sources:
   captured_at: '2010-01-18 20:55:30+00'
   capture_id: 336743
   wayback_url: https://web.archive.org/web/20100118205530id_/http://wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/118
+- document_id: xjcpx4v9
+  url: https://magic.wizards.com/en/articles/archive/arcana/how-draw-nucklavee-2009-02-04
+  page_key: magic.wizards.com/en/articles/archive/arcana/how-draw-nucklavee-2009-02-04
+  lang: en
+  template: drupal
+  captured_at: '2022-09-28 15:43:40+00'
+  capture_id: 170876
+  wayback_url: https://web.archive.org/web/20220928154340id_/https://magic.wizards.com/en/articles/archive/arcana/how-draw-nucklavee-2009-02-04
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: s74pyqr6

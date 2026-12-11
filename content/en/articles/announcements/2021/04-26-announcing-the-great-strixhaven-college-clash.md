@@ -49,6 +49,14 @@ sources:
   captured_at: '2024-05-18 02:04:29+00'
   capture_id: 125974
   wayback_url: https://web.archive.org/web/20240518020429id_/https://magic.wizards.com/en/news/announcements/announcing-great-strixhaven-college-clash-2021-04-26
+- document_id: 3z2ae7xw
+  url: https://magic.wizards.com/en/articles/archive/news/announcing-great-strixhaven-college-clash-2021-04-26
+  page_key: magic.wizards.com/en/articles/archive/news/announcing-great-strixhaven-college-clash-2021-04-26
+  lang: en
+  template: drupal
+  captured_at: '2022-05-18 13:36:30+00'
+  capture_id: 1087429
+  wayback_url: https://web.archive.org/web/20220518133630id_/https://magic.wizards.com/en/articles/archive/news/announcing-great-strixhaven-college-clash-2021-04-26
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 4m5grh6w

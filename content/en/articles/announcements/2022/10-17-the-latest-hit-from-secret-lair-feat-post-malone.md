@@ -49,6 +49,14 @@ sources:
   captured_at: '2024-05-18 01:47:27+00'
   capture_id: 135812
   wayback_url: https://web.archive.org/web/20240518014727id_/https://magic.wizards.com/en/news/announcements/latest-hit-secret-lair-feat-post-malone-2022-10-17
+- document_id: hw4caxcp
+  url: https://magic.wizards.com//en/articles/archive/news/latest-hit-secret-lair-feat-post-malone-2022-10-17
+  page_key: magic.wizards.com//en/articles/archive/news/latest-hit-secret-lair-feat-post-malone-2022-10-17
+  lang: en
+  template: drupal
+  captured_at: '2022-10-18 09:32:24+00'
+  capture_id: 1100567
+  wayback_url: https://web.archive.org/web/20221018093224id_/https://magic.wizards.com//en/articles/archive/news/latest-hit-secret-lair-feat-post-malone-2022-10-17
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: nvcpj0pr

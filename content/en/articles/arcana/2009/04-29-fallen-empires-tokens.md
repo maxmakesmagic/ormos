@@ -50,6 +50,14 @@ sources:
   captured_at: '2013-05-19 11:55:38+00'
   capture_id: 351964
   wayback_url: https://web.archive.org/web/20130519115538id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/178
+- document_id: hdw3d34c
+  url: https://magic.wizards.com/en/articles/archive/feature/fallen-empires-tokens-2009-04-29
+  page_key: magic.wizards.com/en/articles/archive/feature/fallen-empires-tokens-2009-04-29
+  lang: en
+  template: drupal
+  captured_at: '2022-05-17 10:45:52+00'
+  capture_id: 625830
+  wayback_url: https://web.archive.org/web/20220517104552id_/https://magic.wizards.com/en/articles/archive/feature/fallen-empires-tokens-2009-04-29
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 6j04ypcn

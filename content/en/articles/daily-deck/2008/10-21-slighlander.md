@@ -49,6 +49,14 @@ sources:
   captured_at: '2009-06-04 07:45:52+00'
   capture_id: 389090
   wayback_url: https://web.archive.org/web/20090604074552id_/http://www.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/deck/42
+- document_id: rdkr8tm6
+  url: https://magic.wizards.com/en/articles/archive/feature/slighlander-2008-10-21
+  page_key: magic.wizards.com/en/articles/archive/feature/slighlander-2008-10-21
+  lang: en
+  template: drupal
+  captured_at: '2021-10-25 08:44:34+00'
+  capture_id: 681388
+  wayback_url: https://web.archive.org/web/20211025084434id_/https://magic.wizards.com/en/articles/archive/feature/slighlander-2008-10-21
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: zztxnxxq
@@ -709,7 +717,7 @@ render_recovery:
   occurrences: 1
 ---
 <section class="archive-deck" data-deck>
-<h2>TheFriendlyHippo's Sligh/RDW</h2>
+<a id="thefriendlyhippos_slighrdw"></a><h2>TheFriendlyHippo's Sligh/RDW</h2>
 <p class="archive-deck-subtitle">100 Card Singleton</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

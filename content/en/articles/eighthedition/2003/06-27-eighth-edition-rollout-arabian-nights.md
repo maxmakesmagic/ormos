@@ -50,6 +50,14 @@ sources:
   captured_at: '2005-04-04 04:42:13+00'
   capture_id: 1845514
   wayback_url: https://web.archive.org/web/20050404044213id_/http://wizards.com/default.asp?x=mtgcom/8erollout/arabiannights
+- document_id: vrgw0jt9
+  url: https://magic.wizards.com/en/articles/archive/eighth-edition-rollout-arabian-nights-2003-06-27
+  page_key: magic.wizards.com/en/articles/archive/eighth-edition-rollout-arabian-nights-2003-06-27
+  lang: en
+  template: drupal
+  captured_at: '2022-05-28 20:54:56+00'
+  capture_id: 305043
+  wayback_url: https://web.archive.org/web/20220528205456id_/https://magic.wizards.com/en/articles/archive/eighth-edition-rollout-arabian-nights-2003-06-27
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: a9zd0bvc

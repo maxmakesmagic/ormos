@@ -60,6 +60,14 @@ sources:
   captured_at: '2017-07-16 01:37:35+00'
   capture_id: 629445
   wayback_url: https://web.archive.org/web/20170716013735id_/http://magic.wizards.com/en/articles/archive/feature/grand-prix-byes-be-set-yearly-planeswalker-points-total-2014-05-29
+- document_id: 5f4k3n3g
+  url: http://magic.wizards.com/en/articles/archive/grand-prix-byes-be-set-yearly-planeswalker-total-2014-06-10
+  page_key: magic.wizards.com/en/articles/archive/grand-prix-byes-be-set-yearly-planeswalker-total-2014-06-10
+  lang: en
+  template: drupal
+  captured_at: '2016-08-16 16:05:45+00'
+  capture_id: 700434
+  wayback_url: https://web.archive.org/web/20160816160545id_/http://magic.wizards.com/en/articles/archive/grand-prix-byes-be-set-yearly-planeswalker-total-2014-06-10
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: dxs4p357

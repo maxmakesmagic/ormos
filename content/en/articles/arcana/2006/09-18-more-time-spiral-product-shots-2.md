@@ -58,6 +58,14 @@ sources:
   captured_at: '2008-05-03 18:30:33+00'
   capture_id: 1850847
   wayback_url: https://web.archive.org/web/20080503183033id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1165
+- document_id: be054trg
+  url: https://magic.wizards.com/en/articles/archive/arcana/more-time-spiral-product-shots-2006-09-18
+  page_key: magic.wizards.com/en/articles/archive/arcana/more-time-spiral-product-shots-2006-09-18
+  lang: en
+  template: drupal
+  captured_at: '2022-06-29 19:42:52+00'
+  capture_id: 185544
+  wayback_url: https://web.archive.org/web/20220629194252id_/https://magic.wizards.com/en/articles/archive/arcana/more-time-spiral-product-shots-2006-09-18
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: f5jckndb

@@ -58,6 +58,14 @@ sources:
   captured_at: '2008-05-03 20:37:36+00'
   capture_id: 1908113
   wayback_url: https://web.archive.org/web/20080503203736id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/949
+- document_id: 8j0ee06y
+  url: https://magic.wizards.com/en/articles/archive/feature/evidence-other-guilds-2005-11-15
+  page_key: magic.wizards.com/en/articles/archive/feature/evidence-other-guilds-2005-11-15
+  lang: en
+  template: drupal
+  captured_at: '2022-01-26 08:22:31+00'
+  capture_id: 625156
+  wayback_url: https://web.archive.org/web/20220126082231id_/https://magic.wizards.com/en/articles/archive/feature/evidence-other-guilds-2005-11-15
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: g14vj3eg

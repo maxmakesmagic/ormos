@@ -50,6 +50,14 @@ sources:
   captured_at: '2022-02-22 16:28:00+00'
   capture_id: 864093
   wayback_url: https://web.archive.org/web/20220222162800id_/https://magic.wizards.com/en/articles/archive/making-magic/all-five-commander-decklists-2013-10-18
+- document_id: y77rcryx
+  url: https://magic.wizards.com/en/news/making-magic/all-five-commander-decklists-2013-10-18
+  page_key: magic.wizards.com/en/news/making-magic/all-five-commander-decklists-2013-10-18
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 03:43:40+00'
+  capture_id: 211615
+  wayback_url: https://web.archive.org/web/20240518034340id_/https://magic.wizards.com/en/news/making-magic/all-five-commander-decklists-2013-10-18
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 45mn3497

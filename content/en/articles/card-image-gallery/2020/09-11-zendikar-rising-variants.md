@@ -57,6 +57,14 @@ sources:
   captured_at: '2020-10-26 10:33:57+00'
   capture_id: 252744
   wayback_url: https://web.archive.org/web/20201026103357id_/https://magic.wizards.com/en/articles/archive/card-image-gallery/zendikar-rising-variants?src=EnfranchisedNewsGrid
+- document_id: zfcgthkm
+  url: https://magic.wizards.com/en/news/card-image-gallery/zendikar-rising-variants
+  page_key: magic.wizards.com/en/news/card-image-gallery/zendikar-rising-variants
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 02:19:49+00'
+  capture_id: 160431
+  wayback_url: https://web.archive.org/web/20240518021949id_/https://magic.wizards.com/en/news/card-image-gallery/zendikar-rising-variants
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: hdhnj6v4

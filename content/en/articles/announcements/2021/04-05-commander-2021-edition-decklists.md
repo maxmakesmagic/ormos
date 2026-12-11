@@ -49,6 +49,14 @@ sources:
   captured_at: '2024-07-09 19:09:43+00'
   capture_id: 373146
   wayback_url: https://web.archive.org/web/20240709190943id_/https://magic.wizards.com/en/news/announcements/commander-2021-edition-decklists-2021-04-05
+- document_id: ra8g43ce
+  url: https://magic.wizards.com/en/articles/archive/news/commander-2021-edition-decklists-2021-04-05
+  page_key: magic.wizards.com/en/articles/archive/news/commander-2021-edition-decklists-2021-04-05
+  lang: en
+  template: drupal
+  captured_at: '2021-08-31 19:59:31+00'
+  capture_id: 1095050
+  wayback_url: https://web.archive.org/web/20210831195931id_/https://magic.wizards.com/en/articles/archive/news/commander-2021-edition-decklists-2021-04-05
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: ngy04gb4

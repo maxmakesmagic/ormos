@@ -57,6 +57,14 @@ sources:
   captured_at: '2016-07-10 14:28:45+00'
   capture_id: 2526375
   wayback_url: https://web.archive.org/web/20160710142845id_/http://magic.wizards.com/en/node/730526
+- document_id: 5egwrc5k
+  url: https://magic.wizards.com/en/news/feature/level-one-full-course-2015-10-05
+  page_key: magic.wizards.com/en/news/feature/level-one-full-course-2015-10-05
+  lang: en
+  template: contentful
+  captured_at: '2024-07-15 06:47:25+00'
+  capture_id: 186920
+  wayback_url: https://web.archive.org/web/20240715064725id_/https://magic.wizards.com/en/news/feature/level-one-full-course-2015-10-05
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 9wgdv903

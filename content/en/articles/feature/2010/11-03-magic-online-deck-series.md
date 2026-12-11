@@ -50,6 +50,14 @@ sources:
   captured_at: '2021-12-08 21:42:32+00'
   capture_id: 642314
   wayback_url: https://web.archive.org/web/20211208214232id_/https://magic.wizards.com/en/articles/archive/feature/magic-online-deck-series-2010-11-03
+- document_id: twn244t5
+  url: http://magic.wizards.com/en/articles/archive/feature/magic-online-deck-series-2010-11-03-0
+  page_key: magic.wizards.com/en/articles/archive/feature/magic-online-deck-series-2010-11-03-0
+  lang: en
+  template: drupal
+  captured_at: '2016-07-04 00:13:41+00'
+  capture_id: 642317
+  wayback_url: https://web.archive.org/web/20160704001341id_/http://magic.wizards.com/en/articles/archive/feature/magic-online-deck-series-2010-11-03-0
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: ec1x345n

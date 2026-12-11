@@ -57,6 +57,22 @@ sources:
   captured_at: '2024-01-02 21:52:44+00'
   capture_id: 143094
   wayback_url: https://web.archive.org/web/20240102215244id_/https://magic.wizards.com/en/news/announcements/secret-lair-universes-beyond-update-2021-06-07?amp%3Butm_medium=twitter
+- document_id: 9s5cqwnt
+  url: https://magic.wizards.com/en/articles/archive/news/secret-lair-universes-beyond-update-2021-06-07
+  page_key: magic.wizards.com/en/articles/archive/news/secret-lair-universes-beyond-update-2021-06-07
+  lang: en
+  template: drupal
+  captured_at: '2021-09-28 16:39:20+00'
+  capture_id: 1107409
+  wayback_url: https://web.archive.org/web/20210928163920id_/https://magic.wizards.com/en/articles/archive/news/secret-lair-universes-beyond-update-2021-06-07
+- document_id: 9s5cqwnt
+  url: https://magic.wizards.com//en/articles/archive/news/secret-lair-universes-beyond-update-2021-06-07
+  page_key: magic.wizards.com//en/articles/archive/news/secret-lair-universes-beyond-update-2021-06-07
+  lang: en
+  template: drupal
+  captured_at: '2021-06-08 09:43:38+00'
+  capture_id: 1107405
+  wayback_url: https://web.archive.org/web/20210608094338id_/https://magic.wizards.com//en/articles/archive/news/secret-lair-universes-beyond-update-2021-06-07
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: qy1r4gk7

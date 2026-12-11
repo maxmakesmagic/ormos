@@ -58,6 +58,14 @@ sources:
   captured_at: '2005-04-15 09:30:45+00'
   capture_id: 1909795
   wayback_url: https://web.archive.org/web/20050415093045id_/http://wizards.com/default.asp?x=mtgcom/askwizards/0202,,de,0
+- document_id: 6ttzjva5
+  url: https://magic.wizards.com/en/articles/archive/feature/ask-wizards-february-2002-2002-02-01
+  page_key: magic.wizards.com/en/articles/archive/feature/ask-wizards-february-2002-2002-02-01
+  lang: en
+  template: drupal
+  captured_at: '2022-07-05 01:31:51+00'
+  capture_id: 607581
+  wayback_url: https://web.archive.org/web/20220705013151id_/https://magic.wizards.com/en/articles/archive/feature/ask-wizards-february-2002-2002-02-01
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 5hvw0qx1

@@ -57,6 +57,14 @@ sources:
   captured_at: '2022-02-05 11:39:06+00'
   capture_id: 247825
   wayback_url: https://web.archive.org/web/20220205113906id_/https://magic.wizards.com//en/articles/archive/card-image-gallery/kamigawa-neon-dynasty-commander
+- document_id: y4144tta
+  url: https://magic.wizards.com/en/news/card-image-gallery/kamigawa-neon-dynasty-commander
+  page_key: magic.wizards.com/en/news/card-image-gallery/kamigawa-neon-dynasty-commander
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 01:47:18+00'
+  capture_id: 157486
+  wayback_url: https://web.archive.org/web/20240518014718id_/https://magic.wizards.com/en/news/card-image-gallery/kamigawa-neon-dynasty-commander
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: h6843vv3

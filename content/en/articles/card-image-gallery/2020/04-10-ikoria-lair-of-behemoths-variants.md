@@ -49,6 +49,14 @@ sources:
   captured_at: '2024-05-18 02:22:13+00'
   capture_id: 157362
   wayback_url: https://web.archive.org/web/20240518022213id_/https://magic.wizards.com/en/news/card-image-gallery/ikoria-lair-behemoths-variants-2020-04-06
+- document_id: ncjcrtd6
+  url: https://magic.wizards.com/en/articles/archive/card-image-gallery/ikoria-lair-behemoths-variants-2020-04-06
+  page_key: magic.wizards.com/en/articles/archive/card-image-gallery/ikoria-lair-behemoths-variants-2020-04-06
+  lang: en
+  template: drupal
+  captured_at: '2022-09-22 18:16:04+00'
+  capture_id: 247303
+  wayback_url: https://web.archive.org/web/20220922181604id_/https://magic.wizards.com/en/articles/archive/card-image-gallery/ikoria-lair-behemoths-variants-2020-04-06
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: kvz85pd8

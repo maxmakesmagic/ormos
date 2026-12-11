@@ -58,6 +58,14 @@ sources:
   captured_at: '2008-05-03 20:02:38+00'
   capture_id: 1897434
   wayback_url: https://web.archive.org/web/20080503200238id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/606
+- document_id: dqgdzah0
+  url: https://magic.wizards.com/en/articles/archive/arcana/elves-argoth-2004-07-14
+  page_key: magic.wizards.com/en/articles/archive/arcana/elves-argoth-2004-07-14
+  lang: en
+  template: drupal
+  captured_at: '2022-08-10 21:22:50+00'
+  capture_id: 162383
+  wayback_url: https://web.archive.org/web/20220810212250id_/https://magic.wizards.com/en/articles/archive/arcana/elves-argoth-2004-07-14
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: jxbek47e

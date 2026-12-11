@@ -58,6 +58,14 @@ sources:
   captured_at: '2008-05-03 20:36:12+00'
   capture_id: 1907727
   wayback_url: https://web.archive.org/web/20080503203612id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/926
+- document_id: kdtsp2w9
+  url: https://magic.wizards.com/en/articles/archive/feature/double-darkblastin-dredge-2005-10-13
+  page_key: magic.wizards.com/en/articles/archive/feature/double-darkblastin-dredge-2005-10-13
+  lang: en
+  template: drupal
+  captured_at: '2022-01-19 12:12:30+00'
+  capture_id: 619623
+  wayback_url: https://web.archive.org/web/20220119121230id_/https://magic.wizards.com/en/articles/archive/feature/double-darkblastin-dredge-2005-10-13
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: xcp6rts9

@@ -58,6 +58,14 @@ sources:
   captured_at: '2008-05-03 18:44:36+00'
   capture_id: 1855320
   wayback_url: https://web.archive.org/web/20080503184436id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1372
+- document_id: ps5vfq9x
+  url: https://magic.wizards.com/en/articles/archive/legacy-weapon-2007-07-10
+  page_key: magic.wizards.com/en/articles/archive/legacy-weapon-2007-07-10
+  lang: en
+  template: drupal
+  captured_at: '2022-06-30 14:26:36+00'
+  capture_id: 739642
+  wayback_url: https://web.archive.org/web/20220630142636id_/https://magic.wizards.com/en/articles/archive/legacy-weapon-2007-07-10
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: kytct25g

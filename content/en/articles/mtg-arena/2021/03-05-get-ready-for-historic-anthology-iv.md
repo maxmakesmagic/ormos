@@ -57,6 +57,30 @@ sources:
   captured_at: '2023-02-05 13:56:25+00'
   capture_id: 236133
   wayback_url: https://web.archive.org/web/20230205135625id_/https://magic.wizards.com/en/news/mtg-arena/get-ready-historic-anthology-iv-2021-03-05?src=EnfranchisedNews
+- document_id: 015h4xvx
+  url: https://magic.wizards.com/en/articles/archive/magic-digital/get-ready-historic-anthology-iv-2021-03-05
+  page_key: magic.wizards.com/en/articles/archive/magic-digital/get-ready-historic-anthology-iv-2021-03-05
+  lang: en
+  template: drupal
+  captured_at: '2022-05-25 01:28:23+00'
+  capture_id: 764216
+  wayback_url: https://web.archive.org/web/20220525012823id_/https://magic.wizards.com/en/articles/archive/magic-digital/get-ready-historic-anthology-iv-2021-03-05
+- document_id: 015h4xvx
+  url: https://magic.wizards.com//en/articles/archive/magic-digital/get-ready-historic-anthology-iv-2021-03-05
+  page_key: magic.wizards.com//en/articles/archive/magic-digital/get-ready-historic-anthology-iv-2021-03-05
+  lang: en
+  template: drupal
+  captured_at: '2021-03-06 10:35:25+00'
+  capture_id: 764203
+  wayback_url: https://web.archive.org/web/20210306103525id_/https://magic.wizards.com//en/articles/archive/magic-digital/get-ready-historic-anthology-iv-2021-03-05
+- document_id: 015h4xvx
+  url: https://magic.wizards.com/en/articles/archive/magic-digital/get-ready-historic-anthology-iv-2021-03-05?src=EnfranchisedNews
+  page_key: magic.wizards.com/en/articles/archive/magic-digital/get-ready-historic-anthology-iv-2021-03-05?src=EnfranchisedNews
+  lang: en
+  template: drupal
+  captured_at: '2021-09-24 03:05:47+00'
+  capture_id: 764223
+  wayback_url: https://web.archive.org/web/20210924030547id_/https://magic.wizards.com/en/articles/archive/magic-digital/get-ready-historic-anthology-iv-2021-03-05?src=EnfranchisedNews
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: ghwcynt4

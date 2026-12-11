@@ -50,6 +50,14 @@ sources:
   captured_at: '2014-01-17 04:49:38+00'
   capture_id: 352183
   wayback_url: https://web.archive.org/web/20140117044938id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/187
+- document_id: z1bz5895
+  url: https://magic.wizards.com/en/articles/archive/arcana/announcing-planechase-2009-05-12
+  page_key: magic.wizards.com/en/articles/archive/arcana/announcing-planechase-2009-05-12
+  lang: en
+  template: drupal
+  captured_at: '2021-10-17 19:02:06+00'
+  capture_id: 150420
+  wayback_url: https://web.archive.org/web/20211017190206id_/https://magic.wizards.com/en/articles/archive/arcana/announcing-planechase-2009-05-12
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 5h2wfzmp

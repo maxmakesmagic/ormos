@@ -57,6 +57,30 @@ sources:
   captured_at: '2024-03-01 23:49:57+00'
   capture_id: 157466
   wayback_url: https://web.archive.org/web/20240301234957id_/https://magic.wizards.com/en/news/card-image-gallery/kaldheim-variants?ubbbb
+- document_id: hs9xwnce
+  url: https://magic.wizards.com/en/articles/archive/card-image-gallery/kaldheim-variants
+  page_key: magic.wizards.com/en/articles/archive/card-image-gallery/kaldheim-variants
+  lang: en
+  template: drupal
+  captured_at: '2022-01-26 00:21:06+00'
+  capture_id: 247773
+  wayback_url: https://web.archive.org/web/20220126002106id_/https://magic.wizards.com/en/articles/archive/card-image-gallery/kaldheim-variants
+- document_id: hs9xwnce
+  url: https://magic.wizards.com//en/articles/archive/card-image-gallery/kaldheim-variants
+  page_key: magic.wizards.com//en/articles/archive/card-image-gallery/kaldheim-variants
+  lang: en
+  template: drupal
+  captured_at: '2020-12-17 10:35:41+00'
+  capture_id: 247761
+  wayback_url: https://web.archive.org/web/20201217103541id_/https://magic.wizards.com//en/articles/archive/card-image-gallery/kaldheim-variants
+- document_id: hs9xwnce
+  url: https://magic.wizards.com/en/articles/archive/card-image-gallery/kaldheim-variants?ub
+  page_key: magic.wizards.com/en/articles/archive/card-image-gallery/kaldheim-variants?ub
+  lang: en
+  template: drupal
+  captured_at: '2020-12-16 15:45:24+00'
+  capture_id: 247774
+  wayback_url: https://web.archive.org/web/20201216154524id_/https://magic.wizards.com/en/articles/archive/card-image-gallery/kaldheim-variants?ub
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: at37z1rg

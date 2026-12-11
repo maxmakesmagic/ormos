@@ -57,6 +57,14 @@ sources:
   captured_at: '2021-10-25 01:16:26+00'
   capture_id: 276398
   wayback_url: https://web.archive.org/web/20211025011626id_/https://magic.wizards.com/en/articles/archive/daily-deck/grand-prix-richmond-winning-decklist-2014-03-09
+- document_id: kqsdtgm5
+  url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-richmond-winning-decklist-2014-03-10
+  page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-richmond-winning-decklist-2014-03-10
+  lang: en
+  template: drupal
+  captured_at: '2022-08-11 20:39:23+00'
+  capture_id: 631897
+  wayback_url: https://web.archive.org/web/20220811203923id_/https://magic.wizards.com/en/articles/archive/feature/grand-prix-richmond-winning-decklist-2014-03-10
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 2486xgye

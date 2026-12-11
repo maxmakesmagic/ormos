@@ -58,6 +58,14 @@ sources:
   captured_at: '2008-05-03 19:24:05+00'
   capture_id: 1880462
   wayback_url: https://web.archive.org/web/20080503192405id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/386
+- document_id: 3kz3mfg1
+  url: https://magic.wizards.com/en/articles/archive/arcana/sketches-trickery-charm-2003-07-24
+  page_key: magic.wizards.com/en/articles/archive/arcana/sketches-trickery-charm-2003-07-24
+  lang: en
+  template: drupal
+  captured_at: '2021-10-28 11:51:52+00'
+  capture_id: 213631
+  wayback_url: https://web.archive.org/web/20211028115152id_/https://magic.wizards.com/en/articles/archive/arcana/sketches-trickery-charm-2003-07-24
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: t6c8kkf1

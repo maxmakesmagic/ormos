@@ -50,6 +50,14 @@ sources:
   captured_at: '2021-04-13 07:53:14+00'
   capture_id: 611452
   wayback_url: https://web.archive.org/web/20210413075314id_/https://magic.wizards.com/en/articles/archive/feature/brian-kiblers-caw-go-2010-12-13
+- document_id: r86q36bm
+  url: https://magic.wizards.com/en/news/feature/brian-kiblers-caw-go-2010-12-13
+  page_key: magic.wizards.com/en/news/feature/brian-kiblers-caw-go-2010-12-13
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 04:00:44+00'
+  capture_id: 166309
+  wayback_url: https://web.archive.org/web/20240518040044id_/https://magic.wizards.com/en/news/feature/brian-kiblers-caw-go-2010-12-13
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 1ngkfh5p

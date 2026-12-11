@@ -49,6 +49,14 @@ sources:
   captured_at: '2021-10-27 02:01:29+00'
   capture_id: 275397
   wayback_url: https://web.archive.org/web/20211027020129id_/https://magic.wizards.com/en/articles/archive/daily-deck/grand-prix-buenos-aires-2014-winning-decklist-2014-03-16
+- document_id: e4chvzj8
+  url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-buenos-aires-2014-winning-decklist-2014-03-17
+  page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-buenos-aires-2014-winning-decklist-2014-03-17
+  lang: en
+  template: drupal
+  captured_at: '2022-08-10 08:33:49+00'
+  capture_id: 629424
+  wayback_url: https://web.archive.org/web/20220810083349id_/https://magic.wizards.com/en/articles/archive/feature/grand-prix-buenos-aires-2014-winning-decklist-2014-03-17
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: pps2d70x

@@ -50,6 +50,14 @@ sources:
   captured_at: '2009-06-04 07:29:55+00'
   capture_id: 351159
   wayback_url: https://web.archive.org/web/20090604072955id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1719
+- document_id: 7bcbt7bw
+  url: https://magic.wizards.com/en/articles/archive/feature/shauku-and-sidar-2008-11-12
+  page_key: magic.wizards.com/en/articles/archive/feature/shauku-and-sidar-2008-11-12
+  lang: en
+  template: drupal
+  captured_at: '2021-12-08 03:28:57+00'
+  capture_id: 669923
+  wayback_url: https://web.archive.org/web/20211208032857id_/https://magic.wizards.com/en/articles/archive/feature/shauku-and-sidar-2008-11-12
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 4jz3kwcn

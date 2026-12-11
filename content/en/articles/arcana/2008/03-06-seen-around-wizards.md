@@ -58,6 +58,14 @@ sources:
   captured_at: '2008-04-04 20:38:34+00'
   capture_id: 1858652
   wayback_url: https://web.archive.org/web/20080404203834id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1541
+- document_id: sgkg8h8t
+  url: https://magic.wizards.com/en/articles/archive/arcana/seen-around-wizards-2008-03-06
+  page_key: magic.wizards.com/en/articles/archive/arcana/seen-around-wizards-2008-03-06
+  lang: en
+  template: drupal
+  captured_at: '2021-12-05 18:01:23+00'
+  capture_id: 191393
+  wayback_url: https://web.archive.org/web/20211205180123id_/https://magic.wizards.com/en/articles/archive/arcana/seen-around-wizards-2008-03-06
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 4d25veft

@@ -50,6 +50,14 @@ sources:
   captured_at: '2009-06-04 07:38:20+00'
   capture_id: 350875
   wayback_url: https://web.archive.org/web/20090604073820id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1703
+- document_id: j3kpvc8b
+  url: https://magic.wizards.com/en/articles/archive/feature/panoramic-view-2008-10-21
+  page_key: magic.wizards.com/en/articles/archive/feature/panoramic-view-2008-10-21
+  lang: en
+  template: drupal
+  captured_at: '2022-08-15 18:50:26+00'
+  capture_id: 651672
+  wayback_url: https://web.archive.org/web/20220815185026id_/https://magic.wizards.com/en/articles/archive/feature/panoramic-view-2008-10-21
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 0xsezfd3

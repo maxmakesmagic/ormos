@@ -49,6 +49,14 @@ sources:
   captured_at: '2010-08-14 22:04:31+00'
   capture_id: 383488
   wayback_url: https://web.archive.org/web/20100814220431id_/http://www.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/deck/10
+- document_id: j6yy770t
+  url: http://magic.wizards.com/en/articles/archive/feature/solution-2008-09-05
+  page_key: magic.wizards.com/en/articles/archive/feature/solution-2008-09-05
+  lang: en
+  template: drupal
+  captured_at: '2017-08-22 02:43:09+00'
+  capture_id: 681630
+  wayback_url: https://web.archive.org/web/20170822024309id_/http://magic.wizards.com/en/articles/archive/feature/solution-2008-09-05
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 8dmgkxcy
@@ -221,7 +229,7 @@ render_recovery:
   occurrences: 1
 ---
 <section class="archive-deck" data-deck>
-<h2>Zvi Mowshowitz's The Solution</h2>
+<a id="zvi_mowshowitzs_the_solution"></a><h2>Zvi Mowshowitz's The Solution</h2>
 <p class="archive-deck-subtitle">Pro Tour—Tokyo '01, Invasion Block Constructed</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

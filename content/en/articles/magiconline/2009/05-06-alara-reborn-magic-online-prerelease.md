@@ -50,6 +50,14 @@ sources:
   captured_at: '2022-05-27 04:29:06+00'
   capture_id: 779950
   wayback_url: https://web.archive.org/web/20220527042906id_/https://magic.wizards.com/en/articles/archive/magic-online/alara-reborn-magic-online-prerelease-2009-05-06
+- document_id: 8j41f2q4
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/050609a
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/other/050609a
+  lang: en
+  template: aspx
+  captured_at: '2010-01-16 05:39:16+00'
+  capture_id: 660701
+  wayback_url: https://web.archive.org/web/20100116053916id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/050609a
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: nzeb66cr

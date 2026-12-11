@@ -58,6 +58,22 @@ sources:
   captured_at: '2008-05-03 20:19:09+00'
   capture_id: 1902148
   wayback_url: https://web.archive.org/web/20080503201909id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/69
+- document_id: 3j485vbc
+  url: https://magic.wizards.com/en/articles/archive/arcana/sketches-insidious-dreams-2002-04-09
+  page_key: magic.wizards.com/en/articles/archive/arcana/sketches-insidious-dreams-2002-04-09
+  lang: en
+  template: drupal
+  captured_at: '2022-06-28 10:09:38+00'
+  capture_id: 213128
+  wayback_url: https://web.archive.org/web/20220628100938id_/https://magic.wizards.com/en/articles/archive/arcana/sketches-insidious-dreams-2002-04-09
+- document_id: 3j485vbc
+  url: https://magic.wizards.com/en/articles/archive/arcana/sketches-insidious-dreams-2002-04-09-0
+  page_key: magic.wizards.com/en/articles/archive/arcana/sketches-insidious-dreams-2002-04-09-0
+  lang: en
+  template: drupal
+  captured_at: '2022-01-18 16:53:10+00'
+  capture_id: 213129
+  wayback_url: https://web.archive.org/web/20220118165310id_/https://magic.wizards.com/en/articles/archive/arcana/sketches-insidious-dreams-2002-04-09-0
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: zq9z7n1v

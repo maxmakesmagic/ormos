@@ -50,6 +50,14 @@ sources:
   captured_at: '2012-11-12 10:36:04+00'
   capture_id: 352827
   wayback_url: https://web.archive.org/web/20121112103604id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/222
+- document_id: g2328s1g
+  url: https://magic.wizards.com/en/articles/archive/feature/magic-2010-promos-2009-06-30
+  page_key: magic.wizards.com/en/articles/archive/feature/magic-2010-promos-2009-06-30
+  lang: en
+  template: drupal
+  captured_at: '2022-01-22 23:05:00+00'
+  capture_id: 641351
+  wayback_url: https://web.archive.org/web/20220122230500id_/https://magic.wizards.com/en/articles/archive/feature/magic-2010-promos-2009-06-30
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: sdgdh1px

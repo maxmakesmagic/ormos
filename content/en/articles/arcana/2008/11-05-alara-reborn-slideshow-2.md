@@ -50,6 +50,14 @@ sources:
   captured_at: '2010-01-17 08:50:49+00'
   capture_id: 351078
   wayback_url: https://web.archive.org/web/20100117085049id_/http://www.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/arcana/1714
+- document_id: 4y1n83a0
+  url: https://magic.wizards.com/en/articles/archive/arcana/alara-reborn-slideshow-2008-11-05
+  page_key: magic.wizards.com/en/articles/archive/arcana/alara-reborn-slideshow-2008-11-05
+  lang: en
+  template: drupal
+  captured_at: '2022-01-23 16:46:36+00'
+  capture_id: 147744
+  wayback_url: https://web.archive.org/web/20220123164636id_/https://magic.wizards.com/en/articles/archive/arcana/alara-reborn-slideshow-2008-11-05
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: pbcetd8c

@@ -50,6 +50,14 @@ sources:
   captured_at: '2010-01-15 14:09:42+00'
   capture_id: 354743
   wayback_url: https://web.archive.org/web/20100115140942id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/266
+- document_id: qnx0gnhs
+  url: http://magic.wizards.com/en/articles/archive/arcana/planechase-boxes-and-sleeves-2009-08-31
+  page_key: magic.wizards.com/en/articles/archive/arcana/planechase-boxes-and-sleeves-2009-08-31
+  lang: en
+  template: drupal
+  captured_at: '2017-08-17 17:03:02+00'
+  capture_id: 188244
+  wayback_url: https://web.archive.org/web/20170817170302id_/http://magic.wizards.com/en/articles/archive/arcana/planechase-boxes-and-sleeves-2009-08-31
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: th31jbqk

@@ -58,18 +58,26 @@ sources:
   captured_at: '2008-06-22 10:01:58+00'
   capture_id: 1907367
   wayback_url: https://web.archive.org/web/20080622100158id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/904
-source_selection: The catalog's primary source rendered.
+- document_id: 7qq2qf7q
+  url: https://magic.wizards.com/en/articles/archive/arcana/ravnica-prerelease-card-revealed-2005-09-13
+  page_key: magic.wizards.com/en/articles/archive/arcana/ravnica-prerelease-card-revealed-2005-09-13
+  lang: en
+  template: drupal
+  captured_at: '2021-09-26 07:45:30+00'
+  capture_id: 190559
+  wayback_url: https://web.archive.org/web/20210926074530id_/https://magic.wizards.com/en/articles/archive/arcana/ravnica-prerelease-card-revealed-2005-09-13
+source_selection: Use the archived capture with more complete content and retain the matching sources.
 archive_source:
-  document_id: 5fk0agzj
-  capture_id: 767199
-  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/904
-  wayback_url: https://web.archive.org/web/20130921161011id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/904
-  captured_at: '2013-09-21 16:10:11+00'
-  template: aspx
-  sha256: fb083552249688388906f2e53a3447d95484eae674199f449a6282e0b59190d2
+  document_id: 7qq2qf7q
+  capture_id: 190559
+  url: https://magic.wizards.com/en/articles/archive/arcana/ravnica-prerelease-card-revealed-2005-09-13
+  wayback_url: https://web.archive.org/web/20210926074530id_/https://magic.wizards.com/en/articles/archive/arcana/ravnica-prerelease-card-revealed-2005-09-13
+  captured_at: '2021-09-26 07:45:30+00'
+  template: drupal
+  sha256: 1d8f4ca0e65d25d0b838d611e30f5c387c8c46e58d307c4958ede68f9bd62436
 render_recovery: []
 ---
-So you're thinking about going to the [*Ravnica* prerelease](https://web.archive.org/web/20080824052414/http://www.wizards.com/default.asp?x=events/magic/prereleases). You've seen the [animated trailer](https://web.archive.org/web/20050913000000/http://www.wizards.com/Default.asp?x=) and the [ads on Adult Swim](https://web.archive.org/web/20050913000000/http://www.wizards.com/playravnica/default.asp?dcmp=ILC-ASTV). What you've seen of the [set so far](https://web.archive.org/web/20080628052058/http://www.wizards.com/default.asp?x=magic/expansion/rav,,en) looks great.
+So you're thinking about going to the [*Ravnica* prerelease](https://web.archive.org/web/20050913000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=events/magic/prereleases). You've seen the animated trailer and the [ads on Adult Swim](https://web.archive.org/web/20050913000000/http://archive.wizards.com/playravnica/default.asp?dcmp=ILC-ASTV). What you've seen of the [set so far](https://web.archive.org/web/20050913000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/expansion/rav) looks great.
 
 You've just got one question: you know you'll be receiving a special alternate-art premium card from the set, but you don't know what it's going to be.
 
@@ -83,4 +91,4 @@ That doesn't get across its full, shiny glory, of course. So here are a couple a
 
 Of course, pictures on a computer screen can only simulate the actual experience of holding one of these in your hand. For that, you'll just have to come to a prerelease and get one for yourself.
 
-[](https://web.archive.org/web/20080824052414/http://www.wizards.com/default.asp?x=events/magic/prereleases)
+[![](https://i.ormos.uk/e4/e7/e4e714373027088f8ee0cd7b43b7f4def8202084e4dfa22284fb13a09a63ec4b.jpg)](https://web.archive.org/web/20050913000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=events/magic/prereleases)

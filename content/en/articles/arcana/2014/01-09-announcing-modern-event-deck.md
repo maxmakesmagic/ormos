@@ -50,6 +50,14 @@ sources:
   captured_at: '2014-04-13 14:24:44+00'
   capture_id: 343966
   wayback_url: https://web.archive.org/web/20140413142444id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/1404
+- document_id: ckpzj9jk
+  url: https://magic.wizards.com/en/articles/archive/daily-deck/announcing-modern-event-deck-2014-01-07
+  page_key: magic.wizards.com/en/articles/archive/daily-deck/announcing-modern-event-deck-2014-01-07
+  lang: en
+  template: drupal
+  captured_at: '2022-06-24 23:56:07+00'
+  capture_id: 273493
+  wayback_url: https://web.archive.org/web/20220624235607id_/https://magic.wizards.com/en/articles/archive/daily-deck/announcing-modern-event-deck-2014-01-07
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: bas3w7hk

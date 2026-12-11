@@ -58,6 +58,14 @@ sources:
   captured_at: '2008-05-03 19:52:06+00'
   capture_id: 1893332
   wayback_url: https://web.archive.org/web/20080503195206id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/548
+- document_id: gww4cfpb
+  url: https://magic.wizards.com/en/articles/archive/arcana/style-guide-mirrodins-red-aligned-artifacts-2004-04-20
+  page_key: magic.wizards.com/en/articles/archive/arcana/style-guide-mirrodins-red-aligned-artifacts-2004-04-20
+  lang: en
+  template: drupal
+  captured_at: '2022-01-27 21:22:13+00'
+  capture_id: 215541
+  wayback_url: https://web.archive.org/web/20220127212213id_/https://magic.wizards.com/en/articles/archive/arcana/style-guide-mirrodins-red-aligned-artifacts-2004-04-20
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 4fe4b48v

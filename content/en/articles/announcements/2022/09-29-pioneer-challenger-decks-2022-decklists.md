@@ -57,6 +57,30 @@ sources:
   captured_at: '2023-03-26 10:15:34+00'
   capture_id: 142762
   wayback_url: https://web.archive.org/web/20230326101534id_/https://magic.wizards.com/en/news/announcements/pioneer-challenger-decks-2022-decklists-2022-09-29?src=q08_cig
+- document_id: 35d2wjkw
+  url: https://magic.wizards.com/en/articles/archive/news/pioneer-challenger-decks-2022-decklists-2022-09-29
+  page_key: magic.wizards.com/en/articles/archive/news/pioneer-challenger-decks-2022-decklists-2022-09-29
+  lang: en
+  template: drupal
+  captured_at: '2022-10-08 12:47:49+00'
+  capture_id: 1105965
+  wayback_url: https://web.archive.org/web/20221008124749id_/https://magic.wizards.com/en/articles/archive/news/pioneer-challenger-decks-2022-decklists-2022-09-29
+- document_id: 35d2wjkw
+  url: https://magic.wizards.com//en/articles/archive/news/pioneer-challenger-decks-2022-decklists-2022-09-29
+  page_key: magic.wizards.com//en/articles/archive/news/pioneer-challenger-decks-2022-decklists-2022-09-29
+  lang: en
+  template: drupal
+  captured_at: '2022-09-30 09:37:58+00'
+  capture_id: 1105962
+  wayback_url: https://web.archive.org/web/20220930093758id_/https://magic.wizards.com//en/articles/archive/news/pioneer-challenger-decks-2022-decklists-2022-09-29
+- document_id: 35d2wjkw
+  url: https://magic.wizards.com/en/articles/archive/news/pioneer-challenger-decks-2022-decklists-2022-09-29?src=q08_cig
+  page_key: magic.wizards.com/en/articles/archive/news/pioneer-challenger-decks-2022-decklists-2022-09-29?src=q08_cig
+  lang: en
+  template: drupal
+  captured_at: '2022-10-04 17:47:10+00'
+  capture_id: 1105972
+  wayback_url: https://web.archive.org/web/20221004174710id_/https://magic.wizards.com/en/articles/archive/news/pioneer-challenger-decks-2022-decklists-2022-09-29?src=q08_cig
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: ap7m5w13

@@ -58,6 +58,14 @@ sources:
   captured_at: '2008-05-03 18:42:15+00'
   capture_id: 1854037
   wayback_url: https://web.archive.org/web/20080503184215id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/133
+- document_id: ktk4tvwe
+  url: https://magic.wizards.com/en/articles/archive/arcana/overlooked-cycle-2002-07-08
+  page_key: magic.wizards.com/en/articles/archive/arcana/overlooked-cycle-2002-07-08
+  lang: en
+  template: drupal
+  captured_at: '2021-11-30 23:45:13+00'
+  capture_id: 187790
+  wayback_url: https://web.archive.org/web/20211130234513id_/https://magic.wizards.com/en/articles/archive/arcana/overlooked-cycle-2002-07-08
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: rmd5pv52

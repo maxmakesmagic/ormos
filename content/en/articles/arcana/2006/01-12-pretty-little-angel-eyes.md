@@ -58,6 +58,14 @@ sources:
   captured_at: '2008-05-03 20:41:51+00'
   capture_id: 1908782
   wayback_url: https://web.archive.org/web/20080503204151id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/991
+- document_id: e0bg1xya
+  url: https://magic.wizards.com/en/articles/archive/feature/pretty-little-angel-eyes-2006-01-12
+  page_key: magic.wizards.com/en/articles/archive/feature/pretty-little-angel-eyes-2006-01-12
+  lang: en
+  template: drupal
+  captured_at: '2022-10-05 21:53:03+00'
+  capture_id: 657272
+  wayback_url: https://web.archive.org/web/20221005215303id_/https://magic.wizards.com/en/articles/archive/feature/pretty-little-angel-eyes-2006-01-12
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: vqhg2kf2

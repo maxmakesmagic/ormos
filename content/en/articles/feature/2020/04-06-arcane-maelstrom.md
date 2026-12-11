@@ -58,6 +58,22 @@ sources:
   captured_at: '2022-07-24 07:46:29+00'
   capture_id: 1089488
   wayback_url: https://web.archive.org/web/20220724074629id_/https://magic.wizards.com/en/articles/archive/news/arcane-maelstrom-2020-04-06?j
+- document_id: y8qr1cvh
+  url: https://magic.wizards.com/en/articles/archive/news/arcane-maelstrom-2020-04-06
+  page_key: magic.wizards.com/en/articles/archive/news/arcane-maelstrom-2020-04-06
+  lang: en
+  template: drupal
+  captured_at: '2021-05-01 01:13:42+00'
+  capture_id: 1089482
+  wayback_url: https://web.archive.org/web/20210501011342id_/https://magic.wizards.com/en/articles/archive/news/arcane-maelstrom-2020-04-06
+- document_id: y8qr1cvh
+  url: https://magic.wizards.com/en/articles/archive/news/arcane-maelstrom-2020-04-06?DmR
+  page_key: magic.wizards.com/en/articles/archive/news/arcane-maelstrom-2020-04-06?DmR
+  lang: en
+  template: drupal
+  captured_at: '2021-01-21 11:45:42+00'
+  capture_id: 1089486
+  wayback_url: https://web.archive.org/web/20210121114542id_/https://magic.wizards.com/en/articles/archive/news/arcane-maelstrom-2020-04-06?DmR
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: k3sjea7n

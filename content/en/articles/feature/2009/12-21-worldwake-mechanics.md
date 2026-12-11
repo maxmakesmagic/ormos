@@ -50,6 +50,14 @@ sources:
   captured_at: '2024-05-18 04:03:57+00'
   capture_id: 196520
   wayback_url: https://web.archive.org/web/20240518040357id_/https://magic.wizards.com/en/news/feature/worldwake-mechanics
+- document_id: dk00jdek
+  url: https://magic.wizards.com/en/articles/archive/feature/mechanics-2009-12-21
+  page_key: magic.wizards.com/en/articles/archive/feature/mechanics-2009-12-21
+  lang: en
+  template: drupal
+  captured_at: '2022-05-22 19:58:24+00'
+  capture_id: 646018
+  wayback_url: https://web.archive.org/web/20220522195824id_/https://magic.wizards.com/en/articles/archive/feature/mechanics-2009-12-21
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 8tm0kqe3

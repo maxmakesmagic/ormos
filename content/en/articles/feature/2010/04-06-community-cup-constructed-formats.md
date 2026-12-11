@@ -50,6 +50,14 @@ sources:
   captured_at: '2022-05-28 17:08:34+00'
   capture_id: 615967
   wayback_url: https://web.archive.org/web/20220528170834id_/https://magic.wizards.com/en/articles/archive/feature/community-cup-constructed-formats-2010-04-06
+- document_id: n1x61h2p
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/04062010d
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/other/04062010d
+  lang: en
+  template: aspx
+  captured_at: '2013-06-29 06:53:57+00'
+  capture_id: 660283
+  wayback_url: https://web.archive.org/web/20130629065357id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/04062010d
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: kbr9gbp0

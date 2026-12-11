@@ -58,6 +58,14 @@ sources:
   captured_at: '2008-05-03 20:24:10+00'
   capture_id: 1904306
   wayback_url: https://web.archive.org/web/20080503202410id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/757
+- document_id: s69awxqd
+  url: https://magic.wizards.com/en/articles/archive/arcana/unchecked-zubera-2005-02-15
+  page_key: magic.wizards.com/en/articles/archive/arcana/unchecked-zubera-2005-02-15
+  lang: en
+  template: drupal
+  captured_at: '2021-10-24 04:13:44+00'
+  capture_id: 217598
+  wayback_url: https://web.archive.org/web/20211024041344id_/https://magic.wizards.com/en/articles/archive/arcana/unchecked-zubera-2005-02-15
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: kdkg2fvr

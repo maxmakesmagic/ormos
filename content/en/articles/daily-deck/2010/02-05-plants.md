@@ -49,6 +49,14 @@ sources:
   captured_at: '2010-04-06 01:20:40+00'
   capture_id: 388853
   wayback_url: https://web.archive.org/web/20100406012040id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/380
+- document_id: 9qsb1003
+  url: https://magic.wizards.com/en/articles/archive/feature/plants-2010-02-05
+  page_key: magic.wizards.com/en/articles/archive/feature/plants-2010-02-05
+  lang: en
+  template: drupal
+  captured_at: '2022-08-14 01:40:17+00'
+  capture_id: 656588
+  wayback_url: https://web.archive.org/web/20220814014017id_/https://magic.wizards.com/en/articles/archive/feature/plants-2010-02-05
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: btwb3da0
@@ -320,7 +328,7 @@ render_recovery:
 All this week at Daily Decks, we're featuring fresh deck lists played by Wizards of the Coast R&D members at various *Worldwake* Regional Prereleases. Here's what Matt Place played at the Los Angeles, California event:
 
 <section class="archive-deck" data-deck>
-<h2>Matt Place's Plants!</h2>
+<a id="matt_places_plants"></a><h2>Matt Place's Plants!</h2>
 <p class="archive-deck-subtitle">Standard with Worldwake</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

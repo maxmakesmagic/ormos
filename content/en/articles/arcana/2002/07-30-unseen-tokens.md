@@ -58,6 +58,14 @@ sources:
   captured_at: '2008-05-03 18:52:34+00'
   capture_id: 1857613
   wayback_url: https://web.archive.org/web/20080503185234id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/149
+- document_id: phba5cas
+  url: https://magic.wizards.com/en/articles/archive/unseen-tokens-2002-07-30
+  page_key: magic.wizards.com/en/articles/archive/unseen-tokens-2002-07-30
+  lang: en
+  template: drupal
+  captured_at: '2022-06-25 18:07:09+00'
+  capture_id: 1223911
+  wayback_url: https://web.archive.org/web/20220625180709id_/https://magic.wizards.com/en/articles/archive/unseen-tokens-2002-07-30
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 5gy0nvz7

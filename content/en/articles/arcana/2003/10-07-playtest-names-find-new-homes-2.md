@@ -58,6 +58,14 @@ sources:
   captured_at: '2008-05-03 19:41:11+00'
   capture_id: 1883839
   wayback_url: https://web.archive.org/web/20080503194111id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/428
+- document_id: 47nsp83b
+  url: https://magic.wizards.com/en/articles/archive/playtest-names-find-new-homes-2003-10-07
+  page_key: magic.wizards.com/en/articles/archive/playtest-names-find-new-homes-2003-10-07
+  lang: en
+  template: drupal
+  captured_at: '2022-07-06 20:03:58+00'
+  capture_id: 1141312
+  wayback_url: https://web.archive.org/web/20220706200358id_/https://magic.wizards.com/en/articles/archive/playtest-names-find-new-homes-2003-10-07
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: amjvbxwb

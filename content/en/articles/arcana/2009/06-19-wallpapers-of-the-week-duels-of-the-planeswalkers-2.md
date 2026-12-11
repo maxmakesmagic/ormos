@@ -50,6 +50,14 @@ sources:
   captured_at: '2013-09-05 22:22:14+00'
   capture_id: 352725
   wayback_url: https://web.archive.org/web/20130905222214id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/215
+- document_id: djp1tbn8
+  url: https://magic.wizards.com/en/articles/archive/arcana/wallpapers-week-duels-planeswalkers-2009-06-19
+  page_key: magic.wizards.com/en/articles/archive/arcana/wallpapers-week-duels-planeswalkers-2009-06-19
+  lang: en
+  template: drupal
+  captured_at: '2021-12-04 19:58:53+00'
+  capture_id: 219801
+  wayback_url: https://web.archive.org/web/20211204195853id_/https://magic.wizards.com/en/articles/archive/arcana/wallpapers-week-duels-planeswalkers-2009-06-19
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: npr82j9z

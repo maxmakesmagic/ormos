@@ -50,6 +50,14 @@ sources:
   captured_at: '2024-05-18 02:31:42+00'
   capture_id: 170188
   wayback_url: https://web.archive.org/web/20240518023142id_/https://magic.wizards.com/en/news/feature/decks-commander-2019-edition-2019-08-08
+- document_id: g9d0e517
+  url: https://magic.wizards.com/en/articles/archive/feature/decks-commander-2019-edition-2019-08-08
+  page_key: magic.wizards.com/en/articles/archive/feature/decks-commander-2019-edition-2019-08-08
+  lang: en
+  template: drupal
+  captured_at: '2022-03-28 10:39:04+00'
+  capture_id: 617441
+  wayback_url: https://web.archive.org/web/20220328103904id_/https://magic.wizards.com/en/articles/archive/feature/decks-commander-2019-edition-2019-08-08
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: xfm2b0qy

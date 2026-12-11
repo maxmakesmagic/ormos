@@ -50,6 +50,14 @@ sources:
   captured_at: '2017-08-16 04:52:16+00'
   capture_id: 152289
   wayback_url: https://web.archive.org/web/20170816045216id_/http://magic.wizards.com/en/articles/archive/arcana/artifact-dragons-2004-03-16
+- document_id: pwdjhm52
+  url: http://magic.wizards.com/en/articles/archive/arcana/artifact-dragons-2004-03-16-0
+  page_key: magic.wizards.com/en/articles/archive/arcana/artifact-dragons-2004-03-16-0
+  lang: en
+  template: drupal
+  captured_at: '2016-08-27 09:49:12+00'
+  capture_id: 152296
+  wayback_url: https://web.archive.org/web/20160827094912id_/http://magic.wizards.com/en/articles/archive/arcana/artifact-dragons-2004-03-16-0
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: s65a0xwy

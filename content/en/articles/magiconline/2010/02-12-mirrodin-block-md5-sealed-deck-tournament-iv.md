@@ -50,6 +50,14 @@ sources:
   captured_at: '2022-05-16 08:21:59+00'
   capture_id: 793991
   wayback_url: https://web.archive.org/web/20220516082159id_/https://magic.wizards.com/en/articles/archive/magic-online/mirrodin-block-md5-sealed-deck-tournament-iv-2010-02-12
+- document_id: xkr2cr95
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/021210f
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/other/021210f
+  lang: en
+  template: aspx
+  captured_at: '2010-02-23 21:42:51+00'
+  capture_id: 659604
+  wayback_url: https://web.archive.org/web/20100223214251id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/021210f
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 1g77r1y0

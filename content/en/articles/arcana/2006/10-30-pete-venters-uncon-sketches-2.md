@@ -58,6 +58,14 @@ sources:
   captured_at: '2008-05-03 18:32:54+00'
   capture_id: 1851294
   wayback_url: https://web.archive.org/web/20080503183254id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1195
+- document_id: 6w7rvjnk
+  url: http://magic.wizards.com/en/articles/archive/arcana/pete-venters-uncon-sketches-2006-10-30
+  page_key: magic.wizards.com/en/articles/archive/arcana/pete-venters-uncon-sketches-2006-10-30
+  lang: en
+  template: drupal
+  captured_at: '2017-08-16 21:42:51+00'
+  capture_id: 188013
+  wayback_url: https://web.archive.org/web/20170816214251id_/http://magic.wizards.com/en/articles/archive/arcana/pete-venters-uncon-sketches-2006-10-30
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: kd8c0tyg

@@ -50,6 +50,14 @@ sources:
   captured_at: '2010-01-19 08:13:26+00'
   capture_id: 352518
   wayback_url: https://web.archive.org/web/20100119081326id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/204
+- document_id: 3sa7e9ms
+  url: https://magic.wizards.com/en/articles/archive/feature/inside-numbers-2009-06-04
+  page_key: magic.wizards.com/en/articles/archive/feature/inside-numbers-2009-06-04
+  lang: en
+  template: drupal
+  captured_at: '2021-12-02 17:12:42+00'
+  capture_id: 636055
+  wayback_url: https://web.archive.org/web/20211202171242id_/https://magic.wizards.com/en/articles/archive/feature/inside-numbers-2009-06-04
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: ervgvyw7

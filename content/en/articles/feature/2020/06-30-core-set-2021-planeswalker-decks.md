@@ -50,6 +50,14 @@ sources:
   captured_at: '2024-05-18 02:19:59+00'
   capture_id: 169986
   wayback_url: https://web.archive.org/web/20240518021959id_/https://magic.wizards.com/en/news/feature/core-set-2021-planeswalker-decks-2020-06-30
+- document_id: wectvdfk
+  url: https://magic.wizards.com/en/articles/archive/feature/core-set-2021-planeswalker-decks-2020-06-30
+  page_key: magic.wizards.com/en/articles/archive/feature/core-set-2021-planeswalker-decks-2020-06-30
+  lang: en
+  template: drupal
+  captured_at: '2021-01-24 09:17:00+00'
+  capture_id: 616487
+  wayback_url: https://web.archive.org/web/20210124091700id_/https://magic.wizards.com/en/articles/archive/feature/core-set-2021-planeswalker-decks-2020-06-30
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 4qkfwyg5

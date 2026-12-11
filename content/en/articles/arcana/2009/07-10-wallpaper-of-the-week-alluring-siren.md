@@ -50,6 +50,14 @@ sources:
   captured_at: '2013-09-05 23:17:00+00'
   capture_id: 352909
   wayback_url: https://web.archive.org/web/20130905231700id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/230
+- document_id: z1gfzr31
+  url: https://magic.wizards.com/en/articles/archive/feature/wallpaper-week-alluring-siren-2009-07-10
+  page_key: magic.wizards.com/en/articles/archive/feature/wallpaper-week-alluring-siren-2009-07-10
+  lang: en
+  template: drupal
+  captured_at: '2021-12-06 11:01:26+00'
+  capture_id: 690036
+  wayback_url: https://web.archive.org/web/20211206110126id_/https://magic.wizards.com/en/articles/archive/feature/wallpaper-week-alluring-siren-2009-07-10
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: djqpdtay

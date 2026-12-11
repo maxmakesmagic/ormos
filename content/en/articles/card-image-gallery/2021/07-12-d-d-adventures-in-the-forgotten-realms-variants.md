@@ -65,6 +65,30 @@ sources:
   captured_at: '2021-06-25 14:52:25+00'
   capture_id: 241051
   wayback_url: https://web.archive.org/web/20210625145225id_/https://magic.wizards.com/en/articles/archive/card-image-gallery/adventures-in-the-forgotten-realms-variants?as
+- document_id: vxxt0v0z
+  url: https://magic.wizards.com/en/news/card-image-gallery/adventures-in-the-forgotten-realms-variants
+  page_key: magic.wizards.com/en/news/card-image-gallery/adventures-in-the-forgotten-realms-variants
+  lang: en
+  template: contentful
+  captured_at: '2024-05-21 00:32:03+00'
+  capture_id: 156849
+  wayback_url: https://web.archive.org/web/20240521003203id_/https://magic.wizards.com/en/news/card-image-gallery/adventures-in-the-forgotten-realms-variants
+- document_id: vxxt0v0z
+  url: https://magic.wizards.com/en/articles/archive/card-image-gallery/adventures-in-the-forgotten-realms-variants?kda
+  page_key: magic.wizards.com/en/articles/archive/card-image-gallery/adventures-in-the-forgotten-realms-variants?kda
+  lang: en
+  template: drupal
+  captured_at: '2021-12-06 08:21:07+00'
+  capture_id: 241068
+  wayback_url: https://web.archive.org/web/20211206082107id_/https://magic.wizards.com/en/articles/archive/card-image-gallery/adventures-in-the-forgotten-realms-variants?kda
+- document_id: vxxt0v0z
+  url: https://magic.wizards.com/en/articles/archive/card-image-gallery/adventures-in-the-forgotten-realms-variants?kda%5Ekdadadad
+  page_key: magic.wizards.com/en/articles/archive/card-image-gallery/adventures-in-the-forgotten-realms-variants?kda%5Ekdadadad
+  lang: en
+  template: drupal
+  captured_at: '2022-09-30 07:27:29+00'
+  capture_id: 241069
+  wayback_url: https://web.archive.org/web/20220930072729id_/https://magic.wizards.com/en/articles/archive/card-image-gallery/adventures-in-the-forgotten-realms-variants?kda%5Ekdadadad
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: jyhe57f4

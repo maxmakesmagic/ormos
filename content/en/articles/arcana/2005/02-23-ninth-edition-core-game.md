@@ -58,6 +58,14 @@ sources:
   captured_at: '2008-05-03 18:14:13+00'
   capture_id: 1904469
   wayback_url: https://web.archive.org/web/20080503181413id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/763
+- document_id: nsg7a9dh
+  url: https://magic.wizards.com/en/articles/archive/arcana/ninth-edition-core-game-2005-02-23
+  page_key: magic.wizards.com/en/articles/archive/arcana/ninth-edition-core-game-2005-02-23
+  lang: en
+  template: drupal
+  captured_at: '2021-10-28 19:53:43+00'
+  capture_id: 186086
+  wayback_url: https://web.archive.org/web/20211028195343id_/https://magic.wizards.com/en/articles/archive/arcana/ninth-edition-core-game-2005-02-23
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 7jvwkn8g

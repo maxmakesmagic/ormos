@@ -58,6 +58,14 @@ sources:
   captured_at: '2008-05-03 20:40:24+00'
   capture_id: 1908512
   wayback_url: https://web.archive.org/web/20080503204024id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/973
+- document_id: 5j3pqm1k
+  url: https://magic.wizards.com/en/articles/archive/feature/masters-candle-2005-12-19
+  page_key: magic.wizards.com/en/articles/archive/feature/masters-candle-2005-12-19
+  lang: en
+  template: drupal
+  captured_at: '2022-01-27 00:20:22+00'
+  capture_id: 645722
+  wayback_url: https://web.archive.org/web/20220127002022id_/https://magic.wizards.com/en/articles/archive/feature/masters-candle-2005-12-19
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 28k3aj4c

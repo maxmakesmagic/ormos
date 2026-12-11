@@ -49,6 +49,14 @@ sources:
   captured_at: '2024-05-18 03:18:50+00'
   capture_id: 157296
   wayback_url: https://web.archive.org/web/20240518031850id_/https://magic.wizards.com/en/news/card-image-gallery/frf-cig-en
+- document_id: ynm2nkej
+  url: http://magic.wizards.com/en/articles/archive/frf-cig-en
+  page_key: magic.wizards.com/en/articles/archive/frf-cig-en
+  lang: en
+  template: drupal
+  captured_at: '2016-05-25 11:00:31+00'
+  capture_id: 558426
+  wayback_url: https://web.archive.org/web/20160525110031id_/http://magic.wizards.com/en/articles/archive/frf-cig-en
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: aw4d9m17

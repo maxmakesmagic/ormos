@@ -49,6 +49,22 @@ sources:
   captured_at: '2024-05-18 01:32:24+00'
   capture_id: 126786
   wayback_url: https://web.archive.org/web/20240518013224id_/https://magic.wizards.com/en/news/announcements/brothers-war-commander-decklists-2022-10-28
+- document_id: w84svv5h
+  url: https://magic.wizards.com/en/articles/archive/news/brothers-war-commander-decklists-2022-10-28
+  page_key: magic.wizards.com/en/articles/archive/news/brothers-war-commander-decklists-2022-10-28
+  lang: en
+  template: drupal
+  captured_at: '2022-11-03 00:25:51+00'
+  capture_id: 1094493
+  wayback_url: https://web.archive.org/web/20221103002551id_/https://magic.wizards.com/en/articles/archive/news/brothers-war-commander-decklists-2022-10-28
+- document_id: w84svv5h
+  url: https://magic.wizards.com//en/articles/archive/news/brothers-war-commander-decklists-2022-10-28
+  page_key: magic.wizards.com//en/articles/archive/news/brothers-war-commander-decklists-2022-10-28
+  lang: en
+  template: drupal
+  captured_at: '2022-10-29 09:37:54+00'
+  capture_id: 1094491
+  wayback_url: https://web.archive.org/web/20221029093754id_/https://magic.wizards.com//en/articles/archive/news/brothers-war-commander-decklists-2022-10-28
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: x3e3hft8
@@ -94,7 +110,7 @@ Look for *The Brothers' War* Commander decks at your [local game store](https://
 Urza, Chief Artificer and Tawnos, Solemn Survivor are traditional foil cards.
 
 <section class="archive-deck" data-deck>
-<h2>Urza's Iron Alliance</h2>
+<a id="urzas_iron_alliance"></a><h2>Urza's Iron Alliance</h2>
 <p class="archive-deck-subtitle">Commander</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -258,7 +274,7 @@ Urza, Chief Artificer and Tawnos, Solemn Survivor are traditional foil cards.
 Mishra, Eminent One and Ashnod the Uncaring are traditional foil cards.
 
 <section class="archive-deck" data-deck>
-<h2>Mishra's Burnished Banner</h2>
+<a id="mishras_burnished_banner"></a><h2>Mishra's Burnished Banner</h2>
 <p class="archive-deck-subtitle">Commander</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

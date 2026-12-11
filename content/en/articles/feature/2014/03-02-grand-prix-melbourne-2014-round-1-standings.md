@@ -50,6 +50,14 @@ sources:
   captured_at: '2022-07-02 08:55:34+00'
   capture_id: 701662
   wayback_url: https://web.archive.org/web/20220702085534id_/https://magic.wizards.com/en/articles/archive/grand-prix-melbourne-2014-round-1-standings-2014-04-09
+- document_id: v58re5rx
+  url: https://magic.wizards.com/en/articles/archive/grand-prix-melbourne-2014-round-1-results-2014-04-09
+  page_key: magic.wizards.com/en/articles/archive/grand-prix-melbourne-2014-round-1-results-2014-04-09
+  lang: en
+  template: drupal
+  captured_at: '2022-07-07 00:34:33+00'
+  capture_id: 701661
+  wayback_url: https://web.archive.org/web/20220707003433id_/https://magic.wizards.com/en/articles/archive/grand-prix-melbourne-2014-round-1-results-2014-04-09
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: w8mrkhkm

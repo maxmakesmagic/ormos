@@ -58,6 +58,14 @@ sources:
   captured_at: '2008-05-03 20:19:30+00'
   capture_id: 1902361
   wayback_url: https://web.archive.org/web/20080503201930id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/694
+- document_id: n40889dp
+  url: https://magic.wizards.com/en/articles/archive/arcana/tijuana-nights-2004-11-17
+  page_key: magic.wizards.com/en/articles/archive/arcana/tijuana-nights-2004-11-17
+  lang: en
+  template: drupal
+  captured_at: '2022-01-20 19:27:04+00'
+  capture_id: 216074
+  wayback_url: https://web.archive.org/web/20220120192704id_/https://magic.wizards.com/en/articles/archive/arcana/tijuana-nights-2004-11-17
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: nqnw3ssz

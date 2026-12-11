@@ -49,6 +49,71 @@ sources:
   captured_at: '2024-07-11 09:37:01+00'
   capture_id: 157158
   wayback_url: https://web.archive.org/web/20240711093701id_/https://magic.wizards.com/en/news/card-image-gallery/d-and-d-adventures-in-the-forgotten-realms-card-image-gallery
+- document_id: d2npdft5
+  url: https://magic.wizards.com/en/articles/archive/card-image-gallery/adventures-in-the-forgotten-realms?utm_source=ICO+Partners+Media+Contacts&utm_campaign=98c8f5451d-EMAIL_CAMPAIGN_2020_11_19_09_51_COPY_03&utm_medium=email&utm_term=0_3cc7159252-98c8f5451d-412594737&mc_cid=98c8f5451d&mc_eid=3173054788
+  page_key: magic.wizards.com/en/articles/archive/card-image-gallery/adventures-in-the-forgotten-realms?mc_cid=98c8f5451d&mc_eid=3173054788
+  lang: en
+  template: drupal
+  captured_at: '2021-11-27 14:24:34+00'
+  capture_id: 241075
+  wayback_url: https://web.archive.org/web/20211127142434id_/https://magic.wizards.com/en/articles/archive/card-image-gallery/adventures-in-the-forgotten-realms?utm_source=ICO+Partners+Media+Contacts&utm_campaign=98c8f5451d-EMAIL_CAMPAIGN_2020_11_19_09_51_COPY_03&utm_medium=email&utm_term=0_3cc7159252-98c8f5451d-412594737&mc_cid=98c8f5451d&mc_eid=3173054788
+- document_id: d2npdft5
+  url: https://magic.wizards.com/en/articles/archive/card-image-gallery/adventures-in-the-forgotten-realms?src=mtgarena
+  page_key: magic.wizards.com/en/articles/archive/card-image-gallery/adventures-in-the-forgotten-realms?src=mtgarena
+  lang: en
+  template: drupal
+  captured_at: '2021-09-16 18:41:11+00'
+  capture_id: 241082
+  wayback_url: https://web.archive.org/web/20210916184111id_/https://magic.wizards.com/en/articles/archive/card-image-gallery/adventures-in-the-forgotten-realms?src=mtgarena
+- document_id: d2npdft5
+  url: https://magic.wizards.com/en/articles/archive/card-image-gallery/adventures-in-the-forgotten-realms?ub
+  page_key: magic.wizards.com/en/articles/archive/card-image-gallery/adventures-in-the-forgotten-realms?ub
+  lang: en
+  template: drupal
+  captured_at: '2021-07-07 19:04:55+00'
+  capture_id: 241084
+  wayback_url: https://web.archive.org/web/20210707190455id_/https://magic.wizards.com/en/articles/archive/card-image-gallery/adventures-in-the-forgotten-realms?ub
+- document_id: d2npdft5
+  url: https://magic.wizards.com/en/articles/archive/card-image-gallery/adventures-in-the-forgotten-realms?ubb2
+  page_key: magic.wizards.com/en/articles/archive/card-image-gallery/adventures-in-the-forgotten-realms?ubb2
+  lang: en
+  template: drupal
+  captured_at: '2021-07-12 07:10:50+00'
+  capture_id: 241086
+  wayback_url: https://web.archive.org/web/20210712071050id_/https://magic.wizards.com/en/articles/archive/card-image-gallery/adventures-in-the-forgotten-realms?ubb2
+- document_id: d2npdft5
+  url: https://magic.wizards.com/en/articles/archive/card-image-gallery/adventures-in-the-forgotten-realms?ubbbb
+  page_key: magic.wizards.com/en/articles/archive/card-image-gallery/adventures-in-the-forgotten-realms?ubbbb
+  lang: en
+  template: drupal
+  captured_at: '2021-07-10 23:13:22+00'
+  capture_id: 241103
+  wayback_url: https://web.archive.org/web/20210710231322id_/https://magic.wizards.com/en/articles/archive/card-image-gallery/adventures-in-the-forgotten-realms?ubbbb
+- document_id: jd39335m
+  url: https://magic.wizards.com/en/articles/archive/card-image-gallery/adventures-in-the-forgotten-realms
+  page_key: magic.wizards.com/en/articles/archive/card-image-gallery/adventures-in-the-forgotten-realms
+  lang: en
+  template: drupal
+  captured_at: '2022-08-17 09:13:58+00'
+  capture_id: 241019
+  wayback_url: https://web.archive.org/web/20220817091358id_/https://magic.wizards.com/en/articles/archive/card-image-gallery/adventures-in-the-forgotten-realms
+  sha256: 013db42edf96a60cc191b19df4d15153aa42c657e867115fc2e88ef4b6d8d720
+- document_id: jd39335m
+  url: https://magic.wizards.com//en/articles/archive/card-image-gallery/adventures-in-the-forgotten-realms
+  page_key: magic.wizards.com//en/articles/archive/card-image-gallery/adventures-in-the-forgotten-realms
+  lang: en
+  template: drupal
+  captured_at: '2021-06-26 09:36:53+00'
+  capture_id: 240991
+  wayback_url: https://web.archive.org/web/20210626093653id_/https://magic.wizards.com//en/articles/archive/card-image-gallery/adventures-in-the-forgotten-realms
+- document_id: jd39335m
+  url: https://magic.wizards.com/en/articles/archive/card-image-gallery/adventures-in-the-forgotten-realms?asdfas
+  page_key: magic.wizards.com/en/articles/archive/card-image-gallery/adventures-in-the-forgotten-realms?asdfas
+  lang: en
+  template: drupal
+  captured_at: '2021-06-25 15:33:14+00'
+  capture_id: 241074
+  wayback_url: https://web.archive.org/web/20210625153314id_/https://magic.wizards.com/en/articles/archive/card-image-gallery/adventures-in-the-forgotten-realms?asdfas
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: v45kthcy

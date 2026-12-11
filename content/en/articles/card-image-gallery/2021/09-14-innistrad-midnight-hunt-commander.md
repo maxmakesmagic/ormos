@@ -57,6 +57,14 @@ sources:
   captured_at: '2021-09-15 23:41:50+00'
   capture_id: 247422
   wayback_url: https://web.archive.org/web/20210915234150id_/https://magic.wizards.com//en/articles/archive/card-image-gallery/innistrad-midnight-hunt-commander
+- document_id: rgpnh1kg
+  url: https://magic.wizards.com/en/news/card-image-gallery/innistrad-midnight-hunt-commander
+  page_key: magic.wizards.com/en/news/card-image-gallery/innistrad-midnight-hunt-commander
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 01:57:04+00'
+  capture_id: 157400
+  wayback_url: https://web.archive.org/web/20240518015704id_/https://magic.wizards.com/en/news/card-image-gallery/innistrad-midnight-hunt-commander
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 47sbtgj3

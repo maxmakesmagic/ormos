@@ -50,6 +50,14 @@ sources:
   captured_at: '2014-01-17 10:55:49+00'
   capture_id: 197546
   wayback_url: https://web.archive.org/web/20140117105549id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/409&print=true
+- document_id: k0wze1gc
+  url: https://magic.wizards.com/en/articles/archive/arcana/announcing-scars-mirrodin-2010-03-18
+  page_key: magic.wizards.com/en/articles/archive/arcana/announcing-scars-mirrodin-2010-03-18
+  lang: en
+  template: drupal
+  captured_at: '2022-01-25 09:06:17+00'
+  capture_id: 150495
+  wayback_url: https://web.archive.org/web/20220125090617id_/https://magic.wizards.com/en/articles/archive/arcana/announcing-scars-mirrodin-2010-03-18
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: w99skxkc

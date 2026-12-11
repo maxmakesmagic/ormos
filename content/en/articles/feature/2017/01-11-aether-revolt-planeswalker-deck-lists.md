@@ -50,6 +50,14 @@ sources:
   captured_at: '2024-05-18 02:51:25+00'
   capture_id: 164438
   wayback_url: https://web.archive.org/web/20240518025125id_/https://magic.wizards.com/en/news/feature/aether-revolt-planeswalker-deck-lists-2017-01-11
+- document_id: d8xt0hca
+  url: https://magic.wizards.com/en/articles/archive/feature/aether-revolt-planeswalker-deck-lists-2017-01-11
+  page_key: magic.wizards.com/en/articles/archive/feature/aether-revolt-planeswalker-deck-lists-2017-01-11
+  lang: en
+  template: drupal
+  captured_at: '2021-10-26 08:32:58+00'
+  capture_id: 603451
+  wayback_url: https://web.archive.org/web/20211026083258id_/https://magic.wizards.com/en/articles/archive/feature/aether-revolt-planeswalker-deck-lists-2017-01-11
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 223k4r85

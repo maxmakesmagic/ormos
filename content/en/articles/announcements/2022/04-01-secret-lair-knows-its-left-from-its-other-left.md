@@ -49,6 +49,22 @@ sources:
   captured_at: '2024-05-18 22:06:19+00'
   capture_id: 373179
   wayback_url: https://web.archive.org/web/20240518220619id_/https://magic.wizards.com/en/news/announcements/secret-lair-knows-its-left-its-other-left-2022-04-01
+- document_id: 091360fn
+  url: https://magic.wizards.com/en/articles/archive/news/secret-lair-knows-its-left-its-other-left-2022-04-01?utm_source=dlvr.it&utm_medium=twitter
+  page_key: magic.wizards.com/en/articles/archive/news/secret-lair-knows-its-left-its-other-left-2022-04-01
+  lang: en
+  template: drupal
+  captured_at: '2022-04-02 11:52:58+00'
+  capture_id: 1107296
+  wayback_url: https://web.archive.org/web/20220402115258id_/https://magic.wizards.com/en/articles/archive/news/secret-lair-knows-its-left-its-other-left-2022-04-01?utm_source=dlvr.it&utm_medium=twitter
+- document_id: 091360fn
+  url: https://magic.wizards.com//en/articles/archive/news/secret-lair-knows-its-left-its-other-left-2022-04-01
+  page_key: magic.wizards.com//en/articles/archive/news/secret-lair-knows-its-left-its-other-left-2022-04-01
+  lang: en
+  template: drupal
+  captured_at: '2022-04-02 10:38:55+00'
+  capture_id: 1107283
+  wayback_url: https://web.archive.org/web/20220402103855id_/https://magic.wizards.com//en/articles/archive/news/secret-lair-knows-its-left-its-other-left-2022-04-01
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: d61sa7hg

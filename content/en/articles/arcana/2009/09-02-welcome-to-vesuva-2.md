@@ -50,6 +50,14 @@ sources:
   captured_at: '2010-01-22 01:16:30+00'
   capture_id: 354761
   wayback_url: https://web.archive.org/web/20100122011630id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/268
+- document_id: hck7nqdy
+  url: https://magic.wizards.com/en/articles/archive/arcana/welcome-vesuva-2009-09-02
+  page_key: magic.wizards.com/en/articles/archive/arcana/welcome-vesuva-2009-09-02
+  lang: en
+  template: drupal
+  captured_at: '2021-12-02 00:23:05+00'
+  capture_id: 219950
+  wayback_url: https://web.archive.org/web/20211202002305id_/https://magic.wizards.com/en/articles/archive/arcana/welcome-vesuva-2009-09-02
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: r5kxzjxe

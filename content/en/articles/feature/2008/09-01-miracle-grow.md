@@ -50,6 +50,14 @@ sources:
   captured_at: '2021-11-21 05:19:57+00'
   capture_id: 647028
   wayback_url: https://web.archive.org/web/20211121051957id_/https://magic.wizards.com/en/articles/archive/feature/miracle-grow-2008-09-01
+- document_id: rvrzvzc2
+  url: https://magic.wizards.com/en/news/feature/miracle-grow-2008-09-01
+  page_key: magic.wizards.com/en/news/feature/miracle-grow-2008-09-01
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 04:09:29+00'
+  capture_id: 187577
+  wayback_url: https://web.archive.org/web/20240518040929id_/https://magic.wizards.com/en/news/feature/miracle-grow-2008-09-01
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: r0mbseza

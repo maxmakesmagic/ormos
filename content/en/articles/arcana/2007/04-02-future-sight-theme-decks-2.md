@@ -58,15 +58,23 @@ sources:
   captured_at: '2008-06-21 10:25:36+00'
   capture_id: 1853333
   wayback_url: https://web.archive.org/web/20080621102536id_/http://wizards.com/default.asp?x=mtgcom/arcana/1303
-source_selection: The catalog's primary source rendered.
+- document_id: 2m4b7kqr
+  url: https://magic.wizards.com/en/articles/archive/arcana/future-sight-theme-decks-2007-04-02
+  page_key: magic.wizards.com/en/articles/archive/arcana/future-sight-theme-decks-2007-04-02
+  lang: en
+  template: drupal
+  captured_at: '2022-01-17 08:28:01+00'
+  capture_id: 167492
+  wayback_url: https://web.archive.org/web/20220117082801id_/https://magic.wizards.com/en/articles/archive/arcana/future-sight-theme-decks-2007-04-02
+source_selection: Use the archived capture with more complete content and retain the matching sources.
 archive_source:
-  document_id: x1r47jn8
-  capture_id: 738867
-  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/1303
-  wayback_url: https://web.archive.org/web/20130922015304id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/1303
-  captured_at: '2013-09-22 01:53:04+00'
-  template: aspx
-  sha256: 0ec6cb988b02cdae0cbe80a5181fe6a83b18425be3f9016d1632b9fec010db26
+  document_id: 2m4b7kqr
+  capture_id: 167492
+  url: https://magic.wizards.com/en/articles/archive/arcana/future-sight-theme-decks-2007-04-02
+  wayback_url: https://web.archive.org/web/20220117082801id_/https://magic.wizards.com/en/articles/archive/arcana/future-sight-theme-decks-2007-04-02
+  captured_at: '2022-01-17 08:28:01+00'
+  template: drupal
+  sha256: fd86cdf79fa5a0690d09b51cefd12add6c2699c7cc2d6adffa14efcab6db4c79
 render_recovery: []
 ---
 *Future Sight* is just around the corner. The *Future Sight* minisite launches this Wednesday, April 4.
@@ -77,7 +85,7 @@ render_recovery: []
 
 ![](https://i.ormos.uk/d1/65/d1655e1a1933e89e578883ce4041606f9e7e79ab7fce3f52fa85670ab41442a1.jpg)
 
-You'll get your first crack at *Future Sight* at the [prerelease events](/en/events/2007/prereleases-fut/future-sight-worldwide-prerelease-fact-sheet), April 21-22.
+You'll get your first crack at *Future Sight* at the [prerelease events](https://web.archive.org/web/20070402000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/events/prereleases-fut), April 21-22.
 
 ![](https://i.ormos.uk/56/e4/56e4f4ad3a88626b0fcc5b6ddf3924e1b8e31de930a754bff1316997b6646c7d.jpg)
 
@@ -85,6 +93,6 @@ For now, we thought you'd enjoy seeing those preconstructed little bundles of jo
 
 ![](https://i.ormos.uk/5f/eb/5feb87117ad1e65da9a553178b04f5d9d777b332a40f31d8edafe29c16db4284.jpg)
 
-Did we mention the [prerelease events](/en/events/2007/prereleases-fut/future-sight-worldwide-prerelease-fact-sheet) occur April 21-22? Well, did you mark it on your PDA? Oh, you carved it into the flesh of your arm instead? Good enough. Get a bandage to protect that date while the scar forms. We don't want you to bleed on the prerelease card.
+Did we mention the [prerelease events](https://web.archive.org/web/20070402000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/events/prereleases-fut) occur April 21-22? Well, did you mark it on your PDA? Oh, you carved it into the flesh of your arm instead? Good enough. Get a bandage to protect that date while the scar forms. We don't want you to bleed on the prerelease card.
 
-[](/en/events/2007/prereleases-fut/future-sight-worldwide-prerelease-fact-sheet)
+[![](https://i.ormos.uk/b0/56/b056ef46c81bfc2ee4727187659dfb6050fe610330b83ec8f9f66cbdb9afd676.jpg)](https://web.archive.org/web/20070402000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/events/prereleases-fut)

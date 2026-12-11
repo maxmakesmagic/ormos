@@ -58,6 +58,14 @@ sources:
   captured_at: '2008-05-03 19:05:50+00'
   capture_id: 1870862
   wayback_url: https://web.archive.org/web/20080503190550id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/271
+- document_id: kd5hdepc
+  url: https://magic.wizards.com/en/articles/archive/arcana/sketches-quick-sliver-2003-01-22
+  page_key: magic.wizards.com/en/articles/archive/arcana/sketches-quick-sliver-2003-01-22
+  lang: en
+  template: drupal
+  captured_at: '2021-11-30 19:02:03+00'
+  capture_id: 213405
+  wayback_url: https://web.archive.org/web/20211130190203id_/https://magic.wizards.com/en/articles/archive/arcana/sketches-quick-sliver-2003-01-22
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: hxfy27vm

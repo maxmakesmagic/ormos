@@ -50,6 +50,14 @@ sources:
   captured_at: '2010-01-18 20:28:20+00'
   capture_id: 344296
   wayback_url: https://web.archive.org/web/20100118202820id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/143
+- document_id: xbq8mncj
+  url: https://magic.wizards.com/en/articles/archive/arcana/cleaning-day-2009-03-11
+  page_key: magic.wizards.com/en/articles/archive/arcana/cleaning-day-2009-03-11
+  lang: en
+  template: drupal
+  captured_at: '2022-08-13 12:54:41+00'
+  capture_id: 154838
+  wayback_url: https://web.archive.org/web/20220813125441id_/https://magic.wizards.com/en/articles/archive/arcana/cleaning-day-2009-03-11
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: dascvwft

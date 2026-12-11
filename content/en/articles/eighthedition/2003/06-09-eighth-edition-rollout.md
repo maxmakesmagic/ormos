@@ -50,6 +50,14 @@ sources:
   captured_at: '2005-08-09 07:33:32+00'
   capture_id: 1846238
   wayback_url: https://web.archive.org/web/20050809073332id_/http://www.wizards.com/default.asp?x=mtgcom/8erollout/welcome
+- document_id: mk5q56v4
+  url: https://magic.wizards.com/en/articles/archive/eighth-edition-rollout-2003-06-09-0
+  page_key: magic.wizards.com/en/articles/archive/eighth-edition-rollout-2003-06-09-0
+  lang: en
+  template: drupal
+  captured_at: '2021-10-24 08:47:33+00'
+  capture_id: 305038
+  wayback_url: https://web.archive.org/web/20211024084733id_/https://magic.wizards.com/en/articles/archive/eighth-edition-rollout-2003-06-09-0
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 6yf20rrz

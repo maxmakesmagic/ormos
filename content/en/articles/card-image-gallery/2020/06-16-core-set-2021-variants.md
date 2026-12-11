@@ -49,6 +49,22 @@ sources:
   captured_at: '2024-05-18 02:24:58+00'
   capture_id: 157145
   wayback_url: https://web.archive.org/web/20240518022458id_/https://magic.wizards.com/en/news/card-image-gallery/core-set-2021-variants
+- document_id: v09wdwy5
+  url: https://magic.wizards.com/en/articles/archive/card-image-gallery/core-set-2021-variants
+  page_key: magic.wizards.com/en/articles/archive/card-image-gallery/core-set-2021-variants
+  lang: en
+  template: drupal
+  captured_at: '2022-10-21 04:15:27+00'
+  capture_id: 242082
+  wayback_url: https://web.archive.org/web/20221021041527id_/https://magic.wizards.com/en/articles/archive/card-image-gallery/core-set-2021-variants
+- document_id: v09wdwy5
+  url: https://magic.wizards.com/en/articles/archive/card-image-gallery/core-set-2021-variants?s
+  page_key: magic.wizards.com/en/articles/archive/card-image-gallery/core-set-2021-variants?s
+  lang: en
+  template: drupal
+  captured_at: '2022-10-21 04:15:08+00'
+  capture_id: 242083
+  wayback_url: https://web.archive.org/web/20221021041508id_/https://magic.wizards.com/en/articles/archive/card-image-gallery/core-set-2021-variants?s
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 56rk7gtk

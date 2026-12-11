@@ -58,6 +58,14 @@ sources:
   captured_at: '2008-06-14 05:00:30+00'
   capture_id: 1859735
   wayback_url: https://web.archive.org/web/20080614050030id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1609,0
+- document_id: pgr0ekgr
+  url: https://magic.wizards.com/en/articles/archive/arcana/bloodshed-rage-2008-06-11
+  page_key: magic.wizards.com/en/articles/archive/arcana/bloodshed-rage-2008-06-11
+  lang: en
+  template: drupal
+  captured_at: '2022-06-29 13:38:59+00'
+  capture_id: 153520
+  wayback_url: https://web.archive.org/web/20220629133859id_/https://magic.wizards.com/en/articles/archive/arcana/bloodshed-rage-2008-06-11
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: yj9htn5q

@@ -58,6 +58,14 @@ sources:
   captured_at: '2008-05-03 19:02:38+00'
   capture_id: 1867919
   wayback_url: https://web.archive.org/web/20080503190238id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/237
+- document_id: 0825zbm5
+  url: https://magic.wizards.com/en/articles/archive/arcana/screaming-skull-2002-11-28
+  page_key: magic.wizards.com/en/articles/archive/arcana/screaming-skull-2002-11-28
+  lang: en
+  template: drupal
+  captured_at: '2022-06-30 01:30:50+00'
+  capture_id: 191322
+  wayback_url: https://web.archive.org/web/20220630013050id_/https://magic.wizards.com/en/articles/archive/arcana/screaming-skull-2002-11-28
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: m2ch343a

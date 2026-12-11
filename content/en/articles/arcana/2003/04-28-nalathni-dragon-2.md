@@ -58,6 +58,14 @@ sources:
   captured_at: '2008-05-03 19:11:31+00'
   capture_id: 1876239
   wayback_url: https://web.archive.org/web/20080503191131id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/334
+- document_id: 39yr4fca
+  url: https://magic.wizards.com/en/articles/archive/nalathni-dragon-2003-04-28
+  page_key: magic.wizards.com/en/articles/archive/nalathni-dragon-2003-04-28
+  lang: en
+  template: drupal
+  captured_at: '2022-06-26 12:32:22+00'
+  capture_id: 1082231
+  wayback_url: https://web.archive.org/web/20220626123222id_/https://magic.wizards.com/en/articles/archive/nalathni-dragon-2003-04-28
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: y0ag74wf

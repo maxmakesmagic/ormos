@@ -50,6 +50,14 @@ sources:
   captured_at: '2012-02-28 23:42:15+00'
   capture_id: 357777
   wayback_url: https://web.archive.org/web/20120228234215id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/373
+- document_id: bn1a4zjf
+  url: https://magic.wizards.com/en/articles/archive/feature/magic-puzzling-common-ground-2010-01-27
+  page_key: magic.wizards.com/en/articles/archive/feature/magic-puzzling-common-ground-2010-01-27
+  lang: en
+  template: drupal
+  captured_at: '2021-12-04 02:40:07+00'
+  capture_id: 642803
+  wayback_url: https://web.archive.org/web/20211204024007id_/https://magic.wizards.com/en/articles/archive/feature/magic-puzzling-common-ground-2010-01-27
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: mk469s7y

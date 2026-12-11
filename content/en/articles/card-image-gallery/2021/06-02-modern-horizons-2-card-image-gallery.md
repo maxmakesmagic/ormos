@@ -49,6 +49,70 @@ sources:
   captured_at: '2024-06-16 23:13:29+00'
   capture_id: 159638
   wayback_url: https://web.archive.org/web/20240616231329id_/https://magic.wizards.com/en/news/card-image-gallery/modern-horizons-2-card-image-gallery
+- document_id: 8tk4jwgr
+  url: https://magic.wizards.com/en/articles/archive/card-image-gallery/modern-horizons-2
+  page_key: magic.wizards.com/en/articles/archive/card-image-gallery/modern-horizons-2
+  lang: en
+  template: drupal
+  captured_at: '2022-08-16 02:17:41+00'
+  capture_id: 248238
+  wayback_url: https://web.archive.org/web/20220816021741id_/https://magic.wizards.com/en/articles/archive/card-image-gallery/modern-horizons-2
+- document_id: 8tk4jwgr
+  url: https://magic.wizards.com//en/articles/archive/card-image-gallery/modern-horizons-2
+  page_key: magic.wizards.com//en/articles/archive/card-image-gallery/modern-horizons-2
+  lang: en
+  template: drupal
+  captured_at: '2021-05-08 09:35:14+00'
+  capture_id: 248224
+  wayback_url: https://web.archive.org/web/20210508093514id_/https://magic.wizards.com//en/articles/archive/card-image-gallery/modern-horizons-2
+- document_id: 8tk4jwgr
+  url: https://magic.wizards.com/en/articles/archive/card-image-gallery/modern-horizons-2?123abc
+  page_key: magic.wizards.com/en/articles/archive/card-image-gallery/modern-horizons-2?123abc
+  lang: en
+  template: drupal
+  captured_at: '2021-06-02 14:29:46+00'
+  capture_id: 248270
+  wayback_url: https://web.archive.org/web/20210602142946id_/https://magic.wizards.com/en/articles/archive/card-image-gallery/modern-horizons-2?123abc
+- document_id: 8tk4jwgr
+  url: https://magic.wizards.com/en/articles/archive/card-image-gallery/modern-horizons-2?po
+  page_key: magic.wizards.com/en/articles/archive/card-image-gallery/modern-horizons-2?po
+  lang: en
+  template: drupal
+  captured_at: '2021-06-02 14:56:13+00'
+  capture_id: 248272
+  wayback_url: https://web.archive.org/web/20210602145613id_/https://magic.wizards.com/en/articles/archive/card-image-gallery/modern-horizons-2?po
+- document_id: 8tk4jwgr
+  url: https://magic.wizards.com/en/articles/archive/card-image-gallery/modern-horizons-2?po%5Edakdpoada
+  page_key: magic.wizards.com/en/articles/archive/card-image-gallery/modern-horizons-2?po%5Edakdpoada
+  lang: en
+  template: drupal
+  captured_at: '2021-11-28 11:42:31+00'
+  capture_id: 248273
+  wayback_url: https://web.archive.org/web/20211128114231id_/https://magic.wizards.com/en/articles/archive/card-image-gallery/modern-horizons-2?po%5Edakdpoada
+- document_id: 8tk4jwgr
+  url: https://magic.wizards.com/en/articles/archive/card-image-gallery/modern-horizons-2?ub
+  page_key: magic.wizards.com/en/articles/archive/card-image-gallery/modern-horizons-2?ub
+  lang: en
+  template: drupal
+  captured_at: '2021-06-02 16:49:46+00'
+  capture_id: 248275
+  wayback_url: https://web.archive.org/web/20210602164946id_/https://magic.wizards.com/en/articles/archive/card-image-gallery/modern-horizons-2?ub
+- document_id: 8tk4jwgr
+  url: https://magic.wizards.com/en/articles/archive/card-image-gallery/modern-horizons-2?ub1
+  page_key: magic.wizards.com/en/articles/archive/card-image-gallery/modern-horizons-2?ub1
+  lang: en
+  template: drupal
+  captured_at: '2021-06-02 14:27:56+00'
+  capture_id: 248276
+  wayback_url: https://web.archive.org/web/20210602142756id_/https://magic.wizards.com/en/articles/archive/card-image-gallery/modern-horizons-2?ub1
+- document_id: 8tk4jwgr
+  url: https://magic.wizards.com/en/articles/archive/card-image-gallery/modern-horizons-2?ubb
+  page_key: magic.wizards.com/en/articles/archive/card-image-gallery/modern-horizons-2?ubb
+  lang: en
+  template: drupal
+  captured_at: '2021-06-03 14:11:30+00'
+  capture_id: 248278
+  wayback_url: https://web.archive.org/web/20210603141130id_/https://magic.wizards.com/en/articles/archive/card-image-gallery/modern-horizons-2?ubb
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 3jwcdfgw
