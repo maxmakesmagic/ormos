@@ -66,6 +66,14 @@ sources:
   captured_at: '2008-04-28 07:56:18+00'
   capture_id: 2019376
   wayback_url: https://web.archive.org/web/20080428075618id_/http://www.wizards.com/default.asp?x=mtgcom/feature/434
+- document_id: wq0mexe9
+  url: https://magic.wizards.com/en/articles/archive/weatherlight-crash-course-2007-12-03
+  page_key: magic.wizards.com/en/articles/archive/weatherlight-crash-course-2007-12-03
+  lang: en
+  template: drupal
+  captured_at: '2022-08-18 17:57:59+00'
+  capture_id: 1234679
+  wayback_url: https://web.archive.org/web/20220818175759id_/https://magic.wizards.com/en/articles/archive/weatherlight-crash-course-2007-12-03
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: jgy6ac7m

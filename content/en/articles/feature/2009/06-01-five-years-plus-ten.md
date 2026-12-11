@@ -58,6 +58,14 @@ sources:
   captured_at: '2009-06-04 07:50:03+00'
   capture_id: 165241
   wayback_url: https://web.archive.org/web/20090604075003id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/41&;dcmp=ilc-mtgrss&print=true&print=true
+- document_id: tqs7hjvs
+  url: https://magic.wizards.com/en/articles/archive/feature/five-years-plus-ten-2009-06-01
+  page_key: magic.wizards.com/en/articles/archive/feature/five-years-plus-ten-2009-06-01
+  lang: en
+  template: drupal
+  captured_at: '2021-12-07 04:00:33+00'
+  capture_id: 627041
+  wayback_url: https://web.archive.org/web/20211207040033id_/https://magic.wizards.com/en/articles/archive/feature/five-years-plus-ten-2009-06-01
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: dx1ygrtj
