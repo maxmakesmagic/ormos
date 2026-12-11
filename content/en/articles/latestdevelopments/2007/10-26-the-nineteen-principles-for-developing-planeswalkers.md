@@ -50,6 +50,46 @@ sources:
   captured_at: '2007-10-28 14:13:54+00'
   capture_id: 1262128
   wayback_url: https://web.archive.org/web/20071028141354id_/http://www.wizards.com/default.asp?x=mtgcom/daily/dl8&=RSS-MTGCOM,0
+- document_id: r9k85vv8
+  url: https://magic.wizards.com/en/articles/archive/nineteen-principles-developing-planeswalkers-2007-10-26
+  page_key: magic.wizards.com/en/articles/archive/nineteen-principles-developing-planeswalkers-2007-10-26
+  lang: en
+  template: drupal
+  captured_at: '2022-01-23 02:15:10+00'
+  capture_id: 1122040
+  wayback_url: https://web.archive.org/web/20220123021510id_/https://magic.wizards.com/en/articles/archive/nineteen-principles-developing-planeswalkers-2007-10-26
+- document_id: r9k85vv8
+  url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/dl8&print=true
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtgcom/daily/dl8
+  lang: en
+  template: aspx
+  captured_at: '2009-06-04 15:32:04+00'
+  capture_id: 254882
+  wayback_url: https://web.archive.org/web/20090604153204id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/dl8&print=true
+- document_id: r9k85vv8
+  url: http://magic.wizards.com/en/articles/archive/latest-developments/nineteen-principles-developing-planeswalkers-2007-10-26
+  page_key: magic.wizards.com/en/articles/archive/latest-developments/nineteen-principles-developing-planeswalkers-2007-10-26
+  lang: en
+  template: drupal
+  captured_at: '2016-10-26 03:21:14+00'
+  capture_id: 729243
+  wayback_url: https://web.archive.org/web/20161026032114id_/http://magic.wizards.com/en/articles/archive/latest-developments/nineteen-principles-developing-planeswalkers-2007-10-26
+- document_id: r9k85vv8
+  url: http://www.wizards.com/default.asp?x=mtgcom/daily/dl8&=RSS-MTGCOM
+  page_key: wizards.com/default.asp?=RSS-MTGCOM&x=mtgcom/daily/dl8
+  lang: en
+  template: classic_asp
+  captured_at: '2007-12-30 07:14:35+00'
+  capture_id: 1261423
+  wayback_url: https://web.archive.org/web/20071230071435id_/http://www.wizards.com/default.asp?x=mtgcom/daily/dl8&=RSS-MTGCOM
+- document_id: r9k85vv8
+  url: http://www.wizards.com/default.asp?x=mtgcom/daily/dl8
+  page_key: wizards.com/default.asp?x=mtgcom/daily/dl8
+  lang: en
+  template: classic_asp
+  captured_at: '2008-06-01 21:17:49+00'
+  capture_id: 1949963
+  wayback_url: https://web.archive.org/web/20080601211749id_/http://www.wizards.com/default.asp?x=mtgcom/daily/dl8
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: rf66jz3f

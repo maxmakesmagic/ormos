@@ -49,6 +49,22 @@ sources:
   captured_at: '2014-04-19 22:38:49+00'
   capture_id: 671287
   wayback_url: https://web.archive.org/web/20140419223849id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/pr/294
+- document_id: 6afwz479
+  url: https://magic.wizards.com/en/articles/archive/spiteful-finishes-2014-04-10
+  page_key: magic.wizards.com/en/articles/archive/spiteful-finishes-2014-04-10
+  lang: en
+  template: drupal
+  captured_at: '2022-07-06 16:50:54+00'
+  capture_id: 1195860
+  wayback_url: https://web.archive.org/web/20220706165054id_/https://magic.wizards.com/en/articles/archive/spiteful-finishes-2014-04-10
+- document_id: 0w8727sb
+  url: https://magic.wizards.com/en/articles/archive/top-decks/spiteful-finishes-2014-04-10
+  page_key: magic.wizards.com/en/articles/archive/top-decks/spiteful-finishes-2014-04-10
+  lang: en
+  template: drupal
+  captured_at: '2022-05-21 22:57:23+00'
+  capture_id: 1210089
+  wayback_url: https://web.archive.org/web/20220521225723id_/https://magic.wizards.com/en/articles/archive/top-decks/spiteful-finishes-2014-04-10
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: rsz4sd6j
@@ -172,7 +188,7 @@ Supreme Verdict is an obvious inclusion in our all-spell control deck.
 We can round out the deck with a bunch of countermagic and it ends up looking like this:
 
 <section class="archive-deck" data-deck>
-<h2>Jacob Van Lunen's Spiteful Reckoning</h2>
+<a id="jacob_van_lunens_spiteful_reckoning"></a><h2>Jacob Van Lunen's Spiteful Reckoning</h2>
 <p class="archive-deck-subtitle">Journey into Nyx Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -248,7 +264,7 @@ We can finish the game with a nice, big Aurelia's Fury, one of the better cards 
 Here's how I would build the Draw-Go version of Red-White-Blue:
 
 <section class="archive-deck" data-deck>
-<h2>Jacob Van Lunen's Draw-Go</h2>
+<a id="jacob_van_lunens_draw-go"></a><h2>Jacob Van Lunen's Draw-Go</h2>
 <p class="archive-deck-subtitle">Journey into Nyx Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

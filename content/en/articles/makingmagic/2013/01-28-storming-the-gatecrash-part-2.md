@@ -58,6 +58,14 @@ sources:
   captured_at: '2014-02-18 12:37:15+00'
   capture_id: 650337
   wayback_url: https://web.archive.org/web/20140218123715id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/mm/232
+- document_id: b1sk25m8
+  url: https://magic.wizards.com/en/news/making-magic/storming-gatecrash-part-2-2013-01-28
+  page_key: magic.wizards.com/en/news/making-magic/storming-gatecrash-part-2-2013-01-28
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 03:48:26+00'
+  capture_id: 230653
+  wayback_url: https://web.archive.org/web/20240518034826id_/https://magic.wizards.com/en/news/making-magic/storming-gatecrash-part-2-2013-01-28
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 32ker9w2
@@ -68,6 +76,7 @@ archive_source:
   template: drupal
   sha256: a0825bbd73c79882524e0cf7694b0cd76fa58b8b98ff39cbece9a8d0136b57cd
 render_recovery: []
+display_title: Storming the <i>Gatecrash</i>, Part 2
 ---
 Last week, [I talked about](/en/articles/makingmagic/2013/01-21-storming-the-gatecrash-part-1) some *Gatecrash* design stories of individual cards. I only got as far as the letter G, so I'm back today to finish my tales.
 

@@ -49,6 +49,22 @@ sources:
   captured_at: '2021-10-27 04:50:52+00'
   capture_id: 276400
   wayback_url: https://web.archive.org/web/20211027045052id_/https://magic.wizards.com/en/articles/archive/daily-deck/grand-prix-s%C3%A3o-paulo-proceed-scheduled-2014-01-03
+- document_id: gys19nxn
+  url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-s%C3%A3o-paulo-proceed-scheduled-2014-01-06
+  page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-s%C3%A3o-paulo-proceed-scheduled-2014-01-06
+  lang: en
+  template: drupal
+  captured_at: '2022-05-21 23:28:51+00'
+  capture_id: 631932
+  wayback_url: https://web.archive.org/web/20220521232851id_/https://magic.wizards.com/en/articles/archive/feature/grand-prix-s%C3%A3o-paulo-proceed-scheduled-2014-01-06
+- document_id: p9wttqg7
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/1062014/gpsaopaulo
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/other/1062014/gpsaopaulo
+  lang: en
+  template: aspx
+  captured_at: '2014-03-21 17:32:30+00'
+  capture_id: 666353
+  wayback_url: https://web.archive.org/web/20140321173230id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/1062014/gpsaopaulo
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: htcrdsp2

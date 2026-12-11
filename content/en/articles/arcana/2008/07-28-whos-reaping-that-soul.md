@@ -58,6 +58,14 @@ sources:
   captured_at: '2008-08-23 21:54:32+00'
   capture_id: 1860924
   wayback_url: https://web.archive.org/web/20080823215432id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1642
+- document_id: r9r8fa48
+  url: https://magic.wizards.com/en/articles/archive/arcana/whos-reaping-soul-2008-07-28
+  page_key: magic.wizards.com/en/articles/archive/arcana/whos-reaping-soul-2008-07-28
+  lang: en
+  template: drupal
+  captured_at: '2022-07-03 18:20:14+00'
+  capture_id: 220155
+  wayback_url: https://web.archive.org/web/20220703182014id_/https://magic.wizards.com/en/articles/archive/arcana/whos-reaping-soul-2008-07-28
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: gmjvz3mx

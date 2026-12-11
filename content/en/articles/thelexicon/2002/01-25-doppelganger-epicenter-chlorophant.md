@@ -50,6 +50,14 @@ sources:
   captured_at: '2004-02-16 05:57:46+00'
   capture_id: 2026888
   wayback_url: https://web.archive.org/web/20040216055746id_/http://www.wizards.com/default.asp?x=mtgcom/lexicon/4,0
+- document_id: m6c1zxs2
+  url: http://magic.wizards.com/en/articles/archive/feature/dop%C2%B7pel%C2%B7g%C3%A4ng%C2%B7er-e%C2%B7pi%C2%B7cen%C2%B7ter-chlor%C2%B7o%C2%B7phant-2002-01-25
+  page_key: magic.wizards.com/en/articles/archive/feature/dop%C2%B7pel%C2%B7g%C3%A4ng%C2%B7er-e%C2%B7pi%C2%B7cen%C2%B7ter-chlor%C2%B7o%C2%B7phant-2002-01-25
+  lang: en
+  template: drupal
+  captured_at: '2017-08-16 23:21:24+00'
+  capture_id: 619612
+  wayback_url: https://web.archive.org/web/20170816232124id_/http://magic.wizards.com/en/articles/archive/feature/dop%C2%B7pel%C2%B7g%C3%A4ng%C2%B7er-e%C2%B7pi%C2%B7cen%C2%B7ter-chlor%C2%B7o%C2%B7phant-2002-01-25
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: r96fbm8k

@@ -50,6 +50,14 @@ sources:
   captured_at: '2013-07-04 06:47:51+00'
   capture_id: 189485
   wayback_url: https://web.archive.org/web/20130704064751id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1189&print=true
+- document_id: qgtsgk0b
+  url: https://magic.wizards.com/en/articles/archive/feature/magic-pax-east-2013-03-14
+  page_key: magic.wizards.com/en/articles/archive/feature/magic-pax-east-2013-03-14
+  lang: en
+  template: drupal
+  captured_at: '2022-09-26 06:53:45+00'
+  capture_id: 642772
+  wayback_url: https://web.archive.org/web/20220926065345id_/https://magic.wizards.com/en/articles/archive/feature/magic-pax-east-2013-03-14
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: vrkk85j8

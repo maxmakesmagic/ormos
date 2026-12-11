@@ -58,6 +58,14 @@ sources:
   captured_at: '2014-06-23 23:08:05+00'
   capture_id: 758904
   wayback_url: https://web.archive.org/web/20140623230805id_/http://magic.wizards.com/en/articles/archive/magic-2015%E2%80%94duels-planeswalkers-promo-packs-2014-06-12
+- document_id: kfgp9k8g
+  url: https://magic.wizards.com/en/articles/archive/arcana/promo-packs-2014-06-12
+  page_key: magic.wizards.com/en/articles/archive/arcana/promo-packs-2014-06-12
+  lang: en
+  template: drupal
+  captured_at: '2022-01-22 10:11:46+00'
+  capture_id: 188785
+  wayback_url: https://web.archive.org/web/20220122101146id_/https://magic.wizards.com/en/articles/archive/arcana/promo-packs-2014-06-12
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 8y275yhg

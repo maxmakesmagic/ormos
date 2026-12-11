@@ -50,6 +50,14 @@ sources:
   captured_at: '2021-10-16 04:51:08+00'
   capture_id: 600644
   wayback_url: https://web.archive.org/web/20211016045108id_/https://magic.wizards.com/en/articles/archive/feature/2010-community-cup-updates-2010-06-07
+- document_id: vk29e078
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/06072010b
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/other/06072010b
+  lang: en
+  template: aspx
+  captured_at: '2013-06-30 08:23:04+00'
+  capture_id: 662125
+  wayback_url: https://web.archive.org/web/20130630082304id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/06072010b
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 20a041a1

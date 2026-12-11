@@ -66,6 +66,14 @@ sources:
   captured_at: '2005-01-21 01:08:39+00'
   capture_id: 1935365
   wayback_url: https://web.archive.org/web/20050121010839id_/http://www.wizards.com/default.asp?x=mtgcom/daily/bb27,0
+- document_id: 9b3hfez9
+  url: https://magic.wizards.com/en/articles/archive/arcana/rules-interrupted-2002-07-03
+  page_key: magic.wizards.com/en/articles/archive/arcana/rules-interrupted-2002-07-03
+  lang: en
+  template: drupal
+  captured_at: '2022-06-26 12:38:17+00'
+  capture_id: 190978
+  wayback_url: https://web.archive.org/web/20220626123817id_/https://magic.wizards.com/en/articles/archive/arcana/rules-interrupted-2002-07-03
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: dmxnp5fk

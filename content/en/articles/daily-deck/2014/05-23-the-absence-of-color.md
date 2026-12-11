@@ -59,6 +59,14 @@ sources:
   captured_at: '2014-05-27 03:51:57+00'
   capture_id: 201323
   wayback_url: https://web.archive.org/web/20140527035157id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1500&print=true
+- document_id: 5nnqheg4
+  url: https://magic.wizards.com/en/articles/archive/feature/absence-color-2014-05-23
+  page_key: magic.wizards.com/en/articles/archive/feature/absence-color-2014-05-23
+  lang: en
+  template: drupal
+  captured_at: '2022-08-08 04:22:18+00'
+  capture_id: 601114
+  wayback_url: https://web.archive.org/web/20220808042218id_/https://magic.wizards.com/en/articles/archive/feature/absence-color-2014-05-23
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: 27gnj6bt

@@ -66,6 +66,14 @@ sources:
   captured_at: '2008-05-12 02:43:49+00'
   capture_id: 1976296
   wayback_url: https://web.archive.org/web/20080512024349id_/http://www.wizards.com/default.asp?x=mtgcom/daily/mr297
+- document_id: bc9291sq
+  url: https://magic.wizards.com/en/news/making-magic/lorwyn-all-costs-2007-09-17
+  page_key: magic.wizards.com/en/news/making-magic/lorwyn-all-costs-2007-09-17
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 04:11:43+00'
+  capture_id: 222719
+  wayback_url: https://web.archive.org/web/20240518041143id_/https://magic.wizards.com/en/news/making-magic/lorwyn-all-costs-2007-09-17
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: s3entsjc
@@ -76,6 +84,7 @@ archive_source:
   template: drupal
   sha256: c6bfcdf8ec6e61ebbb9a8683c09fa65e7b250925125d96ba421a588ece8ab191
 render_recovery: []
+display_title: <i>Lorwyn</i> at all Costs
 ---
 Welcome to *Lorwyn* Preview Week #2! Today I have not one but two preview cards to show you (I'll tell you why in a little bit), and I'll be explaining one of the big twists we're using to shake up the tribal theme in *Lorwyn*. But first, I'd like to take a few moments to talk about [last week](/en/articles/makingmagic/2007/09-10-a-lorwyn-lorwyn-situation).
 

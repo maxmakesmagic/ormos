@@ -49,6 +49,14 @@ sources:
   captured_at: '2014-02-18 01:24:48+00'
   capture_id: 671175
   wayback_url: https://web.archive.org/web/20140218012448id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/pr/267
+- document_id: c7vxs7d2
+  url: https://magic.wizards.com/en/articles/archive/top-decks/training-day-2013-10-03
+  page_key: magic.wizards.com/en/articles/archive/top-decks/training-day-2013-10-03
+  lang: en
+  template: drupal
+  captured_at: '2021-10-18 15:33:09+00'
+  capture_id: 1210523
+  wayback_url: https://web.archive.org/web/20211018153309id_/https://magic.wizards.com/en/articles/archive/top-decks/training-day-2013-10-03
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: rs6pd7kc
@@ -180,7 +188,7 @@ There are a lot of different decks that emerged out of last weekend's Standard e
 Let's jump right into the decklists!
 
 <section class="archive-deck" data-deck>
-<h2>Philip Bertorelli's Mono-Red</h2>
+<a id="philip_bertorellis_mono-red"></a><h2>Philip Bertorelli's Mono-Red</h2>
 <p class="archive-deck-subtitle">Standard – Winner, StarCityGames Open, Worcester</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -249,7 +257,7 @@ This deck's greatest strength is its consistency and access to Burning Earth aga
   
 
 <section class="archive-deck" data-deck>
-<h2>Max Tietze's Azorius Control</h2>
+<a id="max_tietzes_azorius_control"></a><h2>Max Tietze's Azorius Control</h2>
 <p class="archive-deck-subtitle">Standard – Top 8, StarCityGames Open, Worcester</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -332,7 +340,7 @@ Jace, Architect of Thought has been a fringe Standard card for a long time. Howe
   
 
 <section class="archive-deck" data-deck>
-<h2>Christopher Posporelis's Gruul Midrange</h2>
+<a id="christopher_posporeliss_gruul_midrange"></a><h2>Christopher Posporelis's Gruul Midrange</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -407,7 +415,7 @@ Green-Red Midrange seems like one of the most powerful decks at a glance. The de
   
 
 <section class="archive-deck" data-deck>
-<h2>Jared Boettcher's Esper Control</h2>
+<a id="jared_boettchers_esper_control"></a><h2>Jared Boettcher's Esper Control</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -481,7 +489,7 @@ White-Blue Control has consistency, but playing black gave players access to Ash
   
 
 <section class="archive-deck" data-deck>
-<h2>David Napolitano's Naya Midrange</h2>
+<a id="david_napolitanos_naya_midrange"></a><h2>David Napolitano's Naya Midrange</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -555,7 +563,7 @@ Naya Midrange is similar to Gruul Midrange, but the deck gains access to Boros R
   
 
 <section class="archive-deck" data-deck>
-<h2>Ross Merriam's White Weenie (Splashing Red)</h2>
+<a id="ross_merriams_white_weenie_splashing_red"></a><h2>Ross Merriam's White Weenie (Splashing Red)</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -627,7 +635,7 @@ Boros Charm is especially impressive in this deck: The card can be used to bette
   
 
 <section class="archive-deck" data-deck>
-<h2>Max Pincus's Selesnya Aggro</h2>
+<a id="max_pincuss_selesnya_aggro"></a><h2>Max Pincus's Selesnya Aggro</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

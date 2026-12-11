@@ -59,6 +59,14 @@ sources:
   captured_at: '2014-04-27 05:26:14+00'
   capture_id: 171595
   wayback_url: https://web.archive.org/web/20140427052614id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/pr/296&dcmp=ilc-mtgrss
+- document_id: jsymrgrj
+  url: https://magic.wizards.com/en/articles/archive/top-decks/standard-journey-nyx-2014-04-24
+  page_key: magic.wizards.com/en/articles/archive/top-decks/standard-journey-nyx-2014-04-24
+  lang: en
+  template: drupal
+  captured_at: '2021-10-28 03:07:22+00'
+  capture_id: 1210202
+  wayback_url: https://web.archive.org/web/20211028030722id_/https://magic.wizards.com/en/articles/archive/top-decks/standard-journey-nyx-2014-04-24
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: 0zk4pzbg

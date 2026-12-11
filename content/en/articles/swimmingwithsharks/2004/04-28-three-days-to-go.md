@@ -58,6 +58,14 @@ sources:
   captured_at: '2005-03-02 20:10:01+00'
   capture_id: 1939315
   wayback_url: https://web.archive.org/web/20050302201001id_/http://www.wizards.com/default.asp?x=mtgcom/daily/bd121
+- document_id: xe8g4hp8
+  url: https://magic.wizards.com/en/articles/archive/three-days-go-2004-04-28
+  page_key: magic.wizards.com/en/articles/archive/three-days-go-2004-04-28
+  lang: en
+  template: drupal
+  captured_at: '2022-01-17 10:55:18+00'
+  capture_id: 1198706
+  wayback_url: https://web.archive.org/web/20220117105518id_/https://magic.wizards.com/en/articles/archive/three-days-go-2004-04-28
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: 9p7raexh
@@ -300,7 +308,7 @@ render_recovery:
 ---
 * * *
 
-![](http://www.wizards.com/regionals/images/regionals.gif)Wow. When I started [the third incarnation](https://web.archive.org/web/20050215121530/http://www.wizards.com/default.asp?x=mtgcom/columnarchive&column=SwimmingWithSharks) of my column for this site [Regionals](https://web.archive.org/web/20050207063213/http://www.wizards.com/default.asp?x=events/magic/regionals) seemed incredibly far-off. Now US Regionals, the biggest Standard tournament weekend of the year, is only three days away. If you are planning on attending a Regional tournament in your area you probably have decided on what deck you will be playing. It is very likely that if you are playing you will be running around with one of the decks that have proven themselves in other events around the world in the weeks leading up to the tournament. 
+![](https://i.ormos.uk/d2/7f/d27f5368c08878c0274dd30aef983092bec46c30e5c324c47337fb83c4ca4941.gif)Wow. When I started [the third incarnation](https://web.archive.org/web/20050215121530/http://www.wizards.com/default.asp?x=mtgcom/columnarchive&column=SwimmingWithSharks) of my column for this site [Regionals](https://web.archive.org/web/20050207063213/http://www.wizards.com/default.asp?x=events/magic/regionals) seemed incredibly far-off. Now US Regionals, the biggest Standard tournament weekend of the year, is only three days away. If you are planning on attending a Regional tournament in your area you probably have decided on what deck you will be playing. It is very likely that if you are playing you will be running around with one of the decks that have proven themselves in other events around the world in the weeks leading up to the tournament. 
 
 Whether you are planning on playing Ravager Affinity, Goblin Bidding, Tooth and Nail, Mono-White Control, Green-Black Cemetery, Astral Slide, or any of the other decks that have proven themselves you are probably agonizing over your sideboard. Even if you refuse to select your deck from the arsenal of information you have been given on this and other sites and will be playing a deck of your own fiendish design you have to acknowledge that most of your opponents will not be so independent-minded. Net-decker and rogue alike will play two-thirds of their games after an opportunity to sideboard and that seemingly innocent pile of fifteen cards is usually the difference between qualifying for Nationals and playing in a side draft by round five.
 
@@ -309,7 +317,7 @@ While the North American tournaments that qualify American and Canadian players 
 One sideboard that stood out for me was from the second Kanto Regionals tournament won by Hirata Tatsuya. He played a twenty land, twenty creature, and twenty spell Affinity deck with a couple of intriguing sideboard choices and a clear plan of attack against the dominant decks the format had produced.
 
 <section class="archive-deck" data-deck>
-<h2>Ravager Affinity</h2>
+<a id="ravager_affinity"></a><h2>Ravager Affinity</h2>
 <p class="archive-deck-subtitle">Hirata Tatsuya - 2nd 2004 Kanto Regionals - Champion</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

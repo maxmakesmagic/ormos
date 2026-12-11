@@ -50,6 +50,14 @@ sources:
   captured_at: '2012-05-21 23:24:00+00'
   capture_id: 360735
   wayback_url: https://web.archive.org/web/20120521232400id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/484
+- document_id: 25r6vnek
+  url: https://magic.wizards.com/en/articles/archive/arcana/magic-2011-tokens-2010-07-01
+  page_key: magic.wizards.com/en/articles/archive/arcana/magic-2011-tokens-2010-07-01
+  lang: en
+  template: drupal
+  captured_at: '2022-05-27 16:26:28+00'
+  capture_id: 174863
+  wayback_url: https://web.archive.org/web/20220527162628id_/https://magic.wizards.com/en/articles/archive/arcana/magic-2011-tokens-2010-07-01
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 2f295bwn

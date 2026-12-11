@@ -50,6 +50,14 @@ sources:
   captured_at: '2010-11-27 23:03:46+00'
   capture_id: 359910
   wayback_url: https://web.archive.org/web/20101127230346id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/453
+- document_id: 9nggqzhb
+  url: https://magic.wizards.com/en/articles/archive/arcana/they-didnt-make-it-2010-05-19
+  page_key: magic.wizards.com/en/articles/archive/arcana/they-didnt-make-it-2010-05-19
+  lang: en
+  template: drupal
+  captured_at: '2022-01-23 17:34:51+00'
+  capture_id: 216037
+  wayback_url: https://web.archive.org/web/20220123173451id_/https://magic.wizards.com/en/articles/archive/arcana/they-didnt-make-it-2010-05-19
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 41edsvsg

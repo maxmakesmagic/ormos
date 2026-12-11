@@ -58,6 +58,14 @@ sources:
   captured_at: '2008-06-21 08:30:32+00'
   capture_id: 2018673
   wayback_url: https://web.archive.org/web/20080621083032id_/http://www.wizards.com/default.asp?x=mtgcom/feature/410
+- document_id: tq2qehg5
+  url: https://magic.wizards.com/en/articles/archive/countdown-tenth-edition-3-2007-06-25
+  page_key: magic.wizards.com/en/articles/archive/countdown-tenth-edition-3-2007-06-25
+  lang: en
+  template: drupal
+  captured_at: '2021-10-16 05:06:24+00'
+  capture_id: 272612
+  wayback_url: https://web.archive.org/web/20211016050624id_/https://magic.wizards.com/en/articles/archive/countdown-tenth-edition-3-2007-06-25
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: z1x6fk27

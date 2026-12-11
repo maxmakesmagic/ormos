@@ -59,6 +59,14 @@ sources:
   captured_at: '2014-05-23 04:55:42+00'
   capture_id: 239625
   wayback_url: https://web.archive.org/web/20140523045542id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/pr/290&print=true
+- document_id: dk87md4q
+  url: https://magic.wizards.com/en/articles/archive/top-decks/4304-richmond-retrospective-2014-03-13
+  page_key: magic.wizards.com/en/articles/archive/top-decks/4304-richmond-retrospective-2014-03-13
+  lang: en
+  template: drupal
+  captured_at: '2021-10-24 07:37:08+00'
+  capture_id: 1203341
+  wayback_url: https://web.archive.org/web/20211024073708id_/https://magic.wizards.com/en/articles/archive/top-decks/4304-richmond-retrospective-2014-03-13
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: cm2t77rp

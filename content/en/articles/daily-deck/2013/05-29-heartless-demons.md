@@ -49,6 +49,22 @@ sources:
   captured_at: '2013-06-09 08:59:22+00'
   capture_id: 385768
   wayback_url: https://web.archive.org/web/20130609085922id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/deck/1243
+- document_id: haz96yvk
+  url: http://magic.wizards.com/en/articles/archive/feature/heartless-demons-2013-05-29
+  page_key: magic.wizards.com/en/articles/archive/feature/heartless-demons-2013-05-29
+  lang: en
+  template: drupal
+  captured_at: '2017-08-16 21:12:04+00'
+  capture_id: 633818
+  wayback_url: https://web.archive.org/web/20170816211204id_/http://magic.wizards.com/en/articles/archive/feature/heartless-demons-2013-05-29
+- document_id: yw0wnpvq
+  url: https://magic.wizards.com/en/news/feature/heartless-demons-2013-05-29
+  page_key: magic.wizards.com/en/news/feature/heartless-demons-2013-05-29
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 03:44:27+00'
+  capture_id: 184141
+  wayback_url: https://web.archive.org/web/20240518034427id_/https://magic.wizards.com/en/news/feature/heartless-demons-2013-05-29
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: gk6y0g2s
@@ -110,7 +126,7 @@ This is especially potent with Sire of Insanity, which can come out on turn four
 Below is the list Simon sent. Personally, I'd cut Rakdos Guildgate for a Swamp, probably cut a few spells for more Demons, and I might play one or two copies of Disciple of Griselbrand. As for the sideboard, I'm not too impressed by Illness in the Ranks and might rather just pay full price and get Curse of Death's Hold. 
 
 <section class="archive-deck" data-deck>
-<h2>Simon Betz's Heartless Demons</h2>
+<a id="simon_betzs_heartless_demons"></a><h2>Simon Betz's Heartless Demons</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

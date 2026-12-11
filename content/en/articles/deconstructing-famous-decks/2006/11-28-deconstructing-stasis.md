@@ -57,6 +57,22 @@ sources:
   captured_at: '2008-06-17 02:05:22+00'
   capture_id: 1941462
   wayback_url: https://web.archive.org/web/20080617020522id_/http://www.wizards.com/default.asp?x=mtgcom/daily/bd256
+- document_id: 4pdbza3m
+  url: http://magic.wizards.com/en/articles/archive/feature/deconstructing-stasis-2006-11-28
+  page_key: magic.wizards.com/en/articles/archive/feature/deconstructing-stasis-2006-11-28
+  lang: en
+  template: drupal
+  captured_at: '2017-08-26 20:21:15+00'
+  capture_id: 617641
+  wayback_url: https://web.archive.org/web/20170826202115id_/http://magic.wizards.com/en/articles/archive/feature/deconstructing-stasis-2006-11-28
+- document_id: qfnry7fd
+  url: http://magic.wizards.com/en/articles/archive/feature/deconstructing-stasis-2006-11-28-0
+  page_key: magic.wizards.com/en/articles/archive/feature/deconstructing-stasis-2006-11-28-0
+  lang: en
+  template: drupal
+  captured_at: '2017-08-20 16:22:27+00'
+  capture_id: 617648
+  wayback_url: https://web.archive.org/web/20170820162227id_/http://magic.wizards.com/en/articles/archive/feature/deconstructing-stasis-2006-11-28-0
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: px7dmfbx

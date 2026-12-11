@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-07-06 05:32:44+00'
   capture_id: 669504
   wayback_url: https://web.archive.org/web/20130706053244id_/https://www.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/pr/214
+- document_id: evz5qk40
+  url: https://magic.wizards.com/en/articles/archive/top-decks/lion-and-out-lamb-2012-09-27
+  page_key: magic.wizards.com/en/articles/archive/top-decks/lion-and-out-lamb-2012-09-27
+  lang: en
+  template: drupal
+  captured_at: '2022-05-23 02:58:55+00'
+  capture_id: 1207719
+  wayback_url: https://web.archive.org/web/20220523025855id_/https://magic.wizards.com/en/articles/archive/top-decks/lion-and-out-lamb-2012-09-27
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: m6xpjj03
@@ -199,7 +207,7 @@ Here's a list of the decks that went undefeated in last Saturday's Daily Events 
 I called a doctor just to be sure, and I've confirmed that Standard is looking healthier than it has in quite a while. Red-Green Aggro was the big winner this week, but not by any kind of absurd margin. Naya Pod was similarly strong, with three pure versions going undefeated and another two 4–0s from a player who decided to splash blue. White-Blue Delver didn't fall off the face of the Earth, but three 4–0 finishes seems significantly more manageable than twelve. Let's take a look at some of Standard's new decks to beat!
 
 <section class="archive-deck" data-deck>
-<h2>xMiMx's Red-Green Aggro</h2>
+<a id="xmimxs_red-green_aggro"></a><h2>xMiMx's Red-Green Aggro</h2>
 <p class="archive-deck-subtitle">Standard – 4–0 Magic Online Daily Event, September 22</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -275,7 +283,7 @@ Red-Green Aggro posted the best results of any archetype this past week. xMiMx h
 If you played Standard a few months ago, you're familiar with the Strangleroot Geist chains that ruined any control deck's chances of winning. This deck seems like an excellent choice for tomorrow's Friday Night **Magic** or for any Standard **Magic Online** events you plan to play in the coming week. Creatures and Bonfires seem like the best combo in the current metagame.
 
 <section class="archive-deck" data-deck>
-<h2>FelipeSkizzik's Black-Red Zombies</h2>
+<a id="felipeskizziks_black-red_zombies"></a><h2>FelipeSkizzik's Black-Red Zombies</h2>
 <p class="archive-deck-subtitle">Standard – 4–0 Magic Online Daily Event, September 22</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -348,7 +356,7 @@ Black-Red Zombies and Blue-Black Pod versions of Zombies have been vying for the
 The deck is also well prepared for Delver when the matchup happens to rear its ugly head. In fact, this archetype is probably the major reason we're seeing Delver fall off in such large numbers. The deck is already well established, so you might expect to see some hate in the form of Sword of Feast and Famine. Luckily, you have a lot of removal and you can make it very difficult for your opponent to have a good opportunity to equip and swing. However, if your opponent starts attacking with Sword of Feast and Famine, you're likely on a trip down Pudding River without a spoon. I'd recommend this deck to anyone who expects to see a lot of Delver and still wants to have a strong game against the new kid on the block, Red-Green Aggro.
 
 <section class="archive-deck" data-deck>
-<h2>Dust_'s Four-Color Birthing Pod</h2>
+<a id="dust_s_four-color_birthing_pod"></a><h2>Dust_'s Four-Color Birthing Pod</h2>
 <p class="archive-deck-subtitle">Standard – 4–0 Magic Online Daily Event, September 22</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -449,7 +457,7 @@ Modern has been extremely diverse for the past few months, but just as Standard 
   
 
 <section class="archive-deck" data-deck>
-<h2>Bishop017's Jund</h2>
+<a id="bishops_jund"></a><h2>Bishop017's Jund</h2>
 <p class="archive-deck-subtitle">Modern – 4–0 Magic Online Daily Event, September 15</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -530,7 +538,7 @@ Bloodbraid Elf, you cruel mistress. Jund was a force to be reckoned with through
 Bisop017's list is pretty stock, but that seems to be the best route with a deck that simply intends to play more powerful spells than its opponent. If you're having nightmares about this deck then I recommend trying Ranger of Eos and Figure of Destiny. With a bit of practice you'll find it almost impossible to lose to a Jund player if you ever get to resolve a Ranger of Eos. That being said, if you can't beat em', join em'.
 
 <section class="archive-deck" data-deck>
-<h2>Obv's RUG Delver</h2>
+<a id="obvs_rug_delver"></a><h2>Obv's RUG Delver</h2>
 <p class="archive-deck-subtitle">Modern – 4–0 Magic Online Daily Event, September 15</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

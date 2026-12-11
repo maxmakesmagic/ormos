@@ -50,6 +50,14 @@ sources:
   captured_at: '2005-04-04 05:34:18+00'
   capture_id: 1938981
   wayback_url: https://web.archive.org/web/20050404053418id_/http://www.wizards.com/default.asp?x=mtgcom/daily/bd115
+- document_id: vsbrgfxm
+  url: https://magic.wizards.com/en/articles/archive/learning-curve/hong-kong-regionals-and-results-2004-03-17
+  page_key: magic.wizards.com/en/articles/archive/learning-curve/hong-kong-regionals-and-results-2004-03-17
+  lang: en
+  template: drupal
+  captured_at: '2021-10-21 02:49:56+00'
+  capture_id: 738155
+  wayback_url: https://web.archive.org/web/20211021024956id_/https://magic.wizards.com/en/articles/archive/learning-curve/hong-kong-regionals-and-results-2004-03-17
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: tvzj5nqg
@@ -849,7 +857,7 @@ I do have the breakdowns of what each player was running and where they finished
 There were only five Ravager Affinity decks in the field. The highest place by anyone with the deck was tenth by Wong Hiu Ping. The most popular archetype was Clamp Bidding with six different players at the helm of the black-red monstrosity including the first place finisher Ka Ho Lo. Sparksmith is key to this deck's success against Affinity. Between them, Goblin Sharpshooter, and the Incinerators the Affinity deck can barely keep a Disciple on the table long enough to matter. They also have enough instant speed removal—albeit creature based—to keep the Ravager at bay. They can respond to the counters going on a creature any number of ways. They also have between six and eight cards in the sideboard while the Affinity decks don't have much—yet.
 
 <section class="archive-deck" data-deck>
-<h2>Ka Ho Lo</h2>
+<a id="ka_ho_lo"></a><h2>Ka Ho Lo</h2>
 <p class="archive-deck-subtitle">Clamp Bidding - 1st place Hong Kong Regionals</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -964,7 +972,7 @@ I know that I said there were no Affinity decks in the Top 8 but that was not pr
 Christopher was well prepared for Affinity and Clamp Bidding with four copies of Shatter main deck. He also had four copies of Skullclamp to tear through his deck. It is a very interesting—if somewhat non-intuitive—build and it will be exciting to watch and see if this deck has some potential outside of the boundaries of Hong Kong. Like the Genesis Chamber deck from two weeks ago it is definitely getting proxied up and tested. 
 
 <section class="archive-deck" data-deck>
-<h2>Christopher Tong</h2>
+<a id="christopher_tong"></a><h2>Christopher Tong</h2>
 <p class="archive-deck-subtitle">Anti-Affinity Affinity - 3rd Place Hong Kong Regionals</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1023,7 +1031,7 @@ Andrew Heung's version held the ground with Troll Ascetic and Vine Trellis until
 I recommend sixty and at least a little playtesting to see if this truck has any gas left in its tank for your local regionals. I'll confess that I have kept this deck built in some form or another and have been pleasantly surprised with my results. 
 
 <section class="archive-deck" data-deck>
-<h2>Andrew Heung</h2>
+<a id="andrew_heung"></a><h2>Andrew Heung</h2>
 <p class="archive-deck-subtitle">Moldy Hermit - 4th Place Hong Regionals</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1080,7 +1088,7 @@ I recommend sixty and at least a little playtesting to see if this truck has any
 Kim Wai Au placed second highest in the tournament among players choosing to use Skullclamps and Patriarch's Biddings. His version included Goblin Goon and Dark Banishings. Although the Banishings are a little more expensive than Terror they do take out Myr Enforcers along with Arc-Sloggers and the like.
 
 <section class="archive-deck" data-deck>
-<h2>Kim Wai Au</h2>
+<a id="kim_wai_au"></a><h2>Kim Wai Au</h2>
 <p class="archive-deck-subtitle">Clamp Bidding - 5th Place Hong Kong Regionals</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1143,7 +1151,7 @@ Huen Long Kwan definitely had the most original deck in the Top 8. When *Darkste
 He had only sixteen creatures to support his Skullclamps—if you don't count Foundry. Death Cloud showed up in a handful of the decks but this was the only one that was not mono-black. Cabal Archon seems a little odd in this build and it is possible that it was a translation error. The other card that is almost certainly an error in translation is the Krark's Thumb in the board. The only two scenarios I can imagine is that it was just tossed in as a fifteenth card. As for the final possibility, I remember my friend Eric Arezzo playing with a single Sword of the Chosen in his sideboard of an Academy Deck at some high level tournament. The sole purpose was to confound readers if his deck was posted among the Top 8 finishers. If it is the third reason then I say, “Bravo Huen!”
 
 <section class="archive-deck" data-deck>
-<h2>Huen Long Kwan</h2>
+<a id="huen_long_kwan"></a><h2>Huen Long Kwan</h2>
 <p class="archive-deck-subtitle">Dead Cloud - 6th Place Hong Kong Regionals</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1200,7 +1208,7 @@ One of the decks that has been bandied about quite a bit is a black-green Overso
 Headhunter is somewhat surprising. The card was coming into its own prior to the *Darksteel* release. Against slower control decks the Headhunter was a serious threat. Post-*Darksteel* the plethora of goblins, Arcbound Workers, Ornithopters, and Frogmites would seem to form an impenetrable wedge for the cleric to hunt heads through. It is hard to argue with success but I think I would have probably reversed the positions in maindeck and sideboard between the Headhunter and the Viridian Shamans.
 
 <section class="archive-deck" data-deck>
-<h2>Vicky Fu</h2>
+<a id="vicky_fu"></a><h2>Vicky Fu</h2>
 <p class="archive-deck-subtitle">Clamp Cemetery - 7th Place Hong Kong Regionals</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1253,7 +1261,7 @@ Headhunter is somewhat surprising. The card was coming into its own prior to the
 The final Top 8 competitor was Chun-Hang Lam with the third Clamp Bidding deck. The distinguishing characteristic of his build is the inclusion of maindeck Detonates. 
 
 <section class="archive-deck" data-deck>
-<h2>Chun-Hang Lam</h2>
+<a id="chun-hang_lam"></a><h2>Chun-Hang Lam</h2>
 <p class="archive-deck-subtitle">8th Place Hong Regionals - Clamp Bidding</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

@@ -49,6 +49,14 @@ sources:
   captured_at: '2022-01-18 17:25:41+00'
   capture_id: 277997
   wayback_url: https://web.archive.org/web/20220118172541id_/https://magic.wizards.com/en/articles/archive/daily-deck/many-flavors-delver-secrets-2014-05-02
+- document_id: vknby8ax
+  url: https://magic.wizards.com/en/articles/archive/feature/many-flavors-delver-secrets-2014-05-02
+  page_key: magic.wizards.com/en/articles/archive/feature/many-flavors-delver-secrets-2014-05-02
+  lang: en
+  template: drupal
+  captured_at: '2022-08-07 22:31:13+00'
+  capture_id: 644412
+  wayback_url: https://web.archive.org/web/20220807223113id_/https://magic.wizards.com/en/articles/archive/feature/many-flavors-delver-secrets-2014-05-02
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: xnhse30h

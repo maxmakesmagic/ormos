@@ -58,6 +58,14 @@ sources:
   captured_at: '2008-05-03 18:57:07+00'
   capture_id: 1863277
   wayback_url: https://web.archive.org/web/20080503185707id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/184
+- document_id: q0estejn
+  url: https://magic.wizards.com/en/articles/archive/arcana/portal-goodness-2002-09-16
+  page_key: magic.wizards.com/en/articles/archive/arcana/portal-goodness-2002-09-16
+  lang: en
+  template: drupal
+  captured_at: '2022-06-30 12:59:40+00'
+  capture_id: 188433
+  wayback_url: https://web.archive.org/web/20220630125940id_/https://magic.wizards.com/en/articles/archive/arcana/portal-goodness-2002-09-16
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: c6y0fq0e

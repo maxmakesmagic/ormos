@@ -49,6 +49,14 @@ sources:
   captured_at: '2021-10-26 00:09:56+00'
   capture_id: 716963
   wayback_url: https://web.archive.org/web/20211026000956id_/https://magic.wizards.com/en/articles/archive/lab/shiny-new-toys-2014-06-04
+- document_id: jtg4q4f9
+  url: https://magic.wizards.com/en/articles/archive/shiny-new-toys-2014-06-04
+  page_key: magic.wizards.com/en/articles/archive/shiny-new-toys-2014-06-04
+  lang: en
+  template: drupal
+  captured_at: '2022-01-19 14:39:53+00'
+  capture_id: 1186193
+  wayback_url: https://web.archive.org/web/20220119143953id_/https://magic.wizards.com/en/articles/archive/shiny-new-toys-2014-06-04
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: ftd1ppm1

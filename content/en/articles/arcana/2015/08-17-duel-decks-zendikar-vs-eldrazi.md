@@ -50,6 +50,14 @@ sources:
   captured_at: '2020-11-12 00:56:13+00'
   capture_id: 159466
   wayback_url: https://web.archive.org/web/20201112005613id_/https://magic.wizards.com/en/articles/archive/arcana/duel-decks-zendikar-vs-eldrazi-2015-08-17
+- document_id: x6h8hxeg
+  url: https://magic.wizards.com/en/news/feature/duel-decks-zendikar-vs-eldrazi-2015-08-17
+  page_key: magic.wizards.com/en/news/feature/duel-decks-zendikar-vs-eldrazi-2015-08-17
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 03:10:30+00'
+  capture_id: 170462
+  wayback_url: https://web.archive.org/web/20240518031030id_/https://magic.wizards.com/en/news/feature/duel-decks-zendikar-vs-eldrazi-2015-08-17
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: mdw11a58

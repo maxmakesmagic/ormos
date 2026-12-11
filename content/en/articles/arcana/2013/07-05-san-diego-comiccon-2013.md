@@ -50,6 +50,14 @@ sources:
   captured_at: '2014-04-13 12:43:25+00'
   capture_id: 339238
   wayback_url: https://web.archive.org/web/20140413124325id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1270
+- document_id: x0a77dmn
+  url: https://magic.wizards.com/en/articles/archive/feature/san-diego-comiccon-2013-2013-07-05
+  page_key: magic.wizards.com/en/articles/archive/feature/san-diego-comiccon-2013-2013-07-05
+  lang: en
+  template: drupal
+  captured_at: '2022-08-08 10:50:05+00'
+  capture_id: 665909
+  wayback_url: https://web.archive.org/web/20220808105005id_/https://magic.wizards.com/en/articles/archive/feature/san-diego-comiccon-2013-2013-07-05
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 6dt5dtj2

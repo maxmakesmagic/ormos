@@ -58,6 +58,14 @@ sources:
   captured_at: '2007-07-06 22:14:31+00'
   capture_id: 1950834
   wayback_url: https://web.archive.org/web/20070706221431id_/http://www.wizards.com/default.asp?x=mtgcom/daily/fk37
+- document_id: q1dyszjj
+  url: https://magic.wizards.com/en/articles/archive/feature/around-block-2007-05-02
+  page_key: magic.wizards.com/en/articles/archive/feature/around-block-2007-05-02
+  lang: en
+  template: drupal
+  captured_at: '2022-08-15 10:05:29+00'
+  capture_id: 605201
+  wayback_url: https://web.archive.org/web/20220815100529id_/https://magic.wizards.com/en/articles/archive/feature/around-block-2007-05-02
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: yw987gwj
@@ -724,7 +732,7 @@ Blue control decks are at the helm. The number one spot is taken by various inca
 Mono-Blue Control is a close second, which is unexpected as this deck did not finish in the Top 8 of Pro Tour Yokohama. However, scrolling down in the [Top 50 decklists](/en/events/2007/ptyok07/decklists-the-top-50-decks) we see that Masahiko Morita finished in a close 11th place with a Mono-Blue Control deck (supposedly designed by master deck builder Tsuyoshi Fujita!), and the builds that I observed in the online tournaments looked very similar to his. 
 
 <section class="archive-deck" data-deck>
-<h2>Mono Blue Control</h2>
+<a id="mono_blue_control"></a><h2>Mono Blue Control</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -794,7 +802,7 @@ Moving to the bottom of the popularity table, we come across some other seemingl
 My deck for the Pro Tour was originally made by Rogier Maaten, and then tuned further by the Dutch playtest group. I liked it very much. It has a good matchup against U/B Control and White Weenie, and I would recommend it to anyone who likes control decks but hates to play with countermagic. Because it did not finish in the Top 8, the deck might not get a lot of press. But I feel that it is still one of the top tier decks, so I want to use today's article to introduce it. In the beginning, the Dutch playtest group tried to come up with the best strategies and ideas. Next to typical versions of U/B Control, White Weenie, G/R Big Stuff, and Red Deck Wins, we also made some more creative decks. Rogier saw a lot of potential in the card Void and built a deck around it. Void is one of the most powerful spells in the format and makes a great start for a control deck. Complemented with Damnation and Sudden Death, it seemed that you could easily create a deck with a wonderful arsenal of creature removal. After tossing in some Stupors and Phyrexian Totems versus control decks and adding a couple win conditions, the groundwork of the black-red deck was set. Lots of tuning and testing eventually brought the following deck that I played in the Pro Tour to a tenth-place finish:
 
 <section class="archive-deck" data-deck>
-<h2>RBu Control</h2>
+<a id="rbu_control"></a><h2>RBu Control</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>

@@ -49,6 +49,14 @@ sources:
   captured_at: '2014-02-17 23:05:10+00'
   capture_id: 383227
   wayback_url: https://web.archive.org/web/20140217230510id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/ct/261
+- document_id: 1h4pbevm
+  url: https://magic.wizards.com/en/articles/archive/top-decks/old-faithfuls-2013-08-22
+  page_key: magic.wizards.com/en/articles/archive/top-decks/old-faithfuls-2013-08-22
+  lang: en
+  template: drupal
+  captured_at: '2020-11-12 03:34:29+00'
+  capture_id: 1208193
+  wayback_url: https://web.archive.org/web/20201112033429id_/https://magic.wizards.com/en/articles/archive/top-decks/old-faithfuls-2013-08-22
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: b74wqsg6
@@ -689,7 +697,7 @@ Phelddagrif is a strange creature that holds a stranger place in a multiplayer g
 When you craft a deck around all of these beneficial-for-opponents effects, you get Group Hug:
 
 <section class="archive-deck" data-deck>
-<h2>Lou's Relentless Hugs</h2>
+<a id="lous_relentless_hugs"></a><h2>Lou's Relentless Hugs</h2>
 <p class="archive-deck-subtitle">Commander – Phelddagrif</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -813,7 +821,7 @@ Some experiences aren't easily moved to Commander. If you like burn decks—pack
 For some of you, Commander is the format that begs for the impossible to be made real.
 
 <section class="archive-deck" data-deck>
-<h2>Ben's Kami of the Crescent Moon</h2>
+<a id="bens_kami_of_the_crescent_moon"></a><h2>Ben's Kami of the Crescent Moon</h2>
 <p class="archive-deck-subtitle">Commander – Kami of the Crescent Moon</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1253,6 +1261,7 @@ The most common take on "the Constructed" approach has to be building a controll
 > 
 > There's some basic mass removal, and Clone isn't as good now as it was pre-legendary change, but it's still solid. Gather Specimens has gone in and out of this deck a lot, but may go back in soon. Also, Memory Plunder is one of the most undervalued cards for Commander—I'll just cast your Wrath, now, as an instant, when you're attacking me, thanks. This deck's affectionately referred to as the "Hive of Scum and Villainy." The deck almost wants to be a Nicol Bolas deck, but Sol'kanar and Urborg, Tomb of Yawgmoth is just a handy backup to have around, and helps gain life to make up for the early hits you take.
 
+<a id="main_deck"></a>
 <section class="archive-deck" data-deck>
 <h2>Cliff's Sol'kanar the Swamp King Control</h2>
 <p class="archive-deck-subtitle">Commander – Sol'kanar the Swamp King</p>
@@ -1381,7 +1390,7 @@ There's a reason Rite of Replication[ranks so highly among *all* Commander playe
   
 
 <section class="archive-deck" data-deck>
-<h2>Owain's Tolsimir Wolfblood</h2>
+<a id="owains_tolsimir_wolfblood"></a><h2>Owain's Tolsimir Wolfblood</h2>
 <p class="archive-deck-subtitle">Commander - Tolsimir Wolfblood</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1522,7 +1531,7 @@ Then, it's time to strike.
 Whether it's with the commander itself or any number of spells that require ![X Mana](https://i.ormos.uk/6b/b1/6bb1152b0a3305d0a7c2e2eb725b8ebd18620607efc62f6f38b0642b97c8501f.gif) mana, creating a destructive wave that crashes over an entire game is exactly what some decks aim to do. 
 
 <section class="archive-deck" data-deck>
-<h2>Cole's Maga, Traitor to Mortals</h2>
+<a id="coles_maga_traitor_to_mortals"></a><h2>Cole's Maga, Traitor to Mortals</h2>
 <p class="archive-deck-subtitle">Commander - Maga, Traitor to Mortals</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1662,7 +1671,7 @@ Commander's origins lie with the push to use the [original, beefy Dragon legends
   
 
 <section class="archive-deck" data-deck>
-<h2>Erik's Niv-Mizzet and the Super Dragon Squad</h2>
+<a id="eriks_niv-mizzet_and_the_super_dragon_squad"></a><h2>Erik's Niv-Mizzet and the Super Dragon Squad</h2>
 <p class="archive-deck-subtitle">Commander – Niv-Mizzet, Dracogenius</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1784,7 +1793,7 @@ What draws many of us into Commander is the allure of self-expression. We choose
 That primordial experience of sharing can lead to a deck we just can't let go. Kresh the Bloodbraided was [my first Commander deck](/en/articles/seriousfun/2009/11-10-journey-to-somewhere-3), and I held onto it for a very long time before letting it go. Tuning and tinkering a pet deck into the perfect experience is an art, and it's among the most common ways many of you have a favorite deck too. 
 
 <section class="archive-deck" data-deck>
-<h2>Reece's Kresh the Bloodbraided</h2>
+<a id="reeces_kresh_the_bloodbraided"></a><h2>Reece's Kresh the Bloodbraided</h2>
 <p class="archive-deck-subtitle">Commander – Kresh the Bloodbraided</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

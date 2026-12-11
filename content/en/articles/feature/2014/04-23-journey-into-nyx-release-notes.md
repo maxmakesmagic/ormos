@@ -50,6 +50,14 @@ sources:
   captured_at: '2016-05-02 14:14:47+00'
   capture_id: 637041
   wayback_url: https://web.archive.org/web/20160502141447id_/http://magic.wizards.com/en/articles/archive/feature/journey-nyx-release-notes-2014-04-23
+- document_id: wvtf074v
+  url: https://magic.wizards.com/en/articles/archive/feature/release-notes-2014-04-23
+  page_key: magic.wizards.com/en/articles/archive/feature/release-notes-2014-04-23
+  lang: en
+  template: drupal
+  captured_at: '2021-10-18 09:05:43+00'
+  capture_id: 663507
+  wayback_url: https://web.archive.org/web/20211018090543id_/https://magic.wizards.com/en/articles/archive/feature/release-notes-2014-04-23
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: n4m5d2wj
@@ -441,6 +449,7 @@ Under the previous rules, if there were two or more legendary permanents with th
 ![](https://i.ormos.uk/98/c4/98c49d53bd8207aa0136fd1bb411d8e7e4edd08699c76b3ef60d9dfa342ca03a.jpg)Deserter's Quarters  
 ![2 Mana](http://archive.wizards.com/images/Symbols/Symbol_2_mana.gif)  
  Artifact  
+You may choose not to untap Deserter's Quarters during your untap step.\
 ![6 Mana](http://archive.wizards.com/images/Symbols/Symbol_6_mana.gif), ![Tap](http://archive.wizards.com/images/Symbols/tap.gif): Tap target creature. It doesn't untap during its controller's untap step for as long as Deserter's Quarters remains tapped.
 
 *   The activated ability can target any creature, not just one that's untapped.

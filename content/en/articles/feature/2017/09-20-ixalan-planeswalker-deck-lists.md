@@ -50,6 +50,14 @@ sources:
   captured_at: '2021-12-04 23:16:27+00'
   capture_id: 636663
   wayback_url: https://web.archive.org/web/20211204231627id_/https://magic.wizards.com/en/articles/archive/feature/ixalan-planeswalker-deck-lists-2017-09-20
+- document_id: pcbkfskp
+  url: https://magic.wizards.com/en/news/feature/ixalan-planeswalker-deck-lists-2017-09-20
+  page_key: magic.wizards.com/en/news/feature/ixalan-planeswalker-deck-lists-2017-09-20
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 02:49:43+00'
+  capture_id: 186551
+  wayback_url: https://web.archive.org/web/20240518024943id_/https://magic.wizards.com/en/news/feature/ixalan-planeswalker-deck-lists-2017-09-20
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 75r88fvg

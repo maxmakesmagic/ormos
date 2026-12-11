@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-07-03 16:09:52+00'
   capture_id: 670926
   wayback_url: https://web.archive.org/web/20130703160952id_/https://www.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/pr/244
+- document_id: ks51e1yc
+  url: https://magic.wizards.com/en/articles/archive/top-decks/navigating-maze-2013-04-25
+  page_key: magic.wizards.com/en/articles/archive/top-decks/navigating-maze-2013-04-25
+  lang: en
+  template: drupal
+  captured_at: '2021-10-27 05:21:50+00'
+  capture_id: 1208024
+  wayback_url: https://web.archive.org/web/20211027052150id_/https://magic.wizards.com/en/articles/archive/top-decks/navigating-maze-2013-04-25
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: zjdw6e10
@@ -192,7 +200,7 @@ Obzedat's Aid hasn't been talked about much, but the card increases the consiste
 Voice of Resurgence is, in my opinion, one of the best two-mana creatures ever printed. (I honestly think it gives Tarmogoyf, Dark Confidant, Stoneforge Mystic, and Snapcaster Mage a run for their money. \[It might win.\]) I'm sure Voice of Resurgence will have a big effect on the metagame. I've played a good deal of Standard events with the Bant Delver deck that started popping up in the last few weeks, and I like the concept of populate alongside Geist of Saint Traft and Advent of the Wurm. I'm going to need to play more lands than the original versions of the Bant Delver deck; this may limit my ability to play cards like Delver of Secrets, but the deck will play games similarly to its predecessor. Let's take a look at a Bant Delver deck for reference: 
 
 <section class="archive-deck" data-deck>
-<h2>KosherSammich's Bant Delver</h2>
+<a id="koshersammichs_bant_delver"></a><h2>KosherSammich's Bant Delver</h2>
 <p class="archive-deck-subtitle">Standard – Top 8, Magic Online Premier</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -281,7 +289,7 @@ Here's what the main deck could look like. Remember, the format will likely be m
 Again, building a sideboard this early on wouldn't accomplish much. I'm sure I'd want a couple copies of Pacifism and Trostani, Selesnya's Voice, but beyond that everything is still up in the air. 
 
 <section class="archive-deck" data-deck>
-<h2>Jacob Van Lunen's Bant Tokens</h2>
+<a id="jacob_van_lunens_bant_tokens"></a><h2>Jacob Van Lunen's Bant Tokens</h2>
 <p class="archive-deck-subtitle">Dragon's Maze Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

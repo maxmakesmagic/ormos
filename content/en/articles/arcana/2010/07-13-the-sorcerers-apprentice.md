@@ -50,6 +50,14 @@ sources:
   captured_at: '2012-02-29 10:41:36+00'
   capture_id: 360891
   wayback_url: https://web.archive.org/web/20120229104136id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/492
+- document_id: t8cqb6eq
+  url: https://magic.wizards.com/en/articles/archive/feature/sorcerers-apprentice-2010-07-13
+  page_key: magic.wizards.com/en/articles/archive/feature/sorcerers-apprentice-2010-07-13
+  lang: en
+  template: drupal
+  captured_at: '2022-10-04 20:55:21+00'
+  capture_id: 681832
+  wayback_url: https://web.archive.org/web/20221004205521id_/https://magic.wizards.com/en/articles/archive/feature/sorcerers-apprentice-2010-07-13
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 2gs3jjvc

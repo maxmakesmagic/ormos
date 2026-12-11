@@ -60,6 +60,14 @@ sources:
   captured_at: '2022-05-18 13:09:10+00'
   capture_id: 171113
   wayback_url: https://web.archive.org/web/20220518130910id_/https://magic.wizards.com/en/articles/archive/arcana/innistrad-promo-cards-2011-08-29
+- document_id: 0j0whkph
+  url: https://magic.wizards.com/en/news/feature/innistrad-promo-cards-2011-08-29
+  page_key: magic.wizards.com/en/news/feature/innistrad-promo-cards-2011-08-29
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 03:56:41+00'
+  capture_id: 186455
+  wayback_url: https://web.archive.org/web/20240518035641id_/https://magic.wizards.com/en/news/feature/innistrad-promo-cards-2011-08-29
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: 1bcp2k4e

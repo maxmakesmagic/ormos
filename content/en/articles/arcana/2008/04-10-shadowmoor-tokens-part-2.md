@@ -58,6 +58,14 @@ sources:
   captured_at: '2008-05-09 09:41:00+00'
   capture_id: 1859076
   wayback_url: https://web.archive.org/web/20080509094100id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1566
+- document_id: yeemgdag
+  url: https://magic.wizards.com/en/articles/archive/arcana/shadowmoor-tokens-part-2-2008-04-10
+  page_key: magic.wizards.com/en/articles/archive/arcana/shadowmoor-tokens-part-2-2008-04-10
+  lang: en
+  template: drupal
+  captured_at: '2022-08-15 18:59:07+00'
+  capture_id: 191646
+  wayback_url: https://web.archive.org/web/20220815185907id_/https://magic.wizards.com/en/articles/archive/arcana/shadowmoor-tokens-part-2-2008-04-10
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 8tncwshw

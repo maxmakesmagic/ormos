@@ -75,6 +75,14 @@ sources:
   captured_at: '2008-05-10 08:23:05+00'
   capture_id: 1937342
   wayback_url: https://web.archive.org/web/20080510082305id_/http://www.wizards.com/default.asp?x=mtgcom/daily/bb53
+- document_id: s2nhbm49
+  url: http://magic.wizards.com/en/articles/archive/arcana/discard-deck-2006-04-03
+  page_key: magic.wizards.com/en/articles/archive/arcana/discard-deck-2006-04-03
+  lang: en
+  template: drupal
+  captured_at: '2016-10-25 05:41:47+00'
+  capture_id: 158251
+  wayback_url: https://web.archive.org/web/20161025054147id_/http://magic.wizards.com/en/articles/archive/arcana/discard-deck-2006-04-03
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: 0gwz3ne2

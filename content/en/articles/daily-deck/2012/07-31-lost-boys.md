@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-05-19 02:52:14+00'
   capture_id: 383769
   wayback_url: https://web.archive.org/web/20130519025214id_/http://www.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/deck/1027
+- document_id: 5a35hyhw
+  url: https://magic.wizards.com/en/articles/archive/feature/lost-boys-2012-07-31
+  page_key: magic.wizards.com/en/articles/archive/feature/lost-boys-2012-07-31
+  lang: en
+  template: drupal
+  captured_at: '2022-07-06 15:27:31+00'
+  capture_id: 641042
+  wayback_url: https://web.archive.org/web/20220706152731id_/https://magic.wizards.com/en/articles/archive/feature/lost-boys-2012-07-31
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: m1490dfh
@@ -100,7 +108,7 @@ Alejandro Villa decided he was going to be a part of the movement to change that
 
 Sorin, Lord of Innistrad, while playing a vital role in the theoretical movie, also plays a vital role in the chemistry of the deck. While the Vampires he produces do not infect, they do gain you life and wear a Sword as well as anyone. The real boost of the Planeswalker is in the anthem effect, though, as he is able to increase the potency of your infect threats. Round out the deck with a ton of versatile removal that black and white enjoy, sprinkle some Lingering Souls in for good measure, and voila! White-Black Infect. I think we are all still holding out for Red-White Infect, though...
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="alejandro_villas_white-black_infect">
 <h2>Alejandro Villa's White-Black Infect</h2>
 <p class="archive-deck-subtitle">Standard – Top 8, Bronze TCQ, Redding, CA</p>
 <div class="archive-deck-lists">

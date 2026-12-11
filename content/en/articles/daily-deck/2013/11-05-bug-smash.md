@@ -59,6 +59,14 @@ sources:
   captured_at: '2021-10-19 14:57:35+00'
   capture_id: 274021
   wayback_url: https://web.archive.org/web/20211019145735id_/https://magic.wizards.com/en/articles/archive/daily-deck/bug-smash-2013-11-04
+- document_id: h4v0yg63
+  url: https://magic.wizards.com/en/articles/archive/feature/bug-smash-2013-11-05
+  page_key: magic.wizards.com/en/articles/archive/feature/bug-smash-2013-11-05
+  lang: en
+  template: drupal
+  captured_at: '2022-08-15 07:59:26+00'
+  capture_id: 611491
+  wayback_url: https://web.archive.org/web/20220815075926id_/https://magic.wizards.com/en/articles/archive/feature/bug-smash-2013-11-05
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: e37wwm76
@@ -119,7 +127,7 @@ I like how well this deck generates card advantage, even without one big draw sp
 
 The sideboard adds to the plan, with various removal spells and card advantage mechanisms coming in against the big decks in the field. This deck probably wants a little more against Esper, just because beating a topdecked Revelation seems tough, but it's easy enough to add a Negate or Gainsay slot to the board (and Gainsay even has applications against Thassa, who seems like she could be tough to deal with otherwise). 
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="thebigos_bug_midrange">
 <h2>thebigO's BUG Midrange</h2>
 <p class="archive-deck-subtitle">Standard – 3–1, Magic Online Daily Event</p>
 <div class="archive-deck-lists">

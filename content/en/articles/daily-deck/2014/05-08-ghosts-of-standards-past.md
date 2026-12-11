@@ -49,6 +49,14 @@ sources:
   captured_at: '2022-01-20 11:08:14+00'
   capture_id: 275273
   wayback_url: https://web.archive.org/web/20220120110814id_/https://magic.wizards.com/en/articles/archive/daily-deck/ghosts-standards-past-2014-05-08
+- document_id: y5sxkx2c
+  url: https://magic.wizards.com/en/articles/archive/feature/ghosts-standards-past-2014-05-08
+  page_key: magic.wizards.com/en/articles/archive/feature/ghosts-standards-past-2014-05-08
+  lang: en
+  template: drupal
+  captured_at: '2022-08-15 07:21:37+00'
+  capture_id: 628509
+  wayback_url: https://web.archive.org/web/20220815072137id_/https://magic.wizards.com/en/articles/archive/feature/ghosts-standards-past-2014-05-08
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: fzncghtd

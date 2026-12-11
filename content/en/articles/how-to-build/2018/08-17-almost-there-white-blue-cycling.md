@@ -49,6 +49,14 @@ sources:
   captured_at: '2021-12-05 19:01:59+00'
   capture_id: 706721
   wayback_url: https://web.archive.org/web/20211205190159id_/https://magic.wizards.com/en/articles/archive/how-build/almost-there-white-blue-cycling-2018-08-17
+- document_id: dtd58wv1
+  url: https://magic.wizards.com/en/news/feature/almost-there-white-blue-cycling-2018-08-17
+  page_key: magic.wizards.com/en/news/feature/almost-there-white-blue-cycling-2018-08-17
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 02:36:42+00'
+  capture_id: 165555
+  wayback_url: https://web.archive.org/web/20240518023642id_/https://magic.wizards.com/en/news/feature/almost-there-white-blue-cycling-2018-08-17
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 4a11jdww

@@ -58,6 +58,22 @@ sources:
   captured_at: '2005-02-18 03:16:47+00'
   capture_id: 1988919
   wayback_url: https://web.archive.org/web/20050218031647id_/http://www.wizards.com/default.asp?x=mtgcom/daily/rb31,,es
+- document_id: fthrfrbf
+  url: https://magic.wizards.com/en/articles/archive/tending-land-2002-08-02
+  page_key: magic.wizards.com/en/articles/archive/tending-land-2002-08-02
+  lang: en
+  template: drupal
+  captured_at: '2021-10-22 13:10:25+00'
+  capture_id: 1198355
+  wayback_url: https://web.archive.org/web/20211022131025id_/https://magic.wizards.com/en/articles/archive/tending-land-2002-08-02
+- document_id: fthrfrbf
+  url: https://magic.wizards.com/en/articles/archive/latest-developments/tending-land-2002-08-02
+  page_key: magic.wizards.com/en/articles/archive/latest-developments/tending-land-2002-08-02
+  lang: en
+  template: drupal
+  captured_at: '2021-09-25 12:46:43+00'
+  capture_id: 735334
+  wayback_url: https://web.archive.org/web/20210925124643id_/https://magic.wizards.com/en/articles/archive/latest-developments/tending-land-2002-08-02
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: n4f4141c

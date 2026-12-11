@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-06-20 13:33:05+00'
   capture_id: 385911
   wayback_url: https://web.archive.org/web/20130620133305id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1256
+- document_id: 023tghtt
+  url: http://magic.wizards.com/en/articles/archive/feature/rwu-control-2013-06-17
+  page_key: magic.wizards.com/en/articles/archive/feature/rwu-control-2013-06-17
+  lang: en
+  template: drupal
+  captured_at: '2017-09-06 15:12:49+00'
+  capture_id: 665823
+  wayback_url: https://web.archive.org/web/20170906151249id_/http://magic.wizards.com/en/articles/archive/feature/rwu-control-2013-06-17
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: f993v302
@@ -114,7 +122,7 @@ Andrew has a few Snapcaster Mages, but he's really just using them as Regrowths 
 Andrew's deck is really built around Think Twice, which has been a staple in real control decks for more than a year, and its presence is a great test to distinguish between a tempo deck and a real control deck. Red is included in Andrew's deck to offer reliable cheap removal for the threats he expects to face, to give him time to use Think Twice to get ahead. From there, his Planeswalkers and Sphinx's Revelations secure victory, and, for the most part, Ætherling is just a formality. 
 
 <section class="archive-deck" data-deck>
-<h2>Gainsay's UWR Control</h2>
+<a id="gainsays_uwr_control"></a><h2>Gainsay's UWR Control</h2>
 <p class="archive-deck-subtitle">Standard – 4–0, Magic Online Daily #5527579</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

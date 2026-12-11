@@ -50,15 +50,23 @@ sources:
   captured_at: '2022-01-16 10:26:17+00'
   capture_id: 938482
   wayback_url: https://web.archive.org/web/20220116102617id_/https://magic.wizards.com/en/articles/archive/making-magic/you-make-card-4-%E2%80%93-name-top-4-revote-2013-08-29
-source_selection: The catalog's primary source rendered.
+- document_id: zjczmew7
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/262d2
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/262d2
+  lang: en
+  template: aspx
+  captured_at: '2014-04-06 11:13:43+00'
+  capture_id: 597733
+  wayback_url: https://web.archive.org/web/20140406111343id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/262d2
+source_selection: Use the archived capture with more complete content and retain the matching sources.
 archive_source:
-  document_id: 1jy92cvy
-  capture_id: 938482
-  url: https://magic.wizards.com/en/articles/archive/making-magic/you-make-card-4-%E2%80%93-name-top-4-revote-2013-08-29
-  wayback_url: https://web.archive.org/web/20220116102617id_/https://magic.wizards.com/en/articles/archive/making-magic/you-make-card-4-%E2%80%93-name-top-4-revote-2013-08-29
-  captured_at: '2022-01-16 10:26:17+00'
-  template: drupal
-  sha256: 7c15ad8048e1e1874099d3bc75fe445783477ad004d56be60bd180889bb6d47b
+  document_id: zjczmew7
+  capture_id: 597733
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/262d2
+  wayback_url: https://web.archive.org/web/20140406111343id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/262d2
+  captured_at: '2014-04-06 11:13:43+00'
+  template: aspx
+  sha256: f1c95ed6c754e514decff1e2c179bc69d0fa42c7a0e9283d0dcdedd5bb989a88
 render_recovery: []
 ---
 *Howdy folks,  
@@ -69,22 +77,50 @@ render_recovery: []
 
 * * *
 
-![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/features/feat262a_ymtc_card.jpg)
+![](http://media.wizards.com/images/magic/daily/features/feat262a_ymtc_card.jpg) 
+
+  
 
 You Make the Card 4 is in its final stretch! We've designed a card, and now we're working on its creative treatment. Two days ago we voted on the Top 8 names submitted by members of the audience. (Well, seven of them were submitted by the audience, one name was created by a member of the creative team.) Half the names remain.
 
 Here are the results of the first vote.
 
-<table><thead><tr><th colspan="3">Results - Sorted</th>&#10;		</tr></thead><tbody><tr><td>Riches From Rags</td>&#10;			<td>15969</td>&#10;			<td>73.7%</td>&#10;		</tr><tr><td>Skullduggery</td>&#10;			<td>5699</td>&#10;			<td>26.3%</td>&#10;		</tr><tr><td>Totals:</td>&#10;			<td>21668</td>&#10;			<td>100%</td>&#10;		</tr></tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td colspan="3">Results - Sorted</td>&#10;    </tr>&#10;    <tr>&#10;      <td>Riches From Rags</td>&#10;      <td>15969</td>&#10;      <td>73.7%</td>&#10;    </tr>&#10;    <tr>&#10;      <td>Skullduggery</td>&#10;      <td>5699</td>&#10;      <td>26.3%</td>&#10;    </tr>&#10;    <tr>&#10;      <td>Totals:</td>&#10;      <td>21668</td>&#10;      <td>100%</td>&#10;    </tr>&#10;  </tbody></table>
 
-<table><thead><tr><th colspan="3">Results - Sorted</th>&#10;		</tr></thead><tbody><tr><td>Waste Not</td>&#10;			<td>12124</td>&#10;			<td>54.8%</td>&#10;		</tr><tr><td>Carpe Noctem</td>&#10;			<td>9988</td>&#10;			<td>45.2%</td>&#10;		</tr><tr><td>Totals:</td>&#10;			<td>22112</td>&#10;			<td>100%</td>&#10;		</tr></tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td colspan="3">Results - Sorted</td>&#10;    </tr>&#10;    <tr>&#10;      <td>Waste Not</td>&#10;      <td>12124</td>&#10;      <td>54.8%</td>&#10;    </tr>&#10;    <tr>&#10;      <td>Carpe Noctem</td>&#10;      <td>9988</td>&#10;      <td>45.2%</td>&#10;    </tr>&#10;    <tr>&#10;      <td>Totals:</td>&#10;      <td>22112</td>&#10;      <td>100%</td>&#10;    </tr>&#10;  </tbody></table>
 
-<table><thead><tr><th colspan="3">Results - Sorted</th>&#10;		</tr></thead><tbody><tr><td>Vile Plunder</td>&#10;			<td>13588</td>&#10;			<td>62.1%</td>&#10;		</tr><tr><td>Drudge Rummage</td>&#10;			<td>8305</td>&#10;			<td>37.9%</td>&#10;		</tr><tr><td>Totals:</td>&#10;			<td>21893</td>&#10;			<td>100%</td>&#10;		</tr></tbody></table>
+  
+  
+  
 
-<table><thead><tr><th colspan="3">Results - Sorted</th>&#10;		</tr></thead><tbody><tr><td>Necroharvest</td>&#10;			<td>12705</td>&#10;			<td>59.9%</td>&#10;		</tr><tr><td>Spoils of Misery</td>&#10;			<td>8495</td>&#10;			<td>40.1%</td>&#10;		</tr><tr><td>Totals:</td>&#10;			<td>21200</td>&#10;			<td>100%</td>&#10;		</tr></tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td colspan="3">Results - Sorted</td>&#10;    </tr>&#10;    <tr>&#10;      <td>Vile Plunder </td>&#10;      <td>13588</td>&#10;      <td>62.1%</td>&#10;    </tr>&#10;    <tr>&#10;      <td>Drudge Rummage</td>&#10;      <td>8305</td>&#10;      <td>37.9%</td>&#10;    </tr>&#10;    <tr>&#10;      <td>Totals:</td>&#10;      <td>21893</td>&#10;      <td>100%</td>&#10;    </tr>&#10;  </tbody></table>
+
+<table>&#10;    <tbody><tr>&#10;      <td colspan="3">Results - Sorted</td>&#10;    </tr>&#10;    <tr>&#10;      <td>Necroharvest</td>&#10;      <td>12705</td>&#10;      <td>59.9%</td>&#10;    </tr>&#10;    <tr>&#10;      <td>Spoils of Misery</td>&#10;      <td>8495</td>&#10;      <td>40.1%</td>&#10;    </tr>&#10;    <tr>&#10;      <td>Totals:</td>&#10;      <td>21200</td>&#10;      <td>100%</td>&#10;    </tr>&#10;  </tbody></table>
+
+  
+  
 
 For each of the two remaining pairs, vote on which name you prefer.
 
 ### Vote!
 
-**YMTC Vote #4: Name Bracket** Thanks all of you who voted!
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <table>&#10;        <tbody><tr>&#10;          <td>&#10;                 <b> YMTC Vote #4: Name Bracket</b></td>&#10;          <td> </td>&#10;          <td>&#10;            <img alt="" src="https://i.ormos.uk/7d/ea/7deab367d2187ba6dc0e8758afb21d975578affe86883947e65fa45de83cb2e0.jpg">&#10;          </td>&#10;        </tr>&#10;        <tr>&#10;          <td colspan="3">&#10;            <table>&#10;              <tbody><tr>&#10;                <td> Thanks all of you who voted!</td>&#10;              </tr>&#10;            </tbody></table>&#10;          </td>&#10;        </tr>&#10;      </tbody></table>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+
+  
+
+<table>&#10;      <tbody><tr>&#10;        <td>&#10;          <a href="https://twitter.com/share">Tweet</a>&#10;        </td>&#10;        <td>&#10;          <div>Words</div>&#10;        </td>&#10;        <td>&#10;          <div id="fb-root">&#10;            <div>Words</div>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
+
+  
+ ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg) ![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
+
+ 
+
+![Ethan Fleischer](https://i.ormos.uk/71/7e/717ec8ea013fe26416594283aa203c8c086fe7db5bfeb02641f7c432994f20bb.jpg "Ethan Fleischer")
+
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <b>Ethan Fleischer</b>&#10;        <br>&#10;        <a href="https://twitter.com/ethanfleischer">@EthanFleischer</a>&#10;        <br>&#10;        <a href="https://web.archive.org/web/20130829000000/http://www.wizards.com/company/emailtoauthor.asp?author=Ethan%20Fleischer&amp;amp;headline=[You%20Make%20the%20Card%20%E2%80%93%20Name%20Top%204]">Email Ethan</a>&#10;      </td>&#10;      <td>&#10;        <a href="https://web.archive.org/web/20140412002643/http://www.wizards.com/magic/magazine/archive.aspx?author=ethan%20fleischer">Author Archive</a>&#10;        <br>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+
+  
+
+Ethan Fleischer works for **Magic** R&D as a designer. He can sing, but not dance, and is an indifferent fencer. He lives near Seattle with his wife, three sons, and mother-in-law. 
+
+ 

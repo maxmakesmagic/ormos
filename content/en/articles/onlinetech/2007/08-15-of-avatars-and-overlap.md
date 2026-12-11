@@ -50,6 +50,14 @@ sources:
   captured_at: '2008-02-12 06:06:11+00'
   capture_id: 1951163
   wayback_url: https://web.archive.org/web/20080212060611id_/http://www.wizards.com/default.asp?x=mtgcom/daily/fk52
+- document_id: 4amxfe88
+  url: https://magic.wizards.com/en/articles/archive/feature/avatars-and-overlap-2007-08-15
+  page_key: magic.wizards.com/en/articles/archive/feature/avatars-and-overlap-2007-08-15
+  lang: en
+  template: drupal
+  captured_at: '2021-05-03 01:59:45+00'
+  capture_id: 607922
+  wayback_url: https://web.archive.org/web/20210503015945id_/https://magic.wizards.com/en/articles/archive/feature/avatars-and-overlap-2007-08-15
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: ndp2yzza
@@ -1002,7 +1010,7 @@ The Heartwood Storyteller decks are based on the new breakout *Future Sight* ava
 The Mirri the Cursed decks are a special breed. According to online player "a small child"—who has 3 finals appearances in his last 5 Vanguard tournaments, which should give his claims credibility—it is undoubtedly the best deck right now. This is the deck he used to win the latest Standard with Vanguard tournament:
 
 <section class="archive-deck" data-deck>
-<h2>a small child's Mirri the Cursed</h2>
+<a id="a_small_childs_mirri_the_cursed"></a><h2>a small child's Mirri the Cursed</h2>
 <p class="archive-deck-subtitle">Standard with Mirri the Cursed avatar</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1082,7 +1090,7 @@ As I said before I ventured into the Standard with Vanguard metagame, *Tenth Edi
 My first idea was to make a deck that runs cheap creatures with come-in-play abilities, such as Coiling Oracle, as Arcanis can reuse them. However, in this deck the Arcanis avatar felt clearly inferior to the Oni of Wild Places avatar, and what I made just looked like a bad Oni deck. That is why I don't expect that the Arcanis avatar will become viable for competitive play. But I wanted to look for something else that specifically catered to the ability Arcanis offers, and I found an unlikely but cool infinite combo.
 
 <section class="archive-deck" data-deck>
-<h2>Arcanis the Omnipotent</h2>
+<a id="arcanis_the_omnipotent"></a><h2>Arcanis the Omnipotent</h2>
 <p class="archive-deck-subtitle">Standard with Arcanis the Omnipotent avatar</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1133,7 +1141,7 @@ The goal of this deck is to get the following pieces in play. One Magus of the C
 The ability is close to completely useless. Damage prevention has never been a relevant ability for Constructed play. However, the +3 hand size is amazing. Starting with ten cards instead of seven is a big difference, and it works particularly well for a powerful but inconsistent combo deck.
 
 <section class="archive-deck" data-deck>
-<h2>Squee, Goblin Nabob</h2>
+<a id="squee_goblin_nabob"></a><h2>Squee, Goblin Nabob</h2>
 <p class="archive-deck-subtitle">Standard with Squee, Goblin Nabob avatar</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

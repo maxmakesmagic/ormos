@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-05-21 05:24:12+00'
   capture_id: 383645
   wayback_url: https://web.archive.org/web/20130521052412id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1012
+- document_id: ch7wg86z
+  url: https://magic.wizards.com/en/articles/archive/feature/double-trouble-2012-07-10
+  page_key: magic.wizards.com/en/articles/archive/feature/double-trouble-2012-07-10
+  lang: en
+  template: drupal
+  captured_at: '2022-07-06 13:53:33+00'
+  capture_id: 619719
+  wayback_url: https://web.archive.org/web/20220706135333id_/https://magic.wizards.com/en/articles/archive/feature/double-trouble-2012-07-10
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: zrb432cj
@@ -95,7 +103,7 @@ This shell can play out like any typical Delver deck. You can have your turn-two
 
 Obviously, Delver decks are hardly the kind of thing people want to continue seeing tournament after tournament, but with some small changes and innovative ideas like adding infect into the list, at least we get to see more diversity than just the traditional white-blue shell. That said, if Delver is still not your cup of tea, come back tomorrow when we will be Delverless. I promise!
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="obviousvillains_mono-blue_infect_delver">
 <h2>ObviousVillain's Mono-Blue Infect Delver</h2>
 <p class="archive-deck-subtitle">Standard – 4-0, Magic Online Daily, week of 6/25</p>
 <div class="archive-deck-lists">

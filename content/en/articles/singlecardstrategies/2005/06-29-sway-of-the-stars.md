@@ -50,6 +50,14 @@ sources:
   captured_at: '2007-05-23 12:00:10+00'
   capture_id: 1931346
   wayback_url: https://web.archive.org/web/20070523120010id_/http://www.wizards.com/default.asp?x=mtgcom/daily/as73
+- document_id: 4exvvavx
+  url: http://magic.wizards.com/en/articles/archive/feature/sway-stars-2005-06-29
+  page_key: magic.wizards.com/en/articles/archive/feature/sway-stars-2005-06-29
+  lang: en
+  template: drupal
+  captured_at: '2016-10-25 05:50:28+00'
+  capture_id: 685814
+  wayback_url: https://web.archive.org/web/20161025055028id_/http://magic.wizards.com/en/articles/archive/feature/sway-stars-2005-06-29
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: d1gfehz1
@@ -655,7 +663,7 @@ Another way to get the mana is from Sachi and a slew of Shamans. If you haven’
 As I was testing for Pro-Tour Philadelphia, I ended up morphing one of our Snake decks into a Sway of the Stars deck. It didn’t end up being the one to make the cut, but still, it illustrates what can be done with the proper focus. Here is my e-mail to my little **Magic** think tank, Cabal Rogue:
 
 <section class="archive-deck" data-deck>
-<h2>Snake-Sway – Adrian Sullivan with Ben Dempsey</h2>
+<a id="snake-sway__adrian_sullivan_with_ben_dempsey"></a><h2>Snake-Sway – Adrian Sullivan with Ben Dempsey</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -752,7 +760,7 @@ Another fun trick is to use delays. Take a powerful spell, cast Ertai’s Meddli
 The way to use the Sway of the Stars that I have the most experience is certainly with Snakes. That said, I want to take the deck out of being a Block deck and just make a fun Snake deck for Legacy. I make no claims that this deck would beat anything serious, but it does have a lot of fun stuff in it.
 
 <section class="archive-deck" data-deck>
-<h2>Sway of the Stars</h2>
+<a id="sway_of_the_stars"></a><h2>Sway of the Stars</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>

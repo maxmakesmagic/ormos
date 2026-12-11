@@ -58,6 +58,14 @@ sources:
   captured_at: '2008-05-12 02:41:31+00'
   capture_id: 1858736
   wayback_url: https://web.archive.org/web/20080512024131id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1549
+- document_id: f9adcdan
+  url: https://magic.wizards.com/en/articles/archive/arcana/announcing-shards-alara-2008-03-18
+  page_key: magic.wizards.com/en/articles/archive/arcana/announcing-shards-alara-2008-03-18
+  lang: en
+  template: drupal
+  captured_at: '2022-06-24 23:19:06+00'
+  capture_id: 151273
+  wayback_url: https://web.archive.org/web/20220624231906id_/https://magic.wizards.com/en/articles/archive/arcana/announcing-shards-alara-2008-03-18
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: tfnva5fj

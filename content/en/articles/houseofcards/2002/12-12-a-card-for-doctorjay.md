@@ -58,6 +58,14 @@ sources:
   captured_at: '2005-03-18 21:48:43+00'
   capture_id: 1955877
   wayback_url: https://web.archive.org/web/20050318214843id_/http://www.wizards.com/default.asp?x=mtgcom/daily/jm50,,pt
+- document_id: wwc15b8k
+  url: https://magic.wizards.com/en/articles/archive/feature/card-doctorjay-2002-12-12
+  page_key: magic.wizards.com/en/articles/archive/feature/card-doctorjay-2002-12-12
+  lang: en
+  template: drupal
+  captured_at: '2021-12-09 11:47:02+00'
+  capture_id: 611880
+  wayback_url: https://web.archive.org/web/20211209114702id_/https://magic.wizards.com/en/articles/archive/feature/card-doctorjay-2002-12-12
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 4x24fvs1
@@ -1282,7 +1290,7 @@ The deck I picked was "Insanity" from the *Torment* set. I'm not entirely sure w
 
 Anyway, I started playing Booster Draft and Sealed Deck (I'm a big fan of the ***Magic** Online* Sealed-Deck Leagues) and slowly adding cards to my Insanity deck. The green was already strong and soon took over the decklist. When I got a few Gorilla Titans, they became the deck's focus, and I eventually had a nearly monogreen flashback and madness deck: 
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="king_kong">
 <h2>King Kong</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1331,7 +1339,7 @@ Anyway, I started playing Booster Draft and Sealed Deck (I'm a big fan of the **
 
 Unfortunately, the cards I was buying at the time were mostly *Seventh Edition* and *Invasion* block, which did very little to help out my fledgling madness and flashback deck. I realized that I needed an entirely different focus. So I abandoned my green-red thing and traded cards to build an approximation of a deck from my "[Basic Training](/en/articles/houseofcards/2002/04-11-basic-training)" article. It took awhile, but I was able to build the following: 
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="big_stick">
 <h2>Big Stick</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1376,7 +1384,7 @@ Unfortunately, the cards I was buying at the time were mostly *Seventh Edition* 
 
 I played this deck until the release of *Judgment,* and then I decided it was time for something new. I had managed to snag four copies of Lord of Atlantis in a trade, and three Wonders in my first week of playing the new set. As a result, I decided it was time to put away my Shivan Dragons and focus instead on a "flying fish" Merfolk deck. Ironically, the deck ended up losing all copies of Wonder and Keep Watch, its only cards from *Judgment.* I did have four copies of Grip of Amnesia in the sideboard, though. 
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="moldy_fish">
 <h2>Moldy Fish</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

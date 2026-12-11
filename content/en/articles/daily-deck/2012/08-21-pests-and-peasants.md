@@ -49,6 +49,14 @@ sources:
   captured_at: '2012-12-23 01:55:12+00'
   capture_id: 383912
   wayback_url: https://web.archive.org/web/20121223015512id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1042
+- document_id: n13h4zzv
+  url: http://magic.wizards.com/en/articles/archive/feature/pests-and-peasants-2012-08-21
+  page_key: magic.wizards.com/en/articles/archive/feature/pests-and-peasants-2012-08-21
+  lang: en
+  template: drupal
+  captured_at: '2016-02-21 13:44:07+00'
+  capture_id: 654766
+  wayback_url: https://web.archive.org/web/20160221134407id_/http://magic.wizards.com/en/articles/archive/feature/pests-and-peasants-2012-08-21
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 652706yd
@@ -103,7 +111,7 @@ An aggro deck on the same level of Tempered Steel has been absent for the past f
 
 Dean Homan thinks now might be that time for Tempered Steel, as he was able to clinch a Top 8 finish with the list at a recent TCGPlayer Qualifier. While the basic concept—play a bunch of cheap artifact creatures and follow them up with Tempered Steel—has not changed, Dean decided to spice up some of the specific card choices. Chronomaton is an odd one, able to grow big when that is the best play, but I wonder how often it taking a turn off from attacking is actually a mistake. Bonfire of the Damned and Rally the Peasants are two other new ones, but those don't seem nearly as crucial to the deck. So who knows, maybe the old crew in gray is once again viable? I think I still might have mine sleeved up somewhere...
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="dean_homans_tempered_steel">
 <h2>Dean Homan's Tempered Steel</h2>
 <p class="archive-deck-subtitle">Standard – Top 8, TCGplayer Silver Qualifier, Lindenhurst</p>
 <div class="archive-deck-lists">

@@ -58,6 +58,14 @@ sources:
   captured_at: '2008-04-28 07:53:24+00'
   capture_id: 2017950
   wayback_url: https://web.archive.org/web/20080428075324id_/http://www.wizards.com/default.asp?x=mtgcom/feature/395
+- document_id: c9s5365x
+  url: https://magic.wizards.com/en/articles/archive/feature/going-rogue-remembering-wood-2007-03-19
+  page_key: magic.wizards.com/en/articles/archive/feature/going-rogue-remembering-wood-2007-03-19
+  lang: en
+  template: drupal
+  captured_at: '2021-10-22 21:41:15+00'
+  capture_id: 628802
+  wayback_url: https://web.archive.org/web/20211022214115id_/https://magic.wizards.com/en/articles/archive/feature/going-rogue-remembering-wood-2007-03-19
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: yhhm5c1g
@@ -1091,7 +1099,7 @@ See, I knew that Going Rogue 2 would be the same chronicle with a new deck. The 
 > 
 > *One of my favourite decks (maybe even the deck that got me excited about Green in the first place) was a deck you built for a tournament: Fattie Wood. Ever since then I've had a bit of a soft spot for mono-Green control decks, and I would be really, really happy if Skyshroud Claim were reprinted. I don't know if you have plans for Going Rogue 2 (you know there's going to be one :)), but I vote for MGC. :) I was planning to attend Ontario Champs, but unfortunately I couldn't. If I could have, though, I would've played something along these lines, an homage to Secret Force, with Mwonvuli Acid-Moss doing its best Skyshroud Claim impression:*
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="modern_mono-green_control_-_standard">
 <h2>Modern Mono-Green Control - Standard</h2>
 <p class="archive-deck-subtitle">by Chris Millar</p>
 <div class="archive-deck-lists">
@@ -1220,7 +1228,7 @@ After looking at my list, I dropped Wall of Roots for Boreal Druid because I thi
 
 Here, then, is where I'm beginning. As you should know from last time, it's a safe bet it's not where I'll be ending: 
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="wood__v">
 <h2>Wood 2007 v.1.0</h2>
 <p class="archive-deck-subtitle">Standard-Legal</p>
 <div class="archive-deck-lists">

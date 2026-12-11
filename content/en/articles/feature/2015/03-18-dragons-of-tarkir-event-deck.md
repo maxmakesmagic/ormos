@@ -50,6 +50,14 @@ sources:
   captured_at: '2016-07-23 19:50:31+00'
   capture_id: 621197
   wayback_url: https://web.archive.org/web/20160723195031id_/http://magic.wizards.com/en/articles/archive/feature/dragons-tarkir-event-deck-2015-03-18
+- document_id: hw73wy2r
+  url: https://magic.wizards.com/en/news/feature/dragons-tarkir-event-deck-2015-03-18
+  page_key: magic.wizards.com/en/news/feature/dragons-tarkir-event-deck-2015-03-18
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 03:15:42+00'
+  capture_id: 170438
+  wayback_url: https://web.archive.org/web/20240518031542id_/https://magic.wizards.com/en/news/feature/dragons-tarkir-event-deck-2015-03-18
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 9t51h1kg

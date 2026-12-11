@@ -50,6 +50,14 @@ sources:
   captured_at: '2005-03-02 20:09:09+00'
   capture_id: 1932131
   wayback_url: https://web.archive.org/web/20050302200909id_/http://www.wizards.com/default.asp?x=mtgcom/daily/ash20
+- document_id: gk21cb86
+  url: https://magic.wizards.com/en/articles/archive/feature/my-nationals-experience-2004-06-24
+  page_key: magic.wizards.com/en/articles/archive/feature/my-nationals-experience-2004-06-24
+  lang: en
+  template: drupal
+  captured_at: '2022-08-09 02:41:26+00'
+  capture_id: 649259
+  wayback_url: https://web.archive.org/web/20220809024126id_/https://magic.wizards.com/en/articles/archive/feature/my-nationals-experience-2004-06-24
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: kq95t6tc
@@ -370,7 +378,7 @@ I ended up going 1-1 but did not get a chance to play a third round. Justin Gary
 This is the deck list I submitted on Monday morning:
 
 <section class="archive-deck" data-deck>
-<h2>The One-Moxed Wonder by Alex Shvartsman &amp; Justin Gary</h2>
+<a id="the_one-moxed_wonder_by_alex_shvartsman_amp_justin_gary"></a><h2>The One-Moxed Wonder by Alex Shvartsman &amp; Justin Gary</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>

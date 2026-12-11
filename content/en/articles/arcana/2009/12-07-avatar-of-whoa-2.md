@@ -50,6 +50,14 @@ sources:
   captured_at: '2010-04-25 00:07:22+00'
   capture_id: 356888
   wayback_url: https://web.archive.org/web/20100425000722id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/336
+- document_id: 673vc87j
+  url: https://magic.wizards.com/en/articles/archive/arcana/avatar-whoa-2009-12-07
+  page_key: magic.wizards.com/en/articles/archive/arcana/avatar-whoa-2009-12-07
+  lang: en
+  template: drupal
+  captured_at: '2022-05-25 02:16:58+00'
+  capture_id: 152721
+  wayback_url: https://web.archive.org/web/20220525021658id_/https://magic.wizards.com/en/articles/archive/arcana/avatar-whoa-2009-12-07
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: m2vh8j1r

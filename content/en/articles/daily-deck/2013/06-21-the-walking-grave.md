@@ -49,6 +49,14 @@ sources:
   captured_at: '2014-06-15 02:07:38+00'
   capture_id: 385972
   wayback_url: https://web.archive.org/web/20140615020738id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1260
+- document_id: mhfdqd5j
+  url: http://magic.wizards.com/en/articles/archive/feature/walking-grave-2013-06-21
+  page_key: magic.wizards.com/en/articles/archive/feature/walking-grave-2013-06-21
+  lang: en
+  template: drupal
+  captured_at: '2017-08-09 12:03:32+00'
+  capture_id: 689953
+  wayback_url: https://web.archive.org/web/20170809120332id_/http://magic.wizards.com/en/articles/archive/feature/walking-grave-2013-06-21
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: hy8rtk6z
@@ -160,7 +168,7 @@ This deck is designed to be relatively casual, which I believe to be the appropr
 There are a wide variety of really sweet cards to put +1/+1 counters on things if that's what you're looking to do, and building around them makes Corpsejack Menace and Doubling Season particularly exciting (Doubling Season always seems to be great in this format). 
 
 <section class="archive-deck" data-deck>
-<h2>Skullbriar</h2>
+<a id="skullbriar"></a><h2>Skullbriar</h2>
 <p class="archive-deck-subtitle">Commander – Skullbriar, the Walking Grave</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

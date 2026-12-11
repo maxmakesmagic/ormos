@@ -50,6 +50,14 @@ sources:
   captured_at: '2005-04-04 20:43:18+00'
   capture_id: 1845432
   wayback_url: https://web.archive.org/web/20050404204318id_/http://wizards.com/default.asp?x=mtgcom/8erollout/alliances
+- document_id: 5h1v55y5
+  url: https://magic.wizards.com/en/articles/archive/eighth-edition-rollout-alliances-2003-06-23
+  page_key: magic.wizards.com/en/articles/archive/eighth-edition-rollout-alliances-2003-06-23
+  lang: en
+  template: drupal
+  captured_at: '2021-10-23 15:40:22+00'
+  capture_id: 305039
+  wayback_url: https://web.archive.org/web/20211023154022id_/https://magic.wizards.com/en/articles/archive/eighth-edition-rollout-alliances-2003-06-23
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: ccbqbk98

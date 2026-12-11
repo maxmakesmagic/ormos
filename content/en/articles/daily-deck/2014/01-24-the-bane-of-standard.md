@@ -59,6 +59,22 @@ sources:
   captured_at: '2014-02-27 20:45:56+00'
   capture_id: 386957
   wayback_url: https://web.archive.org/web/20140227204556id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1415
+- document_id: ctzxt357
+  url: https://magic.wizards.com/en/articles/archive/feature/bane-standard-2014-01-24
+  page_key: magic.wizards.com/en/articles/archive/feature/bane-standard-2014-01-24
+  lang: en
+  template: drupal
+  captured_at: '2022-08-19 07:11:53+00'
+  capture_id: 608043
+  wayback_url: https://web.archive.org/web/20220819071153id_/https://magic.wizards.com/en/articles/archive/feature/bane-standard-2014-01-24
+- document_id: ctzxt357
+  url: https://magic.wizards.com/en/articles/archive/daily-deck/bane-standard-2014-01-16
+  page_key: magic.wizards.com/en/articles/archive/daily-deck/bane-standard-2014-01-16
+  lang: en
+  template: drupal
+  captured_at: '2022-06-29 07:38:10+00'
+  capture_id: 273660
+  wayback_url: https://web.archive.org/web/20220629073810id_/https://magic.wizards.com/en/articles/archive/daily-deck/bane-standard-2014-01-16
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: 37t39974

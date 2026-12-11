@@ -50,6 +50,14 @@ sources:
   captured_at: '2006-06-28 22:25:06+00'
   capture_id: 1945663
   wayback_url: https://web.archive.org/web/20060628222506id_/http://wizards.com/default.asp?x=mtgcom/daily/bs26
+- document_id: neaac3mr
+  url: https://magic.wizards.com/en/articles/archive/feature/greater-good-deck-challenge-winner-2005-09-15
+  page_key: magic.wizards.com/en/articles/archive/feature/greater-good-deck-challenge-winner-2005-09-15
+  lang: en
+  template: drupal
+  captured_at: '2022-01-23 16:36:00+00'
+  capture_id: 633312
+  wayback_url: https://web.archive.org/web/20220123163600id_/https://magic.wizards.com/en/articles/archive/feature/greater-good-deck-challenge-winner-2005-09-15
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 84v5xect
@@ -819,7 +827,7 @@ render_recovery:
 
 Well, first let me just say that I've really enjoyed playing all four of the finalists' decks. Picking “the best” of four very different decks is tough, especially since this contest hit before most people had the opportunity to playtest, tweak and tune. The decks I received were in various stages of development, from raw first passes to a few that had received a little developmental work. All of the top 4 decks contained flaws that became readily apparent as I playtested, but I played them all enough to experience games that unfolded the way their designer intended. Some decks required a lot of test games to get to that point. Case in point was this one, which ended up my runner-up:
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="runner-up_greater_genju_of_the_good_g_by_nosferatustuff">
 <h2>Runner-Up!: Greater Genju of the Good (G^3) by NosferatuStuff</h2>
 <p class="archive-deck-subtitle">Avatar – Bird of Paradise</p>
 <div class="archive-deck-lists">
@@ -884,7 +892,7 @@ The other deck that quickly rose to the top of the heap ended up as my winner fo
 
 Congratulations to Xepel for The Greatest Succession, winner of Into The Aether's Greater Good Deck Challenge! I suppose many of you liked the looks of it too based on your votes.
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="winner_the_greatest_succession_by_xepel">
 <h2>Winner!: The Greatest Succession, by Xepel</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -939,7 +947,7 @@ Sadly, the Unholy Bayou carved out some real estate in the Prismatic Citadel wit
 
 I've gotten in quite a few practice games since my match with Dr Worm and have made a few changes to my deck. Here's where it currently stands:
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="bennies_bringers_tribal_wars">
 <h2>Bennie's Bringers (Tribal Wars)</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1049,7 +1057,7 @@ This deck's all about fun, I have fun with FDtD, and I hope you all do too, afte
 
 Get creative and destroy your friends! Muwahahaha!
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="from_dawn_to_darkness_standard_vanguard_by_daveda">
 <h2>From Dawn to Darkness (Standard, Vanguard) By daveda</h2>
 <p class="archive-deck-subtitle">Birds of Paradise avatar</p>
 <div class="archive-deck-lists">

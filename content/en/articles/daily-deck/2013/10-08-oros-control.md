@@ -59,6 +59,14 @@ sources:
   captured_at: '2021-10-28 05:24:18+00'
   capture_id: 279913
   wayback_url: https://web.archive.org/web/20211028052418id_/https://magic.wizards.com/en/articles/archive/daily-deck/oros-control-2013-10-05
+- document_id: gbmxfp5p
+  url: https://magic.wizards.com/en/articles/archive/feature/oros-control-2013-10-08
+  page_key: magic.wizards.com/en/articles/archive/feature/oros-control-2013-10-08
+  lang: en
+  template: drupal
+  captured_at: '2022-08-14 03:52:45+00'
+  capture_id: 651456
+  wayback_url: https://web.archive.org/web/20220814035245id_/https://magic.wizards.com/en/articles/archive/feature/oros-control-2013-10-08
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: 7dtf66d8
@@ -117,7 +125,7 @@ The threats have also been updated, as Obzedat and Boros Reckoner are joined by 
 
 This deck gained a lot from *Theros*, and especially now that it has Thoughtseize in the board, has a much better shot at competing against the Sphinx's Revelation decks that were its bane before. 
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="sam_pardees_oros_control">
 <h2>Sam Pardee's Oros Control</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">

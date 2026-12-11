@@ -49,6 +49,22 @@ sources:
   captured_at: '2014-06-09 08:14:30+00'
   capture_id: 387011
   wayback_url: https://web.archive.org/web/20140609081430id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1435
+- document_id: md9ptm6s
+  url: https://magic.wizards.com/en/articles/archive/feature/domrinating-modern-2014-02-21
+  page_key: magic.wizards.com/en/articles/archive/feature/domrinating-modern-2014-02-21
+  lang: en
+  template: drupal
+  captured_at: '2022-08-14 16:53:11+00'
+  capture_id: 619598
+  wayback_url: https://web.archive.org/web/20220814165311id_/https://magic.wizards.com/en/articles/archive/feature/domrinating-modern-2014-02-21
+- document_id: md9ptm6s
+  url: https://magic.wizards.com/en/articles/archive/daily-deck/domrinating-modern-2014-02-19
+  page_key: magic.wizards.com/en/articles/archive/daily-deck/domrinating-modern-2014-02-19
+  lang: en
+  template: drupal
+  captured_at: '2022-06-25 10:38:39+00'
+  capture_id: 274969
+  wayback_url: https://web.archive.org/web/20220625103839id_/https://magic.wizards.com/en/articles/archive/daily-deck/domrinating-modern-2014-02-19
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: rkzfead0
@@ -106,7 +122,7 @@ I really like this deck's sideboard also. Combo decks are always an issue, but B
 Is grebyn90 Brian Kibler's new **Magic Online** screen name? I doubt it, but I wouldn't be surprised to see Kibler rocking something similar at Pro Tour *Born of the Gods*, except with more Wild Nacatls. 
 
 <section class="archive-deck" data-deck>
-<h2>grebyn90's RG Midrange</h2>
+<a id="grebyns_rg_midrange"></a><h2>grebyn90's RG Midrange</h2>
 <p class="archive-deck-subtitle">Modern</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

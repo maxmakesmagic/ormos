@@ -50,6 +50,14 @@ sources:
   captured_at: '2012-02-29 18:01:43+00'
   capture_id: 359322
   wayback_url: https://web.archive.org/web/20120229180143id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/417
+- document_id: 07kkakdt
+  url: https://magic.wizards.com/en/articles/archive/arcana/rise-eldrazi-prerelease-card-2010-03-30
+  page_key: magic.wizards.com/en/articles/archive/arcana/rise-eldrazi-prerelease-card-2010-03-30
+  lang: en
+  template: drupal
+  captured_at: '2022-01-28 04:03:48+00'
+  capture_id: 190954
+  wayback_url: https://web.archive.org/web/20220128040348id_/https://magic.wizards.com/en/articles/archive/arcana/rise-eldrazi-prerelease-card-2010-03-30
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: bhr5ykq6

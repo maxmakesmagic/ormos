@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-06-05 10:07:00+00'
   capture_id: 384183
   wayback_url: https://web.archive.org/web/20130605100700id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1070
+- document_id: gtq64jys
+  url: https://magic.wizards.com/en/articles/archive/feature/titanic-farewell-2012-09-28
+  page_key: magic.wizards.com/en/articles/archive/feature/titanic-farewell-2012-09-28
+  lang: en
+  template: drupal
+  captured_at: '2022-06-29 07:25:54+00'
+  capture_id: 686947
+  wayback_url: https://web.archive.org/web/20220629072554id_/https://magic.wizards.com/en/articles/archive/feature/titanic-farewell-2012-09-28
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: xaxzt11x
@@ -110,7 +118,7 @@ Since the archetype shifted to one dominated by Kessig Wolf Run, we have seen al
 
 The deck has every variety of Titan available to it, which is always fun. To round out the fatty department, we see Thragtusk, which is primarily a Green Sun's Zenith target as well as a pair of Thundermaw Hellkites. The Dragon has not really had time to shine as of yet, so this is an interesting place to see him showing up. If creatures aren't your thing yet you still want to win, the deck has access to both Bonfire of the Damned and Devil's Play, allowing it to take your opponent from 20 to 0 at record pace. Primeval Titan, we bid you farewell!
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="bob_mcallisters_wolf_run_jund">
 <h2>Bob McAllister's Wolf Run Jund</h2>
 <p class="archive-deck-subtitle">Standard – Top 8, TCGPlayer Standard Silver TCQ, Hatboro, PA</p>
 <div class="archive-deck-lists">

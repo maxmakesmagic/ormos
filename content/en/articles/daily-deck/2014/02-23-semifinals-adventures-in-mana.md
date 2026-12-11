@@ -49,6 +49,14 @@ sources:
   captured_at: '2022-07-01 11:37:15+00'
   capture_id: 280853
   wayback_url: https://web.archive.org/web/20220701113715id_/https://magic.wizards.com/en/articles/archive/daily-deck/semifinals-adventures-mana-2014-02-23
+- document_id: bkd1kqm4
+  url: https://magic.wizards.com/en/articles/archive/semifinals-patrick-dickmann-vs-shaun-mclaren-2014-02-23
+  page_key: magic.wizards.com/en/articles/archive/semifinals-patrick-dickmann-vs-shaun-mclaren-2014-02-23
+  lang: en
+  template: drupal
+  captured_at: '2022-10-02 06:18:41+00'
+  capture_id: 1171684
+  wayback_url: https://web.archive.org/web/20221002061841id_/https://magic.wizards.com/en/articles/archive/semifinals-patrick-dickmann-vs-shaun-mclaren-2014-02-23
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 605b0yp0

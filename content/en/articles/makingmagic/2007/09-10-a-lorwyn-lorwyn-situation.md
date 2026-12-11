@@ -66,6 +66,14 @@ sources:
   captured_at: '2008-06-16 00:36:07+00'
   capture_id: 1976281
   wayback_url: https://web.archive.org/web/20080616003607id_/http://www.wizards.com/default.asp?x=mtgcom/daily/mr296
+- document_id: bvqv6qv2
+  url: https://magic.wizards.com/en/news/making-magic/lorwyn-lorwyn-situation-2007-09-10
+  page_key: magic.wizards.com/en/news/making-magic/lorwyn-lorwyn-situation-2007-09-10
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 04:11:37+00'
+  capture_id: 222725
+  wayback_url: https://web.archive.org/web/20240518041137id_/https://magic.wizards.com/en/news/making-magic/lorwyn-lorwyn-situation-2007-09-10
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: s3x1dvzs
@@ -76,6 +84,7 @@ archive_source:
   template: drupal
   sha256: cf089fc2e34786424e6f7e245cf626a3e0962d4b832018d417f88bf7b2270978
 render_recovery: []
+display_title: A <i>Lorwyn </i>/ <i>Lorwyn</i> Situation
 ---
 Welcome to *Lorwyn* Preview Week 1! It's time to start spilling some of our secrets. Those of you who have read Making Magic during previous preview weeks know that I have two types of preview columns. First is the one where I lead up to my preview card and then show it at the end of the column. Second is the one where I start off with the preview card and let it speak for itself. Today is the second type of column. No set-up I could write can beat the visceral impact of just seeing this card. It communicates tribal. It communicates the environment. It communicates "Wow!" So let's start this column off on the best possible foot. 
 

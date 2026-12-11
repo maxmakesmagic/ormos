@@ -58,6 +58,14 @@ sources:
   captured_at: '2013-07-02 16:43:33+00'
   capture_id: 650321
   wayback_url: https://web.archive.org/web/20130702164333id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/mm/231
+- document_id: tzq244ad
+  url: https://magic.wizards.com/en/news/making-magic/storming-gatecrash-part-1-2013-01-21
+  page_key: magic.wizards.com/en/news/making-magic/storming-gatecrash-part-1-2013-01-21
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 03:48:25+00'
+  capture_id: 230649
+  wayback_url: https://web.archive.org/web/20240518034825id_/https://magic.wizards.com/en/news/making-magic/storming-gatecrash-part-1-2013-01-21
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 97gb1gyh
@@ -68,6 +76,7 @@ archive_source:
   template: drupal
   sha256: 85510c3f9b168d49fc898dd69fd510db70fcc29830a2e5ec900db935b4daa930
 render_recovery: []
+display_title: Storming the <i>Gatecrash</i>, Part 1
 ---
 It's become tradition for me to tell individual card stories the week after the previews. As someone who loves tradition, I wouldn't dream of breaking it, so let's get to the stories.
 

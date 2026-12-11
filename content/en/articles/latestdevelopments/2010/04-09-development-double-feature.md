@@ -50,6 +50,22 @@ sources:
   captured_at: '2013-07-02 13:03:46+00'
   capture_id: 623685
   wayback_url: https://web.archive.org/web/20130702130346id_/https://www.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/ld/85
+- document_id: k34e93fh
+  url: https://magic.wizards.com/en/articles/archive/latest-developments/development-double-feature-2010-04-08
+  page_key: magic.wizards.com/en/articles/archive/latest-developments/development-double-feature-2010-04-08
+  lang: en
+  template: drupal
+  captured_at: '2022-08-07 22:03:13+00'
+  capture_id: 721096
+  wayback_url: https://web.archive.org/web/20220807220313id_/https://magic.wizards.com/en/articles/archive/latest-developments/development-double-feature-2010-04-08
+- document_id: k34e93fh
+  url: https://magic.wizards.com/en/articles/archive/latest-developments/development-double-feature-2010-04-09
+  page_key: magic.wizards.com/en/articles/archive/latest-developments/development-double-feature-2010-04-09
+  lang: en
+  template: drupal
+  captured_at: '2022-07-02 05:04:44+00'
+  capture_id: 721097
+  wayback_url: https://web.archive.org/web/20220702050444id_/https://magic.wizards.com/en/articles/archive/latest-developments/development-double-feature-2010-04-09
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: ca94kcn5

@@ -58,6 +58,14 @@ sources:
   captured_at: '2008-05-03 20:35:00+00'
   capture_id: 1907531
   wayback_url: https://web.archive.org/web/20080503203500id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/913
+- document_id: 9yfxnxse
+  url: https://magic.wizards.com/en/articles/archive/feature/ravnica-hunted-tokens-1-2005-09-26
+  page_key: magic.wizards.com/en/articles/archive/feature/ravnica-hunted-tokens-1-2005-09-26
+  lang: en
+  template: drupal
+  captured_at: '2022-01-17 20:51:10+00'
+  capture_id: 661510
+  wayback_url: https://web.archive.org/web/20220117205110id_/https://magic.wizards.com/en/articles/archive/feature/ravnica-hunted-tokens-1-2005-09-26
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: jcfmvc8m

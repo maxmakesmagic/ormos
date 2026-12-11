@@ -50,6 +50,14 @@ sources:
   captured_at: '2013-10-07 09:46:30+00'
   capture_id: 684922
   wayback_url: https://web.archive.org/web/20131007094630id_/http://www.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/sf/73
+- document_id: jbqdrhzh
+  url: https://magic.wizards.com/en/articles/archive/serious-fun/casualties-speaking-2010-01-12
+  page_key: magic.wizards.com/en/articles/archive/serious-fun/casualties-speaking-2010-01-12
+  lang: en
+  template: drupal
+  captured_at: '2022-01-18 17:52:47+00'
+  capture_id: 1172427
+  wayback_url: https://web.archive.org/web/20220118175247id_/https://magic.wizards.com/en/articles/archive/serious-fun/casualties-speaking-2010-01-12
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: szfdgw29
@@ -339,7 +347,7 @@ Shared you did.
 [EDH](/en/articles/seriousfun/2008/11-18-general-mayhem) is a format of amazing variety with room for everything from tuned, competitive caliber decks through haphazard collections of vaguely related cards thrown together for a deck or two—anything you can imagine for a deck can be done. Take, for example, RavenoftheBlack's first EDH deck:
 
 <section class="archive-deck" data-deck>
-<h2>Wort, the Raidmother</h2>
+<a id="wort_the_raidmother"></a><h2>Wort, the Raidmother</h2>
 <p class="archive-deck-subtitle">EDH</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -457,7 +465,7 @@ I've seen a Wort, the Raidmother deck before, and she lends herself to the gener
 And speaking of the flying fatties, Fishduggery cut straight to the point (as posted on the forum) with "why have hamburger when you can have steak!"
 
 <section class="archive-deck" data-deck>
-<h2>Bladewing the Risen</h2>
+<a id="bladewing_the_risen"></a><h2>Bladewing the Risen</h2>
 <p class="archive-deck-subtitle">EDH</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -573,7 +581,7 @@ Oh, and could there be any more appropriate deck for Dragonskull Summit? Nice!
 Dragons weren't the only tribe getting some EDH love. While not everything is perfectly tribal, SetzerG's Lorthos, the Tidemaker deck takes us under the waves to visit with the mighty king of octopuses and all his neighbors:
 
 <section class="archive-deck" data-deck>
-<h2>Lorthos, the Tidemaker</h2>
+<a id="lorthos_the_tidemaker"></a><h2>Lorthos, the Tidemaker</h2>
 <p class="archive-deck-subtitle">EDH</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -678,7 +686,7 @@ While there's certainly some of you with a discerning eye questioning the "lack"
 All of these decks, among several others, were posted on the forums. However some of you like to reach out to me using the "Respond via Email" link—I get those emails too! Ryan K. provided a deck that was loaded with Goblins:
 
 <section class="archive-deck" data-deck>
-<h2>Ryan K.'s EDH Deck</h2>
+<a id="ryan_ks_edh_deck"></a><h2>Ryan K.'s EDH Deck</h2>
 <p class="archive-deck-subtitle">EDH</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

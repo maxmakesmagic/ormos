@@ -49,6 +49,14 @@ sources:
   captured_at: '2021-10-23 15:19:25+00'
   capture_id: 1130912
   wayback_url: https://web.archive.org/web/20211023151925id_/https://magic.wizards.com/en/articles/archive/perilous-research/march-standard-deck-compendium-2013-03-06
+- document_id: 7wazb0t8
+  url: https://magic.wizards.com/en/articles/archive/top-decks/march-standard-deck-compendium-2013-03-07
+  page_key: magic.wizards.com/en/articles/archive/top-decks/march-standard-deck-compendium-2013-03-07
+  lang: en
+  template: drupal
+  captured_at: '2022-05-24 22:51:01+00'
+  capture_id: 1207781
+  wayback_url: https://web.archive.org/web/20220524225101id_/https://magic.wizards.com/en/articles/archive/top-decks/march-standard-deck-compendium-2013-03-07
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: rr8wwqpp

@@ -58,6 +58,14 @@ sources:
   captured_at: '2007-07-02 08:51:11+00'
   capture_id: 1950850
   wayback_url: https://web.archive.org/web/20070702085111id_/http://www.wizards.com/default.asp?x=mtgcom/daily/fk39
+- document_id: ac2smv0h
+  url: https://magic.wizards.com/en/articles/archive/feature/attacking-block-2007-05-16
+  page_key: magic.wizards.com/en/articles/archive/feature/attacking-block-2007-05-16
+  lang: en
+  template: drupal
+  captured_at: '2022-08-19 04:46:32+00'
+  capture_id: 607709
+  wayback_url: https://web.archive.org/web/20220819044632id_/https://magic.wizards.com/en/articles/archive/feature/attacking-block-2007-05-16
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: bbjk3chr
@@ -954,7 +962,7 @@ These results echo the Top 8 of [Pro Tour–Yokohama](/en/events/2007/ptyok07/wa
 Furthermore, we have a newcomer in U/G Shifter. This is a version from one of the Top 8 finishers. 
 
 <section class="archive-deck" data-deck>
-<h2>UG Pickles</h2>
+<a id="ug_pickles"></a><h2>UG Pickles</h2>
 <p class="archive-deck-subtitle">By Stan van der Velden</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1041,7 +1049,7 @@ The next level of decks often just lack the raw power and synergy that decks lik
 Now let's apply this to Block Constructed. There are tons of beatdown decks, control decks, and all kinds of mid-range variants in between. There is one thing missing in this equation: combo decks. Today I'll try to fill that void to some extent for those of you who like original decks. I do not think that these decks are going to break the format and win your next tournament unopposed. However, they are competitive and they might just be what combo lovers need.
 
 <section class="archive-deck" data-deck>
-<h2>Dragonstorm</h2>
+<a id="dragonstorm"></a><h2>Dragonstorm</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -1102,7 +1110,7 @@ I figured that if the Dragonstorm combo is so strong in Standard, it should be a
 I remember I tested this deck against a gauntlet of White Weenie, U/B Teferi Control, and G/R Big Mana (admittedly, early versions of those, a couple weeks before the Pro Tour), so I dug up the paper with the testing results. It went about 65% versus red-green, where it got off to a Dragonstorm for three on turn 6 quite regularly. It went 45% against Blue-Black Teferi Control, where Aeon Chronicler was the MVP and the sideboard plan of Detritivore plus Volcanic Awakening (they are pretty synergetic in the deck) stole some games. It went 40% against White Weenie, where the fast evasive beats were still hard to handle without Fortune Thief. I do believe that Void could be a good addition, also because it can take out potential Temporal Isolation from their hand before you cast Bogardan Hellkite. I didn't test against Red Deck Wins, but I don't expect it to be a good matchup. They will be able to outrace a turn-six Dragonstorm for three (the "average" kill of the deck). So if the fast beatdown decks aren't out en masse and green decks are popular, then the Dragonstorm combo isn't a truly bad choice. In my opinion, it could be the "best" combo deck. 
 
 <section class="archive-deck" data-deck>
-<h2>Wild Pair</h2>
+<a id="wild_pair"></a><h2>Wild Pair</h2>
 <p class="archive-deck-subtitle">By Mamoru Yamanishi</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

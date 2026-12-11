@@ -50,6 +50,14 @@ sources:
   captured_at: '2014-02-17 22:10:50+00'
   capture_id: 342064
   wayback_url: https://web.archive.org/web/20140217221050id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1320
+- document_id: kjcpmthr
+  url: https://magic.wizards.com/en/articles/archive/feature/theros-mythology-quiz-2013-09-13
+  page_key: magic.wizards.com/en/articles/archive/feature/theros-mythology-quiz-2013-09-13
+  lang: en
+  template: drupal
+  captured_at: '2022-07-07 02:11:42+00'
+  capture_id: 686561
+  wayback_url: https://web.archive.org/web/20220707021142id_/https://magic.wizards.com/en/articles/archive/feature/theros-mythology-quiz-2013-09-13
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: jegf9wes

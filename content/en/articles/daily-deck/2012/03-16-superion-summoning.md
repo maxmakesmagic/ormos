@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-01-23 06:13:54+00'
   capture_id: 393074
   wayback_url: https://web.archive.org/web/20130123061354id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/930
+- document_id: 9t3xcdj4
+  url: http://magic.wizards.com/en/articles/archive/feature/superion-summoning-2012-03-16
+  page_key: magic.wizards.com/en/articles/archive/feature/superion-summoning-2012-03-16
+  lang: en
+  template: drupal
+  captured_at: '2017-06-25 13:00:11+00'
+  capture_id: 685792
+  wayback_url: https://web.archive.org/web/20170625130011id_/http://magic.wizards.com/en/articles/archive/feature/superion-summoning-2012-03-16
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: vc5txsjy
@@ -107,7 +115,7 @@ Treasure Mage especially helps provide the deck with its finishing move: Spine o
 Many have tried to put together a deck with Grand Architect and Heartless Summoning, and this one looks like one of the best out there! Powerful, fun, and versatile, this deck has plenty to offer. Give it a try at Friday Night **Magic** tonight!
 
 <section class="archive-deck" data-deck>
-<h2>Alienware_'s Blue-Black Heartless Summoning</h2>
+<a id="alienware_s_blue-black_heartless_summoning"></a><h2>Alienware_'s Blue-Black Heartless Summoning</h2>
 <p class="archive-deck-subtitle">Standard – Magic Online Premier Event #3529427</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

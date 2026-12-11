@@ -50,6 +50,14 @@ sources:
   captured_at: '2004-11-04 02:43:07+00'
   capture_id: 2026541
   wayback_url: https://web.archive.org/web/20041104024307id_/http://www.wizards.com/default.asp?x=mtgcom/lexicon/12,0
+- document_id: 26mth15a
+  url: https://magic.wizards.com/en/articles/archive/feature/bur%C2%B7geon-tai%C2%B7ga-%C2%B7qua%C2%B7moe%C2%B7ba-2002-03-22
+  page_key: magic.wizards.com/en/articles/archive/feature/bur%C2%B7geon-tai%C2%B7ga-%C2%B7qua%C2%B7moe%C2%B7ba-2002-03-22
+  lang: en
+  template: drupal
+  captured_at: '2021-10-22 12:28:15+00'
+  capture_id: 611659
+  wayback_url: https://web.archive.org/web/20211022122815id_/https://magic.wizards.com/en/articles/archive/feature/bur%C2%B7geon-tai%C2%B7ga-%C2%B7qua%C2%B7moe%C2%B7ba-2002-03-22
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 2ykcmced

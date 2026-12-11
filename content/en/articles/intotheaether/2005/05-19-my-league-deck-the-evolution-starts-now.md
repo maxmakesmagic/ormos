@@ -50,6 +50,14 @@ sources:
   captured_at: '2007-05-23 07:14:59+00'
   capture_id: 1946093
   wayback_url: https://web.archive.org/web/20070523071459id_/http://www.wizards.com/default.asp?x=mtgcom/daily/bs9
+- document_id: 48psrgdh
+  url: https://magic.wizards.com/en/articles/archive/feature/my-league-deck-evolution-starts-now-2005-05-19
+  page_key: magic.wizards.com/en/articles/archive/feature/my-league-deck-evolution-starts-now-2005-05-19
+  lang: en
+  template: drupal
+  captured_at: '2022-01-21 12:06:19+00'
+  capture_id: 649256
+  wayback_url: https://web.archive.org/web/20220121120619id_/https://magic.wizards.com/en/articles/archive/feature/my-league-deck-evolution-starts-now-2005-05-19
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: b9r5eper
@@ -887,7 +895,7 @@ For more details on Leagues, go [here](https://web.archive.org/web/2007062602282
 
 I was really looking forward to giving League play a try and found it incredibly easy. First, I clicked **Leagues** in the **Main Room**. In the first part of the **Leagues** room is a list of leagues that are running. I sorted the list by Starting Time, with Current Week 1 at the top of the list and picked the most recently started League (to give me plenty of time to get in my league matches). I then clicked *Go To* and entered the room for that league. In that league's room, I clicked *Join*, which then asks you to provide a starter deck, two booster packs, and two tickets (you will need to purchase, trade for, or otherwise have those on hand before you can try to join a League). I was then taken to the Deck Builder screen that reveals what cards the Fates have provided. Here was my card pool:
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="bennie">
 <h2>Bennie</h2>
 <p class="archive-deck-subtitle">Card Pool, Week 1</p>
 <div class="archive-deck-lists">
@@ -1028,7 +1036,7 @@ White and red seemed to have the deepest selection of good Spirits and Arcane, t
 
 I decide to try out a red and white build, and this is what I put together:
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="intotheaether_league_deck">
 <h2>IntoTheAether League Deck</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1090,7 +1098,7 @@ Thinking about the deck later has me second-guessing my choices and color scheme
 
 [Last week](/en/articles/intotheaether/2005/05-12-trying-out-vanguard) I went over playing my Ink-Eyes avatar in an Extended Vanguard tournament, and while I was ultimately unhappy with the deck I played, I was actually impressed with Ink-Eyes herself! She's dangerous, with the low starting life total and hand size risky, but her abilities are really good. I decided to retool the deck, taking a few queues from Paul's suggested Ink-Eyes deck from last week.
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="ink-eyes_servant_of_oni">
 <h2>Ink-Eyes, Servant of Oni</h2>
 <p class="archive-deck-subtitle">Avatar - Ink-Eyes, Servant of Oni</p>
 <div class="archive-deck-lists">

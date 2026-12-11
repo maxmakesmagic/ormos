@@ -67,6 +67,14 @@ sources:
   captured_at: '2014-12-01 07:23:01+00'
   capture_id: 703900
   wayback_url: https://web.archive.org/web/20141201072301id_/http://magic.wizards.com/en/articles/archive/great-revelry-2014-05-01
+- document_id: q0xep3b0
+  url: https://magic.wizards.com/en/articles/archive/top-decks/great-revelry-2014-05-01
+  page_key: magic.wizards.com/en/articles/archive/top-decks/great-revelry-2014-05-01
+  lang: en
+  template: drupal
+  captured_at: '2021-10-15 21:29:10+00'
+  capture_id: 1207178
+  wayback_url: https://web.archive.org/web/20211015212910id_/https://magic.wizards.com/en/articles/archive/top-decks/great-revelry-2014-05-01
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: p6gpfcvy
@@ -483,7 +491,7 @@ Andrew felt the same way:
 > Players can't seem to decide if Pharika, God of Affliction is good or not. I'm not answering that question at all, because this is a flavor-packed Pharika deck that features Gorgons and Snakes. I looked for all the cards representative of Pharika, Vraska, and the venomous side of the Golgari.
 
 <section class="archive-deck" data-deck>
-<h2>Andrew's Pharika</h2>
+<a id="andrews_pharika"></a><h2>Andrew's Pharika</h2>
 <p class="archive-deck-subtitle">Commander</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -640,7 +648,7 @@ Mike, too, decided to follow the flavor of the God of Affliction:
 > —Mike
 
 <section class="archive-deck" data-deck>
-<h2>Mike's Pharika</h2>
+<a id="mikes_pharika"></a><h2>Mike's Pharika</h2>
 <p class="archive-deck-subtitle">Commander</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -772,7 +780,7 @@ Another God I favor for my own deck building is Iroas, God of Victory. [Last wee
 > —Archie
 
 <section class="archive-deck" data-deck>
-<h2>Archie's Iroas</h2>
+<a id="archies_iroas"></a><h2>Archie's Iroas</h2>
 <p class="archive-deck-subtitle">Commander</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -889,7 +897,7 @@ Trying things off the wall is something Commander leaves plenty of room to do, b
 > —Matt
 
 <section class="archive-deck" data-deck>
-<h2>Matt's Kruphix</h2>
+<a id="matts_kruphix"></a><h2>Matt's Kruphix</h2>
 <p class="archive-deck-subtitle">Commander</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1033,7 +1041,7 @@ If you had any doubts about the right way to handle this after your event, Andre
 > —Andrew
 
 <section class="archive-deck" data-deck>
-<h2>Andrew's Child of Alara</h2>
+<a id="andrews_child_of_alara"></a><h2>Andrew's Child of Alara</h2>
 <p class="archive-deck-subtitle">Commander</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

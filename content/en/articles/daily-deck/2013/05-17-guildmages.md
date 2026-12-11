@@ -49,6 +49,14 @@ sources:
   captured_at: '2014-06-01 01:15:54+00'
   capture_id: 385679
   wayback_url: https://web.archive.org/web/20140601011554id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1234
+- document_id: 6kj96r6v
+  url: https://magic.wizards.com/en/articles/archive/feature/guildmages-2013-05-17
+  page_key: magic.wizards.com/en/articles/archive/feature/guildmages-2013-05-17
+  lang: en
+  template: drupal
+  captured_at: '2022-05-25 09:11:53+00'
+  capture_id: 633516
+  wayback_url: https://web.archive.org/web/20220525091153id_/https://magic.wizards.com/en/articles/archive/feature/guildmages-2013-05-17
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: wvv27tna
@@ -108,7 +116,7 @@ The most surprising thing to me is the extremely low land count of twenty-two, w
 On what might be a more casual note, I'd love to see Death's Presence in this deck, with Korozda Guildmage, to really go crazy. 
 
 <section class="archive-deck" data-deck>
-<h2>mtgo4macplz's BGW Tokens</h2>
+<a id="mtgomacplzs_bgw_tokens"></a><h2>mtgo4macplz's BGW Tokens</h2>
 <p class="archive-deck-subtitle">Standard – 3–1, Magic Online Daily #5399755</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

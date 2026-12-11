@@ -50,6 +50,14 @@ sources:
   captured_at: '2005-12-22 14:13:54+00'
   capture_id: 1931362
   wayback_url: https://web.archive.org/web/20051222141354id_/http://www.wizards.com/default.asp?x=mtgcom/daily/as79
+- document_id: sfm7psa2
+  url: https://magic.wizards.com/en/articles/archive/feature/restock-2005-08-10
+  page_key: magic.wizards.com/en/articles/archive/feature/restock-2005-08-10
+  lang: en
+  template: drupal
+  captured_at: '2022-05-23 03:04:09+00'
+  capture_id: 663638
+  wayback_url: https://web.archive.org/web/20220523030409id_/https://magic.wizards.com/en/articles/archive/feature/restock-2005-08-10
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 934761v0
@@ -476,7 +484,7 @@ Just getting infinite Restocking as an option doesn't mean much without a lot of
 My deck for this week is a casual Legacy-legal land destruction deck. Legacy is still a largely unexplored format, so I don't know exactly what I'm trying to attack. Shooting in the dark, here is what I've come up with (and obviously this one is less budget-minded than some others have been):
 
 <section class="archive-deck" data-deck>
-<h2>Restock</h2>
+<a id="restock"></a><h2>Restock</h2>
 <p class="archive-deck-subtitle">Casual Legacy Land Destruction</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

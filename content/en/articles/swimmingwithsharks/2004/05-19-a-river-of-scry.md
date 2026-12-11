@@ -58,6 +58,14 @@ sources:
   captured_at: '2005-05-11 08:36:46+00'
   capture_id: 1939483
   wayback_url: https://web.archive.org/web/20050511083646id_/http://www.wizards.com/default.asp?x=mtgcom/daily/bd124
+- document_id: n0yv7xcr
+  url: https://magic.wizards.com/en/articles/archive/learning-curve/river-scry-2004-05-19
+  page_key: magic.wizards.com/en/articles/archive/learning-curve/river-scry-2004-05-19
+  lang: en
+  template: drupal
+  captured_at: '2021-10-26 09:28:36+00'
+  capture_id: 738227
+  wayback_url: https://web.archive.org/web/20211026092836id_/https://magic.wizards.com/en/articles/archive/learning-curve/river-scry-2004-05-19
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 3x8yffjr
@@ -555,7 +563,7 @@ My next thought was combo and it was quickly followed by an image of a Rampant G
 Tight Sight is one of my favorite decks. It started somewhere in Japan and I started working on it with a group of friends from Neutral Ground. It became part of the tournament landscape when Gerard Fabiano played a slightly altered version at the Gateway tournament for the Chicago Masters a while back. At the time the format was Standard although now it would have to be considered Extended. Here is the version he played.
 
 <section class="archive-deck" data-deck>
-<h2>Tight Sight</h2>
+<a id="tight_sight"></a><h2>Tight Sight</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -613,7 +621,7 @@ Tight Sight is one of my favorite decks. It started somewhere in Japan and I sta
 Somewhere along the way after Mind's Desire saw print the deck was adopted by the Germans for Nationals and Worlds. Just this past week Kai Budde played a version of the deck at the **Magic** Invitational during the Online Extended portion of the competition.
 
 <section class="archive-deck" data-deck>
-<h2>Kai Budde</h2>
+<a id="kai_budde"></a><h2>Kai Budde</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -682,7 +690,7 @@ While we are talking Extended—online or otherwise—I can easily see this card
 Last week I wrote about a Standard combo deck I encountered at Regionals that featured Brain Freeze. It may be possible to improve the deck with Eyes of the Watcher although we probably need a couple of additional spells as well. 
 
 <section class="archive-deck" data-deck>
-<h2>RetractoFreeze II</h2>
+<a id="retractofreeze_ii"></a><h2>RetractoFreeze II</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>

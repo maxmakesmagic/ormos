@@ -49,6 +49,14 @@ sources:
   captured_at: '2014-02-18 12:31:07+00'
   capture_id: 385981
   wayback_url: https://web.archive.org/web/20140218123107id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1261
+- document_id: za3frdrr
+  url: http://magic.wizards.com/en/articles/archive/feature/reader-submission-ink-treader-nephilim-2013-06-24
+  page_key: magic.wizards.com/en/articles/archive/feature/reader-submission-ink-treader-nephilim-2013-06-24
+  lang: en
+  template: drupal
+  captured_at: '2017-07-15 21:05:26+00'
+  capture_id: 661655
+  wayback_url: https://web.archive.org/web/20170715210526id_/http://magic.wizards.com/en/articles/archive/feature/reader-submission-ink-treader-nephilim-2013-06-24
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: nmwc2c5b
@@ -106,7 +114,7 @@ One important thing to be aware of is that with Ink-Treader Nephilim, all the co
 The deck as presented is unchanged from Victor's build, but he didn't include the sideboard, so that's my own suggestion.
 
 <section class="archive-deck" data-deck>
-<h2>Victor Wlaschitz's Blink-Treader Nephilim</h2>
+<a id="victor_wlaschitzs_blink-treader_nephilim"></a><h2>Victor Wlaschitz's Blink-Treader Nephilim</h2>
 <p class="archive-deck-subtitle">Modern</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

@@ -49,6 +49,30 @@ sources:
   captured_at: '2024-05-18 01:56:24+00'
   capture_id: 142746
   wayback_url: https://web.archive.org/web/20240518015624id_/https://magic.wizards.com/en/news/announcements/pioneer-challenger-decks-2021-08-24
+- document_id: ns1dckdj
+  url: https://magic.wizards.com/en/articles/archive/news/pioneer-challenger-decks-2021-08-24
+  page_key: magic.wizards.com/en/articles/archive/news/pioneer-challenger-decks-2021-08-24
+  lang: en
+  template: drupal
+  captured_at: '2021-10-10 07:56:48+00'
+  capture_id: 1105943
+  wayback_url: https://web.archive.org/web/20211010075648id_/https://magic.wizards.com/en/articles/archive/news/pioneer-challenger-decks-2021-08-24
+- document_id: ns1dckdj
+  url: https://magic.wizards.com/en/articles/archive/news/pioneer-challenger-decks-2021-08-24?deck-list-sort-by=rarity
+  page_key: magic.wizards.com/en/articles/archive/news/pioneer-challenger-decks-2021-08-24?deck-list-sort-by=rarity
+  lang: en
+  template: drupal
+  captured_at: '2021-08-24 23:04:48+00'
+  capture_id: 1105952
+  wayback_url: https://web.archive.org/web/20210824230448id_/https://magic.wizards.com/en/articles/archive/news/pioneer-challenger-decks-2021-08-24?deck-list-sort-by=rarity
+- document_id: ns1dckdj
+  url: https://magic.wizards.com/en/articles/archive/news/pioneer-challenger-decks-2021-08-24?src=q06_cig
+  page_key: magic.wizards.com/en/articles/archive/news/pioneer-challenger-decks-2021-08-24?src=q06_cig
+  lang: en
+  template: drupal
+  captured_at: '2021-09-23 02:07:21+00'
+  capture_id: 1105955
+  wayback_url: https://web.archive.org/web/20210923020721id_/https://magic.wizards.com/en/articles/archive/news/pioneer-challenger-decks-2021-08-24?src=q06_cig
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: fer02mm6

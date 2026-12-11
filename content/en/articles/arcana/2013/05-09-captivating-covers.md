@@ -50,6 +50,14 @@ sources:
   captured_at: '2014-02-19 19:00:07+00'
   capture_id: 338599
   wayback_url: https://web.archive.org/web/20140219190007id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1229
+- document_id: 77p4tdyk
+  url: https://magic.wizards.com/en/articles/archive/feature/captivating-covers-2013-05-09
+  page_key: magic.wizards.com/en/articles/archive/feature/captivating-covers-2013-05-09
+  lang: en
+  template: drupal
+  captured_at: '2022-06-26 14:48:34+00'
+  capture_id: 611702
+  wayback_url: https://web.archive.org/web/20220626144834id_/https://magic.wizards.com/en/articles/archive/feature/captivating-covers-2013-05-09
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: et1zkxtz

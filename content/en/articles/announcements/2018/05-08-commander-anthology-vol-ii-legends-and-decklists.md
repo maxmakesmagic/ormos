@@ -49,6 +49,14 @@ sources:
   captured_at: '2024-05-18 02:39:45+00'
   capture_id: 127186
   wayback_url: https://web.archive.org/web/20240518023945id_/https://magic.wizards.com/en/news/announcements/commander-anthology-vol-ii-legends-and-decklists-2018-05-08
+- document_id: ra3h7bnd
+  url: https://magic.wizards.com/en/articles/archive/news/commander-anthology-vol-ii-legends-and-decklists-2018-05-08
+  page_key: magic.wizards.com/en/articles/archive/news/commander-anthology-vol-ii-legends-and-decklists-2018-05-08
+  lang: en
+  template: drupal
+  captured_at: '2019-10-28 04:53:43+00'
+  capture_id: 1095069
+  wayback_url: https://web.archive.org/web/20191028045343id_/https://magic.wizards.com/en/articles/archive/news/commander-anthology-vol-ii-legends-and-decklists-2018-05-08
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 34316jv8

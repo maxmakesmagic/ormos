@@ -50,6 +50,14 @@ sources:
   captured_at: '2014-05-18 13:59:06+00'
   capture_id: 344120
   wayback_url: https://web.archive.org/web/20140518135906id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/1413
+- document_id: cctgptcq
+  url: https://magic.wizards.com/en/articles/archive/daily-deck/born-gods-tokens-2014-01-21
+  page_key: magic.wizards.com/en/articles/archive/daily-deck/born-gods-tokens-2014-01-21
+  lang: en
+  template: drupal
+  captured_at: '2021-10-20 19:58:06+00'
+  capture_id: 273963
+  wayback_url: https://web.archive.org/web/20211020195806id_/https://magic.wizards.com/en/articles/archive/daily-deck/born-gods-tokens-2014-01-21
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: jdvmcd69

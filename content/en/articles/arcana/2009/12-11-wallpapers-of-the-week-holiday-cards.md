@@ -50,6 +50,14 @@ sources:
   captured_at: '2013-09-05 20:35:39+00'
   capture_id: 356969
   wayback_url: https://web.archive.org/web/20130905203539id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/340
+- document_id: xh87wagr
+  url: https://magic.wizards.com/en/articles/archive/arcana/wallpapers-week-holiday-cards-2009-12-11-0
+  page_key: magic.wizards.com/en/articles/archive/arcana/wallpapers-week-holiday-cards-2009-12-11-0
+  lang: en
+  template: drupal
+  captured_at: '2022-08-18 04:58:38+00'
+  capture_id: 219843
+  wayback_url: https://web.archive.org/web/20220818045838id_/https://magic.wizards.com/en/articles/archive/arcana/wallpapers-week-holiday-cards-2009-12-11-0
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: p324mnn9

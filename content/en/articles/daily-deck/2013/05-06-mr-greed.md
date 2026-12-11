@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-07-01 19:01:54+00'
   capture_id: 385584
   wayback_url: https://web.archive.org/web/20130701190154id_/https://www.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/deck/1226
+- document_id: tt7cx16f
+  url: https://magic.wizards.com/en/articles/archive/feature/mr-greed-2013-05-06
+  page_key: magic.wizards.com/en/articles/archive/feature/mr-greed-2013-05-06
+  lang: en
+  template: drupal
+  captured_at: '2022-08-09 19:02:27+00'
+  capture_id: 649065
+  wayback_url: https://web.archive.org/web/20220809190227id_/https://magic.wizards.com/en/articles/archive/feature/mr-greed-2013-05-06
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 9x7q89q1
@@ -113,7 +121,7 @@ I honestly have no idea what to call this deck that just attacks from so many an
 I'm not sure what the best additions from *Dragon's Maze* will prove to be, but this is the kind of deck that makes me want to load it up on **Magic Online** and play right away. 
 
 <section class="archive-deck" data-deck>
-<h2>mrgreed's Mr. Greed</h2>
+<a id="mrgreeds_mr_greed"></a><h2>mrgreed's Mr. Greed</h2>
 <p class="archive-deck-subtitle">Standard – 4–0, Magic Online Daily #5352578</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

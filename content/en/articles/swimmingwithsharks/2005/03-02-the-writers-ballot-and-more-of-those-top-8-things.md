@@ -58,6 +58,14 @@ sources:
   captured_at: '2007-02-22 00:05:00+00'
   capture_id: 1961584
   wayback_url: https://web.archive.org/web/20070222000500id_/http://www.wizards.com/default.asp?x=mtgcom/daily/mf31
+- document_id: 296g0b8z
+  url: https://magic.wizards.com/en/articles/archive/feature/writer%E2%80%99s-ballot-and-more-those-top-8-things-2005-03-02
+  page_key: magic.wizards.com/en/articles/archive/feature/writer%E2%80%99s-ballot-and-more-those-top-8-things-2005-03-02
+  lang: en
+  template: drupal
+  captured_at: '2021-12-03 23:54:35+00'
+  capture_id: 695824
+  wayback_url: https://web.archive.org/web/20211203235435id_/https://magic.wizards.com/en/articles/archive/feature/writer%E2%80%99s-ballot-and-more-those-top-8-things-2005-03-02
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: v5m8ke7p
@@ -780,7 +788,7 @@ Over the eight Top 8s I polled for this week, Mind's Desire fell shy of Red Deck
 Personally, I find Mind's Desire to be a very difficult deck to play. It is complicated and many times non-intuitive. Take a look at Nathan Zimmerman's deck from this week's High Point PTQ:
 
 <section class="archive-deck" data-deck>
-<h2>Nathan Zimmerman / Blue-white Desire</h2>
+<a id="nathan_zimmerman__blue-white_desire"></a><h2>Nathan Zimmerman / Blue-white Desire</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -863,7 +871,7 @@ Mind's Desire can win even if its Mind's Desires themselves fall victim to Crani
 While Mind's Desire had a great week, the real story this time around is the return of Doctor Teeth. With six Top 8 finishes, Psychatog finished only slightly behind mighty Mind's Desire. The difference is that Psychatog took not only three first place finishes, but GP Eindhoven itself. In fact, these two decks made up 7/8 of the first place finishes for Top 8s I studied for this week.
 
 <section class="archive-deck" data-deck>
-<h2>Sebastien Roux</h2>
+<a id="sebastien_roux"></a><h2>Sebastien Roux</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -929,7 +937,7 @@ While Mind's Desire had a great week, the real story this time around is the ret
 
 
 <section class="archive-deck" data-deck>
-<h2>Adam Simoneaux / Psychatog</h2>
+<a id="adam_simoneaux__psychatog"></a><h2>Adam Simoneaux / Psychatog</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -993,7 +1001,7 @@ While Mind's Desire had a great week, the real story this time around is the ret
 
 
 <section class="archive-deck" data-deck>
-<h2>Paulo Henrique de Oliveira / Psychatog</h2>
+<a id="paulo_henrique_de_oliveira__psychatog"></a><h2>Paulo Henrique de Oliveira / Psychatog</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -1073,7 +1081,7 @@ Similarly, the Psychatog can go one-for-one the entire game, relying on Accumula
 For another look at Intruder Alarm, here is Dr. Ped Bun's deck from the Top 8 of this week's Costa Mesa PTQ:
 
 <section class="archive-deck" data-deck>
-<h2>Ped Bunsongsikul / Intruder Alarm</h2>
+<a id="ped_bunsongsikul__intruder_alarm"></a><h2>Ped Bunsongsikul / Intruder Alarm</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -1153,7 +1161,7 @@ For a look at all the other decks from the Top 8s, click [here](/en/events/2005/
 Here's how I cast my five votes:
 
 *Osyp Lebedowicz*  
- ![](http://www.wizards.comhttp//www.wizards.com/sideboard/images/ptven03/a757.jpg)Our criteria for the Writer's Ballot was not just on play skill and resume, but rather on their *combination* of play skill and personality. My top vote went to Osyp Lebedowicz, my commentary colleague, a PT and GP champion that has just come off yet another great GP Top 8. Magic has a great many great storytellers, but Osyp is the game's unquestioned number one fib machine. A blatant liar who has gotten in trouble on airplanes for his imaginary poker skills, a longtime (alleged!) latin dance chumpion who was finally called on it by the appearance of actual salsa instructor Pierre Canali on the PT scene, you never know when Osyp is helping you out or reeling you in, in person or in print. The only thing not in dispute regarding **Magic's** popular Joe Black is his professed love of -- believe it or not -- testing constructed. 
+ ![](https://i.ormos.uk/12/d1/12d1929f28cf1ea834a5c85d322cde65585456083d4ec10947866c5353bdabf7.jpg)Our criteria for the Writer's Ballot was not just on play skill and resume, but rather on their *combination* of play skill and personality. My top vote went to Osyp Lebedowicz, my commentary colleague, a PT and GP champion that has just come off yet another great GP Top 8. Magic has a great many great storytellers, but Osyp is the game's unquestioned number one fib machine. A blatant liar who has gotten in trouble on airplanes for his imaginary poker skills, a longtime (alleged!) latin dance chumpion who was finally called on it by the appearance of actual salsa instructor Pierre Canali on the PT scene, you never know when Osyp is helping you out or reeling you in, in person or in print. The only thing not in dispute regarding **Magic's** popular Joe Black is his professed love of -- believe it or not -- testing constructed. 
 
 *Brian Kibler*  
  ![](http://www.wizards.comhttp//www.wizards.com/sideboard/images/gpnj04/kibler.jpg)The recently absent tie-dyed favorite nevertheless has a GP Top 2 in the last several months. One of the game's most relentless deck designers, the fang faced former rassler is beloved of all seven girls who play **Magic** as well as any small child who has ever summoned a 5/5 or 6/6 flying beater, regardless of creature type. Let's hope the "Dragonmaster" returns to his rightful place in the Top 8 of premiere events, armed as usual with a mana base only a GAT advocate could love.

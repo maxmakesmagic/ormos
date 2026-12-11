@@ -50,6 +50,14 @@ sources:
   captured_at: '2024-05-18 03:35:56+00'
   capture_id: 187118
   wayback_url: https://web.archive.org/web/20240518033556id_/https://magic.wizards.com/en/news/feature/magic-2015-prerelease-primer
+- document_id: 9ys108hn
+  url: http://magic.wizards.com/en/articles/archive/magic-2015-prerelease-primer-2014-07-07
+  page_key: magic.wizards.com/en/articles/archive/magic-2015-prerelease-primer-2014-07-07
+  lang: en
+  template: drupal
+  captured_at: '2016-05-11 02:39:34+00'
+  capture_id: 759107
+  wayback_url: https://web.archive.org/web/20160511023934id_/http://magic.wizards.com/en/articles/archive/magic-2015-prerelease-primer-2014-07-07
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: zsdk01q5
@@ -105,22 +113,32 @@ When you picked your box you chose a specific color, and that color matches up w
 
 Let's say you take that color, knowing it's a good choice, and you lay the creatures out in mana cost order. You can see an example (from **Magic* 2014*) in the decklist below by clicking the Stats tab:
 
-\[decklist\]  
- Title: Creature Mana Curve  
- Format:  
- Commander:  
- 1 Soulmender  
- 1 Angelic Wall  
- 1 Capashen Knight  
- 1 Imposing Sovereign  
- 1 Sentinel Sliver  
- 1 Banisher Priest  
- 1 Ajani's Chosen  
- 1 Charging Griffin  
- 1 Pillarfield Ox  
- 1 Dawnstrike Paladin  
- 1 Stonehorn Chanter  
- \[/decklist\]
+<section class="archive-deck" data-deck id="creature_mana_curve">
+<h2>Creature Mana Curve</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (11)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (11)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulmender%5D">Soulmender</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngelic%5D+%5BWall%5D">Angelic Wall</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCapashen%5D+%5BKnight%5D">Capashen Knight</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImposing%5D+%5BSovereign%5D">Imposing Sovereign</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSentinel%5D+%5BSliver%5D">Sentinel Sliver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBanisher%5D+%5BPriest%5D">Banisher Priest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAjani%5D+%5BChosen%5D">Ajani's Chosen</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCharging%5D+%5BGriffin%5D">Charging Griffin</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPillarfield%5D+%5BOx%5D">Pillarfield Ox</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDawnstrike%5D+%5BPaladin%5D">Dawnstrike Paladin</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStonehorn%5D+%5BChanter%5D">Stonehorn Chanter</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 The next thing you want to do it look for what *complements this color well*. What holes might there be on the "mana curve" of this deck?
 
@@ -128,26 +146,47 @@ Well, if you look at the decklist above, you'll notice that there are pretty big
 
 Another place for cards that complement what you're doing is to look for any spells (as indicated in the Type image under the Stats tab, above) that might help out what you're doing.
 
-\[decklist\] Title: Mana Curve with Spells  
- Format:  
- Commander:  
- 1 Soulmender  
- 1 Angelic Wall  
- 1 Capashen Knight  
- 1 Imposing Sovereign  
- 1 Sentinel Sliver  
- 1 Banisher Priest  
- 1 Ajani's Chosen  
- 1 Charging Griffin  
- 1 Pillarfield Ox  
- 1 Dawnstrike Paladin  
- 1 Stonehorn Chanter  
- 1 Scroll Thief  
- 1 Air Servant  
- 1 Cancel  
- 1 Divination  
- 1 Traumatize  
- \[/decklist\]
+<section class="archive-deck" data-deck id="mana_curve_with_spells">
+<h2>Mana Curve with Spells</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (16)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (13)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulmender%5D">Soulmender</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngelic%5D+%5BWall%5D">Angelic Wall</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCapashen%5D+%5BKnight%5D">Capashen Knight</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImposing%5D+%5BSovereign%5D">Imposing Sovereign</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSentinel%5D+%5BSliver%5D">Sentinel Sliver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBanisher%5D+%5BPriest%5D">Banisher Priest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAjani%5D+%5BChosen%5D">Ajani's Chosen</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCharging%5D+%5BGriffin%5D">Charging Griffin</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPillarfield%5D+%5BOx%5D">Pillarfield Ox</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDawnstrike%5D+%5BPaladin%5D">Dawnstrike Paladin</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStonehorn%5D+%5BChanter%5D">Stonehorn Chanter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScroll%5D+%5BThief%5D">Scroll Thief</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAir%5D+%5BServant%5D">Air Servant</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDivination%5D">Divination</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTraumatize%5D">Traumatize</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCancel%5D">Cancel</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 For example, destroying your opponent's creatures is a really important thing to do in Sealed Deck. Red typically gets "burn" spells that deal damage and black gets straight-up removal spells, so that might help you fill in gaps in your white, blue, or green deck.
 

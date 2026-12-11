@@ -3,7 +3,7 @@ id: st1ea65n
 kind: article
 lang: en
 path: /en/articles/perilous-research/2013/10-10-gods-willing-theros-standard-guide
-title: Gods Willing ( Theros Standard Guide)
+title: Gods Willing (Theros Standard Guide)
 published: '2013-10-10'
 column_slug: perilous-research
 column: Perilous Research
@@ -49,6 +49,14 @@ sources:
   captured_at: '2014-04-09 05:05:01+00'
   capture_id: 671182
   wayback_url: https://web.archive.org/web/20140409050501id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/pr/268
+- document_id: 78w7zs14
+  url: https://magic.wizards.com/en/articles/archive/top-decks/gods-willing-theros-standard-guide-2013-10-10
+  page_key: magic.wizards.com/en/articles/archive/top-decks/gods-willing-theros-standard-guide-2013-10-10
+  lang: en
+  template: drupal
+  captured_at: '2022-05-25 16:26:16+00'
+  capture_id: 1207112
+  wayback_url: https://web.archive.org/web/20220525162616id_/https://magic.wizards.com/en/articles/archive/top-decks/gods-willing-theros-standard-guide-2013-10-10
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: st1ea65n
@@ -168,6 +176,7 @@ render_recovery:
   - Time to Feed
   - Witchstalker
   occurrences: 228
+display_title: Gods Willing (Theros Standard Guide)
 ---
 Welcome back to Perilous Research, DailyMTG.com's exclusive [**Magic Online**](https://web.archive.org/web/20131010000000/https://accounts.onlinegaming.wizards.com/) column. *Theros* Release Events are in full swing on **Magic Online** and we're beginning to see the first results from Constructed Daily Events with *Theros*. This weekend, the best **Magic** players in the world will descend upon Dublin, Ireland, to battle it out for the title of [Pro Tour *Theros*](/en/events/2013/theros13/pro-tour-theros-event-information) champion. I'm particularly excited about this Pro Tour. Why? Well, a few months ago I took a weekend off from coverage and my wife was out of town for work. I tested hard and made the trip down to Philadelphia, Pennsylvania, to play in a Pro Tour *Theros* Qualifier. After going 11–0–1 on the day with a Blasphemous Act combo deck, I found myself with a free plane ticket to Ireland and the amazing opportunity to play on the Pro Tour for the first time since 2010. 
 
@@ -180,7 +189,7 @@ Today, we'll be looking at the decks that went undefeated in the first Standard 
 Let's take a look at these undefeated decks!
 
 <section class="archive-deck" data-deck>
-<h2>Eken.'s Gruul Midrange</h2>
+<a id="ekens_gruul_midrange"></a><h2>Eken.'s Gruul Midrange</h2>
 <p class="archive-deck-subtitle">Standard – 4–0, Magic Online Daily Event #6044630</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -262,7 +271,7 @@ This deck may struggle with decks that play a ton of removal alongside Read the 
   
 
 <section class="archive-deck" data-deck>
-<h2>strong sad's Selesnya Aggro</h2>
+<a id="strong_sads_selesnya_aggro"></a><h2>strong sad's Selesnya Aggro</h2>
 <p class="archive-deck-subtitle">Standard – 4–0, Magic Online Daily Event #6044630</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -338,7 +347,7 @@ Todd wants to maximize the value he gets out of his Rootborn Defenses; Trostani,
   
 
 <section class="archive-deck" data-deck>
-<h2>WraithHunter's Naya Midrange</h2>
+<a id="wraithhunters_naya_midrange"></a><h2>WraithHunter's Naya Midrange</h2>
 <p class="archive-deck-subtitle">Standard – 4–0, Magic Online Daily Event #6044630</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -425,7 +434,7 @@ One copy of Angel of Serenity may seem out of place, but the deck can afford to 
   
 
 <section class="archive-deck" data-deck>
-<h2>intherain's Red-White-Blue Nykthos</h2>
+<a id="intherains_red-white-blue_nykthos"></a><h2>intherain's Red-White-Blue Nykthos</h2>
 <p class="archive-deck-subtitle">Standard – 4–0, Magic Online Daily Event #6044630</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -511,7 +520,7 @@ Heliod, God of the Sun makes an appearance here as a great thing to dump white m
   
 
 <section class="archive-deck" data-deck>
-<h2>Inglish's Mono-Red</h2>
+<a id="inglishs_mono-red"></a><h2>Inglish's Mono-Red</h2>
 <p class="archive-deck-subtitle">Standard – 4–0, Magic Online Daily Event #6044630</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -582,7 +591,7 @@ The highly expected presence of Supreme Verdict is likely to make Fanatic of Mog
   
 
 <section class="archive-deck" data-deck>
-<h2>R4C's Mono-Green</h2>
+<a id="rcs_mono-green"></a><h2>R4C's Mono-Green</h2>
 <p class="archive-deck-subtitle">Standard – 4–0, Magic Online Daily Event #6044630</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

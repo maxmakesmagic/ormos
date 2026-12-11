@@ -49,6 +49,14 @@ sources:
   captured_at: '2015-11-25 15:30:50+00'
   capture_id: 744240
   wayback_url: https://web.archive.org/web/20151125153050id_/http://magic.wizards.com/en/articles/archive/level-one/tempo-card-advantage-delicate-balance-2014-11-17
+- document_id: wx70y6qq
+  url: https://magic.wizards.com/en/news/feature/tempo-card-advantage-delicate-balance-2014-11-17
+  page_key: magic.wizards.com/en/news/feature/tempo-card-advantage-delicate-balance-2014-11-17
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 03:20:07+00'
+  capture_id: 192372
+  wayback_url: https://web.archive.org/web/20240518032007id_/https://magic.wizards.com/en/news/feature/tempo-card-advantage-delicate-balance-2014-11-17
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: xn8032fj

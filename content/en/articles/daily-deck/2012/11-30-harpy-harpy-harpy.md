@@ -49,6 +49,14 @@ sources:
   captured_at: '2014-02-08 16:51:36+00'
   capture_id: 384623
   wayback_url: https://web.archive.org/web/20140208165136id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1115
+- document_id: k9pmvvmt
+  url: http://magic.wizards.com/en/articles/archive/feature/harpy-harpy-harpy-2012-11-30
+  page_key: magic.wizards.com/en/articles/archive/feature/harpy-harpy-harpy-2012-11-30
+  lang: en
+  template: drupal
+  captured_at: '2017-08-11 13:21:35+00'
+  capture_id: 633746
+  wayback_url: https://web.archive.org/web/20170811132135id_/http://magic.wizards.com/en/articles/archive/feature/harpy-harpy-harpy-2012-11-30
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: a56k0ge1
@@ -115,7 +123,7 @@ How can you possibly cast the same creature over and over again for free, though
 
 Enter Imperial Recruiter. While the Recruiter offers no essential function to the deck, he does allow the deck to reach an entirely different level of consistency. With four Imperial Recruiters, you can more easily find either of your bounce pieces. From here, you proceed to draw your deck using Coiling Oracle plus Cavern Harpy. At some point, you will draw another Recruiter or Parasitic Strix. From here, you continue to bounce your Strix over and over again with Harpy, draining your opponent for 2 with each iteration. Your fist full of countermagic helps ensure that victory is inevitable! 
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="martin_goldman-kirss_aluren">
 <h2>Martin Goldman-Kirs's Aluren</h2>
 <p class="archive-deck-subtitle">Legacy – Top 8, StarCityGames Open, Seattle</p>
 <div class="archive-deck-lists">

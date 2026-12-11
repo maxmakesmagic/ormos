@@ -50,6 +50,14 @@ sources:
   captured_at: '2013-06-06 19:01:36+00'
   capture_id: 337169
   wayback_url: https://web.archive.org/web/20130606190136id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/1201
+- document_id: pryk1759
+  url: https://magic.wizards.com/en/articles/archive/feature/announcing-mtgo-buddy-2013-04-01
+  page_key: magic.wizards.com/en/articles/archive/feature/announcing-mtgo-buddy-2013-04-01
+  lang: en
+  template: drupal
+  captured_at: '2022-01-26 18:10:36+00'
+  capture_id: 604725
+  wayback_url: https://web.archive.org/web/20220126181036id_/https://magic.wizards.com/en/articles/archive/feature/announcing-mtgo-buddy-2013-04-01
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: mk0xjh39

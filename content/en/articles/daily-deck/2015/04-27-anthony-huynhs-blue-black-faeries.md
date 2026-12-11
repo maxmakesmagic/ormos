@@ -49,6 +49,14 @@ sources:
   captured_at: '2017-09-02 16:07:34+00'
   capture_id: 273556
   wayback_url: https://web.archive.org/web/20170902160734id_/http://magic.wizards.com/en/articles/archive/daily-deck/anthony-huynhs-blue-black-faeries-2015-04-27
+- document_id: 2v8nbhx2
+  url: https://magic.wizards.com/en/news/feature/anthony-huynhs-blue-black-faeries-2015-04-27
+  page_key: magic.wizards.com/en/news/feature/anthony-huynhs-blue-black-faeries-2015-04-27
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 03:13:59+00'
+  capture_id: 165619
+  wayback_url: https://web.archive.org/web/20240518031359id_/https://magic.wizards.com/en/news/feature/anthony-huynhs-blue-black-faeries-2015-04-27
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 50n0rmxm

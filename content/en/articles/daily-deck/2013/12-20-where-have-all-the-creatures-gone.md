@@ -49,6 +49,14 @@ sources:
   captured_at: '2022-07-06 09:48:46+00'
   capture_id: 285049
   wayback_url: https://web.archive.org/web/20220706094846id_/https://magic.wizards.com/en/articles/archive/daily-deck/where-have-all-creatures-gone-2013-12-19
+- document_id: 0fm7f062
+  url: https://magic.wizards.com/en/articles/archive/feature/where-have-all-creatures-gone-2013-12-20
+  page_key: magic.wizards.com/en/articles/archive/feature/where-have-all-creatures-gone-2013-12-20
+  lang: en
+  template: drupal
+  captured_at: '2021-10-26 01:57:17+00'
+  capture_id: 692733
+  wayback_url: https://web.archive.org/web/20211026015717id_/https://magic.wizards.com/en/articles/archive/feature/where-have-all-creatures-gone-2013-12-20
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: c0nw3f8x

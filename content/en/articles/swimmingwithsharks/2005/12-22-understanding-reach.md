@@ -66,6 +66,14 @@ sources:
   captured_at: '2008-05-27 20:38:29+00'
   capture_id: 1962278
   wayback_url: https://web.archive.org/web/20080527203829id_/http://www.wizards.com/default.asp?x=mtgcom/daily/mf73
+- document_id: e5zaqjfb
+  url: https://magic.wizards.com/en/articles/archive/feature/understanding-reach-2005-12-22
+  page_key: magic.wizards.com/en/articles/archive/feature/understanding-reach-2005-12-22
+  lang: en
+  template: drupal
+  captured_at: '2021-11-29 05:00:24+00'
+  capture_id: 687944
+  wayback_url: https://web.archive.org/web/20211129050024id_/https://magic.wizards.com/en/articles/archive/feature/understanding-reach-2005-12-22
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: aewn4z06
@@ -706,7 +714,7 @@ Put simply, Reach is the ability of a deck to beat you outside of conventional c
 These two decks made the final tables of Block Pro Tours in consecutive years:
 
 <section class="archive-deck" data-deck>
-<h2>Dave Price</h2>
+<a id="dave_price"></a><h2>Dave Price</h2>
 <p class="archive-deck-subtitle">Champion, Pro Tour-Los Angeles 1998</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -762,7 +770,7 @@ These two decks made the final tables of Block Pro Tours in consecutive years:
 
 
 <section class="archive-deck" data-deck>
-<h2>Christian Lührs</h2>
+<a id="christian_lhrs"></a><h2>Christian Lührs</h2>
 <p class="archive-deck-subtitle">Top 8, Pro Tour-New York 1999</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -855,7 +863,7 @@ Green players have added cards such as Hurricane to their decks purely as finish
 In honor of discard week, I am closing with the deck former Online and Enjoying It columnist (and eventual Pro Tour Top 8 competitor) Chad Ellis used to win his first PTQ:
 
 <section class="archive-deck" data-deck>
-<h2>Diesel Pox</h2>
+<a id="diesel_pox"></a><h2>Diesel Pox</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>

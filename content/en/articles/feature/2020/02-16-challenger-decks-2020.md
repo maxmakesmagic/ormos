@@ -50,6 +50,14 @@ sources:
   captured_at: '2024-05-18 02:25:37+00'
   capture_id: 166900
   wayback_url: https://web.archive.org/web/20240518022537id_/https://magic.wizards.com/en/news/feature/challenger-decks-2020-02-15
+- document_id: 104wxh25
+  url: https://magic.wizards.com/en/articles/archive/feature/challenger-decks-2020-02-15
+  page_key: magic.wizards.com/en/articles/archive/feature/challenger-decks-2020-02-15
+  lang: en
+  template: drupal
+  captured_at: '2021-03-06 14:46:12+00'
+  capture_id: 613675
+  wayback_url: https://web.archive.org/web/20210306144612id_/https://magic.wizards.com/en/articles/archive/feature/challenger-decks-2020-02-15
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: fyz6wrwh

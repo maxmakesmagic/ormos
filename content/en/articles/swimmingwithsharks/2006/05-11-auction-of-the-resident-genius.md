@@ -66,6 +66,14 @@ sources:
   captured_at: '2007-07-04 19:12:01+00'
   capture_id: 1962489
   wayback_url: https://web.archive.org/web/20070704191201id_/http://www.wizards.com/default.asp?x=mtgcom/daily/mf93
+- document_id: 4rz55375
+  url: https://magic.wizards.com/en/articles/archive/feature/auction-resident-genius-2006-05-11
+  page_key: magic.wizards.com/en/articles/archive/feature/auction-resident-genius-2006-05-11
+  lang: en
+  template: drupal
+  captured_at: '2021-12-05 18:56:22+00'
+  capture_id: 607723
+  wayback_url: https://web.archive.org/web/20211205185622id_/https://magic.wizards.com/en/articles/archive/feature/auction-resident-genius-2006-05-11
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: sf7tdz5x
@@ -1052,7 +1060,7 @@ I originally wanted Birds of Paradise, but that Avatar had already been bogarted
 If you've never played Vanguard – especially online Classic – you might assume that an attrition strategy like Prodigal Sorcerer might be encouraging, or a wee bit of mana acceleration via Llanowar Elves might be a solid way to go… However I got a crash course on the wrong ends of Seshiro the Anointed, Higure, the Still Wind, and my eventual Avatar, Hell's Caretaker, which caused me to greatly revise my position on the format.
 
 <section class="archive-deck" data-deck>
-<h2>Mark Gottlieb/Seshiro the Anointed (+0 hand/-1 life)</h2>
+<a id="mark_gottliebseshiro_the_anointed__hand-_life"></a><h2>Mark Gottlieb/Seshiro the Anointed (+0 hand/-1 life)</h2>
 <p class="archive-deck-subtitle">At the beginning of the game, choose a creature type. Creatures you control, creature spells you control on the stack, and creature cards you own that aren't in play or on the stack have the chosen type in addition to their other types.</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1112,7 +1120,7 @@ Higure was a classic example of a great deck that came out of terrible, terrible
 But the Avatar that really rewarded my strengths as a deck *tuner* and playtester was Hell's Caretaker.
 
 <section class="archive-deck" data-deck>
-<h2>Mike Flores/Hell’s Caretaker (+0 hand/+4 life)</h2>
+<a id="mike_floreshells_caretaker__hand_life"></a><h2>Mike Flores/Hell’s Caretaker (+0 hand/+4 life)</h2>
 <p class="archive-deck-subtitle">3, Sacrifice a creature: Return target creature from your graveyard to play.</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1200,7 +1208,7 @@ The Details:
 I did all my testing *before* we got the lists of all the other Vanguard decks, so I don't actually know how my version of Hell's Caretaker stacks up against the other Geniuses' decks. However, based on studying the deck lists, here are my strongest impressions:
 
 <section class="archive-deck" data-deck>
-<h2>Akira Asahara/Loxodon Hierarch (+0 hand/+12 life)</h2>
+<a id="akira_asaharaloxodon_hierarch__hand_life"></a><h2>Akira Asahara/Loxodon Hierarch (+0 hand/+12 life)</h2>
 <p class="archive-deck-subtitle">Sacrifice a permanent: Regenerate target creature you control.</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

@@ -58,6 +58,14 @@ sources:
   captured_at: '2005-04-04 15:11:17+00'
   capture_id: 1961739
   wayback_url: https://web.archive.org/web/20050404151117id_/http://www.wizards.com/default.asp?x=mtgcom/daily/mf4
+- document_id: txsbkye5
+  url: https://magic.wizards.com/en/articles/archive/feature/across-room-across-ocean-2004-08-25
+  page_key: magic.wizards.com/en/articles/archive/feature/across-room-across-ocean-2004-08-25
+  lang: en
+  template: drupal
+  captured_at: '2021-12-04 08:03:11+00'
+  capture_id: 601206
+  wayback_url: https://web.archive.org/web/20211204080311id_/https://magic.wizards.com/en/articles/archive/feature/across-room-across-ocean-2004-08-25
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: wg2wqw9z
@@ -190,7 +198,7 @@ Now back to the PTQ Top 8 coverage you love here at Swimming with Sharks:
 While some of **Magic's** greatest players were preparing to lay down to Tooth and Nail starting Electrostatic Bolt in the largest Grand Prix in North American history, across the very same room, Grand Prix New Jersey's dejected Day One aspirants, still unqualified, gathered to once again clash their Wayfarer's Baubles and Chromatic Spheres against one another. Though played in the very same room at the very same time that Jeff Garza raced to the head of a Top 8 where five of the single elimination competitors chose Arcbound Ravager for their Weapons of Choice, the PTQ on the other side of the RexPlex showed a very different finale. 
 
 <section class="archive-deck" data-deck>
-<h2>Brad Taulbee, Champion</h2>
+<a id="brad_taulbee_champion"></a><h2>Brad Taulbee, Champion</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -245,7 +253,7 @@ While some of **Magic's** greatest players were preparing to lay down to Tooth a
 
 
 <section class="archive-deck" data-deck>
-<h2>Gregory Darkeff, Finalist</h2>
+<a id="gregory_darkeff_finalist"></a><h2>Gregory Darkeff, Finalist</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -301,7 +309,7 @@ While some of **Magic's** greatest players were preparing to lay down to Tooth a
 
 
 <section class="archive-deck" data-deck>
-<h2>Don Huang, Semifinalist</h2>
+<a id="don_huang_semifinalist"></a><h2>Don Huang, Semifinalist</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -362,7 +370,7 @@ While some of **Magic's** greatest players were preparing to lay down to Tooth a
 
 
 <section class="archive-deck" data-deck>
-<h2>Bryan Upham, Semifinalist</h2>
+<a id="bryan_upham_semifinalist"></a><h2>Bryan Upham, Semifinalist</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -416,7 +424,7 @@ While some of **Magic's** greatest players were preparing to lay down to Tooth a
 
 
 <section class="archive-deck" data-deck>
-<h2>Jason Rubinfeld, Quarterfinalist</h2>
+<a id="jason_rubinfeld_quarterfinalist"></a><h2>Jason Rubinfeld, Quarterfinalist</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -475,7 +483,7 @@ While some of **Magic's** greatest players were preparing to lay down to Tooth a
 
 
 <section class="archive-deck" data-deck>
-<h2>Ross Merriam, Quarterfinalist</h2>
+<a id="ross_merriam_quarterfinalist"></a><h2>Ross Merriam, Quarterfinalist</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -534,7 +542,7 @@ While some of **Magic's** greatest players were preparing to lay down to Tooth a
 
 
 <section class="archive-deck" data-deck>
-<h2>David Lane, Quarterfinalist</h2>
+<a id="david_lane_quarterfinalist"></a><h2>David Lane, Quarterfinalist</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -591,7 +599,7 @@ While some of **Magic's** greatest players were preparing to lay down to Tooth a
 
 
 <section class="archive-deck" data-deck>
-<h2>Joe Dubois, Quarterfinalist</h2>
+<a id="joe_dubois_quarterfinalist"></a><h2>Joe Dubois, Quarterfinalist</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -670,7 +678,7 @@ One week later, all the way out in Berlin, Germany, yet another PTQ Top 8 played
 Special thanks to Sebastian Rittau for the Berlin Top 8 information.
 
 <section class="archive-deck" data-deck>
-<h2>Dennis Johannsen, Finalist</h2>
+<a id="dennis_johannsen_finalist"></a><h2>Dennis Johannsen, Finalist</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -726,7 +734,7 @@ Special thanks to Sebastian Rittau for the Berlin Top 8 information.
 
 
 <section class="archive-deck" data-deck>
-<h2>Patrick Lutz, Finalist</h2>
+<a id="patrick_lutz_finalist"></a><h2>Patrick Lutz, Finalist</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -785,7 +793,7 @@ Special thanks to Sebastian Rittau for the Berlin Top 8 information.
 
 
 <section class="archive-deck" data-deck>
-<h2>Lukas Rohland, Semifinalist</h2>
+<a id="lukas_rohland_semifinalist"></a><h2>Lukas Rohland, Semifinalist</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -840,7 +848,7 @@ Special thanks to Sebastian Rittau for the Berlin Top 8 information.
 
 
 <section class="archive-deck" data-deck>
-<h2>Sebastian Homann, Semifinalist</h2>
+<a id="sebastian_homann_semifinalist"></a><h2>Sebastian Homann, Semifinalist</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -900,7 +908,7 @@ Special thanks to Sebastian Rittau for the Berlin Top 8 information.
 
 
 <section class="archive-deck" data-deck>
-<h2>Andreas Kruschel, Quarterfinalist</h2>
+<a id="andreas_kruschel_quarterfinalist"></a><h2>Andreas Kruschel, Quarterfinalist</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -959,7 +967,7 @@ Special thanks to Sebastian Rittau for the Berlin Top 8 information.
 
 
 <section class="archive-deck" data-deck>
-<h2>Gunnar GeiÃŸler, Quarterfinalist</h2>
+<a id="gunnar_geiler_quarterfinalist"></a><h2>Gunnar GeiÃŸler, Quarterfinalist</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -1014,7 +1022,7 @@ Special thanks to Sebastian Rittau for the Berlin Top 8 information.
 
 
 <section class="archive-deck" data-deck>
-<h2>Marian Held, Quarterfinalist</h2>
+<a id="marian_held_quarterfinalist"></a><h2>Marian Held, Quarterfinalist</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -1068,7 +1076,7 @@ Special thanks to Sebastian Rittau for the Berlin Top 8 information.
 
 
 <section class="archive-deck" data-deck>
-<h2>Max Gamper, Quarterfinalist</h2>
+<a id="max_gamper_quarterfinalist"></a><h2>Max Gamper, Quarterfinalist</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>

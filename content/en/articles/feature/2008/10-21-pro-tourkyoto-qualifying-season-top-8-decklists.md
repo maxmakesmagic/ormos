@@ -50,6 +50,14 @@ sources:
   captured_at: '2021-10-27 06:59:04+00'
   capture_id: 657371
   wayback_url: https://web.archive.org/web/20211027065904id_/https://magic.wizards.com/en/articles/archive/feature/pro-tour%E2%80%93kyoto-qualifying-season-top-8-decklists-2008-10-21-7
+- document_id: hrx8e8by
+  url: https://magic.wizards.com/en/articles/archive/feature/pro-tour%E2%80%93kyoto-qualifying-season-top-8-decklists-2008-10-21-3
+  page_key: magic.wizards.com/en/articles/archive/feature/pro-tour%E2%80%93kyoto-qualifying-season-top-8-decklists-2008-10-21-3
+  lang: en
+  template: drupal
+  captured_at: '2022-05-17 00:57:47+00'
+  capture_id: 657369
+  wayback_url: https://web.archive.org/web/20220517005747id_/https://magic.wizards.com/en/articles/archive/feature/pro-tour%E2%80%93kyoto-qualifying-season-top-8-decklists-2008-10-21-3
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 4qxas5gt

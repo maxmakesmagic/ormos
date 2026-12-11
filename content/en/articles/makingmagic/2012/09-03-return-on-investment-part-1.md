@@ -58,6 +58,22 @@ sources:
   captured_at: '2014-04-24 18:05:55+00'
   capture_id: 649796
   wayback_url: https://web.archive.org/web/20140424180555id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/mm/211
+- document_id: 88zy7t2w
+  url: https://magic.wizards.com/en/news/making-magic/investment-part-1-2012-09-03
+  page_key: magic.wizards.com/en/news/making-magic/investment-part-1-2012-09-03
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 03:51:36+00'
+  capture_id: 221199
+  wayback_url: https://web.archive.org/web/20240518035136id_/https://magic.wizards.com/en/news/making-magic/investment-part-1-2012-09-03
+- document_id: 88zy7t2w
+  url: https://magic.wizards.com/en/articles/archive/making-magic/investment-part-1-2012-09-03
+  page_key: magic.wizards.com/en/articles/archive/making-magic/investment-part-1-2012-09-03
+  lang: en
+  template: drupal
+  captured_at: '2022-10-19 06:04:30+00'
+  capture_id: 890488
+  wayback_url: https://web.archive.org/web/20221019060430id_/https://magic.wizards.com/en/articles/archive/making-magic/investment-part-1-2012-09-03
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: qa2zpxj7
@@ -123,7 +139,7 @@ Ramp;D has what we call core designers and core developers. These are the people
 
 **Ken Troop**
 
-![](http://archive.wizards.com/magic/images/mtgcom/authorpics/authorpic_kentroop.jpg)
+![](https://i.ormos.uk/53/cb/53cb3757a5225463b4a53d3cac1735d5ccfa834fff92c7e0521368ee6a877a65.jpg)
 
 These days, we have five people on a design team. The final slot is what we refer to as the "fifth slot." The idea behind the fifth slot is that there are a lot of people at Wizards (many in Ramp;D but some elsewhere) who want the opportunity to be on a design team. We feel it's good for them to get the opportunity and good for us to get some fresh blood onto every team. Sometimes, the fifth slot works out wonderfully and the person is a major contributor; sometimes, it doesn't work out, but the team is created so there is little pressure on the fifth slot if that happens.
 

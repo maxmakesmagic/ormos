@@ -50,6 +50,14 @@ sources:
   captured_at: '2010-01-17 14:29:32+00'
   capture_id: 356715
   wayback_url: https://web.archive.org/web/20100117142932id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/323
+- document_id: wkpdk2ez
+  url: https://magic.wizards.com/en/articles/archive/arcana/making-style-guide-2009-11-18
+  page_key: magic.wizards.com/en/articles/archive/arcana/making-style-guide-2009-11-18
+  lang: en
+  template: drupal
+  captured_at: '2021-12-06 17:15:21+00'
+  capture_id: 179808
+  wayback_url: https://web.archive.org/web/20211206171521id_/https://magic.wizards.com/en/articles/archive/arcana/making-style-guide-2009-11-18
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 1pdd30z6

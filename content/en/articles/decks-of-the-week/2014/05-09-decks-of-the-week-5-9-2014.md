@@ -42,6 +42,14 @@ sources:
   captured_at: '2022-01-27 02:19:54+00'
   capture_id: 298489
   wayback_url: https://web.archive.org/web/20220127021954id_/https://magic.wizards.com/en/articles/archive/decks-week-592014-2014-05-09-0
+- document_id: d0ycs11h
+  url: https://magic.wizards.com/en/articles/archive/decks-week-592014-2014-05-09
+  page_key: magic.wizards.com/en/articles/archive/decks-week-592014-2014-05-09
+  lang: en
+  template: drupal
+  captured_at: '2022-01-25 10:30:02+00'
+  capture_id: 298488
+  wayback_url: https://web.archive.org/web/20220125103002id_/https://magic.wizards.com/en/articles/archive/decks-week-592014-2014-05-09
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 2nrz5bjh

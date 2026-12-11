@@ -50,6 +50,14 @@ sources:
   captured_at: '2005-04-04 02:48:24+00'
   capture_id: 1946459
   wayback_url: https://web.archive.org/web/20050404024824id_/http://www.wizards.com/default.asp?x=mtgcom/daily/ce4,,fr
+- document_id: qkx0rqm5
+  url: https://magic.wizards.com/en/articles/archive/feature/narrowing-focus-2004-06-08
+  page_key: magic.wizards.com/en/articles/archive/feature/narrowing-focus-2004-06-08
+  lang: en
+  template: drupal
+  captured_at: '2022-01-24 17:07:37+00'
+  capture_id: 649450
+  wayback_url: https://web.archive.org/web/20220124170737id_/https://magic.wizards.com/en/articles/archive/feature/narrowing-focus-2004-06-08
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 6a86vq57
@@ -856,7 +864,7 @@ When someone plays a bomb, be impressed. This helps convince other people to get
 I promised one of my readers I'd make a cool tribal deck (and I have, although I suspect that Volver.dec is no match for soldiers or zombies), but my first entry into MTGO multiplayer had to be in Prismatic. 250 card decks, 20 card minimums in each color, what could be better? (For those not familiar with the Prismatic format, don't miss [the series of articles by Doug Beyer](https://web.archive.org/web/20060619163044/http://www.wizards.com/default.asp?x=mtgcom/authorarchive&author=DougBeyer) on this site.) Here's what I played:
 
 <section class="archive-deck" data-deck>
-<h2>Prismatic Multiplayer</h2>
+<a id="prismatic_multiplayer"></a><h2>Prismatic Multiplayer</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (250)</h3>

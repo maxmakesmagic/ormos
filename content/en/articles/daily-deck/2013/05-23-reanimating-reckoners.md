@@ -49,6 +49,14 @@ sources:
   captured_at: '2014-02-19 06:55:01+00'
   capture_id: 385724
   wayback_url: https://web.archive.org/web/20140219065501id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1239
+- document_id: bcaq46ce
+  url: https://magic.wizards.com/en/articles/archive/feature/reanimating-reckoners-2013-05-23
+  page_key: magic.wizards.com/en/articles/archive/feature/reanimating-reckoners-2013-05-23
+  lang: en
+  template: drupal
+  captured_at: '2022-05-27 00:19:56+00'
+  capture_id: 661659
+  wayback_url: https://web.archive.org/web/20220527001956id_/https://magic.wizards.com/en/articles/archive/feature/reanimating-reckoners-2013-05-23
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: dv2exfgc
@@ -104,7 +112,7 @@ This deck has the standard-issue Grisly Salvages and Mulches to find Unburial Ri
 Angel of Serenity and Thragtusk offer the standard Reanimator game plan, with Sire of Insanity and Olivia Voldaren as additional bullets, but the major twist is that this deck can use Boros Reckoner over the much weaker Centaur Healer and potentially combo-kill the opponent with it. It may not be all that easy to get the opponent down to 13 to make Blasphemous Act lethal with this deck, but with Unburial Rites, it can be trivial to get a second Boros Reckoner into play to set up a 26-point Blasphemous Act. 
 
 <section class="archive-deck" data-deck>
-<h2>usokui3's Reenactment</h2>
+<a id="usokuis_reenactment"></a><h2>usokui3's Reenactment</h2>
 <p class="archive-deck-subtitle">Standard – 1st Place, Magic Online Premier #5423820</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

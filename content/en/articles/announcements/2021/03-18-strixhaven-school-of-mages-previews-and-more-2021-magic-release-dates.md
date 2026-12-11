@@ -49,6 +49,30 @@ sources:
   captured_at: '2024-07-18 02:05:47+00'
   capture_id: 373184
   wayback_url: https://web.archive.org/web/20240718020547id_/https://magic.wizards.com/en/news/announcements/strixhaven-school-mages-previews-and-more-2021-magic-release-dates-2021-03-18
+- document_id: jsybcqhe
+  url: https://magic.wizards.com/en/articles/archive/news/strixhaven-school-mages-previews-and-more-2021-magic-release-dates-2021-03-18
+  page_key: magic.wizards.com/en/articles/archive/news/strixhaven-school-mages-previews-and-more-2021-magic-release-dates-2021-03-18
+  lang: en
+  template: drupal
+  captured_at: '2021-06-05 20:43:54+00'
+  capture_id: 1119854
+  wayback_url: https://web.archive.org/web/20210605204354id_/https://magic.wizards.com/en/articles/archive/news/strixhaven-school-mages-previews-and-more-2021-magic-release-dates-2021-03-18
+- document_id: jsybcqhe
+  url: https://magic.wizards.com//en/articles/archive/news/strixhaven-school-mages-previews-and-more-2021-magic-release-dates-2021-03-18
+  page_key: magic.wizards.com//en/articles/archive/news/strixhaven-school-mages-previews-and-more-2021-magic-release-dates-2021-03-18
+  lang: en
+  template: drupal
+  captured_at: '2021-03-19 09:35:22+00'
+  capture_id: 1119837
+  wayback_url: https://web.archive.org/web/20210319093522id_/https://magic.wizards.com//en/articles/archive/news/strixhaven-school-mages-previews-and-more-2021-magic-release-dates-2021-03-18
+- document_id: jsybcqhe
+  url: https://magic.wizards.com/en/articles/archive//news/strixhaven-school-mages-previews-and-more-2021-magic-release-dates-2021-03-18
+  page_key: magic.wizards.com/en/articles/archive//news/strixhaven-school-mages-previews-and-more-2021-magic-release-dates-2021-03-18
+  lang: en
+  template: drupal
+  captured_at: '2021-04-19 12:52:06+00'
+  capture_id: 1119842
+  wayback_url: https://web.archive.org/web/20210419125206id_/https://magic.wizards.com/en/articles/archive//news/strixhaven-school-mages-previews-and-more-2021-magic-release-dates-2021-03-18
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: j3by8qeb

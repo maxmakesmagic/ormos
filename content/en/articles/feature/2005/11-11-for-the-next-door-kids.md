@@ -50,6 +50,14 @@ sources:
   captured_at: '2022-08-13 14:59:08+00'
   capture_id: 650810
   wayback_url: https://web.archive.org/web/20220813145908id_/https://magic.wizards.com/en/articles/archive/feature/next-door-kids-2005-11-11
+- document_id: ja15q7px
+  url: https://magic.wizards.com/en/articles/archive/feature/kids-next-door-2005-11-11
+  page_key: magic.wizards.com/en/articles/archive/feature/kids-next-door-2005-11-11
+  lang: en
+  template: drupal
+  captured_at: '2022-08-16 07:37:04+00'
+  capture_id: 640031
+  wayback_url: https://web.archive.org/web/20220816073704id_/https://magic.wizards.com/en/articles/archive/feature/kids-next-door-2005-11-11
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 3ax2s30d

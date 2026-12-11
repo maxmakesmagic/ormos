@@ -42,6 +42,14 @@ sources:
   captured_at: '2013-07-07 15:57:35+00'
   capture_id: 239174
   wayback_url: https://web.archive.org/web/20130707155735id_/https://www.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/podcast/34&print=true
+- document_id: 2x6n44k0
+  url: https://magic.wizards.com/en/articles/archive/feature/podcasting-2009-world-championships-2009-11-19
+  page_key: magic.wizards.com/en/articles/archive/feature/podcasting-2009-world-championships-2009-11-19
+  lang: en
+  template: drupal
+  captured_at: '2021-09-29 02:50:30+00'
+  capture_id: 656884
+  wayback_url: https://web.archive.org/web/20210929025030id_/https://magic.wizards.com/en/articles/archive/feature/podcasting-2009-world-championships-2009-11-19
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: g9m8h9mj

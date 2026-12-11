@@ -50,6 +50,14 @@ sources:
   captured_at: '2003-07-22 04:54:01+00'
   capture_id: 2026925
   wayback_url: https://web.archive.org/web/20030722045401id_/http://wizards.com/default.asp?x=mtgcom/lexicon/6,0
+- document_id: y5ka1r6a
+  url: https://magic.wizards.com/en/articles/archive/feature/grape%C2%B7shot-ho%C2%B7mun%C2%B7cu%C2%B7lus-i%C2%B7chor%C2%B7id-2002-02-08
+  page_key: magic.wizards.com/en/articles/archive/feature/grape%C2%B7shot-ho%C2%B7mun%C2%B7cu%C2%B7lus-i%C2%B7chor%C2%B7id-2002-02-08
+  lang: en
+  template: drupal
+  captured_at: '2021-10-18 05:26:23+00'
+  capture_id: 632654
+  wayback_url: https://web.archive.org/web/20211018052623id_/https://magic.wizards.com/en/articles/archive/feature/grape%C2%B7shot-ho%C2%B7mun%C2%B7cu%C2%B7lus-i%C2%B7chor%C2%B7id-2002-02-08
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: pfrch0pt

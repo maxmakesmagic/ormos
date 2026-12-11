@@ -49,6 +49,14 @@ sources:
   captured_at: '2024-05-18 02:25:16+00'
   capture_id: 135706
   wayback_url: https://web.archive.org/web/20240518022516id_/https://magic.wizards.com/en/news/announcements/jumpstart-cards-being-replaced-mtg-arena-2020-06-17
+- document_id: 9k00y63k
+  url: https://magic.wizards.com/en/articles/archive/news/jumpstart-cards-being-replaced-mtg-arena-2020-06-17
+  page_key: magic.wizards.com/en/articles/archive/news/jumpstart-cards-being-replaced-mtg-arena-2020-06-17
+  lang: en
+  template: drupal
+  captured_at: '2022-09-13 15:25:04+00'
+  capture_id: 1099205
+  wayback_url: https://web.archive.org/web/20220913152504id_/https://magic.wizards.com/en/articles/archive/news/jumpstart-cards-being-replaced-mtg-arena-2020-06-17
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: cvz7fxaw

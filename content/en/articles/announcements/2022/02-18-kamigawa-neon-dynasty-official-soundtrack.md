@@ -49,6 +49,22 @@ sources:
   captured_at: '2024-05-18 01:45:41+00'
   capture_id: 135751
   wayback_url: https://web.archive.org/web/20240518014541id_/https://magic.wizards.com/en/news/announcements/kamigawa-neon-dynasty-official-soundtrack-2022-02-18
+- document_id: q18b1zpd
+  url: https://magic.wizards.com/en/articles/archive/news/kamigawa-neon-dynasty-official-soundtrack-2022-02-18
+  page_key: magic.wizards.com/en/articles/archive/news/kamigawa-neon-dynasty-official-soundtrack-2022-02-18
+  lang: en
+  template: drupal
+  captured_at: '2022-02-23 17:48:03+00'
+  capture_id: 1100491
+  wayback_url: https://web.archive.org/web/20220223174803id_/https://magic.wizards.com/en/articles/archive/news/kamigawa-neon-dynasty-official-soundtrack-2022-02-18
+- document_id: q18b1zpd
+  url: https://magic.wizards.com//en/articles/archive/news/kamigawa-neon-dynasty-official-soundtrack-2022-02-18
+  page_key: magic.wizards.com//en/articles/archive/news/kamigawa-neon-dynasty-official-soundtrack-2022-02-18
+  lang: en
+  template: drupal
+  captured_at: '2022-02-19 19:13:13+00'
+  capture_id: 1100490
+  wayback_url: https://web.archive.org/web/20220219191313id_/https://magic.wizards.com//en/articles/archive/news/kamigawa-neon-dynasty-official-soundtrack-2022-02-18
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: jy7hw4zn

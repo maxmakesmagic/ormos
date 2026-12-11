@@ -50,6 +50,14 @@ sources:
   captured_at: '2013-11-28 03:51:06+00'
   capture_id: 377181
   wayback_url: https://web.archive.org/web/20131128035106id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/897
+- document_id: x1580ed1
+  url: https://magic.wizards.com/en/articles/archive/arcana/glimpsing-helvault-2012-01-31
+  page_key: magic.wizards.com/en/articles/archive/arcana/glimpsing-helvault-2012-01-31
+  lang: en
+  template: drupal
+  captured_at: '2021-12-03 05:09:02+00'
+  capture_id: 168031
+  wayback_url: https://web.archive.org/web/20211203050902id_/https://magic.wizards.com/en/articles/archive/arcana/glimpsing-helvault-2012-01-31
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: sgr1skq9

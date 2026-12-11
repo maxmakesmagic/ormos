@@ -58,6 +58,14 @@ sources:
   captured_at: '2005-03-02 20:09:16+00'
   capture_id: 1932404
   wayback_url: https://web.archive.org/web/20050302200916id_/http://www.wizards.com/default.asp?x=mtgcom/daily/ash25
+- document_id: qstcvszf
+  url: https://magic.wizards.com/en/articles/archive/feature/author-changes-magicthegatheringcom-2004-07-29
+  page_key: magic.wizards.com/en/articles/archive/feature/author-changes-magicthegatheringcom-2004-07-29
+  lang: en
+  template: drupal
+  captured_at: '2022-08-17 10:23:15+00'
+  capture_id: 607851
+  wayback_url: https://web.archive.org/web/20220817102315id_/https://magic.wizards.com/en/articles/archive/feature/author-changes-magicthegatheringcom-2004-07-29
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 05dxr92g

@@ -50,6 +50,14 @@ sources:
   captured_at: '2024-05-18 03:01:24+00'
   capture_id: 186494
   wayback_url: https://web.archive.org/web/20240518030124id_/https://magic.wizards.com/en/news/feature/introduction-canadian-highlander-2016-05-17
+- document_id: 6r6rxzg6
+  url: http://magic.wizards.com/en/articles/archive/ways-play/introduction-canadian-highlander-2016-05-17
+  page_key: magic.wizards.com/en/articles/archive/ways-play/introduction-canadian-highlander-2016-05-17
+  lang: en
+  template: drupal
+  captured_at: '2016-08-08 20:44:11+00'
+  capture_id: 1231505
+  wayback_url: https://web.archive.org/web/20160808204411id_/http://magic.wizards.com/en/articles/archive/ways-play/introduction-canadian-highlander-2016-05-17
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 2gpz4pam

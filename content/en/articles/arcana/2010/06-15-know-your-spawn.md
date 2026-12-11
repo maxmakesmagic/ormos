@@ -50,6 +50,14 @@ sources:
   captured_at: '2012-04-11 18:46:11+00'
   capture_id: 360533
   wayback_url: https://web.archive.org/web/20120411184611id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/472
+- document_id: 9h8hk1cf
+  url: https://magic.wizards.com/en/articles/archive/feature/know-your-spawn-2010-06-15
+  page_key: magic.wizards.com/en/articles/archive/feature/know-your-spawn-2010-06-15
+  lang: en
+  template: drupal
+  captured_at: '2022-05-22 15:01:16+00'
+  capture_id: 640086
+  wayback_url: https://web.archive.org/web/20220522150116id_/https://magic.wizards.com/en/articles/archive/feature/know-your-spawn-2010-06-15
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: sxcpsj0e

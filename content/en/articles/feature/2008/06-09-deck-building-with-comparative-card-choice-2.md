@@ -66,6 +66,14 @@ sources:
   captured_at: '2008-07-04 11:37:22+00'
   capture_id: 2019919
   wayback_url: https://web.archive.org/web/20080704113722id_/http://www.wizards.com/default.asp?x=mtgcom/feature/461,0
+- document_id: ra2nread
+  url: http://www.wizards.com/default.asp?x=mtgcom/feature/461&=RSS-MTGCOM,0
+  page_key: wizards.com/default.asp?=RSS-MTGCOM,0&x=mtgcom/feature/461
+  lang: en
+  template: classic_asp
+  captured_at: '2008-06-13 11:02:02+00'
+  capture_id: 1262146
+  wayback_url: https://web.archive.org/web/20080613110202id_/http://www.wizards.com/default.asp?x=mtgcom/feature/461&=RSS-MTGCOM,0
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: yb6txkv9

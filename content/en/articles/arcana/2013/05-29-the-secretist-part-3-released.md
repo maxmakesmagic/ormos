@@ -50,6 +50,14 @@ sources:
   captured_at: '2014-04-12 22:07:28+00'
   capture_id: 338784
   wayback_url: https://web.archive.org/web/20140412220728id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1243
+- document_id: 51en8nkg
+  url: https://magic.wizards.com/en/articles/archive/feature/secretist-part-3-released-2013-05-29
+  page_key: magic.wizards.com/en/articles/archive/feature/secretist-part-3-released-2013-05-29
+  lang: en
+  template: drupal
+  captured_at: '2022-06-25 05:00:31+00'
+  capture_id: 666769
+  wayback_url: https://web.archive.org/web/20220625050031id_/https://magic.wizards.com/en/articles/archive/feature/secretist-part-3-released-2013-05-29
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 7m6dx1wn

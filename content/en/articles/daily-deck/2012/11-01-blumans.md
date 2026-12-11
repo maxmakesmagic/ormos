@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-05-19 16:52:49+00'
   capture_id: 384417
   wayback_url: https://web.archive.org/web/20130519165249id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1094
+- document_id: 3wg5rh5y
+  url: https://magic.wizards.com/en/articles/archive/feature/blumans-2012-11-01
+  page_key: magic.wizards.com/en/articles/archive/feature/blumans-2012-11-01
+  lang: en
+  template: drupal
+  captured_at: '2022-08-14 03:45:27+00'
+  capture_id: 610234
+  wayback_url: https://web.archive.org/web/20220814034527id_/https://magic.wizards.com/en/articles/archive/feature/blumans-2012-11-01
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 6aq7mj45
@@ -101,7 +109,7 @@ Well that is definitely the case! One of my favorite aggressive cards from the n
 
 And the deck has ways to get the Captain through. Whether you are just playing a Fiend Hunter to follow up, clear a blocker, or try to getting a little more fancy, he can definitely add up. Both Spectral Flight and Bonds of Faith turn the 2/2 into something much more, and if you manage to soulbond him up with a Silverblade Paladin, he even gets to generate double the tokens! Oh, and if you are an aggressive deck trying to battle against this, good luck against all of the first strike, my friend! 
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="andrew_daviss_azorius_aggro">
 <h2>Andrew Davis's Azorius Aggro</h2>
 <p class="archive-deck-subtitle">Standard – Winner, Silver TCQ, Pitman</p>
 <div class="archive-deck-lists">

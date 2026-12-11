@@ -50,6 +50,14 @@ sources:
   captured_at: '2005-04-04 05:30:32+00'
   capture_id: 1939655
   wayback_url: https://web.archive.org/web/20050404053032id_/http://www.wizards.com/default.asp?x=mtgcom/daily/bd127
+- document_id: 3mtq30zy
+  url: https://magic.wizards.com/en/articles/archive/learning-curve/half-and-half-and-half-2004-06-09
+  page_key: magic.wizards.com/en/articles/archive/learning-curve/half-and-half-and-half-2004-06-09
+  lang: en
+  template: drupal
+  captured_at: '2022-08-11 15:04:47+00'
+  capture_id: 738149
+  wayback_url: https://web.archive.org/web/20220811150447id_/https://magic.wizards.com/en/articles/archive/learning-curve/half-and-half-and-half-2004-06-09
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: a8mnh086
@@ -544,7 +552,7 @@ I am going to take a look at three different decks in the three very different f
 If I were going to play at US Nationals the deck I would choose would almost certainly be some variation on Elf and Nail. The deck not only has terrific match-ups against most of the field but it is a ton of fun to play. Rather than muck around with Urza lands and Cloudposts this deck relies on Forests and Vernal Bloom to accelerate its mana. It also abuses two of my favorite cards in Wood Elves and Wirewood Symbiote. Those two cards in play with Vernal Bloom and a mana creature allow you to play out up to six mana in a turn!
 
 <section class="archive-deck" data-deck>
-<h2>Elf and Nail</h2>
+<a id="elf_and_nail"></a><h2>Elf and Nail</h2>
 <p class="archive-deck-subtitle">Sameer Merchant - Winner Northwest Regional Championships</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -613,7 +621,7 @@ The other card that I added for the mirror was Fangren Firstborn—four copies i
 My deck would look something like this:
 
 <section class="archive-deck" data-deck>
-<h2>Goblin, Elf, and Nail</h2>
+<a id="goblin_elf_and_nail"></a><h2>Goblin, Elf, and Nail</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -677,7 +685,7 @@ As for Standard after the June 20th rotation of *Fifth Dawn*. Mike Flores played
 His first match of the day was against a green-black Death Cloud deck and even though he pulled out the match it illustrated how Mike's day was going to play out. He would set himself up for a dominant long game and he would be devastated in one turn by a Flashfires or Death Cloud. 
 
 <section class="archive-deck" data-deck>
-<h2>Green-White Control</h2>
+<a id="green-white_control"></a><h2>Green-White Control</h2>
 <p class="archive-deck-subtitle">Mike Flores - Northeast Regionals</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -745,7 +753,7 @@ I have already written about another green-white deck last week with Astral Slid
 The final deck I want to look at today was one that cruised under the radar at Kobe despite earning its pilot over three grand and finishing in sixteenth place. A similar build also placed Romaine Clere in 21st and earned him better than $2,000.
 
 <section class="archive-deck" data-deck>
-<h2>Stupid Mono Green</h2>
+<a id="stupid_mono_green"></a><h2>Stupid Mono Green</h2>
 <p class="archive-deck-subtitle">Sylvain Lauriol - Pro Tour Kobe 16th Place</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

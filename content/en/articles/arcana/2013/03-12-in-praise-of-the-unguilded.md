@@ -50,6 +50,14 @@ sources:
   captured_at: '2014-02-17 07:12:16+00'
   capture_id: 336827
   wayback_url: https://web.archive.org/web/20140217071216id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1187
+- document_id: fprwmswg
+  url: https://magic.wizards.com/en/articles/archive/feature/praise-unguilded-2013-03-12
+  page_key: magic.wizards.com/en/articles/archive/feature/praise-unguilded-2013-03-12
+  lang: en
+  template: drupal
+  captured_at: '2022-10-07 06:34:39+00'
+  capture_id: 656990
+  wayback_url: https://web.archive.org/web/20221007063439id_/https://magic.wizards.com/en/articles/archive/feature/praise-unguilded-2013-03-12
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: wkkp4kd6

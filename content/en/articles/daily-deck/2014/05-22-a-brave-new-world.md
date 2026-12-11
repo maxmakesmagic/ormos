@@ -49,6 +49,14 @@ sources:
   captured_at: '2022-01-22 00:57:55+00'
   capture_id: 274010
   wayback_url: https://web.archive.org/web/20220122005755id_/https://magic.wizards.com/en/articles/archive/daily-deck/brave-new-world-2014-05-22
+- document_id: krdswn5v
+  url: https://magic.wizards.com/en/articles/archive/feature/brave-new-world-2014-05-22
+  page_key: magic.wizards.com/en/articles/archive/feature/brave-new-world-2014-05-22
+  lang: en
+  template: drupal
+  captured_at: '2022-08-17 10:47:22+00'
+  capture_id: 611434
+  wayback_url: https://web.archive.org/web/20220817104722id_/https://magic.wizards.com/en/articles/archive/feature/brave-new-world-2014-05-22
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: a9xfzr6p

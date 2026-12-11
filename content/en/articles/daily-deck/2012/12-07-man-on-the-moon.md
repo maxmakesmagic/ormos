@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-05-07 23:29:47+00'
   capture_id: 384663
   wayback_url: https://web.archive.org/web/20130507232947id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1120
+- document_id: ny7249ww
+  url: https://magic.wizards.com/en/articles/archive/feature/man-moon-2012-12-07
+  page_key: magic.wizards.com/en/articles/archive/feature/man-moon-2012-12-07
+  lang: en
+  template: drupal
+  captured_at: '2022-07-02 05:36:52+00'
+  capture_id: 644379
+  wayback_url: https://web.archive.org/web/20220702053652id_/https://magic.wizards.com/en/articles/archive/feature/man-moon-2012-12-07
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: y2rrkexa
@@ -150,7 +158,7 @@ Enter Jules Robins, over at Gathering**Magic**.com, who has been on a tear latel
 
 That said, Patron also enables some cool combos in addition to just ramping your lands. For example, what would happen if you had Patron of the Moon, Meloku the Clouded Mirror, and an Amulet of Vigor all in play? That is quite a lot of Spirits. But going even further, what if one of our lands was a Temple of the False God? There are all kinds of unique little interactions and combos in the list that you should definitely try out for yourself! To read more about the deck, [check out Jules's article](http://www.gatheringmagic.com/julesrobins-commander-deck-lists-patron-of-the-moon-120312-utter-lunacy/). 
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="jules_robinss_the_patrons_estate">
 <h2>Jules Robins's The Patron’s Estate</h2>
 <p class="archive-deck-subtitle">Commander – Patron of the Moon</p>
 <div class="archive-deck-lists">

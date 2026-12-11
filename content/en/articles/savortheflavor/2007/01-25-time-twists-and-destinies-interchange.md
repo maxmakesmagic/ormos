@@ -58,6 +58,14 @@ sources:
   captured_at: '2007-10-21 02:28:54+00'
   capture_id: 1958486
   wayback_url: https://web.archive.org/web/20071021022854id_/http://wizards.com/default.asp?x=mtgcom/daily/mc74
+- document_id: 7x5a26qy
+  url: https://magic.wizards.com/en/articles/archive/time-twists-and-destinies-interchange-2007-01-25
+  page_key: magic.wizards.com/en/articles/archive/time-twists-and-destinies-interchange-2007-01-25
+  lang: en
+  template: drupal
+  captured_at: '2022-08-10 20:16:16+00'
+  capture_id: 1198843
+  wayback_url: https://web.archive.org/web/20220810201616id_/https://magic.wizards.com/en/articles/archive/time-twists-and-destinies-interchange-2007-01-25
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: axdaqz6r

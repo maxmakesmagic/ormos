@@ -49,6 +49,14 @@ sources:
   captured_at: '2016-07-22 22:07:00+00'
   capture_id: 278437
   wayback_url: https://web.archive.org/web/20160722220700id_/http://magic.wizards.com/en/articles/archive/daily-deck/modern-green-white-elves-2015-06-17
+- document_id: tgpbytb5
+  url: https://magic.wizards.com/en/news/feature/modern-green-white-elves-2015-06-17
+  page_key: magic.wizards.com/en/news/feature/modern-green-white-elves-2015-06-17
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 03:24:50+00'
+  capture_id: 187675
+  wayback_url: https://web.archive.org/web/20240518032450id_/https://magic.wizards.com/en/news/feature/modern-green-white-elves-2015-06-17
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: cs47r52w

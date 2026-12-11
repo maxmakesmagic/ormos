@@ -66,6 +66,14 @@ sources:
   captured_at: '2008-06-05 00:12:13+00'
   capture_id: 1916414
   wayback_url: https://web.archive.org/web/20080605001213id_/http://www.wizards.com/default.asp?x=mtgcom/daily/20080602,,en
+- document_id: rq9e0vsp
+  url: https://magic.wizards.com/en/articles/archive/news/changes-2008-06-02
+  page_key: magic.wizards.com/en/articles/archive/news/changes-2008-06-02
+  lang: en
+  template: drupal
+  captured_at: '2022-05-18 03:49:47+00'
+  capture_id: 1094707
+  wayback_url: https://web.archive.org/web/20220518034947id_/https://magic.wizards.com/en/articles/archive/news/changes-2008-06-02
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: gdxbdw6q

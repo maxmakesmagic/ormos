@@ -49,6 +49,14 @@ sources:
   captured_at: '2017-08-16 05:21:51+00'
   capture_id: 707127
   wayback_url: https://web.archive.org/web/20170816052151id_/http://magic.wizards.com/en/articles/archive/how-build/how-build-black-2016-12-06
+- document_id: strb9cbn
+  url: https://magic.wizards.com/en/news/feature/how-build-black-2016-12-06
+  page_key: magic.wizards.com/en/news/feature/how-build-black-2016-12-06
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 02:53:26+00'
+  capture_id: 184225
+  wayback_url: https://web.archive.org/web/20240518025326id_/https://magic.wizards.com/en/news/feature/how-build-black-2016-12-06
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: xw76c201

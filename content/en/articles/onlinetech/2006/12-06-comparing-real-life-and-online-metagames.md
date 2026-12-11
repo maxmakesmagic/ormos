@@ -58,6 +58,14 @@ sources:
   captured_at: '2007-05-17 17:31:05+00'
   capture_id: 1950621
   wayback_url: https://web.archive.org/web/20070517173105id_/http://www.wizards.com/default.asp?x=mtgcom/daily/fk16
+- document_id: 25vyjngm
+  url: https://magic.wizards.com/en/articles/archive/feature/comparing-real-life-and-online-metagames-2006-12-06
+  page_key: magic.wizards.com/en/articles/archive/feature/comparing-real-life-and-online-metagames-2006-12-06
+  lang: en
+  template: drupal
+  captured_at: '2022-01-26 14:03:38+00'
+  capture_id: 616039
+  wayback_url: https://web.archive.org/web/20220126140338id_/https://magic.wizards.com/en/articles/archive/feature/comparing-real-life-and-online-metagames-2006-12-06
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: 5wher8jq
@@ -679,7 +687,7 @@ Apart from those major archetypes, I expect that many other decks will stick aro
 How about the other decks that I haven't mentioned yet? I either don't think they are that good or inferior to a similar deck, or I expect them to die out. Lastly, I think there are two interesting decks coming out of Worlds that I expect (and urge) the online players to pick up: Øyvind Andersen's Panda Connection deck, and Guillaume Wafo-Tapa's Dralnu du Louvre deck. Brian-David-Marshall featured those decks in his [timeshifted column](/en/articles/swimmingwithsharks/2006/11-30-swimming-in-the-seine) last week. We'll see if my predictions hold up. Now, I want to discuss my Angelfire deck, which I played at Worlds to a 4-2 record, and which Tiago Chan piloted to a top 8 finish. 
 
 <section class="archive-deck" data-deck>
-<h2>Angelfire</h2>
+<a id="angelfire"></a><h2>Angelfire</h2>
 <p class="archive-deck-subtitle">By Frank Karsten</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -767,7 +775,7 @@ Both ***Magic** Online* and the World Championships show that Gifts Rock and Aff
 Now, I will show my version of Extended Boros Deck Wins, which Tiago Chan piloted to the top 8, and which Jeroen Remie and Wessel Oomens played to a 5-1 record. It is different from most Boros decks because it splashes green.
 
 <section class="archive-deck" data-deck>
-<h2>Boros Deck Wins</h2>
+<a id="boros_deck_wins"></a><h2>Boros Deck Wins</h2>
 <p class="archive-deck-subtitle">By Frank Karsten</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

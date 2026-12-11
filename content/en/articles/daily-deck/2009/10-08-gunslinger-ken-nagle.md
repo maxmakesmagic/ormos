@@ -49,6 +49,14 @@ sources:
   captured_at: '2010-01-22 02:04:13+00'
   capture_id: 388518
   wayback_url: https://web.archive.org/web/20100122020413id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/deck/294
+- document_id: kknhmr9b
+  url: https://magic.wizards.com/en/articles/archive/feature/gunslinger-ken-nagle-2009-10-08
+  page_key: magic.wizards.com/en/articles/archive/feature/gunslinger-ken-nagle-2009-10-08
+  lang: en
+  template: drupal
+  captured_at: '2022-01-18 20:47:08+00'
+  capture_id: 633618
+  wayback_url: https://web.archive.org/web/20220118204708id_/https://magic.wizards.com/en/articles/archive/feature/gunslinger-ken-nagle-2009-10-08
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 5pgtrrdp
@@ -265,7 +273,7 @@ render_recovery:
 *Ken Nagle played in the Champion Challenge at the Roanoke, VA Prerelease:* 
 
 <section class="archive-deck" data-deck>
-<h2>Ken Nagle's White-Blue-Red Trap Control</h2>
+<a id="ken_nagles_white-blue-red_trap_control"></a><h2>Ken Nagle's White-Blue-Red Trap Control</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>

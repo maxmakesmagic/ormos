@@ -42,6 +42,14 @@ sources:
   captured_at: '2012-09-04 01:01:25+00'
   capture_id: 807627
   wayback_url: https://web.archive.org/web/20120904010125id_/http://wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/zm15
+- document_id: xfbw99b2
+  url: https://magic.wizards.com/en/articles/archive/feature/safari-so-good-2005-10-19
+  page_key: magic.wizards.com/en/articles/archive/feature/safari-so-good-2005-10-19
+  lang: en
+  template: drupal
+  captured_at: '2022-08-09 07:41:17+00'
+  capture_id: 665857
+  wayback_url: https://web.archive.org/web/20220809074117id_/https://magic.wizards.com/en/articles/archive/feature/safari-so-good-2005-10-19
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 8fpcm7yg
@@ -173,7 +181,7 @@ Tribal decks, however, seem like a great way to go, especially because they can 
 Zirilan of the Claw has been a staple of casual decks since it was printed. The ability to fish a giant firebreathing monster out of your deck and hurl it across the table on a suicide mission *every turn* . . . how could it get much better than that? With better Dragon selection, of course. Zirilan's new favorite pet is Kilnmouth Dragon. The problem with the Zirilan plan has always been pesky chump blockers in the air (as featured in today's second deck). A puny pigeon shouldn't halt the screaming onrush of a mighty 8-ton flame-spewing behemoth, but it does. Poor, dumb, easily distracted Dragons. But if you fetch Kilnmouth Dragon, you can amplify it and tap it to send its damage straight to your opponent's head. Then, before it's removed from the game at the end of the turn, you might as well Fling it at your opponent to add injury to injury. Ow ow ow ow **OW!** Just in case you don't have the Dragons in hand needed to amplify Kilny, Zirilan can whistle for other options, like the trampling, rampaging Teeka's Dragon or the pingy Shivan Hellkite. Just in case you don't have Zirilan or Sneak Attack, some mana acceleration (Fire Diamond, Urza's Incubator, Ancient Tomb) makes it easier to actually play your Dragons the hard way. Fire in the hole!
 
 <section class="archive-deck" data-deck>
-<h2>Zirilan's Kiln</h2>
+<a id="zirilans_kiln"></a><h2>Zirilan's Kiln</h2>
 <p class="archive-deck-subtitle">Type 1-legal Dragon deck</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -231,7 +239,7 @@ Make your own Dragon mix! If you have cards from the *Starter* game, try the rar
 That's right, a Jar Jar Binks pun. For the three of you still reading this column after that atrocity, allow me to draw your attention to another *Mirage* card that caught my eye: Sacred Mesa. It's very similar to Mobilization (they're both rare ![2 Mana](https://i.ormos.uk/f9/cc/f9cc8a15b009997919d58ad79964384351495d1b6c9231f938316577453038a8.gif)![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif) enchantments that pump out 1/1 white creature tokens with special abilities); so what would make it a better choice for your deck than the newer card? Flying can be better than not tapping to attack, so that's something. But the key is to turn the Mesa's drawback (you must sacrifice a Pegasus every turn or lose the enchantment) into a positive attribute. It's not a bug, it's a feature! The knowledge that you want to sacrifice a creature every turn can steer your deckbuilding efforts in very specific directions. Another *Mirage* card that goes hand in hoof with the Mesa is Asmira, Holy Avenger. Asmira is guaranteed to grow every turn with the Mesa out. What new cards are hip enough to kick it old school? Soulcatcher also grows every turn thanks to the crash-landing Pegasusses, Shared Triumph pumps up the Pegases, and Mirari's Wake lets you produce twice as many Pegasi that are each twice as big as before. Throw in some more ways to take advantage of your fly-into-the-mountainside critters (I went with Bequeathal, Fecundity, and Foster; Pattern of Rebirth is also a nice option) and some mana production so you can churn out a flock at a time, and you have yourself a deck.
 
 <section class="archive-deck" data-deck>
-<h2>Horsefeathers</h2>
+<a id="horsefeathers"></a><h2>Horsefeathers</h2>
 <p class="archive-deck-subtitle">Type 1-legal Pegasus deck</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -296,7 +304,7 @@ Another *Mirage* card that lured me in with promises of candy and toys is Malign
 [A few weeks ago](/en/articles/houseofcards/2003/03-20-luck-of-the-draw), I trotted out a deck that wins by shoveling more and more cards into your opponent's hand, and Malignant Growth supports a similar strategy. It deals damage as well, but that means its focus is divided. The Growth wants to win by damage and it wants to win by decking. They're both fine ideas, but one of them is going to be wasted — unless there's a converter of some sort. Crumbling Sanctuary turns the damage part into a decking strategy. Iron Maiden turns the decking part into a damage strategy. Dreamborn Muse turns the decking strategy into an even-more-decking strategy. Clear the Land is fun because it accelerates your mana so you can keep up with the cumulative upkeep while slicing off a chunk of your opponent's deck. Add in some bounce for control, and Malignant Growth is ready to party.
 
 <section class="archive-deck" data-deck>
-<h2>Much Maligned</h2>
+<a id="much_maligned"></a><h2>Much Maligned</h2>
 <p class="archive-deck-subtitle">Type 1-legal Malignant Growth deck</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -358,7 +366,7 @@ Phasing had to have been created for the express purpose of annoying people, rig
 The best part is that after you rattle this off, *your friends won't believe you!* And why should they? Even I think you're making that hogwash up. This next deck has nothing but phasing cards and cards that enable phasing. It uses no rare cards, so even if you own none of these, you should be able to affordably grab the pieces of the deck at your local card shop. Then play creatures with phasing, creatures that might have phasing, and cards that give your opponent's stuff phasing. Cards pop in, cards blink out. Toggle the whole board with Time and Tide. I dare you to keep track of what's where when. You might never win a single game with this deck, but that's hardly the point. The look on your friends' faces and the constant stream of groans will be reward enough.
 
 <section class="archive-deck" data-deck>
-<h2>Set Phasers to Stun</h2>
+<a id="set_phasers_to_stun"></a><h2>Set Phasers to Stun</h2>
 <p class="archive-deck-subtitle">Mirage block phasing deck</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

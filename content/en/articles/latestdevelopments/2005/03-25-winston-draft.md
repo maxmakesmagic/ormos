@@ -77,6 +77,14 @@ sources:
   captured_at: '2007-07-07 05:59:18+00'
   capture_id: 1929086
   wayback_url: https://web.archive.org/web/20070707055918id_/http://www.wizards.com/default.asp?x=mtgcom/daily/af59
+- document_id: t1dxpmhg
+  url: https://magic.wizards.com/en/news/feature/winston-draft-2005-03-25
+  page_key: magic.wizards.com/en/news/feature/winston-draft-2005-03-25
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 04:18:39+00'
+  capture_id: 196359
+  wayback_url: https://web.archive.org/web/20240518041839id_/https://magic.wizards.com/en/news/feature/winston-draft-2005-03-25
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: 6q0crtgk

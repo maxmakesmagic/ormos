@@ -58,6 +58,14 @@ sources:
   captured_at: '2005-02-27 06:21:17+00'
   capture_id: 1963741
   wayback_url: https://web.archive.org/web/20050227062117id_/http://www.wizards.com/default.asp?x=mtgcom/daily/mg117,,it
+- document_id: j9pm09dy
+  url: https://magic.wizards.com/en/articles/archive/feature/peeking-black-box-2004-04-01
+  page_key: magic.wizards.com/en/articles/archive/feature/peeking-black-box-2004-04-01
+  lang: en
+  template: drupal
+  captured_at: '2021-05-09 17:28:17+00'
+  capture_id: 654670
+  wayback_url: https://web.archive.org/web/20210509172817id_/https://magic.wizards.com/en/articles/archive/feature/peeking-black-box-2004-04-01
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 6xv9whs6
@@ -183,7 +191,7 @@ We've seen the idea behind Mind Theft recycled since then. Grinning Totem did it
 Yes, Mind Theft is the key to a ridiculously elaborate plan that lets you win the game by forcing your opponent to Reanimate your Phage the Untouchable. Your opponent probably won't have a Reanimate, so Mind Theft will give him one. He probably won't want to play it, so Word of Command or Mindslaver will force him to. He might not have the right mana to play it, so we'll need to slap Tainted Well on one of his lands. He might want to Reanimate something—anything!—other than Phage, so we have to keep the graveyards clear. All in all, it seems pretty simple:
 
 <section class="archive-deck" data-deck>
-<h2>Fate of Phage</h2>
+<a id="fate_of_phage"></a><h2>Fate of Phage</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -245,7 +253,7 @@ While I had the Black Box open, I figured it was my duty as a good employee to r
 The Curse doesn't seem like anything special at first. It's a cross between a Mana Flarey Wild Growth and a Kudzu. And no one ever had anything particularly nice to say about Kudzu. But there is a huge difference: When a Kudzufied (or, later, Steam Vinesified) land was tapped and destroyed, the controller of the land (probably your opponent) slapped the enchantment on a new land (probably yours). However, when a Curse of Nazired land was tapped and destroyed, *you* slapped it on a new land. Keep putting it on your own land, and you have a proto-Squandered Resources. Keep putting it on your opponent's land, and you have reusable land destruction with the help of an Icy Manipulator. (That's right: The enchanted land only makes more mana when it's tapped for mana. But it's destroyed when it's tapped *for any reason*.)
 
 <section class="archive-deck" data-deck>
-<h2>The Cursed, Cursed, Cursed Land</h2>
+<a id="the_cursed_cursed_cursed_land"></a><h2>The Cursed, Cursed, Cursed Land</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -310,7 +318,7 @@ What can we do with Teferi's Domain that doesn't rip the universe into a million
 2) Play with permanents with leaves-play effects. They'll all gain phasing, which means you'll repeatedly get whatever leaves-play benefit they have in store. (Remember that phasing out triggers leaves-play effects, but phasing in doesn't trigger comes-into-play effects.) This interaction has already been exploited in Wormfang Manta-Teferi's Curse decks, but it can certainly be used here too. I also chose to use Laquatus's Champion and Soul Scourge to gain life, Thalakos Seer to draw cards, Phyrexian Bloodstock to take care of any white creatures lurking about, Funeral March to repeatedly Edict my opponent, and Sundering Titan to blow up basic lands. In fact, I didn't include any basic lands in my deck so I'd be immune to the Titan's Sundering.
 
 <section class="archive-deck" data-deck>
-<h2>Domain of the Game</h2>
+<a id="domain_of_the_game"></a><h2>Domain of the Game</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>

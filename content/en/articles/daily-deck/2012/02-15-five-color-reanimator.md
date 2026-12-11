@@ -49,6 +49,14 @@ sources:
   captured_at: '2012-12-23 02:47:40+00'
   capture_id: 392847
   wayback_url: https://web.archive.org/web/20121223024740id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/908
+- document_id: dztyn57x
+  url: https://magic.wizards.com/en/articles/archive/feature/five-color-reanimator-2012-02-15
+  page_key: magic.wizards.com/en/articles/archive/feature/five-color-reanimator-2012-02-15
+  lang: en
+  template: drupal
+  captured_at: '2021-10-23 10:56:34+00'
+  capture_id: 627019
+  wayback_url: https://web.archive.org/web/20211023105634id_/https://magic.wizards.com/en/articles/archive/feature/five-color-reanimator-2012-02-15
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 7etqqzxq
@@ -108,7 +116,7 @@ Could this deck play a major role in Standard going forward? It certainly has al
   
 
 <section class="archive-deck" data-deck>
-<h2>Raphael Levy's Frites</h2>
+<a id="raphael_levys_frites"></a><h2>Raphael Levy's Frites</h2>
 <p class="archive-deck-subtitle">Standard – Pro Tour Dark Ascension</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

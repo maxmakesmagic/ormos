@@ -50,6 +50,14 @@ sources:
   captured_at: '2013-12-11 17:48:41+00'
   capture_id: 368542
   wayback_url: https://web.archive.org/web/20131211174841id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/599
+- document_id: wsdetxrx
+  url: https://magic.wizards.com/en/articles/archive/announcing-action-2010-12-09
+  page_key: magic.wizards.com/en/articles/archive/announcing-action-2010-12-09
+  lang: en
+  template: drupal
+  captured_at: '2022-08-08 20:35:31+00'
+  capture_id: 142155
+  wayback_url: https://web.archive.org/web/20220808203531id_/https://magic.wizards.com/en/articles/archive/announcing-action-2010-12-09
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: zwza0jw7

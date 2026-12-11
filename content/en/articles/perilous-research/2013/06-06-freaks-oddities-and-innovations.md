@@ -49,6 +49,14 @@ sources:
   captured_at: '2014-02-17 00:01:39+00'
   capture_id: 670986
   wayback_url: https://web.archive.org/web/20140217000139id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/pr/250
+- document_id: xkkm7rhm
+  url: https://magic.wizards.com/en/articles/archive/top-decks/freaks-oddities-and-innovations-2013-06-06
+  page_key: magic.wizards.com/en/articles/archive/top-decks/freaks-oddities-and-innovations-2013-06-06
+  lang: en
+  template: drupal
+  captured_at: '2022-01-17 15:28:30+00'
+  capture_id: 1206189
+  wayback_url: https://web.archive.org/web/20220117152830id_/https://magic.wizards.com/en/articles/archive/top-decks/freaks-oddities-and-innovations-2013-06-06
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: jkx65h6z
@@ -203,7 +211,7 @@ Hello and welcome back to Perilous Research, DailyMTG.com's exclusive **Magic On
 The past week's **Magic Online** events were, once again, dominated by Jund, Red-Green Aggro, and Junk Rites. The wisest deck builders will often use the three or four most dominant decks as hurdles for their newest creations. Today, I'm going to take a look at the newest innovations to come out of **Magic Online**. Let's jump right into some decklists! 
 
 <section class="archive-deck" data-deck>
-<h2>Xanzure's Rites</h2>
+<a id="xanzures_rites"></a><h2>Xanzure's Rites</h2>
 <p class="archive-deck-subtitle">Standard – 3rd Place, Magic Online Premier #5492650</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -294,7 +302,7 @@ Against Jund, this deck wants to maximize the value it gets out of Angel of Sere
 This archetype is extremely new and there are still a few different versions floating around. Some versions use Sire of Insanity as an additional graveyard enabler and KO against control and Jund players who don't have a Ground Seal in play. 
 
 <section class="archive-deck" data-deck>
-<h2>ihatepants's Rites Control</h2>
+<a id="ihatepantss_rites_control"></a><h2>ihatepants's Rites Control</h2>
 <p class="archive-deck-subtitle">Standard – 4–0, Magic Online Daily #5457888</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -357,7 +365,7 @@ This archetype is extremely new and there are still a few different versions flo
 
 
 <section class="archive-deck" data-deck>
-<h2>_VFS_'s Red-White-Blue Control</h2>
+<a id="_vfs_s_red-white-blue_control"></a><h2>_VFS_'s Red-White-Blue Control</h2>
 <p class="archive-deck-subtitle">Standard – 1st Place, Magic Online Premier #5492629</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -442,7 +450,7 @@ It may not be entirely new, but the Red-White-Blue Control decks are still alive
   
 
 <section class="archive-deck" data-deck>
-<h2>akiaya's Borzhov Midrange</h2>
+<a id="akiayas_borzhov_midrange"></a><h2>akiaya's Borzhov Midrange</h2>
 <p class="archive-deck-subtitle">Standard – 4th Place, Magic Online Premier #5492629</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -522,7 +530,7 @@ It may not be entirely new, but the Red-White-Blue Control decks are still alive
   
 
 <section class="archive-deck" data-deck>
-<h2>mikev1919's Golgari</h2>
+<a id="mikevs_golgari"></a><h2>mikev1919's Golgari</h2>
 <p class="archive-deck-subtitle">Standard – 4–0, Magic Online Daily #5492612</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -599,7 +607,7 @@ Decks like this have been doing remarkably well as of late. The deck is about th
   
 
 <section class="archive-deck" data-deck>
-<h2>shishiwaka's Delver</h2>
+<a id="shishiwakas_delver"></a><h2>shishiwaka's Delver</h2>
 <p class="archive-deck-subtitle">Standard – 4–0, Magic Online Daily #5492578</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -678,7 +686,7 @@ When the deck draws Delver and/or Geist early, you want to be as aggressive as p
   
 
 <section class="archive-deck" data-deck>
-<h2>Aldevab's Bant</h2>
+<a id="aldevabs_bant"></a><h2>Aldevab's Bant</h2>
 <p class="archive-deck-subtitle">Standard – 4–0, Magic Online Daily #5492612</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

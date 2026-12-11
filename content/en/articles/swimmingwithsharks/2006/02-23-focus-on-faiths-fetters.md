@@ -68,6 +68,14 @@ sources:
   captured_at: '2006-03-22 13:46:15+00'
   capture_id: 1335849
   wayback_url: https://web.archive.org/web/20060322134615id_/http://www.wizards.com/default.asp?x=mtgcom/daily/mf82&amp;=RSS-MTGCOM
+- document_id: abzcn5pr
+  url: https://magic.wizards.com/en/articles/archive/feature/focus-faith%E2%80%99s-fetters-2006-02-23
+  page_key: magic.wizards.com/en/articles/archive/feature/focus-faith%E2%80%99s-fetters-2006-02-23
+  lang: en
+  template: drupal
+  captured_at: '2021-11-29 09:53:26+00'
+  capture_id: 627252
+  wayback_url: https://web.archive.org/web/20211129095326id_/https://magic.wizards.com/en/articles/archive/feature/focus-faith%E2%80%99s-fetters-2006-02-23
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: 7mx06vn7
@@ -732,7 +740,7 @@ To say my first impression of Faith's Fetters was wrong would be an understateme
 Just look at the Top 8 from this past World Championships. Faith's Fetters made it into three decks with vastly different plans, where they all used the same card for vastly different reasons:
 
 <section class="archive-deck" data-deck>
-<h2>Akira Asahara</h2>
+<a id="akira_asahara"></a><h2>Akira Asahara</h2>
 <p class="archive-deck-subtitle">2005 Worlds Top 8 - Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -787,7 +795,7 @@ Just look at the Top 8 from this past World Championships. Faith's Fetters made 
 
 
 <section class="archive-deck" data-deck>
-<h2>Andre Coimbra</h2>
+<a id="andre_coimbra"></a><h2>Andre Coimbra</h2>
 <p class="archive-deck-subtitle">2005 Worlds Top 8 - Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -848,7 +856,7 @@ Just look at the Top 8 from this past World Championships. Faith's Fetters made 
 
 
 <section class="archive-deck" data-deck>
-<h2>Shuhei Nakamura</h2>
+<a id="shuhei_nakamura"></a><h2>Shuhei Nakamura</h2>
 <p class="archive-deck-subtitle">2005 Worlds Top 8 - Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

@@ -49,6 +49,14 @@ sources:
   captured_at: '2021-09-26 04:33:27+00'
   capture_id: 740787
   wayback_url: https://web.archive.org/web/20210926043327id_/https://magic.wizards.com/en/articles/archive/level-one/draft-walkthrough-2015-02-23
+- document_id: 2qw0m5jr
+  url: https://magic.wizards.com/en/news/feature/draft-walkthrough-2015-02-23
+  page_key: magic.wizards.com/en/news/feature/draft-walkthrough-2015-02-23
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 03:22:57+00'
+  capture_id: 170374
+  wayback_url: https://web.archive.org/web/20240518032257id_/https://magic.wizards.com/en/news/feature/draft-walkthrough-2015-02-23
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 819xcv7e

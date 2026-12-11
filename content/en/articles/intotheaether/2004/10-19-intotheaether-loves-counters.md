@@ -50,6 +50,14 @@ sources:
   captured_at: '2005-04-05 01:59:22+00'
   capture_id: 1957075
   wayback_url: https://web.archive.org/web/20050405015922id_/http://www.wizards.com/default.asp?x=mtgcom/daily/jm70,,fr
+- document_id: sa4tw47p
+  url: https://magic.wizards.com/en/articles/archive/feature/intotheaether-loves-counters-2004-10-19
+  page_key: magic.wizards.com/en/articles/archive/feature/intotheaether-loves-counters-2004-10-19
+  lang: en
+  template: drupal
+  captured_at: '2022-01-20 06:04:46+00'
+  capture_id: 636224
+  wayback_url: https://web.archive.org/web/20220120060446id_/https://magic.wizards.com/en/articles/archive/feature/intotheaether-loves-counters-2004-10-19
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 4ne9wy6k
@@ -1990,7 +1998,7 @@ Man-Lands: Blinkmoth Nexus, Stalking Stones.
 
 The result:
 
-<table><tbody><tr><td><img src="https://i.ormos.uk/dc/12/dc12b9c1e939289f6bee35666f67243cf213e7e463c41a5b1bfaaf30fa343ae2.jpg"></td><td><img src="https://i.ormos.uk/38/ff/38ffb626620d9bd97eb2e5a38f393ef8df8f46f3dea283a2c2e2f94cc092773f.jpg"></td><td><img src="https://i.ormos.uk/32/5e/325e174c0225ae0d3af86e47ee0fb571531bf284ace88b2b896e9599fd027c27.jpg"></td></tr>&#10;<tr><td><img src="https://i.ormos.uk/0a/72/0a72a998d97c36b5cf4d1301f2d7ccefceef07606590bfea8079f36a75eb5f74.jpg"></td><td>&#10;<table>&#10;<tbody><tr>&#10;<td colspan="3"><a href="https://web.archive.org/web/20041019000000/http://www.wizards.com/magic/decks/ITA_101904_trueblue.dec"><img alt="Download this deck as a Magic Online .dec file" src="https://i.ormos.uk/48/df/48df5ca14d9b259d6ddc8ba7a6f0967075fc736bb2ea679ec29e4feebe2309cd.gif"></a><p><b>True Blue</b><br> Singleton deck<br>60 cards&#10;</p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td colspan="3"></td>&#10;</tr>&#10;<tr>&#10;<td>22 &#10;	<a>Island</a><br>1 &#10;	<a>Blinkmoth Nexus</a><br>1 &#10;	<a>Lonely Sandbar</a><br>1 &#10;	<a>Stalking Stones</a><br><hr>25 land&#10;&#10; &#10;            </td>&#10;<td>1 &#10;	<a>Silver Myr</a><br>1 &#10;	<a>Solemn Simulacrum</a><br>1 &#10;	<a>Cognivore</a><br><hr>3 creatures&#10;&#10; &#10;            </td>&#10;<td>1 &#10;	<a>Chain of Vapor</a><br>1 &#10;	<a>Conjurer's Bauble</a><br>1 &#10;	<a>Obsessive Search</a><br>1 &#10;	<a>Opt</a><br>1 &#10;	<a>Peek</a><br>1 &#10;	<a>Fabricate</a><br>1 &#10;	<a>Serum Visions</a><br>1 &#10;	<a>Condescend</a><br>1 &#10;	<a>Syncopate</a><br>1 &#10;	<a>Sky Diamond</a><br>1 &#10;	<a>Star Compass</a><br>1 &#10;	<a>Talisman of Progress</a><br>1 &#10;	<a>Mana Leak</a><br>1 &#10;	<a>Standstill</a><br>1 &#10;	<a>Counterspell</a><br>1 &#10;	<a>Staff of Domination</a><br>1 &#10;	<a>Vedalken Shackles</a><br>1 &#10;	<a>Circular Logic</a><br>1 &#10;	<a>Complicate</a><br>1 &#10;	<a>Exclude</a><br>1 &#10;	<a>Repulse</a><br>1 &#10;	<a>Rushing River</a><br>1 &#10;	<a>Icy Manipulator</a><br>1 &#10;	<a>Deep Analysis</a><br>1 &#10;	<a>Fact or Fiction</a><br>1 &#10;	<a>Inspiration</a><br>1 &#10;	<a>Concentrate</a><br>1 &#10;	<a>Discombobulate</a><br>1 &#10;	<a>Last Word</a><br>1 &#10;	<a>Rewind</a><br>1 &#10;	<a>Bribery</a><br>1 &#10;	<a>Persuasion</a><br><hr>32 other spells&#10;&#10; &#10;            </td>&#10;</tr>&#10;</tbody></table>&#10;</td><td><img src="https://i.ormos.uk/67/d9/67d900e12213f689bdf605cf2c381fa91a32dd523050b5c0578e97908ada0ef8.jpg"></td></tr>&#10;<tr><td><img src="https://i.ormos.uk/c6/f8/c6f8d56b8b03dc3f42dd27f8009b8f96f45c517be16c894ba2ba4ed7f5fa26bb.jpg"></td><td><img src="https://i.ormos.uk/cf/28/cf28ee9cfec87fd7f73e406189f200b43515c2fe9faf07bc50acdde49dbd2bbe.jpg"></td><td><img src="https://i.ormos.uk/74/06/740650ba45b3ea48732dd5a4f68e29e4cdf7d6deead7ed98425e1ccdd08bc023.jpg"></td></tr>&#10;</tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/dc/12/dc12b9c1e939289f6bee35666f67243cf213e7e463c41a5b1bfaaf30fa343ae2.jpg"></td><td><img src="https://i.ormos.uk/38/ff/38ffb626620d9bd97eb2e5a38f393ef8df8f46f3dea283a2c2e2f94cc092773f.jpg"></td><td><img src="https://i.ormos.uk/32/5e/325e174c0225ae0d3af86e47ee0fb571531bf284ace88b2b896e9599fd027c27.jpg"></td></tr>&#10;<tr><td><img src="https://i.ormos.uk/0a/72/0a72a998d97c36b5cf4d1301f2d7ccefceef07606590bfea8079f36a75eb5f74.jpg"></td><td>&#10;<table>&#10;<tbody><tr>&#10;<td colspan="3"><a id="true_blue"></a><a href="https://web.archive.org/web/20041019000000/http://www.wizards.com/magic/decks/ITA_101904_trueblue.dec"><img alt="Download this deck as a Magic Online .dec file" src="https://i.ormos.uk/48/df/48df5ca14d9b259d6ddc8ba7a6f0967075fc736bb2ea679ec29e4feebe2309cd.gif"></a><p><b>True Blue</b><br> Singleton deck<br>60 cards&#10;</p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td colspan="3"></td>&#10;</tr>&#10;<tr>&#10;<td>22 &#10;	<a>Island</a><br>1 &#10;	<a>Blinkmoth Nexus</a><br>1 &#10;	<a>Lonely Sandbar</a><br>1 &#10;	<a>Stalking Stones</a><br><hr>25 land&#10;&#10; &#10;            </td>&#10;<td>1 &#10;	<a>Silver Myr</a><br>1 &#10;	<a>Solemn Simulacrum</a><br>1 &#10;	<a>Cognivore</a><br><hr>3 creatures&#10;&#10; &#10;            </td>&#10;<td>1 &#10;	<a>Chain of Vapor</a><br>1 &#10;	<a>Conjurer's Bauble</a><br>1 &#10;	<a>Obsessive Search</a><br>1 &#10;	<a>Opt</a><br>1 &#10;	<a>Peek</a><br>1 &#10;	<a>Fabricate</a><br>1 &#10;	<a>Serum Visions</a><br>1 &#10;	<a>Condescend</a><br>1 &#10;	<a>Syncopate</a><br>1 &#10;	<a>Sky Diamond</a><br>1 &#10;	<a>Star Compass</a><br>1 &#10;	<a>Talisman of Progress</a><br>1 &#10;	<a>Mana Leak</a><br>1 &#10;	<a>Standstill</a><br>1 &#10;	<a>Counterspell</a><br>1 &#10;	<a>Staff of Domination</a><br>1 &#10;	<a>Vedalken Shackles</a><br>1 &#10;	<a>Circular Logic</a><br>1 &#10;	<a>Complicate</a><br>1 &#10;	<a>Exclude</a><br>1 &#10;	<a>Repulse</a><br>1 &#10;	<a>Rushing River</a><br>1 &#10;	<a>Icy Manipulator</a><br>1 &#10;	<a>Deep Analysis</a><br>1 &#10;	<a>Fact or Fiction</a><br>1 &#10;	<a>Inspiration</a><br>1 &#10;	<a>Concentrate</a><br>1 &#10;	<a>Discombobulate</a><br>1 &#10;	<a>Last Word</a><br>1 &#10;	<a>Rewind</a><br>1 &#10;	<a>Bribery</a><br>1 &#10;	<a>Persuasion</a><br><hr>32 other spells&#10;&#10; &#10;            </td>&#10;</tr>&#10;</tbody></table>&#10;</td><td><img src="https://i.ormos.uk/67/d9/67d900e12213f689bdf605cf2c381fa91a32dd523050b5c0578e97908ada0ef8.jpg"></td></tr>&#10;<tr><td><img src="https://i.ormos.uk/c6/f8/c6f8d56b8b03dc3f42dd27f8009b8f96f45c517be16c894ba2ba4ed7f5fa26bb.jpg"></td><td><img src="https://i.ormos.uk/cf/28/cf28ee9cfec87fd7f73e406189f200b43515c2fe9faf07bc50acdde49dbd2bbe.jpg"></td><td><img src="https://i.ormos.uk/74/06/740650ba45b3ea48732dd5a4f68e29e4cdf7d6deead7ed98425e1ccdd08bc023.jpg"></td></tr>&#10;</tbody></table>
 
 Note that this deck isn't a lot of fun to play against. I got so caught up in the idea of translating Monoblue Control--a decktype I hadn't played in a long while--into Singleton that I forgot about the Fun Factor. The deck works pretty well, especially at making steam erupt from my opponent's ears. As a result, I put the deck down after less than ten games. This isn't a testament to this “archetype” strategy of Singleton deckbuilding. Next time maybe I'll try an archetype that's a little more innocuous like Merfolk.
 
@@ -2002,7 +2010,7 @@ A completely different strategy is to realize that Singleton is about variation 
 
 This approach really taps into the heart of Singleton, it seems to me. The trick is finding a loose theme or mechanic capable of supporting a sixty-card Singleton deck. The theme I picked was +1/+1 counters. What are all of the fun things I can do with +1/+1 counters these days, I asked myself. Here is how myself answered:
 
-<table><tbody><tr><td><img src="https://i.ormos.uk/dc/12/dc12b9c1e939289f6bee35666f67243cf213e7e463c41a5b1bfaaf30fa343ae2.jpg"></td><td><img src="https://i.ormos.uk/38/ff/38ffb626620d9bd97eb2e5a38f393ef8df8f46f3dea283a2c2e2f94cc092773f.jpg"></td><td><img src="https://i.ormos.uk/32/5e/325e174c0225ae0d3af86e47ee0fb571531bf284ace88b2b896e9599fd027c27.jpg"></td></tr>&#10;<tr><td><img src="https://i.ormos.uk/0a/72/0a72a998d97c36b5cf4d1301f2d7ccefceef07606590bfea8079f36a75eb5f74.jpg"></td><td>&#10;<table>&#10;<tbody><tr>&#10;<td colspan="3"><a href="https://web.archive.org/web/20041019000000/http://www.wizards.com/magic/decks/ITA_101904_plusone.dec"><img alt="Download this deck as a Magic Online .dec file" src="https://i.ormos.uk/48/df/48df5ca14d9b259d6ddc8ba7a6f0967075fc736bb2ea679ec29e4feebe2309cd.gif"></a><p><b>Plus One</b><br> Singleton deck<br>60 cards&#10;</p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td colspan="3"></td>&#10;</tr>&#10;<tr>&#10;<td>16 &#10;	<a>Forest</a><br>1 &#10;	<a>Blinkmoth Nexus</a><br>1 &#10;	<a>Mirrodin's Core</a><br>1 &#10;	<a>Stalking Stones</a><br>1 &#10;	<a>Terminal Moraine</a><br>1 &#10;	<a>Tranquil Thicket</a><br>1 &#10;	<a>Windswept Heath</a><br>1 &#10;	<a>Wooded Foothills</a><br><hr>23 land&#10;&#10; &#10;            </td>&#10;<td>1 &#10;	<a>Arcbound Worker</a><br>1 &#10;	<a>Clockwork Beetle</a><br>1 &#10;	<a>Arcbound Ravager</a><br>1 &#10;	<a>Arcbound Stinger</a><br>1 &#10;	<a>Spincrusher</a><br>1 &#10;	<a>Arcbound Slith</a><br>1 &#10;	<a>Forcemage Advocate</a><br>1 &#10;	<a>Ironshell Beetle</a><br>1 &#10;	<a>Slith Predator</a><br>1 &#10;	<a>Phantom Tiger</a><br>1 &#10;	<a>Phantom Nantuko</a><br>1 &#10;	<a>Chlorophant</a><br>1 &#10;	<a>Arcbound Crusher</a><br>1 &#10;	<a>Arcbound Hybrid</a><br>1 &#10;	<a>Etched Oracle</a><br>1 &#10;	<a>Solemn Simulacrum</a><br>1 &#10;	<a>Clockwork Condor</a><br>1 &#10;	<a>Forgotten Ancient</a><br>1 &#10;	<a>Nantuko Vigilante</a><br>1 &#10;	<a>Phantom Centaur</a><br>1 &#10;	<a>Fangren Firstborn</a><br>1 &#10;	<a>Clockwork Vorrac</a><br>1 &#10;	<a>Triskelion</a><br>1 &#10;	<a>Pentavus</a><br>1 &#10;	<a>Krosan Tusker</a><br><hr>25 creatures&#10;&#10; &#10;            </td>&#10;<td>1 &#10;	<a>Energy Chamber</a><br>1 &#10;	<a>Power Conduit</a><br>1 &#10;	<a>Spawning Pit</a><br>1 &#10;	<a>Sun Droplet</a><br>1 &#10;	<a>Naturalize</a><br>1 &#10;	<a>Chimeric Egg</a><br>1 &#10;	<a>Dragon Blood</a><br>1 &#10;	<a>Harrow</a><br>1 &#10;	<a>Journey of Discovery</a><br>1 &#10;	<a>Rite of Passage</a><br>1 &#10;	<a>Explosive Vegetation</a><br>1 &#10;	<a>Stand Together</a><br><hr>12 other spells&#10;&#10; &#10;            </td>&#10;</tr>&#10;</tbody></table>&#10;</td><td><img src="https://i.ormos.uk/67/d9/67d900e12213f689bdf605cf2c381fa91a32dd523050b5c0578e97908ada0ef8.jpg"></td></tr>&#10;<tr><td><img src="https://i.ormos.uk/c6/f8/c6f8d56b8b03dc3f42dd27f8009b8f96f45c517be16c894ba2ba4ed7f5fa26bb.jpg"></td><td><img src="https://i.ormos.uk/cf/28/cf28ee9cfec87fd7f73e406189f200b43515c2fe9faf07bc50acdde49dbd2bbe.jpg"></td><td><img src="https://i.ormos.uk/74/06/740650ba45b3ea48732dd5a4f68e29e4cdf7d6deead7ed98425e1ccdd08bc023.jpg"></td></tr>&#10;</tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/dc/12/dc12b9c1e939289f6bee35666f67243cf213e7e463c41a5b1bfaaf30fa343ae2.jpg"></td><td><img src="https://i.ormos.uk/38/ff/38ffb626620d9bd97eb2e5a38f393ef8df8f46f3dea283a2c2e2f94cc092773f.jpg"></td><td><img src="https://i.ormos.uk/32/5e/325e174c0225ae0d3af86e47ee0fb571531bf284ace88b2b896e9599fd027c27.jpg"></td></tr>&#10;<tr><td><img src="https://i.ormos.uk/0a/72/0a72a998d97c36b5cf4d1301f2d7ccefceef07606590bfea8079f36a75eb5f74.jpg"></td><td>&#10;<table>&#10;<tbody><tr>&#10;<td colspan="3"><a id="plus_one"></a><a href="https://web.archive.org/web/20041019000000/http://www.wizards.com/magic/decks/ITA_101904_plusone.dec"><img alt="Download this deck as a Magic Online .dec file" src="https://i.ormos.uk/48/df/48df5ca14d9b259d6ddc8ba7a6f0967075fc736bb2ea679ec29e4feebe2309cd.gif"></a><p><b>Plus One</b><br> Singleton deck<br>60 cards&#10;</p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td colspan="3"></td>&#10;</tr>&#10;<tr>&#10;<td>16 &#10;	<a>Forest</a><br>1 &#10;	<a>Blinkmoth Nexus</a><br>1 &#10;	<a>Mirrodin's Core</a><br>1 &#10;	<a>Stalking Stones</a><br>1 &#10;	<a>Terminal Moraine</a><br>1 &#10;	<a>Tranquil Thicket</a><br>1 &#10;	<a>Windswept Heath</a><br>1 &#10;	<a>Wooded Foothills</a><br><hr>23 land&#10;&#10; &#10;            </td>&#10;<td>1 &#10;	<a>Arcbound Worker</a><br>1 &#10;	<a>Clockwork Beetle</a><br>1 &#10;	<a>Arcbound Ravager</a><br>1 &#10;	<a>Arcbound Stinger</a><br>1 &#10;	<a>Spincrusher</a><br>1 &#10;	<a>Arcbound Slith</a><br>1 &#10;	<a>Forcemage Advocate</a><br>1 &#10;	<a>Ironshell Beetle</a><br>1 &#10;	<a>Slith Predator</a><br>1 &#10;	<a>Phantom Tiger</a><br>1 &#10;	<a>Phantom Nantuko</a><br>1 &#10;	<a>Chlorophant</a><br>1 &#10;	<a>Arcbound Crusher</a><br>1 &#10;	<a>Arcbound Hybrid</a><br>1 &#10;	<a>Etched Oracle</a><br>1 &#10;	<a>Solemn Simulacrum</a><br>1 &#10;	<a>Clockwork Condor</a><br>1 &#10;	<a>Forgotten Ancient</a><br>1 &#10;	<a>Nantuko Vigilante</a><br>1 &#10;	<a>Phantom Centaur</a><br>1 &#10;	<a>Fangren Firstborn</a><br>1 &#10;	<a>Clockwork Vorrac</a><br>1 &#10;	<a>Triskelion</a><br>1 &#10;	<a>Pentavus</a><br>1 &#10;	<a>Krosan Tusker</a><br><hr>25 creatures&#10;&#10; &#10;            </td>&#10;<td>1 &#10;	<a>Energy Chamber</a><br>1 &#10;	<a>Power Conduit</a><br>1 &#10;	<a>Spawning Pit</a><br>1 &#10;	<a>Sun Droplet</a><br>1 &#10;	<a>Naturalize</a><br>1 &#10;	<a>Chimeric Egg</a><br>1 &#10;	<a>Dragon Blood</a><br>1 &#10;	<a>Harrow</a><br>1 &#10;	<a>Journey of Discovery</a><br>1 &#10;	<a>Rite of Passage</a><br>1 &#10;	<a>Explosive Vegetation</a><br>1 &#10;	<a>Stand Together</a><br><hr>12 other spells&#10;&#10; &#10;            </td>&#10;</tr>&#10;</tbody></table>&#10;</td><td><img src="https://i.ormos.uk/67/d9/67d900e12213f689bdf605cf2c381fa91a32dd523050b5c0578e97908ada0ef8.jpg"></td></tr>&#10;<tr><td><img src="https://i.ormos.uk/c6/f8/c6f8d56b8b03dc3f42dd27f8009b8f96f45c517be16c894ba2ba4ed7f5fa26bb.jpg"></td><td><img src="https://i.ormos.uk/cf/28/cf28ee9cfec87fd7f73e406189f200b43515c2fe9faf07bc50acdde49dbd2bbe.jpg"></td><td><img src="https://i.ormos.uk/74/06/740650ba45b3ea48732dd5a4f68e29e4cdf7d6deead7ed98425e1ccdd08bc023.jpg"></td></tr>&#10;</tbody></table>
 
 What does this deck do? Well, for one thing it generates a heck of a lot of counters. After that it's a mixed bag. Sometimes I'll get an unstoppable Phantom Nantuko, or a huge flying Pentavite token, or Chlorophant-Forgotten Ancient duo, or neverending lifegain via Sun Droplet, or a fanatical Triskelion, or sometimes I'll even get a big bang out of Etched Oracle. The deck is clearly built around a counter-generating theme, though what I actually do with those counters varies quite a bit.
 
@@ -2066,7 +2074,7 @@ If you ask me, which I'll pretend you did since I'm the one writing the column, 
 
 Next up are the Top 8 decks, where you'll see that although Affinity is the most popular deck, the award for “best” deck is still very much up for grabs:
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="shadow_overlord">
 <h2>Shadow_Overlord</h2>
 <p class="archive-deck-subtitle">1st Place (Green/Red Aggro)</p>
 <div class="archive-deck-lists">
@@ -2122,7 +2130,7 @@ Next up are the Top 8 decks, where you'll see that although Affinity is the most
 
 
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="smann">
 <h2>sMann</h2>
 <p class="archive-deck-subtitle">2nd Place (Vial Affinity)</p>
 <div class="archive-deck-lists">
@@ -2180,7 +2188,7 @@ Next up are the Top 8 decks, where you'll see that although Affinity is the most
 
 
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="nirvana">
 <h2>Nirvana007</h2>
 <p class="archive-deck-subtitle">3rd Place (White/Green Slide)</p>
 <div class="archive-deck-lists">
@@ -2237,7 +2245,7 @@ Next up are the Top 8 decks, where you'll see that although Affinity is the most
 
 
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="eph">
 <h2>Eph</h2>
 <p class="archive-deck-subtitle">4th Place (Blue/Green Madness)</p>
 <div class="archive-deck-lists">
@@ -2294,7 +2302,7 @@ Next up are the Top 8 decks, where you'll see that although Affinity is the most
 
 
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="calmon">
 <h2>calmon</h2>
 <p class="archive-deck-subtitle">5th Place (The Rock)</p>
 <div class="archive-deck-lists">
@@ -2359,7 +2367,7 @@ Next up are the Top 8 decks, where you'll see that although Affinity is the most
 
 
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="andy">
 <h2>andy44</h2>
 <p class="archive-deck-subtitle">6th Place (The Rock)</p>
 <div class="archive-deck-lists">
@@ -2419,7 +2427,7 @@ Next up are the Top 8 decks, where you'll see that although Affinity is the most
 
 
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="gharghot">
 <h2>gharghot</h2>
 <p class="archive-deck-subtitle">7th Place (Ravager Affinity)</p>
 <div class="archive-deck-lists">
@@ -2476,7 +2484,7 @@ Next up are the Top 8 decks, where you'll see that although Affinity is the most
 
 
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="paendragoth">
 <h2>Paendragoth</h2>
 <p class="archive-deck-subtitle">8th Place (Cunning Wake)</p>
 <div class="archive-deck-lists">

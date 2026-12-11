@@ -50,6 +50,14 @@ sources:
   captured_at: '2013-09-10 14:12:31+00'
   capture_id: 372158
   wayback_url: https://web.archive.org/web/20130910141231id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/678
+- document_id: 6wcyb1eq
+  url: https://magic.wizards.com/en/articles/archive/arcana/duels-planeswalkers-2012-promo-cards-2011-03-30
+  page_key: magic.wizards.com/en/articles/archive/arcana/duels-planeswalkers-2012-promo-cards-2011-03-30
+  lang: en
+  template: drupal
+  captured_at: '2022-10-07 13:23:17+00'
+  capture_id: 161920
+  wayback_url: https://web.archive.org/web/20221007132317id_/https://magic.wizards.com/en/articles/archive/arcana/duels-planeswalkers-2012-promo-cards-2011-03-30
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 7bd6tnpb

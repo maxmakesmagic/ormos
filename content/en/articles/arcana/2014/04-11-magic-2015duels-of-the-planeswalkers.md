@@ -50,6 +50,22 @@ sources:
   captured_at: '2014-06-14 17:38:03+00'
   capture_id: 344717
   wayback_url: https://web.archive.org/web/20140614173803id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/1470
+- document_id: skskwpqx
+  url: https://magic.wizards.com/en/articles/archive/arcana/magic-2015%E2%80%94duels-planeswalkers-2014-04-11
+  page_key: magic.wizards.com/en/articles/archive/arcana/magic-2015%E2%80%94duels-planeswalkers-2014-04-11
+  lang: en
+  template: drupal
+  captured_at: '2022-09-30 00:47:24+00'
+  capture_id: 175114
+  wayback_url: https://web.archive.org/web/20220930004724id_/https://magic.wizards.com/en/articles/archive/arcana/magic-2015%E2%80%94duels-planeswalkers-2014-04-11
+- document_id: skskwpqx
+  url: http://magic.wizards.com/en/articles/archive/magic-2015-duels-planeswalkers-2014-04-11
+  page_key: magic.wizards.com/en/articles/archive/magic-2015-duels-planeswalkers-2014-04-11
+  lang: en
+  template: drupal
+  captured_at: '2014-06-23 23:08:07+00'
+  capture_id: 759038
+  wayback_url: https://web.archive.org/web/20140623230807id_/http://magic.wizards.com/en/articles/archive/magic-2015-duels-planeswalkers-2014-04-11
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: ham92bkt

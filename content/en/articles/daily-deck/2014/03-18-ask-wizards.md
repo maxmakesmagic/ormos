@@ -49,6 +49,14 @@ sources:
   captured_at: '2022-08-10 22:57:31+00'
   capture_id: 273639
   wayback_url: https://web.archive.org/web/20220810225731id_/https://magic.wizards.com/en/articles/archive/daily-deck/ask-wizards-2014-03-17
+- document_id: 2nfkvtng
+  url: https://magic.wizards.com/en/articles/archive/feature/ask-wizards-2014-03-18
+  page_key: magic.wizards.com/en/articles/archive/feature/ask-wizards-2014-03-18
+  lang: en
+  template: drupal
+  captured_at: '2022-01-17 20:23:31+00'
+  capture_id: 607530
+  wayback_url: https://web.archive.org/web/20220117202331id_/https://magic.wizards.com/en/articles/archive/feature/ask-wizards-2014-03-18
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: x88dtc4f

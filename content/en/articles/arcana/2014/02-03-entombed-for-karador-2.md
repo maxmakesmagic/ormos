@@ -50,6 +50,22 @@ sources:
   captured_at: '2014-03-09 20:03:49+00'
   capture_id: 189791
   wayback_url: https://web.archive.org/web/20140309200349id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1421&print=true
+- document_id: y22a4v20
+  url: https://magic.wizards.com/en/articles/archive/arcana/entombed-karador-2014-02-03-0
+  page_key: magic.wizards.com/en/articles/archive/arcana/entombed-karador-2014-02-03-0
+  lang: en
+  template: drupal
+  captured_at: '2020-11-12 02:21:49+00'
+  capture_id: 162502
+  wayback_url: https://web.archive.org/web/20201112022149id_/https://magic.wizards.com/en/articles/archive/arcana/entombed-karador-2014-02-03-0
+- document_id: tbt1r840
+  url: https://magic.wizards.com/en/articles/archive/daily-deck/entombed-karador-2014-01-31
+  page_key: magic.wizards.com/en/articles/archive/daily-deck/entombed-karador-2014-01-31
+  lang: en
+  template: drupal
+  captured_at: '2022-07-05 01:41:05+00'
+  capture_id: 275054
+  wayback_url: https://web.archive.org/web/20220705014105id_/https://magic.wizards.com/en/articles/archive/daily-deck/entombed-karador-2014-01-31
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: p0yba563
@@ -197,7 +213,7 @@ And now for something tangentially related... as you might know I love playing C
 It isn't updated for *Born of the Gods* yet, but here's a look at the decklist:
 
 <section class="archive-deck" data-deck>
-<h2>Karador All-Creatures</h2>
+<a id="karador_all-creatures"></a><h2>Karador All-Creatures</h2>
 <p class="archive-deck-subtitle">Commander</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

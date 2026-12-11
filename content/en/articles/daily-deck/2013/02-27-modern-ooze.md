@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-05-19 23:30:25+00'
   capture_id: 385152
   wayback_url: https://web.archive.org/web/20130519233025id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1178
+- document_id: nj73vg6p
+  url: https://magic.wizards.com/en/articles/archive/feature/modern-ooze-2013-02-27
+  page_key: magic.wizards.com/en/articles/archive/feature/modern-ooze-2013-02-27
+  lang: en
+  template: drupal
+  captured_at: '2022-05-28 11:07:45+00'
+  capture_id: 648587
+  wayback_url: https://web.archive.org/web/20220528110745id_/https://magic.wizards.com/en/articles/archive/feature/modern-ooze-2013-02-27
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: esyzjzyf
@@ -108,7 +116,7 @@ Deathrite Shaman and Putrid Leach are both perfect friends for the Bloodhall Ooz
   
 
 <section class="archive-deck" data-deck>
-<h2>CPal90's Bloodhall Jund</h2>
+<a id="cpals_bloodhall_jund"></a><h2>CPal90's Bloodhall Jund</h2>
 <p class="archive-deck-subtitle">Modern – Winner, Magic Online Daily, February 13</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

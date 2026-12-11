@@ -50,6 +50,14 @@ sources:
   captured_at: '2007-05-15 17:54:50+00'
   capture_id: 1950633
   wayback_url: https://web.archive.org/web/20070515175450id_/http://www.wizards.com/default.asp?x=mtgcom/daily/fk17
+- document_id: 6g5mpx05
+  url: https://magic.wizards.com/en/articles/archive/feature/online-standard-and-extended-metagames-2006-12-13
+  page_key: magic.wizards.com/en/articles/archive/feature/online-standard-and-extended-metagames-2006-12-13
+  lang: en
+  template: drupal
+  captured_at: '2022-08-09 14:52:01+00'
+  capture_id: 651322
+  wayback_url: https://web.archive.org/web/20220809145201id_/https://magic.wizards.com/en/articles/archive/feature/online-standard-and-extended-metagames-2006-12-13
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 0h4p717r
@@ -1152,7 +1160,7 @@ Moving down in the ranks, we come across other decks that abuse the Urza set: Iz
 In the current metagame, my deck of choice would be TriscuitTron, for it has a good matchup against Boros Deck Wins and Dragonstorm to the best of my knowledge as well as a fair chance against the rest of the field. Enough of the Tier 1 decks right now. Let's depart for interesting “rogue” decks that are posting reasonable and promising results.
 
 <section class="archive-deck" data-deck>
-<h2>Panda Connection</h2>
+<a id="panda_connection"></a><h2>Panda Connection</h2>
 <p class="archive-deck-subtitle">Øyvind Andersen</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1221,7 +1229,7 @@ After board, Panda Connection can transform, becoming a controllish build. You d
 The deck was built to specifically handle a metagame full of Izzetron, Vore, and Dragonstorm, and because of that the aggression is main and the control is in the board. You tend to annihilate most beatdown-oriented strategies after sideboard, so it's acceptable to sometimes have a bad matchup against those decks before sideboard. The deck has a weakness against utility creatures like Dark Confidant, Selesnya Guildmage, and (gasp) Dralnu, Lich Lord, since the removal suite doesn't actually kill creatures.
 
 <section class="archive-deck" data-deck>
-<h2>Empty the Storm</h2>
+<a id="empty_the_storm"></a><h2>Empty the Storm</h2>
 <p class="archive-deck-subtitle">BrianFRESHlop</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1290,7 +1298,7 @@ The Extended tournaments have also been running frequently. If you are looking f
 An interesting change is that Aggro Loam, which was good for 6% last time, didn't make a single showing this week. Boros remains the most popular deck, pretty much evenly split between versions with a green splash for Kird Ape and straight up red-white version. Last week I posed the question “which deck can beat Boros?” Well, TEPS, TrinketAngel, and ScepterChant have proven they can beat Boros on ***Magic** Online*. Admittedly, this is based on a very small sample size of 2-4 available Top 8 replays, but I don't think that data is far off. TEPS in particular has skyrocketed in popularity last week.
 
 <section class="archive-deck" data-deck>
-<h2>TEPS</h2>
+<a id="teps"></a><h2>TEPS</h2>
 <p class="archive-deck-subtitle">By Raphael Levy</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1353,7 +1361,7 @@ The Extended portion of the World Championships showcased [two TEPS builds](/en/
 If you want to try this deck, I recommend you first try goldfishing it a few times in solitaire games to get a feel for the deck. It can be quite hard to navigate the amount of mana and spells you need.
 
 <section class="archive-deck" data-deck>
-<h2>ScepterChant</h2>
+<a id="scepterchant"></a><h2>ScepterChant</h2>
 <p class="archive-deck-subtitle">By Roel van Heeswijk</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1427,7 +1435,7 @@ This deck attempts to lock the opponent with the Isochron Scepter plus Orim's Ch
 Apart from the combo pieces, the deck still runs some countermagic (such as good old Counterspell) and disruption (such as Fire // Ice), both of which are excellent under an Isochron Scepter as well. Thirst for Knowledge and Fact or Fiction dig for the combo, and Cunning Wish gets Orim's Chant or Muddle the Mixture (which fetches Isochron Scepter). Basically, all the familiar elements.
 
 <section class="archive-deck" data-deck>
-<h2>TrinketAngel</h2>
+<a id="trinketangel"></a><h2>TrinketAngel</h2>
 <p class="archive-deck-subtitle">By Gabriel Nassif</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

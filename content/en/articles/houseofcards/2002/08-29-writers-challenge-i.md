@@ -58,6 +58,14 @@ sources:
   captured_at: '2005-02-18 03:03:48+00'
   capture_id: 1954748
   wayback_url: https://web.archive.org/web/20050218030348id_/http://www.wizards.com/default.asp?x=mtgcom/daily/jm35,,fr
+- document_id: 4sx895pt
+  url: https://magic.wizards.com/en/articles/archive/feature/writers-challenge-i-2002-08-29
+  page_key: magic.wizards.com/en/articles/archive/feature/writers-challenge-i-2002-08-29
+  lang: en
+  template: drupal
+  captured_at: '2021-12-09 06:20:26+00'
+  capture_id: 695828
+  wayback_url: https://web.archive.org/web/20211209062026id_/https://magic.wizards.com/en/articles/archive/feature/writers-challenge-i-2002-08-29
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: tgpx2ek9
@@ -1887,7 +1895,7 @@ The descriptions below are mine, not those of the creators. It turns out that if
 
 What do you get when you combine coin flips and a full graveyard? A whole bunch of creatures that threaten to destroy themselves through coin flips. That, and a few Djinns and Efreets that can merrily flip coins until Lord of Tresserhorn or Avatar of Woe decides to take them out. Note that the Frenetic Efreet "trick" with Chance Encounter no longer [works](/en/articles/arcana/2002/08-01-frenetic-encounter), although 'Freet still fits the deck perfectly. Best quote from the creator: "Goblin Kites are \[expletive\] broken in this deck; I should have packed in four."
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="how_lucky_you_died">
 <h2>How Lucky You Died</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1942,7 +1950,7 @@ What do you get when you combine coin flips and a full graveyard? A whole bunch 
 
 What do you get when you combine several colors and lots of critters, some of them many-colored? A deck that aims to fill the board with land and recur Time Warp and Time Stretch an obscene number of times (with counterspell backup), eventually playing Sliver Queen followed by either Coalition Victory for the immediate win or Sliver tokens and Epic Struggle for a slow, painful death. Howling Mine and Helm of Awakening keep multiplayer opponents happy before you "go off" and beat them. Best quote from the creator: "The deck can't quite take infinite turns, but it can come close enough that you should have no problem winning with whatever victory condition suits you."
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="just_win_baby">
 <h2>Just Win, Baby</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1994,7 +2002,7 @@ What do you get when you combine several colors and lots of critters, some of th
 
 What do you get when you combine lots of critters with a full graveyard? A deck that tries to 1) mill a bunch of creatures into your graveyard with Hermit Druid and win with Mortal Combat or 2) use Living Death, Dual Nature, Deranged Hermit, and Recurring Nightmare to win wth Epic Struggle. Genesis and Monk Idealist fish out the necessary enchantment(s) from your graveyard if needed. Best quote from the creator: "The nice thing about using the 'I Win' enchantment approach is that you can dedicate your entire toolbox to your own combo instead of tainting the process with ways to deal with your opponent's schemes."
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="epic_combat">
 <h2>Epic Combat!!!</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -2054,7 +2062,7 @@ What do you get when you combine lots of critters with coin-flips? Two different
 
 The first thing you get is Giant Fan and Sheep. This deck looks to put creatures, tokens, and counters to a dizzying array of uses. Giant Fan is there to speed up token creation or to turn +1/+1 counters into Luck counters to speed toward Chance Encounter. Goblin Bookie is there to slant coin flipping in your favor, while most of the other creatures are adept at making dorky little tokens. Best quote from the creator: "And, of course, Flock of Rabid Sheep has perfect synergy between our two win conditions."
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="boggle">
 <h2>Boggle</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -2101,7 +2109,7 @@ The first thing you get is Giant Fan and Sheep. This deck looks to put creatures
 
 The second thing you get is Wood and Orcs. The core of this deck is the combination of Jungle Patrol and Intruder Alarm, which, along with mana-producing creatures, can produce "infinite" silly Walls. The first option for victory, with 104,000 Wood tokens, is Epic Struggle. The second way to victory uses Unnatural Selection and Orcish Captain to make some of the tokens into Orcs and flip coins with them (using the "infinite" red mana the Woods generates) for a Chance Encounter win. Best quote from the creator: "This makes me happy because you are generating more than 20 creatures, yet attacking with them to win is not an option."
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="infinite_wood">
 <h2>Infinite Wood</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -2151,7 +2159,7 @@ The second thing you get is Wood and Orcs. The core of this deck is the combinat
 
 What do you get when you combine a big library with a full graveyard? Besides an enormously difficult shuffle, you get a deck that tries to tutor for Battle of Wits to win as option one, or fill its graveyard with Traumatize (using it on yourself) or Cephalid Vandal to win with Mortal Combat as option two. Of course, you can also Traumatize yourself to fuel the biggest Mortivore or Psychatog ever known to humankind. The sideboard is included because of Cunning Wish--it provides some extra tutoring power and defense. Best quote from the creator: "This 'Challenge' isn't much of a challenge at all." (Hurumph!)
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="challenge_what_challenge">
 <h2>Challenge? What Challenge?</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -2244,7 +2252,7 @@ What do you get when you combine a big library with a full graveyard? Besides an
 
 What do you get when you combine loads of life with several colors and five-colored creatures? A "domain" deck that looks to quickly diversify its mana into all five basic land types to make good use of spells like Evasive Action, Worldly Counsel, Allied Strategies, and--most importantly--Collective Restraint. Eventually the deck uses a combination of Death Grasp, Overgrown Estate, and Ancestral Tribute to reach 50 life. Either that or it simply drops Cromat or Atogatog to win with Coalition Victory. Best quote from the creator (Well, actually he didn't provide anything besides a decklist, but I'd like to think he wrote the following): "CROMAT! ATOGATOG! MUHAHAHAHA!"
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="coalition_endurance">
 <h2>Coalition Endurance</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -2298,7 +2306,7 @@ What do you get when you combine loads of life with several colors and five-colo
 
 What do you get when you combine Cheese and all five colors? A guy with a cheese head, which is pretty funny. Plan #1 here is to play The Cheese Stands Alone and then Kaervek's Spite in response. Another way to Cheese your opponent is to play your mighty enchantment and then play Jokulhaups while discarding your hand to Wild Mongrel. Of course, if worse comes to worse you can plop a five-color creature onto the board and simply Coalition your way to victory. Best quote from the creator: "The *cool* win is Cheese, Spite in response."
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="all_or_nothing">
 <h2>All or Nothing</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -2368,7 +2376,7 @@ What do you get when you combine Cheese and all five colors? A guy with a cheese
 
 What do you get when you combine a big library; a full graveyard; and lots of life, critters, and color? A brain-splitting mess, frankly. If you're lucky, you win using Battle of Wits while your library is full. Otherwise, what you really want to do is Traumatize yourself. Armed with your big graveyard, you then Living Death and/or Replenish as necessary with the idea that at least *one* of the win conditions will be met. You may also end up decking your opponent, especially if using Ancestral Tribute or Ancestor's Chosen. Best quote from the creator: "Big plan = Traumatize."
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="_lands__guys_a_lot_of_rares_and_a_whole_bunch_of_winning">
 <h2>5 Lands, 8 Guys, a Lot of Rares, and a Whole Bunch of Winning</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

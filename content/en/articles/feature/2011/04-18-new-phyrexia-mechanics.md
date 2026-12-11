@@ -50,6 +50,22 @@ sources:
   captured_at: '2024-06-19 09:41:18+00'
   capture_id: 188225
   wayback_url: https://web.archive.org/web/20240619094118id_/https://magic.wizards.com/en/news/feature/new-phyrexia-mechanics
+- document_id: qgv62m99
+  url: https://magic.wizards.com/en/articles/archive/feature/mechanics-2011-04-18-0
+  page_key: magic.wizards.com/en/articles/archive/feature/mechanics-2011-04-18-0
+  lang: en
+  template: drupal
+  captured_at: '2022-06-29 17:47:00+00'
+  capture_id: 646096
+  wayback_url: https://web.archive.org/web/20220629174700id_/https://magic.wizards.com/en/articles/archive/feature/mechanics-2011-04-18-0
+- document_id: qgv62m99
+  url: https://magic.wizards.com/en/articles/archive/feature/mechanics-2011-04-18
+  page_key: magic.wizards.com/en/articles/archive/feature/mechanics-2011-04-18
+  lang: en
+  template: drupal
+  captured_at: '2021-12-08 07:38:51+00'
+  capture_id: 646067
+  wayback_url: https://web.archive.org/web/20211208073851id_/https://magic.wizards.com/en/articles/archive/feature/mechanics-2011-04-18
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 6xwbzc5d

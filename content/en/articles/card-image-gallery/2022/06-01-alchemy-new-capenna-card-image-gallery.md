@@ -57,6 +57,14 @@ sources:
   captured_at: '2022-06-02 10:33:03+00'
   capture_id: 241246
   wayback_url: https://web.archive.org/web/20220602103303id_/https://magic.wizards.com//en/articles/archive/card-image-gallery/alchemy-streets-of-new-capenna
+- document_id: 8d8634j8
+  url: https://magic.wizards.com/en/news/card-image-gallery/alchemy-new-capenna-card-image-gallery
+  page_key: magic.wizards.com/en/news/card-image-gallery/alchemy-new-capenna-card-image-gallery
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 01:39:37+00'
+  capture_id: 156893
+  wayback_url: https://web.archive.org/web/20240518013937id_/https://magic.wizards.com/en/news/card-image-gallery/alchemy-new-capenna-card-image-gallery
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 0tn30b7s

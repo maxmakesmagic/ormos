@@ -50,6 +50,14 @@ sources:
   captured_at: '2014-05-02 10:53:48+00'
   capture_id: 338628
   wayback_url: https://web.archive.org/web/20140502105348id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1230
+- document_id: 98wkzk5r
+  url: https://magic.wizards.com/en/articles/archive/feature/bloodrush-art-2013-05-10
+  page_key: magic.wizards.com/en/articles/archive/feature/bloodrush-art-2013-05-10
+  lang: en
+  template: drupal
+  captured_at: '2022-01-19 10:46:25+00'
+  capture_id: 610133
+  wayback_url: https://web.archive.org/web/20220119104625id_/https://magic.wizards.com/en/articles/archive/feature/bloodrush-art-2013-05-10
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: ys3b8mmj

@@ -50,6 +50,14 @@ sources:
   captured_at: '2017-08-22 22:03:48+00'
   capture_id: 689806
   wayback_url: https://web.archive.org/web/20170822220348id_/http://magic.wizards.com/en/articles/archive/feature/visual-spoiler-2009-08-14
+- document_id: jt28rzw3
+  url: https://magic.wizards.com/en/news/feature/visual-spoiler-2009-08-14
+  page_key: magic.wizards.com/en/news/feature/visual-spoiler-2009-08-14
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 04:05:46+00'
+  capture_id: 195000
+  wayback_url: https://web.archive.org/web/20240518040546id_/https://magic.wizards.com/en/news/feature/visual-spoiler-2009-08-14
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: f9sgfm6b

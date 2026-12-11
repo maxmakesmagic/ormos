@@ -58,6 +58,14 @@ sources:
   captured_at: '2007-10-22 07:41:20+00'
   capture_id: 1965750
   wayback_url: https://web.archive.org/web/20071022074120id_/http://wizards.com/default.asp?x=mtgcom/daily/mg181
+- document_id: zmd0npq4
+  url: https://magic.wizards.com/en/articles/archive/fall-house-cards-2005-06-21
+  page_key: magic.wizards.com/en/articles/archive/fall-house-cards-2005-06-21
+  lang: en
+  template: drupal
+  captured_at: '2021-09-22 12:33:45+00'
+  capture_id: 599778
+  wayback_url: https://web.archive.org/web/20210922123345id_/https://magic.wizards.com/en/articles/archive/fall-house-cards-2005-06-21
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: 9smhgbq3
@@ -709,7 +717,7 @@ Of course, I'm not going to write my last column without some bizarre decks. A f
 Pithing Needle combos quite nicely with many cards that say “Any player may play this ability.” Play the Needle naming Glittering Lion, then play the Lion yourself to get a ![2 Mana](https://i.ormos.uk/f9/cc/f9cc8a15b009997919d58ad79964384351495d1b6c9231f938316577453038a8.gif)![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif) 2/2 undamageable creature. Try Flailing Manticore for a ![3 Mana](https://i.ormos.uk/7f/5d/7f5d2f1e55eaa9d19a9a23027b63bfbb5b39dbf8642160dda1a477a03df23a6a.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif) 3/3 flying first-striker. Mercenaries and Jinxed Ring are also ripe possibilities. But the real twin jewels here are Aether Storm and Lethal Vapors. Pithing Needle can preemptively shut off their self-destruct mechanisms, leaving you with a 4-mana blue enchantment that prevents creatures from being played or a 4-mana black enchantment that destroys every creature as soon as it enters play. That should keep the board pretty clear.
 
 <section class="archive-deck" data-deck>
-<h2>Needle Lift</h2>
+<a id="needle_lift"></a><h2>Needle Lift</h2>
 <p class="archive-deck-subtitle">Legacy Pithing Needle deck</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -778,7 +786,7 @@ ACT IV
 Cool stuff. That Shakespeare sure knows what he's doing; I hope he catches on. (Hey Scott—if he's available, maybe he can take over for me. I don't know if he plays **Magic**, though.) David's deck clearly isn't the only one that can be built out of this passage, but it's the first one I've ever seen and I just love the concept. Here's the resulting deck:
 
 <section class="archive-deck" data-deck>
-<h2>Toil and Trouble</h2>
+<a id="toil_and_trouble"></a><h2>Toil and Trouble</h2>
 <p class="archive-deck-subtitle">Legacy Macbeth theme deck</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -838,7 +846,7 @@ A final theme deck. Or, rather, a “final” theme deck. This deck started as a
   
 
 <section class="archive-deck" data-deck>
-<h2>One Last Deck</h2>
+<a id="one_last_deck"></a><h2>One Last Deck</h2>
 <p class="archive-deck-subtitle">Legacy theme deck</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

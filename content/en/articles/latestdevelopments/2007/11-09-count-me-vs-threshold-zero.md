@@ -76,6 +76,14 @@ sources:
   captured_at: '2021-05-09 13:56:52+00'
   capture_id: 719953
   wayback_url: https://web.archive.org/web/20210509135652id_/https://magic.wizards.com/en/articles/archive/latest-developments/count-me-vs-threshold-zero-2007-11-09
+- document_id: f1vr934t
+  url: https://magic.wizards.com/en/articles/archive/count-me-vs-threshold-zero-2007-11-09
+  page_key: magic.wizards.com/en/articles/archive/count-me-vs-threshold-zero-2007-11-09
+  lang: en
+  template: drupal
+  captured_at: '2021-10-26 00:36:02+00'
+  capture_id: 272608
+  wayback_url: https://web.archive.org/web/20211026003602id_/https://magic.wizards.com/en/articles/archive/count-me-vs-threshold-zero-2007-11-09
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: 3t3svp49
@@ -774,7 +782,7 @@ Compare these two hypothetical Elf tribal decks:
   
 
 <section class="archive-deck" data-deck>
-<h2>Elf Tribal Deck A - Tons of Tokens</h2>
+<a id="elf_tribal_deck_a_-_tons_of_tokens"></a><h2>Elf Tribal Deck A - Tons of Tokens</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -816,7 +824,7 @@ Compare these two hypothetical Elf tribal decks:
 Deck A is definitely an Elf tribal deck. It wants to start by flooding the board with massive armies of Elf tokens and Elf cards. Then count the number of Elves it controls to pump up the impact of Jagged-Scar Archers, Imperious Perfect, Elvish Champion, Immaculate Magistrate and Elvish Promenade to monstrous proportions.
 
 <section class="archive-deck" data-deck>
-<h2>Elf Tribal Deck B - Tons of Tutor Targets</h2>
+<a id="elf_tribal_deck_b_-_tons_of_tutor_targets"></a><h2>Elf Tribal Deck B - Tons of Tutor Targets</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>

@@ -50,6 +50,14 @@ sources:
   captured_at: '2011-02-28 14:17:18+00'
   capture_id: 368760
   wayback_url: https://web.archive.org/web/20110228141718id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/609
+- document_id: wcyc8m60
+  url: https://magic.wizards.com/en/articles/archive/arcana/nouns-unverbed-2010-12-23
+  page_key: magic.wizards.com/en/articles/archive/arcana/nouns-unverbed-2010-12-23
+  lang: en
+  template: drupal
+  captured_at: '2022-05-17 12:20:48+00'
+  capture_id: 186188
+  wayback_url: https://web.archive.org/web/20220517122048id_/https://magic.wizards.com/en/articles/archive/arcana/nouns-unverbed-2010-12-23
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: d54j9eyq

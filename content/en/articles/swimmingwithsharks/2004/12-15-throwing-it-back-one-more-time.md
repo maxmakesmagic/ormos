@@ -58,6 +58,14 @@ sources:
   captured_at: '2005-04-04 05:29:59+00'
   capture_id: 1960895
   wayback_url: https://web.archive.org/web/20050404052959id_/http://www.wizards.com/default.asp?x=mtgcom/daily/mf20
+- document_id: dbnh68w2
+  url: https://magic.wizards.com/en/articles/archive/feature/throwing-it-back-one-more-time-2004-12-15
+  page_key: magic.wizards.com/en/articles/archive/feature/throwing-it-back-one-more-time-2004-12-15
+  lang: en
+  template: drupal
+  captured_at: '2021-12-05 23:10:55+00'
+  capture_id: 686805
+  wayback_url: https://web.archive.org/web/20211205231055id_/https://magic.wizards.com/en/articles/archive/feature/throwing-it-back-one-more-time-2004-12-15
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 5fryn2b1
@@ -1398,7 +1406,7 @@ The concept: Accelerate mana and then cast a powerful sorcery to dig two giant m
 The original: 
 
 <section class="archive-deck" data-deck>
-<h2>Gabriel Nassif - PT Kobe Finalist</h2>
+<a id="gabriel_nassif_-_pt_kobe_finalist"></a><h2>Gabriel Nassif - PT Kobe Finalist</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -1463,7 +1471,7 @@ Before Tooth and Nail, there was...
 ### Secret Force
 
 <section class="archive-deck" data-deck>
-<h2>Mike Turian - Worlds 2001</h2>
+<a id="mike_turian_-_worlds_"></a><h2>Mike Turian - Worlds 2001</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -1533,7 +1541,7 @@ You probably know that long before Gennari or Turian shuffled up their Forests, 
 One of many very good builds:
 
 <section class="archive-deck" data-deck>
-<h2>Mike Clair</h2>
+<a id="mike_clair"></a><h2>Mike Clair</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -1595,7 +1603,7 @@ We have talked about Ravager Affinity almost every week since I picked up this c
 But what is the predecessor to this deck? On what deck's shoulders does the mighty Affinity mechanic stand? Is it Tinker? Tinker and Affinity are both explosive artifact decks, right?
 
 <section class="archive-deck" data-deck>
-<h2>Alan Comer</h2>
+<a id="alan_comer"></a><h2>Alan Comer</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -1661,7 +1669,7 @@ These decks don't really have a lot in common. They both have seven drop artifac
 Don't know what a Suicide Black is? Here is a version that scored Top 4 at the 1999 Ohio Valley Regionals, put together by Brian Schneider and tuned by Worth Wollpert:
 
 <section class="archive-deck" data-deck>
-<h2>Suicide Black - Regionals 1999;</h2>
+<a id="suicide_black_-_regionals_"></a><h2>Suicide Black - Regionals 1999;</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (75)</h3>
@@ -1709,7 +1717,7 @@ Don't know what a Suicide Black is? Here is a version that scored Top 4 at the 1
 While Ravager Affinity might PLAY like a Suicide Black deck that "always gets the Ritual", subbing the punch of Hatred with Arcbound Ravager and the last points of Cursed Scroll with Disciple of the Vault, from an ancestral construction standpoint, Ravager, in my opinion, has a lot more in common with PT Venice Champion Osyp Lebedowicz's Astral Slide!
 
 <section class="archive-deck" data-deck>
-<h2>Osyp Lebedowicz</h2>
+<a id="osyp_lebedowicz"></a><h2>Osyp Lebedowicz</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -1785,7 +1793,7 @@ That said, you can pick any number of other decks to play Ravager's grandpa. Tho
 Though we have been discussing Kris Goding's version of Mono-Blue Control, I am going to break from Champs pedigree and post my own version just for Puzzle Week. Here is the deck that I used to place a disappointing 10th at the Columbus Last Chance Qualifier. I humbly think it's the top version of the archetype currently, at least in terms of the main deck.
 
 <section class="archive-deck" data-deck>
-<h2>Mono-Blue Control</h2>
+<a id="mono-blue_control"></a><h2>Mono-Blue Control</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -1848,7 +1856,7 @@ The unique features of this deck are 8 man lands and an otherwise low finisher c
 Before this deck, there was...
 
 <section class="archive-deck" data-deck>
-<h2>CMU Blue - Worlds 1998</h2>
+<a id="cmu_blue_-_worlds_"></a><h2>CMU Blue - Worlds 1998</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -1902,7 +1910,7 @@ Before this deck, there was...
 
 
 <section class="archive-deck" data-deck>
-<h2>Buehler Blue - Worlds 1999</h2>
+<a id="buehler_blue_-_worlds_"></a><h2>Buehler Blue - Worlds 1999</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>

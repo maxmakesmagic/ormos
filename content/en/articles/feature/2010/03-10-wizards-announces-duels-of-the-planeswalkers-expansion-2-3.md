@@ -50,6 +50,14 @@ sources:
   captured_at: '2013-06-28 12:40:00+00'
   capture_id: 233026
   wayback_url: https://web.archive.org/web/20130628124000id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/031010a&print=true
+- document_id: hkdbscme
+  url: https://magic.wizards.com/en/articles/archive/feature/wizards-announces-duels-planeswalkers-expansion-2-2010-03-10
+  page_key: magic.wizards.com/en/articles/archive/feature/wizards-announces-duels-planeswalkers-expansion-2-2010-03-10
+  lang: en
+  template: drupal
+  captured_at: '2021-12-09 15:09:03+00'
+  capture_id: 693200
+  wayback_url: https://web.archive.org/web/20211209150903id_/https://magic.wizards.com/en/articles/archive/feature/wizards-announces-duels-planeswalkers-expansion-2-2010-03-10
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: tts9c7p4

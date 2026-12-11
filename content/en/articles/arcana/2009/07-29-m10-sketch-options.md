@@ -50,6 +50,14 @@ sources:
   captured_at: '2010-01-15 01:09:47+00'
   capture_id: 353152
   wayback_url: https://web.archive.org/web/20100115010947id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/243
+- document_id: 12566tvt
+  url: https://magic.wizards.com/en/articles/archive/feature/m10-sketch-options-2009-07-29
+  page_key: magic.wizards.com/en/articles/archive/feature/m10-sketch-options-2009-07-29
+  lang: en
+  template: drupal
+  captured_at: '2021-11-28 21:53:30+00'
+  capture_id: 641314
+  wayback_url: https://web.archive.org/web/20211128215330id_/https://magic.wizards.com/en/articles/archive/feature/m10-sketch-options-2009-07-29
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: x28cjs43

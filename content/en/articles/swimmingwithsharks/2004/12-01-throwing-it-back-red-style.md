@@ -58,6 +58,14 @@ sources:
   captured_at: '2005-04-04 05:32:04+00'
   capture_id: 1960616
   wayback_url: https://web.archive.org/web/20050404053204id_/http://www.wizards.com/default.asp?x=mtgcom/daily/mf18
+- document_id: ev6n843t
+  url: https://magic.wizards.com/en/articles/archive/feature/throwing-it-back-red-style-2004-12-01
+  page_key: magic.wizards.com/en/articles/archive/feature/throwing-it-back-red-style-2004-12-01
+  lang: en
+  template: drupal
+  captured_at: '2022-01-29 03:47:08+00'
+  capture_id: 686809
+  wayback_url: https://web.archive.org/web/20220129034708id_/https://magic.wizards.com/en/articles/archive/feature/throwing-it-back-red-style-2004-12-01
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: 5w4dwy22
@@ -590,7 +598,7 @@ Today we take for granted decks like the one Shuhei Nakamura used to make Top 8 
 It all started at a PTQ in Atlanta, during the first high point of Necropotence's long and decorated history. An odd looking deck with some atrocious synergies made us re-think how **Magic** is played, how we should put together decks, and when a game begins.
 
 <section class="archive-deck" data-deck>
-<h2>Sligh</h2>
+<a id="sligh"></a><h2>Sligh</h2>
 <p class="archive-deck-subtitle">Jay Schneider</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -681,7 +689,7 @@ Last, and perhaps most interestingly, Sligh created a world where utility creatu
 It is easy to see the influence of this important deck when we look at Nakamura's [Columbus](/en/events/2004/ptcol05/canali-crushes-columbus) Top 8 deck. 
 
 <section class="archive-deck" data-deck>
-<h2>Red Deck Wins</h2>
+<a id="red_deck_wins"></a><h2>Red Deck Wins</h2>
 <p class="archive-deck-subtitle">Shuhei Nakamura - 6th place, Pro Tour Columbus</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

@@ -49,6 +49,14 @@ sources:
   captured_at: '2009-06-04 07:42:26+00'
   capture_id: 393062
   wayback_url: https://web.archive.org/web/20090604074226id_/http://www.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/deck/93
+- document_id: r6ckt2gy
+  url: https://magic.wizards.com/en/articles/archive/feature/zak-dolan-first-world-champ-2008-12-31
+  page_key: magic.wizards.com/en/articles/archive/feature/zak-dolan-first-world-champ-2008-12-31
+  lang: en
+  template: drupal
+  captured_at: '2021-10-27 19:15:19+00'
+  capture_id: 696137
+  wayback_url: https://web.archive.org/web/20211027191519id_/https://magic.wizards.com/en/articles/archive/feature/zak-dolan-first-world-champ-2008-12-31
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: zvh3dkq1
@@ -485,7 +493,7 @@ render_recovery:
   occurrences: 1
 ---
 <section class="archive-deck" data-deck>
-<h2>Zak Dolan's Stasis Control</h2>
+<a id="zak_dolans_stasis_control"></a><h2>Zak Dolan's Stasis Control</h2>
 <p class="archive-deck-subtitle">1994 World Champion</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

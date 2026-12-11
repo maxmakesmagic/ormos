@@ -58,6 +58,14 @@ sources:
   captured_at: '2005-02-27 06:21:30+00'
   capture_id: 1964813
   wayback_url: https://web.archive.org/web/20050227062130id_/http://www.wizards.com/default.asp?x=mtgcom/daily/mg138,,es
+- document_id: fetjawnv
+  url: https://magic.wizards.com/en/articles/archive/feature/peasants-creatures-and-wacky-hats-2004-08-26
+  page_key: magic.wizards.com/en/articles/archive/feature/peasants-creatures-and-wacky-hats-2004-08-26
+  lang: en
+  template: drupal
+  captured_at: '2021-11-27 21:25:44+00'
+  capture_id: 654646
+  wayback_url: https://web.archive.org/web/20211127212544id_/https://magic.wizards.com/en/articles/archive/feature/peasants-creatures-and-wacky-hats-2004-08-26
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: mh0bjeh5
@@ -1253,7 +1261,7 @@ It's fair to say that the format is shaped by the uncommons, since that's where 
 Here are a few of the decks that I found interesting.
 
 <section class="archive-deck" data-deck>
-<h2>Nothin' Lives</h2>
+<a id="nothin_lives"></a><h2>Nothin' Lives</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -1309,7 +1317,7 @@ Here are a few of the decks that I found interesting.
 
 
 <section class="archive-deck" data-deck>
-<h2>Denying Flames</h2>
+<a id="denying_flames"></a><h2>Denying Flames</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -1370,7 +1378,7 @@ Here are a few of the decks that I found interesting.
 
 
 <section class="archive-deck" data-deck>
-<h2>Unnamed Deck</h2>
+<a id="unnamed_deck"></a><h2>Unnamed Deck</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -1446,7 +1454,7 @@ I was expecting Goblins. More specifically, I was expecting all Goblins all the 
 Discussing the conundrum with my cubicle neighbor [Devin Low](/en/articles/houseofcards/2004/06-17-the-lowdown), he suggested that the way to beat Goblins was with monowhite control. Load my deck with Auriok Champions and other pro-red creatures and Goblins would have a problem. He also suggested that if I was looking for sweepers, False Prophet was the way to go. Yup. Out went the blue and in went the white. I wanted the cornerstone of my deck to be Shard Phoenix (this was about a week before it went up on the [Selecting *Ninth Edition* vote](https://web.archive.org/web/20090602120935/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/selecting9e/home), and I'm thrilled that it won). Its recursive nature means it's one of the few ways to generate card advantage in an all-creature format, it has evasion, and it can wipe out hordes of Goblins and Elves. When I thought about pairing it with pro-red creatures, I did a jig. A silent jig. In my head. No one noticed. Shard Phoenix-False Prophet seemed like a fantastic combo. I could sac the Phoenix to set off my Prophet, and by the time the Prophet took everyone else on the Escalator to Nowhere, my Phoenix would be nesting safely in my graveyard. Red-white also gave me Desolation Giant. Tuning my deck to be anti-creature seemed like a good plan for the metagame. Fear of green led me to include Beloved Chaplain among my white cards (protection from creatures seems strong here), and Eternal Dragon upped my graveyard recursion and mana fixing (always staples of red and white).
 
 <section class="archive-deck" data-deck>
-<h2>Shard Truce</h2>
+<a id="shard_truce"></a><h2>Shard Truce</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -1500,7 +1508,7 @@ How did I do? Twelve people played in the tournament, which meant it went four r
 The field was much more diverse than I anticipated. The two Goblin decks I played were the only ones in my tourney. The other Creature Feature tournament had just one. The most popular decks were monoblack control and green mana acceleration. An MBC deck is listed below. The green decks took different forms; Llanowar Elves, Priest of Titania, and Rofellos would power out a range of gigantic monsters, from Darksteel Colossus to Masticore to Rushwood Elemental to Thorn Elemental. Slivers appeared, as did green-black Beasts, green-red beats, Rebels (with Morphling), and monowhite super protection (also sampled below). Triskelion-Mephidross Vampire made an appearance. Voice of All is nuts here. StarCity writer Peter Jahn, who was judging one of the events, tipped me off to one of the most powerful cards in the format—and it wasn't something I would have guessed. Mirror Golem is a colorless 3/4 creature with protection from creatures that happens to be one of the few ways to permanently get rid of a Genesis, Ashen Ghoul, Eternal Dragon, or Shard Phoenix. If Mirror Golem is a powerhouse, this must be a great format.
 
 <section class="archive-deck" data-deck>
-<h2>Phenom</h2>
+<a id="phenom"></a><h2>Phenom</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (62)</h3>
@@ -1551,7 +1559,7 @@ The field was much more diverse than I anticipated. The two Goblin decks I playe
 
 
 <section class="archive-deck" data-deck>
-<h2>Wrath of Fallen Empires</h2>
+<a id="wrath_of_fallen_empires"></a><h2>Wrath of Fallen Empires</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>

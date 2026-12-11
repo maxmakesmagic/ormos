@@ -49,6 +49,14 @@ sources:
   captured_at: '2021-10-23 10:39:35+00'
   capture_id: 706683
   wayback_url: https://web.archive.org/web/20211023103935id_/https://magic.wizards.com/en/articles/archive/how-build/almost-there-mono-blue-tempo-2018-08-24
+- document_id: hv86qrxw
+  url: https://magic.wizards.com/en/news/feature/almost-there-mono-blue-tempo-2018-08-24
+  page_key: magic.wizards.com/en/news/feature/almost-there-mono-blue-tempo-2018-08-24
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 02:36:31+00'
+  capture_id: 165541
+  wayback_url: https://web.archive.org/web/20240518023631id_/https://magic.wizards.com/en/news/feature/almost-there-mono-blue-tempo-2018-08-24
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: e0q7vhcw

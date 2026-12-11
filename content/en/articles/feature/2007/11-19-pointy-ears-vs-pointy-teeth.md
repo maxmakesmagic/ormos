@@ -76,6 +76,14 @@ sources:
   captured_at: '2017-06-13 07:23:13+00'
   capture_id: 1141422
   wayback_url: https://web.archive.org/web/20170613072313id_/http://magic.wizards.com/en/articles/archive/pointy-ears-vs-pointy-teeth-2007-11-19
+- document_id: fvghjbe2
+  url: https://magic.wizards.com/en/articles/archive/feature/pointy-ears-vs-pointy-teeth-2007-11-19
+  page_key: magic.wizards.com/en/articles/archive/feature/pointy-ears-vs-pointy-teeth-2007-11-19
+  lang: en
+  template: drupal
+  captured_at: '2021-10-20 01:32:50+00'
+  capture_id: 656899
+  wayback_url: https://web.archive.org/web/20211020013250id_/https://magic.wizards.com/en/articles/archive/feature/pointy-ears-vs-pointy-teeth-2007-11-19
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: 8n7eabes

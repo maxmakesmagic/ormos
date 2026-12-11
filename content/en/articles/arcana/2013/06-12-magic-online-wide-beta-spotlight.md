@@ -50,6 +50,14 @@ sources:
   captured_at: '2014-02-17 23:19:04+00'
   capture_id: 338994
   wayback_url: https://web.archive.org/web/20140217231904id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1253
+- document_id: 7f79h5fh
+  url: https://magic.wizards.com/en/articles/archive/feature/magic-online-wide-beta-spotlight-2013-06-12
+  page_key: magic.wizards.com/en/articles/archive/feature/magic-online-wide-beta-spotlight-2013-06-12
+  lang: en
+  template: drupal
+  captured_at: '2022-01-26 18:42:04+00'
+  capture_id: 642468
+  wayback_url: https://web.archive.org/web/20220126184204id_/https://magic.wizards.com/en/articles/archive/feature/magic-online-wide-beta-spotlight-2013-06-12
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: bdjhps23

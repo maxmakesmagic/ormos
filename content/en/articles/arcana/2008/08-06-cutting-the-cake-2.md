@@ -58,6 +58,14 @@ sources:
   captured_at: '2008-08-26 06:40:57+00'
   capture_id: 1861163
   wayback_url: https://web.archive.org/web/20080826064057id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1649
+- document_id: spv7dya9
+  url: https://magic.wizards.com/en/articles/archive/arcana/cutting-cake-2008-08-06
+  page_key: magic.wizards.com/en/articles/archive/arcana/cutting-cake-2008-08-06
+  lang: en
+  template: drupal
+  captured_at: '2022-07-02 18:26:40+00'
+  capture_id: 155464
+  wayback_url: https://web.archive.org/web/20220702182640id_/https://magic.wizards.com/en/articles/archive/arcana/cutting-cake-2008-08-06
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: rzv64zs8

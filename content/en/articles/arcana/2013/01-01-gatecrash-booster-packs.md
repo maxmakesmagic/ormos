@@ -50,6 +50,14 @@ sources:
   captured_at: '2013-05-17 10:56:10+00'
   capture_id: 334924
   wayback_url: https://web.archive.org/web/20130517105610id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1137
+- document_id: a8r0s5qt
+  url: https://magic.wizards.com/en/articles/archive/feature/gatecrash-booster-packs-2013-01-01
+  page_key: magic.wizards.com/en/articles/archive/feature/gatecrash-booster-packs-2013-01-01
+  lang: en
+  template: drupal
+  captured_at: '2022-08-15 21:25:48+00'
+  capture_id: 628218
+  wayback_url: https://web.archive.org/web/20220815212548id_/https://magic.wizards.com/en/articles/archive/feature/gatecrash-booster-packs-2013-01-01
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 2yebck6y

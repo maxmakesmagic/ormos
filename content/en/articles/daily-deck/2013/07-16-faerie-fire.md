@@ -49,6 +49,14 @@ sources:
   captured_at: '2014-02-18 12:32:58+00'
   capture_id: 386167
   wayback_url: https://web.archive.org/web/20140218123258id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1277
+- document_id: 6d4024n0
+  url: https://magic.wizards.com/en/articles/archive/feature/faerie-fire-2013-07-16
+  page_key: magic.wizards.com/en/articles/archive/feature/faerie-fire-2013-07-16
+  lang: en
+  template: drupal
+  captured_at: '2021-10-25 17:12:51+00'
+  capture_id: 625784
+  wayback_url: https://web.archive.org/web/20211025171251id_/https://magic.wizards.com/en/articles/archive/feature/faerie-fire-2013-07-16
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: n02khfd0
@@ -113,7 +121,7 @@ The mix of burn spells and large quantity of instants will always keep your oppo
 
 You can customize the sideboard in many ways, as long as you keep the number of spells roughly the same. For that reason, cards like Spell Pierce, Dismember, Negate, and Magma Spray are very valuable, as they insure that you will be able to flip your Delvers and have targets for your Snapcasters. The Threads of Disloyalty shore up the Tarmogoyf matchups, and Blood Moon plus Spreading Seas is the anti-Urza lands package (although I could see using Sowing Salt instead). 
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="jeff_hooglands_ur_faeries">
 <h2>Jeff Hoogland's UR Faeries</h2>
 <p class="archive-deck-subtitle">Modern – Top 16, GP Kansas City</p>
 <div class="archive-deck-lists">

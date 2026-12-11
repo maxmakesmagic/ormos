@@ -68,6 +68,14 @@ sources:
   capture_id: 230968
   wayback_url: https://web.archive.org/web/20240518034651id_/https://magic.wizards.com/en/news/making-magic/theroses-are-red-and-white-blue-black-and-green-part-1-2013-09-23
   sha256: 9acd6f26fe5d0b76e1e6c763d140062b295bebf7413d3ee72d5dffdf3d46748c
+- document_id: 5tft6k2g
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/mm/266&print=true
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/mm/266
+  lang: en
+  template: aspx
+  captured_at: '2014-04-15 02:57:29+00'
+  capture_id: 232483
+  wayback_url: https://web.archive.org/web/20140415025729id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/mm/266&print=true
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: yxdxjz2x

@@ -58,6 +58,14 @@ sources:
   captured_at: '2014-04-12 23:05:46+00'
   capture_id: 598247
   wayback_url: https://web.archive.org/web/20140412230546id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/266a
+- document_id: 2fyx52zd
+  url: https://magic.wizards.com/en/articles/archive/friday-night-magic/so-you-want-be-hero-2013-09-19
+  page_key: magic.wizards.com/en/articles/archive/friday-night-magic/so-you-want-be-hero-2013-09-19
+  lang: en
+  template: drupal
+  captured_at: '2021-10-21 04:48:16+00'
+  capture_id: 698147
+  wayback_url: https://web.archive.org/web/20211021044816id_/https://magic.wizards.com/en/articles/archive/friday-night-magic/so-you-want-be-hero-2013-09-19
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: ftmqb9m0

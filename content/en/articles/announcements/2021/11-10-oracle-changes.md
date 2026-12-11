@@ -49,6 +49,22 @@ sources:
   captured_at: '2024-05-18 02:07:26+00'
   capture_id: 142613
   wayback_url: https://web.archive.org/web/20240518020726id_/https://magic.wizards.com/en/news/announcements/oracle-changes-2021-11-10
+- document_id: n036jxc6
+  url: https://magic.wizards.com/en/articles/archive/news/oracle-changes-2021-11-10
+  page_key: magic.wizards.com/en/articles/archive/news/oracle-changes-2021-11-10
+  lang: en
+  template: drupal
+  captured_at: '2022-09-27 00:31:21+00'
+  capture_id: 1105852
+  wayback_url: https://web.archive.org/web/20220927003121id_/https://magic.wizards.com/en/articles/archive/news/oracle-changes-2021-11-10
+- document_id: n036jxc6
+  url: https://magic.wizards.com//en/articles/archive/news/oracle-changes-2021-11-10
+  page_key: magic.wizards.com//en/articles/archive/news/oracle-changes-2021-11-10
+  lang: en
+  template: drupal
+  captured_at: '2021-11-11 10:34:01+00'
+  capture_id: 1105846
+  wayback_url: https://web.archive.org/web/20211111103401id_/https://magic.wizards.com//en/articles/archive/news/oracle-changes-2021-11-10
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: ej7b23gp

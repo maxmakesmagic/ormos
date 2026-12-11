@@ -50,6 +50,22 @@ sources:
   captured_at: '2014-02-19 19:21:22+00'
   capture_id: 335060
   wayback_url: https://web.archive.org/web/20140219192122id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1141
+- document_id: xzz1cqhm
+  url: https://magic.wizards.com/en/articles/archive/daily-deck/announcing-magic-2014-core-set-2013-01-02
+  page_key: magic.wizards.com/en/articles/archive/daily-deck/announcing-magic-2014-core-set-2013-01-02
+  lang: en
+  template: drupal
+  captured_at: '2021-10-25 08:33:39+00'
+  capture_id: 273462
+  wayback_url: https://web.archive.org/web/20211025083339id_/https://magic.wizards.com/en/articles/archive/daily-deck/announcing-magic-2014-core-set-2013-01-02
+- document_id: xtfc7kdz
+  url: https://magic.wizards.com/en/articles/archive/feature/announcing-magic-2014-core-set-2013-01-07
+  page_key: magic.wizards.com/en/articles/archive/feature/announcing-magic-2014-core-set-2013-01-07
+  lang: en
+  template: drupal
+  captured_at: '2022-09-27 06:03:43+00'
+  capture_id: 604688
+  wayback_url: https://web.archive.org/web/20220927060343id_/https://magic.wizards.com/en/articles/archive/feature/announcing-magic-2014-core-set-2013-01-07
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: rnpegpy4

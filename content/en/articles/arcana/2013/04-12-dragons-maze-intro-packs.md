@@ -50,6 +50,14 @@ sources:
   captured_at: '2013-07-01 15:48:52+00'
   capture_id: 337314
   wayback_url: https://web.archive.org/web/20130701154852id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1210
+- document_id: cp4n94bd
+  url: https://magic.wizards.com/en/articles/archive/feature/dragons-maze-intro-packs-2013-04-12
+  page_key: magic.wizards.com/en/articles/archive/feature/dragons-maze-intro-packs-2013-04-12
+  lang: en
+  template: drupal
+  captured_at: '2021-12-05 02:26:51+00'
+  capture_id: 621123
+  wayback_url: https://web.archive.org/web/20211205022651id_/https://magic.wizards.com/en/articles/archive/feature/dragons-maze-intro-packs-2013-04-12
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 6r8egw9n

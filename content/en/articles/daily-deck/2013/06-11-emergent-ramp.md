@@ -49,6 +49,14 @@ sources:
   captured_at: '2014-02-17 18:53:47+00'
   capture_id: 385873
   wayback_url: https://web.archive.org/web/20140217185347id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1252
+- document_id: 9zzb01cm
+  url: https://magic.wizards.com/en/articles/archive/feature/emergent-ramp-2013-06-11
+  page_key: magic.wizards.com/en/articles/archive/feature/emergent-ramp-2013-06-11
+  lang: en
+  template: drupal
+  captured_at: '2022-05-22 06:05:52+00'
+  capture_id: 622801
+  wayback_url: https://web.archive.org/web/20220522060552id_/https://magic.wizards.com/en/articles/archive/feature/emergent-ramp-2013-06-11
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 1x12xqty
@@ -106,7 +114,7 @@ I like Restoration Angel with Gyre Sage, and I think Borderland Ranger makes sen
 This is the way I'd build the deck, from their shell:
 
 <section class="archive-deck" data-deck>
-<h2>GW Ramp</h2>
+<a id="gw_ramp"></a><h2>GW Ramp</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

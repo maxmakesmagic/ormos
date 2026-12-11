@@ -50,6 +50,22 @@ sources:
   captured_at: '2014-05-08 21:06:20+00'
   capture_id: 595067
   wayback_url: https://web.archive.org/web/20140508210620id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/242d
+- document_id: kvaxr8ma
+  url: https://magic.wizards.com/en/articles/archive/making-magic/planeswalker-points-dragons-maze-achievements-and-updates-2013-04-10
+  page_key: magic.wizards.com/en/articles/archive/making-magic/planeswalker-points-dragons-maze-achievements-and-updates-2013-04-10
+  lang: en
+  template: drupal
+  captured_at: '2022-09-25 01:18:19+00'
+  capture_id: 904406
+  wayback_url: https://web.archive.org/web/20220925011819id_/https://magic.wizards.com/en/articles/archive/making-magic/planeswalker-points-dragons-maze-achievements-and-updates-2013-04-10
+- document_id: 48g2b3eq
+  url: https://magic.wizards.com/en/news/making-magic/planeswalker-points-dragons-maze-achievements-and-updates-2013-04-10
+  page_key: magic.wizards.com/en/news/making-magic/planeswalker-points-dragons-maze-achievements-and-updates-2013-04-10
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 03:47:13+00'
+  capture_id: 228467
+  wayback_url: https://web.archive.org/web/20240518034713id_/https://magic.wizards.com/en/news/making-magic/planeswalker-points-dragons-maze-achievements-and-updates-2013-04-10
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: kk4be2hf

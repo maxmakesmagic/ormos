@@ -58,6 +58,14 @@ sources:
   captured_at: '2008-06-12 23:38:02+00'
   capture_id: 1951143
   wayback_url: https://web.archive.org/web/20080612233802id_/http://www.wizards.com/default.asp?x=mtgcom/daily/fk5
+- document_id: 3y8v2ta4
+  url: https://magic.wizards.com/en/articles/archive/feature/latest-online-standard-and-mtgo-iii-news-2006-09-13
+  page_key: magic.wizards.com/en/articles/archive/feature/latest-online-standard-and-mtgo-iii-news-2006-09-13
+  lang: en
+  template: drupal
+  captured_at: '2022-05-28 14:08:51+00'
+  capture_id: 640259
+  wayback_url: https://web.archive.org/web/20220528140851id_/https://magic.wizards.com/en/articles/archive/feature/latest-online-standard-and-mtgo-iii-news-2006-09-13
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: sc3n9b68
@@ -874,7 +882,7 @@ The big winners of this week are Satanic Sligh, Sea Stompy, Boros Deck Wins, and
 This week's number one deck, Satanic Sligh, has undergone a couple changes [since the last time I covered it](/en/articles/onlinetech/2006/08-23-the-road-from-online-champ-to-national-champ). Most Online players have shifted away from Øyvind Andersen's original list and are now running a deck similar to Katayama Hidenori's version.
 
 <section class="archive-deck" data-deck>
-<h2>Satanic Sligh by Katayama Hidenori</h2>
+<a id="satanic_sligh_by_katayama_hidenori"></a><h2>Satanic Sligh by Katayama Hidenori</h2>
 <p class="archive-deck-subtitle">2006 Japanese Nationals Top 8</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -942,7 +950,7 @@ Snakes on a Plane, the creator of [the Snow White deck](https://web.archive.org/
 Last weekend, I made it to the Top 8 of the Dutch Nationals with a twist on Structure & Force, eventually losing in the quarterfinals in a close match to Julien Nuijten. I played two Scrying Sheets and a couple snow lands in order to get a better long game against control. I also tweaked the removal suite somewhat.
 
 <section class="archive-deck" data-deck>
-<h2>Winterbalance by Frank Karsten</h2>
+<a id="winterbalance_by_frank_karsten"></a><h2>Winterbalance by Frank Karsten</h2>
 <p class="archive-deck-subtitle">2006 Netherlands National Championship Top 8</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1020,7 +1028,7 @@ If you want to participate in an online Standard tournament next week, you could
 But you could also try to break the format, so here is some food for thought. I think that a deck based around Night of Souls' Betrayal could work well. It's one of the sleeper cards in the format and it is deceptively powerful in the current metagame. Against Satanic Sligh, it shuts down Genju of the Spires and Dark Confidant completely, and turns Rakdos Guildmage into a 1/1 with only a black ability. Against Structure & Force it is also amazing. Their only creatures are Dark Confidant, Court Hussar, and Meloku, the Clouded Mirror. They have no bounce, so in the face of Night of Souls' Betrayal, they can *only* win by attacking 20 times with Meloku. Dark Confidant and Meloku tokens die instantly and Court Hussar has zero power. Against G/B/r Aggro, it kills Birds, Elves, Confidant, Giant Solifuge, and shuts down Ohran Viper (if it deals 0 damage, you don't get to draw a card). I don't even want to mention what the enchantment does to a Snakes deck, which consists almost exclusively of one toughness creatures. Sure, Night of Souls' Betrayal doesn't do much against decks like Solar Flare or Magnivore, but it is a wrecking ball against half of the decks. I am actually quite surprised people have not put it in their sideboards (or even maindeck) en masse. I think that the best deck with Night of Souls' Betrayal runs Signets to get it out on turn 3 as quickly as possible. That means that Night of Souls' Betrayal would fit well in a Solar Flare deck. The creatures in that deck are all around 5/5, so they are not affected by the -1/-1. Night of Souls' Betrayal would be a perfect fit in that deck, it seems. I think the best way is to play it as a one-of maindeck, ready to be tutored up by Clutch of the Undercity, and then more copies in the sideboard. Here is a basic list, which is an adaptation of Shimizu Naoki's deck from Japanese Nationals:
 
 <section class="archive-deck" data-deck>
-<h2>Night of Soul's Flare</h2>
+<a id="night_of_souls_flare"></a><h2>Night of Soul's Flare</h2>
 <p class="archive-deck-subtitle">By Frank Karsten</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

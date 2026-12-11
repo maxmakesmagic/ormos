@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-01-23 18:14:07+00'
   capture_id: 384070
   wayback_url: https://web.archive.org/web/20130123181407id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1057
+- document_id: 2j62kexw
+  url: https://magic.wizards.com/en/articles/archive/feature/fishless-fish-2012-09-11
+  page_key: magic.wizards.com/en/articles/archive/feature/fishless-fish-2012-09-11
+  lang: en
+  template: drupal
+  captured_at: '2021-11-28 21:37:41+00'
+  capture_id: 626948
+  wayback_url: https://web.archive.org/web/20211128213741id_/https://magic.wizards.com/en/articles/archive/feature/fishless-fish-2012-09-11
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: x881dvn9
@@ -98,7 +106,7 @@ As the deck counters your plays and deploys aggression, its mana denial aspect t
 
   
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="brandon_semeraus_mono-blue_tempo">
 <h2>Brandon Semerau's Mono-Blue Tempo</h2>
 <p class="archive-deck-subtitle">Legacy – Top 8, StarCityGames Open, Minneapolis</p>
 <div class="archive-deck-lists">

@@ -50,6 +50,14 @@ sources:
   captured_at: '2004-11-04 02:36:50+00'
   capture_id: 2026649
   wayback_url: https://web.archive.org/web/20041104023650id_/http://www.wizards.com/default.asp?x=mtgcom/lexicon/17,0
+- document_id: jwt0n28r
+  url: https://magic.wizards.com/en/articles/archive/feature/sci%C2%B7-hec%C2%B7%C2%B7tomb-jay%C2%B7em%C2%B7dae-2002-04-26
+  page_key: magic.wizards.com/en/articles/archive/feature/sci%C2%B7-hec%C2%B7%C2%B7tomb-jay%C2%B7em%C2%B7dae-2002-04-26
+  lang: en
+  template: drupal
+  captured_at: '2021-10-18 23:00:04+00'
+  capture_id: 666372
+  wayback_url: https://web.archive.org/web/20211018230004id_/https://magic.wizards.com/en/articles/archive/feature/sci%C2%B7-hec%C2%B7%C2%B7tomb-jay%C2%B7em%C2%B7dae-2002-04-26
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 5ah62hq6

@@ -59,6 +59,14 @@ sources:
   captured_at: '2022-01-19 14:36:15+00'
   capture_id: 279656
   wayback_url: https://web.archive.org/web/20220119143615id_/https://magic.wizards.com/en/articles/archive/daily-deck/more-one-way-infect-2014-05-07
+- document_id: 2fgx9jpe
+  url: https://magic.wizards.com/en/articles/archive/feature/more-one-way-infect-2014-05-07
+  page_key: magic.wizards.com/en/articles/archive/feature/more-one-way-infect-2014-05-07
+  lang: en
+  template: drupal
+  captured_at: '2022-08-11 21:55:59+00'
+  capture_id: 648917
+  wayback_url: https://web.archive.org/web/20220811215559id_/https://magic.wizards.com/en/articles/archive/feature/more-one-way-infect-2014-05-07
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: e2h58z24
@@ -109,7 +117,7 @@ Now, Waterd1 has found success with a slower, mono-black version of the deck, wi
 One excellent card for this deck is Funeral Charm. It is a removal spell against decks that have a ton of creatures to kill, and it's a discard spell when you need lots of discard. Also, giving one of your infect creatures 2 extra power might often provide a lethal attack, and I'm sure Waterd1 used swampwalk at least once to make a creature unblockable. What a versatile card for a single mana! 
 
 <section class="archive-deck" data-deck>
-<h2>Waterd1's Mono-Black Infect</h2>
+<a id="waterds_mono-black_infect"></a><h2>Waterd1's Mono-Black Infect</h2>
 <p class="archive-deck-subtitle">Modern</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

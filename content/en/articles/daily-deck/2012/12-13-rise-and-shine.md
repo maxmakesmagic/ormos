@@ -49,6 +49,14 @@ sources:
   captured_at: '2014-02-17 22:34:38+00'
   capture_id: 384695
   wayback_url: https://web.archive.org/web/20140217223438id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1124
+- document_id: b3sxbmnz
+  url: https://magic.wizards.com/en/articles/archive/feature/rise-and-shine-2012-12-13
+  page_key: magic.wizards.com/en/articles/archive/feature/rise-and-shine-2012-12-13
+  lang: en
+  template: drupal
+  captured_at: '2021-10-28 04:57:40+00'
+  capture_id: 664094
+  wayback_url: https://web.archive.org/web/20211028045740id_/https://magic.wizards.com/en/articles/archive/feature/rise-and-shine-2012-12-13
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: tsdxvk7j
@@ -102,7 +110,7 @@ Rather than winning with a large Olivia Voldaren, the deck looks to fill up its 
 
 Oh, and just in case you were wondering about what those Chronic Floodings were for—those are to mill yourself! 
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="yuuji_okitas_peddler_rites">
 <h2>Yuuji Okita's Peddler Rites</h2>
 <p class="archive-deck-subtitle">Standard – Winner, Grand Prix Nagoya</p>
 <div class="archive-deck-lists">

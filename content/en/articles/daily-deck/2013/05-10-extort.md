@@ -49,6 +49,14 @@ sources:
   captured_at: '2014-04-09 07:31:16+00'
   capture_id: 385643
   wayback_url: https://web.archive.org/web/20140409073116id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1230
+- document_id: y6j422gh
+  url: http://magic.wizards.com/en/articles/archive/feature/extort-2013-05-10
+  page_key: magic.wizards.com/en/articles/archive/feature/extort-2013-05-10
+  lang: en
+  template: drupal
+  captured_at: '2017-08-23 12:56:57+00'
+  capture_id: 625710
+  wayback_url: https://web.archive.org/web/20170823125657id_/http://magic.wizards.com/en/articles/archive/feature/extort-2013-05-10
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: x0vjakpp
@@ -103,7 +111,7 @@ Lingering Souls works perfectly with Pontiff of Blight, offering lots of bodies 
 The sideboard offers more removal for aggressive decks and counterspells and hand disruption for controlling decks, all without asking for more than a single nonblack mana.
 
 <section class="archive-deck" data-deck>
-<h2>Black Esper Extort</h2>
+<a id="black_esper_extort"></a><h2>Black Esper Extort</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

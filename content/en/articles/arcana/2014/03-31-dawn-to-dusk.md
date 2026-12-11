@@ -50,6 +50,14 @@ sources:
   captured_at: '2021-10-18 18:38:21+00'
   capture_id: 155579
   wayback_url: https://web.archive.org/web/20211018183821id_/https://magic.wizards.com/en/articles/archive/arcana/dawn-dusk-2014-03-31
+- document_id: hfzpqb02
+  url: https://magic.wizards.com/en/articles/archive/dawn-dusk-2014-03-31
+  page_key: magic.wizards.com/en/articles/archive/dawn-dusk-2014-03-31
+  lang: en
+  template: drupal
+  captured_at: '2021-10-28 05:56:38+00'
+  capture_id: 277267
+  wayback_url: https://web.archive.org/web/20211028055638id_/https://magic.wizards.com/en/articles/archive/dawn-dusk-2014-03-31
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: e4vtknm6

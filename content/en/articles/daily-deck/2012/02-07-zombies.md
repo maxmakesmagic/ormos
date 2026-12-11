@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-11-27 11:42:15+00'
   capture_id: 392761
   wayback_url: https://web.archive.org/web/20131127114215id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/902
+- document_id: qwxsg1qx
+  url: http://magic.wizards.com/en/articles/archive/feature/zombies-2012-02-07
+  page_key: magic.wizards.com/en/articles/archive/feature/zombies-2012-02-07
+  lang: en
+  template: drupal
+  captured_at: '2016-10-29 21:01:02+00'
+  capture_id: 696378
+  wayback_url: https://web.archive.org/web/20161029210102id_/http://magic.wizards.com/en/articles/archive/feature/zombies-2012-02-07
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 4qvxg3j1
@@ -98,7 +106,7 @@ But where the deck really shines is its resiliency. True to form, the creatures 
 Could Zombies have a breakout performance at Pro Tour *Dark Ascension* this weekend? Stay tuned to the [expanded coverage all weekend](/en/articles/feature/2012/02-06-knowing-where-to-look-a-pro-tour-dark-ascension-preview) to find out!
 
 <section class="archive-deck" data-deck>
-<h2>Craig Wescoe's Zombies</h2>
+<a id="craig_wescoes_zombies"></a><h2>Craig Wescoe's Zombies</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

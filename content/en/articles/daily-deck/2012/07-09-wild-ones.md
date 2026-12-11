@@ -49,6 +49,14 @@ sources:
   captured_at: '2012-12-22 23:57:44+00'
   capture_id: 383634
   wayback_url: https://web.archive.org/web/20121222235744id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1011
+- document_id: p9c2y86z
+  url: https://magic.wizards.com/en/articles/archive/feature/wild-ones-2012-07-09
+  page_key: magic.wizards.com/en/articles/archive/feature/wild-ones-2012-07-09
+  lang: en
+  template: drupal
+  captured_at: '2022-07-05 19:28:34+00'
+  capture_id: 693034
+  wayback_url: https://web.archive.org/web/20220705192834id_/https://magic.wizards.com/en/articles/archive/feature/wild-ones-2012-07-09
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 60bt6g07
@@ -97,7 +105,7 @@ Christopher Morris-Lent decided that was enough for him, though, as he put toget
 
 Wild Defiance adds a Giant Growth onto almost every spell in Christopher's deck, allowing him to protect his Blighted Agent with something like Apostle's Blessing and still get in extra damage as a result. Some Equipment help turn those bonuses into a permanent thing and Livewire Lash even turns those spells into removal, should you need it. Gitaxian Probe and Spellskite are additional protection, helping you make sure the coast is clear before moving in for the kill. And the best part about all of this? The deck is budget! Most of the cards in here are commons or easily acquired rares you can pick up on **Magic Online** or at your local game store. So go ahead and try this out! Everything starts with an idea, right?
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="christopher_morris-lents_budget_poison">
 <h2>Christopher Morris-Lent's Budget Poison</h2>
 <p class="archive-deck-subtitle">Standard – StarCityGames Open, Seattle, 6/30</p>
 <div class="archive-deck-lists">

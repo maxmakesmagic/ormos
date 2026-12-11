@@ -50,6 +50,14 @@ sources:
   captured_at: '2013-05-17 10:56:24+00'
   capture_id: 378375
   wayback_url: https://web.archive.org/web/20130517105624id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/951
+- document_id: t1kcat9n
+  url: https://magic.wizards.com/en/articles/archive/arcana/avacyn-restored-fat-pack-2012-04-16
+  page_key: magic.wizards.com/en/articles/archive/arcana/avacyn-restored-fat-pack-2012-04-16
+  lang: en
+  template: drupal
+  captured_at: '2022-08-10 19:52:32+00'
+  capture_id: 152574
+  wayback_url: https://web.archive.org/web/20220810195232id_/https://magic.wizards.com/en/articles/archive/arcana/avacyn-restored-fat-pack-2012-04-16
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: fyc6cq07

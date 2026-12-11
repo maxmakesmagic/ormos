@@ -58,6 +58,14 @@ sources:
   captured_at: '2007-09-04 15:31:38+00'
   capture_id: 1931233
   wayback_url: https://web.archive.org/web/20070904153138id_/http://www.wizards.com/default.asp?x=mtgcom/daily/as64,0
+- document_id: kqxdecxg
+  url: https://magic.wizards.com/en/articles/archive/feature/saproling-cluster-2005-04-27
+  page_key: magic.wizards.com/en/articles/archive/feature/saproling-cluster-2005-04-27
+  lang: en
+  template: drupal
+  captured_at: '2021-05-11 08:26:01+00'
+  capture_id: 665969
+  wayback_url: https://web.archive.org/web/20210511082601id_/https://magic.wizards.com/en/articles/archive/feature/saproling-cluster-2005-04-27
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: hrrsbpcd
@@ -845,7 +853,7 @@ Of course, the best thing I can think of to do with all of these creatures is to
 Opposition is a big enough deal, it warrants its own little section. We already saw some great success with one Opposition deck in the last extended season. Check out the [Alabama PTQ Top 8](/en/events/2005/phi05ptq/pro-tourphiladelphia-qualifying-season-extended-top-8-decklists-16) if you don't believe me. Opposition took 2nd, 3rd, and 4th. Here is the finalist's decklist – maybe he can provide us some clues for using Opposition in another deck:
 
 <section class="archive-deck" data-deck>
-<h2>Lance Loden / Kiki-Opposition</h2>
+<a id="lance_loden__kiki-opposition"></a><h2>Lance Loden / Kiki-Opposition</h2>
 <p class="archive-deck-subtitle">2nd Place in Birmingham</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -922,7 +930,7 @@ If we're going to think about running Opposition, let's take a lesson from this.
 For this week's deck, I'm going to update a deck made by Matt Greuel about a million years ago for Standard, placing it into Extended. This deck makes use of the Saproling Cluster/Opposition engine and adds a lock element with Static Orb. I spent a lot of time tuning and retuning the deck for Extended, but as the new cards came out, it never quite managed to make it up to snuff for a big tournament. At the same time there are a lot of great interactions. Let's check it out:
 
 <section class="archive-deck" data-deck>
-<h2>Cosine – A Casual Extended deck</h2>
+<a id="cosine__a_casual_extended_deck"></a><h2>Cosine – A Casual Extended deck</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>

@@ -50,6 +50,14 @@ sources:
   captured_at: '2022-01-20 02:22:50+00'
   capture_id: 654148
   wayback_url: https://web.archive.org/web/20220120022250id_/https://magic.wizards.com/en/articles/archive/feature/party-party-party-2010-09-03
+- document_id: za1bhmzd
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/activity/530
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/activity/530
+  lang: en
+  template: aspx
+  captured_at: '2013-06-26 18:38:10+00'
+  capture_id: 326676
+  wayback_url: https://web.archive.org/web/20130626183810id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/activity/530
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 8jsym5e7

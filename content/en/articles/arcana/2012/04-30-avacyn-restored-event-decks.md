@@ -50,6 +50,14 @@ sources:
   captured_at: '2013-03-14 22:44:56+00'
   capture_id: 378567
   wayback_url: https://web.archive.org/web/20130314224456id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/961
+- document_id: dk2zkt8n
+  url: https://magic.wizards.com/en/articles/archive/arcana/event-decks-2012-04-30
+  page_key: magic.wizards.com/en/articles/archive/arcana/event-decks-2012-04-30
+  lang: en
+  template: drupal
+  captured_at: '2021-11-27 04:04:00+00'
+  capture_id: 162666
+  wayback_url: https://web.archive.org/web/20211127040400id_/https://magic.wizards.com/en/articles/archive/arcana/event-decks-2012-04-30
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: x3bc7b2x

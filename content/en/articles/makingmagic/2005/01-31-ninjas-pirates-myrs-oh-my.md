@@ -66,6 +66,14 @@ sources:
   captured_at: '2008-06-16 21:59:17+00'
   capture_id: 1972680
   wayback_url: https://web.archive.org/web/20080616215917id_/http://www.wizards.com/default.asp?x=mtgcom/daily/mr161
+- document_id: 1fkyzy5h
+  url: https://magic.wizards.com/en/news/making-magic/ninjas-pirates-myrs-oh-my-2005-01-31
+  page_key: magic.wizards.com/en/news/making-magic/ninjas-pirates-myrs-oh-my-2005-01-31
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 04:20:48+00'
+  capture_id: 224449
+  wayback_url: https://web.archive.org/web/20240518042048id_/https://magic.wizards.com/en/news/making-magic/ninjas-pirates-myrs-oh-my-2005-01-31
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 8zzwb8k5

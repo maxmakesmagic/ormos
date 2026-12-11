@@ -50,6 +50,14 @@ sources:
   captured_at: '2013-05-07 09:07:37+00'
   capture_id: 334768
   wayback_url: https://web.archive.org/web/20130507090737id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1125
+- document_id: a2d9szaw
+  url: https://magic.wizards.com/en/articles/archive/arcana/guild-update-2012-12-14
+  page_key: magic.wizards.com/en/articles/archive/arcana/guild-update-2012-12-14
+  lang: en
+  template: drupal
+  captured_at: '2022-08-08 10:14:23+00'
+  capture_id: 168438
+  wayback_url: https://web.archive.org/web/20220808101423id_/https://magic.wizards.com/en/articles/archive/arcana/guild-update-2012-12-14
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: va01f61m

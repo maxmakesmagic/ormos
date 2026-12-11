@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-05-15 12:09:49+00'
   capture_id: 393577
   wayback_url: https://web.archive.org/web/20130515120949id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/980
+- document_id: tdr4f3gt
+  url: https://magic.wizards.com/en/articles/archive/feature/zombie-pod-2012-05-25
+  page_key: magic.wizards.com/en/articles/archive/feature/zombie-pod-2012-05-25
+  lang: en
+  template: drupal
+  captured_at: '2021-10-28 17:39:44+00'
+  capture_id: 696377
+  wayback_url: https://web.archive.org/web/20211028173944id_/https://magic.wizards.com/en/articles/archive/feature/zombie-pod-2012-05-25
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: xnm4atha
@@ -102,7 +110,7 @@ If the game goes on long, the deck can assemble a Blood Artist combo of sorts to
 Chris reinvented the idea of a Birthing Pod deck with this brand new archetype. This exciting version is something worth seeing in action—try bringing it to Friday Night **Magic** tonight!
 
 <section class="archive-deck" data-deck>
-<h2>Chris Schafer's Zombie Pod</h2>
+<a id="chris_schafers_zombie_pod"></a><h2>Chris Schafer's Zombie Pod</h2>
 <p class="archive-deck-subtitle">Standard – Grand Prix Minneapolis</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

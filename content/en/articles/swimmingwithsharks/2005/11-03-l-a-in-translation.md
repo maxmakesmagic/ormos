@@ -58,6 +58,14 @@ sources:
   captured_at: '2008-05-27 20:37:58+00'
   capture_id: 1962209
   wayback_url: https://web.archive.org/web/20080527203758id_/http://www.wizards.com/default.asp?x=mtgcom/daily/mf66
+- document_id: c44gd725
+  url: https://magic.wizards.com/en/articles/archive/feature/la-translation-2005-11-03
+  page_key: magic.wizards.com/en/articles/archive/feature/la-translation-2005-11-03
+  lang: en
+  template: drupal
+  captured_at: '2021-12-06 06:51:51+00'
+  capture_id: 640170
+  wayback_url: https://web.archive.org/web/20211206065151id_/https://magic.wizards.com/en/articles/archive/feature/la-translation-2005-11-03
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: n09f8na2
@@ -1240,7 +1248,7 @@ I am a firm believer in preparing for a “known” format by focusing on just a
 ### The Beatdown
 
 <section class="archive-deck" data-deck>
-<h2>Tsuyoshi Fujita – Boros Deck Wins</h2>
+<a id="tsuyoshi_fujita__boros_deck_wins"></a><h2>Tsuyoshi Fujita – Boros Deck Wins</h2>
 <p class="archive-deck-subtitle">Pro Tour-Los Angeles 2005 Top 8</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1311,7 +1319,7 @@ Possible Changes:
 ### The Combo
 
 <section class="archive-deck" data-deck>
-<h2>Chris McDaniel – Heartbeat Combo</h2>
+<a id="chris_mcdaniel__heartbeat_combo"></a><h2>Chris McDaniel – Heartbeat Combo</h2>
 <p class="archive-deck-subtitle">Pro Tour-Los Angeles 2005 Top 8</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1375,7 +1383,7 @@ Most Extended formats come down to beatdown, control, and dirty combo archetypes
 ### The Control
 
 <section class="archive-deck" data-deck>
-<h2>Kenji Tsumura – Dredgatog</h2>
+<a id="kenji_tsumura__dredgatog"></a><h2>Kenji Tsumura – Dredgatog</h2>
 <p class="archive-deck-subtitle">Pro Tour-Los Angeles 2005 Top 8</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1461,7 +1469,7 @@ Despite its status as a superb deck that led the pack at the end of the Swiss, D
 On the subject of Psychatog, we can't really talk about the upcoming PTQ scene without mentioning the deck that *won* L.A.
 
 <section class="archive-deck" data-deck>
-<h2>Antoine Ruel – Psychatog</h2>
+<a id="antoine_ruel__psychatog"></a><h2>Antoine Ruel – Psychatog</h2>
 <p class="archive-deck-subtitle">Pro Tour-Los Angeles 2005 Top 8</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1538,7 +1546,7 @@ Besides winning the Pro Tour, this version of Psychatog has put up tons of great
 Antoine Ruel surely liked his deck for L.A. but said that another deck was the best in the tournament. 
 
 <section class="archive-deck" data-deck>
-<h2>Billy Moreno –Madness ‘Tog</h2>
+<a id="billy_moreno_madness_tog"></a><h2>Billy Moreno –Madness ‘Tog</h2>
 <p class="archive-deck-subtitle">Pro Tour-Los Angeles 2005 Top 8</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1617,7 +1625,7 @@ Seven decks (to start) may seem like a large gauntlet, but it sure beats forty-n
 Sample Affinity:
 
 <section class="archive-deck" data-deck>
-<h2>Olivier Ruel</h2>
+<a id="olivier_ruel"></a><h2>Olivier Ruel</h2>
 <p class="archive-deck-subtitle">Go Anan.dec</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1677,7 +1685,7 @@ Sample Affinity:
 Sample Goblins:
 
 <section class="archive-deck" data-deck>
-<h2>Osyp Lebedowicz</h2>
+<a id="osyp_lebedowicz"></a><h2>Osyp Lebedowicz</h2>
 <p class="archive-deck-subtitle">RCO Stains</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

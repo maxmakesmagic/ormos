@@ -50,6 +50,22 @@ sources:
   captured_at: '2013-12-30 18:43:42+00'
   capture_id: 167321
   wayback_url: https://web.archive.org/web/20131230184342id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/1393&dcmp=ilc-mtgrss
+- document_id: add9k597
+  url: https://magic.wizards.com/en/articles/archive/feature/angelic-quiz-time-2013-12-25
+  page_key: magic.wizards.com/en/articles/archive/feature/angelic-quiz-time-2013-12-25
+  lang: en
+  template: drupal
+  captured_at: '2021-10-24 21:28:55+00'
+  capture_id: 604215
+  wayback_url: https://web.archive.org/web/20211024212855id_/https://magic.wizards.com/en/articles/archive/feature/angelic-quiz-time-2013-12-25
+- document_id: add9k597
+  url: https://magic.wizards.com/en/articles/archive/daily-deck/angelic-quiz-time-2013-12-19
+  page_key: magic.wizards.com/en/articles/archive/daily-deck/angelic-quiz-time-2013-12-19
+  lang: en
+  template: drupal
+  captured_at: '2021-10-23 14:31:52+00'
+  capture_id: 273407
+  wayback_url: https://web.archive.org/web/20211023143152id_/https://magic.wizards.com/en/articles/archive/daily-deck/angelic-quiz-time-2013-12-19
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 87mrn58n

@@ -58,6 +58,14 @@ sources:
   captured_at: '2008-05-03 19:25:11+00'
   capture_id: 1881523
   wayback_url: https://web.archive.org/web/20080503192511id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/40
+- document_id: rr8y34d3
+  url: https://magic.wizards.com/en/articles/archive/arcana/atog-breeding-2002-02-27
+  page_key: magic.wizards.com/en/articles/archive/arcana/atog-breeding-2002-02-27
+  lang: en
+  template: drupal
+  captured_at: '2022-10-05 22:48:09+00'
+  capture_id: 152452
+  wayback_url: https://web.archive.org/web/20221005224809id_/https://magic.wizards.com/en/articles/archive/arcana/atog-breeding-2002-02-27
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: nchbpkak

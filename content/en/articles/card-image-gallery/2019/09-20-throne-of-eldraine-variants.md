@@ -49,6 +49,14 @@ sources:
   captured_at: '2024-05-18 02:28:42+00'
   capture_id: 160232
   wayback_url: https://web.archive.org/web/20240518022842id_/https://magic.wizards.com/en/news/card-image-gallery/throne-eldraine-variants
+- document_id: cqfwawzc
+  url: https://magic.wizards.com/en/articles/archive/card-image-gallery/throne-eldraine-variants
+  page_key: magic.wizards.com/en/articles/archive/card-image-gallery/throne-eldraine-variants
+  lang: en
+  template: drupal
+  captured_at: '2022-10-15 15:22:01+00'
+  capture_id: 252465
+  wayback_url: https://web.archive.org/web/20221015152201id_/https://magic.wizards.com/en/articles/archive/card-image-gallery/throne-eldraine-variants
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 17xk18rr

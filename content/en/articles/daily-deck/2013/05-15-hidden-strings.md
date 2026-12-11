@@ -49,6 +49,14 @@ sources:
   captured_at: '2014-02-18 19:37:38+00'
   capture_id: 385691
   wayback_url: https://web.archive.org/web/20140218193738id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1235
+- document_id: ktwz9d9g
+  url: https://magic.wizards.com/en/articles/archive/feature/hidden-strings-2013-05-15
+  page_key: magic.wizards.com/en/articles/archive/feature/hidden-strings-2013-05-15
+  lang: en
+  template: drupal
+  captured_at: '2022-08-10 23:37:50+00'
+  capture_id: 633868
+  wayback_url: https://web.archive.org/web/20220810233750id_/https://magic.wizards.com/en/articles/archive/feature/hidden-strings-2013-05-15
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: xw93gjew
@@ -105,7 +113,7 @@ Goblin Electromancer also makes it easy to cast a lot of Desperate Ravings and T
 After sideboarding, if your opponent doesn't have enough removal, Guttersnipe can ignore their blockers and deal huge amounts of damage. 
 
 <section class="archive-deck" data-deck>
-<h2>Izzet Strings</h2>
+<a id="izzet_strings"></a><h2>Izzet Strings</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

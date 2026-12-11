@@ -50,6 +50,14 @@ sources:
   captured_at: '2013-09-05 19:51:13+00'
   capture_id: 351866
   wayback_url: https://web.archive.org/web/20130905195113id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/1744
+- document_id: szb3yv02
+  url: https://magic.wizards.com/en/articles/archive/feature/wallpaper-week-stone-rain-2008-12-19
+  page_key: magic.wizards.com/en/articles/archive/feature/wallpaper-week-stone-rain-2008-12-19
+  lang: en
+  template: drupal
+  captured_at: '2021-12-03 00:48:35+00'
+  capture_id: 690456
+  wayback_url: https://web.archive.org/web/20211203004835id_/https://magic.wizards.com/en/articles/archive/feature/wallpaper-week-stone-rain-2008-12-19
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: gbh82r8w

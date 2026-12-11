@@ -58,6 +58,14 @@ sources:
   captured_at: '2008-06-20 17:22:56+00'
   capture_id: 1852582
   wayback_url: https://web.archive.org/web/20080620172256id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1271
+- document_id: nzgen4f4
+  url: https://magic.wizards.com/en/articles/archive/arcana/special-announcement-2007-02-15
+  page_key: magic.wizards.com/en/articles/archive/arcana/special-announcement-2007-02-15
+  lang: en
+  template: drupal
+  captured_at: '2022-01-29 04:58:29+00'
+  capture_id: 189099
+  wayback_url: https://web.archive.org/web/20220129045829id_/https://magic.wizards.com/en/articles/archive/arcana/special-announcement-2007-02-15
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: ssmbmvha

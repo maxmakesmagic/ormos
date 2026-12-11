@@ -58,20 +58,26 @@ sources:
   captured_at: '2008-06-22 02:26:12+00'
   capture_id: 1849262
   wayback_url: https://web.archive.org/web/20080622022612id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1083
-source_selection: The catalog's primary source rendered.
+- document_id: 2t5t0er9
+  url: https://magic.wizards.com/en/articles/archive/arcana/coldsnap-fat-pack-2006-05-22
+  page_key: magic.wizards.com/en/articles/archive/arcana/coldsnap-fat-pack-2006-05-22
+  lang: en
+  template: drupal
+  captured_at: '2022-05-26 05:30:52+00'
+  capture_id: 154891
+  wayback_url: https://web.archive.org/web/20220526053052id_/https://magic.wizards.com/en/articles/archive/arcana/coldsnap-fat-pack-2006-05-22
+source_selection: Use the archived capture with more complete content and retain the matching sources.
 archive_source:
-  document_id: p0nzetke
-  capture_id: 730852
-  url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/1083
-  wayback_url: https://web.archive.org/web/20130707191916id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/1083
-  captured_at: '2013-07-07 19:19:16+00'
-  template: aspx
-  sha256: e20cb4fb6fe482c2f62053213627cc4c0e9bc20af38f43c68a166da3cfd6e8fa
+  document_id: 2t5t0er9
+  capture_id: 154891
+  url: https://magic.wizards.com/en/articles/archive/arcana/coldsnap-fat-pack-2006-05-22
+  wayback_url: https://web.archive.org/web/20220526053052id_/https://magic.wizards.com/en/articles/archive/arcana/coldsnap-fat-pack-2006-05-22
+  captured_at: '2022-05-26 05:30:52+00'
+  template: drupal
+  sha256: 30ce72de705a1218d38f6c74946d470b358054cd199c5d9b458726064a7ae533
 render_recovery: []
 ---
-Here comes the *Coldsnap* Fat Pack, in the tradition of such fondly-remembered products as the [9th Edition Fat Pack](/en/articles/arcana/2005/07-27-a-fatter-fat-pack-2) and the [*Ravnica* Fat Pack](/en/articles/arcana/2005/09-19-ravnica-fat-pack)!
-
-  
+Here comes the *Coldsnap* Fat Pack, in the tradition of such fondly-remembered products as the [9th Edition Fat Pack](https://web.archive.org/web/20060522000000/https://magic.wizards.com/en/node/608941) and the [*Ravnica* Fat Pack](https://web.archive.org/web/20060522000000/https://magic.wizards.com/en/articles/archive/ravnica-fat-pack-2005-09-19)!
 
 ![](https://i.ormos.uk/01/74/01743119cbeb43498b66f536afcd132af3138381149563e422a83e0a02913458.jpg)
 
@@ -79,11 +85,11 @@ Pretty stylish, right? Here's a tour:
 
 *   Two card boxes (standing on end in the back)
 *   The *Coldsnap* Player's Guide, with images of every card in the set and background information on the set available nowhere else (on the left, featuring a picture of a large man with an even larger axe)
-*   One [Pro Player Card](/en/events/2005/playercards/magic-pro-tour-player-cards)
+*   One [Pro Player Card](https://web.archive.org/web/20060522000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/events/playercards)
 *   Six color dividers to keep your cards separated in the card boxes
 *   A *Coldsnap* Spindown life counter
 *   A 40-card *Coldsnap* basic land pack -- and these lands are *Snow-covered*!
 *   Six *Coldsnap* boosters
 *   Jeff Grubb's classic *Ice Age* novel *The Gathering Dark*, one of the most popular **Magic** novels ever.
 
-[](/en/articles/event-coverage/undated/magic-the-gathering-prereleases-3)
+[![](https://i.ormos.uk/8d/47/8d47e7d1dffc8dc2184798cc8e8c6cecb73e9103fbde01e30260e3a8d76bbe56.jpg)](https://web.archive.org/web/20060522000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/events/prereleases)

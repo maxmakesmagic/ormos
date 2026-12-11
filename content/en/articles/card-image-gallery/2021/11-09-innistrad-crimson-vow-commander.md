@@ -57,6 +57,14 @@ sources:
   captured_at: '2021-11-10 00:33:50+00'
   capture_id: 247346
   wayback_url: https://web.archive.org/web/20211110003350id_/https://magic.wizards.com//en/articles/archive/card-image-gallery/innistrad-crimson-vow-commander
+- document_id: k7gpenwq
+  url: https://magic.wizards.com/en/news/card-image-gallery/innistrad-crimson-vow-commander
+  page_key: magic.wizards.com/en/news/card-image-gallery/innistrad-crimson-vow-commander
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 01:52:38+00'
+  capture_id: 157379
+  wayback_url: https://web.archive.org/web/20240518015238id_/https://magic.wizards.com/en/news/card-image-gallery/innistrad-crimson-vow-commander
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 9j1gx3af

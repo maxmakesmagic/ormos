@@ -58,6 +58,14 @@ sources:
   captured_at: '2007-10-12 18:30:02+00'
   capture_id: 1951170
   wayback_url: https://web.archive.org/web/20071012183002id_/http://wizards.com/default.asp?x=mtgcom/daily/fk55
+- document_id: 45g6stba
+  url: https://magic.wizards.com/en/articles/archive/feature/dutch-nationals-2007-2007-09-05
+  page_key: magic.wizards.com/en/articles/archive/feature/dutch-nationals-2007-2007-09-05
+  lang: en
+  template: drupal
+  captured_at: '2021-05-03 01:48:18+00'
+  capture_id: 622027
+  wayback_url: https://web.archive.org/web/20210503014818id_/https://magic.wizards.com/en/articles/archive/feature/dutch-nationals-2007-2007-09-05
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: k3fqax73
@@ -1524,7 +1532,7 @@ Robert van Medevoort took the title of National Champion with his adjusted OmniC
 The Dutch website www.kvdeckmasters.nl posted some feature match coverage [here](https://web.archive.org/web/20070905000000/http://wizards.com/leaving.asp?url=http://www.kvdeckmasters.nl/Forum/index.php?topic=9416.0&origin=mtgcom_daily_fk55) (in English, mostly written by Peter van Overbeek). I'll go over the Top 8 decks and player profiles. 
 
 <section class="archive-deck" data-deck>
-<h2>Robert van Medevoort's OmniChord</h2>
+<a id="robert_van_medevoorts_omnichord"></a><h2>Robert van Medevoort's OmniChord</h2>
 <p class="archive-deck-subtitle">2007 Dutch Nationals</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1602,7 +1610,7 @@ Robert wanted to play a control deck as he thought that would allow him to take 
 Robert and Bram also tweaked the numbers in LSV's deck a bit, added a couple new one-ofs, and changed the sideboard. Magus of the Disk and Simic Sky Swallower are newcomers to the maindeck. Magus is clearly a nice Chord target, it is a nice combo with Loxodon Hierarch, and you can also do a fun trick with it by convoking out a big Chord of Calling for seven and activating Magus in response. Everything dies and afterwards Chord leaves you with a Simic Sky Swallower. Not bad. Robert mentioned the Swallower as one of the best one-ofs in the deck. Remarkable innovations in the sideboard are Ghosts of the Innocent, which is great to tutor up versus red burn decks, especially if you can copy it with Vesuvan Shapeshifter as well. Carven Caryatid is one of the most underused cards in Standard, and I am glad Robert was smart enough to pick it up. Loaming Shaman is a nice find against the NarcoBridge decks, as it can undo lots of hard work in one big sweep.
 
 <section class="archive-deck" data-deck>
-<h2>Tijs de Kler's NarcoBridge</h2>
+<a id="tijs_de_klers_narcobridge"></a><h2>Tijs de Kler's NarcoBridge</h2>
 <p class="archive-deck-subtitle">2007 Dutch Nationals</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1671,7 +1679,7 @@ Standard record: 4-2 plus 2-1 in the Top 8
 Tijs didn't have much time to playtest since he recently started on a full-time job. He tried Blue-Red-White Touch first, but he found it too random. When someone introduced him to NarcoBridge dredge, it was love on first sight. He took Stuart Wright's Top 8 list from [Great Britain Nationals](/en/events/2007/gbnat07/live-coverage-of-the-2007-great-britain-national-championships) and added a couple Akroma, Angel of Wrath to the maindeck in order to give him some game against the red burn decks with Mogg Fanatics that burned his Looters and removed his Bridges. According to Tijs the deck is very powerful against all the control decks; you just have to evade the red burn decks. (I agree with that.)
 
 <section class="archive-deck" data-deck>
-<h2>Olaf Koster's U/W Martyr</h2>
+<a id="olaf_kosters_uw_martyr"></a><h2>Olaf Koster's U/W Martyr</h2>
 <p class="archive-deck-subtitle">2007 Dutch Nationals</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1743,7 +1751,7 @@ Olaf, who you may know as MrChemistry, captain of clan Small Talk Big Play on **
 I like the deck; it may very well be the best choice right now. Hate cards such as Sulfur Elemental and Extirpate are played by almost no-one, and Greater Goyf was way more popular than Rakdos, so Rain of Gore was also not a big worry. The deck is beatable, but if no one guns for it, and the metagame stays full of Greater Goyf and Blue-Red-White Blink decks, then Blue-White Martyr should be a very good deck choice. The addition of the blue card draw makes the deck consistent enough, ensuring that you find both pieces of the puzzle (Martyr and Proclamation). I did not choose this deck myself because I was too afraid of draws due to time-outs. That was not much of a concern to Olaf. He didn't get a single unintentional draw, and with 2 Sacred Mesa maindeck he could win matches quickly. In hindsight playing 1 Crovax, Ascendant Hero instead of 1 Beacon of Immortality would have been a good pick as well, if only to speed the deck up a bit. 
 
 <section class="archive-deck" data-deck>
-<h2>Roel van Heeswijk's Angelfire</h2>
+<a id="roel_van_heeswijks_angelfire"></a><h2>Roel van Heeswijk's Angelfire</h2>
 <p class="archive-deck-subtitle">2007 Dutch Nationals</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1871,7 +1879,7 @@ On to the sideboard, this is heavily customizable as well.
 It may seem to end with a sideboard full of one-ofs, but if you have so many options and you want to give yourself some flexibility in some matchups (for example, Condemn and Teferi's Moat may be worse than other options against the red aggro matchup, but they work against other decks as well. However, you don't want something like 4 Condemn since then you have too much to board in for those other matchups to the point where the cards you would take out are actually better), then balancing it all becomes hard and some awkward one-ofs become unavoidable. I personally didn't like Flashfreeze much and wasn't convinced of the third Pyroclasm, so I ran 1 Condemn and 1 Teferi's Moat instead. Other than that Roel's sideboard was identical to mine.
 
 <section class="archive-deck" data-deck>
-<h2>Frank Roelofs's Mono Black</h2>
+<a id="frank_roelofss_mono_black"></a><h2>Frank Roelofs's Mono Black</h2>
 <p class="archive-deck-subtitle">2007 Dutch Nationals</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1928,7 +1936,7 @@ Standard record: 4-1-1 plus 0-1 in the Top 8
 This deck was made by fellow Top 8 competitor Ziming Chen. Frank just took it up. The deck has many very good matchups (basically all aggro decks such as Greater Goyf) and many very bad matchups (basically all combo decks such as Blue-Red Perilous Storm). It goes about even against Blue-Red-White Blink decks. The deck seems like a good way to build a solid mono-black mid-range deck, and I like how almost every creature in the deck is a real threat that has to be dealt with immediately; you can't let a Graveborn Muse live for long.
 
 <section class="archive-deck" data-deck>
-<h2>Ziming Chen's Mono Black</h2>
+<a id="ziming_chens_mono_black"></a><h2>Ziming Chen's Mono Black</h2>
 <p class="archive-deck-subtitle">2007 Dutch Nationals</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1986,7 +1994,7 @@ Standard record: 5-1 plus 0-1 in the Top 8
 Inspired by a Mono-Black Korlash deck out of my deck-o-pedia, Ziming adjusted it for a metagame full of red decks (by adding Tendrils of Corruption, for instance). Looking at the combined Standard record of him and Frank Roelofs, this may be a deck to keep an eye on; it has proven it can compete. The difference between his version and Frank's version are the Krosan Grips in the board (plus Overgrown Tomb, which can be fetched by Korlash) against decks like Angelfire that can have annoying enchantments like Teferi's Moat, Story Circle, Sacred Mesa, and Faith's Fetters.
 
 <section class="archive-deck" data-deck>
-<h2>Menno Dolstra's Greater Goyf</h2>
+<a id="menno_dolstras_greater_goyf"></a><h2>Menno Dolstra's Greater Goyf</h2>
 <p class="archive-deck-subtitle">2007 Dutch Nationals</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -2047,7 +2055,7 @@ Standard record: 3-1-2 (2 IDs) plus 0-1 in the Top 8
 MennoD picked up this deck from the U.S. Nationals coverage; someone went 7-0 with it and it had won the JSS. It was easy to get all the cards together on **Magic Online** to test a few games, so that's why Menno chose this deck. He felt the deck was strong, but it was a bad pick for the metagame, as there were many hate decks (such as Blue-White Martyr and the mono-black decks). 
 
 <section class="archive-deck" data-deck>
-<h2>Adri van Binsbergen's Greater Goyf</h2>
+<a id="adri_van_binsbergens_greater_goyf"></a><h2>Adri van Binsbergen's Greater Goyf</h2>
 <p class="archive-deck-subtitle">2007 Dutch Nationals</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

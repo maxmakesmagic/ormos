@@ -66,6 +66,14 @@ sources:
   captured_at: '2021-11-29 18:33:15+00'
   capture_id: 897153
   wayback_url: https://web.archive.org/web/20211129183315id_/https://magic.wizards.com/en/articles/archive/making-magic/nuts-%1A-bolts-card-codes-2009-01-09
+- document_id: qnnn2yhs
+  url: https://magic.wizards.com/en/news/making-magic/nuts-bolts-card-codes-2009-01-12-0
+  page_key: magic.wizards.com/en/news/making-magic/nuts-bolts-card-codes-2009-01-12-0
+  lang: en
+  template: contentful
+  captured_at: '2023-09-25 12:15:40+00'
+  capture_id: 224732
+  wayback_url: https://web.archive.org/web/20230925121540id_/https://magic.wizards.com/en/news/making-magic/nuts-bolts-card-codes-2009-01-12-0
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: xek6a5gq

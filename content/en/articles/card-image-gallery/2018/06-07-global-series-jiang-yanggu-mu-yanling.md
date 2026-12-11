@@ -57,6 +57,14 @@ sources:
   captured_at: '2018-07-23 19:59:12+00'
   capture_id: 247130
   wayback_url: https://web.archive.org/web/20180723195912id_/https://magic.wizards.com/en/articles/archive/card-image-gallery/global-series-jiangg-yanggu-mu-yanling-2018-06-07
+- document_id: 50zzb2ka
+  url: https://magic.wizards.com/en/news/card-image-gallery/global-series-jiang-yanggu-mu-yanling-2018-06-07
+  page_key: magic.wizards.com/en/news/card-image-gallery/global-series-jiang-yanggu-mu-yanling-2018-06-07
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 02:39:04+00'
+  capture_id: 157301
+  wayback_url: https://web.archive.org/web/20240518023904id_/https://magic.wizards.com/en/news/card-image-gallery/global-series-jiang-yanggu-mu-yanling-2018-06-07
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 0xgp5r3k

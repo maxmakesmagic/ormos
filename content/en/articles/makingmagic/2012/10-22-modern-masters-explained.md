@@ -66,6 +66,14 @@ sources:
   captured_at: '2014-02-28 16:39:16+00'
   capture_id: 592567
   wayback_url: https://web.archive.org/web/20140228163916id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/218
+- document_id: snb8gzqt
+  url: https://magic.wizards.com/en/news/making-magic/modern-masters-explained-2012-10-22
+  page_key: magic.wizards.com/en/news/making-magic/modern-masters-explained-2012-10-22
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 03:50:33+00'
+  capture_id: 223311
+  wayback_url: https://web.archive.org/web/20240518035033id_/https://magic.wizards.com/en/news/making-magic/modern-masters-explained-2012-10-22
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: yw0vp5sp

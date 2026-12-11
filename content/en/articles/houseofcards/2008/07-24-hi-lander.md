@@ -66,6 +66,14 @@ sources:
   captured_at: '2008-08-16 16:18:04+00'
   capture_id: 1947023
   wayback_url: https://web.archive.org/web/20080816161804id_/http://www.wizards.com/default.asp?x=mtgcom/daily/cm133,0
+- document_id: z8kxxf7c
+  url: https://magic.wizards.com/en/articles/archive/feature/hi-lander-2008-07-24
+  page_key: magic.wizards.com/en/articles/archive/feature/hi-lander-2008-07-24
+  lang: en
+  template: drupal
+  captured_at: '2021-05-03 05:40:00+00'
+  capture_id: 633862
+  wayback_url: https://web.archive.org/web/20210503054000id_/https://magic.wizards.com/en/articles/archive/feature/hi-lander-2008-07-24
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: smxn1tce
@@ -1214,7 +1222,7 @@ I loves me some Highlander, yes I do! (Yes, he does!) I also loves me a sammich!
 Highlander decks only contain one copy of any given card, with the exception of basic lands. Take Stephen Menendian’s Vintage World Championship deck. 
 
 <section class="archive-deck" data-deck>
-<h2>Stephen Menendian's GroATog</h2>
+<a id="stephen_menendians_groatog"></a><h2>Stephen Menendian's GroATog</h2>
 <p class="archive-deck-subtitle">1st place, 2007 Vintage World Championships</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1290,7 +1298,7 @@ Highlander decks only contain one copy of any given card, with the exception of 
 With just a nip here and a tuck there, we end up with this Highlander version of the deck:
 
 <section class="archive-deck" data-deck>
-<h2>Modified GroATog</h2>
+<a id="modified_groatog"></a><h2>Modified GroATog</h2>
 <p class="archive-deck-subtitle">Vintage Highlander</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1382,7 +1390,7 @@ With just a nip here and a tuck there, we end up with this Highlander version of
 Playing with all them Moxen leads to some very degenerate games, even as a Highlander deck. Me loves [Legacy](https://web.archive.org/web/20080514054517/http://www.wizards.com/default.asp?x=judge/resources/sfrlegacy)! Since this deck isn’t a viable Legacy deck, let’s choose one. I got it! Mono-Blue control!
 
 <section class="archive-deck" data-deck>
-<h2>Mono-Blue Control</h2>
+<a id="mono-blue_control"></a><h2>Mono-Blue Control</h2>
 <p class="archive-deck-subtitle">Legacy Highlander</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1678,7 +1686,7 @@ A: Ambassador Laquatus (*Torment*)
 So in the end, we have the following Single-Set Alphabet Soup Legacy Highlander Deck (say that with one breath)!
 
 <section class="archive-deck" data-deck>
-<h2>Mostly Blue Control</h2>
+<a id="mostly_blue_control"></a><h2>Mostly Blue Control</h2>
 <p class="archive-deck-subtitle">Single-Set Alphabet Soup Legacy Highlander</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

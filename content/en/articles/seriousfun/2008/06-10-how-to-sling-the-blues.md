@@ -76,6 +76,14 @@ sources:
   captured_at: '2022-08-13 16:29:08+00'
   capture_id: 1175014
   wayback_url: https://web.archive.org/web/20220813162908id_/https://magic.wizards.com/en/articles/archive/serious-fun/how-sling-blues-2008-06-10
+- document_id: d1tsman1
+  url: http://www.wizards.com/default.asp?x=mtgcom/daily/tf90&=RSS-MTGCOM,0
+  page_key: wizards.com/default.asp?=RSS-MTGCOM,0&x=mtgcom/daily/tf90
+  lang: en
+  template: classic_asp
+  captured_at: '2008-06-13 09:11:33+00'
+  capture_id: 1262142
+  wayback_url: https://web.archive.org/web/20080613091133id_/http://www.wizards.com/default.asp?x=mtgcom/daily/tf90&=RSS-MTGCOM,0
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: h50gn0dt

@@ -50,6 +50,14 @@ sources:
   captured_at: '2013-07-01 00:27:56+00'
   capture_id: 338535
   wayback_url: https://web.archive.org/web/20130701002756id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1223
+- document_id: mjax2ts2
+  url: https://magic.wizards.com/en/articles/archive/feature/winding-down-guild-race-2013-05-01
+  page_key: magic.wizards.com/en/articles/archive/feature/winding-down-guild-race-2013-05-01
+  lang: en
+  template: drupal
+  captured_at: '2022-07-01 05:23:25+00'
+  capture_id: 693156
+  wayback_url: https://web.archive.org/web/20220701052325id_/https://magic.wizards.com/en/articles/archive/feature/winding-down-guild-race-2013-05-01
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: y2przrsp

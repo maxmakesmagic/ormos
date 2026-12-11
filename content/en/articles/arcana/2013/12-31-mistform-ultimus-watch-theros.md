@@ -50,6 +50,14 @@ sources:
   captured_at: '2021-10-28 17:36:58+00'
   capture_id: 183344
   wayback_url: https://web.archive.org/web/20211028173658id_/https://magic.wizards.com/en/articles/archive/arcana/mistform-ultimus-watch-theros-2013-12-31
+- document_id: 5jfxdnt9
+  url: https://magic.wizards.com/en/articles/archive/daily-deck/mistform-ultimus-watch-theros-2013-12-19
+  page_key: magic.wizards.com/en/articles/archive/daily-deck/mistform-ultimus-watch-theros-2013-12-19
+  lang: en
+  template: drupal
+  captured_at: '2022-07-01 01:13:03+00'
+  capture_id: 278162
+  wayback_url: https://web.archive.org/web/20220701011303id_/https://magic.wizards.com/en/articles/archive/daily-deck/mistform-ultimus-watch-theros-2013-12-19
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 11jn2mwt

@@ -66,6 +66,14 @@ sources:
   captured_at: '2008-05-27 20:31:00+00'
   capture_id: 1959634
   wayback_url: https://web.archive.org/web/20080527203100id_/http://www.wizards.com/default.asp?x=mtgcom/daily/mf133
+- document_id: yzf8nq1z
+  url: https://magic.wizards.com/en/articles/archive/feature/master-versus-master-2007-02-15
+  page_key: magic.wizards.com/en/articles/archive/feature/master-versus-master-2007-02-15
+  lang: en
+  template: drupal
+  captured_at: '2021-12-07 11:37:05+00'
+  capture_id: 644644
+  wayback_url: https://web.archive.org/web/20211207113705id_/https://magic.wizards.com/en/articles/archive/feature/master-versus-master-2007-02-15
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: a84ya64s
@@ -183,7 +191,7 @@ Think about it like this... What is a fold in **Magic**? Conceding? Conceding wi
 The most famous and important bluff in the history of **Magic** was just that, a true bluff, a stone cold bluff. In the finals of Pro Tour Paris, Jedi Mind Trick master Mike Long took his "Wishing Well" Prosperous Bloom deck to that last table, up against the first real star of the Pro Tour, former US National Champion Mark Justice and his B/R beatdown deck. In one of the games, Long was able to represent critical mass with his mana and cards engine, looked across the table to Justice, gave him one of those "These are not the droids you are looking for" faces, and asked if he, come on, *really* had to go through the motions. It looked automatic, so the accommodating Justice conceded into the next game. The problem? *Long couldn't have actually won.*
 
 <section class="archive-deck" data-deck>
-<h2>Wishing Well</h2>
+<a id="wishing_well"></a><h2>Wishing Well</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -318,7 +326,7 @@ Mark's Day Two was very likely the roughest schedule any single player has ever 
 For our purposes the most interesting match was [Round Nine against Budde](/en/events/2005/ptphi05/round-9-kai-budde-vs-mark-herberholz-500-saturday-stress-showing), a match that has become legend in certain circles, a beginning and an end, an arrival, a curtain, and a hell of a story. Pro Tour Philadelphia was being hailed as The Return of Kai, with **Magic**'s grand champion acing Day One with a perfect 6-0. He hit the skids on Day Two, though, with losses to Ryan Cimera and Simon Carlsson, before hitting his elimination match with Heezy. For reference, here are the decks in question:
 
 <section class="archive-deck" data-deck>
-<h2>Kai Budde</h2>
+<a id="kai_budde"></a><h2>Kai Budde</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -378,7 +386,7 @@ For our purposes the most interesting match was [Round Nine against Budde](/en/e
 
 
 <section class="archive-deck" data-deck>
-<h2>Mark Herberholz</h2>
+<a id="mark_herberholz"></a><h2>Mark Herberholz</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>

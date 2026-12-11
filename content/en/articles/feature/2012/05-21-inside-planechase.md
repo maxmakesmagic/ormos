@@ -50,6 +50,14 @@ sources:
   captured_at: '2013-07-06 17:51:12+00'
   capture_id: 590477
   wayback_url: https://web.archive.org/web/20130706175112id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/196
+- document_id: wjmxr03x
+  url: https://magic.wizards.com/en/articles/archive/feature/inside-2012-05-21
+  page_key: magic.wizards.com/en/articles/archive/feature/inside-2012-05-21
+  lang: en
+  template: drupal
+  captured_at: '2022-01-28 17:38:54+00'
+  capture_id: 636041
+  wayback_url: https://web.archive.org/web/20220128173854id_/https://magic.wizards.com/en/articles/archive/feature/inside-2012-05-21
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: dpr857qy

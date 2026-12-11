@@ -50,6 +50,14 @@ sources:
   captured_at: '2012-08-20 08:05:37+00'
   capture_id: 360401
   wayback_url: https://web.archive.org/web/20120820080537id_/http://www.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/arcana/468
+- document_id: f8zw5was
+  url: https://magic.wizards.com/en/articles/archive/feature/core-set-survivor-magic-2011-edition-2010-06-09
+  page_key: magic.wizards.com/en/articles/archive/feature/core-set-survivor-magic-2011-edition-2010-06-09
+  lang: en
+  template: drupal
+  captured_at: '2022-01-27 17:48:30+00'
+  capture_id: 616522
+  wayback_url: https://web.archive.org/web/20220127174830id_/https://magic.wizards.com/en/articles/archive/feature/core-set-survivor-magic-2011-edition-2010-06-09
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: nh965db0

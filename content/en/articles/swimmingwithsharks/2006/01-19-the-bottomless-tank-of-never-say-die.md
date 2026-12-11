@@ -58,6 +58,14 @@ sources:
   captured_at: '2007-05-03 03:28:26+00'
   capture_id: 1962308
   wayback_url: https://web.archive.org/web/20070503032826id_/http://www.wizards.com/default.asp?x=mtgcom/daily/mf77
+- document_id: rx8m8eh3
+  url: http://magic.wizards.com/en/articles/archive/feature/bottomless-tank-never-say-die-2006-01-19
+  page_key: magic.wizards.com/en/articles/archive/feature/bottomless-tank-never-say-die-2006-01-19
+  lang: en
+  template: drupal
+  captured_at: '2017-08-17 13:43:58+00'
+  capture_id: 611346
+  wayback_url: https://web.archive.org/web/20170817134358id_/http://magic.wizards.com/en/articles/archive/feature/bottomless-tank-never-say-die-2006-01-19
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: ay0b2xvp
@@ -390,7 +398,7 @@ Put down whatever **Magic** cards you are leafing through right this second. Loo
 For its many points of utility, Shard Phoenix has been used successfully in many different kinds of decks. Ironically for such a storied role player, the Phoenix's defining spot in **Magic** history came shortly after its first appearance; the card's adoption only grew from there. After Cursed Scroll was banned in Rath Cycle, forever ending the unconditional reign of Dave Price's Jackal Pups and Mogg Fanatics in their most dominant format, Shard Phoenix joined forces with the incomparable Intuition to produce the highly successful Counter-Phoenix deck. Shard Phoenix was so efficient with Forbid and a high mana count of 29-31 lands (!) that eventual Grand Vizier of **Magic: the Gathering** Randy Buehler *didn't even play Whispers of the Muse* in his version.
 
 <section class="archive-deck" data-deck>
-<h2>&quot;THE FORBIDDEN PHOENIX&quot;, 1998</h2>
+<a id="the_forbidden_phoenix_"></a><h2>&quot;THE FORBIDDEN PHOENIX&quot;, 1998</h2>
 <p class="archive-deck-subtitle">Randy Buehler</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

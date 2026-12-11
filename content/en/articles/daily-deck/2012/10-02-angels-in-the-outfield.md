@@ -49,6 +49,14 @@ sources:
   captured_at: '2012-11-15 05:52:36+00'
   capture_id: 201070
   wayback_url: https://web.archive.org/web/20121115055236id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1072&print=true
+- document_id: mxtxcdxh
+  url: https://magic.wizards.com/en/articles/archive/feature/angels-outfield-2012-10-02
+  page_key: magic.wizards.com/en/articles/archive/feature/angels-outfield-2012-10-02
+  lang: en
+  template: drupal
+  captured_at: '2022-07-05 01:51:15+00'
+  capture_id: 604223
+  wayback_url: https://web.archive.org/web/20220705015115id_/https://magic.wizards.com/en/articles/archive/feature/angels-outfield-2012-10-02
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: jgdrwre0
@@ -100,7 +108,7 @@ Sundayss sleeved up a Bant Miracles deck. Similar to the UW Miracles decks we ha
 
 Sundayss was not too keen on relying solely on miracles to win the game, though. In this list, Tamiyo, the Moon Sage and Gideon Jura act as a little bit of extra Planeswalker protection. Thragtusk fills out the win conditions with a solid finisher that also boosts your life total against the aggro decks, providing the deck with even more time. At any point in time, Entreat the Angels can spring off the top of your deck and just end a game, which makes for exciting game play if nothing else!
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="sundaysss_bant_miracles">
 <h2>Sundayss's Bant Miracles</h2>
 <p class="archive-deck-subtitle">Standard – 4–0, Magic Online Daily Event, Week of September 17</p>
 <div class="archive-deck-lists">

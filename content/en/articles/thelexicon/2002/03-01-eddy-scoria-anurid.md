@@ -50,6 +50,14 @@ sources:
   captured_at: '2003-12-23 15:04:55+00'
   capture_id: 2026970
   wayback_url: https://web.archive.org/web/20031223150455id_/http://wizards.com/default.asp?x=mtgcom/lexicon/9,0
+- document_id: z96p8c32
+  url: https://magic.wizards.com/en/articles/archive/feature/ed%C2%B7dy-sco%C2%B7ri%C2%B7-%C2%B7u%C2%B7rid-2002-03-01
+  page_key: magic.wizards.com/en/articles/archive/feature/ed%C2%B7dy-sco%C2%B7ri%C2%B7-%C2%B7u%C2%B7rid-2002-03-01
+  lang: en
+  template: drupal
+  captured_at: '2021-10-16 04:12:00+00'
+  capture_id: 622114
+  wayback_url: https://web.archive.org/web/20211016041200id_/https://magic.wizards.com/en/articles/archive/feature/ed%C2%B7dy-sco%C2%B7ri%C2%B7-%C2%B7u%C2%B7rid-2002-03-01
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 5r12k7wm

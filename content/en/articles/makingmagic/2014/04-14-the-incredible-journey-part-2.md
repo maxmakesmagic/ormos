@@ -74,6 +74,14 @@ sources:
   captured_at: '2022-01-19 08:51:13+00'
   capture_id: 890299
   wayback_url: https://web.archive.org/web/20220119085113id_/https://magic.wizards.com/en/articles/archive/making-magic/incredible-journey-part-2-2014-04-14-0
+- document_id: 8g3deb6d
+  url: https://magic.wizards.com/en/news/making-magic/incredible-journey-part-2-2014-04-14-0
+  page_key: magic.wizards.com/en/news/making-magic/incredible-journey-part-2-2014-04-14-0
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 03:36:38+00'
+  capture_id: 221142
+  wayback_url: https://web.archive.org/web/20240518033638id_/https://magic.wizards.com/en/news/making-magic/incredible-journey-part-2-2014-04-14-0
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: q3tazjs4
@@ -91,6 +99,7 @@ render_recovery:
   labels:
   - Rally
   occurrences: 3
+display_title: The Incredible <i>Journey</i>, Part 2
 ---
 Welcome to the second preview week for *Journey into Nyx*. As the "Part 2" in the tile might give away, this is the second (and final) article about the design of *Journey into Nyx*. Before I get to the second half of the story (along with a fun new preview card), I thought I would quickly recap [the first half](/en/articles/makingmagic/2014/04-07-the-incredible-journey-part-1) in a small play: 
 

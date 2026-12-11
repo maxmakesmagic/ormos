@@ -84,6 +84,14 @@ sources:
   captured_at: '2021-10-21 03:05:05+00'
   capture_id: 269821
   wayback_url: https://web.archive.org/web/20211021030505id_/https://magic.wizards.com/en/articles/archive/command-tower/spirit-format-2014-03-12
+- document_id: v30wnr50
+  url: https://magic.wizards.com/en/articles/archive/top-decks/spirit-format-2014-03-13
+  page_key: magic.wizards.com/en/articles/archive/top-decks/spirit-format-2014-03-13
+  lang: en
+  template: drupal
+  captured_at: '2022-07-07 13:55:22+00'
+  capture_id: 1210088
+  wayback_url: https://web.archive.org/web/20220707135522id_/https://magic.wizards.com/en/articles/archive/top-decks/spirit-format-2014-03-13
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: axcbpe0b
@@ -429,7 +437,7 @@ Commander is driven by the players and their choices, not their colors. I think 
 > Consider the following monocolored list for Drana, Kalastria Bloodchief:
 
 <section class="archive-deck" data-deck>
-<h2>Jack's Drana</h2>
+<a id="jacks_drana"></a><h2>Jack's Drana</h2>
 <p class="archive-deck-subtitle">Commander - Drana, Kalastria Bloodchief</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -553,7 +561,7 @@ A deck that's social doesn't mean forfeiting power or potential, and that's what
 > I find monocolored, or dare I say no color, commanders to be fantastic additions to the Commander format. Commander at heart is about interactivity. A monocolored commander does not reduce interactivity at all. Monocolored commanders push players to play cards they may have never seen before or never given a second glance because they are not good in normal tournament Constructed formats.
 
 <section class="archive-deck" data-deck>
-<h2>Max's Braids, Conjurer Adept</h2>
+<a id="maxs_braids_conjurer_adept"></a><h2>Max's Braids, Conjurer Adept</h2>
 <p class="archive-deck-subtitle">Commander - Braids, Conjurer Adept</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -675,7 +683,7 @@ One of my favorite Commander decks of all time was [a three-counterspell-packing
 > I didn't put this deck together with the intention of violating the principles of the format. It started out as an attempt to build around a weird card: Kuon, Ogre Ascendant. I later added Chainer to it and decided he'd make a better commander. When it's working, it's NOT fun for the rest of the table, making it impossible for the rest of the table to keep any creatures in play.
 
 <section class="archive-deck" data-deck>
-<h2>John's Chainer</h2>
+<a id="johns_chainer"></a><h2>John's Chainer</h2>
 <p class="archive-deck-subtitle">Commander - Chainer, Dementia Master</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -787,7 +795,7 @@ John's aware of the social impact of an oppressive deck. While he's thoughtful t
 > Also, it's funny that you mentioned Purphoros in your question, here's a deck that I've been piloting with him at the helm that has been incredibly fun to play. The theme here is to use tokens to work Purphoros's triggered ability to deal damage to the table.
 
 <section class="archive-deck" data-deck>
-<h2>Joe's Purphoros</h2>
+<a id="joes_purphoros"></a><h2>Joe's Purphoros</h2>
 <p class="archive-deck-subtitle">Commander - Purphoros, God of the Forge</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

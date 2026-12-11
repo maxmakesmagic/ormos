@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-05-19 11:54:55+00'
   capture_id: 385183
   wayback_url: https://web.archive.org/web/20130519115455id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1182
+- document_id: qbr9qes2
+  url: https://magic.wizards.com/en/articles/archive/feature/legacy-modern-sneak-and-show-2013-03-05
+  page_key: magic.wizards.com/en/articles/archive/feature/legacy-modern-sneak-and-show-2013-03-05
+  lang: en
+  template: drupal
+  captured_at: '2022-08-17 17:36:15+00'
+  capture_id: 640383
+  wayback_url: https://web.archive.org/web/20220817173615id_/https://magic.wizards.com/en/articles/archive/feature/legacy-modern-sneak-and-show-2013-03-05
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: vshmrnv0
@@ -119,7 +127,7 @@ The card in this deck that caught my attention was Children of Korlis, which it 
 This deck is essentially just Reanimator, but it has some advantages—like not caring about Karakas. 
 
 <section class="archive-deck" data-deck>
-<h2>Asmodeius's Legacy Storm Reanimator</h2>
+<a id="asmodeiuss_legacy_storm_reanimator"></a><h2>Asmodeius's Legacy Storm Reanimator</h2>
 <p class="archive-deck-subtitle">Legacy – 3–1, Magic Online Daily Event</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

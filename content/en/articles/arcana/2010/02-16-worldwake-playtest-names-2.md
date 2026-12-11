@@ -50,6 +50,14 @@ sources:
   captured_at: '2010-03-24 02:22:16+00'
   capture_id: 358264
   wayback_url: https://web.archive.org/web/20100324022216id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/387
+- document_id: 02t92n48
+  url: https://magic.wizards.com/en/articles/archive/arcana/worldwake-playtest-names-2010-02-16
+  page_key: magic.wizards.com/en/articles/archive/arcana/worldwake-playtest-names-2010-02-16
+  lang: en
+  template: drupal
+  captured_at: '2021-11-27 10:06:58+00'
+  capture_id: 221418
+  wayback_url: https://web.archive.org/web/20211127100658id_/https://magic.wizards.com/en/articles/archive/arcana/worldwake-playtest-names-2010-02-16
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: mmh6nym0

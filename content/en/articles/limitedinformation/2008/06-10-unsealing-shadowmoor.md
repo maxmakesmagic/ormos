@@ -76,6 +76,14 @@ sources:
   captured_at: '2022-01-16 19:49:53+00'
   capture_id: 755419
   wayback_url: https://web.archive.org/web/20220116194953id_/https://magic.wizards.com/en/articles/archive/limited-information/unsealing-shadowmoor-2008-06-10
+- document_id: hkrqkmrg
+  url: http://www.wizards.com/default.asp?x=mtgcom/daily/ss10&=RSS-MTGCOM,0
+  page_key: wizards.com/default.asp?=RSS-MTGCOM,0&x=mtgcom/daily/ss10
+  lang: en
+  template: classic_asp
+  captured_at: '2008-06-13 11:01:57+00'
+  capture_id: 1262138
+  wayback_url: https://web.archive.org/web/20080613110157id_/http://www.wizards.com/default.asp?x=mtgcom/daily/ss10&=RSS-MTGCOM,0
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: 9982kn7r

@@ -49,6 +49,38 @@ sources:
   captured_at: '2024-05-18 02:04:23+00'
   capture_id: 157374
   wayback_url: https://web.archive.org/web/20240518020423id_/https://magic.wizards.com/en/news/card-image-gallery/innistrad-crimson-vow-card-image-gallery
+- document_id: aq4wz518
+  url: https://magic.wizards.com/en/articles/archive/card-image-gallery/innistrad-crimson-vow
+  page_key: magic.wizards.com/en/articles/archive/card-image-gallery/innistrad-crimson-vow
+  lang: en
+  template: drupal
+  captured_at: '2022-10-01 17:51:35+00'
+  capture_id: 247332
+  wayback_url: https://web.archive.org/web/20221001175135id_/https://magic.wizards.com/en/articles/archive/card-image-gallery/innistrad-crimson-vow
+- document_id: aq4wz518
+  url: https://magic.wizards.com//en/articles/archive/card-image-gallery/innistrad-crimson-vow
+  page_key: magic.wizards.com//en/articles/archive/card-image-gallery/innistrad-crimson-vow
+  lang: en
+  template: drupal
+  captured_at: '2021-10-29 09:36:41+00'
+  capture_id: 247315
+  wayback_url: https://web.archive.org/web/20211029093641id_/https://magic.wizards.com//en/articles/archive/card-image-gallery/innistrad-crimson-vow
+- document_id: aq4wz518
+  url: https://magic.wizards.com/en/articles/archive/card-image-gallery/innistrad-crimson-vow?p
+  page_key: magic.wizards.com/en/articles/archive/card-image-gallery/innistrad-crimson-vow?p
+  lang: en
+  template: drupal
+  captured_at: '2021-11-05 15:37:08+00'
+  capture_id: 247366
+  wayback_url: https://web.archive.org/web/20211105153708id_/https://magic.wizards.com/en/articles/archive/card-image-gallery/innistrad-crimson-vow?p
+- document_id: aq4wz518
+  url: https://magic.wizards.com/en/articles/archive/card-image-gallery/innistrad-crimson-vow?src=mtgarena
+  page_key: magic.wizards.com/en/articles/archive/card-image-gallery/innistrad-crimson-vow?src=mtgarena
+  lang: en
+  template: drupal
+  captured_at: '2021-12-07 19:12:45+00'
+  capture_id: 247369
+  wayback_url: https://web.archive.org/web/20211207191245id_/https://magic.wizards.com/en/articles/archive/card-image-gallery/innistrad-crimson-vow?src=mtgarena
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: aws8w9hx

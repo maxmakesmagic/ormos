@@ -66,6 +66,14 @@ sources:
   captured_at: '2008-05-11 10:48:16+00'
   capture_id: 1974516
   wayback_url: https://web.archive.org/web/20080511104816id_/http://www.wizards.com/default.asp?x=mtgcom/daily/mr229
+- document_id: j5ve4j1q
+  url: https://magic.wizards.com/en/articles/archive/improving-upon-nature-2006-05-22
+  page_key: magic.wizards.com/en/articles/archive/improving-upon-nature-2006-05-22
+  lang: en
+  template: drupal
+  captured_at: '2017-11-23 07:38:30+00'
+  capture_id: 711535
+  wayback_url: https://web.archive.org/web/20171123073830id_/https://magic.wizards.com/en/articles/archive/improving-upon-nature-2006-05-22
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 840y8t7p

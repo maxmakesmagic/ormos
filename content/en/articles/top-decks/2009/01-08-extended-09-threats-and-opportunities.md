@@ -59,6 +59,14 @@ sources:
   captured_at: '2021-12-01 06:50:27+00'
   capture_id: 1205916
   wayback_url: https://web.archive.org/web/20211201065027id_/https://magic.wizards.com/en/articles/archive/top-decks/extended-09-threats-and-opportunities-2009-01-07
+- document_id: j24wj23e
+  url: https://magic.wizards.com/en/articles/archive/extended-09-threats-and-opportunities-2009-01-08
+  page_key: magic.wizards.com/en/articles/archive/extended-09-threats-and-opportunities-2009-01-08
+  lang: en
+  template: drupal
+  captured_at: '2020-08-03 15:38:41+00'
+  capture_id: 599657
+  wayback_url: https://web.archive.org/web/20200803153841id_/https://magic.wizards.com/en/articles/archive/extended-09-threats-and-opportunities-2009-01-08
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: e852ab7z
@@ -349,7 +357,7 @@ Okay, let's go!
   
 
 <section class="archive-deck" data-deck>
-<h2>Petras Ratkevicius's All-In Red</h2>
+<a id="petras_ratkeviciuss_all-in_red"></a><h2>Petras Ratkevicius's All-In Red</h2>
 <p class="archive-deck-subtitle">Extended - 2008 World Championships, 6-0</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -440,7 +448,7 @@ The rise in Elves and to a lesser extent Zoo has increased the number of Enginee
 ### Zoo
 
 <section class="archive-deck" data-deck>
-<h2>Sebastian Thaler's Zoo</h2>
+<a id="sebastian_thalers_zoo"></a><h2>Sebastian Thaler's Zoo</h2>
 <p class="archive-deck-subtitle">Extended - 2008 World Championships, 6-0</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -543,7 +551,7 @@ While not *as* vulnerable as some decks to specific hate cards, if you want to b
 ### The Lightning Bolt Deck
 
 <section class="archive-deck" data-deck>
-<h2>Jon Finkel's Lightning Bolt Deck</h2>
+<a id="jon_finkels_lightning_bolt_deck"></a><h2>Jon Finkel's Lightning Bolt Deck</h2>
 <p class="archive-deck-subtitle">Extended - 2008 World Championships</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -649,7 +657,7 @@ Umezawa's Jitte is less effective against the Lightning Bolt Deck than it is aga
 ### Elves
 
 <section class="archive-deck" data-deck>
-<h2>Luis Scott-Vargas, Grapeshot Elves</h2>
+<a id="luis_scott-vargas_grapeshot_elves"></a><h2>Luis Scott-Vargas, Grapeshot Elves</h2>
 <p class="archive-deck-subtitle">Pro Tour-Berlin Top 8</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -754,7 +762,7 @@ And after the Elves decks' success in Berlin, the cards that are good against th
   
 
 <section class="archive-deck" data-deck>
-<h2>Mark Herberholz's Faeries</h2>
+<a id="mark_herberholzs_faeries"></a><h2>Mark Herberholz's Faeries</h2>
 <p class="archive-deck-subtitle">Extended - 2008 World Championships</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -856,7 +864,7 @@ The same line of reasoning can expose some of the Faerie deck's interactive vuln
   
 
 <section class="archive-deck" data-deck>
-<h2>Ben Wienburg's Affinity</h2>
+<a id="ben_wienburgs_affinity"></a><h2>Ben Wienburg's Affinity</h2>
 <p class="archive-deck-subtitle">Extended - 1st Place, PT-Honolulu PTQ, Memphis, TN</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -955,7 +963,7 @@ Gavin Verhey, one of our favorite readers to write about, won a **Magic Online**
 This is what I played at the PTQ. It's the same deck I used in the PE, with just a couple of sideboard tweaks and some mana updates (1 Bloodstained Mire for more black sources and a Breeding Pool over the man-land I never needed so you can kick Explosives up to kill cards like Garruk Wildspeaker and Night of Souls' Betrayal).
 
 <section class="archive-deck" data-deck>
-<h2>Gavin Verhey's The Rock (PE-Winning Version)</h2>
+<a id="gavin_verheys_the_rock_pe-winning_version"></a><h2>Gavin Verhey's The Rock (PE-Winning Version)</h2>
 <p class="archive-deck-subtitle">Extended</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1017,7 +1025,7 @@ This is what I played at the PTQ. It's the same deck I used in the PE, with just
 </section>
 
 <section class="archive-deck" data-deck>
-<h2>Gavin Verhey's The Rock (PTQ Version)</h2>
+<a id="gavin_verheys_the_rock_ptq_version"></a><h2>Gavin Verhey's The Rock (PTQ Version)</h2>
 <p class="archive-deck-subtitle">Extended</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

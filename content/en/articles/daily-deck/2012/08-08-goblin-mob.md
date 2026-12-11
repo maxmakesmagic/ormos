@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-05-19 03:04:08+00'
   capture_id: 383802
   wayback_url: https://web.archive.org/web/20130519030408id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1033
+- document_id: yfherva0
+  url: http://magic.wizards.com/en/articles/archive/feature/goblin-mob-2012-08-08
+  page_key: magic.wizards.com/en/articles/archive/feature/goblin-mob-2012-08-08
+  lang: en
+  template: drupal
+  captured_at: '2017-09-02 16:11:37+00'
+  capture_id: 628696
+  wayback_url: https://web.archive.org/web/20170902161137id_/http://magic.wizards.com/en/articles/archive/feature/goblin-mob-2012-08-08
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 492ce934
@@ -97,7 +105,7 @@ With the release of ***Magic** 2013*, though, there are some new toys for the Go
 
  ***Magic** 2013* added plenty of power to the deck as well. Krenko, Mob Boss is the coolest addition by far. Being able to create an army for nothing is something that Goblins can certainly get behind and once you combine the Mob Boss with haste, things get pretty crazy pretty fast. Krenko also brought along some soldiers, thanks to the newest Dragon Fodder, Krenko's Command. One exciting card in the list that has not seen much play since its reprinting is Goblin Grenade. Goblin Grenade is a very powerful card but requires a very specific deck to meet its conditions. It just so happens that an aggressive red deck chock full of the little green men is exactly what we were looking for. So if fast and furious is your style of play, you might want to check out Krenko and his new mob, because they look like they are here to stay!
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="bmagazus_goblins">
 <h2>Bmagazu's Goblins</h2>
 <p class="archive-deck-subtitle">Standard – 4–0, Magic Online Daily, Week of July 30</p>
 <div class="archive-deck-lists">

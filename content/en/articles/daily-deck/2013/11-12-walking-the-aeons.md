@@ -49,6 +49,14 @@ sources:
   captured_at: '2014-04-30 01:20:59+00'
   capture_id: 386769
   wayback_url: https://web.archive.org/web/20140430012059id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1362
+- document_id: atn8r8pd
+  url: https://magic.wizards.com/en/articles/archive/feature/walking-aeons-2013-11-12
+  page_key: magic.wizards.com/en/articles/archive/feature/walking-aeons-2013-11-12
+  lang: en
+  template: drupal
+  captured_at: '2021-12-04 09:17:18+00'
+  capture_id: 689948
+  wayback_url: https://web.archive.org/web/20211204091718id_/https://magic.wizards.com/en/articles/archive/feature/walking-aeons-2013-11-12
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 9c0xfer3
@@ -103,7 +111,7 @@ Sometimes you will have to undertake the unpleasant task of interacting with you
 
 If you've never played a Howling Mine deck, I'd recommend trying it out. It's not the sort of thing I want to play all the time, but it's so different from other decks that it can give you access to a whole new range of experiences. That, and I like the idea of playing twenty-two Snow-Covered Islands (despite there being no mechanical reason to play Snow lands). 
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="farfisheres_howling_warp">
 <h2>Farfishere's Howling Warp</h2>
 <p class="archive-deck-subtitle">Modern – 4–0, Magic Online Daily Event</p>
 <div class="archive-deck-lists">

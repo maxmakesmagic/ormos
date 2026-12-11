@@ -49,6 +49,14 @@ sources:
   captured_at: '2012-12-21 07:28:56+00'
   capture_id: 383596
   wayback_url: https://web.archive.org/web/20121221072856id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1007
+- document_id: gvpknv8m
+  url: https://magic.wizards.com/en/articles/archive/feature/dungrove-green-2012-07-03
+  page_key: magic.wizards.com/en/articles/archive/feature/dungrove-green-2012-07-03
+  lang: en
+  template: drupal
+  captured_at: '2020-11-11 19:34:09+00'
+  capture_id: 621994
+  wayback_url: https://web.archive.org/web/20201111193409id_/https://magic.wizards.com/en/articles/archive/feature/dungrove-green-2012-07-03
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: dyhpzc68
@@ -96,7 +104,7 @@ Dungrove Green really has one goal in mind, and that is to play out the biggest 
 
 The real reason to be talking about this deck, though, is that Dungrove Green might be making a comeback thanks to the reprinting of Rancor in [***Magic** 2013*](https://web.archive.org/web/20121223022158/http://www.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/magic2013/cig). With Rancor, your Dungrove Elders are an even bigger force than you originally planned on, and you rarely need to worry about a loss of card advantage thanks to the nifty wording on that iconic green enchantment. Look for these two cards to join together over the next three to four months and stir up the Standard metagame a bit!
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="randy_sheffields_get_er_dungrove">
 <h2>Randy Sheffield's Get 'er Dungrove</h2>
 <p class="archive-deck-subtitle">Standard – Top 16, StarCityGames Open, Detroit, 6/23</p>
 <div class="archive-deck-lists">

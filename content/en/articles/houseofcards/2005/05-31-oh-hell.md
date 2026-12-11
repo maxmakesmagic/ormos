@@ -58,6 +58,14 @@ sources:
   captured_at: '2007-10-22 07:41:05+00'
   capture_id: 1965731
   wayback_url: https://web.archive.org/web/20071022074105id_/http://wizards.com/default.asp?x=mtgcom/daily/mg178
+- document_id: 1xx9q0d1
+  url: https://magic.wizards.com/en/articles/archive/feature/oh-hell-2005-05-31
+  page_key: magic.wizards.com/en/articles/archive/feature/oh-hell-2005-05-31
+  lang: en
+  template: drupal
+  captured_at: '2022-08-20 00:31:55+00'
+  capture_id: 651270
+  wayback_url: https://web.archive.org/web/20220820003155id_/https://magic.wizards.com/en/articles/archive/feature/oh-hell-2005-05-31
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: hty4epee
@@ -964,7 +972,7 @@ I’m not going to win any Nobel prizes for theme complexity on this one. Every 
 Most of the creatures in the deck have destructive tendencies. Ghitu Fire-Eater is a creature until it’s a Shock. (Equip it with Sword of Fire and Ice to double its direct damage.) Bogardan Firefiend and Fire Imp are ![2 Mana](https://i.ormos.uk/f9/cc/f9cc8a15b009997919d58ad79964384351495d1b6c9231f938316577453038a8.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif) 2/1 creatures that deal 2 damage to a creature: The Firefiend on the way out; the Imp on the way in. Both effects are mandatory, so watch out or you’ll burn one of your own creatures. (No one ever said playing with fire was safe.) Fire Imp is a *Portal* card, which may account for some of its weirdness. It’s an Imp, but it’s red and doesn’t fly. It’s also exactly half of Flametongue Kavu except for its cost, which kind of implies Flametongue Kavu should have cost ![4 Mana](https://i.ormos.uk/36/29/3629288966daa042decf01d3752789ab6676fddd67c3679fa580cd3baecae158.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif). But what fun would that have been?
 
 <section class="archive-deck" data-deck>
-<h2>Fire in the Hole</h2>
+<a id="fire_in_the_hole"></a><h2>Fire in the Hole</h2>
 <p class="archive-deck-subtitle">Casual Fire deck</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1028,7 +1036,7 @@ Once you play Undying Flames, your only job is to not die before the epic effect
 I’m a little worried that there might not be enough red mana sources in the deck because I went heavy on the colorless lands that do stuff. It’s seemed OK so far when goldfishing, but you might want to keep an eye on it. Either Inner Fire or Seething Song can enable playing Undying Flames on turn 4; both together can let you do it on turn 3. Seething Song is more reliable, but Inner Fire has a greater potential upside (and deals 1 more damage when flipped up by Undying Flames).
 
 <section class="archive-deck" data-deck>
-<h2>Burn, Baby, Burn</h2>
+<a id="burn_baby_burn"></a><h2>Burn, Baby, Burn</h2>
 <p class="archive-deck-subtitle">Future Online Extended Undying Flames deck</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1167,7 +1175,7 @@ Other goodies that didn’t make it in but are oh-so-flavorful include Demoraliz
 And what about the deck we wind up with? It’s a legend-themed, Samurai-themed, lifegain-themed deck. Atalya and Gerrard, with help from Miren, Chastise, and Renewed Faith, can get you up to 30 life to flip Rune-Tail and (maybe) up to 50 life to win with Test of Endurance. You’re more likely to win with Samurai beatdown, however, as the deck packs quite the stable of legendary Samurai that help out other Samurai, as well as cards that can pump up them all up.
 
 <section class="archive-deck" data-deck>
-<h2>You’re Fired!</h2>
+<a id="youre_fired"></a><h2>You’re Fired!</h2>
 <p class="archive-deck-subtitle">Future Singleton “The Apprentice” deck</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

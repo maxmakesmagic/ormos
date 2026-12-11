@@ -50,6 +50,14 @@ sources:
   captured_at: '2004-11-25 08:35:41+00'
   capture_id: 1939126
   wayback_url: https://web.archive.org/web/20041125083541id_/http://www.wizards.com/default.asp?x=mtgcom/daily/bd117,,es,0
+- document_id: hvzfbbe2
+  url: https://magic.wizards.com/en/articles/archive/learning-curve/setting-standard-2004-03-31
+  page_key: magic.wizards.com/en/articles/archive/learning-curve/setting-standard-2004-03-31
+  lang: en
+  template: drupal
+  captured_at: '2022-10-01 14:14:55+00'
+  capture_id: 738240
+  wayback_url: https://web.archive.org/web/20221001141455id_/https://magic.wizards.com/en/articles/archive/learning-curve/setting-standard-2004-03-31
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: px8hbst8
@@ -941,7 +949,7 @@ render_recovery:
 
 Every year **Magic** players get all jazzed about Standard in anticipation of Regionals, Provincials, and Nationals Qualifiers around the globe. This must be quite amusing to the under 16 set since they have had their finger on the pulse of Standard since before the New Year when the Junior Super Series Challenges kicked off for the 2003-2004 season.
 
-![](http://www.wizards.com/jss/images/JSS_logo_2001.jpg)
+![](https://i.ormos.uk/a6/ae/a6ae524a0000ba867b2e750898458bd69d5580f5a0714d2a2e1b357d78814288.jpg)
 
 Junior Super Series hopefuls are concerned about Standard before anyone is even thinking about Regionals and they will be focused on it right up until the big dance at US Nationals. The Mono-white deck [that Mike Flores wrote about](/en/articles/feature/2004/02-23-breaking-white-control) for this site was the product of JSS events and there are events going on all over the country almost every weekend. That deck is somewhat unusual since the JSS players are not known for their innovations. Rather they are often seen as field testing the decks that everyone else is talking about and testing in an actual tournament setting. They tool about the Internet in search of the best decks, glean tech from their professional **Magic** playing friends, and hone them in tournament week after week.
 
@@ -956,7 +964,7 @@ The tournament winner was David Geisinger. David played a Ravager-Affinity deck 
 David's sideboard was loaded for bear against the mirror with another ten spells at the ready. He was also prepared for Astral Slide and White Control with Megrim and Lightning Rift. The Megrim causes a cycling opponent to take two every time they discard a card to cycle. Pretty potent against Slide decks and also quite powerful against an opponent digging for lands with the Eternal Dragon. He even had the maindeck Naturalizes which were good against both Affinity and Slide.
 
 <section class="archive-deck" data-deck>
-<h2>RGB Ravager Affinity, David Geisinger - Winner</h2>
+<a id="rgb_ravager_affinity_david_geisinger_-_winner"></a><h2>RGB Ravager Affinity, David Geisinger - Winner</h2>
 <p class="archive-deck-subtitle">Junior Super Series Challenge, GP: Columbus</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1015,7 +1023,7 @@ David's sideboard was loaded for bear against the mirror with another ten spells
 David defeated Alex Purdy in the finals. Alex was also playing Ravager Affinity with green—this time for Oxidize and four Naturalize in the sideboard. He also ran blue mana to support four copies of Thoughtcast. To help smooth out the mana he had four copies of Chromatic Sphere and had no room for the indestructible Darksteel Citadel. For his efforts, Alex also won an invitation to the Super Series but no scholarship. He also won a box of boosters and a second premium card.
 
 <section class="archive-deck" data-deck>
-<h2>RGBU Ravager Affinity, Alex Purdy - Finalist</h2>
+<a id="rgbu_ravager_affinity_alex_purdy_-_finalist"></a><h2>RGBU Ravager Affinity, Alex Purdy - Finalist</h2>
 <p class="archive-deck-subtitle">Junior Super Series Challenge, GP: Columbus</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1076,7 +1084,7 @@ Over the past few weeks there has been a lot of chatter by the **Magic** writing
 DJ Kastner lost to eventual winner Geisinger in the semi-finals with one of these decks. He was running Vine Trellis for additional mana acceleration and opted for Urzatron lands over Cloudposts and Temples. There were three such decks in the Top 8 and it may be emerging as one of the decks you need to prepare to play with/against at Regionals.
 
 <section class="archive-deck" data-deck>
-<h2>Tooth and Nail, DJ Kastner - Semifinalist</h2>
+<a id="tooth_and_nail_dj_kastner_-_semifinalist"></a><h2>Tooth and Nail, DJ Kastner - Semifinalist</h2>
 <p class="archive-deck-subtitle">Junior Super Series Challenge, GP: Columbus</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1144,7 +1152,7 @@ Dylan Brown rounded out the Top 4 with the third Ravager deck out of the bunch. 
 Smother is an interesting sideboard choice that can be good in a number of match-ups including the mirror. Scrabbling Claws has a role against Goblin Bidding, Cemetery decks, and any deck with Eternal Dragon. It's nice when your sideboard can multi-task against different decks. 
 
 <section class="archive-deck" data-deck>
-<h2>RUB Ravager Affinity, Dylan Brown - Semifinalist</h2>
+<a id="rub_ravager_affinity_dylan_brown_-_semifinalist"></a><h2>RUB Ravager Affinity, Dylan Brown - Semifinalist</h2>
 <p class="archive-deck-subtitle">Junior Super Series Challenge, GP: Columbus</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1202,7 +1210,7 @@ Smother is an interesting sideboard choice that can be good in a number of match
 With the Top 4 behind us we also leave the land of Affinity. Chris Kneale was defeated by David Geisinger in the first round of elimination. He was playing a deck he called Wooty McBooty on his deck sheet. It bore a strong resemblance to the deck Kuroda used to win Pro Tour Kobe but it touched green for Oxidize. There were actually more Oxidizes in this Top 8 than there were Skullclamps. There were actually more copies of Solemn Simulacrum as well—more on that shortly.
 
 <section class="archive-deck" data-deck>
-<h2>Big Red (little green), Chris Kneale - Quarterfinalist</h2>
+<a id="big_red_little_green_chris_kneale_-_quarterfinalist"></a><h2>Big Red (little green), Chris Kneale - Quarterfinalist</h2>
 <p class="archive-deck-subtitle">Junior Super Series Challenge, GP: Columbus</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1264,7 +1272,7 @@ I took some heat in the forums after my Hong Kong article for dismissing Astral 
 This Top 8 was no different, with Jon Swearingen taking piloting a version that looked like a land-light version of the deck Walls put forth in his column with Pyroclasms where Starstorms and Slice and Dice ought to be. Slide is certainly going to be a factor at Regionals—you heard it here twenty-first! It will not be a surprise though and many decks will be packing Naturalize over Oxidize to be doubly prepared for multiple archetypes.
 
 <section class="archive-deck" data-deck>
-<h2>Astral Slide, Jon Swearingen - Quarterfinalist</h2>
+<a id="astral_slide_jon_swearingen_-_quarterfinalist"></a><h2>Astral Slide, Jon Swearingen - Quarterfinalist</h2>
 <p class="archive-deck-subtitle">Junior Super Series Challenge, GP: Columbus</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1326,7 +1334,7 @@ Chase Pascaasio's deck looked very similar to one posted by Antonino DeRosa on S
 Antonino chooses not to rely on the Urzatron lands in his version preferring a combination of Cloudposts and Temple of the False Gods. Chase's deck had the Urzatron set and Cloudposts. Chase's deck was also not able to put a Platinum Angel into play with Abunas as backup since he chose not to include the guardian angel in his deck. The final Top 8 competitor Kyle Boggemes did fit in the combo and both decks are included below.
 
 <section class="archive-deck" data-deck>
-<h2>Tooth and Nail, Chase Pascasio - Quarterfinalist</h2>
+<a id="tooth_and_nail_chase_pascasio_-_quarterfinalist"></a><h2>Tooth and Nail, Chase Pascasio - Quarterfinalist</h2>
 <p class="archive-deck-subtitle">Junior Super Series Challenge, GP: Columbus</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1390,7 +1398,7 @@ Antonino chooses not to rely on the Urzatron lands in his version preferring a c
 
 
 <section class="archive-deck" data-deck>
-<h2>Tooth and Nail, Kyle Boggemes - Quarterfinalist</h2>
+<a id="tooth_and_nail_kyle_boggemes_-_quarterfinalist"></a><h2>Tooth and Nail, Kyle Boggemes - Quarterfinalist</h2>
 <p class="archive-deck-subtitle">Junior Super Series Challenge, GP: Columbus</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

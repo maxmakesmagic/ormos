@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-07-03 01:45:42+00'
   capture_id: 201196
   wayback_url: https://web.archive.org/web/20130703014542id_/https://www.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/deck/1224&print=true
+- document_id: x3hb60pa
+  url: https://magic.wizards.com/en/articles/archive/feature/anticipating-varolz-modern-2013-05-02
+  page_key: magic.wizards.com/en/articles/archive/feature/anticipating-varolz-modern-2013-05-02
+  lang: en
+  template: drupal
+  captured_at: '2022-08-08 11:40:20+00'
+  capture_id: 604768
+  wayback_url: https://web.archive.org/web/20220808114020id_/https://magic.wizards.com/en/articles/archive/feature/anticipating-varolz-modern-2013-05-02
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 4evn20vh
@@ -105,7 +113,7 @@ Thoughtseize and Inquisition of Kozilek are perfect for making sure your opponen
 The question is, what can be cut to make room for Varolz, the Scar-Striped? Unfortunately, I don't have an easy answer for that. All the cards in this deck look both good and important, and I expect it to be more a question of trimming than a direct replacement. Maybe I'd try three Varolz, the Scar-Stripeds over a Liliana, an Inquisition of Kozilek, and a Dismember to start. 
 
 <section class="archive-deck" data-deck>
-<h2>osmanozguney's Death's Shadow</h2>
+<a id="osmanozguneys_deaths_shadow"></a><h2>osmanozguney's Death's Shadow</h2>
 <p class="archive-deck-subtitle">Modern – 3–1, Magic Online Daily #5323538</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

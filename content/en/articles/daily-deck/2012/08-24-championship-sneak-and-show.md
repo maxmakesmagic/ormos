@@ -49,6 +49,14 @@ sources:
   captured_at: '2012-12-23 02:28:33+00'
   capture_id: 383936
   wayback_url: https://web.archive.org/web/20121223022833id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1045
+- document_id: y4cx4ehp
+  url: https://magic.wizards.com/en/articles/archive/feature/championship-sneak-and-show-2012-08-24
+  page_key: magic.wizards.com/en/articles/archive/feature/championship-sneak-and-show-2012-08-24
+  lang: en
+  template: drupal
+  captured_at: '2021-12-09 14:41:07+00'
+  capture_id: 613821
+  wayback_url: https://web.archive.org/web/20211209144107id_/https://magic.wizards.com/en/articles/archive/feature/championship-sneak-and-show-2012-08-24
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: zypgkjnw
@@ -108,7 +116,7 @@ Both Sneak Attack and Show and Tell let you put creatures into play from your ha
 
 Ancient Tomb into Lotus Petal plus Show and Tell is an opening hand that is not actually all that rare, putting Sneak and Show into the upper tier of powerful things to do in Legacy. Generally, critics of the archetype say it is too inconsistent, but with cards like Brainstorm and Intuition fueling the deck, Chris was able to avoid any inconsistency issues and coast his way to a trophy and the title of Legacy Champion for the remainder of the year!
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="chris_bergesons_sneak_and_show">
 <h2>Chris Bergeson's Sneak and Show</h2>
 <p class="archive-deck-subtitle">Legacy – Winner, 2012 Legacy Championship</p>
 <div class="archive-deck-lists">

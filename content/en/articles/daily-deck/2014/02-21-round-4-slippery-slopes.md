@@ -49,6 +49,14 @@ sources:
   captured_at: '2022-07-07 03:56:48+00'
   capture_id: 280741
   wayback_url: https://web.archive.org/web/20220707035648id_/https://magic.wizards.com/en/articles/archive/daily-deck/round-4-slippery-slopes-2014-02-21
+- document_id: 5m2xaenp
+  url: https://magic.wizards.com/en/articles/archive/round-4-feature-match-michael-hetrick-vs-stephen-mann-2014-02-21
+  page_key: magic.wizards.com/en/articles/archive/round-4-feature-match-michael-hetrick-vs-stephen-mann-2014-02-21
+  lang: en
+  template: drupal
+  captured_at: '2022-06-30 04:22:38+00'
+  capture_id: 1156900
+  wayback_url: https://web.archive.org/web/20220630042238id_/https://magic.wizards.com/en/articles/archive/round-4-feature-match-michael-hetrick-vs-stephen-mann-2014-02-21
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 33pm7yk9

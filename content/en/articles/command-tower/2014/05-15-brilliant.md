@@ -59,6 +59,14 @@ sources:
   captured_at: '2022-01-23 16:43:34+00'
   capture_id: 267988
   wayback_url: https://web.archive.org/web/20220123164334id_/https://magic.wizards.com/en/articles/archive/command-tower/brilliant-2014-05-15
+- document_id: w3tvykh3
+  url: https://magic.wizards.com/en/articles/archive/top-decks/brilliant-2014-05-15
+  page_key: magic.wizards.com/en/articles/archive/top-decks/brilliant-2014-05-15
+  lang: en
+  template: drupal
+  captured_at: '2022-07-03 16:57:29+00'
+  capture_id: 1205463
+  wayback_url: https://web.archive.org/web/20220703165729id_/https://magic.wizards.com/en/articles/archive/top-decks/brilliant-2014-05-15
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: 82r3crcz
@@ -397,7 +405,7 @@ I'm a bit more mercenary in playing favorites. Depending on the context, I'll pl
 For example, I built a deck using *every* color that's wacky and off-the-wall just for playing with some friends I was catching up with at [Grand Prix Minneapolis](/en/events/2014/gpmin14/parks-great-scape-in-minneapolis) last week: 
 
 <section class="archive-deck" data-deck>
-<h2>Stybs's Atogatog</h2>
+<a id="stybss_atogatog"></a><h2>Stybs's Atogatog</h2>
 <p class="archive-deck-subtitle">Commander - Atogatog</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -570,7 +578,7 @@ Fortunately, there was no shortage sneaky permanent-dumping you're already up to
 > —Joe
 
 <section class="archive-deck" data-deck>
-<h2>Joe's Ruric Thar</h2>
+<a id="joes_ruric_thar"></a><h2>Joe's Ruric Thar</h2>
 <p class="archive-deck-subtitle">Commander - Ruric Thar, the Unbowed</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -691,7 +699,7 @@ Joe's deck has no shortage of things to put into play with Eureka, although the 
 —Alex
 
 <section class="archive-deck" data-deck>
-<h2>Alex's Kamahl</h2>
+<a id="alexs_kamahl"></a><h2>Alex's Kamahl</h2>
 <p class="archive-deck-subtitle">Commander - Kamahl, Fist of Krosa</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -817,7 +825,7 @@ Sneaking around with Overrun-on-a-stick is one way to get some value going, and 
 > <table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <div>&#10;            <a>&#10;              <img alt="Aluren" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Aluren&amp;options=">&#10;            </a>&#10;          </div>&#10;        </div>&#10;      </td>&#10;      <td>&#10;        <div>&#10;          <div>&#10;            <a>&#10;              <img alt="Hibernation's End" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Hibernation%27s%20End&amp;options=">&#10;            </a>&#10;          </div>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 <section class="archive-deck" data-deck>
-<h2>Sliver Queen</h2>
+<a id="sliver_queen"></a><h2>Sliver Queen</h2>
 <p class="archive-deck-subtitle">Commander - Sliver Queen</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

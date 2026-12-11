@@ -66,6 +66,14 @@ sources:
   captured_at: '2008-05-13 12:53:36+00'
   capture_id: 1985417
   wayback_url: https://web.archive.org/web/20080513125336id_/http://www.wizards.com/default.asp?x=mtgcom/daily/nw44
+- document_id: j3h3a40a
+  url: https://magic.wizards.com/en/articles/archive/limited-information/full-circle-2007-03-06
+  page_key: magic.wizards.com/en/articles/archive/limited-information/full-circle-2007-03-06
+  lang: en
+  template: drupal
+  captured_at: '2022-01-27 09:48:43+00'
+  capture_id: 748479
+  wayback_url: https://web.archive.org/web/20220127094843id_/https://magic.wizards.com/en/articles/archive/limited-information/full-circle-2007-03-06
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: gjh25dv7

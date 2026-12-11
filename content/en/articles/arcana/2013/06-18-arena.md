@@ -50,6 +50,14 @@ sources:
   captured_at: '2013-06-23 03:35:08+00'
   capture_id: 339035
   wayback_url: https://web.archive.org/web/20130623033508id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/1257
+- document_id: gy5gn62r
+  url: https://magic.wizards.com/en/articles/archive/feature/arena-2013-06-18
+  page_key: magic.wizards.com/en/articles/archive/feature/arena-2013-06-18
+  lang: en
+  template: drupal
+  captured_at: '2022-10-07 11:42:59+00'
+  capture_id: 605171
+  wayback_url: https://web.archive.org/web/20221007114259id_/https://magic.wizards.com/en/articles/archive/feature/arena-2013-06-18
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: fs6tp2ye

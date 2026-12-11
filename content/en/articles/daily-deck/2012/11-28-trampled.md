@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-05-20 06:48:51+00'
   capture_id: 384606
   wayback_url: https://web.archive.org/web/20130520064851id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1113
+- document_id: vy55a3xm
+  url: https://magic.wizards.com/en/articles/archive/feature/trampled-2012-11-28
+  page_key: magic.wizards.com/en/articles/archive/feature/trampled-2012-11-28
+  lang: en
+  template: drupal
+  captured_at: '2022-06-25 05:30:05+00'
+  capture_id: 687451
+  wayback_url: https://web.archive.org/web/20220625053005id_/https://magic.wizards.com/en/articles/archive/feature/trampled-2012-11-28
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: e6dvncrc
@@ -98,7 +106,7 @@ Some people seem to be fond of reanimating Angel of Serenity for the card advant
 
 Unlike most reanimation decks, this one can actually just cast its Behemoth, usually winning the game on the back of a lot of pumped-up and upset Elves who all got plus a million, plus a million... and trample, to boot! Of course, bringing the big green man back via an Unburial Rites also works just fine, and this deck can certainly do that. With graveyard hate being used to keep reanimator decks down in numbers, this might be the direction to go in the future to avoid some of the hate! 
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="martin_juzas_hoof_there_it_is">
 <h2>Martin Juza's Hoof, There It Is!</h2>
 <p class="archive-deck-subtitle">Standard – Winner, Grand Prix Bochum</p>
 <div class="archive-deck-lists">

@@ -50,6 +50,14 @@ sources:
   captured_at: '2022-07-03 04:14:35+00'
   capture_id: 1174565
   wayback_url: https://web.archive.org/web/20220703041435id_/https://magic.wizards.com/en/articles/archive/serious-fun/fates-will-decide-2014-03-11-1
+- document_id: qmvyryma
+  url: https://magic.wizards.com/en/articles/archive/daily-deck/fates-will-decide-2014-03-10-0
+  page_key: magic.wizards.com/en/articles/archive/daily-deck/fates-will-decide-2014-03-10-0
+  lang: en
+  template: drupal
+  captured_at: '2022-05-24 00:48:52+00'
+  capture_id: 275142
+  wayback_url: https://web.archive.org/web/20220524004852id_/https://magic.wizards.com/en/articles/archive/daily-deck/fates-will-decide-2014-03-10-0
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: s4dds69r

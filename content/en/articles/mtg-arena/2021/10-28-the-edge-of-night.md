@@ -49,6 +49,22 @@ sources:
   captured_at: '2024-05-18 01:55:09+00'
   capture_id: 236066
   wayback_url: https://web.archive.org/web/20240518015509id_/https://magic.wizards.com/en/news/mtg-arena/edge-night-2021-10-27
+- document_id: yv0yb24e
+  url: https://magic.wizards.com/en/articles/archive/magic-digital/edge-night-2021-10-27
+  page_key: magic.wizards.com/en/articles/archive/magic-digital/edge-night-2021-10-27
+  lang: en
+  template: drupal
+  captured_at: '2022-01-21 01:37:44+00'
+  capture_id: 764095
+  wayback_url: https://web.archive.org/web/20220121013744id_/https://magic.wizards.com/en/articles/archive/magic-digital/edge-night-2021-10-27
+- document_id: yv0yb24e
+  url: https://magic.wizards.com//en/articles/archive/magic-digital/edge-night-2021-10-27
+  page_key: magic.wizards.com//en/articles/archive/magic-digital/edge-night-2021-10-27
+  lang: en
+  template: drupal
+  captured_at: '2021-10-28 09:34:02+00'
+  capture_id: 764091
+  wayback_url: https://web.archive.org/web/20211028093402id_/https://magic.wizards.com//en/articles/archive/magic-digital/edge-night-2021-10-27
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 6cp318jw

@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-04-11 20:29:57+00'
   capture_id: 392799
   wayback_url: https://web.archive.org/web/20130411202957id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/905
+- document_id: 2kncyncq
+  url: https://magic.wizards.com/en/articles/archive/feature/mono-green-aggro-2012-02-10
+  page_key: magic.wizards.com/en/articles/archive/feature/mono-green-aggro-2012-02-10
+  lang: en
+  template: drupal
+  captured_at: '2021-10-22 08:00:34+00'
+  capture_id: 648801
+  wayback_url: https://web.archive.org/web/20211022080034id_/https://magic.wizards.com/en/articles/archive/feature/mono-green-aggro-2012-02-10
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 833sad5m
@@ -98,7 +106,7 @@ With tempo-based Delver of Secrets decks at a high point in popularity, Todd's g
 With Pro Tour *Dark Ascension* starting today, this could be a deck to keep an eye on! Stay tuned to the [expanded coverage all weekend](/en/articles/feature/2012/02-06-knowing-where-to-look-a-pro-tour-dark-ascension-preview) for up-to-the-minute text and video updates. With plenty of new room to innovate in Standard, this Pro Tour is one you won't want to miss!
 
 <section class="archive-deck" data-deck>
-<h2>Todd Anderson's Mono Green</h2>
+<a id="todd_andersons_mono_green"></a><h2>Todd Anderson's Mono Green</h2>
 <p class="archive-deck-subtitle">Standard – StarCityGames.com Open Series Richmond</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

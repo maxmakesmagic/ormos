@@ -68,6 +68,14 @@ sources:
   captured_at: '2008-07-02 04:06:38+00'
   capture_id: 1261561
   wayback_url: https://web.archive.org/web/20080702040638id_/http://www.wizards.com/default.asp?x=mtgcom/daily/mf203&=RSS-MTGCOM
+- document_id: jj3swqym
+  url: http://magic.wizards.com/en/articles/archive/winner-winner-winner-and-other-decks-2008-06-19
+  page_key: magic.wizards.com/en/articles/archive/winner-winner-winner-and-other-decks-2008-06-19
+  lang: en
+  template: drupal
+  captured_at: '2017-05-19 00:40:42+00'
+  capture_id: 1243731
+  wayback_url: https://web.archive.org/web/20170519004042id_/http://magic.wizards.com/en/articles/archive/winner-winner-winner-and-other-decks-2008-06-19
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: 33nbrg4c
@@ -828,7 +836,7 @@ For those of you who need a refresher course on how we do this during PTQ season
 Faeries had the best week of any deck in terms of Top 8 appearances, edging out Mirror Master (Kithkin White Weenie with Spectral Procession into Mirrorweave on a Thistledown Liege... ka-pow!) by exactly one PTQ win.
 
 <section class="archive-deck" data-deck>
-<h2>Adam Gunderson</h2>
+<a id="adam_gunderson"></a><h2>Adam Gunderson</h2>
 <p class="archive-deck-subtitle">1st Place - Minnesota - Minneapolis - 6/14</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -904,7 +912,7 @@ Say you have a Fire-Lit Thicket and a Reflecting Pool in play. Your Reflecting P
 Now imagine you have Vivid Marsh in play instead... You can produce any combination of two mana that you like!
 
 <section class="archive-deck" data-deck>
-<h2>Jesse Hawkins</h2>
+<a id="jesse_hawkins"></a><h2>Jesse Hawkins</h2>
 <p class="archive-deck-subtitle">3rd Place - Nebraska - Lincoln - 6/14</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -971,7 +979,7 @@ Because of the power and flexibility afforded by being able to play literally an
 However this week's five-color PTQ winner was a Fulminator Mage deck built on a similar model by Burlington, NC victor Korey McDuffie.
 
 <section class="archive-deck" data-deck>
-<h2>Korey McDuffie</h2>
+<a id="korey_mcduffie"></a><h2>Korey McDuffie</h2>
 <p class="archive-deck-subtitle">1st Place - North Carolina - Burlington - 6/14</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1038,7 +1046,7 @@ A strong defensive deck, Fulminator Toast has almost all the Counterspell power 
 ### Winner: Merfolk!
 
 <section class="archive-deck" data-deck>
-<h2>Matt Langford</h2>
+<a id="matt_langford"></a><h2>Matt Langford</h2>
 <p class="archive-deck-subtitle">1st Place - Nebraska - Lincoln - 6/14</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1107,7 +1115,7 @@ Negate is an interesting choice for a largely creature-defined format (Merfolk a
 ### Red-Green Shamans
 
 <section class="archive-deck" data-deck>
-<h2>Ben Woyak</h2>
+<a id="ben_woyak"></a><h2>Ben Woyak</h2>
 <p class="archive-deck-subtitle">5th Place - Minnesota - Minneapolis - 6/14</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1172,7 +1180,7 @@ Both Leaf-Crowned Elder and Wolf-Skull Shaman can generate advantages on the boa
 ### Green-White Mana Ramp
 
 <section class="archive-deck" data-deck>
-<h2>Shaheen Soorani</h2>
+<a id="shaheen_soorani"></a><h2>Shaheen Soorani</h2>
 <p class="archive-deck-subtitle">3rd Place - North Carolina - Burlington - 6/14</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

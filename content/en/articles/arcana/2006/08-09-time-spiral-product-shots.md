@@ -58,6 +58,14 @@ sources:
   captured_at: '2008-06-20 23:06:34+00'
   capture_id: 1850321
   wayback_url: https://web.archive.org/web/20080620230634id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1138
+- document_id: nzmp2ntz
+  url: https://magic.wizards.com/en/articles/archive/arcana/product-shots-2006-08-09
+  page_key: magic.wizards.com/en/articles/archive/arcana/product-shots-2006-08-09
+  lang: en
+  template: drupal
+  captured_at: '2022-07-02 21:57:35+00'
+  capture_id: 188770
+  wayback_url: https://web.archive.org/web/20220702215735id_/https://magic.wizards.com/en/articles/archive/arcana/product-shots-2006-08-09
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: kvs1jx6a

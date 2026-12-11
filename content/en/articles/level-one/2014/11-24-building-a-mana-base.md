@@ -49,6 +49,14 @@ sources:
   captured_at: '2021-02-24 09:22:21+00'
   capture_id: 740430
   wayback_url: https://web.archive.org/web/20210224092221id_/https://magic.wizards.com/en/articles/archive/level-one/building-mana-base-2014-11-24
+- document_id: 2axp9pc7
+  url: https://magic.wizards.com/en/news/feature/building-mana-base-2014-11-24
+  page_key: magic.wizards.com/en/news/feature/building-mana-base-2014-11-24
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 03:19:41+00'
+  capture_id: 166381
+  wayback_url: https://web.archive.org/web/20240518031941id_/https://magic.wizards.com/en/news/feature/building-mana-base-2014-11-24
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: a2e21d10

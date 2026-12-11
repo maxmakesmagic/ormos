@@ -58,6 +58,14 @@ sources:
   captured_at: '2005-04-05 15:41:13+00'
   capture_id: 1963960
   wayback_url: https://web.archive.org/web/20050405154113id_/http://www.wizards.com/default.asp?x=mtgcom/daily/mg121,,ja
+- document_id: jmq005t7
+  url: https://magic.wizards.com/en/articles/archive/doctor-wombats-wild-ride-2004-04-29
+  page_key: magic.wizards.com/en/articles/archive/doctor-wombats-wild-ride-2004-04-29
+  lang: en
+  template: drupal
+  captured_at: '2021-12-03 04:06:20+00'
+  capture_id: 302005
+  wayback_url: https://web.archive.org/web/20211203040620id_/https://magic.wizards.com/en/articles/archive/doctor-wombats-wild-ride-2004-04-29
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 347s7xz3
@@ -1938,7 +1946,7 @@ A creatureless deck?!? In this format? Are there even 250 non-creature cards in 
 The deck is pretty harsh, especially with all the Timmy Prismatic decks floating around. Hey, I enjoy making 12-year-olds cry too. And I *have* figured out a way to steal their candy… BWA HA HA!!! But it avoids the primo triumvirate of Prismatic pain: the Buried Alive gambit (no creatures, remember?), the Seedborn Muse-Planar Portal combo (still no creatures), and the Quiet Speculation tactic (umm… I don't know why I don't use this). It's very satisfying to repeatedly nuke the board until I can establish control and churn out 1/1 tokens for the win. But this is a very Spike-y deck that's chock full of rares, so I don't trot it out as often as my other Prismatic deck.
 
 <section class="archive-deck" data-deck>
-<h2>Kill 'Em All</h2>
+<a id="kill_em_all"></a><h2>Kill 'Em All</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (250)</h3>
@@ -2045,7 +2053,7 @@ The deck is pretty harsh, especially with all the Timmy Prismatic decks floating
 Playing Prismatic, you'll encounter two types of people. The ones with tuned, dedicated decks built from massive collections, and the ones with random 468-card decks. I started feeling bad when I mercilessly annihilated the players in the latter category. As an R&D member, I have an unlimited Online collection—four of every card. (That's the tradeoff for not being able to draft, join Leagues, or play in tournaments. And NO—I can't trade cards.) It can be a hefty advantage in Prismatic, and my “Kill 'Em All” deck has more than its share of rares. So I built a secondary deck. A goofy deck. A random deck. A deck that contained every card I could ever want to see in my hand. A deck that would play differently every time the shuffler shuffled it up. A Singleton Prismatic deck. This deck isn't nearly as good as “Kill 'Em All,” but I play it at least five times as often.
 
 <section class="archive-deck" data-deck>
-<h2>Random Hall</h2>
+<a id="random_hall"></a><h2>Random Hall</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (250)</h3>
@@ -2280,7 +2288,7 @@ The more I played my “Random Hall” deck, the more I wanted to just get Legac
 The deck features as much land grabbing as possible, the most efficient card drawers and artifact finders, and one doom-dealing Legacy Weapon. But as long as I'm working the five-color mana base, why not make things interesting? I love casting Last Stand, and my opponents are usually so tickled to see it, they don't mind its game-swinging effect. The absolute opposite is true about Global Ruin, which no one likes at all. I've locked down my share of games against weenie decks with the one-two punch of Collective Restraint and Global Ruin. I also include as many ![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif) creatures as I can *because I can*… except Karona (who has appeared in the deck in the past) and Sliver Queen (because I haven't bugged the person I would need to bug to get a copy of one). But as fun as this deck is now, I'm giddy with anticipation for certain delicious *Fifth Dawn* cards.
 
 <section class="archive-deck" data-deck>
-<h2>The Legacy</h2>
+<a id="the_legacy"></a><h2>The Legacy</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -2365,7 +2373,7 @@ I hate to step on Anthony Alongi's toes, but I play multiplayer **Magic** too. I
 I'm not as fluent in Anthony's animal shorthand as he is, but I'll give it a shot. The deck exploits comes-into-play effects, but your opponents don't need to know that right away. The Crystal Shards have a decent rattlesnake element to them in the early game as they warn off players lest you bounce their creatures. But they're really there to bounce your own creatures so you can put them into play again. The deck is full of spiders that jump out to surprise your opponents and blow up lands or artifacts or remove creatures from the game—no, wait, they're not instants, so I guess they're gorillas. They're gorilla-spiders. Spiderillas. Gorachnids. And judging by the art, the Mystic Snakes are rattlesnakes too. Aperachnisnakes. The Sunken Hopes help you (giving you more comes-into-play effect goodness) while majorly disrupting your opponents, unless it helps them too because someone has a Genesis Chamber in play or one of your opponents has Mystic Snakes as well, so they're, uh, plankto-pigeo-snakes. Clone comes into play as a copy of whichever animal element you want (probably wallaby). I'm pretty sure the Jungle Barriers are armadillos, while the Fleetfoot Panthers are, ironically, chrysanthemums. 
 
 <section class="archive-deck" data-deck>
-<h2>Abandon All Hope</h2>
+<a id="abandon_all_hope"></a><h2>Abandon All Hope</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (63)</h3>

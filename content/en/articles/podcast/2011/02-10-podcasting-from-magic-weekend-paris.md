@@ -42,6 +42,14 @@ sources:
   captured_at: '2014-02-19 15:26:42+00'
   capture_id: 669187
   wayback_url: https://web.archive.org/web/20140219152642id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/podcast/39
+- document_id: h3rdt63t
+  url: https://magic.wizards.com/en/articles/archive/feature/podcasting-magic-weekend-paris-2011-02-10
+  page_key: magic.wizards.com/en/articles/archive/feature/podcasting-magic-weekend-paris-2011-02-10
+  lang: en
+  template: drupal
+  captured_at: '2022-05-26 09:13:28+00'
+  capture_id: 656886
+  wayback_url: https://web.archive.org/web/20220526091328id_/https://magic.wizards.com/en/articles/archive/feature/podcasting-magic-weekend-paris-2011-02-10
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: pyq1qw4n

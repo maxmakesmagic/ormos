@@ -50,6 +50,22 @@ sources:
   captured_at: '2014-03-16 00:44:17+00'
   capture_id: 344166
   wayback_url: https://web.archive.org/web/20140316004417id_/http://www.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/arcana/1419
+- document_id: t971e01s
+  url: https://magic.wizards.com/en/articles/archive/arcana/fated-retribution-2014-01-30-0
+  page_key: magic.wizards.com/en/articles/archive/arcana/fated-retribution-2014-01-30-0
+  lang: en
+  template: drupal
+  captured_at: '2022-06-29 17:39:38+00'
+  capture_id: 166498
+  wayback_url: https://web.archive.org/web/20220629173938id_/https://magic.wizards.com/en/articles/archive/arcana/fated-retribution-2014-01-30-0
+- document_id: sd7ezq65
+  url: https://magic.wizards.com/en/articles/archive/daily-deck/fated-retribution-2014-01-29
+  page_key: magic.wizards.com/en/articles/archive/daily-deck/fated-retribution-2014-01-29
+  lang: en
+  template: drupal
+  captured_at: '2022-06-27 12:37:32+00'
+  capture_id: 275140
+  wayback_url: https://web.archive.org/web/20220627123732id_/https://magic.wizards.com/en/articles/archive/daily-deck/fated-retribution-2014-01-29
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: sh0bdyn4

@@ -50,6 +50,14 @@ sources:
   captured_at: '2014-04-28 19:19:34+00'
   capture_id: 376290
   wayback_url: https://web.archive.org/web/20140428191934id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/864
+- document_id: sn0z4rtp
+  url: https://magic.wizards.com/en/articles/archive/arcana/announcing-2011-12-15
+  page_key: magic.wizards.com/en/articles/archive/arcana/announcing-2011-12-15
+  lang: en
+  template: drupal
+  captured_at: '2022-05-24 18:58:23+00'
+  capture_id: 148221
+  wayback_url: https://web.archive.org/web/20220524185823id_/https://magic.wizards.com/en/articles/archive/arcana/announcing-2011-12-15
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: kf005xs7

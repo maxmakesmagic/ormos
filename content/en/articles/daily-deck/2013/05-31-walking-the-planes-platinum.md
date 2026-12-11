@@ -49,27 +49,31 @@ sources:
   captured_at: '2021-10-24 06:00:22+00'
   capture_id: 285011
   wayback_url: https://web.archive.org/web/20211024060022id_/https://magic.wizards.com/en/articles/archive/daily-deck/walking-planes-platinum-2013-05-30
-source_selection: The catalog's primary source rendered.
+- document_id: repnvznj
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/249d
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/249d
+  lang: en
+  template: aspx
+  captured_at: '2014-04-28 20:30:32+00'
+  capture_id: 595658
+  wayback_url: https://web.archive.org/web/20140428203032id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/249d
+source_selection: Use the archived capture with more complete content and retain the matching sources.
 archive_source:
-  document_id: 0zt1w357
-  capture_id: 285011
-  url: https://magic.wizards.com/en/articles/archive/daily-deck/walking-planes-platinum-2013-05-30
-  wayback_url: https://web.archive.org/web/20211024060022id_/https://magic.wizards.com/en/articles/archive/daily-deck/walking-planes-platinum-2013-05-30
-  captured_at: '2021-10-24 06:00:22+00'
-  template: drupal
-  sha256: a96a5fb17962aecb1f21b4fdaeeb8cd3d6370215e6e19d188eaa5df1828ccf85
+  document_id: repnvznj
+  capture_id: 595658
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/249d
+  wayback_url: https://web.archive.org/web/20140428203032id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/249d
+  captured_at: '2014-04-28 20:30:32+00'
+  template: aspx
+  sha256: cd3e0d394f5cfa938ef7b4e4c40e3677dce85878652e8d59f32808d2ab4beb84
 render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 - code: unsupported_embedded_media
   element: iframe
   target: http://www.youtube.com/embed/mp3tp6g8qNk
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
-Why are we losing our minds over the Pro Tour? Why do we care so much? Why do we love it? Is it watching our favorite players handle the pressure of life-altering matches? The stories of memorable games? Or is it the subtle things, like hearing a judge call out "five seconds... draft?" Take a trip with Walking the Planes to [Pro Tour *Dragon's Maze*](https://web.archive.org/web/20130531000000/https://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdgm13/welcome) and discover what the excitement is all about. Special appearance by [@day9tv](https://twitter.com/day9tv), aka StarCraft star Sean Plott! 
+Why are we losing our minds over the Pro Tour? Why do we care so much? Why do we love it? Is it watching our favorite players handle the pressure of life-altering matches? The stories of memorable games? Or is it the subtle things, like hearing a judge call out "five seconds... draft?" Take a trip with Walking the Planes to [Pro Tour *Dragon's Maze*](/en/events/2013/ptdgm13/voice-raises-wescoe-above-all-at-pro-tour) and discover what the excitement is all about. Special appearance by [@day9tv](https://twitter.com/day9tv), aka StarCraft star Sean Plott! 
 
 Follow Walking the Planes on Twitter ([@WalkThePlanes](https://twitter.com/walktheplanes)). 
 
@@ -78,14 +82,18 @@ Follow Walking the Planes on Twitter ([@WalkThePlanes](https://twitter.com/walkt
 * * *
 
   
-![](http://media.wizards.com/images/magic/daily/footers/MMA/MMA_Footer_Top_01.jpg)[![](http://media.wizards.com/images/magic/daily/footers/MMA/MMA_Footer_Left_Button_02_Static.jpg)](https://web.archive.org/web/20130531000000/https://magic.wizards.com/Magic/tcg/productarticle.aspx?x=mtg/tcg/modernmasters/productinfo)[![](http://media.wizards.com/images/magic/daily/footers/MMA/MMA_Footer_Right_Button_03_Static.jpg)](https://web.archive.org/web/20130531000000/https://magic.wizards.com/Magic/tcg/article.aspx?x=mtg/tcg/modernmasters/cig)  
+ ![](http://media.wizards.com/images/magic/daily/footers/MMA/MMA_Footer_Top_01.jpg) [![](http://media.wizards.com/images/magic/daily/footers/MMA/MMA_Footer_Left_Button_02_Static.jpg)](https://web.archive.org/web/20140409204727/http://www.wizards.com/Magic/tcg/productarticle.aspx?x=mtg/tcg/modernmasters/productinfo) [![](http://media.wizards.com/images/magic/daily/footers/MMA/MMA_Footer_Right_Button_03_Static.jpg)](https://web.archive.org/web/20140218021313/http://www.wizards.com/Magic/tcg/article.aspx?x=mtg/tcg/modernmasters/cig)  
   
-![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg)![](http://media.wizards.com/images/magic/daily/footers/orzhov_02.jpg)
+ ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg) ![](http://media.wizards.com/images/magic/daily/footers/orzhov_02.jpg)
 
-![Nathan Holt and Shawn Kornhauser](http://archive.wizards.com/magic/images/mtgcom/authorpics/authorpic_nathanholtandshawnkornhauser.jpg)**Nathan Holt and Shawn Kornhauser**  
-[@WalkThePlanes](https://twitter.com/WalkThePlanes)  
-  
-  
-[Author Archive](https://web.archive.org/web/20130531000000/https://magic.wizards.com/Magic/Magazine/Archive.aspx?author=Nathan%20Holt%20and%20Shawn%20Kornhauser)  
+ 
 
-Nathan Holt and Shawn Kornhauser are "hardcore casual" **Magic** players exploring the rich tapestry of the ever-expanding Multiverse. As a team, they've co-produced several experimental independent films, and Walking the Planes is their biggest, baddest effort to date.
+![Nathan Holt and Shawn Kornhauser](https://i.ormos.uk/f4/bb/f4bb382501e4a3704eb00763ebb4da231d6187878cf4f3d2d5c8c31beadbd794.jpg "Nathan Holt and Shawn Kornhauser")
+
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <b>Nathan Holt and Shawn Kornhauser</b>&#10;        <br>&#10;        <a href="https://twitter.com/walktheplanes">@WalkThePlanes</a>&#10;        <br>&#10;      </td>&#10;      <td>&#10;        <br>&#10;        <br>&#10;        <a href="https://web.archive.org/web/20130531000000/http://www.wizards.com/magic/magazine/archive.aspx?author=nathan%20holt%20and%20shawn%20kornhauser">Author Archive</a>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+
+  
+
+Nathan Holt and Shawn Kornhauser are "hardcore casual" **Magic** players exploring the rich tapestry of the ever-expanding Multiverse. As a team, they've co-produced several experimental independent films, and Walking the Planes is their biggest, baddest effort to date. 
+
+ 

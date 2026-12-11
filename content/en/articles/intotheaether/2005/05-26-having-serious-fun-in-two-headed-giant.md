@@ -50,6 +50,14 @@ sources:
   captured_at: '2007-09-10 23:48:04+00'
   capture_id: 1945507
   wayback_url: https://web.archive.org/web/20070910234804id_/http://www.wizards.com/default.asp?x=mtgcom/daily/bs10
+- document_id: wyqf25wc
+  url: https://magic.wizards.com/en/articles/archive/feature/having-serious-fun-two-headed-giant-2005-05-26
+  page_key: magic.wizards.com/en/articles/archive/feature/having-serious-fun-two-headed-giant-2005-05-26
+  lang: en
+  template: drupal
+  captured_at: '2022-01-25 11:30:44+00'
+  capture_id: 633767
+  wayback_url: https://web.archive.org/web/20220125113044id_/https://magic.wizards.com/en/articles/archive/feature/having-serious-fun-two-headed-giant-2005-05-26
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: d54cc5pd
@@ -654,7 +662,7 @@ Thanks for the games Anthony! One thing I learned today that I didn't know befor
 
 Many of you (and I mean *many* of you) noticed a huge flaw in the decklist I presented last week for my initial league deck build. When pulling together the article, I inadvertently pulled up an early rough build where I had accidentally put too many land in the deck. For those of you who may not have realized the mistake, please make sure you run no more than 17 or 18 land in your own 40 card sealed deck! This is the actual initial decklist I ran (still bad, but not as bad as the 23-land version posted last week):
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="intotheaether_league_deck">
 <h2>IntoTheAether League Deck</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

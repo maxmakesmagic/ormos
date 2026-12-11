@@ -58,6 +58,14 @@ sources:
   captured_at: '2008-08-26 13:08:10+00'
   capture_id: 1861591
   wayback_url: https://web.archive.org/web/20080826130810id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1657
+- document_id: 4x225p42
+  url: https://magic.wizards.com/en/articles/archive/arcana/multiple-moggs-2008-08-18
+  page_key: magic.wizards.com/en/articles/archive/arcana/multiple-moggs-2008-08-18
+  lang: en
+  template: drupal
+  captured_at: '2022-01-26 17:45:59+00'
+  capture_id: 185699
+  wayback_url: https://web.archive.org/web/20220126174559id_/https://magic.wizards.com/en/articles/archive/arcana/multiple-moggs-2008-08-18
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 7krck38j

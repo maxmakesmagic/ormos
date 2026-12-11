@@ -58,6 +58,14 @@ sources:
   captured_at: '2008-05-27 20:37:26+00'
   capture_id: 1962084
   wayback_url: https://web.archive.org/web/20080527203726id_/http://www.wizards.com/default.asp?x=mtgcom/daily/mf56
+- document_id: 7fr0vbpb
+  url: https://magic.wizards.com/en/articles/archive/feature/truth-about-english-nationals-2005-2005-08-25
+  page_key: magic.wizards.com/en/articles/archive/feature/truth-about-english-nationals-2005-2005-08-25
+  lang: en
+  template: drupal
+  captured_at: '2021-12-02 06:28:00+00'
+  capture_id: 687502
+  wayback_url: https://web.archive.org/web/20211202062800id_/https://magic.wizards.com/en/articles/archive/feature/truth-about-english-nationals-2005-2005-08-25
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: 5gnc045j
@@ -1071,7 +1079,7 @@ English Nationals actually took place the week before [US Nationals](/en/events/
   
 
 <section class="archive-deck" data-deck>
-<h2>Richard N Moore</h2>
+<a id="richard_n_moore"></a><h2>Richard N Moore</h2>
 <p class="archive-deck-subtitle">White Weenie - 1st Place</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1126,7 +1134,7 @@ English Nationals actually took place the week before [US Nationals](/en/events/
 
 
 <section class="archive-deck" data-deck>
-<h2>Mark Knight</h2>
+<a id="mark_knight"></a><h2>Mark Knight</h2>
 <p class="archive-deck-subtitle">Erayo Ninja Affinity -2nd Place</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1182,7 +1190,7 @@ English Nationals actually took place the week before [US Nationals](/en/events/
 
 
 <section class="archive-deck" data-deck>
-<h2>Sam Gomersall</h2>
+<a id="sam_gomersall"></a><h2>Sam Gomersall</h2>
 <p class="archive-deck-subtitle">Blue Tron - 3rd Place</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1241,7 +1249,7 @@ English Nationals actually took place the week before [US Nationals](/en/events/
 
 
 <section class="archive-deck" data-deck>
-<h2>Neil Rigby</h2>
+<a id="neil_rigby"></a><h2>Neil Rigby</h2>
 <p class="archive-deck-subtitle">Fatty's Big Chance - 4th Place</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1304,7 +1312,7 @@ English Nationals actually took place the week before [US Nationals](/en/events/
 
 
 <section class="archive-deck" data-deck>
-<h2>Daniel Paskins</h2>
+<a id="daniel_paskins"></a><h2>Daniel Paskins</h2>
 <p class="archive-deck-subtitle">Red Deck Wins - 5th Place</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1361,7 +1369,7 @@ English Nationals actually took place the week before [US Nationals](/en/events/
 
 
 <section class="archive-deck" data-deck>
-<h2>Nicholas West</h2>
+<a id="nicholas_west"></a><h2>Nicholas West</h2>
 <p class="archive-deck-subtitle">White Weenie - 6th Place</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1419,7 +1427,7 @@ English Nationals actually took place the week before [US Nationals](/en/events/
 
 
 <section class="archive-deck" data-deck>
-<h2>David Gatheral</h2>
+<a id="david_gatheral"></a><h2>David Gatheral</h2>
 <p class="archive-deck-subtitle">Tooth and Nail - 7th Place</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1484,7 +1492,7 @@ English Nationals actually took place the week before [US Nationals](/en/events/
 
 
 <section class="archive-deck" data-deck>
-<h2>Michael Overstreet</h2>
+<a id="michael_overstreet"></a><h2>Michael Overstreet</h2>
 <p class="archive-deck-subtitle">Beacon Green - 8th Place</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

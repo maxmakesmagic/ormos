@@ -59,6 +59,14 @@ sources:
   captured_at: '2014-04-13 14:06:50+00'
   capture_id: 671155
   wayback_url: https://web.archive.org/web/20140413140650id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/pr/264
+- document_id: r4md7nh1
+  url: https://magic.wizards.com/en/articles/archive/top-decks/lessons-fire-2013-09-12
+  page_key: magic.wizards.com/en/articles/archive/top-decks/lessons-fire-2013-09-12
+  lang: en
+  template: drupal
+  captured_at: '2022-01-22 00:31:54+00'
+  capture_id: 1207671
+  wayback_url: https://web.archive.org/web/20220122003154id_/https://magic.wizards.com/en/articles/archive/top-decks/lessons-fire-2013-09-12
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: 3t3jnf34
@@ -129,14 +137,15 @@ Hammer of Purphoros is a great card for any aggressive red strategy. You probabl
 
 Red decks always want at least a little bit of reach. [Firefist Striker](https://web.archive.org/web/20130912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Firefist+Striker) fills this role nicely, but Lightning Strike and [Dynacharge](https://web.archive.org/web/20130912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dynacharge) should be enough to punch through for some nice damage. 
 
+<a id="jacob_van_lunens_mono-red_with"></a>
 <section class="archive-deck" data-deck id="jacob_van_lunens_mono-red_with_theros">
 <h2>Jacob Van Lunen's Mono-Red with Theros</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
-<h3>Main deck (51)</h3>
+<h3>Main deck (60)</h3>
 <div class="archive-deck-groups">
 <div class="archive-deck-group">
-<h4>Creature (32)</h4>
+<h4>Creature (36)</h4>
 <ul>
 <li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAsh%5D+%5BZealot%5D">Ash Zealot</a></li>
 <li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BReckoner%5D">Boros Reckoner</a></li>
@@ -146,12 +155,20 @@ Red decks always want at least a little bit of reach. [Firefist Striker](https:/
 <li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLegion%5D+%5BLoyalist%5D">Legion Loyalist</a></li>
 <li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BCackler%5D">Rakdos Cackler</a></li>
 <li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRubblebelt%5D+%5BMaaka%5D">Rubblebelt Maaka</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiredrinker%5D+%5BSatyr%5D">Firedrinker Satyr</a></li>
 </ul>
 </div>
 <div class="archive-deck-group">
-<h4>Instant (1)</h4>
+<h4>Instant (5)</h4>
 <ul>
 <li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDynacharge%5D">Dynacharge</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BStrike%5D">Lightning Strike</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHammer%5D+%5Bof%5D+%5BPurphoros%5D">Hammer of Purphoros</a></li>
 </ul>
 </div>
 <div class="archive-deck-group">
@@ -173,14 +190,21 @@ We could also try Firedrinker Satyr in an aggressive Gruul deck. We get to upgra
 
   
 
+<a id="jacob_van_lunens_gruul_with"></a>
 <section class="archive-deck" data-deck id="jacob_van_lunens_gruul_with_theros">
 <h2>Jacob Van Lunen's Gruul with Theros</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
-<h3>Main deck (48)</h3>
+<h3>Main deck (60)</h3>
 <div class="archive-deck-groups">
 <div class="archive-deck-group">
-<h4>Creature (26)</h4>
+<h4>Planeswalker (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BXenagos,%5D+%5Bthe%5D+%5BReveler%5D">Xenagos, the Reveler</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (31)</h4>
 <ul>
 <li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExperiment%5D+%5BOne%5D">Experiment One</a></li>
 <li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BCackler%5D">Rakdos Cackler</a></li>
@@ -189,6 +213,20 @@ We could also try Firedrinker Satyr in an aggressive Gruul deck. We get to upgra
 <li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirefist%5D+%5BStriker%5D">Firefist Striker</a></li>
 <li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkarrg%5D+%5BGuildmage%5D">Skarrg Guildmage</a></li>
 <li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhor-Clan%5D+%5BRampager%5D">Ghor-Clan Rampager</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiredrinker%5D+%5BSatyr%5D">Firedrinker Satyr</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStormbreath%5D+%5BDragon%5D">Stormbreath Dragon</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BStrike%5D">Lightning Strike</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHammer%5D+%5Bof%5D+%5BPurphoros%5D">Hammer of Purphoros</a></li>
 </ul>
 </div>
 <div class="archive-deck-group">

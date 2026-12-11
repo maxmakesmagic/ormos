@@ -58,6 +58,14 @@ sources:
   captured_at: '2007-07-06 11:15:21+00'
   capture_id: 1261435
   wayback_url: https://web.archive.org/web/20070706111521id_/http://www.wizards.com/default.asp?x=mtgcom/daily/fk45&=RSS-MTGCOM
+- document_id: 80pwgpeq
+  url: https://magic.wizards.com/en/articles/archive/feature/teachings-montreal-2007-06-27
+  page_key: magic.wizards.com/en/articles/archive/feature/teachings-montreal-2007-06-27
+  lang: en
+  template: drupal
+  captured_at: '2022-08-10 12:31:20+00'
+  capture_id: 686013
+  wayback_url: https://web.archive.org/web/20220810123120id_/https://magic.wizards.com/en/articles/archive/feature/teachings-montreal-2007-06-27
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: rd1mdhg1
@@ -976,7 +984,7 @@ I started playtesting for [Grand Prix-Montreal](/en/events/2007/gpmon07/live-cov
 A couple weeks ago a relatively big Block Constructed tournament was held in the Netherlands, where both finalists played Blue-Green Shifter decks. The deck must be doing something right then. One was piloted by **magicthegathering.com**'s own Quentin Martin. Quentin said that Take Possession from *Future Sight* had improved the deck considerably, and I kept that in mind. I took Quentin's deck, changed a couple cards around, and played some games.
 
 <section class="archive-deck" data-deck>
-<h2>U/G Shifter</h2>
+<a id="ug_shifter"></a><h2>U/G Shifter</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -1050,7 +1058,7 @@ As for the Blue-Green Shifter deck, I played it for a couple matches and it felt
 Red Deck Wins was considered to be the best aggro deck in the format before *Time Spiral*, and Tomoharu Saito solidified this by winning [Grand Prix-Strasbourg](/en/events/2007/strasbourg07/tournament-information-side-events-entertainment-travel-information-contact). I figured it was still the best aggro deck-at this point it was like Monday last week, and I hadn't caught up to Tarmagoyf yet, which should be the best aggro deck now-so I played some matches in 8-mans on **Magic Online**, tuning the deck along the way with *Future Sight* cards. This is what I played my games with:
 
 <section class="archive-deck" data-deck>
-<h2>Red Deck Wins</h2>
+<a id="red_deck_wins"></a><h2>Red Deck Wins</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -1130,7 +1138,7 @@ When I looked at the results of week 24 on Tuesday last week, there was one main
 The real big surprise new deck, however, was powered by *Future Sight*'s own Horizon Canopy and Tarmogoyf. I am not exactly sure who originally created the deck; but I expect it originated from **Magic Online**, as the first time I saw it was when "tradecaravan" won a Premier Event with it on Monday, June 18. Since then, it has been all over the place. It even won [Grand Prix-Montreal](/en/events/2007/gpmon07/live-coverage-of-2007-grand-prix-montreal). If it was not for **Magic Online**, then I do not think the deck would have been this popular. Heck, if it was not for **Magic Online**, then I would probably have missed this deck completely!
 
 <section class="archive-deck" data-deck>
-<h2>White/Green Tarmagoyf Aggro</h2>
+<a id="whitegreen_tarmagoyf_aggro"></a><h2>White/Green Tarmagoyf Aggro</h2>
 <p class="archive-deck-subtitle">Celso Zampere Junior, GP Montreal winner</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1208,7 +1216,7 @@ I finished in the Top 32, and the deck I played felt very strong. I am fairly ce
 This is the list that I would recommend for the [Pro Tour Qualifiers](/en/events/2007/valencia07-qualifiers/pro-tourvalencia-07-qualifiers):
 
 <section class="archive-deck" data-deck>
-<h2>U/B/w Teachings</h2>
+<a id="ubw_teachings"></a><h2>U/B/w Teachings</h2>
 <p class="archive-deck-subtitle">Frank Karsten</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

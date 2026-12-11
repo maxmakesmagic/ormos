@@ -49,6 +49,14 @@ sources:
   captured_at: '2010-01-24 06:21:46+00'
   capture_id: 388510
   wayback_url: https://web.archive.org/web/20100124062146id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/293
+- document_id: wwmmn25h
+  url: http://magic.wizards.com/en/articles/archive/feature/gunslinger-matt-place-2009-10-07
+  page_key: magic.wizards.com/en/articles/archive/feature/gunslinger-matt-place-2009-10-07
+  lang: en
+  template: drupal
+  captured_at: '2017-07-10 11:45:29+00'
+  capture_id: 633621
+  wayback_url: https://web.archive.org/web/20170710114529id_/http://magic.wizards.com/en/articles/archive/feature/gunslinger-matt-place-2009-10-07
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 777gcc4c
@@ -217,7 +225,7 @@ render_recovery:
 *Matt Place was gunslinging at the Los Angeles, CA Prerelease:* 
 
 <section class="archive-deck" data-deck>
-<h2>Matt Place's Snake Trap</h2>
+<a id="matt_places_snake_trap"></a><h2>Matt Place's Snake Trap</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>

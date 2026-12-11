@@ -58,6 +58,14 @@ sources:
   captured_at: '2008-05-03 20:25:55+00'
   capture_id: 1905026
   wayback_url: https://web.archive.org/web/20080503202555id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/784
+- document_id: mhn06w89
+  url: https://magic.wizards.com/en/articles/archive/honden-and-myojin-2005-03-24
+  page_key: magic.wizards.com/en/articles/archive/honden-and-myojin-2005-03-24
+  lang: en
+  template: drupal
+  captured_at: '2022-06-28 08:25:19+00'
+  capture_id: 704502
+  wayback_url: https://web.archive.org/web/20220628082519id_/https://magic.wizards.com/en/articles/archive/honden-and-myojin-2005-03-24
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: fdqrjzmx

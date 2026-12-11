@@ -50,6 +50,14 @@ sources:
   captured_at: '2022-05-21 20:05:24+00'
   capture_id: 803148
   wayback_url: https://web.archive.org/web/20220521200524id_/https://magic.wizards.com/en/articles/archive/magic-online/onslaught-block-ols-sealed-deck-tournament-iv-2009-09-23
+- document_id: 27p3202d
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/092309b
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/other/092309b
+  lang: en
+  template: aspx
+  captured_at: '2009-10-06 23:46:12+00'
+  capture_id: 663303
+  wayback_url: https://web.archive.org/web/20091006234612id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/092309b
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: vw51kqms

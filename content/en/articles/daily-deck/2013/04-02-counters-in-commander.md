@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-05-19 11:54:59+00'
   capture_id: 385348
   wayback_url: https://web.archive.org/web/20130519115459id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1202
+- document_id: 1xc5dsk0
+  url: http://magic.wizards.com/en/articles/archive/feature/counters-commander-2013-04-02
+  page_key: magic.wizards.com/en/articles/archive/feature/counters-commander-2013-04-02
+  lang: en
+  template: drupal
+  captured_at: '2017-09-04 14:06:23+00'
+  capture_id: 616563
+  wayback_url: https://web.archive.org/web/20170904140623id_/http://magic.wizards.com/en/articles/archive/feature/counters-commander-2013-04-02
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: nyk05qtj
@@ -157,7 +165,7 @@ This deck is a product of both of these methods. I've restricted myself to only 
 I'm confident the result would be a blast to play if you own a lot of dice and have a group of Commander players with have less powerful decks—and if you need to need to make it a little more powerful, it's easy to just throw in a Sol Ring, Sylvan Library, or any other Commander staples you happen to have and like playing with. 
 
 <section class="archive-deck" data-deck>
-<h2>Sam Black's Experiment Kraj</h2>
+<a id="sam_blacks_experiment_kraj"></a><h2>Sam Black's Experiment Kraj</h2>
 <p class="archive-deck-subtitle">Commander – Experiment Kraj</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

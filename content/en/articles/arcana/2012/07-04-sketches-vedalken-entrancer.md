@@ -50,6 +50,14 @@ sources:
   captured_at: '2012-12-23 03:44:03+00'
   capture_id: 331964
   wayback_url: https://web.archive.org/web/20121223034403id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1008
+- document_id: dhx7r169
+  url: https://magic.wizards.com/en/articles/archive/feature/sketches-vedalken-entrancer-2012-07-04
+  page_key: magic.wizards.com/en/articles/archive/feature/sketches-vedalken-entrancer-2012-07-04
+  lang: en
+  template: drupal
+  captured_at: '2022-08-08 16:09:46+00'
+  capture_id: 681356
+  wayback_url: https://web.archive.org/web/20220808160946id_/https://magic.wizards.com/en/articles/archive/feature/sketches-vedalken-entrancer-2012-07-04
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: rgyq6c87

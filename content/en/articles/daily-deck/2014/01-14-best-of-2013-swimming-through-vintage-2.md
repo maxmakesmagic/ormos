@@ -57,6 +57,14 @@ sources:
   captured_at: '2014-09-30 23:49:20+00'
   capture_id: 226351
   wayback_url: https://web.archive.org/web/20140930234920id_/http://magic.wizards.com/en/articles/archive/best-2013-swimming-through-vintage-2014-01-14
+- document_id: gt5wm0w1
+  url: https://magic.wizards.com/en/articles/archive/feature/best-2013-swimming-through-vintage-2014-01-14
+  page_key: magic.wizards.com/en/articles/archive/feature/best-2013-swimming-through-vintage-2014-01-14
+  lang: en
+  template: drupal
+  captured_at: '2021-10-25 07:54:01+00'
+  capture_id: 609860
+  wayback_url: https://web.archive.org/web/20211025075401id_/https://magic.wizards.com/en/articles/archive/feature/best-2013-swimming-through-vintage-2014-01-14
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: z19wkw91

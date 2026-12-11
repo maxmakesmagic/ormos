@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-05-22 14:42:38+00'
   capture_id: 393402
   wayback_url: https://web.archive.org/web/20130522144238id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/960
+- document_id: 5yj5wh7x
+  url: https://magic.wizards.com/en/articles/archive/feature/angel-esper-2012-04-27
+  page_key: magic.wizards.com/en/articles/archive/feature/angel-esper-2012-04-27
+  lang: en
+  template: drupal
+  captured_at: '2021-10-17 09:05:40+00'
+  capture_id: 604212
+  wayback_url: https://web.archive.org/web/20211017090540id_/https://magic.wizards.com/en/articles/archive/feature/angel-esper-2012-04-27
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: j1s8j6s2
@@ -100,7 +108,7 @@ Luis also goes over the moon for Tamiyo, which is a perfect fit for this deck. N
 Which of your decks will you update using *Avacyn Restored* cards? Check out [Luis's article on this deck](http://www.channelfireball.com/articles/luck-skill-victory-entreating-the-angels/) for more thoughts on this deck and head out to an [*Avacyn Restored* Prerelease](/en/articles/arcana/2012/03-21-open-the-helvault) this weekend to come up with some ideas of your own!
 
 <section class="archive-deck" data-deck>
-<h2>Luis Scott-Vargas's Esper Control</h2>
+<a id="luis_scott-vargass_esper_control"></a><h2>Luis Scott-Vargas's Esper Control</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

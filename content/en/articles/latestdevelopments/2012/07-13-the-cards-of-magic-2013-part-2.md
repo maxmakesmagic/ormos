@@ -58,6 +58,14 @@ sources:
   captured_at: '2014-02-27 12:08:05+00'
   capture_id: 618613
   wayback_url: https://web.archive.org/web/20140227120805id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/ld/203
+- document_id: y8hvs1gn
+  url: https://magic.wizards.com/en/articles/archive/latest-developments/cards-part-2-2012-07-13
+  page_key: magic.wizards.com/en/articles/archive/latest-developments/cards-part-2-2012-07-13
+  lang: en
+  template: drupal
+  captured_at: '2022-07-03 00:34:14+00'
+  capture_id: 719387
+  wayback_url: https://web.archive.org/web/20220703003414id_/https://magic.wizards.com/en/articles/archive/latest-developments/cards-part-2-2012-07-13
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 8qk8bj6t

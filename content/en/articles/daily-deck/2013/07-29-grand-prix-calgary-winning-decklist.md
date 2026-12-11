@@ -49,6 +49,14 @@ sources:
   captured_at: '2022-01-26 05:15:55+00'
   capture_id: 275493
   wayback_url: https://web.archive.org/web/20220126051555id_/https://magic.wizards.com/en/articles/archive/daily-deck/grand-prix-calgary-winning-decklist-2013-07-26
+- document_id: w7kc3mwe
+  url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-calgary-winning-decklist-2013-07-29
+  page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-calgary-winning-decklist-2013-07-29
+  lang: en
+  template: drupal
+  captured_at: '2022-05-21 08:49:05+00'
+  capture_id: 629473
+  wayback_url: https://web.archive.org/web/20220521084905id_/https://magic.wizards.com/en/articles/archive/feature/grand-prix-calgary-winning-decklist-2013-07-29
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 5nnnqq0d

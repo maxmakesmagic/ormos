@@ -49,6 +49,14 @@ sources:
   captured_at: '2022-07-02 01:39:08+00'
   capture_id: 275031
   wayback_url: https://web.archive.org/web/20220702013908id_/https://magic.wizards.com/en/articles/archive/daily-deck/elvish-melody-2014-04-10
+- document_id: 9k6ym57c
+  url: https://magic.wizards.com/en/articles/archive/feature/elvish-melody-2014-04-10
+  page_key: magic.wizards.com/en/articles/archive/feature/elvish-melody-2014-04-10
+  lang: en
+  template: drupal
+  captured_at: '2022-08-09 07:57:52+00'
+  capture_id: 622800
+  wayback_url: https://web.archive.org/web/20220809075752id_/https://magic.wizards.com/en/articles/archive/feature/elvish-melody-2014-04-10
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: gc3f9p6d

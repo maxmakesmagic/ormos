@@ -50,6 +50,14 @@ sources:
   captured_at: '2022-05-17 12:34:59+00'
   capture_id: 930772
   wayback_url: https://web.archive.org/web/20220517123459id_/https://magic.wizards.com/en/articles/archive/making-magic/topical-blend-did-you-hear-one-about-2015-12-07
+- document_id: hft7r9c9
+  url: https://magic.wizards.com/en/news/making-magic/topical-blend-did-you-hear-one-about-2015-12-07
+  page_key: magic.wizards.com/en/news/making-magic/topical-blend-did-you-hear-one-about-2015-12-07
+  lang: en
+  template: contentful
+  captured_at: '2024-05-21 00:28:55+00'
+  capture_id: 231245
+  wayback_url: https://web.archive.org/web/20240521002855id_/https://magic.wizards.com/en/news/making-magic/topical-blend-did-you-hear-one-about-2015-12-07
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 9r0nr8de

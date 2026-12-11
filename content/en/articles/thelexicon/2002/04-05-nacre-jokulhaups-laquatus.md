@@ -50,6 +50,14 @@ sources:
   captured_at: '2004-11-04 02:41:30+00'
   capture_id: 2026580
   wayback_url: https://web.archive.org/web/20041104024130id_/http://www.wizards.com/default.asp?x=mtgcom/lexicon/14,0
+- document_id: vfzj497r
+  url: https://magic.wizards.com/en/articles/archive/feature/na%C2%B7cre-jo%C2%B7kul%C2%B7haups-la%C2%B7qua%C2%B7tus-2002-04-05
+  page_key: magic.wizards.com/en/articles/archive/feature/na%C2%B7cre-jo%C2%B7kul%C2%B7haups-la%C2%B7qua%C2%B7tus-2002-04-05
+  lang: en
+  template: drupal
+  captured_at: '2021-10-19 05:18:31+00'
+  capture_id: 649332
+  wayback_url: https://web.archive.org/web/20211019051831id_/https://magic.wizards.com/en/articles/archive/feature/na%C2%B7cre-jo%C2%B7kul%C2%B7haups-la%C2%B7qua%C2%B7tus-2002-04-05
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 7xcbr24q

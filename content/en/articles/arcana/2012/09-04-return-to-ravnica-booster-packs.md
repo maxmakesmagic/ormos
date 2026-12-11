@@ -50,6 +50,14 @@ sources:
   captured_at: '2013-05-19 13:42:09+00'
   capture_id: 333616
   wayback_url: https://web.archive.org/web/20130519134209id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1052
+- document_id: csvgkraw
+  url: https://magic.wizards.com/en/articles/archive/arcana/booster-packs-2012-09-04
+  page_key: magic.wizards.com/en/articles/archive/arcana/booster-packs-2012-09-04
+  lang: en
+  template: drupal
+  captured_at: '2022-08-14 06:30:34+00'
+  capture_id: 153700
+  wayback_url: https://web.archive.org/web/20220814063034id_/https://magic.wizards.com/en/articles/archive/arcana/booster-packs-2012-09-04
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: kqncgzyt

@@ -49,6 +49,14 @@ sources:
   captured_at: '2012-12-22 23:43:17+00'
   capture_id: 393515
   wayback_url: https://web.archive.org/web/20121222234317id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/975
+- document_id: 5fdt5853
+  url: https://magic.wizards.com/en/articles/archive/feature/scg-blues-naya-2012-05-18
+  page_key: magic.wizards.com/en/articles/archive/feature/scg-blues-naya-2012-05-18
+  lang: en
+  template: drupal
+  captured_at: '2021-10-26 09:27:20+00'
+  capture_id: 666370
+  wayback_url: https://web.archive.org/web/20211026092720id_/https://magic.wizards.com/en/articles/archive/feature/scg-blues-naya-2012-05-18
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 3vqdjtta
@@ -107,7 +115,7 @@ This deck's success at the Pro Tour might make it a great deck to port over to S
 Look over the decklist below, and also make sure to watch Joshua Cho's deck tech as he goes over the deck in detail. And if you want to see what it can do, go back and read over the [Pro Tour *Avacyn Restored* coverage](/en/events/2012/ptavr12/angels-carry-hayne-to-miraculous-victory) to view this deck in action! 
 
 <section class="archive-deck" data-deck>
-<h2>Joshua Cho's Block Naya</h2>
+<a id="joshua_chos_block_naya"></a><h2>Joshua Cho's Block Naya</h2>
 <p class="archive-deck-subtitle">Innistrad Block Constructed – Pro Tour Avacyn Restored</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

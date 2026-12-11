@@ -57,6 +57,14 @@ sources:
   captured_at: '2005-04-18 17:10:03+00'
   capture_id: 2022554
   wayback_url: https://web.archive.org/web/20050418171003id_/http://www.wizards.com/default.asp?x=mtgcom/feature/76,,es
+- document_id: vt6egbth
+  url: https://magic.wizards.com/en/articles/archive/feature/deconstructing-fires-2002-07-30-0
+  page_key: magic.wizards.com/en/articles/archive/feature/deconstructing-fires-2002-07-30-0
+  lang: en
+  template: drupal
+  captured_at: '2021-06-06 15:03:29+00'
+  capture_id: 617627
+  wayback_url: https://web.archive.org/web/20210606150329id_/https://magic.wizards.com/en/articles/archive/feature/deconstructing-fires-2002-07-30-0
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: e1546zj0
@@ -600,7 +608,7 @@ I know the word "haste" is cleaner and--more importantly--easier to type than "T
 Fires started burning up the competitive **Magic** scene during the 2000 State Championships. It really came into its own at 2000 Pro Tour - Chicago, where it took four of the Top 8 spots. It didn't win, but it did go on to dominate Standard until key cards from Masques block rotated out of the format. Because of the variety of builds that did well, I couldn't choose which deck to break down, so I took a look at all four of them.
 
 <section class="archive-deck" data-deck>
-<h2>Jon Finkel's Fires</h2>
+<a id="jon_finkels_fires"></a><h2>Jon Finkel's Fires</h2>
 <p class="archive-deck-subtitle">Pro Tour - Chicago 2000</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -663,7 +671,7 @@ Fires started burning up the competitive **Magic** scene during the 2000 State C
 
 
 <section class="archive-deck" data-deck>
-<h2>Michael Pustilnik's Fires</h2>
+<a id="michael_pustilniks_fires"></a><h2>Michael Pustilnik's Fires</h2>
 <p class="archive-deck-subtitle">Pro Tour - Chicago 2000</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -724,7 +732,7 @@ Fires started burning up the competitive **Magic** scene during the 2000 State C
 
 
 <section class="archive-deck" data-deck>
-<h2>Zvi Mowshowitz's Fires</h2>
+<a id="zvi_mowshowitzs_fires"></a><h2>Zvi Mowshowitz's Fires</h2>
 <p class="archive-deck-subtitle">Pro Tour - Chicago 2000</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -782,7 +790,7 @@ Fires started burning up the competitive **Magic** scene during the 2000 State C
 
 
 <section class="archive-deck" data-deck>
-<h2>Robert Dougherty's Fires</h2>
+<a id="robert_doughertys_fires"></a><h2>Robert Dougherty's Fires</h2>
 <p class="archive-deck-subtitle">Pro Tour - Chicago 2000</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -866,7 +874,7 @@ Although Fires of Yavimaya is still in the current Standard environment, it has 
 
 The card that inspired me is, of course, Anger. An underwhelming 2/2 creature with haste for ![3 Mana](https://i.ormos.uk/7f/5d/7f5d2f1e55eaa9d19a9a23027b63bfbb5b39dbf8642160dda1a477a03df23a6a.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif), Anger doesn't really shine until it is in your graveyard. At that point, provided you have a mountain in play, all of your creatures--I'm going to say it again--are unaffected by summoning sickness. The first deck I built around this card ended up being very similar to the one Mike Flores built for his [Fledgling Dragon preview](/en/articles/event-coverage/2002/05-10-judgment-card-preview-fledgling-dragon). It used Mental Note, Careful Study, and Compulsion to gain threshold and hopefully get an Anger into your 'yard for a 5/5 hasty Fledgling Dragon on turn four or five. Then I saw someone discard Anger to a Wild Mongrel on turn two. . . .
 
-<table><tbody><tr><td><img src="https://i.ormos.uk/dc/12/dc12b9c1e939289f6bee35666f67243cf213e7e463c41a5b1bfaaf30fa343ae2.jpg"></td><td><img src="https://i.ormos.uk/38/ff/38ffb626620d9bd97eb2e5a38f393ef8df8f46f3dea283a2c2e2f94cc092773f.jpg"></td><td><img src="https://i.ormos.uk/32/5e/325e174c0225ae0d3af86e47ee0fb571531bf284ace88b2b896e9599fd027c27.jpg"></td></tr>&#10;<tr><td><img src="https://i.ormos.uk/0a/72/0a72a998d97c36b5cf4d1301f2d7ccefceef07606590bfea8079f36a75eb5f74.jpg"></td><td>&#10;<table>&#10;<tbody><tr>&#10;<td colspan="3">&#10;<p><b>Anger</b><br><br>60 cards&#10;</p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td colspan="3"></td>&#10;</tr>&#10;<tr>&#10;<td>10 &#10;	<a>Forest</a><br>4 &#10;	<a>Mossfire Valley</a><br>10 &#10;	<a>Mountain</a><br><hr>24 land&#10;&#10; &#10;            </td>&#10;<td>4 &#10;	<a>Anger</a><br>4 &#10;	<a>Arrogant Wurm</a><br>4 &#10;	<a>Barbarian Bully</a><br>4 &#10;	<a>Basking Rootwalla</a><br>4 &#10;	<a>Phantom Centaur</a><br>4 &#10;	<a>Wild Mongrel</a><br><hr>24 creatures&#10;&#10; &#10;            </td>&#10;<td>4 &#10;	<a>Browbeat</a><br>4 &#10;	<a>Call of the Herd</a><br>4 &#10;	<a>Violent Eruption</a><br><hr>12 other spells&#10;&#10; &#10;            </td>&#10;</tr>&#10;</tbody></table>&#10;</td><td><img src="https://i.ormos.uk/67/d9/67d900e12213f689bdf605cf2c381fa91a32dd523050b5c0578e97908ada0ef8.jpg"></td></tr>&#10;<tr><td><img src="https://i.ormos.uk/c6/f8/c6f8d56b8b03dc3f42dd27f8009b8f96f45c517be16c894ba2ba4ed7f5fa26bb.jpg"></td><td><img src="https://i.ormos.uk/cf/28/cf28ee9cfec87fd7f73e406189f200b43515c2fe9faf07bc50acdde49dbd2bbe.jpg"></td><td><img src="https://i.ormos.uk/74/06/740650ba45b3ea48732dd5a4f68e29e4cdf7d6deead7ed98425e1ccdd08bc023.jpg"></td></tr>&#10;</tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/dc/12/dc12b9c1e939289f6bee35666f67243cf213e7e463c41a5b1bfaaf30fa343ae2.jpg"></td><td><img src="https://i.ormos.uk/38/ff/38ffb626620d9bd97eb2e5a38f393ef8df8f46f3dea283a2c2e2f94cc092773f.jpg"></td><td><img src="https://i.ormos.uk/32/5e/325e174c0225ae0d3af86e47ee0fb571531bf284ace88b2b896e9599fd027c27.jpg"></td></tr>&#10;<tr><td><img src="https://i.ormos.uk/0a/72/0a72a998d97c36b5cf4d1301f2d7ccefceef07606590bfea8079f36a75eb5f74.jpg"></td><td>&#10;<table>&#10;<tbody><tr>&#10;<td colspan="3">&#10;<p><a id="anger"></a><b>Anger</b><br><br>60 cards&#10;</p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td colspan="3"></td>&#10;</tr>&#10;<tr>&#10;<td>10 &#10;	<a>Forest</a><br>4 &#10;	<a>Mossfire Valley</a><br>10 &#10;	<a>Mountain</a><br><hr>24 land&#10;&#10; &#10;            </td>&#10;<td>4 &#10;	<a>Anger</a><br>4 &#10;	<a>Arrogant Wurm</a><br>4 &#10;	<a>Barbarian Bully</a><br>4 &#10;	<a>Basking Rootwalla</a><br>4 &#10;	<a>Phantom Centaur</a><br>4 &#10;	<a>Wild Mongrel</a><br><hr>24 creatures&#10;&#10; &#10;            </td>&#10;<td>4 &#10;	<a>Browbeat</a><br>4 &#10;	<a>Call of the Herd</a><br>4 &#10;	<a>Violent Eruption</a><br><hr>12 other spells&#10;&#10; &#10;            </td>&#10;</tr>&#10;</tbody></table>&#10;</td><td><img src="https://i.ormos.uk/67/d9/67d900e12213f689bdf605cf2c381fa91a32dd523050b5c0578e97908ada0ef8.jpg"></td></tr>&#10;<tr><td><img src="https://i.ormos.uk/c6/f8/c6f8d56b8b03dc3f42dd27f8009b8f96f45c517be16c894ba2ba4ed7f5fa26bb.jpg"></td><td><img src="https://i.ormos.uk/cf/28/cf28ee9cfec87fd7f73e406189f200b43515c2fe9faf07bc50acdde49dbd2bbe.jpg"></td><td><img src="https://i.ormos.uk/74/06/740650ba45b3ea48732dd5a4f68e29e4cdf7d6deead7ed98425e1ccdd08bc023.jpg"></td></tr>&#10;</tbody></table>
 
 This deck is capable of some explosive early turns if you draw Anger. If you don't draw Anger, you still have good cards like Wild Mongrel, Basking Rootwalla, and Arrogant Wurm. This deck's version of The Fix would go something like this: Play a forest on turn one. Turn two is where the fun starts. Play a mountain and Wild Mongrel. Activate the Mongrel and discard a Rootwalla into play with madness and discard an Anger. Your Rootwalla and 4/4 Mongrel now have haste and you attack for 5. On turn three, discard an Arrogant Wurm into play and attack for 8. Add a Phantom Centaur on turn 4 and you'll be shuffling up for the next game.
 

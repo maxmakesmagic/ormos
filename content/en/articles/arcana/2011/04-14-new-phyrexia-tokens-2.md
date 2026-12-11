@@ -50,6 +50,14 @@ sources:
   captured_at: '2013-04-11 21:20:24+00'
   capture_id: 372416
   wayback_url: https://web.archive.org/web/20130411212024id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/689
+- document_id: 1a39d1mt
+  url: https://magic.wizards.com/en/articles/archive/arcana/new-phyrexia-tokens-2011-04-14
+  page_key: magic.wizards.com/en/articles/archive/arcana/new-phyrexia-tokens-2011-04-14
+  lang: en
+  template: drupal
+  captured_at: '2021-12-05 03:21:07+00'
+  capture_id: 186021
+  wayback_url: https://web.archive.org/web/20211205032107id_/https://magic.wizards.com/en/articles/archive/arcana/new-phyrexia-tokens-2011-04-14
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: v43enmf7

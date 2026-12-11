@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-05-19 02:50:14+00'
   capture_id: 383842
   wayback_url: https://web.archive.org/web/20130519025014id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1036
+- document_id: y7efpwr6
+  url: https://magic.wizards.com/en/articles/archive/feature/old-school-illusions-2012-08-13
+  page_key: magic.wizards.com/en/articles/archive/feature/old-school-illusions-2012-08-13
+  lang: en
+  template: drupal
+  captured_at: '2022-07-03 20:39:40+00'
+  capture_id: 651283
+  wayback_url: https://web.archive.org/web/20220703203940id_/https://magic.wizards.com/en/articles/archive/feature/old-school-illusions-2012-08-13
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: ws957n96
@@ -97,7 +105,7 @@ Reynad thought it would be a good time to bring it back into style with a modern
 
 But the new additions to this deck are the exciting part. Of course Delver of Secrets and Snapcaster Mage made this list, because, well, its blue! But check out that new one-drop that I am such a huge fan of. Jace's Phantasm is a new Illusion that provides the deck with a strong late game, as well as some nice pokes of damage early. While a turn-one Jace's Phantasm into turn-two Lord of the Unreal does not get in as much damage as a Phantasmal Bear on turn one, it does provide you with evasion and a potential lone threat, something the Bear can only hope to become. If nothing else, this list should hammer home the lesson to constantly be looking at the best decks of yesterday for inspiration today!
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="reynads_mono-blue_illusions">
 <h2>Reynad's Mono-Blue Illusions</h2>
 <p class="archive-deck-subtitle">Standard – 4–0, Magic Online Daily, Week of July 30</p>
 <div class="archive-deck-lists">

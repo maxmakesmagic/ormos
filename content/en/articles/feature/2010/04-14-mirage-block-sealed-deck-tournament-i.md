@@ -50,6 +50,14 @@ sources:
   captured_at: '2021-10-27 19:05:34+00'
   capture_id: 647031
   wayback_url: https://web.archive.org/web/20211027190534id_/https://magic.wizards.com/en/articles/archive/feature/mirage-block-sealed-deck-tournament-i-2010-04-14
+- document_id: epp305rw
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/04142010f
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/other/04142010f
+  lang: en
+  template: aspx
+  captured_at: '2013-06-29 09:30:16+00'
+  capture_id: 660432
+  wayback_url: https://web.archive.org/web/20130629093016id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/04142010f
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: h3enk7kc

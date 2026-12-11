@@ -58,6 +58,14 @@ sources:
   captured_at: '2013-12-21 05:23:14+00'
   capture_id: 185214
   wayback_url: https://web.archive.org/web/20131221052314id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg%2Fdaily%2Farcana%2F1016&print=true
+- document_id: h4a971ww
+  url: https://magic.wizards.com/en/articles/archive/feature/announcing-2012-07-16
+  page_key: magic.wizards.com/en/articles/archive/feature/announcing-2012-07-16
+  lang: en
+  template: drupal
+  captured_at: '2022-07-05 01:40:54+00'
+  capture_id: 604396
+  wayback_url: https://web.archive.org/web/20220705014054id_/https://magic.wizards.com/en/articles/archive/feature/announcing-2012-07-16
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: naj6w2z4

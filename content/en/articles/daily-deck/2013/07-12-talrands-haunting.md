@@ -59,6 +59,14 @@ sources:
   captured_at: '2014-05-10 03:03:27+00'
   capture_id: 386146
   wayback_url: https://web.archive.org/web/20140510030327id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1275
+- document_id: eg2z07kz
+  url: https://magic.wizards.com/en/articles/archive/feature/talrands-haunting-2013-07-12
+  page_key: magic.wizards.com/en/articles/archive/feature/talrands-haunting-2013-07-12
+  lang: en
+  template: drupal
+  captured_at: '2022-05-25 16:24:52+00'
+  capture_id: 685898
+  wayback_url: https://web.archive.org/web/20220525162452id_/https://magic.wizards.com/en/articles/archive/feature/talrands-haunting-2013-07-12
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: h9w2dakd

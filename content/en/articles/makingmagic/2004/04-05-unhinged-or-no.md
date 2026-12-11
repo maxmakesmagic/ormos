@@ -74,6 +74,14 @@ sources:
   captured_at: '2004-11-02 06:21:16+00'
   capture_id: 1969850
   wayback_url: https://web.archive.org/web/20041102062116id_/http://www.wizards.com/default.asp?x=mtgcom/daily/mr118,,ja,0
+- document_id: y3mwjtxh
+  url: https://magic.wizards.com/en/news/making-magic/unhinged-or-no-2004-04-05-0
+  page_key: magic.wizards.com/en/news/making-magic/unhinged-or-no-2004-04-05-0
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 04:22:43+00'
+  capture_id: 233612
+  wayback_url: https://web.archive.org/web/20240518042243id_/https://magic.wizards.com/en/news/making-magic/unhinged-or-no-2004-04-05-0
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 1xrf7xqa
@@ -84,6 +92,7 @@ archive_source:
   template: drupal
   sha256: fa27a940cc4642a74604b8b03af5b6b9741aff93de854b0c0d968d6ab0213bae
 render_recovery: []
+display_title: <i>Unhinged</i> or No?
 ---
 *   [Worldwide *Unhinged* Release Tournament](https://web.archive.org/web/20040405000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=events/magic/prereleases): November 20, 2004!
 

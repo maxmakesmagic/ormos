@@ -49,6 +49,14 @@ sources:
   captured_at: '2010-01-17 10:16:45+00'
   capture_id: 388146
   wayback_url: https://web.archive.org/web/20100117101645id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/231
+- document_id: q0fb2jge
+  url: https://magic.wizards.com/en/articles/archive/feature/jawbone-skulkin-2009-07-13
+  page_key: magic.wizards.com/en/articles/archive/feature/jawbone-skulkin-2009-07-13
+  lang: en
+  template: drupal
+  captured_at: '2022-08-12 08:44:28+00'
+  capture_id: 636934
+  wayback_url: https://web.archive.org/web/20220812084428id_/https://magic.wizards.com/en/articles/archive/feature/jawbone-skulkin-2009-07-13
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 55g61j6g
@@ -236,7 +244,7 @@ render_recovery:
   - Stonehewer Giant
   occurrences: 1
 ---
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="williams_vanguard_etherium">
 <h2>William's Vanguard Etherium</h2>
 <p class="archive-deck-subtitle">Magic Online Standard with Vanguard</p>
 <div class="archive-deck-lists">
@@ -301,6 +309,8 @@ Standard with [Vanguard](https://web.archive.org/web/20100331023049/http://www.w
 ### Stonehewer Giant
 
 ![](https://i.ormos.uk/e4/e0/e4e0487acf1ea6047bee21930947df9b78024a5d4662bce1c94fbf689b10d2b3.png)
+
+![](https://i.ormos.uk/14/e9/14e98a46cc1b003efea11cef68876eeea904d9ccdef05ca5a38c52f8f82aac8b.png)
 
  ***Morningtide* Release Events (Participation), March 2008** 
 

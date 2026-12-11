@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-05-17 23:50:11+00'
   capture_id: 384812
   wayback_url: https://web.archive.org/web/20130517235011id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1140
+- document_id: 115ht7er
+  url: https://magic.wizards.com/en/articles/archive/feature/deck-2012-2013-01-04
+  page_key: magic.wizards.com/en/articles/archive/feature/deck-2012-2013-01-04
+  lang: en
+  template: drupal
+  captured_at: '2022-08-13 23:46:24+00'
+  capture_id: 617321
+  wayback_url: https://web.archive.org/web/20220813234624id_/https://magic.wizards.com/en/articles/archive/feature/deck-2012-2013-01-04
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: wjw8cenz
@@ -106,7 +114,7 @@ Yuuya played a streamlined list with only nineteen lands that used a whopping tw
 This deck should be remembered for years to come as the defining tempo deck, a deck that maximized the value of using cheap instants and sorceries to keep opponents from catching their footing just long enough to win with similarly cheap creatures. But it also had the unique strength of having a huge number of creatures with flash that could generate card advantage, allowing the deck to react at the perfect time to anything the opponent tried to do, with just enough power to be able to play the role of a control deck when a game called for it.
 
 <section class="archive-deck" data-deck>
-<h2>Yuuya Watanabe's Delver</h2>
+<a id="yuuya_watanabes_delver"></a><h2>Yuuya Watanabe's Delver</h2>
 <p class="archive-deck-subtitle">Standard – Winner, Grand Prix Manila</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

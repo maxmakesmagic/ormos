@@ -49,6 +49,22 @@ sources:
   captured_at: '2014-02-17 21:23:32+00'
   capture_id: 386440
   wayback_url: https://web.archive.org/web/20140217212332id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1307
+- document_id: 3agcardc
+  url: https://magic.wizards.com/en/articles/archive/feature/demons-rise-2013-08-27
+  page_key: magic.wizards.com/en/articles/archive/feature/demons-rise-2013-08-27
+  lang: en
+  template: drupal
+  captured_at: '2022-01-16 10:01:19+00'
+  capture_id: 617704
+  wayback_url: https://web.archive.org/web/20220116100119id_/https://magic.wizards.com/en/articles/archive/feature/demons-rise-2013-08-27
+- document_id: 3agcardc
+  url: https://magic.wizards.com/en/articles/archive/daily-deck/demons-rise-2013-08-23
+  page_key: magic.wizards.com/en/articles/archive/daily-deck/demons-rise-2013-08-23
+  lang: en
+  template: drupal
+  captured_at: '2021-10-27 05:18:58+00'
+  capture_id: 274902
+  wayback_url: https://web.archive.org/web/20211027051858id_/https://magic.wizards.com/en/articles/archive/daily-deck/demons-rise-2013-08-23
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: fgga4eb1
@@ -95,7 +111,7 @@ There are a number of fantastic combos here, many of which rely on Mutavault and
 
 Lifebane Zombie is the only actual creature in the deck, mainly because it provides an incredible amount of value against some threats this deck would otherwise have problems with (Thragtusk is the main one). It's also the only creature that dies to Mutilate, with Mutavault and Haunted Plate Mail conveniently dodging your Wrath with ease. 
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="syrupgs_mono-black">
 <h2>syrup16g's Mono-Black</h2>
 <p class="archive-deck-subtitle">Standard – 3–1, Magic Online Daily Event</p>
 <div class="archive-deck-lists">

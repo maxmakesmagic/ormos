@@ -50,6 +50,14 @@ sources:
   captured_at: '2013-06-29 05:50:33+00'
   capture_id: 663076
   wayback_url: https://web.archive.org/web/20130629055033id_/https://www.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/other/08282012d
+- document_id: kzkdygka
+  url: https://magic.wizards.com/en/articles/archive/feature/ravnica-block-booster-drafts-return-2012-08-28
+  page_key: magic.wizards.com/en/articles/archive/feature/ravnica-block-booster-drafts-return-2012-08-28
+  lang: en
+  template: drupal
+  captured_at: '2021-10-20 13:47:58+00'
+  capture_id: 661478
+  wayback_url: https://web.archive.org/web/20211020134758id_/https://magic.wizards.com/en/articles/archive/feature/ravnica-block-booster-drafts-return-2012-08-28
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 6t1s8nf1

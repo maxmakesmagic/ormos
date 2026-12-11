@@ -49,6 +49,14 @@ sources:
   captured_at: '2020-11-12 02:04:14+00'
   capture_id: 227885
   wayback_url: https://web.archive.org/web/20201112020414id_/https://magic.wizards.com/en/articles/archive/beyond-basics/pandoras-toolbox-2016-06-30
+- document_id: d6m67dbf
+  url: https://magic.wizards.com/en/news/feature/pandoras-toolbox-2016-06-30
+  page_key: magic.wizards.com/en/news/feature/pandoras-toolbox-2016-06-30
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 03:00:38+00'
+  capture_id: 188551
+  wayback_url: https://web.archive.org/web/20240518030038id_/https://magic.wizards.com/en/news/feature/pandoras-toolbox-2016-06-30
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: afcmn6w8

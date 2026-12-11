@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-06-05 09:34:15+00'
   capture_id: 384169
   wayback_url: https://web.archive.org/web/20130605093415id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1069
+- document_id: 2xbzxnkb
+  url: https://magic.wizards.com/en/articles/archive/feature/lets-start-riot-2012-09-27
+  page_key: magic.wizards.com/en/articles/archive/feature/lets-start-riot-2012-09-27
+  lang: en
+  template: drupal
+  captured_at: '2022-06-26 17:51:00+00'
+  capture_id: 640571
+  wayback_url: https://web.archive.org/web/20220626175100id_/https://magic.wizards.com/en/articles/archive/feature/lets-start-riot-2012-09-27
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: hzb7rynj
@@ -158,7 +166,7 @@ Rakdos, Lord of Riots is one of my favorite cards because it reminds me of Abyss
 
 Cassidy McAuliffe is up to his usual tricks over at StarCityGames.com and jumped on the new set by featuring an entire revamp using Rakdos, Lord of Riots as his commander. The deck features all of the cool things we have come to expect out of red and black. Removal to the brim in just about every variety. Huge fancy finishers that come with all kinds of value attached. Draw spells. Drain Lifes. Direct damage. It's all here, and Rakdos is sending it all into battle. Go [check out the article](http://www.starcitygames.com/magic/commander/24913-dear-azami-returning-to-ravnica-with-rakdos-lord-of-riots.html) for a full breakdown on the thought process behind the build!
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="cassidy_mcauliffes_rakdos_lord_of_riots">
 <h2>Cassidy McAuliffe's Rakdos, Lord of Riots</h2>
 <p class="archive-deck-subtitle">Commander – Rakdos, Lord of Riots</p>
 <div class="archive-deck-lists">

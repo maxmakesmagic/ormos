@@ -58,6 +58,22 @@ sources:
   captured_at: '2008-05-09 10:18:17+00'
   capture_id: 1976936
   wayback_url: https://web.archive.org/web/20080509101817id_/http://www.wizards.com/default.asp?x=mtgcom/daily/mr328
+- document_id: 3v09gs3t
+  url: https://magic.wizards.com/en/news/making-magic/more-more-2008-04-21
+  page_key: magic.wizards.com/en/news/making-magic/more-more-2008-04-21
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 04:10:27+00'
+  capture_id: 223418
+  wayback_url: https://web.archive.org/web/20240518041027id_/https://magic.wizards.com/en/news/making-magic/more-more-2008-04-21
+- document_id: 3v09gs3t
+  url: https://magic.wizards.com/en/articles/archive/making-magic/more-more-2008-04-21
+  page_key: magic.wizards.com/en/articles/archive/making-magic/more-more-2008-04-21
+  lang: en
+  template: drupal
+  captured_at: '2022-10-02 03:13:00+00'
+  capture_id: 896157
+  wayback_url: https://web.archive.org/web/20221002031300id_/https://magic.wizards.com/en/articles/archive/making-magic/more-more-2008-04-21
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 1k0jz1m4

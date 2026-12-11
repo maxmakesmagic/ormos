@@ -58,6 +58,14 @@ sources:
   captured_at: '2008-05-03 18:44:46+00'
   capture_id: 1855427
   wayback_url: https://web.archive.org/web/20080503184446id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1376
+- document_id: e7ygqx5g
+  url: https://magic.wizards.com/en/articles/archive/arcana/tenth-edition-fat-pack-2007-07-16
+  page_key: magic.wizards.com/en/articles/archive/arcana/tenth-edition-fat-pack-2007-07-16
+  lang: en
+  template: drupal
+  captured_at: '2022-05-29 03:33:23+00'
+  capture_id: 215858
+  wayback_url: https://web.archive.org/web/20220529033323id_/https://magic.wizards.com/en/articles/archive/arcana/tenth-edition-fat-pack-2007-07-16
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: fkt4e3tb

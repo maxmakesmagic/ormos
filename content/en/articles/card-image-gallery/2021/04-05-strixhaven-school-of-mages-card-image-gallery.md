@@ -49,6 +49,70 @@ sources:
   captured_at: '2024-05-18 02:07:00+00'
   capture_id: 159839
   wayback_url: https://web.archive.org/web/20240518020700id_/https://magic.wizards.com/en/news/card-image-gallery/strixhaven-school-of-mages-card-image-gallery
+- document_id: 8akbram9
+  url: https://magic.wizards.com/en/articles/archive/card-image-gallery/strixhaven?complete
+  page_key: magic.wizards.com/en/articles/archive/card-image-gallery/strixhaven?complete
+  lang: en
+  template: drupal
+  captured_at: '2022-08-19 02:25:05+00'
+  capture_id: 252289
+  wayback_url: https://web.archive.org/web/20220819022505id_/https://magic.wizards.com/en/articles/archive/card-image-gallery/strixhaven?complete
+- document_id: 8akbram9
+  url: https://magic.wizards.com//en/articles/archive/card-image-gallery/strixhaven
+  page_key: magic.wizards.com//en/articles/archive/card-image-gallery/strixhaven
+  lang: en
+  template: drupal
+  captured_at: '2021-02-20 10:35:35+00'
+  capture_id: 252231
+  wayback_url: https://web.archive.org/web/20210220103535id_/https://magic.wizards.com//en/articles/archive/card-image-gallery/strixhaven
+- document_id: 8akbram9
+  url: https://magic.wizards.com/en/articles/archive/card-image-gallery/strixhaven
+  page_key: magic.wizards.com/en/articles/archive/card-image-gallery/strixhaven
+  lang: en
+  template: drupal
+  captured_at: '2022-07-28 08:48:56+00'
+  capture_id: 252238
+  wayback_url: https://web.archive.org/web/20220728084856id_/https://magic.wizards.com/en/articles/archive/card-image-gallery/strixhaven
+- document_id: 8akbram9
+  url: https://magic.wizards.com/en/articles/archive/card-image-gallery/strixhaven?1
+  page_key: magic.wizards.com/en/articles/archive/card-image-gallery/strixhaven?1
+  lang: en
+  template: drupal
+  captured_at: '2022-08-05 12:29:41+00'
+  capture_id: 252283
+  wayback_url: https://web.archive.org/web/20220805122941id_/https://magic.wizards.com/en/articles/archive/card-image-gallery/strixhaven?1
+- document_id: 8akbram9
+  url: https://magic.wizards.com/en/articles/archive/card-image-gallery/strixhaven?c
+  page_key: magic.wizards.com/en/articles/archive/card-image-gallery/strixhaven?c
+  lang: en
+  template: drupal
+  captured_at: '2021-04-30 16:38:38+00'
+  capture_id: 252286
+  wayback_url: https://web.archive.org/web/20210430163838id_/https://magic.wizards.com/en/articles/archive/card-image-gallery/strixhaven?c
+- document_id: 8akbram9
+  url: https://magic.wizards.com/en/articles/archive/card-image-gallery/strixhaven?src=arena?&partner=CardsRealm&medium=cardsrealm&utm_source=CardsRealm&utm_medium=affiliate&utm_campaign=CardsRealm
+  page_key: magic.wizards.com/en/articles/archive/card-image-gallery/strixhaven?medium=cardsrealm&partner=CardsRealm&src=arena?
+  lang: en
+  template: drupal
+  captured_at: '2021-05-08 00:17:03+00'
+  capture_id: 252291
+  wayback_url: https://web.archive.org/web/20210508001703id_/https://magic.wizards.com/en/articles/archive/card-image-gallery/strixhaven?src=arena?&partner=CardsRealm&medium=cardsrealm&utm_source=CardsRealm&utm_medium=affiliate&utm_campaign=CardsRealm
+- document_id: 8akbram9
+  url: https://magic.wizards.com/en/articles/archive/card-image-gallery/strixhaven?src=arena
+  page_key: magic.wizards.com/en/articles/archive/card-image-gallery/strixhaven?src=arena
+  lang: en
+  template: drupal
+  captured_at: '2021-06-19 09:14:42+00'
+  capture_id: 252295
+  wayback_url: https://web.archive.org/web/20210619091442id_/https://magic.wizards.com/en/articles/archive/card-image-gallery/strixhaven?src=arena
+- document_id: 8akbram9
+  url: https://magic.wizards.com/en/articles/archive/card-image-gallery/strixhaven?ubb
+  page_key: magic.wizards.com/en/articles/archive/card-image-gallery/strixhaven?ubb
+  lang: en
+  template: drupal
+  captured_at: '2021-04-08 16:55:58+00'
+  capture_id: 252298
+  wayback_url: https://web.archive.org/web/20210408165558id_/https://magic.wizards.com/en/articles/archive/card-image-gallery/strixhaven?ubb
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 360zpbg1

@@ -50,6 +50,14 @@ sources:
   captured_at: '2022-05-19 12:07:28+00'
   capture_id: 929316
   wayback_url: https://web.archive.org/web/20220519120728id_/https://magic.wizards.com/en/articles/archive/making-magic/top-25-rankings-november-14-2013-2013-11-14
+- document_id: k2v77vqy
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/top25/20131114
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/top25/20131114
+  lang: en
+  template: aspx
+  captured_at: '2013-12-12 22:08:52+00'
+  capture_id: 704774
+  wayback_url: https://web.archive.org/web/20131212220852id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/top25/20131114
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: ssf7kj5m

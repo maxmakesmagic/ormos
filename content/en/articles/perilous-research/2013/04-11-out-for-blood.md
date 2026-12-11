@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-07-02 07:03:53+00'
   capture_id: 239487
   wayback_url: https://web.archive.org/web/20130702070353id_/https://www.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/pr/242&print=true
+- document_id: wz2fpzk7
+  url: https://magic.wizards.com/en/articles/archive/top-decks/out-blood-2013-04-11
+  page_key: magic.wizards.com/en/articles/archive/top-decks/out-blood-2013-04-11
+  lang: en
+  template: drupal
+  captured_at: '2022-05-19 05:18:10+00'
+  capture_id: 1208268
+  wayback_url: https://web.archive.org/web/20220519051810id_/https://magic.wizards.com/en/articles/archive/top-decks/out-blood-2013-04-11
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: w1gydmqb
@@ -150,7 +158,7 @@ For this reason, I think we'll want to play a few copies of Duress in our main d
 A few spot-removal spells will round out the deck and turn it into something that's reasonably strong and worthwhile against competitive Standard strategies. Here's what the deck might look like when we put it all together.
 
 <section class="archive-deck" data-deck>
-<h2>Mono-Black Aggro</h2>
+<a id="mono-black_aggro"></a><h2>Mono-Black Aggro</h2>
 <p class="archive-deck-subtitle">Dragon's Maze Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -221,7 +229,7 @@ Late Wednesday night, after about sixteen straight hours of **Magic Online**, I 
 Brad didn't seem thrilled with my choice. He quickly redirected the conversation to talk about his new version of The Aristocrats. I had enjoyed my few matches with the original version and a new version of the deck seemed like it was exactly what I was looking for. Brad sent me the following list:
 
 <section class="archive-deck" data-deck>
-<h2>Brad Nelson's Act 2</h2>
+<a id="brad_nelsons_act_"></a><h2>Brad Nelson's Act 2</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -300,7 +308,7 @@ I played between forty and fifty matches with the deck over the next two days, o
 I arrived at the following list by Friday evening before the PTQ.
 
 <section class="archive-deck" data-deck>
-<h2>Jacob Van Lunen and Brad Nelson's Aristocrats (Act 2)</h2>
+<a id="jacob_van_lunen_and_brad_nelsons_aristocrats_act_"></a><h2>Jacob Van Lunen and Brad Nelson's Aristocrats (Act 2)</h2>
 <p class="archive-deck-subtitle">Standard – Winner, PTQ Theros, Philadelphia</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

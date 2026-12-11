@@ -58,6 +58,14 @@ sources:
   captured_at: '2008-05-14 05:51:02+00'
   capture_id: 1960601
   wayback_url: https://web.archive.org/web/20080514055102id_/http://www.wizards.com/default.asp?x=mtgcom/daily/mf177
+- document_id: nyekv6w4
+  url: http://magic.wizards.com/en/articles/archive/feature/twelve-decks-christmas-2007-12-20
+  page_key: magic.wizards.com/en/articles/archive/feature/twelve-decks-christmas-2007-12-20
+  lang: en
+  template: drupal
+  captured_at: '2017-08-27 09:03:22+00'
+  capture_id: 687612
+  wayback_url: https://web.archive.org/web/20170827090322id_/http://magic.wizards.com/en/articles/archive/feature/twelve-decks-christmas-2007-12-20
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: 280a9p79
@@ -1941,7 +1949,7 @@ Over the course of the past twelve months we have seen numerous great players na
 ### January
 
 <section class="archive-deck" data-deck>
-<h2>Scott Schauf's Loam</h2>
+<a id="scott_schaufs_loam"></a><h2>Scott Schauf's Loam</h2>
 <p class="archive-deck-subtitle">Format: Extended</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -2013,7 +2021,7 @@ While the spirit of Tier Two was strong during last year's Extended season, if t
 ### February
 
 <section class="archive-deck" data-deck>
-<h2>Mark Herberholz's Domain Zoo</h2>
+<a id="mark_herberholzs_domain_zoo"></a><h2>Mark Herberholz's Domain Zoo</h2>
 <p class="archive-deck-subtitle">Format: Extended</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -2083,7 +2091,7 @@ The glory of any Domain aggro deck is the ability to play basically every great 
 ### March
 
 <section class="archive-deck" data-deck>
-<h2>Raphael Levy's Gaea's Might Get There</h2>
+<a id="raphael_levys_gaeas_might_get_there"></a><h2>Raphael Levy's Gaea's Might Get There</h2>
 <p class="archive-deck-subtitle">Format: Extended</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -2162,7 +2170,7 @@ Where the Chapin / Herberholz deck was an elegant (if Island-handicapped) machin
 ### April
 
 <section class="archive-deck" data-deck>
-<h2>Guillaume Wafo-Tapa's Mystical Teachings Control</h2>
+<a id="guillaume_wafo-tapas_mystical_teachings_control"></a><h2>Guillaume Wafo-Tapa's Mystical Teachings Control</h2>
 <p class="archive-deck-subtitle">Format: Time Spiral Block Constructed</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -2236,7 +2244,7 @@ This deck, specifically, was a backbone for Mystical Teachings decks to come. Th
 ### May
 
 <section class="archive-deck" data-deck>
-<h2>Steven Sadin's Hulk Flash</h2>
+<a id="steven_sadins_hulk_flash"></a><h2>Steven Sadin's Hulk Flash</h2>
 <p class="archive-deck-subtitle">Format: Legacy</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -2312,7 +2320,7 @@ More "real" creatures than usual made attacking a real possibility for Sadin thr
 ### June
 
 <section class="archive-deck" data-deck>
-<h2>Steven Sadin's Greater Gruul</h2>
+<a id="steven_sadins_greater_gruul"></a><h2>Steven Sadin's Greater Gruul</h2>
 <p class="archive-deck-subtitle">Format: Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -2378,7 +2386,7 @@ To be fair, the Sadin Gruul deck probably got better going into U.S. Nationals w
 ### July
 
 <section class="archive-deck" data-deck>
-<h2>Luis Scott-Vargas's Blue-Green-White Chord</h2>
+<a id="luis_scott-vargass_blue-green-white_chord"></a><h2>Luis Scott-Vargas's Blue-Green-White Chord</h2>
 <p class="archive-deck-subtitle">Format: Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -2453,7 +2461,7 @@ Luis ran many permission spells, including a trio of four mana Chord-eligible cr
 ### August
 
 <section class="archive-deck" data-deck>
-<h2>Luis Scott-Vargas's Cheontourage Relic Teachings</h2>
+<a id="luis_scott-vargass_cheontourage_relic_teachings"></a><h2>Luis Scott-Vargas's Cheontourage Relic Teachings</h2>
 <p class="archive-deck-subtitle">Format: Time Spiral Block Constructed</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -2534,7 +2542,7 @@ The Cheontourage Relic Teachings deck was built to be faster than the Wafo-Tapa 
 ### September
 
 <section class="archive-deck" data-deck>
-<h2>Masaya Kitayama's Goyf Rack</h2>
+<a id="masaya_kitayamas_goyf_rack"></a><h2>Masaya Kitayama's Goyf Rack</h2>
 <p class="archive-deck-subtitle">Format: Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -2598,7 +2606,7 @@ Masaya Kitayama's Goyf Rack deck was not remarkable in any particular way, *exce
 ### October
 
 <section class="archive-deck" data-deck>
-<h2>Christopher Otwell's The Mannequin Deck</h2>
+<a id="christopher_otwells_the_mannequin_deck"></a><h2>Christopher Otwell's The Mannequin Deck</h2>
 <p class="archive-deck-subtitle">Format: Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -2672,7 +2680,7 @@ The card Makeshift Mannequin itself needs to be addressed. What makes an instant
 ### November
 
 <section class="archive-deck" data-deck>
-<h2>Guillaume Wafo-Tapa's The Guile Deck (&quot;Sonic Boom&quot;)</h2>
+<a id="guillaume_wafo-tapas_the_guile_deck_sonic_boom"></a><h2>Guillaume Wafo-Tapa's The Guile Deck (&quot;Sonic Boom&quot;)</h2>
 <p class="archive-deck-subtitle">Format: Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -2737,7 +2745,7 @@ The Guile Deck solidified Wafo-Tapa's reputation as a deck designer. Here was an
 ### December
 
 <section class="archive-deck" data-deck>
-<h2>Patrick Chapin's Dragonstorm / Heezy Red Fever / Knoll Dragonstorm / etc.</h2>
+<a id="patrick_chapins_dragonstorm__heezy_red_fever__knoll_dragonstorm__etc"></a><h2>Patrick Chapin's Dragonstorm / Heezy Red Fever / Knoll Dragonstorm / etc.</h2>
 <p class="archive-deck-subtitle">Format: Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

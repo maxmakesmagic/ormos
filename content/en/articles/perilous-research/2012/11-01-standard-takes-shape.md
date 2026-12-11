@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-07-07 18:26:28+00'
   capture_id: 669573
   wayback_url: https://web.archive.org/web/20130707182628id_/https://www.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/pr/219
+- document_id: rmtztkat
+  url: https://magic.wizards.com/en/articles/archive/top-decks/standard-takes-shape-2012-11-01
+  page_key: magic.wizards.com/en/articles/archive/top-decks/standard-takes-shape-2012-11-01
+  lang: en
+  template: drupal
+  captured_at: '2022-05-21 18:24:42+00'
+  capture_id: 1210271
+  wayback_url: https://web.archive.org/web/20220521182442id_/https://magic.wizards.com/en/articles/archive/top-decks/standard-takes-shape-2012-11-01
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: vgb7mcpz
@@ -186,7 +194,7 @@ Last week, midrange black-red-green decks seemed to be emerging as the dominant 
 Midrange Jund decks have established themselves as the archetype to beat. It's often dangerous when a deck like this enjoys a lot of success early in a format—this deck doesn't really have a lot of weaknesses. It certainly has a lot of less-than-stellar matchups, but nothing is unbeatable when you're playing powerful creatures, good removal, and tons of card advantage. Let's take a look at one of the recent 4–0 lists:
 
 <section class="archive-deck" data-deck>
-<h2>DokFaust's Black-Red-Green Midrange</h2>
+<a id="dokfausts_black-red-green_midrange"></a><h2>DokFaust's Black-Red-Green Midrange</h2>
 <p class="archive-deck-subtitle">Standard – 4–0 Magic Online Daily Event, October 29</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -266,7 +274,7 @@ This deck seems like a nightmare to play against. The newest midrange Jund decks
 Aggressive green-white decks were beginning to make a splash last week. This week, the archetype has proven itself to be one of the best strategies in the new Standard format. Let's take a look at what I believe is the best 4–0 green-white deck from last weekend's daily events:
 
 <section class="archive-deck" data-deck>
-<h2>FilipeCosta's Green-White Aggro</h2>
+<a id="filipecostas_green-white_aggro"></a><h2>FilipeCosta's Green-White Aggro</h2>
 <p class="archive-deck-subtitle">Standard – 4–0 Magic Online Daily Event, October 29</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -334,7 +342,7 @@ The newest green-white decks are brutally aggressive. The successful green-white
 But 2012 Jacob Van Lunen has different tastes. These days, I'd much rather flashback an Unburial Rites than miracle a Revenge of the Hunted. Unburial Rites decks were second only to Jund Midrange last week, and they seem to have been successful in spite of the large amount of hate we've been seeing in sideboards. I'd like to look at a really interesting take on black-green-white Unburial Rites: 
 
 <section class="archive-deck" data-deck>
-<h2>SlimHeavens's Black-Green-White Unburial Rites</h2>
+<a id="slimheavenss_black-green-white_unburial_rites"></a><h2>SlimHeavens's Black-Green-White Unburial Rites</h2>
 <p class="archive-deck-subtitle">Standard – 4–0 Magic Online Daily Event, October 27</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -410,7 +418,7 @@ SlimHeavens really broke the mold with this Unburial Rites deck. Angel of Sereni
 Despite what seems like an insurmountable number of Thragtusks in Standard, some Red players have managed to enjoy success with the most loved and most hated archetype in the history of the game: 
 
 <section class="archive-deck" data-deck>
-<h2>Vagoster's Mono-Red</h2>
+<a id="vagosters_mono-red"></a><h2>Vagoster's Mono-Red</h2>
 <p class="archive-deck-subtitle">Standard – 4–0 Magic Online Daily Event, October 27</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -475,7 +483,7 @@ Vagoster's Mono-Red deck is extremely focused on reducing the opponent's life to
 Red-white-blue decks are in an interesting place right now. Many lists would look similar to each other if you looked at most of the lists as a full seventy-five cards. However, the choice of main deck inclusions couldn't be more diverse given the available card pool. I'd like to take a look at ATOMsoukatsu's red-white-blue deck:
 
 <section class="archive-deck" data-deck>
-<h2>ATOMsoukatsu's Red-White-Blue</h2>
+<a id="atomsoukatsus_red-white-blue"></a><h2>ATOMsoukatsu's Red-White-Blue</h2>
 <p class="archive-deck-subtitle">Standard – 4–0 Magic Online Daily Event, October 28</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -553,7 +561,7 @@ This may not seem like a tempo deck, but it plays the tempo game better than any
 The last deck I'd like to look at is Bant Control. This deck seems to be the favorite among Standard eight-person grinders on **Magic Online** and that's usually a pretty good sign that it's poised for a hostile takeover of the format: 
 
 <section class="archive-deck" data-deck>
-<h2>pyromaniac4290's Bant Control</h2>
+<a id="pyromaniacs_bant_control"></a><h2>pyromaniac4290's Bant Control</h2>
 <p class="archive-deck-subtitle">Standard – 4–0 Magic Online Daily Event, October 29</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

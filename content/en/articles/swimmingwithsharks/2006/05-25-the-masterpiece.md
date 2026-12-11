@@ -68,6 +68,14 @@ sources:
   captured_at: '2012-08-26 11:51:39+00'
   capture_id: 795682
   wayback_url: https://web.archive.org/web/20120826115139id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mf95
+- document_id: kghzkwvc
+  url: https://magic.wizards.com/en/articles/archive/feature/masterpiece-2006-05-25
+  page_key: magic.wizards.com/en/articles/archive/feature/masterpiece-2006-05-25
+  lang: en
+  template: drupal
+  captured_at: '2021-12-05 08:59:07+00'
+  capture_id: 644654
+  wayback_url: https://web.archive.org/web/20211205085907id_/https://magic.wizards.com/en/articles/archive/feature/masterpiece-2006-05-25
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: hnm8agam
@@ -571,7 +579,7 @@ Without further preamble, here is a list that I was calling "that crazy deck" du
 > "It looks like *The Masterpiece* is about to qualify," -Ken Krouner, during the Quarterfinals
 
 <section class="archive-deck" data-deck>
-<h2>Anton Goldblatt</h2>
+<a id="anton_goldblatt"></a><h2>Anton Goldblatt</h2>
 <p class="archive-deck-subtitle">2nd Place - Connecticut - Newington</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -656,7 +664,7 @@ Along with the addition of Mortify and Putrefy, there is the issue of “some gi
 Before I heap too much aplomb on Mr. Goldblatt, it is important to note that the genesis of The Masterpiece lies with Grand Pooh-Bah Rewind Master Shaheen Soorani. We have looked at a couple of Shaheen's efforts over the past couple of years here on Swimming With Sharks, in particular his tendency to play, well, Rewind in basically every available format and/or qualify in Extended with what seem like underpowered U/W control decks (which may or may not include the aforementioned Rewind). However, this time the former Virginia State Champion took control in a very different direction, posting impressive individual records during the Team PTQ season with earlier versions of The Masterpiece. As a contrast to Goldblatt's eventual qualifying deck, here is the Team Trios PTQ deck that Shaheen posted in a public forum on Star City Games (in fact acknowledging that it “is one of the most awful looking control decks on paper”): 
 
 <section class="archive-deck" data-deck>
-<h2>Shaheen Soorani</h2>
+<a id="shaheen_soorani"></a><h2>Shaheen Soorani</h2>
 <p class="archive-deck-subtitle">Team Trios PTQ</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

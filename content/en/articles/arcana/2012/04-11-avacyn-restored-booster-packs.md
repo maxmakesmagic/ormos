@@ -50,6 +50,14 @@ sources:
   captured_at: '2014-04-13 09:58:20+00'
   capture_id: 378311
   wayback_url: https://web.archive.org/web/20140413095820id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/948
+- document_id: scxg9hh3
+  url: https://magic.wizards.com/en/articles/archive/arcana/avacyn-restored-booster-packs-2012-04-11
+  page_key: magic.wizards.com/en/articles/archive/arcana/avacyn-restored-booster-packs-2012-04-11
+  lang: en
+  template: drupal
+  captured_at: '2022-05-24 19:03:46+00'
+  capture_id: 152566
+  wayback_url: https://web.archive.org/web/20220524190346id_/https://magic.wizards.com/en/articles/archive/arcana/avacyn-restored-booster-packs-2012-04-11
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: cz10ezkm

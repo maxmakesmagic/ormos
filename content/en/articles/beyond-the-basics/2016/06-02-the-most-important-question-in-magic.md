@@ -57,6 +57,14 @@ sources:
   captured_at: '2016-06-07 16:17:03+00'
   capture_id: 2477789
   wayback_url: https://web.archive.org/web/20160607161703id_/http://magic.wizards.com/en/node/1026561
+- document_id: tc1tycbp
+  url: https://magic.wizards.com/en/news/feature/most-important-question-magic-2016-06-02
+  page_key: magic.wizards.com/en/news/feature/most-important-question-magic-2016-06-02
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 03:11:46+00'
+  capture_id: 187847
+  wayback_url: https://web.archive.org/web/20240518031146id_/https://magic.wizards.com/en/news/feature/most-important-question-magic-2016-06-02
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: cmf2t50w

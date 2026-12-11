@@ -50,6 +50,14 @@ sources:
   captured_at: '2011-09-15 14:57:22+00'
   capture_id: 199100
   wayback_url: https://web.archive.org/web/20110915145722id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/744&print=true
+- document_id: j9apn5wm
+  url: https://magic.wizards.com/en/articles/archive/arcana/julys-fnm-card-2011-06-30
+  page_key: magic.wizards.com/en/articles/archive/arcana/julys-fnm-card-2011-06-30
+  lang: en
+  template: drupal
+  captured_at: '2022-07-05 01:30:42+00'
+  capture_id: 172770
+  wayback_url: https://web.archive.org/web/20220705013042id_/https://magic.wizards.com/en/articles/archive/arcana/julys-fnm-card-2011-06-30
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 0s2x9kze

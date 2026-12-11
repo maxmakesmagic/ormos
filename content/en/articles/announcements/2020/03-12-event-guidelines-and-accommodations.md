@@ -49,6 +49,22 @@ sources:
   captured_at: '2024-05-18 02:25:20+00'
   capture_id: 130021
   wayback_url: https://web.archive.org/web/20240518022520id_/https://magic.wizards.com/en/news/announcements/event-guidelines-and-accommodations-2020-03-11
+- document_id: qjfs2b5y
+  url: https://magic.wizards.com/en/articles/archive/news/event-guidelines-and-accommodations-2020-03-11
+  page_key: magic.wizards.com/en/articles/archive/news/event-guidelines-and-accommodations-2020-03-11
+  lang: en
+  template: drupal
+  captured_at: '2022-07-22 14:07:21+00'
+  capture_id: 1096692
+  wayback_url: https://web.archive.org/web/20220722140721id_/https://magic.wizards.com/en/articles/archive/news/event-guidelines-and-accommodations-2020-03-11
+- document_id: qjfs2b5y
+  url: https://magic.wizards.com/en/articles/archive/news/event-guidelines-and-accommodations-2020-03-11?&partner=CardsRealm&medium=cardsrealm&utm_source=CardsRealm&utm_medium=affiliate&utm_campaign=CardsRealm
+  page_key: magic.wizards.com/en/articles/archive/news/event-guidelines-and-accommodations-2020-03-11?medium=cardsrealm&partner=CardsRealm
+  lang: en
+  template: drupal
+  captured_at: '2021-05-14 09:50:52+00'
+  capture_id: 1096696
+  wayback_url: https://web.archive.org/web/20210514095052id_/https://magic.wizards.com/en/articles/archive/news/event-guidelines-and-accommodations-2020-03-11?&partner=CardsRealm&medium=cardsrealm&utm_source=CardsRealm&utm_medium=affiliate&utm_campaign=CardsRealm
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: qaqz0vhj

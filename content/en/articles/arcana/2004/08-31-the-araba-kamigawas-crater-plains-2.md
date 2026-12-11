@@ -58,6 +58,14 @@ sources:
   captured_at: '2008-05-03 20:04:59+00'
   capture_id: 1899457
   wayback_url: https://web.archive.org/web/20080503200459id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/639
+- document_id: 4dhd130y
+  url: https://magic.wizards.com/en/articles/archive/arcana/araba-kamigawas-crater-plains-2004-08-31
+  page_key: magic.wizards.com/en/articles/archive/arcana/araba-kamigawas-crater-plains-2004-08-31
+  lang: en
+  template: drupal
+  captured_at: '2022-06-27 05:51:31+00'
+  capture_id: 151790
+  wayback_url: https://web.archive.org/web/20220627055131id_/https://magic.wizards.com/en/articles/archive/arcana/araba-kamigawas-crater-plains-2004-08-31
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: n6p05s0s

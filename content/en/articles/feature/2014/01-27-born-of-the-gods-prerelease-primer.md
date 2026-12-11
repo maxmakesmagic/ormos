@@ -66,6 +66,14 @@ sources:
   captured_at: '2014-05-11 05:16:06+00'
   capture_id: 599385
   wayback_url: https://web.archive.org/web/20140511051606id_/http://www.wizards.com/Magic/magazine/Article.aspx?x=mtg/daily/feature/284
+- document_id: 1xkdj3kv
+  url: http://magic.wizards.com/en/articles/archive/top-decks/prerelease-primer-2014-01-27
+  page_key: magic.wizards.com/en/articles/archive/top-decks/prerelease-primer-2014-01-27
+  lang: en
+  template: drupal
+  captured_at: '2017-08-16 20:28:58+00'
+  capture_id: 1208346
+  wayback_url: https://web.archive.org/web/20170816202858id_/http://magic.wizards.com/en/articles/archive/top-decks/prerelease-primer-2014-01-27
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: jq9gm0e7
@@ -199,31 +207,31 @@ Now, if you're curious about what the Hero Card and promo card look like that yo
 
 If you are Destined to Lead (white), you get:
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img alt="The General" src="https://i.ormos.uk/c3/75/c37597be808a15f6e1a1c783d18b70a81d70fbb8c5684b9777873347e695a40c.jpg" title="The General">&#10;      </div>&#10;    </td>&#10;    <td>&#10;      <div>&#10;        <img alt="Silent Sentinel" src="http://media.wizards.com/images/magic/tcg/products/bng/KDJ%29D%28jk2m2389/83TOFZbUbg_EN.jpg" title="Silent Sentinel">&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img alt="The General" src="https://i.ormos.uk/c3/75/c37597be808a15f6e1a1c783d18b70a81d70fbb8c5684b9777873347e695a40c.jpg" title="The General">&#10;      </div>&#10;    </td>&#10;    <td>&#10;      <div>&#10;        <img alt="Silent Sentinel" src="https://i.ormos.uk/3a/26/3a265b192c71063ce00f070197fcb80a7f012fc861646e74eb4158e17d74c88e.jpg" title="Silent Sentinel">&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
   
 
 If you are Destined to Outwit (blue), you get: 
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img alt="The Savant" src="https://i.ormos.uk/a9/19/a919cbc29f4b677d9fcb1d09ec98754a421fce298ef34539eaf6b580ddbbc279.jpg" title="The Savant">&#10;      </div>&#10;    </td>&#10;    <td>&#10;      <div>&#10;        <img alt="Arbiter of the Ideal" src="http://media.wizards.com/images/magic/tcg/products/bng/KDJ%29D%28jk2m2389/P7LAZTWBkl_EN.jpg" title="Arbiter of the Ideal">&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img alt="The Savant" src="https://i.ormos.uk/a9/19/a919cbc29f4b677d9fcb1d09ec98754a421fce298ef34539eaf6b580ddbbc279.jpg" title="The Savant">&#10;      </div>&#10;    </td>&#10;    <td>&#10;      <div>&#10;        <img alt="Arbiter of the Ideal" src="https://i.ormos.uk/cb/92/cb92942a95e6a3205131991107b100755fcb30a898b714d87e8f4bdcf2f0d7f3.jpg" title="Arbiter of the Ideal">&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
   
 
 If you are Destined to Dominate (black), you get: 
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img alt="The Tyrant" src="https://i.ormos.uk/a6/b3/a6b33300eae96133ebc2802112d09c8714cc84409538b6f6c21f5219e806ad6e.jpg" title="The Tyrant">&#10;      </div>&#10;    </td>&#10;    <td>&#10;      <div>&#10;        <img alt="Eater of Hope" src="http://media.wizards.com/images/magic/tcg/products/bng/KDJ%29D%28jk2m2389/a625s8yRLC_EN.jpg" title="Eater of Hope">&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img alt="The Tyrant" src="https://i.ormos.uk/a6/b3/a6b33300eae96133ebc2802112d09c8714cc84409538b6f6c21f5219e806ad6e.jpg" title="The Tyrant">&#10;      </div>&#10;    </td>&#10;    <td>&#10;      <div>&#10;        <img alt="Eater of Hope" src="https://i.ormos.uk/8e/78/8e781f20966dcf27b151040ff88ee54b85a8b96ea77f8d6382982c586a82ed0f.jpg" title="Eater of Hope">&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
   
 
 If you are Destined to Conquer (red), you get: 
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img alt="The Warmonger" src="https://i.ormos.uk/24/ad/24ad58c9f5c9b1606c3b532a40b8c3302cfbbec06aa7c9122307c43b31115f33.jpg" title="The Warmonger">&#10;      </div>&#10;    </td>&#10;    <td>&#10;      <div>&#10;        <img alt="Forgestoker Dragon" src="http://media.wizards.com/images/magic/tcg/products/bng/KDJ%29D%28jk2m2389/MsDuuvPu85_EN.jpg" title="Forgestoker Dragon">&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img alt="The Warmonger" src="https://i.ormos.uk/24/ad/24ad58c9f5c9b1606c3b532a40b8c3302cfbbec06aa7c9122307c43b31115f33.jpg" title="The Warmonger">&#10;      </div>&#10;    </td>&#10;    <td>&#10;      <div>&#10;        <img alt="Forgestoker Dragon" src="https://i.ormos.uk/83/12/83127d4194c5eecb21ec1db511d1d57a17372be97c0dcd6404626c7320c362e5.jpg" title="Forgestoker Dragon">&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
   
 
 If you are Destined to Thrive (green), you get: 
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img alt="The Provider" src="https://i.ormos.uk/85/69/8569415b39b7f3d5ab2cd9d0b75efdc631bcef8e4a2b6136d3ba87add79b52a7.jpg" title="The Provider">&#10;      </div>&#10;    </td>&#10;    <td>&#10;      <div>&#10;        <img alt="Nessian Wild Ravager" src="http://media.wizards.com/images/magic/tcg/products/bng/KDJ%29D%28jk2m2389/p7SglzGaKl_EN.jpg" title="Nessian Wild Ravager">&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img alt="The Provider" src="https://i.ormos.uk/85/69/8569415b39b7f3d5ab2cd9d0b75efdc631bcef8e4a2b6136d3ba87add79b52a7.jpg" title="The Provider">&#10;      </div>&#10;    </td>&#10;    <td>&#10;      <div>&#10;        <img alt="Nessian Wild Ravager" src="https://i.ormos.uk/04/39/0439065a2222a206fdec48c800b93a3043fa407daf3da17074bd56d63521ac3c.jpg" title="Nessian Wild Ravager">&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
   
 
@@ -258,49 +266,49 @@ It is important to note that the destiny you choose for a Prerelease only applie
 
 **Inspired:** Creatures with inspired abilities represent the divine inspiration that comes from the world of dreams. A creature's inspired ability triggers every time the creature becomes untapped. For more details, see the [inspired section](/en/articles/feature/2014/01-13-the-mechanics-of-born-of-the-gods#anchor1) of the "Mechanics of *Born of the Gods*" article. 
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://media.wizards.com/images/magic/tcg/products/bng/KDJ%29D%28jk2m2389/dYYaz1GoSS_EN.jpg">&#10;      </div>&#10;    </td>&#10;    <td>&#10;      <div>&#10;        <img src="http://media.wizards.com/images/magic/tcg/products/bng/KDJ%29D%28jk2m2389/wXHJZFYuK6_EN.jpg">&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/1e/3e/1e3e4438be8a2d30d15ddf78de5d6590d5e7a5e06ba7c47985aa1cc8e4165d8d.jpg">&#10;      </div>&#10;    </td>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/53/ad/53ad43d1ec797c353e34d198f7ed2cfd6b46892d03fe127404e76e96a3a8d839.jpg">&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
   
 
 **Tribute:** A creature with a tribute ability offers your opponent a grim choice: either it becomes even larger, or it does something nasty to your opponent when it enters the battlefield. For more details, see the [tribute section](/en/articles/feature/2014/01-13-the-mechanics-of-born-of-the-gods#anchor%202) of the "Mechanics of *Born of the Gods*" article. 
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://media.wizards.com/images/magic/tcg/products/bng/KDJ%29D%28jk2m2389/WlAEkC0yDg_EN.jpg">&#10;      </div>&#10;    </td>&#10;    <td>&#10;      <div>&#10;        <img src="http://media.wizards.com/images/magic/tcg/products/bng/KDJ%29D%28jk2m2389/41KfQyd3sS_EN.jpg">&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/38/2a/382adea8361c6e54b75bb265b48f5d40e69b3ae57ed1e9f6be60e15570f231f1.jpg">&#10;      </div>&#10;    </td>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/78/6e/786e891aa764b25950c5f6e0527d741f2f051f2b78495ca04c70479be1f74268.jpg">&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
   
 
 **Bestow:** A creature with bestow gives you the option to cast it as an Aura that enchants a creature, granting that creature its power, toughness, and abilities. For more details, see the [bestow section](/en/articles/feature/2014/01-13-the-mechanics-of-born-of-the-gods#anchor3) of the "Mechanics of *Born of the Gods*" article. 
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://media.wizards.com/images/magic/tcg/products/bng/KDJ%29D%28jk2m2389/3lOyidEB8L_EN.jpg">&#10;      </div>&#10;    </td>&#10;    <td>&#10;      <div>&#10;        <img src="http://media.wizards.com/images/magic/tcg/products/bng/KDJ%29D%28jk2m2389/LkEH61s2PF_EN.jpg">&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/90/9e/909e102abdc188a628163e73ab137e3929d8e5dc3f34bbefdc803e70627c0af4.jpg">&#10;      </div>&#10;    </td>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/e4/f9/e4f9211874e63d2fa90e6f788776ea5277980652a1f7b8fe77b6eee6acefa712.jpg">&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
   
 
 **Devotion:** Your devotion to a color is the number of mana symbols of that color in the mana costs of permanents you control. For more details, see the [devotion section](/en/articles/feature/2014/01-13-the-mechanics-of-born-of-the-gods#anchor4) of the "Mechanics of *Born of the Gods*" article. 
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://media.wizards.com/images/magic/tcg/products/bng/KDJ%29D%28jk2m2389/LNBjIifaBa_EN.jpg">&#10;      </div>&#10;    </td>&#10;    <td>&#10;      <div>&#10;        <img src="http://media.wizards.com/images/magic/tcg/products/bng/KDJ%29D%28jk2m2389/BAxuA9NIzZ_EN.jpg">&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/12/40/1240d029abc3512e5b49cd20b743b0207ce9f426270881574ca732b38996ab8f.jpg">&#10;      </div>&#10;    </td>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/8b/98/8b98a7d5adc0c3db64c2ddfb0f627a0f134e4441d80f1229e91add1249b5ec88.jpg">&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
   
 
 **Gods:** Each God in *Born of the Gods* is two colors and manifests as a creature if your devotion to its two colors is high enough. Your devotion to two colors is the total number of mana symbols of those colors among the mana costs of permanents you control. For more details, see the [Gods section](/en/articles/feature/2014/01-13-the-mechanics-of-born-of-the-gods#anchor5) of the "Mechanics of *Born of the Gods*" article. 
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://media.wizards.com/images/magic/tcg/products/bng/KDJ%29D%28jk2m2389/22FOAgZ8mm_EN.jpg">&#10;      </div>&#10;    </td>&#10;    <td>&#10;      <div>&#10;        <img src="http://media.wizards.com/images/magic/tcg/products/bng/KDJ%29D%28jk2m2389/q1ep2CNflh_EN.jpg">&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/18/94/189472d4bff52b6602ba1e57f50a544db242e3250eafdd83851a364c03688b50.jpg">&#10;      </div>&#10;    </td>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/73/42/73423bbe853c4513201940fba92a9a59e9c55d83dc5b043018aab139065dd1d1.jpg">&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
   
 
 **Heroic:** A creature with a heroic ability gives you powerful benefits every time you cast a spell that targets it. For more details, see the [heroic section](/en/articles/feature/2014/01-13-the-mechanics-of-born-of-the-gods#anchor6) of the "Mechanics of *Born of the Gods*" article. 
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://media.wizards.com/images/magic/tcg/products/bng/KDJ%29D%28jk2m2389/nV1WCd9gFZ_EN.jpg">&#10;      </div>&#10;    </td>&#10;    <td>&#10;      <div>&#10;        <img src="http://media.wizards.com/images/magic/tcg/products/bng/KDJ%29D%28jk2m2389/qnQSAvXcvN_EN.jpg">&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/ef/8c/ef8c82f4a8bed0bbdb43ff54faa73ac8fa75067b277f80849aa34e1e6d468a2b.jpg">&#10;      </div>&#10;    </td>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/14/4f/144f9a3b65b19586c026030e50992f2baad976116cb9eafe9a8c9fac895cafe6.jpg">&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
   
 
 **Scry:** Scry is a keyword action that always has a number associated with it. To scry, look at that many cards from the top of your library, put as many of them as you want on the bottom of your library, and leave the rest on top in any order you choose. For more details, see the [scry section](/en/articles/feature/2014/01-13-the-mechanics-of-born-of-the-gods#anchor7) of the "Mechanics of *Born of the Gods*" article. 
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://media.wizards.com/images/magic/tcg/products/bng/KDJ%29D%28jk2m2389/OOJrw35yhh_EN.jpg">&#10;      </div>&#10;    </td>&#10;    <td>&#10;      <div>&#10;        <img src="http://media.wizards.com/images/magic/tcg/products/bng/KDJ%29D%28jk2m2389/ZXFIIYtWAw_EN.jpg">&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/4e/54/4e543734b03647f086635745e564644a30149ddcc2af1c51ce4e6a96d8a06d4e.jpg">&#10;      </div>&#10;    </td>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/1a/c9/1ac9f953c0e0c85976c1e542d7d659c2f7e68fbba103c7446e500ff1993b7c4e.jpg">&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
   
 
 **Archetypes:** *Born of the Gods* contains a cycle of five enchantment creatures, one of each color, called Archetypes. Each Archetype has two abilities: one that grants a keyword ability to all of your creatures, including itself; and one that makes your opponents' creatures lose that same keyword. For more details, see the [Archetypes section](/en/articles/feature/2014/01-13-the-mechanics-of-born-of-the-gods#anchor8) of the "Mechanics of *Born of the Gods*" article. 
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://media.wizards.com/images/magic/tcg/products/bng/KDJ%29D%28jk2m2389/Z2zVHU0rFN_EN.jpg">&#10;      </div>&#10;    </td>&#10;    <td>&#10;      <div>&#10;        <img src="http://media.wizards.com/images/magic/tcg/products/bng/KDJ%29D%28jk2m2389/yqdFqMzUn7_EN.jpg">&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/aa/d0/aad07f583e0070c994077bbb68f18f382902bbbaeab86c8e6969cafd691b4aaf.jpg">&#10;      </div>&#10;    </td>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/f4/ac/f4aceb886c672030dddde17c4e0c16c5afc556d893a05a9bf796f03c646b4f53.jpg">&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
   
 
@@ -320,7 +328,7 @@ Good luck; have fun!
 
 Oh, and on a personal side note, there is one particular card in *Born of the Gods* I am looking forward to collecting once it comes out: 
 
-![](http://media.wizards.com/images/magic/tcg/products/bng/KDJ%29D%28jk2m2389/FYoUPMUSKz_EN.jpg) 
+![](https://i.ormos.uk/c3/fe/c3fea9d1b86ad1c51504b89b44188beb7dc6c50023dc74a6f11f0196254e22c6.jpg) 
 
   
 

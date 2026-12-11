@@ -74,6 +74,22 @@ sources:
   captured_at: '2008-03-10 18:22:19+00'
   capture_id: 1846555
   wayback_url: https://web.archive.org/web/20080310182219id_/http://www.wizards.com/default.asp?x=mtgcom/academy/23
+- document_id: qm0p39wm
+  url: https://magic.wizards.com/en/articles/archive/feature/your-first-tournament-2007-02-03
+  page_key: magic.wizards.com/en/articles/archive/feature/your-first-tournament-2007-02-03
+  lang: en
+  template: drupal
+  captured_at: '2021-12-04 11:47:04+00'
+  capture_id: 696097
+  wayback_url: https://web.archive.org/web/20211204114704id_/https://magic.wizards.com/en/articles/archive/feature/your-first-tournament-2007-02-03
+- document_id: qm0p39wm
+  url: http://magic.wizards.com/en/node/342761
+  page_key: magic.wizards.com/en/node/342761
+  lang: en
+  template: drupal
+  captured_at: '2016-07-15 20:01:11+00'
+  capture_id: 2508413
+  wayback_url: https://web.archive.org/web/20160715200111id_/http://magic.wizards.com/en/node/342761
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 5wxr1phm

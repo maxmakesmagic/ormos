@@ -49,6 +49,14 @@ sources:
   captured_at: '2012-12-23 00:41:26+00'
   capture_id: 383959
   wayback_url: https://web.archive.org/web/20121223004126id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1048
+- document_id: 1g2a0g98
+  url: https://magic.wizards.com/en/articles/archive/feature/mile-high-midrange-2012-08-29
+  page_key: magic.wizards.com/en/articles/archive/feature/mile-high-midrange-2012-08-29
+  lang: en
+  template: drupal
+  captured_at: '2022-08-18 04:21:30+00'
+  capture_id: 646950
+  wayback_url: https://web.archive.org/web/20220818042130id_/https://magic.wizards.com/en/articles/archive/feature/mile-high-midrange-2012-08-29
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 6092z6jy
@@ -99,7 +107,7 @@ Swords of Anything and Everything have been popular since seeing print, but Ranc
 
   
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="michael_lees_green-white_midrange">
 <h2>Michael Lee's Green-White Midrange</h2>
 <p class="archive-deck-subtitle">Standard – Winner, StarCityGames Open, Denver</p>
 <div class="archive-deck-lists">

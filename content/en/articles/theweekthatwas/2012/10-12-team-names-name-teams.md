@@ -50,6 +50,14 @@ sources:
   captured_at: '2014-02-17 21:46:30+00'
   capture_id: 709946
   wayback_url: https://web.archive.org/web/20140217214630id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/twtw/216
+- document_id: pybhgrge
+  url: https://magic.wizards.com/en/articles/archive/week-was/team-namesname-teams-2012-10-12
+  page_key: magic.wizards.com/en/articles/archive/week-was/team-namesname-teams-2012-10-12
+  lang: en
+  template: drupal
+  captured_at: '2022-05-20 16:56:39+00'
+  capture_id: 1240696
+  wayback_url: https://web.archive.org/web/20220520165639id_/https://magic.wizards.com/en/articles/archive/week-was/team-namesname-teams-2012-10-12
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: p324ksmn

@@ -50,6 +50,14 @@ sources:
   captured_at: '2022-05-16 05:03:29+00'
   capture_id: 907657
   wayback_url: https://web.archive.org/web/20220516050329id_/https://magic.wizards.com/en/articles/archive/making-magic/secret-origins-2013-12-13
+- document_id: 1cd971aw
+  url: https://magic.wizards.com/en/articles/archive/daily-deck/secret-origins-2013-12-12
+  page_key: magic.wizards.com/en/articles/archive/daily-deck/secret-origins-2013-12-12
+  lang: en
+  template: drupal
+  captured_at: '2021-05-02 10:13:23+00'
+  capture_id: 280847
+  wayback_url: https://web.archive.org/web/20210502101323id_/https://magic.wizards.com/en/articles/archive/daily-deck/secret-origins-2013-12-12
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 4an2rs9m

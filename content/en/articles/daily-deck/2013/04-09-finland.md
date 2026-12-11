@@ -49,6 +49,14 @@ sources:
   captured_at: '2014-02-08 16:51:41+00'
   capture_id: 385391
   wayback_url: https://web.archive.org/web/20140208165141id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1207
+- document_id: cwxerx6c
+  url: https://magic.wizards.com/en/articles/archive/feature/finland-2013-04-09
+  page_key: magic.wizards.com/en/articles/archive/feature/finland-2013-04-09
+  lang: en
+  template: drupal
+  captured_at: '2022-05-18 09:26:18+00'
+  capture_id: 626642
+  wayback_url: https://web.archive.org/web/20220518092618id_/https://magic.wizards.com/en/articles/archive/feature/finland-2013-04-09
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: jaqgrbf0
@@ -114,7 +122,7 @@ I look forward to seeing how Sami Häggkvist performs at both the World **Magic*
 You can join him in Amsterdam, if you've earned enough Planeswalker Points, by winning a World **Magic** Cup Qualifier in your country on [April 20–21](/es/articles/event-coverage/2013/02-26-world-magic-cup-qualifier-list). 
 
 <section class="archive-deck" data-deck>
-<h2>Sami Häggkvist's WRB Midrange</h2>
+<a id="sami_hggkvists_wrb_midrange"></a><h2>Sami Häggkvist's WRB Midrange</h2>
 <p class="archive-deck-subtitle">Standard—Winner, Finnish WMCQ</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

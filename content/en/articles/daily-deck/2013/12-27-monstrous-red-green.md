@@ -49,6 +49,14 @@ sources:
   captured_at: '2021-10-21 22:08:07+00'
   capture_id: 279655
   wayback_url: https://web.archive.org/web/20211021220807id_/https://magic.wizards.com/en/articles/archive/daily-deck/monstrous-red-green-2013-12-19
+- document_id: ay0y75cw
+  url: https://magic.wizards.com/en/articles/archive/feature/monstrous-red-green-2013-12-27
+  page_key: magic.wizards.com/en/articles/archive/feature/monstrous-red-green-2013-12-27
+  lang: en
+  template: drupal
+  captured_at: '2022-08-08 05:34:40+00'
+  capture_id: 648892
+  wayback_url: https://web.archive.org/web/20220808053440id_/https://magic.wizards.com/en/articles/archive/feature/monstrous-red-green-2013-12-27
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: hpfq6h0d

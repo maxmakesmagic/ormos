@@ -50,6 +50,14 @@ sources:
   captured_at: '2013-08-25 10:00:43+00'
   capture_id: 370263
   wayback_url: https://web.archive.org/web/20130825100043id_/http://www.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/arcana/642
+- document_id: gqde5nkc
+  url: https://magic.wizards.com/en/articles/archive/arcana/you-make-duel-deck-mirrodin-pure-vs-new-phyrexia-2011-02-08
+  page_key: magic.wizards.com/en/articles/archive/arcana/you-make-duel-deck-mirrodin-pure-vs-new-phyrexia-2011-02-08
+  lang: en
+  template: drupal
+  captured_at: '2022-09-27 17:21:45+00'
+  capture_id: 221480
+  wayback_url: https://web.archive.org/web/20220927172145id_/https://magic.wizards.com/en/articles/archive/arcana/you-make-duel-deck-mirrodin-pure-vs-new-phyrexia-2011-02-08
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 6az2ghxp

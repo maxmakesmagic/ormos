@@ -49,6 +49,14 @@ sources:
   captured_at: '2017-08-09 11:11:31+00'
   capture_id: 707948
   wayback_url: https://web.archive.org/web/20170809111131id_/http://magic.wizards.com/en/articles/archive/how-build/precon-call-your-own-2016-10-31
+- document_id: 03gq1ptx
+  url: https://magic.wizards.com/en/news/feature/precon-call-your-own-2016-10-31
+  page_key: magic.wizards.com/en/news/feature/precon-call-your-own-2016-10-31
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 02:56:18+00'
+  capture_id: 191572
+  wayback_url: https://web.archive.org/web/20240518025618id_/https://magic.wizards.com/en/news/feature/precon-call-your-own-2016-10-31
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: ec9fweer

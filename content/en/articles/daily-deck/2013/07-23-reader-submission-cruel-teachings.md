@@ -49,6 +49,14 @@ sources:
   captured_at: '2014-02-18 22:03:01+00'
   capture_id: 386230
   wayback_url: https://web.archive.org/web/20140218220301id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1282
+- document_id: tfpp05bw
+  url: https://magic.wizards.com/en/articles/archive/feature/reader-submission-cruel-teachings-2013-07-23
+  page_key: magic.wizards.com/en/articles/archive/feature/reader-submission-cruel-teachings-2013-07-23
+  lang: en
+  template: drupal
+  captured_at: '2022-01-21 23:56:26+00'
+  capture_id: 661621
+  wayback_url: https://web.archive.org/web/20220121235626id_/https://magic.wizards.com/en/articles/archive/feature/reader-submission-cruel-teachings-2013-07-23
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: nbggtjb7
@@ -123,7 +131,7 @@ Control decks in this vein have a tough time in the format that is Modern, so se
 
 I encourage you to send in any cool decks you may have played with or against (or any other comments or thoughts you may have about the column), using the handy link at the bottom.
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="kaisermaguss_cruel_teachings">
 <h2>KaiserMagus's Cruel Teachings</h2>
 <p class="archive-deck-subtitle">Modern – 4–0, Magic Online Daily Event</p>
 <div class="archive-deck-lists">

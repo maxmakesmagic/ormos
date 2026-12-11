@@ -50,6 +50,14 @@ sources:
   captured_at: '2013-05-17 07:25:26+00'
   capture_id: 332528
   wayback_url: https://web.archive.org/web/20130517072526id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1023
+- document_id: x2fw90c9
+  url: https://magic.wizards.com/en/articles/archive/feature/provoking-court-2012-07-25
+  page_key: magic.wizards.com/en/articles/archive/feature/provoking-court-2012-07-25
+  lang: en
+  template: drupal
+  captured_at: '2022-08-11 22:57:27+00'
+  capture_id: 660964
+  wayback_url: https://web.archive.org/web/20220811225727id_/https://magic.wizards.com/en/articles/archive/feature/provoking-court-2012-07-25
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: g94rkkdx

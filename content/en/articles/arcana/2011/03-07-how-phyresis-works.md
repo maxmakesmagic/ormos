@@ -50,6 +50,14 @@ sources:
   captured_at: '2012-11-20 17:12:03+00'
   capture_id: 370676
   wayback_url: https://web.archive.org/web/20121120171203id_/http://www.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/arcana/661
+- document_id: p5h7y9bb
+  url: https://magic.wizards.com/en/articles/archive/how-phyresis-works-2011-03-07
+  page_key: magic.wizards.com/en/articles/archive/how-phyresis-works-2011-03-07
+  lang: en
+  template: drupal
+  captured_at: '2022-08-05 23:52:48+00'
+  capture_id: 708499
+  wayback_url: https://web.archive.org/web/20220805235248id_/https://magic.wizards.com/en/articles/archive/how-phyresis-works-2011-03-07
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: g390tcd5

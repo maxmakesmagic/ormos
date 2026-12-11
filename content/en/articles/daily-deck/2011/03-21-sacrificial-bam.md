@@ -49,6 +49,14 @@ sources:
   captured_at: '2011-09-16 02:26:58+00'
   capture_id: 202949
   wayback_url: https://web.archive.org/web/20110916022658id_/http://www.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/deck/671&print=true
+- document_id: gts0j156
+  url: https://magic.wizards.com/en/articles/archive/feature/sacrificial-bam-2011-03-21
+  page_key: magic.wizards.com/en/articles/archive/feature/sacrificial-bam-2011-03-21
+  lang: en
+  template: drupal
+  captured_at: '2022-03-10 02:40:49+00'
+  capture_id: 665854
+  wayback_url: https://web.archive.org/web/20220310024049id_/https://magic.wizards.com/en/articles/archive/feature/sacrificial-bam-2011-03-21
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: me6rj908
@@ -91,7 +99,7 @@ render_recovery:
   occurrences: 33
 ---
 <section class="archive-deck" data-deck>
-<h2>Sacrificial Bam</h2>
+<a id="sacrificial_bam"></a><h2>Sacrificial Bam</h2>
 <p class="archive-deck-subtitle">Mirrodin Theme Deck</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

@@ -49,6 +49,22 @@ sources:
   captured_at: '2014-05-09 03:39:55+00'
   capture_id: 387200
   wayback_url: https://web.archive.org/web/20140509033955id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1487
+- document_id: ccf106nf
+  url: http://magic.wizards.com/en/articles/archive/feature/who-needs-lands-2014-05-06
+  page_key: magic.wizards.com/en/articles/archive/feature/who-needs-lands-2014-05-06
+  lang: en
+  template: drupal
+  captured_at: '2017-08-17 19:21:34+00'
+  capture_id: 692859
+  wayback_url: https://web.archive.org/web/20170817192134id_/http://magic.wizards.com/en/articles/archive/feature/who-needs-lands-2014-05-06
+- document_id: ccf106nf
+  url: http://magic.wizards.com/en/articles/archive/daily-deck/who-needs-lands-2014-05-06
+  page_key: magic.wizards.com/en/articles/archive/daily-deck/who-needs-lands-2014-05-06
+  lang: en
+  template: drupal
+  captured_at: '2017-08-17 19:12:21+00'
+  capture_id: 285114
+  wayback_url: https://web.archive.org/web/20170817191221id_/http://magic.wizards.com/en/articles/archive/daily-deck/who-needs-lands-2014-05-06
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: m63xj438
@@ -98,7 +114,7 @@ With other decks, you will want to play first in matches whenever possible. Howe
   
 
 <section class="archive-deck" data-deck>
-<h2>Shako's Manaless Dredge</h2>
+<a id="shakos_manaless_dredge"></a><h2>Shako's Manaless Dredge</h2>
 <p class="archive-deck-subtitle">Legacy</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

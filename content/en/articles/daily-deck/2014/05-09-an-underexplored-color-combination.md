@@ -59,6 +59,14 @@ sources:
   captured_at: '2014-05-14 09:49:45+00'
   capture_id: 387224
   wayback_url: https://web.archive.org/web/20140514094945id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1490
+- document_id: bps2jffp
+  url: https://magic.wizards.com/en/articles/archive/feature/underexplored-color-combination-2014-05-09
+  page_key: magic.wizards.com/en/articles/archive/feature/underexplored-color-combination-2014-05-09
+  lang: en
+  template: drupal
+  captured_at: '2022-08-19 17:37:25+00'
+  capture_id: 687939
+  wayback_url: https://web.archive.org/web/20220819173725id_/https://magic.wizards.com/en/articles/archive/feature/underexplored-color-combination-2014-05-09
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: bywdzbjf

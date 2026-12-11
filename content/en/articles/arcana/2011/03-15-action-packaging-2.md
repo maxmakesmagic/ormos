@@ -58,6 +58,14 @@ sources:
   captured_at: '2012-11-12 21:38:28+00'
   capture_id: 198703
   wayback_url: https://web.archive.org/web/20121112213828id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg%2Fdaily%2Farcana%2F667&print=true
+- document_id: b5a3c29b
+  url: https://magic.wizards.com/en/articles/archive/arcana/action-packaging-2011-03-15
+  page_key: magic.wizards.com/en/articles/archive/arcana/action-packaging-2011-03-15
+  lang: en
+  template: drupal
+  captured_at: '2022-08-10 22:29:53+00'
+  capture_id: 147180
+  wayback_url: https://web.archive.org/web/20220810222953id_/https://magic.wizards.com/en/articles/archive/arcana/action-packaging-2011-03-15
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: ktcyt4j7

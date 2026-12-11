@@ -50,6 +50,14 @@ sources:
   captured_at: '2005-03-02 19:58:42+00'
   capture_id: 1931664
   wayback_url: https://web.archive.org/web/20050302195842id_/http://www.wizards.com/default.asp?x=mtgcom/daily/ash12
+- document_id: ep3sqehe
+  url: https://magic.wizards.com/en/articles/archive/feature/regionals-2004-04-29
+  page_key: magic.wizards.com/en/articles/archive/feature/regionals-2004-04-29
+  lang: en
+  template: drupal
+  captured_at: '2022-05-27 00:28:27+00'
+  capture_id: 663391
+  wayback_url: https://web.archive.org/web/20220527002827id_/https://magic.wizards.com/en/articles/archive/feature/regionals-2004-04-29
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: dwy6whmx
@@ -841,7 +849,7 @@ render_recovery:
 
 ### Regionals Primer
 
-![](http://www.wizards.com/regionals/images/regionals.gif)This was a slow week for **Magic** events. While nothing much happened around the world on the previous weekend, there will be no shortage of news next week as American players are gearing up for the [Regional championships](https://web.archive.org/web/20050207063213/http://www.wizards.com/default.asp?x=events/magic/regionals) this coming Saturday.
+![](https://i.ormos.uk/d2/7f/d27f5368c08878c0274dd30aef983092bec46c30e5c324c47337fb83c4ca4941.gif)This was a slow week for **Magic** events. While nothing much happened around the world on the previous weekend, there will be no shortage of news next week as American players are gearing up for the [Regional championships](https://web.archive.org/web/20050207063213/http://www.wizards.com/default.asp?x=events/magic/regionals) this coming Saturday.
 
 Sixteen tournaments will be held across the continental United States, awarding eight invitations to Nationals each. Two more two-spot events will take place in Alaska and Puerto Rico. For most players, this is the largest and most competitive Standard tournament they will play in all year.
 
@@ -852,7 +860,7 @@ For those that need some catch-up, here's a very quick run-down of the top arche
 The most popular archetype of the day, you won't likely avoid facing this one in Regionals. Affinity decks are built almost exclusively out of *Mirrodin* and *Darksteel* cards and are set to abuse the artifact theme of these sets. Key cards for this deck are Arcbound Ravager, Skullclamp and Disciple of the Vault. Many deck lists have been adjusted to include anti-artifact hate in order to help defeat this archetype. While cards like Shatter and Viridian Shaman are helpful, often the most effective way to combat this deck is to utilize a global effect such as Damping Matrix. 
 
 <section class="archive-deck" data-deck>
-<h2>Affinity</h2>
+<a id="affinity"></a><h2>Affinity</h2>
 <p class="archive-deck-subtitle">Yuhi Kubota, winner, Tokyo Regionals #1</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -916,7 +924,7 @@ This may well be one of the top 2 or 3 decks in the field, though it is not ofte
 This deck cannot do much of anything unless it is able to generate a lot of mana, fast. Attacking its mana base with cards like Stone Rain or Death Cloud is often the most effective way to thwart its plans.
 
 <section class="archive-deck" data-deck>
-<h2>Tooth and Nail</h2>
+<a id="tooth_and_nail"></a><h2>Tooth and Nail</h2>
 <p class="archive-deck-subtitle">Takeshi Sekine, 4th place, Tokyo Regionals</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -980,7 +988,7 @@ This deck cannot do much of anything unless it is able to generate a lot of mana
 Goblin strategies used to have no late game. It was win quickly or lose the late game. Goblin Bidding variants come out almost as fast early on, but can also come back from a losing board position to win the game with a large Patriarch's Bidding. Skullclamp is very good at helping set up an even larger Bidding in the mid-game. Circle of Protection: Red and other sideboard spoilers are effective against this deck though it can still often overcome quality sideboard strategies due to its speed, consistency, and power level.
 
 <section class="archive-deck" data-deck>
-<h2>Goblin Bidding</h2>
+<a id="goblin_bidding"></a><h2>Goblin Bidding</h2>
 <p class="archive-deck-subtitle">Heiwa Rengo Edo, 9th place, Tokyo Regionals #1</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1041,7 +1049,7 @@ Goblin strategies used to have no late game. It was win quickly or lose the late
 This deck comes in mono-white and blue-white varieties. Although there are no good counterspells out there, control isn't dead. Wrath of God and Pulse of the Fields allow for a solid game against aggressive decks while cards like Eternal Dragon and Wayward Wayfarer ensure mana consistency and provide card economy. Like most control decks, this one is far more vulnerable early in the game than later on. 
 
 <section class="archive-deck" data-deck>
-<h2>W/u Control</h2>
+<a id="wu_control"></a><h2>W/u Control</h2>
 <p class="archive-deck-subtitle">Jens Doppes, 1st place, Hessen Regional, Germany</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1106,7 +1114,7 @@ Descendant of The Rock, this is the current incarnation of the black-green metag
 There are also a number of other archetypes that will certainly show up at Regionals – Astral Slide, mono-red control and land destruction among them. Whatever deck you choose to play, good luck at Regionals. 
 
 <section class="archive-deck" data-deck>
-<h2>BG Death Cloud</h2>
+<a id="bg_death_cloud"></a><h2>BG Death Cloud</h2>
 <p class="archive-deck-subtitle">Brian Kibler</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

@@ -58,6 +58,14 @@ sources:
   captured_at: '2007-01-04 01:57:25+00'
   capture_id: 1338362
   wayback_url: https://web.archive.org/web/20070104015725id_/http://www.wizards.com/default.asp?x=mtgcom/daily/bs43&amp;amp;
+- document_id: ch7axdje
+  url: https://magic.wizards.com/en/articles/archive/feature/kitchen-sink-2006-01-12
+  page_key: magic.wizards.com/en/articles/archive/feature/kitchen-sink-2006-01-12
+  lang: en
+  template: drupal
+  captured_at: '2022-05-25 07:41:28+00'
+  capture_id: 640045
+  wayback_url: https://web.archive.org/web/20220525074128id_/https://magic.wizards.com/en/articles/archive/feature/kitchen-sink-2006-01-12
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: 7kb8pygj
@@ -613,7 +621,7 @@ My [first Deck Challenge](/en/articles/intotheaether/2005/08-04-randyb-reveals-m
 
 To start with, I took a basic *Onslaught*-fueled Zombie deck and simply added Tombstone Stairwell:
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="tombstone_zombies_classic">
 <h2>Tombstone Zombies (Classic)</h2>
 <p class="archive-deck-subtitle">By Bennie Smith</p>
 <div class="archive-deck-lists">
@@ -689,7 +697,7 @@ Will *Guildpact* and *Dissension* budge people from their base green mana fixers
 
 I asked the winners and runners-up to send in their decklists and their thoughts:
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="colorgoodstuff_st_place_ravnica_block_constructed_by_justin_stiles">
 <h2>4ColorGoodstuff (1st place, Ravnica Block Constructed) by Justin Stiles</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -761,7 +769,7 @@ I asked the winners and runners-up to send in their decklists and their thoughts
 > 
 > “As for *Ravnica* block: It was fun the first week establishing what would win in an undefined environment, but now things have settled. That is always the case with an approximate 300 card pool. This deck I posted won quite well out of the gates. I designed it with help from a local friend Michael Hilton (Mikehil on MODO) and Brad Nelson (Fffreak on MODO). The next set will liven things up significantly and I hope they get *Guildpact* released fast online. I am so glad Dr. Richard Garfield got back into designing **Magic** again. This set and block is so flavorful and full of options and you know what, I can even pronounce the cards! You can use your imagination to design decks again, I like that. Being able to create in **Magic** is what makes it one of a kind, and is why I love it.”
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="glare_of_subdual_nd_place_ravnica_block_constructed_by_zyklone">
 <h2>Glare of Subdual (2nd place, Ravnica Block Constructed) by zyklone</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -821,7 +829,7 @@ I asked the winners and runners-up to send in their decklists and their thoughts
 
 zyklone preferred to let his deck speak for itself.
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="bug_dozer_th_place_ravnica_block_constructed_by_dawnyoshi">
 <h2>BUG Dozer (4th place, Ravnica Block Constructed) by dawnyoshi</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -883,7 +891,7 @@ zyklone preferred to let his deck speak for itself.
 > 
 > “The deck name I have liked the most for this is BUGdozer. The general idea came from Rolling Spoil, mainly because it's a ridiculous sorcery that blows up key lands and can usually take out a creature or two (or a saproling or 10). I got some of the ideas from Renappel's success with a B/U/G deck, but I felt it could use a few modifications. My deck tends to be less aggressive in order to cater to my preference for control. This included the addition of Dimir Doppelganger, which I think is one of the best creatures to come out of *Ravnica*. It also wrecks things like Firemane Angel and Grave-Shell Scarab. Outside of a couple of bomb monsters and some stabilizing walls, the deck is based primarily on blowing up your opponent's cards while you use cards that capitalize off of your opponent losing their creatures and resources.”
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="colorangel_th_place_ravnica_block_constructed_by_adronchik">
 <h2>4ColorAngel (4th place, Ravnica Block Constructed) by Adronchik</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

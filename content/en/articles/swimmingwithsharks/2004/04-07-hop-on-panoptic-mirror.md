@@ -58,6 +58,14 @@ sources:
   captured_at: '2005-04-24 08:37:31+00'
   capture_id: 1939154
   wayback_url: https://web.archive.org/web/20050424083731id_/http://www.wizards.com/default.asp?x=mtgcom/daily/bd118
+- document_id: 16vghg8j
+  url: https://magic.wizards.com/en/articles/archive/learning-curve/hop-panoptic-mirror-2004-04-07
+  page_key: magic.wizards.com/en/articles/archive/learning-curve/hop-panoptic-mirror-2004-04-07
+  lang: en
+  template: drupal
+  captured_at: '2022-08-14 16:47:22+00'
+  capture_id: 738158
+  wayback_url: https://web.archive.org/web/20220814164722id_/https://magic.wizards.com/en/articles/archive/learning-curve/hop-panoptic-mirror-2004-04-07
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 0az0fwjn
@@ -601,7 +609,7 @@ My friend Rich Fein had a draft that featured the Mirror and I watched him sail 
 Scott McCord has built some of the more degenerate Vintage decks on the Neutral Ground tournament scene and shared two potential lists he has been tooling for competitive play. Before Vintage fans begin flaming me about Worldgorger Dragons and Long.dec--nobody is claiming that these are the Vintage decks to beat. They are just two lists that attempt to abuse the power of Panoptic Mirror in Vintage and may have some potential.
 
 <section class="archive-deck" data-deck>
-<h2>Weld me a Mirror</h2>
+<a id="weld_me_a_mirror"></a><h2>Weld me a Mirror</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -661,7 +669,7 @@ Scott McCord has built some of the more degenerate Vintage decks on the Neutral 
 
 
 <section class="archive-deck" data-deck>
-<h2>Seven Years Bad Luck</h2>
+<a id="seven_years_bad_luck"></a><h2>Seven Years Bad Luck</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>

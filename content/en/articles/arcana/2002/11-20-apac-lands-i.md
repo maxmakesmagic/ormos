@@ -58,6 +58,14 @@ sources:
   captured_at: '2008-05-03 19:01:31+00'
   capture_id: 1867380
   wayback_url: https://web.archive.org/web/20080503190131id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/231
+- document_id: hy7ddq8r
+  url: https://magic.wizards.com/en/articles/archive/arcana/apac-lands-i-2002-11-20-0
+  page_key: magic.wizards.com/en/articles/archive/arcana/apac-lands-i-2002-11-20-0
+  lang: en
+  template: drupal
+  captured_at: '2021-09-28 06:49:29+00'
+  capture_id: 151649
+  wayback_url: https://web.archive.org/web/20210928064929id_/https://magic.wizards.com/en/articles/archive/arcana/apac-lands-i-2002-11-20-0
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: hptjcw82

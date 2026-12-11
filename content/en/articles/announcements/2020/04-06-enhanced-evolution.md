@@ -49,6 +49,14 @@ sources:
   captured_at: '2024-05-18 02:24:26+00'
   capture_id: 129965
   wayback_url: https://web.archive.org/web/20240518022426id_/https://magic.wizards.com/en/news/announcements/enhanced-evolution-2020-04-06
+- document_id: 2tbvbctp
+  url: https://magic.wizards.com/en/articles/archive/news/enhanced-evolution-2020-04-06
+  page_key: magic.wizards.com/en/articles/archive/news/enhanced-evolution-2020-04-06
+  lang: en
+  template: drupal
+  captured_at: '2021-05-02 01:58:01+00'
+  capture_id: 1096607
+  wayback_url: https://web.archive.org/web/20210502015801id_/https://magic.wizards.com/en/articles/archive/news/enhanced-evolution-2020-04-06
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: ywm8d8zk

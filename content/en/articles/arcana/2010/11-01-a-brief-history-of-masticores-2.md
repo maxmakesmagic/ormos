@@ -50,6 +50,14 @@ sources:
   captured_at: '2011-02-07 13:57:24+00'
   capture_id: 363254
   wayback_url: https://web.archive.org/web/20110207135724id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/571
+- document_id: dea1atfr
+  url: https://magic.wizards.com/en/articles/archive/arcana/brief-history-masticores-2010-11-01
+  page_key: magic.wizards.com/en/articles/archive/arcana/brief-history-masticores-2010-11-01
+  lang: en
+  template: drupal
+  captured_at: '2022-07-05 00:59:06+00'
+  capture_id: 153809
+  wayback_url: https://web.archive.org/web/20220705005906id_/https://magic.wizards.com/en/articles/archive/arcana/brief-history-masticores-2010-11-01
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: mn34cb7z

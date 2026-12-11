@@ -50,6 +50,14 @@ sources:
   captured_at: '2012-12-23 03:56:20+00'
   capture_id: 376222
   wayback_url: https://web.archive.org/web/20121223035620id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/862
+- document_id: qk04tmkv
+  url: https://magic.wizards.com/en/articles/archive/arcana/2011-judge-foils-2011-12-13
+  page_key: magic.wizards.com/en/articles/archive/arcana/2011-judge-foils-2011-12-13
+  lang: en
+  template: drupal
+  captured_at: '2022-08-13 17:41:24+00'
+  capture_id: 146479
+  wayback_url: https://web.archive.org/web/20220813174124id_/https://magic.wizards.com/en/articles/archive/arcana/2011-judge-foils-2011-12-13
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: vkcy3yz5

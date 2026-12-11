@@ -50,6 +50,14 @@ sources:
   captured_at: '2004-11-20 20:52:36+00'
   capture_id: 1938856
   wayback_url: https://web.archive.org/web/20041120205236id_/http://www.wizards.com/default.asp?x=mtgcom/daily/bd112,,pt,0
+- document_id: 1md60618
+  url: https://magic.wizards.com/en/articles/archive/learning-curve/take-two-2004-02-25
+  page_key: magic.wizards.com/en/articles/archive/learning-curve/take-two-2004-02-25
+  lang: en
+  template: drupal
+  captured_at: '2022-08-09 07:49:18+00'
+  capture_id: 738484
+  wayback_url: https://web.archive.org/web/20220809074918id_/https://magic.wizards.com/en/articles/archive/learning-curve/take-two-2004-02-25
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 9xbk0en3
@@ -1381,7 +1389,7 @@ One of the loneliest times in a **Magic** competitor's life is during the deck c
 The questions don't end and are not always as clear as the ones above. Sometimes they are much less obvious, having to do with the synergy of the whole deck as opposed to individual card choices. Grand Prix: Detroit semi-finalist Josh Ravitz played in a PTQ this past weekend and decided that he had built his deck incorrectly after his first round loss in an eight round tournament:
 
 <section class="archive-deck" data-deck>
-<h2>Josh Ravitz</h2>
+<a id="josh_ravitz"></a><h2>Josh Ravitz</h2>
 <p class="archive-deck-subtitle">Edison, NJ PTQ: San Diego Sealed Deck</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1606,7 +1614,7 @@ That is not to say that you can expect Josh Ravitz to pass you a Loxodon Warhamm
 After dispatching his quarter-finals opponent, Josh found himself in the semis for the second time in as many weeks. He faced off against Johnson Wong and his black-white flying deck:
 
 <section class="archive-deck" data-deck>
-<h2>Johnson Wong</h2>
+<a id="johnson_wong"></a><h2>Johnson Wong</h2>
 <p class="archive-deck-subtitle">Edison, NJ PTQ: San Diego Top 8 Draft Deck</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

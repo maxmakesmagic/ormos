@@ -58,6 +58,14 @@ sources:
   captured_at: '2008-05-03 18:50:42+00'
   capture_id: 1857220
   wayback_url: https://web.archive.org/web/20080503185042id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1469
+- document_id: daeg4gv3
+  url: https://magic.wizards.com/en/articles/archive/magic-holiday-cookie-contest-2007-11-27
+  page_key: magic.wizards.com/en/articles/archive/magic-holiday-cookie-contest-2007-11-27
+  lang: en
+  template: drupal
+  captured_at: '2022-05-28 19:21:32+00'
+  capture_id: 774419
+  wayback_url: https://web.archive.org/web/20220528192132id_/https://magic.wizards.com/en/articles/archive/magic-holiday-cookie-contest-2007-11-27
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: pby4res9

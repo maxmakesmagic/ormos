@@ -50,6 +50,14 @@ sources:
   captured_at: '2013-06-25 05:29:25+00'
   capture_id: 189598
   wayback_url: https://web.archive.org/web/20130625052925id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1259&print=true
+- document_id: 3xbmb73a
+  url: https://magic.wizards.com/en/articles/archive/feature/d14-release-dates-2013-06-20
+  page_key: magic.wizards.com/en/articles/archive/feature/d14-release-dates-2013-06-20
+  lang: en
+  template: drupal
+  captured_at: '2022-06-25 05:04:17+00'
+  capture_id: 616890
+  wayback_url: https://web.archive.org/web/20220625050417id_/https://magic.wizards.com/en/articles/archive/feature/d14-release-dates-2013-06-20
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 4sj25chc

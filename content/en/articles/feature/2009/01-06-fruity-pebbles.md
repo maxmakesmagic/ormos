@@ -50,6 +50,14 @@ sources:
   captured_at: '2017-08-16 05:56:42+00'
   capture_id: 627973
   wayback_url: https://web.archive.org/web/20170816055642id_/http://magic.wizards.com/en/articles/archive/feature/fruity-pebbles-2009-01-06
+- document_id: kqphz960
+  url: https://magic.wizards.com/en/news/feature/fruity-pebbles-2009-01-06
+  page_key: magic.wizards.com/en/news/feature/fruity-pebbles-2009-01-06
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 04:07:43+00'
+  capture_id: 183935
+  wayback_url: https://web.archive.org/web/20240518040743id_/https://magic.wizards.com/en/news/feature/fruity-pebbles-2009-01-06
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: f2tzy9dj

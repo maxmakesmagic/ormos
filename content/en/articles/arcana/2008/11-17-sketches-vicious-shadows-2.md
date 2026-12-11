@@ -50,6 +50,14 @@ sources:
   captured_at: '2009-06-04 07:28:42+00'
   capture_id: 351245
   wayback_url: https://web.archive.org/web/20090604072842id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1722
+- document_id: dtgt1j31
+  url: https://magic.wizards.com/en/articles/archive/arcana/sketches-vicious-shadows-2008-11-17
+  page_key: magic.wizards.com/en/articles/archive/arcana/sketches-vicious-shadows-2008-11-17
+  lang: en
+  template: drupal
+  captured_at: '2022-05-17 19:59:16+00'
+  capture_id: 213658
+  wayback_url: https://web.archive.org/web/20220517195916id_/https://magic.wizards.com/en/articles/archive/arcana/sketches-vicious-shadows-2008-11-17
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: msavv9bn

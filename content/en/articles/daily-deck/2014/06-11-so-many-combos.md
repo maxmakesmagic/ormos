@@ -49,6 +49,14 @@ sources:
   captured_at: '2022-08-12 01:55:16+00'
   capture_id: 281234
   wayback_url: https://web.archive.org/web/20220812015516id_/https://magic.wizards.com/en/articles/archive/daily-deck/so-many-combos-2014-06-11
+- document_id: sn1wpsqm
+  url: http://magic.wizards.com/en/articles/archive/feature/so-many-combos-2014-06-11
+  page_key: magic.wizards.com/en/articles/archive/feature/so-many-combos-2014-06-11
+  lang: en
+  template: drupal
+  captured_at: '2017-08-17 15:04:32+00'
+  capture_id: 681532
+  wayback_url: https://web.archive.org/web/20170817150432id_/http://magic.wizards.com/en/articles/archive/feature/so-many-combos-2014-06-11
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: ebmq9qzw

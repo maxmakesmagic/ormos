@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-05-19 14:52:58+00'
   capture_id: 384907
   wayback_url: https://web.archive.org/web/20130519145258id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1150
+- document_id: 6vbmbv8r
+  url: https://magic.wizards.com/en/articles/archive/feature/reaver-parade-2013-01-18
+  page_key: magic.wizards.com/en/articles/archive/feature/reaver-parade-2013-01-18
+  lang: en
+  template: drupal
+  captured_at: '2022-05-20 03:34:49+00'
+  capture_id: 661662
+  wayback_url: https://web.archive.org/web/20220520033449id_/https://magic.wizards.com/en/articles/archive/feature/reaver-parade-2013-01-18
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: tn59ehht
@@ -107,7 +115,7 @@ If you're looking to go over the top with a deck that gives you plenty of time t
   
 
 <section class="archive-deck" data-deck>
-<h2>PillPallPoll's Lifegain Populate</h2>
+<a id="pillpallpolls_lifegain_populate"></a><h2>PillPallPoll's Lifegain Populate</h2>
 <p class="archive-deck-subtitle">Standard – 4–0 Daily Event #4843861</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

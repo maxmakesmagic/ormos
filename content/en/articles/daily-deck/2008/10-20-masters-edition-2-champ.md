@@ -49,6 +49,14 @@ sources:
   captured_at: '2009-06-04 07:46:04+00'
   capture_id: 389021
   wayback_url: https://web.archive.org/web/20090604074604id_/http://www.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/deck/41
+- document_id: xknxdphm
+  url: https://magic.wizards.com/en/articles/archive/feature/masters-edition-2-champ-2008-10-20
+  page_key: magic.wizards.com/en/articles/archive/feature/masters-edition-2-champ-2008-10-20
+  lang: en
+  template: drupal
+  captured_at: '2021-10-21 15:32:45+00'
+  capture_id: 645730
+  wayback_url: https://web.archive.org/web/20211021153245id_/https://magic.wizards.com/en/articles/archive/feature/masters-edition-2-champ-2008-10-20
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 3jz0z7b9
@@ -365,7 +373,7 @@ render_recovery:
   occurrences: 1
 ---
 <section class="archive-deck" data-deck>
-<h2>Izzvergg</h2>
+<a id="izzvergg"></a><h2>Izzvergg</h2>
 <p class="archive-deck-subtitle">Masters Edition 2 Draft</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

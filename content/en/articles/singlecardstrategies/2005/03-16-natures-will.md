@@ -58,6 +58,14 @@ sources:
   captured_at: '2005-11-29 04:20:34+00'
   capture_id: 1931112
   wayback_url: https://web.archive.org/web/20051129042034id_/http://wizards.com/default.asp?x=mtgcom/daily/as58
+- document_id: h0ymmqtb
+  url: https://magic.wizards.com/en/articles/archive/feature/natures-will-2005-03-16
+  page_key: magic.wizards.com/en/articles/archive/feature/natures-will-2005-03-16
+  lang: en
+  template: drupal
+  captured_at: '2022-05-21 16:53:34+00'
+  capture_id: 649468
+  wayback_url: https://web.archive.org/web/20220521165334id_/https://magic.wizards.com/en/articles/archive/feature/natures-will-2005-03-16
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: k2y0dd8k
@@ -669,7 +677,7 @@ As I've already mentioned, Nature's Will is a lot like Pygmy Hippo. Taking a cue
 Aggravated Assault is probably the single coolest card I see working with the Nature's Will, so I've made a casual Online Extended deck that tries to use some of the principles I've mentioned in the article.
 
 <section class="archive-deck" data-deck>
-<h2>Nature's Will</h2>
+<a id="natures_will"></a><h2>Nature's Will</h2>
 <p class="archive-deck-subtitle">Casual Online Extended Deck</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

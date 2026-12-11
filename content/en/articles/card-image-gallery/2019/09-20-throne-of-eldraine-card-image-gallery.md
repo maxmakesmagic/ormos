@@ -49,6 +49,38 @@ sources:
   captured_at: '2024-05-18 02:28:35+00'
   capture_id: 160253
   wayback_url: https://web.archive.org/web/20240518022835id_/https://magic.wizards.com/en/news/card-image-gallery/throne-of-eldraine-card-image-gallery
+- document_id: j6ch5sqf
+  url: https://magic.wizards.com/en/articles/archive/card-image-gallery/throne-eldraine
+  page_key: magic.wizards.com/en/articles/archive/card-image-gallery/throne-eldraine
+  lang: en
+  template: drupal
+  captured_at: '2022-10-17 06:13:33+00'
+  capture_id: 252449
+  wayback_url: https://web.archive.org/web/20221017061333id_/https://magic.wizards.com/en/articles/archive/card-image-gallery/throne-eldraine
+- document_id: j6ch5sqf
+  url: https://magic.wizards.com/en/articles/archive/card-image-gallery/throne-eldraine?bi
+  page_key: magic.wizards.com/en/articles/archive/card-image-gallery/throne-eldraine?bi
+  lang: en
+  template: drupal
+  captured_at: '2021-12-02 11:01:13+00'
+  capture_id: 252468
+  wayback_url: https://web.archive.org/web/20211202110113id_/https://magic.wizards.com/en/articles/archive/card-image-gallery/throne-eldraine?bi
+- document_id: j6ch5sqf
+  url: https://magic.wizards.com/en/articles/archive/card-image-gallery/throne-eldraine?fart
+  page_key: magic.wizards.com/en/articles/archive/card-image-gallery/throne-eldraine?fart
+  lang: en
+  template: drupal
+  captured_at: '2020-11-12 01:51:35+00'
+  capture_id: 252469
+  wayback_url: https://web.archive.org/web/20201112015135id_/https://magic.wizards.com/en/articles/archive/card-image-gallery/throne-eldraine?fart
+- document_id: j6ch5sqf
+  url: https://magic.wizards.com/en/articles/archive/card-image-gallery/throne-eldraine?m
+  page_key: magic.wizards.com/en/articles/archive/card-image-gallery/throne-eldraine?m
+  lang: en
+  template: drupal
+  captured_at: '2022-07-27 19:34:52+00'
+  capture_id: 252471
+  wayback_url: https://web.archive.org/web/20220727193452id_/https://magic.wizards.com/en/articles/archive/card-image-gallery/throne-eldraine?m
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 8243gbbd

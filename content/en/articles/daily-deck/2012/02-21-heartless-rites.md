@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-05-20 12:30:33+00'
   capture_id: 392897
   wayback_url: https://web.archive.org/web/20130520123033id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/912
+- document_id: 3pb929dw
+  url: http://magic.wizards.com/en/articles/archive/feature/heartless-rites-2012-02-21
+  page_key: magic.wizards.com/en/articles/archive/feature/heartless-rites-2012-02-21
+  lang: en
+  template: drupal
+  captured_at: '2016-08-20 23:27:00+00'
+  capture_id: 633820
+  wayback_url: https://web.archive.org/web/20160820232700id_/http://magic.wizards.com/en/articles/archive/feature/heartless-rites-2012-02-21
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 7bnty74b
@@ -111,7 +119,7 @@ However, the strength of Ali's deck lies in its variety of plans. If the pieces 
 Could this mashup of two Standard decks begin to turn the Standard format on its head? Ali's 11th-place finish has pushed the deck out into the spotlight—now it's your turn to give it a try and see what you can do with it!
 
 <section class="archive-deck" data-deck>
-<h2>Ali Aintrazi's Heartless Rites</h2>
+<a id="ali_aintrazis_heartless_rites"></a><h2>Ali Aintrazi's Heartless Rites</h2>
 <p class="archive-deck-subtitle">Standard – StarCityGames.com Open Series Charlotte</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

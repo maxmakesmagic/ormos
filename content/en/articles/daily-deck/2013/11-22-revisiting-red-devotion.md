@@ -59,6 +59,14 @@ sources:
   captured_at: '2022-01-18 19:24:24+00'
   capture_id: 280680
   wayback_url: https://web.archive.org/web/20220118192424id_/https://magic.wizards.com/en/articles/archive/daily-deck/revisiting-red-devotion-2013-11-15
+- document_id: rj12xcdp
+  url: https://magic.wizards.com/en/articles/archive/feature/revisiting-red-devotion-2013-11-22
+  page_key: magic.wizards.com/en/articles/archive/feature/revisiting-red-devotion-2013-11-22
+  lang: en
+  template: drupal
+  captured_at: '2022-08-16 22:26:02+00'
+  capture_id: 664008
+  wayback_url: https://web.archive.org/web/20220816222602id_/https://magic.wizards.com/en/articles/archive/feature/revisiting-red-devotion-2013-11-22
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: d9az077b
@@ -114,7 +122,7 @@ Ben tinkered with the sideboard with the express purpose of bringing the beats, 
 
 This deck is more metagame-dependent than many, just because the value of Hammer of Purphoros, Purphoros himself, and Stormbreath Dragon can vary wildly, but it's definitely powerful enough to be worth looking at it if you are sick of losing to Sphinx's Revelation (which I'm not sick of casting yet, by the way). 
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="team_cfbs_devotion_to_red">
 <h2>Team CFB's Devotion to Red</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">

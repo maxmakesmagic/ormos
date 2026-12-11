@@ -49,6 +49,22 @@ sources:
   captured_at: '2022-07-03 04:11:17+00'
   capture_id: 273636
   wayback_url: https://web.archive.org/web/20220703041117id_/https://magic.wizards.com/en/articles/archive/daily-deck/ask-wizards-2014-02-24
+- document_id: 0e42h4xj
+  url: https://magic.wizards.com/en/articles/archive/feature/ask-wizards-2014-02-25
+  page_key: magic.wizards.com/en/articles/archive/feature/ask-wizards-2014-02-25
+  lang: en
+  template: drupal
+  captured_at: '2022-07-05 06:05:19+00'
+  capture_id: 607526
+  wayback_url: https://web.archive.org/web/20220705060519id_/https://magic.wizards.com/en/articles/archive/feature/ask-wizards-2014-02-25
+- document_id: 0e42h4xj
+  url: https://magic.wizards.com/en/articles/archive/feature/ask-wizards-2014-02-25-0
+  page_key: magic.wizards.com/en/articles/archive/feature/ask-wizards-2014-02-25-0
+  lang: en
+  template: drupal
+  captured_at: '2022-01-24 19:05:27+00'
+  capture_id: 607527
+  wayback_url: https://web.archive.org/web/20220124190527id_/https://magic.wizards.com/en/articles/archive/feature/ask-wizards-2014-02-25-0
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: q6c1q4rb

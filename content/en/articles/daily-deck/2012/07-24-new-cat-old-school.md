@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-05-16 06:01:50+00'
   capture_id: 383725
   wayback_url: https://web.archive.org/web/20130516060150id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1022
+- document_id: cs6s9tem
+  url: https://magic.wizards.com/en/articles/archive/feature/new-cat-old-school-2012-07-24
+  page_key: magic.wizards.com/en/articles/archive/feature/new-cat-old-school-2012-07-24
+  lang: en
+  template: drupal
+  captured_at: '2021-10-26 01:40:31+00'
+  capture_id: 649616
+  wayback_url: https://web.archive.org/web/20211026014031id_/https://magic.wizards.com/en/articles/archive/feature/new-cat-old-school-2012-07-24
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: hfehqvz6
@@ -105,7 +113,7 @@ Austin took the old standby in Red-Green Aggro and converted into something with
 
 Thragtusk makes another appearance and this time without the aid of Green Sun's Zenith. That spells wonderful things for this card's future, as it is not just being seen as a one-of utility target. Here, it offers a robust late game and one of the most powerful synergies you will find in Restoration Angel. With the Angel flickering a Thragtusk, you get both a 3/3 and 5 life, not to mention the 5/3 remains in play, likely dodging some removal spell. That alone has me excited by these two colors together and you should look for this style of list to be a player in the near future!
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="austin_fritzs_green-white_aggro">
 <h2>Austin Fritz's Green-White Aggro</h2>
 <p class="archive-deck-subtitle">Legacy – StarCityGames Open, St. Louis</p>
 <div class="archive-deck-lists">

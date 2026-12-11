@@ -59,6 +59,14 @@ sources:
   captured_at: '2021-10-16 19:01:22+00'
   capture_id: 1130602
   wayback_url: https://web.archive.org/web/20211016190122id_/https://magic.wizards.com/en/articles/archive/perilous-research/building-blocks-block-2013-05-01
+- document_id: 5d9kt7c3
+  url: https://magic.wizards.com/en/articles/archive/top-decks/building-blocks-block-2013-05-02
+  page_key: magic.wizards.com/en/articles/archive/top-decks/building-blocks-block-2013-05-02
+  lang: en
+  template: drupal
+  captured_at: '2022-05-21 03:32:57+00'
+  capture_id: 1205542
+  wayback_url: https://web.archive.org/web/20220521033257id_/https://magic.wizards.com/en/articles/archive/top-decks/building-blocks-block-2013-05-02
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: 3kgfkdj1
@@ -175,7 +183,7 @@ I'm getting ahead of myself. Let me set the stage. Last weekend, my wife had som
 We looked at the most recent daily events in hopes of finding a worthwhile decklist to battle with. Over and over we saw Esper decks dominating tournaments. The Esper deck looked particularly strong, so we figured we'd throw that together. Here's the list for reference:
 
 <section class="archive-deck" data-deck>
-<h2>Paella's Esper</h2>
+<a id="paellas_esper"></a><h2>Paella's Esper</h2>
 <p class="archive-deck-subtitle">Block Constructed</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -251,7 +259,7 @@ We looked at the most recent daily events in hopes of finding a worthwhile deckl
 Lewis looked at the deck. Not particularly satisfied with it, he immediately went to the drawing board. "You know what crushes these Esper decks? An Esper Deck with Rakdos's Return and Dispel." He opened up a five-color Block Constructed deck he had previously saved, cut a few cards, added a few cards, thought for a few seconds, cut another few cards, added some more, laughed for a little while, and asked what I thought of this: 
 
 <section class="archive-deck" data-deck>
-<h2>Lewis Laskin (LewLaskin)'s Five Color</h2>
+<a id="lewis_laskin_lewlaskins_five_color"></a><h2>Lewis Laskin (LewLaskin)'s Five Color</h2>
 <p class="archive-deck-subtitle">Block Constructed – 1st Place, Magic Online Premier Event, April 28</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -332,7 +340,7 @@ Long after I fell asleep, Lew went on to win the Premier Event with ease thanks 
 Upon waking up and seeing that Lew had won the Premier Event, I immediately became enthralled with the Block Constructed format. The "best" decks are established, but the format is still in its infancy to the degree that a wise enough deck builder can make a metagame call like Lew's and dominate a tournament. Let's take a look at the current big contenders in *Return to Ravnica* Block Constructed: 
 
 <section class="archive-deck" data-deck>
-<h2>klaid26's Red</h2>
+<a id="klaids_red"></a><h2>klaid26's Red</h2>
 <p class="archive-deck-subtitle">Block Constructed – 3–1, Daily Event April 27</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -475,7 +483,7 @@ The Esper deck drowns its opponent in card advantage. The deck plays similarly t
   
 
 <section class="archive-deck" data-deck>
-<h2>keitattt's Zoo</h2>
+<a id="keitattts_zoo"></a><h2>keitattt's Zoo</h2>
 <p class="archive-deck-subtitle">Block Constructed – 3rd Place, Premier Event April 26</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -543,7 +551,7 @@ The *Return to Ravnica* Block Constructed Zoo deck has been popping up every now
   
 
 <section class="archive-deck" data-deck>
-<h2>paw561's Midrange Naya</h2>
+<a id="paws_midrange_naya"></a><h2>paw561's Midrange Naya</h2>
 <p class="archive-deck-subtitle">Block Constructed – 4th Place, Premier Event April 26</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -622,7 +630,7 @@ The midrange Naya deck is an establish playmaker in *Return to Ravnica* Block Co
   
 
 <section class="archive-deck" data-deck>
-<h2>davidofv's Borzhov</h2>
+<a id="davidofvs_borzhov"></a><h2>davidofv's Borzhov</h2>
 <p class="archive-deck-subtitle">Block Constructed – 8th Place, Premier Event April 26</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

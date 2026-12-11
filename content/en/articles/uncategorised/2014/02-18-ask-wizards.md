@@ -56,6 +56,30 @@ sources:
   captured_at: '2014-03-06 13:15:46+00'
   capture_id: 321963
   wayback_url: https://web.archive.org/web/20140306131546id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/activity/1432
+- document_id: 95nhh2pr
+  url: https://magic.wizards.com/en/articles/archive/daily-deck/ask-wizards-2014-02-17
+  page_key: magic.wizards.com/en/articles/archive/daily-deck/ask-wizards-2014-02-17
+  lang: en
+  template: drupal
+  captured_at: '2022-07-06 14:18:43+00'
+  capture_id: 273635
+  wayback_url: https://web.archive.org/web/20220706141843id_/https://magic.wizards.com/en/articles/archive/daily-deck/ask-wizards-2014-02-17
+- document_id: 5eqp13h4
+  url: https://magic.wizards.com/en/articles/archive/feature/ask-wizards-2014-02-18
+  page_key: magic.wizards.com/en/articles/archive/feature/ask-wizards-2014-02-18
+  lang: en
+  template: drupal
+  captured_at: '2022-06-26 02:32:09+00'
+  capture_id: 607524
+  wayback_url: https://web.archive.org/web/20220626023209id_/https://magic.wizards.com/en/articles/archive/feature/ask-wizards-2014-02-18
+- document_id: 5eqp13h4
+  url: https://magic.wizards.com/en/articles/archive/feature/ask-wizards-2014-02-18-0
+  page_key: magic.wizards.com/en/articles/archive/feature/ask-wizards-2014-02-18-0
+  lang: en
+  template: drupal
+  captured_at: '2022-01-26 11:37:32+00'
+  capture_id: 607525
+  wayback_url: https://web.archive.org/web/20220126113732id_/https://magic.wizards.com/en/articles/archive/feature/ask-wizards-2014-02-18-0
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: r2krapk2

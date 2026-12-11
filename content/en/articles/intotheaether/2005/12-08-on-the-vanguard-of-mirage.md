@@ -50,6 +50,14 @@ sources:
   captured_at: '2007-03-16 21:05:20+00'
   capture_id: 1945724
   wayback_url: https://web.archive.org/web/20070316210520id_/http://www.wizards.com/default.asp?x=mtgcom/daily/bs38
+- document_id: 2fzkxcfs
+  url: https://magic.wizards.com/en/articles/archive/feature/vanguard-mirage-2005-12-08
+  page_key: magic.wizards.com/en/articles/archive/feature/vanguard-mirage-2005-12-08
+  lang: en
+  template: drupal
+  captured_at: '2022-01-25 07:56:42+00'
+  capture_id: 688461
+  wayback_url: https://web.archive.org/web/20220125075642id_/https://magic.wizards.com/en/articles/archive/feature/vanguard-mirage-2005-12-08
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: dxykpqjv
@@ -457,7 +465,7 @@ Also, I'd like to extend my congrats to ***Magic** Online* Worlds Qualifier winn
 
 One of the things that always excites me about release events is the opportunity to play with two new [Vanguard](/en/articles/faq/2005/04-28-magic-online-vanguard) avatars. A wise man once said, a Vanguard game is like a box of chocolates—you never know what you're gonna get. Designing decks around Vanguard avatars are intriguing puzzles because you start with a blank slate: you're not tied to a particular color, so you're limited only by your imagination and the available card pool. When writing up overviews for set release, I like to come up with deck ideas for each avatar in order to get the creative juices flowing. Then, once the set releases and I have the avatars available, it's fun to run 'em to see whether the deck idea works or whether it crashes and burns. Monday I got to try out the decks I suggested last week, and I decided to give the participation avatar, Stalking Tiger, a whirl first.
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="stalking_nicedraftdec_vanguard_standard_by_bennie_smith">
 <h2>Stalking NiceDraft.dec (Vanguard Standard) by Bennie Smith</h2>
 <p class="archive-deck-subtitle">Avatar – Stalking Tiger</p>
 <div class="archive-deck-lists">
@@ -592,7 +600,7 @@ Next up, Frenetic Efreet! I have to admit I'm a little nervous about how this on
 
 My opening hand has a Sacred Foundry, a Sunhome, and some weenies. A keeper. As I play things out though, I start to notice: all I'm drawing is forests as lands. Did I splash green into the deck? I take a peek and realize an error: instead of 16 plains, somehow I put 16 forests. I guess I'm just a green mage at heart, even my subconscious conspires to slip forests into my decks. I then take this corrected version into battle:
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="frenetic_ww_vanguard_standard_by_bennie_smith">
 <h2>Frenetic WW (Vanguard Standard) By Bennie Smith</h2>
 <p class="archive-deck-subtitle">Avatar - Frenetic Efreet</p>
 <div class="archive-deck-lists">

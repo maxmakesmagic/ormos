@@ -68,6 +68,14 @@ sources:
   captured_at: '2022-01-19 05:39:54+00'
   capture_id: 721380
   wayback_url: https://web.archive.org/web/20220119053954id_/https://magic.wizards.com/en/articles/archive/latest-developments/extending-invitation-2007-08-10
+- document_id: vq5bnx5v
+  url: https://magic.wizards.com/en/articles/archive/extending-invitation-2007-08-10
+  page_key: magic.wizards.com/en/articles/archive/extending-invitation-2007-08-10
+  lang: en
+  template: drupal
+  captured_at: '2022-08-17 15:58:26+00'
+  capture_id: 599704
+  wayback_url: https://web.archive.org/web/20220817155826id_/https://magic.wizards.com/en/articles/archive/extending-invitation-2007-08-10
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: 5f47pry9
@@ -1192,7 +1200,7 @@ With that out of the way, let's get to this week's theme with a couple lists of 
 I dug through my old boxes of decks—at home, at work, and even my virtual boxes of decks online—and unearthed these five beauties. These are examples of what I like to play for fun.
 
 <section class="archive-deck" data-deck>
-<h2>Townsfolk</h2>
+<a id="townsfolk"></a><h2>Townsfolk</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -1260,7 +1268,7 @@ I dug through my old boxes of decks—at home, at work, and even my virtual boxe
 "Townsfolk" used to be a supported creature type. My brother and I built three longboxes full of tribe-based decks back before I got married; we worked on them on and off for a couple years during the time of *Tempest* and *Urza's Saga*. The Townsfolk deck was my favorite and I kept playing it, eventually powering it up with a Sol Ring and a few dual lands. I took it to several casual sessions at the Pitt Student Union, and even submitted it to the Auction of the People for the **Magic** Invitational one year (it wasn't chosen, but was a runner-up).
 
 <section class="archive-deck" data-deck>
-<h2>The &quot;2&quot; Deck</h2>
+<a id="the__deck"></a><h2>The &quot;2&quot; Deck</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (61)</h3>
@@ -1316,7 +1324,7 @@ The "2" Deck is from another deckbuilding experiment my brother and my roommate 
 I remember my deck being the best of the three we built; my brother's was based on the awesome combo of Caribou Range and Goblin Lyre, and my roommate's deck contained the card Fortified Area in multiples.
 
 <section class="archive-deck" data-deck>
-<h2>Rickety Town</h2>
+<a id="rickety_town"></a><h2>Rickety Town</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -1385,7 +1393,7 @@ Rickety Town—named after a stage in the upright arcade shooter CarnEvil—was 
 I made the Top 4 of the one PTQ I played this deck in. I still remember the game-three semifinal loss—I Force of Willed an early Duress, pitching my only creature to protect my Survival, then proceeded to draw two more Survivals and no creatures before being killed by Hatred. Man, I can't believe I'm telling a bad beat story in my column. Moving on...
 
 <section class="archive-deck" data-deck>
-<h2>Infernal Genesis</h2>
+<a id="infernal_genesis"></a><h2>Infernal Genesis</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -1431,7 +1439,7 @@ I made the Top 4 of the one PTQ I played this deck in. I still remember the game
 This deck was built more recently—after I started working in R&D. Brian Schneider wanted some decks to take to local in-store casual game nights incognito, so I asked him to name cards to build around. His answers were Wild Research and Infernal Genesis. I latched onto the latter deck and have played it several times both against strangers at game stores and other Wizards employees.
 
 <section class="archive-deck" data-deck>
-<h2>Arcum’s Toolbox</h2>
+<a id="arcums_toolbox"></a><h2>Arcum’s Toolbox</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>

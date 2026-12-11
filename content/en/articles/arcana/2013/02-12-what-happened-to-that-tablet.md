@@ -50,6 +50,14 @@ sources:
   captured_at: '2014-02-15 12:14:00+00'
   capture_id: 336576
   wayback_url: https://web.archive.org/web/20140215121400id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1167
+- document_id: x51s7jnt
+  url: https://magic.wizards.com/en/articles/archive/arcana/what-happened-tablet-2013-02-12
+  page_key: magic.wizards.com/en/articles/archive/arcana/what-happened-tablet-2013-02-12
+  lang: en
+  template: drupal
+  captured_at: '2022-10-01 15:17:42+00'
+  capture_id: 220001
+  wayback_url: https://web.archive.org/web/20221001151742id_/https://magic.wizards.com/en/articles/archive/arcana/what-happened-tablet-2013-02-12
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: dxdqt9xb

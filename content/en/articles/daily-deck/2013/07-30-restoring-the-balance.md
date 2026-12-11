@@ -49,6 +49,14 @@ sources:
   captured_at: '2014-05-08 21:05:43+00'
   capture_id: 386261
   wayback_url: https://web.archive.org/web/20140508210543id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1287
+- document_id: 1081gtj8
+  url: https://magic.wizards.com/en/articles/archive/feature/restoring-balance-2013-07-30
+  page_key: magic.wizards.com/en/articles/archive/feature/restoring-balance-2013-07-30
+  lang: en
+  template: drupal
+  captured_at: '2022-08-14 04:09:25+00'
+  capture_id: 663640
+  wayback_url: https://web.archive.org/web/20220814040925id_/https://magic.wizards.com/en/articles/archive/feature/restoring-balance-2013-07-30
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: yfyxf6hb
@@ -109,7 +117,7 @@ That casting cost restriction applies to the sideboard as well, where Ingot Chew
 
 If you want a deck that feels (and plays) dramatically different from everything else that's going on, this can certainly restore your interest in Modern. All it's trying to do is Armageddon, Wrath of God, and Mind Twist both players, and who doesn't want to cast that trio of powerhouses? 
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="spanky_kcs_restore_balance">
 <h2>Spanky_kc's Restore Balance</h2>
 <p class="archive-deck-subtitle">Modern – 4–0, Magic Online Daily Event</p>
 <div class="archive-deck-lists">

@@ -59,6 +59,14 @@ sources:
   captured_at: '2013-12-03 14:44:31+00'
   capture_id: 671218
   wayback_url: https://web.archive.org/web/20131203144431id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/pr/275
+- document_id: e7wynjhd
+  url: https://magic.wizards.com/en/articles/archive/top-decks/tgif-tomorrow-2013-11-28
+  page_key: magic.wizards.com/en/articles/archive/top-decks/tgif-tomorrow-2013-11-28
+  lang: en
+  template: drupal
+  captured_at: '2021-10-18 19:36:31+00'
+  capture_id: 1210392
+  wayback_url: https://web.archive.org/web/20211018193631id_/https://magic.wizards.com/en/articles/archive/top-decks/tgif-tomorrow-2013-11-28
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: 8cpamstj
@@ -101,11 +109,11 @@ Every Friday, tens of thousands of **Magic** players descend upon local gaming s
 
 Today, we'll be discussing everything FNM: We'll be taking a look at some new and exciting decks you might want to test drive at this Friday's events. Then, we'll take a look at some of the more established decks in the format and talk about changes that have been experimented with successfully in the last few weeks. Finally, we'll talk about interesting cards that seem well-suited for the current format; we can ignite this creative spark and work on exciting new strategies.
 
-![](http://archive.wizards.com/mtg/images/widgets/storelocator/fnm.png)
+![](https://i.ormos.uk/6b/6f/6b6f17bce2e891566e479280a30a5cbe41354c28d8c9f615bd7ca238d28358d8.png)
 
 Find an FNM Near You!
 
-![](http://archive.wizards.com/mtg/images/widgets/storelocator/EN_LargeStoreLocatorGOButton_Static.png)
+![](https://i.ormos.uk/99/2a/992a23607a652585b77e78194c845817398a9d553e5a0697b602f070dc562f84.png)
 
 Let's start by looking at some of the newer decks that have been popping up recently. New strategies are always exciting at FNM. Small fields often allow new and/or unknown quantities to catch people off guard. New decks rise above stale local metagames and encourage the rest of the players to adapt, often resulting in a healthy shift in format focus that keeps things exciting for everyone from week to week. Most importantly, new decks are fun. It's like driving a new car or playing with a new toy. There's something magically thrilling about playing sanctioned **Magic** with an untested deck, especially in a live tournament. 
 

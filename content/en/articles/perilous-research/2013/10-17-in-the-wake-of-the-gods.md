@@ -49,6 +49,14 @@ sources:
   captured_at: '2014-02-19 09:11:35+00'
   capture_id: 671189
   wayback_url: https://web.archive.org/web/20140219091135id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/pr/269
+- document_id: gqgfnjkq
+  url: https://magic.wizards.com/en/articles/archive/top-decks/wake-gods-2013-10-17
+  page_key: magic.wizards.com/en/articles/archive/top-decks/wake-gods-2013-10-17
+  lang: en
+  template: drupal
+  captured_at: '2021-10-21 03:20:58+00'
+  capture_id: 1210671
+  wayback_url: https://web.archive.org/web/20211021032058id_/https://magic.wizards.com/en/articles/archive/top-decks/wake-gods-2013-10-17
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: rhsz4w7m
@@ -184,7 +192,7 @@ Thassa, God of the Sea | Art by [Jason Chan](https://web.archive.org/web/2013101
 In the wake of Mono-Blue Devotion's massive success we can expect decks with a lot of spot removal or Supreme Verdict to be especially well positioned going forward. The Blue deck is very strong against other aggressive and midrange strategies, but it's weak to decks that can control its devotion. Let's take a look at the most successful decks from **Magic Online** since Pro Tour *Theros*: 
 
 <section class="archive-deck" data-deck>
-<h2>eyalorel's Mono-Red</h2>
+<a id="eyalorels_mono-red"></a><h2>eyalorel's Mono-Red</h2>
 <p class="archive-deck-subtitle">Standard – 4–0, Magic Online Daily #6074425</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -246,7 +254,7 @@ Red decks will be a force to be reckoned with for the remainder of *Theros* Stan
   
 
 <section class="archive-deck" data-deck>
-<h2>JPablo's Esper Control</h2>
+<a id="jpablos_esper_control"></a><h2>JPablo's Esper Control</h2>
 <p class="archive-deck-subtitle">Standard – 4–0, Magic Online Daily #6074425</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -322,7 +330,7 @@ Esper Control was the most popular archetype at Pro Tour *Theros*, but it still 
   
 
 <section class="archive-deck" data-deck>
-<h2>CharLy's Mono-Blue Devotion</h2>
+<a id="charlys_mono-blue_devotion"></a><h2>CharLy's Mono-Blue Devotion</h2>
 <p class="archive-deck-subtitle">4–0, Magic Online Daily #6074425</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -397,7 +405,7 @@ The Blue Devotion deck was the breakout archetype from Pro Tour *Theros*. The de
   
 
 <section class="archive-deck" data-deck>
-<h2>Jendrek's Dega Midrange</h2>
+<a id="jendreks_dega_midrange"></a><h2>Jendrek's Dega Midrange</h2>
 <p class="archive-deck-subtitle">Standard – 4–0, Magic Online Daily #6074425</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -478,7 +486,7 @@ Here's an interesting one. White-Black-Red Midrange strategies were tested and a
   
 
 <section class="archive-deck" data-deck>
-<h2>1310HaZzZaRd's Mono-Black Devotion</h2>
+<a id="hazzzards_mono-black_devotion"></a><h2>1310HaZzZaRd's Mono-Black Devotion</h2>
 <p class="archive-deck-subtitle">Standard – 4–0, Magic Online Daily #6074425</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -544,7 +552,7 @@ Another breakout strategy from Pro Tour *Theros* is the Mono-Black Devotion deck
   
 
 <section class="archive-deck" data-deck>
-<h2>ghost04's Selesnya Populate</h2>
+<a id="ghosts_selesnya_populate"></a><h2>ghost04's Selesnya Populate</h2>
 <p class="archive-deck-subtitle">Standard – 4–0, Magic Online Daily #6074425</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

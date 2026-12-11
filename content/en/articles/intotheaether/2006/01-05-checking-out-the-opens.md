@@ -50,6 +50,14 @@ sources:
   captured_at: '2007-06-30 10:06:07+00'
   capture_id: 1945801
   wayback_url: https://web.archive.org/web/20070630100607id_/http://www.wizards.com/default.asp?x=mtgcom/daily/bs42
+- document_id: nb4ve7qt
+  url: https://magic.wizards.com/en/articles/archive/feature/checking-out-opens-2006-01-05
+  page_key: magic.wizards.com/en/articles/archive/feature/checking-out-opens-2006-01-05
+  lang: en
+  template: drupal
+  captured_at: '2022-07-02 09:47:16+00'
+  capture_id: 614022
+  wayback_url: https://web.archive.org/web/20220702094716id_/https://magic.wizards.com/en/articles/archive/feature/checking-out-opens-2006-01-05
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: yart65rp
@@ -2088,7 +2096,7 @@ One of the top 8 players, mtg simulacrum, also provided some entertainment with 
 
 At any rate, for those of you who may have shied away from Vanguard in 2005 because of the degeneracy that kept cropping up, I think it's safe to say “Come back, jump in—the water's fine!” 
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="akroma_bug_st_place_standard_with_vanguard_by_felixleong">
 <h2>Akroma BUG (1st Place, Standard with Vanguard) by FelixLeong2</h2>
 <p class="archive-deck-subtitle">Avatar - Akroma, Angel of Wrath</p>
 <div class="archive-deck-lists">
@@ -2180,7 +2188,7 @@ Watching the replays from bobthedog's games, his deck reminded me an awful lot o
 
 The winner, Goncalo Pinto (MaDCaTxEs) was kind enough to send us his decklist and some quick thoughts on it.
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="reanimator_st_place_mtgo_classic_by_madcatxes">
 <h2>Reanimator (1st Place, MTGO Classic) by MaDCaTxEs</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -2259,7 +2267,7 @@ The winner, Goncalo Pinto (MaDCaTxEs) was kind enough to send us his decklist an
 
 He also told me online that he'd made a few changes to the deck since then and sent along his revised build:
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="reanimator_with_mods_mtgo_classic_by_madcatxes">
 <h2>Reanimator with Mods (MTGO Classic) by MaDCaTxEs</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

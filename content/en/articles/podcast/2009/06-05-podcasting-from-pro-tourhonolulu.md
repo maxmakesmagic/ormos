@@ -42,6 +42,14 @@ sources:
   captured_at: '2013-07-02 14:38:24+00'
   capture_id: 668922
   wayback_url: https://web.archive.org/web/20130702143824id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/podcast/32
+- document_id: g8azyhxd
+  url: https://magic.wizards.com/en/articles/archive/feature/podcasting-pro-tour%E2%80%93honolulu-2009-06-05
+  page_key: magic.wizards.com/en/articles/archive/feature/podcasting-pro-tour%E2%80%93honolulu-2009-06-05
+  lang: en
+  template: drupal
+  captured_at: '2021-10-19 16:14:41+00'
+  capture_id: 656890
+  wayback_url: https://web.archive.org/web/20211019161441id_/https://magic.wizards.com/en/articles/archive/feature/podcasting-pro-tour%E2%80%93honolulu-2009-06-05
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: pqy4675g

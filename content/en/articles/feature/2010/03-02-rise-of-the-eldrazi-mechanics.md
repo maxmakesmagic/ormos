@@ -50,6 +50,14 @@ sources:
   captured_at: '2024-05-18 04:02:29+00'
   capture_id: 191871
   wayback_url: https://web.archive.org/web/20240518040229id_/https://magic.wizards.com/en/news/feature/rise-of-the-eldrazi-mechanics
+- document_id: td6kr3hc
+  url: https://magic.wizards.com/en/articles/archive/feature/mechanics-2010-03-02
+  page_key: magic.wizards.com/en/articles/archive/feature/mechanics-2010-03-02
+  lang: en
+  template: drupal
+  captured_at: '2022-10-12 07:59:45+00'
+  capture_id: 646024
+  wayback_url: https://web.archive.org/web/20221012075945id_/https://magic.wizards.com/en/articles/archive/feature/mechanics-2010-03-02
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: pst8h8t1

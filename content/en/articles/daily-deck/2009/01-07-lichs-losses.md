@@ -49,6 +49,14 @@ sources:
   captured_at: '2009-06-04 07:42:38+00'
   capture_id: 393565
   wayback_url: https://web.archive.org/web/20090604074238id_/http://www.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/deck/98
+- document_id: 9a07cz89
+  url: http://magic.wizards.com/en/articles/archive/feature/lich%E2%80%99s-losses-2009-01-07
+  page_key: magic.wizards.com/en/articles/archive/feature/lich%E2%80%99s-losses-2009-01-07
+  lang: en
+  template: drupal
+  captured_at: '2017-08-16 19:53:33+00'
+  capture_id: 640612
+  wayback_url: https://web.archive.org/web/20170816195333id_/http://magic.wizards.com/en/articles/archive/feature/lich%E2%80%99s-losses-2009-01-07
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: eyavnvxd
@@ -181,7 +189,7 @@ render_recovery:
   occurrences: 1
 ---
 <section class="archive-deck" data-deck>
-<h2>Noel deCordova's Lich’s Losses</h2>
+<a id="noel_decordovas_lichs_losses"></a><h2>Noel deCordova's Lich’s Losses</h2>
 <p class="archive-deck-subtitle">magicthegathering.com article</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

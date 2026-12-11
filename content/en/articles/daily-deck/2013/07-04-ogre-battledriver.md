@@ -49,6 +49,14 @@ sources:
   captured_at: '2014-02-17 18:39:50+00'
   capture_id: 386055
   wayback_url: https://web.archive.org/web/20140217183950id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1269
+- document_id: 0qfestt5
+  url: https://magic.wizards.com/en/articles/archive/feature/ogre-battledriver-2013-07-04
+  page_key: magic.wizards.com/en/articles/archive/feature/ogre-battledriver-2013-07-04
+  lang: en
+  template: drupal
+  captured_at: '2022-05-18 15:17:16+00'
+  capture_id: 651269
+  wayback_url: https://web.archive.org/web/20220518151716id_/https://magic.wizards.com/en/articles/archive/feature/ogre-battledriver-2013-07-04
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 832xvhxj
@@ -115,7 +123,7 @@ The best way to make a lot of tokens the turn after spending mana is Promise of 
 In order to make the mana work, I want to use Ancient Ziggurat, which isn't great with Promise of Bunrei, but I think each is important enough to justify using them both in the same deck. 
 
 <section class="archive-deck" data-deck>
-<h2>Battledriver of the Dead</h2>
+<a id="battledriver_of_the_dead"></a><h2>Battledriver of the Dead</h2>
 <p class="archive-deck-subtitle">Modern</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

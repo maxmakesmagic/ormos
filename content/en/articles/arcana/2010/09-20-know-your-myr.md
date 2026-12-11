@@ -50,6 +50,14 @@ sources:
   captured_at: '2012-06-08 09:33:55+00'
   capture_id: 362534
   wayback_url: https://web.archive.org/web/20120608093355id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/541
+- document_id: 5pgmvm8v
+  url: https://magic.wizards.com/en/articles/archive/arcana/know-your-myr-2010-09-20
+  page_key: magic.wizards.com/en/articles/archive/arcana/know-your-myr-2010-09-20
+  lang: en
+  template: drupal
+  captured_at: '2022-05-26 05:31:36+00'
+  capture_id: 173128
+  wayback_url: https://web.archive.org/web/20220526053136id_/https://magic.wizards.com/en/articles/archive/arcana/know-your-myr-2010-09-20
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 05kwf9na

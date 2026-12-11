@@ -49,6 +49,14 @@ sources:
   captured_at: '2016-01-11 05:29:30+00'
   capture_id: 741059
   wayback_url: https://web.archive.org/web/20160111052930id_/http://magic.wizards.com/en/articles/archive/level-one/introduction-popular-constructed-formats-2015-04-27
+- document_id: cnd995cs
+  url: https://magic.wizards.com/en/news/feature/introduction-popular-constructed-formats-2015-04-27
+  page_key: magic.wizards.com/en/news/feature/introduction-popular-constructed-formats-2015-04-27
+  lang: en
+  template: contentful
+  captured_at: '2024-05-20 18:35:25+00'
+  capture_id: 186509
+  wayback_url: https://web.archive.org/web/20240520183525id_/https://magic.wizards.com/en/news/feature/introduction-popular-constructed-formats-2015-04-27
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: fqz2n7ct

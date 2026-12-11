@@ -49,6 +49,22 @@ sources:
   captured_at: '2013-06-05 09:39:29+00'
   capture_id: 384150
   wayback_url: https://web.archive.org/web/20130605093929id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1065
+- document_id: 47e00q42
+  url: https://magic.wizards.com/en/news/feature/four-turn-fire-2012-09-21
+  page_key: magic.wizards.com/en/news/feature/four-turn-fire-2012-09-21
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 03:51:34+00'
+  capture_id: 183923
+  wayback_url: https://web.archive.org/web/20240518035134id_/https://magic.wizards.com/en/news/feature/four-turn-fire-2012-09-21
+- document_id: 7d5ka25j
+  url: http://magic.wizards.com/en/articles/archive/feature/four-turn-fire-2012-09-21
+  page_key: magic.wizards.com/en/articles/archive/feature/four-turn-fire-2012-09-21
+  lang: en
+  template: drupal
+  captured_at: '2017-08-29 03:02:04+00'
+  capture_id: 627408
+  wayback_url: https://web.archive.org/web/20170829030204id_/http://magic.wizards.com/en/articles/archive/feature/four-turn-fire-2012-09-21
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: c20nv90y
@@ -93,7 +109,7 @@ Once you stumble upon a strategy that literally gets to pick from the best of a 
 
 Mono-red burn is an extremely fast deck and with the card pool in Legacy, it gets to be as fast as it possibly can be. Lightning Bolt is the standard for burn spells and this deck gets to play about sixteen of them. Chain Lightning, Lava Spike, Rift Bolt, and Lightning Bolt all join up to make for extremely aggressive draws. Goblin Guide and Grim Lavamancer provide the deck with some much-needed sustained damage as well. And then, once you get your opponent into single digits, bursts of damage from Fireblast or Price of Progress can completely catch an opponent off guard, dealing 8 or even 10 damage in a single turn. Best of all, though, the deck is fairly easy to get and clearly powerful, so give it a shot!
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="patrick_sullivans_red_deck_wins">
 <h2>Patrick Sullivan's Red Deck Wins</h2>
 <p class="archive-deck-subtitle">Legacy – StarCityGames Open, Los Angeles</p>
 <div class="archive-deck-lists">

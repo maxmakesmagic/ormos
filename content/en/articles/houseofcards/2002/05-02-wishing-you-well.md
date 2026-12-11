@@ -58,6 +58,14 @@ sources:
   captured_at: '2005-02-22 18:25:16+00'
   capture_id: 1953438
   wayback_url: https://web.archive.org/web/20050222182516id_/http://www.wizards.com/default.asp?x=mtgcom/daily/jm18,,de
+- document_id: tbda4t0p
+  url: https://magic.wizards.com/en/articles/archive/feature/wishing-you-well-2002-05-02
+  page_key: magic.wizards.com/en/articles/archive/feature/wishing-you-well-2002-05-02
+  lang: en
+  template: drupal
+  captured_at: '2021-12-01 10:30:24+00'
+  capture_id: 693170
+  wayback_url: https://web.archive.org/web/20211201103024id_/https://magic.wizards.com/en/articles/archive/feature/wishing-you-well-2002-05-02
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: a31dwky5
@@ -881,7 +889,7 @@ Next week: Elves, druids, and elementals... oh my!
 
 -j
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="the_golden_bullet">
 <h2>The Golden Bullet</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -944,7 +952,7 @@ Next week: Elves, druids, and elementals... oh my!
 
 
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="the_diet_bullet_semi-">
 <h2>The Diet Bullet (semi-)</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1008,7 +1016,7 @@ Next week: Elves, druids, and elementals... oh my!
 
 
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="rector_set">
 <h2>Rector Set</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1060,7 +1068,7 @@ Next week: Elves, druids, and elementals... oh my!
 
 
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="flaming_nuts_semi-">
 <h2>Flaming Nuts (semi-)</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

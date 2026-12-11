@@ -49,6 +49,22 @@ sources:
   captured_at: '2014-04-27 05:28:16+00'
   capture_id: 201314
   wayback_url: https://web.archive.org/web/20140427052816id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1478&print=true
+- document_id: 530fs9d9
+  url: https://magic.wizards.com/en/articles/archive/feature/loam-pyromancer-2014-04-23
+  page_key: magic.wizards.com/en/articles/archive/feature/loam-pyromancer-2014-04-23
+  lang: en
+  template: drupal
+  captured_at: '2022-01-19 05:38:15+00'
+  capture_id: 640711
+  wayback_url: https://web.archive.org/web/20220119053815id_/https://magic.wizards.com/en/articles/archive/feature/loam-pyromancer-2014-04-23
+- document_id: 530fs9d9
+  url: https://magic.wizards.com/en/articles/archive/daily-deck/loam-pyromancer-2014-04-24
+  page_key: magic.wizards.com/en/articles/archive/daily-deck/loam-pyromancer-2014-04-24
+  lang: en
+  template: drupal
+  captured_at: '2022-01-17 23:39:22+00'
+  capture_id: 277910
+  wayback_url: https://web.archive.org/web/20220117233922id_/https://magic.wizards.com/en/articles/archive/daily-deck/loam-pyromancer-2014-04-24
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: mf09de34
@@ -109,7 +125,7 @@ Smallpox and Raven's Crime are your best cards to fight combo, but Abrupt Decay 
 There is always the issue of not drawing Life from the Loam, so it's important to either have cards that find it or ways to function when you don't have it. Faithless Looting is the best card available for bringing the entire package together, and I'm a big fan of the finished product. 
 
 <section class="archive-deck" data-deck>
-<h2>DrPringles's Loam Control</h2>
+<a id="drpringless_loam_control"></a><h2>DrPringles's Loam Control</h2>
 <p class="archive-deck-subtitle">Modern</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

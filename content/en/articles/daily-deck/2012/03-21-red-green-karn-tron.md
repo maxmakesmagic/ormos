@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-05-20 10:20:56+00'
   capture_id: 393113
   wayback_url: https://web.archive.org/web/20130520102056id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/deck/933
+- document_id: n53qys8t
+  url: https://magic.wizards.com/en/articles/archive/feature/red-green-karn-tron-2012-03-21
+  page_key: magic.wizards.com/en/articles/archive/feature/red-green-karn-tron-2012-03-21
+  lang: en
+  template: drupal
+  captured_at: '2021-05-06 18:54:24+00'
+  capture_id: 661719
+  wayback_url: https://web.archive.org/web/20210506185424id_/https://magic.wizards.com/en/articles/archive/feature/red-green-karn-tron-2012-03-21
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: mgs4wcxy
@@ -100,7 +108,7 @@ Once the Urzatron is in place, the deck chucks threat after threat at the oppone
 If you're playing in a PTQ this weekend, be prepared for this deck—or play it yourself! Check out the decklist below, and look at the [Pro Tour *Avacyn Restored*](/en/events/2012/barcelona12ptq/pro-tour-avacyn-restored-qualifier-season-top-8-modern-decklists-50) schedule to find a PTQ to play in. 
 
 <section class="archive-deck" data-deck>
-<h2>Charles Gindy's Red-Green Tron</h2>
+<a id="charles_gindys_red-green_tron"></a><h2>Charles Gindy's Red-Green Tron</h2>
 <p class="archive-deck-subtitle">Modern – Pro Tour Avacyn Restored PTQ</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

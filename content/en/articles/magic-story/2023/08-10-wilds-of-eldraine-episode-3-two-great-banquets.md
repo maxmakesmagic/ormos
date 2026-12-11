@@ -49,6 +49,22 @@ sources:
   captured_at: '2024-05-18 01:18:11+00'
   capture_id: 201875
   wayback_url: https://web.archive.org/web/20240518011811id_/https://magic.wizards.com/en/news/magic-story/episode-3-two-great-banquets
+- document_id: agssyb92
+  url: https://magic.wizards.com/en/news/magic-story/episode-3-two-grand-banquets
+  page_key: magic.wizards.com/en/news/magic-story/episode-3-two-grand-banquets
+  lang: en
+  template: contentful
+  captured_at: '2023-08-10 15:26:07+00'
+  capture_id: 201857
+  wayback_url: https://web.archive.org/web/20230810152607id_/https://magic.wizards.com/en/news/magic-story/episode-3-two-grand-banquets
+- document_id: agssyb92
+  url: https://magic.wizards.com/en/news/magic-story/episode-3-two-grant-banquets
+  page_key: magic.wizards.com/en/news/magic-story/episode-3-two-grant-banquets
+  lang: en
+  template: contentful
+  captured_at: '2023-08-10 15:15:35+00'
+  capture_id: 201861
+  wayback_url: https://web.archive.org/web/20230810151535id_/https://magic.wizards.com/en/news/magic-story/episode-3-two-grant-banquets
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 9c2taeqn

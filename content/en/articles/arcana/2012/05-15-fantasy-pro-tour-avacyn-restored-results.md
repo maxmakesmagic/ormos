@@ -50,6 +50,14 @@ sources:
   captured_at: '2013-05-22 23:49:14+00'
   capture_id: 378783
   wayback_url: https://web.archive.org/web/20130522234914id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/972
+- document_id: rmn77xxg
+  url: https://magic.wizards.com/en/articles/archive/arcana/fantasy-pro-tour-avacyn-restored-results-2012-05-15
+  page_key: magic.wizards.com/en/articles/archive/arcana/fantasy-pro-tour-avacyn-restored-results-2012-05-15
+  lang: en
+  template: drupal
+  captured_at: '2021-10-25 01:02:26+00'
+  capture_id: 163139
+  wayback_url: https://web.archive.org/web/20211025010226id_/https://magic.wizards.com/en/articles/archive/arcana/fantasy-pro-tour-avacyn-restored-results-2012-05-15
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 4j99d9je

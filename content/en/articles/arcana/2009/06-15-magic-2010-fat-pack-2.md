@@ -50,6 +50,14 @@ sources:
   captured_at: '2012-11-12 10:46:31+00'
   capture_id: 352674
   wayback_url: https://web.archive.org/web/20121112104631id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/211
+- document_id: 2ds31gme
+  url: https://magic.wizards.com/en/articles/archive/arcana/magic-2010-fat-pack-2009-06-15
+  page_key: magic.wizards.com/en/articles/archive/arcana/magic-2010-fat-pack-2009-06-15
+  lang: en
+  template: drupal
+  captured_at: '2021-09-24 04:03:04+00'
+  capture_id: 174736
+  wayback_url: https://web.archive.org/web/20210924040304id_/https://magic.wizards.com/en/articles/archive/arcana/magic-2010-fat-pack-2009-06-15
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: d2m2r8sz

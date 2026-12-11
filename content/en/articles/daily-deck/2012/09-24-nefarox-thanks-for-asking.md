@@ -49,6 +49,14 @@ sources:
   captured_at: '2012-12-21 08:47:43+00'
   capture_id: 384156
   wayback_url: https://web.archive.org/web/20121221084743id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1066
+- document_id: azf73as2
+  url: https://magic.wizards.com/en/articles/archive/feature/nefarox-thanks-asking-2012-09-24
+  page_key: magic.wizards.com/en/articles/archive/feature/nefarox-thanks-asking-2012-09-24
+  lang: en
+  template: drupal
+  captured_at: '2021-10-27 10:11:50+00'
+  capture_id: 649548
+  wayback_url: https://web.archive.org/web/20211027101150id_/https://magic.wizards.com/en/articles/archive/feature/nefarox-thanks-asking-2012-09-24
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: c71yvaf4
@@ -148,7 +156,7 @@ One of my favorite things to do in Commander is build monocolored decks. With a 
 
 While being monocolored might limit your card pool a bit, there are enough good black cards that you hardly feel the limitation. Awesome black staples like Mutilate, Sorin Markov, and Reiver Demon all allow the deck to have powerful plays that can come out of nowhere. Don't forget that you always get to dip into the colorless pool of cards as well, which gives the deck even further reach. Just ask Karn Liberated if he has ever munched on an enchantment and you quickly realize that many of black's traditional weaknesses are sidestepped in Commander. Standard Mono-Black Control might not always be viable, but in Commander, feel free to go for it! Read more about this list in Abe's article [here](http://www.gatheringmagic.com/abesargent-072412-nefarox-commander/)!
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="isolated_nefarox">
 <h2>Isolated Nefarox</h2>
 <p class="archive-deck-subtitle">Commander – Nefarox, Overlord of Grixis</p>
 <div class="archive-deck-lists">

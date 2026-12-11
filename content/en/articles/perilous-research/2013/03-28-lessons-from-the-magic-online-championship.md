@@ -49,6 +49,14 @@ sources:
   captured_at: '2014-02-18 01:50:15+00'
   capture_id: 670883
   wayback_url: https://web.archive.org/web/20140218015015id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/pr/240
+- document_id: z49pd2ys
+  url: https://magic.wizards.com/en/articles/archive/top-decks/lessons-magic-online-championship-2013-03-28
+  page_key: magic.wizards.com/en/articles/archive/top-decks/lessons-magic-online-championship-2013-03-28
+  lang: en
+  template: drupal
+  captured_at: '2022-05-17 15:43:33+00'
+  capture_id: 1207672
+  wayback_url: https://web.archive.org/web/20220517154333id_/https://magic.wizards.com/en/articles/archive/top-decks/lessons-magic-online-championship-2013-03-28
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 6hjz820k
@@ -172,7 +180,7 @@ Dmitriy Butakov may have won the **Magic Online** Championship, but I'm going to
 ### Junk Rites
 
 <section class="archive-deck" data-deck>
-<h2>Malte Holm's (Malteko) Junk Rites</h2>
+<a id="malte_holms_malteko_junk_rites"></a><h2>Malte Holm's (Malteko) Junk Rites</h2>
 <p class="archive-deck-subtitle">Standard – 3–1, Magic Online Championship</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -234,7 +242,7 @@ Dmitriy Butakov may have won the **Magic Online** Championship, but I'm going to
 
 
 <section class="archive-deck" data-deck>
-<h2>Jan Van Der Vegt's (Dzy) Junk Rites</h2>
+<a id="jan_van_der_vegts_dzy_junk_rites"></a><h2>Jan Van Der Vegt's (Dzy) Junk Rites</h2>
 <p class="archive-deck-subtitle">Standard – 3–1, Magic Online Championship</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -307,7 +315,7 @@ Junk Unburial Rites strategies similar to those played by Dzy and Malteko have b
   
 
 <section class="archive-deck" data-deck>
-<h2>Jorge Pinazo's (painas) Naya Humans</h2>
+<a id="jorge_pinazos_painas_naya_humans"></a><h2>Jorge Pinazo's (painas) Naya Humans</h2>
 <p class="archive-deck-subtitle">Standard – 3–1, Magic Online Championship</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -379,7 +387,7 @@ Painas chose to go the aggressive route at the **Magic Online** Championships. N
 Opposing strategies won't be as streamlined to beat the deck in the coming weeks. Naya Blitz is dangerously fast and the deck will be ready to jump back into tier-one territory the moment opposing decks stop including enough cheap spot removal and lifegain. Even in the midst of all the hate, Naya Blitz is still one of the most dangerous matchups for any deck. One only needs to look back to Reid Duke's [semifinal match](/en/events/2013/gpque13/turn-three-take-fourteen-christiansen-mauls-quebec-city#5) against Nico Christiansen at [Grand Prix Quebec City](/en/events/2013/gpque13/turn-three-take-fourteen-christiansen-mauls-quebec-city); Reid's deck was well equipped to handle any type of early creature onslaught, but Nico Christiansen got to play first and his draws were just too fast for Reid's Jund deck to handle.
 
 <section class="archive-deck" data-deck>
-<h2>Samuel Pardee's (Smdster) Aristocrats</h2>
+<a id="samuel_pardees_smdster_aristocrats"></a><h2>Samuel Pardee's (Smdster) Aristocrats</h2>
 <p class="archive-deck-subtitle">Standard – 3–1, Magic Online Championship</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -457,7 +465,7 @@ Similarly to Junk Rites, Smdster's Aristocrats deck seems well informed and well
 I suspect the format will remain in the midrange realm for at least another few weeks. The Junk Rites deck could get pushed out of favor by the prevalence of graveyard hate. Some players, including Reid Duke, have been adding Ground Seal to their main decks. The success of Aristocrats relies heavily on the popularity of Unburial Rites going forward. Unburial Rites decks are extremely popular at the moment, but Aristocrats could be a big thing again if people stop caring about their graveyards. 
 
 <section class="archive-deck" data-deck>
-<h2>Reid Duke's (reiderrabbit) Jund</h2>
+<a id="reid_dukes_reiderrabbit_jund"></a><h2>Reid Duke's (reiderrabbit) Jund</h2>
 <p class="archive-deck-subtitle">Standard – 4–0, Magic Online Championship</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -544,7 +552,7 @@ Ground Seal occasionally pops up in a main deck, and Reid chose a good time to s
 The midrange nature of the format means that Aristocrats, Jund, and Junk Rites are the new top dogs in Standard **Magic Online** events. However, there is another route that players have been taking in an effort to attack the current state of Standard. 
 
 <section class="archive-deck" data-deck>
-<h2>_Mandarin's Bant</h2>
+<a id="_mandarins_bant"></a><h2>_Mandarin's Bant</h2>
 <p class="archive-deck-subtitle">Standard – Top 8, Magic Online Premier, March 24</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

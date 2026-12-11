@@ -50,6 +50,14 @@ sources:
   captured_at: '2011-04-03 20:17:16+00'
   capture_id: 368765
   wayback_url: https://web.archive.org/web/20110403201716id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/610
+- document_id: d26nt0c6
+  url: https://magic.wizards.com/en/articles/archive/arcana/just-out-shot-2010-12-24
+  page_key: magic.wizards.com/en/articles/archive/arcana/just-out-shot-2010-12-24
+  lang: en
+  template: drupal
+  captured_at: '2022-08-14 10:43:23+00'
+  capture_id: 172853
+  wayback_url: https://web.archive.org/web/20220814104323id_/https://magic.wizards.com/en/articles/archive/arcana/just-out-shot-2010-12-24
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: rm03tc1a

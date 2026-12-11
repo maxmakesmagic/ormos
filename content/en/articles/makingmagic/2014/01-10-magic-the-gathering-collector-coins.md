@@ -60,6 +60,22 @@ sources:
   captured_at: '2024-05-18 03:40:02+00'
   capture_id: 222783
   wayback_url: https://web.archive.org/web/20240518034002id_/https://magic.wizards.com/en/news/making-magic/magic-gathering-collector-coins-2014-01-10
+- document_id: me4fnddj
+  url: https://magic.wizards.com/en/articles/archive/daily-deck/magic-gathering-collector-coins-2014-01-10
+  page_key: magic.wizards.com/en/articles/archive/daily-deck/magic-gathering-collector-coins-2014-01-10
+  lang: en
+  template: drupal
+  captured_at: '2021-10-24 03:37:07+00'
+  capture_id: 277967
+  wayback_url: https://web.archive.org/web/20211024033707id_/https://magic.wizards.com/en/articles/archive/daily-deck/magic-gathering-collector-coins-2014-01-10
+- document_id: kwvz4xyj
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/news/281
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/news/281
+  lang: en
+  template: aspx
+  captured_at: '2014-04-04 17:36:41+00'
+  capture_id: 658650
+  wayback_url: https://web.archive.org/web/20140404173641id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/news/281
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: 4e6n29m6

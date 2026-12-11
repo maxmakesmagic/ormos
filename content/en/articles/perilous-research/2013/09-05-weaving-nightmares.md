@@ -59,6 +59,14 @@ sources:
   captured_at: '2017-06-25 13:04:11+00'
   capture_id: 1132830
   wayback_url: https://web.archive.org/web/20170625130411id_/http://magic.wizards.com/en/articles/archive/perilous-research/weaving-nightmares-2013-09-04
+- document_id: fa11qdwa
+  url: https://magic.wizards.com/en/articles/archive/top-decks/weaving-nightmares-2013-09-05
+  page_key: magic.wizards.com/en/articles/archive/top-decks/weaving-nightmares-2013-09-05
+  lang: en
+  template: drupal
+  captured_at: '2021-10-28 05:46:52+00'
+  capture_id: 1210713
+  wayback_url: https://web.archive.org/web/20211028054652id_/https://magic.wizards.com/en/articles/archive/top-decks/weaving-nightmares-2013-09-05
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: bnf4ffe3
@@ -187,7 +195,7 @@ I've been very happy with the 3 Syncopate/2 Dissipate setup in my blue decks as 
 Here's what the deck looks like when we put it all together.
 
 <section class="archive-deck" data-deck>
-<h2>Ashiok Preview Deck</h2>
+<a id="ashiok_preview_deck"></a><h2>Ashiok Preview Deck</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>

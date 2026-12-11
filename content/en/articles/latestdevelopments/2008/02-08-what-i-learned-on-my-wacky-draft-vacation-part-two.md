@@ -76,6 +76,14 @@ sources:
   captured_at: '2022-01-24 05:44:25+00'
   capture_id: 735913
   wayback_url: https://web.archive.org/web/20220124054425id_/https://magic.wizards.com/en/articles/archive/latest-developments/what-i-learned-my-wacky-draft-vacation-part-two-2008-02-08
+- document_id: kjgx9tqr
+  url: https://magic.wizards.com/en/articles/archive/feature/what-i-learned-my-wacky-draft-vacation-part-two-2008-02-08
+  page_key: magic.wizards.com/en/articles/archive/feature/what-i-learned-my-wacky-draft-vacation-part-two-2008-02-08
+  lang: en
+  template: drupal
+  captured_at: '2022-08-08 14:48:50+00'
+  capture_id: 692074
+  wayback_url: https://web.archive.org/web/20220808144850id_/https://magic.wizards.com/en/articles/archive/feature/what-i-learned-my-wacky-draft-vacation-part-two-2008-02-08
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: 5pn89jbf
@@ -830,7 +838,7 @@ Nate chose *Ravnica: City of Guilds*. *Mercadian Masques* was the first set on w
 
 While some happily scoffed at *Mercadian Masques*, I happily opened a first pick Waterfront Bouncer. If you have never had this guy before, I assure you: especially for a common, he's pretty insane! Here's what I ended up building:
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" id="twenty-four-pack_wacky_draft_deck" data-deck>
 <h2>Twenty-Four-Pack Wacky Draft Deck</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -920,7 +928,7 @@ Paul Sottosanti and Aaron Forsythe teamed up to create an awesome [Draft Cube](/
 
 To get it ready for the Invitational, it was R&D's sworn duty to take the Cube out for a few draft test runs, then tweak it as necessary. As the draft proceeded, I focused on white-blue weenies, with a low curve, eight two-drops including five powerful ![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif)![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif) white weenies, lots of evasion, tapping down opposing mana with Rishadan Port & Tangle Wire, and efficient Force Spike effects. If aggro-control "Fish" decks are good against Yawgmoth's Wills in vintage, why not here? Black Vise, Rishadan Port, Tangle Wire, Old Man of the Sea, Parallax Wave, and *Portal*'s Sea Drake were all extremely powerful in the deck, and Library of Alexandria was a nice "Oops, turn 1 Library, I guess I win" card to have in the deck as well. 
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" id="rampampd_invitational_cube_draft_deck" data-deck>
 <h2>R&amp;D Invitational Cube Draft Deck</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

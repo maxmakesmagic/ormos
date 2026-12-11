@@ -49,6 +49,22 @@ sources:
   captured_at: '2024-05-18 01:34:05+00'
   capture_id: 237368
   wayback_url: https://web.archive.org/web/20240518013405id_/https://magic.wizards.com/en/news/mtg-arena/jump-packets-update-dominaria-united-2022-08-31
+- document_id: ryptncy5
+  url: https://magic.wizards.com/en/articles/archive/magic-digital/jump-packets-update-dominaria-united-2022-08-31
+  page_key: magic.wizards.com/en/articles/archive/magic-digital/jump-packets-update-dominaria-united-2022-08-31
+  lang: en
+  template: drupal
+  captured_at: '2022-11-10 04:56:05+00'
+  capture_id: 764575
+  wayback_url: https://web.archive.org/web/20221110045605id_/https://magic.wizards.com/en/articles/archive/magic-digital/jump-packets-update-dominaria-united-2022-08-31
+- document_id: ryptncy5
+  url: https://magic.wizards.com//en/articles/archive/magic-digital/jump-packets-update-dominaria-united-2022-08-31
+  page_key: magic.wizards.com//en/articles/archive/magic-digital/jump-packets-update-dominaria-united-2022-08-31
+  lang: en
+  template: drupal
+  captured_at: '2022-09-03 10:33:07+00'
+  capture_id: 764573
+  wayback_url: https://web.archive.org/web/20220903103307id_/https://magic.wizards.com//en/articles/archive/magic-digital/jump-packets-update-dominaria-united-2022-08-31
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: yse2rx2p

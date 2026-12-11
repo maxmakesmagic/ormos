@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-09-18 11:28:07+00'
   capture_id: 386555
   wayback_url: https://web.archive.org/web/20130918112807id_/http://www.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/deck/1322
+- document_id: s5wnkf9x
+  url: https://magic.wizards.com/en/articles/archive/feature/heroic-effort-2013-09-17
+  page_key: magic.wizards.com/en/articles/archive/feature/heroic-effort-2013-09-17
+  lang: en
+  template: drupal
+  captured_at: '2022-08-13 11:25:48+00'
+  capture_id: 633847
+  wayback_url: https://web.archive.org/web/20220813112548id_/https://magic.wizards.com/en/articles/archive/feature/heroic-effort-2013-09-17
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: h8wcz824
@@ -90,7 +98,7 @@ The right mix of creatures, heroes, and ways to trigger heroic is something that
 
   
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="boros_heroes">
 <h2>Boros Heroes</h2>
 <p class="archive-deck-subtitle">Post-Theros Standard</p>
 <div class="archive-deck-lists">

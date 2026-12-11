@@ -60,6 +60,14 @@ sources:
   captured_at: '2013-07-02 14:56:36+00'
   capture_id: 197813
   wayback_url: https://web.archive.org/web/20130702145636id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/473&print=true
+- document_id: n4f1b9jd
+  url: https://magic.wizards.com/en/articles/archive/duels-planeswalkers-launch-promotion-2014-02-13
+  page_key: magic.wizards.com/en/articles/archive/duels-planeswalkers-launch-promotion-2014-02-13
+  lang: en
+  template: drupal
+  captured_at: '2022-06-28 17:51:02+00'
+  capture_id: 304858
+  wayback_url: https://web.archive.org/web/20220628175102id_/https://magic.wizards.com/en/articles/archive/duels-planeswalkers-launch-promotion-2014-02-13
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: 1zdxs5wa

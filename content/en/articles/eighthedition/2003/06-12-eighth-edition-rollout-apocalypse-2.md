@@ -50,6 +50,14 @@ sources:
   captured_at: '2005-04-05 00:53:07+00'
   capture_id: 1845493
   wayback_url: https://web.archive.org/web/20050405005307id_/http://wizards.com/default.asp?x=mtgcom/8erollout/apocalypse
+- document_id: azn83egv
+  url: https://magic.wizards.com/en/articles/archive/eighth-edition-rollout-apocalypse-2003-06-12
+  page_key: magic.wizards.com/en/articles/archive/eighth-edition-rollout-apocalypse-2003-06-12
+  lang: en
+  template: drupal
+  captured_at: '2022-01-21 12:51:24+00'
+  capture_id: 305042
+  wayback_url: https://web.archive.org/web/20220121125124id_/https://magic.wizards.com/en/articles/archive/eighth-edition-rollout-apocalypse-2003-06-12
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: vdvdkndw

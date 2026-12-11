@@ -49,6 +49,14 @@ sources:
   captured_at: '2014-04-27 13:35:26+00'
   capture_id: 384875
   wayback_url: https://web.archive.org/web/20140427133526id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1148
+- document_id: yes8rhc5
+  url: https://magic.wizards.com/en/articles/archive/feature/legacy-jund-2013-01-16
+  page_key: magic.wizards.com/en/articles/archive/feature/legacy-jund-2013-01-16
+  lang: en
+  template: drupal
+  captured_at: '2022-05-18 23:38:38+00'
+  capture_id: 640378
+  wayback_url: https://web.archive.org/web/20220518233838id_/https://magic.wizards.com/en/articles/archive/feature/legacy-jund-2013-01-16
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 0kp1p3fp
@@ -110,7 +118,7 @@ This deck is a shockingly close port of the Modern deck—outside of the lands, 
 I've chosen to feature the remarkably similar Josh Ravitz list over the higher-finishing Pat Cox list because Josh had a single copy of the bizarre *Legends* enchantment Chains of Mephistopheles (yes, I had to read the card name as I typed that, and no, my spell checker doesn't like it). While this card is in play, any card that draws a card becomes basically uncastable. In a format defined by Brainstorm, that's a pretty big deal, especially since many decks that play Brainstorm also include cards like Ponder. This two-mana enchantment can easily blank eight or more cards in an opponent's deck and entirely invalidate some strategies, like the High Tide/*Time Spiral* deck. And the best part? Your card draw, provided by Dark Confidant, neatly gets around it, because the reveal and put into your hand action performed by that card doesn't count as drawing a card. 
 
 <section class="archive-deck" data-deck>
-<h2>Josh Ravitz's Jund</h2>
+<a id="josh_ravitzs_jund"></a><h2>Josh Ravitz's Jund</h2>
 <p class="archive-deck-subtitle">Legacy – 4th, Grand Prix Denver</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

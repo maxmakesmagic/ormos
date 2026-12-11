@@ -58,6 +58,22 @@ sources:
   captured_at: '2005-04-04 05:27:48+00'
   capture_id: 1961407
   wayback_url: https://web.archive.org/web/20050404052748id_/http://www.wizards.com/default.asp?x=mtgcom/daily/mf24
+- document_id: 2kez3mej
+  url: http://magic.wizards.com/en/articles/archive/feature/combo-decks-don%E2%80%99t-%E2%80%9Cjust-win%E2%80%9D-2005-01-12
+  page_key: magic.wizards.com/en/articles/archive/feature/combo-decks-don%E2%80%99t-%E2%80%9Cjust-win%E2%80%9D-2005-01-12
+  lang: en
+  template: drupal
+  captured_at: '2017-08-16 21:18:03+00'
+  capture_id: 615134
+  wayback_url: https://web.archive.org/web/20170816211803id_/http://magic.wizards.com/en/articles/archive/feature/combo-decks-don%E2%80%99t-%E2%80%9Cjust-win%E2%80%9D-2005-01-12
+- document_id: a11mdgmx
+  url: https://magic.wizards.com/en/articles/archive/top-decks/combo-decks-don%E2%80%99t-%E2%80%9Cjust-win%E2%80%9D-2005-01-12
+  page_key: magic.wizards.com/en/articles/archive/top-decks/combo-decks-don%E2%80%99t-%E2%80%9Cjust-win%E2%80%9D-2005-01-12
+  lang: en
+  template: drupal
+  captured_at: '2021-05-27 23:56:10+00'
+  capture_id: 1205633
+  wayback_url: https://web.archive.org/web/20210527235610id_/https://magic.wizards.com/en/articles/archive/top-decks/combo-decks-don%E2%80%99t-%E2%80%9Cjust-win%E2%80%9D-2005-01-12
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: cev1n9yc
@@ -155,7 +171,7 @@ render_recovery:
 First up is Life:
 
 <section class="archive-deck" data-deck>
-<h2>Ryuichi Arita</h2>
+<a id="ryuichi_arita"></a><h2>Ryuichi Arita</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -257,7 +273,7 @@ The next combination deck that "doesn't actually win" that we will look at is So
 Like U/G Madness, Solitary Confinement is an *Odyssey* Block Constructed deck that sort of "grew up" and got *powered*-up by Extended cards. Former US Nationals and PT Top 8 competitor Jordan Berkowitz clawed to a PTQ win with this *Odyssey* Block deck:
 
 <section class="archive-deck" data-deck>
-<h2>Jordan Berkowitz - Winner</h2>
+<a id="jordan_berkowitz_-_winner"></a><h2>Jordan Berkowitz - Winner</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -318,7 +334,7 @@ The goal of the deck is to spread its mana and eventually lay Solitary Confineme
 A few months after winning a Houston PTQ, Jordan found himself at the 2003 World Championships. Not knowing what to run in Extended, he just modified his PTQ winner for Extended competition.
 
 <section class="archive-deck" data-deck>
-<h2>Jordan Berkowitz</h2>
+<a id="jordan_berkowitz"></a><h2>Jordan Berkowitz</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>

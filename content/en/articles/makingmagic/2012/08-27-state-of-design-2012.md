@@ -82,6 +82,14 @@ sources:
   captured_at: '2022-07-01 19:23:50+00'
   capture_id: 925872
   wayback_url: https://web.archive.org/web/20220701192350id_/https://magic.wizards.com/en/articles/archive/making-magic/state-design-2012-2012-08-27-0
+- document_id: pbbemnse
+  url: https://magic.wizards.com/en/articles/archive/making-magic/state-design-2012-test-2012-08-27
+  page_key: magic.wizards.com/en/articles/archive/making-magic/state-design-2012-test-2012-08-27
+  lang: en
+  template: drupal
+  captured_at: '2022-05-23 05:59:32+00'
+  capture_id: 925873
+  wayback_url: https://web.archive.org/web/20220523055932id_/https://magic.wizards.com/en/articles/archive/making-magic/state-design-2012-test-2012-08-27
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: j8ycy72q

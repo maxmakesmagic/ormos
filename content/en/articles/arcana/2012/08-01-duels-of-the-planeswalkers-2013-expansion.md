@@ -58,6 +58,14 @@ sources:
   captured_at: '2012-08-07 08:06:34+00'
   capture_id: 332601
   wayback_url: https://web.archive.org/web/20120807080634id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1028
+- document_id: 3xwrwj93
+  url: https://magic.wizards.com/en/articles/archive/arcana/duels-planeswalkers-2013-expansion-2012-08-01
+  page_key: magic.wizards.com/en/articles/archive/arcana/duels-planeswalkers-2013-expansion-2012-08-01
+  lang: en
+  template: drupal
+  captured_at: '2022-08-11 12:26:51+00'
+  capture_id: 161948
+  wayback_url: https://web.archive.org/web/20220811122651id_/https://magic.wizards.com/en/articles/archive/arcana/duels-planeswalkers-2013-expansion-2012-08-01
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 2x6rnjp3

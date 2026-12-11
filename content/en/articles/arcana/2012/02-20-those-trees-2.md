@@ -50,6 +50,14 @@ sources:
   captured_at: '2012-12-19 23:13:45+00'
   capture_id: 377467
   wayback_url: https://web.archive.org/web/20121219231345id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/911
+- document_id: e8jj80dv
+  url: https://magic.wizards.com/en/articles/archive/arcana/those-trees-2012-02-20
+  page_key: magic.wizards.com/en/articles/archive/arcana/those-trees-2012-02-20
+  lang: en
+  template: drupal
+  captured_at: '2022-06-28 06:54:14+00'
+  capture_id: 216051
+  wayback_url: https://web.archive.org/web/20220628065414id_/https://magic.wizards.com/en/articles/archive/arcana/those-trees-2012-02-20
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: g75cg4gy

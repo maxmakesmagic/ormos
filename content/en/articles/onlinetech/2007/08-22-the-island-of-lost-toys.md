@@ -58,6 +58,14 @@ sources:
   captured_at: '2007-08-25 16:32:25+00'
   capture_id: 1261438
   wayback_url: https://web.archive.org/web/20070825163225id_/http://www.wizards.com/default.asp?x=mtgcom/daily/fk53&=RSS-MTGCOM
+- document_id: gzb0b2wf
+  url: https://magic.wizards.com/en/articles/archive/feature/island-lost-toys-2007-08-22
+  page_key: magic.wizards.com/en/articles/archive/feature/island-lost-toys-2007-08-22
+  lang: en
+  template: drupal
+  captured_at: '2021-05-03 02:03:44+00'
+  capture_id: 636434
+  wayback_url: https://web.archive.org/web/20210503020344id_/https://magic.wizards.com/en/articles/archive/feature/island-lost-toys-2007-08-22
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: ytpbyd8g
@@ -1379,7 +1387,7 @@ About one year ago, there were lots of decks around whose goal it was to use a t
   
 
 <section class="archive-deck" data-deck>
-<h2>Green-Black Birds and Elves</h2>
+<a id="green-black_birds_and_elves"></a><h2>Green-Black Birds and Elves</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -1431,7 +1439,7 @@ You may be scared about running those highly flammable Elves into a sea of Mogg 
 Black-white decks were all over the place about a year ago. Ghost Council of Orzhova is a very strong card, so it deserves to have a deck built around it. We had [Ghost Dad](http://forums.gleemax.com/showpost.php?p=9986884&postcount=33) (based around Arcane / Spirit synergy), [Hand in Hand](http://forums.gleemax.com/showpost.php?p=9952835&postcount=3) (with a good stuff philosophy), and [Ghost Husk](http://forums.gleemax.com/showpost.php?p=10111834&postcount=41) (abusing Promise of Bunrei). We are missing Umezawa's Jitte, and various creatures such as Isamaru, Hound of Konda and synergy cards, but a combination of white and black cards is still a very valid strategy even now. At the last World Championships, we came across [Panda Connection](http://forums.gleemax.com/showpost.php?p=10564043&postcount=34), which I have tried to re-enact a little bit.
 
 <section class="archive-deck" data-deck>
-<h2>Black-White Ghost Council</h2>
+<a id="black-white_ghost_council"></a><h2>Black-White Ghost Council</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -1487,7 +1495,7 @@ Soon after the release of Coldsnap, we came across [Blue-Black Winterbalance](ht
 After the release of *Time Spiral*, there was no Sensei's Divining Top anymore to break Scrying Sheets, but people still played [Blue-Black Snow Control](http://forums.gleemax.com/showpost.php?p=10564034&postcount=32), [Blue-Red Snow Control](http://forums.gleemax.com/showpost.php?p=10563714&postcount=21), and [Blue-White Snow Control](http://forums.gleemax.com/showpost.php?p=10564018&postcount=30) to good results. By staying in just two colors, these draw-go style decks opened up their mana base to include Scrying Sheets. Between lands and Phyrexian Ironfoot, you'd get to draw a free card about half of the time. Perhaps the best snow decks nowadays would be blue-based or black-based control (only one or two colors), but I chose to make a deck that truly showcases the power of snow, with cards such as Into the North and Skred.
 
 <section class="archive-deck" data-deck>
-<h2>Red-Green Snow</h2>
+<a id="red-green_snow"></a><h2>Red-Green Snow</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -1536,7 +1544,7 @@ Roughly one year ago, around the time of the World Championships, a bunch of rel
 But I am most surprised that no Mono-Blue Pickles decks showed up in the recent National Championships. First of all, it is by far the most popular strategy in *Time Spiral* Block Constructed. And secondly, you can check my articles [here](/en/articles/onlinetech/2007/01-10-the-vanguard-metagame-and-magic-online-3-0-news) and [here](/en/articles/onlinetech/2007/01-17-entangled-in-human-tribalism) to see that Mono-Blue Pickles was the most popular Standard deck in January of this year. Looking at those two factors, I find it quite strange that Mono-Blue Pickles is of no significance in the current Standard.
 
 <section class="archive-deck" data-deck>
-<h2>Mono-Blue Pickles</h2>
+<a id="mono-blue_pickles"></a><h2>Mono-Blue Pickles</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>

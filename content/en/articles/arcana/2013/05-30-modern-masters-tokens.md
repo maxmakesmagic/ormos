@@ -50,6 +50,14 @@ sources:
   captured_at: '2014-02-17 21:51:25+00'
   capture_id: 338805
   wayback_url: https://web.archive.org/web/20140217215125id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/1244
+- document_id: rghp3h5d
+  url: https://magic.wizards.com/en/articles/archive/feature/modern-masters-tokens-2013-05-30
+  page_key: magic.wizards.com/en/articles/archive/feature/modern-masters-tokens-2013-05-30
+  lang: en
+  template: drupal
+  captured_at: '2022-01-22 05:32:21+00'
+  capture_id: 648582
+  wayback_url: https://web.archive.org/web/20220122053221id_/https://magic.wizards.com/en/articles/archive/feature/modern-masters-tokens-2013-05-30
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: jw75wssj

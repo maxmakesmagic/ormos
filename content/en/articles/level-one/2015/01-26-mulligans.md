@@ -49,6 +49,14 @@ sources:
   captured_at: '2015-12-15 14:12:58+00'
   capture_id: 741714
   wayback_url: https://web.archive.org/web/20151215141258id_/http://magic.wizards.com/en/articles/archive/level-one/mulligans-2015-01-26
+- document_id: w1rrks0c
+  url: https://magic.wizards.com/en/news/feature/mulligans-2015-01-26
+  page_key: magic.wizards.com/en/news/feature/mulligans-2015-01-26
+  lang: en
+  template: contentful
+  captured_at: '2024-05-20 06:05:18+00'
+  capture_id: 187962
+  wayback_url: https://web.archive.org/web/20240520060518id_/https://magic.wizards.com/en/news/feature/mulligans-2015-01-26
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: xsjy2a50

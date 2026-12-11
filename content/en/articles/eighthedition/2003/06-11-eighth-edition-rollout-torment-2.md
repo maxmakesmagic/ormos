@@ -50,6 +50,14 @@ sources:
   captured_at: '2005-04-03 22:17:23+00'
   capture_id: 1846083
   wayback_url: https://web.archive.org/web/20050403221723id_/http://wizards.com/default.asp?x=mtgcom/8erollout/torment,0
+- document_id: 3z8sm9yw
+  url: https://magic.wizards.com/en/articles/archive/eighth-edition-rollout-torment-2003-06-11
+  page_key: magic.wizards.com/en/articles/archive/eighth-edition-rollout-torment-2003-06-11
+  lang: en
+  template: drupal
+  captured_at: '2022-05-28 20:29:32+00'
+  capture_id: 305081
+  wayback_url: https://web.archive.org/web/20220528202932id_/https://magic.wizards.com/en/articles/archive/eighth-edition-rollout-torment-2003-06-11
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 6grqxkkg

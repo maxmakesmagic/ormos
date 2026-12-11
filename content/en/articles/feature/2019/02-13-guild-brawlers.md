@@ -50,6 +50,14 @@ sources:
   captured_at: '2024-05-18 02:33:34+00'
   capture_id: 184097
   wayback_url: https://web.archive.org/web/20240518023334id_/https://magic.wizards.com/en/news/feature/guild-brawlers-2019-02-13
+- document_id: esndp3a4
+  url: https://magic.wizards.com/en/articles/archive/ways-play/guild-brawlers-2019-02-13
+  page_key: magic.wizards.com/en/articles/archive/ways-play/guild-brawlers-2019-02-13
+  lang: en
+  template: drupal
+  captured_at: '2021-09-14 22:18:45+00'
+  capture_id: 1231417
+  wayback_url: https://web.archive.org/web/20210914221845id_/https://magic.wizards.com/en/articles/archive/ways-play/guild-brawlers-2019-02-13
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: jkc9e1z9
@@ -85,7 +93,7 @@ There are a few options for guild leaders when it comes to the Azorius in Brawlâ
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Azor%2C+the+Lawbringer)](https://web.archive.org/web/20190213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Azor%2C+the+Lawbringer)
 
 <section class="archive-deck" data-deck id="steve">
-<h2>Steve's Azor Azorius</h2>
+<a id="steves_azor_azorius"></a><h2>Steve's Azor Azorius</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (59)</h3>

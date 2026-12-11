@@ -49,6 +49,22 @@ sources:
   captured_at: '2021-10-22 01:58:47+00'
   capture_id: 275342
   wayback_url: https://web.archive.org/web/20211022015847id_/https://magic.wizards.com/en/articles/archive/daily-deck/gp-vienna-%E2%80%93-important-updates-2014-02-19
+- document_id: bswtvced
+  url: https://magic.wizards.com/en/articles/archive/feature/gp-vienna-%E2%80%93-important-updates-2014-02-20
+  page_key: magic.wizards.com/en/articles/archive/feature/gp-vienna-%E2%80%93-important-updates-2014-02-20
+  lang: en
+  template: drupal
+  captured_at: '2022-01-16 18:45:52+00'
+  capture_id: 628944
+  wayback_url: https://web.archive.org/web/20220116184552id_/https://magic.wizards.com/en/articles/archive/feature/gp-vienna-%E2%80%93-important-updates-2014-02-20
+- document_id: mc3h95m8
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/021202014
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/other/021202014
+  lang: en
+  template: aspx
+  captured_at: '2014-05-08 13:44:53+00'
+  capture_id: 659590
+  wayback_url: https://web.archive.org/web/20140508134453id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/021202014
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 4yym1bny

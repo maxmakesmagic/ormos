@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-04-12 00:39:54+00'
   capture_id: 383833
   wayback_url: https://web.archive.org/web/20130412003954id_/http://www.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/deck/1035
+- document_id: mcf5shh7
+  url: https://magic.wizards.com/en/articles/archive/feature/tezzeret-trader-2012-08-10
+  page_key: magic.wizards.com/en/articles/archive/feature/tezzeret-trader-2012-08-10
+  lang: en
+  template: drupal
+  captured_at: '2021-10-24 16:15:52+00'
+  capture_id: 686330
+  wayback_url: https://web.archive.org/web/20211024161552id_/https://magic.wizards.com/en/articles/archive/feature/tezzeret-trader-2012-08-10
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: enj641nn
@@ -105,7 +113,7 @@ Tezzeret, Agent of Bolas was a beloved card before it even hit card stores, and 
 
 Trading Post allows the deck to run things like Wellsprings, which can both be sacrificed to draw cards or be turned into 5/5s with Tezzeret. This gives the deck a second "build around," allowing it to function at the highest level with seven different cards in the deck, rather than four, which used to be the case. This list can set up extremely deep lines of play, usually involving Trading Post hitting every ability somewhere in the chain. With all of the artifacts on display in the deck, as well as the Agent that controls them all, this deck really is in homage to *Scars of Mirrodin*, and you still have a few months to get out there and play it!
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="batterskulls_tezzeret_post">
 <h2>Batterskull's Tezzeret Post</h2>
 <p class="archive-deck-subtitle">Standard – 4–0, Magic Online Daily, Week of July 30</p>
 <div class="archive-deck-lists">

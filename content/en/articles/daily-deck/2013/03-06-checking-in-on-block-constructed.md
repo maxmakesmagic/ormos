@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-05-21 04:41:19+00'
   capture_id: 385186
   wayback_url: https://web.archive.org/web/20130521044119id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1183
+- document_id: nygyr777
+  url: https://magic.wizards.com/en/articles/archive/feature/checking-block-constructed-2013-03-06
+  page_key: magic.wizards.com/en/articles/archive/feature/checking-block-constructed-2013-03-06
+  lang: en
+  template: drupal
+  captured_at: '2022-08-17 07:25:28+00'
+  capture_id: 613977
+  wayback_url: https://web.archive.org/web/20220817072528id_/https://magic.wizards.com/en/articles/archive/feature/checking-block-constructed-2013-03-06
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: jfdq3d5d
@@ -108,7 +116,7 @@ I think Gyre Sage is one of the more underappreciated cards in Standard right no
 Part of me wants to see Stolen Identity in this deck so Trostani can populate all the best creatures, but I suspect that's unrealistically greedy. There's a chance it's strong enough to bother with in block though, right? The deck has fliers and detain to force them through. Someone, make this happen! 
 
 <section class="archive-deck" data-deck>
-<h2>hacienda's Block Constructed Gyre Revelation</h2>
+<a id="haciendas_block_constructed_gyre_revelation"></a><h2>hacienda's Block Constructed Gyre Revelation</h2>
 <p class="archive-deck-subtitle">Block Constructed – 3–1, Magic Online Daily Event</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

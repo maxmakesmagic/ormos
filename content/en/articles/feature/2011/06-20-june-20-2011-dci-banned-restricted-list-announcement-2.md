@@ -50,6 +50,14 @@ sources:
   captured_at: '2014-03-04 14:46:53+00'
   capture_id: 218631
   wayback_url: https://web.archive.org/web/20140304144653id_/https://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/148a&print=true
+- document_id: vrc224fr
+  url: https://magic.wizards.com/en/articles/archive/feature/june-20-2011-dci-banned-restricted-list-announcement-2011-06-20
+  page_key: magic.wizards.com/en/articles/archive/feature/june-20-2011-dci-banned-restricted-list-announcement-2011-06-20
+  lang: en
+  template: drupal
+  captured_at: '2022-07-05 19:50:37+00'
+  capture_id: 637388
+  wayback_url: https://web.archive.org/web/20220705195037id_/https://magic.wizards.com/en/articles/archive/feature/june-20-2011-dci-banned-restricted-list-announcement-2011-06-20
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: w3r1syjy

@@ -49,6 +49,14 @@ sources:
   captured_at: '2014-05-11 08:02:39+00'
   capture_id: 385885
   wayback_url: https://web.archive.org/web/20140511080239id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1253
+- document_id: 19mhbpxr
+  url: https://magic.wizards.com/en/articles/archive/feature/germinating-modern-2013-06-12
+  page_key: magic.wizards.com/en/articles/archive/feature/germinating-modern-2013-06-12
+  lang: en
+  template: drupal
+  captured_at: '2022-05-27 12:32:24+00'
+  capture_id: 628481
+  wayback_url: https://web.archive.org/web/20220527123224id_/https://magic.wizards.com/en/articles/archive/feature/germinating-modern-2013-06-12
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: c6jp7ka4
@@ -120,7 +128,7 @@ There's a good chance that Thoughtseize should be in the starting sixty, but I r
   
 
 <section class="archive-deck" data-deck>
-<h2>Blood Germination</h2>
+<a id="blood_germination"></a><h2>Blood Germination</h2>
 <p class="archive-deck-subtitle">Modern</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

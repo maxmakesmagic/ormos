@@ -49,6 +49,14 @@ sources:
   captured_at: '2014-02-18 12:31:03+00'
   capture_id: 384430
   wayback_url: https://web.archive.org/web/20140218123103id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1095
+- document_id: gxfvy6ch
+  url: https://magic.wizards.com/en/articles/archive/feature/do-you-believe-2012-11-02
+  page_key: magic.wizards.com/en/articles/archive/feature/do-you-believe-2012-11-02
+  lang: en
+  template: drupal
+  captured_at: '2022-06-27 06:29:07+00'
+  capture_id: 619404
+  wayback_url: https://web.archive.org/web/20220627062907id_/https://magic.wizards.com/en/articles/archive/feature/do-you-believe-2012-11-02
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 0pm134gn
@@ -113,7 +121,7 @@ Miracles is basically an extension of more traditional Counter-Top strategies. T
 
 Most of the other technology in WU Miracles is just traditional adaptations from white-blue control over the past two decades. In fact, the spells in the deck are almost a who's who of control cards. Swords to Plowshares is the best removal spell ever printed. Force of Will and Counterspell are both powerful counterspells to help balance out your game against combo. Jace, the Mind Sculptor is on the short list for most powerful cards ever printed. And *Return to Ravnica* even makes an appearance with both Supreme Verdict and Detention Sphere serving key roles! 
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="justin_adamss_wu_miracles">
 <h2>Justin Adams's WU Miracles</h2>
 <p class="archive-deck-subtitle">Legacy – Top 8, StarCityGames Open, Indianapolis</p>
 <div class="archive-deck-lists">

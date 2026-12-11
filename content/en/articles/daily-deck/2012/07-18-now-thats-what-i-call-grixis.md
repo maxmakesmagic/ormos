@@ -49,6 +49,14 @@ sources:
   captured_at: '2012-12-20 10:10:40+00'
   capture_id: 383691
   wayback_url: https://web.archive.org/web/20121220101040id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1018
+- document_id: s2xgewbm
+  url: http://magic.wizards.com/en/articles/archive/feature/now-thats-what-i-call-grixis-2012-07-18
+  page_key: magic.wizards.com/en/articles/archive/feature/now-thats-what-i-call-grixis-2012-07-18
+  lang: en
+  template: drupal
+  captured_at: '2017-07-02 20:08:38+00'
+  capture_id: 650914
+  wayback_url: https://web.archive.org/web/20170702200838id_/http://magic.wizards.com/en/articles/archive/feature/now-thats-what-i-call-grixis-2012-07-18
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: n7a8sk3h
@@ -167,7 +175,7 @@ Spelltwine, Gem of Becoming, Archaeomancer, Diabolic Revelation, and Disciple of
 **Commander:**  
  Nicol Bolas ![](http://gatherer.wizards.com/Handlers/Image.ashx?multiverseid=178020&type=card) 
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="grixis_commander">
 <h2>Grixis Commander</h2>
 <p class="archive-deck-subtitle">Commander – Nicol Bolas</p>
 <div class="archive-deck-lists">

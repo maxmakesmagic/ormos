@@ -49,6 +49,14 @@ sources:
   captured_at: '2014-02-18 01:27:02+00'
   capture_id: 383558
   wayback_url: https://web.archive.org/web/20140218012702id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1004
+- document_id: gfdby4ec
+  url: https://magic.wizards.com/en/articles/archive/feature/bottom-navigator-commander-2012-06-28
+  page_key: magic.wizards.com/en/articles/archive/feature/bottom-navigator-commander-2012-06-28
+  lang: en
+  template: drupal
+  captured_at: '2022-06-26 13:49:15+00'
+  capture_id: 611339
+  wayback_url: https://web.archive.org/web/20220626134915id_/https://magic.wizards.com/en/articles/archive/feature/bottom-navigator-commander-2012-06-28
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: kvhhp2nf
@@ -158,7 +166,7 @@ Once the core was settled, it was time to choose a commander! The perfect man fo
 Building around a single card in Commander can be tricky, but with enough ways to search the card up and plenty of cards that are powerful on their own, Bennie has made it work. Take some inspiration from Bennie and give this process a try for your next Commander deck!
 
 <section class="archive-deck" data-deck>
-<h2>Bennie Smith's Navigator Commander</h2>
+<a id="bennie_smiths_navigator_commander"></a><h2>Bennie Smith's Navigator Commander</h2>
 <p class="archive-deck-subtitle">Commander – Riku of Two Reflections</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

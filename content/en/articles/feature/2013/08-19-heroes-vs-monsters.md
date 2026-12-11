@@ -50,6 +50,22 @@ sources:
   captured_at: '2014-04-22 05:09:33+00'
   capture_id: 219183
   wayback_url: https://web.archive.org/web/20140422050933id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/261&print=true
+- document_id: 42ysvkkg
+  url: https://magic.wizards.com/en/news/making-magic/heroes-vs-monsters-2013-08-19
+  page_key: magic.wizards.com/en/news/making-magic/heroes-vs-monsters-2013-08-19
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 03:45:26+00'
+  capture_id: 220931
+  wayback_url: https://web.archive.org/web/20240518034526id_/https://magic.wizards.com/en/news/making-magic/heroes-vs-monsters-2013-08-19
+- document_id: rzbq5rqa
+  url: https://magic.wizards.com/en/articles/archive/making-magic/heroes-vs-monsters-2013-08-19
+  page_key: magic.wizards.com/en/articles/archive/making-magic/heroes-vs-monsters-2013-08-19
+  lang: en
+  template: drupal
+  captured_at: '2021-09-20 01:30:19+00'
+  capture_id: 889596
+  wayback_url: https://web.archive.org/web/20210920013019id_/https://magic.wizards.com/en/articles/archive/making-magic/heroes-vs-monsters-2013-08-19
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: nvmqmvw3
@@ -171,7 +187,7 @@ Both of these keywords are in *Theros* and they help exemplify the namesakes of 
 Kelly is really an awesome guy and while I get to talk to him a fair bit, it is a rare joy to get to sit down and play **Magic** against him. He's a very thoughtful player (read: slow); where I'm eager to crash into combat every turn, he is much more methodical in his game play. Thankfully, this methodical game play allows me to ask him questions about the two decks, such as the Heroes deck. 
 
 <section class="archive-deck" data-deck>
-<h2>Heroes</h2>
+<a id="heroes"></a><h2>Heroes</h2>
 <p class="archive-deck-subtitle">Duel Decks: Heroes vs. Monsters</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -248,7 +264,7 @@ Each deck has three new cards from *Theros* as well as a handful of cards with n
 The Monsters deck has cycling rather than scry. Even though the two decks share red, they don't share any cards other than the basic Mountain. Cycling, as well as landcycling, helps Monsters ramp and get the steady mana its needs to enable it to drop its big monsters.
 
 <section class="archive-deck" data-deck>
-<h2>Monsters</h2>
+<a id="monsters"></a><h2>Monsters</h2>
 <p class="archive-deck-subtitle">Duel Decks: Heroes vs. Monsters</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

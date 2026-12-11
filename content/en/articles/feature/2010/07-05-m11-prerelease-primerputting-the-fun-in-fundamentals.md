@@ -58,6 +58,14 @@ sources:
   captured_at: '2010-11-20 00:46:33+00'
   capture_id: 605812
   wayback_url: https://web.archive.org/web/20101120004633id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/98
+- document_id: mkywf55j
+  url: https://magic.wizards.com/en/news/feature/magic-2011-prerelease-primer
+  page_key: magic.wizards.com/en/news/feature/magic-2011-prerelease-primer
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 04:03:29+00'
+  capture_id: 187106
+  wayback_url: https://web.archive.org/web/20240518040329id_/https://magic.wizards.com/en/news/feature/magic-2011-prerelease-primer
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: z22mv1rz

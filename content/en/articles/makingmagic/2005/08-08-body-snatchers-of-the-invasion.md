@@ -66,6 +66,14 @@ sources:
   captured_at: '2008-06-16 20:26:13+00'
   capture_id: 1973406
   wayback_url: https://web.archive.org/web/20080616202613id_/http://www.wizards.com/default.asp?x=mtgcom/daily/mr188
+- document_id: yfg4x0sj
+  url: https://magic.wizards.com/en/news/making-magic/body-snatchers-invasion-2005-08-08
+  page_key: magic.wizards.com/en/news/making-magic/body-snatchers-invasion-2005-08-08
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 04:23:57+00'
+  capture_id: 212428
+  wayback_url: https://web.archive.org/web/20240518042357id_/https://magic.wizards.com/en/news/making-magic/body-snatchers-invasion-2005-08-08
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 096r5rp1
@@ -76,6 +84,7 @@ archive_source:
   template: drupal
   sha256: 541acb3b8cddef17b4484272a3a3d4a20bd579858578491da141a961644a2279
 render_recovery: []
+display_title: Body Snatchers of the <i>Invasion</i>
 ---
 ![](https://i.ormos.uk/c3/1a/c31a2c60d2b76e12dd4c261b32283f701455c34b3362c2a4a232153b7dec4b80.jpg)
 

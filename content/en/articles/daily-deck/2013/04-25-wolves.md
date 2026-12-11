@@ -49,6 +49,14 @@ sources:
   captured_at: '2014-02-18 20:31:52+00'
   capture_id: 385506
   wayback_url: https://web.archive.org/web/20140218203152id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1219
+- document_id: caygn1nb
+  url: https://magic.wizards.com/en/articles/archive/feature/wolves-2013-04-25
+  page_key: magic.wizards.com/en/articles/archive/feature/wolves-2013-04-25
+  lang: en
+  template: drupal
+  captured_at: '2022-01-17 02:22:23+00'
+  capture_id: 693484
+  wayback_url: https://web.archive.org/web/20220117022223id_/https://magic.wizards.com/en/articles/archive/feature/wolves-2013-04-25
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: jna5w9fa
@@ -104,7 +112,7 @@ This means that Jeff Hoogland never needs to play spells on his turn, which mean
 Jeff won't always have a Huntmaster of the Fells in play, and when he doesn't, he still has a solid game plan. Jeff has six counterspells, so he can always pass the turn ready to counter whatever his opponent does, and if the opponent tries to play around a counterspell by skipping his or her turn or playing a weak threat, Jeff can seize the opportunity at the end of the turn to cast a threat. From there, he can often sit back and protect that threat, riding it to victory. 
 
 <section class="archive-deck" data-deck>
-<h2>Jeff Hoogland's RUG Flash</h2>
+<a id="jeff_hooglands_rug_flash"></a><h2>Jeff Hoogland's RUG Flash</h2>
 <p class="archive-deck-subtitle">Standard – 3nd Place, StarCityGames.com Open, Milwaukee</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

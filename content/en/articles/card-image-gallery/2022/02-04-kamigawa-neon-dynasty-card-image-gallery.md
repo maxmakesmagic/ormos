@@ -49,6 +49,38 @@ sources:
   captured_at: '2024-05-18 01:50:41+00'
   capture_id: 157481
   wayback_url: https://web.archive.org/web/20240518015041id_/https://magic.wizards.com/en/news/card-image-gallery/kamigawa-neon-dynasty-card-image-gallery
+- document_id: 2cwj5ypz
+  url: https://magic.wizards.com/en/articles/archive/card-image-gallery/kamigawa-neon-dynasty?utm_source=MTGNexus&utm_medium=SetPreviews
+  page_key: magic.wizards.com/en/articles/archive/card-image-gallery/kamigawa-neon-dynasty
+  lang: en
+  template: drupal
+  captured_at: '2022-09-30 05:54:45+00'
+  capture_id: 247856
+  wayback_url: https://web.archive.org/web/20220930055445id_/https://magic.wizards.com/en/articles/archive/card-image-gallery/kamigawa-neon-dynasty?utm_source=MTGNexus&utm_medium=SetPreviews
+- document_id: 2cwj5ypz
+  url: https://magic.wizards.com//en/articles/archive/card-image-gallery/kamigawa-neon-dynasty
+  page_key: magic.wizards.com//en/articles/archive/card-image-gallery/kamigawa-neon-dynasty
+  lang: en
+  template: drupal
+  captured_at: '2021-12-18 11:04:51+00'
+  capture_id: 247792
+  wayback_url: https://web.archive.org/web/20211218110451id_/https://magic.wizards.com//en/articles/archive/card-image-gallery/kamigawa-neon-dynasty
+- document_id: 2cwj5ypz
+  url: https://magic.wizards.com/en/articles/archive/card-image-gallery/kamigawa-neon-dynasty?asdfa
+  page_key: magic.wizards.com/en/articles/archive/card-image-gallery/kamigawa-neon-dynasty?asdfa
+  lang: en
+  template: drupal
+  captured_at: '2022-08-18 22:26:03+00'
+  capture_id: 247853
+  wayback_url: https://web.archive.org/web/20220818222603id_/https://magic.wizards.com/en/articles/archive/card-image-gallery/kamigawa-neon-dynasty?asdfa
+- document_id: 2cwj5ypz
+  url: https://magic.wizards.com/en/articles/archive/card-image-gallery/kamigawa-neon-dynasty?src=mtgarena
+  page_key: magic.wizards.com/en/articles/archive/card-image-gallery/kamigawa-neon-dynasty?src=mtgarena
+  lang: en
+  template: drupal
+  captured_at: '2022-05-27 06:04:17+00'
+  capture_id: 247855
+  wayback_url: https://web.archive.org/web/20220527060417id_/https://magic.wizards.com/en/articles/archive/card-image-gallery/kamigawa-neon-dynasty?src=mtgarena
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: wff08j68

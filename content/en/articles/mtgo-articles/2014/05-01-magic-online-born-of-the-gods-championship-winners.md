@@ -49,15 +49,23 @@ sources:
   captured_at: '2022-05-17 05:39:45+00'
   capture_id: 948287
   wayback_url: https://web.archive.org/web/20220517053945id_/https://magic.wizards.com/en/articles/archive/mtgo-articles/magic-online-born-gods-championship-winners-2014-06-04
-source_selection: The catalog's primary source rendered.
-archive_source:
-  document_id: hfb4vvws
-  capture_id: 948287
-  url: https://magic.wizards.com/en/articles/archive/mtgo-articles/magic-online-born-gods-championship-winners-2014-06-04
-  wayback_url: https://web.archive.org/web/20220517053945id_/https://magic.wizards.com/en/articles/archive/mtgo-articles/magic-online-born-gods-championship-winners-2014-06-04
-  captured_at: '2022-05-17 05:39:45+00'
+- document_id: 8ebe0tfs
+  url: https://magic.wizards.com/en/articles/archive/magic-online-born-gods-championship-winners-2014-05-01
+  page_key: magic.wizards.com/en/articles/archive/magic-online-born-gods-championship-winners-2014-05-01
+  lang: en
   template: drupal
-  sha256: 238ec07e574b5da1a3808d815c22d659e0240f7f60e9b608b2d46f4ec425641c
+  captured_at: '2022-01-19 12:00:51+00'
+  capture_id: 778674
+  wayback_url: https://web.archive.org/web/20220119120051id_/https://magic.wizards.com/en/articles/archive/magic-online-born-gods-championship-winners-2014-05-01
+source_selection: Use the archived capture with more complete content and retain the matching sources.
+archive_source:
+  document_id: 8ebe0tfs
+  capture_id: 778674
+  url: https://magic.wizards.com/en/articles/archive/magic-online-born-gods-championship-winners-2014-05-01
+  wayback_url: https://web.archive.org/web/20220119120051id_/https://magic.wizards.com/en/articles/archive/magic-online-born-gods-championship-winners-2014-05-01
+  captured_at: '2022-01-19 12:00:51+00'
+  template: drupal
+  sha256: 99d4de62aabcf43920bfe809b1f99eea94ffb6a930c4bb45fc1817cf670c9b48
 render_recovery:
 - code: deck_widget_requires_review
   element: a
@@ -67,13 +75,9 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-.
+ 
 
-![](http://archive.wizards.com/mtg/images/digital/magiconline/header_bng_champ.png)
-
-Mini\_Gnarls
-
-fukusin777
+![](https://i.ormos.uk/a3/4f/a34fca11cbfdcbb86bc9928fa239e5585a478548a138b219dd66898b1a7ce811.png)
 
 Congratulations to Mini\_Gnarls and fukusin777, the new *Born of the Gods* champions! Mini\_Gnarls took the title in Standard format, while fukusin777 claimed the Limited format crown.
 
@@ -101,20 +105,20 @@ The field was equally strong in the Limited category that fukusin777 triumphed o
 
 Check out recaps of both events and the winning decks from [Mini\_Gnarls](#standard) and [fukusin777](#limited) below!
 
-Standard Format Recap
+## Standard Format Recap
 
 [Top](#top)
 
-![](http://archive.wizards.com/mtg/images/digital/magiconline/ss_standard.jpg)  
+![](https://i.ormos.uk/de/7c/de7c976a88688aed985859a9d9cc9503caa2db21fa81c97abd881694ca4f44d5.jpg)  
  Having a smart sideboard provided Mini\_Gnarls access to potent threats in the control matchup.
 
 Player Mini\_Gnarls won the Standard event’s top spot playing a mono-red aggro deck. His final round opponent, Vault2, played an Esper control deck that proved to be just a step slower.
 
 **Standard Game One**  
- Early in game one, Mini\_Gnarls saw both a Firedrinker Satyr and a Rakdos Cackler take their Last Breath before they could deal any damage. This didn’t give Vault2 too much breathing room, though, as a second Cackler and back-to-back copies of Ash Zealot quickly reduced his life total to 8. Digging for an answer, Vault2 spent consecutive turns on casting Sphinx’s Revelation. Hoping to finally take control of the game, Vault2 then put his faith in the soldier-generating powers of Elspeth, Sun’s Champion. Seeing his opponent tap out to summon this powerful ally, Mini\_Gnarls seized the opportunity and unleashed two Lightning Strikes targeting Vault2. This meant that next turn using Firefist Striker’s battalion trigger, Mini\_Gnarls could easily take the game.
+ Early in game one, Mini\_Gnarls saw both a [Firedrinker Satyr](https://web.archive.org/web/20140501000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Firedrinker+Satyr) and a [Rakdos Cackler](https://web.archive.org/web/20140501000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakdos+Cackler) take their [Last Breath](https://web.archive.org/web/20140501000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Last+Breath) before they could deal any damage. This didn’t give Vault2 too much breathing room, though, as a second Cackler and back-to-back copies of [Ash Zealot](https://web.archive.org/web/20140501000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ash+Zealot) quickly reduced his life total to 8. Digging for an answer, Vault2 spent consecutive turns on casting [Sphinx’s Revelation](https://web.archive.org/web/20140501000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphinx%E2%80%99s+Revelation). Hoping to finally take control of the game, Vault2 then put his faith in the soldier-generating powers of [Elspeth, Sun’s Champion](https://web.archive.org/web/20140501000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elspeth%2C+Sun%E2%80%99s+Champion). Seeing his opponent tap out to summon this powerful ally, Mini\_Gnarls seized the opportunity and unleashed two [Lightning Strike](https://web.archive.org/web/20140501000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Strike)s targeting Vault2. This meant that next turn using [Firefist Striker](https://web.archive.org/web/20140501000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Firefist+Striker)’s battalion trigger, Mini\_Gnarls could easily take the game.
 
 **Standard Game Two**  
- Game two got off to a similar start with Firedrinker Satyr drawing a Last Breath. However, Mini\_Gnarls dropped in a Hammer of Purphoros and wasn’t shy at all about turning mountains into 3/3 threats for Vault2 to deal with. Smartly playing around Detention Sphere, Mini\_Gnarls didn't over extend with Golems tokens. Vault2 was already at 8 life before he could successfully land his first creature of the match, which helpfully had lifelink, Blood Baron of Vizkopa. However, Mini\_Gnarls had more than what was necessary to win the game on turn 6: Burning-Tree Emissary, Lightning Strike, and a sideboarded-in Skullcrack.
+ Game two got off to a similar start with [Firedrinker Satyr](https://web.archive.org/web/20140501000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Firedrinker+Satyr) drawing a [Last Breath](https://web.archive.org/web/20140501000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Last+Breath). However, Mini\_Gnarls dropped in a [Hammer of Purphoros](https://web.archive.org/web/20140501000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hammer+of+Purphoros) and wasn’t shy at all about turning mountains into 3/3 threats for Vault2 to deal with. Smartly playing around [Detention Sphere](https://web.archive.org/web/20140501000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Detention+Sphere), Mini\_Gnarls didn't over extend with Golems tokens. Vault2 was already at 8 life before he could successfully land his first creature of the match, which helpfully had lifelink, [Blood Baron of Vizkopa](https://web.archive.org/web/20140501000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Baron+of+Vizkopa). However, Mini\_Gnarls had more than what was necessary to win the game on turn 6: [Burning-Tree Emissary](https://web.archive.org/web/20140501000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Burning-Tree+Emissary), [Lightning Strike](https://web.archive.org/web/20140501000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Strike), and a sideboarded-in [Skullcrack](https://web.archive.org/web/20140501000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skullcrack).
 
 <section class="archive-deck" data-deck id="mini_gnarls_-_winning_deck">
 <h2>Mini_Gnarls - Winning Deck</h2>
@@ -167,22 +171,22 @@ Player Mini\_Gnarls won the Standard event’s top spot playing a mono-red aggro
 </div>
 </section>
 
-Limited Format Recap
+## Limited Format Recap
 
 [Top](#top)
 
 **Limited Game One**  
- Player fukusin777 won out in the Limited event with an evasive white/black deck. His opponent in the finals, Esrin, drafted a blue/green deck with a splash of red for Xenagos, God of Revels. Esrin started strong in game one with Sedge Scorpion, Satyr Wayfinder, and Divination. Fukusin777 then tried hard to race his opponent’s growing Pheres-Band Tromper with Heliod’s Emissary backed by Whip of Erebros. However, Esrin was ready with an Unravel the AEther to shuffle the whip back into their opponent’s library. From there Esrin was able to easily win the game on the back of his growing creature horde.
+ Player fukusin777 won out in the Limited event with an evasive white/black deck. His opponent in the finals, Esrin, drafted a blue/green deck with a splash of red for [Xenagos, God of Revels](https://web.archive.org/web/20140501000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Xenagos%2C+God+of+Revels). Esrin started strong in game one with [Sedge Scorpion](https://web.archive.org/web/20140501000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sedge+Scorpion), [Satyr Wayfinder](https://web.archive.org/web/20140501000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Satyr+Wayfinder), and [Divination](https://web.archive.org/web/20140501000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Divination). Fukusin777 then tried hard to race his opponent’s growing [Pheres-Band Tromper](https://web.archive.org/web/20140501000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pheres-Band+Tromper) with [Heliod’s Emissary](https://web.archive.org/web/20140501000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heliod%E2%80%99s+Emissary) backed by [Whip of Erebros](https://web.archive.org/web/20140501000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whip+of+Erebros). However, Esrin was ready with an [Unravel the AEther](https://web.archive.org/web/20140501000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unravel+the+AEther) to shuffle the whip back into their opponent’s library. From there Esrin was able to easily win the game on the back of his growing creature horde.
 
 **Limited Game Two**  
- In the second game of the match, fukusin777 was the one with the strong start helping his Cavalry Pegasus successfully complete the Ordeal of Heliod by removing Esrin’s Vaporkin with an Eye Gouge. Things looked progressively darker for Esrin as the life total gap widened to 35-1 before he was able to stabilize behind creatures like the monstrous Nessian Asp and the life gain of Horizon Chimera. The life totals even closed to a much more reasonable 18-2 before fukusin777 was able to put the game away with several well timed activations of Scholar of Athreos.
+ In the second game of the match, fukusin777 was the one with the strong start helping his [Cavalry Pegasus](https://web.archive.org/web/20140501000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cavalry+Pegasus) successfully complete the [Ordeal of Heliod](https://web.archive.org/web/20140501000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ordeal+of+Heliod) by removing Esrin’s [Vaporkin](https://web.archive.org/web/20140501000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vaporkin) with an [Eye Gouge](https://web.archive.org/web/20140501000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eye+Gouge). Things looked progressively darker for Esrin as the life total gap widened to 35-1 before he was able to stabilize behind creatures like the monstrous [Nessian Asp](https://web.archive.org/web/20140501000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nessian+Asp) and the life gain of [Horizon Chimera](https://web.archive.org/web/20140501000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Horizon+Chimera). The life totals even closed to a much more reasonable 18-2 before fukusin777 was able to put the game away with several well timed activations of [Scholar of Athreos](https://web.archive.org/web/20140501000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scholar+of+Athreos).
 
 **Standard Final Game**  
- In the final game of the match, fukusin777 seemed ready to take control again early with a Fleshmad Steed enchanted with Ordeal of Heliod. Though this time we saw Esrin’s Griptide used to solve the early big-creature problem. Undeterred, fukusin777 was able to get an airborne assault going courtesy of Ornitharch and Cavalry Pegasus. On turn 10, the fliers proved too much for Esrin to hold off, and he conceded, making Fukusin777 the *Born of the Gods* Limited Championship Winner!
+ In the final game of the match, fukusin777 seemed ready to take control again early with a [Fleshmad Steed](https://web.archive.org/web/20140501000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fleshmad+Steed) enchanted with [Ordeal of Heliod](https://web.archive.org/web/20140501000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ordeal+of+Heliod). Though this time we saw Esrin’s [Griptide](https://web.archive.org/web/20140501000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Griptide) used to solve the early big-creature problem. Undeterred, fukusin777 was able to get an airborne assault going courtesy of [Ornitharch](https://web.archive.org/web/20140501000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ornitharch) and [Cavalry Pegasus](https://web.archive.org/web/20140501000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cavalry+Pegasus). On turn 10, the fliers proved too much for Esrin to hold off, and he conceded, making Fukusin777 the *Born of the Gods* Limited Championship Winner!
 
-Take a look at all [all of the Top 8 draft decks](https://web.archive.org/web/20140501000000/http://archive.wizards.com/Magic/Digital/MagicOnlineTourn.aspx?x=mtg/digital/magiconline/tourn/7035744) from the *Born of the Gods* Limited Champion.
+Take a look at all [all of the Top 8 draft decks](https://web.archive.org/web/20140501000000/http://www.wizards.com/Magic/Digital/MagicOnlineTourn.aspx?x=mtg/digital/magiconline/tourn/7035744) from the *Born of the Gods* Limited Champion.
 
-![](http://archive.wizards.com/mtg/images/digital/magiconline/ss_limited.jpg)  
+![](https://i.ormos.uk/20/72/207268fd4e3114d3dae4978522a139641169760e5e4dd0490165e8a85251e3de.jpg)  
  Fukusin777’s evasive creatures were the key to success in the finals.
 
 <section class="archive-deck" data-deck id="fukusin_-_winning_deck">
@@ -240,7 +244,7 @@ Take a look at all [all of the Top 8 draft decks](https://web.archive.org/web/20
 </div>
 <div class="archive-deck-extra">
 <div class="archive-deck-section">
-<h3>Sideboard (21)</h3>
+<h3>Sideboard (22)</h3>
 <ul>
 <li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
 <li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRay%5D+%5Bof%5D+%5BDissolution%5D">Ray of Dissolution</a></li>
@@ -250,6 +254,7 @@ Take a look at all [all of the Top 8 draft decks](https://web.archive.org/web/20
 <li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFade%5D+%5Binto%5D+%5BAntiquity%5D">Fade into Antiquity</a></li>
 <li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFelhide%5D+%5BBrawler%5D">Felhide Brawler</a></li>
 <li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFelhide%5D+%5BMinotaur%5D">Felhide Minotaur</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFleetfeather%5D+%5BSandals%5D">Fleetfeather Sandals</a></li>
 <li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInsatiable%5D+%5BHarpy%5D">Insatiable Harpy</a></li>
 <li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
 <li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoathsome%5D+%5BCatoblepas%5D">Loathsome Catoblepas</a></li>

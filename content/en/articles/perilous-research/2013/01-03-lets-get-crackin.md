@@ -59,6 +59,14 @@ sources:
   captured_at: '2021-10-18 18:20:27+00'
   capture_id: 1130821
   wayback_url: https://web.archive.org/web/20211018182027id_/https://magic.wizards.com/en/articles/archive/perilous-research/lets-get-crackin-2013-01-02
+- document_id: dv9gfb2s
+  url: https://magic.wizards.com/en/articles/archive/top-decks/lets-get-crackin-2013-01-03
+  page_key: magic.wizards.com/en/articles/archive/top-decks/lets-get-crackin-2013-01-03
+  lang: en
+  template: drupal
+  captured_at: '2022-05-26 16:56:58+00'
+  capture_id: 1207708
+  wayback_url: https://web.archive.org/web/20220526165658id_/https://magic.wizards.com/en/articles/archive/top-decks/lets-get-crackin-2013-01-03
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: ab317gjg
@@ -128,7 +136,7 @@ However, **Magic Online** rewards innovation. Over the past two weeks, we've wat
 Let's take a look at Jokerstars's 4–0 list from a Daily Event on 12/31/2012.
 
 <section class="archive-deck" data-deck>
-<h2>Jokerstars's Black-Red Burn</h2>
+<a id="jokerstarss_black-red_burn"></a><h2>Jokerstars's Black-Red Burn</h2>
 <p class="archive-deck-subtitle">Modern – 4–0, Magic Online Daily Event, December 31</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -249,7 +257,7 @@ These decisions seem small, but these are the small edges that the better Burn p
 We can expect Skullcrack to be present, in some number, in every Burn deck post-*Gatecrash*. After sideboarding, I wouldn't expect a pyromancer to have fewer than four copies. Here's a sample decklist of something I would expect to see on **Magic Online** after *Gatecrash*'s release. 
 
 <section class="archive-deck" data-deck>
-<h2>Jake's New Burn</h2>
+<a id="jakes_new_burn"></a><h2>Jake's New Burn</h2>
 <p class="archive-deck-subtitle">Post-Gatecrash Modern</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

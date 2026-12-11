@@ -50,6 +50,14 @@ sources:
   captured_at: '2013-07-01 21:17:44+00'
   capture_id: 337285
   wayback_url: https://web.archive.org/web/20130701211744id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1208
+- document_id: 3kehwy1f
+  url: https://magic.wizards.com/en/articles/archive/feature/magic-strip-search-2013-04-10
+  page_key: magic.wizards.com/en/articles/archive/feature/magic-strip-search-2013-04-10
+  lang: en
+  template: drupal
+  captured_at: '2022-08-16 12:29:02+00'
+  capture_id: 644040
+  wayback_url: https://web.archive.org/web/20220816122902id_/https://magic.wizards.com/en/articles/archive/feature/magic-strip-search-2013-04-10
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: m73wszmq

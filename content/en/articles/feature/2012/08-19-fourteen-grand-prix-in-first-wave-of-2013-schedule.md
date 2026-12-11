@@ -50,6 +50,14 @@ sources:
   captured_at: '2014-03-07 22:05:17+00'
   capture_id: 662930
   wayback_url: https://web.archive.org/web/20140307220517id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/082012
+- document_id: j6ay95b8
+  url: https://magic.wizards.com/en/articles/archive/feature/fourteen-grand-prix-first-wave-2013-schedule-2012-08-19
+  page_key: magic.wizards.com/en/articles/archive/feature/fourteen-grand-prix-first-wave-2013-schedule-2012-08-19
+  lang: en
+  template: drupal
+  captured_at: '2022-05-26 16:39:46+00'
+  capture_id: 627412
+  wayback_url: https://web.archive.org/web/20220526163946id_/https://magic.wizards.com/en/articles/archive/feature/fourteen-grand-prix-first-wave-2013-schedule-2012-08-19
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: d0cggx33

@@ -68,6 +68,14 @@ sources:
   captured_at: '2009-06-04 14:25:42+00'
   capture_id: 781289
   wayback_url: https://web.archive.org/web/20090604142542id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/as81
+- document_id: dvspcqd2
+  url: http://magic.wizards.com/en/articles/archive/feature/gaea%E2%80%99s-blessing-2006-11-30
+  page_key: magic.wizards.com/en/articles/archive/feature/gaea%E2%80%99s-blessing-2006-11-30
+  lang: en
+  template: drupal
+  captured_at: '2017-07-02 18:28:10+00'
+  capture_id: 628201
+  wayback_url: https://web.archive.org/web/20170702182810id_/http://magic.wizards.com/en/articles/archive/feature/gaea%E2%80%99s-blessing-2006-11-30
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: ybvjff82
@@ -852,7 +860,7 @@ I remember when I first saw Gaea's Blessing. I was already in a kind of awe over
 As excited as I was, I know that some people felt like the card was tailor-made for me. I got a call from former Chicago area pro Andy Nishioka asking me how much I had bribed R&D to make the card. Bob Maher joked that it would be in a bunch of my decks. Everyone around the greater Midwest PTQ scene knew about me, you see. I was already big into recursion elements, and had included Soldevi Diggers in just about every deck that I could squeeze them into, and most of those decks were green to boot. Maher, in particular, was used to it. He'd played so many games against my favorite extended deck of the time, Baron Harkonnen with Soldevi Digger, he knew how naturally Blessing would fit. If anything, here was a deck hungry for Gaea's Blessing; move over Soldevi Digger, your heir is here.
 
 <section class="archive-deck" data-deck>
-<h2>Baron Harkonnen</h2>
+<a id="baron_harkonnen"></a><h2>Baron Harkonnen</h2>
 <p class="archive-deck-subtitle">Adrian Sullivan, circa 1997 PTQ for Rome</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -917,7 +925,7 @@ Think about the recursive effects of regularly recurring with Blessing in a coun
 This can be a huge deal in lock decks. With two Krosan Reclamations, you can *kind of* keep recurring the same single spell back into a deck of zero cards along with the other Reclamation, but it isn't very dramatic, and it is very easy for something to go wrong and leave you on the bad side of being decked. Blessing, on the other hand, can easily set you up with an infinite number of endgame spells, as you like it. Take this deck from Japanese Champs, by Yuuichi Ishitsuka.
 
 <section class="archive-deck" data-deck>
-<h2>Yuuichi Ishitsuka</h2>
+<a id="yuuichi_ishitsuka"></a><h2>Yuuichi Ishitsuka</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -981,7 +989,7 @@ The classic example of this is Fact or Fiction.
 Fact or Fiction reveals the top cards of your library, and if you don't choose to take the pile of cards that has the Gaea's Blessing in it, the Gaea's Blessing will have fulfilled its requirement of going “from deck to graveyard,” and it will trigger. This means that afterwards, your entire graveyard, including that Fact or Fiction, will be shuffled back into your library. [Pro Tour – New Orleans](https://web.archive.org/web/20061130000000/http://www.wizards.com/sideboard/event.asp?event=PTNOR01) finalist Tomi Walamies' deck “Dumbo Drop” shows this power off nicely.
 
 <section class="archive-deck" data-deck>
-<h2>Dumbo Drop</h2>
+<a id="dumbo_drop"></a><h2>Dumbo Drop</h2>
 <p class="archive-deck-subtitle">Tomi Walamies</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1053,7 +1061,7 @@ If you think you should put some Blessings into your deck, you might wonder how 
 Wow. You've made it to the end of the article. If you can't already tell, I'm pretty much in love with this card. *Time Spiral* gave me *just* enough other goodies with Gaea's Blessing for me to remake a deck of mine that is an oldie but a goodie. Here it is, as a special bonus to all of you who made it here, the New Baron Harkonnen.
 
 <section class="archive-deck" data-deck>
-<h2>The New Baron Harkonnen – Extended</h2>
+<a id="the_new_baron_harkonnen__extended"></a><h2>The New Baron Harkonnen – Extended</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>

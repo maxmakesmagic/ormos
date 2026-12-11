@@ -59,6 +59,14 @@ sources:
   captured_at: '2014-02-17 09:07:48+00'
   capture_id: 386280
   wayback_url: https://web.archive.org/web/20140217090748id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1289
+- document_id: 7r345hpt
+  url: https://magic.wizards.com/en/articles/archive/feature/let-battle-begin-2013-08-01
+  page_key: magic.wizards.com/en/articles/archive/feature/let-battle-begin-2013-08-01
+  lang: en
+  template: drupal
+  captured_at: '2022-05-21 19:47:44+00'
+  capture_id: 640560
+  wayback_url: https://web.archive.org/web/20220521194744id_/https://magic.wizards.com/en/articles/archive/feature/let-battle-begin-2013-08-01
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: cvhp4r7e

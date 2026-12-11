@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-05-14 07:31:22+00'
   capture_id: 384221
   wayback_url: https://web.archive.org/web/20130514073122id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1078
+- document_id: 6awfqrms
+  url: https://magic.wizards.com/en/articles/archive/feature/skies-n-guys-2012-10-10
+  page_key: magic.wizards.com/en/articles/archive/feature/skies-n-guys-2012-10-10
+  lang: en
+  template: drupal
+  captured_at: '2022-07-03 00:52:59+00'
+  capture_id: 681359
+  wayback_url: https://web.archive.org/web/20220703005259id_/https://magic.wizards.com/en/articles/archive/feature/skies-n-guys-2012-10-10
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: mkk57ttz
@@ -99,7 +107,7 @@ Andrew showed up the TCGPlayer Open in Hartford this past weekend with a new tak
 
 Some interesting choices in this list include cards like Elite Inquisitor, which was surely in anticipation of Zombies being a popular strategy. Lyev Skyknight is a card I am not sure will stick around long as a go-to white-blue option, but it seems to have served Andrew well. If nothing else, it does provide the deck with a nice Restoration Angel target, which the deck is lacking for the most part. The list gets to make use of every mode on Azorius Charm as well, which just adds value to an already cool-looking list! 
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="andrew_jessups_azorius_aggro">
 <h2>Andrew Jessup's Azorius Aggro</h2>
 <p class="archive-deck-subtitle">Standard – Winner, TCGplayer Open 5K, Hartford</p>
 <div class="archive-deck-lists">

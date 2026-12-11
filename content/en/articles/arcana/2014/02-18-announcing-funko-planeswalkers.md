@@ -60,6 +60,14 @@ sources:
   captured_at: '2014-05-09 21:47:31+00'
   capture_id: 344356
   wayback_url: https://web.archive.org/web/20140509214731id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1431
+- document_id: e0v15cg1
+  url: https://magic.wizards.com/en/articles/archive/daily-deck/announcing-funko-planeswalkers-2014-02-11
+  page_key: magic.wizards.com/en/articles/archive/daily-deck/announcing-funko-planeswalkers-2014-02-11
+  lang: en
+  template: drupal
+  captured_at: '2021-11-28 21:21:00+00'
+  capture_id: 273441
+  wayback_url: https://web.archive.org/web/20211128212100id_/https://magic.wizards.com/en/articles/archive/daily-deck/announcing-funko-planeswalkers-2014-02-11
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: 8mfs97dk

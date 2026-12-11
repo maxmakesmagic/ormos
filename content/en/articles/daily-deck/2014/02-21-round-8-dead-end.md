@@ -49,6 +49,14 @@ sources:
   captured_at: '2022-07-06 22:06:33+00'
   capture_id: 280744
   wayback_url: https://web.archive.org/web/20220706220633id_/https://magic.wizards.com/en/articles/archive/daily-deck/round-8-dead-end-2014-02-21
+- document_id: 49k5fcdp
+  url: https://magic.wizards.com/en/articles/archive/round-8-feature-match-patrick-dickmann-vs-michael-hetrick-2014-02-21
+  page_key: magic.wizards.com/en/articles/archive/round-8-feature-match-patrick-dickmann-vs-michael-hetrick-2014-02-21
+  lang: en
+  template: drupal
+  captured_at: '2022-10-05 16:56:09+00'
+  capture_id: 1159214
+  wayback_url: https://web.archive.org/web/20221005165609id_/https://magic.wizards.com/en/articles/archive/round-8-feature-match-patrick-dickmann-vs-michael-hetrick-2014-02-21
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: zea3sjv2

@@ -49,6 +49,55 @@ sources:
   captured_at: '2024-05-18 02:13:38+00'
   capture_id: 157059
   wayback_url: https://web.archive.org/web/20240518021338id_/https://magic.wizards.com/en/news/card-image-gallery/commander-legends-card-image-gallery
+- document_id: 9dw0b5ad
+  url: https://magic.wizards.com/en/articles/archive/card-image-gallery/commander-legends
+  page_key: magic.wizards.com/en/articles/archive/card-image-gallery/commander-legends
+  lang: en
+  template: drupal
+  captured_at: '2022-01-28 09:17:00+00'
+  capture_id: 241783
+  wayback_url: https://web.archive.org/web/20220128091700id_/https://magic.wizards.com/en/articles/archive/card-image-gallery/commander-legends
+- document_id: 9dw0b5ad
+  url: https://magic.wizards.com//en/articles/archive/card-image-gallery/commander-legends
+  page_key: magic.wizards.com//en/articles/archive/card-image-gallery/commander-legends
+  lang: en
+  template: drupal
+  captured_at: '2020-11-01 01:43:23+00'
+  capture_id: 241751
+  wayback_url: https://web.archive.org/web/20201101014323id_/https://magic.wizards.com//en/articles/archive/card-image-gallery/commander-legends
+- document_id: 9dw0b5ad
+  url: https://magic.wizards.com/en/articles/archive/card-image-gallery/commander-legends/
+  page_key: magic.wizards.com/en/articles/archive/card-image-gallery/commander-legends/
+  lang: en
+  template: drupal
+  captured_at: '2021-01-22 23:18:45+00'
+  capture_id: 241775
+  wayback_url: https://web.archive.org/web/20210122231845id_/https://magic.wizards.com/en/articles/archive/card-image-gallery/commander-legends/
+- document_id: 9dw0b5ad
+  url: https://magic.wizards.com/en/articles/archive/card-image-gallery/commander-legends?ub3
+  page_key: magic.wizards.com/en/articles/archive/card-image-gallery/commander-legends?ub3
+  lang: en
+  template: drupal
+  captured_at: '2020-11-01 00:12:31+00'
+  capture_id: 241845
+  wayback_url: https://web.archive.org/web/20201101001231id_/https://magic.wizards.com/en/articles/archive/card-image-gallery/commander-legends?ub3
+- document_id: cqn2gazn
+  url: https://magic.wizards.com/en/articles/archive/card-image-gallery/commander-legends?ub2
+  page_key: magic.wizards.com/en/articles/archive/card-image-gallery/commander-legends?ub2
+  lang: en
+  template: drupal
+  captured_at: '2022-09-27 20:40:39+00'
+  capture_id: 241844
+  wayback_url: https://web.archive.org/web/20220927204039id_/https://magic.wizards.com/en/articles/archive/card-image-gallery/commander-legends?ub2
+  sha256: 45638b9bc7a1c1b654646eac7af62d11f0bd1795605d17b7519fbec7e7aaea5c
+- document_id: cqn2gazn
+  url: https://magic.wizards.com/en/articles/archive/card-image-gallery/commander-legends?1
+  page_key: magic.wizards.com/en/articles/archive/card-image-gallery/commander-legends?1
+  lang: en
+  template: drupal
+  captured_at: '2021-01-22 22:48:48+00'
+  capture_id: 241836
+  wayback_url: https://web.archive.org/web/20210122224848id_/https://magic.wizards.com/en/articles/archive/card-image-gallery/commander-legends?1
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: xyejc836

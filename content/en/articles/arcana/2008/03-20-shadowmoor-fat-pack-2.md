@@ -58,6 +58,14 @@ sources:
   captured_at: '2008-05-03 03:42:13+00'
   capture_id: 1858849
   wayback_url: https://web.archive.org/web/20080503034213id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1551
+- document_id: 1z8gmx8y
+  url: https://magic.wizards.com/en/articles/archive/arcana/shadowmoor-fat-pack-2008-03-20
+  page_key: magic.wizards.com/en/articles/archive/arcana/shadowmoor-fat-pack-2008-03-20
+  lang: en
+  template: drupal
+  captured_at: '2021-09-24 03:30:35+00'
+  capture_id: 191557
+  wayback_url: https://web.archive.org/web/20210924033035id_/https://magic.wizards.com/en/articles/archive/arcana/shadowmoor-fat-pack-2008-03-20
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: abekh4kh

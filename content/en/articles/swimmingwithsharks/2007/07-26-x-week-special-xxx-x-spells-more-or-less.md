@@ -58,6 +58,14 @@ sources:
   captured_at: '2008-05-27 20:32:45+00'
   capture_id: 1960247
   wayback_url: https://web.archive.org/web/20080527203245id_/http://www.wizards.com/default.asp?x=mtgcom/daily/mf156
+- document_id: e7jveg1j
+  url: https://magic.wizards.com/en/articles/archive/feature/x-week-special-xxx-x-spells-more-or-less-2007-07-26
+  page_key: magic.wizards.com/en/articles/archive/feature/x-week-special-xxx-x-spells-more-or-less-2007-07-26
+  lang: en
+  template: drupal
+  captured_at: '2021-12-02 17:04:43+00'
+  capture_id: 695921
+  wayback_url: https://web.archive.org/web/20211202170443id_/https://magic.wizards.com/en/articles/archive/feature/x-week-special-xxx-x-spells-more-or-less-2007-07-26
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: wha7hpah
@@ -2688,7 +2696,7 @@ Abandon Hope has all kinds of things going wrong for it. First of all, I hadn't 
  I really like Blaze. It was one of those cards that taught us to be better than we were. It brought us out of the silver spoon days of our spoiled and fanciful youths and forced us to roll up our sleeves and make do. Blaze is almost precisely analogous to Volcanic Hammer, a card that is so far and away worse than Incinerate and certainly Lightning Bolt, yet found a home in numerous fantastic decks. Blaze was maybe not the perfect tool given what we knew, what we had seen before, but was nevertheless good enough to score numerous impressive finishes. I'd cash in my obligatory Honolulu reference, but I've got Invoke the Firemind down the list a little bit. Instead:
 
 <section class="archive-deck" data-deck>
-<h2>Zvi Mowshowitz's &quot;ID19&quot;</h2>
+<a id="zvi_mowshowitzs_id"></a><h2>Zvi Mowshowitz's &quot;ID19&quot;</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -2733,7 +2741,7 @@ I was close to both Lauer and Mowshowitz at the heights of their deck design pro
  Speaking of significant deck designers, in recent years there has been almost nobody as consistent and surprising and all-around awesome as Tsuyoshi Fujita. For most of his career, Tsuyoshi was known for efficient, successful, but not particularly inventive deck lists. Much as Guillaume Wafo-Tapa finally built a different deck with his Wild Slivers finish, Tsyoshi made Top 8 in 2005's Grand Prix–Seattle with his brutal Sneak Attack listing:
 
 <section class="archive-deck" data-deck>
-<h2>Tsuyoshi Fujita's &quot;Sneaky Go&quot;</h2>
+<a id="tsuyoshi_fujitas_sneaky_go"></a><h2>Tsuyoshi Fujita's &quot;Sneaky Go&quot;</h2>
 <p class="archive-deck-subtitle">Top 8 - Grand Prix Seattle - 3/06/05</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -2797,7 +2805,7 @@ Take a million.
  Braingeyser is one of the classics. It has been played in more than one strong deck, notably Academy decks of various eras, but I will always remember this one as one of the few kill conditions in the original (or at least early) The Deck, which is generally credited as the starting point of **Magic** strategy:
 
 <section class="archive-deck" data-deck>
-<h2>Brian Weissman's &quot;The Deck&quot;</h2>
+<a id="brian_weissmans_the_deck"></a><h2>Brian Weissman's &quot;The Deck&quot;</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -2876,7 +2884,7 @@ Take a million.
  This is one of my favorite cards. BDM and I spent years trying to make it good. Breakthrough is one of those cards that, different from Blaze, wasn't about making do with less impressive tools, it was about changing the way we look at, well, everything. One of the two basic paradigms in **Magic** since Weissman are "getting two cards for one equals good," but Breakthrough made it *okay* to look at card economy a little differently in exchange for Threshold in the Werebear decks. It was a minor skill tester, too. It isn't necessarily intuitive to figure out that you discard to your Wild Mongrel *before* playing Breakthrough sometimes (you aren't going to keep one or two of those cards anyway).
 
 <section class="archive-deck" data-deck>
-<h2>Sylvain Lauriol's &quot;Blue/Green Threshold&quot;</h2>
+<a id="sylvain_lauriols_bluegreen_threshold"></a><h2>Sylvain Lauriol's &quot;Blue/Green Threshold&quot;</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -2960,7 +2968,7 @@ I mean, that sequence was obviously a beating, but why is it such a legitimately
 Like a lot of the popular cards on this list, Condescend was featured in more than one successful deck. However the one that I always remember is Phil Freneau's from the *Mirrodin* Block PTQ season. Phil was part of the Team ABU drubbing of the *Invasion* Block Pro Tour (four copies of their green-red deck in the Top 8, even if Zvi won). In *Mirrodin* Block, Phil played Tooth and Nail... but spashed blue for Condescend and Serum Visions. *Adding* a color actually helped make his deck more consistent. The eight Scry spells helped set up his Cloudposts and draw into the eponymous theme card.
 
 <section class="archive-deck" data-deck>
-<h2>Phil Freneau's &quot;Counter Tooth&quot;</h2>
+<a id="phil_freneaus_counter_tooth"></a><h2>Phil Freneau's &quot;Counter Tooth&quot;</h2>
 <p class="archive-deck-subtitle">PTQ Columbus (7/11/04, Mirrodin Block Constructed) - 1st after Swiss/Winner</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -3028,7 +3036,7 @@ I've made some questionable decisions in my time, but I definitely didn't direct
  This card is really interesting. It's kind of like Necropotence; Death Cloud forces you to build your deck in a certain way, and direct your actions, strategically, with a certain form, in order to break it. You see, Death Cloud is symmetrical, but gives its player the opportunity to bias against one of its axes to fake card advantage. The most common way was to drop your entire hand so that when you played a Death Cloud wrecking *everything*, you wouldn't have a hand to lose, meaning the opponent was losing more than you even though you were spending a Death Cloud and he wasn't. Another way was to invest cards in the board that would not be affected by Death Cloud, most notably artifacts. A third way was to play cards that would pay you back, for example Solemn Simulacrum. Here is a deck that did all these things:
 
 <section class="archive-deck" data-deck>
-<h2>Chris Manning</h2>
+<a id="chris_manning"></a><h2>Chris Manning</h2>
 <p class="archive-deck-subtitle">2005 U.S. Nationals Top 8</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -3099,7 +3107,7 @@ When he took up my deck to play in U.S. Nationals, the Dragonmaster Brian Kibler
 Brian lost in the Top 8... to... *damn it*... Affinity. This is kind of like having to admit that your Secret Force deck lost in the Top 8 to vanilla Sligh or your Turbo-Stasis deck bought it to Necro. These things happen sometimes, even to good people.
 
 <section class="archive-deck" data-deck>
-<h2>Brian Kibler's &quot;G/W Control&quot;</h2>
+<a id="brian_kiblers_gw_control"></a><h2>Brian Kibler's &quot;G/W Control&quot;</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -3158,7 +3166,7 @@ Brian lost in the Top 8... to... *damn it*... Affinity. This is kind of like hav
  To the best of my recollection, Dave Price, the original fire god, invented this card for Deadguy Red. It is kind of like Repeal in that it is always more expensive than what it is killing, but that is okay on two fronts: 1) sometimes you are killing a 0 and one mana isn't very much, and 2) it's awesome to nug your opponent for X. Detonate graduated to main deck "one mana Sinkhole" status in the Artifact Land format. Masahiro Kuroda paved the way for countless Japanese Pro Tour Champions after him.
 
 <section class="archive-deck" data-deck>
-<h2>Masashiro Kuroda's &quot;Anan Go&quot;</h2>
+<a id="masashiro_kurodas_anan_go"></a><h2>Masashiro Kuroda's &quot;Anan Go&quot;</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -3228,7 +3236,7 @@ Brian lost in the Top 8... to... *damn it*... Affinity. This is kind of like hav
  Originally our 'Tron deck for Honolulu had three Tidings. I'm not sure how this ended up happening in testing, but that became two Tidings and one Invoke the Firemind (Cranial Extraction?). Osyp decided he liked braining people for X (apparently more than drawing X cards, because he kept siding the Invoke out), so then we had one Blaze as well for the 1/1/1 split. Poor Invoke! I don't know that it has seen Standard play since Honolulu, though it was certainly a dangerous Drift of Phantasms do-everything singleton in Charleston.
 
 <section class="archive-deck" data-deck>
-<h2>Osyp Lebedowicz's &quot;Izzetron&quot;</h2>
+<a id="osyp_lebedowiczs_izzetron"></a><h2>Osyp Lebedowicz's &quot;Izzetron&quot;</h2>
 <p class="archive-deck-subtitle">Pro Tour-Honolulu 2006</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -3302,7 +3310,7 @@ He had Griffins.
 A question that got asked, especially as the summer months approached and Demonfire was legal, was why play a triple black fourth color endgame card when Demonfire or any ![X Mana](https://i.ormos.uk/6b/b1/6bb1152b0a3305d0a7c2e2eb725b8ebd18620607efc62f6f38b0642b97c8501f.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif) was available. The answer is that you actually *wanted* a three for Drift of Phantasms... It made your deck more consistent (I know that seems strange) than having to raw dog a singleton.
 
 <section class="archive-deck" data-deck>
-<h2>Maximilian Bracht's &quot;Heartbeat&quot;</h2>
+<a id="maximilian_brachts_heartbeat"></a><h2>Maximilian Bracht's &quot;Heartbeat&quot;</h2>
 <p class="archive-deck-subtitle">Pro Tour-Honolulu 2006</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -3376,7 +3384,7 @@ Prosperity is an important card in **Magic** history for a couple of reasons. Mi
 In 1997 Eric Taylor had not yet introduced the world to his seminal theory of Virtual Card Advantage, and though most players understood the inherent economy of a Hymn to Tourach, they did not have the language to mathematically look at Prosperity. I think most people saw Prosperity as a -1 that happened to work in a particular combo strategy without really seeing how time so inherently intersects with card advantage. I think that a lot of players, when they don't know what to do, just go for a two-for-one, tap their mana, and leave themselves open for a big turn; I know I fall for this [sometimes](/en/articles/feature/2007/07-05-four-common-mistakes-for-advanced-um-donkeys). Prosperity is kind of the contrapositive of this kind of *tharn* indecision. You *seem* like you are dropping cards—at least one, and you're the guy tapping mana—but in fact, when you stick it correctly, your opponent ends up with tons of cards *he will never have time to use.* He might as well have drawn stone nothing. It took a while for me to understand this clearly... at least until the summer of 1998.
 
 <section class="archive-deck" data-deck>
-<h2>Mike Long's &quot;Wishing Well&quot;</h2>
+<a id="mike_longs_wishing_well"></a><h2>Mike Long's &quot;Wishing Well&quot;</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -3421,7 +3429,7 @@ In 1997 Eric Taylor had not yet introduced the world to his seminal theory of Vi
  Here is a Shoal that at least won a Pro Tour. I remember hanging out with Mark Herberholz and his asking me what I liked in Standard. Mark presented a mono-black control deck with Sickening Shoal "as its Contagion." It wasn't long after that Mark was in the Top 8 of Philadelphia with a very different Sickening Shoal deck, jockeying its Arcane tricks like it was Mental Magic.
 
 <section class="archive-deck" data-deck>
-<h2>Mark Herberholz's &quot;Spice.dec&quot;</h2>
+<a id="mark_herberholzs_spicedec"></a><h2>Mark Herberholz's &quot;Spice.dec&quot;</h2>
 <p class="archive-deck-subtitle">Pro Tour-Philadelphia 2005</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -3491,7 +3499,7 @@ In 1997 Eric Taylor had not yet introduced the world to his seminal theory of Vi
 Gadiel actually won.
 
 <section class="archive-deck" data-deck>
-<h2>Gadiel Szleifer's &quot;Ken Bearl LOL&quot;</h2>
+<a id="gadiel_szleifers_ken_bearl_lol"></a><h2>Gadiel Szleifer's &quot;Ken Bearl LOL&quot;</h2>
 <p class="archive-deck-subtitle">Pro Tour-Philadelphia 2005</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -3560,7 +3568,7 @@ Gadiel actually won.
  Believe it or not, there was a time when black didn't have Wrath of God, and if they wanted a Wrath of God effect, they had to team up with white. This marriage, off-and-on since the early days of Alpha when Serra Angel came out on the back of Dark Ritual, continues today with the Orzhov. Well, before the days of Basilicas and Godless Shrines, Constructed Master Gabriel Nassif put together what was then yet another installment of his long line of innovative decks, decree.dec.
 
 <section class="archive-deck" data-deck>
-<h2>Gabriel Nassif's &quot;Decree.dec&quot;</h2>
+<a id="gabriel_nassifs_decreedec"></a><h2>Gabriel Nassif's &quot;Decree.dec&quot;</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>

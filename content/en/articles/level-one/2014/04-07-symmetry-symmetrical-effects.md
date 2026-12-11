@@ -49,6 +49,30 @@ sources:
   captured_at: '2014-04-12 09:53:47+00'
   capture_id: 638134
   wayback_url: https://web.archive.org/web/20140412095347id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/lo/294
+- document_id: nez7068m
+  url: https://magic.wizards.com/en/articles/archive/symmetry-symmetrical-effects-2014-04-06
+  page_key: magic.wizards.com/en/articles/archive/symmetry-symmetrical-effects-2014-04-06
+  lang: en
+  template: drupal
+  captured_at: '2022-08-14 10:10:04+00'
+  capture_id: 1196771
+  wayback_url: https://web.archive.org/web/20220814101004id_/https://magic.wizards.com/en/articles/archive/symmetry-symmetrical-effects-2014-04-06
+- document_id: 0dasd5xy
+  url: https://magic.wizards.com/en/articles/archive/making-magic/symmetry-symmetrical-effects-2014-04-07
+  page_key: magic.wizards.com/en/articles/archive/making-magic/symmetry-symmetrical-effects-2014-04-07
+  lang: en
+  template: drupal
+  captured_at: '2021-12-01 19:35:47+00'
+  capture_id: 926807
+  wayback_url: https://web.archive.org/web/20211201193547id_/https://magic.wizards.com/en/articles/archive/making-magic/symmetry-symmetrical-effects-2014-04-07
+- document_id: qw0qmy4s
+  url: https://magic.wizards.com/en/news/making-magic/symmetry-symmetrical-effects-2014-04-07
+  page_key: magic.wizards.com/en/news/making-magic/symmetry-symmetrical-effects-2014-04-07
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 03:36:40+00'
+  capture_id: 230719
+  wayback_url: https://web.archive.org/web/20240518033640id_/https://magic.wizards.com/en/news/making-magic/symmetry-symmetrical-effects-2014-04-07
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: z2w0fn78
@@ -222,7 +246,7 @@ If you had even one Marble Diamond, you could operate reasonably well under Wint
 Maybe the most inventive solution was John Balla's from Grand Prix Las Vegas 2001:
 
 <section class="archive-deck" data-deck>
-<h2>John Balla's Threshold-Geddon</h2>
+<a id="john_ballas_threshold-geddon"></a><h2>John Balla's Threshold-Geddon</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>

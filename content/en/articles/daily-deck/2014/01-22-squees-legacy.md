@@ -49,6 +49,22 @@ sources:
   captured_at: '2022-05-19 20:09:18+00'
   capture_id: 281508
   wayback_url: https://web.archive.org/web/20220519200918id_/https://magic.wizards.com/en/articles/archive/daily-deck/squees-legacy-2014-01-22
+- document_id: 2xe74xf3
+  url: https://magic.wizards.com/en/articles/archive/feature/squees-legacy-2014-01-22
+  page_key: magic.wizards.com/en/articles/archive/feature/squees-legacy-2014-01-22
+  lang: en
+  template: drupal
+  captured_at: '2022-01-25 11:53:47+00'
+  capture_id: 682020
+  wayback_url: https://web.archive.org/web/20220125115347id_/https://magic.wizards.com/en/articles/archive/feature/squees-legacy-2014-01-22
+- document_id: 2xe74xf3
+  url: https://magic.wizards.com/en/articles/archive/daily-deck/squees-legacy-2014-01-16
+  page_key: magic.wizards.com/en/articles/archive/daily-deck/squees-legacy-2014-01-16
+  lang: en
+  template: drupal
+  captured_at: '2021-10-23 18:32:49+00'
+  capture_id: 281507
+  wayback_url: https://web.archive.org/web/20211023183249id_/https://magic.wizards.com/en/articles/archive/daily-deck/squees-legacy-2014-01-16
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: pcbwfcz7

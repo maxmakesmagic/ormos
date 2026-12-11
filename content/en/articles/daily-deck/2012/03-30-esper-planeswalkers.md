@@ -49,6 +49,14 @@ sources:
   captured_at: '2014-02-17 12:31:46+00'
   capture_id: 393203
   wayback_url: https://web.archive.org/web/20140217123146id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/940
+- document_id: g3zrbthx
+  url: http://magic.wizards.com/en/articles/archive/feature/esper-planeswalkers-2012-03-30
+  page_key: magic.wizards.com/en/articles/archive/feature/esper-planeswalkers-2012-03-30
+  lang: en
+  template: drupal
+  captured_at: '2017-05-14 11:01:30+00'
+  capture_id: 624802
+  wayback_url: https://web.archive.org/web/20170514110130id_/http://magic.wizards.com/en/articles/archive/feature/esper-planeswalkers-2012-03-30
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: rghf65fh
@@ -107,7 +115,7 @@ Most noteworthy, though, might be Soorani's copies of Lingering Souls! By using 
 Check out the decklist below, and keep it in mind for Friday Night **Magic** tonight!
 
 <section class="archive-deck" data-deck>
-<h2>Shaheen Soorani's Esper Planeswalkers</h2>
+<a id="shaheen_sooranis_esper_planeswalkers"></a><h2>Shaheen Soorani's Esper Planeswalkers</h2>
 <p class="archive-deck-subtitle">Standard – 3rd, StarCityGames.com Invitational, Baltimore, March 25</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

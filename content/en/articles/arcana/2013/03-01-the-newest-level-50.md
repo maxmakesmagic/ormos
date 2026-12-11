@@ -50,6 +50,14 @@ sources:
   captured_at: '2013-11-11 05:16:00+00'
   capture_id: 166976
   wayback_url: https://web.archive.org/web/20131111051600id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/1180&dcmp=ilc-mtgrss
+- document_id: vmh6cywt
+  url: https://magic.wizards.com/en/articles/archive/arcana/newest-level-50-2013-03-01
+  page_key: magic.wizards.com/en/articles/archive/arcana/newest-level-50-2013-03-01
+  lang: en
+  template: drupal
+  captured_at: '2022-07-07 12:52:10+00'
+  capture_id: 186079
+  wayback_url: https://web.archive.org/web/20220707125210id_/https://magic.wizards.com/en/articles/archive/arcana/newest-level-50-2013-03-01
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: v0mchd97

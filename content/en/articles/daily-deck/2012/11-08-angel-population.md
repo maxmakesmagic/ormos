@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-05-15 13:39:30+00'
   capture_id: 384451
   wayback_url: https://web.archive.org/web/20130515133930id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1099
+- document_id: ycqazzzq
+  url: https://magic.wizards.com/en/articles/archive/feature/angel-population-2012-11-08
+  page_key: magic.wizards.com/en/articles/archive/feature/angel-population-2012-11-08
+  lang: en
+  template: drupal
+  captured_at: '2022-06-27 12:12:59+00'
+  capture_id: 604213
+  wayback_url: https://web.archive.org/web/20220627121259id_/https://magic.wizards.com/en/articles/archive/feature/angel-population-2012-11-08
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 6txmzh52
@@ -157,7 +165,7 @@ There are a lot of ways to build a Trostani deck in Commander. The obvious is ju
 
 On the one hand, you have all of your classic Angel powerhouses. Baneslayer Angel fights alongside Sigarda, Host of Herons, protecting your life total and delivering the beatdowns. But Angels would not be all that exciting with Trostani if they didn't have some token makers to go along with them! You can get lucky with a miracle Entreat the Angels to get some big 4/4 Angels into play, or you can get there the hard way with an expensive casting of Decree of Justice. Most of the time, Trostani will just be providing you with a big life boost with each casting of an Angel, but there are plenty of other tricky situations to read about in [the article here](http://www.starcitygames.com/magic/standard/25111-trostani-on-the-backs-of-angels.html). 
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="sheldon_menerys_trostani_and_her_angels">
 <h2>Sheldon Menery's Trostani and Her Angels</h2>
 <p class="archive-deck-subtitle">Commander – Trostani, Selesnya's Voice</p>
 <div class="archive-deck-lists">

@@ -66,6 +66,14 @@ sources:
   captured_at: '2007-10-23 00:48:30+00'
   capture_id: 1962350
   wayback_url: https://web.archive.org/web/20071023004830id_/http://wizards.com/default.asp?x=mtgcom/daily/mf80
+- document_id: pce8hq8v
+  url: https://magic.wizards.com/en/articles/archive/feature/two-basic-rules-one%E2%80%99s-deck-designers-2006-02-09
+  page_key: magic.wizards.com/en/articles/archive/feature/two-basic-rules-one%E2%80%99s-deck-designers-2006-02-09
+  lang: en
+  template: drupal
+  captured_at: '2021-11-30 14:45:43+00'
+  capture_id: 687644
+  wayback_url: https://web.archive.org/web/20211130144543id_/https://magic.wizards.com/en/articles/archive/feature/two-basic-rules-one%E2%80%99s-deck-designers-2006-02-09
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: z16ha31s
@@ -628,7 +636,7 @@ Eric (Taylor) was right, and neither of us played the Blanchwood Armor deck last
 Last week's article, [Gruul in Translation](/en/articles/swimmingwithsharks/2006/02-02-gruul-in-translation), was one of the most polarizing I've ever written for this site. It was controversial in the sense that about half of the audience thought Gruul in Translation was the best thing I had ever written… and the other half hated my proposed deck lists. One of the deck lists people didn't like was the so-called Forsythe update (Angry Hermit now with 100% fewer Hermits). The objection, and it can be considered a reasonable one given the fact that the article was posted during Gruul Week, was that the deck had precious few dedicated Gruul cards. There were only twelve total additions from *Guildpact*, eight of which were Izzet stamped.
 
 <section class="archive-deck" data-deck>
-<h2>Angry Hermit Update (now with 100% fewer Hermits)</h2>
+<a id="angry_hermit_update_now_with__fewer_hermits"></a><h2>Angry Hermit Update (now with 100% fewer Hermits)</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -706,7 +714,7 @@ Just two or three years back, Zvi Mowshowitz taught me an important variation to
 This brings us to what was perhaps the even more controversial deck from last week's polarizing article. It seems that many of you dislike my update to Scott Johns's original Zoo deck from the 1996 Type I Championship. To you, a Mono-Red Gruul deck is just not “The Zoo” and shouldn't have been spoken of in the same breath as Scott's build.
 
 <section class="archive-deck" data-deck>
-<h2>Zoo Update (believe it or not)</h2>
+<a id="zoo_update_believe_it_or_not"></a><h2>Zoo Update (believe it or not)</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>

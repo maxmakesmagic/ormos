@@ -49,6 +49,14 @@ sources:
   captured_at: '2022-01-24 04:06:45+00'
   capture_id: 1210712
   wayback_url: https://web.archive.org/web/20220124040645id_/https://magic.wizards.com/en/articles/archive/top-decks/watching-standard-burn-2014-03-21
+- document_id: s6gea94x
+  url: https://magic.wizards.com/en/articles/archive/watching-standard-burn-2014-03-20
+  page_key: magic.wizards.com/en/articles/archive/watching-standard-burn-2014-03-20
+  lang: en
+  template: drupal
+  captured_at: '2022-07-01 21:33:35+00'
+  capture_id: 1231088
+  wayback_url: https://web.archive.org/web/20220701213335id_/https://magic.wizards.com/en/articles/archive/watching-standard-burn-2014-03-20
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: tbgctwwr

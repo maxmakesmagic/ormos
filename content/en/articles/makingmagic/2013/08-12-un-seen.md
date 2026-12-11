@@ -66,6 +66,14 @@ sources:
   captured_at: '2019-03-31 23:26:07+00'
   capture_id: 932370
   wayback_url: https://web.archive.org/web/20190331232607id_/https://magic.wizards.com/en/articles/archive/making-magic/un-seen-2013-08-12
+- document_id: mxpe7v8t
+  url: https://magic.wizards.com/en/news/making-magic/un-seen-2013-08-12
+  page_key: magic.wizards.com/en/news/making-magic/un-seen-2013-08-12
+  lang: en
+  template: contentful
+  captured_at: '2024-05-20 06:18:04+00'
+  capture_id: 233534
+  wayback_url: https://web.archive.org/web/20240520061804id_/https://magic.wizards.com/en/news/making-magic/un-seen-2013-08-12
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: vebe811g
@@ -94,6 +102,7 @@ render_recovery:
   target: //www.youtube.com/embed/Fn2BMbg5yLo
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
+display_title: <i>Un</i>-Seen
 ---
 A few months ago, I did a podcast (one from [Drive to Work](/en/articles/makingmagic/undated/drive-to-work-podcast-archive), if you've never heard it) about [the design of *Unglued 2*](https://media.ormos.uk/4e/30/4e30a2b683e1f9863a6270dfb4a8e52de89fb34f7721e3b976d1ccacbcb86020.mp3). Note that I'm not talking about *Unhinged*, but rather a set tentatively called *Unglued 2: The Obligatory Sequel* that never got made. Interestingly, the design was mostly done and all the artwork was finished. The cards, though, never got laid out. 
 
@@ -294,6 +303,8 @@ Art by [Heather Hudson](https://web.archive.org/web/20130812000000/http://gather
 
 The reason this card never made it to *Unhinged* is two reasons. One, it involves dice. Two, it involves Bob from Accounting. That either makes you chuckle or makes you say, "Who's Bob from Accounting?" To help those of you in the latter group, watch this: 
 
+[Watch the Bob from Accounting commercial](https://www.youtube.com/watch?v=SgPEhrB7ebc)
+
 That is my all-time favorite **Magic** commercial and this card was meant to give a nod to it. By the time *Unhinged* rolled around, the commercial was very dated, which is why I didn't make a new card to go with the art. 
 
 ### Hot Picks
@@ -374,6 +385,8 @@ Art by [Daniel Gelon](https://web.archive.org/web/20130812000000/http://gatherer
 >  When Poodleboy comes into play, flip a coin. If you win the flip, remove Poodleboy from the game and search your library for a creature card. Put that creature card into play then shuffle your library. If you lose the flip, you're stuck with Poodleboy.
 
 This is another card referencing a **Magic** commercial. This one: 
+
+[Watch the second Magic commercial](https://www.youtube.com/watch?v=Fn2BMbg5yLo)
 
 This is from the same series as Bob from Accounting. The reason this didn't move over to *Unhinged*, other than the dated reference, was that everything about this card could actually be done in black border. I'm not saying that we would do it, but nothing about it really forces it to be silver border other than the commercial reference. 
 

@@ -58,6 +58,14 @@ sources:
   captured_at: '2008-05-27 20:30:18+00'
   capture_id: 1959524
   wayback_url: https://web.archive.org/web/20080527203018id_/http://www.wizards.com/default.asp?x=mtgcom/daily/mf124
+- document_id: 37mecpae
+  url: https://magic.wizards.com/en/articles/archive/feature/elegant-mana-base-2006-12-14
+  page_key: magic.wizards.com/en/articles/archive/feature/elegant-mana-base-2006-12-14
+  lang: en
+  template: drupal
+  captured_at: '2021-12-08 03:04:48+00'
+  capture_id: 622695
+  wayback_url: https://web.archive.org/web/20211208030448id_/https://magic.wizards.com/en/articles/archive/feature/elegant-mana-base-2006-12-14
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: 2fymyg04
@@ -1128,7 +1136,7 @@ Over the years, as the quality of dual lands has fluctuated, tournament **Magic*
 When my friend Jamie Parke made the Top 8 of the 1999 World Championships, he probably didn't have to work *too* hard on his mana base. His deck was only one color, which gave him some room for the risky Ancient Tombs (second turn Stone Rain) without disrupting his colored mana production. Now obviously his mana control deck would pack four Wastelands… The rest of his lands all made sure to be able to play Jackal Pup, Avalanche Riders, and Arc Lightning.
 
 <section class="archive-deck" data-deck>
-<h2>Jamie Parke – Sped Red</h2>
+<a id="jamie_parke__sped_red"></a><h2>Jamie Parke – Sped Red</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -1183,7 +1191,7 @@ When my friend Jamie Parke made the Top 8 of the 1999 World Championships, he pr
 As we branch into more colors, we don't necessarily get enough rope to hang ourselves. For some two-color decks, the mana base is actually pretty easy to build, because you just don't have the options to build an extravagant mana base. The main question you have to ask yourself in these cases is simply *how brave am I, again?*
 
 <section class="archive-deck" data-deck>
-<h2>Alan Comer – Miracle Grow</h2>
+<a id="alan_comer__miracle_grow"></a><h2>Alan Comer – Miracle Grow</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -1242,7 +1250,7 @@ Alan actually went undefeated on Day 1 only to miss Top 8 on tiebreakers, but th
 The reason this mana base worked was because Alan could “cheat” on early drops with Land Grant and Gush. It wasn't too hard to get two Islands if he started with one land, and that could set up the lethal Gush / Winter Orb combination. Sure, Alan might not have very many physical lands, but his opponent would not, for practical purposes, have many – or any – more than he did.
 
 <section class="archive-deck" data-deck>
-<h2>Ken Ho – Upheaval / Squirrel Nest</h2>
+<a id="ken_ho__upheaval__squirrel_nest"></a><h2>Ken Ho – Upheaval / Squirrel Nest</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -1311,7 +1319,7 @@ A Ghost Quarter will rob your ability to play the Mana Leak even though you get 
 Now we come to the more complicated mana bases of Ravnica-enabled 60-card decks. Here is the deck my friend Josh Ravitz played at the [2006 World Championships](/en/events/2006/worlds06/mihara-dutch-crowned-world-champions): 
 
 <section class="archive-deck" data-deck>
-<h2>Josh Ravitz – Firemane Reanimator</h2>
+<a id="josh_ravitz__firemane_reanimator"></a><h2>Josh Ravitz – Firemane Reanimator</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -1420,7 +1428,7 @@ Why is this so much better? Well, no matter what land you are searching for, it 
 It's Easter Egg Week, so I thought I'd close with a little-known Easter Egg from the annals of the Pro Tour, even if it doesn't have anything to do with understanding or getting an edge from your mana base… quite the opposite, in fact.
 
 <section class="archive-deck" data-deck>
-<h2>Mark Justice – Pro Tour I</h2>
+<a id="mark_justice__pro_tour_i"></a><h2>Mark Justice – Pro Tour I</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>

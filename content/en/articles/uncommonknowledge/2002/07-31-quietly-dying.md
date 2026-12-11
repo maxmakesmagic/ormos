@@ -50,6 +50,14 @@ sources:
   captured_at: '2004-08-15 19:06:25+00'
   capture_id: 1935650
   wayback_url: https://web.archive.org/web/20040815190625id_/http://www.wizards.com/default.asp?x=mtgcom/daily/bb31,,es
+- document_id: q15tshwp
+  url: https://magic.wizards.com/en/articles/archive/feature/quietly-dying-2002-07-31
+  page_key: magic.wizards.com/en/articles/archive/feature/quietly-dying-2002-07-31
+  lang: en
+  template: drupal
+  captured_at: '2022-08-13 11:32:16+00'
+  capture_id: 661206
+  wayback_url: https://web.archive.org/web/20220813113216id_/https://magic.wizards.com/en/articles/archive/feature/quietly-dying-2002-07-31
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 3p9ehsjw
@@ -965,7 +973,7 @@ Walls aren’t the only activated zero power creatures. Keldon Battlewagon combi
 
 "Tims" are creatures which tap to deal damage to other creatures, named after a specific enchanter from a memorable Monty Python movie. Although the initial variants on this theme involved 1/1 and 4/3 creatures, it took until *The Dark* for a zero power damage tapper to come along: Banshee. This undead spirit was dangerous indeed, capable of reducing both you *and* your opponent to zero life at the same time. In fact, the next variant from *Homelands* (Reveka, Wizard Savant) also came with a drawback (only untapping every other turn). Mirage finally introduced a Tim with benefits, the Suq'Ata Firewalker. Untargetable by red spells or effects, this wizard could hold down the entire board against low-toughness red creatures, holding off entire Sligh decks pinging off Ball Lightnings, Jackal Pups and Mogg Fanatics in no danger of dying himself (aside from the stray Cursed Scroll). Later on, in *Maques* Block Constructed, Stinging Barrier would be used in Rising Waters decks as a solution to those pesky one-toughness rebels.
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="rising_waters_-_sigurd_eskeland">
 <h2>Rising Waters - Sigurd Eskeland</h2>
 <p class="archive-deck-subtitle">Pro Tour - New York 2000 Winner</p>
 <div class="archive-deck-lists">
@@ -1028,7 +1036,7 @@ More than meets the eye, these creatures change from one form to another. They s
 
 But of all the transformers, none were as deadly as a certain shapeshifter out of the *Stronghold* set. Judge Paul Barclay showed the world the power of timing with his “Full English Breakfast” deck, centered around getting a Volrath's Shapeshifter into play, and then stretching the timing rules of **Magic** to the point of abuse. Typical games would go as follows: Survival of the Fittest for a Shapeshifter, put it into play, Survival for a Flowstone Hellion and discard it, put eleven activations on the stack, Survival for a Phyrexian Dreadnought and discard it, and attack with a 23/1 trampler. Not bad for a 0/2 knockoff of Vesuvan Doppelganger and Clone, and definitely better than its close relative, the aptly named Unstable Shapeshifter.
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="full_english_breakfast">
 <h2>Full English Breakfast</h2>
 <p class="archive-deck-subtitle">by Paul Barclay</p>
 <div class="archive-deck-lists">

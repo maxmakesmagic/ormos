@@ -58,38 +58,46 @@ sources:
   captured_at: '2014-04-15 03:14:47+00'
   capture_id: 602135
   wayback_url: https://web.archive.org/web/20140415031447id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/42a
-source_selection: The catalog's primary source rendered.
-archive_source:
-  document_id: 26sjjr4e
-  capture_id: 1100817
-  url: https://magic.wizards.com/en/articles/archive/news/magic-2010-rules-changes-2009-06-10
-  wayback_url: https://web.archive.org/web/20220620133948id_/https://magic.wizards.com/en/articles/archive/news/magic-2010-rules-changes-2009-06-10
-  captured_at: '2022-06-20 13:39:48+00'
+- document_id: 9q94y125
+  url: https://magic.wizards.com/en/articles/archive/feature/rules-changes-2009-06-10
+  page_key: magic.wizards.com/en/articles/archive/feature/rules-changes-2009-06-10
+  lang: en
   template: drupal
-  sha256: 1745e09c9309299a5958ea9b70231dcfca9abdd5f1deeed96daffb00c5db68d3
+  captured_at: '2021-12-04 10:27:06+00'
+  capture_id: 665631
+  wayback_url: https://web.archive.org/web/20211204102706id_/https://magic.wizards.com/en/articles/archive/feature/rules-changes-2009-06-10
+source_selection: Use the archived capture with more complete content and retain the matching sources.
+archive_source:
+  document_id: 9q94y125
+  capture_id: 665631
+  url: https://magic.wizards.com/en/articles/archive/feature/rules-changes-2009-06-10
+  wayback_url: https://web.archive.org/web/20211204102706id_/https://magic.wizards.com/en/articles/archive/feature/rules-changes-2009-06-10
+  captured_at: '2021-12-04 10:27:06+00'
+  template: drupal
+  sha256: 665b4d17ae4a3f329bdc6b1c37ce4c5b9f476a7cb8a94a3eff4bd7ac868690f8
 render_recovery: []
 ---
 *   **For the complete detailed changes, [read this more recent article](/en/articles/feature/2009/07-08-july-2009-update-bulletin)!**
 
-![](http://media.wizards.com/legacy/mtg/images/daily/features/42a_m10logo.jpg)
+![](https://i.ormos.uk/d5/44/d5448474795ae863565288183a480c3a2b7b24cfc33ae7213244adbac58fa474.jpg)
 
-As we set out to create the forthcoming *Magic 2010* core set—which is a completely new approach to the core set ideal, as [announced](https://web.archive.org/web/20090610000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/27a) earlier this year—we opened up everything about how we make *Magic* cards to scrutiny in an attempt to make that set, and the game as a whole, more accessible.
+As we set out to create the forthcoming ***Magic** 2010* core set—which is a completely new approach to the core set ideal, as [announced](/en/articles/feature/2009/02-23-recapturing-the-magic-with-magic-2010) earlier this year—we opened up everything about how we make **Magic** cards to scrutiny in an attempt to make that set, and the game as a whole, more accessible.
 
-Every *Magic* set we release—perhaps each individual card—adds complexity to the game. New terms are introduced, new bits of lingo, new names to memorize, new potential gameplay scenarios that hadn't existed before. This "complexity creep" is all but impossible to stop; it is the nature of a game with ever-expanding content. Just because we can't stop the constant addition, however, doesn't mean that we shouldn't take occasional long hard looks at everything and try to find ways to strip complexity out of the system. As we can't "unprint" cards, the best way to accomplish that goal is through updating the rules—clearing out and cleaning up overly confusing bits.
+Every **Magic** set we release—perhaps each individual card—adds complexity to the game. New terms are introduced, new bits of lingo, new names to memorize, new potential gameplay scenarios that hadn't existed before. This "complexity creep" is all but impossible to stop; it is the nature of a game with ever-expanding content. Just because we can't stop the constant addition, however, doesn't mean that we shouldn't take occasional long hard looks at everything and try to find ways to strip complexity out of the system. As we can't "unprint" cards, the best way to accomplish that goal is through updating the rules—clearing out and cleaning up overly confusing bits.
 
-*Magic*'s rules haven't gone under any radical changes in a decade; the last big shift was attached to the release of the *Classic Sixth Edition* core set in 1999. With all the re-imagining we put into *Magic 2010*, we took time to reexamine the rules as well. While the changes we arrived at don't approach the scope of the *Sixth Edition* rules changes, we did find room for improvement in a few fundamental areas.
+**Magic**'s rules haven't gone under any radical changes in a decade; the last big shift was attached to the release of the *Classic Sixth Edition* core set in 1999. With all the re-imagining we put into ***Magic** 2010*, we took time to reexamine the rules as well. While the changes we arrived at don't approach the scope of the *Sixth Edition* rules changes, we did find room for improvement in a few fundamental areas.
 
-The *Sixth Edition* changes were meant to bring order to a disordered system. Our goal this time was much more subtle—to change the most unintuitive parts of game play such that players' first instincts were more often correct. Because *Magic* is a game most often played without access to a rulebook, players without contact with our fine network of judges often have to make decisions regarding how they think the game operates on the fly, and we want them to get things right more often than they get them wrong.
+The *Sixth Edition* changes were meant to bring order to a disordered system. Our goal this time was much more subtle—to change the most unintuitive parts of game play such that players' first instincts were more often correct. Because **Magic** is a game most often played without access to a rulebook, players without contact with our fine network of judges often have to make decisions regarding how they think the game operates on the fly, and we want them to get things right more often than they get them wrong.
 
-To figure out exactly where the problems were, we got into the mind of the casual player—not the player knee-deep in regular sanctioned play or *Magic Online*, but rather the one who plays our game at home, at school, or at the small local shop. We drew upon our own experiences and those of our co-workers. We ran focus tests. We went out in the field and played against such players—players who love, love, love *Magic* but don't have the need or desire to devote themselves to learning all the ins and outs of the rules.
+To figure out exactly where the problems were, we got into the mind of the casual player—not the player knee-deep in regular sanctioned play or **Magic Online**, but rather the one who plays our game at home, at school, or at the small local shop. We drew upon our own experiences and those of our co-workers. We ran focus tests. We went out in the field and played against such players—players who love, love, love **Magic** but don't have the need or desire to devote themselves to learning all the ins and outs of the rules.
 
 So why is it important to make sure these players' intuition is most often correct? Aren't they content playing with their own messy version of the rules? They are—up to a point, and that point is when they leave their circles and joins the larger, more rules-compliant crowd. Maybe it happens at Friday Night Magic, or a Prerelease, or a convention. Maybe new players enter the group. However it happens, we want to make sure those players don't find out they've been doing it all wrong, find out the game doesn't make as much sense as they thought, find out that they don't like the way the rules *really* work.
 
-All of the following changes—there are seven of note, some with multiple relevant pieces—have been tested rigorously here in R&D and by other *Magic* players of all varieties here at the company in many play formats, ranging from Sealed Deck to Standard to Elder Dragon Highlander to the forthcoming [*Planechase*](https://web.archive.org/web/20090610000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/187) format. The biggest surprise was how often we played our games without noticing anything different. The new rules came up in every game, but in most situations, they were covered by the same shortcuts people currently use during any given game of *Magic*. In situations where we did zoom in past the shortcuts and encounter the changes, all involved parties generally agreed that the new way felt natural.
+All of the following changes—there are seven of note, some with multiple relevant pieces—have been tested rigorously here in R&D and by other **Magic** players of all varieties here at the company in many play formats, ranging from Sealed Deck to Standard to Elder Dragon Highlander to the forthcoming [*Planechase*](https://web.archive.org/web/20090610000000/https://magic.wizards.com/en/articles/archive/announcing-planechase-2009-05-12) format. The biggest surprise was how often we played our games without noticing anything different. The new rules came up in every game, but in most situations, they were covered by the same shortcuts people currently use during any given game of **Magic**. In situations where we did zoom in past the shortcuts and encounter the changes, all involved parties generally agreed that the new way felt natural.
 
 We don't do this flippantly; we don't do it often. We want nothing but continued success and growth for the game that we all love playing, and sometimes that means making changes. Some of the games you play will end differently because of the new rules. Some of your cards will become slightly more or less powerful. In the end, the game will be just as deep and skill-based as before, and it will be more intuitive and understandable going forward.
 
-These rules changes go into effect on July 11, 2009 (the first day of *Magic 2010* Prerelease events) and are scheduled to take effect on *Magic Online* on July 29.
+These rules changes go into effect on July 11, 2009 (the first day of ***Magic** 2010* Prerelease events) and are scheduled to take effect on **Magic Online** on July 29.
 
 Rules manager Mark Gottlieb will be assisting me in outlining the seven changes and how they affect game play. His sections have a blue background.
 
@@ -107,7 +115,7 @@ Once you decide you're not taking a mulligan, your starting hand is locked in. Y
 
 ### 2) Terminology Changes
 
-While *Magic* is full of flavorful and resonant terms (graveyard, library, spell, sorcery, combat, etc.), some of our terminology is generic, vague, and/or misleading. We are making four distinct terminology changes, both in printed card sets going forward and in Oracle, to make the game both clearer and more evocative.
+While **Magic** is full of flavorful and resonant terms (graveyard, library, spell, sorcery, combat, etc.), some of our terminology is generic, vague, and/or misleading. We are making four distinct terminology changes, both in printed card sets going forward and in Oracle, to make the game both clearer and more evocative.
 
 **2A) Battlefield**
 
@@ -115,7 +123,7 @@ While *Magic* is full of flavorful and resonant terms (graveyard, library, spell
 
 **The Fix:** The in-play zone is renamed the "battlefield," which brings it in line with other flavorful zone names like "graveyard" and "library." Permanents now "enter the battlefield" or are "put onto the battlefield" as opposed to "come into play" or "put into play."
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/features/42a_7whxnxgfh2_en.jpg"></div>&#10;			</td>&#10;			<td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/features/42a_02o4sozpie_en.jpg"></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/7b/c0/7bc00786151e128499b58815adfae7a2aa8e662ab2111ff880ea353a689fa85c.jpg"></td><td><img alt="" src="https://i.ormos.uk/7e/03/7e03afde9e42c9a619949e4683642b1b7f1310752f88e28a8654fd6997a9bc6b.jpg"></td></tr></tbody></table>
 
 **The Details:** As you may expect, this will require errata on roughly thirty-eight bazillion cards. (Over two thousand, at least.) A lot of cards say "in play," "to play," or "into play" on them! However, this is a straight-up terminology swap. No cards have functionality changes as a result of this.
 
@@ -127,20 +135,18 @@ One thing to keep in mind is that, as Aaron stated, "When this creature enters t
 
 **The Fix:** "Cast" is being reinstated as the verb used when referring to the act of playing spells or types of spells. "Play" is being kept as the verb associated with lands (and with cards of unspecified types). Activated abilities are also no longer "played" but rather "activated."
 
-![](http://media.wizards.com/legacy/mtg/images/daily/features/42a_h8rulwerw9_en.jpg)
+![](https://i.ormos.uk/9a/99/9a9949b81e4d1c4625489f93f3e7419e3305a8111186ac24b06dff4f020dd4c9.jpg)  
 
- 
-
-**The Details:** This change will also require a lot of errata, but there won't be any functional changes. We're only changing the words.
+**The Details:** This change will also require a lot of errata, but there won't be any functional changes. We're only changing the words. 
 
 To illustrate Aaron's point, a ton of players were confused about the interaction between [Phage the Untouchable](https://web.archive.org/web/20090610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phage+the+Untouchable) and [Elvish Piper](https://web.archive.org/web/20090610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Piper). Here are their *Tenth Edition* wordings:
 
-*[Elvish Piper](https://web.archive.org/web/20090610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Piper):* G, Tap: You may put a creature card from your hand into play.  
+*[Elvish Piper](https://web.archive.org/web/20090610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Piper):* ![Green mana](/assets/mana/green.svg), ![Tap](/assets/mana/tap.svg): You may put a creature card from your hand into play.  
 *Phage's first ability:* When [Phage the Untouchable](https://web.archive.org/web/20090610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phage+the+Untouchable) comes into play, if you didn't play it from your hand, you lose the game.
 
 The distinction between playing a card from your hand and putting a card into play from your hand was subtle to the point of unintelligibility. We want people other than Level 3 judges to be able to understand the game. Here's what the wordings of these cards will become:
 
-*[Elvish Piper](https://web.archive.org/web/20090610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Piper):* G, Tap: You may put a creature card from your hand onto the battlefield.  
+*[Elvish Piper](https://web.archive.org/web/20090610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Piper):* ![Green mana](/assets/mana/green.svg), ![Tap](/assets/mana/tap.svg): You may put a creature card from your hand onto the battlefield.  
 *Phage's first ability:* When [Phage the Untouchable](https://web.archive.org/web/20090610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phage+the+Untouchable) enters the battlefield, if you didn't cast it from your hand, you lose the game.
 
 Much better. In the new world, you'll play lands, cast spells, activate abilities, and play cards that might be lands or spells (as with [Mind's Desire](https://web.archive.org/web/20090610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind%27s+Desire)).
@@ -151,37 +157,33 @@ Much better. In the new world, you'll play lands, cast spells, activate abilitie
 
 **The Fix:** The phrase "remove from the game" is being changed to "exile," which is shorter, more flavorful, and not at all misleading about actually being in the game. The zone is now called the "exile zone" and cards in it will be referred to as "exiled cards."
 
-![](http://media.wizards.com/legacy/mtg/images/daily/features/42a_b7wqncgzja_en.jpg)
-
- 
+![](https://i.ormos.uk/9c/eb/9ceb1c734e14a11323115f430ec2be412c1777e285e74558e5fcd7ebf0ca79b5.jpg)  
 
 **The Details:** This is, for the most part, another cut-and-paste terminology change. Every card that removes something from the game, from [Jester's Cap](https://web.archive.org/web/20090610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jester%27s+Cap) to [Astral Slide](https://web.archive.org/web/20090610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Astral+Slide) to [Identity Crisis](https://web.archive.org/web/20090610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Identity+Crisis), will be getting errata to use the word "exile" instead. But none of these cards are functionally changing.
 
-However, the acknowledgment that this zone is, in fact, fully within the game does bring about functional changes to the six Wishes, [Ring of Ma'rûf](https://web.archive.org/web/20090610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ring+of+Ma%27r%C3%BBf), and the Research half of [Research // Development](https://web.archive.org/web/20090610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=+107375). These cards let you get cards from "outside the game," which has been ruled to include your card collection (in casual games), your sideboard (in tournament games), and the removed-from-the-game zone. That's no longer the case. Exiled cards are not outside the game (and you could argue that they never really were), so these cards will no longer be able to access cards in that zone. Their primary functionality—getting cards from your collection or sideboard—remains unchanged, of course.
+However, the acknowledgment that this zone is, in fact, fully within the game does bring about functional changes to the six Wishes, [Ring of Ma'rûf](https://web.archive.org/web/20090610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ring+of+Ma%27r%C3%BBf), and the Research half of [Research](https://web.archive.org/web/20090610000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Research). These cards let you get cards from "outside the game," which has been ruled to include your card collection (in casual games), your sideboard (in tournament games), and the removed-from-the-game zone. That's no longer the case. Exiled cards are not outside the game (and you could argue that they never really were), so these cards will no longer be able to access cards in that zone. Their primary functionality—getting cards from your collection or sideboard—remains unchanged, of course.
 
 **2D) Beginning of the End Step**
 
-**The Reality:** The subtle but important difference between the phrases "at end of turn" and "until end of turn" in our card templates is a constant source of confusion for players. "At end of turn" really means "at the beginning of the end-of-turn step," which is not the actual end of the turn. In fact, it is often strategically correct to take certain actions during the end-of-turn step *after* "at end of turn" triggers are processed, which many players have trouble wrapping their heads around. Compounding this is the fact that "until end of turn" effects, like that of [Giant Growth](https://web.archive.org/web/20090610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Giant+Growth), last until the actual end of the turn.
+**The Reality:** The subtle but important difference between the phrases "at end of turn" and "until end of turn" in our card templates is a constant source of confusion for players. "At end of turn" really means "at the beginning of the end-of-turn step," which is not the actual end of the turn. In fact, it is often strategically correct to take certain actions during the end-of-turn step *after* "at end of turn" triggers are processed, which many players have trouble wrapping their heads around. Compounding this is the fact that "until end of turn" effects, like that of [Giant Growth](https://web.archive.org/web/20090610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Giant+Growth), last until the actual end of the turn. 
 
 **The Fix:** This one didn't involve the creation of any new terminology. Instead, it involves a minor rules update (changing the name of the "end-of-turn step" to the "end step") and a change in how we are templating cards. We will now refer to the time when such triggers happen as what it actually is: "at the beginning of the end step." Hopefully this will more clearly convey the existence of a window in the turn after these triggers occur during which more spells and abilities can be used. "Until end of turn" will still be used for effects with durations such as [Giant Growth](https://web.archive.org/web/20090610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Giant+Growth).
 
-![](http://media.wizards.com/legacy/mtg/images/daily/features/42a_7w4mw1g49s_en.jpg)
-
- 
+![](https://i.ormos.uk/10/ec/10ec9e5b0a09db8db07bddf6df2d3864bdb91cd525bdcc13b703a171cdf44065.jpg)  
 
 **The Details:** Indeed. This way, "at the beginning of the end step" triggers will more closely match "at the beginning of upkeep" triggers. Once again, no cards are functionally changing. We're just issuing errata, and changing card wordings going forward, so they more clearly convey what their functionality actually is.
 
-There's a further change that escaped our notice before the *Magic 2010* set was printed, but it'll be implemented on new cards starting with the *Zendikar* set. Where this issue gets *really* confusing is when a spell or ability that resolves during the end step has an "at end of turn" delayed triggered ability appended to it. [Rakdos Guildmage](https://web.archive.org/web/20090610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakdos+Guildmage)'s second ability is a perfect example. Here's what it says currently:
+There's a further change that escaped our notice before the ***Magic** 2010* set was printed, but it'll be implemented on new cards starting with the *Zendikar* set. Where this issue gets *really* confusing is when a spell or ability that resolves during the end step has an "at end of turn" delayed triggered ability appended to it. [Rakdos Guildmage](https://web.archive.org/web/20090610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakdos+Guildmage)'s second ability is a perfect example. Here's what it says currently:
 
-*[Rakdos Guildmage](https://web.archive.org/web/20090610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakdos+Guildmage)'s second ability:* 3R: Put a 2/1 red Goblin creature token with haste into play. Remove it from the game at end of turn.
+*[Rakdos Guildmage](https://web.archive.org/web/20090610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakdos+Guildmage)'s second ability:* ![3 generic mana](/assets/mana/colorless3.svg)![Red mana](/assets/mana/red.svg): Put a 2/1 red Goblin creature token with haste into play. Remove it from the game at end of turn.
 
 It boggles the mind that if you activate this ability during the end step, after "at end of turn" triggers have already triggered, that you'd get to keep the token through nearly the entire next turn. This was called the "end-of-turn loophole," and it wasn't a problem for power reasons—it was a problem because it was ridiculously unintuitive. I think that confusion is alleviated not only by using the new template, but by adding the word "next" within it, like so:
 
-*[Rakdos Guildmage](https://web.archive.org/web/20090610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakdos+Guildmage)'s second ability:* 3R: Put a 2/1 red Goblin creature token with haste into play. Remove it from the game at the beginning of the next end step.
+*[Rakdos Guildmage](https://web.archive.org/web/20090610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakdos+Guildmage)'s second ability:* ![3 generic mana](/assets/mana/colorless3.svg)![Red mana](/assets/mana/red.svg): Put a 2/1 red Goblin creature token with haste into play. Remove it from the game at the beginning of the next end step.
 
 That makes so much more sense it makes my toes curl. But that covers just one of the changes to this ability's wording. When it's fully updated, it'll really look like this:
 
-*[Rakdos Guildmage](https://web.archive.org/web/20090610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakdos+Guildmage)'s second ability:* 3R: Put a 2/1 red Goblin creature token with haste onto the battlefield. Exile it at the beginning of the next end step.
+*[Rakdos Guildmage](https://web.archive.org/web/20090610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakdos+Guildmage)'s second ability:* ![3 generic mana](/assets/mana/colorless3.svg)![Red mana](/assets/mana/red.svg): Put a 2/1 red Goblin creature token with haste onto the battlefield. Exile it at the beginning of the next end step.
 
 Now that's an ability!
 
@@ -216,7 +218,7 @@ Some examples of cards that will work differently:
 *   [Hidetsugu's Second Rite](https://web.archive.org/web/20090610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hidetsugu%27s+Second+Rite) is better, since your opponent can't dodge a life total of 10 by mana burning down to 9.
 *   [Magus of the Mirror](https://web.archive.org/web/20090610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magus+of+the+Mirror), [Convalescent Care](https://web.archive.org/web/20090610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Convalescent+Care), and [Pulse of the Forge](https://web.archive.org/web/20090610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pulse+of+the+Forge) are worse, since you can't intentionally (and easily) mana burn yourself down to a low life total.
 
-In 99.9% of *Magic* games, of course, you'll never even notice mana burn is gone.
+In 99.9% of **Magic** games, of course, you'll never even notice mana burn is gone.
 
 ### 4) Token Ownership
 
@@ -227,7 +229,7 @@ In 99.9% of *Magic* games, of course, you'll never even notice mana burn is gone
 **The Details:** The rules change is as Aaron described it. As for the ramifications, there are three kinds of situations when this rule comes up:
 
 1.  When someone is trying to exploit it. (Sorry, [Warp World](https://web.archive.org/web/20090610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Warp+World)ers.)
-2.  When a naturally occurring game situation makes it matter who owns a token. This is pretty darn unusual. For example, my [Hunted Lammasu](https://web.archive.org/web/20090610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hunted+Lammasu) creates a token under your control, I [Repeal](https://web.archive.org/web/20090610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Repeal) the token, and one of us controls [Azorius Æthermage](https://web.archive.org/web/20090610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Azorius+%C3%86thermage). Whose hand did that token return to? Under the old rule, mine; under the new rule, yours. But without that Æthermage on the battlefield, it doesn't actually matter.
+2.  When a naturally occurring game situation makes it matter who owns a token. This is pretty darn unusual. For example, my [Hunted Lammasu](https://web.archive.org/web/20090610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hunted+Lammasu) creates a token under your control, I [Repeal](https://web.archive.org/web/20090610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Repeal) the token, and one of us controls [Azorius Aethermage](https://web.archive.org/web/20090610000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Azorius%2BAethermage). Whose hand did that token return to? Under the old rule, mine; under the new rule, yours. But without that Æthermage on the battlefield, it doesn't actually matter.
 3.  In a multiplayer game. My [Hunted Lammasu](https://web.archive.org/web/20090610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hunted+Lammasu) creates a token under your control, then I lose the game. Under the old rule, I take my token with me when I leave the game. Under the new rule, it stays right where it is.
 
 ### 5) Combat Damage No Longer Uses the Stack
@@ -242,7 +244,7 @@ This is not as sweeping as it sounds. In the majority of cases, creatures attack
 
 **The Details:** This changes what happens during the declare blockers step and what happens during the combat damage step.
 
-Combat Phase
+Combat Phase  
 
 *   Beginning of combat step
 *   Declare attackers step
@@ -250,17 +252,13 @@ Combat Phase
 *   Combat damage step
 *   End of combat step
 
-![](http://media.wizards.com/legacy/mtg/images/daily/features/42a_example1a.png)
-
- 
+![](https://i.ormos.uk/fd/fa/fdfa7492aad66e70977e19299117779f24c71f2f0680a3fd4eb4c4eab6256c01.png)  
 
 The first thing that happens during the declare blockers step is that the defending player (big surprise!) declares blockers. This works the same as before, with an addition. If multiple creatures block the same attacker, the attacking player orders those blockers to show which is first in line for that attacker's damage, which is second, and so on. This is all part of the "declare blockers" action. Once that's done, players can cast spells and activate abilities.
 
-The first thing that happens during the combat damage step is that combat damage is assigned. If an attacker is blocked by multiple creatures, the attacking player can divide its combat damage among them. The player starts by assigning damage to the first blocking creature in line. If that creature is assigned lethal damage, further damage may be assigned to that creature and/or the next one in line. If lethal damage is assigned to the second one, the attacking player can move on to the third, and so on. This works very similarly to trample.
+The first thing that happens during the combat damage step is that combat damage is assigned. If an attacker is blocked by multiple creatures, the attacking player can divide its combat damage among them. The player starts by assigning damage to the first blocking creature in line. If that creature is assigned lethal damage, further damage may be assigned to that creature and/or the next one in line. If lethal damage is assigned to the second one, the attacking player can move on to the third, and so on. This works very similarly to trample. 
 
-![](http://media.wizards.com/legacy/mtg/images/daily/features/42a_example1b.png)
-
- 
+![](https://i.ormos.uk/8a/a9/8aa96646f1443a2a6f7c671a815d6b41a2fba8b9e6cb84a562ab0f87f8733513.png)  
 
 So ... what is "lethal damage"? For the purposes of damage assignment, "lethal damage" is the amount of damage necessary for a creature to be destroyed, ignoring all abilities and damage prevention effects. In other words, it's that creature's toughness minus any damage that's already been dealt to it or that is simultaneously being assigned to it. It doesn't matter whether that creature has protection, is indestructible, will prevent the next 8 damage that would be dealt to it, etc.
 
@@ -276,29 +274,21 @@ This new system has a number of corner cases associated with it. I'll touch on a
 *   If multiple creatures are blocking an attacker and one of them leaves combat, the relative order of the other creatures doesn't change.
 *   If one or more creatures is blocking an attacker and a new creature enters the battlefield blocking that attacker (I'm thinking of [Flash Foliage](https://web.archive.org/web/20090610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flash+Foliage)), the attacking player inserts the new creature into the existing order wherever he or she wants. It can be first, last, or somewhere in between. The relative order of the other creatures doesn't change.
 
-Let's look at an example. I attack Aaron with a 10/10 [Skyshroud Behemoth](https://web.archive.org/web/20090610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skyshroud+Behemoth).
+Let's look at an example. I attack Aaron with a 10/10 [Skyshroud Behemoth](https://web.archive.org/web/20090610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skyshroud+Behemoth). 
 
-![](http://media.wizards.com/legacy/mtg/images/daily/features/42a_example2a.png)
-
- 
+![](https://i.ormos.uk/b0/bd/b0bda7b9e1b1e33ac42f5c8a18061b93a699c7a760a9d7b3d4588a5d243e7541.png)  
 
 Aaron blocks with [Angel of Mercy](https://web.archive.org/web/20090610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Angel+of+Mercy), [Wall of Swords](https://web.archive.org/web/20090610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wall+of+Swords), a [Standing Troops](https://web.archive.org/web/20090610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Standing+Troops) that's already been dealt 2 damage this turn, [Suntail Hawk](https://web.archive.org/web/20090610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Suntail+Hawk), and [Savannah Lions](https://web.archive.org/web/20090610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Savannah+Lions). That's how I order them.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/features/42a_example2b.png)
-
- 
+![](https://i.ormos.uk/eb/aa/ebaa1b2e8a341cf92a21419f91cce7f12fc2c1492fee7444aa374dc22446cf23.png)  
 
 During the declare blockers step, I cast [Terror](https://web.archive.org/web/20090610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terror) to destroy [Wall of Swords](https://web.archive.org/web/20090610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wall+of+Swords), Aaron casts [Shelter](https://web.archive.org/web/20090610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shelter) to give [Angel of Mercy](https://web.archive.org/web/20090610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Angel+of+Mercy) protection from green, Aaron activates [Ghost Warden](https://web.archive.org/web/20090610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghost+Warden)'s ability to give [Suntail Hawk](https://web.archive.org/web/20090610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Suntail+Hawk) +1/+1, and Aaron casts [Bandage](https://web.archive.org/web/20090610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bandage) to prevent the next 1 damage that would be dealt to [Suntail Hawk](https://web.archive.org/web/20090610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Suntail+Hawk).
 
-![](http://media.wizards.com/legacy/mtg/images/daily/features/42a_example2c.png)
-
- 
+![](https://i.ormos.uk/9a/e9/9ae97deb1313dc1fa573d9c6b0ffe310339eedd1e681ef8ff9deab7087a16f81.png)  
 
 During the combat damage step, I start by assigning the Behemoth's damage to [Angel of Mercy](https://web.archive.org/web/20090610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Angel+of+Mercy). I can assign anywhere from 3 to 10. Since all the damage will be prevented, I choose to assign the minimum, which is just 3. Next is [Standing Troops](https://web.archive.org/web/20090610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Standing+Troops). Since it's already been damaged, just 2 more is lethal, so that seems like a good number. Then comes [Suntail Hawk](https://web.archive.org/web/20090610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Suntail+Hawk). I need to assign just 2 damage, but I might as well assign 3 so it'll be destroyed. Finally comes [Savannah Lions](https://web.archive.org/web/20090610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Savannah+Lions). I have 2 damage left to assign. The Behemoth doesn't have trample, so I can't assign any of its damage to Aaron—it's all got to be assigned to the creatures blocking it. I assign 2 damage to the Lions, even though that's more than enough to destroy it. The blockers that are still in combat assign a total of 8 damage to the Behemoth, then all damage is dealt. [Standing Troops](https://web.archive.org/web/20090610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Standing+Troops), [Suntail Hawk](https://web.archive.org/web/20090610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Suntail+Hawk), and [Savannah Lions](https://web.archive.org/web/20090610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Savannah+Lions) are destroyed.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/features/42a_example2d.png)
-
- 
+![](https://i.ormos.uk/9f/c6/9fc652e7bfb3d826d5e373dbced362fb33225fa149f54ae0145b62d4f18f88d7.png)  
 
 That may have seemed really complicated. But let's look at that again. After I [Terror](https://web.archive.org/web/20090610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terror) the Wall, the Behemoth is being blocked by four creatures. The Behemoth has 10 power. It takes only 9 power to assign enough damage to kill all the blockers, even though the one with protection won't die. So I do.
 
@@ -312,11 +302,9 @@ We've been playing with this change for months, and we've found that the first p
 
 **The Fix:** First, deathtouch is becoming a static ability. Creatures dealt damage by a source with deathtouch will be destroyed as a state-based effect at the same time lethal damage would kill them. As a side effect, multiple instances of deathtouch will no longer be cumulative. Second, deathtouch allows a double-blocked creature to ignore the new damage assignment rules and split its damage among any number of creatures it's in combat with however its controller wants to.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/features/42a_kltb1dty1x_en.jpg)
+![](https://i.ormos.uk/8a/6e/8a6e51a5aa6955263f181106103b3a4e98a8456c24ddf1d94c0451a64174de59.jpg)  
 
- 
-
-**The Details:** I'm going to start on a tangent. The game continually checks for certain messy game conditions, and then immediately deals with them to clean up the game state. For example, if an Aura is on the battlefield but not attached to anything (because the enchanted creature went away), the Aura is put into its owner's graveyard. If more than one legendary permanent with the same name is on the battlefield, they're all put into their owners' graveyards. If a player has 0 or less life, that player loses the game. There are more, and these results are called "state-based effects." I like to think of the game constantly checking for, and scrubbing out, these messy conditions as the *Magic* equivalent of the fleet of automatic cleaning robots that silently sweeps through my subterranean lair every few seconds or so.
+**The Details:** I'm going to start on a tangent. The game continually checks for certain messy game conditions, and then immediately deals with them to clean up the game state. For example, if an Aura is on the battlefield but not attached to anything (because the enchanted creature went away), the Aura is put into its owner's graveyard. If more than one legendary permanent with the same name is on the battlefield, they're all put into their owners' graveyards. If a player has 0 or less life, that player loses the game. There are more, and these results are called "state-based effects." I like to think of the game constantly checking for, and scrubbing out, these messy conditions as the **Magic** equivalent of the fleet of automatic cleaning robots that silently sweeps through my subterranean lair every few seconds or so.
 
 The next edition of the Comprehensive Rulebook will contain a new state-based effect, which I'll paraphrase here: "A creature that's been dealt damage by a source with deathtouch since the last time state-based effects were checked is destroyed." As Aaron stated, this is the same process that the game uses to destroy a creature that's been dealt lethal damage. The two events will now look exactly the same.
 
@@ -340,13 +328,11 @@ One last thing. Now that "deathtouch" no longer means "When \[this permanent\] d
 
 **The Fix:** Lifelink, like deathtouch, is turning into a static ability. If a source with lifelink deals damage, its controller gains that much life *as that damage is being dealt.* This brings the timing much closer to spells like [Consume Spirit](https://web.archive.org/web/20090610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Consume+Spirit) and [Lightning Helix](https://web.archive.org/web/20090610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Helix). As a side effect, multiple instances of lifelink are no longer cumulative.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/features/42a_8l3wt8rxpi_en.jpg)
-
- 
+![](https://i.ormos.uk/dd/3f/dd3f6e8930f8504d3c83a35a8c2299544d0e5ef7ad5da73ba8e15ae3ceb7f67f.jpg)  
 
 **The Details:** As with deathtouch, this will incur functionality changes in some cards and errata (actually, un-errata) in others. If a card was printed with the word "lifelink" on it, its functionality will change to the new lifelink. However, a bunch of cards were printed with the ability "Whenever \[this permanent\] deals damage, you gain that much life" on them and got errata to say "lifelink" a couple of years ago because the two abilities were equivalent. Now that they're not, those cards will be reverted to their original wordings. They'll work as printed ... but they won't have lifelink. Only one card—[Loxodon Warhammer](https://web.archive.org/web/20090610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loxodon+Warhammer)—has been printed both ways. Since its most recent printing says "lifelink," it will stick with that and have the new functionality.
 
-In my time as Rules Manager, I've added a few sections to the Comprehensive Rules that I was surprised didn't previously exist. For example, I've added a section called "Life" and one called "Drawing a Card." These sections collect relevant rules that were previously scattered throughout the rulebook, as well as including new rules on the subject. For the *Magic 2010* rulebook update, I'll be creating a section on "Damage."
+In my time as Rules Manager, I've added a few sections to the Comprehensive Rules that I was surprised didn't previously exist. For example, I've added a section called "Life" and one called "Drawing a Card." These sections collect relevant rules that were previously scattered throughout the rulebook, as well as including new rules on the subject. For the ***Magic** 2010* rulebook update, I'll be creating a section on "Damage."
 
 Damage is processed in two steps. There's no timing separation between these steps; one immediately follows the other. They're separated just so prevention and replacement effects can be processed correctly.
 
@@ -354,7 +340,7 @@ Damage is processed in two steps. There's no timing separation between these ste
 
 **Step 2:** Damage that's been dealt has its results. Replacement effects that care about those results (like life loss or counters, for example) apply here.
 
-What are the results of damage? The list, updated through *Magic 2010*, is as follows:
+What are the results of damage? The list, updated through ***Magic** 2010*, is as follows:
 
 *   Damage dealt to a player causes that player to lose that much life.
 *   Damage dealt to a planeswalker causes that many loyalty counters to be removed from that planeswalker.
@@ -368,7 +354,7 @@ The fifth point is what's changing about lifelink. Now the life gain is part of 
 
 Just like deathtouch, the fact that the new rules care whether a damage source has lifelink leads to notable changes in certain scenarios. Let's run the same example. Say a creature has both lifelink and a damage ability, like a [Prodigal Pyromancer](https://web.archive.org/web/20090610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prodigal+Pyromancer) equipped with [Loxodon Warhammer](https://web.archive.org/web/20090610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loxodon+Warhammer). If the ability is activated targeting me, but the Pyromancer leaves the battlefield before it resolves, then the game determines the characteristics of the damage source by checking its last existence on the battlefield. If the Warhammer was still equipping the Pyromancer at the time the Pyromancer left, then the source has lifelink (just like the source is red, and the source is a creature). The damage causes me to lose 1 life and the Pyromancer's controller to gain 1 life. (Wither already works like this in similar situations.) Under the old lifelink rules, this wouldn't have happened because lifelink wouldn't be around to trigger.
 
-The changes listed in this article aren't the only rules changes that are taking place, but they're the most relevant ones to modern *Magic* play. The rest include things like an update to banding to bring it into compliance with the new combat damage rules, a radical streamlining of the phasing rules that I've been working on, and various maintenance fixes deep behind the scenes. More information will be made available about all these changes as we near the rulebook's release date.
+The changes listed in this article aren't the only rules changes that are taking place, but they're the most relevant ones to modern **Magic** play. The rest include things like an update to banding to bring it into compliance with the new combat damage rules, a radical streamlining of the phasing rules that I've been working on, and various maintenance fixes deep behind the scenes. More information will be made available about all these changes as we near the rulebook's release date.
 
 ### Can I Learn More?
 
@@ -376,6 +362,6 @@ I understand this is a lot to digest. These rules won't be going live for anothe
 
 Expect more content on this very site over the next few weeks about the changes, both from our regular columnists and in our new judge column. Gurus are available on our forums to answer rules questions, and you may also contact our Game Support department if you need further answers.
 
-I realize that some of these decisions will cause concern for our loyal and enfranchised players. History alone indicates that will be the case; there was a great deal of negativity from some quarters in response to the *Sixth Edition* changes ten years ago. Players decried that the end was nigh and the game would never recover. But most of us calmed down and learned the changes, and now they're second nature to us. I anticipate this batch of changes to go no differently. I am prepared to defend all of these decisions and can say with a straight face, a clear conscience, and months of firsthand experience that *Magic* will be improved as a result of them.
+I realize that some of these decisions will cause concern for our loyal and enfranchised players. History alone indicates that will be the case; there was a great deal of negativity from some quarters in response to the *Sixth Edition* changes ten years ago. Players decried that the end was nigh and the game would never recover. But most of us calmed down and learned the changes, and now they're second nature to us. I anticipate this batch of changes to go no differently. I am prepared to defend all of these decisions and can say with a straight face, a clear conscience, and months of firsthand experience that **Magic** will be improved as a result of them. 
 
 I hope you'll agree, and here's to not doing this again for another decade.

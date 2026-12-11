@@ -49,6 +49,14 @@ sources:
   captured_at: '2014-02-18 01:50:40+00'
   capture_id: 671033
   wayback_url: https://web.archive.org/web/20140218015040id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/pr/253
+- document_id: zx916wyy
+  url: https://magic.wizards.com/en/articles/archive/top-decks/hit-ground-running-2013-06-27
+  page_key: magic.wizards.com/en/articles/archive/top-decks/hit-ground-running-2013-06-27
+  lang: en
+  template: drupal
+  captured_at: '2021-10-19 03:47:13+00'
+  capture_id: 1207408
+  wayback_url: https://web.archive.org/web/20211019034713id_/https://magic.wizards.com/en/articles/archive/top-decks/hit-ground-running-2013-06-27
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: a260f1hv
@@ -217,7 +225,7 @@ Let's take a look at the new decks of Standard.
 Burning-Tree Emissary decks have gotten a lot better now that Supreme Verdict is being played less, so let's see what's cooking in the aggro department! 
 
 <section class="archive-deck" data-deck>
-<h2>Azazel314's Gruul Aggro</h2>
+<a id="azazels_gruul_aggro"></a><h2>Azazel314's Gruul Aggro</h2>
 <p class="archive-deck-subtitle">Standard – 4–0, Magic Online Daily #5593419</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -284,7 +292,7 @@ Aggressive Gruul strategies have been doing well since the start of the format. 
   
 
 <section class="archive-deck" data-deck>
-<h2>Xeroo's Aggressive Jund</h2>
+<a id="xeroos_aggressive_jund"></a><h2>Xeroo's Aggressive Jund</h2>
 <p class="archive-deck-subtitle">Standard – 4–0, Magic Online Daily #5593497</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -357,7 +365,7 @@ The lack of Supreme Verdict in the format has encouraged a lot of players to exp
 Red-white-blue decks are playing a lot more creatures these days and leaning less on their Sphinx's Revelations. Let's see what's cooking in the "control" department. 
 
 <section class="archive-deck" data-deck>
-<h2>JVLTMS's Red-White-Blue Flash</h2>
+<a id="jvltmss_red-white-blue_flash"></a><h2>JVLTMS's Red-White-Blue Flash</h2>
 <p class="archive-deck-subtitle">Standard – 4–0, Magic Online Daily #5593360</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -431,7 +439,7 @@ I played a few Daily Events last week in preparation for a Standard Event I play
   
 
 <section class="archive-deck" data-deck>
-<h2>Thorhoffman's Red-White-Blue Dudes</h2>
+<a id="thorhoffmans_red-white-blue_dudes"></a><h2>Thorhoffman's Red-White-Blue Dudes</h2>
 <p class="archive-deck-subtitle">Standard – 3–1, Magic Online Daily #5593419</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -517,7 +525,7 @@ Ral Zarek makes an appearance here; kicking boars through windows and untapping 
 Bant Enchantments has an opportunity to enjoy an environment with no Supreme Verdict or Liliana of the Veil. This seems like a great opportunity for the format's biggest cheese to steal another Grand Prix title this weekend in [Miami](/en/events/2013/miami13/grand-prix-miami-event-information). Let's take a look. 
 
 <section class="archive-deck" data-deck>
-<h2>Lister1991's Bant Auras (Ghost Pants)</h2>
+<a id="listers_bant_auras_ghost_pants"></a><h2>Lister1991's Bant Auras (Ghost Pants)</h2>
 <p class="archive-deck-subtitle">Standard – 4–0, Magic Online Daily #5593419</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -593,7 +601,7 @@ The new versions of Bant Enchantments aren't as cold to board sweepers as the de
 The new format shift should eventually favor midrange decks like Jund. The Jund decks are mostly outdated now, though. Main-deck Ground Seal is a fine card against Snapcaster Mage and Unburial Rites, but those only make a small percentage of the total format now and those may be wasted slots. Many players are looking to improve their midrange game plan and they're doing so by playing the most powerful creatures available in white, black, and red. Let's check out a list. 
 
 <section class="archive-deck" data-deck>
-<h2>Scream's White-Black-Red Midrange</h2>
+<a id="screams_white-black-red_midrange"></a><h2>Scream's White-Black-Red Midrange</h2>
 <p class="archive-deck-subtitle">Standard – 4–0, Magic Online Daily #5593497 on 06/24/2013</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

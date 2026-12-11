@@ -59,6 +59,14 @@ sources:
   captured_at: '2014-02-19 06:55:06+00'
   capture_id: 386629
   wayback_url: https://web.archive.org/web/20140219065506id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1340
+- document_id: 4wa9ap9m
+  url: https://magic.wizards.com/en/articles/archive/feature/devotion-value-2013-10-11
+  page_key: magic.wizards.com/en/articles/archive/feature/devotion-value-2013-10-11
+  lang: en
+  template: drupal
+  captured_at: '2022-08-14 02:47:37+00'
+  capture_id: 619225
+  wayback_url: https://web.archive.org/web/20220814024737id_/https://magic.wizards.com/en/articles/archive/feature/devotion-value-2013-10-11
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: jh89rmf9
@@ -166,7 +174,7 @@ Even if normal Revelation decks aren't to your liking, this is anything but, and
 <li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlare%5D+%5Bof%5D+%5BHeresy%5D">Glare of Heresy</a></li>
 <li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNegate%5D">Negate</a></li>
 <li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPacifism%5D">Pacifism</a></li>
-<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wear+amp%3B+Tear">Wear amp; Tear</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWear%5D+%5B&amp;%5D+%5BTear%5D">Wear // Tear</a></li>
 </ul>
 </div>
 </div>

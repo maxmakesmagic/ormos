@@ -50,6 +50,14 @@ sources:
   captured_at: '2007-07-02 20:09:42+00'
   capture_id: 1950679
   wayback_url: https://web.archive.org/web/20070702200942id_/http://www.wizards.com/default.asp?x=mtgcom/daily/fk24
+- document_id: vhs4qtk6
+  url: https://magic.wizards.com/en/articles/archive/feature/evolution-time-spiral-block-constructed-2007-01-31
+  page_key: magic.wizards.com/en/articles/archive/feature/evolution-time-spiral-block-constructed-2007-01-31
+  lang: en
+  template: drupal
+  captured_at: '2022-08-09 14:47:27+00'
+  capture_id: 625162
+  wayback_url: https://web.archive.org/web/20220809144727id_/https://magic.wizards.com/en/articles/archive/feature/evolution-time-spiral-block-constructed-2007-01-31
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: f3s3kfpj
@@ -1152,7 +1160,7 @@ But first, the weekly Standard update! We have a bunch of high-attendance Premie
 U/b Pickles – or mono blue morphs, if you will – appears to be on its way out, and the Rewind enthusiasts seem to be taking up Dralnu du Louvre instead, which scored a whopping 20%. The most likely explanation for this trend is that U/b Pickles has a horrendous matchup against Mono Green Aggro, which also scored loads of Top 8s. Between the sea of Dralnu du Louvre and Mono Green Aggro, we have a brand new innovative rogue design that put up good numbers.
 
 <section class="archive-deck" data-deck>
-<h2>G/B Dredge</h2>
+<a id="gb_dredge"></a><h2>G/B Dredge</h2>
 <p class="archive-deck-subtitle">By wrapter</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1242,7 +1250,7 @@ This week we saw a growth in the amount of Aggro Loam and Scepter/Chant decks, w
 An interesting newcomer is the U/G Opposition deck. It posted a couple Premier Event Top 8s – it even won one – so let’s take a look.
 
 <section class="archive-deck" data-deck>
-<h2>U/G Opposition</h2>
+<a id="ug_opposition"></a><h2>U/G Opposition</h2>
 <p class="archive-deck-subtitle">By Carl Hendrix</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1314,7 +1322,7 @@ I know that the format is going to be shaken up considerably when Planar Chaos b
 White Weenie is a simple, obvious deck. With excellent White Weenie cards like Soltari Priest, Knight of the Holy Nimbus, Serra Avenger and Griffin Guide around, it won’t come as surprise that White Weenie was the first deck idea for many. 
 
 <section class="archive-deck" data-deck>
-<h2>White Weenie</h2>
+<a id="white_weenie"></a><h2>White Weenie</h2>
 <p class="archive-deck-subtitle">By Aheana</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1381,7 +1389,7 @@ Moving on. A couple weeks into the format a new deck archetype sprang up in larg
   
 
 <section class="archive-deck" data-deck>
-<h2>U/G Shifter</h2>
+<a id="ug_shifter"></a><h2>U/G Shifter</h2>
 <p class="archive-deck-subtitle">By SC_Shinta</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1443,7 +1451,7 @@ An important problem of this deck is that many other decks in the format have al
 Teferi Control comes in all colors, shapes and sizes, but a blue/red version is the most common. This is the deck that won last weekend’s TSBC 4x open event. FFfreak did not present a sideboard, so the listed 15 cards are my own approximation based on watching replays, other similar decklists, some guesswork, and my own preferences. 
 
 <section class="archive-deck" data-deck>
-<h2>U/R Teferi Control</h2>
+<a id="ur_teferi_control"></a><h2>U/R Teferi Control</h2>
 <p class="archive-deck-subtitle">By FFfreak</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1507,7 +1515,7 @@ The common factor of all Teferi Control decks is that they run some counters, so
 I think that some version of Teferi Control is the best deck in the format, and it would be my choice for a tournament. But Scryb&Force is also not bad.
 
 <section class="archive-deck" data-deck>
-<h2>U/G Scryb&amp;Force</h2>
+<a id="ug_scrybampforce"></a><h2>U/G Scryb&amp;Force</h2>
 <p class="archive-deck-subtitle">By sibist</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1570,7 +1578,7 @@ Not every Scryb&Force build plays blue. In fact, about half of the Scryb&Force p
 So far I’ve covered the decks that show up in large quantities. But as always, there are more original designs lurking around just as well. 
 
 <section class="archive-deck" data-deck>
-<h2>BlinkRiders</h2>
+<a id="blinkriders"></a><h2>BlinkRiders</h2>
 <p class="archive-deck-subtitle">By Foomado</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1630,7 +1638,7 @@ This deck is also directly based on an existing Standard deck, introduced by Sha
 I would like to make room for Vesuvan Shapeshifter in this deck, perhaps instead of Rift Bolt. The morph has good synergy with all the 187 creatures. When you play Vesuvan Shapeshifter (unmorphed, that is), and copy a creature with a comes-in-play ability –say, Riftwing Cloudskate – then you get to bounce a permanent. That’s neat, but you’re not stuck with a 2/2 flyer for the remainder of the game. On your next upkeep, you just flip the Shapeshifter face down, then unmorph it and copy your opponent’s Spectral Force for good measure. 
 
 <section class="archive-deck" data-deck>
-<h2>Slivers!</h2>
+<a id="slivers"></a><h2>Slivers!</h2>
 <p class="archive-deck-subtitle">By HostageZero</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

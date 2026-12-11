@@ -50,6 +50,14 @@ sources:
   captured_at: '2013-05-14 12:07:56+00'
   capture_id: 377479
   wayback_url: https://web.archive.org/web/20130514120756id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/912
+- document_id: 24jfbvmd
+  url: https://magic.wizards.com/en/articles/archive/arcana/chalice%E2%80%99s-story-2012-02-21
+  page_key: magic.wizards.com/en/articles/archive/arcana/chalice%E2%80%99s-story-2012-02-21
+  lang: en
+  template: drupal
+  captured_at: '2022-07-01 23:49:34+00'
+  capture_id: 154383
+  wayback_url: https://web.archive.org/web/20220701234934id_/https://magic.wizards.com/en/articles/archive/arcana/chalice%E2%80%99s-story-2012-02-21
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: xs0bjs3y

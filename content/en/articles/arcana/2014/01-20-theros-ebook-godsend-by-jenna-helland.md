@@ -60,6 +60,14 @@ sources:
   captured_at: '2021-12-04 10:15:12+00'
   capture_id: 215938
   wayback_url: https://web.archive.org/web/20211204101512id_/https://magic.wizards.com/en/articles/archive/arcana/theros-ebook-godsend-jenna-helland-2014-01-20-0
+- document_id: ztgfnn24
+  url: https://magic.wizards.com/en/articles/archive/daily-deck/theros-ebook-godsend-jenna-helland-2014-01-17
+  page_key: magic.wizards.com/en/articles/archive/daily-deck/theros-ebook-godsend-jenna-helland-2014-01-17
+  lang: en
+  template: drupal
+  captured_at: '2021-10-15 21:43:03+00'
+  capture_id: 282726
+  wayback_url: https://web.archive.org/web/20211015214303id_/https://magic.wizards.com/en/articles/archive/daily-deck/theros-ebook-godsend-jenna-helland-2014-01-17
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: vr1brn42

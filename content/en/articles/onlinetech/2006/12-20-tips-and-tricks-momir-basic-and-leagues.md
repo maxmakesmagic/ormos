@@ -58,6 +58,14 @@ sources:
   captured_at: '2007-12-01 09:17:12+00'
   capture_id: 1950635
   wayback_url: https://web.archive.org/web/20071201091712id_/http://wizards.com/default.asp?x=mtgcom/daily/fk18
+- document_id: ew3a5k2p
+  url: https://magic.wizards.com/en/articles/archive/feature/tips-and-tricks-momir-basic-and-leagues-2006-12-20
+  page_key: magic.wizards.com/en/articles/archive/feature/tips-and-tricks-momir-basic-and-leagues-2006-12-20
+  lang: en
+  template: drupal
+  captured_at: '2022-08-13 13:30:05+00'
+  capture_id: 686937
+  wayback_url: https://web.archive.org/web/20220813133005id_/https://magic.wizards.com/en/articles/archive/feature/tips-and-tricks-momir-basic-and-leagues-2006-12-20
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: k3yg00tq
@@ -1397,7 +1405,7 @@ Almost everyone on ***Magic** Online* is playing [*Time Spiral* Sealed Deck rele
 ![](https://i.ormos.uk/eb/ae/ebae09361fb3efb3f5573fe4035f71b67b137278d580a23759fb9873db030c65.jpg)
 
 <section class="archive-deck" data-deck>
-<h2>Time Spiral League Sealed Deck Pool</h2>
+<a id="time_spiral_league_sealed_deck_pool"></a><h2>Time Spiral League Sealed Deck Pool</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (105)</h3>

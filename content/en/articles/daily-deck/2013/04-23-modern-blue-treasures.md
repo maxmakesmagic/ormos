@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-07-01 16:37:58+00'
   capture_id: 385478
   wayback_url: https://web.archive.org/web/20130701163758id_/https://www.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/deck/1217
+- document_id: 18z3zxfx
+  url: https://magic.wizards.com/en/articles/archive/feature/modern-blue-treasures-2013-04-23
+  page_key: magic.wizards.com/en/articles/archive/feature/modern-blue-treasures-2013-04-23
+  lang: en
+  template: drupal
+  captured_at: '2022-08-07 23:31:22+00'
+  capture_id: 648334
+  wayback_url: https://web.archive.org/web/20220807233122id_/https://magic.wizards.com/en/articles/archive/feature/modern-blue-treasures-2013-04-23
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 9fhwkanz
@@ -111,7 +119,7 @@ Thirst for Knowledge offers this deck its card draw, as with most blue Tron deck
 The card I'm most excited to see is the exceptionally fun Trading Post, which is at its best with cards like Solemn Simulacrum, but which also allows Mindslaver to get to work stealing multiple turns before the Academy Ruins engine is fully online to allow ContraEgo to control every action taken in the rest of the game. 
 
 <section class="archive-deck" data-deck>
-<h2>ContraEgo's Mono-blue Tron</h2>
+<a id="contraegos_mono-blue_tron"></a><h2>ContraEgo's Mono-blue Tron</h2>
 <p class="archive-deck-subtitle">Modern – 3–1, Magic Online Daily #5294149</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

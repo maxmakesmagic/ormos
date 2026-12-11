@@ -49,6 +49,30 @@ sources:
   captured_at: '2024-05-18 23:54:28+00'
   capture_id: 373248
   wayback_url: https://web.archive.org/web/20240518235428id_/https://magic.wizards.com/en/news/card-image-gallery/shadows-over-innistrad-card-image-gallery
+- document_id: 8aafwgyb
+  url: http://magic.wizards.com/en/articles/archive/card-image-gallery/shadowsoverinnistrad
+  page_key: magic.wizards.com/en/articles/archive/card-image-gallery/shadowsoverinnistrad
+  lang: en
+  template: drupal
+  captured_at: '2016-09-17 10:56:06+00'
+  capture_id: 248718
+  wayback_url: https://web.archive.org/web/20160917105606id_/http://magic.wizards.com/en/articles/archive/card-image-gallery/shadowsoverinnistrad
+- document_id: 8aafwgyb
+  url: http://magic.wizards.com/en/articles/archive/card-image-gallery/ShadowsoverInnistrad
+  page_key: magic.wizards.com/en/articles/archive/card-image-gallery/ShadowsoverInnistrad
+  lang: en
+  template: drupal
+  captured_at: '2016-06-12 23:25:45+00'
+  capture_id: 248699
+  wayback_url: https://web.archive.org/web/20160612232545id_/http://magic.wizards.com/en/articles/archive/card-image-gallery/ShadowsoverInnistrad
+- document_id: 8aafwgyb
+  url: http://magic.wizards.com/en/node/991661
+  page_key: magic.wizards.com/en/node/991661
+  lang: en
+  template: drupal
+  captured_at: '2016-07-13 19:41:08+00'
+  capture_id: 2532749
+  wayback_url: https://web.archive.org/web/20160713194108id_/http://magic.wizards.com/en/node/991661
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 0e2db08a

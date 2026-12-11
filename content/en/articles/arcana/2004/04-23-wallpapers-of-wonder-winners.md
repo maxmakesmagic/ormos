@@ -58,6 +58,14 @@ sources:
   captured_at: '2008-05-03 19:52:26+00'
   capture_id: 1893571
   wayback_url: https://web.archive.org/web/20080503195226id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/551
+- document_id: qh2v9pe6
+  url: https://magic.wizards.com/en/articles/archive/arcana/wallpapers-wonder-winners-2004-04-23
+  page_key: magic.wizards.com/en/articles/archive/arcana/wallpapers-wonder-winners-2004-04-23
+  lang: en
+  template: drupal
+  captured_at: '2022-06-25 05:44:37+00'
+  capture_id: 219844
+  wayback_url: https://web.archive.org/web/20220625054437id_/https://magic.wizards.com/en/articles/archive/arcana/wallpapers-wonder-winners-2004-04-23
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 6jwj888m

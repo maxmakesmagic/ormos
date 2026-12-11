@@ -49,6 +49,22 @@ sources:
   captured_at: '2014-06-17 19:48:41+00'
   capture_id: 387305
   wayback_url: https://web.archive.org/web/20140617194841id_/http://www.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/deck/1515
+- document_id: betrz0jh
+  url: https://magic.wizards.com/en/articles/archive/feature/making-leap-2014-06-13
+  page_key: magic.wizards.com/en/articles/archive/feature/making-leap-2014-06-13
+  lang: en
+  template: drupal
+  captured_at: '2022-08-14 03:44:36+00'
+  capture_id: 644339
+  wayback_url: https://web.archive.org/web/20220814034436id_/https://magic.wizards.com/en/articles/archive/feature/making-leap-2014-06-13
+- document_id: betrz0jh
+  url: https://magic.wizards.com/en/articles/archive/daily-deck/making-leap-2014-06-13
+  page_key: magic.wizards.com/en/articles/archive/daily-deck/making-leap-2014-06-13
+  lang: en
+  template: drupal
+  captured_at: '2022-05-27 03:43:32+00'
+  capture_id: 277991
+  wayback_url: https://web.archive.org/web/20220527034332id_/https://magic.wizards.com/en/articles/archive/daily-deck/making-leap-2014-06-13
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: pm0hw7te
@@ -96,7 +112,7 @@ Mono-Black Aggro is generally not the fastest deck, but it is capable of applyin
   
 
 <section class="archive-deck" data-deck>
-<h2>_Soku_'s Mono-Black Aggro</h2>
+<a id="_soku_s_mono-black_aggro"></a><h2>_Soku_'s Mono-Black Aggro</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

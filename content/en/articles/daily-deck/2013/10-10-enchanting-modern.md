@@ -49,6 +49,14 @@ sources:
   captured_at: '2014-02-17 22:19:59+00'
   capture_id: 386612
   wayback_url: https://web.archive.org/web/20140217221959id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1339
+- document_id: c93xtpk2
+  url: https://magic.wizards.com/en/articles/archive/feature/enchanting-modern-2013-10-10
+  page_key: magic.wizards.com/en/articles/archive/feature/enchanting-modern-2013-10-10
+  lang: en
+  template: drupal
+  captured_at: '2022-08-17 16:20:19+00'
+  capture_id: 622879
+  wayback_url: https://web.archive.org/web/20220817162019id_/https://magic.wizards.com/en/articles/archive/feature/enchanting-modern-2013-10-10
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: ds2xed62
@@ -109,7 +117,7 @@ Geist of Saint Traft brings the beats, and is an awesome target for Steel of the
 
 The sideboard is awesome too, because Zur makes enchantments much more attractive. Spreading Seas, Rest in Peace, Rule of Law, Stony Silence, and Threads of Disloyalty are all legitimate cards in their own right, so adding the bonus of Zur searching them up is very strong. Illness in the Ranks I like as a tutor target, but that one is a bit more speculative in general. 
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="blindnavigators_zur_the_enchanter">
 <h2>BlindNavigator's Zur the Enchanter</h2>
 <p class="archive-deck-subtitle">Modern – 3–1, Magic Online Daily Event</p>
 <div class="archive-deck-lists">

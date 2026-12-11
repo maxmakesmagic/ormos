@@ -50,6 +50,14 @@ sources:
   captured_at: '2005-03-14 23:17:01+00'
   capture_id: 1951330
   wayback_url: https://web.archive.org/web/20050314231701id_/http://www.wizards.com/default.asp?x=mtgcom/daily/jc10,,pt
+- document_id: 9s3e3te7
+  url: https://magic.wizards.com/en/articles/archive/feature/deathcurse-you-captain-obvious-2004-10-16
+  page_key: magic.wizards.com/en/articles/archive/feature/deathcurse-you-captain-obvious-2004-10-16
+  lang: en
+  template: drupal
+  captured_at: '2022-08-18 13:49:44+00'
+  capture_id: 617271
+  wayback_url: https://web.archive.org/web/20220818134944id_/https://magic.wizards.com/en/articles/archive/feature/deathcurse-you-captain-obvious-2004-10-16
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: td47gaej
@@ -887,7 +895,7 @@ Anyway, regarding the enormous Emblazoned Golems: Yes, it works fine. Mycosynth 
 Its creator, Paul Barclay, dubbed the deck that most famously used this combo “Full English Breakfast”. At the time, the Extended combo deck to beat was “Trix” and “Necro-Donate” (Trix with black for Necropotence). The Trix deck was named in the vein of another famous combo pair Enduring Renewal / Goblin Bombardment-- named "Fruitty Pebbles" and (with black) "Cocoa Pebbles". The name is good-natured ribbing at the simple, cereal-based decks of the day compared to the complexity oddity the used Volrath's Shapeshifter as its major path to victory.
 
 <section class="archive-deck" data-deck>
-<h2>Full English Breakfast</h2>
+<a id="full_english_breakfast"></a><h2>Full English Breakfast</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>

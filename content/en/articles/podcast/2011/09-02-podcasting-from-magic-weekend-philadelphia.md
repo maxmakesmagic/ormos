@@ -42,6 +42,14 @@ sources:
   captured_at: '2013-07-03 00:03:06+00'
   capture_id: 239210
   wayback_url: https://web.archive.org/web/20130703000306id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/podcast/41&print=true
+- document_id: e9q7ndzk
+  url: https://magic.wizards.com/en/articles/archive/feature/podcasting-magic-weekend-philadelphia-2011-09-02
+  page_key: magic.wizards.com/en/articles/archive/feature/podcasting-magic-weekend-philadelphia-2011-09-02
+  lang: en
+  template: drupal
+  captured_at: '2022-05-27 00:41:41+00'
+  capture_id: 656887
+  wayback_url: https://web.archive.org/web/20220527004141id_/https://magic.wizards.com/en/articles/archive/feature/podcasting-magic-weekend-philadelphia-2011-09-02
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: scp5fqhd

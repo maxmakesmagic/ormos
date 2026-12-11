@@ -49,6 +49,14 @@ sources:
   captured_at: '2014-05-05 01:37:15+00'
   capture_id: 239626
   wayback_url: https://web.archive.org/web/20140505013715id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/pr/297&print=true
+- document_id: 47p13qcj
+  url: https://magic.wizards.com/en/articles/archive/top-decks/hour-need-2014-05-01
+  page_key: magic.wizards.com/en/articles/archive/top-decks/hour-need-2014-05-01
+  lang: en
+  template: drupal
+  captured_at: '2021-10-23 08:56:40+00'
+  capture_id: 1207410
+  wayback_url: https://web.archive.org/web/20211023085640id_/https://magic.wizards.com/en/articles/archive/top-decks/hour-need-2014-05-01
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: qs4t7432
@@ -152,7 +160,7 @@ We don't need to be playing four copies of Sage of Hours here. It's a weak card 
 This is what I imagine our Sage of Hours main deck will look like: 
 
 <section class="archive-deck" data-deck>
-<h2>Jacob Van Lunen's Hour of Need</h2>
+<a id="jacob_van_lunens_hour_of_need"></a><h2>Jacob Van Lunen's Hour of Need</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

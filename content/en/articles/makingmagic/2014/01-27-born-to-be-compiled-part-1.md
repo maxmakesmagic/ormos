@@ -66,6 +66,14 @@ sources:
   captured_at: '2016-11-17 19:55:04+00'
   capture_id: 867715
   wayback_url: https://web.archive.org/web/20161117195504id_/http://magic.wizards.com/en/articles/archive/making-magic/born-be-compiled-part-1-2014-01-27
+- document_id: 7nsz6zg3
+  url: https://magic.wizards.com/en/news/making-magic/born-be-compiled-part-1-2014-01-27-0
+  page_key: magic.wizards.com/en/news/making-magic/born-be-compiled-part-1-2014-01-27-0
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 03:39:58+00'
+  capture_id: 212469
+  wayback_url: https://web.archive.org/web/20240518033958id_/https://magic.wizards.com/en/news/making-magic/born-be-compiled-part-1-2014-01-27-0
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: q9fqtr5f
@@ -89,6 +97,7 @@ render_recovery:
   - Centaur Battlemaster
   - Ral Zarek
   occurrences: 12
+display_title: <i>Born</i> to be Compiled, Part 1
 ---
 Previews are over and the set is now [all public](https://web.archive.org/web/20140424025435/http://www.wizards.com/Magic/tcg/article.aspx?x=mtg/tcg/bornofthegods/cig). You know what that means? (To my podcast listeners—no, it means something different.) It means it's time for some card stories, where I tell some design stories a little smaller in scale. I do this every set, so you guys and gals know how this works, which means let's get to it. 
 
@@ -102,7 +111,7 @@ One of the hardest things about designing a block is managing the resources of t
 
 While working on *Born of the Gods*, we were searching for simple heroic cards. One of white's things is that it has cheap, small creatures that get a single +1/+1 counter when targeted. I remember the day we figured out that somehow *Theros* didn't have a 1/1 flier with heroic. During *Theros* design we had designed it, but number juggling had ended up turning it into a 2/2 (Wingsteed Rider). That meant that the nice, simple card we needed was available. The discovery that what you need wasn't already done is a great feeling, and after years of doing design, it's one of my favorites. There is one thing that feels even better, though: when you find it while doing the third set. But we'll talk about that during the card stories of *Journey into Nyx*. 
 
-![](http://media.wizards.com/images/magic/tcg/products/bng/KDJ%29D%28jk2m2389/D9ZaGtJnL8_EN.jpg) 
+![](https://i.ormos.uk/b5/06/b5069ba6d722976e84cb0dcf17da918583f42bb2dfc1cfa5e23a80aab790fb91.jpg) 
 
  
 
@@ -128,7 +137,7 @@ One of the things that often happens in design is that you are solving two diffe
 
 Our search found us at the intersection of this Venn Diagram. Auras that grafted on activated abilities that required a tap allowed players to use Auras in a way other than attacking and gave us another tool for creatures with inspired to use. Playtesting showed that it did a very good job for each problem, making it a single elegant solution.
 
-![](http://media.wizards.com/images/magic/tcg/products/bng/KDJ%29D%28jk2m2389/tODyHDABmO_EN.jpg) 
+![](https://i.ormos.uk/f3/16/f31671576d5676e5906e9aa877c831ec21ae32680bbfa2a9a9e27276dd8d17b3.jpg) 
 
  
 
@@ -136,7 +145,7 @@ A modal card is what we call any card that gives the players two or more options
 
 The first type of modal cards do that automatically because you're just choosing the type of target. The effect is always the same. The second type requires a little more care. Dawn to Dusk is an interesting modal card in that its two effects are very different. The connection in this case is not what it is doing, but to what. Both effects affect enchantments, one negatively destroying them and one positively getting them back from the graveyard. This card gets bonus aesthetic points for having the two effects mirror one another. One puts an enchantment into the graveyard while the other takes it out.
 
-![](http://media.wizards.com/images/magic/tcg/products/bng/KDJ%29D%28jk2m2389/xbNjecKm8C_EN.jpg) 
+![](https://i.ormos.uk/eb/46/eb4696cd0c61e1e8f0360b5d277680c11d48b85169db828c31fab1cf2f7d81e3.jpg) 
 
  
 
@@ -144,7 +153,7 @@ This card was created during *Theros* design but it just wasn't able to find a h
 
 The reason I am so insistent on getting cards like this into the block is twofold. First, I believe that you need a certain number of cards like this that just ooze flavor and really stand out when you first see them. Second, one of my jobs as head designer (as opposed to lead designer of the first set) is to watch design resources, and Eye Gouge is the perfect example of a card that shines in *Theros* block and is mostly unusable anywhere else. The card's mechanic has to be carried by its flavor and that flavor only works on *Theros*. Therefore, I work very hard to make sure that good cards that only have one home make it into the block where they fit. This is one of many things done to help preserve future design space. 
 
-![](http://media.wizards.com/images/magic/tcg/products/bng/KDJ%29D%28jk2m2389/2Sin5OMLEz_EN.jpg) 
+![](https://i.ormos.uk/05/6b/056b949e2415cc5fb4d9857f241c81e7d039bc0e5e0cb2e97b71cbbdd3f4e468.jpg) 
 
  
 
@@ -162,7 +171,7 @@ There was one problem, though. What design and development wanted to make Minota
 
 The problem was that the Minotaur deck really wanted two-drops, and it's hard to make a two-drop 2/3 or 3/2. During *Born of the Gods*, the development team went to creative and asked nicely if we could find a way to push the "five rule" on a few cards. Felhide Brawler is one of the results of this conversation. The compromise was that there could be a few Minotaurs that were compromised in some way to flavorfully justify them being slightly smaller (and thus cheaper). And thus, *Born of the Gods* has the first *Theros* block two-drop Minotaur. 
 
-![](http://media.wizards.com/images/magic/tcg/products/bng/KDJ%29D%28jk2m2389/YE2fRYjttn_EN.jpg) 
+![](https://i.ormos.uk/90/78/9078dee0980c696fbcddbecbcf121068b0a5d9c1b74cdd1af5797d27f5405e79.jpg) 
 
  
 
@@ -170,7 +179,7 @@ If you read my blog ([called Blogatog](http://markrosewater.tumblr.com/)) you kn
 
 Felhide Spiritbinder is messing in similar space. Normally, blue is the cloning color (although to be fair, red has dipped its toe into this over the years, with Kiki-Jiki, Mirror Breaker being one of the most high-profile cards), but we are toying around with letting red copy just for the turn—much like it gets to draw but has to cast the cards right away. If you're interested in where red is moving, keep your eye on this aspect. 
 
-![](http://media.wizards.com/images/magic/tcg/products/bng/KDJ%29D%28jk2m2389/vDfoa3Y3AS_EN.jpg) 
+![](https://i.ormos.uk/a9/a8/a9a8659ab689d6cee7659dfab8617bf31b230d7b382f3f417a39b481b60791e9.jpg) 
 
  
 
@@ -186,7 +195,7 @@ Regrowing enchantments (getting them from your graveyard back into your hand), t
 
 White was looking for enchantment-relevant things to do and regrowing enchantments is a secondary ability. Interestingly, the other time we use enchantment regrowing is in a set where the graveyard is very relevant.
 
-![](http://media.wizards.com/images/magic/tcg/products/bng/KDJ%29D%28jk2m2389/bCVoeX47D8_EN.jpg) 
+![](https://i.ormos.uk/f1/9b/f19b0102daf985adaed818507b64d6f6942bc7048bd4b2ade8417782502a11ac.jpg) 
 
  
 
@@ -200,7 +209,7 @@ Sometimes the role of the second or third set is figuring out how to top the set
 
 Common Staunch-Hearted Warrior gave you two +1/+1 counters when targeted. Uncommon Centaur Battlemaster gave you three +1/+1 counters when targeted. How do you top that? Well, you could go to four or you could get a little creative. That's the choice made for the design of Hero of Leina Tower. 
 
-![](http://media.wizards.com/images/magic/tcg/products/bng/KDJ%29D%28jk2m2389/mp4Hig7bV3_EN.jpg) 
+![](https://i.ormos.uk/bd/f7/bdf7ed89c280e81c06c980950dbd456a4462cfbbe565a7f7ef6446c25addc216.jpg) 
 
  
 
@@ -214,7 +223,7 @@ When we returned to Ravnica, it seemed like a perfect time for Ral Zarek. He was
 
 All we had to do was to wait for years as players asked again and again for Kiora. The fact that we hadn't made a green-blue Planeswalker only made the desire stronger, so I am happy to finally have her come out in *Born of the Gods*. She has quickly become one of my favorite Planeswalkers. (My blog followers know I probably shouldn't have said that.) 
 
-![](http://media.wizards.com/images/magic/tcg/products/bng/KDJ%29D%28jk2m2389/8vTAGZkqQ9_EN.jpg) 
+![](https://i.ormos.uk/1b/f1/1bf180896a604e91b2de3a270c041fca052d69940dfbec0055d0cf4d3d5506eb.jpg) 
 
  
 

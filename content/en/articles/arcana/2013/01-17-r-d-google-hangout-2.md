@@ -50,6 +50,14 @@ sources:
   captured_at: '2013-05-19 17:34:00+00'
   capture_id: 335200
   wayback_url: https://web.archive.org/web/20130519173400id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1149
+- document_id: 0erv0ek8
+  url: https://magic.wizards.com/en/articles/archive/arcana/rd-google-hangout-2013-01-17
+  page_key: magic.wizards.com/en/articles/archive/arcana/rd-google-hangout-2013-01-17
+  lang: en
+  template: drupal
+  captured_at: '2022-06-27 16:02:19+00'
+  capture_id: 190611
+  wayback_url: https://web.archive.org/web/20220627160219id_/https://magic.wizards.com/en/articles/archive/arcana/rd-google-hangout-2013-01-17
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: hswm454h

@@ -49,6 +49,14 @@ sources:
   captured_at: '2012-03-03 20:41:55+00'
   capture_id: 392945
   wayback_url: https://web.archive.org/web/20120303204155id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/919
+- document_id: tane06wf
+  url: http://magic.wizards.com/en/articles/archive/feature/hanna-commander-2012-03-01
+  page_key: magic.wizards.com/en/articles/archive/feature/hanna-commander-2012-03-01
+  lang: en
+  template: drupal
+  captured_at: '2017-09-06 15:12:44+00'
+  capture_id: 633662
+  wayback_url: https://web.archive.org/web/20170906151244id_/http://magic.wizards.com/en/articles/archive/feature/hanna-commander-2012-03-01
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: y5pkezpc
@@ -163,7 +171,7 @@ Of course, lifegain is only so good in Commander, because of Commander damage. T
 Whether you've played a Hanna deck before and would like to revisit yours or you want to build one for the first time, Cassidy's built is a good place to draw inspiration from. Take a look!
 
 <section class="archive-deck" data-deck>
-<h2>Cassidy Silver's Hanna Commander</h2>
+<a id="cassidy_silvers_hanna_commander"></a><h2>Cassidy Silver's Hanna Commander</h2>
 <p class="archive-deck-subtitle">Commander</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

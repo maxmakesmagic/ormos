@@ -58,6 +58,14 @@ sources:
   captured_at: '2007-10-10 05:39:24+00'
   capture_id: 1951136
   wayback_url: https://web.archive.org/web/20071010053924id_/http://www.wizards.com/default.asp?x=mtgcom/daily/fk48
+- document_id: q4m6rvr6
+  url: https://magic.wizards.com/en/articles/archive/feature/taking-walk-through-standard-2007-07-18
+  page_key: magic.wizards.com/en/articles/archive/feature/taking-walk-through-standard-2007-07-18
+  lang: en
+  template: drupal
+  captured_at: '2022-08-08 14:25:36+00'
+  capture_id: 685875
+  wayback_url: https://web.archive.org/web/20220808142536id_/https://magic.wizards.com/en/articles/archive/feature/taking-walk-through-standard-2007-07-18
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: 1r7w6a8f
@@ -1120,7 +1128,7 @@ Gruul is still the default aggro deck. Pretty much all versions play Tarmogoyf n
 I have also spotted two interesting "new" decks putting up good results. Here they are.
 
 <section class="archive-deck" data-deck>
-<h2>The Great Black Hope's W/B Control</h2>
+<a id="the_great_black_hopes_wb_control"></a><h2>The Great Black Hope's W/B Control</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -1188,7 +1196,7 @@ He had been running it alongside his friend Peter C., a.k.a. K1llaK1dd, whose ve
 I think this deck will unfortunately die out with the advent of *Tenth Edition*, as it loses Phyrexian Arena and Persecute (more on that later). The next deck, however, seems like a lot of fun to play, and it doesn't lose anything from *Ninth Edition*.
 
 <section class="archive-deck" data-deck>
-<h2>shoktroopa's Touch-Blink</h2>
+<a id="shoktroopas_touch-blink"></a><h2>shoktroopa's Touch-Blink</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -1263,7 +1271,7 @@ According to shoktroopa, Dralnu du Louvre is arguably the worst matchup. Persecu
 The week before Regionals, I played a ton of Standard and made a NarcoBridge version that I liked. I wrote about my version and card choices [here](/en/articles/feature/2007/06-06-preparing-for-regionals), and I think that the version I made back then is still very solid. The majority of the online versions run green discard enablers like Llanowar Mentor, but I still don't like those, because I want all of my discard enablers to draw cards, and thus, dredge. That speeds up the combo significantly. The blue enablers may not help in the mana department like Llanowar Mentor does, and they can't create token creature fodder for Dread Return flashback, and they come down a turn later, but a card like Thought Courier gives you one extra dredge each turn. Since that's what the deck is truly all about, it outweighs the downsides in my opinion. Hence, I felt no need to change that version and just loaded up the list to battle in some 8-mans. This is the deck, for reference:
 
 <section class="archive-deck" data-deck>
-<h2>Frank Karsten's NarcoBridge</h2>
+<a id="frank_karstens_narcobridge"></a><h2>Frank Karsten's NarcoBridge</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -1415,7 +1423,7 @@ I think that the metagame is going to significantly change post *Tenth*. I don't
 And if I had to play a Standard tournament this weekend with *Tenth*, I would probably pick a fast aggro deck, since I'd expect many players to come up with untuned decks with funky synergies that you can smash quickly. Furthermore, the one-turn-faster Dragonstorm combo and Circle of Protection: Red are not concerns anymore, which should favor the aggro decks. Moreover, Incinerate and Mogg Fanatic are nice additions. However, without Savannah Lions and Kird Ape I see less incentive to run green or white. So, I turn to the dark side and channel Satanic Sligh again. This is a very rough list, modeled after Steve Locke's winning deck from the Nebraska Regionals. 
 
 <section class="archive-deck" data-deck>
-<h2>Satanic Sligh</h2>
+<a id="satanic_sligh"></a><h2>Satanic Sligh</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>

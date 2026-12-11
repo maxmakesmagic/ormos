@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-01-23 13:03:08+00'
   capture_id: 383966
   wayback_url: https://web.archive.org/web/20130123130308id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1049
+- document_id: p7b6pdb4
+  url: https://magic.wizards.com/en/articles/archive/feature/draw-snow-2012-08-30
+  page_key: magic.wizards.com/en/articles/archive/feature/draw-snow-2012-08-30
+  lang: en
+  template: drupal
+  captured_at: '2022-06-28 09:16:29+00'
+  capture_id: 621430
+  wayback_url: https://web.archive.org/web/20220628091629id_/https://magic.wizards.com/en/articles/archive/feature/draw-snow-2012-08-30
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: d7hh5zep
@@ -165,7 +173,7 @@ The basic game plan involves sticking some card-draw engines, like Howling Mine.
 
   
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="draw-snow">
 <h2>Draw-Snow</h2>
 <p class="archive-deck-subtitle">Commander – Karrthus, Tyrant of Jund</p>
 <div class="archive-deck-lists">

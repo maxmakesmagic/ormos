@@ -42,6 +42,14 @@ sources:
   captured_at: '2013-06-30 20:11:19+00'
   capture_id: 239201
   wayback_url: https://web.archive.org/web/20130630201119id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/podcast/38&print=true
+- document_id: nn9hdj3c
+  url: https://magic.wizards.com/en/articles/archive/feature/2010-worlds-podcasts-2010-12-10
+  page_key: magic.wizards.com/en/articles/archive/feature/2010-worlds-podcasts-2010-12-10
+  lang: en
+  template: drupal
+  captured_at: '2022-01-28 12:40:32+00'
+  capture_id: 600671
+  wayback_url: https://web.archive.org/web/20220128124032id_/https://magic.wizards.com/en/articles/archive/feature/2010-worlds-podcasts-2010-12-10
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: svq4dx7d

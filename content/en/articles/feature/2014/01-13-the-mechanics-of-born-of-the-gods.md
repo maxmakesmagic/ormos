@@ -66,6 +66,14 @@ sources:
   captured_at: '2022-01-25 21:30:08+00'
   capture_id: 940029
   wayback_url: https://web.archive.org/web/20220125213008id_/https://magic.wizards.com/en/articles/archive/mechanics-born-gods-2014-01-13
+- document_id: vbjznp1j
+  url: https://magic.wizards.com/en/articles/archive/making-magic/mechanics-2014-01-13
+  page_key: magic.wizards.com/en/articles/archive/making-magic/mechanics-2014-01-13
+  lang: en
+  template: drupal
+  captured_at: '2022-07-02 21:54:10+00'
+  capture_id: 893923
+  wayback_url: https://web.archive.org/web/20220702215410id_/https://magic.wizards.com/en/articles/archive/making-magic/mechanics-2014-01-13
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: t7wpjhkv
@@ -114,7 +122,7 @@ The plane of Theros has been thrown into chaos by the ascension to godhood of th
 
 Creatures with *inspired* abilities represent the divine inspiration that comes from the world of dreams. 
 
-![](http://media.wizards.com/images/magic/tcg/products/bng/KDJ%29D%28jk2m2389/ifIUxkpjsl_EN.jpg) 
+![](https://i.ormos.uk/8d/06/8d0664d7d2244d0f579e55d961fac56ba72b8bda6070afe871ed3a4e8a7100f8.jpg) 
 
   
 
@@ -128,7 +136,7 @@ If multiple inspired abilities you control go on the stack at the same time, you
 
 A creature with a *tribute* ability offers your opponent a grim choice: either it becomes even larger, or it does something nasty to your opponent when it enters the battlefield. These effects include destroying permanents, dealing damage to your opponent, and fighting opposing creatures. 
 
-![](http://media.wizards.com/images/magic/tcg/products/bng/KDJ%29D%28jk2m2389/BXfs2Ih8NH_EN.jpg) 
+![](https://i.ormos.uk/0c/00/0c0099a048a1b7ba73b9d4f5fc312e3d2a20dc78965b8cc14d3f194a42b0cabb.jpg) 
 
   
 
@@ -144,7 +152,7 @@ The Nyx frame doesn't have any rules associated with it. It's just a reminder th
 
 Many enchantment creatures in *Born of the Gods* have the *bestow* keyword. 
 
-![](http://media.wizards.com/images/magic/tcg/products/bng/KDJ%29D%28jk2m2389/oqoKAhnhtO_EN.jpg) 
+![](https://i.ormos.uk/1e/0a/1e0aff6918bfc5f85113475db73a68d8f5fae3fa8b4de29e8c570a1715befdd1.jpg) 
 
   
 
@@ -160,7 +168,7 @@ While it's enchanting a creature, an Aura with bestow grants the creature the bo
 
 Some bestow cards have abilities that do different things depending on whether the permanent with bestow is currently an Aura.
 
-![](http://media.wizards.com/images/magic/tcg/products/bng/KDJ%29D%28jk2m2389/4TIOn3XtQW_EN.jpg) 
+![](https://i.ormos.uk/e1/1d/e11da84c2cc009bd8e21594ce4a8a96b3a5f9ccb019707282ddd51c4e586dc98.jpg) 
 
   
 
@@ -172,7 +180,7 @@ Everflame Eidolon's ability checks when it resolves to see what should get +1/+0
 
 The gods of Theros grant their favors to those whose *devotion* is great enough. 
 
-![](http://media.wizards.com/images/magic/tcg/products/bng/KDJ%29D%28jk2m2389/alGiK6hUEB_EN.jpg) 
+![](https://i.ormos.uk/0f/54/0f54e522e24007de32e1f094284c13ed28908183b85f476cd7008ad9465712b9.jpg) 
 
   
 
@@ -192,7 +200,7 @@ Because Skyreaping isn't a permanent, its own mana cost doesn't count toward you
 
 Five gods appear on cards in *Born of the Gods* as legendary enchantment creatures with the creature type God. Where the *Theros* Gods were monocolored, each God in *Born of the Gods* is two colors. A two-color God manifests as a creature on the battlefield once your [devotion](#anchor4) to its colors is high enough. 
 
-![](http://media.wizards.com/images/magic/tcg/products/bng/KDJ%29D%28jk2m2389/22FOAgZ8mm_EN.jpg) 
+![](https://i.ormos.uk/18/94/189472d4bff52b6602ba1e57f50a544db242e3250eafdd83851a364c03688b50.jpg) 
 
   
 
@@ -210,7 +218,7 @@ Gods are always legendary enchantments, and their abilities work whether they're
 
 A creature with a *heroic* ability gives you powerful benefits every time you cast a spell that targets it. 
 
-![](http://media.wizards.com/images/magic/tcg/products/bng/KDJ%29D%28jk2m2389/bCXl3Zxdwu_EN.jpg) 
+![](https://i.ormos.uk/2a/c9/2ac9324880f5496472720fa47ff4dc1747e7447427c1a3ab94fea143be6bf04e.jpg) 
 
   
 
@@ -226,13 +234,13 @@ A heroic ability triggers only when the creature's controller casts a spell that
 
 The *scry* mechanic lets you manipulate your destiny. 
 
-![](http://media.wizards.com/images/magic/tcg/products/bng/KDJ%29D%28jk2m2389/ZXFIIYtWAw_EN.jpg) 
+![](https://i.ormos.uk/1a/c9/1ac9f953c0e0c85976c1e542d7d659c2f7e68fbba103c7446e500ff1993b7c4e.jpg) 
 
   
 
 Scry is a keyword action that always has a number associated with it. To scry, look at that many cards from the top of your library, put as many of them as you want on the bottom of your library, and leave the rest on top in any order you choose. When you scry 1, that translates to looking at the top card of your library and deciding whether you want it on the top of your library or the bottom. When you scry 2 or more, you have more options.
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://media.wizards.com/images/magic/tcg/products/bng/KDJ%29D%28jk2m2389/LGuIRMawV3_EN.jpg">&#10;      </div>&#10;    </td>&#10;    <td>&#10;      <div>&#10;        <img src="http://media.wizards.com/images/magic/tcg/products/bng/KDJ%29D%28jk2m2389/fpJ3hmJ2Xh_EN.jpg">&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/89/96/8996b37f165a06d2c1d2671f7cbe76c222bae817826375a585ed8f6b20ac5f49.jpg">&#10;      </div>&#10;    </td>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/7b/d8/7bd83cad932b006ec8e9663bce73536924a218fc8931a4ec3943f05074427b35.jpg">&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
   
 
@@ -242,7 +250,7 @@ Scry is a keyword action that always has a number associated with it. To scry, l
 
 *Born of the Gods* contains a cycle of five enchantment creatures, one of each color, called Archetypes. 
 
-![](http://media.wizards.com/images/magic/tcg/products/bng/KDJ%29D%28jk2m2389/lrH1kO2K5a_EN.jpg) 
+![](https://i.ormos.uk/7b/b4/7bb48dddef5eaa291259301e12bbe612874e8f950cc807ec813dc0698fbd5776.jpg) 
 
   
 

@@ -58,6 +58,14 @@ sources:
   captured_at: '2007-06-12 11:42:25+00'
   capture_id: 1959678
   wayback_url: https://web.archive.org/web/20070612114225id_/http://www.wizards.com/default.asp?x=mtgcom/daily/mf138
+- document_id: rbgy0m3g
+  url: https://magic.wizards.com/en/articles/archive/feature/where-damnation-planar-chaos-kyoto-2007-03-22
+  page_key: magic.wizards.com/en/articles/archive/feature/where-damnation-planar-chaos-kyoto-2007-03-22
+  lang: en
+  template: drupal
+  captured_at: '2021-12-03 05:31:39+00'
+  capture_id: 692357
+  wayback_url: https://web.archive.org/web/20211203053139id_/https://magic.wizards.com/en/articles/archive/feature/where-damnation-planar-chaos-kyoto-2007-03-22
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: ma7yxnx5
@@ -1338,7 +1346,7 @@ Instead we see a combination of repositioned, semi-forgotten, if top flight, dec
   
 
 <section class="archive-deck" data-deck>
-<h2>Yuuya Watanabe</h2>
+<a id="yuuya_watanabe"></a><h2>Yuuya Watanabe</h2>
 <p class="archive-deck-subtitle">GP Kyoto 2007 - Top 8</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1411,7 +1419,7 @@ Watanabe's is also a subtle nod to the Japanese tradition of repositioning and h
 If you didn't understand what was going on in the preceding paragraph, I refer you to the popular classic [Finding the Tinker Deck](https://web.archive.org/web/20070322000000/http://www.wizards.com/sideboard/article.asp?x=sb20010607a). Some of the examples are a bit dated, but the concepts remain workable more than half a decade later.
 
 <section class="archive-deck" data-deck>
-<h2>Yuusuke Iwasaki</h2>
+<a id="yuusuke_iwasaki"></a><h2>Yuusuke Iwasaki</h2>
 <p class="archive-deck-subtitle">GP Kyoto 2007 - Top 8</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1494,7 +1502,7 @@ One thing that Iwasaki's deck has going for it, other than the infinite life gai
 Watch this deck. Besides his second place finish, Iwasaki was one of two players in the Kyoto Top 8 who finished Day One with a flawless record.
 
 <section class="archive-deck" data-deck>
-<h2>Motokiyo Azuma</h2>
+<a id="motokiyo_azuma"></a><h2>Motokiyo Azuma</h2>
 <p class="archive-deck-subtitle">GP Kyoto 2007 - Top 8</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1555,7 +1563,7 @@ I remember testing for a Pro Tour last year and having my friend Josh Ravitz com
 The Pickles combo is well known in Standard by now. Between the two key morphs, Azuma can prevent the opponent from untapping almost indefinitely; a Brine Elemental doesn't take very long to win the game. By playing essentially only one color, Azuma's was the only deck of the many blue-intensive decks in the Top 8 that could effectively run Desert.
 
 <section class="archive-deck" data-deck>
-<h2>Tsubasa Tomii</h2>
+<a id="tsubasa_tomii"></a><h2>Tsubasa Tomii</h2>
 <p class="archive-deck-subtitle">GP Kyoto 2007 - Top 8</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1628,7 +1636,7 @@ In addition to Court Hussar and Compulsive Research, Tomii played tidings for ca
 Among those creatures, unusual and updated choices, is Body Double; though he can pay retail for his Angels, reanimation has always been a Solar Flare sub-theme. Body Double has the advantage over Zombify that, while Tomii has to pay an extra mana for it, it can target a card in the opponent's graveyard instead of just his own.
 
 <section class="archive-deck" data-deck>
-<h2>Naoki Shimizu</h2>
+<a id="naoki_shimizu"></a><h2>Naoki Shimizu</h2>
 <p class="archive-deck-subtitle">GP Kyoto 2007 - Top 8</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1698,7 +1706,7 @@ U/G Pickles works basically the same way as B/U or straight Blue Pickles, only w
 When I make my 'Tron decks, I try to be very aware of the colored mana requirements of my cards. Even in Shimizu's deck, 12 of his 23 lands produce colorless mana. So how is it that he can play ![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif) cards like Mystic Snake and Brine Elemental *and* ![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif) or even ![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif) cards like Harmonize and Chord of Calling? Wall of Roots is just gorgeous in this deck. Unlike U/W or B/U 'Tron decks, green offers no Wrath of God equivalent. However, green is good at creatures, and Wall of Roots blocks. Wall of Roots is really special – a colossal early game blocker, a mana accelerator essentially twice as powerful as a Signet, and in-context, a juggernaut of green fixing. To play Wall of Roots, you need a green mana. Wall of Roots itself makes green. That is how you get your third turn Harmonize. Chord of Calling works the same way... but you can *also* convoke green very easily. Therefore the mere presence of Wall of Roots implies the ability to produce the ![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif) necessary for Chord of Calling.
 
 <section class="archive-deck" data-deck>
-<h2>Ren Ishikawa</h2>
+<a id="ren_ishikawa"></a><h2>Ren Ishikawa</h2>
 <p class="archive-deck-subtitle">GP Kyoto 2007 - Top 8</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1763,7 +1771,7 @@ When I make my 'Tron decks, I try to be very aware of the colored mana requireme
 </section>
 
 <section class="archive-deck" data-deck>
-<h2>Atsushi Wada</h2>
+<a id="atsushi_wada"></a><h2>Atsushi Wada</h2>
 <p class="archive-deck-subtitle">GP Kyoto 2007 - Top 8</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1850,7 +1858,7 @@ Detritivore represents a brand new way to get manascrewed. Besides regular manas
   
 
 <section class="archive-deck" data-deck>
-<h2>Katsuhiro Ide</h2>
+<a id="katsuhiro_ide"></a><h2>Katsuhiro Ide</h2>
 <p class="archive-deck-subtitle">GP Kyoto 2007 - Top 8</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

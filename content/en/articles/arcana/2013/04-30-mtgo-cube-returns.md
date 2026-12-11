@@ -50,6 +50,14 @@ sources:
   captured_at: '2013-07-01 04:33:53+00'
   capture_id: 338528
   wayback_url: https://web.archive.org/web/20130701043353id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1222
+- document_id: hq42s46k
+  url: https://magic.wizards.com/en/articles/archive/feature/mtgo-cube-returns-2013-04-30
+  page_key: magic.wizards.com/en/articles/archive/feature/mtgo-cube-returns-2013-04-30
+  lang: en
+  template: drupal
+  captured_at: '2022-01-26 00:14:56+00'
+  capture_id: 649129
+  wayback_url: https://web.archive.org/web/20220126001456id_/https://magic.wizards.com/en/articles/archive/feature/mtgo-cube-returns-2013-04-30
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 1qng8zfm

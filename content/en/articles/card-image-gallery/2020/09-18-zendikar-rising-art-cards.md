@@ -57,6 +57,14 @@ sources:
   captured_at: '2020-11-01 02:08:34+00'
   capture_id: 252731
   wayback_url: https://web.archive.org/web/20201101020834id_/https://magic.wizards.com/en/articles/archive/card-image-gallery/zendikar-rising-art-cards-2020-09-18?ub
+- document_id: xdwh1w69
+  url: https://magic.wizards.com/en/news/card-image-gallery/zendikar-rising-art-cards-2020-09-18
+  page_key: magic.wizards.com/en/news/card-image-gallery/zendikar-rising-art-cards-2020-09-18
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 02:16:26+00'
+  capture_id: 160405
+  wayback_url: https://web.archive.org/web/20240518021626id_/https://magic.wizards.com/en/news/card-image-gallery/zendikar-rising-art-cards-2020-09-18
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: hq3whr96

@@ -50,6 +50,30 @@ sources:
   captured_at: '2007-12-07 14:18:06+00'
   capture_id: 1260926
   wayback_url: https://web.archive.org/web/20071207141806id_/http://www.wizards.com/default.asp?x=mtgcom/daily/bb141&=RSS-MTGCOM
+- document_id: 19n63c19
+  url: https://magic.wizards.com/en/articles/archive/building-budget/hostile-intentions-part-2-3-2007-12-05
+  page_key: magic.wizards.com/en/articles/archive/building-budget/hostile-intentions-part-2-3-2007-12-05
+  lang: en
+  template: drupal
+  captured_at: '2022-05-23 21:47:50+00'
+  capture_id: 235068
+  wayback_url: https://web.archive.org/web/20220523214750id_/https://magic.wizards.com/en/articles/archive/building-budget/hostile-intentions-part-2-3-2007-12-05
+- document_id: pbyvmnsj
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/bb141
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtgcom/daily/bb141
+  lang: en
+  template: aspx
+  captured_at: '2013-07-02 17:27:11+00'
+  capture_id: 781724
+  wayback_url: https://web.archive.org/web/20130702172711id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/bb141
+- document_id: pbyvmnsj
+  url: http://www.wizards.com/default.asp?x=mtgcom/daily/bb141
+  page_key: wizards.com/default.asp?x=mtgcom/daily/bb141
+  lang: en
+  template: classic_asp
+  captured_at: '2008-06-24 03:39:14+00'
+  capture_id: 1933922
+  wayback_url: https://web.archive.org/web/20080624033914id_/http://www.wizards.com/default.asp?x=mtgcom/daily/bb141
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: ca9m85qr
@@ -1582,7 +1606,7 @@ Without further ado, here are the decks from the challenge that I'd like to disc
 
 ### [Deck #1: Hostility Burn Control (Guardian Phoenix, 18.3 Tickets)](http://forums.gleemax.com/showpost.php?p=14445090&postcount=11)
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="guardian_phoenixs_hostility_burn_control">
 <h2>Guardian Phoenix's Hostility Burn Control</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1628,7 +1652,7 @@ Ben Says: I intentionally did not include mass-removal spells that only hit crea
 
 ### [Deck #2: Suspend Antics (SparkElemental FTW, 25.5 tickets)](http://forums.gleemax.com/showpost.php?p=14445345&postcount=18)
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="sparkelemental_ftws_suspend_antics">
 <h2>SparkELemental FTW's Suspend Antics</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1673,7 +1697,7 @@ Ben Says: This is one of those decks that is slightly light on Smokebraider uses
 
 ### [Deck #3: R/G Elemental Beatdown (EnigmaticMTG, 27.5 Tickets)](http://forums.gleemax.com/showpost.php?p=14445430&postcount=22)
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="enigmaticmtgs_red-green_elemental_beatdown">
 <h2>EnigmaticMTG's Red-Green Elemental Beatdown</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1719,7 +1743,7 @@ Ben Says: If given a choice between Karplusan Forest and Grove of the Burnwillow
 
 ### [Deck #4: Volute Burn (Thorgan, 12.89 tickets)](http://forums.gleemax.com/showpost.php?p=14445666&postcount=32)
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="throgans_hostile_volute">
 <h2>Throgan's Hostile Volute</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1777,7 +1801,7 @@ Ben says: If this is a Volute Deck, why aren't there more Spellweaver Volutes? E
 
 ### [Deck #5: Counterburn! (randommaster, 17.1 Tickets)](http://forums.gleemax.com/showpost.php?p=14445778&postcount=37)
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="randommasters_counterburn">
 <h2>randommaster's Counterburn</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1837,7 +1861,7 @@ Ben says: I think this deck is slightly short on mana – only 20 lands that sti
 
 ### [Deck #6: Wild Pair (Buttered Toad, 16.96 tickets)](http://forums.gleemax.com/showpost.php?p=14445792&postcount=38)
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="buttered_toads_wild_pair">
 <h2>Buttered_Toad's Wild Pair</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1887,7 +1911,7 @@ Ben says: I'm glad that other people noticed that in addition to Vigor/Hostility
 
 ### [Deck #7: Scryb and Force (King Speen, 29.9 Tickets)](http://forums.gleemax.com/showpost.php?p=14446276&postcount=53)
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="king_speens_elemental">
 <h2>King Speen's eleMental</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1933,7 +1957,7 @@ Ben says: This deck is capable of pumping out some seriously insane mana early i
 
 ### [Deck #8: Hostility-a-tog (thickasabrick, 28.63 tickets)](http://forums.gleemax.com/showpost.php?p=14446857&postcount=67)
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="thickasabricks_hostility-a-tog">
 <h2>thickasabrick's Hostility-a-Tog</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1985,7 +2009,7 @@ Ben says: One of the problems with a pure burn deck is that, as mentioned earlie
 
 ### [Deck #9: Storm (ed\_ification, 29.66 tickets)](http://forums.gleemax.com/showpost.php?p=14446993&postcount=71)
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="ed_ifications_storm">
 <h2>ed_ification's Storm</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -2035,7 +2059,7 @@ Ben says: If you're going with the storm route, you might want to consider Pyrom
 
 ### [Deck #10: Elemental Beatdown (jerubbaal07, 23.6 tickets)](http://forums.gleemax.com/showpost.php?p=14447236&postcount=75)
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="jerubbaals_elemental_beatdown">
 <h2>jerubbaal07's Elemental Beatdown</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -2078,7 +2102,7 @@ Ben says: This one is just pure beatdown from turn one onwards. I'd probably lik
 
 ### [Deck #11: X-Burn (Blacker Lotus, 26.77 tickets)](http://forums.gleemax.com/showpost.php?p=14448502&postcount=105)
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="blacker_lotuss_x-burn">
 <h2>blacker_lotus's X-Burn</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -2126,7 +2150,7 @@ Ben says: This is the type of deck that can go from being wrecked to winning the
 
 ### [Deck #12: Pickles Lock (Spongy\_Pengwin, 29.6 Tickets)](http://forums.gleemax.com/showpost.php?p=14449046&postcount=114)
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="spongy_pengwins_pickles_lock">
 <h2>Spongy_Pengwin's Pickles Lock</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -2174,7 +2198,7 @@ Ben says: I threw in the Brine Elemental/Vesuvan Shapeshifter lock for two reaso
 
 ### [Deck #13: Braid of Fire Upkeep (Rallius, 29.81 tickets)](http://forums.gleemax.com/showpost.php?p=14450461&postcount=139)
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="ralliuss_braid_of_fire">
 <h2>Rallius's Braid of Fire</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

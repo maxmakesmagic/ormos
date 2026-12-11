@@ -49,6 +49,22 @@ sources:
   captured_at: '2024-05-18 01:47:22+00'
   capture_id: 243447
   wayback_url: https://web.archive.org/web/20240518014722id_/https://magic.wizards.com/en/news/mtg-arena/play-post-post-malones-arena-concert-event-2022-10-13
+- document_id: kf49ns92
+  url: https://magic.wizards.com/en/articles/archive/magic-digital/play-post-post-malones-arena-concert-event-2022-10-13
+  page_key: magic.wizards.com/en/articles/archive/magic-digital/play-post-post-malones-arena-concert-event-2022-10-13
+  lang: en
+  template: drupal
+  captured_at: '2022-11-09 18:53:29+00'
+  capture_id: 771272
+  wayback_url: https://web.archive.org/web/20221109185329id_/https://magic.wizards.com/en/articles/archive/magic-digital/play-post-post-malones-arena-concert-event-2022-10-13
+- document_id: kf49ns92
+  url: https://magic.wizards.com//en/articles/archive/magic-digital/play-post-post-malones-arena-concert-event-2022-10-13
+  page_key: magic.wizards.com//en/articles/archive/magic-digital/play-post-post-malones-arena-concert-event-2022-10-13
+  lang: en
+  template: drupal
+  captured_at: '2022-10-16 10:33:18+00'
+  capture_id: 771270
+  wayback_url: https://web.archive.org/web/20221016103318id_/https://magic.wizards.com//en/articles/archive/magic-digital/play-post-post-malones-arena-concert-event-2022-10-13
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 8m5tkd0f

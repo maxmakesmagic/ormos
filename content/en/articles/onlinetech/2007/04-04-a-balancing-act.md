@@ -50,6 +50,14 @@ sources:
   captured_at: '2007-07-06 22:23:37+00'
   capture_id: 1950747
   wayback_url: https://web.archive.org/web/20070706222337id_/http://www.wizards.com/default.asp?x=mtgcom/daily/fk33
+- document_id: 95j571nm
+  url: https://magic.wizards.com/en/articles/archive/feature/balancing-act-2007-04-04
+  page_key: magic.wizards.com/en/articles/archive/feature/balancing-act-2007-04-04
+  lang: en
+  template: drupal
+  captured_at: '2022-08-15 10:45:21+00'
+  capture_id: 608033
+  wayback_url: https://web.archive.org/web/20220815104521id_/https://magic.wizards.com/en/articles/archive/feature/balancing-act-2007-04-04
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 0nhr4pd9
@@ -577,7 +585,7 @@ The last time I wrote about Extended, I said the following:
 > *"I would probably switch to another deck for the online Extended events: Balancing Tings. Olivier Ruel's version from the GP Singapore Top 8 is very strong. I have seen it in action, and even though it is incredibly difficult to play correctly (it took Olivier two weeks to understand the deck), it may be the best deck in the format, potential-wise. I saw a game where Olivier's opponent played end-of-turn Fact or Fiction. Before his opponent got his turn, Olivier sacrificed all of his lands and then his Terrarion to get the correct colors of mana. With the Terrarion card draw trigger on the stack, he then played Insidious Dreams for four, putting Quicken, Balancing Act, Lotus Bloom, and Terravore (in that order) on top of his deck. He drew Quicken into Act to leave the board and both players' hands at 0, while a deadly Lotus Bloom and Terravore were still lurking at the top of his deck. A deck that can pull of crazy wins like that should not be underestimated."*
 
 <section class="archive-deck" data-deck>
-<h2>Balancing Tings</h2>
+<a id="balancing_tings"></a><h2>Balancing Tings</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>

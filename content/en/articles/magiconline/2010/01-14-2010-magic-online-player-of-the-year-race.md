@@ -50,6 +50,14 @@ sources:
   captured_at: '2022-05-24 03:58:15+00'
   capture_id: 779824
   wayback_url: https://web.archive.org/web/20220524035815id_/https://magic.wizards.com/en/articles/archive/magic-online/2010-magic-online-player-year-race-2010-01-14
+- document_id: wvtvczr9
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/011410a
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/other/011410a
+  lang: en
+  template: aspx
+  captured_at: '2010-10-02 07:06:09+00'
+  capture_id: 658842
+  wayback_url: https://web.archive.org/web/20101002070609id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/011410a
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: zvzm1snx

@@ -66,6 +66,14 @@ sources:
   captured_at: '2008-05-27 20:34:01+00'
   capture_id: 1960609
   wayback_url: https://web.archive.org/web/20080527203401id_/http://www.wizards.com/default.asp?x=mtgcom/daily/mf178
+- document_id: tb4xqdg9
+  url: https://magic.wizards.com/en/articles/archive/feature/some-thoughts-defensive-deck-speed-2007-12-27
+  page_key: magic.wizards.com/en/articles/archive/feature/some-thoughts-defensive-deck-speed-2007-12-27
+  lang: en
+  template: drupal
+  captured_at: '2021-12-04 11:03:52+00'
+  capture_id: 681673
+  wayback_url: https://web.archive.org/web/20211204110352id_/https://magic.wizards.com/en/articles/archive/feature/some-thoughts-defensive-deck-speed-2007-12-27
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: t5hs4bpw
@@ -1132,7 +1140,7 @@ In **Magic**, speed can cut both ways.
 Here are two important historical Standard decks:
 
 <section class="archive-deck" data-deck>
-<h2>Michael Loconto from Pro Tour 1</h2>
+<a id="michael_loconto_from_pro_tour_"></a><h2>Michael Loconto from Pro Tour 1</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (62)</h3>
@@ -1202,7 +1210,7 @@ Here are two important historical Standard decks:
 
 
 <section class="archive-deck" data-deck>
-<h2>Randy Buehler</h2>
+<a id="randy_buehler"></a><h2>Randy Buehler</h2>
 <p class="archive-deck-subtitle">Worlds 1998 - Type 2</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1267,7 +1275,7 @@ Randy's deck, on balance, is extremely quick. You might look at the Stalking Sto
 Now the contrast is not a perfect one because Loconto had Swords to Plowshares, which is like a much better Condemn (obviously fast). Big deal. *Everyone* had Swords to Plowshares. Its inclusion was an automatic of the format, a kind of planned one-for-one for Erhnam Djinn... It had nothing to do with the kinds of strategic principles holding Buehler's deck together. You can essentially say the same thing about Randy's Nevinyrral's Disks; everyone playing his style of deck played four of these. What matters is how decks are differentiated from stock versions, the unique elements that set apart the innovative ones.
 
 <section class="archive-deck" data-deck>
-<h2>Patrick Chapin</h2>
+<a id="patrick_chapin"></a><h2>Patrick Chapin</h2>
 <p class="archive-deck-subtitle">1st Place - Michigan - Detroit</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1374,7 +1382,7 @@ I don't actually want to get too much into French Nationals because they were he
 > Me: Like it? I LOVE IT. Don't you get it? Ranque's deck is *sick.*
 
 <section class="archive-deck" data-deck>
-<h2>Wilfried Ranque</h2>
+<a id="wilfried_ranque"></a><h2>Wilfried Ranque</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>

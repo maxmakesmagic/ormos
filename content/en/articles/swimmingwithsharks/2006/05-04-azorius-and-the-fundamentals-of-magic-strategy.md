@@ -58,6 +58,14 @@ sources:
   captured_at: '2007-05-17 16:20:54+00'
   capture_id: 1962480
   wayback_url: https://web.archive.org/web/20070517162054id_/http://www.wizards.com/default.asp?x=mtgcom/daily/mf92
+- document_id: 5e6g6pgs
+  url: https://magic.wizards.com/en/articles/archive/feature/azorius-and-fundamentals-magic-strategy-2006-05-04
+  page_key: magic.wizards.com/en/articles/archive/feature/azorius-and-fundamentals-magic-strategy-2006-05-04
+  lang: en
+  template: drupal
+  captured_at: '2021-12-05 15:45:17+00'
+  capture_id: 607981
+  wayback_url: https://web.archive.org/web/20211205154517id_/https://magic.wizards.com/en/articles/archive/feature/azorius-and-fundamentals-magic-strategy-2006-05-04
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 3cq6eezc
@@ -961,7 +969,7 @@ U/W control is perhaps the oldest true strategy in **Magic**. What do I mean by 
 U/W control, properly implemented, was something different. I had heard whispers of "creatureless" decks, and had tried to build burn decks with four copies of Lightning Bolt, Disintegrate, Fireball, and - once I could get my hands on some - Chain Lightning... But those decks had their own issues. While my friends' Terrors sat dead in their hands, creating a sort of card advantage for me, these “cheesy” burn decks were vulnerable to running out of steam, and once my friends figured out what I was up to, they started to cheese me right back with Circle of Protection: Red (also mono-burn decks are terrible in group games, where running out leaves you with your pants down against more than one hostile). The then-new notion of U/W control had many of the advantages of my creatureless burn decks, but with its focus on “card advantage” specifically, was less likely to run out of steam… Especially at a time when that was a new idea to many players (who were primarily concerned with peeling whatever the tops of their decks decided to give them). Credited to Brian Weissman, the earliest published U/W control played on multiple themes: card advantage, threat invalidation, a focus on defense, and a pseudo-creatureless endgame. This is a version from April 1996:
 
 <section class="archive-deck" data-deck>
-<h2>The Deck, Brian Weissman (circa April 1996)</h2>
+<a id="the_deck_brian_weissman_circa_april_"></a><h2>The Deck, Brian Weissman (circa April 1996)</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -1056,7 +1064,7 @@ Remember the earlier mention of creatureless decks? Weissman's use of two Serra 
 The Weissman strategy caught on in the **Magic** community like wildfire. People love to be “different,” and players in general were drawn to the idea of piloting a deck with a coherent, if difficult, game plan rather than a hodgepodge of nakedly synergistic cards ("theme decks"), or even specific (and generally erratic) early combination decks. In fact, the first Pro Tour was won by a Standard version of Weissman's deck that ported its philosophies, focus on defense, and low number of creatures to a smaller set format.
 
 <section class="archive-deck" data-deck>
-<h2>U/W Control - Michael Loconto</h2>
+<a id="uw_control_-_michael_loconto"></a><h2>U/W Control - Michael Loconto</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (62)</h3>
@@ -1131,7 +1139,7 @@ The U/W decks of ancient days – both Weissman's and Loconto's and the ones tha
 One of the solutions that R&D came up with the *last* time a specifically multicolored Block was in print ended up as U/W's next and only other Pro Tour victory, a deck called, ironically, *The Solution*. 
 
 <section class="archive-deck" data-deck>
-<h2>Zvi Mowshowitz</h2>
+<a id="zvi_mowshowitz"></a><h2>Zvi Mowshowitz</h2>
 <p class="archive-deck-subtitle">W/U - PT Tokyo 2001</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

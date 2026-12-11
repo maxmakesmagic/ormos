@@ -50,6 +50,14 @@ sources:
   captured_at: '2005-04-15 06:48:44+00'
   capture_id: 1845706
   wayback_url: https://web.archive.org/web/20050415064844id_/http://wizards.com/default.asp?x=mtgcom/8erollout/legions,0
+- document_id: y8a1r5j0
+  url: https://magic.wizards.com/en/articles/archive/eighth-edition-rollout-legions-2003-06-09
+  page_key: magic.wizards.com/en/articles/archive/eighth-edition-rollout-legions-2003-06-09
+  lang: en
+  template: drupal
+  captured_at: '2022-05-27 12:51:51+00'
+  capture_id: 305060
+  wayback_url: https://web.archive.org/web/20220527125151id_/https://magic.wizards.com/en/articles/archive/eighth-edition-rollout-legions-2003-06-09
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 6tcp4apk

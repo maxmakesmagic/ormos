@@ -49,6 +49,30 @@ sources:
   captured_at: '2024-05-18 02:41:26+00'
   capture_id: 129750
   wayback_url: https://web.archive.org/web/20240518024126id_/https://magic.wizards.com/en/news/announcements/dominaria-planeswalker-deck-lists-2018-04-12
+- document_id: err1djrn
+  url: https://magic.wizards.com/en/articles/archive/news/dominaria-planeswalker-deck-lists-2018-04-12
+  page_key: magic.wizards.com/en/articles/archive/news/dominaria-planeswalker-deck-lists-2018-04-12
+  lang: en
+  template: drupal
+  captured_at: '2021-11-30 10:23:53+00'
+  capture_id: 1096142
+  wayback_url: https://web.archive.org/web/20211130102353id_/https://magic.wizards.com/en/articles/archive/news/dominaria-planeswalker-deck-lists-2018-04-12
+- document_id: err1djrn
+  url: https://magic.wizards.com/en/articles/archive/news/dominaria-planeswalker-deck-lists-2018-04-12?/
+  page_key: magic.wizards.com/en/articles/archive/news/dominaria-planeswalker-deck-lists-2018-04-12?/
+  lang: en
+  template: drupal
+  captured_at: '2020-11-09 02:19:43+00'
+  capture_id: 1096145
+  wayback_url: https://web.archive.org/web/20201109021943id_/https://magic.wizards.com/en/articles/archive/news/dominaria-planeswalker-deck-lists-2018-04-12?/
+- document_id: gakj84sb
+  url: https://magic.wizards.com/en/articles/archive/news/dominaria-planeswalker-deck-lists-2018-04-12?a
+  page_key: magic.wizards.com/en/articles/archive/news/dominaria-planeswalker-deck-lists-2018-04-12?a
+  lang: en
+  template: drupal
+  captured_at: '2022-09-21 04:21:24+00'
+  capture_id: 1096147
+  wayback_url: https://web.archive.org/web/20220921042124id_/https://magic.wizards.com/en/articles/archive/news/dominaria-planeswalker-deck-lists-2018-04-12?a
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: b9fh5az5

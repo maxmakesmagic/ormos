@@ -66,6 +66,14 @@ sources:
   captured_at: '2008-03-04 23:12:39+00'
   capture_id: 1974102
   wayback_url: https://web.archive.org/web/20080304231239id_/http://www.wizards.com/default.asp?x=mtgcom/daily/mr214b
+- document_id: 3pnr6svz
+  url: https://magic.wizards.com/en/news/making-magic/coldsnap-qa-2006-02-06
+  page_key: magic.wizards.com/en/news/making-magic/coldsnap-qa-2006-02-06
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 22:27:10+00'
+  capture_id: 214326
+  wayback_url: https://web.archive.org/web/20240518222710id_/https://magic.wizards.com/en/news/making-magic/coldsnap-qa-2006-02-06
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 41e39t3t
@@ -76,6 +84,7 @@ archive_source:
   template: drupal
   sha256: 29eb0802a9fd7fee0804aa77f22b7ab6955f09b996744641ca502f5662dbad64
 render_recovery: []
+display_title: <i>Coldsnap</i> Q&A
 ---
 Hello everyone. I'm here to tell you some exciting news. Very exciting. You might want to sit down. Oh, you're reading the Internet and thus probably already sitting down. Okay. Well, if you wouldn't mind, this is so exciting, perhaps you all could stand up so that you can then sit down to hear this news. Don't worry, it's worth it. Everyone stood and sat? Good. Here's the news. On July 21st, we are going to be releasing *Coldsnap*, the legendary “lost” *Ice Age* expansion. 
 

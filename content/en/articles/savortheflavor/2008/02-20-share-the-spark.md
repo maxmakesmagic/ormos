@@ -58,6 +58,14 @@ sources:
   captured_at: '2008-04-28 07:15:04+00'
   capture_id: 1948468
   wayback_url: https://web.archive.org/web/20080428071504id_/http://www.wizards.com/default.asp?x=mtgcom/daily/db24
+- document_id: 12v97ky8
+  url: https://magic.wizards.com/en/articles/archive/feature/share-spark-2008-02-20
+  page_key: magic.wizards.com/en/articles/archive/feature/share-spark-2008-02-20
+  lang: en
+  template: drupal
+  captured_at: '2021-09-25 21:48:32+00'
+  capture_id: 669903
+  wayback_url: https://web.archive.org/web/20210925214832id_/https://magic.wizards.com/en/articles/archive/feature/share-spark-2008-02-20
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: zxghjjcx
@@ -730,7 +738,7 @@ Static keyword abilities (flying, first strike, haste) and comes into play abili
 Below are two decks you might put together. They're constructed entirely of *Tenth Edition* cards, mostly commons with a few uncommons. They're designed to illustrate classic game play (creature combat, along with some cool spells that generally blow up of the other guy's permanents) and basic rules. Feel free to substitute cards as you see fit, build your own teaching tools, or use theme decks instead. Let your apprentice skim a few cards from each, and let him pick which one he wants to play.
 
 <section class="archive-deck" data-deck>
-<h2>Life and Undeath</h2>
+<a id="life_and_undeath"></a><h2>Life and Undeath</h2>
 <p class="archive-deck-subtitle">Casual Teaching Deck</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -783,7 +791,7 @@ Below are two decks you might put together. They're constructed entirely of *Ten
 
 
 <section class="archive-deck" data-deck>
-<h2>Fiery Monsters</h2>
+<a id="fiery_monsters"></a><h2>Fiery Monsters</h2>
 <p class="archive-deck-subtitle">Casual Teaching Deck</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

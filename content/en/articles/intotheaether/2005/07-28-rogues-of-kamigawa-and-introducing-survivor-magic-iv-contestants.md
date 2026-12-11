@@ -50,6 +50,14 @@ sources:
   captured_at: '2006-06-28 22:23:29+00'
   capture_id: 1945574
   wayback_url: https://web.archive.org/web/20060628222329id_/http://wizards.com/default.asp?x=mtgcom/daily/bs19
+- document_id: 7knbc2cq
+  url: https://magic.wizards.com/en/articles/archive/feature/rogues-kamigawa-and-introducing-survivor-magic-iv-contestants-2005-07-28
+  page_key: magic.wizards.com/en/articles/archive/feature/rogues-kamigawa-and-introducing-survivor-magic-iv-contestants-2005-07-28
+  lang: en
+  template: drupal
+  captured_at: '2022-05-26 09:01:30+00'
+  capture_id: 664337
+  wayback_url: https://web.archive.org/web/20220526090130id_/https://magic.wizards.com/en/articles/archive/feature/rogues-kamigawa-and-introducing-survivor-magic-iv-contestants-2005-07-28
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 258ax1mz
@@ -769,7 +777,7 @@ I was initially intrigued by the archetype that's now been dubbed â€œBlack Handâ
 
 So I started poking around deeper into the [PTQ top 8 decklists](/en/events/2005/la05ptq/pro-tourlos-angeles-qualifying-season-top-8-decklists-30) my daymate Flores has been summarizing for us to see if I could find any decks off the well-beaten path. The first one that caught my eye was this one from a Houston PTQ:
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="robert_chow_-_infinite_sachi">
 <h2>Robert Chow - Infinite Sachi</h2>
 <p class="archive-deck-subtitle">2nd Place - Texas - Houston - 7/9</p>
 <div class="archive-deck-lists">
@@ -834,7 +842,7 @@ Anyway, after about five matches against Black Hand (doesn't anybody play any ot
 
 One thing I was itching to see is any decent deck built around the Epic spells. Enduring Ideal in particular seemed viable as one of the less expensive mana costs, and since *9th Edition* is going to feature Form of the Dragon, it might be good to go ahead and get some playtime in with a block version of the deck. I found this decklist from a Kansas City PTQ:
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="cody_snowberg_-_honden">
 <h2>Cody Snowberg - Honden</h2>
 <p class="archive-deck-subtitle">7th Place - Kansas - Kansas City - 7/16</p>
 <div class="archive-deck-lists">
@@ -929,7 +937,7 @@ At any rate, though I lost a lot, both of the decks were enjoyable detours from 
 
 PDC Worlds was last weekend, with the top point getters earning the right to compete for prizes and bragging rights. When the last common card was flopped it was Zahori and the dread Affinity deck that stood atop a pile of defeated contenders. Details can be found [here](https://web.archive.org/web/20050728000000/http://boards1.wizards.com/showthread.php?p=6775589#post6775589) (including a tournament report), but I wanted to go ahead and put up the winning decklist and Zahori's comments here for my readers.
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="pdc_worlds_st_place">
 <h2>PDC Worlds 1st place</h2>
 <p class="archive-deck-subtitle">Affinity by Zahori</p>
 <div class="archive-deck-lists">

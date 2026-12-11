@@ -50,6 +50,22 @@ sources:
   captured_at: '2014-04-10 21:20:57+00'
   capture_id: 344648
   wayback_url: https://web.archive.org/web/20140410212057id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/1463
+- document_id: 0a00wdvt
+  url: https://magic.wizards.com/en/articles/archive/arcana/announcing-2014-04-02
+  page_key: magic.wizards.com/en/articles/archive/arcana/announcing-2014-04-02
+  lang: en
+  template: drupal
+  captured_at: '2022-07-02 05:56:27+00'
+  capture_id: 148301
+  wayback_url: https://web.archive.org/web/20220702055627id_/https://magic.wizards.com/en/articles/archive/arcana/announcing-2014-04-02
+- document_id: 66vb836v
+  url: https://magic.wizards.com/en/articles/archive/announcing-duel-decks-speed-vs-cunning-2014-04-02
+  page_key: magic.wizards.com/en/articles/archive/announcing-duel-decks-speed-vs-cunning-2014-04-02
+  lang: en
+  template: drupal
+  captured_at: '2021-10-27 13:59:17+00'
+  capture_id: 142215
+  wayback_url: https://web.archive.org/web/20211027135917id_/https://magic.wizards.com/en/articles/archive/announcing-duel-decks-speed-vs-cunning-2014-04-02
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: jjxqr69h

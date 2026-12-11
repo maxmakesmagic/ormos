@@ -57,6 +57,14 @@ sources:
   captured_at: '2022-05-27 16:44:26+00'
   capture_id: 280671
   wayback_url: https://web.archive.org/web/20220527164426id_/https://magic.wizards.com/en/articles/archive/daily-deck/return-blood-witch-2014-02-03
+- document_id: h0dxngxh
+  url: https://magic.wizards.com/en/articles/archive/feature/return-blood-witch-2014-02-03
+  page_key: magic.wizards.com/en/articles/archive/feature/return-blood-witch-2014-02-03
+  lang: en
+  template: drupal
+  captured_at: '2021-10-27 19:33:26+00'
+  capture_id: 663694
+  wayback_url: https://web.archive.org/web/20211027193326id_/https://magic.wizards.com/en/articles/archive/feature/return-blood-witch-2014-02-03
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 8649tk7a

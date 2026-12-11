@@ -50,6 +50,14 @@ sources:
   captured_at: '2013-07-07 20:54:56+00'
   capture_id: 353131
   wayback_url: https://web.archive.org/web/20130707205456id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/242
+- document_id: 6zn6n787
+  url: https://magic.wizards.com/en/articles/archive/arcana/premium-deck-series-slivers-2009-07-28
+  page_key: magic.wizards.com/en/articles/archive/arcana/premium-deck-series-slivers-2009-07-28
+  lang: en
+  template: drupal
+  captured_at: '2022-09-29 15:23:09+00'
+  capture_id: 188544
+  wayback_url: https://web.archive.org/web/20220929152309id_/https://magic.wizards.com/en/articles/archive/arcana/premium-deck-series-slivers-2009-07-28
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: ww2jgyqx

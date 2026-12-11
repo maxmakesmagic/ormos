@@ -49,6 +49,22 @@ sources:
   captured_at: '2024-05-18 01:54:54+00'
   capture_id: 130656
   wayback_url: https://web.archive.org/web/20240518015454id_/https://magic.wizards.com/en/news/announcements/join-wizards-coast-extra-life-2021-10-06
+- document_id: spea1yp0
+  url: https://magic.wizards.com/en/articles/archive/news/join-wizards-coast-extra-life-2021-10-06
+  page_key: magic.wizards.com/en/articles/archive/news/join-wizards-coast-extra-life-2021-10-06
+  lang: en
+  template: drupal
+  captured_at: '2021-10-17 13:54:03+00'
+  capture_id: 1098826
+  wayback_url: https://web.archive.org/web/20211017135403id_/https://magic.wizards.com/en/articles/archive/news/join-wizards-coast-extra-life-2021-10-06
+- document_id: spea1yp0
+  url: https://magic.wizards.com//en/articles/archive/news/join-wizards-coast-extra-life-2021-10-06
+  page_key: magic.wizards.com//en/articles/archive/news/join-wizards-coast-extra-life-2021-10-06
+  lang: en
+  template: drupal
+  captured_at: '2021-10-07 09:34:04+00'
+  capture_id: 1098824
+  wayback_url: https://web.archive.org/web/20211007093404id_/https://magic.wizards.com//en/articles/archive/news/join-wizards-coast-extra-life-2021-10-06
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: zwwaqg6e

@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-05-19 03:27:01+00'
   capture_id: 384919
   wayback_url: https://web.archive.org/web/20130519032701id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1152
+- document_id: hhyysvde
+  url: http://magic.wizards.com/en/articles/archive/feature/my-commander-sekkuar-2013-01-22
+  page_key: magic.wizards.com/en/articles/archive/feature/my-commander-sekkuar-2013-01-22
+  lang: en
+  template: drupal
+  captured_at: '2017-07-16 01:41:50+00'
+  capture_id: 649238
+  wayback_url: https://web.archive.org/web/20170716014150id_/http://magic.wizards.com/en/articles/archive/feature/my-commander-sekkuar-2013-01-22
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: gw7mc6ey
@@ -179,7 +187,7 @@ Players who are looking to win as many games as possible will actually want to g
 As with all Commander decks, this middle ground I've chosen reflects my exact position on how competitive I want my deck to be, which is one of the most personal and customizable aspects of the format.
 
 <section class="archive-deck" data-deck>
-<h2>Sek'Kuar, Deathkeeper Commander</h2>
+<a id="sekkuar_deathkeeper_commander"></a><h2>Sek'Kuar, Deathkeeper Commander</h2>
 <p class="archive-deck-subtitle">Commander – Sek'Kuar, Deathkeeper</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

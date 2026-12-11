@@ -49,6 +49,14 @@ sources:
   captured_at: '2022-05-17 02:33:13+00'
   capture_id: 1237237
   wayback_url: https://web.archive.org/web/20220517023313id_/https://magic.wizards.com/en/articles/archive/week-was/magic-online-championship-finalists-roundtable-2014-04-04
+- document_id: 6y6fn1q1
+  url: https://magic.wizards.com/en/articles/archive/mocs-finalists-roundtable-2014-04-03
+  page_key: magic.wizards.com/en/articles/archive/mocs-finalists-roundtable-2014-04-03
+  lang: en
+  template: drupal
+  captured_at: '2022-08-10 11:45:06+00'
+  capture_id: 947184
+  wayback_url: https://web.archive.org/web/20220810114506id_/https://magic.wizards.com/en/articles/archive/mocs-finalists-roundtable-2014-04-03
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 72xwax7y
@@ -62,7 +70,7 @@ render_recovery: []
 ---
 This past weekend, sixteen **Magic Online** players descended upon Fisherman's Wharf in San Francisco to determine who would become the latest [**Magic Online** Champion](https://web.archive.org/web/20140404000000/https://magic.wizards.com/en/events/coverage/dam-crowned-magic-online-champion). After fourteen rounds of Swiss play across four different formats, the last four players standing were [Tamás Glied](/en/articles/makingmagic/2014/03-24-mocs-2013-profiles-part-3), reigning **Magic Online** Champion [Dmitry Butakov](/en/articles/makingmagic/2014/03-10-mocs-2013-profiles-part-1), [Cory Lack](/en/articles/makingmagic/2014/03-24-mocs-2013-profiles-part-3), and eventual champion [Lars Dam](/en/articles/magiconline/2014/03-17-mocs-2013-profiles-part-2). Finalists Dam and Lack sat down with me for a roundtable about the tournament, playing at the next level, and what **Magic Online** players at home can take from their experiences. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/features/2014/MTGOchampionshipblack.jpg)  
+![](https://i.ormos.uk/d9/a1/d9a1cf89f348949e81131a54914644433e1dfc5d175428f9f3f4ccad9579d800.jpg)  
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/twtw/twtw267_bdm.jpg) **BDM: What was your overall experience at the **Magic Online** Championship like?** 
 

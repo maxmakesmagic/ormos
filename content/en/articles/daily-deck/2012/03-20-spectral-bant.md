@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-06-05 10:12:20+00'
   capture_id: 393097
   wayback_url: https://web.archive.org/web/20130605101220id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/932
+- document_id: jfqe0hd1
+  url: https://magic.wizards.com/en/articles/archive/feature/spectral-bant-2012-03-20
+  page_key: magic.wizards.com/en/articles/archive/feature/spectral-bant-2012-03-20
+  lang: en
+  template: drupal
+  captured_at: '2020-11-11 22:27:11+00'
+  capture_id: 681955
+  wayback_url: https://web.archive.org/web/20201111222711id_/https://magic.wizards.com/en/articles/archive/feature/spectral-bant-2012-03-20
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: m265dnvd
@@ -106,7 +114,7 @@ To support the deck's aggressive core, Contreras has eight one-drop accelerators
 It looks like Delver of Secrets isn't the only blue *Innistrad* common making waves in Legacy! If you've been looking for a new Legacy deck to try out, give this unique deck a whirl.
 
 <section class="archive-deck" data-deck>
-<h2>Philip Contreras's Blouses</h2>
+<a id="philip_contrerass_blouses"></a><h2>Philip Contreras's Blouses</h2>
 <p class="archive-deck-subtitle">Legacy – StarCityGames.com Open Series Sacramento</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

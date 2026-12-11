@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-07-01 17:47:37+00'
   capture_id: 385578
   wayback_url: https://web.archive.org/web/20130701174737id_/https://www.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/deck/1225
+- document_id: 27qwrvxa
+  url: https://magic.wizards.com/en/articles/archive/feature/my-first-dragons-maze-standard-deck-2013-05-03
+  page_key: magic.wizards.com/en/articles/archive/feature/my-first-dragons-maze-standard-deck-2013-05-03
+  lang: en
+  template: drupal
+  captured_at: '2022-08-10 02:20:24+00'
+  capture_id: 649252
+  wayback_url: https://web.archive.org/web/20220810022024id_/https://magic.wizards.com/en/articles/archive/feature/my-first-dragons-maze-standard-deck-2013-05-03
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: qe41sr9f
@@ -111,7 +119,7 @@ Speaking of big, protected Cartel Aristocrats, this deck is an excellent home fo
 I've said on twitter that Maw of the Obzedat is too expensive for me, but when I build the perfect home for it, I have to give it a chance. Demonlord of Ashmouth is a bit of a stretch, but I like having another sac outlet and I thought it might be powerful. 
 
 <section class="archive-deck" data-deck>
-<h2>Demons and Junk</h2>
+<a id="demons_and_junk"></a><h2>Demons and Junk</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

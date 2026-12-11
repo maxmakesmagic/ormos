@@ -49,6 +49,38 @@ sources:
   captured_at: '2022-01-17 00:23:19+00'
   capture_id: 1208338
   wayback_url: https://web.archive.org/web/20220117002319id_/https://magic.wizards.com/en/articles/archive/top-decks/prerelease-primer-2013-09-16
+- document_id: qzc1dbs7
+  url: https://magic.wizards.com/en/news/feature/theros-prerelease-primer
+  page_key: magic.wizards.com/en/news/feature/theros-prerelease-primer
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 03:41:22+00'
+  capture_id: 194734
+  wayback_url: https://web.archive.org/web/20240518034122id_/https://magic.wizards.com/en/news/feature/theros-prerelease-primer
+- document_id: qzc1dbs7
+  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/265&dcmp=ilc-mtgrss
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/265
+  lang: en
+  template: aspx
+  captured_at: '2014-04-13 17:51:53+00'
+  capture_id: 168873
+  wayback_url: https://web.archive.org/web/20140413175153id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/265&dcmp=ilc-mtgrss
+- document_id: qzc1dbs7
+  url: https://magic.wizards.com/en/articles/archive/feature/theros-prerelease-primer-2013-09-16
+  page_key: magic.wizards.com/en/articles/archive/feature/theros-prerelease-primer-2013-09-16
+  lang: en
+  template: drupal
+  captured_at: '2022-10-04 19:58:15+00'
+  capture_id: 686585
+  wayback_url: https://web.archive.org/web/20221004195815id_/https://magic.wizards.com/en/articles/archive/feature/theros-prerelease-primer-2013-09-16
+- document_id: qzc1dbs7
+  url: http://magic.wizards.com/en/node/326066
+  page_key: magic.wizards.com/en/node/326066
+  lang: en
+  template: drupal
+  captured_at: '2016-07-10 14:49:00+00'
+  capture_id: 2507793
+  wayback_url: https://web.archive.org/web/20160710144900id_/http://magic.wizards.com/en/node/326066
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 1nn45q1t

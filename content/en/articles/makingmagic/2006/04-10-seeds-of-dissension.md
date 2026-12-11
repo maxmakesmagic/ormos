@@ -66,6 +66,14 @@ sources:
   captured_at: '2008-06-22 18:07:50+00'
   capture_id: 1974434
   wayback_url: https://web.archive.org/web/20080622180750id_/http://www.wizards.com/default.asp?x=mtgcom/daily/mr223
+- document_id: jkwjxcab
+  url: https://magic.wizards.com/en/news/making-magic/seeds-dissension-2006-04-10
+  page_key: magic.wizards.com/en/news/making-magic/seeds-dissension-2006-04-10
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 04:15:53+00'
+  capture_id: 228975
+  wayback_url: https://web.archive.org/web/20240518041553id_/https://magic.wizards.com/en/news/making-magic/seeds-dissension-2006-04-10
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: fvyffvjj
@@ -76,6 +84,7 @@ archive_source:
   template: drupal
   sha256: 17962902bb48279f2819505b20c9567c63f8f2f6eb1588d8cf58d3f49cf4a820
 render_recovery: []
+display_title: Seeds of <i>Dissension</i>
 ---
 Welcome to the first week of *Dissension* Previews! During the next two weeks, you'll get a number of peeks into the chapter after the penultimate chapter of the *Ravnica* block (a.k.a. the last one). There was some talk when we were doing *Coldsnap* whether we could search Richard's file cabinet for a fourth set for the *Ravnica* block, but most of us felt that the whole “guild model” thing kind of limited us to just doing ten guilds. What this means is that *Dissension* is it, the end of the line for the *Ravnica* block. But as any good writer will tell you, you've got to save your best stuff for the third act. And we did.
 

@@ -58,6 +58,14 @@ sources:
   captured_at: '2008-05-03 20:35:05+00'
   capture_id: 1907537
   wayback_url: https://web.archive.org/web/20080503203505id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/914
+- document_id: w2xgg0e3
+  url: http://magic.wizards.com/en/articles/archive/feature/leech-undercity-2005-09-27
+  page_key: magic.wizards.com/en/articles/archive/feature/leech-undercity-2005-09-27
+  lang: en
+  template: drupal
+  captured_at: '2017-08-16 20:15:32+00'
+  capture_id: 640353
+  wayback_url: https://web.archive.org/web/20170816201532id_/http://magic.wizards.com/en/articles/archive/feature/leech-undercity-2005-09-27
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: rp9p5cj3

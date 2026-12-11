@@ -60,6 +60,14 @@ sources:
   captured_at: '2004-08-15 18:19:14+00'
   capture_id: 1945282
   wayback_url: https://web.archive.org/web/20040815181914id_/http://www.wizards.com/default.asp?x=mtgcom/daily/bd96,,es
+- document_id: m4g9sw2f
+  url: https://magic.wizards.com/en/articles/archive/learning-curve/your-opponents-worst-nightmare-2003-11-05
+  page_key: magic.wizards.com/en/articles/archive/learning-curve/your-opponents-worst-nightmare-2003-11-05
+  lang: en
+  template: drupal
+  captured_at: '2022-01-25 09:09:39+00'
+  capture_id: 738505
+  wayback_url: https://web.archive.org/web/20220125090939id_/https://magic.wizards.com/en/articles/archive/learning-curve/your-opponents-worst-nightmare-2003-11-05
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: 3jjqz28w

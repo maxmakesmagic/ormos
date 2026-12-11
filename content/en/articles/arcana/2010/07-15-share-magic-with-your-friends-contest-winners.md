@@ -50,6 +50,14 @@ sources:
   captured_at: '2012-10-02 05:53:56+00'
   capture_id: 360910
   wayback_url: https://web.archive.org/web/20121002055356id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/494
+- document_id: 8n91tmm3
+  url: https://magic.wizards.com/en/articles/archive/feature/share-magic-your-friends-contest-winners-2010-07-15
+  page_key: magic.wizards.com/en/articles/archive/feature/share-magic-your-friends-contest-winners-2010-07-15
+  lang: en
+  template: drupal
+  captured_at: '2022-05-25 20:45:50+00'
+  capture_id: 669895
+  wayback_url: https://web.archive.org/web/20220525204550id_/https://magic.wizards.com/en/articles/archive/feature/share-magic-your-friends-contest-winners-2010-07-15
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 63rsxq8r
@@ -181,7 +189,7 @@ So in this blue-red control-"ish" deck I kind of thought of a foolhardy, arrogan
 
 Here is the Decklist for "Jace, the Apprentice"
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="jace_the_apprentice">
 <h2>Jace, the Apprentice</h2>
 <p class="archive-deck-subtitle">Anthony Johnson</p>
 <div class="archive-deck-lists">
@@ -305,7 +313,7 @@ Lands: 24
  1 Plains – For style points  
  4 Solemn Offering – Having spent time healing with his elf healer friend Emmara Tandris, Jace has learned to channel his energies into defeating one of the only strategies he knows would stop him – mind sanctification.
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="jace_with_the_consortium">
 <h2>Jace with the Consortium</h2>
 <p class="archive-deck-subtitle">Jason Rivera</p>
 <div class="archive-deck-lists">
@@ -403,7 +411,7 @@ Lands: 24
 
 Well, the most obvious thing is that the cards I selected spell out AJANI GOLDMANE. I started with Ajani, who is my favorite Planeswalker (although I like him when he is more vengeful) and his namesake cards. They had life gain related abilities, so I looked at all the colors to make a sort of life gain deck to make Ajani's Pridemate huge and also make Ajani pump out a very large Avatar. After selecting most of the cards I noticed that it would only take a very small amount of work to find the few missing letters to spell Ajani's name and still stay on theme. So I found another large creature to attack with (Juggernaut), a couple of situational cards (the one ofs) and made the manabase. I like that the deck has a lot of synergy with ways to protect Ajani, plenty of ways to pump up the Pridemate and the deck buys enough time with all of that lifegain to find the cards it needs to set up a daunting board position.
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="ajani_goldmane_gw">
 <h2>Ajani Goldmane G/W</h2>
 <p class="archive-deck-subtitle">Eric Weeden</p>
 <div class="archive-deck-lists">
@@ -462,7 +470,7 @@ Well, the most obvious thing is that the cards I selected spell out AJANI GOLDMA
 
 Chandra Nalaar: "Impulsive, passionate, and short-tempered, Chandra Nalaar is the quintessential fire mage. As a source of immense and unpredictable power, authority figures seek to control her, conflicting with her need for freedom. As Chandra brings her wild inner fire to world after world of rules and structures, the results are sure to be explosive."
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="chandras_deck">
 <h2>Chandra's Deck</h2>
 <p class="archive-deck-subtitle">Samuel Clamons</p>
 <div class="archive-deck-lists">
@@ -613,7 +621,7 @@ Phantom Beast: As an illusion, this feels appropriate, but was left out in part 
 
 Tome Scour: Though the milling would be appropriate for Jace's deck, the flavor behind it didn't mesh very well, and nothing interesting and more appropriate immediately lent itself to me.
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="jace_beleren">
 <h2>Jace Beleren</h2>
 <p class="archive-deck-subtitle">Alex Riggs</p>
 <div class="archive-deck-lists">

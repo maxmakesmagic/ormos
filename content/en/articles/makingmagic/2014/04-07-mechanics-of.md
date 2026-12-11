@@ -58,6 +58,30 @@ sources:
   captured_at: '2021-12-07 09:53:53+00'
   capture_id: 893935
   wayback_url: https://web.archive.org/web/20211207095353id_/https://magic.wizards.com/en/articles/archive/making-magic/mechanics-2014-04-07
+- document_id: 8yktxcsh
+  url: https://magic.wizards.com/en/articles/archive/mechanics-journey-nyx-2014-04-06
+  page_key: magic.wizards.com/en/articles/archive/mechanics-journey-nyx-2014-04-06
+  lang: en
+  template: drupal
+  captured_at: '2021-12-05 15:35:42+00'
+  capture_id: 940052
+  wayback_url: https://web.archive.org/web/20211205153542id_/https://magic.wizards.com/en/articles/archive/mechanics-journey-nyx-2014-04-06
+- document_id: 8yktxcsh
+  url: http://www.wizards.com/Magic/magazine/Article.aspx?x=mtg/daily/feature/journeyintonyxmechanics
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/journeyintonyxmechanics
+  lang: en
+  template: aspx
+  captured_at: '2014-04-15 05:53:48+00'
+  capture_id: 606052
+  wayback_url: https://web.archive.org/web/20140415055348id_/http://www.wizards.com/Magic/magazine/Article.aspx?x=mtg/daily/feature/journeyintonyxmechanics
+- document_id: g4we6q0m
+  url: https://magic.wizards.com/en/news/feature/mechanics-of-journey-into-nyx
+  page_key: magic.wizards.com/en/news/feature/mechanics-of-journey-into-nyx
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 03:36:34+00'
+  capture_id: 187385
+  wayback_url: https://web.archive.org/web/20240518033634id_/https://magic.wizards.com/en/news/feature/mechanics-of-journey-into-nyx
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: q2zbxjb2

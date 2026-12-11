@@ -58,6 +58,14 @@ sources:
   captured_at: '2007-10-12 18:28:40+00'
   capture_id: 1944637
   wayback_url: https://web.archive.org/web/20071012182840id_/http://wizards.com/default.asp?x=mtgcom/daily/fk54
+- document_id: mz6bz2s8
+  url: https://magic.wizards.com/en/articles/archive/feature/extended-education-2007-08-29
+  page_key: magic.wizards.com/en/articles/archive/feature/extended-education-2007-08-29
+  lang: en
+  template: drupal
+  captured_at: '2021-05-03 02:00:53+00'
+  capture_id: 625694
+  wayback_url: https://web.archive.org/web/20210503020053id_/https://magic.wizards.com/en/articles/archive/feature/extended-education-2007-08-29
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: nxgxkc1f
@@ -1182,7 +1190,7 @@ While I think that the Grand Prix results or the upcoming Nationals results are 
 There are four clear top decks: Boros with Goyf, TEPS Desire, Aggro Loam, and Blue-Black CounterTop Tog. Those four decks combined made up over half of the Premier Event Top 8 field and they all had significantly better numbers than the decks on fifth place and lower. I will show representative lists of all these four decks in order to give you an idea of what the best performing decks look like.
 
 <section class="archive-deck" data-deck>
-<h2>the_bestdude's Boros with Goyf</h2>
+<a id="the_bestdudes_boros_with_goyf"></a><h2>the_bestdude's Boros with Goyf</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -1253,7 +1261,7 @@ A spectacular new addition to this deck is Tarmogoyf, as can be seen in the abov
   
 
 <section class="archive-deck" data-deck>
-<h2>FakeShaver's TEPS Desire</h2>
+<a id="fakeshavers_teps_desire"></a><h2>FakeShaver's TEPS Desire</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -1313,7 +1321,7 @@ This combo deck has been around since last year's [World Championships](/en/even
 The above deck is a solid version, and its pilot Fakeshaver (Ben A.) could be called the best TEPS player in the online world based on his results in the latest events; that's why I featured his list. He has Krosan Grips in the board against Counterbalance and Orim's Chant against opposing Chants and other hate cards. If you can deal with the annoying stuff, this deck is unstoppable. However, according to about2rock, who placed in the Top 8 of the 4x Premier Event last Sunday, this deck wouldn't be nearly as good as it is now if Chants were cheaper, alluding to the fact that an Orim's Chant mid-combo will screw this deck over and to the ridiculous price of Chants in the online marketplace.
 
 <section class="archive-deck" data-deck>
-<h2>NinjaVanish's Aggro Loam with Goyf</h2>
+<a id="ninjavanishs_aggro_loam_with_goyf"></a><h2>NinjaVanish's Aggro Loam with Goyf</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -1381,7 +1389,7 @@ Aggro Loam has also been around for a year, and anyone who has played some Exten
 Most online versions were very similar to the Japanese Loam versions from [GP–Dallas](/en/events/2007/gpdal07/decklists-the-top-8-decks) or [GP–Singapore](/en/events/2007/gpsin07/decklists-the-top-8-decks) that were held a bunch of months ago. But quite recently a new version has cropped up that makes an interesting tweak. It includes a green creature from *Future Sight*. Indeed: Tarmogoyf. I already discussed how good it is in Extended, and it makes a particularly fine addition to Aggro Loam, because it can quickly dredge through its deck. The above version includes Goyf instead of the traditional Wall of Roots, but I have also seen versions that have cut Dark Confidant for it. 
 
 <section class="archive-deck" data-deck>
-<h2>Mamut Mamutowicz's Blue-Black CounterTop Tog</h2>
+<a id="mamut_mamutowiczs_blue-black_countertop_tog"></a><h2>Mamut Mamutowicz's Blue-Black CounterTop Tog</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -1448,7 +1456,7 @@ There are a few interesting card choices in the above deck that should be mentio
 So now I have covered the 4 major archetypes according to the online metagame. In the next tier decks, we see a lot of old favorites, such as Gifts Rock and Affinity, but also a couple relative newcomers. I found two of those particularly interesting.
 
 <section class="archive-deck" data-deck>
-<h2>Krystyna z gazowni's Enduring Ideal</h2>
+<a id="krystyna_z_gazownis_enduring_ideal"></a><h2>Krystyna z gazowni's Enduring Ideal</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -1518,7 +1526,7 @@ This archetype won last Sunday's 4x Premier Event (attended by 80 players), beat
 The deck's strategy is of course based on Enduring Ideal. With some *Invasion* sac-lands and mana cards like Seething Song and Lotus Bloom, it can be easily play on turn four. The deck can search for the defining sorcery with Burning Wish and Insidious Dreams. Playing Long-Term Plans and then putting it on top with Sensei's Divining Top is an awkward way, but it also works just as well. Once an Ideal resolves, the usual plan is first to go for Dovescape, effectively shutting down a lot of the popular strategies plus potential answers to your enchantments, then the turn after Solitary Confinement to protect you even more, and afterwards 2 Form of the Dragon, which should kill the opponent before you are unable to pay Confinement's upkeep. You have Boseiju, Who Shelters All (1 main, 3 in the board) to force through an Ideal against decks with countermagic. And in cases when your opponent is at 16 life or lower (which happens frequently due to the use of fetch-lands and shock-duals) you can use Insidious Dreams to search for Draco and Erratic Explosion and win without even playing an Ideal.
 
 <section class="archive-deck" data-deck>
-<h2>ps2gf's Green-Blue-Black Turbo Grow Deck</h2>
+<a id="psgfs_green-blue-black_turbo_grow_deck"></a><h2>ps2gf's Green-Blue-Black Turbo Grow Deck</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>

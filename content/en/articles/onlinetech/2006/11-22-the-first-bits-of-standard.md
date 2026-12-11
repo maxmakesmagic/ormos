@@ -58,6 +58,14 @@ sources:
   captured_at: '2008-05-08 00:04:07+00'
   capture_id: 1950602
   wayback_url: https://web.archive.org/web/20080508000407id_/http://www.wizards.com/default.asp?x=mtgcom/daily/fk15
+- document_id: 8g9zn9x8
+  url: https://magic.wizards.com/en/articles/archive/feature/first-bits-standard-2006-11-22
+  page_key: magic.wizards.com/en/articles/archive/feature/first-bits-standard-2006-11-22
+  lang: en
+  template: drupal
+  captured_at: '2022-05-25 23:23:34+00'
+  capture_id: 626645
+  wayback_url: https://web.archive.org/web/20220525232334id_/https://magic.wizards.com/en/articles/archive/feature/first-bits-standard-2006-11-22
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: t0cge14x
@@ -926,7 +934,7 @@ Last week the first Constructed Premier Event started again, after their short b
 Interestingly, the online metagame is vastly different from the [State Championships metagame](/en/articles/swimmingwithsharks/2006/11-02-champs-2006-metagame-breakdown). Where GhaziGlare and Solar Pox dominated the Champs weekend, I dare to say that Steam Vents was the defining card of the online metagame. Izzetron was the most popular and best performing deck, with Dragonstorm, Vore, U/R/W Angel variants, and U/R Snow not close behind. So today I will start with a journey through the many flavors of Steam Vents decks.
 
 <section class="archive-deck" data-deck>
-<h2>Izzetron</h2>
+<a id="izzetron"></a><h2>Izzetron</h2>
 <p class="archive-deck-subtitle">By SmokesMcCloaks</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -987,7 +995,7 @@ If you had been following the Standard format lately, this deck should be famili
 There are a couple possible variations on the Urzatron theme. Some decks play Triskelavus along with Academy Ruins for obvious combos, whereas other versions include Think Twice for more card draw, or Spell Burst for a late-game lockdown. No matter how you build it, Izzetron is just a fine all-round choice. But I have to admit I was quite surprised to see that Izzetron took the #1 spot last week, because it didn't change significantly from the version of last Standard, and it was hardly popular back then. My best guess is that many players opted for a solid, proven deck that is just decent all-round, instead of fooling around with cute new archetypes. Or maybe they anticipated a metagame similar to Champs, full of GhaziGlare and Solar Pox, and chose Izzetron because it stands a fair chance against those decks. 
 
 <section class="archive-deck" data-deck>
-<h2>Dragonstorm</h2>
+<a id="dragonstorm"></a><h2>Dragonstorm</h2>
 <p class="archive-deck-subtitle">By nofxdarkside2</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1052,7 +1060,7 @@ To ensure a consistent combo, the deck holds Telling Time, Sleight of Hand, Comp
 There are some variations on the Dragonstorm theme. Some decks play 12 Urza lands, which allows them to easily hardcast any Bogardan Hellkites they might draw, as well as offering a potential transformational sideboard plan. That involves taking out the Dragonstorms and Lotus Blooms, and putting in typical Izzetron control elements, such as Demonfire. This can be a valid strategy if you're scared of Trickbind, Shadow of Doubt, and whatnot in games 2 and 3. The concept of switching “decks” is pretty cool, but switching from Dragonstorm to Izzetron isn't the only option. How about switching from Dragonstorm to Vore after sideboard? lchu2003 posted a Top 8 with this strategy. He had a regular Dragonstorm deck with a couple random Wildfires maindeck, and after sideboard he could suddenly play Cryoclasm, Stone Rain and Magnivore. Shadow of Doubt, Trickbind, and other sideboard hate are the Achilles heel of the Dragonstorm strategy, so switching to a Magnivore plan that is largely unaffected by such cards is quite a nice find. You can definitely get quite funky with Dragonstorm decks!
 
 <section class="archive-deck" data-deck>
-<h2>Vore</h2>
+<a id="vore"></a><h2>Vore</h2>
 <p class="archive-deck-subtitle">By itsallgonnabreak</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1115,7 +1123,7 @@ Cryoclasm has found its way into many maindecks, because about 98% of the decks 
 If this deck wins the die roll and gets a turn-three land destruction card, it should win most of the time. But even if that perfect draw doesn't show up, Magnivore can play a good game and the high amount of card drawing will make sure the land destruction will keep on flowing. Vore has a good matchup against basically any control decks with fragile mana bases and expensive win conditions. It fares less well when paired against a turn-one Kird Ape or Savannah Lions, but it can still put up a good fight, especially after sideboard when the anti-aggro suite (Repeal, Volcanic Hammer, etcetera) comes in.
 
 <section class="archive-deck" data-deck>
-<h2>URW Angel</h2>
+<a id="urw_angel"></a><h2>URW Angel</h2>
 <p class="archive-deck-subtitle">By sssaplin6</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1179,7 +1187,7 @@ If this deck wins the die roll and gets a turn-three land destruction card, it s
 You can actually build this deck in a bazillion possible ways. You could go for a “[This Girl](https://web.archive.org/web/20061122000000/http://boards1.wizards.com/showpost.php?p=10563894&postcount=22)” aggro variant featuring Serra Avenger and 4 Demonfire, or a “[Firemane control](https://web.archive.org/web/20061122000000/http://boards1.wizards.com/showpost.php?p=10550134&postcount=9)” variant featuring Firemane Angel, lots of countermagic and card draw, or even a “[Resurrection control](https://web.archive.org/web/20061122000000/http://boards1.wizards.com/showpost.php?p=10550567&postcount=20)” variant such as the above one. I considered tallying these versions as separate deck types at first. But when I found that some players had come up with crossover versions (for instance, including Firemane Angel *and* Resurrection), I figured classifying them separately was doomed to fail, so eventually I just lumped all U/W/R variants together as one archetype in my metagame table. They have at least one thing in common: all U/W/R decks play Angels, whether it is Lightning Angel, Firemane Angel, or Akroma, Angel of Wrath. Furthermore, pretty much all U/R/W decks play Wrath of God, Compulsive Research, Lightning Helix, and Signets. Those are the best cards available in these colors. After that, the decks tend to differ. You have so many good other cards that everyone dives into another direction, and I think we will have to wait until the World Championships to see which direction is the best.
 
 <section class="archive-deck" data-deck>
-<h2>U/R Snow</h2>
+<a id="ur_snow"></a><h2>U/R Snow</h2>
 <p class="archive-deck-subtitle">By Fcormier</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1241,7 +1249,7 @@ This is a “draw-go” style deck. The plan is to just play a land every turn a
 We have concluded our journey through the Steam Vents. Hope it was hot and inspiring. Now I want to touch upon two really cool decks that abuse Time Spiral cards in an innovative way that you might not have seen before.
 
 <section class="archive-deck" data-deck>
-<h2>Soggy Pickles</h2>
+<a id="soggy_pickles"></a><h2>Soggy Pickles</h2>
 <p class="archive-deck-subtitle">By rabon</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1311,7 +1319,7 @@ Gavin Verhey (Rabon) made it to the top 8 of two Premier Events last week with t
 The decks matchups are great all around. Through testing I found Izzetron to be a big problem for the deck, so I added the sideboard package of Teferi, Mage of Zhalfir with Cancel and the fourth Gigadrowse. Some people may scoff at Temporal Isolation, but Brian told me that it was better than Condemn. I am certainly inclined to agree after playing with it. Not only does it work on defense, but it takes creatures down out of combat, and also works on offense. Also, when Dragonstorm goes off, you can Temporal Isolation one of their dragons in response to its trigger and prevent the damage while nullifying the dragon.”
 
 <section class="archive-deck" data-deck>
-<h2>Goblins</h2>
+<a id="goblins"></a><h2>Goblins</h2>
 <p class="archive-deck-subtitle">By BrianFRESHlop</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

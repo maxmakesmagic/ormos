@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-05-07 07:55:04+00'
   capture_id: 384210
   wayback_url: https://web.archive.org/web/20130507075504id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1075
+- document_id: yhpwr6wr
+  url: https://magic.wizards.com/en/articles/archive/feature/green-white-big-kid-2012-10-05
+  page_key: magic.wizards.com/en/articles/archive/feature/green-white-big-kid-2012-10-05
+  lang: en
+  template: drupal
+  captured_at: '2022-08-11 07:59:52+00'
+  capture_id: 633401
+  wayback_url: https://web.archive.org/web/20220811075952id_/https://magic.wizards.com/en/articles/archive/feature/green-white-big-kid-2012-10-05
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: ftmrn6cq
@@ -90,7 +98,7 @@ Over at GatheringMagic.com, [Mike Cannon has been working](http://www.gatheringm
 
 That leads us into the second key feature of this list: resilience. Typically, most aggro decks are really weak to a plethora of removal or sweepers, but Mike looks to avoid that with all kinds of protection elements. Strangleroot Geist needs to be killed twice. Deadbridge Goliath offers up a nice treat for the late game. Loxodon Smiter laughs at countermagic and discard. And Wolfir Avenger just can't be killed. This mentality even shifts over into the spells section, where a card like Rancor just provides an endless nightmare for some deck. Despite this list not being the fastest aggro deck in the format, with so many tough creatures, Mike might just be onto something should control be taking measures to deal with aggro! As the Standard metagame forms over the next few weeks, we will have to keep our eyes on this list and others similar to it to see if Selesnya can stand the heat! 
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="mike_cannons_green-white_aggro">
 <h2>Mike Cannon's Green-White Aggro</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">

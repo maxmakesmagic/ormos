@@ -50,6 +50,14 @@ sources:
   captured_at: '2009-12-04 13:00:12+00'
   capture_id: 356828
   wayback_url: https://web.archive.org/web/20091204130012id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/332
+- document_id: 37kvd8dy
+  url: https://magic.wizards.com/en/articles/archive/feature/sketches-kor-skyfisher-2009-12-01
+  page_key: magic.wizards.com/en/articles/archive/feature/sketches-kor-skyfisher-2009-12-01
+  lang: en
+  template: drupal
+  captured_at: '2021-10-08 14:55:24+00'
+  capture_id: 681344
+  wayback_url: https://web.archive.org/web/20211008145524id_/https://magic.wizards.com/en/articles/archive/feature/sketches-kor-skyfisher-2009-12-01
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: wqsr8hkx

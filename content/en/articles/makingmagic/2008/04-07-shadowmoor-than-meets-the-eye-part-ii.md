@@ -74,6 +74,14 @@ sources:
   captured_at: '2008-05-12 02:44:00+00'
   capture_id: 1976919
   wayback_url: https://web.archive.org/web/20080512024400id_/http://www.wizards.com/default.asp?x=mtgcom/daily/mr326
+- document_id: t6p0naj9
+  url: https://magic.wizards.com/en/news/making-magic/shadowmoor-meets-eye-part-ii-2008-04-07
+  page_key: magic.wizards.com/en/news/making-magic/shadowmoor-meets-eye-part-ii-2008-04-07
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 04:10:30+00'
+  capture_id: 229054
+  wayback_url: https://web.archive.org/web/20240518041030id_/https://magic.wizards.com/en/news/making-magic/shadowmoor-meets-eye-part-ii-2008-04-07
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: b3r5vg5h
@@ -254,6 +262,7 @@ render_recovery:
   labels:
   - Shapesharer
   occurrences: 1
+display_title: <i>Shadowmoor</i> than Meets The Eye, Part II
 ---
 * * *
 

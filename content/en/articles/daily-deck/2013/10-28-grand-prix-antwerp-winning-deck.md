@@ -49,6 +49,14 @@ sources:
   captured_at: '2021-10-16 19:30:21+00'
   capture_id: 275345
   wayback_url: https://web.archive.org/web/20211016193021id_/https://magic.wizards.com/en/articles/archive/daily-deck/grand-prix-antwerp-winning-deck-2013-10-27
+- document_id: s3b52z5k
+  url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-antwerp-winning-deck-2013-10-28
+  page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-antwerp-winning-deck-2013-10-28
+  lang: en
+  template: drupal
+  captured_at: '2022-08-08 19:20:58+00'
+  capture_id: 629228
+  wayback_url: https://web.archive.org/web/20220808192058id_/https://magic.wizards.com/en/articles/archive/feature/grand-prix-antwerp-winning-deck-2013-10-28
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: s4vcq3pd

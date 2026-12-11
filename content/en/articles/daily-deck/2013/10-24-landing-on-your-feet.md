@@ -49,6 +49,14 @@ sources:
   captured_at: '2014-04-24 17:25:11+00'
   capture_id: 386670
   wayback_url: https://web.archive.org/web/20140424172511id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1349
+- document_id: 9rwe60c0
+  url: https://magic.wizards.com/en/articles/archive/feature/landing-your-feet-2013-10-24
+  page_key: magic.wizards.com/en/articles/archive/feature/landing-your-feet-2013-10-24
+  lang: en
+  template: drupal
+  captured_at: '2022-08-19 01:16:36+00'
+  capture_id: 640178
+  wayback_url: https://web.archive.org/web/20220819011636id_/https://magic.wizards.com/en/articles/archive/feature/landing-your-feet-2013-10-24
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: j2vxe1pv
@@ -119,7 +127,7 @@ The deck is rounded out by a couple other spells. Zuran Orb, Engineered Explosiv
 
 Playing the deck is a little strange. Its goal is to just get Life from the Loam going, and almost any hand with Loam and the mana to cast it is keepable. Intuition also works to find Loam, but hands with neither can be quite dangerous. If you can't land a Loam in the first couple turns, the deck does have a fair amount of disconnected pieces, so be aware of that. 
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="shane_kelleys_lands">
 <h2>Shane Kelley's Lands</h2>
 <p class="archive-deck-subtitle">Legacy – 13th, StarCityGames Open Cleveland</p>
 <div class="archive-deck-lists">

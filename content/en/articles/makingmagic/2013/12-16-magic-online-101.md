@@ -60,16 +60,57 @@ sources:
   captured_at: '2024-05-18 03:40:40+00'
   capture_id: 222828
   wayback_url: https://web.archive.org/web/20240518034040id_/https://magic.wizards.com/en/news/making-magic/magic-online-101-2013-12-16
-source_selection: Kept this article's selected capture and recorded the matching captures.
-archive_source:
-  document_id: 2bzmcy9t
-  capture_id: 893210
-  url: https://magic.wizards.com/en/articles/archive/making-magic/magic-online-101-2013-12-16
-  wayback_url: https://web.archive.org/web/20220126183131id_/https://magic.wizards.com/en/articles/archive/making-magic/magic-online-101-2013-12-16
-  captured_at: '2022-01-26 18:31:31+00'
+- document_id: akt2msts
+  url: http://www.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/feature/278b
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/278b
+  lang: en
+  template: aspx
+  captured_at: '2014-02-23 11:19:30+00'
+  capture_id: 598909
+  wayback_url: https://web.archive.org/web/20140223111930id_/http://www.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/feature/278b
+- document_id: ke7a85bg
+  url: https://magic.wizards.com/en/articles/archive/daily-deck/magic-online-101-2013-12-13
+  page_key: magic.wizards.com/en/articles/archive/daily-deck/magic-online-101-2013-12-13
+  lang: en
   template: drupal
-  sha256: 3703c9be210b42bd5b24dff7532bf0c2fd2ccdb723c0eef8281fe81c144f86de
-render_recovery: []
+  captured_at: '2022-07-05 01:56:49+00'
+  capture_id: 277982
+  wayback_url: https://web.archive.org/web/20220705015649id_/https://magic.wizards.com/en/articles/archive/daily-deck/magic-online-101-2013-12-13
+source_selection: Use the archived capture with more complete content and retain the matching sources.
+archive_source:
+  document_id: akt2msts
+  capture_id: 598909
+  url: http://www.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/feature/278b
+  wayback_url: https://web.archive.org/web/20140223111930id_/http://www.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/feature/278b
+  captured_at: '2014-02-23 11:19:30+00'
+  template: aspx
+  sha256: da746246668c3296684e4d69eb56cad0a5838ce5d51d3ac6381409684d4bdde2
+render_recovery:
+- code: unsupported_embedded_media
+  element: iframe
+  target: http://www.youtube.com/embed/3rmeb2uIesU
+  reason: The preview omitted the iframe that loads this separate page.
+  occurrences: 1
+- code: unsupported_embedded_media
+  element: iframe
+  target: http://www.youtube.com/embed/DSoSUgMzZw4
+  reason: The preview omitted the iframe that loads this separate page.
+  occurrences: 1
+- code: unsupported_embedded_media
+  element: iframe
+  target: http://www.youtube.com/embed/v9SJyUPh3-s
+  reason: The preview omitted the iframe that loads this separate page.
+  occurrences: 1
+- code: unsupported_embedded_media
+  element: iframe
+  target: http://www.youtube.com/embed/P6S8DSi4z44
+  reason: The preview omitted the iframe that loads this separate page.
+  occurrences: 1
+- code: unsupported_embedded_media
+  element: iframe
+  target: http://www.youtube.com/embed/JaQUITDH8YM
+  reason: The preview omitted the iframe that loads this separate page.
+  occurrences: 1
 ---
 There are many ways to get help in **Magic Online**, and we'll be talking about some these during **Magic Online** Week, including an article on our Customer Support team you'll find here tomorrow. Today, we want to highlight a new set of tutorial videos on [mtgo.com](http://www.mtgo.com/) and [YouTube](http://www.youtube.com/user/wizardsmtg) that are great resources for new players. 
 
@@ -79,17 +120,13 @@ There are many ways to get help in **Magic Online**, and we'll be talking about 
 
 But before you start playing, it's handy to learn how the **Magic Online** system itself works, and that's where our new set of tutorial videos comes in. 
 
-You'll find a set of five tutorial videos under "[How to Use **Magic Online**](https://web.archive.org/web/20140508210604/http://www.wizards.com/Magic/digital/magiconline.aspx?x=mtg/digital/magiconline/magiconlineusage) " on [mtgo.com](http://www.mtgo.com/), with a sixth video in the works. If you're a new player, watch these to learn the basics, and you'll be well on your way to entering tournaments. 
+You'll find a set of five tutorial videos under "[How to Use **Magic Online**](https://web.archive.org/web/20140227205958/http://www.wizards.com/Magic/digital/magiconline.aspx?x=mtg/digital/magiconline/magiconlineusage)" on [mtgo.com](http://www.mtgo.com/), with a sixth video in the works. If you're a new player, watch these to learn the basics, and you'll be well on your way to entering tournaments. 
 
 ### **Magic Online** Tutorial Videos
 
   
 
 **Magic Online Overview (3:20)** 
-
-![](https://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)[.](http://www.youtube.com/embed/3rmeb2uIesU)
-
-[](#)
 
 Learn the layout of the user interface in **Magic Online**, how to adjust game settings, how to find your collection of cards and build decks, how to get live support help, where to buy and trade in-game products, and where to find a game to join. 
 
@@ -98,20 +135,12 @@ Learn the layout of the user interface in **Magic Online**, how to adjust game s
 
 **Find a Game (5:53)** 
 
-![](https://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)[.](http://www.youtube.com/embed/DSoSUgMzZw4)
-
-[](#)
-
 This video gives you the basics of the Play Lobby, where all the gaming action happens. Learn how to find games and tournaments you can join that match your skill level, and how to join a game or start one of your own. You can even play a solitaire game to get comfortable with **Magic Online** interface and test a deck before playing against other people. 
 
   
   
 
 **Collection and Deck Building (7:00)** 
-
-![](https://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)[.](http://www.youtube.com/embed/v9SJyUPh3-s)
-
-[](#)
 
 This video will show you how to open your New Account Kit to start your card collection, how to sort it, how to find specific cards in your collection, and how build decks. 
 
@@ -120,10 +149,6 @@ This video will show you how to open your New Account Kit to start your card col
 
 **Tournaments (7:06)** 
 
-![](https://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)[.](http://www.youtube.com/embed/P6S8DSi4z44)
-
-[](#)
-
 Now you're getting serious and are ready to compete against other players for prizes. This video will help you find the tournament and format that is right for you, the difference between queues and scheduled events, what Daily and Premier Events are, how to get specific event details, how to get Event Tickets and products, and more. 
 
   
@@ -131,8 +156,32 @@ Now you're getting serious and are ready to compete against other players for pr
 
 **Trading (7:05)** 
 
-![](https://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)[.](http://www.youtube.com/embed/JaQUITDH8YM)
+Learn to manage your trade binders, wishlist, and how to trade cards and other tradable in-game objects with other players. 
 
-[](#)
+  
 
-Learn to manage your trade binders, wishlist, and how to trade cards and other tradable in-game objects with other players.
+![](https://i.ormos.uk/0d/4d/0d4df1c86071a2369ed32d2ce0f183a1e651fa13b450a88aabd3ff47a77244e5.png)
+
+![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png) 
+
+[![](http://media.wizards.com/images/magic/daily/footers/THS/EN_THS_ArticleFooter_FNM_Details_Static.png)](https://web.archive.org/web/20140222062449/http://www.wizards.com/Magic/Magazine/Article.aspx?x=events/magic/fnm) [![](http://media.wizards.com/images/magic/daily/footers/THS/EN_THS_ArticleFooter_FNM_Info_Static.png)](https://web.archive.org/web/20140204234026/http://www.wizards.com/Magic/tcg/products.aspx?x=mtg/tcg/products/theros) [![](http://media.wizards.com/images/magic/daily/footers/THS/EN_THS_ArticleFooter_FNM_CIG_Static.png)](https://web.archive.org/web/20131216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?set=[%20Theros%20]) 
+
+  
+  
+
+<table>&#10;      <tbody><tr>&#10;        <td>&#10;          <a href="https://twitter.com/share">Tweet</a>&#10;        </td>&#10;        <td>&#10;          <div>Words</div>&#10;        </td>&#10;        <td>&#10;          <div id="fb-root">&#10;            <div>Words</div>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
+
+  
+ ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg) ![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
+
+ 
+
+![Clayton Kroh](https://i.ormos.uk/96/1a/961aa3ab7ab2c0edc6dfb42c10ab8802df7dca54efeaa5d207bc47fa27cd0465.jpg "Clayton Kroh")
+
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <b>Clayton Kroh</b>&#10;        <br>&#10;        <a href="https://twitter.com/claytonkroh">@claytonkroh</a>&#10;        <br>&#10;        <a href="https://web.archive.org/web/20131216000000/http://www.wizards.com/company/emailtoauthor.asp?author=Clayton%20Kroh&amp;amp;headline=[Magic%20Online%20101]">Email Clayton</a>&#10;      </td>&#10;      <td>&#10;        <a href="https://web.archive.org/web/20131216000000/http://www.wizards.com/magic/magazine/archive.aspx?author=clayton%20kroh">Author Archive</a>&#10;        <br>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+
+  
+
+Clayton Kroh is a veteran of the videogame industry and a fiction writer. He started with Wizards of the Coast in July of 2013 as a digital content specialist for [mtgo.com](http://www.mtgo.com/) and contributes creative content to **Magic** whenever he has the opportunity. 
+
+ 

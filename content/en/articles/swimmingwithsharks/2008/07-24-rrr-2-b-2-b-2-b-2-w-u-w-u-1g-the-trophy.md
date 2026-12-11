@@ -66,6 +66,14 @@ sources:
   captured_at: '2008-08-07 05:36:48+00'
   capture_id: 1961122
   wayback_url: https://web.archive.org/web/20080807053648id_/http://www.wizards.com/default.asp?x=mtgcom/daily/mf208,0
+- document_id: fj505ap6
+  url: https://magic.wizards.com/en/articles/archive/rrr-2b2b2b-2wuwu-1g-trophy-2008-07-24
+  page_key: magic.wizards.com/en/articles/archive/rrr-2b2b2b-2wuwu-1g-trophy-2008-07-24
+  lang: en
+  template: drupal
+  captured_at: '2021-05-03 05:40:16+00'
+  capture_id: 1162363
+  wayback_url: https://web.archive.org/web/20210503054016id_/https://magic.wizards.com/en/articles/archive/rrr-2b2b2b-2wuwu-1g-trophy-2008-07-24
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: b9g0m625
@@ -669,7 +677,7 @@ Let’s take a look at his “Aussie Assault” deck, also played by four of his
   
 
 <section class="archive-deck" data-deck>
-<h2>Aaron Nicastri - Australian National Championships</h2>
+<a id="aaron_nicastri_-_australian_national_championships"></a><h2>Aaron Nicastri - Australian National Championships</h2>
 <p class="archive-deck-subtitle">Top 8 Aussie Assault</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -826,7 +834,7 @@ Yours truly can’t resist showing these two awesome Standard decklists (faithfu
 Neil Crompton combined a huge number of creatures that happen to be red-green and happen to be Goblins with a huge number of lords that pump red-green creatures, pump Goblins, and are themselves red or green and Goblins. Tattermunge Maniac, Vexing Shusher, Boggart Ram-Gang, Boartusk Liege is a pretty sick curve. Despite all these red-green spells, the deck runs only Mountains, taking advantage of hybrids to play all the two-color spells.
 
 <section class="archive-deck" data-deck>
-<h2>Neil Crompton</h2>
+<a id="neil_crompton"></a><h2>Neil Crompton</h2>
 <p class="archive-deck-subtitle">Australian National Championships Last Chance Qualifier / Boartusk Goblins</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -880,7 +888,7 @@ Neil Crompton combined a huge number of creatures that happen to be red-green an
 Geoffrey Marshall won his LCQ with a take on the classic MBC using Dusk Urchins and Beseech the Queen to fill in the gaps.
 
 <section class="archive-deck" data-deck>
-<h2>Geoffrey Marshall</h2>
+<a id="geoffrey_marshall"></a><h2>Geoffrey Marshall</h2>
 <p class="archive-deck-subtitle">Australian National Championships Last Chance Qualifier / MBC (Mono Black Control)</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

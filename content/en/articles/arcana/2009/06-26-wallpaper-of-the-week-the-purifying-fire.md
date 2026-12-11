@@ -50,6 +50,14 @@ sources:
   captured_at: '2013-09-05 22:15:26+00'
   capture_id: 352808
   wayback_url: https://web.archive.org/web/20130905221526id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/220
+- document_id: wpq9a1kv
+  url: https://magic.wizards.com/en/articles/archive/feature/wallpaper-week-purifying-fire-2009-06-26
+  page_key: magic.wizards.com/en/articles/archive/feature/wallpaper-week-purifying-fire-2009-06-26
+  lang: en
+  template: drupal
+  captured_at: '2021-12-01 19:37:45+00'
+  capture_id: 690375
+  wayback_url: https://web.archive.org/web/20211201193745id_/https://magic.wizards.com/en/articles/archive/feature/wallpaper-week-purifying-fire-2009-06-26
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: e9r2yxm5

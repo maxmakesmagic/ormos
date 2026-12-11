@@ -66,6 +66,14 @@ sources:
   captured_at: '2022-01-21 09:33:06+00'
   capture_id: 618112
   wayback_url: https://web.archive.org/web/20220121093306id_/https://magic.wizards.com/en/articles/archive/feature/developing-conspiracy-2014-05-20
+- document_id: vmmq4dj9
+  url: https://magic.wizards.com/en/news/making-magic/developing-conspiracy-2014-05-20
+  page_key: magic.wizards.com/en/news/making-magic/developing-conspiracy-2014-05-20
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 03:37:42+00'
+  capture_id: 214885
+  wayback_url: https://web.archive.org/web/20240518033742id_/https://magic.wizards.com/en/news/making-magic/developing-conspiracy-2014-05-20
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: sj47ff7y

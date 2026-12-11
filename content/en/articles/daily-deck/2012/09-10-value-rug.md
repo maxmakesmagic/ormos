@@ -49,6 +49,14 @@ sources:
   captured_at: '2012-11-04 05:11:19+00'
   capture_id: 384059
   wayback_url: https://web.archive.org/web/20121104051119id_/http://www.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/deck/1056
+- document_id: pfjphn22
+  url: https://magic.wizards.com/en/articles/archive/feature/value-rug-2012-09-10
+  page_key: magic.wizards.com/en/articles/archive/feature/value-rug-2012-09-10
+  lang: en
+  template: drupal
+  captured_at: '2022-06-30 22:03:50+00'
+  capture_id: 688457
+  wayback_url: https://web.archive.org/web/20220630220350id_/https://magic.wizards.com/en/articles/archive/feature/value-rug-2012-09-10
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: tp594qzs
@@ -107,7 +115,7 @@ Shouta Yasooka was one of the event's participants. If you know Shouta, you know
 
 For the Modern portion of the **Magic** Players Championship, as well as the Top 4, Shouta showed up with an innovative—yet tame, by his standards—RUG Aggro Control list. The deck is one of the first in the format to abuse Æther Vial, similar to how Merfolk uses the engine in Legacy. With every one of his creatures being an incredible rare, often with utility, Shouta is able to turn Æther Vial into a card-advantage, and mana-advantage, engine. With a [Modern Pro Tour](/en/events/2012/seattle12-qualifiers/qualifiers-for-pro-tour-return-to-ravnica-in-seattle) around the corner, keep an eye on this RUG list to help define the new format!
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="shouta_yasookas_rug_aggro">
 <h2>Shouta Yasooka's RUG Aggro</h2>
 <p class="archive-deck-subtitle">Modern – Top 4, Magic Players Championship</p>
 <div class="archive-deck-lists">

@@ -59,6 +59,14 @@ sources:
   captured_at: '2014-03-28 17:01:35+00'
   capture_id: 169166
   wayback_url: https://web.archive.org/web/20140328170135id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/ftl/292&dcmp=ilc-mtgrss
+- document_id: cpbvf319
+  url: https://magic.wizards.com/en/articles/archive/mr-x-and-karametric-system-2014-03-26
+  page_key: magic.wizards.com/en/articles/archive/mr-x-and-karametric-system-2014-03-26
+  lang: en
+  template: drupal
+  captured_at: '2022-07-01 08:11:40+00'
+  capture_id: 947536
+  wayback_url: https://web.archive.org/web/20220701081140id_/https://magic.wizards.com/en/articles/archive/mr-x-and-karametric-system-2014-03-26
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: 3txx7krf

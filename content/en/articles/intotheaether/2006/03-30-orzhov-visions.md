@@ -50,6 +50,14 @@ sources:
   captured_at: '2007-01-04 08:31:20+00'
   capture_id: 1338380
   wayback_url: https://web.archive.org/web/20070104083120id_/http://www.wizards.com/default.asp?x=mtgcom/daily/bs54&amp;amp;
+- document_id: wng6xnht
+  url: https://magic.wizards.com/en/articles/archive/feature/orzhov-visions-2006-03-30
+  page_key: magic.wizards.com/en/articles/archive/feature/orzhov-visions-2006-03-30
+  lang: en
+  template: drupal
+  captured_at: '2022-01-23 10:22:21+00'
+  capture_id: 651468
+  wayback_url: https://web.archive.org/web/20220123102221id_/https://magic.wizards.com/en/articles/archive/feature/orzhov-visions-2006-03-30
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 4vvvzqae
@@ -1684,7 +1692,7 @@ Weird, huh? Brings to mind The Bard, William Shakespeare who said, “The very s
 
 Fallen Askari saw some play in beatdown decks, and Funeral Charm is a great little package of options: weenie creature-kill, boost your larger creature's power or let him swampwalk in, or take advantage of the very rare instant-speed discard spell. I remember getting a lot of mileage from Funeral Charm in an old Extended Pox deck that fought the High Tide menace back in 1999:
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="pox">
 <h2>Pox</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1732,7 +1740,7 @@ Funeral Charm could squeak in two extra points of damage on the back of Mishra's
 
 With the printing of *Visions*, much of Randy Beuhler's [Sandsipoise](http://groups.google.com/groups?q=MTG%20Necromancy%20dojo&hl=en&lr=&sa=N&tab=wg) deck is now legal, with all its oddball Equipoise action. I posted a decklist last time but neglected to include the lands... hm, perhaps they were phased out? Here's the list again with the lands included.
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="sandsipoise_by_randy_buehler">
 <h2>Sandsipoise by Randy Buehler</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1780,7 +1788,7 @@ With the printing of *Visions*, much of Randy Beuhler's [Sandsipoise](http://gro
 
 Tithe is an incredible powerhouse card that saw a ton of play in formats where dual lands were legal, fetching two for one card advantage and enabling White/X color combinations, all at instant speed. Tithe gets a shot in the arm with *Ravnica* - not only are there new duals now that count as Plains (Temple Garden, Sacred Foundry, Godless Shrine), but the “Karoo” lands also help get your land count down in order to maximize Tithe's Plains-tutoring power. Tithe played an important role in “Pro Tour Jank” or “Richmond Gun” decks that employed a strategy way back in the day reminiscent of modern day Boros. Check out this old chestnut:
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="white_weenie_tithe_by_olle_rade">
 <h2>White Weenie Tithe by Olle Rade</h2>
 <p class="archive-deck-subtitle">Pro Tour-Rome 1998 Top 8</p>
 <div class="archive-deck-lists">
@@ -1874,7 +1882,7 @@ Here were the final standings:
 
 The top four players were willing to share their decks and thoughts on the *Ravnica* metagame. The winning deck was the same as one of the 4th place decks.
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="got_rice_bat_ravnica_block_constructed_by_kirushi_and_ubermike">
 <h2>Got Rice Bat? (Ravnica Block Constructed) by Kirushi and ubermike</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1957,7 +1965,7 @@ Mike Laviolette (ubermike) had this to add:
 > 
 > “Kirushi and myself decided to invest in RBC right after it came out and together we built a Glare deck splashing Black. After that it was all uphill! Every time one of us won a Premier Event, we would change decks to beat the metagame we helped set. Right now, there is a whole lot of Black/White/Green control, with a tiny bit of aggro mixed in.”
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="gbw_control_ravnica_block_constructed_by_zom">
 <h2>G/B/W Control (Ravnica Block Constructed) by Zom</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -2022,7 +2030,7 @@ Pierre-Jérôme Meurisse (Zom) said:
 
 > “I will be adding another Angel of Despair, Temple Garden and Godless Shrine in future builds, I didn't have them when the tournament started. For the sideboard I never used the 2 Primeval Light so I need to figure out what to replace them with.”
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="gruul_zoo_ravnica_block_constructed_by_cephalid_pl">
 <h2>Gruul Zoo (Ravnica Block Constructed) by Cephalid_PL</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -2096,7 +2104,7 @@ Here were the final standings:
  8th Place: Yeufann, Clerics  
  8th Place: Geoster, Humans (artifacts)
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="salvagers_combo_tribal_wars_-_humans_by_brusher">
 <h2>Salvagers Combo (Tribal Wars - Humans) by Brusher</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -2149,7 +2157,7 @@ Here were the final standings:
 
 
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="cwhite_weenie_tribal_wars_-_knights_by_yorick">
 <h2>3cWhite Weenie (Tribal Wars - Knights) by yorick</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

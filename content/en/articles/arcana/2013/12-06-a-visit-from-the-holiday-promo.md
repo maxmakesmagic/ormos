@@ -50,6 +50,14 @@ sources:
   captured_at: '2014-02-16 21:45:56+00'
   capture_id: 343783
   wayback_url: https://web.archive.org/web/20140216214556id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1380
+- document_id: nphk72cr
+  url: https://magic.wizards.com/en/articles/archive/daily-deck/visit-holiday-promo-2013-12-05
+  page_key: magic.wizards.com/en/articles/archive/daily-deck/visit-holiday-promo-2013-12-05
+  lang: en
+  template: drupal
+  captured_at: '2021-12-05 02:32:10+00'
+  capture_id: 285005
+  wayback_url: https://web.archive.org/web/20211205023210id_/https://magic.wizards.com/en/articles/archive/daily-deck/visit-holiday-promo-2013-12-05
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: g3ramwvw

@@ -58,6 +58,14 @@ sources:
   captured_at: '2007-07-16 02:31:18+00'
   capture_id: 1962535
   wayback_url: https://web.archive.org/web/20070716023118id_/http://www.wizards.com/default.asp?x=mtgcom/daily/mf98
+- document_id: n5ygsnnt
+  url: http://magic.wizards.com/en/articles/archive/feature/some-top-akroma-angel-wrath-decks-2006-06-15
+  page_key: magic.wizards.com/en/articles/archive/feature/some-top-akroma-angel-wrath-decks-2006-06-15
+  lang: en
+  template: drupal
+  captured_at: '2017-05-12 19:19:31+00'
+  capture_id: 681675
+  wayback_url: https://web.archive.org/web/20170512191931id_/http://magic.wizards.com/en/articles/archive/feature/some-top-akroma-angel-wrath-decks-2006-06-15
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: m7m8p6hw
@@ -768,7 +776,7 @@ Akroma won You Decide, an honor of no mean magnitude, doubtless borne on the nim
 We might as well start out with the most important match ever to feature Akroma, Angel of Wrath. This occurred at her debut tournament, not surprisingly Block Constructed; it was a match that not only featured two of the Pro Tour's all-time greats, but one that would change the very rules of **Magic: The Gathering**.
 
 <section class="archive-deck" data-deck>
-<h2>William Jensen</h2>
+<a id="william_jensen"></a><h2>William Jensen</h2>
 <p class="archive-deck-subtitle">Green-White Vegetation</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -825,7 +833,7 @@ We might as well start out with the most important match ever to feature Akroma,
 
 
 <section class="archive-deck" data-deck>
-<h2>Osyp Lebedowicz</h2>
+<a id="osyp_lebedowicz"></a><h2>Osyp Lebedowicz</h2>
 <p class="archive-deck-subtitle">Astral Slide</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -895,7 +903,7 @@ Here's where the rules change comes in: Despite playing an Explosive Vegetation,
 With Jon Finkel largely on the sidelines during this time period, the title for “best player in North America” was a hotly contested rumble whose short list included both participants in the finals of 2003's Grand Prix--Detroit (and to be fair, the rest of the Top 8 was pretty saucy, with standouts like Joshua Ravitz, Alex Shvartsman, and Mark Herberholz also participating). The format was once again *Onslaught* Block Constructed, but this time the Akroma-packing duelists in question were former U.S. National Champion Eugene “Eugenius” Harvey and onetime Player of the Year Robert Maher, Jr. (a.k.a. “Bob the Bomber” a.k.a. “The Great One” or just “TGO”). Once again, it was a board control deck with Akroma, Angel of Wrath up against a R/W Astral Slide deck *sideboarding* Akroma… that had been designed by Osyp Lebedowicz.
 
 <section class="archive-deck" data-deck>
-<h2>Bob Maher</h2>
+<a id="bob_maher"></a><h2>Bob Maher</h2>
 <p class="archive-deck-subtitle">Red-White Control</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -950,7 +958,7 @@ With Jon Finkel largely on the sidelines during this time period, the title for 
 
 
 <section class="archive-deck" data-deck>
-<h2>Eugene Harvey</h2>
+<a id="eugene_harvey"></a><h2>Eugene Harvey</h2>
 <p class="archive-deck-subtitle">Slide</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1025,7 +1033,7 @@ That said, just look at Akroma's card: her art, her overcrowded text box, her st
 Akroma is what your mommy probably calls “a fast woman” (just check out the haste, incongruous with her much discussed eight mana price tag)… meaning in no uncertain terms that *she is only at her best in the hands of a bad boy*.
 
 <section class="archive-deck" data-deck>
-<h2>Gadiel Szleifer</h2>
+<a id="gadiel_szleifer"></a><h2>Gadiel Szleifer</h2>
 <p class="archive-deck-subtitle">3rd -- Reanimator</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1094,7 +1102,7 @@ The neat thing about Akroma in this context is how Gadiel's deck shows the versa
 I would also have liked to talk about Brian Kibler's G/W deck from the Top 8 of the 2004 US National Championships… But sadly Brian took out the three copies of Akroma the night before and replaced her with Decree of Justice, so that wouldn't have made any sense at all.
 
 <section class="archive-deck" data-deck>
-<h2>Brian Kibler</h2>
+<a id="brian_kibler"></a><h2>Brian Kibler</h2>
 <p class="archive-deck-subtitle">G/W Control</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

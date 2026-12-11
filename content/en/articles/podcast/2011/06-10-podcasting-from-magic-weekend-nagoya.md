@@ -42,6 +42,14 @@ sources:
   captured_at: '2013-06-28 08:25:37+00'
   capture_id: 239207
   wayback_url: https://web.archive.org/web/20130628082537id_/https://www.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/podcast/40&print=true
+- document_id: r7kck6we
+  url: https://magic.wizards.com/en/articles/archive/feature/podcasting-magic-weekend-nagoya-2011-06-10
+  page_key: magic.wizards.com/en/articles/archive/feature/podcasting-magic-weekend-nagoya-2011-06-10
+  lang: en
+  template: drupal
+  captured_at: '2021-10-22 05:59:38+00'
+  capture_id: 656885
+  wayback_url: https://web.archive.org/web/20211022055938id_/https://magic.wizards.com/en/articles/archive/feature/podcasting-magic-weekend-nagoya-2011-06-10
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: qv1s4279

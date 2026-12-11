@@ -49,6 +49,14 @@ sources:
   captured_at: '2012-12-23 01:16:28+00'
   capture_id: 393384
   wayback_url: https://web.archive.org/web/20121223011628id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/959
+- document_id: vkwvdnyb
+  url: http://magic.wizards.com/en/articles/archive/feature/mayael-commander-2012-04-26
+  page_key: magic.wizards.com/en/articles/archive/feature/mayael-commander-2012-04-26
+  lang: en
+  template: drupal
+  captured_at: '2017-09-06 15:36:21+00'
+  capture_id: 645911
+  wayback_url: https://web.archive.org/web/20170906153621id_/http://magic.wizards.com/en/articles/archive/feature/mayael-commander-2012-04-26
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: t8xp1x8q
@@ -161,7 +169,7 @@ In addition to your Commander, this deck has plenty of other ways to cheat cards
 If 6/6s are up your alley, you won't want to miss this deck. Take a look at the decklist below, and don't miss [Cassidy's article](http://magic.tcgplayer.com/db/article.asp?ID=10421), where he goes over the deck in detail.
 
 <section class="archive-deck" data-deck>
-<h2>Cassidy Silver's Mayael Commander</h2>
+<a id="cassidy_silvers_mayael_commander"></a><h2>Cassidy Silver's Mayael Commander</h2>
 <p class="archive-deck-subtitle">Commander</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

@@ -49,6 +49,14 @@ sources:
   captured_at: '2014-06-05 03:09:05+00'
   capture_id: 387287
   wayback_url: https://web.archive.org/web/20140605030905id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1507
+- document_id: z6k7hnjh
+  url: https://magic.wizards.com/en/articles/archive/feature/guess-whos-back-2014-06-03
+  page_key: magic.wizards.com/en/articles/archive/feature/guess-whos-back-2014-06-03
+  lang: en
+  template: drupal
+  captured_at: '2022-08-19 18:20:30+00'
+  capture_id: 633467
+  wayback_url: https://web.archive.org/web/20220819182030id_/https://magic.wizards.com/en/articles/archive/feature/guess-whos-back-2014-06-03
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: cyv3b9sb
@@ -113,7 +121,7 @@ The core of the Caw-Blade strategy is to play a controlling game while threateni
 At some point, opposing creature removal will run out, and getting to trigger any Sword is a great feeling and often leads to game wins. Meanwhile, this deck has cards like Mana Leak, Dismember, and Supreme Verdict to help keep the game under control while poking down opposing life totals and threatening to hit with one of the Swords. 
 
 <section class="archive-deck" data-deck>
-<h2>Schutz2kill's Modern Caw-Blade</h2>
+<a id="schutzkills_modern_caw-blade"></a><h2>Schutz2kill's Modern Caw-Blade</h2>
 <p class="archive-deck-subtitle">Modern</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

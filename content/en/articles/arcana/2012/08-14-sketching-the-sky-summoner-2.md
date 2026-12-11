@@ -50,6 +50,14 @@ sources:
   captured_at: '2014-02-17 07:15:54+00'
   capture_id: 333286
   wayback_url: https://web.archive.org/web/20140217071554id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1037
+- document_id: ey4ygse9
+  url: https://magic.wizards.com/en/articles/archive/arcana/sketching-sky-summoner-2012-08-14
+  page_key: magic.wizards.com/en/articles/archive/arcana/sketching-sky-summoner-2012-08-14
+  lang: en
+  template: drupal
+  captured_at: '2022-08-20 00:03:24+00'
+  capture_id: 213716
+  wayback_url: https://web.archive.org/web/20220820000324id_/https://magic.wizards.com/en/articles/archive/arcana/sketching-sky-summoner-2012-08-14
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: qh15gcnm

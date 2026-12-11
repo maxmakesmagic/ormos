@@ -84,6 +84,14 @@ sources:
   captured_at: '2008-05-28 00:32:11+00'
   capture_id: 1262125
   wayback_url: https://web.archive.org/web/20080528003211id_/http://www.wizards.com/default.asp?x=mtgcom/daily/dl29&=RSS-MTGCOM,0
+- document_id: zfzy3hhd
+  url: https://magic.wizards.com/en/articles/archive/reincarnation-2008-03-21
+  page_key: magic.wizards.com/en/articles/archive/reincarnation-2008-03-21
+  lang: en
+  template: drupal
+  captured_at: '2022-08-07 18:14:37+00'
+  capture_id: 1150815
+  wayback_url: https://web.archive.org/web/20220807181437id_/https://magic.wizards.com/en/articles/archive/reincarnation-2008-03-21
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: jw6ky1th

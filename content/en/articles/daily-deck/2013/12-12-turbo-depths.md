@@ -59,6 +59,22 @@ sources:
   captured_at: '2014-02-18 20:06:17+00'
   capture_id: 386877
   wayback_url: https://web.archive.org/web/20140218200617id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1384
+- document_id: pqczpk28
+  url: https://magic.wizards.com/en/articles/archive/feature/turbo-depths-2013-12-12
+  page_key: magic.wizards.com/en/articles/archive/feature/turbo-depths-2013-12-12
+  lang: en
+  template: drupal
+  captured_at: '2018-10-30 21:53:27+00'
+  capture_id: 687545
+  wayback_url: https://web.archive.org/web/20181030215327id_/https://magic.wizards.com/en/articles/archive/feature/turbo-depths-2013-12-12
+- document_id: q4s25fy3
+  url: https://magic.wizards.com/en/news/feature/turbo-depths-2013-12-12
+  page_key: magic.wizards.com/en/news/feature/turbo-depths-2013-12-12
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 03:40:42+00'
+  capture_id: 194869
+  wayback_url: https://web.archive.org/web/20240518034042id_/https://magic.wizards.com/en/news/feature/turbo-depths-2013-12-12
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: 3xf2bbxj

@@ -50,6 +50,14 @@ sources:
   captured_at: '2005-04-15 06:39:39+00'
   capture_id: 1845184
   wayback_url: https://web.archive.org/web/20050415063939id_/http://www.wizards.com/default.asp?x=mtgcom/10a,,de,0
+- document_id: 87nxaz9e
+  url: https://magic.wizards.com/en/articles/archive/feature/magics-10th-anniversary-2003-06-09
+  page_key: magic.wizards.com/en/articles/archive/feature/magics-10th-anniversary-2003-06-09
+  lang: en
+  template: drupal
+  captured_at: '2021-10-25 01:10:04+00'
+  capture_id: 644093
+  wayback_url: https://web.archive.org/web/20211025011004id_/https://magic.wizards.com/en/articles/archive/feature/magics-10th-anniversary-2003-06-09
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: ygd8hyss

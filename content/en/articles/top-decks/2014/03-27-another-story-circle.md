@@ -49,6 +49,14 @@ sources:
   captured_at: '2022-06-28 16:34:54+00'
   capture_id: 1203590
   wayback_url: https://web.archive.org/web/20220628163454id_/https://magic.wizards.com/en/articles/archive/top-decks/another-story-circle-2014-03-27
+- document_id: aw77ek2p
+  url: https://magic.wizards.com/en/articles/archive/another-story-circle-2014-03-26
+  page_key: magic.wizards.com/en/articles/archive/another-story-circle-2014-03-26
+  lang: en
+  template: drupal
+  captured_at: '2021-10-24 12:56:27+00'
+  capture_id: 142369
+  wayback_url: https://web.archive.org/web/20211024125627id_/https://magic.wizards.com/en/articles/archive/another-story-circle-2014-03-26
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: ejkarb9w
@@ -799,3 +807,20 @@ Some of the stories that we remember are those that are just for us, victories a
 </div>
 </div>
 </section>
+
+### The Swords in the Stones
+
+One of the common threads throughout all of the standout stories shared is how otherwise plain cards worked together in an unexpected situation. Using three or more "random" pieces to complete a puzzle is part of the appeal of Commander: Having just one copy of any given cards means the interactions can vary wildly game over game.
+
+The last time [we looked at combos it was those involving two cards](https://web.archive.org/web/20140327000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/ct/262). I want to revisit the subject, but go a little bigger this time: **What four-or-more-card combo do you really enjoy in your Commander deck?**
+
+*   Feedback via email
+*   300-word limit to explain your approach
+*   Must explain an interaction set up that requires at least four different cards
+*   Sample decklist is requested (does not count against word limit)
+*   Decklists should be formatted with one card per line with just a leading number, such as "3 Mountain"—just a space (no "x" or "-") between the number and the card name, *without* subtotals by card type
+*   Name and email required (non-personal information to be used in column)
+
+The wild and wacky world of combos is full of overpowered shenanigans. I'm looking forward to what machinations you've already come up with.
+
+Join us next week when we put Commander onto the speedy throughway. See you then!

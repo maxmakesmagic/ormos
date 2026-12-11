@@ -49,6 +49,14 @@ sources:
   captured_at: '2014-01-22 06:57:15+00'
   capture_id: 392912
   wayback_url: https://web.archive.org/web/20140122065715id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/914
+- document_id: 1kbdkz2j
+  url: https://magic.wizards.com/en/articles/archive/feature/child-alara-commander-2012-02-23
+  page_key: magic.wizards.com/en/articles/archive/feature/child-alara-commander-2012-02-23
+  lang: en
+  template: drupal
+  captured_at: '2021-10-16 10:21:17+00'
+  capture_id: 614150
+  wayback_url: https://web.archive.org/web/20211016102117id_/https://magic.wizards.com/en/articles/archive/feature/child-alara-commander-2012-02-23
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: e1mpepa2
@@ -170,7 +178,7 @@ Once this deck has successfully made it to the late game, a variety of top-heavy
 Playing all five colors in Commander puts every card in **Magic** (banned list aside) at your fingertips. How would you improve this deck? What inspiration can you take from it? Take a look at the list below and let your mind go wild!
 
 <section class="archive-deck" data-deck>
-<h2>Sean McKeown's Child of Alara Commander</h2>
+<a id="sean_mckeowns_child_of_alara_commander"></a><h2>Sean McKeown's Child of Alara Commander</h2>
 <p class="archive-deck-subtitle">Commander</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

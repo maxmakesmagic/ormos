@@ -50,6 +50,22 @@ sources:
   captured_at: '2013-07-02 11:49:40+00'
   capture_id: 219075
   wayback_url: https://web.archive.org/web/20130702114940id_/https://www.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/feature/242&print=true
+- document_id: h2bn2479
+  url: https://magic.wizards.com/en/news/feature/dragons-maze-mechanics
+  page_key: magic.wizards.com/en/news/feature/dragons-maze-mechanics
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 03:46:49+00'
+  capture_id: 170422
+  wayback_url: https://web.archive.org/web/20240518034649id_/https://magic.wizards.com/en/news/feature/dragons-maze-mechanics
+- document_id: e09ezdb7
+  url: https://magic.wizards.com/en/articles/archive/feature/mechanics-2013-04-08
+  page_key: magic.wizards.com/en/articles/archive/feature/mechanics-2013-04-08
+  lang: en
+  template: drupal
+  captured_at: '2021-12-07 08:35:33+00'
+  capture_id: 646286
+  wayback_url: https://web.archive.org/web/20211207083533id_/https://magic.wizards.com/en/articles/archive/feature/mechanics-2013-04-08
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 5s531758

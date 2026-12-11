@@ -50,6 +50,14 @@ sources:
   captured_at: '2010-01-16 10:50:53+00'
   capture_id: 352230
   wayback_url: https://web.archive.org/web/20100116105053id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/189
+- document_id: ettpf4s2
+  url: https://magic.wizards.com/en/articles/archive/feature/bogavhati-quiz-2009-05-14
+  page_key: magic.wizards.com/en/articles/archive/feature/bogavhati-quiz-2009-05-14
+  lang: en
+  template: drupal
+  captured_at: '2021-12-06 03:06:21+00'
+  capture_id: 610257
+  wayback_url: https://web.archive.org/web/20211206030621id_/https://magic.wizards.com/en/articles/archive/feature/bogavhati-quiz-2009-05-14
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: a56jv250

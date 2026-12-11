@@ -49,6 +49,14 @@ sources:
   captured_at: '2012-12-23 03:22:21+00'
   capture_id: 383996
   wayback_url: https://web.archive.org/web/20121223032221id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1050
+- document_id: n27hh54q
+  url: https://magic.wizards.com/en/articles/archive/feature/show-and-know-2012-08-31
+  page_key: magic.wizards.com/en/articles/archive/feature/show-and-know-2012-08-31
+  lang: en
+  template: drupal
+  captured_at: '2022-07-02 14:28:51+00'
+  capture_id: 669982
+  wayback_url: https://web.archive.org/web/20220702142851id_/https://magic.wizards.com/en/articles/archive/feature/show-and-know-2012-08-31
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: t7de2azb
@@ -108,7 +116,7 @@ Ever since Emrakul decided to burst out of the ground in *Rise of the Eldrazi*, 
 
 This deck looks to be a big part of the new Legacy format, so keep your eye on the list as it will be sure to evolve quickly!
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="michael_sviens_show_and_know">
 <h2>Michael Svien's Show and Know</h2>
 <p class="archive-deck-subtitle">Legacy – Top 8, StarCityGames Open, Denver</p>
 <div class="archive-deck-lists">

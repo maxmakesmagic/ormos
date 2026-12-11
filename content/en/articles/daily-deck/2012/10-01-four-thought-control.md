@@ -49,6 +49,14 @@ sources:
   captured_at: '2012-12-23 02:41:39+00'
   capture_id: 384187
   wayback_url: https://web.archive.org/web/20121223024139id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1071
+- document_id: r3qzepj3
+  url: https://magic.wizards.com/en/articles/archive/feature/four-thought-control-2012-10-01
+  page_key: magic.wizards.com/en/articles/archive/feature/four-thought-control-2012-10-01
+  lang: en
+  template: drupal
+  captured_at: '2021-10-26 19:28:43+00'
+  capture_id: 627403
+  wayback_url: https://web.archive.org/web/20211026192843id_/https://magic.wizards.com/en/articles/archive/feature/four-thought-control-2012-10-01
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 0eyrfbdy
@@ -110,7 +118,7 @@ Four-color control has had very mixed results over the years depending on the fo
 
 Ali was fine with that, though, as he managed to take his four-color list all the way to a Top 8 appearance at the Invitational. The deck almost comes across as a who's who of control cards in Standard, but Ali managed to fit some unappreciated ones in there as well. Dead Weight specifically is a card we played with a little bit in Block but has not really seen too much Standard play, despite dealing with Delver of Secrets so well. The deck has plenty going on, though, as it almost feels like every new pass on the deck reveals some new synergy available to it! With *Return to Ravnica* just about out, we can expect mana bases similar to this to become more popular, so get some practice in now!
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="ali_aintrazis_c_control">
 <h2>Ali Aintrazi's 4C Control</h2>
 <p class="archive-deck-subtitle">Standard – Top 4, StarCityGames Invitational, Atlanta</p>
 <div class="archive-deck-lists">

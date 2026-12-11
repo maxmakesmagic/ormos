@@ -67,6 +67,14 @@ sources:
   captured_at: '2014-12-09 08:51:04+00'
   capture_id: 230156
   wayback_url: https://web.archive.org/web/20141209085104id_/http://magic.wizards.com/en/articles/archive/born-gods-preview-bile-blight-2014-01-16
+- document_id: 1dqnvavw
+  url: https://magic.wizards.com/en/articles/archive/top-decks/born-gods-preview%E2%80%94bile-blight-2014-01-16
+  page_key: magic.wizards.com/en/articles/archive/top-decks/born-gods-preview%E2%80%94bile-blight-2014-01-16
+  lang: en
+  template: drupal
+  captured_at: '2022-05-17 14:08:33+00'
+  capture_id: 1205442
+  wayback_url: https://web.archive.org/web/20220517140833id_/https://magic.wizards.com/en/articles/archive/top-decks/born-gods-preview%E2%80%94bile-blight-2014-01-16
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: 4nz823kn
@@ -128,7 +136,7 @@ Through the years, we've received various two-mana black removal spells. Cards l
 
 History tells us that today's preview card will be good, maybe even great. Let's take a look at the latest powerful two-mana removal spell. 
 
-![](http://media.wizards.com/images/magic/tcg/products/bng/KDJ%29D%28jk2m2389/D9ZaGtJnL8_EN.jpg)  
+![](https://i.ormos.uk/b5/06/b5069ba6d722976e84cb0dcf17da918583f42bb2dfc1cfa5e23a80aab790fb91.jpg)  
  
 
 Bile Blight may not deal with huge monsters like Polukranos, World Eater or Stormbreath Dragon in the same way that cards like Ultimate Price or Doom Blade do, but Bile Blight is rarely stuck in your hand the way Standard's other two-mana removal spells are. Doom Blade is a great card, but mono-black decks are a huge factor in Standard and we have every reason to believe that they will continue to enjoy some level of success. Doom Blade may be the absolute best two-mana removal spell against Gruul or Selesnya opponents, but in the mono-black matchup it can only target opposing Mutavaults, and, well, that's just not very good. Ultimate Price solves this issue to some degree, but cards like Fleecemane Lion and Boros Reckoner are sure to be adopted by a lot of aggressive strategies, and we may find ourselves getting beaten up with a spot removal spell in our hand. Bile Blight suffers no such issues. It's live in the mono-black matchup, and it's going to be great against the red-green-white color combinations and mono-blue also. 
@@ -178,7 +186,7 @@ Underworld Connections provides us with some much-needed card advantage and blac
 Here's what a Mono-Black Devotion deck using Bile Blight might look like. 
 
 <section class="archive-deck" data-deck>
-<h2>Mono-Black Devotion</h2>
+<a id="mono-black_devotion"></a><h2>Mono-Black Devotion</h2>
 <p class="archive-deck-subtitle">Born of the Gods Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

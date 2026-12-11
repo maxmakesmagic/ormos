@@ -50,6 +50,14 @@ sources:
   captured_at: '2013-04-11 21:53:09+00'
   capture_id: 345366
   wayback_url: https://web.archive.org/web/20130411215309id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/156
+- document_id: new8fn8q
+  url: https://magic.wizards.com/en/articles/archive/arcana/alara-reborn-booster-packs-2009-03-30
+  page_key: magic.wizards.com/en/articles/archive/arcana/alara-reborn-booster-packs-2009-03-30
+  lang: en
+  template: drupal
+  captured_at: '2022-06-28 10:44:58+00'
+  capture_id: 147665
+  wayback_url: https://web.archive.org/web/20220628104458id_/https://magic.wizards.com/en/articles/archive/arcana/alara-reborn-booster-packs-2009-03-30
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: f4pxb7at

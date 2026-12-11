@@ -58,6 +58,14 @@ sources:
   captured_at: '2008-01-31 11:55:21+00'
   capture_id: 1958282
   wayback_url: https://web.archive.org/web/20080131115521id_/http://www.wizards.com/default.asp?x=mtgcom/daily/mc41
+- document_id: 4c3my9ah
+  url: https://magic.wizards.com/en/articles/archive/bust-out-soap-it%E2%80%99s-simic-2006-05-31
+  page_key: magic.wizards.com/en/articles/archive/bust-out-soap-it%E2%80%99s-simic-2006-05-31
+  lang: en
+  template: drupal
+  captured_at: '2021-12-08 05:00:52+00'
+  capture_id: 240434
+  wayback_url: https://web.archive.org/web/20211208050052id_/https://magic.wizards.com/en/articles/archive/bust-out-soap-it%E2%80%99s-simic-2006-05-31
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 95qpgazk

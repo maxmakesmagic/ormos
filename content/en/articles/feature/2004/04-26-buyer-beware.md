@@ -74,6 +74,14 @@ sources:
   captured_at: '2005-03-14 02:10:27+00'
   capture_id: 2013078
   wayback_url: https://web.archive.org/web/20050314021027id_/http://www.wizards.com/default.asp?x=mtgcom/feature/209
+- document_id: sr9dnqg1
+  url: http://magic.wizards.com/en/articles/archive/feature/buyer-beware-2004-04-26
+  page_key: magic.wizards.com/en/articles/archive/feature/buyer-beware-2004-04-26
+  lang: en
+  template: drupal
+  captured_at: '2017-08-11 13:02:19+00'
+  capture_id: 611673
+  wayback_url: https://web.archive.org/web/20170811130219id_/http://magic.wizards.com/en/articles/archive/feature/buyer-beware-2004-04-26
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: g7k3j8c7

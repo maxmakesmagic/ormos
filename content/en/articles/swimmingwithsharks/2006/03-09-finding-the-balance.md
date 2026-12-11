@@ -58,6 +58,14 @@ sources:
   captured_at: '2007-05-03 15:47:21+00'
   capture_id: 1962379
   wayback_url: https://web.archive.org/web/20070503154721id_/http://www.wizards.com/default.asp?x=mtgcom/daily/mf84
+- document_id: 5g8vh9dp
+  url: https://magic.wizards.com/en/articles/archive/feature/finding-balance-2006-03-09
+  page_key: magic.wizards.com/en/articles/archive/feature/finding-balance-2006-03-09
+  lang: en
+  template: drupal
+  captured_at: '2021-12-04 04:40:48+00'
+  capture_id: 626637
+  wayback_url: https://web.archive.org/web/20211204044048id_/https://magic.wizards.com/en/articles/archive/feature/finding-balance-2006-03-09
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: h3dyw3cb
@@ -1220,7 +1228,7 @@ Many players succeeded on the amateur, Grand Prix, and even Pro Tour levels with
 Beatdown, combination, and control? PT Honolulu proved the format one better.
 
 <section class="archive-deck" data-deck>
-<h2>Mark Herberholz – Gruul Beats</h2>
+<a id="mark_herberholz__gruul_beats"></a><h2>Mark Herberholz – Gruul Beats</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -1276,7 +1284,7 @@ Beatdown, combination, and control? PT Honolulu proved the format one better.
 
 
 <section class="archive-deck" data-deck>
-<h2>Craig Jones - Zoo</h2>
+<a id="craig_jones_-_zoo"></a><h2>Craig Jones - Zoo</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -1337,7 +1345,7 @@ Beatdown, combination, and control? PT Honolulu proved the format one better.
 
 
 <section class="archive-deck" data-deck>
-<h2>Tiago Chan – Owling Mine</h2>
+<a id="tiago_chan__owling_mine"></a><h2>Tiago Chan – Owling Mine</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -1392,7 +1400,7 @@ Beatdown, combination, and control? PT Honolulu proved the format one better.
 
 
 <section class="archive-deck" data-deck>
-<h2>Olivier Ruel – Hand in Hand</h2>
+<a id="olivier_ruel__hand_in_hand"></a><h2>Olivier Ruel – Hand in Hand</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -1454,7 +1462,7 @@ Beatdown, combination, and control? PT Honolulu proved the format one better.
 
 
 <section class="archive-deck" data-deck>
-<h2>Osyp Lebedowicz – Izzetron</h2>
+<a id="osyp_lebedowicz__izzetron"></a><h2>Osyp Lebedowicz – Izzetron</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -1515,7 +1523,7 @@ Beatdown, combination, and control? PT Honolulu proved the format one better.
 
 
 <section class="archive-deck" data-deck>
-<h2>Maximilian Bracht - Heartbeat</h2>
+<a id="maximilian_bracht_-_heartbeat"></a><h2>Maximilian Bracht - Heartbeat</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -1575,7 +1583,7 @@ Beatdown, combination, and control? PT Honolulu proved the format one better.
 
 
 <section class="archive-deck" data-deck>
-<h2>Ruud Warmenhoven – Orzhov Aggro</h2>
+<a id="ruud_warmenhoven__orzhov_aggro"></a><h2>Ruud Warmenhoven – Orzhov Aggro</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -1635,7 +1643,7 @@ Beatdown, combination, and control? PT Honolulu proved the format one better.
 
 
 <section class="archive-deck" data-deck>
-<h2>Antoine Ruel – Owling Mine</h2>
+<a id="antoine_ruel__owling_mine"></a><h2>Antoine Ruel – Owling Mine</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>

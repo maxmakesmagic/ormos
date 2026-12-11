@@ -49,6 +49,22 @@ sources:
   captured_at: '2023-09-30 13:35:46+00'
   capture_id: 243745
   wayback_url: https://web.archive.org/web/20230930133546id_/https://magic.wizards.com/en/news/mtg-arena/where-find-alchemy-dominaria-previews-2022-09-29
+- document_id: kqepfcg1
+  url: https://magic.wizards.com/en/articles/archive/magic-digital/where-find-alchemy-dominaria-previews-2022-09-29
+  page_key: magic.wizards.com/en/articles/archive/magic-digital/where-find-alchemy-dominaria-previews-2022-09-29
+  lang: en
+  template: drupal
+  captured_at: '2022-11-10 04:57:05+00'
+  capture_id: 774235
+  wayback_url: https://web.archive.org/web/20221110045705id_/https://magic.wizards.com/en/articles/archive/magic-digital/where-find-alchemy-dominaria-previews-2022-09-29
+- document_id: kqepfcg1
+  url: https://magic.wizards.com//en/articles/archive/magic-digital/where-find-alchemy-dominaria-previews-2022-09-29
+  page_key: magic.wizards.com//en/articles/archive/magic-digital/where-find-alchemy-dominaria-previews-2022-09-29
+  lang: en
+  template: drupal
+  captured_at: '2022-09-30 09:33:14+00'
+  capture_id: 774232
+  wayback_url: https://web.archive.org/web/20220930093314id_/https://magic.wizards.com//en/articles/archive/magic-digital/where-find-alchemy-dominaria-previews-2022-09-29
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 94xk3zxb

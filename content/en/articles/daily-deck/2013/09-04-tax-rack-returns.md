@@ -49,6 +49,14 @@ sources:
   captured_at: '2014-02-17 08:00:13+00'
   capture_id: 386485
   wayback_url: https://web.archive.org/web/20140217080013id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1313
+- document_id: hktt8dyf
+  url: https://magic.wizards.com/en/articles/archive/feature/tax-rack-returns-2013-09-04
+  page_key: magic.wizards.com/en/articles/archive/feature/tax-rack-returns-2013-09-04
+  lang: en
+  template: drupal
+  captured_at: '2022-01-17 05:27:15+00'
+  capture_id: 685971
+  wayback_url: https://web.archive.org/web/20220117052715id_/https://magic.wizards.com/en/articles/archive/feature/tax-rack-returns-2013-09-04
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: fy40zset
@@ -118,7 +126,7 @@ I suppose the fun has to end sometime, which is what Entreat the Angels is for. 
 
 Predictably, the sideboard has a bunch more potential Enlightened Tutor targets, including some nice ones like Aura Fracture and Spiritual Focus. I'd be tempted to play the Jace, the Mind Sculptor main (and double the number), but past that I really like how this deck looks, and will likely be running it through an upcoming Daily Event or two on **Magic Online**. 
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="netdrafts_tax-rack-balance">
 <h2>netdraft's Tax-Rack-Balance</h2>
 <p class="archive-deck-subtitle">Legacy – 3–1, Magic Online Daily Event</p>
 <div class="archive-deck-lists">

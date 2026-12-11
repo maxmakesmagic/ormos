@@ -50,6 +50,22 @@ sources:
   captured_at: '2021-12-02 13:52:01+00'
   capture_id: 947468
   wayback_url: https://web.archive.org/web/20211202135201id_/https://magic.wizards.com/en/articles/archive/more-expensive-casting-costs-2014-03-31
+- document_id: 90cgcbf1
+  url: https://magic.wizards.com/en/news/making-magic/more-expensive-casting-costs-2014-03-31
+  page_key: magic.wizards.com/en/news/making-magic/more-expensive-casting-costs-2014-03-31
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 03:38:40+00'
+  capture_id: 224011
+  wayback_url: https://web.archive.org/web/20240518033840id_/https://magic.wizards.com/en/news/making-magic/more-expensive-casting-costs-2014-03-31
+- document_id: 9hm3w72f
+  url: http://magic.wizards.com/en/articles/archive/making-magic/more-expensive-casting-costs-2014-03-31
+  page_key: magic.wizards.com/en/articles/archive/making-magic/more-expensive-casting-costs-2014-03-31
+  lang: en
+  template: drupal
+  captured_at: '2017-08-17 13:41:42+00'
+  capture_id: 896086
+  wayback_url: https://web.archive.org/web/20170817134142id_/http://magic.wizards.com/en/articles/archive/making-magic/more-expensive-casting-costs-2014-03-31
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: avzw9ede

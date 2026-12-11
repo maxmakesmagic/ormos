@@ -49,6 +49,14 @@ sources:
   captured_at: '2022-06-30 13:35:39+00'
   capture_id: 273642
   wayback_url: https://web.archive.org/web/20220630133539id_/https://magic.wizards.com/en/articles/archive/daily-deck/aspect-beatdown-2014-04-14
+- document_id: 17f7d05x
+  url: https://magic.wizards.com/en/articles/archive/feature/aspect-beatdown-2014-04-14
+  page_key: magic.wizards.com/en/articles/archive/feature/aspect-beatdown-2014-04-14
+  lang: en
+  template: drupal
+  captured_at: '2022-08-16 06:32:22+00'
+  capture_id: 607641
+  wayback_url: https://web.archive.org/web/20220816063222id_/https://magic.wizards.com/en/articles/archive/feature/aspect-beatdown-2014-04-14
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 050wk2wt

@@ -49,6 +49,54 @@ sources:
   captured_at: '2024-05-18 02:19:52+00'
   capture_id: 160426
   wayback_url: https://web.archive.org/web/20240518021952id_/https://magic.wizards.com/en/news/card-image-gallery/zendikar-rising-card-image-gallery
+- document_id: fxxeg9ja
+  url: https://magic.wizards.com/en/articles/archive/card-image-gallery/zendikar-rising
+  page_key: magic.wizards.com/en/articles/archive/card-image-gallery/zendikar-rising
+  lang: en
+  template: drupal
+  captured_at: '2022-08-26 18:53:52+00'
+  capture_id: 252718
+  wayback_url: https://web.archive.org/web/20220826185352id_/https://magic.wizards.com/en/articles/archive/card-image-gallery/zendikar-rising
+- document_id: fxxeg9ja
+  url: https://magic.wizards.com/en/articles/archive/card-image-gallery/zendikar-rising?ab
+  page_key: magic.wizards.com/en/articles/archive/card-image-gallery/zendikar-rising?ab
+  lang: en
+  template: drupal
+  captured_at: '2021-05-01 23:13:26+00'
+  capture_id: 252745
+  wayback_url: https://web.archive.org/web/20210501231326id_/https://magic.wizards.com/en/articles/archive/card-image-gallery/zendikar-rising?ab
+- document_id: fxxeg9ja
+  url: https://magic.wizards.com/en/articles/archive/card-image-gallery/zendikar-rising?mdiaO
+  page_key: magic.wizards.com/en/articles/archive/card-image-gallery/zendikar-rising?mdiaO
+  lang: en
+  template: drupal
+  captured_at: '2021-01-22 21:38:01+00'
+  capture_id: 252746
+  wayback_url: https://web.archive.org/web/20210122213801id_/https://magic.wizards.com/en/articles/archive/card-image-gallery/zendikar-rising?mdiaO
+- document_id: fxxeg9ja
+  url: https://magic.wizards.com/en/articles/archive/card-image-gallery/zendikar-rising?src=NewsGrid
+  page_key: magic.wizards.com/en/articles/archive/card-image-gallery/zendikar-rising?src=NewsGrid
+  lang: en
+  template: drupal
+  captured_at: '2020-11-28 12:07:08+00'
+  capture_id: 252751
+  wayback_url: https://web.archive.org/web/20201128120708id_/https://magic.wizards.com/en/articles/archive/card-image-gallery/zendikar-rising?src=NewsGrid
+- document_id: fxxeg9ja
+  url: https://magic.wizards.com/en/articles/archive/card-image-gallery/zendikar-rising?src=znr_highlights
+  page_key: magic.wizards.com/en/articles/archive/card-image-gallery/zendikar-rising?src=znr_highlights
+  lang: en
+  template: drupal
+  captured_at: '2022-01-27 15:08:56+00'
+  capture_id: 252760
+  wayback_url: https://web.archive.org/web/20220127150856id_/https://magic.wizards.com/en/articles/archive/card-image-gallery/zendikar-rising?src=znr_highlights
+- document_id: fxxeg9ja
+  url: https://magic.wizards.com/en/articles/archive/card-image-gallery/zendikar-rising?UB
+  page_key: magic.wizards.com/en/articles/archive/card-image-gallery/zendikar-rising?UB
+  lang: en
+  template: drupal
+  captured_at: '2020-09-11 01:10:34+00'
+  capture_id: 252763
+  wayback_url: https://web.archive.org/web/20200911011034id_/https://magic.wizards.com/en/articles/archive/card-image-gallery/zendikar-rising?UB
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 3xd4rhkv

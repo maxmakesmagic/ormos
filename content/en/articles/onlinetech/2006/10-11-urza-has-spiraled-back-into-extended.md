@@ -50,6 +50,14 @@ sources:
   captured_at: '2007-03-13 17:46:36+00'
   capture_id: 1951229
   wayback_url: https://web.archive.org/web/20070313174636id_/http://www.wizards.com/default.asp?x=mtgcom/daily/fk9
+- document_id: 1x8fjz15
+  url: https://magic.wizards.com/en/articles/archive/feature/urza-has-spiraled-back-extended-2006-10-11
+  page_key: magic.wizards.com/en/articles/archive/feature/urza-has-spiraled-back-extended-2006-10-11
+  lang: en
+  template: drupal
+  captured_at: '2022-08-07 16:16:29+00'
+  capture_id: 688251
+  wayback_url: https://web.archive.org/web/20220807161629id_/https://magic.wizards.com/en/articles/archive/feature/urza-has-spiraled-back-extended-2006-10-11
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 9jq8s2g2
@@ -935,7 +943,7 @@ There were a couple differences from last week, but nothing extraordinary. The m
 We also saw a brand new deck, Reanimator. This deck was piloted by yamasho and takoha6253 to the top 8 of two Worlds Qualifier Qualifiers. I’d bet they are Japanese, since their deck had the looks and feeling of a Japanese deck. I mean that as a compliment, since their deck was innovative and smart, like most Japanese builds. I didn’t catch either of them online to ask for a decklist, so I watched the replays myself, noting all the cards. Based on that information, I constructed the following deck, which should be roughly equal to their actual list.
 
 <section class="archive-deck" data-deck>
-<h2>Reanimator – Standard</h2>
+<a id="reanimator__standard"></a><h2>Reanimator – Standard</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -1002,7 +1010,7 @@ The last time I reported on Extended was a month and a half ago. In [that articl
 [Aggro Loam](https://web.archive.org/web/20061011000000/http://boards1.wizards.com/showpost.php?p=9954092&postcount=17) is still the most popular deck, but it has fallen back from a completely dominating position to “just” one of the top decks. Moreover, the above table illustrates the average popularity over the last 6 weeks, while Aggro Loam has seemed to fade out completely in the last weeks. I’ll tell you why this happened. A couple new decks with great matchups against Aggro Loam have emerged: Mono Green Aggro, Izzetron, and Blue-White Urzatron. I’ll cover all of them in detail today.
 
 <section class="archive-deck" data-deck>
-<h2>Mono Green Aggro – Extended</h2>
+<a id="mono_green_aggro__extended"></a><h2>Mono Green Aggro – Extended</h2>
 <p class="archive-deck-subtitle">By noobs_lord</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1065,7 +1073,7 @@ This deck aims to beat Aggro Loam by attacking its namesake card, Life from the 
 I got another decklist from jane\_doe, and it looked similar to the above one. The main difference was that jane\_doe played Scrabbling Claws sideboard, Boreal Druid instead of Chrome Mox, and extra Call of the Herds instead of Iwamori of the Open Fist. Also, she (?) played a couple Mouth of Ronom. Arguments can be made for all of these card choices, but the above decklist had the best results overall.
 
 <section class="archive-deck" data-deck>
-<h2>Izzetron – Extended</h2>
+<a id="izzetron__extended"></a><h2>Izzetron – Extended</h2>
 <p class="archive-deck-subtitle">By Tiago Chan</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1133,7 +1141,7 @@ The deck has ten counters that are mainly used to stall the opponent. Remand and
 One of the reasons why this deck was successful is its good matchup against Aggro Loam. The counters can defend until the deck assembles its Tron, at which point Mindslaver can come over to steal the game – why don’t you target yourself 10 times with your Seismic Assault, thank you very much – or Burning Wish can get a lethal Demonfire. The deck also has a lot of game against the control decks, due to the counters and the powerful late game cards. Aggro decks are rougher, but after sideboard it’s very winnable. You have Flametongue Kavu and Pyroclasm against weenies, along with Shattering Spree against Affinity. 
 
 <section class="archive-deck" data-deck>
-<h2>Blue-White Urzatron – Extended</h2>
+<a id="blue-white_urzatron__extended"></a><h2>Blue-White Urzatron – Extended</h2>
 <p class="archive-deck-subtitle">By przemol</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

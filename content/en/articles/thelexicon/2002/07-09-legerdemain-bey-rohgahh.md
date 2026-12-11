@@ -50,6 +50,14 @@ sources:
   captured_at: '2003-12-23 14:57:11+00'
   capture_id: 2026835
   wayback_url: https://web.archive.org/web/20031223145711id_/http://wizards.com/default.asp?x=mtgcom/lexicon/28,0
+- document_id: 4ekv659f
+  url: https://magic.wizards.com/en/articles/archive/feature/leg%C2%B7er%C2%B7de%C2%B7main-bey-roh%C2%B7gahh-2002-07-09
+  page_key: magic.wizards.com/en/articles/archive/feature/leg%C2%B7er%C2%B7de%C2%B7main-bey-roh%C2%B7gahh-2002-07-09
+  lang: en
+  template: drupal
+  captured_at: '2021-10-20 06:20:29+00'
+  capture_id: 640360
+  wayback_url: https://web.archive.org/web/20211020062029id_/https://magic.wizards.com/en/articles/archive/feature/leg%C2%B7er%C2%B7de%C2%B7main-bey-roh%C2%B7gahh-2002-07-09
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 288me02a

@@ -60,6 +60,14 @@ sources:
   captured_at: '2014-03-09 10:12:40+00'
   capture_id: 189792
   wayback_url: https://web.archive.org/web/20140309101240id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1423&print=true
+- document_id: 867z2na6
+  url: https://magic.wizards.com/en/articles/archive/daily-deck/grain-reaper-2014-02-04
+  page_key: magic.wizards.com/en/articles/archive/daily-deck/grain-reaper-2014-02-04
+  lang: en
+  template: drupal
+  captured_at: '2022-06-29 18:52:32+00'
+  capture_id: 275343
+  wayback_url: https://web.archive.org/web/20220629185232id_/https://magic.wizards.com/en/articles/archive/daily-deck/grain-reaper-2014-02-04
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: fta8q8w9

@@ -50,6 +50,14 @@ sources:
   captured_at: '2007-05-03 19:36:00+00'
   capture_id: 1945876
   wayback_url: https://web.archive.org/web/20070503193600id_/http://www.wizards.com/default.asp?x=mtgcom/daily/bs51
+- document_id: jn2b6vtm
+  url: https://magic.wizards.com/en/articles/archive/feature/roving-reporter-2006-03-09
+  page_key: magic.wizards.com/en/articles/archive/feature/roving-reporter-2006-03-09
+  lang: en
+  template: drupal
+  captured_at: '2022-01-24 10:08:20+00'
+  capture_id: 665521
+  wayback_url: https://web.archive.org/web/20220124100820id_/https://magic.wizards.com/en/articles/archive/feature/roving-reporter-2006-03-09
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 3t2pp9pt
@@ -690,7 +698,7 @@ Thanks, NicotineJones! Here's the deck as played by Goodman:
 
   
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="benjamin_goodman__ghost_dad">
 <h2>Benjamin Goodman – Ghost Dad</h2>
 <p class="archive-deck-subtitle">Pro Tour Honolulu, 22nd place</p>
 <div class="archive-deck-lists">

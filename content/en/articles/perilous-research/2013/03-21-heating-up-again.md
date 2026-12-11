@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-07-01 16:23:58+00'
   capture_id: 239435
   wayback_url: https://web.archive.org/web/20130701162358id_/https://www.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/pr/239&print=true
+- document_id: c2ah5ry5
+  url: https://magic.wizards.com/en/articles/archive/top-decks/heating-again-2013-03-21
+  page_key: magic.wizards.com/en/articles/archive/top-decks/heating-again-2013-03-21
+  lang: en
+  template: drupal
+  captured_at: '2022-05-23 02:26:41+00'
+  capture_id: 1207388
+  wayback_url: https://web.archive.org/web/20220523022641id_/https://magic.wizards.com/en/articles/archive/top-decks/heating-again-2013-03-21
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: zyfh64e7
@@ -140,7 +148,7 @@ The latest Standard format has been in constant flux since its inception. Once a
 The first deck I’d like to talk about is Naya Humans. The Naya Humans deck was first promoted by Brad Nelson in the week following [Pro Tour *Gatecrash*](/en/events/2013/ptgtc13/martell-calls-down-reckoning-at-pro-tour). The deck performed well on **Magic Online** in initial testing and it quickly became a mainstream archetype when Nico Matteo Christiansen won [Grand Prix Quebec City](/en/events/2013/gpque13/turn-three-take-fourteen-christiansen-mauls-quebec-city) with it the following weekend. Let’s take a look at a few decklists:
 
 <section class="archive-deck" data-deck>
-<h2>Ofelia's Naya Humans</h2>
+<a id="ofelias_naya_humans"></a><h2>Ofelia's Naya Humans</h2>
 <p class="archive-deck-subtitle">Standard – 4–0, Magic Online Daily Event, March 18</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -210,7 +218,7 @@ Ofelia’s Naya Humans deck is similar to the original versions played by Nico C
   
 
 <section class="archive-deck" data-deck>
-<h2>Ztrman's Naya Humans</h2>
+<a id="ztrmans_naya_humans"></a><h2>Ztrman's Naya Humans</h2>
 <p class="archive-deck-subtitle">Standard – 4–0, Magic Online Daily Event, March 18</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -283,7 +291,7 @@ Skullcrack helps alleviate these problems. If you’re confident in your ability
 The next archetype I’m going to look at is Gruul. The original Gruul deck, [Saito Gruul](/en/articles/daily-deck/2013/02-06-mountain-racing), gave a blueprint for one of the most successful aggressive archetypes in *Gatecrash* Standard. The deck is almost entirely red but splashes green with Burning-Tree Emissary, Rootbound Crag, and Stomping Ground for access to Flinthoof Boar and sometimes Domri Rade, Gyre Sage, Rancor, or Ghor-Clan Rampager. The deck functions beautifully as an aggressive strategy and performs well in aggro mirrors thanks to Boros Reckoner. Let’s take a look at some decklists!
 
 <section class="archive-deck" data-deck>
-<h2>zydec0_'s Gruul</h2>
+<a id="zydec_s_gruul"></a><h2>zydec0_'s Gruul</h2>
 <p class="archive-deck-subtitle">Standard – 4–0, Magic Online Daily Event, March 18</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -354,7 +362,7 @@ Zydec0\_’s Gruul deck is more midrange than any of the other aggressive decks 
   
 
 <section class="archive-deck" data-deck>
-<h2>keitattt's Gruul</h2>
+<a id="keitattts_gruul"></a><h2>keitattt's Gruul</h2>
 <p class="archive-deck-subtitle">Standard – 4–0, Magic Online Daily Event, March 18</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -421,7 +429,7 @@ Many players have wanted to play Rancor in their Gruul lists, but the mana alway
   
 
 <section class="archive-deck" data-deck>
-<h2>Scrubaroo's Gruul</h2>
+<a id="scrubaroos_gruul"></a><h2>Scrubaroo's Gruul</h2>
 <p class="archive-deck-subtitle">Standard – 4–0, Magic Online Daily Event, March 18</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -492,7 +500,7 @@ Post-board, this deck gets access to more of the same. Sideboarding in Reckless 
 Finally, we’re going to talk about Mono-Red. Pure Red strategies are often overlooked in a format with such perfect mana, but Mono-Red decks never worry about mana issues and their cards are reasonably well positioned given the current Standard metagame. Let’s take a look at a decklist!
 
 <section class="archive-deck" data-deck>
-<h2>Ashok's Red</h2>
+<a id="ashoks_red"></a><h2>Ashok's Red</h2>
 <p class="archive-deck-subtitle">Standard – Top 8, Magic Online Premier Event, March 17</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

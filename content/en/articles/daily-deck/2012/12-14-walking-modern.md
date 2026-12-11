@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-05-19 03:26:48+00'
   capture_id: 384705
   wayback_url: https://web.archive.org/web/20130519032648id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1125
+- document_id: 0fk77xqq
+  url: https://magic.wizards.com/en/articles/archive/feature/walking-modern-2012-12-14
+  page_key: magic.wizards.com/en/articles/archive/feature/walking-modern-2012-12-14
+  lang: en
+  template: drupal
+  captured_at: '2022-08-18 20:13:07+00'
+  capture_id: 689956
+  wayback_url: https://web.archive.org/web/20220818201307id_/https://magic.wizards.com/en/articles/archive/feature/walking-modern-2012-12-14
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: v5zbs63e
@@ -108,7 +116,7 @@ Collin Morton piloted his take on the Esper Planeswalker strategy to a [Top 8 fi
 
 Batterskull and Lingering Souls can also help that case, of course, but the rest of the deck is aimed at surviving and helping its Planeswalkers survive. Spreading Seas disrupts the mana bases of the popular four- and five-color strategies, as well as hurt individual strategies like Tron or Valakut. Path to Exile and Oust play the role of spot removal while Supreme Verdict does the heavy lifting. All the while, your Planeswalkers are ticking up and looking to go ultimate! 
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="collin_mortons_esper_walkers">
 <h2>Collin Morton's Esper Walkers</h2>
 <p class="archive-deck-subtitle">Modern – Top 8, Grand Prix Toronto</p>
 <div class="archive-deck-lists">

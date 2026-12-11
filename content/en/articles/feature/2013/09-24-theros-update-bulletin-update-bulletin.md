@@ -50,6 +50,14 @@ sources:
   captured_at: '2013-09-29 12:25:23+00'
   capture_id: 172158
   wayback_url: https://web.archive.org/web/20130929122523id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/266b&page=1
+- document_id: 2vjrmy8r
+  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/266b
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/266b
+  lang: en
+  template: aspx
+  captured_at: '2014-04-30 01:30:51+00'
+  capture_id: 598256
+  wayback_url: https://web.archive.org/web/20140430013051id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/266b
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 6283e5fn

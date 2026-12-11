@@ -50,6 +50,14 @@ sources:
   captured_at: '2013-07-07 07:32:44+00'
   capture_id: 590464
   wayback_url: https://web.archive.org/web/20130707073244id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/194
+- document_id: 0qz3me0j
+  url: https://magic.wizards.com/en/articles/archive/feature/known-unknowns-pro-tour-preview-2012-05-07
+  page_key: magic.wizards.com/en/articles/archive/feature/known-unknowns-pro-tour-preview-2012-05-07
+  lang: en
+  template: drupal
+  captured_at: '2022-09-25 10:44:28+00'
+  capture_id: 640134
+  wayback_url: https://web.archive.org/web/20220925104428id_/https://magic.wizards.com/en/articles/archive/feature/known-unknowns-pro-tour-preview-2012-05-07
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: d1zc5k71

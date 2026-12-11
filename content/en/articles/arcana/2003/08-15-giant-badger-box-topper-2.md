@@ -58,6 +58,14 @@ sources:
   captured_at: '2008-05-03 19:24:56+00'
   capture_id: 1881307
   wayback_url: https://web.archive.org/web/20080503192456id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/398
+- document_id: ahq3ax4s
+  url: https://magic.wizards.com/en/articles/archive/arcana/giant-badger-box-topper-2003-08-15
+  page_key: magic.wizards.com/en/articles/archive/arcana/giant-badger-box-topper-2003-08-15
+  lang: en
+  template: drupal
+  captured_at: '2021-11-29 05:40:15+00'
+  capture_id: 167895
+  wayback_url: https://web.archive.org/web/20211129054015id_/https://magic.wizards.com/en/articles/archive/arcana/giant-badger-box-topper-2003-08-15
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: b818z6ce

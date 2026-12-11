@@ -52,6 +52,14 @@ sources:
   captured_at: '2006-09-01 06:53:11+00'
   capture_id: 1335814
   wayback_url: https://web.archive.org/web/20060901065311id_/http://www.wizards.com/default.asp?x=mtgcom/daily/fk3&amp;=RSS-MTGCOM
+- document_id: 25c1j4ev
+  url: https://magic.wizards.com/en/articles/archive/feature/snakes-rule-standard-life-loam-rules-extended-2006-08-30
+  page_key: magic.wizards.com/en/articles/archive/feature/snakes-rule-standard-life-loam-rules-extended-2006-08-30
+  lang: en
+  template: drupal
+  captured_at: '2022-08-13 16:05:13+00'
+  capture_id: 681473
+  wayback_url: https://web.archive.org/web/20220813160513id_/https://magic.wizards.com/en/articles/archive/feature/snakes-rule-standard-life-loam-rules-extended-2006-08-30
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: 09pswbmj
@@ -212,7 +220,7 @@ It seems that a lot of players have read my previous columns, since these result
 Interestingly, *Coldsnap* cards weren't used much. There were only a couple decks that added a *Coldsnap* card: Snakes included Ohran Viper, Erayo Ninja embraced Mishra's Bauble, and a couple Solar Flare decks ran Adarkar Valkyrie. There was only one deck last week that was based around a *Coldsnap* card – Counterbalance – and it wasn't even invented online. Rather, it came out of the Japanese Nationals. The online players caught on pretty fast, though.
 
 <section class="archive-deck" data-deck>
-<h2>Mori Katsuhiro</h2>
+<a id="mori_katsuhiro"></a><h2>Mori Katsuhiro</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -298,7 +306,7 @@ The Green/Black Aggro splashing Demonfire that you saw in the above table was cr
 A couple weeks ago I saw a Mono Green Aggro deck winning a Premier Event. At that time I dismissed it as a fluke. The deck played awful cards such as Skarrgan Pit-Skulk and I did not understand why a Mono Green deck could be better than a Gruul deck. After all, Gruul is Mono Green plus good red cards instead of nonsense such as Skarrgan Pit-Skulk! Last week Mono Green Aggro made another showing in a Premier Event Top 8, at which point I figured the deck might not have been a completely fluke. I sought out the player that had won a Premier Event with the deck a while ago and talked to him about his creation.
 
 <section class="archive-deck" data-deck>
-<h2>JoshuaClaytor, Mono Green Aggro</h2>
+<a id="joshuaclaytor_mono_green_aggro"></a><h2>JoshuaClaytor, Mono Green Aggro</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -370,7 +378,7 @@ Now on to the good news. There was one place left in the world where people did 
 It is now official, Aggro Loam owns the format.
 
 <section class="archive-deck" data-deck>
-<h2>BottomDeck, Aggro Loam</h2>
+<a id="bottomdeck_aggro_loam"></a><h2>BottomDeck, Aggro Loam</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -445,7 +453,7 @@ It is now official, Aggro Loam owns the format.
 Aggro Loam is the best deck in the format by a landslide. I remember that CAL was the best deck eight months ago, and Aggro Loam is its natural improved evolution. Mikeman29, who had won multiple Premier Events with this deck, informed me on the matchups. According to him, Aggro Loam doesn't really have bad matchups with the exception of Heartbeat Storm Combo. Psychatog, and Scepter/Chant are hard to beat game 1, because you have no answer to Psychatog or Isochron Scepter. After sideboard those matchups get a lot better, since you can add Naturalize for Isochron Scepter and Pithing Needle for Psychatog. If you can stop those key cards, you have enough time to easily outdraw them with the Life from the Loam engine. Any aggro deck is pretty easy with the maindeck Lightning Helix and Hierarch to frustrate their burn and it's very hard for them to deal with a fast Seismic Assault. The matchup against Gifts Rock usually goes long and depends on your play skill, but you should be able to beat them more often than not.
 
 <section class="archive-deck" data-deck>
-<h2>prolepsis9, Gifts Rock</h2>
+<a id="prolepsis_gifts_rock"></a><h2>prolepsis9, Gifts Rock</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>

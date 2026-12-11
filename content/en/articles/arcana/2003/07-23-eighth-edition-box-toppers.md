@@ -58,6 +58,14 @@ sources:
   captured_at: '2008-05-03 19:24:00+00'
   capture_id: 1880396
   wayback_url: https://web.archive.org/web/20080503192400id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/385
+- document_id: 673epjrq
+  url: https://magic.wizards.com/en/articles/archive/arcana/box-toppers-2003-07-23
+  page_key: magic.wizards.com/en/articles/archive/arcana/box-toppers-2003-07-23
+  lang: en
+  template: drupal
+  captured_at: '2021-11-29 06:53:30+00'
+  capture_id: 153801
+  wayback_url: https://web.archive.org/web/20211129065330id_/https://magic.wizards.com/en/articles/archive/arcana/box-toppers-2003-07-23
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: v58s253a

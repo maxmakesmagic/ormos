@@ -58,6 +58,14 @@ sources:
   captured_at: '2008-05-03 20:30:44+00'
   capture_id: 1906457
   wayback_url: https://web.archive.org/web/20080503203044id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/850
+- document_id: 5b2rey6h
+  url: https://magic.wizards.com/en/articles/archive/arcana/mad-beetdown-2005-06-27
+  page_key: magic.wizards.com/en/articles/archive/arcana/mad-beetdown-2005-06-27
+  lang: en
+  template: drupal
+  captured_at: '2021-07-25 19:17:33+00'
+  capture_id: 174722
+  wayback_url: https://web.archive.org/web/20210725191733id_/https://magic.wizards.com/en/articles/archive/arcana/mad-beetdown-2005-06-27
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 29mskhnp

@@ -58,6 +58,14 @@ sources:
   captured_at: '2008-06-20 23:06:41+00'
   capture_id: 1854461
   wayback_url: https://web.archive.org/web/20080620230641id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1343
+- document_id: sh4zb1wx
+  url: http://magic.wizards.com/en/articles/archive/theme-decks-2007-05-29
+  page_key: magic.wizards.com/en/articles/archive/theme-decks-2007-05-29
+  lang: en
+  template: drupal
+  captured_at: '2017-08-20 01:47:08+00'
+  capture_id: 1198488
+  wayback_url: https://web.archive.org/web/20170820014708id_/http://magic.wizards.com/en/articles/archive/theme-decks-2007-05-29
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: gba9m21w

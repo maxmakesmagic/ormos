@@ -50,6 +50,14 @@ sources:
   captured_at: '2012-04-11 19:05:11+00'
   capture_id: 361111
   wayback_url: https://web.archive.org/web/20120411190511id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/503
+- document_id: t7rzgk14
+  url: https://magic.wizards.com/en/articles/archive/arcana/dryads-favorite-guy-2010-07-28
+  page_key: magic.wizards.com/en/articles/archive/arcana/dryads-favorite-guy-2010-07-28
+  lang: en
+  template: drupal
+  captured_at: '2022-01-18 07:53:43+00'
+  capture_id: 159177
+  wayback_url: https://web.archive.org/web/20220118075343id_/https://magic.wizards.com/en/articles/archive/arcana/dryads-favorite-guy-2010-07-28
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: z4t57vdm

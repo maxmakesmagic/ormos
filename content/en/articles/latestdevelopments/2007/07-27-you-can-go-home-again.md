@@ -68,6 +68,14 @@ sources:
   captured_at: '2009-06-04 15:32:33+00'
   capture_id: 253202
   wayback_url: https://web.archive.org/web/20090604153233id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/af181&print=true
+- document_id: esm5a2ed
+  url: https://magic.wizards.com/en/articles/archive/you-can-go-home-again-2007-07-27
+  page_key: magic.wizards.com/en/articles/archive/you-can-go-home-again-2007-07-27
+  lang: en
+  template: drupal
+  captured_at: '2022-08-09 10:10:43+00'
+  capture_id: 1244627
+  wayback_url: https://web.archive.org/web/20220809101043id_/https://magic.wizards.com/en/articles/archive/you-can-go-home-again-2007-07-27
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: 29ga75mt

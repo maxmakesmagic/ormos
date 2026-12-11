@@ -58,6 +58,14 @@ sources:
   captured_at: '2008-05-27 20:32:00+00'
   capture_id: 1960018
   wayback_url: https://web.archive.org/web/20080527203200id_/http://www.wizards.com/default.asp?x=mtgcom/daily/mf148
+- document_id: 8w0tbs1p
+  url: https://magic.wizards.com/en/articles/archive/feature/hug-tree-shy-voluptuous-tree-2007-05-31
+  page_key: magic.wizards.com/en/articles/archive/feature/hug-tree-shy-voluptuous-tree-2007-05-31
+  lang: en
+  template: drupal
+  captured_at: '2021-11-28 12:54:06+00'
+  capture_id: 634318
+  wayback_url: https://web.archive.org/web/20211128125406id_/https://magic.wizards.com/en/articles/archive/feature/hug-tree-shy-voluptuous-tree-2007-05-31
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: 39365vhc
@@ -1190,7 +1198,7 @@ My gut reaction to this card is that I am not a fan. I actually think Dryad Arbo
  The dryads of Greek mythology were a shy lot, generally avoiding contact with anyone but the goddess Artemis. In **Magic**, Dryads of many stripes have or convey some kind of evasion... Of this brand of Dryad, Dryad Sophisticate is arguably the strongest, having won a Pro Tour as a key four-of.
 
 <section class="archive-deck" data-deck>
-<h2>Mark Herberholz – Heezy Street</h2>
+<a id="mark_herberholz__heezy_street"></a><h2>Mark Herberholz – Heezy Street</h2>
 <p class="archive-deck-subtitle">Pro Tour-Honolulu 2006</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1269,7 +1277,7 @@ Heartwood Dryad was never a Constructed Tier One player, though she could probab
  Either the strongest or the second strongest of the Dryads, Quirion Dryad is easily the most decorated, and has contributed to numerous winning decks, most recently Steve Sadin's transformative sideboard from Grand Prix Columbus:
 
 <section class="archive-deck" data-deck>
-<h2>Steven Sadin</h2>
+<a id="steven_sadin"></a><h2>Steven Sadin</h2>
 <p class="archive-deck-subtitle">GP Columbus 07 Top 8</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1335,7 +1343,7 @@ Heartwood Dryad was never a Constructed Tier One player, though she could probab
 Quirion Dryad was a Grand Prix superstar in 2002, helping Alan Comer, Brian Kibler, Ben Rubin, and numerous others to top finishes in Miracle Grow, and later sickestever.dec. Probably the most impressive run for the card was in the hands of Alexander Witt, who won a Masters grinder and then won the Nice Masters Series itself with his version of sickestever.dec. Ten straight matches gave Witt $25,000!
 
 <section class="archive-deck" data-deck>
-<h2>Pro Tour Nice Masters: Miracle Gro</h2>
+<a id="pro_tour_nice_masters_miracle_gro"></a><h2>Pro Tour Nice Masters: Miracle Gro</h2>
 <p class="archive-deck-subtitle">Alexander Witt</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1405,7 +1413,7 @@ This deck had only 14 lands, but believe it or not, that was four more than Alan
 Rushwood Legate was a popular anti-blue sideboard card in especially the low-mana StOmPy decks of about 2000-2001. These decks typically played as few as nine lands and went for explosive threats, pressuring the opponent to react to a massive amount of power.
 
 <section class="archive-deck" data-deck>
-<h2>Ben Rubin</h2>
+<a id="ben_rubin"></a><h2>Ben Rubin</h2>
 <p class="archive-deck-subtitle">Stompy</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1476,7 +1484,7 @@ At the risk of stealing a measure of Matt's Vorthos thunder, I prefer the *Seven
   
 
 <section class="archive-deck" data-deck>
-<h2>Nicolai Herzog</h2>
+<a id="nicolai_herzog"></a><h2>Nicolai Herzog</h2>
 <p class="archive-deck-subtitle">Mirrodin Block: Sword Green</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

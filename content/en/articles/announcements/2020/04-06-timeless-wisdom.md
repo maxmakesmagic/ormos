@@ -57,6 +57,22 @@ sources:
   captured_at: '2022-12-07 21:25:15+00'
   capture_id: 144088
   wayback_url: https://web.archive.org/web/20221207212515id_/https://magic.wizards.com/en/news/announcements/timeless-wisdom-2020-04-06?DmR
+- document_id: fndqh4jx
+  url: https://magic.wizards.com/en/articles/archive/news/timeless-wisdom-2020-04-06
+  page_key: magic.wizards.com/en/articles/archive/news/timeless-wisdom-2020-04-06
+  lang: en
+  template: drupal
+  captured_at: '2021-07-31 08:49:17+00'
+  capture_id: 1120087
+  wayback_url: https://web.archive.org/web/20210731084917id_/https://magic.wizards.com/en/articles/archive/news/timeless-wisdom-2020-04-06
+- document_id: fndqh4jx
+  url: https://magic.wizards.com/en/articles/archive/news/timeless-wisdom-2020-04-06?DmR
+  page_key: magic.wizards.com/en/articles/archive/news/timeless-wisdom-2020-04-06?DmR
+  lang: en
+  template: drupal
+  captured_at: '2021-01-16 19:00:00+00'
+  capture_id: 1120091
+  wayback_url: https://web.archive.org/web/20210116190000id_/https://magic.wizards.com/en/articles/archive/news/timeless-wisdom-2020-04-06?DmR
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: rjk87f6w

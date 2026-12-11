@@ -50,6 +50,14 @@ sources:
   captured_at: '2014-02-19 07:23:56+00'
   capture_id: 334156
   wayback_url: https://web.archive.org/web/20140219072356id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1084
+- document_id: 2gkj5nqa
+  url: https://magic.wizards.com/en/articles/archive/feature/magic-gathering-coloring-book-2012-10-18
+  page_key: magic.wizards.com/en/articles/archive/feature/magic-gathering-coloring-book-2012-10-18
+  lang: en
+  template: drupal
+  captured_at: '2022-10-04 23:18:52+00'
+  capture_id: 641903
+  wayback_url: https://web.archive.org/web/20221004231852id_/https://magic.wizards.com/en/articles/archive/feature/magic-gathering-coloring-book-2012-10-18
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: f994cjwx

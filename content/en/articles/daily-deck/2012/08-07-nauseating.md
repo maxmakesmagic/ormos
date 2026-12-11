@@ -49,6 +49,14 @@ sources:
   captured_at: '2012-12-22 20:36:55+00'
   capture_id: 383792
   wayback_url: https://web.archive.org/web/20121222203655id_/http://www.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/deck/1032
+- document_id: mhgcknf4
+  url: https://magic.wizards.com/en/articles/archive/feature/nauseating-2012-08-07
+  page_key: magic.wizards.com/en/articles/archive/feature/nauseating-2012-08-07
+  lang: en
+  template: drupal
+  captured_at: '2022-07-05 20:00:13+00'
+  capture_id: 649469
+  wayback_url: https://web.archive.org/web/20220705200013id_/https://magic.wizards.com/en/articles/archive/feature/nauseating-2012-08-07
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: czm7b3n2
@@ -107,7 +115,7 @@ Ad Nauseam is among the more powerful things you can be doing in Legacy, and Tim
 
 You might be wondering what that win condition is, though, as just drawing a bunch of cards does not win the game by itself. Due to the large amount of free spells and mana created by rituals, the deck ends up playing a ton of spells on the turn it casts Ad Nauseam. This lends itself perfectly to the storm mechanic, as scary as it is, and popular combo finisher Tendrils of Agony. Should plan A go bad, the deck has access to Burning Wish, which opens up a player's sideboard in the middle of the game, inviting a choice of win conditions there, such as Empty the Warrens. The deck has plenty of foils in the metagame, of course, but with high consistency and high speed, Ad Nauseam is one of the defining decks of Legacy.
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="timo_schnemanns_ad_nauseam_tendrils">
 <h2>Timo Schünemann's Ad Nauseam Tendrils</h2>
 <p class="archive-deck-subtitle">Legacy – Winner, Grand Prix Ghent</p>
 <div class="archive-deck-lists">

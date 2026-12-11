@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-07-01 16:08:53+00'
   capture_id: 385400
   wayback_url: https://web.archive.org/web/20130701160853id_/https://www.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/deck/1209
+- document_id: rg1dhhgw
+  url: https://magic.wizards.com/en/articles/archive/feature/costa-rica-2013-04-11
+  page_key: magic.wizards.com/en/articles/archive/feature/costa-rica-2013-04-11
+  lang: en
+  template: drupal
+  captured_at: '2022-05-26 12:03:24+00'
+  capture_id: 616553
+  wayback_url: https://web.archive.org/web/20220526120324id_/https://magic.wizards.com/en/articles/archive/feature/costa-rica-2013-04-11
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 6yvwxxdx
@@ -104,7 +112,7 @@ Intangible Virtue and Sorin, Lord of Innistrad join Doomed Traveler and Lingerin
 Outside of Costa Rica, Brad Nelson himself had success with this deck this weekend in Atlanta, and Jasper Boelens won the WMCQ in the Netherlands with the same deck. So, while very new, this deck already has a substantial pedigree of tournament success, making it a serious deck to consider for the next [World **Magic** Cup Qualifiers on April 20–21](https://web.archive.org/web/20130626034244/https://www.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/worldmagiccup/qualifierlist) . 
 
 <section class="archive-deck" data-deck>
-<h2>Fernando Solorzano's Act 2</h2>
+<a id="fernando_solorzanos_act_"></a><h2>Fernando Solorzano's Act 2</h2>
 <p class="archive-deck-subtitle">Standard—Winner, Costa Rican WMCQ</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

@@ -50,6 +50,14 @@ sources:
   captured_at: '2013-05-23 01:19:17+00'
   capture_id: 333885
   wayback_url: https://web.archive.org/web/20130523011917id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1066
+- document_id: ghmne89v
+  url: https://magic.wizards.com/en/articles/archive/arcana/shocklands-then-and-now-2012-09-24
+  page_key: magic.wizards.com/en/articles/archive/arcana/shocklands-then-and-now-2012-09-24
+  lang: en
+  template: drupal
+  captured_at: '2022-08-13 17:48:54+00'
+  capture_id: 193387
+  wayback_url: https://web.archive.org/web/20220813174854id_/https://magic.wizards.com/en/articles/archive/arcana/shocklands-then-and-now-2012-09-24
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 40b4gbk0

@@ -58,6 +58,14 @@ sources:
   captured_at: '2014-02-17 23:10:02+00'
   capture_id: 598319
   wayback_url: https://web.archive.org/web/20140217231002id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/267b
+- document_id: wv64cve9
+  url: https://magic.wizards.com/en/articles/archive/feature/whos-best-magics-new-top-25-rankings-2013-10-03
+  page_key: magic.wizards.com/en/articles/archive/feature/whos-best-magics-new-top-25-rankings-2013-10-03
+  lang: en
+  template: drupal
+  captured_at: '2021-12-04 00:40:49+00'
+  capture_id: 692887
+  wayback_url: https://web.archive.org/web/20211204004049id_/https://magic.wizards.com/en/articles/archive/feature/whos-best-magics-new-top-25-rankings-2013-10-03
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: 8xec4nba

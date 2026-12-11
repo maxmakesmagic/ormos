@@ -50,6 +50,14 @@ sources:
   captured_at: '2016-05-03 21:01:20+00'
   capture_id: 193600
   wayback_url: https://web.archive.org/web/20160503210120id_/http://magic.wizards.com/en/articles/archive/arcana/silumgars-fancy-jewelry-2015-03-11
+- document_id: y0ws3tsg
+  url: https://magic.wizards.com/en/news/feature/silumgars-fancy-jewelry-2015-03-11
+  page_key: magic.wizards.com/en/news/feature/silumgars-fancy-jewelry-2015-03-11
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 03:15:00+00'
+  capture_id: 192095
+  wayback_url: https://web.archive.org/web/20240518031500id_/https://magic.wizards.com/en/news/feature/silumgars-fancy-jewelry-2015-03-11
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 60ja2hmc

@@ -49,6 +49,14 @@ sources:
   captured_at: '2012-12-20 13:35:50+00'
   capture_id: 383737
   wayback_url: https://web.archive.org/web/20121220133550id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1024
+- document_id: ngd7nz0v
+  url: https://magic.wizards.com/en/articles/archive/feature/spell-summoner-2012-07-26
+  page_key: magic.wizards.com/en/articles/archive/feature/spell-summoner-2012-07-26
+  lang: en
+  template: drupal
+  captured_at: '2022-06-27 17:25:14+00'
+  capture_id: 681986
+  wayback_url: https://web.archive.org/web/20220627172514id_/https://magic.wizards.com/en/articles/archive/feature/spell-summoner-2012-07-26
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: y2zm9n8y
@@ -100,7 +108,7 @@ Adam Prosak can take credit for being just that this week with his new mono-blue
 
 Unlike traditional Delver, Adam's list has a higher concentration of "free" spells in the form of Phyrexian mana cards. This allows Talrand to be cast and then immediately followed up by two to three Drakes, giving you instant card advantage. With twenty-four instants and sorceries in the deck, Auger of Bolas, Snapcaster Mage, Delver of Secrets, and Talrand all have plenty of fodder to excel, and then the deck looks to ride tempo from there. I would not be surprised if a lot of variants on the Talrand, Sky Summoner deck begin showing up in competitive play, though, so get out there and tinker!
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="adam_prosaks_mono-blue_delver">
 <h2>Adam Prosak's Mono-Blue Delver</h2>
 <p class="archive-deck-subtitle">Standard – StarCityGames Open, St. Louis</p>
 <div class="archive-deck-lists">

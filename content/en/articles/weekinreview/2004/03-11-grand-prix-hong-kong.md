@@ -50,6 +50,14 @@ sources:
   captured_at: '2005-03-02 19:58:26+00'
   capture_id: 1932543
   wayback_url: https://web.archive.org/web/20050302195826id_/http://www.wizards.com/default.asp?x=mtgcom/daily/ash5
+- document_id: trpt5s3j
+  url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-hong-kong-2004-03-11
+  page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-hong-kong-2004-03-11
+  lang: en
+  template: drupal
+  captured_at: '2022-08-08 05:09:33+00'
+  capture_id: 630922
+  wayback_url: https://web.archive.org/web/20220808050933id_/https://magic.wizards.com/en/articles/archive/feature/grand-prix-hong-kong-2004-03-11
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: bwprrhhq
@@ -998,7 +1006,7 @@ After eight rounds of sealed deck play, rookie of the year Masashi Ooiso, eventu
 After a day of drafting, a top 8 emerged that included some well known players such as Ooiso, Olivier Ruel and Gabe Walls. It was Malaysia's Chuen Hwa Tan who took home the trophy, defeating Olivier Ruel in the finals (yet another addition to the Curse of the French where they keep finishing second in many recent **Magic** events!). While Ruel drafted a solid red-green deck featuring such bombs as Grab the Reins and Detonate, Tan went after the somewhat underdrafted black cards, building a black-white deck with Leonin Abunas, Essence Drain, and multiple Irradiates. Although he only had a handful of artifacts to take advantage of some of his bombs, Tan's deck seems to have come together in the three matches to earn him a victory. Here are the two decks from the finals:
 
 <section class="archive-deck" data-deck>
-<h2>Chuen Hwa Tan</h2>
+<a id="chuen_hwa_tan"></a><h2>Chuen Hwa Tan</h2>
 <p class="archive-deck-subtitle">Grand Prix Hong Kong 2004 Top 8</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1078,7 +1086,7 @@ After a day of drafting, a top 8 emerged that included some well known players s
 
 
 <section class="archive-deck" data-deck>
-<h2>Olivier Ruel</h2>
+<a id="olivier_ruel"></a><h2>Olivier Ruel</h2>
 <p class="archive-deck-subtitle">Grand Prix Hong Kong 2004 Top 8</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1163,7 +1171,7 @@ Pro Tour: Kobe may have been all about the Block format, but the Last Chance Qua
 Surprisingly, the top 8 field looked much like the preview of the Pro Tour that was about to begin the next day. The word of the day was Ravager Affinity. Five out of eight decks pursued the Affinity strategy. One of those five was particularly original and it is my belief that this variant of the archetype will flourish in the coming weeks and definitely make its mark at Regionals. I am talking about Hajime Fujii's Affinity deck which included a single copy of Brain Freeze and featured the Genesis Chamber, Skullclamp, Auriok Steelshaper combo. 
 
 <section class="archive-deck" data-deck>
-<h2>Hajime Fujii</h2>
+<a id="hajime_fujii"></a><h2>Hajime Fujii</h2>
 <p class="archive-deck-subtitle">Top 4 Last Chance Qualifier - Pro Tour Kobe - Skull Clump</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

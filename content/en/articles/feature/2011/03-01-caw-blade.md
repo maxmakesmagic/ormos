@@ -50,6 +50,14 @@ sources:
   captured_at: '2024-05-18 04:00:21+00'
   capture_id: 166825
   wayback_url: https://web.archive.org/web/20240518040021id_/https://magic.wizards.com/en/news/feature/caw-blade-2011-03-01
+- document_id: tw51cd8e
+  url: http://magic.wizards.com/en/articles/archive/feature/caw-blade-2011-03-01
+  page_key: magic.wizards.com/en/articles/archive/feature/caw-blade-2011-03-01
+  lang: en
+  template: drupal
+  captured_at: '2017-08-17 18:01:05+00'
+  capture_id: 613546
+  wayback_url: https://web.archive.org/web/20170817180105id_/http://magic.wizards.com/en/articles/archive/feature/caw-blade-2011-03-01
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 3kgadxwt

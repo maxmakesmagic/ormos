@@ -50,6 +50,14 @@ sources:
   captured_at: '2006-06-28 22:22:50+00'
   capture_id: 1945529
   wayback_url: https://web.archive.org/web/20060628222250id_/http://wizards.com/default.asp?x=mtgcom/daily/bs14
+- document_id: 6z0w4m36
+  url: https://magic.wizards.com/en/articles/archive/feature/saviors-release-events-2005-06-23
+  page_key: magic.wizards.com/en/articles/archive/feature/saviors-release-events-2005-06-23
+  lang: en
+  template: drupal
+  captured_at: '2022-01-29 00:38:26+00'
+  capture_id: 666098
+  wayback_url: https://web.archive.org/web/20220129003826id_/https://magic.wizards.com/en/articles/archive/feature/saviors-release-events-2005-06-23
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 2hkph37b
@@ -399,7 +407,7 @@ render_recovery:
 ---
 * * *
 
-[![](http://wizards.com/regionals/images/regionals.gif)](https://web.archive.org/web/20060706130327/http://www.wizards.com/default.asp?x=events/magic/regionals)Many of you might be heading out for [the Regional Championships](https://web.archive.org/web/20060614225316/http://www.wizards.com/default.asp?x=events/regionals/us) this Saturday. I'm hoping to do the same (provided I can catch a ride). If any of you attend the Mid Atlantic Regionals at the University of Maryland, come by and say hello, wish me luck and a happy birthday!
+[![](https://i.ormos.uk/d2/7f/d27f5368c08878c0274dd30aef983092bec46c30e5c324c47337fb83c4ca4941.gif)](https://web.archive.org/web/20060706130327/http://www.wizards.com/default.asp?x=events/magic/regionals)Many of you might be heading out for [the Regional Championships](https://web.archive.org/web/20060614225316/http://www.wizards.com/default.asp?x=events/regionals/us) this Saturday. I'm hoping to do the same (provided I can catch a ride). If any of you attend the Mid Atlantic Regionals at the University of Maryland, come by and say hello, wish me luck and a happy birthday!
 
 Once you get back from a day full of **Magic** fun (and if you're lucky, an invite to Nationals for your trouble), you'll get a full day's rest before Monday rolls around. What happens Monday? *Saviors of Kamigawa* releases on ***Magic** Online* Monday, that's what! It becomes available to buy from the ***Magic** Online* Store, and it becomes legal in all casual rooms and constructed queues. You can bet trading for the rares that made appearances at Regionals will be red *hot*! 
 
@@ -457,7 +465,7 @@ One approach that sprung to my mind though is some of the recent red cards that 
 
 The “drawback” of the Oni can be used as a positive thing as well, by bouncing and replaying a spirit in order to charge up the Bandit or reuse the Kirin. You can also bounce back the flipped Bandit in order to replay it and accumulate ki counters. I added Genesis Chambers to the deck in order to give you a buffer creature in case you don't want to bounce one of your other creatures back to your hand. It's also nice that these tokens can attack along with the creature you just summoned that triggered the Chambers.
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="avatar__oni_of_wild_places">
 <h2>Avatar – Oni of Wild Places</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -510,7 +518,7 @@ Then I started thinking about Arcbound artifact creatures, since the +1/+1 count
 
 I thought it would be fun to finish things off with Eater of Days. Sure, you're going to lose your next two turns, but assuming you have two or four (or more) mana available when you cast it, simply clone the Eater a few times with whatever you already have in play and swing with 9/8 flying, trampling, monsters that may have a couple +1/+1 counters too! Your opponent can't take advantage of the extra turns if he's dead.
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="avatar_-_sakashima_the_impostor">
 <h2>Avatar - Sakashima, the Impostor</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

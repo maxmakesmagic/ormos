@@ -49,6 +49,14 @@ sources:
   captured_at: '2016-07-17 01:54:23+00'
   capture_id: 278636
   wayback_url: https://web.archive.org/web/20160717015423id_/http://magic.wizards.com/en/articles/archive/daily-deck/modern-mono-blue-turns-2015-11-20
+- document_id: tkndwxee
+  url: https://magic.wizards.com/en/news/feature/modern-mono-blue-turns-2015-11-20
+  page_key: magic.wizards.com/en/news/feature/modern-mono-blue-turns-2015-11-20
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 03:11:41+00'
+  capture_id: 187814
+  wayback_url: https://web.archive.org/web/20240518031141id_/https://magic.wizards.com/en/news/feature/modern-mono-blue-turns-2015-11-20
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: kzx1q85y

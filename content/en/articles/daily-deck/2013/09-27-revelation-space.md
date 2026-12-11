@@ -49,6 +49,14 @@ sources:
   captured_at: '2014-02-18 20:40:52+00'
   capture_id: 386583
   wayback_url: https://web.archive.org/web/20140218204052id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1330
+- document_id: 1wpay283
+  url: https://magic.wizards.com/en/articles/archive/feature/revelation-space-2013-09-27
+  page_key: magic.wizards.com/en/articles/archive/feature/revelation-space-2013-09-27
+  lang: en
+  template: drupal
+  captured_at: '2022-08-07 15:58:47+00'
+  capture_id: 663944
+  wayback_url: https://web.archive.org/web/20220807155847id_/https://magic.wizards.com/en/articles/archive/feature/revelation-space-2013-09-27
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: xq75e1tv
@@ -107,7 +115,7 @@ The ugly business of actually winning the game is left in the hands of Planeswal
 
 Mutavault is a land I'd look at adding, because I do think the mana will still be acceptable, and because the deck is already paying for Azorius Guildgate. If you are going to go that far, you might as well get some more value lands into the deck. 
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="josh_silvestris_uw_control">
 <h2>Josh Silvestri's UW Control</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">

@@ -50,6 +50,14 @@ sources:
   captured_at: '2007-10-10 10:56:30+00'
   capture_id: 1950759
   wayback_url: https://web.archive.org/web/20071010105630id_/http://www.wizards.com/default.asp?x=mtgcom/daily/fk34
+- document_id: 1bvamcaz
+  url: https://magic.wizards.com/en/articles/archive/feature/rogue-decks-bind-2007-04-11
+  page_key: magic.wizards.com/en/articles/archive/feature/rogue-decks-bind-2007-04-11
+  lang: en
+  template: drupal
+  captured_at: '2022-08-12 12:55:05+00'
+  capture_id: 664334
+  wayback_url: https://web.archive.org/web/20220812125505id_/https://magic.wizards.com/en/articles/archive/feature/rogue-decks-bind-2007-04-11
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: xs9zet8p
@@ -596,7 +604,7 @@ Yes, people will always show up with red decks aiming to attack you with little 
 I am bringing this up in order to explain the recent popularity surge of R/G Aggro. The deck took a while to catch on, but recently we have been able to observe its power quite often. Red-green is the smart choice in the current environment, and most players run a version that is roughly identical to Katsuhiro Ide's Grand Prix – Kyoto Top 8 decklist.
 
 <section class="archive-deck" data-deck>
-<h2>R/G Aggro</h2>
+<a id="rg_aggro"></a><h2>R/G Aggro</h2>
 <p class="archive-deck-subtitle">By Katsuhiro Ide</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -669,7 +677,7 @@ Of course, not everyone likes netdecking. It is a somewhat unoriginal approach t
 Spencer A. showed me his Stormbind-centric deck at a Grand Prix recently, and it looked like a good attempt at abusing an interesting mechanic, certainly worth showing in my article. We always need some rogue ideas.
 
 <section class="archive-deck" data-deck>
-<h2>G/R/W Stormbind</h2>
+<a id="grw_stormbind"></a><h2>G/R/W Stormbind</h2>
 <p class="archive-deck-subtitle">By Spencer Assiff</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

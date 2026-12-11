@@ -50,6 +50,14 @@ sources:
   captured_at: '2007-03-10 21:21:17+00'
   capture_id: 1950708
   wayback_url: https://web.archive.org/web/20070310212117id_/http://www.wizards.com/default.asp?x=mtgcom/daily/fk28b
+- document_id: 8eb9xgne
+  url: https://magic.wizards.com/en/articles/archive/feature/affinitys-reign-2007-02-28-0
+  page_key: magic.wizards.com/en/articles/archive/feature/affinitys-reign-2007-02-28-0
+  lang: en
+  template: drupal
+  captured_at: '2022-08-16 20:09:45+00'
+  capture_id: 603561
+  wayback_url: https://web.archive.org/web/20220816200945id_/https://magic.wizards.com/en/articles/archive/feature/affinitys-reign-2007-02-28-0
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 112af2rv
@@ -649,7 +657,7 @@ Surprise, surprise, Affinity is still the best. Affinity has kept the number one
 Oh well. For the few people who still like online Extended, here is what a typical Affinity version looks like nowadays (like you didn't know, unless you had been hiding under a rock the past years):
 
 <section class="archive-deck" data-deck>
-<h2>Affinity</h2>
+<a id="affinity"></a><h2>Affinity</h2>
 <p class="archive-deck-subtitle">Extended</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -706,7 +714,7 @@ If the opposing deck can fend off these ridiculously fast draws, that doesn't me
 The second most popular online Extended deck is more or less built to exclusively beat Affinity. Here is a common version of the affectionately called "Spree of Hate" deck:
 
 <section class="archive-deck" data-deck>
-<h2>Spree of Hate</h2>
+<a id="spree_of_hate"></a><h2>Spree of Hate</h2>
 <p class="archive-deck-subtitle">Extended</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -762,7 +770,7 @@ Strangely enough, though, games against a solid Affinity player are never an utt
 This month's third most popular online deck is an old favorite that has resurfaced lately: Tomborid. It is actually like an anti-anti-Affinity deck, because it tends to do very well against the Spree of Hate decks floating around. 
 
 <section class="archive-deck" data-deck>
-<h2>Tomborid</h2>
+<a id="tomborid"></a><h2>Tomborid</h2>
 <p class="archive-deck-subtitle">Extended</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -828,7 +836,7 @@ I'd like to take this moment to congratulate Kenji Tsumura, the winner of last w
 Tribal Wars is a casual **Magic** *Online* format that emphasizes creature combat: One-third of every deck must be of a single creature type. A Classic Tribal Wars 4x Premier Event took place last weekend, so I figured it would be nice to bring coverage. After 11 grueling rounds, FakeShaver was the winner. This up-and-coming **Magic** *Online* superstar took the tournament by storm with his Wizards deck.
 
 <section class="archive-deck" data-deck>
-<h2>Tribal Wizards</h2>
+<a id="tribal_wizards"></a><h2>Tribal Wizards</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>

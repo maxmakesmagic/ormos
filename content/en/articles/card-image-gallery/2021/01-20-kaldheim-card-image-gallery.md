@@ -49,6 +49,38 @@ sources:
   captured_at: '2024-05-18 02:13:26+00'
   capture_id: 157458
   wayback_url: https://web.archive.org/web/20240518021326id_/https://magic.wizards.com/en/news/card-image-gallery/kaldheim-card-image-gallery
+- document_id: p01402ya
+  url: https://magic.wizards.com/en/articles/archive/card-image-gallery/kaldheim?d
+  page_key: magic.wizards.com/en/articles/archive/card-image-gallery/kaldheim?d
+  lang: en
+  template: drupal
+  captured_at: '2022-11-09 16:35:55+00'
+  capture_id: 247781
+  wayback_url: https://web.archive.org/web/20221109163555id_/https://magic.wizards.com/en/articles/archive/card-image-gallery/kaldheim?d
+- document_id: p01402ya
+  url: https://magic.wizards.com//en/articles/archive/card-image-gallery/kaldheim
+  page_key: magic.wizards.com//en/articles/archive/card-image-gallery/kaldheim
+  lang: en
+  template: drupal
+  captured_at: '2020-12-17 10:35:47+00'
+  capture_id: 247719
+  wayback_url: https://web.archive.org/web/20201217103547id_/https://magic.wizards.com//en/articles/archive/card-image-gallery/kaldheim
+- document_id: p01402ya
+  url: https://magic.wizards.com/en/articles/archive/card-image-gallery/kaldheim
+  page_key: magic.wizards.com/en/articles/archive/card-image-gallery/kaldheim
+  lang: en
+  template: drupal
+  captured_at: '2022-01-23 22:28:37+00'
+  capture_id: 247744
+  wayback_url: https://web.archive.org/web/20220123222837id_/https://magic.wizards.com/en/articles/archive/card-image-gallery/kaldheim
+- document_id: p01402ya
+  url: https://magic.wizards.com/en/articles/archive/card-image-gallery/kaldheim?src=arena
+  page_key: magic.wizards.com/en/articles/archive/card-image-gallery/kaldheim?src=arena
+  lang: en
+  template: drupal
+  captured_at: '2021-03-07 12:46:56+00'
+  capture_id: 247783
+  wayback_url: https://web.archive.org/web/20210307124656id_/https://magic.wizards.com/en/articles/archive/card-image-gallery/kaldheim?src=arena
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: xbnfjct7

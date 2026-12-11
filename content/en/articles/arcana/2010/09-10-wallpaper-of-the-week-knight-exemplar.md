@@ -50,6 +50,14 @@ sources:
   captured_at: '2013-09-05 23:13:47+00'
   capture_id: 362369
   wayback_url: https://web.archive.org/web/20130905231347id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/535
+- document_id: j177540z
+  url: https://magic.wizards.com/en/articles/archive/feature/wallpaper-week-knight-exemplar-2010-09-10
+  page_key: magic.wizards.com/en/articles/archive/feature/wallpaper-week-knight-exemplar-2010-09-10
+  lang: en
+  template: drupal
+  captured_at: '2022-01-29 11:16:10+00'
+  capture_id: 690256
+  wayback_url: https://web.archive.org/web/20220129111610id_/https://magic.wizards.com/en/articles/archive/feature/wallpaper-week-knight-exemplar-2010-09-10
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: ew49vg16

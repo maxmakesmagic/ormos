@@ -49,6 +49,14 @@ sources:
   captured_at: '2014-05-01 07:54:02+00'
   capture_id: 393561
   wayback_url: https://web.archive.org/web/20140501075402id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/979
+- document_id: qwvqyer6
+  url: https://magic.wizards.com/en/articles/archive/feature/mimeoplasm-commander-2012-05-24
+  page_key: magic.wizards.com/en/articles/archive/feature/mimeoplasm-commander-2012-05-24
+  lang: en
+  template: drupal
+  captured_at: '2021-05-01 18:06:44+00'
+  capture_id: 647003
+  wayback_url: https://web.archive.org/web/20210501180644id_/https://magic.wizards.com/en/articles/archive/feature/mimeoplasm-commander-2012-05-24
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 8g6db2de
@@ -162,7 +170,7 @@ Of course, in a pinch, the deck can just end games. Searching up Lord of Extinct
 The Mimeoplasm is a lot of fun to play, and Sheldon's version is no exception. Take a look at his decklist, and, if you want to read it in action, go [check out his article](http://www.starcitygames.com/magic/commander/24106_The_Mimeoplasm_PlayByPlay.html) where he details how a game played out!
 
 <section class="archive-deck" data-deck>
-<h2>Sheldon Menery's The Mimeoplasm Commander</h2>
+<a id="sheldon_menerys_the_mimeoplasm_commander"></a><h2>Sheldon Menery's The Mimeoplasm Commander</h2>
 <p class="archive-deck-subtitle">Commander – The Mimeoplasm</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

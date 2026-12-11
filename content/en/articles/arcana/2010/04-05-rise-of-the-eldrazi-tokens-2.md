@@ -50,6 +50,14 @@ sources:
   captured_at: '2012-02-10 09:23:47+00'
   capture_id: 359396
   wayback_url: https://web.archive.org/web/20120210092347id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/421
+- document_id: fc94gzck
+  url: https://magic.wizards.com/en/articles/archive/arcana/rise-eldrazi-tokens-2010-04-05
+  page_key: magic.wizards.com/en/articles/archive/arcana/rise-eldrazi-tokens-2010-04-05
+  lang: en
+  template: drupal
+  captured_at: '2022-05-26 18:45:53+00'
+  capture_id: 190969
+  wayback_url: https://web.archive.org/web/20220526184553id_/https://magic.wizards.com/en/articles/archive/arcana/rise-eldrazi-tokens-2010-04-05
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: jd4ay05y

@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-05-18 13:23:10+00'
   capture_id: 383612
   wayback_url: https://web.archive.org/web/20130518132310id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1009
+- document_id: vdx9ygwm
+  url: https://magic.wizards.com/en/articles/archive/feature/teysa-tokens-2012-07-05
+  page_key: magic.wizards.com/en/articles/archive/feature/teysa-tokens-2012-07-05
+  lang: en
+  template: drupal
+  captured_at: '2022-08-08 11:23:11+00'
+  capture_id: 686271
+  wayback_url: https://web.archive.org/web/20220808112311id_/https://magic.wizards.com/en/articles/archive/feature/teysa-tokens-2012-07-05
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 7f8ey3hp
@@ -152,7 +160,7 @@ Early in 2009, fresh off of a win in [Pro Tour Berlin](/en/events/2008/ptber08/l
 
 Remember, in Commander, you cannot have two copies of any card other than a basic land, so some of the synergies of this list might be difficult to assemble, but they are cool nonetheless! Cathars' Crusade plus Increasing Devotion? Yea, that translates into a ton of giant guys! What cool synergies can you find? Check out the full article and transformation where Cassidy covers everything in much more depth [here](http://www.starcitygames.com/magic/commander/24400-Dear-Azami-Why-Teysa-Hates-Peacocks.html).
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="cassidy_mcauliffes_teysa_tokens">
 <h2>Cassidy McAuliffe's Teysa Tokens</h2>
 <p class="archive-deck-subtitle">Commander – Teysa, Orzhov Scion</p>
 <div class="archive-deck-lists">

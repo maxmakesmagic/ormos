@@ -50,6 +50,14 @@ sources:
   captured_at: '2007-10-18 17:54:13+00'
   capture_id: 1950891
   wayback_url: https://web.archive.org/web/20071018175413id_/http://wizards.com/default.asp?x=mtgcom/daily/fk40
+- document_id: fxzc9x68
+  url: https://magic.wizards.com/en/articles/archive/feature/full-plate-2007-05-23
+  page_key: magic.wizards.com/en/articles/archive/feature/full-plate-2007-05-23
+  lang: en
+  template: drupal
+  captured_at: '2022-08-16 18:41:29+00'
+  capture_id: 628067
+  wayback_url: https://web.archive.org/web/20220816184129id_/https://magic.wizards.com/en/articles/archive/feature/full-plate-2007-05-23
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: yc1dhkx5
@@ -1186,7 +1194,7 @@ The Top 8 of the 4x Premier Event that was held last weekend consisted of three 
 After the dust settled, only two players were left (they eventually split the finals): a white-red-black Sliver deck and the white-green-blue Elves deck. These are their decklists:
 
 <section class="archive-deck" data-deck>
-<h2>W/R/B Tribal Slivers</h2>
+<a id="wrb_tribal_slivers"></a><h2>W/R/B Tribal Slivers</h2>
 <p class="archive-deck-subtitle">Played by Pumbles Mumbles</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1241,7 +1249,7 @@ Pumbles Mumbles played an assortment of direct damage cards to give it the typic
 I think that by making these changes you will arrive at a well-tuned Sliver deck, and it might be the best deck around. However, it is beatable, and I think the following deck stands a good chance against it. 
 
 <section class="archive-deck" data-deck>
-<h2>G/W/U Elves</h2>
+<a id="gwu_elves"></a><h2>G/W/U Elves</h2>
 <p class="archive-deck-subtitle">Played by TheGodfather1</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1300,8 +1308,8 @@ Dragonstorm is still king, as it has been for a while now. It is simply the most
 
 The latest new Standard tech (good for 7%) is blue-red and plays Seething Song, Lotus Bloom, Rite of Flame, Remand, and Sleight of Hand. However, it does not *run* Dragonstorm. Instead, it aims to win with a bazillion goblin tokens. This is a sample Premier Event–winning decklist of this new archetype.
 
-<section class="archive-deck" data-deck>
-<h2>UR Perilous Storm</h2>
+<section class="archive-deck" data-deck id="ur_perilous_storm_by_tulio_jaudy">
+<h2>UR Perilous Storm by Tulio Jaudy</h2>
 <p class="archive-deck-subtitle">By Tulio_Jaudy</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1407,7 +1415,7 @@ Starting hand size = 8
 ![3 Mana](https://i.ormos.uk/7f/5d/7f5d2f1e55eaa9d19a9a23027b63bfbb5b39dbf8642160dda1a477a03df23a6a.gif), Discard a card: Copy three sorcery cards chosen at random. You may play one of the copies without paying its mana cost. Play this ability only any time you could play a sorcery.
 
 <section class="archive-deck" data-deck>
-<h2>Jhoira of the Ghitu Deck</h2>
+<a id="jhoira_of_the_ghitu_deck"></a><h2>Jhoira of the Ghitu Deck</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -1462,7 +1470,7 @@ Starting hand size = 7
   
 
 <section class="archive-deck" data-deck>
-<h2>Heartwood Storyteller Deck</h2>
+<a id="heartwood_storyteller_deck"></a><h2>Heartwood Storyteller Deck</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>

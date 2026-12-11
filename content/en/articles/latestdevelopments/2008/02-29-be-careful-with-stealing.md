@@ -76,6 +76,14 @@ sources:
   captured_at: '2022-01-27 01:52:00+00'
   capture_id: 718261
   wayback_url: https://web.archive.org/web/20220127015200id_/https://magic.wizards.com/en/articles/archive/latest-developments/be-careful-stealing-2008-02-29
+- document_id: m0mya36e
+  url: https://magic.wizards.com/en/articles/archive/be-careful-stealing-2008-02-29
+  page_key: magic.wizards.com/en/articles/archive/be-careful-stealing-2008-02-29
+  lang: en
+  template: drupal
+  captured_at: '2022-08-16 02:20:59+00'
+  capture_id: 226166
+  wayback_url: https://web.archive.org/web/20220816022059id_/https://magic.wizards.com/en/articles/archive/be-careful-stealing-2008-02-29
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: 6nbh03rn
@@ -700,7 +708,7 @@ Let me be clear: I know lots of people also enjoy casting powerful Control Magic
 Paul Cheon won the Extended [Grand Prix–Vancouver](/en/events/2008/gpvan08/cheon-conquers-canada) last weekend with this deck:
 
 <section class="archive-deck" data-deck>
-<h2>Paul Cheon</h2>
+<a id="paul_cheon"></a><h2>Paul Cheon</h2>
 <p class="archive-deck-subtitle">2008 GP Vancouver - Top 8</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

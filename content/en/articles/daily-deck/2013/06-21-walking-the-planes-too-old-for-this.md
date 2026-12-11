@@ -49,23 +49,27 @@ sources:
   captured_at: '2021-10-24 13:52:34+00'
   capture_id: 285020
   wayback_url: https://web.archive.org/web/20211024135234id_/https://magic.wizards.com/en/articles/archive/daily-deck/walking-planes-too-old-2013-06-20
-source_selection: The catalog's primary source rendered.
+- document_id: qam16jz1
+  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/252wtp
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/252wtp
+  lang: en
+  template: aspx
+  captured_at: '2014-02-18 19:34:35+00'
+  capture_id: 595801
+  wayback_url: https://web.archive.org/web/20140218193435id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/252wtp
+source_selection: Use the archived capture with more complete content and retain the matching sources.
 archive_source:
-  document_id: 30s62y3w
-  capture_id: 285020
-  url: https://magic.wizards.com/en/articles/archive/daily-deck/walking-planes-too-old-2013-06-20
-  wayback_url: https://web.archive.org/web/20211024135234id_/https://magic.wizards.com/en/articles/archive/daily-deck/walking-planes-too-old-2013-06-20
-  captured_at: '2021-10-24 13:52:34+00'
-  template: drupal
-  sha256: e830f5397b8bc821b0197e850c4f55da41f821741ba4a274213bc258366c1b7b
+  document_id: qam16jz1
+  capture_id: 595801
+  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/252wtp
+  wayback_url: https://web.archive.org/web/20140218193435id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/252wtp
+  captured_at: '2014-02-18 19:34:35+00'
+  template: aspx
+  sha256: fac100f40ff4ef2f452e0bba6dc357691ceaf1c5c56c01b753110ead29268254
 render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 - code: unsupported_embedded_media
   element: object
-  target: http://www.youtube.com/v/g8yvaUxgH-o?version=3amp;amp;hl=en_USamp;amp;rel=0
+  target: http://www.youtube.com/v/g8yvaUxgH-o?version=3&amp;hl=en_US&amp;rel=0
   reason: The preview omitted this legacy embedded object.
   occurrences: 1
 ---
@@ -79,21 +83,23 @@ Follow Walking the Planes on Twitter ([@WalkThePlanes](https://twitter.com/walkt
 
   
 
-![](http://archive.wizards.com/mtg/images/widgets/storelocator/SmallStoreLocator_Background_Left.png)
+![](https://i.ormos.uk/0d/4d/0d4df1c86071a2369ed32d2ce0f183a1e651fa13b450a88aabd3ff47a77244e5.png)
 
-![](http://archive.wizards.com/mtg/images/widgets/storelocator/EN_SmallStoreLocatorGOText.png)
+![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png) 
 
-![](http://media.wizards.com/images/magic/daily/footers/DGM/EN_DGM_ArticleFooter_FNM_Top.jpg)
+![](http://media.wizards.com/images/magic/daily/footers/DGM/EN_DGM_ArticleFooter_FNM_Top.jpg) 
 
-[![](http://media.wizards.com/images/magic/daily/footers/DGM/EN_DGM_ArticleFooter_FNM_Button01_Static.jpg)](https://web.archive.org/web/20130621000000/http://staging.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/dragonsmaze/productinfo)[![](http://media.wizards.com/images/magic/daily/footers/DGM/EN_DGM_ArticleFooter_FNM_Button02_Static.jpg)](https://web.archive.org/web/20130621000000/http://staging.wizards.com/Magic/TCG/article.aspx?x=mtg/tcg/dragonsmaze/cig)
+[![](http://media.wizards.com/images/magic/daily/footers/DGM/EN_DGM_ArticleFooter_FNM_Button01_Static.jpg)](https://web.archive.org/web/20130621000000/http://staging.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/dragonsmaze/productinfo) [![](http://media.wizards.com/images/magic/daily/footers/DGM/EN_DGM_ArticleFooter_FNM_Button02_Static.jpg)](https://web.archive.org/web/20130621000000/http://staging.wizards.com/Magic/TCG/article.aspx?x=mtg/tcg/dragonsmaze/cig) 
 
   
   
 
-![Nathan Holt and Shawn Kornhauser](http://archive.wizards.com/magic/images/mtgcom/authorpics/authorpic_nathanholtandshawnkornhauser.jpg)**Nathan Holt and Shawn Kornhauser**  
-[@WalkThePlanes](https://twitter.com/WalkThePlanes)  
-  
-  
-[Author Archive](https://web.archive.org/web/20130621000000/https://magic.wizards.com/Magic/Magazine/Archive.aspx?author=Nathan%20Holt%20and%20Shawn%20Kornhauser)  
+![Nathan Holt and Shawn Kornhauser](https://i.ormos.uk/f4/bb/f4bb382501e4a3704eb00763ebb4da231d6187878cf4f3d2d5c8c31beadbd794.jpg "Nathan Holt and Shawn Kornhauser")
 
-Nathan Holt and Shawn Kornhauser are "hardcore casual" **Magic** players exploring the rich tapestry of the ever-expanding Multiverse. As a team, they've co-produced several experimental independent films, and Walking the Planes is their biggest, baddest effort to date.
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <b>Nathan Holt and Shawn Kornhauser</b>&#10;        <br>&#10;        <a href="https://twitter.com/walktheplanes">@WalkThePlanes</a>&#10;        <br>&#10;      </td>&#10;      <td>&#10;        <br>&#10;        <br>&#10;        <a href="https://web.archive.org/web/20130621000000/http://www.wizards.com/magic/magazine/archive.aspx?author=nathan%20holt%20and%20shawn%20kornhauser">Author Archive</a>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+
+  
+
+Nathan Holt and Shawn Kornhauser are "hardcore casual" **Magic** players exploring the rich tapestry of the ever-expanding Multiverse. As a team, they've co-produced several experimental independent films, and Walking the Planes is their biggest, baddest effort to date. 
+
+ 

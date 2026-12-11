@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-01-23 13:03:18+00'
   capture_id: 393411
   wayback_url: https://web.archive.org/web/20130123130318id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/961
+- document_id: 9k5cqp59
+  url: https://magic.wizards.com/en/articles/archive/feature/tibalt-burning-vengeance-2012-04-30
+  page_key: magic.wizards.com/en/articles/archive/feature/tibalt-burning-vengeance-2012-04-30
+  lang: en
+  template: drupal
+  captured_at: '2021-10-24 20:14:05+00'
+  capture_id: 686819
+  wayback_url: https://web.archive.org/web/20211024201405id_/https://magic.wizards.com/en/articles/archive/feature/tibalt-burning-vengeance-2012-04-30
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: en0are18
@@ -100,7 +108,7 @@ Once your graveyard is stocked, Burning Vengeance starts looking extremely dange
 If Burning Vengeance isn't your style, check out Christopher's article for more takes on Tibalt. Otherwise, make sure to check out the decklist below—and don't miss Daily Decks all this week as we look over decks featuring *Avacyn Restored* cards!
 
 <section class="archive-deck" data-deck>
-<h2>Christopher Morris-Lent's Die Hard with a Vengeance</h2>
+<a id="christopher_morris-lents_die_hard_with_a_vengeance"></a><h2>Christopher Morris-Lent's Die Hard with a Vengeance</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

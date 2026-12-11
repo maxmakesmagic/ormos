@@ -66,6 +66,14 @@ sources:
   captured_at: '2008-05-25 18:48:29+00'
   capture_id: 1960855
   wayback_url: https://web.archive.org/web/20080525184829id_/http://www.wizards.com/default.asp?x=mtgcom/daily/mf199
+- document_id: 9y3yhw1p
+  url: https://magic.wizards.com/en/articles/archive/making-metagame-2008-05-22
+  page_key: magic.wizards.com/en/articles/archive/making-metagame-2008-05-22
+  lang: en
+  template: drupal
+  captured_at: '2021-12-01 19:29:50+00'
+  capture_id: 939869
+  wayback_url: https://web.archive.org/web/20211201192950id_/https://magic.wizards.com/en/articles/archive/making-metagame-2008-05-22
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: 7kpzy0sh
@@ -1168,7 +1176,7 @@ While Faeries is generally considered to be "the best deck," the little black an
 ### News Flash: Tarmogoyf Is Still Good
 
 <section class="archive-deck" data-deck>
-<h2>Brendon Soo's Random Deck Wins</h2>
+<a id="brendon_soos_random_deck_wins"></a><h2>Brendon Soo's Random Deck Wins</h2>
 <p class="archive-deck-subtitle">Finals, Perth, Australia Regionals</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1237,7 +1245,7 @@ From the burn cards standpoint, four Flame Javelins really headline the unit, bu
 This Top 8 featured three different kinds of red decks. Here is the more straightforward of the two nongreen takes:
 
 <section class="archive-deck" data-deck>
-<h2>Kwok Hung Chan's Untitled Red Deck</h2>
+<a id="kwok_hung_chans_untitled_red_deck"></a><h2>Kwok Hung Chan's Untitled Red Deck</h2>
 <p class="archive-deck-subtitle">Semifinals, Perth, Australia Regionals</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1297,7 +1305,7 @@ Of these the most impressive new card is Boggart Ram-Gang. I was actually talkin
 Dragon's Claw seems like a nice card for the mirror. In the Red Deck, you get to net life on both players' spells, which makes it more or less twice as good as when Merfolk tries the same thing. Tournament players often chuckle at life gain attempts, but in a red mirror, a card like Dragon's Claw may well be the deciding factor in which magician wins the race.
 
 <section class="archive-deck" data-deck>
-<h2>John Malanzack's Johnny Bee</h2>
+<a id="john_malanzacks_johnny_bee"></a><h2>John Malanzack's Johnny Bee</h2>
 <p class="archive-deck-subtitle">Quarterfinals, Perth, Australia Regionals</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1360,7 +1368,7 @@ I actually like this style of the red deck best. It is more or less Terror-proof
 The next most populous *style* of deck in the Perth Top 8 was Elves... Yet, like the red decks, the Elves that showed up here were quite different from one another, and pretty different from the typical Elves that we have seen in Standard elsewhere.
 
 <section class="archive-deck" data-deck>
-<h2>Patty Robertson's Garry Elves</h2>
+<a id="patty_robertsons_garry_elves"></a><h2>Patty Robertson's Garry Elves</h2>
 <p class="archive-deck-subtitle">Quarterfinals, Perth, Australia Regionals</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1424,7 +1432,7 @@ This build, though, has its own "Scion of Oona," Gaea's Anthem, which combines j
 David Scott's green deck could not be more different.
 
 <section class="archive-deck" data-deck>
-<h2>David Scott's Elf Overrun</h2>
+<a id="david_scotts_elf_overrun"></a><h2>David Scott's Elf Overrun</h2>
 <p class="archive-deck-subtitle">Finals, Perth, Australia Regionals</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1486,7 +1494,7 @@ David Scott's green deck could not be more different.
 Devoted Druid in particular seems pretty awesome; I look forward to seeing it in many decks for the next couple of years.
 
 <section class="archive-deck" data-deck>
-<h2>Nik Smith's Mannequin-Reveillark</h2>
+<a id="nik_smiths_mannequin-reveillark"></a><h2>Nik Smith's Mannequin-Reveillark</h2>
 <p class="archive-deck-subtitle">Quarterfinals, Perth, Australia Regionals</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1564,7 +1572,7 @@ In addition, a deck like this with its infinite nonbasic lands probably needs a 
 ### Surprisingly *Not* Off-Tribal
 
 <section class="archive-deck" data-deck>
-<h2>Paul Jackson's Merfolk Wizards</h2>
+<a id="paul_jacksons_merfolk_wizards"></a><h2>Paul Jackson's Merfolk Wizards</h2>
 <p class="archive-deck-subtitle">Quarterfinals, Perth, Australia Regionals</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1631,7 +1639,7 @@ The only thing I would caution you about is that this version of Merfolk lacks M
 ### Saving the Best for Last?
 
 <section class="archive-deck" data-deck>
-<h2>Brandon Lau's Faeries</h2>
+<a id="brandon_laus_faeries"></a><h2>Brandon Lau's Faeries</h2>
 <p class="archive-deck-subtitle">Semifinals, Perth, Australia Regionals</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

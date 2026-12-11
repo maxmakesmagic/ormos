@@ -50,6 +50,14 @@ sources:
   captured_at: '2007-09-07 08:09:08+00'
   capture_id: 1931360
   wayback_url: https://web.archive.org/web/20070907080908id_/http://www.wizards.com/default.asp?x=mtgcom/daily/as78
+- document_id: 5qekf4a5
+  url: https://magic.wizards.com/en/articles/archive/feature/one-final-challenge-%E2%80%93-results-2005-08-03
+  page_key: magic.wizards.com/en/articles/archive/feature/one-final-challenge-%E2%80%93-results-2005-08-03
+  lang: en
+  template: drupal
+  captured_at: '2021-10-26 22:36:51+00'
+  capture_id: 651313
+  wayback_url: https://web.archive.org/web/20211026223651id_/https://magic.wizards.com/en/articles/archive/feature/one-final-challenge-%E2%80%93-results-2005-08-03
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: jxsw7c5c
@@ -827,7 +835,7 @@ So, let's see what you all came up with!
 Chris Abbot doesn't show up once today, but twice. I found this first deck so funny, I just wanted to share it with everyone.
 
 <section class="archive-deck" data-deck>
-<h2>Honorable Mention, Backlash</h2>
+<a id="honorable_mention_backlash"></a><h2>Honorable Mention, Backlash</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -872,7 +880,7 @@ The deck has a ton of ways to make creatures bigger, but it's all devoted to mak
 Here is Chris Abbott's other choice, Mycosynth Lattice. He hits upon a card that I've seen a lot of people use, but one of the things that I like about his version is how it pretty much takes all of the positive aspects of the card and uses them. Here is his list:
 
 <section class="archive-deck" data-deck>
-<h2>Third Place, Myscosynth Lattice</h2>
+<a id="third_place_myscosynth_lattice"></a><h2>Third Place, Myscosynth Lattice</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -930,7 +938,7 @@ Nathan Lee sent in this really cool Lightning Coils deck very late in the submis
   
 
 <section class="archive-deck" data-deck>
-<h2>Finalist, Coils and Trouble</h2>
+<a id="finalist_coils_and_trouble"></a><h2>Finalist, Coils and Trouble</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -989,7 +997,7 @@ Quibbles aside, the big keys are already hit by Nathan: have that means to conti
 Jonathan Needleman sent in a submission that made me smile. Of all of the cards that I've had requests for, Possessed Portal is second in popularity only to One with Nothing (I still get a handful of requests to cover this card every week). Possessed Portal is a tough nut to crack, and I wasn't sure I'd be able to have it fit a full column. Jonathan showed me the ropes quite a bit on this card. Here's his deck:
 
 <section class="archive-deck" data-deck>
-<h2>The Winner, Possessed Portal Control</h2>
+<a id="the_winner_possessed_portal_control"></a><h2>The Winner, Possessed Portal Control</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>

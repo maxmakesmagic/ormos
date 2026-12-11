@@ -49,6 +49,14 @@ sources:
   captured_at: '2022-08-08 04:28:55+00'
   capture_id: 279843
   wayback_url: https://web.archive.org/web/20220808042855id_/https://magic.wizards.com/en/articles/archive/daily-deck/oh-humanity-2014-06-06
+- document_id: khm1s8bv
+  url: https://magic.wizards.com/en/articles/archive/feature/oh-humanity-2014-06-05
+  page_key: magic.wizards.com/en/articles/archive/feature/oh-humanity-2014-06-05
+  lang: en
+  template: drupal
+  captured_at: '2021-10-26 00:45:18+00'
+  capture_id: 651271
+  wayback_url: https://web.archive.org/web/20211026004518id_/https://magic.wizards.com/en/articles/archive/feature/oh-humanity-2014-06-05
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 3m0qtn0b

@@ -49,6 +49,14 @@ sources:
   captured_at: '2014-02-17 09:08:03+00'
   capture_id: 670975
   wayback_url: https://web.archive.org/web/20140217090803id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/pr/249
+- document_id: bh2zqetv
+  url: https://magic.wizards.com/en/articles/archive/top-decks/dust-settles-2013-05-30
+  page_key: magic.wizards.com/en/articles/archive/top-decks/dust-settles-2013-05-30
+  lang: en
+  template: drupal
+  captured_at: '2022-05-28 11:24:33+00'
+  capture_id: 1205789
+  wayback_url: https://web.archive.org/web/20220528112433id_/https://magic.wizards.com/en/articles/archive/top-decks/dust-settles-2013-05-30
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: c58f3xq1
@@ -178,7 +186,7 @@ Block Constructed is one of the most popular Constructed formats on **Magic Onli
 One might expect to venture into the world of *Return to Ravnica* Block Constructed to only run into [decks that Top 8ed the Pro Tour](/en/events/2013/ptdgm13/top-8-decks-of-protour-dragons-maze). Fortunately, that's not how things work on **Magic Online**. Pro Tour *Dragon's Maze* helped establish a metagame for the format. Once there's an established metagame, you can count on the sharks of **Magic Online** to tear the existing decks to shreds. Let's take a look at some decklists and have a discussion about the format's current makeup, and the direction we expect things to go. 
 
 <section class="archive-deck" data-deck>
-<h2>TARSC's Selesnya</h2>
+<a id="tarscs_selesnya"></a><h2>TARSC's Selesnya</h2>
 <p class="archive-deck-subtitle">Block Constructed</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -234,7 +242,7 @@ One might expect to venture into the world of *Return to Ravnica* Block Construc
 </section>
 
 <section class="archive-deck" data-deck>
-<h2>Morandicebl's Selesnya</h2>
+<a id="morandicebls_selesnya"></a><h2>Morandicebl's Selesnya</h2>
 <p class="archive-deck-subtitle">Block Constructed</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -300,7 +308,7 @@ The first deck I'd like to talk about is Selesnya. There seem to be two versions
   
 
 <section class="archive-deck" data-deck>
-<h2>ElFilo's Esper Midrange</h2>
+<a id="elfilos_esper_midrange"></a><h2>ElFilo's Esper Midrange</h2>
 <p class="archive-deck-subtitle">Block Constructed</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -382,7 +390,7 @@ The next deck I'd like to take a look at is Esper Midrange. This deck has been p
   
 
 <section class="archive-deck" data-deck>
-<h2>youbun's Maze's End Control</h2>
+<a id="youbuns_mazes_end_control"></a><h2>youbun's Maze's End Control</h2>
 <p class="archive-deck-subtitle">Block Constructed</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -462,7 +470,7 @@ There's no better answer to a format that's becoming increasingly midrange than 
   
 
 <section class="archive-deck" data-deck>
-<h2>Tundrawolf99's Red</h2>
+<a id="tundrawolfs_red"></a><h2>Tundrawolf99's Red</h2>
 <p class="archive-deck-subtitle">Block Constructed</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -526,7 +534,7 @@ A lot of readers questioned my judgment when I said that Red strategies were fal
   
 
 <section class="archive-deck" data-deck>
-<h2>ronmexico9's Junk</h2>
+<a id="ronmexicos_junk"></a><h2>ronmexico9's Junk</h2>
 <p class="archive-deck-subtitle">Block Constructed</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -599,7 +607,7 @@ I'm somewhat surprised that Junk decks haven't, at least to some extent, taken o
   
 
 <section class="archive-deck" data-deck>
-<h2>Butakov's Bant</h2>
+<a id="butakovs_bant"></a><h2>Butakov's Bant</h2>
 <p class="archive-deck-subtitle">Block Constructed</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

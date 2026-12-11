@@ -57,6 +57,14 @@ sources:
   captured_at: '2014-08-22 11:44:04+00'
   capture_id: 947341
   wayback_url: https://web.archive.org/web/20140822114404id_/http://magic.wizards.com/en/articles/archive/modern-ptq-week-one-wrap-2014-06-12
+- document_id: 430zwb72
+  url: https://magic.wizards.com/en/articles/archive/top-decks/modern-ptq-week-one-wrap-2014-06-12
+  page_key: magic.wizards.com/en/articles/archive/top-decks/modern-ptq-week-one-wrap-2014-06-12
+  lang: en
+  template: drupal
+  captured_at: '2022-05-16 23:17:59+00'
+  capture_id: 1207953
+  wayback_url: https://web.archive.org/web/20220516231759id_/https://magic.wizards.com/en/articles/archive/top-decks/modern-ptq-week-one-wrap-2014-06-12
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 21vbg80v
@@ -79,7 +87,7 @@ Welcome back to Perilous Research! Last weekend, thousands of players around the
 
 Raymond Perez, Jr. has been quietly honing his skills on **Magic Online** for the last few years. I had the pleasure of meeting Perez in Dublin last fall after his incredible performance at [Pro Tour *Theros*](https://web.archive.org/web/20140612000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptths13/welcome). Sometimes it's clear that someone has a future in competitive **Magic**, and Perez seemed poised for greatness.
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptths13/perez.jpg)
+![](https://i.ormos.uk/50/48/5048605c0d1941eb702a0cb74fa14e345a8fb729ec9838bcc9f18049325ac257.jpg)
 
 In the months after Dublin, Perez put up generally lackluster performances. The variance of the game had beaten him into a corner. After [Pro Tour *Journey into Nyx*](https://web.archive.org/web/20140612000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptjou14/welcome), Perez found himself without drive and without a qualification for the next Pro Tour.
 

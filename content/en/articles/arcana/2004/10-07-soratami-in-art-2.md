@@ -58,6 +58,14 @@ sources:
   captured_at: '2008-05-03 20:07:02+00'
   capture_id: 1900924
   wayback_url: https://web.archive.org/web/20080503200702id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/665
+- document_id: d6n11p9c
+  url: https://magic.wizards.com/en/articles/archive/arcana/soratami-art-2004-10-07
+  page_key: magic.wizards.com/en/articles/archive/arcana/soratami-art-2004-10-07
+  lang: en
+  template: drupal
+  captured_at: '2022-07-07 13:28:37+00'
+  capture_id: 213903
+  wayback_url: https://web.archive.org/web/20220707132837id_/https://magic.wizards.com/en/articles/archive/arcana/soratami-art-2004-10-07
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: fjvrjepz

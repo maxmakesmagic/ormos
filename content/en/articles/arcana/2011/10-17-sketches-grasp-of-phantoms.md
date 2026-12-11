@@ -50,6 +50,14 @@ sources:
   captured_at: '2012-12-23 04:34:33+00'
   capture_id: 375238
   wayback_url: https://web.archive.org/web/20121223043433id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/821
+- document_id: n8kkmm6f
+  url: https://magic.wizards.com/en/articles/archive/arcana/sketches-grasp-phantoms-2011-10-17
+  page_key: magic.wizards.com/en/articles/archive/arcana/sketches-grasp-phantoms-2011-10-17
+  lang: en
+  template: drupal
+  captured_at: '2022-06-29 01:35:39+00'
+  capture_id: 213065
+  wayback_url: https://web.archive.org/web/20220629013539id_/https://magic.wizards.com/en/articles/archive/arcana/sketches-grasp-phantoms-2011-10-17
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: cnje61pt

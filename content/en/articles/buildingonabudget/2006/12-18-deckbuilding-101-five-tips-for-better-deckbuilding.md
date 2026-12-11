@@ -85,7 +85,7 @@ render_recovery:
   - Decklist
   occurrences: 7
 reprint_of:
-  path: /en/articles/feature/2006/06-05-deckbuilding-101-five-tips-for-better-deckbuilding
+  path: /en/articles/buildingonabudget/2006/06-05-deckbuilding-101-five-tips-for-better-deckbuilding
   published: '2006-06-05'
   evidence: This article originally appeared on June 5, 2006.
 ---

@@ -59,6 +59,14 @@ sources:
   captured_at: '2013-07-07 13:00:04+00'
   capture_id: 669394
   wayback_url: https://web.archive.org/web/20130707130004id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/pr/207
+- document_id: k33kdm4r
+  url: https://magic.wizards.com/en/articles/archive/top-decks/right-gut-2012-08-09
+  page_key: magic.wizards.com/en/articles/archive/top-decks/right-gut-2012-08-09
+  lang: en
+  template: drupal
+  captured_at: '2022-05-29 07:58:24+00'
+  capture_id: 1208344
+  wayback_url: https://web.archive.org/web/20220529075824id_/https://magic.wizards.com/en/articles/archive/top-decks/right-gut-2012-08-09
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: jb8hmxjt

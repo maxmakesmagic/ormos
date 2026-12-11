@@ -50,6 +50,14 @@ sources:
   captured_at: '2005-04-15 05:09:50+00'
   capture_id: 1939716
   wayback_url: https://web.archive.org/web/20050415050950id_/http://www.wizards.com/default.asp?x=mtgcom/daily/bd128,,en,0
+- document_id: jdybn37r
+  url: https://magic.wizards.com/en/articles/archive/learning-curve/block-building-2004-06-16
+  page_key: magic.wizards.com/en/articles/archive/learning-curve/block-building-2004-06-16
+  lang: en
+  template: drupal
+  captured_at: '2022-08-12 00:58:37+00'
+  capture_id: 738103
+  wayback_url: https://web.archive.org/web/20220812005837id_/https://magic.wizards.com/en/articles/archive/learning-curve/block-building-2004-06-16
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: am40fhh1
@@ -906,7 +914,7 @@ The top deck to emerge in Japan was a Big Red deck that was wielded by Masashiro
 [In his last installment of Latest Developments](/en/articles/latestdevelopments/2004/06-04-skullclamp-we-hardly-knew-ye), where he explained the Skullclamp banning, Aaron Forsythe described the results from Kobe as "...weird, and oddly uplifting." There were only two Affinity decks with Skullclamps in the Top 8 and the underperformance of the Clamp may have saved it from an emergency ban before it could go on to dominate Regionals and every other Standard tournament since then.
 
 <section class="archive-deck" data-deck>
-<h2>Masashiro Kuroda - Anan Go Deck</h2>
+<a id="masashiro_kuroda_-_anan_go_deck"></a><h2>Masashiro Kuroda - Anan Go Deck</h2>
 <p class="archive-deck-subtitle">1st Place Pro Tour Kobe</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -973,7 +981,7 @@ The second place deck from Kobe was a Tooth and Nail deck that was dubbed Twelve
 The deck exploits the ample supplies of mana fixing and artifact destruction that are available in green. It ramps up to enough mana to cast an entwined Tooth and Nail. It can play out anything from the Leonin Abunas/Platinum Angel combo, a pair of Viridian Shamans, or a Duplicant and Darksteel Colossus. This deck clearly gains the most from *Fifth Dawn* with plenty of splashy creatures trying to elbow their way into the deck.
 
 <section class="archive-deck" data-deck>
-<h2>Gabriel Nassif - TwelvePost</h2>
+<a id="gabriel_nassif_-_twelvepost"></a><h2>Gabriel Nassif - TwelvePost</h2>
 <p class="archive-deck-subtitle">2nd Place Pro Tour Kobe</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1040,7 +1048,7 @@ The deck also gains additional options for artifact destruction with Tel-Jilad J
 The deck everyone feared going into Kobe was Ravager-Affinity and it certainly showed up in force. Dedicated artifact hate in the maindeck of every non-Affinity Day Two deck (and even some of the Affinity decks) should give you an idea of the gauntlet that Jelger Wiegersma and Ben Stark had to run to emerge as the only two Affinity players in the Top 8. The fact that any Affinity players made the Top 8 at all is a testament to the deck's speed, consistency, and power.
 
 <section class="archive-deck" data-deck>
-<h2>Jelger Wiegersma - Affinity</h2>
+<a id="jelger_wiegersma_-_affinity"></a><h2>Jelger Wiegersma - Affinity</h2>
 <p class="archive-deck-subtitle">4th Place Pro Tour Kobe</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1108,14 +1116,14 @@ That is for the sideboard though. The maindeck is going to be an almost entirely
 
 Shrapnel Blast is also a must in newer versions. Without Skullclamp you need as many ways to deal damage as you can cram into the deck for maximum redundancy. With the Clamp you would inevitably get to your Disciple/Ravager combo but you need more damage combos to ensure you can get twenty points across as quickly as possible. 
 
-<table><tbody><tr><td><img src="https://i.ormos.uk/dc/12/dc12b9c1e939289f6bee35666f67243cf213e7e463c41a5b1bfaaf30fa343ae2.jpg"></td><td><img src="https://i.ormos.uk/38/ff/38ffb626620d9bd97eb2e5a38f393ef8df8f46f3dea283a2c2e2f94cc092773f.jpg"></td><td><img src="https://i.ormos.uk/32/5e/325e174c0225ae0d3af86e47ee0fb571531bf284ace88b2b896e9599fd027c27.jpg"></td></tr>&#10;<tr><td><img src="https://i.ormos.uk/0a/72/0a72a998d97c36b5cf4d1301f2d7ccefceef07606590bfea8079f36a75eb5f74.jpg"></td><td>&#10;<table>&#10;<tbody><tr>&#10;<td colspan="3">&#10;<p><b>Newfinity</b><br>Post Fifth Dawn Block Constructed<br>60 cards&#10;</p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td colspan="3"></td>&#10;</tr>&#10;<tr>&#10;<td>4 &#10;	<a>Vault of Whispers</a><br>4 &#10;	<a>Seat of the Synod</a><br>4 &#10;	<a>Darksteel Citadel</a><br>4 &#10;	<a>Great Furnace</a><br>3 &#10;	<a>Blinkmoth Nexus</a><br><hr>19 land&#10;&#10; &#10;            </td>&#10;<td>4 &#10;	<a>Disciple of the Vault</a><br>4 &#10;	<a>Arcbound Ravager</a><br>4 &#10;	<a>Frogmite</a><br>4 &#10;	<a>Myr Enforcer</a><br>4 &#10;	<a>Ornithopter</a><br>4 &#10;	<a>Somber Hoverguard</a><br>1 &#10;	<a>Qumulox</a><br><hr>25 creatures&#10;&#10; &#10;            </td>&#10;<td>4 &#10;	<a>Thoughtcast</a><br>4 &#10;	<a>Cranial Plating</a><br>4 &#10;	<a>Shrapnel Blast</a><br>4 &#10;	<a>Chromatic Sphere</a><br><hr>16 other spells&#10;&#10; &#10;            </td>&#10;</tr>&#10;</tbody></table>&#10;</td><td><img src="https://i.ormos.uk/67/d9/67d900e12213f689bdf605cf2c381fa91a32dd523050b5c0578e97908ada0ef8.jpg"></td></tr>&#10;<tr><td><img src="https://i.ormos.uk/c6/f8/c6f8d56b8b03dc3f42dd27f8009b8f96f45c517be16c894ba2ba4ed7f5fa26bb.jpg"></td><td><img src="https://i.ormos.uk/cf/28/cf28ee9cfec87fd7f73e406189f200b43515c2fe9faf07bc50acdde49dbd2bbe.jpg"></td><td><img src="https://i.ormos.uk/74/06/740650ba45b3ea48732dd5a4f68e29e4cdf7d6deead7ed98425e1ccdd08bc023.jpg"></td></tr>&#10;</tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/dc/12/dc12b9c1e939289f6bee35666f67243cf213e7e463c41a5b1bfaaf30fa343ae2.jpg"></td><td><img src="https://i.ormos.uk/38/ff/38ffb626620d9bd97eb2e5a38f393ef8df8f46f3dea283a2c2e2f94cc092773f.jpg"></td><td><img src="https://i.ormos.uk/32/5e/325e174c0225ae0d3af86e47ee0fb571531bf284ace88b2b896e9599fd027c27.jpg"></td></tr>&#10;<tr><td><img src="https://i.ormos.uk/0a/72/0a72a998d97c36b5cf4d1301f2d7ccefceef07606590bfea8079f36a75eb5f74.jpg"></td><td>&#10;<table>&#10;<tbody><tr>&#10;<td colspan="3">&#10;<p><a id="newfinity"></a><b>Newfinity</b><br>Post Fifth Dawn Block Constructed<br>60 cards&#10;</p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td colspan="3"></td>&#10;</tr>&#10;<tr>&#10;<td>4 &#10;	<a>Vault of Whispers</a><br>4 &#10;	<a>Seat of the Synod</a><br>4 &#10;	<a>Darksteel Citadel</a><br>4 &#10;	<a>Great Furnace</a><br>3 &#10;	<a>Blinkmoth Nexus</a><br><hr>19 land&#10;&#10; &#10;            </td>&#10;<td>4 &#10;	<a>Disciple of the Vault</a><br>4 &#10;	<a>Arcbound Ravager</a><br>4 &#10;	<a>Frogmite</a><br>4 &#10;	<a>Myr Enforcer</a><br>4 &#10;	<a>Ornithopter</a><br>4 &#10;	<a>Somber Hoverguard</a><br>1 &#10;	<a>Qumulox</a><br><hr>25 creatures&#10;&#10; &#10;            </td>&#10;<td>4 &#10;	<a>Thoughtcast</a><br>4 &#10;	<a>Cranial Plating</a><br>4 &#10;	<a>Shrapnel Blast</a><br>4 &#10;	<a>Chromatic Sphere</a><br><hr>16 other spells&#10;&#10; &#10;            </td>&#10;</tr>&#10;</tbody></table>&#10;</td><td><img src="https://i.ormos.uk/67/d9/67d900e12213f689bdf605cf2c381fa91a32dd523050b5c0578e97908ada0ef8.jpg"></td></tr>&#10;<tr><td><img src="https://i.ormos.uk/c6/f8/c6f8d56b8b03dc3f42dd27f8009b8f96f45c517be16c894ba2ba4ed7f5fa26bb.jpg"></td><td><img src="https://i.ormos.uk/cf/28/cf28ee9cfec87fd7f73e406189f200b43515c2fe9faf07bc50acdde49dbd2bbe.jpg"></td><td><img src="https://i.ormos.uk/74/06/740650ba45b3ea48732dd5a4f68e29e4cdf7d6deead7ed98425e1ccdd08bc023.jpg"></td></tr>&#10;</tbody></table>
 
 This is just a first pass at the deck but I think it bears more than a passing resemblance to the Affinity decks you will have to face in a few short weeks when the Block constructed PTQ season gets underway. I don't know yet what deck I will be playing in the PTQs but I think the early stages of this new format will look something like what I have outlined above. 
 
 In addition to these decks there is also the mono-green darkhorse that I mentioned last week. I mistakenly implied that Sylvain Lauriol's build was the highest finishing version at sixteenth. The best finish by a mono-green was actually in the hands of Eugene Sanchez three notches up in thirteenth. As I mentioned last week the deck could easily abuse the Eternal Witness. Here is Eugene's version-I would trade the Glissas for Eternal Witnesses but that is about it.
 
 <section class="archive-deck" data-deck>
-<h2>Eugene Sanchez - Green Deck Wins</h2>
+<a id="eugene_sanchez_-_green_deck_wins"></a><h2>Eugene Sanchez - Green Deck Wins</h2>
 <p class="archive-deck-subtitle">13th Place Pro Tour Kobe</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

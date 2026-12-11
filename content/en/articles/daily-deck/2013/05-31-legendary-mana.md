@@ -49,6 +49,14 @@ sources:
   captured_at: '2014-02-15 08:57:37+00'
   capture_id: 385788
   wayback_url: https://web.archive.org/web/20140215085737id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1245
+- document_id: 44v3jxn8
+  url: https://magic.wizards.com/en/articles/archive/feature/legendary-mana-2013-05-31
+  page_key: magic.wizards.com/en/articles/archive/feature/legendary-mana-2013-05-31
+  lang: en
+  template: drupal
+  captured_at: '2022-01-18 20:24:29+00'
+  capture_id: 640422
+  wayback_url: https://web.archive.org/web/20220118202429id_/https://magic.wizards.com/en/articles/archive/feature/legendary-mana-2013-05-31
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: k7j48fgt
@@ -108,7 +116,7 @@ To clarify, under the new rules, starting with ***Magic** 2014*, if you play a M
 The trick to this deck is getting all the parts balanced perfectly. I'm playing Irrigation Ditch because it allows you to cast Glimpse of Nature on turn two with just it, and then you can play another land. Havenwood Battleground would also be a reasonable option, as would Tropical Island. The first list I drew up had Crop Rotation to cycle through Gaea's Cradles, but I think it's unnecessary under the new rules. I'd probably like more creatures, but there aren't any others that are free and come back with Retract except for Myr Enforcer, and that seems like a bit of a stretch. Gitaxian Probe and Street Wraith are options, but they don't play well with Serum Powder, and I think it's important to know if you have a Glimpse or not, rather than keep a hand that might cycle into one. The two Gitaxian Probes are filler to some extent, but it can also be nice to know if the opponent has anything. Hurkyl's Recall is also an option if more Retracts are desirable. 
 
 <section class="archive-deck" data-deck>
-<h2>Glimpse of Nature</h2>
+<a id="glimpse_of_nature"></a><h2>Glimpse of Nature</h2>
 <p class="archive-deck-subtitle">Legacy</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

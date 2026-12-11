@@ -50,6 +50,14 @@ sources:
   captured_at: '2010-01-15 03:03:59+00'
   capture_id: 352133
   wayback_url: https://web.archive.org/web/20100115030359id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/186
+- document_id: tfvb1dh6
+  url: https://magic.wizards.com/en/articles/archive/arcana/posts-border-2009-05-11
+  page_key: magic.wizards.com/en/articles/archive/arcana/posts-border-2009-05-11
+  lang: en
+  template: drupal
+  captured_at: '2021-09-16 11:59:33+00'
+  capture_id: 188467
+  wayback_url: https://web.archive.org/web/20210916115933id_/https://magic.wizards.com/en/articles/archive/arcana/posts-border-2009-05-11
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: r2p0d251

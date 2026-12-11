@@ -49,6 +49,14 @@ sources:
   captured_at: '2012-12-20 11:21:33+00'
   capture_id: 393045
   wayback_url: https://web.archive.org/web/20121220112133id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/928
+- document_id: 48zbp055
+  url: http://magic.wizards.com/en/articles/archive/feature/its-trap-2012-03-14
+  page_key: magic.wizards.com/en/articles/archive/feature/its-trap-2012-03-14
+  lang: en
+  template: drupal
+  captured_at: '2017-06-25 12:19:12+00'
+  capture_id: 636550
+  wayback_url: https://web.archive.org/web/20170625121912id_/http://magic.wizards.com/en/articles/archive/feature/its-trap-2012-03-14
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: k9wy4car
@@ -109,7 +117,7 @@ In case your opponent comes packing hate, this deck isn't a one-trick pony eithe
 If putting Emrakul onto the battlefield on turn three sounds fun, this might be the deck for you. The Modern world continues to grow—give it a try at a [Pro Tour *Avacyn Restored* PTQ](/en/events/2012/barcelona12-qualifiers/qualifiers-for-pro-tour-avacyn-restored-in-barcelona) near you! 
 
 <section class="archive-deck" data-deck>
-<h2>HotGoblin1's Red-Green-White Accelerated Emrakul</h2>
+<a id="hotgoblins_red-green-white_accelerated_emrakul"></a><h2>HotGoblin1's Red-Green-White Accelerated Emrakul</h2>
 <p class="archive-deck-subtitle">Modern – Magic Online PTQ #3529430</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

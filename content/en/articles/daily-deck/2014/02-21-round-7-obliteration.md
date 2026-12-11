@@ -49,6 +49,14 @@ sources:
   captured_at: '2022-07-05 01:38:39+00'
   capture_id: 280743
   wayback_url: https://web.archive.org/web/20220705013839id_/https://magic.wizards.com/en/articles/archive/daily-deck/round-7-obliteration-2014-02-21
+- document_id: e7nrw4hq
+  url: https://magic.wizards.com/en/articles/archive/round-7-feature-match-reid-duke-vs-makihito-mihara-2014-02-21
+  page_key: magic.wizards.com/en/articles/archive/round-7-feature-match-reid-duke-vs-makihito-mihara-2014-02-21
+  lang: en
+  template: drupal
+  captured_at: '2022-10-05 16:03:57+00'
+  capture_id: 1158894
+  wayback_url: https://web.archive.org/web/20221005160357id_/https://magic.wizards.com/en/articles/archive/round-7-feature-match-reid-duke-vs-makihito-mihara-2014-02-21
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: s5d47ytq

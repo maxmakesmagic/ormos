@@ -58,6 +58,14 @@ sources:
   captured_at: '2010-09-17 08:32:18+00'
   capture_id: 603394
   wayback_url: https://web.archive.org/web/20100917083218id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/86
+- document_id: 3er7xn2e
+  url: https://magic.wizards.com/en/news/feature/rise-of-the-eldrazi-prerelease-primer
+  page_key: magic.wizards.com/en/news/feature/rise-of-the-eldrazi-prerelease-primer
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 04:02:31+00'
+  capture_id: 191875
+  wayback_url: https://web.archive.org/web/20240518040231id_/https://magic.wizards.com/en/news/feature/rise-of-the-eldrazi-prerelease-primer
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: h8v16f0t

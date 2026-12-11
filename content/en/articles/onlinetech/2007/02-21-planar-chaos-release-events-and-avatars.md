@@ -58,6 +58,14 @@ sources:
   captured_at: '2007-03-01 09:48:29+00'
   capture_id: 1261430
   wayback_url: https://web.archive.org/web/20070301094829id_/http://www.wizards.com/default.asp?x=mtgcom/daily/fk27&=RSS-MTGCOM
+- document_id: n9dvk329
+  url: https://magic.wizards.com/en/articles/archive/feature/planar-chaos-release-events-and-avatars-2007-02-21
+  page_key: magic.wizards.com/en/articles/archive/feature/planar-chaos-release-events-and-avatars-2007-02-21
+  lang: en
+  template: drupal
+  captured_at: '2022-08-15 15:59:02+00'
+  capture_id: 655311
+  wayback_url: https://web.archive.org/web/20220815155902id_/https://magic.wizards.com/en/articles/archive/feature/planar-chaos-release-events-and-avatars-2007-02-21
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: m0yayw30
@@ -476,7 +484,7 @@ The third ability is mostly symmetrical (almost every deck plays creatures), but
 I tried to make a deck that could use all three abilities well, and ended up with this: 
 
 <section class="archive-deck" data-deck>
-<h2>Standard with Vanguard Braids, Conjurer Adept avatar</h2>
+<a id="standard_with_vanguard_braids_conjurer_adept_avatar"></a><h2>Standard with Vanguard Braids, Conjurer Adept avatar</h2>
 <p class="archive-deck-subtitle">By Frank Karsten</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -530,7 +538,7 @@ Basically, every creature you control becomes a mini-Disciple of Tevesh Szat. Th
 All things considered, I think the best way to build a Vanguard deck around this avatar is to build upon the token aspect. This is what I came up with:
 
 <section class="archive-deck" data-deck>
-<h2>Standard with Vanguard Mirri the Cursed avatar</h2>
+<a id="standard_with_vanguard_mirri_the_cursed_avatar"></a><h2>Standard with Vanguard Mirri the Cursed avatar</h2>
 <p class="archive-deck-subtitle">By Frank Karsten</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

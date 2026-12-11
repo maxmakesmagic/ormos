@@ -58,6 +58,14 @@ sources:
   captured_at: '2008-05-03 20:01:26+00'
   capture_id: 1896455
   wayback_url: https://web.archive.org/web/20080503200126id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/591
+- document_id: 6v1b3t92
+  url: https://magic.wizards.com/en/articles/archive/arcana/all-about-pterons-2004-06-22
+  page_key: magic.wizards.com/en/articles/archive/arcana/all-about-pterons-2004-06-22
+  lang: en
+  template: drupal
+  captured_at: '2021-10-25 20:56:31+00'
+  capture_id: 147774
+  wayback_url: https://web.archive.org/web/20211025205631id_/https://magic.wizards.com/en/articles/archive/arcana/all-about-pterons-2004-06-22
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: 3mr70jt7

@@ -50,6 +50,14 @@ sources:
   captured_at: '2014-02-17 13:01:56+00'
   capture_id: 336925
   wayback_url: https://web.archive.org/web/20140217130156id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1191
+- document_id: dbe26hgn
+  url: http://magic.wizards.com/en/articles/archive/feature/identity-theft-2013-03-18
+  page_key: magic.wizards.com/en/articles/archive/feature/identity-theft-2013-03-18
+  lang: en
+  template: drupal
+  captured_at: '2017-08-16 04:38:22+00'
+  capture_id: 634511
+  wayback_url: https://web.archive.org/web/20170816043822id_/http://magic.wizards.com/en/articles/archive/feature/identity-theft-2013-03-18
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 51v43ag2

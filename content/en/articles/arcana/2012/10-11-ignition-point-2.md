@@ -50,6 +50,14 @@ sources:
   captured_at: '2013-05-17 20:49:02+00'
   capture_id: 334090
   wayback_url: https://web.archive.org/web/20130517204902id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1079
+- document_id: 8am1wt09
+  url: https://magic.wizards.com/en/articles/archive/arcana/ignition-point-2012-10-11
+  page_key: magic.wizards.com/en/articles/archive/arcana/ignition-point-2012-10-11
+  lang: en
+  template: drupal
+  captured_at: '2022-08-13 23:50:46+00'
+  capture_id: 170968
+  wayback_url: https://web.archive.org/web/20220813235046id_/https://magic.wizards.com/en/articles/archive/arcana/ignition-point-2012-10-11
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: qhs1h9zq

@@ -49,6 +49,14 @@ sources:
   captured_at: '2021-10-18 04:34:31+00'
   capture_id: 274866
   wayback_url: https://web.archive.org/web/20211018043431id_/https://magic.wizards.com/en/articles/archive/daily-deck/day-two-modern-metagame-breakdown-2014-02-22
+- document_id: 95jyhkva
+  url: https://magic.wizards.com/en/articles/archive/day-2-modern-metagame-breakdown-2014-02-22
+  page_key: magic.wizards.com/en/articles/archive/day-2-modern-metagame-breakdown-2014-02-22
+  lang: en
+  template: drupal
+  captured_at: '2022-10-02 07:42:42+00'
+  capture_id: 295167
+  wayback_url: https://web.archive.org/web/20221002074242id_/https://magic.wizards.com/en/articles/archive/day-2-modern-metagame-breakdown-2014-02-22
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: pn1xk60j

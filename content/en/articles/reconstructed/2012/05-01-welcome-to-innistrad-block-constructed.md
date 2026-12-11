@@ -59,6 +59,14 @@ sources:
   captured_at: '2016-10-21 09:38:12+00'
   capture_id: 1150658
   wayback_url: https://web.archive.org/web/20161021093812id_/http://magic.wizards.com/en/articles/archive/reconstructed/welcome-innistrad-block-constructed-2012-04-30
+- document_id: 4skdns07
+  url: https://magic.wizards.com/en/articles/archive/welcome-innistrad-block-constructed-2012-05-01
+  page_key: magic.wizards.com/en/articles/archive/welcome-innistrad-block-constructed-2012-05-01
+  lang: en
+  template: drupal
+  captured_at: '2022-05-28 11:14:25+00'
+  capture_id: 1242017
+  wayback_url: https://web.archive.org/web/20220528111425id_/https://magic.wizards.com/en/articles/archive/welcome-innistrad-block-constructed-2012-05-01
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: nh7nqnyn
@@ -274,7 +282,7 @@ Ready?
 I've received a lot of requests to look at a Werewolf deck, and what better opportunity than *Innistrad* Block Constructed? This week's deck comes from Daniel Deck—and yep, it's Werewolves! Let's take a look at his deck and where it fits in Block Constructed!
 
 <section class="archive-deck" data-deck>
-<h2>Daniel Deck's Werewolves!</h2>
+<a id="daniel_decks_werewolves"></a><h2>Daniel Deck's Werewolves!</h2>
 <p class="archive-deck-subtitle">Innistrad Block Constructed</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -341,7 +349,7 @@ The format will likely end up looking a little different after high-impact cards
   
 
 <section class="archive-deck" data-deck>
-<h2>Tocayin's Red-White Humans</h2>
+<a id="tocayins_red-white_humans"></a><h2>Tocayin's Red-White Humans</h2>
 <p class="archive-deck-subtitle">Innistrad Block Constructed – Magic Online Event #3754126</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -428,7 +436,7 @@ It is crucial that our finished Werewolf deck has elements to fight against this
   
 
 <section class="archive-deck" data-deck>
-<h2>Isabadow's Red-Green Beatdown Innistrad Block</h2>
+<a id="isabadows_red-green_beatdown_innistrad_block"></a><h2>Isabadow's Red-Green Beatdown Innistrad Block</h2>
 <p class="archive-deck-subtitle">Constructed – Magic Online Event #3754123</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -505,7 +513,7 @@ It's worth noting that our Red-Green Werewolves deck is different from this one.
   
 
 <section class="archive-deck" data-deck>
-<h2>Growingrage88's Innistrad Jund</h2>
+<a id="growingrages_innistrad_jund"></a><h2>Growingrage88's Innistrad Jund</h2>
 <p class="archive-deck-subtitle">Innistrad Block Constructed</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -590,7 +598,7 @@ From the results online, it seems like most of the straight red-green players ar
   
 
 <section class="archive-deck" data-deck>
-<h2>DontGetDoogled's Deranged Milling</h2>
+<a id="dontgetdoogleds_deranged_milling"></a><h2>DontGetDoogled's Deranged Milling</h2>
 <p class="archive-deck-subtitle">Innistrad Block Constructed – Magic Online Event #3754126</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -675,7 +683,7 @@ In case you were wondering why the red-green deck above splashed Undead Alchemis
   
 
 <section class="archive-deck" data-deck>
-<h2>Wshader's Enchantment Delver</h2>
+<a id="wshaders_enchantment_delver"></a><h2>Wshader's Enchantment Delver</h2>
 <p class="archive-deck-subtitle">Innistrad Block Constructed—Magic Online Event #3754126</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -785,7 +793,7 @@ Wolfir Silverheart has been called the green Sovereigns of Lost Alara, and for g
 I reworked the numbers on the creatures, trying to parse it down to the best Werewolves, and also played around with the spells a little to maximize removal while leaving plenty of room for creatures. The result:
 
 <section class="archive-deck" data-deck>
-<h2>Empire of the Wolf</h2>
+<a id="empire_of_the_wolf"></a><h2>Empire of the Wolf</h2>
 <p class="archive-deck-subtitle">Innistrad Block Constructed</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -856,7 +864,7 @@ There was another list I liked. Instead of being a little higher on the curve an
 Ultimately, I preferred the version that curved a little higher because I love lands and felt Wolfir Silverheart is worth it, plus you aren't in such rough shape to cards like Rolling Temblor. However, it's still a pretty good route and is worth checking out. For you Werewolf players who love to beat down, here you go:
 
 <section class="archive-deck" data-deck>
-<h2>Bonus Beatdown Werewolves</h2>
+<a id="bonus_beatdown_werewolves"></a><h2>Bonus Beatdown Werewolves</h2>
 <p class="archive-deck-subtitle">Innistrad Block Constructed</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -953,7 +961,7 @@ You also want to bring in the single Grudge. I only wanted one in the sideboard 
 I receive many great decklists, but can only choose one each week. Here are some other candidates that nearly made the cut from this week. What would you change to these decks?
 
 <section class="archive-deck" data-deck>
-<h2>Mikelis Sepanuks's UW Delver</h2>
+<a id="mikelis_sepanukss_uw_delver"></a><h2>Mikelis Sepanuks's UW Delver</h2>
 <p class="archive-deck-subtitle">Innistrad Block Constructed</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -997,7 +1005,7 @@ I receive many great decklists, but can only choose one each week. Here are some
 
 
 <section class="archive-deck" data-deck>
-<h2>Garth Avery's Miracle Control</h2>
+<a id="garth_averys_miracle_control"></a><h2>Garth Avery's Miracle Control</h2>
 <p class="archive-deck-subtitle">Innistrad Block Constructed</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1055,7 +1063,7 @@ I receive many great decklists, but can only choose one each week. Here are some
 
 
 <section class="archive-deck" data-deck>
-<h2>Nathan's Dual Casting Combo</h2>
+<a id="nathans_dual_casting_combo"></a><h2>Nathan's Dual Casting Combo</h2>
 <p class="archive-deck-subtitle">Innistrad Block Constructed</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1112,7 +1120,7 @@ I receive many great decklists, but can only choose one each week. Here are some
 
 
 <section class="archive-deck" data-deck>
-<h2>Cael's Grixis Vengeance</h2>
+<a id="caels_grixis_vengeance"></a><h2>Cael's Grixis Vengeance</h2>
 <p class="archive-deck-subtitle">Innistrad Block Constructed</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
