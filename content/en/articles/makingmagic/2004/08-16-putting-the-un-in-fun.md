@@ -66,6 +66,14 @@ sources:
   captured_at: '2005-04-04 07:58:44+00'
   capture_id: 1971215
   wayback_url: https://web.archive.org/web/20050404075844id_/http://www.wizards.com/default.asp?x=mtgcom/daily/mr137
+- document_id: w7vwcz1b
+  url: https://magic.wizards.com/en/news/making-magic/putting-un-fun-2004-08-16
+  page_key: magic.wizards.com/en/news/making-magic/putting-un-fun-2004-08-16
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 04:20:37+00'
+  capture_id: 228702
+  wayback_url: https://web.archive.org/web/20240518042037id_/https://magic.wizards.com/en/news/making-magic/putting-un-fun-2004-08-16
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: y3rtb42c
@@ -179,6 +187,7 @@ render_recovery:
   labels:
   - Apes of Rath
   occurrences: 1
+display_title: Putting the <i>Un</i> in Fun
 ---
 * * *
 

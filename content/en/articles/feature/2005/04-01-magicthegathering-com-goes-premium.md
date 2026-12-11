@@ -58,6 +58,14 @@ sources:
   captured_at: '2008-05-11 11:44:23+00'
   capture_id: 2015543
   wayback_url: https://web.archive.org/web/20080511114423id_/http://www.wizards.com/default.asp?x=mtgcom/feature/258
+- document_id: 29yd1664
+  url: http://magic.wizards.com/en/articles/archive/magicthegatheringcom-goes-premium-2005-04-01
+  page_key: magic.wizards.com/en/articles/archive/magicthegatheringcom-goes-premium-2005-04-01
+  lang: en
+  template: drupal
+  captured_at: '2015-02-02 02:08:25+00'
+  capture_id: 863038
+  wayback_url: https://web.archive.org/web/20150202020825id_/http://magic.wizards.com/en/articles/archive/magicthegatheringcom-goes-premium-2005-04-01
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: ethb6qsp

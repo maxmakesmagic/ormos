@@ -66,6 +66,14 @@ sources:
   captured_at: '2005-04-04 07:54:03+00'
   capture_id: 1972343
   wayback_url: https://web.archive.org/web/20050404075403id_/http://www.wizards.com/default.asp?x=mtgcom/daily/mr151
+- document_id: 5rrckcgd
+  url: https://magic.wizards.com/en/news/making-magic/having-un-2004-11-22
+  page_key: magic.wizards.com/en/news/making-magic/having-un-2004-11-22
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 04:20:34+00'
+  capture_id: 220876
+  wayback_url: https://web.archive.org/web/20240518042034id_/https://magic.wizards.com/en/news/making-magic/having-un-2004-11-22
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: 6v07kp8r
@@ -725,6 +733,7 @@ render_recovery:
   labels:
   - Reclaim
   occurrences: 1
+display_title: Having <i>Un</i>
 ---
 * * *
 

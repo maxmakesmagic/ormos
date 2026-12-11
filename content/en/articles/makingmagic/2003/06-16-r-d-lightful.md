@@ -66,6 +66,14 @@ sources:
   captured_at: '2005-03-01 07:12:34+00'
   capture_id: 1981356
   wayback_url: https://web.archive.org/web/20050301071234id_/http://www.wizards.com/default.asp?x=mtgcom/daily/mr76,0
+- document_id: ss4axcvd
+  url: https://magic.wizards.com/en/news/making-magic/rd-lightful-2003-06-16
+  page_key: magic.wizards.com/en/news/making-magic/rd-lightful-2003-06-16
+  lang: en
+  template: contentful
+  captured_at: '2024-05-21 01:41:10+00'
+  capture_id: 228771
+  wayback_url: https://web.archive.org/web/20240521014110id_/https://magic.wizards.com/en/news/making-magic/rd-lightful-2003-06-16
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: farzh344

@@ -58,6 +58,14 @@ sources:
   captured_at: '2006-01-05 21:53:47+00'
   capture_id: 1261895
   wayback_url: https://web.archive.org/web/20060105215347id_/http://www.wizards.com/default.asp?x=mtgcom/daily/ymtc39&=RSS-MTGCOM
+- document_id: trc6v7jx
+  url: https://magic.wizards.com/en/articles/archive/feature/you-make-card-3-step-9-flavor-text-selection-2005-12-14
+  page_key: magic.wizards.com/en/articles/archive/feature/you-make-card-3-step-9-flavor-text-selection-2005-12-14
+  lang: en
+  template: drupal
+  captured_at: '2022-08-09 08:03:47+00'
+  capture_id: 696026
+  wayback_url: https://web.archive.org/web/20220809080347id_/https://magic.wizards.com/en/articles/archive/feature/you-make-card-3-step-9-flavor-text-selection-2005-12-14
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: zs111d8e

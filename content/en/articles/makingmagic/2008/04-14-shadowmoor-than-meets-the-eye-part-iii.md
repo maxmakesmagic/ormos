@@ -74,6 +74,14 @@ sources:
   captured_at: '2008-05-13 06:52:33+00'
   capture_id: 1976923
   wayback_url: https://web.archive.org/web/20080513065233id_/http://www.wizards.com/default.asp?x=mtgcom/daily/mr327
+- document_id: wxcej97h
+  url: https://magic.wizards.com/en/news/making-magic/shadowmoor-meets-eye-part-iii-2008-04-14
+  page_key: magic.wizards.com/en/news/making-magic/shadowmoor-meets-eye-part-iii-2008-04-14
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 04:10:24+00'
+  capture_id: 229059
+  wayback_url: https://web.archive.org/web/20240518041024id_/https://magic.wizards.com/en/news/making-magic/shadowmoor-meets-eye-part-iii-2008-04-14
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: heje7pha
@@ -84,6 +92,7 @@ archive_source:
   template: drupal
   sha256: fa04a65ce133f582a5978506f5048818b7a636aa2bb98bc4faff04e95abd439e
 render_recovery: []
+display_title: <i>Shadowmoor</i> than Meets The Eye, Part III
 ---
 > *[Previously in "Making **Magic**"](/en/articles/makingmagic/2008/04-07-shadowmoor-than-meets-the-eye-part-ii): Mark tried to make the hybrid mechanic a major part of* Ravnica *block. Didn't happen. Mark tried to make the hybrid mechanic a major part of* Time Spiral *block. Didn't happen. So when an opportunity came along for which the hybrid mechanic seemed like a perfect fit, Mark leapt at the chance. But his job with the* Shadowmoor *block was far from done.*
 

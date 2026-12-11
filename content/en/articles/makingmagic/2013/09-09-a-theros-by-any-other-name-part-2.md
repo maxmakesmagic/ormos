@@ -74,6 +74,14 @@ sources:
   captured_at: '2022-05-24 13:22:52+00'
   capture_id: 927865
   wayback_url: https://web.archive.org/web/20220524132252id_/https://magic.wizards.com/en/articles/archive/making-magic/theros-any-other-name-part-2-2013-09-09
+- document_id: ns0j7pch
+  url: https://magic.wizards.com/en/news/making-magic/theros-any-other-name-part-2-2013-09-09
+  page_key: magic.wizards.com/en/news/making-magic/theros-any-other-name-part-2-2013-09-09
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 03:41:50+00'
+  capture_id: 230957
+  wayback_url: https://web.archive.org/web/20240518034150id_/https://magic.wizards.com/en/news/making-magic/theros-any-other-name-part-2-2013-09-09
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: yc5ztb18
@@ -84,6 +92,7 @@ archive_source:
   template: contentful
   sha256: 2a6cf948426482f1c224dd767f31a21ef67a8d6adce949bed4f9f6ef365031f8
 render_recovery: []
+display_title: A <i>Theros</i> By Any Other Name, Part 2
 ---
 Welcome to the second *Theros* Preview Week. [Last week](https://web.archive.org/web/20130909000000/http://archive.wizards.com/Magic/magazine/Article.aspx?x=mtg/daily/mm/263), I began telling you about *Theros* design, so if you haven't read that you might want to do so as I'm assuming you have. To quickly recap, *Theros* started out as a completely different block idea but when that idea was nixed, the suggestion of having a **Greek** mythology set with an enchantment theme was pitched. (Hmm, it was nixed so it got Nyxed.) I spent some time trying to wrap my head around what that meant and ended up getting inspired by a child's book on Greek mythology with the subtitle "Gods, Heroes, and Monsters." Today, I will walk you through how each of those three aspects got woven into the set, and I'll even show off a new preview card. Hopefully, that sounds like fun.
 
@@ -222,3 +231,21 @@ That's everything I wanted to say about gods. I've run out of time for heroes an
 Join me next week when, well, I talk about what I just mentioned above.
 
 Until then, may you feel the touch of the gods in all of your games of *Theros*.
+
+### "Drive to Work" #50 & #51—*Scars of Mirrodin*, Part 3 & Part 4
+
+I've had so much fun making "Drive to Work" podcasts that I've gotten a little ahead. To help shorten the gap between my recording and your listening, I've chosen to make September a Double Scoop month, where I will be posting two podcasts each week. (My podcasts are first put out on my social media on Fridays, which is why this is the first week of September.) If Double Scoop month is popular, there's a good chance I will be doing it again in the months ahead.
+
+The two podcasts today are the third and fourth installment on my design of *Scars of Mirrodin*.
+
+ 
+
+ 
+
+*   [**Episode 51**](https://media.ormos.uk/e1/13/e113d60271520a12bc0a8f180205422838929484ec50a4e4522598ffce097281.m4a) : *Scars of Mirrodin, Part 4* (12.9 MB)
+*   [**Episode 50**](http://media.wizards.com/podcasts/magic/drivetowork40scarsofmirrodin3.mp3) : *Scars of Mirrodin, Part 3* (13.9 MB)
+*   [**Episode 49**](https://media.ormos.uk/b8/ca/b8ca81397e0d25d4e0f9b0c2061288152cd8e0252947845b65ea3a4e579151b5.mp3) : *Scars of Mirrodin, Part 2* (12.7 MB)
+*   [**Episode 48**](https://media.ormos.uk/6e/f9/6ef96a1c1f56b7f4a0c6a5ce8e9e481009dec2a170087c1786d0fc3337a99a83.mp3) : *Scars of Mirrodin, Part 1* (12.5 MB)
+*   [**Episode 47**](https://media.ormos.uk/12/3c/123ce100054df964a6fec1abea190dce4cf7654ab4a5058c04715e37b156b727.mp3) : *Lessons Learned, Part 4* (17.7 MB)  
+
+*   [**Complete Drive To Work Podcast Archive**](/en/articles/makingmagic/undated/drive-to-work-podcast-archive)

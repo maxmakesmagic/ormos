@@ -66,6 +66,14 @@ sources:
   captured_at: '2005-04-04 08:00:57+00'
   capture_id: 1972656
   wayback_url: https://web.archive.org/web/20050404080057id_/http://www.wizards.com/default.asp?x=mtgcom/daily/mr160
+- document_id: me30wzmd
+  url: https://magic.wizards.com/en/news/making-magic/few-words-rd-2005-01-24
+  page_key: magic.wizards.com/en/news/making-magic/few-words-rd-2005-01-24
+  lang: en
+  template: contentful
+  captured_at: '2024-07-09 05:08:11+00'
+  capture_id: 220408
+  wayback_url: https://web.archive.org/web/20240709050811id_/https://magic.wizards.com/en/news/making-magic/few-words-rd-2005-01-24
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: z93ym2rp

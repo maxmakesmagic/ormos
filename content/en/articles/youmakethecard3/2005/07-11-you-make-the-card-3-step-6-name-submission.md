@@ -50,6 +50,14 @@ sources:
   captured_at: '2008-05-11 10:56:47+00'
   capture_id: 2003130
   wayback_url: https://web.archive.org/web/20080511105647id_/http://www.wizards.com/default.asp?x=mtgcom/daily/ymtc36
+- document_id: yty24jqa
+  url: https://magic.wizards.com/en/articles/archive/feature/you-make-card-3-step-6-name-submission-2005-07-11
+  page_key: magic.wizards.com/en/articles/archive/feature/you-make-card-3-step-6-name-submission-2005-07-11
+  lang: en
+  template: drupal
+  captured_at: '2022-09-27 07:45:03+00'
+  capture_id: 696021
+  wayback_url: https://web.archive.org/web/20220927074503id_/https://magic.wizards.com/en/articles/archive/feature/you-make-card-3-step-6-name-submission-2005-07-11
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: qr702drg

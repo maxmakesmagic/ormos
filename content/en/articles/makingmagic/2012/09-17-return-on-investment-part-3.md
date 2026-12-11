@@ -66,6 +66,22 @@ sources:
   captured_at: '2022-09-27 07:42:20+00'
   capture_id: 906410
   wayback_url: https://web.archive.org/web/20220927074220id_/https://magic.wizards.com/en/articles/archive/making-magic/return-investment-part-3-2012-09-13
+- document_id: fzrgxgzr
+  url: https://magic.wizards.com/en/news/making-magic/investment-part-3-2012-09-17
+  page_key: magic.wizards.com/en/news/making-magic/investment-part-3-2012-09-17
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 03:51:32+00'
+  capture_id: 221204
+  wayback_url: https://web.archive.org/web/20240518035132id_/https://magic.wizards.com/en/news/making-magic/investment-part-3-2012-09-17
+- document_id: fzrgxgzr
+  url: https://magic.wizards.com/en/articles/archive/making-magic/investment-part-3-2012-09-17
+  page_key: magic.wizards.com/en/articles/archive/making-magic/investment-part-3-2012-09-17
+  lang: en
+  template: drupal
+  captured_at: '2022-10-03 10:19:28+00'
+  capture_id: 890505
+  wayback_url: https://web.archive.org/web/20221003101928id_/https://magic.wizards.com/en/articles/archive/making-magic/investment-part-3-2012-09-17
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: fm3dfmcg

@@ -66,6 +66,14 @@ sources:
   captured_at: '2005-02-18 07:00:02+00'
   capture_id: 1972322
   wayback_url: https://web.archive.org/web/20050218070002id_/http://www.wizards.com/default.asp?x=mtgcom/daily/mr150,,en
+- document_id: b3k96kpf
+  url: https://magic.wizards.com/en/news/making-magic/un-and-games-2004-11-15
+  page_key: magic.wizards.com/en/news/making-magic/un-and-games-2004-11-15
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 04:23:05+00'
+  capture_id: 233470
+  wayback_url: https://web.archive.org/web/20240518042305id_/https://magic.wizards.com/en/news/making-magic/un-and-games-2004-11-15
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: kktnzpdn
@@ -89,6 +97,7 @@ render_recovery:
   reason: The archived link uses the old Wizards card popup. The preview kept the
     card text.
   occurrences: 1
+display_title: <i>Un</i> and Games
 ---
 * * *
 

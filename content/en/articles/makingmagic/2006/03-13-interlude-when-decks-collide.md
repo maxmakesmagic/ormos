@@ -58,6 +58,14 @@ sources:
   captured_at: '2007-10-17 02:25:09+00'
   capture_id: 1974218
   wayback_url: https://web.archive.org/web/20071017022509id_/http://www.wizards.com/default.asp?x=mtgcom/daily/mr219
+- document_id: 09nh5se1
+  url: https://magic.wizards.com/en/articles/archive/building-budget/interlude-when-decks-collide-2006-03-13
+  page_key: magic.wizards.com/en/articles/archive/building-budget/interlude-when-decks-collide-2006-03-13
+  lang: en
+  template: drupal
+  captured_at: '2022-01-28 11:58:02+00'
+  capture_id: 235211
+  wayback_url: https://web.archive.org/web/20220128115802id_/https://magic.wizards.com/en/articles/archive/building-budget/interlude-when-decks-collide-2006-03-13
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 1yy055bn
@@ -508,7 +516,7 @@ All this has really just been the intro. Now the fun begins. Time to get our han
 To begin we should first look at the deck that I'll be starting with: a little theme deck named Izzet Gizmometry (designed as I said earlier by R&D member Devin Low). Here's the breakdown of the deck:
 
 <section class="archive-deck" data-deck>
-<h2>Izzet Gizmometry</h2>
+<a id="izzet_gizmometry"></a><h2>Izzet Gizmometry</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -622,7 +630,7 @@ After examining the Izzet deck, I took a look at the other three guild theme dec
 Before I begin merging, I thought I would start by taking a look at the Dimir deck. Here's what you get:
 
 <section class="archive-deck" data-deck>
-<h2>Dimir Intrigues</h2>
+<a id="dimir_intrigues"></a><h2>Dimir Intrigues</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -1004,7 +1012,7 @@ But wait, we have four “karoos” (the common *Ravnica* multicolor lands). It'
 Mix this all together and here's our deck:
 
 <section class="archive-deck" data-deck>
-<h2>Gizmometry Intrigues</h2>
+<a id="gizmometry_intrigues"></a><h2>Gizmometry Intrigues</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>

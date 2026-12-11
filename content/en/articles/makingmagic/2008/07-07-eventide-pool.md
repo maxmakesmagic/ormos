@@ -74,6 +74,14 @@ sources:
   captured_at: '2008-08-24 05:53:58+00'
   capture_id: 1977260
   wayback_url: https://web.archive.org/web/20080824055358id_/http://www.wizards.com/default.asp?x=mtgcom/daily/mr339
+- document_id: wvq3yqat
+  url: https://magic.wizards.com/en/news/making-magic/eventide-pool-2008-07-07
+  page_key: magic.wizards.com/en/news/making-magic/eventide-pool-2008-07-07
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 04:10:29+00'
+  capture_id: 215270
+  wayback_url: https://web.archive.org/web/20240518041029id_/https://magic.wizards.com/en/news/making-magic/eventide-pool-2008-07-07
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: 6w2h5bhd
@@ -134,6 +142,7 @@ render_recovery:
   labels:
   - Searing Touch
   occurrences: 3
+display_title: <i>Eventide</i> Pool
 ---
 * * *
 

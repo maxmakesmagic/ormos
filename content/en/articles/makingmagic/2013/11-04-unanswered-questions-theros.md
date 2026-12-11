@@ -66,6 +66,14 @@ sources:
   captured_at: '2022-01-25 01:56:38+00'
   capture_id: 932426
   wayback_url: https://web.archive.org/web/20220125015638id_/https://magic.wizards.com/en/articles/archive/making-magic/unanswered-questions-theros-2013-11-01
+- document_id: t04b7skp
+  url: https://magic.wizards.com/en/news/making-magic/unanswered-questions-theros-2013-11-04
+  page_key: magic.wizards.com/en/news/making-magic/unanswered-questions-theros-2013-11-04
+  lang: en
+  template: contentful
+  captured_at: '2024-05-21 16:31:09+00'
+  capture_id: 233547
+  wayback_url: https://web.archive.org/web/20240521163109id_/https://magic.wizards.com/en/news/making-magic/unanswered-questions-theros-2013-11-04
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: j67tp9wc
@@ -88,6 +96,7 @@ render_recovery:
   - Tymaret, the Murder King
   - Spear of Heliod
   occurrences: 11
+display_title: 'Unanswered Questions: <i>Theros</i>'
 ---
 *Editor’s Note – Due to the number of tweets embedded in this article they may be a little slow to appear. Please give them a moment or two. Thanks!  
 – Trick* 

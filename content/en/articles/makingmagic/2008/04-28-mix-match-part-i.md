@@ -66,6 +66,14 @@ sources:
   captured_at: '2008-05-18 03:10:01+00'
   capture_id: 1976945
   wayback_url: https://web.archive.org/web/20080518031001id_/http://www.wizards.com/default.asp?x=mtgcom/daily/mr329
+- document_id: x3vjekbh
+  url: https://magic.wizards.com/en/news/making-magic/mix-match-part-i-2008-04-28
+  page_key: magic.wizards.com/en/news/making-magic/mix-match-part-i-2008-04-28
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 04:10:50+00'
+  capture_id: 223266
+  wayback_url: https://web.archive.org/web/20240518041050id_/https://magic.wizards.com/en/news/making-magic/mix-match-part-i-2008-04-28
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: hht20q1j

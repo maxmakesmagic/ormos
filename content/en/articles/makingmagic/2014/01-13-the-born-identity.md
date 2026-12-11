@@ -82,6 +82,14 @@ sources:
   captured_at: '2022-01-21 19:52:59+00'
   capture_id: 867750
   wayback_url: https://web.archive.org/web/20220121195259id_/https://magic.wizards.com/en/articles/archive/making-magic/born-identity-2014-01-13
+- document_id: drwgdt5c
+  url: https://magic.wizards.com/en/news/making-magic/born-identity-2014-01-13
+  page_key: magic.wizards.com/en/news/making-magic/born-identity-2014-01-13
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 03:39:58+00'
+  capture_id: 212563
+  wayback_url: https://web.archive.org/web/20240518033958id_/https://magic.wizards.com/en/news/making-magic/born-identity-2014-01-13
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: dks9w36e
@@ -92,6 +100,7 @@ archive_source:
   template: aspx
   sha256: a95129350b1f382ba94f570646d1a21eb906e7f0b5b4980f1173c2c415e73ac5
 render_recovery: []
+display_title: The <i>Born</i> Identity
 ---
 Welcome to the first week of *Born of the Gods* previews. *Theros* was just the first set in the block and this week we're going to kick off talking about the second. I have a design team to introduce, a brand-new expansion to explain, and a preview card to show off, so let's not waste any more time and get to it. 
 
@@ -171,7 +180,7 @@ We put the major gods in the first set and saved the minor gods for the next two
 
 I've heard a lot of speculation on how the two-colored minor Gods are going to work. Luckily, my preview card today is one of the Gods, so I can explain a lot by just showing it to you. Meet Ephara, God of the Polis. 
 
-![](http://media.wizards.com/images/magic/tcg/products/bng/KDJ%29D%28jk2m2389/22FOAgZ8mm_EN.jpg) 
+![](https://i.ormos.uk/18/94/189472d4bff52b6602ba1e57f50a544db242e3250eafdd83851a364c03688b50.jpg) 
 
   
 

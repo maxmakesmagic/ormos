@@ -82,6 +82,14 @@ sources:
   captured_at: '2008-07-02 04:07:08+00'
   capture_id: 1977130
   wayback_url: https://web.archive.org/web/20080702040708id_/http://www.wizards.com/default.asp?x=mtgcom/daily/mr334,,en
+- document_id: 9gfsrm1y
+  url: https://magic.wizards.com/en/articles/archive/year-living-changerously-2008-06-02
+  page_key: magic.wizards.com/en/articles/archive/year-living-changerously-2008-06-02
+  lang: en
+  template: drupal
+  captured_at: '2022-09-30 20:37:26+00'
+  capture_id: 1244623
+  wayback_url: https://web.archive.org/web/20220930203726id_/https://magic.wizards.com/en/articles/archive/year-living-changerously-2008-06-02
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: zfkkjngs

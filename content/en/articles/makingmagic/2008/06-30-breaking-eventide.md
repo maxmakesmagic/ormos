@@ -74,6 +74,14 @@ sources:
   captured_at: '2008-08-24 05:53:53+00'
   capture_id: 1977206
   wayback_url: https://web.archive.org/web/20080824055353id_/http://www.wizards.com/default.asp?x=mtgcom/daily/mr338
+- document_id: e75p0v7f
+  url: https://magic.wizards.com/en/news/making-magic/breaking-eventide-2008-06-30
+  page_key: magic.wizards.com/en/news/making-magic/breaking-eventide-2008-06-30
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 04:10:26+00'
+  capture_id: 212572
+  wayback_url: https://web.archive.org/web/20240518041026id_/https://magic.wizards.com/en/news/making-magic/breaking-eventide-2008-06-30
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: grxcmgch
@@ -92,6 +100,7 @@ render_recovery:
   - Left Brain’s Article
   - Right Brain’s Article
   occurrences: 2
+display_title: Breaking <i>Eventide</i>
 ---
 Welcome to the first week of *Eventide* Previews. I planned to use my column today to preview a cool new card and explain how exactly we determined that *Eventide* was going to be the enemy hybrid set. But when I sat down at my desk and put my mind to it, I had a little problem. My brain didn’t agree with itself. That is, the left side of my brain (the logical, analytical side) and the right side of my brain (the holistic, intuitive side) had slightly different takes on how exactly *Eventide* came to be. Wanting to let every voice be heard, I decided to let each side write its own version of the column.
 

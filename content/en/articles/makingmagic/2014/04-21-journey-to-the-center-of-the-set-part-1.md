@@ -66,6 +66,14 @@ sources:
   captured_at: '2022-01-22 16:16:00+00'
   capture_id: 890820
   wayback_url: https://web.archive.org/web/20220122161600id_/https://magic.wizards.com/en/articles/archive/making-magic/journey-center-set-part-1-2014-04-21-0
+- document_id: x5xhaem9
+  url: https://magic.wizards.com/en/news/making-magic/journey-center-set-part-1-2014-04-21-0
+  page_key: magic.wizards.com/en/news/making-magic/journey-center-set-part-1-2014-04-21-0
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 03:36:26+00'
+  capture_id: 221284
+  wayback_url: https://web.archive.org/web/20240518033626id_/https://magic.wizards.com/en/news/making-magic/journey-center-set-part-1-2014-04-21-0
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: tda4ffn4
@@ -89,6 +97,7 @@ render_recovery:
   - Wrath of God
   - Divination
   occurrences: 16
+display_title: <i>Journey</i> to the Center of the Set, Part 1
 ---
 After preview weeks, I like to spend an article or two (it's going to be two in this case) talking about design stories of individual cards and cycles. As I have a lot of stories to get to, let's not waste a lot of time with my thesis paragraph.
 
