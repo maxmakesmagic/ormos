@@ -58,6 +58,14 @@ sources:
   captured_at: '2005-12-06 08:49:38+00'
   capture_id: 1931218
   wayback_url: https://web.archive.org/web/20051206084938id_/http://www.wizards.com/default.asp?x=mtgcom/daily/as62,,it,0
+- document_id: 11fqhd5b
+  url: https://magic.wizards.com/en/articles/archive/feature/all-suns%E2%80%99-dawn-2005-04-13
+  page_key: magic.wizards.com/en/articles/archive/feature/all-suns%E2%80%99-dawn-2005-04-13
+  lang: en
+  template: drupal
+  captured_at: '2022-05-24 20:59:17+00'
+  capture_id: 603768
+  wayback_url: https://web.archive.org/web/20220524205917id_/https://magic.wizards.com/en/articles/archive/feature/all-suns%E2%80%99-dawn-2005-04-13
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 3npjgqtd
@@ -1028,7 +1036,7 @@ In a smaller deck (say one that isn't Prismatic), the limitations of All Suns' D
 For this year's Wisconsin States, Madisonian (and occasional PTer) Mike Hron built a deck that made use of a ton of the things that make All Suns' Dawn great. Here is his deck, “I Bring Gifts”.
 
 <section class="archive-deck" data-deck>
-<h2>“I Bring Gifts”</h2>
+<a id="i_bring_gifts"></a><h2>“I Bring Gifts”</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -1106,7 +1114,7 @@ The best place to abuse the card is the slower formats: Prismatic and Five-Color
 With all of that in mind, here is my All Suns' Dawn-loving Prismatic deck. All Suns' Dawn is great at keeping your deckbuilding focused. Good control decks in Prismatic and good All Suns' Dawn cards are basically one and the same. The principals to keep in mind: develop mana, be active, be fast. This doesn't mean that no card will be reactive, but the deck will definitely lean towards the active end.
 
 <section class="archive-deck" data-deck>
-<h2>All Suns' Dawn Prismatic</h2>
+<a id="all_suns_dawn_prismatic"></a><h2>All Suns' Dawn Prismatic</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (257)</h3>

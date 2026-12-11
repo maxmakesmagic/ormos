@@ -50,6 +50,14 @@ sources:
   captured_at: '2007-09-09 12:46:25+00'
   capture_id: 1931348
   wayback_url: https://web.archive.org/web/20070909124625id_/http://www.wizards.com/default.asp?x=mtgcom/daily/as74
+- document_id: 47vbecqz
+  url: http://magic.wizards.com/en/articles/archive/feature/rukh-egg-2005-07-06-0
+  page_key: magic.wizards.com/en/articles/archive/feature/rukh-egg-2005-07-06-0
+  lang: en
+  template: drupal
+  captured_at: '2017-09-02 16:20:28+00'
+  capture_id: 665594
+  wayback_url: https://web.archive.org/web/20170902162028id_/http://magic.wizards.com/en/articles/archive/feature/rukh-egg-2005-07-06-0
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: qft5f4pc
@@ -606,7 +614,7 @@ Of course, your opponent doesn't have to deal with your Rukh Eggs when they are 
 This week's deck makes use of a few of the ideas presented earlier in the article. I expect that this deck would find itself most at home in a fairly casual environment, but a lot of these cards have been rumored to be legal in upcoming expansions, so it's possible that something similar to this could be played in a future Standard or Extended.
 
 <section class="archive-deck" data-deck>
-<h2>Which came first?</h2>
+<a id="which_came_first"></a><h2>Which came first?</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>

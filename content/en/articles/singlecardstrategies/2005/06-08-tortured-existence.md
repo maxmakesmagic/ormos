@@ -50,6 +50,14 @@ sources:
   captured_at: '2007-07-04 03:40:29+00'
   capture_id: 1931335
   wayback_url: https://web.archive.org/web/20070704034029id_/http://www.wizards.com/default.asp?x=mtgcom/daily/as70
+- document_id: h8dr2x83
+  url: https://magic.wizards.com/en/articles/archive/feature/tortured-existence-2005-06-08
+  page_key: magic.wizards.com/en/articles/archive/feature/tortured-existence-2005-06-08
+  lang: en
+  template: drupal
+  captured_at: '2022-05-16 11:05:21+00'
+  capture_id: 687331
+  wayback_url: https://web.archive.org/web/20220516110521id_/https://magic.wizards.com/en/articles/archive/feature/tortured-existence-2005-06-08
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 580ecrmx
@@ -1575,7 +1583,7 @@ Survival is a great way to fill up your graveyard with creatures. If you get one
 With or without Survival, a deck that is interested in discarding creatures often finds itself going to Squee. Discarding Squee usually feels like cheating. It's not like discarding it at all. Tall.kid.with.glasses's deck takes the Tortured/Survival/Squee angle and decides that it can also use a Solitary Confinement. With a Squee to fuel it, this is clearly an easy decision, and you should pretty much be able to get by reusing any of your creature cards. 
 
 <section class="archive-deck" data-deck>
-<h2>A Tortured Survival deck by Tall.kid.with.glasses</h2>
+<a id="a_tortured_survival_deck_by_tallkidwithglasses"></a><h2>A Tortured Survival deck by Tall.kid.with.glasses</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (62)</h3>
@@ -1623,7 +1631,7 @@ With or without Survival, a deck that is interested in discarding creatures ofte
 
 
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="tey_junyuans_peasant__tortured_existence_deck">
 <h2>Tey Junyuan's Peasant Magic Tortured Existence Deck</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1691,7 +1699,7 @@ Squee popped up in decklist after decklist. This isn't a surprise. With a Challe
 > Here's a decklist of mine; it's Extended legal, and is a lot of fun to play, though it's not really fast enough to keep up with the likes of Aluren and Desire. For those of us that love Reanimator and Sneak decks, it's a little slice of heaven.
 
 <section class="archive-deck" data-deck>
-<h2>Slice of Heaven by Zac Wendler</h2>
+<a id="slice_of_heaven_by_zac_wendler"></a><h2>Slice of Heaven by Zac Wendler</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (63)</h3>
@@ -1734,7 +1742,7 @@ Squee popped up in decklist after decklist. This isn't a surprise. With a Challe
 Eric Markowicz's deck is a little bit more unfocused than this, but it brings up the idea of a Sneak Attack essentially ending the game. As soon as you use that big creature with Sneak Attack, any creature can become that big creature again thanks to Tortured Existence. Eli Rose sent in essentially a very similar deck that used Slumbering Tora instead of Sneak Attack, but the idea is simple: end the game quickly.
 
 <section class="archive-deck" data-deck>
-<h2>Torture/Sneak by Eric Markowicz</h2>
+<a id="torturesneak_by_eric_markowicz"></a><h2>Torture/Sneak by Eric Markowicz</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -1776,7 +1784,7 @@ Eric Markowicz's deck is a little bit more unfocused than this, but it brings up
 Astral Slide and Spirit Cairn were both popular subjects among readers as well. Tortured Existence could guarantee any of the cycling creatures you might draw could be brought back to your hand, feeding an Astral Slide. Spirit Cairn's trigger (on any discard) makes each and every activation of Tortured Existence a potential 1/1 flier for only one White mana. Kenneth took this angle to make a Black/White control deck with some interesting potential.
 
 <section class="archive-deck" data-deck>
-<h2>TorturedAstralCarn.dec by Kenneth</h2>
+<a id="torturedastralcarndec_by_kenneth"></a><h2>TorturedAstralCarn.dec by Kenneth</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -1826,7 +1834,7 @@ A completely different approach to the problem of creatures in hand is Soulshift
 > Whenever you reach the bottom of the Soulshift chain, pitch the little guy to Tortured Existence for the biggest Soulshift guy and start the whole thing over again. Thief of Hope is a little champ in this deck.
 
 <section class="archive-deck" data-deck>
-<h2>The Little Champ by Jake Anderson</h2>
+<a id="the_little_champ_by_jake_anderson"></a><h2>The Little Champ by Jake Anderson</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -1872,7 +1880,7 @@ Personally, I would fit in a few more Soulshift creatures, but the deck is mono-
 Russel Lunt's use of Tortured Existence to power-up his Celestial Kirin to the appropriate casting cost is particularly ingenious. One of the big problems with the Kirin (which are an otherwise impressively powerful cycle of creatures) is that they trigger at a very specific number. As a game draws out, you might no longer be able to have effective ways to trigger the appropriate number with your Kirin. Tortured Existence all but guarantees you the ability to do so.
 
 <section class="archive-deck" data-deck>
-<h2>Recurring Powderkeg by Russel Lunt</h2>
+<a id="recurring_powderkeg_by_russel_lunt"></a><h2>Recurring Powderkeg by Russel Lunt</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -1926,7 +1934,7 @@ While I might tweak the deck a little (Sterling Grove?), the basic concept is re
 Let's start with this Black/White deck from Andy Chen, and then get into it more.
 
 <section class="archive-deck" data-deck>
-<h2>Andy Chen</h2>
+<a id="andy_chen"></a><h2>Andy Chen</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -1990,7 +1998,7 @@ Buried Alive's mention as a tutor engine is also very relevant. By having access
 Buried Alive is a precise way of filling your graveyard. Traumatize is a bit more like a sledgehammer. The big benefit of a card like Traumatize in filling the graveyard is that it is pretty darn good at it without risking decking death. Aaron Weiner's deck could use a bit of trimming down and a bunch more land, but it does showcase the idea pretty well.
 
 <section class="archive-deck" data-deck>
-<h2>Aaron Weiner</h2>
+<a id="aaron_weiner"></a><h2>Aaron Weiner</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -2054,7 +2062,7 @@ Madness is a natural pairing with Tortured Existence. Discarding a Basking Rootw
 > Hum, this starts to look like a deck:
 
 <section class="archive-deck" data-deck>
-<h2>Tortured Rootwalla by Antonio Sanchez Puente</h2>
+<a id="tortured_rootwalla_by_antonio_sanchez_puente"></a><h2>Tortured Rootwalla by Antonio Sanchez Puente</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -2104,7 +2112,7 @@ At the very worst, Tortured Existence and Basking Rootwalla is the best Myr Serv
 Sometimes you don't really need to do anything tricky or funky. You just want more of a good thing. Fabio B's Zombie deck might want to bring back a Graveborn Muse for the card advantage or a Festering Goblin for the defense. At the very end of the game, though, sometimes you just want to use a Gempalm Polluter a few times to finish your opponents. Here is his deck.
 
 <section class="archive-deck" data-deck>
-<h2>Fabio B</h2>
+<a id="fabio_b"></a><h2>Fabio B</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -2150,7 +2158,7 @@ A long, long time ago, Paul Barclay made waves with his incredibly complex combo
 Essentially, Volrath's Shapeshifter makes use of one of the best features of Tortured Existence: the ability to reorder the graveyard. First let's look at his Extended Legal reworking.
 
 <section class="archive-deck" data-deck>
-<h2>Full English Breakfast (by way of Finland) by Tumoas Vanhanen</h2>
+<a id="full_english_breakfast_by_way_of_finland_by_tumoas_vanhanen"></a><h2>Full English Breakfast (by way of Finland) by Tumoas Vanhanen</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -2205,7 +2213,7 @@ Essentially, Volrath's Shapeshifter makes use of one of the best features of Tor
 Since the discard of the Tortured Existence is a cost and Volrath's Shapeshifter always has the statistics of the top card of your graveyard, you can accomplish some pretty crazy feats with the two cards in play. Tuomas's version was but one of many, but I thought his was especially fun. Israel Sioson's version includes two other angles on Tortured Existence that are pretty important.
 
 <section class="archive-deck" data-deck>
-<h2>Full English Breakfast (by way of Manilla) by Israel Sioson</h2>
+<a id="full_english_breakfast_by_way_of_manilla_by_israel_sioson"></a><h2>Full English Breakfast (by way of Manilla) by Israel Sioson</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -2259,7 +2267,7 @@ Reanimation is the other important thing to think about. Much like Eric and Zach
 Well, I have to say the readers did a great job really hitting the elements that make Tortured Existence such a noteworthy card. Everyone that participated really deserves a bit of applause. There certainly were a lot of great decks of course (with “Astral Existence” by krizc coming in a close second), but this one actually made me laugh out loud.
 
 <section class="archive-deck" data-deck>
-<h2>Gnawed Thoughts by idiotic_puppy</h2>
+<a id="gnawed_thoughts_by_idiotic_puppy"></a><h2>Gnawed Thoughts by idiotic_puppy</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>

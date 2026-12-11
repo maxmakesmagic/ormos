@@ -58,6 +58,14 @@ sources:
   captured_at: '2007-03-17 14:47:13+00'
   capture_id: 1931223
   wayback_url: https://web.archive.org/web/20070317144713id_/http://www.wizards.com/default.asp?x=mtgcom/daily/as63
+- document_id: fatrctx6
+  url: https://magic.wizards.com/en/articles/archive/feature/greater-good-2005-04-20
+  page_key: magic.wizards.com/en/articles/archive/feature/greater-good-2005-04-20
+  lang: en
+  template: drupal
+  captured_at: '2021-10-20 20:45:26+00'
+  capture_id: 633310
+  wayback_url: https://web.archive.org/web/20211020204526id_/https://magic.wizards.com/en/articles/archive/feature/greater-good-2005-04-20
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: rexmbykd
@@ -543,7 +551,7 @@ Finally, some guys work best dead. False Prophet, Saprazzan Bailiff, Academy Rec
 I'm going to leave you with an Extended deck intended for casual play. The deck has a lot of really big guys to mop an opponent off, using Greater Good to held refill the deck as it goes. Too speed it up, it also includes Birds of Paradise and a fun trick with City of Traitors and one of the Lairs from *Planeshift*.
 
 <section class="archive-deck" data-deck>
-<h2>Trigger Happy Black/Green</h2>
+<a id="trigger_happy_blackgreen"></a><h2>Trigger Happy Black/Green</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (61)</h3>

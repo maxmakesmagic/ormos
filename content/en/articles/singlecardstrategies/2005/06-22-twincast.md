@@ -58,6 +58,14 @@ sources:
   captured_at: '2007-02-23 20:46:45+00'
   capture_id: 1931341
   wayback_url: https://web.archive.org/web/20070223204645id_/http://www.wizards.com/default.asp?x=mtgcom/daily/as72
+- document_id: r6mk9pte
+  url: https://magic.wizards.com/en/articles/archive/feature/twincast-2005-06-22
+  page_key: magic.wizards.com/en/articles/archive/feature/twincast-2005-06-22
+  lang: en
+  template: drupal
+  captured_at: '2022-05-19 13:19:34+00'
+  capture_id: 687619
+  wayback_url: https://web.archive.org/web/20220519131934id_/https://magic.wizards.com/en/articles/archive/feature/twincast-2005-06-22
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: x6dmzx07
@@ -644,7 +652,7 @@ Before we tie things up with an example decklist, I wanted to share a couple of 
 The second is something that I began to touch on in the section titled “A small mention of number management.” While that section begins to talk about how it is useful to control your own hand size, I didn't mention how it can be useful to control your opponent's hand size. Aside from a card like Adamaro (or even a card that I had mentioned in that section already, like Pox), simple things like Black Vise and its many pretenders bear mentioning. Even advancing the cause for an Underworld Dreams can be a big deal. But now, onwards and upwards to this week's Twincast deck.
 
 <section class="archive-deck" data-deck>
-<h2>Twincast Tooth</h2>
+<a id="twincast_tooth"></a><h2>Twincast Tooth</h2>
 <p class="archive-deck-subtitle">Food for thought for Regionals</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

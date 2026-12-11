@@ -42,6 +42,14 @@ sources:
   captured_at: '2009-06-04 16:08:00+00'
   capture_id: 781288
   wayback_url: https://web.archive.org/web/20090604160800id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/as76
+- document_id: kvab5sy7
+  url: https://magic.wizards.com/en/articles/archive/feature/exile-darkness-2005-07-20
+  page_key: magic.wizards.com/en/articles/archive/feature/exile-darkness-2005-07-20
+  lang: en
+  template: drupal
+  captured_at: '2022-01-17 05:17:33+00'
+  capture_id: 625235
+  wayback_url: https://web.archive.org/web/20220117051733id_/https://magic.wizards.com/en/articles/archive/feature/exile-darkness-2005-07-20
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: kbxqp5sv
@@ -644,7 +652,7 @@ Exile Into Darkness also requires strange numbers in different situations. Take 
 I think there are a lot of interesting implications to the card Exile Into Darkness, and really none of them are flashy. Exile is a sensible card, rather like a wool jacket instead of a fur coat, and I'm going to try to approach this deck with that same sensibility in mind. Back in the day, people used to joke about Black/White control as a Salt and Pepper deck (none of them seemed to work until *Onslaught* came out), and after joking with Phil Leggate about Salt'n'Peppa this weekend, the name just popped to mind.
 
 <section class="archive-deck" data-deck>
-<h2>A Nationals Salt'n'Peppa Prototype</h2>
+<a id="a_nationals_saltnpeppa_prototype"></a><h2>A Nationals Salt'n'Peppa Prototype</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>

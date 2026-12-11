@@ -58,6 +58,14 @@ sources:
   captured_at: '2007-09-08 11:41:06+00'
   capture_id: 1931110
   wayback_url: https://web.archive.org/web/20070908114106id_/http://www.wizards.com/default.asp?x=mtgcom/daily/as57
+- document_id: 60jpz302
+  url: https://magic.wizards.com/en/articles/archive/feature/writer%E2%80%99s-vote-and-something-old-new-again-2005-03-09
+  page_key: magic.wizards.com/en/articles/archive/feature/writer%E2%80%99s-vote-and-something-old-new-again-2005-03-09
+  lang: en
+  template: drupal
+  captured_at: '2022-08-18 01:13:06+00'
+  capture_id: 695826
+  wayback_url: https://web.archive.org/web/20220818011306id_/https://magic.wizards.com/en/articles/archive/feature/writer%E2%80%99s-vote-and-something-old-new-again-2005-03-09
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: qk78vm8h
@@ -646,7 +654,7 @@ The other kind of recycling that you can use is also Red, but it is limited as w
 I initially wanted to talk about a Black/Red “When Sorceries Attack!” variant, but after I talked it over a little bit with my good friend Eric “Dinosaur” Taylor, he convinced me I should focus on a deck that played at least a few critters. At first, I thought I would go about building the really cool Green/Red Madness, deck, but then I started thinking about some of the other things I could play instead. I hope you enjoy it.
 
 <section class="archive-deck" data-deck>
-<h2>Goblin Lore</h2>
+<a id="goblin_lore"></a><h2>Goblin Lore</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>

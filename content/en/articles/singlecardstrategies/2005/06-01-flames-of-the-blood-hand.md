@@ -50,6 +50,14 @@ sources:
   captured_at: '2007-09-10 23:42:44+00'
   capture_id: 1931275
   wayback_url: https://web.archive.org/web/20070910234244id_/http://www.wizards.com/default.asp?x=mtgcom/daily/as69
+- document_id: hpst919j
+  url: https://magic.wizards.com/en/articles/archive/feature/flames-blood-hand-2005-06-01
+  page_key: magic.wizards.com/en/articles/archive/feature/flames-blood-hand-2005-06-01
+  lang: en
+  template: drupal
+  captured_at: '2022-08-17 11:21:04+00'
+  capture_id: 627043
+  wayback_url: https://web.archive.org/web/20220817112104id_/https://magic.wizards.com/en/articles/archive/feature/flames-blood-hand-2005-06-01
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 0kazabec
@@ -589,7 +597,7 @@ The efficiency of damage is certainly a big deal, a powerful twist on good ol' s
 Take this deck from the Extended Season for Philadelphia:
 
 <section class="archive-deck" data-deck>
-<h2>Jody Godin, Red Deck Wins, 5th Place</h2>
+<a id="jody_godin_red_deck_wins_th_place"></a><h2>Jody Godin, Red Deck Wins, 5th Place</h2>
 <p class="archive-deck-subtitle">PTQ: Moncton, New Brunswick, March 5</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -689,7 +697,7 @@ There are a couple of other similar examples, but you get the idea. Flames of th
 For this week's deck, I have a modified version of one of the Block Decks that **Magic** Genius Ben Dempsey and I kicked around for Pro-Tour Philadelphia. In the end, we discarded this deck because of some massive weaknesses to White Weenie (especially Blessed Breath) and mediocre performance against Snakes, but the deck was very good against much of the rest of the field. 
 
 <section class="archive-deck" data-deck>
-<h2>Half-Life Red</h2>
+<a id="half-life_red"></a><h2>Half-Life Red</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
