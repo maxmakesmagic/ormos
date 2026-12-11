@@ -50,6 +50,22 @@ sources:
   captured_at: '2014-02-17 09:50:15+00'
   capture_id: 343950
   wayback_url: https://web.archive.org/web/20140217095015id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1402
+- document_id: ctg1f2vb
+  url: https://magic.wizards.com/en/articles/archive/daily-deck/magic-2014-deck-pack-3-2014-01-06
+  page_key: magic.wizards.com/en/articles/archive/daily-deck/magic-2014-deck-pack-3-2014-01-06
+  lang: en
+  template: drupal
+  captured_at: '2022-07-03 23:15:29+00'
+  capture_id: 277940
+  wayback_url: https://web.archive.org/web/20220703231529id_/https://magic.wizards.com/en/articles/archive/daily-deck/magic-2014-deck-pack-3-2014-01-06
+- document_id: afr462zs
+  url: https://magic.wizards.com/en/articles/archive/feature/magic-2014-deck-pack-3-2014-01-07
+  page_key: magic.wizards.com/en/articles/archive/feature/magic-2014-deck-pack-3-2014-01-07
+  lang: en
+  template: drupal
+  captured_at: '2021-07-24 08:29:47+00'
+  capture_id: 641454
+  wayback_url: https://web.archive.org/web/20210724082947id_/https://magic.wizards.com/en/articles/archive/feature/magic-2014-deck-pack-3-2014-01-07
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: rfgebnc8
@@ -164,7 +180,7 @@ The update will roll out at some time during the day listed below, based on your
 Here are the two deck lists for this Deck Pack. After each deck you'll see your list of thirty unlockable cards, and then the ten promotional unlocks that require codes that have been distributed to the community and online. I'm sure you all can find some codes to unlock the goodies.
 
 <section class="archive-deck" data-deck>
-<h2>Warsmith</h2>
+<a id="warsmith"></a><h2>Warsmith</h2>
 <p class="archive-deck-subtitle">Magic 2014 Deck Pack 3</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -215,7 +231,7 @@ Here are the two deck lists for this Deck Pack. After each deck you'll see your 
   
 
 <section class="archive-deck" data-deck>
-<h2>Hunting Season</h2>
+<a id="hunting_season"></a><h2>Hunting Season</h2>
 <p class="archive-deck-subtitle">Magic 2014 Deck Pack 3</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

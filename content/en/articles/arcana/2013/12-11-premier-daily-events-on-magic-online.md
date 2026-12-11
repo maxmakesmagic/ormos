@@ -50,6 +50,14 @@ sources:
   captured_at: '2014-02-18 20:28:35+00'
   capture_id: 343795
   wayback_url: https://web.archive.org/web/20140218202835id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1383
+- document_id: fkw1aee3
+  url: https://magic.wizards.com/en/articles/archive/daily-deck/premier-%1A-daily-events-magic-online-2013-12-10
+  page_key: magic.wizards.com/en/articles/archive/daily-deck/premier-%1A-daily-events-magic-online-2013-12-10
+  lang: en
+  template: drupal
+  captured_at: '2022-07-05 12:05:11+00'
+  capture_id: 280081
+  wayback_url: https://web.archive.org/web/20220705120511id_/https://magic.wizards.com/en/articles/archive/daily-deck/premier-%1A-daily-events-magic-online-2013-12-10
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 14r78k6v

@@ -50,6 +50,22 @@ sources:
   captured_at: '2014-03-06 13:15:03+00'
   capture_id: 189798
   wayback_url: https://web.archive.org/web/20140306131503id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1427&print=true
+- document_id: j7xhgnga
+  url: https://magic.wizards.com/en/articles/archive/daily-deck/born-gods-foil-underprints-2014-02-10
+  page_key: magic.wizards.com/en/articles/archive/daily-deck/born-gods-foil-underprints-2014-02-10
+  lang: en
+  template: drupal
+  captured_at: '2021-10-16 14:20:35+00'
+  capture_id: 273885
+  wayback_url: https://web.archive.org/web/20211016142035id_/https://magic.wizards.com/en/articles/archive/daily-deck/born-gods-foil-underprints-2014-02-10
+- document_id: gd1fp1vv
+  url: https://magic.wizards.com/en/articles/archive/feature/born-gods-foil-underprints-2014-02-11
+  page_key: magic.wizards.com/en/articles/archive/feature/born-gods-foil-underprints-2014-02-11
+  lang: en
+  template: drupal
+  captured_at: '2022-07-07 18:03:12+00'
+  capture_id: 610334
+  wayback_url: https://web.archive.org/web/20220707180312id_/https://magic.wizards.com/en/articles/archive/feature/born-gods-foil-underprints-2014-02-11
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: tg0etbar

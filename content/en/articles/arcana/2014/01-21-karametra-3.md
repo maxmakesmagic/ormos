@@ -50,6 +50,22 @@ sources:
   captured_at: '2014-02-23 17:01:23+00'
   capture_id: 344107
   wayback_url: https://web.archive.org/web/20140223170123id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1412
+- document_id: 4r082rg9
+  url: https://magic.wizards.com/en/articles/archive/arcana/karametra-2014-01-21-0
+  page_key: magic.wizards.com/en/articles/archive/arcana/karametra-2014-01-21-0
+  lang: en
+  template: drupal
+  captured_at: '2022-09-27 07:24:45+00'
+  capture_id: 172937
+  wayback_url: https://web.archive.org/web/20220927072445id_/https://magic.wizards.com/en/articles/archive/arcana/karametra-2014-01-21-0
+- document_id: stq8gnps
+  url: https://magic.wizards.com/en/articles/archive/daily-deck/karametra-2014-01-20
+  page_key: magic.wizards.com/en/articles/archive/daily-deck/karametra-2014-01-20
+  lang: en
+  template: drupal
+  captured_at: '2022-07-01 08:17:55+00'
+  capture_id: 277509
+  wayback_url: https://web.archive.org/web/20220701081755id_/https://magic.wizards.com/en/articles/archive/daily-deck/karametra-2014-01-20
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: k5pp48zt
@@ -67,7 +83,7 @@ Normally, we will see a few iterations per card, maybe around five, for the piec
 
 That's what I found when I looked with Karametra, God of Harvests.
 
-![](http://media.wizards.com/images/magic/tcg/products/bng/KDJ%29D%28jk2m2389/tDdYNh3WHQ_EN.jpg) 
+![](https://i.ormos.uk/34/ac/34ac8dd71c4566688392f0fd70759cd0919189455fdc821fbd9d3673cd565669.jpg) 
 
   
 

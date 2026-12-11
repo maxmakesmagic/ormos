@@ -50,6 +50,14 @@ sources:
   captured_at: '2014-02-17 23:24:11+00'
   capture_id: 598039
   wayback_url: https://web.archive.org/web/20140217232411id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/263ymtc
+- document_id: 60nevzaz
+  url: https://magic.wizards.com/en/articles/archive/making-magic/you-make-card-4-%E2%80%93-final-name-vote-2013-09-02
+  page_key: magic.wizards.com/en/articles/archive/making-magic/you-make-card-4-%E2%80%93-final-name-vote-2013-09-02
+  lang: en
+  template: drupal
+  captured_at: '2022-01-20 17:20:21+00'
+  capture_id: 938479
+  wayback_url: https://web.archive.org/web/20220120172021id_/https://magic.wizards.com/en/articles/archive/making-magic/you-make-card-4-%E2%80%93-final-name-vote-2013-09-02
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: rad9ezbk

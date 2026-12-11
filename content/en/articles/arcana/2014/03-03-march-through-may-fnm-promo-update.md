@@ -50,6 +50,14 @@ sources:
   captured_at: '2014-05-10 05:37:42+00'
   capture_id: 344442
   wayback_url: https://web.archive.org/web/20140510053742id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1441
+- document_id: kmv3v2sm
+  url: http://magic.wizards.com/en/articles/archive/daily-deck/march-through-may-fnm-promo-update-2014-02-28
+  page_key: magic.wizards.com/en/articles/archive/daily-deck/march-through-may-fnm-promo-update-2014-02-28
+  lang: en
+  template: drupal
+  captured_at: '2016-08-31 07:35:05+00'
+  capture_id: 278000
+  wayback_url: https://web.archive.org/web/20160831073505id_/http://magic.wizards.com/en/articles/archive/daily-deck/march-through-may-fnm-promo-update-2014-02-28
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 5hb3wywn

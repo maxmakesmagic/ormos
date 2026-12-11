@@ -50,6 +50,14 @@ sources:
   captured_at: '2014-05-09 22:05:35+00'
   capture_id: 339254
   wayback_url: https://web.archive.org/web/20140509220535id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1271
+- document_id: 7tkbmjnw
+  url: https://magic.wizards.com/en/articles/archive/feature/magic-2014-prerelease-2013-07-08
+  page_key: magic.wizards.com/en/articles/archive/feature/magic-2014-prerelease-2013-07-08
+  lang: en
+  template: drupal
+  captured_at: '2022-01-23 16:32:16+00'
+  capture_id: 641542
+  wayback_url: https://web.archive.org/web/20220123163216id_/https://magic.wizards.com/en/articles/archive/feature/magic-2014-prerelease-2013-07-08
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 7fewm8qm

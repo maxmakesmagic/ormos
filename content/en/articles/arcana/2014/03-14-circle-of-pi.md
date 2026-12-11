@@ -60,6 +60,14 @@ sources:
   captured_at: '2022-06-27 06:31:54+00'
   capture_id: 154699
   wayback_url: https://web.archive.org/web/20220627063154id_/https://magic.wizards.com/en/articles/archive/arcana/circle-pi-2014-03-14-0
+- document_id: 4tk05t97
+  url: https://magic.wizards.com/en/articles/archive/daily-deck/circle-pi-2014-03-13
+  page_key: magic.wizards.com/en/articles/archive/daily-deck/circle-pi-2014-03-13
+  lang: en
+  template: drupal
+  captured_at: '2022-08-16 09:53:44+00'
+  capture_id: 274119
+  wayback_url: https://web.archive.org/web/20220816095344id_/https://magic.wizards.com/en/articles/archive/daily-deck/circle-pi-2014-03-13
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: 3tm1nwgz

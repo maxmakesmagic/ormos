@@ -50,6 +50,14 @@ sources:
   captured_at: '2014-04-09 03:54:50+00'
   capture_id: 344458
   wayback_url: https://web.archive.org/web/20140409035450id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1443
+- document_id: qeyg56sk
+  url: https://magic.wizards.com/en/articles/archive/arcana/introducing-m15s-clash-pack-2014-03-05-0
+  page_key: magic.wizards.com/en/articles/archive/arcana/introducing-m15s-clash-pack-2014-03-05-0
+  lang: en
+  template: drupal
+  captured_at: '2022-09-27 07:11:13+00'
+  capture_id: 171306
+  wayback_url: https://web.archive.org/web/20220927071113id_/https://magic.wizards.com/en/articles/archive/arcana/introducing-m15s-clash-pack-2014-03-05-0
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: n9tcq6c4

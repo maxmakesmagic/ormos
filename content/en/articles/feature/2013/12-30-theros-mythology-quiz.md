@@ -50,6 +50,14 @@ sources:
   captured_at: '2022-08-10 07:40:03+00'
   capture_id: 686563
   wayback_url: https://web.archive.org/web/20220810074003id_/https://magic.wizards.com/en/articles/archive/feature/theros-mythology-quiz-2013-12-30
+- document_id: ggxw8kkj
+  url: https://magic.wizards.com/en/articles/archive/daily-deck/theros-mythology-quiz-2013-12-19
+  page_key: magic.wizards.com/en/articles/archive/daily-deck/theros-mythology-quiz-2013-12-19
+  lang: en
+  template: drupal
+  captured_at: '2022-06-30 07:27:48+00'
+  capture_id: 282729
+  wayback_url: https://web.archive.org/web/20220630072748id_/https://magic.wizards.com/en/articles/archive/daily-deck/theros-mythology-quiz-2013-12-19
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: zr34pkcs

@@ -50,6 +50,14 @@ sources:
   captured_at: '2022-06-28 06:58:57+00'
   capture_id: 216500
   wayback_url: https://web.archive.org/web/20220628065857id_/https://magic.wizards.com/en/articles/archive/arcana/tokens-2014-04-22
+- document_id: kkxx5e22
+  url: https://magic.wizards.com/en/articles/archive/arcana/journey-nyx-tokens-2014-04-23
+  page_key: magic.wizards.com/en/articles/archive/arcana/journey-nyx-tokens-2014-04-23
+  lang: en
+  template: drupal
+  captured_at: '2022-05-26 18:24:46+00'
+  capture_id: 172643
+  wayback_url: https://web.archive.org/web/20220526182446id_/https://magic.wizards.com/en/articles/archive/arcana/journey-nyx-tokens-2014-04-23
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: f5vcjca1

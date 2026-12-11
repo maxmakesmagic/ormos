@@ -50,6 +50,14 @@ sources:
   captured_at: '2014-03-22 04:12:23+00'
   capture_id: 344576
   wayback_url: https://web.archive.org/web/20140322041223id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1452
+- document_id: 5qjwsdr4
+  url: https://magic.wizards.com/en/articles/archive/daily-deck/theros-ebook-godsend-releasing-april-1-2014-2014-03-17
+  page_key: magic.wizards.com/en/articles/archive/daily-deck/theros-ebook-godsend-releasing-april-1-2014-2014-03-17
+  lang: en
+  template: drupal
+  captured_at: '2022-05-27 15:21:38+00'
+  capture_id: 282727
+  wayback_url: https://web.archive.org/web/20220527152138id_/https://magic.wizards.com/en/articles/archive/daily-deck/theros-ebook-godsend-releasing-april-1-2014-2014-03-17
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 3ht95y04

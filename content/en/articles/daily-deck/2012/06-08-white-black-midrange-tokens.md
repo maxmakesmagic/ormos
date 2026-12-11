@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-05-19 01:51:29+00'
   capture_id: 393663
   wayback_url: https://web.archive.org/web/20130519015129id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/990
+- document_id: xqjk21s8
+  url: http://magic.wizards.com/en/articles/archive/feature/white-black-midrange-tokens-2012-06-08?
+  page_key: magic.wizards.com/en/articles/archive/feature/white-black-midrange-tokens-2012-06-08
+  lang: en
+  template: drupal
+  captured_at: '2017-07-15 21:48:48+00'
+  capture_id: 692779
+  wayback_url: https://web.archive.org/web/20170715214848id_/http://magic.wizards.com/en/articles/archive/feature/white-black-midrange-tokens-2012-06-08?
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: vdqvhca0
@@ -99,7 +107,7 @@ Jessie Smith, or [@Smi77y](http://twitter.com/smi77y) as he is on Twitter, share
 Read [his complete article](http://www.starcitygames.com/magic/standard/24227_Battling_The_King_Of_The_Hill.html) about the deck on StarCityGames.com!
 
 <section class="archive-deck" data-deck>
-<h2>Jessie Smith's White-Black Midrange Tokens</h2>
+<a id="jessie_smiths_white-black_midrange_tokens"></a><h2>Jessie Smith's White-Black Midrange Tokens</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

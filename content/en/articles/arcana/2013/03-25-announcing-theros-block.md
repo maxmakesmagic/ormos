@@ -50,6 +50,14 @@ sources:
   captured_at: '2022-05-22 14:22:55+00'
   capture_id: 151296
   wayback_url: https://web.archive.org/web/20220522142255id_/https://magic.wizards.com/en/articles/archive/arcana/announcing-theros-block-2013-03-25
+- document_id: hjws7hcv
+  url: https://magic.wizards.com/en/articles/archive/daily-deck/announcing-theros-block-2013-02-21
+  page_key: magic.wizards.com/en/articles/archive/daily-deck/announcing-theros-block-2013-02-21
+  lang: en
+  template: drupal
+  captured_at: '2021-10-28 20:51:27+00'
+  capture_id: 273507
+  wayback_url: https://web.archive.org/web/20211028205127id_/https://magic.wizards.com/en/articles/archive/daily-deck/announcing-theros-block-2013-02-21
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 4z3zxf21

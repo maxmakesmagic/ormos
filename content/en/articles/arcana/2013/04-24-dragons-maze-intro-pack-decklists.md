@@ -50,6 +50,22 @@ sources:
   captured_at: '2014-02-17 19:08:37+00'
   capture_id: 338458
   wayback_url: https://web.archive.org/web/20140217190837id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/1218
+- document_id: wc1amada
+  url: https://magic.wizards.com/en/articles/archive/feature/dragons-maze-intro-pack-decklists-2013-04-24
+  page_key: magic.wizards.com/en/articles/archive/feature/dragons-maze-intro-pack-decklists-2013-04-24
+  lang: en
+  template: drupal
+  captured_at: '2021-12-04 11:55:57+00'
+  capture_id: 621116
+  wayback_url: https://web.archive.org/web/20211204115557id_/https://magic.wizards.com/en/articles/archive/feature/dragons-maze-intro-pack-decklists-2013-04-24
+- document_id: g3wqsgwh
+  url: https://magic.wizards.com/en/news/feature/dragons-maze-intro-pack-decklists-2013-04-24
+  page_key: magic.wizards.com/en/news/feature/dragons-maze-intro-pack-decklists-2013-04-24
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 03:53:51+00'
+  capture_id: 170416
+  wayback_url: https://web.archive.org/web/20240518035351id_/https://magic.wizards.com/en/news/feature/dragons-maze-intro-pack-decklists-2013-04-24
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: am0y1wnh
@@ -205,7 +221,7 @@ Start the game by getting creatures like Silvercoat Lion and Stealer of Secrets 
 The “Azorius Authority” deck also boasts some powerful combatoriented spells. Protect & Serve is your most flexible spell. You can cast Protect for ![2 Mana](https://i.ormos.uk/f9/cc/f9cc8a15b009997919d58ad79964384351495d1b6c9231f938316577453038a8.gif)![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif) to give your own creature +2/+4 for a turn, or you can cast Serve for ![1 Mana](https://i.ormos.uk/6b/4c/6b4cf558eab279fb9414f146ebdd0e0705ec92984fec530597dd2a3bce43ce24.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif) to give an opposing creature -6/-0 for a turn. But if you have enough mana, why not use the new fuse ability and cast both halves together to get both effects?
 
 <section class="archive-deck" data-deck>
-<h2>Azorius Authority</h2>
+<a id="azorius_authority"></a><h2>Azorius Authority</h2>
 <p class="archive-deck-subtitle">Dragon's Maze Intro Pack Deck</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -273,7 +289,7 @@ The Orzhov picks its opponents part, 1 life at a time. The extort mechanic encou
 One card in this deck that’s likely to catch your eye is the “split card” Profit & Loss, which gives you the tools to dramatically affect a combat phase. Do you cast Profit for ![1 Mana](https://i.ormos.uk/6b/4c/6b4cf558eab279fb9414f146ebdd0e0705ec92984fec530597dd2a3bce43ce24.gif)![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif) to give your creatures +1/+1, or do you cast Loss for ![2 Mana](https://i.ormos.uk/f9/cc/f9cc8a15b009997919d58ad79964384351495d1b6c9231f938316577453038a8.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif) to give your opponents’ creatures -1/-1? Or do you wait until you have five mana and use fuse to cast both halves together? The results will be devastating.
 
 <section class="archive-deck" data-deck>
-<h2>Orzhov Power</h2>
+<a id="orzhov_power"></a><h2>Orzhov Power</h2>
 <p class="archive-deck-subtitle">Dragon's Maze Intro Pack Deck</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -343,7 +359,7 @@ If your opponent builds up a horde of blockers, it might be time to hold back yo
 Toil & Trouble gives you a smorgasbord of possibilities. As with any “split card,” you can choose to cast either one half or the other, but the new fuse mechanic lets you have both effects if you can pay for them. A black spell like Toil is usually cast targeting yourself for the extra cards, but 2 life plus another 2 life... ? It’s tempting.
 
 <section class="archive-deck" data-deck>
-<h2>Rakdos Revelry</h2>
+<a id="rakdos_revelry"></a><h2>Rakdos Revelry</h2>
 <p class="archive-deck-subtitle">Dragon's Maze Intro Pack Deck</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -411,7 +427,7 @@ Your plan is to attack at almost every opportunity, forcing your opponent to mak
 This deck has plenty of cards that make your big creatures even better, including the “split card” Armed & Dangerous. The double strike ability granted by Armed can make one of your unblocked creatures deal a game-ending amount of damage. A spell like Dangerous is usually used to lure away all your opponent’s blockers so that the rest of your attackers get through to your opponent. But to make things interesting, you could spend six mana, use fuse to cast both halves, and watch your opponent’s creatures get smashed into oblivion.
 
 <section class="archive-deck" data-deck>
-<h2>Gruul Siege</h2>
+<a id="gruul_siege"></a><h2>Gruul Siege</h2>
 <p class="archive-deck-subtitle">Dragon's Maze Intro Pack Deck</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -480,7 +496,7 @@ Creatures with the evolve mechanic get a +1/+1 counter whenever a larger creatur
 Many of your cards have effects that look for +1/+1 counters, making every evolution matter. Mutant’s Prey allows your evolved creatures to fight your opponent’s creatures, and Bred for the Hunt lets you draw a card each time a creature you control with a +1/+1 counter deals damage to an opponent. Either half of the “split card” Give & Take would be a solid choice for a Simic deck, but this deck is well prepared to abuse the benefits of casting both halves with its fuse ability. 
 
 <section class="archive-deck" data-deck>
-<h2>Simic Domination</h2>
+<a id="simic_domination"></a><h2>Simic Domination</h2>
 <p class="archive-deck-subtitle">Dragon's Maze Intro Pack Deck</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

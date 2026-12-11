@@ -50,6 +50,14 @@ sources:
   captured_at: '2014-02-16 23:07:30+00'
   capture_id: 339350
   wayback_url: https://web.archive.org/web/20140216230730id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1276
+- document_id: ms921t3b
+  url: https://magic.wizards.com/en/articles/archive/feature/geek-sundry-comiccon-2013-07-15
+  page_key: magic.wizards.com/en/articles/archive/feature/geek-sundry-comiccon-2013-07-15
+  lang: en
+  template: drupal
+  captured_at: '2022-07-03 14:19:41+00'
+  capture_id: 628427
+  wayback_url: https://web.archive.org/web/20220703141941id_/https://magic.wizards.com/en/articles/archive/feature/geek-sundry-comiccon-2013-07-15
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: yh67ftkg

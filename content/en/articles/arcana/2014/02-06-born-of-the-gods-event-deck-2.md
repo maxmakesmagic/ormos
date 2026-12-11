@@ -50,6 +50,14 @@ sources:
   captured_at: '2014-03-25 10:52:26+00'
   capture_id: 344211
   wayback_url: https://web.archive.org/web/20140325105226id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1424
+- document_id: r9b4md5n
+  url: https://magic.wizards.com/en/articles/archive/daily-deck/born-gods-event-deck-2014-02-05
+  page_key: magic.wizards.com/en/articles/archive/daily-deck/born-gods-event-deck-2014-02-05
+  lang: en
+  template: drupal
+  captured_at: '2021-08-29 20:43:15+00'
+  capture_id: 273883
+  wayback_url: https://web.archive.org/web/20210829204315id_/https://magic.wizards.com/en/articles/archive/daily-deck/born-gods-event-deck-2014-02-05
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: xbmsnprr
@@ -103,7 +111,7 @@ Here is a look at the *Born of the Gods* Event Deck decklist called "Underworld 
   
 
 <section class="archive-deck" data-deck>
-<h2>Underworld Herald</h2>
+<a id="underworld_herald"></a><h2>Underworld Herald</h2>
 <p class="archive-deck-subtitle">Born of the Gods Event Deck</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

@@ -50,6 +50,14 @@ sources:
   captured_at: '2014-05-11 10:17:13+00'
   capture_id: 338961
   wayback_url: https://web.archive.org/web/20140511101713id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1250
+- document_id: vsphp0p7
+  url: https://magic.wizards.com/en/articles/archive/feature/new-art-modern-masters-2013-06-07
+  page_key: magic.wizards.com/en/articles/archive/feature/new-art-modern-masters-2013-06-07
+  lang: en
+  template: drupal
+  captured_at: '2022-06-28 09:54:02+00'
+  capture_id: 649611
+  wayback_url: https://web.archive.org/web/20220628095402id_/https://magic.wizards.com/en/articles/archive/feature/new-art-modern-masters-2013-06-07
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: das167gy
@@ -83,7 +91,7 @@ What? The hungry Arcana reading horde demands more? Are you not entertained!?
 
 Fine, let's take a nice look at four of the above pieces!
 
-![](http://media.wizards.com/images/magic/daily/arcana/arc1250_trygonpredator%27.jpg) 
+![](https://i.ormos.uk/27/67/276759b33bb52059d31179326e1df8f58b7af222c7476ee5ee35d7a21c391cec.jpg) 
 
 Trygon Predator | Art by [Jack Wang](https://web.archive.org/web/20130607000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22jack%20wang%22])
 

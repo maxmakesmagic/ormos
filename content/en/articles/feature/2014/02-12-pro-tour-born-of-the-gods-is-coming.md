@@ -50,6 +50,14 @@ sources:
   captured_at: '2022-06-30 17:27:07+00'
   capture_id: 657496
   wayback_url: https://web.archive.org/web/20220630172707id_/https://magic.wizards.com/en/articles/archive/feature/pro-tour-born-gods-coming-2014-02-12
+- document_id: 36x9vehg
+  url: https://magic.wizards.com/en/articles/archive/daily-deck/pro-tour-born-gods-coming-2014-02-11
+  page_key: magic.wizards.com/en/articles/archive/daily-deck/pro-tour-born-gods-coming-2014-02-11
+  lang: en
+  template: drupal
+  captured_at: '2022-07-03 20:36:41+00'
+  capture_id: 280165
+  wayback_url: https://web.archive.org/web/20220703203641id_/https://magic.wizards.com/en/articles/archive/daily-deck/pro-tour-born-gods-coming-2014-02-11
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 8bvq260t

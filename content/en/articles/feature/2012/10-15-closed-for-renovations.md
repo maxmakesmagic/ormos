@@ -50,6 +50,14 @@ sources:
   captured_at: '2013-07-06 06:06:11+00'
   capture_id: 592534
   wayback_url: https://web.archive.org/web/20130706060611id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/217b
+- document_id: d6qwje9c
+  url: https://magic.wizards.com/en/articles/archive/making-magic/closed-renovations-2012-10-15
+  page_key: magic.wizards.com/en/articles/archive/making-magic/closed-renovations-2012-10-15
+  lang: en
+  template: drupal
+  captured_at: '2022-10-02 12:51:24+00'
+  capture_id: 870775
+  wayback_url: https://web.archive.org/web/20221002125124id_/https://magic.wizards.com/en/articles/archive/making-magic/closed-renovations-2012-10-15
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: ekj5nz8f

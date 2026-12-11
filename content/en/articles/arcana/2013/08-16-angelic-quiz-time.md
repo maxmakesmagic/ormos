@@ -50,6 +50,14 @@ sources:
   captured_at: '2014-02-17 17:59:24+00'
   capture_id: 341503
   wayback_url: https://web.archive.org/web/20140217175924id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1300
+- document_id: ca590v8m
+  url: https://magic.wizards.com/en/articles/archive/feature/angelic-quiz-time-2013-08-16
+  page_key: magic.wizards.com/en/articles/archive/feature/angelic-quiz-time-2013-08-16
+  lang: en
+  template: drupal
+  captured_at: '2022-07-03 06:34:53+00'
+  capture_id: 604214
+  wayback_url: https://web.archive.org/web/20220703063453id_/https://magic.wizards.com/en/articles/archive/feature/angelic-quiz-time-2013-08-16
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: t7x3jjfb

@@ -50,6 +50,14 @@ sources:
   captured_at: '2014-02-17 12:15:06+00'
   capture_id: 343484
   wayback_url: https://web.archive.org/web/20140217121506id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1351
+- document_id: x5w7z5bf
+  url: https://magic.wizards.com/en/articles/archive/feature/can-you-name-card-2013-10-28
+  page_key: magic.wizards.com/en/articles/archive/feature/can-you-name-card-2013-10-28
+  lang: en
+  template: drupal
+  captured_at: '2021-10-27 10:00:02+00'
+  capture_id: 611694
+  wayback_url: https://web.archive.org/web/20211027100002id_/https://magic.wizards.com/en/articles/archive/feature/can-you-name-card-2013-10-28
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: x0fsszq9

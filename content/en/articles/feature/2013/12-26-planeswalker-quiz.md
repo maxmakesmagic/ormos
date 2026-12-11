@@ -50,6 +50,14 @@ sources:
   captured_at: '2017-08-16 05:28:46+00'
   capture_id: 655780
   wayback_url: https://web.archive.org/web/20170816052846id_/http://magic.wizards.com/en/articles/archive/feature/planeswalker-quiz-2013-12-26
+- document_id: dz36pr6b
+  url: https://magic.wizards.com/en/articles/archive/daily-deck/planeswalker-quiz-2013-12-19
+  page_key: magic.wizards.com/en/articles/archive/daily-deck/planeswalker-quiz-2013-12-19
+  lang: en
+  template: drupal
+  captured_at: '2022-07-01 11:28:20+00'
+  capture_id: 280061
+  wayback_url: https://web.archive.org/web/20220701112820id_/https://magic.wizards.com/en/articles/archive/daily-deck/planeswalker-quiz-2013-12-19
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: jf49f61n

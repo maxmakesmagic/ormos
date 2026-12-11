@@ -60,6 +60,14 @@ sources:
   captured_at: '2014-04-27 05:28:56+00'
   capture_id: 167540
   wayback_url: https://web.archive.org/web/20140427052856id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/1479&dcmp=ilc-mtgrss
+- document_id: q27fe7tg
+  url: https://magic.wizards.com/en/articles/archive/feature/sage-hours-2014-04-24
+  page_key: magic.wizards.com/en/articles/archive/feature/sage-hours-2014-04-24
+  lang: en
+  template: drupal
+  captured_at: '2022-06-26 12:21:41+00'
+  capture_id: 665858
+  wayback_url: https://web.archive.org/web/20220626122141id_/https://magic.wizards.com/en/articles/archive/feature/sage-hours-2014-04-24
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: 4gbyf5cx
