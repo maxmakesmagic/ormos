@@ -68,6 +68,14 @@ sources:
   captured_at: '2007-05-21 22:50:51+00'
   capture_id: 1950648
   wayback_url: https://web.archive.org/web/20070521225051id_/http://www.wizards.com/default.asp?x=mtgcom/daily/fk20
+- document_id: 2ngh582y
+  url: https://magic.wizards.com/en/articles/archive/feature/new-year%E2%80%99s-deck-extravaganza-2007-01-03
+  page_key: magic.wizards.com/en/articles/archive/feature/new-year%E2%80%99s-deck-extravaganza-2007-01-03
+  lang: en
+  template: drupal
+  captured_at: '2022-10-07 06:33:43+00'
+  capture_id: 650797
+  wayback_url: https://web.archive.org/web/20221007063343id_/https://magic.wizards.com/en/articles/archive/feature/new-year%E2%80%99s-deck-extravaganza-2007-01-03
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: 04hsskzt
@@ -1662,7 +1670,7 @@ That's a lot of information, so let me try to summarize what has been going on. 
 But we've also had a couple “newcomers” to the Standard playground lately. One thing is for sure: Dimir decks are making quite an impact.
 
 <section class="archive-deck" data-deck>
-<h2>Dralnu du Louvre</h2>
+<a id="dralnu_du_louvre"></a><h2>Dralnu du Louvre</h2>
 <p class="archive-deck-subtitle">By Saikyo</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1732,7 +1740,7 @@ The deck is a typical “draw-go” style deck, which almost never plays a spell
 Saikyo a.k.a. oOPraiz a.k.a. The Great White Hope a.k.a. Jesse Hawkins (multiple identity crisis … happens to the best of us) tweaked Wafo-Tapa's original list somewhat, tuning the counterbase and updating the one-ofs, for instance. In week 50 Dralnu du Louvre was extremely popular, basically out of nowhere. But starting in week 51, its dominance started to end. It appeared to get replaced with a deck that takes the Teferi, Mage of Zhalfir / Mystical Teachings engine into a different direction…
 
 <section class="archive-deck" data-deck>
-<h2>U/B Pickles</h2>
+<a id="ub_pickles"></a><h2>U/B Pickles</h2>
 <p class="archive-deck-subtitle">By mikeman29 and fob</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1802,7 +1810,7 @@ To me, this deck is the most interesting to come out of the last couple weeks. T
 Moving on…
 
 <section class="archive-deck" data-deck>
-<h2>U/G Scryb&amp;Force</h2>
+<a id="ug_scrybampforce"></a><h2>U/G Scryb&amp;Force</h2>
 <p class="archive-deck-subtitle">By CrovaxTheCrazy</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1862,7 +1870,7 @@ Not technically a newcomer, this deck deserves a special mention because it has 
 This aggressive tempo-oriented blue-green deck abuses the synergy between Scryb Ranger and Spectral Force, which offers the possibility of attacking with an 8/8 trampler every turn. Apart from that, the deck hopes to get the turn-one Llanowar Elves, turn-two Call of the Herd opening and can punch through with Stonewood Invocation or Psionic Blast. Other versions typically play Ohran Vipers and fewer lands. 
 
 <section class="archive-deck" data-deck>
-<h2>Mono Black Discard / The Rack</h2>
+<a id="mono_black_discard__the_rack"></a><h2>Mono Black Discard / The Rack</h2>
 <p class="archive-deck-subtitle">By A cute little girl</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1939,7 +1947,7 @@ If I had to play in an Extended tournament tomorrow, I would probably choose TEP
 Now, I'll feature a couple decklists. For today, I chose the two most popular decks that I hadn't covered in a while: Affinity and GiftsRock. Furthermore, I will show the two decks that have experienced a steady popularity growth in the last couple weeks, as that is an indication that it might be the next big thing: Aggro Loam and Ichorid.
 
 <section class="archive-deck" data-deck>
-<h2>Affinity</h2>
+<a id="affinity"></a><h2>Affinity</h2>
 <p class="archive-deck-subtitle">By Frank Karsten</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -2000,7 +2008,7 @@ I don't think this deck needs an introduction, as the synergy between Arcbound R
 The arch-nemesis of this deck is Kataki, War's Wage, although Affinity has Pyrite Spellbomb and Darkblast out of the sideboard to kill it. Affinity should beat TEPS Desire in a match (based on a fast clock and sideboard hate), and should also win against Blue-White Tron and Trinket Angel, because, well, it's Affinity! It is as consistent and powerful as ever. If you read this and currently don't have Kataki in your sideboard, you'd better put it back in, since Affinity is on the rise online. Or just play the following deck to beat Affinity with Pernicious Deed.
 
 <section class="archive-deck" data-deck>
-<h2>Gifts Rock</h2>
+<a id="gifts_rock"></a><h2>Gifts Rock</h2>
 <p class="archive-deck-subtitle">By trunks123</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -2081,7 +2089,7 @@ This deck plays typical Rock cards, such as Birds of Paradise, Sakura-Tribe Elde
 Niv Shmuely, a.k.a trunks123, based his list on Luis Scott-Vargas's. Niv has made a lot of minor tweaks to the deck and has put up great results with it. Harmonic Sliver in the sideboard as a wishable Naturalize, maindeck Global Ruin and Engineered Explosives – it's the little things that make a deck good. He changes the list sometimes according to the metagame, but no more then 1-2 cards in the sideboard.
 
 <section class="archive-deck" data-deck>
-<h2>Aggro Loam</h2>
+<a id="aggro_loam"></a><h2>Aggro Loam</h2>
 <p class="archive-deck-subtitle">By the_bestdude</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -2154,7 +2162,7 @@ I have [featured this deck before](https://web.archive.org/web/20070103000000/ht
 I have also seen versions with Wall of Roots, Vinelasher Kudzu, and Devastating Dreams maindeck instead of Werebear, Wild Mongrel, and Firebolt. According to the\_bestdude, who gave me the above list, that version is not as good versus combo decks and control decks, although it may be good in a metagame full of aggro decks. He found Devastating Dreams risky and situational – better suited as a Burning Wish target.
 
 <section class="archive-deck" data-deck>
-<h2>Ichorid</h2>
+<a id="ichorid"></a><h2>Ichorid</h2>
 <p class="archive-deck-subtitle">By Ryo Ogura</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

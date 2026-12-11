@@ -58,6 +58,14 @@ sources:
   captured_at: '2007-09-08 10:03:20+00'
   capture_id: 1951138
   wayback_url: https://web.archive.org/web/20070908100320id_/http://www.wizards.com/default.asp?x=mtgcom/daily/fk49
+- document_id: e0tzynn0
+  url: https://magic.wizards.com/en/articles/archive/feature/how-good-poison-2007-07-25
+  page_key: magic.wizards.com/en/articles/archive/feature/how-good-poison-2007-07-25
+  lang: en
+  template: drupal
+  captured_at: '2022-08-12 08:59:22+00'
+  capture_id: 634294
+  wayback_url: https://web.archive.org/web/20220812085922id_/https://magic.wizards.com/en/articles/archive/feature/how-good-poison-2007-07-25
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 56kyn6gb
@@ -712,7 +720,7 @@ The metagame is relatively stable, which is evident from the similarities in per
 Mono Blue Pickles has slowly but steadily risen to the top ranks. I would still prefer U/B/w/r Teachings Control as my deck of choice – Damnation is too strong to pass up, in my opinion – but other top players have voiced their support for the Brine Elemental plan. Kenji Tsumura's version from the Grand Prix Montreal Top 8 is the most prevalent build online, and he himself has won a 100 man *Time Spiral* Block Constructed IPA Qualifier with Mono Blue Pickles. This is how a typical build looks:
 
 <section class="archive-deck" data-deck>
-<h2>Kenji Tsumura's Mono Blue Pickles</h2>
+<a id="kenji_tsumuras_mono_blue_pickles"></a><h2>Kenji Tsumura's Mono Blue Pickles</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -776,7 +784,7 @@ It is certainly one of the most powerful and consistent decks around. It plays 8
 I took up this stock version and played a couple games in the Tournament Practice room in order to learn how it worked.
 
 <section class="archive-deck" data-deck>
-<h2>wrapter and mikeman29's Poison Slivers</h2>
+<a id="wrapter_and_mikemans_poison_slivers"></a><h2>wrapter and mikeman29's Poison Slivers</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -1037,7 +1045,7 @@ Would I recommend the deck if winning is your main goal? No, in all honesty I th
 This is how I would play the deck now:
 
 <section class="archive-deck" data-deck>
-<h2>Poison Slivers Update</h2>
+<a id="poison_slivers_update"></a><h2>Poison Slivers Update</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>

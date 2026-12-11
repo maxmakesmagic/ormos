@@ -42,6 +42,22 @@ sources:
   captured_at: '2022-01-25 01:13:18+00'
   capture_id: 1195939
   wayback_url: https://web.archive.org/web/20220125011318id_/https://magic.wizards.com/en/articles/archive/standard-update-game-walkthrough-2007-06-20
+- document_id: z8jx6xsk
+  url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/fk44
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtgcom/daily/fk44
+  lang: en
+  template: aspx
+  captured_at: '2009-06-03 13:10:45+00'
+  capture_id: 791746
+  wayback_url: https://web.archive.org/web/20090603131045id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/fk44
+- document_id: z8jx6xsk
+  url: http://wizards.com/default.asp?x=mtgcom/daily/fk44
+  page_key: wizards.com/default.asp?x=mtgcom/daily/fk44
+  lang: en
+  template: classic_asp
+  captured_at: '2007-10-18 17:54:23+00'
+  capture_id: 1950991
+  wayback_url: https://web.archive.org/web/20071018175423id_/http://wizards.com/default.asp?x=mtgcom/daily/fk44
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: vw0q64ww
@@ -72,7 +88,7 @@ Zoo is in a surprising third place. Now that the [Sulfur Elemental](https://web.
 
  
 
-![Korlash, Heir to Blackblade](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Korlash%2C+Heir+to+Blackblade)
+![Korlash, Heir to Blackblade](https://i.ormos.uk/16/e0/16e02013f021ac79bed292f387d301a46dc5b67ad4bff707c7bade03b7f7ffea.jpg)
 
 Solar Flare has gotten a boost lately, while Izzetron is taking a plunge. NarcoBridge has replaced G/B [Dredge](https://web.archive.org/web/20070620000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dredge) decks, but [Golgari Grave-Troll](https://web.archive.org/web/20070620000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Golgari+Grave-Troll)s still aren't dominant, because everyone still has graveyard hate in their sideboards. Mono Black Korlash mid-range and particularly B/R/U Korlash Control are fairly new decks with lots of potential. [Korlash, Heir to Blackblade](https://web.archive.org/web/20070620000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Korlash%2C+Heir+to+Blackblade) is a very strong card with an awesome Grandeur ability, it is (one of) the most influential cards in Future Sight. So it comes as no surprise that decks are built around him (just click on the deck names in the table above for sample decklists; all deck-o-pedia entries are updated).
 
@@ -92,7 +108,7 @@ I played a couple 8 mans with Dralnu du Louvre, trying to find a good game that 
 
  
 
-![Teferi, Mage of Zhalfir](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Teferi%2C+Mage+of+Zhalfir)
+![Teferi, Mage of Zhalfir](https://i.ormos.uk/52/db/52dbc0083681609b1055797d2385b668984fc0fd060497641699a23feda88295.jpg)
 
 2. **Use the opponent's end step to overload his mana**. The best way to approach a control mirror is to assemble cards and mana for a long time, doing nothing, and hope your opponent doesn't know the first rule of thumb and foolishly makes a move too soon, spelling his doom. But if he doesn't, then eventually you are both discarding because no one is doing anything, and someone has to break the ice at some point. You have to aim for another strategy. The bottleneck in control mirrors is often the amount of mana in play, not the amount of counters in hand. Imagine your opponent has 4 [Cancel](https://web.archive.org/web/20070620000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cancel) in hand but only 6 [Island](https://web.archive.org/web/20070620000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island)s in play. Then he can only counter twice on a given turn. The gist of the idea is that at his end of turn, you play a threat. The opponent counters. Play another threat; countered again. Now, on your turn he is tapped out, and you are free to resolve a game-winning card as you see fit. The name of those threats is not all that relevant; it could be [Bogardan Hellkite](https://web.archive.org/web/20070620000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bogardan+Hellkite), [Teferi, Mage of Zhalfir](https://web.archive.org/web/20070620000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Teferi%2C+Mage+of+Zhalfir), [Goryo's Vengeance](https://web.archive.org/web/20070620000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goryo%27s+Vengeance), or whatever is appropriate. This strategy also works for mid-range decks versus counter-control decks, and I used it nicely to beat blue counter decks with my [Gifts Ungiven](https://web.archive.org/web/20070620000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gifts+Ungiven) decks at the time of *Kamigawa* Block. My game plan starting from Turn 1 would be to aim for one huge turn, where I would cast [Gifts Ungiven](https://web.archive.org/web/20070620000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gifts+Ungiven) and 2 [Goryo's Vengeance](https://web.archive.org/web/20070620000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goryo%27s+Vengeance)s at the end of his turn, then 3 Dragons on my subsequent own turn, and my opponent would never have enough mana up to counter all of that. This works.
 

@@ -76,6 +76,14 @@ sources:
   captured_at: '2009-06-04 14:41:12+00'
   capture_id: 791704
   wayback_url: https://web.archive.org/web/20090604144112id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/fk22
+- document_id: 66nqy4w8
+  url: https://magic.wizards.com/en/articles/archive/feature/entangled-human-tribalism-2007-01-17
+  page_key: magic.wizards.com/en/articles/archive/feature/entangled-human-tribalism-2007-01-17
+  lang: en
+  template: drupal
+  captured_at: '2022-08-13 03:36:23+00'
+  capture_id: 622997
+  wayback_url: https://web.archive.org/web/20220813033623id_/https://magic.wizards.com/en/articles/archive/feature/entangled-human-tribalism-2007-01-17
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: 1w6vgh3r
@@ -1243,7 +1251,7 @@ So what does the metagame look like? I won't put up detailed tables, simply beca
 Looking at these results, we can see that over half of the Standard Tribal Wars decks use Humans as its tribe. Humans, of all creature types! Powerful mythical creature types such as Dragons and Elementals don't impress in this creature-heavy format. Nope, blank boring Humans. Disappointing, but with the amount of playable humans in the card pool, that is not a surprise. The tribal rules hardly seem like a constraint when you are adding the likes of Dark Confidant, Knight of the Holy Nimbus, Martyr of Sands, and Magus of the Scroll to your deck. While other creature types are scrambling for playables, the humans have all the choice in the world. Here are representative versions of some of the major archetypes:
 
 <section class="archive-deck" data-deck>
-<h2>Martyr Proclamation – Humans</h2>
+<a id="martyr_proclamation__humans"></a><h2>Martyr Proclamation – Humans</h2>
 <p class="archive-deck-subtitle">By mikeman29 – Standard Tribal Wars</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1297,7 +1305,7 @@ This deck may look familiar if you have seen Gabriel Nassif's deck in action in 
   
 
 <section class="archive-deck" data-deck>
-<h2>R/W/B Angels Control</h2>
+<a id="rwb_angels_control"></a><h2>R/W/B Angels Control</h2>
 <p class="archive-deck-subtitle">By prolepsis9 (updated) – Standard Tribal Wars</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1352,7 +1360,7 @@ This deck may look familiar if you have seen Gabriel Nassif's deck in action in 
 This is essentially a white control deck with Wrath of God, which remains a commandingly influential card in a format where every deck has at least 20 creatures. The creatures in this deck cost more mana than Wrath of God, which is the way it is supposed to be, since it allows you to first clear the board without any losses on your side and then dominate it with powerful flyers like Adarkar Valkyrie. Easy. Blinding Angel adds a special element to the deck, delivering a “lock” that not every deck has outs against. The deck dips into red for Firemane Angel and black for Angel of Despair to increase the Angel count up to 20. When I saw the black cards, I immediately thought “Why not blue for Lightning Angel?”, but black might still be better because it adds Persecute to the mix. Without that discard spell, this deck would not have a chance against the Martyr Proclamation engine.
 
 <section class="archive-deck" data-deck>
-<h2>Orzhov Humans Aggro</h2>
+<a id="orzhov_humans_aggro"></a><h2>Orzhov Humans Aggro</h2>
 <p class="archive-deck-subtitle">By AlexGierse – Standard Tribal Wars</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1410,7 +1418,7 @@ If there is one archetype that has plenty of choice in the creature department, 
 Which brings me to…
 
 <section class="archive-deck" data-deck>
-<h2>Red Deck Wins – Humans</h2>
+<a id="red_deck_wins__humans"></a><h2>Red Deck Wins – Humans</h2>
 <p class="archive-deck-subtitle">By caliban17 – Standard Tribal Wars</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1473,7 +1481,7 @@ caliban17 (Erik Engelhart) told me the following unfortunate but amusing story r
 > “So I offer that as advice to all MTGO players – if it's an important tournament, have a backup computer with MTGO already installed handy... you just never know what might happen. Hardware failure – something unique to the online **Magic** experience... :) ”
 
 <section class="archive-deck" data-deck>
-<h2>Mono Green Elves Aggro</h2>
+<a id="mono_green_elves_aggro"></a><h2>Mono Green Elves Aggro</h2>
 <p class="archive-deck-subtitle">By vovilon79 – Standard Tribal Wars</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1516,7 +1524,7 @@ caliban17 (Erik Engelhart) told me the following unfortunate but amusing story r
 This deck is very similar to the Mono Green Aggro deck that is putting up good numbers in Standard. The lack of Blanchwood Armor surprises me, but it is clear that this deck emphasizes creatures, critters, and attackers (mostly Elves, of course). With as many as 38 creatures in the deck, that theme is overwhelming. This deck runs the obligatory Scryb Ranger and Spectral Force combination, which seems to show up in every aggressively minded green deck these days. The deck's pilot apparently wasn't that excited by the deck, though. He said “It's a very stupid elves deck. It was very lucky.”
 
 <section class="archive-deck" data-deck>
-<h2>Mono Blue Skies – Illusions</h2>
+<a id="mono_blue_skies__illusions"></a><h2>Mono Blue Skies – Illusions</h2>
 <p class="archive-deck-subtitle">By Th00mor – Standard Tribal Wars</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

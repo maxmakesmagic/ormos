@@ -50,6 +50,14 @@ sources:
   captured_at: '2007-07-16 02:36:49+00'
   capture_id: 1950595
   wayback_url: https://web.archive.org/web/20070716023649id_/http://www.wizards.com/default.asp?x=mtgcom/daily/fk14
+- document_id: eap36v7e
+  url: https://magic.wizards.com/en/articles/archive/feature/sealed-deck-solution-2006-11-15
+  page_key: magic.wizards.com/en/articles/archive/feature/sealed-deck-solution-2006-11-15
+  lang: en
+  template: drupal
+  captured_at: '2022-10-07 07:01:57+00'
+  capture_id: 666675
+  wayback_url: https://web.archive.org/web/20221007070157id_/https://magic.wizards.com/en/articles/archive/feature/sealed-deck-solution-2006-11-15
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 6x6q3xn6
@@ -902,7 +910,7 @@ A recurring problem with the blue decks seems to be that you have to play a lot 
 I have to say that this was a pretty difficult sealed deck pool. All the color combinations I just looked at looked are viable, and they were all very close together in power. It was definitely a tough call, but I went for red-black. Most of this was based on an inexplicable intuition, but I'll try to explain some of my reasons. All the blue decks contained too many weak cards for my liking (Tolarian Sentinel, Drifter il-Dal, Think Twice, etc.) and looked a bit underpowered. Green offered some fine creatures, but no truly exceptional cards. Red and black contained a fine mana curve, solid cards, and a lot of creature removal. That made for a good combination in my opinion, so my final build was:
 
 <section class="archive-deck" data-deck>
-<h2>League Sealed – Final Build</h2>
+<a id="league_sealed__final_build"></a><h2>League Sealed – Final Build</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (40)</h3>

@@ -50,6 +50,22 @@ sources:
   captured_at: '2024-05-18 01:35:35+00'
   capture_id: 187413
   wayback_url: https://web.archive.org/web/20240518013535id_/https://magic.wizards.com/en/news/feature/metagame-mentor-modern-roundup-august-2022
+- document_id: hmpbnya4
+  url: https://magic.wizards.com/en/articles/archive/metagame-mentor-modern-roundup-august-2022
+  page_key: magic.wizards.com/en/articles/archive/metagame-mentor-modern-roundup-august-2022
+  lang: en
+  template: drupal
+  captured_at: '2022-09-25 09:20:00+00'
+  capture_id: 940249
+  wayback_url: https://web.archive.org/web/20220925092000id_/https://magic.wizards.com/en/articles/archive/metagame-mentor-modern-roundup-august-2022
+- document_id: hmpbnya4
+  url: https://magic.wizards.com//en/articles/archive/metagame-mentor-modern-roundup-august-2022
+  page_key: magic.wizards.com//en/articles/archive/metagame-mentor-modern-roundup-august-2022
+  lang: en
+  template: drupal
+  captured_at: '2022-08-19 09:38:53+00'
+  capture_id: 940248
+  wayback_url: https://web.archive.org/web/20220819093853id_/https://magic.wizards.com//en/articles/archive/metagame-mentor-modern-roundup-august-2022
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: b5xr41z9

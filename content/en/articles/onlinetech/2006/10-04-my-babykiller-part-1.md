@@ -58,6 +58,14 @@ sources:
   captured_at: '2007-07-03 05:49:31+00'
   capture_id: 1951223
   wayback_url: https://web.archive.org/web/20070703054931id_/http://www.wizards.com/default.asp?x=mtgcom/daily/fk8
+- document_id: 6bx2bpz7
+  url: https://magic.wizards.com/en/articles/archive/feature/my-babykiller-part-1-2006-10-04
+  page_key: magic.wizards.com/en/articles/archive/feature/my-babykiller-part-1-2006-10-04
+  lang: en
+  template: drupal
+  captured_at: '2021-05-02 06:37:42+00'
+  capture_id: 649233
+  wayback_url: https://web.archive.org/web/20210502063742id_/https://magic.wizards.com/en/articles/archive/feature/my-babykiller-part-1-2006-10-04
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: ym64devn
@@ -810,7 +818,7 @@ This week's major shifts can largely be attributed to the sheer dominance of Sol
 If you want to try your hands on an online Standard tournament next week, I would certainly not recommend playing Solar Flare in this extremely hostile metagame. I also advise against playing a deck that is solely good against Solar Flare (I'm looking at you, Magnivore!), because Solar Flare does not make up the entire metagame by itself anymore. Heartbeat Combo would be a good choice, but only if you know how to play it correctly. With the proper amount of practice, Heartbeat Combo is awesome, but you really need a lot of experience with it. If not, then Satanic Sligh and Dutch Simic Aggro (with a personal preference towards the former) are also solid decks that won't disappoint. And today I also have a new recommendation for you: 
 
 <section class="archive-deck" data-deck>
-<h2>KarstenBot BabyKiller – Standard</h2>
+<a id="karstenbot_babykiller__standard"></a><h2>KarstenBot BabyKiller – Standard</h2>
 <p class="archive-deck-subtitle">By Mike Fl...uhm, sorry, I mean Frank Karsten</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -909,7 +917,7 @@ About half of the decks in Standard with Vanguard are tried and tested Standard 
 The deck I played myself in the 4x Premier Event also falls in this category. I picked a regular Zoo deck, added the Rumbling Slum avatar, and made a few small adjustments. This was my deck:
 
 <section class="archive-deck" data-deck>
-<h2>Rumbling Slum Zoo – Vanguard Standard By Frank Karsten</h2>
+<a id="rumbling_slum_zoo__vanguard_standard_by_frank_karsten"></a><h2>Rumbling Slum Zoo – Vanguard Standard By Frank Karsten</h2>
 <p class="archive-deck-subtitle">Avatar - Rumbling Slum</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -982,7 +990,7 @@ Before I start covering his deck, let me pose a question: What is the most impor
 Drawing three cards is of course amazing, but skipping your turn – and your untap step in particular – is harsh. But what if you didn't actually need your untap step? What if your deck didn't actually need lands to play spells? Then the loss of a turn would not be that cruel at all. Th00mor had this exact same idea, and made the click when the Coldsnap pitch spells became available.
 
 <section class="archive-deck" data-deck>
-<h2>Chronatog Free stuff! – Vanguard Standard by Th00mor</h2>
+<a id="chronatog_free_stuff__vanguard_standard_by_thmor"></a><h2>Chronatog Free stuff! – Vanguard Standard by Th00mor</h2>
 <p class="archive-deck-subtitle">Avatar – Chronatog</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1045,7 +1053,7 @@ Since almost all of his cards have alternate casting costs, he will simply activ
 The next deck I will feature surprised me by playing the Momir Vig, Simic Visionary avatar outside Momir Basic. But mikeman29 got it to work and eventually split in the finals of the Premier Event.
 
 <section class="archive-deck" data-deck>
-<h2>Momir Vig, Simic Visionary Dredge – Vanguard Standard By mikeman29</h2>
+<a id="momir_vig_simic_visionary_dredge__vanguard_standard_by_mikeman"></a><h2>Momir Vig, Simic Visionary Dredge – Vanguard Standard By mikeman29</h2>
 <p class="archive-deck-subtitle">Avatar - Momir Vig, Simic Visionary</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

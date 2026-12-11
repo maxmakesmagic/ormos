@@ -66,6 +66,14 @@ sources:
   captured_at: '2007-07-16 02:37:34+00'
   capture_id: 1950694
   wayback_url: https://web.archive.org/web/20070716023734id_/http://www.wizards.com/default.asp?x=mtgcom/daily/fk26
+- document_id: 30adn9k1
+  url: https://magic.wizards.com/en/articles/archive/feature/desired-walkthrough-part-2-2007-02-14
+  page_key: magic.wizards.com/en/articles/archive/feature/desired-walkthrough-part-2-2007-02-14
+  lang: en
+  template: drupal
+  captured_at: '2022-08-16 16:19:59+00'
+  capture_id: 618033
+  wayback_url: https://web.archive.org/web/20220816161959id_/https://magic.wizards.com/en/articles/archive/feature/desired-walkthrough-part-2-2007-02-14
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 9henw0fb
@@ -718,7 +726,7 @@ On to the Extended metagame table.
 Boros Deck Wins rises to the top of the Extended metagame once again (so remember to bring those Armadillo Cloaks, Darkblasts, and whatever you can come up with to stop the Boros menace), and we still have the regular Affinity and Destructive Flow decks chilling at the top. An interesting development is the decline of Gabriel Nassif's original U/R/W TrinketAngel deck, while at the same time a lot of other decks start to include Trinket Mage. The little 2/2, often accompanied by Tormod's Crypt, Pithing Needle, Chalice of the Void, Engineered Explosives, and artifact land, is cropping up in many decks. We have U/W TrinketPost, G/W/U TrinketHate, U/W TrinketTron, and the latest **Magic** *Online* invention is U/B TrinketTog, which put up great numbers last week. 
 
 <section class="archive-deck" data-deck>
-<h2>U/B TrinketTog</h2>
+<a id="ub_trinkettog"></a><h2>U/B TrinketTog</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -790,7 +798,7 @@ According to Team UMK's TrophyHunter\_pl, the deck has a very good matchup vs. a
 In case you didn't read [last week's article](/en/articles/feature/2007/02-07-a-desired-walkthrough), do so now! A quick summary: we are playing this TEPS Desire deck:
 
 <section class="archive-deck" data-deck>
-<h2>TEPS Desire</h2>
+<a id="teps_desire"></a><h2>TEPS Desire</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
