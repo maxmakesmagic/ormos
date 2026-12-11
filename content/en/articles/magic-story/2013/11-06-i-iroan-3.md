@@ -49,6 +49,14 @@ sources:
   captured_at: '2022-01-16 21:40:46+00'
   capture_id: 1218162
   wayback_url: https://web.archive.org/web/20220116214046id_/https://magic.wizards.com/en/articles/archive/uncharted-realms/i-iroan-2013-11-06
+- document_id: 6k27t06c
+  url: https://magic.wizards.com/en/news/feature/i-iroan-2013-11-04
+  page_key: magic.wizards.com/en/news/feature/i-iroan-2013-11-04
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 03:42:45+00'
+  capture_id: 184436
+  wayback_url: https://web.archive.org/web/20240518034245id_/https://magic.wizards.com/en/news/feature/i-iroan-2013-11-04
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: xfq38rxj

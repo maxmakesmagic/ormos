@@ -57,6 +57,14 @@ sources:
   captured_at: '2022-05-25 14:30:02+00'
   capture_id: 763898
   wayback_url: https://web.archive.org/web/20220525143002id_/https://magic.wizards.com/en/articles/archive/magic-digital/college-cup-here-strixhaven-2021-05-05
+- document_id: 7p47cq3z
+  url: https://magic.wizards.com/en/articles/archive/magic-digital/college-cup-here-strixhaven-2021-05-05?ghggg
+  page_key: magic.wizards.com/en/articles/archive/magic-digital/college-cup-here-strixhaven-2021-05-05?ghggg
+  lang: en
+  template: drupal
+  captured_at: '2021-05-07 04:27:53+00'
+  capture_id: 763907
+  wayback_url: https://web.archive.org/web/20210507042753id_/https://magic.wizards.com/en/articles/archive/magic-digital/college-cup-here-strixhaven-2021-05-05?ghggg
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 8k0c2tts

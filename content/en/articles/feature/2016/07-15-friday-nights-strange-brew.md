@@ -50,6 +50,14 @@ sources:
   captured_at: '2022-09-29 08:54:46+00'
   capture_id: 627877
   wayback_url: https://web.archive.org/web/20220929085446id_/https://magic.wizards.com/en/articles/archive/feature/friday-nights-strange-brew-2016-07-15
+- document_id: vk9gvpb2
+  url: http://magic.wizards.com/en/articles/archive/feature/friday-nights-strange-brew-2016-07-15?tags=Daily%20MTG&lang=en
+  page_key: magic.wizards.com/en/articles/archive/feature/friday-nights-strange-brew-2016-07-15?lang=en&tags=Daily%20MTG
+  lang: en
+  template: drupal
+  captured_at: '2016-07-19 09:07:12+00'
+  capture_id: 627878
+  wayback_url: https://web.archive.org/web/20160719090712id_/http://magic.wizards.com/en/articles/archive/feature/friday-nights-strange-brew-2016-07-15?tags=Daily%20MTG&lang=en
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: hqvqgjgw

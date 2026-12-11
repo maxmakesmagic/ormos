@@ -50,6 +50,30 @@ sources:
   captured_at: '2024-05-18 03:55:31+00'
   capture_id: 183656
   wayback_url: https://web.archive.org/web/20240518035531id_/https://magic.wizards.com/en/news/feature/explanation-september-2011-br-changes-2011-09-20-0
+- document_id: 16dnt4h1
+  url: https://magic.wizards.com/en/articles/archive/feature/explanation-september-2011-br-changes-2011-09-20
+  page_key: magic.wizards.com/en/articles/archive/feature/explanation-september-2011-br-changes-2011-09-20
+  lang: en
+  template: drupal
+  captured_at: '2022-01-29 05:42:04+00'
+  capture_id: 625389
+  wayback_url: https://web.archive.org/web/20220129054204id_/https://magic.wizards.com/en/articles/archive/feature/explanation-september-2011-br-changes-2011-09-20
+- document_id: 16dnt4h1
+  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/161b
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/161b
+  lang: en
+  template: aspx
+  captured_at: '2013-09-01 20:01:28+00'
+  capture_id: 584283
+  wayback_url: https://web.archive.org/web/20130901200128id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/161b
+- document_id: 16dnt4h1
+  url: https://magic.wizards.com/en/articles/archive/feature/explanation-september-2011-br-changes-2011-09-20-0
+  page_key: magic.wizards.com/en/articles/archive/feature/explanation-september-2011-br-changes-2011-09-20-0
+  lang: en
+  template: drupal
+  captured_at: '2022-01-25 22:43:16+00'
+  capture_id: 625441
+  wayback_url: https://web.archive.org/web/20220125224316id_/https://magic.wizards.com/en/articles/archive/feature/explanation-september-2011-br-changes-2011-09-20-0
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: s7p5kzmx
