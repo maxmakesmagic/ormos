@@ -65,6 +65,14 @@ sources:
   captured_at: '2022-04-19 16:08:21+00'
   capture_id: 266298
   wayback_url: https://web.archive.org/web/20220419160821id_/https://magic.wizards.com/en/articles/archive/card-preview/tokens-streets-new-capenna-2022-04-20?ub
+- document_id: p5z4png9
+  url: https://magic.wizards.com/en/news/card-image-gallery/the-tokens-from-streets-of-new-capenna
+  page_key: magic.wizards.com/en/news/card-image-gallery/the-tokens-from-streets-of-new-capenna
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 01:53:53+00'
+  capture_id: 160192
+  wayback_url: https://web.archive.org/web/20240518015353id_/https://magic.wizards.com/en/news/card-image-gallery/the-tokens-from-streets-of-new-capenna
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 5692zq9v

@@ -58,6 +58,22 @@ sources:
   captured_at: '2005-05-29 07:17:17+00'
   capture_id: 2014456
   wayback_url: https://web.archive.org/web/20050529071717id_/http://wizards.com/default.asp?x=mtgcom/feature/226zakdiary,,pt
+- document_id: r9grbtcg
+  url: https://magic.wizards.com/en/articles/archive/zak-dolans-worlds-diary-2004-08-26-1
+  page_key: magic.wizards.com/en/articles/archive/zak-dolans-worlds-diary-2004-08-26-1
+  lang: en
+  template: drupal
+  captured_at: '2021-08-17 09:40:56+00'
+  capture_id: 1244896
+  wayback_url: https://web.archive.org/web/20210817094056id_/https://magic.wizards.com/en/articles/archive/zak-dolans-worlds-diary-2004-08-26-1
+- document_id: 6nm2bm6m
+  url: http://magic.wizards.com/en/articles/archive/zak-dolans-worlds-diary-2004-08-26
+  page_key: magic.wizards.com/en/articles/archive/zak-dolans-worlds-diary-2004-08-26
+  lang: en
+  template: drupal
+  captured_at: '2016-05-05 09:48:07+00'
+  capture_id: 1244872
+  wayback_url: https://web.archive.org/web/20160505094807id_/http://magic.wizards.com/en/articles/archive/zak-dolans-worlds-diary-2004-08-26
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: 679dd8jm
@@ -943,7 +959,7 @@ Bertrand didn't take too long to finish him off. As we were about to sit down to
 Even though I knew that Bertrand was playing "Channel/Fireball" strategy, I didn't sideboard against him the first game. Pre-sideboarding was allowed at the time, since the Duelist Convocation did not prevent it yet. Bertrand asked that I follow the French tradition of not sideboarding before the first game of the match. This was a wise move, since it was widely known that he was playing Channel/Fireball. I agreed not to do so, provided that he wouldn't, as well. This is what we were playing:
 
 <section class="archive-deck" data-deck>
-<h2>Bertrand Lestree's Deck</h2>
+<a id="bertrand_lestrees_deck"></a><h2>Bertrand Lestree's Deck</h2>
 <p class="archive-deck-subtitle">Finalist - World Championships #1</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1015,7 +1031,7 @@ Even though I knew that Bertrand was playing "Channel/Fireball" strategy, I didn
 
 
 <section class="archive-deck" data-deck>
-<h2>Zak Dolan's Deck</h2>
+<a id="zak_dolans_deck"></a><h2>Zak Dolan's Deck</h2>
 <p class="archive-deck-subtitle">Winner - World Championships #1</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

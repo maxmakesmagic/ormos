@@ -51,6 +51,30 @@ sources:
   captured_at: '2022-01-18 00:50:28+00'
   capture_id: 726542
   wayback_url: https://web.archive.org/web/20220118005028id_/https://magic.wizards.com/en/articles/archive/latest-developments/legends-among-us-2003-08-29
+- document_id: x58kkmzh
+  url: https://magic.wizards.com/en/articles/archive/legends-among-us-2003-08-29
+  page_key: magic.wizards.com/en/articles/archive/legends-among-us-2003-08-29
+  lang: en
+  template: drupal
+  captured_at: '2022-05-26 04:54:54+00'
+  capture_id: 739746
+  wayback_url: https://web.archive.org/web/20220526045454id_/https://magic.wizards.com/en/articles/archive/legends-among-us-2003-08-29
+- document_id: x58kkmzh
+  url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/rb86
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtgcom/daily/rb86
+  lang: en
+  template: aspx
+  captured_at: '2009-06-04 15:23:40+00'
+  capture_id: 805429
+  wayback_url: https://web.archive.org/web/20090604152340id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/rb86
+- document_id: x58kkmzh
+  url: http://www.wizards.com/default.asp?x=mtgcom/daily/rb86,,ja
+  page_key: wizards.com/default.asp?x=mtgcom/daily/rb86
+  lang: en
+  template: classic_asp
+  captured_at: '2005-02-18 03:08:57+00'
+  capture_id: 1993073
+  wayback_url: https://web.archive.org/web/20050218030857id_/http://www.wizards.com/default.asp?x=mtgcom/daily/rb86,,ja
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: epndt2fd
