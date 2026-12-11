@@ -49,6 +49,14 @@ sources:
   captured_at: '2022-08-17 19:38:33+00'
   capture_id: 706711
   wayback_url: https://web.archive.org/web/20220817193833id_/https://magic.wizards.com/en/articles/archive/how-build/almost-there-red-white-path-mettle-2018-08-31
+- document_id: th9q6kpa
+  url: https://magic.wizards.com/en/news/feature/almost-there-red-white-path-mettle-2018-08-31
+  page_key: magic.wizards.com/en/news/feature/almost-there-red-white-path-mettle-2018-08-31
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 02:36:37+00'
+  capture_id: 165550
+  wayback_url: https://web.archive.org/web/20240518023637id_/https://magic.wizards.com/en/news/feature/almost-there-red-white-path-mettle-2018-08-31
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 8vnjj59c

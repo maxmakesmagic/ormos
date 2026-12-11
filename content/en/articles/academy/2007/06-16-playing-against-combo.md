@@ -60,6 +60,22 @@ sources:
   captured_at: '2021-06-19 21:19:57+00'
   capture_id: 762586
   wayback_url: https://web.archive.org/web/20210619211957id_/https://magic.wizards.com/en/articles/archive/magic-academy/playing-against-combo-2007-06-16
+- document_id: ngntz9kp
+  url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/academy/42
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtgcom/academy/42
+  lang: en
+  template: aspx
+  captured_at: '2013-07-06 03:15:39+00'
+  capture_id: 726086
+  wayback_url: https://web.archive.org/web/20130706031539id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/academy/42
+- document_id: ngntz9kp
+  url: http://www.wizards.com/default.asp?x=mtgcom/academy/42
+  page_key: wizards.com/default.asp?x=mtgcom/academy/42
+  lang: en
+  template: classic_asp
+  captured_at: '2008-05-19 03:01:10+00'
+  capture_id: 1847161
+  wayback_url: https://web.archive.org/web/20080519030110id_/http://www.wizards.com/default.asp?x=mtgcom/academy/42
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: kpdhprdm

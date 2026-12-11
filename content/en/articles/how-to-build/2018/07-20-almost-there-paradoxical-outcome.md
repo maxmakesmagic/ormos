@@ -49,6 +49,14 @@ sources:
   captured_at: '2022-10-05 21:33:38+00'
   capture_id: 706693
   wayback_url: https://web.archive.org/web/20221005213338id_/https://magic.wizards.com/en/articles/archive/how-build/almost-there-paradoxical-outcome-2018-07-20
+- document_id: xc3naa50
+  url: https://magic.wizards.com/en/news/feature/almost-there-paradoxical-outcome-2018-07-20
+  page_key: magic.wizards.com/en/news/feature/almost-there-paradoxical-outcome-2018-07-20
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 02:38:07+00'
+  capture_id: 165546
+  wayback_url: https://web.archive.org/web/20240518023807id_/https://magic.wizards.com/en/news/feature/almost-there-paradoxical-outcome-2018-07-20
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 5d3znja1

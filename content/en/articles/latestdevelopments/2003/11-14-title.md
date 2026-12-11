@@ -50,6 +50,38 @@ sources:
   captured_at: '2022-01-21 04:23:13+00'
   capture_id: 735497
   wayback_url: https://web.archive.org/web/20220121042313id_/https://magic.wizards.com/en/articles/archive/latest-developments/title-2003-11-14
+- document_id: 15xwwyxm
+  url: https://magic.wizards.com/en/articles/archive/extended-thoughts-2003-11-14
+  page_key: magic.wizards.com/en/articles/archive/extended-thoughts-2003-11-14
+  lang: en
+  template: drupal
+  captured_at: '2022-11-08 21:26:58+00'
+  capture_id: 599702
+  wayback_url: https://web.archive.org/web/20221108212658id_/https://magic.wizards.com/en/articles/archive/extended-thoughts-2003-11-14
+- document_id: 15xwwyxm
+  url: https://magic.wizards.com/en/articles/archive/latest-developments/extended-thoughts-2003-11-14
+  page_key: magic.wizards.com/en/articles/archive/latest-developments/extended-thoughts-2003-11-14
+  lang: en
+  template: drupal
+  captured_at: '2022-01-18 10:37:53+00'
+  capture_id: 721378
+  wayback_url: https://web.archive.org/web/20220118103753id_/https://magic.wizards.com/en/articles/archive/latest-developments/extended-thoughts-2003-11-14
+- document_id: 15xwwyxm
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/rb97
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtgcom/daily/rb97
+  lang: en
+  template: aspx
+  captured_at: '2014-05-25 02:14:04+00'
+  capture_id: 805514
+  wayback_url: https://web.archive.org/web/20140525021404id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/rb97
+- document_id: 15xwwyxm
+  url: http://www.wizards.com/default.asp?x=mtgcom/daily/rb97
+  page_key: wizards.com/default.asp?x=mtgcom/daily/rb97
+  lang: en
+  template: classic_asp
+  captured_at: '2005-07-02 07:54:43+00'
+  capture_id: 1993812
+  wayback_url: https://web.archive.org/web/20050702075443id_/http://www.wizards.com/default.asp?x=mtgcom/daily/rb97
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: zeqkrdtj

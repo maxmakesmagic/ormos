@@ -49,6 +49,14 @@ sources:
   captured_at: '2022-01-17 20:36:22+00'
   capture_id: 707248
   wayback_url: https://web.archive.org/web/20220117203622id_/https://magic.wizards.com/en/articles/archive/how-build/how-build-pro-2016-02-02
+- document_id: 9mcbb91t
+  url: https://magic.wizards.com/en/news/feature/how-build-pro-2016-02-02
+  page_key: magic.wizards.com/en/news/feature/how-build-pro-2016-02-02
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 03:02:40+00'
+  capture_id: 184288
+  wayback_url: https://web.archive.org/web/20240518030240id_/https://magic.wizards.com/en/news/feature/how-build-pro-2016-02-02
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 2xs6qf1n

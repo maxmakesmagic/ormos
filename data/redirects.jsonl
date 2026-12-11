@@ -1608,7 +1608,7 @@
 {"path": "/en/articles/feature/2007/05-09-when-things-go-wrong-2", "target": "/en/articles/feature/2007/05-09-when-things-go-wrong", "kind": "path-history"}
 {"path": "/en/articles/feature/2007/05-14-preconstructing-future-sight-theme-decks-of-the-future-2", "target": "/en/articles/feature/2007/05-14-preconstructing-future-sight-theme-decks-of-the-future", "kind": "path-history"}
 {"path": "/en/articles/feature/2007/05-28-webcomic-sneak-peek-2", "target": "/en/articles/feature/2007/05-28-webcomic-sneak-peek", "kind": "path-history"}
-{"path": "/en/articles/feature/2007/06-02-playing-against-control-2", "target": "/en/articles/feature/2007/06-02-playing-against-control", "kind": "path-history"}
+{"path": "/en/articles/feature/2007/06-02-playing-against-control-2", "target": "/en/articles/academy/2007/06-02-playing-against-control", "kind": "path-history"}
 {"path": "/en/articles/feature/2007/06-04-five-forties-2", "target": "/en/articles/feature/2007/06-04-five-forties", "kind": "path-history"}
 {"path": "/en/articles/feature/2007/06-09-playing-against-aggro-2", "target": "/en/articles/feature/2007/06-09-playing-against-aggro", "kind": "path-history"}
 {"path": "/en/articles/feature/2007/07-29-scott-vargas-jones-crowned-new-champions-2", "target": "/en/articles/feature/2007/07-29-scott-vargas-jones-crowned-new-champions", "kind": "path-history"}
@@ -1842,7 +1842,7 @@
 {"path": "/en/articles/feature/2014/04-01-a-new-flavor-of-devotion-2", "target": "/en/articles/daily-deck/2014/04-01-a-new-flavor-of-devotion", "kind": "path-history"}
 {"path": "/en/articles/feature/2014/04-02-backup-plans-2", "target": "/en/articles/feature/2014/04-02-backup-plans", "kind": "path-history"}
 {"path": "/en/articles/feature/2014/04-03-lock-it-up-2", "target": "/en/articles/feature/2014/04-03-lock-it-up", "kind": "path-history"}
-{"path": "/en/articles/feature/2014/04-07-mechanics-of-journey-into-nyx-2", "target": "/en/articles/feature/2014/04-07-mechanics-of-journey-into-nyx", "kind": "path-history"}
+{"path": "/en/articles/feature/2014/04-07-mechanics-of-journey-into-nyx-2", "target": "/en/articles/makingmagic/2014/04-07-mechanics-of", "kind": "path-history"}
 {"path": "/en/articles/feature/2014/04-28-draft-simulator-4-28-2014-2", "target": "/en/articles/feature/2014/04-28-draft-simulator-4-28-2014", "kind": "path-history"}
 {"path": "/en/articles/feature/2014/05-05-draft-simulator-5-5-2014-2", "target": "/en/articles/feature/2014/05-05-draft-simulator-5-5-2014", "kind": "path-history"}
 {"path": "/en/articles/feature/2014/05-19-mechanics-of-conspiracy-2", "target": "/en/articles/makingmagic/2014/05-19-mechanics-of", "kind": "path-history"}
@@ -5427,7 +5427,7 @@
 {"path": "/id/03g7y0h6", "target": "/it/events/2003/gplyo03/round-9-standings", "kind": "permanent-id"}
 {"path": "/id/03g85sd7", "target": "/en/articles/event-coverage/2002/08-14-round-9-standings", "kind": "permanent-id"}
 {"path": "/id/03gh7ggt", "target": "/de/events/2012/gplil12/grand-prix-lille-round-11-standings", "kind": "permanent-id"}
-{"path": "/id/03gq1ptx", "target": "/en/articles/feature/2016/10-31-a-precon-to-call-your-own", "kind": "permanent-id"}
+{"path": "/id/03gq1ptx", "target": "/en/articles/how-to-build/2016/10-31-a-precon-to-call-your-own", "kind": "retired-id"}
 {"path": "/id/03gshxht", "target": "/en/events/2003/amsterdam03/grand-prix-amsterdam-byes", "kind": "permanent-id"}
 {"path": "/id/03gsx9t9", "target": "/en/events/2020/gphar18/round-3-standings", "kind": "permanent-id"}
 {"path": "/id/03gtzsas", "target": "/en/events/2014/gpstr14/round-10-results", "kind": "permanent-id"}
@@ -7698,7 +7698,7 @@
 {"path": "/id/0h59pyzv", "target": "/sna/articles/event-coverage/2008/08-02-round-10-results", "kind": "permanent-id"}
 {"path": "/id/0h5bky9y", "target": "/en/articles/feature/2011/06-08-magic-2012", "kind": "permanent-id"}
 {"path": "/id/0h5vqpp4", "target": "/en/articles/event-coverage/2000/01-01-round-10-feature-match-shannon-krumick-vs-rob-dougherty", "kind": "permanent-id"}
-{"path": "/id/0h5vzfh8", "target": "/en/articles/feature/2007/06-02-playing-against-control", "kind": "permanent-id"}
+{"path": "/id/0h5vzfh8", "target": "/en/articles/academy/2007/06-02-playing-against-control", "kind": "retired-id"}
 {"path": "/id/0h60gf64", "target": "/en/events/2021/competitive-legacy-constructed-league-2016-08-07/competitive-legacy-constructed-league", "kind": "permanent-id"}
 {"path": "/id/0h65yfq0", "target": "/jav/articles/event-coverage/undated/round-2-standings-by-score", "kind": "permanent-id"}
 {"path": "/id/0h6qj20t", "target": "/en/articles/wizards-asks/2009/10-13-wizards-asks-10-13-2009", "kind": "permanent-id"}
@@ -11175,7 +11175,7 @@
 {"path": "/id/15x81e0v", "target": "/en/articles/event-coverage/2002/10-19-round-8-standings", "kind": "permanent-id"}
 {"path": "/id/15xa592e", "target": "/en/events/2007/gpmon07/round-10-standings", "kind": "permanent-id"}
 {"path": "/id/15xfv2ca", "target": "/en/articles/event-coverage/2011/11-18-feature-magic-online-championship-day-3-modern", "kind": "permanent-id"}
-{"path": "/id/15xwwyxm", "target": "/en/articles/feature/2003/11-14-extended-thoughts", "kind": "permanent-id"}
+{"path": "/id/15xwwyxm", "target": "/en/articles/latestdevelopments/2003/11-14-title", "kind": "retired-id"}
 {"path": "/id/15xxy5a7", "target": "/jav/articles/event-coverage/2000/01-01-round-7-results-by-player", "kind": "permanent-id"}
 {"path": "/id/15y2y0qe", "target": "/en/events/2021/pioneer-league-2021-02-18/pioneer-league", "kind": "permanent-id"}
 {"path": "/id/15yc9k6k", "target": "/nl/articles/event-coverage/2013/08-24-grand-prix-oakland-round-2-pairings", "kind": "permanent-id"}
@@ -13844,7 +13844,7 @@
 {"path": "/id/1nk9azmx", "target": "/en/events/2015/legacy-daily-2014-09-02/legacy-daily", "kind": "permanent-id"}
 {"path": "/id/1nkawk8n", "target": "/de/events/2004/ptsd04/round-7-pods", "kind": "permanent-id"}
 {"path": "/id/1nkcd3rb", "target": "/en/articles/event-coverage/2010/11-20-grand-prix-nashville-round-14-pairings", "kind": "permanent-id"}
-{"path": "/id/1nmb2fxc", "target": "/en/articles/feature/2012/01-01-playing-against-aggro", "kind": "permanent-id"}
+{"path": "/id/1nmb2fxc", "target": "/en/articles/academy/2007/06-09-playing-against-aggro", "kind": "retired-id"}
 {"path": "/id/1nmbadma", "target": "/en/articles/magiconline/2012/09-08-standard-premier-431063512", "kind": "permanent-id"}
 {"path": "/id/1nme4rw8", "target": "/en/articles/arcana/2006/04-20-spoilers-on-your-cell-phone", "kind": "permanent-id"}
 {"path": "/id/1nmjjbke", "target": "/en/events/2006/mi06/osyp-lebedowicz-is-the-writers-pick", "kind": "permanent-id"}
@@ -20186,7 +20186,7 @@
 {"path": "/id/2v815arh", "target": "/en/articles/feature/2013/12-08-magic-online-report-conduct", "kind": "permanent-id"}
 {"path": "/id/2v83xjaf", "target": "/ja/events/2004/gpsen04ja/2v83xjaf", "kind": "permanent-id"}
 {"path": "/id/2v8emhbn", "target": "/en/events/2003/gplon03/feature-match-round-3-antoine-menard-vs-bram-snepvangers", "kind": "permanent-id"}
-{"path": "/id/2v8nbhx2", "target": "/en/articles/feature/2015/04-27-anthony-huynhs-blue-black-faeries", "kind": "permanent-id"}
+{"path": "/id/2v8nbhx2", "target": "/en/articles/daily-deck/2015/04-27-anthony-huynhs-blue-black-faeries", "kind": "retired-id"}
 {"path": "/id/2v8vpacq", "target": "/en/events/2020/modern-showcase-challenge-2020-10-04/modern-showcase-challenge", "kind": "permanent-id"}
 {"path": "/id/2v8xjyjz", "target": "/en/articles/magic-story/2015/12-31-retaliation-of-ob-nixilis", "kind": "permanent-id"}
 {"path": "/id/2v902xw3", "target": "/nl/events/2013/gpokc13/grand-prix-oklahoma-city-2013-round-1-pairings", "kind": "permanent-id"}
@@ -23359,7 +23359,7 @@
 {"path": "/id/3eq8abr7", "target": "/en/articles/event-coverage/2005/03-12-pro-tour-atlanta-feature-interesting-teams-and-unlikely-pairings", "kind": "permanent-id"}
 {"path": "/id/3eqqdv8v", "target": "/en/events/2022/modern-daily-2015-04-15-1/modern-daily", "kind": "permanent-id"}
 {"path": "/id/3er03bz7", "target": "/sna/articles/event-coverage/2005/09-02-round-9-pairings", "kind": "permanent-id"}
-{"path": "/id/3er7xn2e", "target": "/en/articles/feature/2010/04-12-rise-of-the-eldrazi-prerelease-primer", "kind": "permanent-id"}
+{"path": "/id/3er7xn2e", "target": "/en/articles/feature/2010/04-12-talking-of-gods-and-monsters-a-prerelease-primer", "kind": "retired-id"}
 {"path": "/id/3eraftnk", "target": "/en/articles/magiconline/2017/09-21-magic-online-bug-blog-september-21-2017", "kind": "permanent-id"}
 {"path": "/id/3erh2s6c", "target": "/en/events/2004/gppari04/live-coverage-of-2004-grand-prix-paris-16", "kind": "permanent-id"}
 {"path": "/id/3ermxpcd", "target": "/it/articles/event-coverage/2003/10-26-round-10-standings", "kind": "permanent-id"}
@@ -37643,7 +37643,7 @@
 {"path": "/id/624dbr8b", "target": "/en/events/2013/gpcha13/grand-prix-charlotte-round-14-standings", "kind": "permanent-id"}
 {"path": "/id/624dxph7", "target": "/en/articles/magic-story/2014/12-17-ajani-mentor-of-heroes", "kind": "permanent-id"}
 {"path": "/id/624e2vjd", "target": "/en/articles/feature/2013/07-31-round-2-pairings", "kind": "permanent-id"}
-{"path": "/id/624f4mxv", "target": "/en/articles/feature/2003/04-04-the-lands-that-almost-werent", "kind": "permanent-id"}
+{"path": "/id/624f4mxv", "target": "/en/articles/latestdevelopments/2003/04-04-the-lands-that-almost-werent", "kind": "retired-id"}
 {"path": "/id/6250x4fp", "target": "/en/articles/magiconline/2014/01-14-pauper-event-661729014", "kind": "permanent-id"}
 {"path": "/id/62549w82", "target": "/en/articles/feature/2010/06-07-pro-toursan-juan-metagame-breakdown", "kind": "permanent-id"}
 {"path": "/id/625a7saw", "target": "/en/articles/magiconline/2011/09-24-momir-basic-daily-285350411", "kind": "permanent-id"}
@@ -45864,7 +45864,7 @@
 {"path": "/id/7ma3ykkn", "target": "/sna/articles/event-coverage/2012/06-23-grand-prix-yokohamaround-9-pairings", "kind": "permanent-id"}
 {"path": "/id/7ma6331r", "target": "/en/articles/event-coverage/2013/02-22-magic-online-championship-round-4-results", "kind": "permanent-id"}
 {"path": "/id/7mammk9e", "target": "/en/events/2003/gplyo03/round-10-feature-match", "kind": "permanent-id"}
-{"path": "/id/7map94x1", "target": "/en/articles/uncategorised/2014/06-03-vorel-popularity-contest", "kind": "permanent-id"}
+{"path": "/id/7map94x1", "target": "/en/articles/seriousfun/2014/06-03-vorel-popularity-contest", "kind": "retired-id"}
 {"path": "/id/7mazvs1a", "target": "/en/events/2022/legacy-challenge-2020-04-17/legacy-challenge", "kind": "permanent-id"}
 {"path": "/id/7mb2s688", "target": "/en/articles/event-coverage/2004/06-26-round-8-results", "kind": "permanent-id"}
 {"path": "/id/7mb8h1qf", "target": "/es/articles/event-coverage/2006/03-18-round-6-pairings", "kind": "permanent-id"}
@@ -53010,7 +53010,7 @@
 {"path": "/id/8ykmh6g2", "target": "/en/articles/feature/2013/12-02-grand-prix-vienna-2013-winning-deck", "kind": "permanent-id"}
 {"path": "/id/8ykqpyha", "target": "/en/articles/reconstructed/2013/12-31-topical-blend-1-near-death-experience-experience", "kind": "permanent-id"}
 {"path": "/id/8yksf8x4", "target": "/en/articles/buildingonabudget/2003/10-13-building-on-a-budget-in-the-army-now", "kind": "permanent-id"}
-{"path": "/id/8yktxcsh", "target": "/en/articles/feature/2014/04-07-mechanics-of-journey-into-nyx", "kind": "permanent-id"}
+{"path": "/id/8yktxcsh", "target": "/en/articles/makingmagic/2014/04-07-mechanics-of", "kind": "retired-id"}
 {"path": "/id/8ykzqsnm", "target": "/en/articles/walking-the-planes/2015/09-11-walking-the-planes-episode-34-dominate", "kind": "permanent-id"}
 {"path": "/id/8ym398yp", "target": "/en/articles/magiconline/2010/12-23-momir-basic-daily-190640610", "kind": "permanent-id"}
 {"path": "/id/8ym72cpm", "target": "/it/events/2005/rusinv05/round-6-standings", "kind": "permanent-id"}
@@ -56162,7 +56162,7 @@
 {"path": "/id/9h7qk9ts", "target": "/en/articles/top-decks/2012/12-27-content-character-and-kibler", "kind": "retired-id"}
 {"path": "/id/9h7vrxvj", "target": "/nl/events/2014/gpnj14/round-8-pairings-sultai", "kind": "permanent-id"}
 {"path": "/id/9h81pby0", "target": "/en/events/2022/pioneer-preliminary-2021-12-09/pioneer-preliminary", "kind": "permanent-id"}
-{"path": "/id/9h8hk1cf", "target": "/en/articles/feature/2010/06-15-know-your-spawn", "kind": "permanent-id"}
+{"path": "/id/9h8hk1cf", "target": "/en/articles/arcana/2010/06-15-know-your-spawn", "kind": "retired-id"}
 {"path": "/id/9h8xep7d", "target": "/nob/events/2018/gpcop18/round-8-results", "kind": "permanent-id"}
 {"path": "/id/9h9akvrr", "target": "/en/articles/magiconline/2011/01-20-standard-daily-200013211", "kind": "permanent-id"}
 {"path": "/id/9h9t2a54", "target": "/es/articles/event-coverage/2006/03-18-round-3-standings", "kind": "permanent-id"}
@@ -56674,7 +56674,7 @@
 {"path": "/id/9mbtmrxg", "target": "/en/articles/event-coverage/undated/round-10-standings-by-score-4", "kind": "permanent-id"}
 {"path": "/id/9mbx9c3e", "target": "/en/articles/magiconline/2011/09-19-momir-basic-daily-283018211", "kind": "permanent-id"}
 {"path": "/id/9mcanvry", "target": "/jav/events/2015/gpsin15/round-2-standings", "kind": "permanent-id"}
-{"path": "/id/9mcbb91t", "target": "/en/articles/feature/2016/02-02-how-to-build-like-a-pro", "kind": "permanent-id"}
+{"path": "/id/9mcbb91t", "target": "/en/articles/how-to-build/2016/02-02-how-to-build-like-a-pro", "kind": "retired-id"}
 {"path": "/id/9mce38s9", "target": "/en/events/2021/standard-constructed-league-2015-11-27/standard-constructed-league", "kind": "permanent-id"}
 {"path": "/id/9mcp4qn6", "target": "/en/articles/magiconline/2010/03-11-zen-block-constructed-daily-102269510", "kind": "permanent-id"}
 {"path": "/id/9md2vxad", "target": "/en/events/2013/dragonsmaze13ptq/pro-tour-dragons-maze-qualifier-season-top-8-modern-decklists-18", "kind": "permanent-id"}
@@ -78979,7 +78979,7 @@
 {"path": "/id/dtcr5v05", "target": "/en/articles/event-coverage/2011/01-19-pro-tour-nagoya-qualifier-season-top-8-extended-deck-lists-3", "kind": "permanent-id"}
 {"path": "/id/dtczmhwr", "target": "/en/articles/savortheflavor/2012/03-07-is-this-your-fateful-hour", "kind": "permanent-id"}
 {"path": "/id/dtd0b634", "target": "/en/articles/savortheflavor/2007/01-04-milk-and-cookies-with-jim-murray", "kind": "permanent-id"}
-{"path": "/id/dtd58wv1", "target": "/en/articles/feature/2018/08-17-almost-there-white-blue-cycling", "kind": "permanent-id"}
+{"path": "/id/dtd58wv1", "target": "/en/articles/how-to-build/2018/08-17-almost-there-white-blue-cycling", "kind": "retired-id"}
 {"path": "/id/dtdnef0g", "target": "/en/articles/event-coverage/2018/08-30-round-10-results", "kind": "permanent-id"}
 {"path": "/id/dtdnsdy3", "target": "/nob/events/2005/gpseat05/live-coverage-of-2005-grand-prix-seattle-52", "kind": "permanent-id"}
 {"path": "/id/dtdqwaak", "target": "/de/events/2010/ptsj10/pro-toursan-juan-round-13-pairings", "kind": "permanent-id"}
@@ -89723,7 +89723,7 @@
 {"path": "/id/fth9vshn", "target": "/en/articles/event-coverage/2009/10-21-pro-toursan-diego-qualifying-season-top-8-decklists-9", "kind": "permanent-id"}
 {"path": "/id/fthbd8et", "target": "/en/articles/feature/2004/07-26-prismatic-in-the-fifth-dawn-era", "kind": "permanent-id"}
 {"path": "/id/fthgzkra", "target": "/en/articles/magiconline/2014/03-10-pauper-event-685710414", "kind": "permanent-id"}
-{"path": "/id/fthrfrbf", "target": "/en/articles/feature/2002/08-02-tending-the-land", "kind": "permanent-id"}
+{"path": "/id/fthrfrbf", "target": "/en/articles/latestdevelopments/2002/08-02-tending-the-land", "kind": "retired-id"}
 {"path": "/id/ftj0gm8n", "target": "/en/articles/arcana/2008/07-07-eventide-prerelease-card", "kind": "permanent-id"}
 {"path": "/id/ftj4p02b", "target": "/en/articles/intotheaether/2006/06-29-deck-challenge-iii-vote-off", "kind": "retired-id"}
 {"path": "/id/ftj6ac8q", "target": "/en/articles/event-coverage/undated/round-2-standings-by-team", "kind": "permanent-id"}
@@ -91484,7 +91484,7 @@
 {"path": "/id/g4vxbdcx", "target": "/en/articles/announcements/2024/05-13-may-13-2024-banned-and-restricted-announcement", "kind": "permanent-id"}
 {"path": "/id/g4vz32h2", "target": "/en/events/2016/pauper-constructed-league-2016-12-22/pauper-constructed-league", "kind": "permanent-id"}
 {"path": "/id/g4w5exna", "target": "/fr/articles/event-coverage/undated/alara-reborn-launch-party-schedule-2", "kind": "permanent-id"}
-{"path": "/id/g4we6q0m", "target": "/en/articles/feature/2014/04-07-mechanics-of-journey-into-nyx", "kind": "retired-id"}
+{"path": "/id/g4we6q0m", "target": "/en/articles/makingmagic/2014/04-07-mechanics-of", "kind": "retired-id"}
 {"path": "/id/g4whg7a4", "target": "/en/articles/event-coverage/2006/02-05-round-9-pods", "kind": "permanent-id"}
 {"path": "/id/g4wmx43h", "target": "/en/articles/magiconline/2012/07-21-standard-ptq-410965512", "kind": "permanent-id"}
 {"path": "/id/g4wsn91z", "target": "/en/articles/arcana/2007/05-14-the-ferocious-vorrac", "kind": "permanent-id"}
@@ -93499,7 +93499,7 @@
 {"path": "/id/ggpdx66g", "target": "/en/articles/event-coverage/2008/10-18-standings-round-7", "kind": "permanent-id"}
 {"path": "/id/ggpfdthz", "target": "/jav/events/2006/gpkl06/coverage-of-2006-grand-prix-kuala-lumpur-21", "kind": "permanent-id"}
 {"path": "/id/ggpwjdze", "target": "/en/articles/daily-deck/2011/01-18-extended-blue-red-green", "kind": "permanent-id"}
-{"path": "/id/ggqdf82a", "target": "/en/articles/seriousfun/2013/07-09-intro-23", "kind": "permanent-id"}
+{"path": "/id/ggqdf82a", "target": "/en/articles/seriousfun/2013/07-09-intro-2-3", "kind": "retired-id"}
 {"path": "/id/ggqh9292", "target": "/en/articles/feature/2007/06-09-playing-against-aggro", "kind": "permanent-id"}
 {"path": "/id/ggqmaz7z", "target": "/de/events/2012/gplin12/grand-prix-lincoln-2012-round-2-pairings", "kind": "permanent-id"}
 {"path": "/id/ggqq0vtt", "target": "/en/events/2014/2014wmc/round-6-standings", "kind": "permanent-id"}
@@ -97648,7 +97648,7 @@
 {"path": "/id/h9jthsm3", "target": "/en/events/2003/ehi03/round-seven-david-williams-vs-jeff-taylor", "kind": "permanent-id"}
 {"path": "/id/h9jvtkj6", "target": "/es/events/2014/gpsan14/round-9-pairings", "kind": "permanent-id"}
 {"path": "/id/h9k58gb1", "target": "/en/articles/event-coverage/2007/08-14-pro-tourvalencia-qualifying-season-top-8-decklists-3", "kind": "permanent-id"}
-{"path": "/id/h9k7h78z", "target": "/en/articles/feature/2007/06-02-playing-against-control", "kind": "retired-id"}
+{"path": "/id/h9k7h78z", "target": "/en/articles/academy/2007/06-02-playing-against-control", "kind": "retired-id"}
 {"path": "/id/h9kav08k", "target": "/en/events/2003/gpkc03/round-14-results", "kind": "permanent-id"}
 {"path": "/id/h9kp2w9w", "target": "/it/events/2017/gpbol17/final-standings", "kind": "permanent-id"}
 {"path": "/id/h9kqt8fk", "target": "/en/articles/decks/undated/haibing-hus-mono-black-devotion", "kind": "permanent-id"}
@@ -100555,7 +100555,7 @@
 {"path": "/id/hv7f4fg2", "target": "/en/events/2022/legacy-daily-2015-12-13/legacy-daily", "kind": "permanent-id"}
 {"path": "/id/hv7psw03", "target": "/en/events/2007/regionals06/2006-regionals-17", "kind": "permanent-id"}
 {"path": "/id/hv7rbmh3", "target": "/en/articles/feature/2014/02-21-know-their-roles", "kind": "permanent-id"}
-{"path": "/id/hv86qrxw", "target": "/en/articles/feature/2018/08-24-almost-there-mono-blue-tempo", "kind": "permanent-id"}
+{"path": "/id/hv86qrxw", "target": "/en/articles/how-to-build/2018/08-24-almost-there-mono-blue-tempo", "kind": "retired-id"}
 {"path": "/id/hv896dtf", "target": "/en/events/2019/standard-event-2019-03-11/standard-event", "kind": "permanent-id"}
 {"path": "/id/hv8sfpat", "target": "/en/events/2016/gpatl16/round-1-pairings", "kind": "permanent-id"}
 {"path": "/id/hv939epj", "target": "/en/events/2014/gpmad14/day-2-metagame-breakdown", "kind": "permanent-id"}
@@ -115530,7 +115530,7 @@
 {"path": "/id/mkymh67g", "target": "/en/articles/feature/2011/05-04-draft-viewer-5-04-2011", "kind": "permanent-id"}
 {"path": "/id/mkyn8t1j", "target": "/tgl/events/2013/gpyok13/grand-prix-yokohama-black-round-9-results", "kind": "permanent-id"}
 {"path": "/id/mkypymdh", "target": "/en/articles/magiconline/2013/05-23-legacy-daily-545768413", "kind": "permanent-id"}
-{"path": "/id/mkywf55j", "target": "/en/articles/feature/2010/07-05-magic-2011-prerelease-primer", "kind": "permanent-id"}
+{"path": "/id/mkywf55j", "target": "/en/articles/feature/2010/07-05-m11-prerelease-primerputting-the-fun-in-fundamentals", "kind": "retired-id"}
 {"path": "/id/mkz75mqw", "target": "/en/articles/magiconline/2011/12-19-standard-daily-316614311", "kind": "permanent-id"}
 {"path": "/id/mkz9w2xb", "target": "/en/events/2016/gpmil16/top-5-moments", "kind": "permanent-id"}
 {"path": "/id/mkzcg61n", "target": "/en/articles/makingmagic/2009/11-16-around-the-worlds-in-fifteens-years", "kind": "permanent-id"}
@@ -119883,7 +119883,7 @@
 {"path": "/id/ne11cst3", "target": "/en/events/2013/invitations2013/2013-world-magic-cup-invitation-list", "kind": "permanent-id"}
 {"path": "/id/ne13gy5v", "target": "/en/articles/event-coverage/2000/01-01-round-5-standings-by-player", "kind": "permanent-id"}
 {"path": "/id/ne1b2b1y", "target": "/en/events/2015/gpwis15/the-anchors-of-battle-for-zendikar", "kind": "permanent-id"}
-{"path": "/id/ne1f9vy0", "target": "/en/articles/feature/2005/10-26-q-a", "kind": "permanent-id"}
+{"path": "/id/ne1f9vy0", "target": "/en/articles/feature/2005/10-26-coldsnap-q-a", "kind": "retired-id"}
 {"path": "/id/ne1j07wz", "target": "/en/articles/decks-of-the-week/2009/10-28-magic-online-premier-event-top-8-decklists-26", "kind": "permanent-id"}
 {"path": "/id/ne1k5xj3", "target": "/en/articles/event-coverage/undated/round-4-standings-5", "kind": "permanent-id"}
 {"path": "/id/ne1qprbr", "target": "/en/articles/arcana/2005/03-21-engineering-the-kezzerdrix-2", "kind": "permanent-id"}
@@ -120321,7 +120321,7 @@
 {"path": "/id/ngna49b0", "target": "/en/events/2021/competitive-standard-constructed-league-2017-04-21/competitive-standard-constructed-league", "kind": "permanent-id"}
 {"path": "/id/ngndfth1", "target": "/en/articles/magiconline/2012/02-24-modern-daily-345676712", "kind": "permanent-id"}
 {"path": "/id/ngnkhjkr", "target": "/en/events/2005/lon05ptq/pro-tourlondon-qualifying-season-booster-draft-top-8-decklists-42", "kind": "permanent-id"}
-{"path": "/id/ngntz9kp", "target": "/en/articles/feature/2007/06-16-playing-against-combo", "kind": "permanent-id"}
+{"path": "/id/ngntz9kp", "target": "/en/articles/academy/2007/06-16-playing-against-combo", "kind": "retired-id"}
 {"path": "/id/ngp3c6ae", "target": "/tgl/articles/event-coverage/2002/08-24-round-12-standings", "kind": "permanent-id"}
 {"path": "/id/ngpkt78v", "target": "/en/events/2005/ptlon05/round-11-taking-it-to-the-red-zone", "kind": "permanent-id"}
 {"path": "/id/ngpqfr6e", "target": "/de/events/2002/gpcle02/round-13-pairings", "kind": "permanent-id"}
@@ -127967,7 +127967,7 @@
 {"path": "/id/px1eyk4n", "target": "/en/articles/uncategorised/undated/access-magic-eldritch-moon-episode-3", "kind": "permanent-id"}
 {"path": "/id/px1f8dm0", "target": "/en/articles/magiconline/2011/09-17-pauper-daily-283008011", "kind": "permanent-id"}
 {"path": "/id/px1mfgbs", "target": "/en/articles/uncategorised/2010/03-23-odyssey-block-sealed-deck-tournament-vi", "kind": "permanent-id"}
-{"path": "/id/px25cn2z", "target": "/en/articles/feature/2012/04-23-prerelease-primer", "kind": "permanent-id"}
+{"path": "/id/px25cn2z", "target": "/en/articles/feature/2012/04-23-avacyn-restored-prerelease-primer", "kind": "retired-id"}
 {"path": "/id/px28zz3a", "target": "/it/events/2012/gpmad12/grand-prix-madrid-round-12-pairings", "kind": "permanent-id"}
 {"path": "/id/px29e9r3", "target": "/en/articles/event-coverage/undated/round-12-results-by-table-18", "kind": "permanent-id"}
 {"path": "/id/px2cmwqm", "target": "/de/events/2008/gernat08/standings-round-4", "kind": "permanent-id"}
@@ -131814,7 +131814,7 @@
 {"path": "/id/qkzswx2y", "target": "/en/articles/makingmagic/2020/02-25-un-boxing-part-3", "kind": "permanent-id"}
 {"path": "/id/qm01afdr", "target": "/en/articles/magiconline/2010/03-20-classic-daily-104336410", "kind": "permanent-id"}
 {"path": "/id/qm0kpk9q", "target": "/en/articles/feature/2016/01-04-pro-tour-los-angeles-1999-round-1-feature-matches", "kind": "permanent-id"}
-{"path": "/id/qm0p39wm", "target": "/en/articles/feature/2012/01-01-your-first-tournament-2", "kind": "permanent-id"}
+{"path": "/id/qm0p39wm", "target": "/en/articles/academy/2007/02-03-your-first-tournament", "kind": "retired-id"}
 {"path": "/id/qm10r9k7", "target": "/en/events/2021/vintage-preliminary-2021-04-10/vintage-preliminary", "kind": "permanent-id"}
 {"path": "/id/qm15hry4", "target": "/en/articles/event-coverage/undated/grand-prix-antwerp-coverage", "kind": "permanent-id"}
 {"path": "/id/qm1afq0j", "target": "/de/events/2021/gpstrasbourg19/grand-prix-strasbourg-2019-final-standings", "kind": "permanent-id"}
@@ -131964,7 +131964,7 @@
 {"path": "/id/qmv1d9y4", "target": "/en/events/2017/vintage-daily-2017-08-11/vintage-daily", "kind": "permanent-id"}
 {"path": "/id/qmvhey72", "target": "/en/articles/feature/2000/01-01-us-open-1-deck-summary", "kind": "permanent-id"}
 {"path": "/id/qmvp7h1n", "target": "/en/articles/magiconline/2020/02-04-magic-online-announcements-february-4-2020", "kind": "permanent-id"}
-{"path": "/id/qmvyryma", "target": "/en/articles/daily-deck/2014/03-11-the-fates-will-decide-3", "kind": "permanent-id"}
+{"path": "/id/qmvyryma", "target": "/en/articles/seriousfun/2014/03-11-the-fates-will-decide-11", "kind": "retired-id"}
 {"path": "/id/qmw375c8", "target": "/en/events/2012/gpauc12/grand-prix-auckland-2012-round-8-pairings", "kind": "permanent-id"}
 {"path": "/id/qmw84h9t", "target": "/en/articles/viewing-guide/2014/12-05-worlds-in-progress", "kind": "permanent-id"}
 {"path": "/id/qmwaemfz", "target": "/nl/events/2012/gpvan12/grand-prix-vancouver-round-15-standings", "kind": "permanent-id"}
@@ -145853,7 +145853,7 @@
 {"path": "/id/t7qvr87b", "target": "/en/articles/magiconline/2012/08-10-isd-block-constructed-daily-418234612", "kind": "permanent-id"}
 {"path": "/id/t7qy1b3x", "target": "/en/articles/event-coverage/2015/12-16-draft-1-oyvind-odegaard-zvi-mowshowitz-and-jens-thoren", "kind": "permanent-id"}
 {"path": "/id/t7qz76q4", "target": "/en/articles/event-coverage/2006/09-02-round-2-pairings", "kind": "permanent-id"}
-{"path": "/id/t7rzgk14", "target": "/en/articles/arcana/2010/07-28-dryads-favorite-guy", "kind": "permanent-id"}
+{"path": "/id/t7rzgk14", "target": "/en/articles/arcana/2010/07-28-dryads-favorite-guy-2", "kind": "retired-id"}
 {"path": "/id/t7s4vkh0", "target": "/en/articles/seriousfun/2009/05-19-gold-star", "kind": "retired-id"}
 {"path": "/id/t7s5y9qc", "target": "/en/events/2016/competitive-modern-constructed-league-2016-11-04/competitive-modern-constructed-league", "kind": "permanent-id"}
 {"path": "/id/t7s9hmdz", "target": "/en/articles/event-coverage/undated/sideboard-online-event-coverage-72", "kind": "permanent-id"}
@@ -147429,7 +147429,7 @@
 {"path": "/id/tgnfzz6e", "target": "/en/articles/magiconline/2010/12-10-standard-daily-186081310", "kind": "permanent-id"}
 {"path": "/id/tgnr0r9y", "target": "/en/events/2015/gptor15/top-8-players", "kind": "permanent-id"}
 {"path": "/id/tgp5kayn", "target": "/en/articles/feature/2014/06-28-theros-block-sample-sealed-pool-2", "kind": "permanent-id"}
-{"path": "/id/tgpbytb5", "target": "/en/articles/feature/2015/06-17-modern-green-white-elves", "kind": "permanent-id"}
+{"path": "/id/tgpbytb5", "target": "/en/articles/daily-deck/2015/06-17-modern-green-white-elves", "kind": "retired-id"}
 {"path": "/id/tgpcsddg", "target": "/en/articles/feature/2009/01-13-having-lands-on-hand", "kind": "permanent-id"}
 {"path": "/id/tgphkssk", "target": "/en/articles/savortheflavor/2007/07-05-how-art-thou", "kind": "permanent-id"}
 {"path": "/id/tgpv446b", "target": "/en/articles/feature/2014/01-28-born-of-the-gods-update-bulletin-3", "kind": "permanent-id"}
@@ -147542,7 +147542,7 @@
 {"path": "/id/th8xdqqy", "target": "/tgl/events/2015/gpnag16/round-6-results", "kind": "permanent-id"}
 {"path": "/id/th9kyzh6", "target": "/en/articles/arcana/2012/12-28-know-your-gorillas", "kind": "permanent-id"}
 {"path": "/id/th9m6byt", "target": "/en/articles/feature/2013/02-15-video-feature-day-one-wrap-up", "kind": "permanent-id"}
-{"path": "/id/th9q6kpa", "target": "/en/articles/feature/2018/08-31-almost-there-red-white-path-of-mettle", "kind": "permanent-id"}
+{"path": "/id/th9q6kpa", "target": "/en/articles/how-to-build/2018/08-31-almost-there-red-white-path-of-mettle", "kind": "retired-id"}
 {"path": "/id/th9s1qha", "target": "/en/articles/top-decks/2011/10-13-breakouts", "kind": "retired-id"}
 {"path": "/id/th9vvr6z", "target": "/en/articles/feature/2013/08-06-world-magic-cup-winning-decklist", "kind": "permanent-id"}
 {"path": "/id/th9w8cq5", "target": "/en/articles/event-coverage/2009/11-06-coverage-of-the-2009-magic-online-community-cup-challenge-round-12", "kind": "permanent-id"}
@@ -147946,7 +147946,7 @@
 {"path": "/id/tkn20589", "target": "/en/articles/top-decks/2017/05-18-running-the-gauntlet-pro-tour-amonkhet", "kind": "permanent-id"}
 {"path": "/id/tkn75x4n", "target": "/en/articles/event-coverage/undated/from-the-kitchen-table-to-the-pro-tour-events", "kind": "permanent-id"}
 {"path": "/id/tknaqcxc", "target": "/en/events/2006/canat06/round-1-standings", "kind": "permanent-id"}
-{"path": "/id/tkndwxee", "target": "/en/articles/feature/2015/11-20-modern-mono-blue-turns", "kind": "permanent-id"}
+{"path": "/id/tkndwxee", "target": "/en/articles/daily-deck/2015/11-20-modern-mono-blue-turns", "kind": "retired-id"}
 {"path": "/id/tknveg9f", "target": "/en/articles/feature/2010/03-18-awakenings-part-2-3", "kind": "permanent-id"}
 {"path": "/id/tkp006h9", "target": "/it/events/2013/gpatl13/grand-prix-atlantic-city-round-12-pairings", "kind": "permanent-id"}
 {"path": "/id/tkp07bt1", "target": "/en/articles/feature/2010/11-15-magic-player-rewards-program-discontinued", "kind": "retired-id"}
@@ -149792,7 +149792,7 @@
 {"path": "/id/tygdab3x", "target": "/en/events/2004/ptcol05/live-coverage-of-2005-pro-tour-columbus-78", "kind": "permanent-id"}
 {"path": "/id/tygeg05t", "target": "/en/events/2017/competitive-legacy-constructed-league-2017-08-30/competitive-legacy-constructed-league", "kind": "permanent-id"}
 {"path": "/id/tygjtgcm", "target": "/en/articles/magiconline/2012/01-23-standard-daily-331428212", "kind": "permanent-id"}
-{"path": "/id/tygrh1hq", "target": "/en/articles/feature/2012/09-24-prerelease-primer", "kind": "permanent-id"}
+{"path": "/id/tygrh1hq", "target": "/en/articles/feature/2012/09-24-return-to-ravnica-prerelease-primer", "kind": "retired-id"}
 {"path": "/id/tygywwn4", "target": "/it/events/2012/gpmad12/grand-prix-madrid-round-3-standings-blue-bracket", "kind": "permanent-id"}
 {"path": "/id/tyhawka8", "target": "/jav/articles/event-coverage/2007/03-03-round-6-pairings", "kind": "permanent-id"}
 {"path": "/id/tyhfn3hr", "target": "/en/articles/daily-deck/2010/09-15-doran-rock", "kind": "permanent-id"}
@@ -151976,7 +151976,7 @@
 {"path": "/id/vbjdrejr", "target": "/en/articles/magiconline/2022/03-29-magic-online-announcements-march-29-2022", "kind": "permanent-id"}
 {"path": "/id/vbjm6cfy", "target": "/en/articles/event-coverage/2000/01-01-round-9-the-fix-vs-alphabetaunlimited-com", "kind": "permanent-id"}
 {"path": "/id/vbjs6j4q", "target": "/es/events/2010/spnat10/round-6-pairings", "kind": "permanent-id"}
-{"path": "/id/vbjznp1j", "target": "/en/articles/makingmagic/2014/01-13-the-mechanics-of", "kind": "permanent-id"}
+{"path": "/id/vbjznp1j", "target": "/en/articles/feature/2014/01-13-the-mechanics-of-born-of-the-gods", "kind": "retired-id"}
 {"path": "/id/vbkfjr9v", "target": "/en/articles/uncategorised/undated/iceage-card-set-archive-products-game-info", "kind": "permanent-id"}
 {"path": "/id/vbkhybh8", "target": "/nl/events/2015/gppar15/round-5-pairings", "kind": "permanent-id"}
 {"path": "/id/vbkmfdvh", "target": "/en/articles/feature/2021/03-25-strixhaven-school-of-mages-product-overview", "kind": "permanent-id"}
@@ -162761,7 +162761,7 @@
 {"path": "/id/xc30y63d", "target": "/it/articles/event-coverage/2004/09-01-2004-world-championships-16", "kind": "permanent-id"}
 {"path": "/id/xc36w2ne", "target": "/de/articles/event-coverage/undated/grand-prix-february-march-2004-season-4", "kind": "permanent-id"}
 {"path": "/id/xc3hdz4f", "target": "/en/events/2021/vintage-daily-2016-09-08/vintage-daily", "kind": "permanent-id"}
-{"path": "/id/xc3naa50", "target": "/en/articles/feature/2018/07-20-almost-there-paradoxical-outcome", "kind": "permanent-id"}
+{"path": "/id/xc3naa50", "target": "/en/articles/how-to-build/2018/07-20-almost-there-paradoxical-outcome", "kind": "retired-id"}
 {"path": "/id/xc3p6rzp", "target": "/en/events/2002/gpant02/round-9-jan-doise-vs-jelger-wiegersma", "kind": "permanent-id"}
 {"path": "/id/xc3q2a17", "target": "/ind/events/2011/gppra11/grand-prix-prague-round-6-green-pairings", "kind": "permanent-id"}
 {"path": "/id/xc4g7e32", "target": "/en/events/2002/pthou02/round-2-results-12", "kind": "permanent-id"}
@@ -163607,7 +163607,7 @@
 {"path": "/id/xh5phhar", "target": "/en/events/2011/gpbar11/grand-prix-barcelona-complete-day-2-coverage", "kind": "permanent-id"}
 {"path": "/id/xh5strca", "target": "/en/events/2021/pauper-challenge-2021-12-06/pauper-challenge", "kind": "permanent-id"}
 {"path": "/id/xh64t7s1", "target": "/en/articles/event-coverage/2004/06-19-2004-united-states-national-championship-feature-match-10", "kind": "permanent-id"}
-{"path": "/id/xh661v4t", "target": "/en/articles/daily-deck/2014/03-11-the-fates-will-decide-4", "kind": "permanent-id"}
+{"path": "/id/xh661v4t", "target": "/en/articles/seriousfun/2014/03-11-the-fates-will-decide-9", "kind": "retired-id"}
 {"path": "/id/xh6c2ntd", "target": "/en/articles/magiconline/2011/12-03-pauper-premier-310834611", "kind": "permanent-id"}
 {"path": "/id/xh6ky3gh", "target": "/en/articles/event-coverage/2013/07-27-player-profile-yuuya-watanabe", "kind": "permanent-id"}
 {"path": "/id/xh6rv6c9", "target": "/en/events/2022/standard-league-2021-08-26/standard-league", "kind": "permanent-id"}
@@ -181105,3 +181105,32 @@
 {"path": "/en/articles/from-the-lab/2014/02-05-born-of-the-players-4", "target": "/en/articles/from-the-lab/2014/02-05-born-of-the-players", "kind": "path-history"}
 {"path": "/en/articles/makingmagic/2013/05-23-i-magic-2014-core-set-i-rules-preview", "target": "/en/articles/makingmagic/2013/05-23-magic-2014-core-set-rules-preview", "kind": "path-history"}
 {"path": "/en/articles/makingmagic/2014/05-09-i-journey-into-nyx-i-update-bulletin", "target": "/en/articles/makingmagic/2014/05-09-journey-into-nyx-update-bulletin", "kind": "path-history"}
+{"path": "/en/articles/arcana/2010/07-28-dryads-favorite-guy", "target": "/en/articles/arcana/2010/07-28-dryads-favorite-guy-2", "kind": "path-history"}
+{"path": "/en/articles/daily-deck/2014/03-11-the-fates-will-decide-3", "target": "/en/articles/seriousfun/2014/03-11-the-fates-will-decide-11", "kind": "path-history"}
+{"path": "/en/articles/daily-deck/2014/03-11-the-fates-will-decide-4", "target": "/en/articles/seriousfun/2014/03-11-the-fates-will-decide-9", "kind": "path-history"}
+{"path": "/en/articles/feature/2002/08-02-tending-the-land", "target": "/en/articles/latestdevelopments/2002/08-02-tending-the-land", "kind": "path-history"}
+{"path": "/en/articles/feature/2003/04-04-the-lands-that-almost-werent", "target": "/en/articles/latestdevelopments/2003/04-04-the-lands-that-almost-werent", "kind": "path-history"}
+{"path": "/en/articles/feature/2003/11-14-extended-thoughts", "target": "/en/articles/latestdevelopments/2003/11-14-title", "kind": "path-history"}
+{"path": "/en/articles/feature/2005/10-26-q-a", "target": "/en/articles/feature/2005/10-26-coldsnap-q-a", "kind": "path-history"}
+{"path": "/en/articles/feature/2007/06-02-playing-against-control", "target": "/en/articles/academy/2007/06-02-playing-against-control", "kind": "path-history"}
+{"path": "/en/articles/feature/2007/06-16-playing-against-combo", "target": "/en/articles/academy/2007/06-16-playing-against-combo", "kind": "path-history"}
+{"path": "/en/articles/feature/2010/04-12-rise-of-the-eldrazi-prerelease-primer", "target": "/en/articles/feature/2010/04-12-talking-of-gods-and-monsters-a-prerelease-primer", "kind": "path-history"}
+{"path": "/en/articles/feature/2010/06-15-know-your-spawn", "target": "/en/articles/arcana/2010/06-15-know-your-spawn", "kind": "path-history"}
+{"path": "/en/articles/feature/2010/07-05-magic-2011-prerelease-primer", "target": "/en/articles/feature/2010/07-05-m11-prerelease-primerputting-the-fun-in-fundamentals", "kind": "path-history"}
+{"path": "/en/articles/feature/2012/01-01-playing-against-aggro", "target": "/en/articles/academy/2007/06-09-playing-against-aggro", "kind": "path-history"}
+{"path": "/en/articles/feature/2012/01-01-your-first-tournament-2", "target": "/en/articles/academy/2007/02-03-your-first-tournament", "kind": "path-history"}
+{"path": "/en/articles/feature/2012/04-23-prerelease-primer", "target": "/en/articles/feature/2012/04-23-avacyn-restored-prerelease-primer", "kind": "path-history"}
+{"path": "/en/articles/feature/2012/09-24-prerelease-primer", "target": "/en/articles/feature/2012/09-24-return-to-ravnica-prerelease-primer", "kind": "path-history"}
+{"path": "/en/articles/feature/2014/04-07-mechanics-of-journey-into-nyx", "target": "/en/articles/makingmagic/2014/04-07-mechanics-of", "kind": "path-history"}
+{"path": "/en/articles/feature/2015/04-27-anthony-huynhs-blue-black-faeries", "target": "/en/articles/daily-deck/2015/04-27-anthony-huynhs-blue-black-faeries", "kind": "path-history"}
+{"path": "/en/articles/feature/2015/06-17-modern-green-white-elves", "target": "/en/articles/daily-deck/2015/06-17-modern-green-white-elves", "kind": "path-history"}
+{"path": "/en/articles/feature/2015/11-20-modern-mono-blue-turns", "target": "/en/articles/daily-deck/2015/11-20-modern-mono-blue-turns", "kind": "path-history"}
+{"path": "/en/articles/feature/2016/02-02-how-to-build-like-a-pro", "target": "/en/articles/how-to-build/2016/02-02-how-to-build-like-a-pro", "kind": "path-history"}
+{"path": "/en/articles/feature/2016/10-31-a-precon-to-call-your-own", "target": "/en/articles/how-to-build/2016/10-31-a-precon-to-call-your-own", "kind": "path-history"}
+{"path": "/en/articles/feature/2018/07-20-almost-there-paradoxical-outcome", "target": "/en/articles/how-to-build/2018/07-20-almost-there-paradoxical-outcome", "kind": "path-history"}
+{"path": "/en/articles/feature/2018/08-17-almost-there-white-blue-cycling", "target": "/en/articles/how-to-build/2018/08-17-almost-there-white-blue-cycling", "kind": "path-history"}
+{"path": "/en/articles/feature/2018/08-24-almost-there-mono-blue-tempo", "target": "/en/articles/how-to-build/2018/08-24-almost-there-mono-blue-tempo", "kind": "path-history"}
+{"path": "/en/articles/feature/2018/08-31-almost-there-red-white-path-of-mettle", "target": "/en/articles/how-to-build/2018/08-31-almost-there-red-white-path-of-mettle", "kind": "path-history"}
+{"path": "/en/articles/makingmagic/2014/01-13-the-mechanics-of", "target": "/en/articles/feature/2014/01-13-the-mechanics-of-born-of-the-gods", "kind": "path-history"}
+{"path": "/en/articles/seriousfun/2013/07-09-intro-23", "target": "/en/articles/seriousfun/2013/07-09-intro-2-3", "kind": "path-history"}
+{"path": "/en/articles/uncategorised/2014/06-03-vorel-popularity-contest", "target": "/en/articles/seriousfun/2014/06-03-vorel-popularity-contest", "kind": "path-history"}

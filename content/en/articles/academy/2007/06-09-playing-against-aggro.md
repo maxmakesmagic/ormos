@@ -50,6 +50,14 @@ sources:
   captured_at: '2017-08-08 05:52:06+00'
   capture_id: 762555
   wayback_url: https://web.archive.org/web/20170808055206id_/http://magic.wizards.com/en/articles/archive/magic-academy/playing-against-aggro-2007-06-09
+- document_id: 1nmb2fxc
+  url: https://magic.wizards.com/en/articles/archive/feature/playing-against-aggro-2007-06-09
+  page_key: magic.wizards.com/en/articles/archive/feature/playing-against-aggro-2007-06-09
+  lang: en
+  template: drupal
+  captured_at: '2021-10-23 11:24:01+00'
+  capture_id: 656731
+  wayback_url: https://web.archive.org/web/20211023112401id_/https://magic.wizards.com/en/articles/archive/feature/playing-against-aggro-2007-06-09
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: enqnmkk1
