@@ -50,6 +50,14 @@ sources:
   captured_at: '2007-05-19 10:57:49+00'
   capture_id: 1945880
   wayback_url: https://web.archive.org/web/20070519105749id_/http://www.wizards.com/default.asp?x=mtgcom/daily/bs52
+- document_id: sk1m8hhk
+  url: https://magic.wizards.com/en/articles/archive/feature/cue-%E2%80%9Cjaws%E2%80%9D-theme-music-2006-03-16
+  page_key: magic.wizards.com/en/articles/archive/feature/cue-%E2%80%9Cjaws%E2%80%9D-theme-music-2006-03-16
+  lang: en
+  template: drupal
+  captured_at: '2022-01-18 20:22:19+00'
+  capture_id: 616825
+  wayback_url: https://web.archive.org/web/20220118202219id_/https://magic.wizards.com/en/articles/archive/feature/cue-%E2%80%9Cjaws%E2%80%9D-theme-music-2006-03-16
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 7y1b7gnr
@@ -753,7 +761,7 @@ Mark also wrote, “*Green values the natural abilities of its champions. As suc
 
 My greatest tournament success came in 1999 when I won Virginia Champs (or States as it was known by back then). I built this little Green control deck in an era when being a Green deck meant playing Stompy.
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="blair_witch_green__st_place_va_states_">
 <h2>&quot;Blair Witch Green&quot; – 1st place, VA States 1999</h2>
 <p class="archive-deck-subtitle">by Bennie Smith</p>
 <div class="archive-deck-lists">
@@ -827,7 +835,7 @@ Ted told me I'm good with green because there are certain elements about the col
 
 The year after winning States, I made a second run at a repeat and ultimately ended up in 4th place (see [A Fine Day at Virginia State Champs, Pt 1](https://web.archive.org/web/20060316000000/http://www.wizards.com/leaving.asp?url=http://www.starcitygames.com/php/news/article/914.html&origin=mtgcom_daily_bs52) and [Pt 2](https://web.archive.org/web/20060316000000/http://www.wizards.com/leaving.asp?url=http://www.starcitygames.com/php/news/article/913.html&origin=mtgcom_daily_bs52)). 
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="scuffletown__th_place_va_states_">
 <h2>&quot;Scuffletown&quot; – 4th place, VA States 2000</h2>
 <p class="archive-deck-subtitle">by Bennie Smith</p>
 <div class="archive-deck-lists">
@@ -890,7 +898,7 @@ Scuffletown was designed to fight the Rebel menace by killing early rebels and a
 
 For Regionals the following year, I came this close to making Top 8 with “My Fires,” a Fires deck built to hammer the mirror.
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="regionals__my_fires">
 <h2>Regionals 2001 My Fires</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

@@ -50,6 +50,14 @@ sources:
   captured_at: '2006-06-28 22:26:08+00'
   capture_id: 1945690
   wayback_url: https://web.archive.org/web/20060628222608id_/http://wizards.com/default.asp?x=mtgcom/daily/bs30
+- document_id: pbzrn423
+  url: https://magic.wizards.com/en/articles/archive/feature/intotheaether-flips-zuberas-2005-10-13
+  page_key: magic.wizards.com/en/articles/archive/feature/intotheaether-flips-zuberas-2005-10-13
+  lang: en
+  template: drupal
+  captured_at: '2022-01-28 20:55:54+00'
+  capture_id: 636215
+  wayback_url: https://web.archive.org/web/20220128205554id_/https://magic.wizards.com/en/articles/archive/feature/intotheaether-flips-zuberas-2005-10-13
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: kq16fhcw
@@ -830,7 +838,7 @@ Now, to be a little fair, in both games my shaky mana base prevented me from par
 **Do you think there's anything in *Ravnica* that you might want to add to your deck?** I still don't know. Maybe Congregation At Dawn, but it seems to be a win-more card. I will benefit the probable Birds of Paradise new price to buy a play set and add them to the Extended version of ZubAltar, to replace the vial, but I think the Natural Selection version, being casual, doesn't really need to be really worked out.  
 **What's up with the seemingly random Blinkmoth Well in your decklist?** It comes from Scepter Chant being a big opponent to deal with in competitive Extended. So I put one Well randomly into the list, just to have a potential answer to Scepter Chant/Lapse. It could very well be useless in Tribal, I don't know.
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="turbo_zubera_tribal_wars_by_emraistlin">
 <h2>Turbo Zubera (Tribal Wars) by eMRaistlin</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -943,7 +951,7 @@ The problem with this is that the interface does not recognize your partner as a
 
 All in all the turnout was great. By close of registration we had the tables full bar one so we had 26 teams and 52 people set to go. Unfortunately there were a few no shows and a couple of late comers so not all teams made the start. In the lead up to this event I realized that it'd probably come down to one deck being a combo deck and the other being a control deck to stop others combos and protect your own combo. I also read up on what the decks had been like in the new 2HG format and it seemed the best decks were Tooth and Nail backed up by a Control deck...well that's all fine and good if you want to destroy someone's mana base and then swing for 40 but in FFA things are a little different and people may have time to recover before all the opponents could be finished....so this is what we ran instead:
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="dragonstorm_combo_by_cuttothechase">
 <h2>Dragonstorm Combo by CutToTheChase</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1011,7 +1019,7 @@ All in all the turnout was great. By close of registration we had the tables ful
 
 
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="backup_control_by_sarsem">
 <h2>Backup Control by Sarsem</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

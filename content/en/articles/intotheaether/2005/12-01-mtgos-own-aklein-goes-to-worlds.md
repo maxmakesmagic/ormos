@@ -58,6 +58,14 @@ sources:
   captured_at: '2006-03-20 14:37:32+00'
   capture_id: 1335788
   wayback_url: https://web.archive.org/web/20060320143732id_/http://www.wizards.com/default.asp?x=mtgcom/daily/bs37&amp;=RSS-MTGCOM
+- document_id: dabzdtf3
+  url: http://magic.wizards.com/en/articles/archive/feature/mtgo%E2%80%99s-own-aklein-goes-worlds-2005-12-01
+  page_key: magic.wizards.com/en/articles/archive/feature/mtgo%E2%80%99s-own-aklein-goes-worlds-2005-12-01
+  lang: en
+  template: drupal
+  captured_at: '2016-09-09 11:29:14+00'
+  capture_id: 649116
+  wayback_url: https://web.archive.org/web/20160909112914id_/http://magic.wizards.com/en/articles/archive/feature/mtgo%E2%80%99s-own-aklein-goes-worlds-2005-12-01
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 2ktpxfes
@@ -750,7 +758,7 @@ Today, December 1st marks Day 2 of the penultimate **Magic** tournament—[the *
 **Q: Did you win a limited or constructed qualifier to get in the running for the Worlds Q? If constructed, what deck did you run?**  
  A: I qualified 2 accounts in the Qualifier. I qualified in a *Kamigawa* block constructed tournament and again in a CHK sealed qualifier, I think I top 4'd both of them.
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="gifts_ungiven_kamigawa_block_constructed">
 <h2>Gifts Ungiven (Kamigawa Block Constructed)</h2>
 <p class="archive-deck-subtitle">By Adam Klein, Top 4 Worlds Qualifier QT</p>
 <div class="archive-deck-lists">
@@ -819,7 +827,7 @@ Today, December 1st marks Day 2 of the penultimate **Magic** tournament—[the *
 **Q: What did you play when you won the Worlds Qualifier? Why did you choose that deck?**  
  A: In the World's qualifier itself I chose to play mono red sligh. I decided to play this deck because I won a lot of 8-mans and premiere events with it while I was testing. I also chose this deck because it had pretty good matchups vs. the top decks at the time which were, Sligh, Tooth and nail, Mono blue Urzatron and Rats. Here is the decklist I played: 
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="monored_standard_pre-october_">
 <h2>Monored (Standard, pre-October 2005)</h2>
 <p class="archive-deck-subtitle">By Adam Klein, 1st Place Worlds Qualifier</p>
 <div class="archive-deck-lists">
@@ -919,7 +927,7 @@ For the privilege of possibly getting free turns, Frenetic Efreet imposes a pret
   
   
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="frenetic_ww_vanguard_standard_by_bennie_smith">
 <h2>Frenetic WW (Vanguard Standard) By Bennie Smith</h2>
 <p class="archive-deck-subtitle">Avatar - Frenetic Efreet</p>
 <div class="archive-deck-lists">
@@ -975,7 +983,7 @@ The participation avatar **Stalking Tiger** really excites me because 1) I like 
 
 Which brings me to the [Dredge deck I kicked around for States](/en/articles/intotheaether/2005/11-03-three-rsrachelr-ravnica-and-rainbow-stairwell). In addition to having a fairly high creature count, being able to snag extra draws obviously helps turbo-charge the Dredge mechanic—play a creature, pay a mana and dredge back something from the graveyard. This build is a bit different than what I'd normally build, using Graverobbers to try and hurt the Hell's Caretaker combo decks. Otherwise, I'd be playing Viridian Shaman to fight Umezawa's Jitte.
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="stalking_nicedraftdec_vanguard_standard_by_bennie_smith">
 <h2>Stalking NiceDraft.dec (Vanguard Standard) by Bennie Smith</h2>
 <p class="archive-deck-subtitle">Avatar – Stalking Tiger</p>
 <div class="archive-deck-lists">

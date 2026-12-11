@@ -58,6 +58,14 @@ sources:
   captured_at: '2006-06-28 22:24:18+00'
   capture_id: 1945642
   wayback_url: https://web.archive.org/web/20060628222418id_/http://wizards.com/default.asp?x=mtgcom/daily/bs23
+- document_id: nmprf16v
+  url: http://magic.wizards.com/en/articles/archive/feature/9th-edition-release-events-2005-08-25
+  page_key: magic.wizards.com/en/articles/archive/feature/9th-edition-release-events-2005-08-25
+  lang: en
+  template: drupal
+  captured_at: '2016-07-03 13:03:25+00'
+  capture_id: 601104
+  wayback_url: https://web.archive.org/web/20160703130325id_/http://magic.wizards.com/en/articles/archive/feature/9th-edition-release-events-2005-08-25
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: j0j2z28r
@@ -768,7 +776,7 @@ I particularly like how Hell's Caretaker removes the drawback of Bloodline Shama
  But tomorrow there'll be Hell's Caretaker to pay!*  
  (taking a little liberty with the lyrics of this fun song by the Squirrel Nut Zippers)
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="elvish_hell_by_bennie_smith_vanguard_-_extended">
 <h2>Elvish Hell by Bennie Smith (vanguard - extended)</h2>
 <p class="archive-deck-subtitle">Avatar – Hell's Caretaker</p>
 <div class="archive-deck-lists">
@@ -824,7 +832,7 @@ Say you're going first and lead with Mountain, Raging Goblin and Ornithopter. At
 
 Another take on this avatar is focusing on the ability to pitch cards into the graveyard. Many of *Odyssey's* cards spring to mind, as do reanimation strategies, especially gigantic tramplers that can take advantage of the size boost. I decided to put together a sort of Madness deck, since the Maro avatar essentially makes all of your creatures Madness-enablers. Genesis, Concentrate and Groundskeeper all help keep your hand stocked since with Vanguard Maro, hand size does indeed matter!
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="mad_maro_by_bennie_smith_vanguard_-_extended">
 <h2>Mad Maro by Bennie Smith (vanguard - extended)</h2>
 <p class="archive-deck-subtitle">Avatar – Maro</p>
 <div class="archive-deck-lists">
@@ -876,7 +884,7 @@ I don't often get the opportunity to participate in the theme weeks we have here
 
 Okay, so my challenge was to focus on Equipment in a way that was uniquely ***Magic** Online*-esque, and that obviously brings us to Vanguard! Now, when I did the Avatar reviews a few months back, one deck had an equipment focus, namely the really cool legendary Kaldra gear that can summon the Legend token whuppin' stick when all three pieces are in play. Here was the deck:
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="untouchable_kaldra_by_bennie_smith_vanguard_-_standard">
 <h2>Untouchable Kaldra by Bennie Smith (vanguard - standard)</h2>
 <p class="archive-deck-subtitle">Avatar - Phage the Untouchable</p>
 <div class="archive-deck-lists">
@@ -919,7 +927,7 @@ Okay, so my challenge was to focus on Equipment in a way that was uniquely ***Ma
 
 The idea was to discourage attackers with Phage's ability and gain life to buy time to assemble the Kaldra pieces and win. In practice, this really didn't work too well. So for Equipment week, I decided to revisit the puzzle of Kaldra equipment and do something different. First, I decided to pick a different avatar, and there's no better avatar for this experiment than the equipment avatar himself, Raksha Golden Cub.
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="kaldra_amp_the_golden_cub_by_bennie_smith_vanguard__extended">
 <h2>Kaldra &amp; the Golden Cub by Bennie Smith (vanguard – extended)</h2>
 <p class="archive-deck-subtitle">Avatar - Raksha Golden Cub</p>
 <div class="archive-deck-lists">

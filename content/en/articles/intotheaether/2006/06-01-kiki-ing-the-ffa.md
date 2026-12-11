@@ -58,6 +58,14 @@ sources:
   captured_at: '2007-09-11 01:34:39+00'
   capture_id: 1945976
   wayback_url: https://web.archive.org/web/20070911013439id_/http://www.wizards.com/default.asp?x=mtgcom/daily/bs63
+- document_id: jsra1x7h
+  url: https://magic.wizards.com/en/articles/archive/feature/kiki-ing-ffa-2006-06-01
+  page_key: magic.wizards.com/en/articles/archive/feature/kiki-ing-ffa-2006-06-01
+  lang: en
+  template: drupal
+  captured_at: '2022-05-26 09:23:05+00'
+  capture_id: 640033
+  wayback_url: https://web.archive.org/web/20220526092305id_/https://magic.wizards.com/en/articles/archive/feature/kiki-ing-ffa-2006-06-01
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: 4jzepfsa
@@ -1556,7 +1564,7 @@ When my schedule opened up and it looked like I'd be able to play in the upcomin
 
 These events are timed, so again I wanted to make sure I wasn't going to have too much going on that didn't directly contribute to a overwhelming victory, which ruled out favorites like Sensei's Divining Top and too much deck searching. Recently, I had been testing Kiki-Jiki, Mirror Breaker for Regionals and had rediscovered my love for that five-mana 2/2 goblin legend; while he didn't make the cut for my Regionals deck, I decided he'd be great to build an Extended deck around. With cards like Eternal Witness, Goblin Flectomancer and Mystic Snake to copy, I'd have a ball. This is what I ended up taking to the event:
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="kicks_by_intotheaether_extended_free-for-all">
 <h2>Kicks, by IntoTheAether (Extended Free-for-all)</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1619,7 +1627,7 @@ I actually top deck three lands the next three turns while he takes down Floral 
 
 He goes on to win the next round of six too, and was kind enough to share his decklist:
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="ultimate_march_by_the_depucelater_st_place_extended_free-for-all">
 <h2>Ultimate March, by The Depucelater (1st place, Extended Free-for-all)</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1749,7 +1757,7 @@ The rest of the Top 8 featured the expected heavy-hitters, with orine's CAL buil
  8th place, slearch (Ravager)  
  8th place, siewca\_wiatru (Curious Niv-Mizzet)
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="boros_deck_wins_by__george_gg__nd_place_extended">
 <h2>Boros Deck Wins, by _George_GG_ (2nd place, Extended)</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1817,7 +1825,7 @@ The rest of the Top 8 featured the expected heavy-hitters, with orine's CAL buil
 
 > “So you can see that it is the classic Boros Deck Wins from the past season of Extended with minor changes. I played Flames of the Blood Hand instead of Char, because the situation at which I want to point a 4 damage spell at a creature instead of player is too rare. In fact, I never want to. The effect of preventing life gain wins games. I played maindeck Kataki because in the 2x tourney before this event there were many Affinity decks and it was likely there would be many in the “main event.” The sideboard is oriented to beat mirror matches with Umezawa's Jitte, Pyrite Spellbomb, and Crusaders. Both decisions were right; in the Swiss I met 2 Boros decks (won both matches) and 2 Affinity decks (I lost one). The Suppression Fields and Pillar help against Tog matches along with Crusaders, and Suppression Field is also useful against Affinity and against decks like Angry Dog, and CAL. The Morningtide is anti–Ichorid and any graveyard-oriented decks. "
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="tooth_and_nail_by_funkeymonkeyman_th_place_extended">
 <h2>Tooth and Nail, by funkeymonkeyman (4th place, Extended)</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1884,7 +1892,7 @@ The rest of the Top 8 featured the expected heavy-hitters, with orine's CAL buil
 
 
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="zoo_by_zom_th_place_extended">
 <h2>Zoo, by Zom (4th place, Extended)</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1949,7 +1957,7 @@ START TIME: Sunday May 27, 2006, 10AM PST
 
 I sent out some pms for the Top 4 at this tournament to see whether they'd be willing to share their decklists and I got two replies back. Unfortunately, I am unable to do a full recap of the event due to some technical difficulties. Below are two of the decks and the player's thoughts:
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="dutch_angel_by_islands_are_rad_st_place_standard_with_vanguard">
 <h2>Dutch Angel by islands are rad (1st place, Standard with Vanguard)</h2>
 <p class="archive-deck-subtitle">Avatar - Prodigal Sorcerer</p>
 <div class="archive-deck-lists">
@@ -2013,7 +2021,7 @@ islands are rad:
 > 
 > “If I were to play the deck again I would add Signets, and probably sideboard Descendant of Kiyomaro, since Akroma protects against Pyroclasm too easily. The biggest thing I am happy I changed from Kamiel's Honolulu list was cutting the Gifts Ungiven, because they are totally unnecessary in this Vanguard build.”
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="gruul_beats_by_patariba_th_place_standard_with_vanguard">
 <h2>Gruul Beats, by patariba (4th place, Standard with Vanguard)</h2>
 <p class="archive-deck-subtitle">Avatar - Rumbling Slum</p>
 <div class="archive-deck-lists">

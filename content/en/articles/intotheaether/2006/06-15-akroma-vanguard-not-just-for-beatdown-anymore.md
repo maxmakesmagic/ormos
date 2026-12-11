@@ -50,6 +50,14 @@ sources:
   captured_at: '2007-05-13 01:41:49+00'
   capture_id: 1946001
   wayback_url: https://web.archive.org/web/20070513014149id_/http://www.wizards.com/default.asp?x=mtgcom/daily/bs65
+- document_id: 5a9ac3kp
+  url: https://magic.wizards.com/en/articles/archive/feature/akroma-vanguard-not-just-beatdown-anymore-2006-06-15
+  page_key: magic.wizards.com/en/articles/archive/feature/akroma-vanguard-not-just-beatdown-anymore-2006-06-15
+  lang: en
+  template: drupal
+  captured_at: '2022-01-18 02:27:05+00'
+  capture_id: 603652
+  wayback_url: https://web.archive.org/web/20220118022705id_/https://magic.wizards.com/en/articles/archive/feature/akroma-vanguard-not-just-beatdown-anymore-2006-06-15
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: vyk54dqh
@@ -417,7 +425,7 @@ Did some more playtesting and had some great results in the casual room, especia
 
 After playing more games in the casual room, I start to feel more and more confident in the deck. It just keeps winning! I decide to check to see if there are any 2x Standard Vanguard tournaments coming up, and sure enough one starts in 5 minutes! I suddenly realize I have no sideboard, so I scramble to put one together and sign up in time to jump in. This is what I played:
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="akroma_nephilim_by_bennie_smith">
 <h2>Akroma Nephilim, by Bennie Smith</h2>
 <p class="archive-deck-subtitle">Avatar - Akroma, Angel of Wrath, +1 Hand, +7 Life When a creature comes into play under your control, it gains two of the following abilities at random: flying, first strike, trample, haste, protection from black, protection from red, or vigilance.</p>
 <div class="archive-deck-lists">

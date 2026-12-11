@@ -58,6 +58,14 @@ sources:
   captured_at: '2006-06-28 22:23:42+00'
   capture_id: 1945619
   wayback_url: https://web.archive.org/web/20060628222342id_/http://wizards.com/default.asp?x=mtgcom/daily/bs20
+- document_id: hw839tn5
+  url: https://magic.wizards.com/en/articles/archive/feature/randyb-reveals-more-mirage-2005-08-04
+  page_key: magic.wizards.com/en/articles/archive/feature/randyb-reveals-more-mirage-2005-08-04
+  lang: en
+  template: drupal
+  captured_at: '2022-05-28 14:14:19+00'
+  capture_id: 661293
+  wayback_url: https://web.archive.org/web/20220528141419id_/https://magic.wizards.com/en/articles/archive/feature/randyb-reveals-more-mirage-2005-08-04
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: 8x2he8em
@@ -700,7 +708,7 @@ Needless to say, cards like Spontaneous Generation and Firestorm ended up findin
 
 As I focused more on “breaking” Greater Good in multiplayer (one game I'd cast Spontaneous Generation for 20-odd tokens, then tapped Gaea's Cradle and cast Vitalizing Wind and started sacrificing 8/8 tokens and drawing more cards), I couldn't help but wonder if I actually could get it to work in tournament decks. I ended up cooking up this little decklist:
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="marogeyser_circa_august_">
 <h2>Marogeyser, circa August, 1999</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -743,7 +751,7 @@ I was capable of some spectacular plays, such as attacking with 26/24 trampling 
 
 Thankfully, Greater Good returns to considerably different times by showing up in *9th Edition*! There are plenty of decks that spend the mid-game setting up spectacular end-games. We also just got *Saviors of Kamigawa*, where “hand size matters” and a whole host of Maro variants have hit the scene, and we still have Maro himself. Naturally, my wheels have been turning on various ideas centered around Greater Good; here's one idea I'm looking forward to trying out:
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="vanguard_marogeyser_k">
 <h2>Vanguard Marogeyser 2K5</h2>
 <p class="archive-deck-subtitle">Avatar - Raksha, Golden Cub</p>
 <div class="archive-deck-lists">

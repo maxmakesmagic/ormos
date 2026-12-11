@@ -58,6 +58,14 @@ sources:
   captured_at: '2006-06-19 15:32:07+00'
   capture_id: 1335793
   wayback_url: https://web.archive.org/web/20060619153207id_/http://www.wizards.com/default.asp?x=mtgcom/daily/bs64&amp;=RSS-MTGCOM
+- document_id: vs8575nr
+  url: https://magic.wizards.com/en/articles/archive/feature/adepts-making-game-fun-2006-06-08
+  page_key: magic.wizards.com/en/articles/archive/feature/adepts-making-game-fun-2006-06-08
+  lang: en
+  template: drupal
+  captured_at: '2022-05-26 08:50:51+00'
+  capture_id: 601254
+  wayback_url: https://web.archive.org/web/20220526085051id_/https://magic.wizards.com/en/articles/archive/feature/adepts-making-game-fun-2006-06-08
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: a4p5ag0y
@@ -1212,7 +1220,7 @@ Why do I have the feeling that, once Kamigawa block rotates and those Dragons ar
  8th place, Mike Tyson (Golgari/Orzhov)  
  8th place, Dr.Caith (Dimir)
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="golgariorzhov_control_by_parrotmanz_nd_place_rav_block_constructed">
 <h2>Golgari/Orzhov Control by ParrotmanZ, 2nd place RAV Block Constructed</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1274,7 +1282,7 @@ ParrotmanZ:
 
 > “Hi, my name is Dolev Golan and I'm 17 years old from Gani Hadar, Israel. I have played **Magic** for about two and a half years. It's the first time I've playing this format but my clan (Team UMK) helped me out with this deck. The deck is simple, playing a lot of removal, acceleration and big dudes. From my testing, after *Dissension* hits RAV block, there will be some more aggro decks (like Blue/Green). The control decks don't really gain anything special except Simic Sky Swallower.”
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="gruul_beatdown_by_bruttibler_th_place_rav_block_constructed">
 <h2>Gruul Beatdown by bruttibler, 4th place RAV Block Constructed</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1334,7 +1342,7 @@ bruttibler:
 
 > “Hi my name is Brandon Rutter, and I am a 31 year old construction worker (how many times do you hear that from **Magic** players?). I played Gruul to a Top 4 performance in the 4x, and I was very happy with my choice. By no means do I consider it the best deck in the format, but it appears to me that the majority of decks are leaning towards having major anti-control elements. In place of Last Gasp and Ribbons of Night, people are running Castigate and Nightmare Void to combat the other control builds. It did not seem like the decks I played against were ready for aggro. Gruul only really gains Seal of Fire from *Dissension*.”
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="golgariorzhov_control_by_xtemplar_th_place_rav_block_constructed">
 <h2>Golgari/Orzhov Control by xTemplar, 4th place RAV Block Constructed</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1404,7 +1412,7 @@ I've touched on the player-created Prismatic variant format Rainbow Stairwell se
 
 MTGO clan Shadows of Sanctuary recently ran a player-run event on May 29th featuring the format and a whole slew of prizes given away ([you can read the thread here](https://web.archive.org/web/20060608000000/http://boards1.wizards.com/showthread.php?t=638812)). I thought it would be useful for new and old fans alike to check out the Top 2 decks from the tournament and the thoughts of the decks' creators:
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="rainbow_stairwell_st_place_by_ravenblackheart">
 <h2>Rainbow Stairwell 1st place, by RavenBlackheart</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1485,7 +1493,7 @@ RavenBlackheart:
 > 
 > “Thank you all for a great tournament and I am definitely going to play this format more in the future!!"
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="rainbow_stairwell_nd_place_by_diprogan">
 <h2>Rainbow Stairwell 2nd place, by DIProgan</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

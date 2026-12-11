@@ -58,6 +58,14 @@ sources:
   captured_at: '2006-05-12 20:04:56+00'
   capture_id: 1261118
   wayback_url: https://web.archive.org/web/20060512200456id_/http://www.wizards.com/default.asp?x=mtgcom/daily/bs55&=RSS-MTGCOM
+- document_id: 0fb1ypbh
+  url: https://magic.wizards.com/en/articles/archive/feature/visions-release-events-2006-04-06
+  page_key: magic.wizards.com/en/articles/archive/feature/visions-release-events-2006-04-06
+  lang: en
+  template: drupal
+  captured_at: '2021-09-19 16:18:33+00'
+  capture_id: 689788
+  wayback_url: https://web.archive.org/web/20210919161833id_/https://magic.wizards.com/en/articles/archive/feature/visions-release-events-2006-04-06
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: jw6eyz4c
@@ -1314,7 +1322,7 @@ There are a couple different options to go with here. One way is to look for Bla
   
   
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="kobolds_and_jackal_pups_by_bennie_smith_standard_vanguard">
 <h2>Kobolds and Jackal Pups by Bennie Smith (Standard Vanguard)</h2>
 <p class="archive-deck-subtitle">Avatar - Nekrataal</p>
 <div class="archive-deck-lists">
@@ -1370,7 +1378,7 @@ Ivory Crane Netsuke is obviously pretty nuts with Chronatog, buying you time fro
   
   
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="chronomancer_by_bennie_smith_standard_vanguard">
 <h2>Chronomancer by Bennie Smith (Standard Vanguard)</h2>
 <p class="archive-deck-subtitle">Avatar - Chronatog</p>
 <div class="archive-deck-lists">

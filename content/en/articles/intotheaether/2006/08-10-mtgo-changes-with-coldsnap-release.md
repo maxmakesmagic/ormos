@@ -58,6 +58,14 @@ sources:
   captured_at: '2007-05-19 09:54:19+00'
   capture_id: 1946053
   wayback_url: https://web.archive.org/web/20070519095419id_/http://www.wizards.com/default.asp?x=mtgcom/daily/bs73
+- document_id: 9rmz7y04
+  url: https://magic.wizards.com/en/articles/archive/feature/mtgo-changes-coldsnap-release-2006-08-10
+  page_key: magic.wizards.com/en/articles/archive/feature/mtgo-changes-coldsnap-release-2006-08-10
+  lang: en
+  template: drupal
+  captured_at: '2022-01-23 08:41:57+00'
+  capture_id: 649121
+  wayback_url: https://web.archive.org/web/20220123084157id_/https://magic.wizards.com/en/articles/archive/feature/mtgo-changes-coldsnap-release-2006-08-10
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: bbmgn1ay
@@ -540,7 +548,7 @@ Greater Good seems like a great inclusion, able to cash in any pumped creatures 
 
 I added Soul Warden to the deck to help combat the scary Nekrataal deck that can win so quickly. Coupled with the starting life boost, it should buy you some turns to stabilize the game.
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="hurts_snow_good_by_bennie_smith_standard_vanguard">
 <h2>Hurts Snow Good, by Bennie Smith (Standard Vanguard)</h2>
 <p class="archive-deck-subtitle">Avatar – Diamond Faerie</p>
 <div class="archive-deck-lists">
@@ -593,7 +601,7 @@ For the prize avatar, Haakon has really gotten my mind filled with ideas. The fi
 
 A Haakon dredge deck would be pretty easy to concoct, so I thought I'd develop a few other ideas. Next on my mind was how you could use Martyr of Sands in order to keep your life total high, both for defense and for continual abuse of Haakon's ability.
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="sandman_by_bennie_smith_standard_vanguard">
 <h2>Sandman, by Bennie Smith (Standard Vanguard)</h2>
 <p class="archive-deck-subtitle">Avatar – Haakon, Stromgald Scourge</p>
 <div class="archive-deck-lists">
@@ -645,7 +653,7 @@ Lastly, I thought Ghostway would be a good way to “reset” your creatures in 
 
 White's lifegaining options make a lot of sense pairing up with Haakon, but there are two artifacts that can help make other color Haakon decks work—Bottle Gnomes and Skullmead Cauldron. I also wanted to build a blue Haakon deck, since many of blue's card-drawing effects are “balanced” by requiring one or more cards to be pitched to the graveyard, and Haakon cracks that wide open. So long as you have two creatures to pitch, Compulsive Research effectively draws you three cards. And Vexing Sphinx! So long as you pitch creatures, the upkeep costs you nothing, and even if you cash in the Sphinx to draw cards, you can replay the thing. Thought Courier and Drowned Rusalka can do similar things on a smaller scale. Meloku makes a fine finisher, especially since opponents will need to handle each copy twice!
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="stromgald_tango_by_bennie_smith_standard_vanguard">
 <h2>Stromgald Tango, by Bennie Smith (Standard Vanguard)</h2>
 <p class="archive-deck-subtitle">Avatar – Haakon, Stromgald Scourge</p>
 <div class="archive-deck-lists">

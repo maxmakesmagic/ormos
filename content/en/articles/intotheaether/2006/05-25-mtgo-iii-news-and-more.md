@@ -68,6 +68,14 @@ sources:
   captured_at: '2012-10-25 16:56:39+00'
   capture_id: 785950
   wayback_url: https://web.archive.org/web/20121025165639id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/bs62
+- document_id: m0nerxg9
+  url: http://magic.wizards.com/en/articles/archive/feature/mtgo-iii-news-and-more-2006-05-25
+  page_key: magic.wizards.com/en/articles/archive/feature/mtgo-iii-news-and-more-2006-05-25
+  lang: en
+  template: drupal
+  captured_at: '2016-09-09 13:01:54+00'
+  capture_id: 649131
+  wayback_url: https://web.archive.org/web/20160909130154id_/http://magic.wizards.com/en/articles/archive/feature/mtgo-iii-news-and-more-2006-05-25
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: h5g99mt4
@@ -1164,7 +1172,7 @@ The exciting part is the word *random*. Control decks rarely like randomness, an
 
 Luckily, odds are high that whatever creature you randomly bring out will at least be able to chump block for you, and eventually you'll crank out some huge beast that will be able to win the game for you. Each game with Momir Vig is going to be a wild rollercoaster ride that's a different puzzle to figure out.
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="momir_control_standard_vanguard">
 <h2>Momir Control (Standard Vanguard)</h2>
 <p class="archive-deck-subtitle">By Bennie Smith</p>
 <div class="archive-deck-lists">
@@ -1220,7 +1228,7 @@ If you get the Urzatron into play, you can start reaching for the really big boy
 
 Much like *Guildpact's* Rumbling Slum avatar turbocharged Bloodthirst decks, Lyzolda obviously enhances a Rakdos full-tilt Hellbent deck. Jagged Poppet in particular becomes an absolutely savage beating. It would be rather easy to build such a deck, so I decided to try and cook up something a little different.
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="hellbent_iron_phoenix">
 <h2>Hellbent Iron Phoenix</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1306,7 +1314,7 @@ It was a mixed bag. Personally, I didn't do so well with my U/G Simic deck, endi
 
 Kevin qualified for the Pro Tour once a while back (Pro Tour Lin Sivvi) on the back of a Necro deck, so it didn't surprise me when he started leaning towards playing a black-based deck with black card drawing. Kevin's always felt like swapping life for cards was a pretty good deal, and while he liked Phyrexian Arena, he rightly zeroed in on the power of Dark Confidant. Interestingly, he decided to run Bob alongside Sensei's Divining Top, a strategy that was mentioned in the [Invitational blog](/en/events/2005/mi05/thursday-at-the-2005-magic-invitational#21) when Dark Confidant was first revealed to the public – Dark Confidant “will occupy the same Standard format as Sensei's Divining Top for a full year, so you can expect players to use and abuse those two cards as soon as *Ravnica* bumps *Mirrodin* out of the format.” That really didn't happen; first, Bob was ignored by the metagame at large, but then once he started seeing play, it was sheer “suicide” – pack the deck with a fairly low curve, take the random life loss hit and win with the extra cards and sheer aggressiveness. Kevin took Bob full circle and matched him up with the card of his destiny, Sensei's Divining Top.
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="bob_maher_and_the__tops_nd_place_mid-atlantic_regionals">
 <h2>Bob Maher and the 4 Tops (2nd place, Mid-Atlantic Regionals)</h2>
 <p class="archive-deck-subtitle">By Kevin Davis</p>
 <div class="archive-deck-lists">

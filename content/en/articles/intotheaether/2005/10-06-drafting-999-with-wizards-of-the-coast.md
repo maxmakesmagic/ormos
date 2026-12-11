@@ -50,6 +50,14 @@ sources:
   captured_at: '2007-02-23 20:48:24+00'
   capture_id: 1945679
   wayback_url: https://web.archive.org/web/20070223204824id_/http://www.wizards.com/default.asp?x=mtgcom/daily/bs29
+- document_id: t2ndgqne
+  url: https://magic.wizards.com/en/articles/archive/feature/drafting-999-wizards-coast-2005-10-06
+  page_key: magic.wizards.com/en/articles/archive/feature/drafting-999-wizards-coast-2005-10-06
+  lang: en
+  template: drupal
+  captured_at: '2022-01-19 09:16:24+00'
+  capture_id: 621011
+  wayback_url: https://web.archive.org/web/20220119091624id_/https://magic.wizards.com/en/articles/archive/feature/drafting-999-wizards-coast-2005-10-06
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: ge2zvdks
@@ -630,7 +638,7 @@ Now, I have to admit that this is my first 999 draft and I have no idea what I'm
 
 My first pack is uninspiring so I take Shock. I get passed some more quality red and end up mono-red, trying for an aggressive early assault backed up by two Lava Axes as finishers along with Thundermare, which I'm counting as Lava Axe #3. This is what I build:
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="dont_try_this_at_home">
 <h2>Don't Try This At Home</h2>
 <p class="archive-deck-subtitle">R&amp;D 999 Draft, by Bennie Smith</p>
 <div class="archive-deck-lists">
@@ -778,7 +786,7 @@ Taking a break from the constant testing and tweaking of my Bringer deck for the
  My game plan is simple: ramp up mana until I get enough mana sources (8 being the ideal number), plop down a Blasting Station or Spawning Pit, then fire off the token generators. From there, you can either stack the Station's abilities and deal 2 damage to the dome while netting you 1 life per creature, or go the Spawning Pit way, sacrificing tokens again and again to achieve the game-ending effects of the avatar.  
  About Endless Swarm: the effect is huge, it's overcosted, and I know that being unable to cast anything else for the entire game bites, but I built this deck for casual gaming, so it made my deck over Orochi Hatchery, which easily gets destroyed by artifact hate. Thanks to the avatar's ability, they also function as disposable bile urchins when destroyed or sacrificed. Also, the sheer fun of seeing an aggro player struggling to survive an assault from a horde of 1/1's that keep on multiplying every time you start your turn is just so entertaining. Perhaps the weirdest card in the deck has to be Rude Awakening. I once used Death Pit Offering in these slots to go the beatdown route, but Rude has its advantages as a surprise finisher. Plus, with Spawning Pit, it allows you to get in extra damage by either sacrificing your lands, or floating more mana for a really big Pit drain-loop, or even both with entwine.
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="lord_fatboy">
 <h2>Lord fAtbOy</h2>
 <p class="archive-deck-subtitle">Avatar - Fallen Angel</p>
 <div class="archive-deck-lists">

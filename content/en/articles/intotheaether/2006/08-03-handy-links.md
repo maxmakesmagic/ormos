@@ -50,6 +50,14 @@ sources:
   captured_at: '2006-08-13 13:15:58+00'
   capture_id: 1335795
   wayback_url: https://web.archive.org/web/20060813131558id_/http://www.wizards.com/default.asp?x=mtgcom/daily/bs72&amp;=RSS-MTGCOM
+- document_id: cjm361wy
+  url: https://magic.wizards.com/en/articles/archive/feature/handy-links-2006-08-03
+  page_key: magic.wizards.com/en/articles/archive/feature/handy-links-2006-08-03
+  lang: en
+  template: drupal
+  captured_at: '2022-01-18 08:36:18+00'
+  capture_id: 633657
+  wayback_url: https://web.archive.org/web/20220118083618id_/https://magic.wizards.com/en/articles/archive/feature/handy-links-2006-08-03
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: dchshd4c
@@ -715,7 +723,7 @@ The spirit decks were also quite different, with one playing Greater Good with *
  8th – Brusher, Greater Good Spirits  
  8th – Ziggy, Snakes
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="snakes_by_the_waterdog_st_place_tribal_wars_standard">
 <h2>Snakes, by the waterdog (1st place, Tribal Wars Standard)</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -763,7 +771,7 @@ The spirit decks were also quite different, with one playing Greater Good with *
 
 
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="elvish_stompy_by_sandydogmtg_nd_place_tribal_wars_standard">
 <h2>Elvish Stompy by sandydogmtg (2nd Place, Tribal Wars Standard)</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -804,7 +812,7 @@ The spirit decks were also quite different, with one playing Greater Good with *
 
 
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="accelerated_elves_by_xofg_th_place_tribal_wars_standard">
 <h2>Accelerated Elves, by XofG (4th place, Tribal Wars Standard)</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -856,7 +864,7 @@ Christophe Gregoir (A.K.A. XofG) had some thoughts on his deck and the metagame:
 
 As I'm winding down writing for this column, I wanted to hook up with the Sunday FFA crowd for one final run with my Kiki-Jiki deck (see [Kiki-ing the FFA](/en/articles/intotheaether/2006/06-01-kiki-ing-the-ffa) for last time). To gain maximum Kiki potential, I went nuts with the creatures last time and didn't have enough reactive stuff, particularly permission and ways to stop the bone-crushing combos that often end these multiplayer games with a flourish. This time I was determined to be “answer man” if need be.
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="kick-snake_by_bennie_smith_extended">
 <h2>Kick-Snake, by Bennie Smith (Extended)</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
