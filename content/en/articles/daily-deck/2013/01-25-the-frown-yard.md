@@ -49,6 +49,14 @@ sources:
   captured_at: '2014-02-16 23:20:09+00'
   capture_id: 384943
   wayback_url: https://web.archive.org/web/20140216232009id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1155
+- document_id: e60ze5a2
+  url: https://magic.wizards.com/en/articles/archive/feature/frown-yard-2013-01-25
+  page_key: magic.wizards.com/en/articles/archive/feature/frown-yard-2013-01-25
+  lang: en
+  template: drupal
+  captured_at: '2022-05-23 09:00:29+00'
+  capture_id: 627968
+  wayback_url: https://web.archive.org/web/20220523090029id_/https://magic.wizards.com/en/articles/archive/feature/frown-yard-2013-01-25
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 259rnv1s
@@ -112,7 +120,7 @@ His entire deck is based around buying time to do that, with a few counterspells
 If you're looking to tap more lands than anyone else in the tournament, this is the deck for you, as it excels at tapping all of its mana on each of the many, many turns it will take every game.
 
 <section class="archive-deck" data-deck>
-<h2>Nick Spagnolo's Esper Control</h2>
+<a id="nick_spagnolos_esper_control"></a><h2>Nick Spagnolo's Esper Control</h2>
 <p class="archive-deck-subtitle">Standard – 5th Place, StarCityGames.com Invitational, Los Angeles</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

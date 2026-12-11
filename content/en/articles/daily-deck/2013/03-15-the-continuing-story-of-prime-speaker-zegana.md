@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-05-21 06:52:10+00'
   capture_id: 385240
   wayback_url: https://web.archive.org/web/20130521065210id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1190
+- document_id: ycskybck
+  url: https://magic.wizards.com/en/articles/archive/feature/continuing-story-prime-speaker-zegana-2013-03-15
+  page_key: magic.wizards.com/en/articles/archive/feature/continuing-story-prime-speaker-zegana-2013-03-15
+  lang: en
+  template: drupal
+  captured_at: '2022-01-21 11:34:03+00'
+  capture_id: 616260
+  wayback_url: https://web.archive.org/web/20220121113403id_/https://magic.wizards.com/en/articles/archive/feature/continuing-story-prime-speaker-zegana-2013-03-15
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: ysh45h88
@@ -118,7 +126,7 @@ I've played a handful of matches with it on **Magic Online** and I've been reaso
 Seriously, give it a try:
 
 <section class="archive-deck" data-deck>
-<h2>Sam Black's BUG Zegana</h2>
+<a id="sam_blacks_bug_zegana"></a><h2>Sam Black's BUG Zegana</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

@@ -49,6 +49,14 @@ sources:
   captured_at: '2014-02-17 11:01:01+00'
   capture_id: 385610
   wayback_url: https://web.archive.org/web/20140217110101id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1228
+- document_id: 1za91k6m
+  url: http://magic.wizards.com/en/articles/archive/feature/glittering-kavu-2013-05-08
+  page_key: magic.wizards.com/en/articles/archive/feature/glittering-kavu-2013-05-08
+  lang: en
+  template: drupal
+  captured_at: '2017-08-16 07:37:55+00'
+  capture_id: 628585
+  wayback_url: https://web.archive.org/web/20170816073755id_/http://magic.wizards.com/en/articles/archive/feature/glittering-kavu-2013-05-08
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: hmyf4v01
@@ -121,7 +129,7 @@ The rest of the deck is similar to the Naya/Jund/Junk hybrid that has been popul
 As a final note, there really needs to be a better way to refer to the increasingly popular Modern color combination "everything but blue"—the Nephilim from *Guildpact* are occasionally suggested as a way to refer to decks of their colors, but Dune-Brood isn't really the kind of name that rolls off the tongue. Here, I've decided to refer to that collection of colors simply as the "brood." 
 
 <section class="archive-deck" data-deck>
-<h2>Segal's Glittering Brood</h2>
+<a id="segals_glittering_brood"></a><h2>Segal's Glittering Brood</h2>
 <p class="archive-deck-subtitle">Modern – 4–0, Magic Online Daily #5352589</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

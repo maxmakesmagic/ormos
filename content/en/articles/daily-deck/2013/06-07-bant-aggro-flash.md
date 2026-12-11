@@ -49,6 +49,14 @@ sources:
   captured_at: '2014-02-18 01:32:29+00'
   capture_id: 385860
   wayback_url: https://web.archive.org/web/20140218013229id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1250
+- document_id: d52q704k
+  url: https://magic.wizards.com/en/articles/archive/feature/bant-aggro-flash-2013-06-07
+  page_key: magic.wizards.com/en/articles/archive/feature/bant-aggro-flash-2013-06-07
+  lang: en
+  template: drupal
+  captured_at: '2022-05-24 09:25:03+00'
+  capture_id: 608253
+  wayback_url: https://web.archive.org/web/20220524092503id_/https://magic.wizards.com/en/articles/archive/feature/bant-aggro-flash-2013-06-07
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: y9xfn7t0
@@ -115,7 +123,7 @@ His sideboard offers Block Constructed powerhouse Rootborn Defenses, which I'm s
   
 
 <section class="archive-deck" data-deck>
-<h2>yaya3's Bant Flash</h2>
+<a id="yayas_bant_flash"></a><h2>yaya3's Bant Flash</h2>
 <p class="archive-deck-subtitle">Standard – 4–0, Magic Online Daily #5457770</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

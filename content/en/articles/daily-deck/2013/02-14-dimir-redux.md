@@ -49,6 +49,14 @@ sources:
   captured_at: '2014-02-16 13:31:54+00'
   capture_id: 385077
   wayback_url: https://web.archive.org/web/20140216133154id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1169
+- document_id: am4xz8pm
+  url: https://magic.wizards.com/en/articles/archive/feature/dimir-redux-2013-02-14
+  page_key: magic.wizards.com/en/articles/archive/feature/dimir-redux-2013-02-14
+  lang: en
+  template: drupal
+  captured_at: '2022-01-22 00:27:42+00'
+  capture_id: 619304
+  wayback_url: https://web.archive.org/web/20220122002742id_/https://magic.wizards.com/en/articles/archive/feature/dimir-redux-2013-02-14
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: aac1tz4y
@@ -106,7 +114,7 @@ Meanwhile, I realized that all the mill spells power Deathrite Shaman, which you
 If I were to play the deck in the future, it would look something like this:
 
 <section class="archive-deck" data-deck>
-<h2>Precinct Six</h2>
+<a id="precinct_six"></a><h2>Precinct Six</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-06-16 06:43:55+00'
   capture_id: 385866
   wayback_url: https://web.archive.org/web/20130616064355id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/deck/1251
+- document_id: sw80j9fx
+  url: https://magic.wizards.com/en/articles/archive/feature/red-hexproof-2013-06-10
+  page_key: magic.wizards.com/en/articles/archive/feature/red-hexproof-2013-06-10
+  lang: en
+  template: drupal
+  captured_at: '2022-05-19 00:01:14+00'
+  capture_id: 661721
+  wayback_url: https://web.archive.org/web/20220519000114id_/https://magic.wizards.com/en/articles/archive/feature/red-hexproof-2013-06-10
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 0bjx8gzg
@@ -106,7 +114,7 @@ I'd definitely make a few changes to their list though. I think Judge's Familiar
 I'd prefer:
 
 <section class="archive-deck" data-deck>
-<h2>Red Hexproof</h2>
+<a id="red_hexproof"></a><h2>Red Hexproof</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-05-22 15:19:07+00'
   capture_id: 384848
   wayback_url: https://web.archive.org/web/20130522151907id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1145
+- document_id: zh16zm30
+  url: https://magic.wizards.com/en/articles/archive/feature/huge-monsters-2013-01-11
+  page_key: magic.wizards.com/en/articles/archive/feature/huge-monsters-2013-01-11
+  lang: en
+  template: drupal
+  captured_at: '2022-05-20 18:36:32+00'
+  capture_id: 634319
+  wayback_url: https://web.archive.org/web/20220520183632id_/https://magic.wizards.com/en/articles/archive/feature/huge-monsters-2013-01-11
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: qebjynpx
@@ -112,7 +120,7 @@ My one criticism of the deck is that I think it doesn't have enough mana sources
   
 
 <section class="archive-deck" data-deck>
-<h2>Midguy's Green-White Aggro</h2>
+<a id="midguys_green-white_aggro"></a><h2>Midguy's Green-White Aggro</h2>
 <p class="archive-deck-subtitle">Standard – 4–0, Magic Online Daily Event, December 31</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

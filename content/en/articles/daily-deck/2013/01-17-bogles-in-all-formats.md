@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-05-20 12:30:28+00'
   capture_id: 384882
   wayback_url: https://web.archive.org/web/20130520123028id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1149
+- document_id: 1f131yx5
+  url: https://magic.wizards.com/en/articles/archive/feature/bogles-all-formats-2013-01-17
+  page_key: magic.wizards.com/en/articles/archive/feature/bogles-all-formats-2013-01-17
+  lang: en
+  template: drupal
+  captured_at: '2022-05-20 21:31:23+00'
+  capture_id: 610258
+  wayback_url: https://web.archive.org/web/20220520213123id_/https://magic.wizards.com/en/articles/archive/feature/bogles-all-formats-2013-01-17
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: c33fc4yx
@@ -107,7 +115,7 @@ Much like its Modern counterpart, this deck takes advantage of a strong enchantm
 The best answer to hexproof creatures are effects that make a player sacrifice a creature. Dryad Arbor isn't available to fight that the way it does in Modern decks but, instead, this deck takes advantage of Young Wolf—a card that is simply amazing against such cards, and pairs it with its more expensive parallel Safehold Elite. An opponent can try to disrupt your plans with a card like Innocent Blood, but if you draw one of those creatures, it's going to be really hard to get any value out of that card. 
 
 <section class="archive-deck" data-deck>
-<h2>jmliang's Pauper Bogle</h2>
+<a id="jmliangs_pauper_bogle"></a><h2>jmliang's Pauper Bogle</h2>
 <p class="archive-deck-subtitle">Pauper – 3–1, Daily Event #4843862</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

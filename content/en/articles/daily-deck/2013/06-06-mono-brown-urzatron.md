@@ -49,6 +49,14 @@ sources:
   captured_at: '2014-02-17 10:29:24+00'
   capture_id: 385832
   wayback_url: https://web.archive.org/web/20140217102924id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1249
+- document_id: snjbr1s9
+  url: http://magic.wizards.com/en/articles/archive/feature/mono-brown-urzatron-2013-06-06
+  page_key: magic.wizards.com/en/articles/archive/feature/mono-brown-urzatron-2013-06-06
+  lang: en
+  template: drupal
+  captured_at: '2017-08-17 19:27:42+00'
+  capture_id: 648774
+  wayback_url: https://web.archive.org/web/20170817192742id_/http://magic.wizards.com/en/articles/archive/feature/mono-brown-urzatron-2013-06-06
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 1cg3gja5
@@ -115,7 +123,7 @@ One of the more interesting inclusions is Trinisphere. This card is extremely po
   
 
 <section class="archive-deck" data-deck>
-<h2>Duunko's Mono-Brown Tron Modern</h2>
+<a id="duunkos_mono-brown_tron_modern"></a><h2>Duunko's Mono-Brown Tron Modern</h2>
 <p class="archive-deck-subtitle">3–1, Magic Online Daily #5457853</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

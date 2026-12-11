@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-05-18 08:58:17+00'
   capture_id: 384779
   wayback_url: https://web.archive.org/web/20130518085817id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1136
+- document_id: xzfktqqd
+  url: https://magic.wizards.com/en/articles/archive/feature/big-spirits-2012-12-31
+  page_key: magic.wizards.com/en/articles/archive/feature/big-spirits-2012-12-31
+  lang: en
+  template: drupal
+  captured_at: '2022-08-16 13:37:28+00'
+  capture_id: 610004
+  wayback_url: https://web.archive.org/web/20220816133728id_/https://magic.wizards.com/en/articles/archive/feature/big-spirits-2012-12-31
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 0fnze234
@@ -108,7 +116,7 @@ The resulting deck helped Jon Finkel make his way to the finals and Jelger Wiege
   
 
 <section class="archive-deck" data-deck>
-<h2>Jon Finkel's Delver</h2>
+<a id="jon_finkels_delver"></a><h2>Jon Finkel's Delver</h2>
 <p class="archive-deck-subtitle">Standard – Top 8, Pro Tour Dark Ascension</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

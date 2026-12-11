@@ -49,6 +49,14 @@ sources:
   captured_at: '2014-04-28 22:39:34+00'
   capture_id: 386034
   wayback_url: https://web.archive.org/web/20140428223934id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1267
+- document_id: m0nfnhq3
+  url: https://magic.wizards.com/en/articles/archive/feature/cyclops-strike-2013-07-02
+  page_key: magic.wizards.com/en/articles/archive/feature/cyclops-strike-2013-07-02
+  lang: en
+  template: drupal
+  captured_at: '2022-08-10 16:38:28+00'
+  capture_id: 616866
+  wayback_url: https://web.archive.org/web/20220810163828id_/https://magic.wizards.com/en/articles/archive/feature/cyclops-strike-2013-07-02
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: vda8y26k
@@ -110,7 +118,7 @@ The biggest hurdle is often finding one of the creatures in the first place (and
 One direction that Bryan didn't go that I find intriguing is sideboarding Burning Vengeance. While it doesn't trigger off every spell you cast, it's also harder to kill than Guttersnipe and it can hit creatures. With Artful Dodge, Feeling of Dread, Faithless Looting, and Thought Scour to find them, the deck already has a number of flashback spells (and a few more could easily be added). While Burning Vengeance is definitely too slow for Game 1, when you can win most easily by never giving the opponent a chance, I'd imagine that there could be a number of matches where I'd want an engine that was harder to disrupt, or a reusable source of creature removal. 
 
 <section class="archive-deck" data-deck>
-<h2>Bryan Holthouser's Nivix Aggro</h2>
+<a id="bryan_holthousers_nivix_aggro"></a><h2>Bryan Holthouser's Nivix Aggro</h2>
 <p class="archive-deck-subtitle">Standard – Day Two, Grand Prix Miami</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

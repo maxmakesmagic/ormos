@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-05-19 17:22:14+00'
   capture_id: 385120
   wayback_url: https://web.archive.org/web/20130519172214id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1173
+- document_id: h3qehcpt
+  url: https://magic.wizards.com/en/articles/archive/feature/reckoning-2013-02-22
+  page_key: magic.wizards.com/en/articles/archive/feature/reckoning-2013-02-22
+  lang: en
+  template: drupal
+  captured_at: '2022-05-24 06:46:21+00'
+  capture_id: 661705
+  wayback_url: https://web.archive.org/web/20220524064621id_/https://magic.wizards.com/en/articles/archive/feature/reckoning-2013-02-22
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 6jn2xwvx
@@ -112,7 +120,7 @@ The deck was tuned and played by Matt Costa, an expert in this kind of strategy.
 Matt Costa calls the deck "Raka-ner" based on the wedge's implicit name from the *Apocalypse* set. "Raka" was seen on cards Rakavolver and Raka Disciple. 
 
 <section class="archive-deck" data-deck>
-<h2>Matt Costa's Raka-ner</h2>
+<a id="matt_costas_raka-ner"></a><h2>Matt Costa's Raka-ner</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

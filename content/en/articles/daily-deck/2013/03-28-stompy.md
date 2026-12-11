@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-06-02 21:25:12+00'
   capture_id: 385307
   wayback_url: https://web.archive.org/web/20130602212512id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/deck/1198
+- document_id: h3xc5cy5
+  url: http://magic.wizards.com/en/articles/archive/feature/stompy-2013-03-28
+  page_key: magic.wizards.com/en/articles/archive/feature/stompy-2013-03-28
+  lang: en
+  template: drupal
+  captured_at: '2017-05-14 16:39:51+00'
+  capture_id: 682356
+  wayback_url: https://web.archive.org/web/20170514163951id_/http://magic.wizards.com/en/articles/archive/feature/stompy-2013-03-28
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 3xxfrzqz
@@ -99,7 +107,7 @@ The result is that, after the unfair decks were recently banned, Mono-Green Aggr
 As a final last bit of irony, this deck, while being a mono-green deck based on commons, somehow manages to build an offense composed almost entirely of creatures that are extremely difficult to block—probably the last thing green is known for. It's nice to see combat tricks getting some respect outside of a poison deck, though.
 
 <section class="archive-deck" data-deck>
-<h2>Hamatora's Pauper Stompy</h2>
+<a id="hamatoras_pauper_stompy"></a><h2>Hamatora's Pauper Stompy</h2>
 <p class="archive-deck-subtitle">Pauper – 4–0, Magic Online Daily #5193050</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

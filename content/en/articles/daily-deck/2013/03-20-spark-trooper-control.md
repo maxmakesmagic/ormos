@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-05-23 22:00:02+00'
   capture_id: 201160
   wayback_url: https://web.archive.org/web/20130523220002id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1193&print=true
+- document_id: 0j69dt8r
+  url: https://magic.wizards.com/en/articles/archive/feature/spark-trooper-control-2013-03-20
+  page_key: magic.wizards.com/en/articles/archive/feature/spark-trooper-control-2013-03-20
+  lang: en
+  template: drupal
+  captured_at: '2022-05-19 19:52:07+00'
+  capture_id: 681939
+  wayback_url: https://web.archive.org/web/20220519195207id_/https://magic.wizards.com/en/articles/archive/feature/spark-trooper-control-2013-03-20
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: cgvnx3ws
@@ -100,7 +108,7 @@ This deck uses Keyrunes to accelerate heavy-hitting creatures that also gain lif
 Spark Trooper looks out of place in a deck that’s not really trying to attack, but I guess lifelink is a big deal on a Ball Lightning, and this deck seems to be playing it as a split card, where either the damage or lifegain will be important in the matchup being played. If you’re not under too much pressure, you can always sit on it until Aurelia, the Warleader is in play to double its impact (if it lives through the first combat).
 
 <section class="archive-deck" data-deck>
-<h2>Royal's Dega Midrange</h2>
+<a id="royals_dega_midrange"></a><h2>Royal's Dega Midrange</h2>
 <p class="archive-deck-subtitle">RTR Block Constructed – Winner, Magic Online Premier #5125385</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

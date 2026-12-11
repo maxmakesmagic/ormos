@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-05-19 04:38:16+00'
   capture_id: 385190
   wayback_url: https://web.archive.org/web/20130519043816id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1184
+- document_id: g1t8h2qq
+  url: https://magic.wizards.com/en/articles/archive/feature/staticasting-zegana-2013-03-07
+  page_key: magic.wizards.com/en/articles/archive/feature/staticasting-zegana-2013-03-07
+  lang: en
+  template: drupal
+  captured_at: '2022-05-23 21:19:26+00'
+  capture_id: 682310
+  wayback_url: https://web.archive.org/web/20220523211926id_/https://magic.wizards.com/en/articles/archive/feature/staticasting-zegana-2013-03-07
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 9jsyxhj8
@@ -116,7 +124,7 @@ Splicing the Izzet Staticaster/Nightshade Peddler engine gives the deck access t
 As I indicated yesterday, I think Gyre Sage isn't played enough in Standard, and this would be a great place for it. There's no shortage of creatures to evolve it or useful ways to spend a lot green mana. It can even power an insane Bonfire of the Damned. 
 
 <section class="archive-deck" data-deck>
-<h2>Damaja's Standard Prime Speaker/Peddler</h2>
+<a id="damajas_standard_prime_speakerpeddler"></a><h2>Damaja's Standard Prime Speaker/Peddler</h2>
 <p class="archive-deck-subtitle">Standard – 4–0, Magic Online Daily Event</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

@@ -49,6 +49,14 @@ sources:
   captured_at: '2014-04-12 11:18:33+00'
   capture_id: 385492
   wayback_url: https://web.archive.org/web/20140412111833id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1218
+- document_id: xrrm2ax0
+  url: https://magic.wizards.com/en/articles/archive/feature/legacy-loam-2013-04-24
+  page_key: magic.wizards.com/en/articles/archive/feature/legacy-loam-2013-04-24
+  lang: en
+  template: drupal
+  captured_at: '2022-05-25 22:30:49+00'
+  capture_id: 640379
+  wayback_url: https://web.archive.org/web/20220525223049id_/https://magic.wizards.com/en/articles/archive/feature/legacy-loam-2013-04-24
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: q34fez96
@@ -112,7 +120,7 @@ The potential two-mana plays at his disposal are Dark Confidant, Sylvan Library,
 The real lesson of decks like this is just how powerful Mox Diamond can be. The ability to trade a card for a lasting jump in mana is powerful, but when a deck is built around trading that mana back for more cards, as this one does, the combination can easily put the deck way ahead of an opponent by every metric, resulting in extremely lopsided games. 
 
 <section class="archive-deck" data-deck>
-<h2>Jeff Hoogland's Legacy Aggro Loam</h2>
+<a id="jeff_hooglands_legacy_aggro_loam"></a><h2>Jeff Hoogland's Legacy Aggro Loam</h2>
 <p class="archive-deck-subtitle">Legacy – 2nd Place, StarCityGames.com Open, Milwaukee</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

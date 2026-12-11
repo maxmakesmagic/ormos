@@ -49,6 +49,14 @@ sources:
   captured_at: '2014-05-08 19:49:53+00'
   capture_id: 385470
   wayback_url: https://web.archive.org/web/20140508194953id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1216
+- document_id: x3k4d5hz
+  url: https://magic.wizards.com/en/articles/archive/feature/exalted-esper-2013-04-22
+  page_key: magic.wizards.com/en/articles/archive/feature/exalted-esper-2013-04-22
+  lang: en
+  template: drupal
+  captured_at: '2022-08-07 18:22:50+00'
+  capture_id: 625173
+  wayback_url: https://web.archive.org/web/20220807182250id_/https://magic.wizards.com/en/articles/archive/feature/exalted-esper-2013-04-22
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: m3q3tmz5
@@ -105,7 +113,7 @@ The support spells are primarily creature removal, as Kihara probably assumed he
 Undying Evil is an extremely cute one-of that can be a giant beating against Supreme Verdict. 
 
 <section class="archive-deck" data-deck>
-<h2>Kihara Atsuki's Exalted Esper</h2>
+<a id="kihara_atsukis_exalted_esper"></a><h2>Kihara Atsuki's Exalted Esper</h2>
 <p class="archive-deck-subtitle">Standard – 2nd Place, PTQ Tokyo, Japan, April 6</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

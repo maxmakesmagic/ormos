@@ -49,6 +49,14 @@ sources:
   captured_at: '2014-02-18 19:23:26+00'
   capture_id: 385799
   wayback_url: https://web.archive.org/web/20140218192326id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1246
+- document_id: h732p5k9
+  url: https://magic.wizards.com/en/articles/archive/feature/zombie-aristocrats-2013-06-03
+  page_key: magic.wizards.com/en/articles/archive/feature/zombie-aristocrats-2013-06-03
+  lang: en
+  template: drupal
+  captured_at: '2022-01-27 08:11:02+00'
+  capture_id: 696370
+  wayback_url: https://web.archive.org/web/20220127081102id_/https://magic.wizards.com/en/articles/archive/feature/zombie-aristocrats-2013-06-03
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: yw5xp4az
@@ -113,7 +121,7 @@ The final product ended up with a conservative splash of a single Thrull Parasit
 I expect this alternative to BGW to fare far better against control and far worse against aggro, so it's really a metagame call, but there could easily be a time and a place for this direction, and the sideboard offers a lot of cheap removal for opposing aggressive strategies.
 
 <section class="archive-deck" data-deck>
-<h2>Jund Zombie Aristocrats</h2>
+<a id="jund_zombie_aristocrats"></a><h2>Jund Zombie Aristocrats</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

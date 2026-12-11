@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-05-16 07:02:20+00'
   capture_id: 385052
   wayback_url: https://web.archive.org/web/20130516070220id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1167
+- document_id: kemmejka
+  url: https://magic.wizards.com/en/articles/archive/feature/how-lose-friends-and-influence-people-2013-02-12
+  page_key: magic.wizards.com/en/articles/archive/feature/how-lose-friends-and-influence-people-2013-02-12
+  lang: en
+  template: drupal
+  captured_at: '2022-05-17 03:45:13+00'
+  capture_id: 634295
+  wayback_url: https://web.archive.org/web/20220517034513id_/https://magic.wizards.com/en/articles/archive/feature/how-lose-friends-and-influence-people-2013-02-12
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 0sfeapyw
@@ -157,7 +165,7 @@ There's nothing clever here. This is intended to provide a frame of reference on
 Also, if for some reason you're looking to win a game of Commander in a way that probably won't impress anyone, this would be a reasonable start.
 
 <section class="archive-deck" data-deck>
-<h2>Prime Speaker Zegana</h2>
+<a id="prime_speaker_zegana"></a><h2>Prime Speaker Zegana</h2>
 <p class="archive-deck-subtitle">Commander – Prime Speaker Zegana</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

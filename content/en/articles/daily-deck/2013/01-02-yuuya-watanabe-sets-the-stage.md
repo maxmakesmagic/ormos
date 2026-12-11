@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-05-19 03:26:53+00'
   capture_id: 384796
   wayback_url: https://web.archive.org/web/20130519032653id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1138
+- document_id: 9pa3t46m
+  url: https://magic.wizards.com/en/articles/archive/feature/yuuya-watanabe-sets-stage-2013-01-02
+  page_key: magic.wizards.com/en/articles/archive/feature/yuuya-watanabe-sets-stage-2013-01-02
+  lang: en
+  template: drupal
+  captured_at: '2022-05-24 06:02:29+00'
+  capture_id: 696105
+  wayback_url: https://web.archive.org/web/20220524060229id_/https://magic.wizards.com/en/articles/archive/feature/yuuya-watanabe-sets-stage-2013-01-02
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 1rzg3cqn
@@ -108,7 +116,7 @@ The basic idea of Jund has always been to play the most versatile and efficient 
   
 
 <section class="archive-deck" data-deck>
-<h2>Yuuya Watanabe's Jund</h2>
+<a id="yuuya_watanabes_jund"></a><h2>Yuuya Watanabe's Jund</h2>
 <p class="archive-deck-subtitle">Modern – Winner, Magic Players Championship</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

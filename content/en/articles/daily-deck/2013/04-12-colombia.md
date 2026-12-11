@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-07-04 03:05:05+00'
   capture_id: 385411
   wayback_url: https://web.archive.org/web/20130704030505id_/https://www.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/deck/1210
+- document_id: 314250zf
+  url: https://magic.wizards.com/en/articles/archive/feature/colombia-2013-04-12
+  page_key: magic.wizards.com/en/articles/archive/feature/colombia-2013-04-12
+  lang: en
+  template: drupal
+  captured_at: '2022-06-25 18:26:14+00'
+  capture_id: 615079
+  wayback_url: https://web.archive.org/web/20220625182614id_/https://magic.wizards.com/en/articles/archive/feature/colombia-2013-04-12
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 7q6qfck6
@@ -113,7 +121,7 @@ His sideboard offers the usual assortment of cards that slow aggressive decks; N
 I hope you've enjoyed this week of champions, and as a final reminder, you can try to join them in the next round of [WMCQs on April 20–21](https://web.archive.org/web/20130626034244/https://www.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/worldmagiccup/qualifierlist) . 
 
 <section class="archive-deck" data-deck>
-<h2>Vladimir Mayoral's Prime Speaker Bant</h2>
+<a id="vladimir_mayorals_prime_speaker_bant"></a><h2>Vladimir Mayoral's Prime Speaker Bant</h2>
 <p class="archive-deck-subtitle">Standard—Winner, Colombian WMCQ</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

@@ -49,6 +49,14 @@ sources:
   captured_at: '2014-02-16 22:43:26+00'
   capture_id: 385713
   wayback_url: https://web.archive.org/web/20140216224326id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1238
+- document_id: q33r0pnz
+  url: https://magic.wizards.com/en/articles/archive/feature/end-2013-05-22
+  page_key: magic.wizards.com/en/articles/archive/feature/end-2013-05-22
+  lang: en
+  template: drupal
+  captured_at: '2022-05-26 12:20:42+00'
+  capture_id: 622887
+  wayback_url: https://web.archive.org/web/20220526122042id_/https://magic.wizards.com/en/articles/archive/feature/end-2013-05-22
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: a87wcfp3
@@ -113,7 +121,7 @@ Because almost all of the lands in this deck come into play tapped, a high premi
 They also managed to give themselves time and make up for starting behind by including a staggering amount of lifegain in the deck, between Saruli Gatekeepers, Warleader's Helix, and Sphinx's Revelation. Once this deck starts turning the tide, its life total will rapidly increase out of the range of damage an aggressive deck can hope to deal, and most games will functionally be over long before the last activation of Maze's End. 
 
 <section class="archive-deck" data-deck>
-<h2>Kenny Oberg's Mazerunner</h2>
+<a id="kenny_obergs_mazerunner"></a><h2>Kenny Oberg's Mazerunner</h2>
 <p class="archive-deck-subtitle">Block Constructed – 45th Place, Pro Tour Dragon's Maze</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

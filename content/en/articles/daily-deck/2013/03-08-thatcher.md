@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-05-20 06:15:16+00'
   capture_id: 385194
   wayback_url: https://web.archive.org/web/20130520061516id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1185
+- document_id: w21fzmdw
+  url: https://magic.wizards.com/en/articles/archive/feature/thatcher-2013-03-08
+  page_key: magic.wizards.com/en/articles/archive/feature/thatcher-2013-03-08
+  lang: en
+  template: drupal
+  captured_at: '2022-01-26 04:57:13+00'
+  capture_id: 686382
+  wayback_url: https://web.archive.org/web/20220126045713id_/https://magic.wizards.com/en/articles/archive/feature/thatcher-2013-03-08
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: a10fg0bd
@@ -101,7 +109,7 @@ Second, this build has managed to trim the already-low twenty or twenty-one land
 This build is all about maximizing synergy over playing individually powerful cards. The synergy actually makes the deck more powerful and explosive, but in exchange it's now even weaker if it mulligans (which it's more prone to do) and weaker against opponents who can break up its synergy. Still, in the mirror matches where all that matters is winning the race, it's important to be as extreme as possible, and this build definitely fits that bill.
 
 <section class="archive-deck" data-deck>
-<h2>mathisje Standard Thatcher Blitz</h2>
+<a id="mathisje_standard_thatcher_blitz"></a><h2>mathisje Standard Thatcher Blitz</h2>
 <p class="archive-deck-subtitle">Standard – 3–1, Magic Online Daily Event</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

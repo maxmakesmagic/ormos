@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-05-18 09:50:06+00'
   capture_id: 385156
   wayback_url: https://web.archive.org/web/20130518095006id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1179
+- document_id: pag1y8je
+  url: https://magic.wizards.com/en/articles/archive/feature/lightem-2013-02-28
+  page_key: magic.wizards.com/en/articles/archive/feature/lightem-2013-02-28
+  lang: en
+  template: drupal
+  captured_at: '2022-05-22 18:23:54+00'
+  capture_id: 640665
+  wayback_url: https://web.archive.org/web/20220522182354id_/https://magic.wizards.com/en/articles/archive/feature/lightem-2013-02-28
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: r9xc4425
@@ -105,7 +113,7 @@ Skullcrack can potentially go a long way to fighting that, and if the opponent i
 Standard, as it turns out, has a lot of really good Lava Spikes. If that's what you're into: 
 
 <section class="archive-deck" data-deck>
-<h2>Standard Burn</h2>
+<a id="standard_burn"></a><h2>Standard Burn</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

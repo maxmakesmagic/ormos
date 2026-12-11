@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-05-20 00:51:28+00'
   capture_id: 385172
   wayback_url: https://web.archive.org/web/20130520005128id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1180
+- document_id: hbkcy5d8
+  url: https://magic.wizards.com/en/articles/archive/feature/duskmantle-delver-2013-03-01
+  page_key: magic.wizards.com/en/articles/archive/feature/duskmantle-delver-2013-03-01
+  lang: en
+  template: drupal
+  captured_at: '2022-08-18 23:19:19+00'
+  capture_id: 622020
+  wayback_url: https://web.archive.org/web/20220818231919id_/https://magic.wizards.com/en/articles/archive/feature/duskmantle-delver-2013-03-01
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 2tkrg6ef
@@ -110,7 +118,7 @@ The deck only plays twenty cards that Augur of Bolas can find or that flip Delve
 One of this deck's biggest advantages is the sideboard, where four Duresses allow it to stick a threat (ideally Jace) against control decks, and Rolling Temblor and Izzet Staticaster handle any weakness it might have from small creatures. 
 
 <section class="archive-deck" data-deck>
-<h2>tennisStar99's Grixis Delver</h2>
+<a id="tennisstars_grixis_delver"></a><h2>tennisStar99's Grixis Delver</h2>
 <p class="archive-deck-subtitle">Standard – 4–0, Magic Online Daily, February 20</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

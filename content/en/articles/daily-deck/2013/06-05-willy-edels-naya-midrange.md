@@ -49,6 +49,14 @@ sources:
   captured_at: '2014-02-17 10:29:19+00'
   capture_id: 385823
   wayback_url: https://web.archive.org/web/20140217102919id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1248
+- document_id: ppfxwmhd
+  url: https://magic.wizards.com/en/articles/archive/feature/willy-edels-naya-midrange-2013-06-05
+  page_key: magic.wizards.com/en/articles/archive/feature/willy-edels-naya-midrange-2013-06-05
+  lang: en
+  template: drupal
+  captured_at: '2022-05-25 10:51:01+00'
+  capture_id: 693153
+  wayback_url: https://web.archive.org/web/20220525105101id_/https://magic.wizards.com/en/articles/archive/feature/willy-edels-naya-midrange-2013-06-05
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: kn1y4sgk
@@ -117,7 +125,7 @@ If there's a lot of aggro in your area and not a lot of Unburial Rites, I'd defi
   
 
 <section class="archive-deck" data-deck>
-<h2>Willy Edel's Naya Midrange</h2>
+<a id="willy_edels_naya_midrange"></a><h2>Willy Edel's Naya Midrange</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

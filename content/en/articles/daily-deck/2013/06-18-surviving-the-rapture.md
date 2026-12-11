@@ -49,6 +49,14 @@ sources:
   captured_at: '2014-05-11 08:54:49+00'
   capture_id: 385920
   wayback_url: https://web.archive.org/web/20140511085449id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1257
+- document_id: 4xckdern
+  url: https://magic.wizards.com/en/articles/archive/feature/surviving-rapture-2013-06-18
+  page_key: magic.wizards.com/en/articles/archive/feature/surviving-rapture-2013-06-18
+  lang: en
+  template: drupal
+  captured_at: '2022-05-20 00:19:28+00'
+  capture_id: 685804
+  wayback_url: https://web.archive.org/web/20220520001928id_/https://magic.wizards.com/en/articles/archive/feature/surviving-rapture-2013-06-18
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: qph8mynr
@@ -106,7 +114,7 @@ Still, the fundamental strategy is strong enough that it's probably worth invest
 Frank recently played a Constructed tournament without a sideboard, and also presented this deck without a sideboard, but I'm pretty sure even he would want one for this deck, as there will certainly be matchups where Supreme Verdict isn't the best card one could have. The sideboard is my suggestion. 
 
 <section class="archive-deck" data-deck>
-<h2>Aggro Verdict</h2>
+<a id="aggro_verdict"></a><h2>Aggro Verdict</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

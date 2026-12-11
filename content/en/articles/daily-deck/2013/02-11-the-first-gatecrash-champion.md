@@ -49,6 +49,14 @@ sources:
   captured_at: '2014-04-29 10:56:21+00'
   capture_id: 385047
   wayback_url: https://web.archive.org/web/20140429105621id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1166
+- document_id: 4qrv8q09
+  url: https://magic.wizards.com/en/articles/archive/feature/first-gatecrash-champion-2013-02-11
+  page_key: magic.wizards.com/en/articles/archive/feature/first-gatecrash-champion-2013-02-11
+  lang: en
+  template: drupal
+  captured_at: '2022-05-19 08:40:17+00'
+  capture_id: 626682
+  wayback_url: https://web.archive.org/web/20220519084017id_/https://magic.wizards.com/en/articles/archive/feature/first-gatecrash-champion-2013-02-11
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: x6xzfqmk
@@ -108,7 +116,7 @@ Joseph played a Naya Humans deck that supports aggressive Humans like Champion o
 This aggressive deck's ability to fight excellent battles with other creatures thanks to the size and indestructibility of its own creatures, while winning races with lifegain, powered Joseph through to 1st place.
 
 <section class="archive-deck" data-deck>
-<h2>Joseph Herrera's Naya Humans</h2>
+<a id="joseph_herreras_naya_humans"></a><h2>Joseph Herrera's Naya Humans</h2>
 <p class="archive-deck-subtitle">Standard – Winner, StarCityGames Open, Atlanta</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

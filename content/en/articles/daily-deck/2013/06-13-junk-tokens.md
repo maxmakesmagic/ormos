@@ -49,6 +49,14 @@ sources:
   captured_at: '2014-04-28 10:07:24+00'
   capture_id: 385896
   wayback_url: https://web.archive.org/web/20140428100724id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1254
+- document_id: qcdzmjj5
+  url: http://magic.wizards.com/en/articles/archive/feature/junk-tokens-2013-06-13
+  page_key: magic.wizards.com/en/articles/archive/feature/junk-tokens-2013-06-13
+  lang: en
+  template: drupal
+  captured_at: '2017-08-29 03:36:17+00'
+  capture_id: 637434
+  wayback_url: https://web.archive.org/web/20170829033617id_/http://magic.wizards.com/en/articles/archive/feature/junk-tokens-2013-06-13
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: bdhphkvm
@@ -108,7 +116,7 @@ Aggressive decks are under a ton of pressure to kill this deck, as it won't take
 I like the Renounce the Guilds in the sideboard, especially since there will be times when you want to sacrifice your own Voice of Resurgence, but I'd definitely want more Ray of Revelations, since I see hexproof as one of the more threatening decks for this strategy. I'm also surprised not to see any Rootborn Defenses. 
 
 <section class="archive-deck" data-deck>
-<h2>deel's Junk Tokens</h2>
+<a id="deels_junk_tokens"></a><h2>deel's Junk Tokens</h2>
 <p class="archive-deck-subtitle">Standard – 4–0, Magic Online Daily #5492728</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

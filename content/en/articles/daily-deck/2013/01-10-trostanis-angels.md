@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-05-21 05:56:59+00'
   capture_id: 384841
   wayback_url: https://web.archive.org/web/20130521055659id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1144
+- document_id: eg2te6bw
+  url: https://magic.wizards.com/en/articles/archive/feature/trostanis-angels-2013-01-10
+  page_key: magic.wizards.com/en/articles/archive/feature/trostanis-angels-2013-01-10
+  lang: en
+  template: drupal
+  captured_at: '2022-08-09 20:14:21+00'
+  capture_id: 687490
+  wayback_url: https://web.archive.org/web/20220809201421id_/https://magic.wizards.com/en/articles/archive/feature/trostanis-angels-2013-01-10
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: jt94q3hs
@@ -103,7 +111,7 @@ The most surprising card in the deck is Thalia, Guardian of Thraben alongside se
 If you're looking to make changes, I would suggest Rootborn Defenses to further the populate strategy while having excellent synergy with Geist of Saint Traft. It's also the perfect card against Supreme Verdict. 
 
 <section class="archive-deck" data-deck>
-<h2>CabfederalJones's Bant Midrange</h2>
+<a id="cabfederaljoness_bant_midrange"></a><h2>CabfederalJones's Bant Midrange</h2>
 <p class="archive-deck-subtitle">Standard – 4–0, Magic Online Daily Event, December 31</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

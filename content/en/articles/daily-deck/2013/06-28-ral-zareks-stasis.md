@@ -49,6 +49,14 @@ sources:
   captured_at: '2014-04-10 12:23:50+00'
   capture_id: 386011
   wayback_url: https://web.archive.org/web/20140410122350id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1265
+- document_id: x5d9d73g
+  url: http://magic.wizards.com/en/articles/archive/feature/ral-zareks-stasis-2013-06-28
+  page_key: magic.wizards.com/en/articles/archive/feature/ral-zareks-stasis-2013-06-28
+  lang: en
+  template: drupal
+  captured_at: '2017-06-25 11:14:01+00'
+  capture_id: 661285
+  wayback_url: https://web.archive.org/web/20170625111401id_/http://magic.wizards.com/en/articles/archive/feature/ral-zareks-stasis-2013-06-28
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 8n065d9d
@@ -109,7 +117,7 @@ Adam didn't use Daze, which is strange to me, as it's the perfect card with Stas
 The sideboard offers more counterspells or card draw as well as more Tabernacles, Winter Orbs, and Vedalken Shackles against creatures. Pithing Needle is for opposing Planeswalkers and Engineered Explosives is for opposing Pithing Needles. Emrakul is there as an alternate win condition, as I'm worried about the opponent doing something that stops you from winning with only Jace, the Mind Sculptor and Ral Zarek. 
 
 <section class="archive-deck" data-deck>
-<h2>Stasis</h2>
+<a id="stasis"></a><h2>Stasis</h2>
 <p class="archive-deck-subtitle">Legacy</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
