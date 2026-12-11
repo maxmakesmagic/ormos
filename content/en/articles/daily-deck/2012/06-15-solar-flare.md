@@ -49,6 +49,22 @@ sources:
   captured_at: '2013-05-20 15:46:29+00'
   capture_id: 393726
   wayback_url: https://web.archive.org/web/20130520154629id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/deck/995
+- document_id: 0xwm8yvp
+  url: http://magic.wizards.com/en/articles/archive/feature/solar-flare-2012-06-15
+  page_key: magic.wizards.com/en/articles/archive/feature/solar-flare-2012-06-15
+  lang: en
+  template: drupal
+  captured_at: '2017-08-17 13:06:38+00'
+  capture_id: 681587
+  wayback_url: https://web.archive.org/web/20170817130638id_/http://magic.wizards.com/en/articles/archive/feature/solar-flare-2012-06-15
+- document_id: tndy37ex
+  url: https://magic.wizards.com/en/news/feature/solar-flare-2012-06-15
+  page_key: magic.wizards.com/en/news/feature/solar-flare-2012-06-15
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 03:53:05+00'
+  capture_id: 192147
+  wayback_url: https://web.archive.org/web/20240518035305id_/https://magic.wizards.com/en/news/feature/solar-flare-2012-06-15
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: g34jh6t0
@@ -112,7 +128,7 @@ This build of Solar Flare takes hold in the early game—and never releases the 
 The combination of removal spells, board sweepers, and midrange threats can put down opponents in a hurry. Take a look at the decklist below and give it a try for yourself at Friday Night **Magic** tonight!
 
 <section class="archive-deck" data-deck>
-<h2>Jeremy Dombek's Solar Flare</h2>
+<a id="jeremy_dombeks_solar_flare"></a><h2>Jeremy Dombek's Solar Flare</h2>
 <p class="archive-deck-subtitle">Standard – Winner, StarCityGames.com Open Series, Massachusetts</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

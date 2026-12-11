@@ -49,6 +49,14 @@ sources:
   captured_at: '2014-02-18 01:03:23+00'
   capture_id: 383540
   wayback_url: https://web.archive.org/web/20140218010323id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1002
+- document_id: qq1shwr8
+  url: http://magic.wizards.com/en/articles/archive/feature/lands-2012-06-26
+  page_key: magic.wizards.com/en/articles/archive/feature/lands-2012-06-26
+  lang: en
+  template: drupal
+  captured_at: '2017-08-21 01:36:57+00'
+  capture_id: 640179
+  wayback_url: https://web.archive.org/web/20170821013657id_/http://magic.wizards.com/en/articles/archive/feature/lands-2012-06-26
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: xz57n5rg
@@ -112,7 +120,7 @@ The Lands deck hasn't appeared at the top of a Legacy Open for a while—but Bob
 On the hunt for a Legacy deck? Take a look at this decklist!
 
 <section class="archive-deck" data-deck>
-<h2>Bobby Kovac's Lands</h2>
+<a id="bobby_kovacs_lands"></a><h2>Bobby Kovac's Lands</h2>
 <p class="archive-deck-subtitle">Legacy – Winner, StarCityGames.com Open Series Detroit</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

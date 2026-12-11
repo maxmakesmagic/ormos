@@ -49,6 +49,22 @@ sources:
   captured_at: '2013-06-05 09:53:10+00'
   capture_id: 393128
   wayback_url: https://web.archive.org/web/20130605095310id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/935
+- document_id: s6k3bw5c
+  url: https://magic.wizards.com/en/news/feature/werewolves-2012-03-23
+  page_key: magic.wizards.com/en/news/feature/werewolves-2012-03-23
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 03:53:41+00'
+  capture_id: 195056
+  wayback_url: https://web.archive.org/web/20240518035341id_/https://magic.wizards.com/en/news/feature/werewolves-2012-03-23
+- document_id: wad3bjdj
+  url: http://magic.wizards.com/en/articles/archive/feature/werewolves-2012-03-23
+  page_key: magic.wizards.com/en/articles/archive/feature/werewolves-2012-03-23
+  lang: en
+  template: drupal
+  captured_at: '2017-07-15 20:42:19+00'
+  capture_id: 691860
+  wayback_url: https://web.archive.org/web/20170715204219id_/http://magic.wizards.com/en/articles/archive/feature/werewolves-2012-03-23
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: baptrwnv
@@ -96,7 +112,7 @@ A huge part of this deck's success likely lies in Full Moon's Rise. Many Werewol
 If you've been looking for a fun, budget-friendly deck for Friday Night **Magic** tonight, this is right up your alley. It's time for Werewolves to get some showtime on Standard's center stage!
 
 <section class="archive-deck" data-deck>
-<h2>Paulito_Mang's Werewolves</h2>
+<a id="paulito_mangs_werewolves"></a><h2>Paulito_Mang's Werewolves</h2>
 <p class="archive-deck-subtitle">Standard – Magic Online Daily Event #3567476</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

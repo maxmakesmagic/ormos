@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-05-18 22:16:34+00'
   capture_id: 392908
   wayback_url: https://web.archive.org/web/20130518221634id_/http://www.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/deck/913
+- document_id: 9wx0ekvj
+  url: https://magic.wizards.com/en/articles/archive/feature/white-blue-urzatron-2012-02-22
+  page_key: magic.wizards.com/en/articles/archive/feature/white-blue-urzatron-2012-02-22
+  lang: en
+  template: drupal
+  captured_at: '2021-10-20 10:06:14+00'
+  capture_id: 692811
+  wayback_url: https://web.archive.org/web/20211020100614id_/https://magic.wizards.com/en/articles/archive/feature/white-blue-urzatron-2012-02-22
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 38wc5wyn
@@ -113,7 +121,7 @@ Once you've carefully dug out all three pieces of the Urzatron—or just draw th
 Scott-Vargas's deck adds yet another wrinkle into the diverse Modern metagame. With the Modern PTQ season in full swing, could this deck rise to the top of the format? Try it for yourself in an [upcoming qualifier for Barcelona](/en/events/2012/barcelona12-qualifiers/qualifiers-for-pro-tour-avacyn-restored-in-barcelona) and find out! 
 
 <section class="archive-deck" data-deck>
-<h2>Luis Scott-Vargas's White-Blue Urzatron</h2>
+<a id="luis_scott-vargass_white-blue_urzatron"></a><h2>Luis Scott-Vargas's White-Blue Urzatron</h2>
 <p class="archive-deck-subtitle">Modern</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-05-19 00:45:44+00'
   capture_id: 393344
   wayback_url: https://web.archive.org/web/20130519004544id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/955
+- document_id: zk4jqf7a
+  url: https://magic.wizards.com/en/articles/archive/feature/tezzeret-control-2012-04-20
+  page_key: magic.wizards.com/en/articles/archive/feature/tezzeret-control-2012-04-20
+  lang: en
+  template: drupal
+  captured_at: '2021-10-19 04:09:29+00'
+  capture_id: 686328
+  wayback_url: https://web.archive.org/web/20211019040929id_/https://magic.wizards.com/en/articles/archive/feature/tezzeret-control-2012-04-20
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: t6wwsba4
@@ -106,7 +114,7 @@ One notable absence from this deck? Inkmoth Nexus! Normally prized with Tezzeret
 If you've been waiting for Tezzeret to make a reappearance, this looks like a great time to bust him out. Dust off your Tezzerets and give them a try at Friday Night **Magic** tonight!
 
 <section class="archive-deck" data-deck>
-<h2>BillyP's Tezzeret Control</h2>
+<a id="billyps_tezzeret_control"></a><h2>BillyP's Tezzeret Control</h2>
 <p class="archive-deck-subtitle">Standard – Magic Online PTQ #3718810</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

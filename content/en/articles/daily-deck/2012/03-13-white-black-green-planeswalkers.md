@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-04-11 20:57:36+00'
   capture_id: 393036
   wayback_url: https://web.archive.org/web/20130411205736id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/927
+- document_id: jkzqqn42
+  url: http://magic.wizards.com/en/articles/archive/feature/white-black-green-planeswalkers-2012-03-13
+  page_key: magic.wizards.com/en/articles/archive/feature/white-black-green-planeswalkers-2012-03-13
+  lang: en
+  template: drupal
+  captured_at: '2017-08-09 11:11:27+00'
+  capture_id: 692774
+  wayback_url: https://web.archive.org/web/20170809111127id_/http://magic.wizards.com/en/articles/archive/feature/white-black-green-planeswalkers-2012-03-13
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: p0k5abbb
@@ -108,7 +116,7 @@ To top it all off, Palmer's deck runs three copies of Tezzeret's Gambit. This Ph
 If you've been waiting for an opportunity to have some fun planeswalker madness in Standard, this is it! Take a look:
 
 <section class="archive-deck" data-deck>
-<h2>David Palmer's White-Black-Green Planeswalkers</h2>
+<a id="david_palmers_white-black-green_planeswalkers"></a><h2>David Palmer's White-Black-Green Planeswalkers</h2>
 <p class="archive-deck-subtitle">Standard – Starcitygames.com Open Series Dallas</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

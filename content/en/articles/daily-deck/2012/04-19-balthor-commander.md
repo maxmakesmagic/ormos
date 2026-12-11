@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-05-19 02:25:09+00'
   capture_id: 393332
   wayback_url: https://web.archive.org/web/20130519022509id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/954
+- document_id: ez8khfwb
+  url: http://magic.wizards.com/en/articles/archive/feature/balthor-commander-2012-04-19
+  page_key: magic.wizards.com/en/articles/archive/feature/balthor-commander-2012-04-19
+  lang: en
+  template: drupal
+  captured_at: '2017-08-30 10:38:27+00'
+  capture_id: 608039
+  wayback_url: https://web.archive.org/web/20170830103827id_/http://magic.wizards.com/en/articles/archive/feature/balthor-commander-2012-04-19
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: r0z7h94c
@@ -113,7 +121,7 @@ Of course, there are plenty of ways to help out your rats too. Cards like Coat o
 If Relentless rats in Commander sounds fun to you, then you won't want to miss this decklist! Take a look at it below, and don't miss [CMDR Decks's video](http://www.gatheringmagic.com/balthor-the-defiled/) as they walk you through the cards!
 
 <section class="archive-deck" data-deck>
-<h2>CMDR Decks's Balthor Commander</h2>
+<a id="cmdr_deckss_balthor_commander"></a><h2>CMDR Decks's Balthor Commander</h2>
 <p class="archive-deck-subtitle">Commander</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

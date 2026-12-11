@@ -59,6 +59,14 @@ sources:
   captured_at: '2022-07-02 21:51:35+00'
   capture_id: 1148243
   wayback_url: https://web.archive.org/web/20220702215135id_/https://magic.wizards.com/en/articles/archive/reconstructed/join-dark-side-2012-07-02
+- document_id: m7d9rtcm
+  url: https://magic.wizards.com/en/articles/archive/join-dark-side-2012-07-03
+  page_key: magic.wizards.com/en/articles/archive/join-dark-side-2012-07-03
+  lang: en
+  template: drupal
+  captured_at: '2022-05-16 13:37:35+00'
+  capture_id: 714845
+  wayback_url: https://web.archive.org/web/20220516133735id_/https://magic.wizards.com/en/articles/archive/join-dark-side-2012-07-03
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: m4gxpn1y
@@ -276,7 +284,7 @@ A lot of people must have fallen ill with the curse of the black spot, because I
 Let's take a look at the deck sent to me by Jan Beetz:
 
 <section class="archive-deck" data-deck>
-<h2>Jan Beetz's Mono-Black Control</h2>
+<a id="jan_beetzs_mono-black_control"></a><h2>Jan Beetz's Mono-Black Control</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -438,7 +446,7 @@ Obliterator can beat your opponent down or play defense and buy you time. It ful
 Ready to see the decklist? My build looks like this:
 
 <section class="archive-deck" data-deck>
-<h2>The Cookies Are a Nice Perk</h2>
+<a id="the_cookies_are_a_nice_perk"></a><h2>The Cookies Are a Nice Perk</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -565,7 +573,7 @@ Need an answer to Birthing Pod? Bring in Grafdigger's Cage over Karn to shut the
 I'm always sent plenty of great decks, and I'm not able to feature all of them. Especially with ***Magic** 2013* added into the mix, there's some cool new decks out there. Take a look at some of the other top picks for this week!
 
 <section class="archive-deck" data-deck>
-<h2>Chaz's Blue-Red-Green Infect</h2>
+<a id="chazs_blue-red-green_infect"></a><h2>Chaz's Blue-Red-Green Infect</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -626,7 +634,7 @@ I'm always sent plenty of great decks, and I'm not able to feature all of them. 
 
 
 <section class="archive-deck" data-deck>
-<h2>Michael Hartsfield's Goblins!</h2>
+<a id="michael_hartsfields_goblins"></a><h2>Michael Hartsfield's Goblins!</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -667,7 +675,7 @@ I'm always sent plenty of great decks, and I'm not able to feature all of them. 
 
 
 <section class="archive-deck" data-deck>
-<h2>Eli Kloswick's Death Doll</h2>
+<a id="eli_kloswicks_death_doll"></a><h2>Eli Kloswick's Death Doll</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -710,7 +718,7 @@ I'm always sent plenty of great decks, and I'm not able to feature all of them. 
 
 
 <section class="archive-deck" data-deck>
-<h2>Kyle D's Exalted Tokens</h2>
+<a id="kyle_ds_exalted_tokens"></a><h2>Kyle D's Exalted Tokens</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -777,7 +785,7 @@ I'm always sent plenty of great decks, and I'm not able to feature all of them. 
 
 
 <section class="archive-deck" data-deck>
-<h2>Anonymous's Stuffy Doll Fight Club</h2>
+<a id="anonymouss_stuffy_doll_fight_club"></a><h2>Anonymous's Stuffy Doll Fight Club</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -840,7 +848,7 @@ I'm always sent plenty of great decks, and I'm not able to feature all of them. 
 
 
 <section class="archive-deck" data-deck>
-<h2>Mezzo's Slumbering Dragon Beatdown</h2>
+<a id="mezzos_slumbering_dragon_beatdown"></a><h2>Mezzo's Slumbering Dragon Beatdown</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -885,7 +893,7 @@ I'm always sent plenty of great decks, and I'm not able to feature all of them. 
 
 
 <section class="archive-deck" data-deck>
-<h2>Satchel Fisher's Nicol Bolas Control</h2>
+<a id="satchel_fishers_nicol_bolas_control"></a><h2>Satchel Fisher's Nicol Bolas Control</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -941,7 +949,7 @@ I'm always sent plenty of great decks, and I'm not able to feature all of them. 
 
 
 <section class="archive-deck" data-deck>
-<h2>Luis Carlos Tenorio's Blasphemous Doll</h2>
+<a id="luis_carlos_tenorios_blasphemous_doll"></a><h2>Luis Carlos Tenorio's Blasphemous Doll</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1008,7 +1016,7 @@ I'm always sent plenty of great decks, and I'm not able to feature all of them. 
 
 
 <section class="archive-deck" data-deck>
-<h2>Zack's Green-White Blink</h2>
+<a id="zacks_green-white_blink"></a><h2>Zack's Green-White Blink</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1060,7 +1068,7 @@ I'm always sent plenty of great decks, and I'm not able to feature all of them. 
 
 
 <section class="archive-deck" data-deck>
-<h2>Rudy Briksza's Merfolk</h2>
+<a id="rudy_brikszas_merfolk"></a><h2>Rudy Briksza's Merfolk</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1104,7 +1112,7 @@ I'm always sent plenty of great decks, and I'm not able to feature all of them. 
 
 
 <section class="archive-deck" data-deck>
-<h2>Aaron Golas's Black-Red Control</h2>
+<a id="aaron_golass_black-red_control"></a><h2>Aaron Golas's Black-Red Control</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

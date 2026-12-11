@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-04-11 20:36:13+00'
   capture_id: 392740
   wayback_url: https://web.archive.org/web/20130411203613id_/http://www.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/deck/901
+- document_id: a6vbk45b
+  url: http://magic.wizards.com/en/articles/archive/feature/enduring-ideal-2012-02-06
+  page_key: magic.wizards.com/en/articles/archive/feature/enduring-ideal-2012-02-06
+  lang: en
+  template: drupal
+  captured_at: '2017-04-30 20:16:45+00'
+  capture_id: 622950
+  wayback_url: https://web.archive.org/web/20170430201645id_/http://magic.wizards.com/en/articles/archive/feature/enduring-ideal-2012-02-06
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: gkq29ac0
@@ -110,7 +118,7 @@ The deck also has access to something it never had before: Phyrexian Unlife. Thi
 There are ways to fight the strategy, especially creatures that can destroy enchantments, which get around the pesky Dovescape. But with Qasali Pridemage dipping in popularity, Enduring Ideal is a deck to keep an eye on. NakayamaKnight made top 8 of a **Magic Online** Premier Event using this deck. Could you find similar success? Give it a try in an [upcoming Modern PTQ](/en/events/2012/barcelona12-qualifiers/qualifiers-for-pro-tour-avacyn-restored-in-barcelona) and find out! 
 
 <section class="archive-deck" data-deck>
-<h2>NakayamaKnight's Enduring Ideal</h2>
+<a id="nakayamaknights_enduring_ideal"></a><h2>NakayamaKnight's Enduring Ideal</h2>
 <p class="archive-deck-subtitle">Modern – Magic Online Premier Event #3345542</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

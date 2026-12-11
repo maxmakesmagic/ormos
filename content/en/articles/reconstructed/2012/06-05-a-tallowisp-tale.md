@@ -59,6 +59,14 @@ sources:
   captured_at: '2013-07-06 05:43:55+00'
   capture_id: 671576
   wayback_url: https://web.archive.org/web/20130706054355id_/https://www.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/rc/198
+- document_id: w618wa3q
+  url: https://magic.wizards.com/en/articles/archive/feature/tallowisp-tale-2012-06-05
+  page_key: magic.wizards.com/en/articles/archive/feature/tallowisp-tale-2012-06-05
+  lang: en
+  template: drupal
+  captured_at: '2022-06-30 06:04:01+00'
+  capture_id: 685897
+  wayback_url: https://web.archive.org/web/20220630060401id_/https://magic.wizards.com/en/articles/archive/feature/tallowisp-tale-2012-06-05
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: hqaw8cbj

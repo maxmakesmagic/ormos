@@ -49,6 +49,14 @@ sources:
   captured_at: '2012-04-13 12:05:48+00'
   capture_id: 393257
   wayback_url: https://web.archive.org/web/20120413120548id_/http://www.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/deck/947
+- document_id: 1ety70bm
+  url: https://magic.wizards.com/en/articles/archive/feature/glissa-control-2012-04-10
+  page_key: magic.wizards.com/en/articles/archive/feature/glissa-control-2012-04-10
+  lang: en
+  template: drupal
+  captured_at: '2021-09-12 04:12:25+00'
+  capture_id: 628578
+  wayback_url: https://web.archive.org/web/20210912041225id_/https://magic.wizards.com/en/articles/archive/feature/glissa-control-2012-04-10
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: ewy2gj8m
@@ -105,7 +113,7 @@ The deck isn't just Glissa-or-bust, either. Five planeswalkers and an assortment
 If you've been waiting for a dedicated Glissa deck that can go toe-to-toe with the top decks in Standard, you won't want to miss this one! Check out the decklist below.
 
 <section class="archive-deck" data-deck>
-<h2>Jeff Hoogland's Glissa Control</h2>
+<a id="jeff_hooglands_glissa_control"></a><h2>Jeff Hoogland's Glissa Control</h2>
 <p class="archive-deck-subtitle">Standard – Top 8, StarCityGames.com Open Series, Des Moines</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

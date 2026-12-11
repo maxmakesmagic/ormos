@@ -49,6 +49,22 @@ sources:
   captured_at: '2013-07-06 05:43:18+00'
   capture_id: 671394
   wayback_url: https://web.archive.org/web/20130706054318id_/https://www.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/rc/189
+- document_id: bgex4dds
+  url: https://magic.wizards.com/en/articles/archive/feature/helvault-challenge-2012-04-03
+  page_key: magic.wizards.com/en/articles/archive/feature/helvault-challenge-2012-04-03
+  lang: en
+  template: drupal
+  captured_at: '2021-11-29 00:21:47+00'
+  capture_id: 633838
+  wayback_url: https://web.archive.org/web/20211129002147id_/https://magic.wizards.com/en/articles/archive/feature/helvault-challenge-2012-04-03
+- document_id: bgex4dds
+  url: https://magic.wizards.com/en/articles/archive/reconstructed/helvault-challenge-2012-04-02
+  page_key: magic.wizards.com/en/articles/archive/reconstructed/helvault-challenge-2012-04-02
+  lang: en
+  template: drupal
+  captured_at: '2021-10-28 20:35:55+00'
+  capture_id: 1148080
+  wayback_url: https://web.archive.org/web/20211028203555id_/https://magic.wizards.com/en/articles/archive/reconstructed/helvault-challenge-2012-04-02
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: j105dgy8
@@ -188,7 +204,7 @@ The response to [week one](/en/articles/feature/2012/03-27-zero-to-sixty) was ab
 However, there can be only one! I would rather take an enhanced look at the process behind one deck than to briefly skim over several. Focusing on one deck is going to be a more engaging, deeper experience. And for this week, that deck comes from reader James Wendt. Take a look!
 
 <section class="archive-deck" data-deck>
-<h2>James Wendt's Architect of Destruction</h2>
+<a id="james_wendts_architect_of_destruction"></a><h2>James Wendt's Architect of Destruction</h2>
 <p class="archive-deck-subtitle">Standard – Helvault Challenge</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -656,7 +672,7 @@ And then I would sideboard against each deck like this:
 And finally, it all comes together:
 
 <section class="archive-deck" data-deck>
-<h2>Son of Architect of Destruction</h2>
+<a id="son_of_architect_of_destruction"></a><h2>Son of Architect of Destruction</h2>
 <p class="archive-deck-subtitle">Standard – Helvault Challenge</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -731,7 +747,7 @@ And finally, it all comes together:
 Alright, that's one deck down—but there were so many great decklists people sent me that some of them deserve to be shown off. Here were some of my other favorite submissions from this week, presented without any changes. If you enjoyed looking at Helvault decks, take a look below!
 
 <section class="archive-deck" data-deck>
-<h2>McTasty's A Vault Full o'Life</h2>
+<a id="mctastys_a_vault_full_olife"></a><h2>McTasty's A Vault Full o'Life</h2>
 <p class="archive-deck-subtitle">Standard – Helvault Challenge</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -773,7 +789,7 @@ Alright, that's one deck down—but there were so many great decklists people se
 
 
 <section class="archive-deck" data-deck>
-<h2>Kevin McHenry's That's a Helvault of Golems!</h2>
+<a id="kevin_mchenrys_thats_a_helvault_of_golems"></a><h2>Kevin McHenry's That's a Helvault of Golems!</h2>
 <p class="archive-deck-subtitle">Standard – Helvault Challenge</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -829,7 +845,7 @@ Alright, that's one deck down—but there were so many great decklists people se
 
 
 <section class="archive-deck" data-deck>
-<h2>Pascal T-L's Steal and Dump</h2>
+<a id="pascal_t-ls_steal_and_dump"></a><h2>Pascal T-L's Steal and Dump</h2>
 <p class="archive-deck-subtitle">Standard – Helvault Challenge</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -881,7 +897,7 @@ Alright, that's one deck down—but there were so many great decklists people se
 
 
 <section class="archive-deck" data-deck>
-<h2>Brian Wright's Blue-Black Helvault Control</h2>
+<a id="brian_wrights_blue-black_helvault_control"></a><h2>Brian Wright's Blue-Black Helvault Control</h2>
 <p class="archive-deck-subtitle">Standard – Helvault Challenge</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -927,7 +943,7 @@ Alright, that's one deck down—but there were so many great decklists people se
 
 
 <section class="archive-deck" data-deck>
-<h2>Tim Pinder's Bludgeon Vault</h2>
+<a id="tim_pinders_bludgeon_vault"></a><h2>Tim Pinder's Bludgeon Vault</h2>
 <p class="archive-deck-subtitle">Standard – Helvault Challenge</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -972,7 +988,7 @@ Alright, that's one deck down—but there were so many great decklists people se
 
 
 <section class="archive-deck" data-deck>
-<h2>James O'Connor's Banished for Good</h2>
+<a id="james_oconnors_banished_for_good"></a><h2>James O'Connor's Banished for Good</h2>
 <p class="archive-deck-subtitle">Standard – Helvault Challenge</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1014,7 +1030,7 @@ Alright, that's one deck down—but there were so many great decklists people se
 </section>
 
 <section class="archive-deck" data-deck>
-<h2>Jacob Gruener's Worldslayer Combo</h2>
+<a id="jacob_grueners_worldslayer_combo"></a><h2>Jacob Gruener's Worldslayer Combo</h2>
 <p class="archive-deck-subtitle">Standard – Helvault Challenge</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

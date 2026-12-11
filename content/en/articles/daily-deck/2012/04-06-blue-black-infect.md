@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-04-12 01:51:20+00'
   capture_id: 393252
   wayback_url: https://web.archive.org/web/20130412015120id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/945
+- document_id: exe2tasd
+  url: http://magic.wizards.com/en/articles/archive/feature/blue-black-infect-2012-04-06
+  page_key: magic.wizards.com/en/articles/archive/feature/blue-black-infect-2012-04-06
+  lang: en
+  template: drupal
+  captured_at: '2017-07-10 11:10:55+00'
+  capture_id: 610145
+  wayback_url: https://web.archive.org/web/20170710111055id_/http://magic.wizards.com/en/articles/archive/feature/blue-black-infect-2012-04-06
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: b8qznxbp
@@ -97,7 +105,7 @@ What's really unique about Sopet's version, though, is that, on top of the poiso
 Poison has a lot of fans who have been looking to return it to Standard popularity. If you've been looking for a fun, powerful, and relatively budget-friendly deck to check out for Friday Night **Magic** tonight, take a look at Sopet's decklist!
 
 <section class="archive-deck" data-deck>
-<h2>Sopet's Blue-Black Infect</h2>
+<a id="sopets_blue-black_infect"></a><h2>Sopet's Blue-Black Infect</h2>
 <p class="archive-deck-subtitle">Standard – 4-0 in Magic Online Daily Event #3642910</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

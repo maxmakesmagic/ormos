@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-05-19 15:00:41+00'
   capture_id: 393436
   wayback_url: https://web.archive.org/web/20130519150041id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/963
+- document_id: 3eftj50d
+  url: http://magic.wizards.com/en/articles/archive/feature/blue-red-miracles-2012-05-02
+  page_key: magic.wizards.com/en/articles/archive/feature/blue-red-miracles-2012-05-02
+  lang: en
+  template: drupal
+  captured_at: '2017-09-06 15:44:30+00'
+  capture_id: 610173
+  wayback_url: https://web.archive.org/web/20170906154430id_/http://magic.wizards.com/en/articles/archive/feature/blue-red-miracles-2012-05-02
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: qc2zrenc
@@ -93,7 +101,7 @@ In addition to bringing damage early, this deck can also play a control game in 
 A lot of people asked for an update on the blue-red deck, and spellslinging made for a great opportunity to put it through its paces! If you're looking for an update on the deck, take a look below.
 
 <section class="archive-deck" data-deck>
-<h2>Gavin Verhey's Blue-Red Miracles</h2>
+<a id="gavin_verheys_blue-red_miracles"></a><h2>Gavin Verhey's Blue-Red Miracles</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

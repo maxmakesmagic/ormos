@@ -49,6 +49,14 @@ sources:
   captured_at: '2012-12-23 01:42:39+00'
   capture_id: 392933
   wayback_url: https://web.archive.org/web/20121223014239id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/917
+- document_id: pbvc4gdh
+  url: http://magic.wizards.com/en/articles/archive/feature/obliterator-zombies-2012-02-28
+  page_key: magic.wizards.com/en/articles/archive/feature/obliterator-zombies-2012-02-28
+  lang: en
+  template: drupal
+  captured_at: '2016-10-29 21:22:03+00'
+  capture_id: 651207
+  wayback_url: https://web.archive.org/web/20161029212203id_/http://magic.wizards.com/en/articles/archive/feature/obliterator-zombies-2012-02-28
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: d9c3k0p4
@@ -103,7 +111,7 @@ But the most unique interaction with Fume Spitter actually comes from making cre
 This is one of the first major finishes for Zombies, and is sure to excite disciples of the undead archetype everywhere. Check out the decklist!
 
 <section class="archive-deck" data-deck>
-<h2>Matt Scott's Blue-Black Zombies</h2>
+<a id="matt_scotts_blue-black_zombies"></a><h2>Matt Scott's Blue-Black Zombies</h2>
 <p class="archive-deck-subtitle">Standard – Top 8, Grand Prix Baltimore</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

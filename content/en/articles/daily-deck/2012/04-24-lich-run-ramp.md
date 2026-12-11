@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-05-11 10:27:37+00'
   capture_id: 393365
   wayback_url: https://web.archive.org/web/20130511102737id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/957
+- document_id: kygf75s1
+  url: https://magic.wizards.com/en/articles/archive/feature/lich-run-ramp-2012-04-24
+  page_key: magic.wizards.com/en/articles/archive/feature/lich-run-ramp-2012-04-24
+  lang: en
+  template: drupal
+  captured_at: '2021-10-24 04:25:50+00'
+  capture_id: 640617
+  wayback_url: https://web.archive.org/web/20211024042550id_/https://magic.wizards.com/en/articles/archive/feature/lich-run-ramp-2012-04-24
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: mnbd8era
@@ -109,7 +117,7 @@ If Heartless Summoning doesn't get online, there's still plenty more to do. Glis
 If you're the kind of person who wants every flavor of frozen yogurt in one bowl or prefers family style dining so you can try everything, this is definitely the deck you're looking for—you can play 3+ different decks at once! Check out the decklist below and give it a try!
 
 <section class="archive-deck" data-deck>
-<h2>Ben Bowman's Lich Run Ramp</h2>
+<a id="ben_bowmans_lich_run_ramp"></a><h2>Ben Bowman's Lich Run Ramp</h2>
 <p class="archive-deck-subtitle">Standard – StarCityGames.com Open Series Birmingham</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

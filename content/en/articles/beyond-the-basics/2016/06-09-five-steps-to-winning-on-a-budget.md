@@ -57,6 +57,14 @@ sources:
   captured_at: '2016-06-14 19:48:16+00'
   capture_id: 2477929
   wayback_url: https://web.archive.org/web/20160614194816id_/http://magic.wizards.com/en/node/1027826
+- document_id: 4fewzfs3
+  url: https://magic.wizards.com/en/news/feature/five-steps-winning-budget-2016-06-09
+  page_key: magic.wizards.com/en/news/feature/five-steps-winning-budget-2016-06-09
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 03:00:35+00'
+  capture_id: 183872
+  wayback_url: https://web.archive.org/web/20240518030035id_/https://magic.wizards.com/en/news/feature/five-steps-winning-budget-2016-06-09
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: vpf9778d

@@ -59,6 +59,14 @@ sources:
   captured_at: '2013-07-06 05:47:05+00'
   capture_id: 671488
   wayback_url: https://web.archive.org/web/20130706054705id_/https://www.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/rc/194
+- document_id: 966et6kz
+  url: https://magic.wizards.com/en/articles/archive/deck-building-barcelona-2012-05-08
+  page_key: magic.wizards.com/en/articles/archive/deck-building-barcelona-2012-05-08
+  lang: en
+  template: drupal
+  captured_at: '2022-05-28 04:46:46+00'
+  capture_id: 298285
+  wayback_url: https://web.archive.org/web/20220528044646id_/https://magic.wizards.com/en/articles/archive/deck-building-barcelona-2012-05-08
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: bfxczp6v

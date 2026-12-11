@@ -59,6 +59,14 @@ sources:
   captured_at: '2021-10-28 22:17:57+00'
   capture_id: 1147735
   wayback_url: https://web.archive.org/web/20211028221757id_/https://magic.wizards.com/en/articles/archive/reconstructed/devoted-initiative-2014-06-03
+- document_id: gk3z4zz0
+  url: https://magic.wizards.com/en/articles/archive/devoted-initiative-2014-06-04
+  page_key: magic.wizards.com/en/articles/archive/devoted-initiative-2014-06-04
+  lang: en
+  template: drupal
+  captured_at: '2021-10-15 21:47:49+00'
+  capture_id: 301914
+  wayback_url: https://web.archive.org/web/20211015214749id_/https://magic.wizards.com/en/articles/archive/devoted-initiative-2014-06-04
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: g5mrfvp2
@@ -207,7 +215,7 @@ Well, today's deck definitely has such a route.
 Let's take a look at Pavlos Andreadis's version of red devotion:
 
 <section class="archive-deck" data-deck>
-<h2>Pavlos Andreadis's Legion Fanatics</h2>
+<a id="pavlos_andreadiss_legion_fanatics"></a><h2>Pavlos Andreadis's Legion Fanatics</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -367,7 +375,7 @@ Hammer is a fine card, and definitely something to look for out of the sideboard
 With all of those changes in mind, that brings the decklist to:
 
 <section class="archive-deck" data-deck>
-<h2>Gavin Verhey's The Crimson Horror</h2>
+<a id="gavin_verheys_the_crimson_horror"></a><h2>Gavin Verhey's The Crimson Horror</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -436,7 +444,7 @@ It's all up to you! Feel free to tweak it for your metagame and play style—and
 What were some of the other notable decks sent in for Standard submissions this week? Let's take a look!
 
 <section class="archive-deck" data-deck>
-<h2>Mark Ian Alloso's White-Blue Heroics</h2>
+<a id="mark_ian_allosos_white-blue_heroics"></a><h2>Mark Ian Alloso's White-Blue Heroics</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -484,7 +492,7 @@ What were some of the other notable decks sent in for Standard submissions this 
 
 
 <section class="archive-deck" data-deck>
-<h2>Jeff Van Egmond's Junk Constellation</h2>
+<a id="jeff_van_egmonds_junk_constellation"></a><h2>Jeff Van Egmond's Junk Constellation</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -541,7 +549,7 @@ What were some of the other notable decks sent in for Standard submissions this 
 
 
 <section class="archive-deck" data-deck>
-<h2>Naoto Nakajou's Time Works Wonders</h2>
+<a id="naoto_nakajous_time_works_wonders"></a><h2>Naoto Nakajou's Time Works Wonders</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -593,7 +601,7 @@ What were some of the other notable decks sent in for Standard submissions this 
 
 
 <section class="archive-deck" data-deck>
-<h2>Qoarl's Purple Devotion</h2>
+<a id="qoarls_purple_devotion"></a><h2>Qoarl's Purple Devotion</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -645,7 +653,7 @@ What were some of the other notable decks sent in for Standard submissions this 
 
 
 <section class="archive-deck" data-deck>
-<h2>Connor Macleod's Agents of Torment</h2>
+<a id="connor_macleods_agents_of_torment"></a><h2>Connor Macleod's Agents of Torment</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -690,7 +698,7 @@ What were some of the other notable decks sent in for Standard submissions this 
 
 
 <section class="archive-deck" data-deck>
-<h2>Philip Steudel's True Blue Thief</h2>
+<a id="philip_steudels_true_blue_thief"></a><h2>Philip Steudel's True Blue Thief</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -744,7 +752,7 @@ What were some of the other notable decks sent in for Standard submissions this 
 
 
 <section class="archive-deck" data-deck>
-<h2>Yori Tesaguri's BG Midrange</h2>
+<a id="yori_tesaguris_bg_midrange"></a><h2>Yori Tesaguri's BG Midrange</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -789,7 +797,7 @@ What were some of the other notable decks sent in for Standard submissions this 
 
 
 <section class="archive-deck" data-deck>
-<h2>Tony Youssef's Thoughtrender Lock</h2>
+<a id="tony_youssefs_thoughtrender_lock"></a><h2>Tony Youssef's Thoughtrender Lock</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

@@ -49,6 +49,14 @@ sources:
   captured_at: '2014-02-17 19:59:45+00'
   capture_id: 393711
   wayback_url: https://web.archive.org/web/20140217195945id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/993
+- document_id: wgtnvffq
+  url: http://magic.wizards.com/en/articles/archive/feature/modern-rakdos-2012-06-13
+  page_key: magic.wizards.com/en/articles/archive/feature/modern-rakdos-2012-06-13
+  lang: en
+  template: drupal
+  captured_at: '2017-08-11 14:02:09+00'
+  capture_id: 648603
+  wayback_url: https://web.archive.org/web/20170811140209id_/http://magic.wizards.com/en/articles/archive/feature/modern-rakdos-2012-06-13
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: gve73741
@@ -96,7 +104,7 @@ Faithless Looting is one of the key cards here, digging this deck closer to its 
 If you like attacking on a budget, this is a great choice for Modern that will result in some fast and furious games! Take a look at the decklist below.
 
 <section class="archive-deck" data-deck>
-<h2>_Megafone_'s Rakdos</h2>
+<a id="_megafone_s_rakdos"></a><h2>_Megafone_'s Rakdos</h2>
 <p class="archive-deck-subtitle">Modern – Top 8, Magic Online Premier Event #3946184</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-05-20 11:39:35+00'
   capture_id: 393523
   wayback_url: https://web.archive.org/web/20130520113935id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/977
+- document_id: 51701v05
+  url: http://magic.wizards.com/en/articles/archive/feature/architect-2012-05-22
+  page_key: magic.wizards.com/en/articles/archive/feature/architect-2012-05-22
+  lang: en
+  template: drupal
+  captured_at: '2017-07-16 09:59:30+00'
+  capture_id: 605126
+  wayback_url: https://web.archive.org/web/20170716095930id_/http://magic.wizards.com/en/articles/archive/feature/architect-2012-05-22
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 57a5gfyk
@@ -97,7 +105,7 @@ In addition to pumping other creatures, Architect also allows you to turbo out s
 Nelson isn't the only one who saw success with Spagnolo's deck—at the StarCityGames.com Open Series in Orlando, Lewis Laskin made the Top 4 with this deck as well. It's certainly a Standard deck to watch—give it a try and see what you think!
 
 <section class="archive-deck" data-deck>
-<h2>Brad Nelson's Spagnolo Architect</h2>
+<a id="brad_nelsons_spagnolo_architect"></a><h2>Brad Nelson's Spagnolo Architect</h2>
 <p class="archive-deck-subtitle">Standard – Top 8, Grand Prix Minneapolis</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

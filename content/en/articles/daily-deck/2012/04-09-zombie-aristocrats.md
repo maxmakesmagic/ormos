@@ -49,6 +49,14 @@ sources:
   captured_at: '2012-04-13 23:23:41+00'
   capture_id: 393255
   wayback_url: https://web.archive.org/web/20120413232341id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/946
+- document_id: sapf7gpk
+  url: https://magic.wizards.com/en/articles/archive/feature/zombie-aristocrats-2012-04-09
+  page_key: magic.wizards.com/en/articles/archive/feature/zombie-aristocrats-2012-04-09
+  lang: en
+  template: drupal
+  captured_at: '2021-10-26 12:09:34+00'
+  capture_id: 696369
+  wayback_url: https://web.archive.org/web/20211026120934id_/https://magic.wizards.com/en/articles/archive/feature/zombie-aristocrats-2012-04-09
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: j8hph3q0
@@ -99,7 +107,7 @@ But perhaps the red standout of this deck is Falkenrath Aristocrat! Although a s
 If you're interested in a new take on the popular tribal Standard archetype, this deck is a great place to look. Could red be the new blue in Zombies? Give it a try and find out for yourself!
 
 <section class="archive-deck" data-deck>
-<h2>Joshua Gaxiola's Black-Red Zombies</h2>
+<a id="joshua_gaxiolas_black-red_zombies"></a><h2>Joshua Gaxiola's Black-Red Zombies</h2>
 <p class="archive-deck-subtitle">Standard – Starcitygames.com Open Series Salt Lake City</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

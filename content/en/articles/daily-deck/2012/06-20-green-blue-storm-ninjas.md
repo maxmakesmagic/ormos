@@ -49,6 +49,14 @@ sources:
   captured_at: '2012-12-22 13:30:39+00'
   capture_id: 393758
   wayback_url: https://web.archive.org/web/20121222133039id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/998
+- document_id: eg4ezwt6
+  url: https://magic.wizards.com/en/articles/archive/feature/green-blue-storm-ninjas-2012-06-20
+  page_key: magic.wizards.com/en/articles/archive/feature/green-blue-storm-ninjas-2012-06-20
+  lang: en
+  template: drupal
+  captured_at: '2021-10-24 16:57:13+00'
+  capture_id: 633382
+  wayback_url: https://web.archive.org/web/20211024165713id_/https://magic.wizards.com/en/articles/archive/feature/green-blue-storm-ninjas-2012-06-20
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 4zgevymh
@@ -103,7 +111,7 @@ Incidentally, in addition to being tempo engines, Snap and Cloud of Faeries *als
 If you're interested in Pauper, this is a fun entrance to the format that's bound to turn some heads. Take a look at the decklist and check out Pauper events on **Magic Online**!
 
 <section class="archive-deck" data-deck>
-<h2>Largebrandon's Green-Blue Storm Ninjas</h2>
+<a id="largebrandons_green-blue_storm_ninjas"></a><h2>Largebrandon's Green-Blue Storm Ninjas</h2>
 <p class="archive-deck-subtitle">Pauper</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

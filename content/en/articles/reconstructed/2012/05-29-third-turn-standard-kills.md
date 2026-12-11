@@ -59,6 +59,14 @@ sources:
   captured_at: '2022-07-05 09:47:31+00'
   capture_id: 1150415
   wayback_url: https://web.archive.org/web/20220705094731id_/https://magic.wizards.com/en/articles/archive/reconstructed/third-turn-standard-kills-2012-05-25
+- document_id: 8aejjewg
+  url: https://magic.wizards.com/en/articles/archive/feature/third-turn-standard-kills-2012-05-29
+  page_key: magic.wizards.com/en/articles/archive/feature/third-turn-standard-kills-2012-05-29
+  lang: en
+  template: drupal
+  captured_at: '2021-10-15 21:34:09+00'
+  capture_id: 686686
+  wayback_url: https://web.archive.org/web/20211015213409id_/https://magic.wizards.com/en/articles/archive/feature/third-turn-standard-kills-2012-05-29
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: 3wyce8k0
@@ -245,7 +253,7 @@ But what could it be *now* that pushes infect forward? What in *Avacyn Restored*
 Let's take a look at today's deck, submitted in by Robbi Ramirez.
 
 <section class="archive-deck" data-deck>
-<h2>Robbi Ramirez's Blue-Green Infect</h2>
+<a id="robbi_ramirezs_blue-green_infect"></a><h2>Robbi Ramirez's Blue-Green Infect</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -442,7 +450,7 @@ I talked about this above, but I wanted to put it down here again and reiterate 
 After reworking the original numbers and looking toward possible changes, that brings the final list to:
 
 <section class="archive-deck" data-deck>
-<h2>Turbo Poison</h2>
+<a id="turbo_poison"></a><h2>Turbo Poison</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -600,7 +608,7 @@ Against reanimator without a bunch of mana Elves, bring in Grafdigger's Cage ove
 As always, I received a lot of really exciting Standard decks. Here are some of my favorites I wasn't able to feature.
 
 <section class="archive-deck" data-deck>
-<h2>Lachlan Ward-Smith's Séance Combo</h2>
+<a id="lachlan_ward-smiths_sance_combo"></a><h2>Lachlan Ward-Smith's Séance Combo</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -656,7 +664,7 @@ As always, I received a lot of really exciting Standard decks. Here are some of 
 
 
 <section class="archive-deck" data-deck>
-<h2>Julo De Jesus's Naya Land Destruction</h2>
+<a id="julo_de_jesuss_naya_land_destruction"></a><h2>Julo De Jesus's Naya Land Destruction</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -721,7 +729,7 @@ As always, I received a lot of really exciting Standard decks. Here are some of 
 
 
 <section class="archive-deck" data-deck>
-<h2>Alexander Caruso's Jund</h2>
+<a id="alexander_carusos_jund"></a><h2>Alexander Caruso's Jund</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -793,7 +801,7 @@ As always, I received a lot of really exciting Standard decks. Here are some of 
 
 
 <section class="archive-deck" data-deck>
-<h2>Tadeus Martyn's Stonewalled</h2>
+<a id="tadeus_martyns_stonewalled"></a><h2>Tadeus Martyn's Stonewalled</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -860,7 +868,7 @@ As always, I received a lot of really exciting Standard decks. Here are some of 
 
 
 <section class="archive-deck" data-deck>
-<h2>Connor Goldstick's Forgemaster</h2>
+<a id="connor_goldsticks_forgemaster"></a><h2>Connor Goldstick's Forgemaster</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -929,7 +937,7 @@ As always, I received a lot of really exciting Standard decks. Here are some of 
 
 
 <section class="archive-deck" data-deck>
-<h2>Audrey's Red-Black Rising</h2>
+<a id="audreys_red-black_rising"></a><h2>Audrey's Red-Black Rising</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -990,7 +998,7 @@ As always, I received a lot of really exciting Standard decks. Here are some of 
 
 
 <section class="archive-deck" data-deck>
-<h2>Jeff Van Egmond's Big Red</h2>
+<a id="jeff_van_egmonds_big_red"></a><h2>Jeff Van Egmond's Big Red</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

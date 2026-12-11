@@ -49,6 +49,14 @@ sources:
   captured_at: '2014-02-17 19:51:02+00'
   capture_id: 383577
   wayback_url: https://web.archive.org/web/20140217195102id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1005
+- document_id: 3bj3x4n8
+  url: http://magic.wizards.com/en/articles/archive/feature/infect-delver-2012-06-29
+  page_key: magic.wizards.com/en/articles/archive/feature/infect-delver-2012-06-29
+  lang: en
+  template: drupal
+  captured_at: '2017-08-09 12:03:22+00'
+  capture_id: 634808
+  wayback_url: https://web.archive.org/web/20170809120322id_/http://magic.wizards.com/en/articles/archive/feature/infect-delver-2012-06-29
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: j2yp1fjj
@@ -103,7 +111,7 @@ On another note, it's been a fun nine-month run here on Daily Decks, but it's ti
 Thanks for all of the support and wish a warm welcome to Conley Woods!
 
 <section class="archive-deck" data-deck>
-<h2>Steven Krueger's Infect Delver</h2>
+<a id="steven_kruegers_infect_delver"></a><h2>Steven Krueger's Infect Delver</h2>
 <p class="archive-deck-subtitle">Standard – StarCityGames.com Open Series</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

@@ -59,6 +59,14 @@ sources:
   captured_at: '2017-09-06 15:13:50+00'
   capture_id: 1148172
   wayback_url: https://web.archive.org/web/20170906151350id_/http://magic.wizards.com/en/articles/archive/reconstructed/how-lose-friend-ten-turns-2012-05-14
+- document_id: dmfmamh1
+  url: https://magic.wizards.com/en/articles/archive/how-lose-friend-ten-turns-2012-05-15
+  page_key: magic.wizards.com/en/articles/archive/how-lose-friend-ten-turns-2012-05-15
+  lang: en
+  template: drupal
+  captured_at: '2021-10-26 21:59:01+00'
+  capture_id: 708461
+  wayback_url: https://web.archive.org/web/20211026215901id_/https://magic.wizards.com/en/articles/archive/how-lose-friend-ten-turns-2012-05-15
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: faxg0fnz
@@ -267,7 +275,7 @@ One word: *Turbo-Fog.*
 Here's the deck I'll be tweaking in this article, sent in by François Lebel:
 
 <section class="archive-deck" data-deck>
-<h2>François Lebel's Fog of War</h2>
+<a id="franois_lebels_fog_of_war"></a><h2>François Lebel's Fog of War</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -472,7 +480,7 @@ Jace, on the other hand, is just a one-of, but he serves as a way to speed up yo
 With those updates noted, here's the final decklist:
 
 <section class="archive-deck" data-deck>
-<h2>Atlas Shrugged</h2>
+<a id="atlas_shrugged"></a><h2>Atlas Shrugged</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -624,7 +632,7 @@ Against Reanimator, you just want to make sure nothing terrible like Jin-Gitaxia
 I received a crazy amount of decklists this week—I'm glad to hear all of you are so excited about Standard! Here are some of the coolest decklists that just missed being selected.
 
 <section class="archive-deck" data-deck>
-<h2>Luke Paulsen's Torpor Orb Combo</h2>
+<a id="luke_paulsens_torpor_orb_combo"></a><h2>Luke Paulsen's Torpor Orb Combo</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -669,7 +677,7 @@ I received a crazy amount of decklists this week—I'm glad to hear all of you a
 
 
 <section class="archive-deck" data-deck>
-<h2>Tim's Thrummingbird Midrange</h2>
+<a id="tims_thrummingbird_midrange"></a><h2>Tim's Thrummingbird Midrange</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -737,7 +745,7 @@ I received a crazy amount of decklists this week—I'm glad to hear all of you a
 
 
 <section class="archive-deck" data-deck>
-<h2>Brendan Hurst's Primal Surge</h2>
+<a id="brendan_hursts_primal_surge"></a><h2>Brendan Hurst's Primal Surge</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -789,7 +797,7 @@ I received a crazy amount of decklists this week—I'm glad to hear all of you a
 
 
 <section class="archive-deck" data-deck>
-<h2>Antônio Faillace's Griselbrand Combo</h2>
+<a id="antnio_faillaces_griselbrand_combo"></a><h2>Antônio Faillace's Griselbrand Combo</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -848,7 +856,7 @@ I received a crazy amount of decklists this week—I'm glad to hear all of you a
 </section>
 
 <section class="archive-deck" data-deck>
-<h2>Jack Goldsmith's Curse of Knowledge</h2>
+<a id="jack_goldsmiths_curse_of_knowledge"></a><h2>Jack Goldsmith's Curse of Knowledge</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -910,7 +918,7 @@ I received a crazy amount of decklists this week—I'm glad to hear all of you a
 
 
 <section class="archive-deck" data-deck>
-<h2>William Cole's Standard Storm</h2>
+<a id="william_coles_standard_storm"></a><h2>William Cole's Standard Storm</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -952,7 +960,7 @@ I received a crazy amount of decklists this week—I'm glad to hear all of you a
 
 
 <section class="archive-deck" data-deck>
-<h2>Jeff Van Egmond's Flicker Control</h2>
+<a id="jeff_van_egmonds_flicker_control"></a><h2>Jeff Van Egmond's Flicker Control</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1007,7 +1015,7 @@ I received a crazy amount of decklists this week—I'm glad to hear all of you a
 
 
 <section class="archive-deck" data-deck>
-<h2>Mahdi Fozi's Miracle Infect</h2>
+<a id="mahdi_fozis_miracle_infect"></a><h2>Mahdi Fozi's Miracle Infect</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

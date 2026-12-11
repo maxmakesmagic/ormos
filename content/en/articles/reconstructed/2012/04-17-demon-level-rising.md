@@ -59,6 +59,14 @@ sources:
   captured_at: '2021-10-20 19:35:39+00'
   capture_id: 1147734
   wayback_url: https://web.archive.org/web/20211020193539id_/https://magic.wizards.com/en/articles/archive/reconstructed/demon-level-rising-2012-04-16
+- document_id: qhpkv6en
+  url: https://magic.wizards.com/en/articles/archive/demon-level-rising-2012-04-17
+  page_key: magic.wizards.com/en/articles/archive/demon-level-rising-2012-04-17
+  lang: en
+  template: drupal
+  captured_at: '2022-05-25 17:28:49+00'
+  capture_id: 300759
+  wayback_url: https://web.archive.org/web/20220525172849id_/https://magic.wizards.com/en/articles/archive/demon-level-rising-2012-04-17
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: 098bzwzy
@@ -224,7 +232,7 @@ Last week, I asked for a black deck that didn't play too many creatures. After p
 Let's take a look at what we'll be working with today:
 
 <section class="archive-deck" data-deck>
-<h2>Erick Lavandier's Mono-Black Midrange</h2>
+<a id="erick_lavandiers_mono-black_midrange"></a><h2>Erick Lavandier's Mono-Black Midrange</h2>
 <p class="archive-deck-subtitle">Standard – Black Challenge</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -529,7 +537,7 @@ It's full of disruption for control decks, removal for beatdown decks, and four 
 That sideboard makes the final decklist look like this:
 
 <section class="archive-deck" data-deck>
-<h2>Demonic Rising Midrange</h2>
+<a id="demonic_rising_midrange"></a><h2>Demonic Rising Midrange</h2>
 <p class="archive-deck-subtitle">Standard – Black Challenge</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -653,7 +661,7 @@ Against Ramp, you don't want Cage—you just want extra discard. Cage is good ag
 Each week, several great decklists come in, but I can only review one of them. Here are some others that caught my eye, which you could try alongside Demonic Rising.
 
 <section class="archive-deck" data-deck>
-<h2>James Cullen's Proliferate Control</h2>
+<a id="james_cullens_proliferate_control"></a><h2>James Cullen's Proliferate Control</h2>
 <p class="archive-deck-subtitle">Standard – Black Challenge</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -711,7 +719,7 @@ Each week, several great decklists come in, but I can only review one of them. H
 
 
 <section class="archive-deck" data-deck>
-<h2>Aaron Eisenman's Mono-Black Control</h2>
+<a id="aaron_eisenmans_mono-black_control"></a><h2>Aaron Eisenman's Mono-Black Control</h2>
 <p class="archive-deck-subtitle">Standard – Black Challenge</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -765,7 +773,7 @@ Each week, several great decklists come in, but I can only review one of them. H
 
 
 <section class="archive-deck" data-deck>
-<h2>Jefferey Sweers's Black-Red-Blue Poison Control</h2>
+<a id="jefferey_sweerss_black-red-blue_poison_control"></a><h2>Jefferey Sweers's Black-Red-Blue Poison Control</h2>
 <p class="archive-deck-subtitle">Standard – Black Challenge</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -834,7 +842,7 @@ Each week, several great decklists come in, but I can only review one of them. H
 
 
 <section class="archive-deck" data-deck>
-<h2>Adam Carhart's Black-Green Discard</h2>
+<a id="adam_carharts_black-green_discard"></a><h2>Adam Carhart's Black-Green Discard</h2>
 <p class="archive-deck-subtitle">Standard – Black Challenge</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -885,7 +893,7 @@ Each week, several great decklists come in, but I can only review one of them. H
 
 
 <section class="archive-deck" data-deck>
-<h2>Justin McHugh's Black-Green Ramp</h2>
+<a id="justin_mchughs_black-green_ramp"></a><h2>Justin McHugh's Black-Green Ramp</h2>
 <p class="archive-deck-subtitle">Standard – Black Challenge</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -953,7 +961,7 @@ Each week, several great decklists come in, but I can only review one of them. H
 
 
 <section class="archive-deck" data-deck>
-<h2>Nathan Cassidy's The Morbid Elite</h2>
+<a id="nathan_cassidys_the_morbid_elite"></a><h2>Nathan Cassidy's The Morbid Elite</h2>
 <p class="archive-deck-subtitle">Standard – Black Challenge</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
