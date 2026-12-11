@@ -66,6 +66,14 @@ sources:
   captured_at: '2008-04-28 07:45:17+00'
   capture_id: 2015932
   wayback_url: https://web.archive.org/web/20080428074517id_/http://www.wizards.com/default.asp?x=mtgcom/feature/273/copy
+- document_id: w8egd8nk
+  url: https://magic.wizards.com/en/articles/archive/countdown-3-2005-07-11
+  page_key: magic.wizards.com/en/articles/archive/countdown-3-2005-07-11
+  lang: en
+  template: drupal
+  captured_at: '2021-05-03 17:25:12+00'
+  capture_id: 260428
+  wayback_url: https://web.archive.org/web/20210503172512id_/https://magic.wizards.com/en/articles/archive/countdown-3-2005-07-11
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: z45xvqyc

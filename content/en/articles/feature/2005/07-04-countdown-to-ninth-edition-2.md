@@ -58,6 +58,14 @@ sources:
   captured_at: '2008-05-01 12:36:26+00'
   capture_id: 2015912
   wayback_url: https://web.archive.org/web/20080501123626id_/http://www.wizards.com/default.asp?x=mtgcom/feature/272
+- document_id: rjxazas2
+  url: https://magic.wizards.com/en/articles/archive/countdown-2-2005-07-04
+  page_key: magic.wizards.com/en/articles/archive/countdown-2-2005-07-04
+  lang: en
+  template: drupal
+  captured_at: '2021-10-22 22:41:53+00'
+  capture_id: 258458
+  wayback_url: https://web.archive.org/web/20211022224153id_/https://magic.wizards.com/en/articles/archive/countdown-2-2005-07-04
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: pqpp2wwn
