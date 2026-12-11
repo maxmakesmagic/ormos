@@ -50,6 +50,22 @@ sources:
   captured_at: '2014-04-12 09:41:25+00'
   capture_id: 344154
   wayback_url: https://web.archive.org/web/20140412094125id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1416
+- document_id: qechp4qq
+  url: https://magic.wizards.com/en/articles/archive/daily-deck/perplexing-chimera-2014-01-30
+  page_key: magic.wizards.com/en/articles/archive/daily-deck/perplexing-chimera-2014-01-30
+  lang: en
+  template: drupal
+  captured_at: '2022-07-03 00:29:20+00'
+  capture_id: 280058
+  wayback_url: https://web.archive.org/web/20220703002920id_/https://magic.wizards.com/en/articles/archive/daily-deck/perplexing-chimera-2014-01-30
+- document_id: qechp4qq
+  url: https://magic.wizards.com/en/articles/archive/daily-deck/perplexing-chimera-2014-01-23
+  page_key: magic.wizards.com/en/articles/archive/daily-deck/perplexing-chimera-2014-01-23
+  lang: en
+  template: drupal
+  captured_at: '2021-10-19 21:51:44+00'
+  capture_id: 280057
+  wayback_url: https://web.archive.org/web/20211019215144id_/https://magic.wizards.com/en/articles/archive/daily-deck/perplexing-chimera-2014-01-23
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: gjw6tdf5

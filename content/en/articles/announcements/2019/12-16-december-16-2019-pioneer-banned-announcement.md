@@ -49,6 +49,62 @@ sources:
   captured_at: '2024-05-18 02:26:25+00'
   capture_id: 129662
   wayback_url: https://web.archive.org/web/20240518022625id_/https://magic.wizards.com/en/news/announcements/december-16-2019-pioneer-banned-announcement
+- document_id: 14ze49ks
+  url: https://magic.wizards.com/en/articles/archive/news/december-16-2019-pioneer-banned-announcement?gegegegv
+  page_key: magic.wizards.com/en/articles/archive/news/december-16-2019-pioneer-banned-announcement?gegegegv
+  lang: en
+  template: drupal
+  captured_at: '2022-09-25 19:03:57+00'
+  capture_id: 1095711
+  wayback_url: https://web.archive.org/web/20220925190357id_/https://magic.wizards.com/en/articles/archive/news/december-16-2019-pioneer-banned-announcement?gegegegv
+- document_id: 14ze49ks
+  url: https://magic.wizards.com/en/articles/archive/news/december-16-2019-pioneer-banned-announcement/
+  page_key: magic.wizards.com/en/articles/archive/news/december-16-2019-pioneer-banned-announcement/
+  lang: en
+  template: drupal
+  captured_at: '2020-11-12 04:21:21+00'
+  capture_id: 1095650
+  wayback_url: https://web.archive.org/web/20201112042121id_/https://magic.wizards.com/en/articles/archive/news/december-16-2019-pioneer-banned-announcement/
+- document_id: 14ze49ks
+  url: https://magic.wizards.com/en/articles/archive/news/december-16-2019-pioneer-banned-announcement
+  page_key: magic.wizards.com/en/articles/archive/news/december-16-2019-pioneer-banned-announcement
+  lang: en
+  template: drupal
+  captured_at: '2022-01-19 11:23:58+00'
+  capture_id: 1095660
+  wayback_url: https://web.archive.org/web/20220119112358id_/https://magic.wizards.com/en/articles/archive/news/december-16-2019-pioneer-banned-announcement
+- document_id: 14ze49ks
+  url: https://magic.wizards.com/en/articles/archive/news/december-16-2019-pioneer-banned-announcement?&partner=CardsRealm&medium=cardsrealm&utm_source=CardsRealm&utm_medium=affiliate&utm_campaign=CardsRealm
+  page_key: magic.wizards.com/en/articles/archive/news/december-16-2019-pioneer-banned-announcement?medium=cardsrealm&partner=CardsRealm
+  lang: en
+  template: drupal
+  captured_at: '2021-07-25 07:10:53+00'
+  capture_id: 1095704
+  wayback_url: https://web.archive.org/web/20210725071053id_/https://magic.wizards.com/en/articles/archive/news/december-16-2019-pioneer-banned-announcement?&partner=CardsRealm&medium=cardsrealm&utm_source=CardsRealm&utm_medium=affiliate&utm_campaign=CardsRealm
+- document_id: 14ze49ks
+  url: https://magic.wizards.com/en/articles/archive/news/december-16-2019-pioneer-banned-announcement?a
+  page_key: magic.wizards.com/en/articles/archive/news/december-16-2019-pioneer-banned-announcement?a
+  lang: en
+  template: drupal
+  captured_at: '2022-05-21 04:00:05+00'
+  capture_id: 1095706
+  wayback_url: https://web.archive.org/web/20220521040005id_/https://magic.wizards.com/en/articles/archive/news/december-16-2019-pioneer-banned-announcement?a
+- document_id: 14ze49ks
+  url: https://magic.wizards.com/en/articles/archive/news/december-16-2019-pioneer-banned-announcement?nn
+  page_key: magic.wizards.com/en/articles/archive/news/december-16-2019-pioneer-banned-announcement?nn
+  lang: en
+  template: drupal
+  captured_at: '2022-01-22 16:14:05+00'
+  capture_id: 1095716
+  wayback_url: https://web.archive.org/web/20220122161405id_/https://magic.wizards.com/en/articles/archive/news/december-16-2019-pioneer-banned-announcement?nn
+- document_id: 14ze49ks
+  url: https://magic.wizards.com/en/articles/archive/news/december-16-2019-pioneer-banned-announcement/?whatever=thingamajig
+  page_key: magic.wizards.com/en/articles/archive/news/december-16-2019-pioneer-banned-announcement/?whatever=thingamajig
+  lang: en
+  template: drupal
+  captured_at: '2021-06-29 18:38:36+00'
+  capture_id: 1095718
+  wayback_url: https://web.archive.org/web/20210629183836id_/https://magic.wizards.com/en/articles/archive/news/december-16-2019-pioneer-banned-announcement/?whatever=thingamajig
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 8vnetzcb

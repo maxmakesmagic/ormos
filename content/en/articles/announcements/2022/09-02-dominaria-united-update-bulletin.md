@@ -49,6 +49,22 @@ sources:
   captured_at: '2024-05-18 01:33:59+00'
   capture_id: 129782
   wayback_url: https://web.archive.org/web/20240518013359id_/https://magic.wizards.com/en/news/announcements/dominaria-united-update-bulletin-2022-09-02
+- document_id: k1tsfr1y
+  url: https://magic.wizards.com/en/articles/archive/news/dominaria-united-update-bulletin-2022-09-02
+  page_key: magic.wizards.com/en/articles/archive/news/dominaria-united-update-bulletin-2022-09-02
+  lang: en
+  template: drupal
+  captured_at: '2022-10-01 09:58:57+00'
+  capture_id: 1096189
+  wayback_url: https://web.archive.org/web/20221001095857id_/https://magic.wizards.com/en/articles/archive/news/dominaria-united-update-bulletin-2022-09-02
+- document_id: k1tsfr1y
+  url: https://magic.wizards.com//en/articles/archive/news/dominaria-united-update-bulletin-2022-09-02
+  page_key: magic.wizards.com//en/articles/archive/news/dominaria-united-update-bulletin-2022-09-02
+  lang: en
+  template: drupal
+  captured_at: '2022-09-03 09:32:40+00'
+  capture_id: 1096185
+  wayback_url: https://web.archive.org/web/20220903093240id_/https://magic.wizards.com//en/articles/archive/news/dominaria-united-update-bulletin-2022-09-02
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 00nx18v0

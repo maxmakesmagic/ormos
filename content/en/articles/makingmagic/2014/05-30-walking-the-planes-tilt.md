@@ -50,6 +50,14 @@ sources:
   captured_at: '2022-09-29 20:36:41+00'
   capture_id: 935276
   wayback_url: https://web.archive.org/web/20220929203641id_/https://magic.wizards.com/en/articles/archive/making-magic/walking-planes-tilt-2014-05-30
+- document_id: w4f3a5w2
+  url: https://magic.wizards.com/en/articles/archive/walking-planes/walking-planes-tilt-2014-05-30
+  page_key: magic.wizards.com/en/articles/archive/walking-planes/walking-planes-tilt-2014-05-30
+  lang: en
+  template: drupal
+  captured_at: '2022-01-20 15:10:15+00'
+  capture_id: 1229095
+  wayback_url: https://web.archive.org/web/20220120151015id_/https://magic.wizards.com/en/articles/archive/walking-planes/walking-planes-tilt-2014-05-30
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: j1bw182e

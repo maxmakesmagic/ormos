@@ -69,6 +69,14 @@ sources:
   captured_at: '2022-10-06 17:19:44+00'
   capture_id: 721242
   wayback_url: https://web.archive.org/web/20221006171944id_/https://magic.wizards.com/en/articles/archive/latest-developments/duels-and-dark-realms-2012-06-15
+- document_id: 62f2x1v4
+  url: https://magic.wizards.com/en/articles/archive/duels-and-dark-realms-2014-02-13
+  page_key: magic.wizards.com/en/articles/archive/duels-and-dark-realms-2014-02-13
+  lang: en
+  template: drupal
+  captured_at: '2022-06-30 10:34:09+00'
+  capture_id: 302707
+  wayback_url: https://web.archive.org/web/20220630103409id_/https://magic.wizards.com/en/articles/archive/duels-and-dark-realms-2014-02-13
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: 68egd0eh
@@ -175,34 +183,40 @@ Here's the list. I have no idea how many of these cards have been spoiled yet. S
 <h2>139310 Zombie</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
-<h3>Main deck (46)</h3>
+<h3>Main deck (60)</h3>
 <div class="archive-deck-groups">
 <div class="archive-deck-group">
-<h4>Creature (10)</h4>
+<h4>Creature (17)</h4>
 <ul>
-<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiliana%5D+%5BSpecter%5D">Liliana's Specter</a></li>
-<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarpath%5D+%5BGhoul%5D">Warpath Ghoul</a></li>
 <li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlister%5D+%5BBeetle%5D">Blister Beetle</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodhunter%5D+%5BBat%5D">Bloodhunter Bat</a></li>
 <li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFume%5D+%5BSpitter%5D">Fume Spitter</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiliana%5D+%5BShade%5D">Liliana's Shade</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiliana%5D+%5BSpecter%5D">Liliana's Specter</a></li>
 <li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRune-Scarred%5D+%5BDemon%5D">Rune-Scarred Demon</a></li>
 <li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampire%5D+%5BNighthawk%5D">Vampire Nighthawk</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVeilborn%5D+%5BGhoul%5D">Veilborn Ghoul</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarpath%5D+%5BGhoul%5D">Warpath Ghoul</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BXathrid%5D+%5BGorgon%5D">Xathrid Gorgon</a></li>
 </ul>
 </div>
 <div class="archive-deck-group">
 <h4>Sorcery (6)</h4>
 <ul>
-<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSign%5D+%5Bin%5D+%5BBlood%5D">Sign in Blood</a></li>
 <li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorrupt%5D">Corrupt</a></li>
-<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRise%5D+%5Bfrom%5D+%5Bthe%5D+%5BGrave%5D">Rise from the Grave</a></li>
-<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMire%5D+%5BToll%5D">Mire's Toll</a></li>
 <li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInnocent%5D+%5BBlood%5D">Innocent Blood</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMire%5D+%5BToll%5D">Mire's Toll</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRise%5D+%5Bfrom%5D+%5Bthe%5D+%5BGrave%5D">Rise from the Grave</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSign%5D+%5Bin%5D+%5BBlood%5D">Sign in Blood</a></li>
 </ul>
 </div>
 <div class="archive-deck-group">
-<h4>Instant (2)</h4>
+<h4>Instant (7)</h4>
 <ul>
-<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTendrils%5D+%5Bof%5D+%5BCorruption%5D">Tendrils of Corruption</a></li>
 <li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLast%5D+%5BKiss%5D">Last Kiss</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurder%5D">Murder</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPublic%5D+%5BExecution%5D">Public Execution</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTendrils%5D+%5Bof%5D+%5BCorruption%5D">Tendrils of Corruption</a></li>
 </ul>
 </div>
 <div class="archive-deck-group">
@@ -212,8 +226,9 @@ Here's the list. I have no idea how many of these cards have been spoiled yet. S
 </ul>
 </div>
 <div class="archive-deck-group">
-<h4>Enchantment (1)</h4>
+<h4>Enchantment (3)</h4>
 <ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrippling%5D+%5BBlight%5D">Crippling Blight</a></li>
 <li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderworld%5D+%5BDreams%5D">Underworld Dreams</a></li>
 </ul>
 </div>

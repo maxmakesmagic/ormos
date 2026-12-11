@@ -50,6 +50,14 @@ sources:
   captured_at: '2018-08-09 01:31:42+00'
   capture_id: 646861
   wayback_url: https://web.archive.org/web/20180809013142id_/https://magic.wizards.com/en/articles/archive/feature/midrange-archetype-2007-03-26
+- document_id: vwwm2q41
+  url: http://magic.wizards.com/en/articles/archive/midrange-archetype-2007-03-26
+  page_key: magic.wizards.com/en/articles/archive/midrange-archetype-2007-03-26
+  lang: en
+  template: drupal
+  captured_at: '2017-08-18 21:53:25+00'
+  capture_id: 941695
+  wayback_url: https://web.archive.org/web/20170818215325id_/http://magic.wizards.com/en/articles/archive/midrange-archetype-2007-03-26
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: b3vndhvb

@@ -58,6 +58,14 @@ sources:
   captured_at: '2013-07-01 03:56:02+00'
   capture_id: 618201
   wayback_url: https://web.archive.org/web/20130701035602id_/https://www.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/ld/184
+- document_id: ajex06xa
+  url: https://magic.wizards.com/en/articles/archive/latest-developments/sculpting-flow-and-2012-03-02
+  page_key: magic.wizards.com/en/articles/archive/latest-developments/sculpting-flow-and-2012-03-02
+  lang: en
+  template: drupal
+  captured_at: '2022-10-07 13:55:59+00'
+  capture_id: 731494
+  wayback_url: https://web.archive.org/web/20221007135559id_/https://magic.wizards.com/en/articles/archive/latest-developments/sculpting-flow-and-2012-03-02
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 23qd05nq
@@ -79,7 +87,7 @@ Often here at DailyMTG.com, we talk about the process of making **Magic**. But w
 
 Game designer.
 
-![ld184_rich.jpg](http://archive.wizards.com/mtg/images/daily/ld/ld184_rich.jpg)  
+![ld184_rich.jpg](https://i.ormos.uk/75/ea/75ea2ed940fb3614ccfbd236b1e6a0a32d0526b3c7ccdc88ed5cec33a20e2eab.jpg)  
 
 We've come a long way from sixteen-pixel spaceships and line-dancing aliens. Nowadays, the principles of game design are being applied to fields as diverse as policy analysis, applied biochemistry, developmental psychology, and education. In other words, the volume of information out there about game design is proliferating at an incredible rate. And we in Ramp;D do our best to keep our fingers on the pulse.
 
@@ -95,7 +103,7 @@ Before I dive into each of those experiences, though, I want to examine this not
 
 Everyone has to agree, though, that people play games for *some* reason. After all, one of the defining attributes of any game is that it is, in a some sense, voluntary work. There is almost always a problem to resolve. Almost always, the resolution of that problem requires some kind of directed engagement?or at least the *illusion* of directed engagement, which is sometimes even more powerful. And coming up with the right way go about that engagement almost always requires effort. It is not at all easy to propel a ball in a high arc through a hoop ten feet off the ground, or to lob a grenade across the map into a sniper den while evading a hailstorm of gunfire, or to reduce an opponent from 20 life-points to 0 by (a) selecting sixty cards from a library of thousands and thousands to form a deck and then (b) memorizing hundreds of arcane rules that tell you how to deploy those cards.
 
-![](http://archive.wizards.com/mtg/images/daily/ld/ld184_jace.jpg)
+![](https://i.ormos.uk/3f/ab/3fab98c3e069030ba88ae8c95aca4854c69de5329e50cbde5b2adb2c75d6cef7.jpg)
 
 [Jace, Memory Adept](https://web.archive.org/web/20120302000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+Memory+Adept)| Art by [D. Alexander Gregory](https://web.archive.org/web/20120302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22D.+Alexander+Gregory%22%5D)
 
@@ -115,13 +123,13 @@ Most of the time, people don't talk about games using overly wrought language of
 
 It turns out that you can design "play" along something called an *engagement curve*, which basically means that (as a game designer) you present challenges to people in roughly the order they're equipped to handle them. In the moments where the challenges we face match up almost exactly with our ability to overcome them, we can be said to be in *flow*.
 
-![](http://archive.wizards.com/mtg/images/daily/ld/ld184_mih.jpg)
+![](https://i.ormos.uk/84/8b/848b9dae99856bcd99c1d78fc31308eb639e1d6d1a5d2f842a6ede3f6d76f389.jpg)
 
 The flow experience is one of the most universally euphoric experiences human beings enjoy. The psychologist [Mihaly Csikszentmihalyi](http://en.wikipedia.org/wiki/Mihaly_Csikszentmihalyi) defines it as "the satisfying, exhilarating feeling of creative accomplishment and heightened functioning." In fact, he dedicated almost a decade of his life to researching flow. Where can we find it? Why do we enjoy it so much? And what are the secrets to getting more of it?
 
 Csikszentmihalyi found that central to the flow experience were three factors: clear goals, rigidly defined rules of engagement, and the potential for measured improvement in the context of those goals and rules.
 
-![](http://archive.wizards.com/mtg/images/daily/ld/ld184_hive.jpg)
+![](https://i.ormos.uk/a1/53/a153e30f27dfd5a795817d988a22a0ce1457ba2668f23794066ef475212fbd66.jpg)
 
 [Hive Mind](https://web.archive.org/web/20120302000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hive+Mind)| Art by [Steve Argyle](https://web.archive.org/web/20120302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Steve+Argyle%22%5D)
 
@@ -137,7 +145,7 @@ According to [Dr. McGonigal](http://en.wikipedia.org/wiki/Jane_McGonigal), *fier
 
 The harder the challenge, the more severe the payoff. We love, after all, to confirm our own narratives of exceptionalism. But the obstacles we overcome must feel genuine. If I've just taught someone **Magic**, something is wrong with me if I just relish the opportunity to bash in that player's face by playing every match like it's the finals of the Pro Tour. On the other hand, a masterfully sculpted game like the recent [Kibler-Finkel semifinals](https://web.archive.org/web/20120302000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdka12/sf_2) feels like a well-choreographed dance, and the moments where we win such games feel viscerally like they mean something. The root of that meaning is the fiero impulse, which inspires optimism by evincing mastery?and mastery helps us feel capable of meeting the most intense challenges of our lives.
 
-![](http://archive.wizards.com/mtg/images/daily/ld/ld184_master.jpg)
+![](https://i.ormos.uk/dc/63/dc63603c5b2b61fe058a1684fbe077f86ece5d3710dbd867a10ca19aa40c3d17.jpg)
 
 [Presence of the Master](https://web.archive.org/web/20120302000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Presence+of+the+Master)| Art by [Ciruelo](https://web.archive.org/web/20120302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Ciruelo%22%5D)
 
@@ -153,7 +161,7 @@ As mentioned before, flow depends upon three things: goals, rules, and improveme
 
 In terms of goals, then, it's clear that **Magic** succeeds. At its most basic level, you need to accomplish one thing: reduce the opponent's life total from 20 to 0. That's it. Now, the game provides you an endless potential of ways you can do that, but the goal remains very clear. Eventually, as you play more and more, your goals evolve. You learn you can run opponents out of cards or poison them ten times. You learn about card advantage, and how it's a goal in and of itself, and you start to keep a count of who is up by how many cards at any given time. You learn about the mana curve, and develop yet another goal of deploying a threat on every turn of the game. The goals emerge in proportion to the extent of your understanding of the game.
 
-![](http://archive.wizards.com/mtg/images/daily/ld/ld184_inc.jpg)
+![](https://i.ormos.uk/41/ce/41ce4e222f7ad4a7ea53599175b9766428252957f92d3868568874ad5feb310e.jpg)
 
 [Increasing Ambition](https://web.archive.org/web/20120302000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Increasing+Ambition)| Art by [Volkan Baga](https://web.archive.org/web/20120302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Volkan+Baga%22%5D)
 
@@ -163,7 +171,7 @@ That last example alludes, finally, to the need to improve. Yet again, on a very
 
 *Fiero* moments are harder to quantify. McGonigal describes it as "a craving for challenges we can overcome, battles we can win, and dangers we can vanquish." Obviously, every time an opponent summons a [Craw Wurm](https://web.archive.org/web/20120302000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Craw+Wurm), it's a little mini-quest to embark upon. And the entire framework of a game of **Magic** is constructed as an embedded series of battles, strings of small victories that culminate in a conquest.
 
-![](http://archive.wizards.com/mtg/images/daily/ld/ld184_pledge.jpg)
+![](https://i.ormos.uk/f7/7e/f77e30149d02cd57f40d4969197bd02ff0a80033df81aa8592c410de0e153860.jpg)
 
 [Conqueror's Pledge](https://web.archive.org/web/20120302000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Conqueror%27s+Pledge) Art by [Kev Walker](https://web.archive.org/web/20120302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Kev+Walker%22%5D)
 

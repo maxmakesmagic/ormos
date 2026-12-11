@@ -50,6 +50,14 @@ sources:
   captured_at: '2021-10-24 02:48:59+00'
   capture_id: 789507
   wayback_url: https://web.archive.org/web/20211024024859id_/https://magic.wizards.com/en/articles/archive/magic-online/magic-online-2010-release-schedule-2009-11-23
+- document_id: av0fghmn
+  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/other/112309a
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/other/112309a
+  lang: en
+  template: aspx
+  captured_at: '2012-03-01 02:09:28+00'
+  capture_id: 666908
+  wayback_url: https://web.archive.org/web/20120301020928id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/other/112309a
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: p016c12k

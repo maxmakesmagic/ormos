@@ -58,6 +58,14 @@ sources:
   captured_at: '2004-09-26 16:48:28+00'
   capture_id: 2023758
   wayback_url: https://web.archive.org/web/20040926164828id_/http://www.wizards.com/default.asp?x=mtgcom/feature/91,,es,0
+- document_id: jxxc5ad7
+  url: https://magic.wizards.com/en/articles/archive/feature/preparing-2002-09-23
+  page_key: magic.wizards.com/en/articles/archive/feature/preparing-2002-09-23
+  lang: en
+  template: drupal
+  captured_at: '2021-10-28 21:17:39+00'
+  capture_id: 657088
+  wayback_url: https://web.archive.org/web/20211028211739id_/https://magic.wizards.com/en/articles/archive/feature/preparing-2002-09-23
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: py01tq0h

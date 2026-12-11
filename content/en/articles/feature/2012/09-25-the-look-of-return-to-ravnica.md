@@ -66,6 +66,22 @@ sources:
   captured_at: '2013-07-06 05:50:38+00'
   capture_id: 592450
   wayback_url: https://web.archive.org/web/20130706055038id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/214a
+- document_id: exxnrr5w
+  url: https://magic.wizards.com/en/news/feature/look-2012-09-25
+  page_key: magic.wizards.com/en/news/feature/look-2012-09-25
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 03:50:36+00'
+  capture_id: 186973
+  wayback_url: https://web.archive.org/web/20240518035036id_/https://magic.wizards.com/en/news/feature/look-2012-09-25
+- document_id: exxnrr5w
+  url: https://magic.wizards.com/en/articles/archive/feature/look-2012-09-25
+  page_key: magic.wizards.com/en/articles/archive/feature/look-2012-09-25
+  lang: en
+  template: drupal
+  captured_at: '2022-07-04 20:52:25+00'
+  capture_id: 640759
+  wayback_url: https://web.archive.org/web/20220704205225id_/https://magic.wizards.com/en/articles/archive/feature/look-2012-09-25
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: gsy2amwx

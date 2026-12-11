@@ -42,6 +42,22 @@ sources:
   captured_at: '2021-10-24 15:05:04+00'
   capture_id: 778593
   wayback_url: https://web.archive.org/web/20211024150504id_/https://magic.wizards.com/en/articles/archive/magic-online-announcements-august-28-2014-client-stability-update-2014-08-28
+- document_id: kys52h50
+  url: https://magic.wizards.com/en/node
+  page_key: magic.wizards.com/en/node
+  lang: en
+  template: drupal
+  captured_at: '2021-12-09 15:18:46+00'
+  capture_id: 2476393
+  wayback_url: https://web.archive.org/web/20211209151846id_/https://magic.wizards.com/en/node
+- document_id: kys52h50
+  url: https://magic.wizards.com/en/node/
+  page_key: magic.wizards.com/en/node/
+  lang: en
+  template: drupal
+  captured_at: '2021-04-30 19:09:59+00'
+  capture_id: 2476391
+  wayback_url: https://web.archive.org/web/20210430190959id_/https://magic.wizards.com/en/node/
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: ww32dhw4

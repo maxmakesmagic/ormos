@@ -59,6 +59,14 @@ sources:
   captured_at: '2013-06-26 22:14:24+00'
   capture_id: 594631
   wayback_url: https://web.archive.org/web/20130626221424id_/https://www.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/feature/237c
+- document_id: cyr83vv6
+  url: https://magic.wizards.com/en/news/making-magic/magic-online-program-update-2012-mocs-champs-gp-trials-promo-codes-and
+  page_key: magic.wizards.com/en/news/making-magic/magic-online-program-update-2012-mocs-champs-gp-trials-promo-codes-and
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 03:47:35+00'
+  capture_id: 222833
+  wayback_url: https://web.archive.org/web/20240518034735id_/https://magic.wizards.com/en/news/making-magic/magic-online-program-update-2012-mocs-champs-gp-trials-promo-codes-and
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: sy7t9cwr

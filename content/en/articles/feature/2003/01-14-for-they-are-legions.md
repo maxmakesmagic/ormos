@@ -58,6 +58,14 @@ sources:
   captured_at: '2005-03-18 21:41:00+00'
   capture_id: 2007132
   wayback_url: https://web.archive.org/web/20050318214100id_/http://www.wizards.com/default.asp?x=mtgcom/feature/120,0
+- document_id: v9f5yass
+  url: https://magic.wizards.com/en/articles/archive/feature/they-are-2003-01-14
+  page_key: magic.wizards.com/en/articles/archive/feature/they-are-2003-01-14
+  lang: en
+  template: drupal
+  captured_at: '2022-05-26 05:11:32+00'
+  capture_id: 686659
+  wayback_url: https://web.archive.org/web/20220526051132id_/https://magic.wizards.com/en/articles/archive/feature/they-are-2003-01-14
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 47cd7nad
