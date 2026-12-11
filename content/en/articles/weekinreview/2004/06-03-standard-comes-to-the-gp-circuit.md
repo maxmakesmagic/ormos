@@ -50,6 +50,14 @@ sources:
   captured_at: '2005-03-01 01:38:31+00'
   capture_id: 1931919
   wayback_url: https://web.archive.org/web/20050301013831id_/http://www.wizards.com/default.asp?x=mtgcom/daily/ash17
+- document_id: ch4z5ppp
+  url: https://magic.wizards.com/en/articles/archive/feature/standard-comes-gp-circuit-2004-06-03
+  page_key: magic.wizards.com/en/articles/archive/feature/standard-comes-gp-circuit-2004-06-03
+  lang: en
+  template: drupal
+  captured_at: '2022-05-26 14:20:17+00'
+  capture_id: 682135
+  wayback_url: https://web.archive.org/web/20220526142017id_/https://magic.wizards.com/en/articles/archive/feature/standard-comes-gp-circuit-2004-06-03
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: nkrpwxr2
@@ -586,7 +594,7 @@ Interestingly, the best deck of the format may very well be Goblin Bidding. Alth
 In fact, some Goblin decks have traded in their Skullclamps even before the banning was announced. Italy's Stefano Fiore made the top 8 of GP Brussels this weekend with the following build:
 
 <section class="archive-deck" data-deck>
-<h2>Stefano Fiore</h2>
+<a id="stefano_fiore"></a><h2>Stefano Fiore</h2>
 <p class="archive-deck-subtitle">Goblins</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -650,7 +658,7 @@ It is not often that Grand Prix events are played in the Standard format. One su
 Goblins were the second most popular deck. and they dominated the field, placing four decks full of little red men into the top 8. Interestingly, *none* of the top 8 Goblin decks used Patriarch's Bidding. It was the two Affinity decks that battled their way into the top 8 that met in the finals however, reasserting that archetype's dominance. In a surprise twist, the overwhelming favorite Kai Budde was defeated in the finals by another German player, Tobias Henke. 
 
 <section class="archive-deck" data-deck>
-<h2>Tobias Henke</h2>
+<a id="tobias_henke"></a><h2>Tobias Henke</h2>
 <p class="archive-deck-subtitle">Affinity</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -710,7 +718,7 @@ Henke's even faster than average version of Affinity certainly got its draws aga
 The big story of this tournament was that of German amateur Johannes Mitsios. Mitsios played a highly unorthodox version of Blue-White control and managed to go undefeated through most of the tournament. Beginning the event with just one bye, he entered the top 8 as first seed, losing only one of his fourteen matches (to a mono-red control deck). 
 
 <section class="archive-deck" data-deck>
-<h2>Johannes Mitsios</h2>
+<a id="johannes_mitsios"></a><h2>Johannes Mitsios</h2>
 <p class="archive-deck-subtitle">UW control</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

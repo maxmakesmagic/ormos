@@ -58,6 +58,14 @@ sources:
   captured_at: '2005-04-04 17:43:09+00'
   capture_id: 1932236
   wayback_url: https://web.archive.org/web/20050404174309id_/http://www.wizards.com/default.asp?x=mtgcom/daily/ash21,,pt
+- document_id: j21anbzs
+  url: https://magic.wizards.com/en/articles/archive/feature/new-constructed-2004-07-01
+  page_key: magic.wizards.com/en/articles/archive/feature/new-constructed-2004-07-01
+  lang: en
+  template: drupal
+  captured_at: '2021-05-03 04:31:56+00'
+  capture_id: 649626
+  wayback_url: https://web.archive.org/web/20210503043156id_/https://magic.wizards.com/en/articles/archive/feature/new-constructed-2004-07-01
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: cwjqkchx
@@ -1074,7 +1082,7 @@ The [England National Championship](/en/events/2004/ennat04/live-coverage-of-200
 Affinity may be here to stay, but so are its rivals. John Ormerod won the tournament with a Tooth and Nail build very similar to the versions that showed up in Japan and elsewhere prior to players discovering the Elf and Nail variant. Ormerod did not use a single *Fifth Dawn* card but his deck did consider the metagame changes. For example, four Mindslavers are there to help combat the new popular archetypes – blue-white control and Ironworks.
 
 <section class="archive-deck" data-deck>
-<h2>John Ormerod</h2>
+<a id="john_ormerod"></a><h2>John Ormerod</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -1135,7 +1143,7 @@ Affinity may be here to stay, but so are its rivals. John Ormerod won the tourna
 Speaking of Blue-White control, this archetype is back with a vengeance. It was one of the more popular decks at the tournament and two copies of it made top 8. It remains to be seen whether this archetype is one of the best in the current metagame, or was simply a popular default among players who did not know exactly what to expect from the new cards. The most interesting control deck in top 8 was not Blue-White however. It was a Blue-Red Obliterate-Darksteel Gargoyle build navigated by Neil Rigby. Also of note is the lack of any Ironworks decks in the top 8, though a number of them were played in the tournament.
 
 <section class="archive-deck" data-deck>
-<h2>Neil Rigby</h2>
+<a id="neil_rigby"></a><h2>Neil Rigby</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -1192,7 +1200,7 @@ This deck is sporting twelve counterspells – the highest concentration of this
 Ormerod's name may not be as familiar to many of the newer players, but the pros know him as one of the best deck builders in the world. Ormerod, Warren Marsh, Ben Ronaldson and Tony Dobson first made a name for themselves when they developed a highly innovative Cocoa Pebbles deck for Pro Tour: Chicago '99. 
 
 <section class="archive-deck" data-deck>
-<h2>Cocoa Pebbles</h2>
+<a id="cocoa_pebbles"></a><h2>Cocoa Pebbles</h2>
 <p class="archive-deck-subtitle">Pro Tour: Chicago '99</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1269,7 +1277,7 @@ What I really want to talk about, however, is the deck that took second place.
 Italy's Matteo Cirigliano may have broken the format. He built a deck that is completely different from anything else I've seen in this format, a deck that looks deceptively simple, but a deck that seems to just dominate the format. He went undefeated through eleven rounds of Swiss (he had 2 byes) and intentionally drew in the final round, entering top 8 as first seed, and only mana problems kept him from winning in the finals (he already won the same matchup in the swiss rounds). 
 
 <section class="archive-deck" data-deck>
-<h2>Matteo Cirigliano</h2>
+<a id="matteo_cirigliano"></a><h2>Matteo Cirigliano</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -1327,7 +1335,7 @@ Although not as interesting strategically due to their Nationals taking place be
 The most interesting thing about this tournament was a total lack of Skullclamps in the top 8! Finalist Elton M . Fior explains: “The field generated so much hate against the top decks, that not a single Affinity or Goblins made it through. Nick Ng, for example, opened the first day 6-0, but wasn't able to go better than 2-4 playing Affinity and was out of the top 8.” Instead, the top 8 was comprised of 3 red control decks, 2 GW control decks, 2 UW control decks and one Urzatron Elf and Nail.
 
 <section class="archive-deck" data-deck>
-<h2>Osvaldo Barbosa</h2>
+<a id="osvaldo_barbosa"></a><h2>Osvaldo Barbosa</h2>
 <p class="archive-deck-subtitle">Brazil National Championship - 1st</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1390,7 +1398,7 @@ The most interesting thing about this tournament was a total lack of Skullclamps
 
 
 <section class="archive-deck" data-deck>
-<h2>Elton M Fior</h2>
+<a id="elton_m_fior"></a><h2>Elton M Fior</h2>
 <p class="archive-deck-subtitle">Brazil National Championship - 2nd</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1451,7 +1459,7 @@ Special thanks to Elton M. Fior for providing most of this information, and cong
 Like in Brazil, the popular decks had a tough time winning in Argentina. There were no Goblins or Affinity in the top 8 there either, and only two of the decks featured Skullclamp. The national team consists of champion Mauro Kina, Lucas Ramirez and Matias Bollati. Kina apparently won with a U/W Proteus Staff deck, defeating Ponza in the finals. Bollati made the team with U/W Control. 
 
 <section class="archive-deck" data-deck>
-<h2>Mauro Kina</h2>
+<a id="mauro_kina"></a><h2>Mauro Kina</h2>
 <p class="archive-deck-subtitle">Argentine National Championship</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

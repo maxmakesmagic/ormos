@@ -50,6 +50,14 @@ sources:
   captured_at: '2005-03-02 20:09:05+00'
   capture_id: 1931998
   wayback_url: https://web.archive.org/web/20050302200905id_/http://www.wizards.com/default.asp?x=mtgcom/daily/ash19
+- document_id: x2qew1c5
+  url: https://magic.wizards.com/en/articles/archive/feature/osaka-kansas-2004-06-17
+  page_key: magic.wizards.com/en/articles/archive/feature/osaka-kansas-2004-06-17
+  lang: en
+  template: drupal
+  captured_at: '2022-05-28 15:06:56+00'
+  capture_id: 651470
+  wayback_url: https://web.archive.org/web/20220528150656id_/https://magic.wizards.com/en/articles/archive/feature/osaka-kansas-2004-06-17
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: ft13rtf4
@@ -424,7 +432,7 @@ One of the two Goblin players fell to another deck that can certainly be conside
 By far the strangest deck in the top 8 was Tomohiro Yokosuka's "Crazy 26" - a number which might represent a total of the cards he played that you would not expect to show up in a top 8 of a major tournament:
 
 <section class="archive-deck" data-deck>
-<h2>Tomohiro Yokosuka - Crazy 26</h2>
+<a id="tomohiro_yokosuka_-_crazy_"></a><h2>Tomohiro Yokosuka - Crazy 26</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>

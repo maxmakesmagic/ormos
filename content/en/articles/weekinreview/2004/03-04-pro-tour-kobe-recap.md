@@ -50,6 +50,14 @@ sources:
   captured_at: '2005-03-02 20:05:55+00'
   capture_id: 1932502
   wayback_url: https://web.archive.org/web/20050302200555id_/http://www.wizards.com/default.asp?x=mtgcom/daily/ash4
+- document_id: tm0vxqgp
+  url: https://magic.wizards.com/en/articles/archive/feature/pro-tour-kobe-recap-2004-03-04
+  page_key: magic.wizards.com/en/articles/archive/feature/pro-tour-kobe-recap-2004-03-04
+  lang: en
+  template: drupal
+  captured_at: '2022-05-23 03:00:19+00'
+  capture_id: 658059
+  wayback_url: https://web.archive.org/web/20220523030019id_/https://magic.wizards.com/en/articles/archive/feature/pro-tour-kobe-recap-2004-03-04
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: nw1nrs1r
@@ -620,7 +628,7 @@ Although the name may be virtually unknown to **Magic** fans outside of Japan, K
 Like the Japanese players, Gabriel Nassif was in a struggle to overcome the title of Finalist. The French Pro arrived on the scene in 2001, when he made his first Pro Tour finals as part of team Les Plus Class with Amiel Tenenbaum and Nicolas Olivieri. Nassif made another top 8 in Pro Tour: Venice and another second place finish at Pro Tour: New Orleans this year. Nassif also has a pair of Grand Prix top 8 finishes – including a second place in London! Although Nassif did not earn the title, he walked away with $20,000 for his trouble, becoming the first French player to break the $100,000 mark on the Lifetime Pro Tour winnings list. He becomes the 22nd player overall to earn this much prize money.
 
 <section class="archive-deck" data-deck>
-<h2>Gabriel Nassif</h2>
+<a id="gabriel_nassif"></a><h2>Gabriel Nassif</h2>
 <p class="archive-deck-subtitle">TwelvePost</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -683,7 +691,7 @@ Perhaps the best-known player in this top 8 besides Nassif is Jelger Wiegersma. 
 Going into this Pro Tour, I would have told you that there were three viable decks. First and foremost there is Affinity. Represented in this top 8 by Stark and Wiegersma, the Affinity deck plays mostly artifact lands and is all about getting those Frogmites and Myr Enforcers into play quickly. It is capable of generating card economy very quickly with Skullclamps – so quickly in fact, that it can easily keep up with the heavy artifact kill of other tier 1 decks. Arcbound Ravager is the most likely kill card. There are many ways to build this deck but the general ideas described above apply to all of them. This is the listing that took Jelger Wiegersma to the semi-finals:
 
 <section class="archive-deck" data-deck>
-<h2>Jelger Wiegersma</h2>
+<a id="jelger_wiegersma"></a><h2>Jelger Wiegersma</h2>
 <p class="archive-deck-subtitle">Affinity</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -744,7 +752,7 @@ Going into this Pro Tour, I would have told you that there were three viable dec
 The archetype that proved strongest based on this top 8 is mono-red control. Played by 5 of the top 8 players (including the winner), this archetype's staple cards include Arc Slogger, Solemn Simulacrum, Fireball and Detonate. The idea here is to sweep every non-land permanent from the board long enough to finish an opponent off with an Arc Slogger or a large Fireball. An important weapon in this deck's arsenal is Furnace Dragon – if that creature enters play it becomes almost impossible for an Affinity player to win.
 
 <section class="archive-deck" data-deck>
-<h2>Kuroda Masashiro</h2>
+<a id="kuroda_masashiro"></a><h2>Kuroda Masashiro</h2>
 <p class="archive-deck-subtitle">Anan Go Deck</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -797,7 +805,7 @@ The archetype that proved strongest based on this top 8 is mono-red control. Pla
 Then there is one that “got away” – mono-green control has been a major force at Pro Tour: Kobe even if no copies of the deck made top 8. Kuroda faced such a deck in Round 16, playing for a shot at the Top 8 against Spain's E.S. Mata. This archetype combines green's best creatures (such as Troll Ascetic or Pulse of the Tangle) with what green does best in this set – artifact removal. Viridian Zealot, Oxidize, Glissa, Molder Slug – there are plenty of options available. 
 
 <section class="archive-deck" data-deck>
-<h2>Eugene Sanchez Mata</h2>
+<a id="eugene_sanchez_mata"></a><h2>Eugene Sanchez Mata</h2>
 <p class="archive-deck-subtitle">Pro Tour Kobe</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

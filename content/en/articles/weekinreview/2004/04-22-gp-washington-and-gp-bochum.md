@@ -50,6 +50,14 @@ sources:
   captured_at: '2005-03-02 20:08:39+00'
   capture_id: 1931616
   wayback_url: https://web.archive.org/web/20050302200839id_/http://www.wizards.com/default.asp?x=mtgcom/daily/ash11
+- document_id: 24ctvtw4
+  url: https://magic.wizards.com/en/articles/archive/feature/gp-washington-and-gp-bochum-2004-04-22
+  page_key: magic.wizards.com/en/articles/archive/feature/gp-washington-and-gp-bochum-2004-04-22
+  lang: en
+  template: drupal
+  captured_at: '2022-05-25 16:59:25+00'
+  capture_id: 628945
+  wayback_url: https://web.archive.org/web/20220525165925id_/https://magic.wizards.com/en/articles/archive/feature/gp-washington-and-gp-bochum-2004-04-22
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: xycyhxet
@@ -366,7 +374,7 @@ While players in North America and Europe concentrated on team Limited, Japanese
 Due to its sheer size, Tokyo Regional was split in two and played out over both days of the weekend. As is, there were 244 and 300 players at each of the two Regionals. The first one was won by Yuhi Kubota’s Affinity deck:
 
 <section class="archive-deck" data-deck>
-<h2>Yuhi Kubota</h2>
+<a id="yuhi_kubota"></a><h2>Yuhi Kubota</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -425,7 +433,7 @@ Second place was also taken by Affinity while third place went to a mono-red Fur
 The other Tokyo Regional was also won by an Affinity deck, navigated by Tatsuya Hirata.
 
 <section class="archive-deck" data-deck>
-<h2>Tatsuya Hirata</h2>
+<a id="tatsuya_hirata"></a><h2>Tatsuya Hirata</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>

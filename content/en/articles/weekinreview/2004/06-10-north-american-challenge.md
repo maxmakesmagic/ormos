@@ -50,6 +50,14 @@ sources:
   captured_at: '2005-03-01 03:31:04+00'
   capture_id: 1931961
   wayback_url: https://web.archive.org/web/20050301033104id_/http://www.wizards.com/default.asp?x=mtgcom/daily/ash18
+- document_id: a4j7jhyw
+  url: https://magic.wizards.com/en/articles/archive/feature/north-american-challenge-2004-06-10
+  page_key: magic.wizards.com/en/articles/archive/feature/north-american-challenge-2004-06-10
+  lang: en
+  template: drupal
+  captured_at: '2022-05-26 16:50:15+00'
+  capture_id: 650900
+  wayback_url: https://web.archive.org/web/20220526165015id_/https://magic.wizards.com/en/articles/archive/feature/north-american-challenge-2004-06-10
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: cax44t9p
@@ -668,7 +676,7 @@ A number of **Magic** pros attended the event including Darwin Kastle, Pete Guev
 Tom Guevin was making a strong run for a repeat title as he remained at the top of the swiss standings throughout the tournament with his Elf and Nail deck. But his dreams were crushed by friend and teammate Paul Rietzl, who navigated his Affinity deck into the finals. Although Affinity is considered a favorable matchup for Elf and Nail, Rietzl was not only able to defeat Guevin, but he also managed to sweep Domenic Minicucci – who was also playing that strategy - in the finals.
 
 <section class="archive-deck" data-deck>
-<h2>Paul Rietzl (Academy Games)</h2>
+<a id="paul_rietzl_academy_games"></a><h2>Paul Rietzl (Academy Games)</h2>
 <p class="archive-deck-subtitle">Ravager Affinity</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -724,7 +732,7 @@ Tom Guevin was making a strong run for a repeat title as he remained at the top 
 
 
 <section class="archive-deck" data-deck>
-<h2>Domenic Minicucci (Larry's Comics)</h2>
+<a id="domenic_minicucci_larrys_comics"></a><h2>Domenic Minicucci (Larry's Comics)</h2>
 <p class="archive-deck-subtitle">Tooth and Nail</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -785,7 +793,7 @@ Tom Guevin was making a strong run for a repeat title as he remained at the top 
 
 
 <section class="archive-deck" data-deck>
-<h2>Tom Guevin (Gamer's Haven)</h2>
+<a id="tom_guevin_gamers_haven"></a><h2>Tom Guevin (Gamer's Haven)</h2>
 <p class="archive-deck-subtitle">Tooth and Nail</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -851,7 +859,7 @@ Which is not to detract from his skill or ability. Rietzl has been playing **Mag
 Rietzl was not the only one to bring an Affinity deck to the table in this tournament. In fact, you could hardly fling a Skullclamp in the room without it landing on someone's Arcbound Ravager. Surprisingly only two Affinity decks fought their way into the top 8 (with Peter Ceprano's Affinity missing the cut on tiebreakers). The rest of top 8 was two Goblin decks (one mono-red and one Bidding), two Tooth and Nail decks, a Beasts deck and a black Clerics deck. Jacon Bruce's Clerics was clearly the most rogue strategy in the top 8. He felt confident it could beat the field and gave the eventual finialst Minicucci a real run for his money in the quarterfinals.
 
 <section class="archive-deck" data-deck>
-<h2>Jacob Bruce (Crossroad Games)</h2>
+<a id="jacob_bruce_crossroad_games"></a><h2>Jacob Bruce (Crossroad Games)</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (56)</h3>
@@ -908,7 +916,7 @@ Rietzl was not the only one to bring an Affinity deck to the table in this tourn
 Mono-black control was an unusually popular choice at this tournament. Many players from Academy Games pursued this strategy. Ben Caless finished top 16 with the following list:
 
 <section class="archive-deck" data-deck>
-<h2>Ben Caless</h2>
+<a id="ben_caless"></a><h2>Ben Caless</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>

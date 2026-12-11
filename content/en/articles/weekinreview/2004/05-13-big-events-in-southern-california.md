@@ -50,6 +50,14 @@ sources:
   captured_at: '2005-03-02 20:08:55+00'
   capture_id: 1931770
   wayback_url: https://web.archive.org/web/20050302200855id_/http://www.wizards.com/default.asp?x=mtgcom/daily/ash14
+- document_id: sw58fabc
+  url: https://magic.wizards.com/en/articles/archive/feature/big-events-southern-california-2004-05-13
+  page_key: magic.wizards.com/en/articles/archive/feature/big-events-southern-california-2004-05-13
+  lang: en
+  template: drupal
+  captured_at: '2022-05-21 16:42:13+00'
+  capture_id: 609995
+  wayback_url: https://web.archive.org/web/20220521164213id_/https://magic.wizards.com/en/articles/archive/feature/big-events-southern-california-2004-05-13
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: y9gefqvb
@@ -314,7 +322,7 @@ I got a lot of e-mails regarding the March of the Machines deck I posted in last
 First of all, while I took a close look at U.S. Regionals last week, I failed to notice that March decks actually showed up in Canadian Regionals. Jason Patterson qualified for Nationals with the following list:
 
 <section class="archive-deck" data-deck>
-<h2>Jason Patterson</h2>
+<a id="jason_patterson"></a><h2>Jason Patterson</h2>
 <p class="archive-deck-subtitle">Canadian Regionals</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
