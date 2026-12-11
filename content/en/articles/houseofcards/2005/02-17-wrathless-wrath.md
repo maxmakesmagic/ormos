@@ -58,6 +58,14 @@ sources:
   captured_at: '2007-06-30 21:06:11+00'
   capture_id: 1965440
   wayback_url: https://web.archive.org/web/20070630210611id_/http://www.wizards.com/default.asp?x=mtgcom/daily/mg163
+- document_id: dhndgw72
+  url: https://magic.wizards.com/en/articles/archive/feature/wrathless-wrath-2005-02-17
+  page_key: magic.wizards.com/en/articles/archive/feature/wrathless-wrath-2005-02-17
+  lang: en
+  template: drupal
+  captured_at: '2021-05-01 16:20:17+00'
+  capture_id: 695822
+  wayback_url: https://web.archive.org/web/20210501162017id_/https://magic.wizards.com/en/articles/archive/feature/wrathless-wrath-2005-02-17
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: eg62g6my
@@ -613,7 +621,7 @@ Adam went a step farther. It's never enough to just tap down all opposing creatu
 I put a deck together based around the combo. There's nothing about the Cliffrider-Neko-Te party that Godo, Bandit Warlord doesn't like, and in a green-red Samurai deck, Isao has got to tag along. Some more Samurai, an Oathkeeper, and more stuff that like it when you attack and we're all set.
 
 <section class="archive-deck" data-deck>
-<h2>Ronin Along</h2>
+<a id="ronin_along"></a><h2>Ronin Along</h2>
 <p class="archive-deck-subtitle">Online Extended Ronin Cliffrider deck</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -672,7 +680,7 @@ Since you can't build an Imp deck with just one Imp, Travis made it tribal, then
 Unnatural Selection (for now, at least) interacts with Maddening Imp to destroy Walls as well. In the sweep through Oracle that changed things that cared about Walls to things that cared about whether a creature has “defender,” the Imp seems to have been overlooked. So Kaijin of the Vanishing Touch is very vulnerable to the Imp. And you can Unnaturally Select your opponent's Walls into Singing-Trees so that the Imp nails them too.
 
 <section class="archive-deck" data-deck>
-<h2>Impwrath</h2>
+<a id="impwrath"></a><h2>Impwrath</h2>
 <p class="archive-deck-subtitle">Extended Imp deck</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -729,7 +737,7 @@ That Which Was Taken can add divinity counters (yes, the very same ones) onto yo
 A word about the confusing nature of counter abilities. Look at Sensei Golden-Tail. Its counter-adding ability specifies that the target creature gets bushido 1 and is a Samurai. Since that's all wrapped up in the same ability, it's true forever after the ability resolves. Sensei Golden-Tail can leave play and it's still true. The counter can leave the creature and it's still true. This is not the case, however, for That Which Was Taken. This artifact has two separate abilities. One adds counters. The other grants an ability to creatures with that type of counter. If That Which Was Taken leaves play, the divinity counters it spread around are suddenly meaningless. An Elvish Piper with a divinity counter is a regular Elvish Piper—it's not indestructible if there isn't anything in play that says “Each permanent with a divinity counter on it is indestructible.” The Myojin are an exception. Each one defines what having a divinity counter on it means, so they'll still be indestructible even if That Which Was Taken leaves play.
 
 <section class="archive-deck" data-deck>
-<h2>Divinity Infinity</h2>
+<a id="divinity_infinity"></a><h2>Divinity Infinity</h2>
 <p class="archive-deck-subtitle">Standard Myojin deck</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

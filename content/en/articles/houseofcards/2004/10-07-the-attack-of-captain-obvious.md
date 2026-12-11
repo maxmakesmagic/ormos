@@ -58,19 +58,34 @@ sources:
   captured_at: '2005-03-26 18:38:21+00'
   capture_id: 1965088
   wayback_url: https://web.archive.org/web/20050326183821id_/http://www.wizards.com/default.asp?x=mtgcom/daily/mg144,,pt
-source_selection: The catalog's primary source rendered.
+- document_id: ncpbk8zb
+  url: https://magic.wizards.com/en/articles/archive/feature/attack-captain-obvious-2004-10-07
+  page_key: magic.wizards.com/en/articles/archive/feature/attack-captain-obvious-2004-10-07
+  lang: en
+  template: drupal
+  captured_at: '2021-12-02 05:57:51+00'
+  capture_id: 607707
+  wayback_url: https://web.archive.org/web/20211202055751id_/https://magic.wizards.com/en/articles/archive/feature/attack-captain-obvious-2004-10-07
+source_selection: Use the archived capture with more complete content and retain the matching sources.
 archive_source:
-  document_id: e7qv58x6
-  capture_id: 255408
-  url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mg144&print=true
-  wayback_url: https://web.archive.org/web/20090604145347id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mg144&print=true
-  captured_at: '2009-06-04 14:53:47+00'
-  template: aspx
-  sha256: b99fdb5d64bab42c082071bc9c94a74b2d9ae7478d633cf7ee2c91e1aa41823a
+  document_id: ncpbk8zb
+  capture_id: 607707
+  url: https://magic.wizards.com/en/articles/archive/feature/attack-captain-obvious-2004-10-07
+  wayback_url: https://web.archive.org/web/20211202055751id_/https://magic.wizards.com/en/articles/archive/feature/attack-captain-obvious-2004-10-07
+  captured_at: '2021-12-02 05:57:51+00'
+  template: drupal
+  sha256: 07270c9055a94176c2bee1ab9af3aac698c967e6db86fa8f7232896e9b85e08f
 render_recovery:
+- code: deck_widget_requires_review
+  element: a
+  reason: The archived deck widget has no visible card rows. The source capture may
+    contain data to recover it.
+  labels:
+  - Decklist
+  occurrences: 3
 - code: unsupported_link
   element: a
-  target: javascript:makeWinXY(
+  target: javascript:makeWinXY('/company/emailtoauthor.asp?author=Mark%20Gottlieb&amp;headline=The%20Attack%20of%20Captain%20Obvious',500,455);
   reason: The archived link runs JavaScript. The preview kept its text.
   labels:
   - here
@@ -86,15 +101,60 @@ I combat your typical range of buttinsky do-gooders. I typically get one or two 
 
 ### This Hiss
 
-My battles against Captain Obvious are neverending. That jerk wants everything to be as nonconvoluted as possible. Doesn't he know that violates the supervillain code? I could get kicked out of the League of Evil for that! One of his recent projects was a *Champions of Kamigawa* Snake deck. His way is to toss Sashi, Sosuke, and Seshiro together, along with a bunch of other sibilant slitherers, and be done with it. My way is to start with the “unplayable” Snake—Shisato, Whispering Hunter—and break it. Add in a Whispersilk Cloak so that it can't be targeted or blocked and you've just Stasisified your opponent. (Doesn't Stasis *sound* like it belongs in here?) Orochi Eggwatcher and Orochi Hatchery can pump out Snake tokens for it to (rather cannibalistically) eat, and you can keep Shisato's energy up all day. Captain Obvious and I were locked in a death-defying battle on a tightrope strung between two hot-air balloons (long story), but then the episode ended with that cliffhanger and, what with presidential debates and baseball playoffs, the conclusion hasn't aired yet. I don't know who wins, so I'll have to compromise.
+![Shisato, Whispering Hunter](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shisato%2C+Whispering+Hunter)
 
-I still like playing with Shisato, but it's not the focus of this deck anymore. (Whispersilk Cloak, although it paired oh-so-thematically with the Whispering Hunter, was largely useless otherwise, so I cut it.) The new fun thing is to see how big you can get your Snake tokens. They get +1/+0 from Sosuke, +0/+1 from Sachi, +2/+2 from Seshiro, +2/+2 from Konda's Banner, and +who knows how much/+that same amount again from Coat of Arms. The Blasting Station-Beacon of Creation trick works just as well with Orochi Hatchery, so here it is again. 
+My battles against Captain Obvious are neverending. That jerk wants everything to be as nonconvoluted as possible. Doesn't he know that violates the supervillain code? I could get kicked out of the League of Evil for that! One of his recent projects was a *Champions of Kamigawa* Snake deck. His way is to toss Sashi, Sosuke, and Seshiro together, along with a bunch of other sibilant slitherers, and be done with it. My way is to start with the “unplayable” Snake—[Shisato, Whispering Hunter](https://web.archive.org/web/20041007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shisato%2C+Whispering+Hunter)—and break it. Add in a [Whispersilk Cloak](https://web.archive.org/web/20041007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whispersilk+Cloak) so that it can't be targeted or blocked and you've just Stasisified your opponent. (Doesn't [Stasis](https://web.archive.org/web/20041007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stasis) *sound* like it belongs in here?) [Orochi Eggwatcher](https://web.archive.org/web/20041007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Orochi+Eggwatcher) and [Orochi Hatchery](https://web.archive.org/web/20041007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Orochi+Hatchery) can pump out Snake tokens for it to (rather cannibalistically) eat, and you can keep Shisato's energy up all day. Captain Obvious and I were locked in a death-defying battle on a tightrope strung between two hot-air balloons (long story), but then the episode ended with that cliffhanger and, what with presidential debates and baseball playoffs, the conclusion hasn't aired yet. I don't know who wins, so I'll have to compromise.
 
-Why'd It Have to Be Snakes?
+I still like playing with Shisato, but it's not the focus of this deck anymore. ([Whispersilk Cloak](https://web.archive.org/web/20041007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whispersilk+Cloak), although it paired oh-so-thematically with the Whispering Hunter, was largely useless otherwise, so I cut it.) The new fun thing is to see how big you can get your Snake tokens. They get +1/+0 from Sosuke, +0/+1 from Sachi, +2/+2 from Seshiro, +2/+2 from [Konda's Banner](https://web.archive.org/web/20041007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Konda%27s+Banner), and +who knows how much/+that same amount again from [Coat of Arms](https://web.archive.org/web/20041007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Coat+of+Arms). The [Blasting Station](https://web.archive.org/web/20041007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blasting+Station)-[Beacon of Creation](https://web.archive.org/web/20041007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Beacon+of+Creation) trick works just as well with [Orochi Hatchery](https://web.archive.org/web/20041007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Orochi+Hatchery), so here it is again. 
 
-### Standard Snake deck
+<section class="archive-deck" data-deck id="whyd_it_have_to_be_snakes">
+<h2>Why'd It Have to Be Snakes?</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (23)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMatsu-Tribe%5D+%5BDecoy%5D">Matsu-Tribe Decoy</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrochi%5D+%5BEggwatcher%5D">Orochi Eggwatcher</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrochi%5D+%5BSustainer%5D">Orochi Sustainer</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSachi,%5D+%5BDaughter%5D+%5Bof%5D+%5BSeshiro%5D">Sachi, Daughter of Seshiro</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D">Sakura-Tribe Elder</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeshiro%5D+%5Bthe%5D+%5BAnointed%5D">Seshiro the Anointed</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShisato,%5D+%5BWhispering%5D+%5BHunter%5D">Shisato, Whispering Hunter</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSosuke,%5D+%5BSon%5D+%5Bof%5D+%5BSeshiro%5D">Sosuke, Son of Seshiro</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (5)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCollective%5D+%5BUnconscious%5D">Collective Unconscious</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5Bof%5D+%5BNeed%5D">Time of Need</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (9)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlasting%5D+%5BStation%5D">Blasting Station</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoat%5D+%5Bof%5D+%5BArms%5D">Coat of Arms</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKonda%5D+%5BBanner%5D">Konda's Banner</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrochi%5D+%5BHatchery%5D">Orochi Hatchery</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="22"><span class="archive-deck-quantity">22</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOkina,%5D+%5BTemple%5D+%5Bto%5D+%5Bthe%5D+%5BGrandfathers%5D">Okina, Temple to the Grandfathers</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
-Hmmm, that was reasonably obvious, wasn't it? Some fun things within the deck: Sachi turns a number of your Snakes into GG producers to help power out a giant Hatchery. The Hatchery can help your Eggwatcher flip. And Shisato turns your Decoys into mini-assassins as they have extra power, a Basilisk ability, and a moderate form of Lure. It's better creature removal than green normally gets!
+Hmmm, that was reasonably obvious, wasn't it? Some fun things within the deck: Sachi turns a number of your Snakes into ![Green mana](/assets/mana/green.svg)![Green mana](/assets/mana/green.svg) producers to help power out a giant Hatchery. The Hatchery can help your Eggwatcher flip. And Shisato turns your Decoys into mini-assassins as they have extra power, a Basilisk ability, and a moderate form of [Lure](https://web.archive.org/web/20041007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lure). It's better creature removal than green normally gets!
 
 ### Equip Quip
 
@@ -104,25 +164,122 @@ The problem with these superhero-supervillain showdowns is that the superhero al
 
 So, let's make the Kaldra deck, shall we? This has been one of my most frequently requested subjects since *Fifth Dawn* was released. And sure, while the combo of putting the three legendary Equipment together is spelled out pretty plainly in the card file, it's what you do with it afterwards that sets it apart.
 
-Josh C. sees Kaldra as an infinite mana generator. Pay 1 mana to make a Kaldra token. Sacrifice it to Ashnod's Altar to get 2 mana. Pay 1 mana to make a Kaldra token. Repeat. Stephen Coleman and Fox Murdoch (a superspy name if I ever heard one) figure that as long as you're searching up equipment, and as long as your Kaldra combo is indestructible, you might as well fetch a Worldslayer too. Matt Weir likes the idea of repeatedly creating legendary Kaldra tokens (which legendarily off each other) while you have a Grave Pact in play. (Before I get the standard 15 emails that I always receive when I write about this topic, *yes, token creatures do go to the graveyard before they cease to exist.*) Other (now obsolete) ideas involved doing crazy creature type-changing effects so that, for example, Helm of Kaldra produced zillions of 4/4 Avatar Cats instead of Avatar Legends so they wouldn't be subject to the legend rule. These types of ideas don't work anymore because now the Helm produces legendary Avatar creature tokens and it's impossible to make the tokens be non-legendary. Ah, crushing people's dreams: It's one of the things that attracted me to supervillainy in the first place.
+Josh C. sees Kaldra as an infinite mana generator. Pay 1 mana to make a Kaldra token. Sacrifice it to [Ashnod's Altar](https://web.archive.org/web/20041007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ashnod%27s+Altar) to get 2 mana. Pay 1 mana to make a Kaldra token. Repeat. Stephen Coleman and Fox Murdoch (a superspy name if I ever heard one) figure that as long as you're searching up equipment, and as long as your Kaldra combo is indestructible, you might as well fetch a [Worldslayer](https://web.archive.org/web/20041007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Worldslayer) too. Matt Weir likes the idea of repeatedly creating legendary Kaldra tokens (which legendarily off each other) while you have a [Grave Pact](https://web.archive.org/web/20041007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grave+Pact) in play. (Before I get the standard 15 emails that I always receive when I write about this topic, *yes, token creatures do go to the graveyard before they cease to exist.*) Other (now obsolete) ideas involved doing crazy creature type-changing effects so that, for example, [Helm of Kaldra](https://web.archive.org/web/20041007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Helm+of+Kaldra) produced zillions of 4/4 Avatar Cats instead of Avatar Legends so they wouldn't be subject to the legend rule. These types of ideas don't work anymore because now the Helm produces legendary Avatar creature tokens and it's impossible to make the tokens be non-legendary. Ah, crushing people's dreams: It's one of the things that attracted me to supervillainy in the first place.
 
-What am I going to do with my Kaldra tokens? Nothing too exciting. Remember, I'm in the clutches of Captain Obvious. My main plan (just in case a 9/9 indestructible, first striking, trampling, hasty creature isn't good enough) is Blasting Station. For each 1 I spend, I create a new Kaldra, untap Blasting Station, tap Blasting Station and sacrifice Kaldra, and deal 1 damage. Tap a land to deal 1 damage? Congratulations, I just reinvented Hecatomb. The exciting thing that *Champions of Kamigawa* adds to the mix is Equipment tutors #9-12 (following Steelshaper's Gift and Fabricate; Reshape didn't make the cut) in the form of Godo, Bandit Warlord. Godo doesn't just search for Tenza, Godo's Maul, you know.
+What am I going to do with my Kaldra tokens? Nothing too exciting. Remember, I'm in the clutches of Captain Obvious. My main plan (just in case a 9/9 indestructible, first striking, trampling, hasty creature isn't good enough) is [Blasting Station](https://web.archive.org/web/20041007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blasting+Station). For each ![1 generic mana](/assets/mana/colorless1.svg) I spend, I create a new Kaldra, untap [Blasting Station](https://web.archive.org/web/20041007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blasting+Station), tap [Blasting Station](https://web.archive.org/web/20041007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blasting+Station) and sacrifice Kaldra, and deal 1 damage. Tap a land to deal 1 damage? Congratulations, I just reinvented [Hecatomb](https://web.archive.org/web/20041007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hecatomb). The exciting thing that *Champions of Kamigawa* adds to the mix is Equipment tutors #9-12 (following [Steelshaper's Gift](https://web.archive.org/web/20041007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steelshaper%27s+Gift) and [Fabricate](https://web.archive.org/web/20041007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fabricate); [Reshape](https://web.archive.org/web/20041007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reshape) didn't make the cut) in the form of [Godo, Bandit Warlord](https://web.archive.org/web/20041007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Godo%2C+Bandit+Warlord). Godo doesn't just search for [Tenza, Godo's Maul](https://web.archive.org/web/20041007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tenza%2C+Godo%27s+Maul), you know.
 
-Godo Gadgets
-
-### Standard Kaldra deck
+<section class="archive-deck" data-deck id="godo_gadgets">
+<h2>Godo Gadgets</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (61)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (7)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAuriok%5D+%5BSteelshaper%5D">Auriok Steelshaper</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAuriok%5D+%5BWindwalker%5D">Auriok Windwalker</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGodo,%5D+%5BBandit%5D+%5BWarlord%5D">Godo, Bandit Warlord</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteelshaper%5D+%5BApprentice%5D">Steelshaper Apprentice</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFabricate%5D">Fabricate</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteelshaper%5D+%5BGift%5D">Steelshaper's Gift</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (21)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlasting%5D+%5BStation%5D">Blasting Station</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHelm%5D+%5Bof%5D+%5BKaldra%5D">Helm of Kaldra</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BGreaves%5D">Lightning Greaves</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoxodon%5D+%5BWarhammer%5D">Loxodon Warhammer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShield%5D+%5Bof%5D+%5BKaldra%5D">Shield of Kaldra</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSword%5D+%5Bof%5D+%5BKaldra%5D">Sword of Kaldra</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BProgress%5D">Talisman of Progress</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (25)</h4>
+<ul>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloudcrest%5D+%5BLake%5D">Cloudcrest Lake</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloudpost%5D">Cloudpost</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirrodin%5D+%5BCore%5D">Mirrodin's Core</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUntaidake,%5D+%5Bthe%5D+%5BCloud%5D+%5BKeeper%5D">Untaidake, the Cloud Keeper</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 ### Boxing Match
 
 Dang. Captain Obvious, in a move I really should have seen coming, trapped me in his Think-Inside-the-Box Box. I have a sudden urge to make a Samurai deck. Oh, it's so easy. Three colors to choose from, with a varied selection of costs, speeds, rarities, and support cards. So straightforward. So tempting…
 
-But no! While there are a few variations on the straight-up Samurai deck to explore, I won't be the one exploring them. I'm drawn to the combo of Sensei Golden-Tail and Takeno, Samurai General. Takeno is nutty in his own right, but the two of them together let Golden-Tail tap to add what are essentially +1/+1 counters that each grow to +2/+2 during combat. It's unfortunate that his ability only works at sorcery speed. On the other hand, it's good that even if Golden-Tail leaves play, the trained creatures are still Samurai and still have bushido. (Heck, even if the counters are knocked off by Aether Snap or Power Conduit, the trained creatures are still Samurai and still have bushido.)
+But no! While there are a few variations on the straight-up Samurai deck to explore, I won't be the one exploring them. I'm drawn to the combo of [Sensei Golden-Tail](https://web.archive.org/web/20041007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sensei+Golden-Tail) and [Takeno, Samurai General](https://web.archive.org/web/20041007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Takeno%2C+Samurai+General). Takeno is nutty in his own right, but the two of them together let Golden-Tail tap to add what are essentially +1/+1 counters that each grow to +2/+2 during combat. It's unfortunate that his ability only works at sorcery speed. On the other hand, it's good that even if Golden-Tail leaves play, the trained creatures are still Samurai and still have bushido. (Heck, even if the counters are knocked off by [Aether Snap](https://web.archive.org/web/20041007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aether+Snap) or [Power Conduit](https://web.archive.org/web/20041007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Power+Conduit), the trained creatures are still Samurai and still have bushido.)
 
-When I finished my first attempt at this deck, I stepped back, I looked at it… and I realized I had still built an all-Samurai deck. Since bushido is cumulative, and Takeno and Nagao, Bound by Honor (the poor guy: someone TP'ed him, and he's too bound by honor to even acknowledge it) are happiest if you start out with Samurai in the first place, that's the natural place for the deck to go. But in order to break free of the non-diabolical clutches of Captain Obvious, I punched a hole in his box to add three creatures to the deck that aren't Samurai until *after* Golden-Tail gets his paws on them: Taunting Elf, Deftblade Elite, and Krosan Vorine. Lure and provoke can be good when your creatures get gigantic in combat. Toss Oathkeeper, Takeno's Daisho to one of these Samuraiified critters and you have a reusable heat-seeking missile.
+When I finished my first attempt at this deck, I stepped back, I looked at it… and I realized I had still built an all-Samurai deck. Since bushido is cumulative, and Takeno and [Nagao, Bound by Honor](https://web.archive.org/web/20041007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nagao%2C+Bound+by+Honor) (the poor guy: someone TP'ed him, and he's too bound by honor to even acknowledge it) are happiest if you start out with Samurai in the first place, that's the natural place for the deck to go. But in order to break free of the non-diabolical clutches of Captain Obvious, I punched a hole in his box to add three creatures to the deck that aren't Samurai until *after* Golden-Tail gets his paws on them: [Taunting Elf](https://web.archive.org/web/20041007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Taunting+Elf), [Deftblade Elite](https://web.archive.org/web/20041007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deftblade+Elite), and [Krosan Vorine](https://web.archive.org/web/20041007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krosan+Vorine). Lure and provoke can be good when your creatures get gigantic in combat. Toss [Oathkeeper](https://web.archive.org/web/20041007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oathkeeper), [Takeno's Daisho](https://web.archive.org/web/20041007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Takeno%27s+Daisho) to one of these Samuraiified critters and you have a reusable heat-seeking missile.
 
-Training Day
-
-### Future Online Extended Samurai deck
+<section class="archive-deck" data-deck id="training_day">
+<h2>Training Day</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (30)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeftblade%5D+%5BElite%5D">Deftblade Elite</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitsune%5D+%5BBlademaster%5D">Kitsune Blademaster</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKonda%5D+%5BHatamoto%5D">Konda's Hatamoto</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrosan%5D+%5BVorine%5D">Krosan Vorine</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNagao,%5D+%5BBound%5D+%5Bby%5D+%5BHonor%5D">Nagao, Bound by Honor</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BGolden-Tail%5D">Sensei Golden-Tail</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTakeno,%5D+%5BSamurai%5D+%5BGeneral%5D">Takeno, Samurai General</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTaunting%5D+%5BElf%5D">Taunting Elf</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5Bof%5D+%5BNeed%5D">Time of Need</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCall%5D+%5Bto%5D+%5BGlory%5D">Call to Glory</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOathkeeper,%5D+%5BTakeno%5D+%5BDaisho%5D">Oathkeeper, Takeno's Daisho</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="11"><span class="archive-deck-quantity">11</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrushland%5D">Brushland</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEiganjo%5D+%5BCastle%5D">Eiganjo Castle</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrosan%5D+%5BVerge%5D">Krosan Verge</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOkina,%5D+%5BTemple%5D+%5Bto%5D+%5Bthe%5D+%5BGrandfathers%5D">Okina, Temple to the Grandfathers</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWindswept%5D+%5BHeath%5D">Windswept Heath</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Don't worry—Captain Obvious gets his victories here and there, but I've always managed to escape before so I could start wreaking havoc again. I have this idea I've been tossing around for a way to destabilize the earth's core and buckle the entire surface of the planet. If things go according to plan, at least one entire tectonic plate will fly off into space. Wish me luck, and give me a heads up if you see any superheroes!
 

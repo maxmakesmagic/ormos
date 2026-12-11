@@ -58,6 +58,14 @@ sources:
   captured_at: '2005-04-04 22:22:49+00'
   capture_id: 1964281
   wayback_url: https://web.archive.org/web/20050404222249id_/http://www.wizards.com/default.asp?x=mtgcom/daily/mg126,,pt,0
+- document_id: xmtc84ya
+  url: https://magic.wizards.com/en/articles/archive/feature/cruel-and-unusual-2004-06-03
+  page_key: magic.wizards.com/en/articles/archive/feature/cruel-and-unusual-2004-06-03
+  lang: en
+  template: drupal
+  captured_at: '2021-12-01 20:52:39+00'
+  capture_id: 616799
+  wayback_url: https://web.archive.org/web/20211201205239id_/https://magic.wizards.com/en/articles/archive/feature/cruel-and-unusual-2004-06-03
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: ejnshk72
@@ -167,7 +175,7 @@ But Type 1 combos don't thrill me; the format has so many insane combos already 
 Add Trade Routes and cycling lands to the mix and the deck becomes a lot more interesting. So interesting, in fact, that it was a staple of the Future Future League for a while. I played it myself for a week or two. Cycle a Lonely Sandbar to draw a card, then play the Sandbar from your graveyard as your land for the turn thanks to the Crucible. Even better, with Trade Routes out, you could pay ![1 Mana](https://i.ormos.uk/6b/4c/6b4cf558eab279fb9414f146ebdd0e0705ec92984fec530597dd2a3bce43ce24.gif) and discard a Mountain to draw a card, play that Mountain from your graveyard, pay ![1 Mana](https://i.ormos.uk/6b/4c/6b4cf558eab279fb9414f146ebdd0e0705ec92984fec530597dd2a3bce43ce24.gif) by tapping that Mountain to return it to your hand, and pay ![1 Mana](https://i.ormos.uk/6b/4c/6b4cf558eab279fb9414f146ebdd0e0705ec92984fec530597dd2a3bce43ce24.gif) to “cycle” it through Trade Routes again! You've essentially paid ![2 Mana](https://i.ormos.uk/f9/cc/f9cc8a15b009997919d58ad79964384351495d1b6c9231f938316577453038a8.gif) and skipped your land drop for the turn to draw 2 cards with a *Mountain*. The finisher was Seismic Assault. Why play your land from your hand when you could funnel it through the Assault for two damage, then play your land from your graveyard? And the clock was always ticking… at some inevitable point, you'd be able to pick up all your land from the table with the help of Trade Routes, then throw it all (plus any extra lands in your hand) directly at your opponent's head for the win.
 
 <section class="archive-deck" data-deck>
-<h2>Crucible of Seismic Routes</h2>
+<a id="crucible_of_seismic_routes"></a><h2>Crucible of Seismic Routes</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -220,7 +228,7 @@ I thought this was going to be broken. A two-card end-the-game combo! It didn't 
 So what went wrong? What caused Bringer of the White Dawn to *not* get changed? Well, setting up a combo that required a ![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif) creature in play and a 6-mana artifact in my graveyard was harder than it sounded. Lots of decks were packing multiple main-deck Damping Matrixes to deal with Skullclamp, and Mindslaver was unfortunately collateral damage. (Hmmm, [maybe that's not a concern now](/en/articles/event-coverage/2004/06-01-june-2004-dci-banned-and-restricted-list-announcement-magic-the-gathering)…) Goblins were able to dispatch a measly little 5/5 creature pretty easily thanks to Sparksmith, Sharpshooter, and Gempalm Incinerator. In short, it was a vulnerable combo. Even worse, when I did pull it off, my opponent would invariably concede immediately. What fun was that? 
 
 <section class="archive-deck" data-deck>
-<h2>Look What I Found!</h2>
+<a id="look_what_i_found"></a><h2>Look What I Found!</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -283,7 +291,7 @@ The combo was sent in by Matthew Savige. He suggests hatching Phage out of Summo
 With Confusion in the Ranks on the board, your opponent thinks you're playing a wacky deck. It's fantastic psychological camouflage. When the time is right, play Summoner's Egg. The Egg's imprint ability triggers and the Confusion's exchange ability triggers. Exchange the Egg first! Once it's safely on your opponent's side, imprint Phage face-down, then immediately blow up the Egg with Shatter. I suppose if you're some sort of sadistic daredevil you could wait to crack the Egg. Time is on your side. Just try not to pop with gleeful anticipation. When you do smash the Egg into a million pieces, the priceless part is written right there on the card itself: its controller (your opponent) must “turn the imprinted face-down card face up.” That moment of revelation, that “what-did-I-get-for-Christmas-oh-no-it's-not-Christmas-it's-Mud-Day experience”, is what dreams are made of. Evil dreams, but dreams nonetheless. Sure, your opponent knows he's getting something bad at this point, but listen closely for the sound of his spirit snapping anyway. After he puts Phage into play, the Confusion will force an exchange, so Phage winds up on your side—but since your opponent put it into play, he controls its comes-into-play ability, and he will lose when that ability resolves no matter where Phage is by then. It's a wacky deck packing a dagger-to-the-heart instant win combo.
 
 <section class="archive-deck" data-deck>
-<h2>Rotten Eggs</h2>
+<a id="rotten_eggs"></a><h2>Rotten Eggs</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>

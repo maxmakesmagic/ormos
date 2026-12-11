@@ -58,6 +58,22 @@ sources:
   captured_at: '2013-09-05 05:53:44+00'
   capture_id: 592656
   wayback_url: https://web.archive.org/web/20130905055344id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/218c
+- document_id: 9fwd97sk
+  url: https://magic.wizards.com/en/news/making-magic/command-2012-10-25
+  page_key: magic.wizards.com/en/news/making-magic/command-2012-10-25
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 03:50:37+00'
+  capture_id: 214362
+  wayback_url: https://web.archive.org/web/20240518035037id_/https://magic.wizards.com/en/news/making-magic/command-2012-10-25
+- document_id: 9fwd97sk
+  url: https://magic.wizards.com/en/articles/archive/making-magic/command-2012-10-25
+  page_key: magic.wizards.com/en/articles/archive/making-magic/command-2012-10-25
+  lang: en
+  template: drupal
+  captured_at: '2022-01-16 22:53:20+00'
+  capture_id: 871186
+  wayback_url: https://web.archive.org/web/20220116225320id_/https://magic.wizards.com/en/articles/archive/making-magic/command-2012-10-25
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: epdrtqka

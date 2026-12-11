@@ -58,6 +58,14 @@ sources:
   captured_at: '2007-10-22 07:40:29+00'
   capture_id: 1965595
   wayback_url: https://web.archive.org/web/20071022074029id_/http://wizards.com/default.asp?x=mtgcom/daily/mg171
+- document_id: x3b2cq17
+  url: https://magic.wizards.com/en/articles/archive/feature/dis-card-2005-04-12
+  page_key: magic.wizards.com/en/articles/archive/feature/dis-card-2005-04-12
+  lang: en
+  template: drupal
+  captured_at: '2022-08-09 14:31:56+00'
+  capture_id: 619316
+  wayback_url: https://web.archive.org/web/20220809143156id_/https://magic.wizards.com/en/articles/archive/feature/dis-card-2005-04-12
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: dvv4vgw1
@@ -732,7 +740,7 @@ An especially potent combo, as I'm sure everyone knows by now, is to pair Nezumi
 If you're building a deck like this, there are tons of discard spells to choose from. Distress is quite good. Cabal Therapy is a tournament staple. Ostracize, Blackmail, Addle, Cabal Interrogator, Bog Down, Waking Nightmare... to say nothing of the Specters running around. How do you choose? Step 1: Close eyes. Step 2: Spin around. Step 3: Toss dart. I went with Necrogen Spellbomb because it has two advantages if your deck is stacked with other discard effects. One benefit is that you can essentially cycle it away for another card if you don't need it; the other benefit is that unlike most such effects, you can use it on your opponent's draw step to make him discard a freshly-drawn card. Nezumi Shortfang can do that trick as well. I put the rarely-seen Chain of Smog in here because it's unusual, it's the most efficient 2-cards-for-2-mana discard spell, and you'll be thrilled if your opponent bounces it back to you! You get to pitch two discard spells you won't need later because you're emptying your opponent's hand right now, and chain the spell right back to your opponent. You've just played your next two discard spells for free.
 
 <section class="archive-deck" data-deck>
-<h2>Empty Handed</h2>
+<a id="empty_handed"></a><h2>Empty Handed</h2>
 <p class="archive-deck-subtitle">Online Extended discard deck</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -788,7 +796,7 @@ Right?
 Yes, but only if my victory condition is already out. It can't be a creature, obviously. It can be Skullcage again—that plus Honden of Night's Reach puts pressure on my opponent to do something with her spells, which would then push the “on” button of Storm Cauldron, Mana Breach, etc. But the best permanent to add to the mix of crazy zone-changing shenanigans is, of course, Megrim.
 
 <section class="archive-deck" data-deck>
-<h2>Warped Breach</h2>
+<a id="warped_breach"></a><h2>Warped Breach</h2>
 <p class="archive-deck-subtitle">Online Extended Warped Devotion deck</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -850,7 +858,7 @@ Once you finally play Roar, how do you decide whether to copy Lantern or Probe w
 This deck is my version of Phobeus's deck, but the combo and the means to pull it off are his. I just changed some numbers and some support cards. Phobeus noted that Boseiju, Who Shelters All can be a good addition to make sure your key spells (Wrath, Read, Roar) don't get countered. And make no mistake—if you try this deck out, expect to be discarding a lot of cards.
 
 <section class="archive-deck" data-deck>
-<h2>The Probulator</h2>
+<a id="the_probulator"></a><h2>The Probulator</h2>
 <p class="archive-deck-subtitle">Online Extended Roar of Reclamation deck</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

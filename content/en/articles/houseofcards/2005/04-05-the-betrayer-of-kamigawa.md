@@ -58,6 +58,14 @@ sources:
   captured_at: '2006-07-05 14:02:10+00'
   capture_id: 1965586
   wayback_url: https://web.archive.org/web/20060705140210id_/http://www.wizards.com/default.asp?x=mtgcom/daily/mg170
+- document_id: d63h7e29
+  url: https://magic.wizards.com/en/articles/archive/feature/betrayer-kamigawa-2005-04-05
+  page_key: magic.wizards.com/en/articles/archive/feature/betrayer-kamigawa-2005-04-05
+  lang: en
+  template: drupal
+  captured_at: '2022-08-16 15:37:31+00'
+  capture_id: 609917
+  wayback_url: https://web.archive.org/web/20220816153731id_/https://magic.wizards.com/en/articles/archive/feature/betrayer-kamigawa-2005-04-05
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: y9k433hz
@@ -620,7 +628,7 @@ Guillaume's combo is similar to the Forbidden Orchard-Intruder Alarm-Lifespark S
 This is an extremely fragile combo. You have to find all the pieces. You have to achieve threshold. The Restorer and the Aura are both very easy to kill. If Goblin Cannon is countered, the Lifespark Spellbomb effect will wear off and you'll need to find two more pieces to the combo before trying again. That being said, it's a cheap deck to assemble and it's beautiful when it hits. The decklist below is the same as Guillaume's except that I replaced 2 Long-Term Plans with 2 Fabricate and 4 Probe with 4 Moment's Peace. Careful Study might be even better.
 
 <section class="archive-deck" data-deck>
-<h2>Fillet Dominion</h2>
+<a id="fillet_dominion"></a><h2>Fillet Dominion</h2>
 <p class="archive-deck-subtitle">Online Extended Krosan Restorer deck</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -679,7 +687,7 @@ This is where Cranial Extraction comes in. It causes your opponent's library to 
 Here's my take on an Online Extended version of the deck. Note that in this version, Booby Trap isn't included because it's not online. Also note the fetch lands, which are *not* a combo with Psychogenic Probe. They are good with Sensei's Divining Top, as well as to help the mana fixing in a 3-color deck, so they're still in there, but it might be a bad plan.
 
 <section class="archive-deck" data-deck>
-<h2>Grog's Revenge</h2>
+<a id="grogs_revenge"></a><h2>Grog's Revenge</h2>
 <p class="archive-deck-subtitle">Online Extended Mindblaze Deck</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -724,7 +732,7 @@ Here's my take on an Online Extended version of the deck. Note that in this vers
 This deck needs Booby Trap; it's just not the same without it. Adding four more 6-mana spells means the deck gets even more top-heavy, but it also means it's easier for you to win. I'd try something like this and see how it played.
 
 <section class="archive-deck" data-deck>
-<h2>Headaches</h2>
+<a id="headaches"></a><h2>Headaches</h2>
 <p class="archive-deck-subtitle">Extended Booby Trap deck</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -783,7 +791,7 @@ How does the deck jump up to 10 mana? The usual way: Sakura-Tribe Elder, Kodama'
 The end result is a deck that uses plenty of the most powerful and ubiquitous cards in the current Standard environment—there are a lot of tournament staples in there. But the way they all come together to wrest control of a game and win are pure oddball. I just feel bad for all the combo decks that get in its way.
 
 <section class="archive-deck" data-deck>
-<h2>Disassembly Line</h2>
+<a id="disassembly_line"></a><h2>Disassembly Line</h2>
 <p class="archive-deck-subtitle">Standard Sway of the Stars deck</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

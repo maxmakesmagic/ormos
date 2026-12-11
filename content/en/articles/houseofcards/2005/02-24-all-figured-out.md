@@ -58,6 +58,14 @@ sources:
   captured_at: '2007-06-30 21:07:54+00'
   capture_id: 1965448
   wayback_url: https://web.archive.org/web/20070630210754id_/http://www.wizards.com/default.asp?x=mtgcom/daily/mg164
+- document_id: rnxp1b73
+  url: https://magic.wizards.com/en/articles/archive/feature/all-figured-out-2005-02-24
+  page_key: magic.wizards.com/en/articles/archive/feature/all-figured-out-2005-02-24
+  lang: en
+  template: drupal
+  captured_at: '2021-12-07 06:36:22+00'
+  capture_id: 603673
+  wayback_url: https://web.archive.org/web/20211207063622id_/https://magic.wizards.com/en/articles/archive/feature/all-figured-out-2005-02-24
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: xgf79m89
@@ -618,7 +626,7 @@ BJ Roberts had some more compelling ideas. His decklist contained Heartbeat of S
 Spells that temporarily remove your own creatures are good, but creatures that have this ability hardwired are even better. Hikari, Twilight Guardian can vanish for a time if you play a Spirit or Arcane spell. Phasing creatures like Breezekeeper can't stop bouncing in and out; just reset the world while it's off-plane. And Anurid Brushhopper may be the easiest and most stable of the bunch. Its discard cost isn't even steep since you'll be drawing back up to 7 cards momentarily. If you could start the game over at 7 life apiece, except that you had a 3/4 creature and your opponent didn't, wouldn't you?
 
 <section class="archive-deck" data-deck>
-<h2>Starstruck</h2>
+<a id="starstruck"></a><h2>Starstruck</h2>
 <p class="archive-deck-subtitle">Casual Sway of the Stars deck</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -674,7 +682,7 @@ The rest of Shehzad's deck consists of even more stalling tactics, such as Kami 
 Such an overly enchanted Opal-Eye concerns me; there are enough eggs in that basket to throw the Easter Bunny's back out. And while it can't be burned, a Terror or Boomerang ruins your day. That's why I tossed Lightning Greaves into the deck, as well as a That Which Was Taken. Make Opal-Eye indestructible and you don't even need to bother with Heart of Light!
 
 <section class="archive-deck" data-deck>
-<h2>Opal Essence</h2>
+<a id="opal_essence"></a><h2>Opal Essence</h2>
 <p class="archive-deck-subtitle">Standard Opal-Eye deck</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -732,7 +740,7 @@ Unfortunately, there still wasn't nearly enough synergy in the deck. If I was in
 And now, of course, there's so much synergy that it doesn't all fit. The deck wants more of everything in there, so the key is finding the right balance between the Spirit generators, the discard effects, and giant legendary Spirits. Huh, balance… that rings a bell about something… eh, it's probably not important.
 
 <section class="archive-deck" data-deck>
-<h2>Spiritdance</h2>
+<a id="spiritdance"></a><h2>Spiritdance</h2>
 <p class="archive-deck-subtitle">Online Extended Spirit deck</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
