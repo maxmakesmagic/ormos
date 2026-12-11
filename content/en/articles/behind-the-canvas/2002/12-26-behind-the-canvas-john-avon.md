@@ -57,6 +57,14 @@ sources:
   captured_at: '2005-01-22 03:22:45+00'
   capture_id: 2006874
   wayback_url: https://web.archive.org/web/20050122032245id_/http://wizards.com/default.asp?x=mtgcom/feature/117,0
+- document_id: htyr3dx4
+  url: https://magic.wizards.com/en/articles/archive/behind-canvas-john-avon-2002-12-26
+  page_key: magic.wizards.com/en/articles/archive/behind-canvas-john-avon-2002-12-26
+  lang: en
+  template: drupal
+  captured_at: '2021-10-24 23:02:25+00'
+  capture_id: 226238
+  wayback_url: https://web.archive.org/web/20211024230225id_/https://magic.wizards.com/en/articles/archive/behind-canvas-john-avon-2002-12-26
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: djn7fr4w

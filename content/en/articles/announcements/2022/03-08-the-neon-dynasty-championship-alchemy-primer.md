@@ -49,6 +49,22 @@ sources:
   captured_at: '2024-05-18 01:44:49+00'
   capture_id: 136327
   wayback_url: https://web.archive.org/web/20240518014449id_/https://magic.wizards.com/en/news/announcements/neon-dynasty-championship-alchemy-primer-2022-03-07
+- document_id: b6dq12wz
+  url: https://magic.wizards.com/en/articles/archive/neon-dynasty-championship-alchemy-primer-2022-03-07?_ga=2.47903719.1319947095.1647025170-827133787.1633930951
+  page_key: magic.wizards.com/en/articles/archive/neon-dynasty-championship-alchemy-primer-2022-03-07?_ga=2.47903719.1319947095.1647025170-827133787.1633930951
+  lang: en
+  template: drupal
+  captured_at: '2022-03-13 06:52:34+00'
+  capture_id: 1082270
+  wayback_url: https://web.archive.org/web/20220313065234id_/https://magic.wizards.com/en/articles/archive/neon-dynasty-championship-alchemy-primer-2022-03-07?_ga=2.47903719.1319947095.1647025170-827133787.1633930951
+- document_id: b6dq12wz
+  url: https://magic.wizards.com/en/articles/archive/neon-dynasty-championship-alchemy-primer-2022-03-07
+  page_key: magic.wizards.com/en/articles/archive/neon-dynasty-championship-alchemy-primer-2022-03-07
+  lang: en
+  template: drupal
+  captured_at: '2022-03-07 18:33:44+00'
+  capture_id: 1082268
+  wayback_url: https://web.archive.org/web/20220307183344id_/https://magic.wizards.com/en/articles/archive/neon-dynasty-championship-alchemy-primer-2022-03-07
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: v3b6bkgw

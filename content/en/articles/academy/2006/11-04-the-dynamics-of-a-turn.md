@@ -76,6 +76,22 @@ sources:
   captured_at: '2006-09-22 13:11:00+00'
   capture_id: 3468286
   wayback_url: https://web.archive.org/web/20060922131100id_/http://www.wizards.com/magic/aconly.asp?x=mtgcom/academy/4
+- document_id: ppvr2835
+  url: https://magic.wizards.com/en/news/feature/dynamics-turn-2006-11-04
+  page_key: magic.wizards.com/en/news/feature/dynamics-turn-2006-11-04
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 04:14:40+00'
+  capture_id: 170491
+  wayback_url: https://web.archive.org/web/20240518041440id_/https://magic.wizards.com/en/news/feature/dynamics-turn-2006-11-04
+- document_id: ppvr2835
+  url: https://magic.wizards.com/en/articles/archive/magic-academy/dynamics-turn-2006-11-04
+  page_key: magic.wizards.com/en/articles/archive/magic-academy/dynamics-turn-2006-11-04
+  lang: en
+  template: drupal
+  captured_at: '2022-01-29 04:00:48+00'
+  capture_id: 759412
+  wayback_url: https://web.archive.org/web/20220129040048id_/https://magic.wizards.com/en/articles/archive/magic-academy/dynamics-turn-2006-11-04
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: 8rp60jtf
