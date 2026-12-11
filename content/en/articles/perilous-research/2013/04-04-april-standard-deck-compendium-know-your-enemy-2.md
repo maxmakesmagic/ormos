@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-07-06 21:03:20+00'
   capture_id: 239481
   wayback_url: https://web.archive.org/web/20130706210320id_/https://www.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/pr/241&print=true
+- document_id: znqhe2kv
+  url: https://magic.wizards.com/en/articles/archive/top-decks/april-standard-deck-compendium-know-your-enemy-2013-04-04
+  page_key: magic.wizards.com/en/articles/archive/top-decks/april-standard-deck-compendium-know-your-enemy-2013-04-04
+  lang: en
+  template: drupal
+  captured_at: '2022-09-06 10:51:49+00'
+  capture_id: 1205208
+  wayback_url: https://web.archive.org/web/20220906105149id_/https://magic.wizards.com/en/articles/archive/top-decks/april-standard-deck-compendium-know-your-enemy-2013-04-04
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: b78b2ffk
@@ -259,7 +267,7 @@ Initial versions of the deck have been evolving. It's becoming common for cards 
   
 
 <section class="archive-deck" data-deck>
-<h2>infamousvko's Junk Rites</h2>
+<a id="infamousvkos_junk_rites"></a><h2>infamousvko's Junk Rites</h2>
 <p class="archive-deck-subtitle">Standard – Top 8, Magic Online Premier, March 31</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -323,7 +331,7 @@ Initial versions of the deck have been evolving. It's becoming common for cards 
 
 
 <section class="archive-deck" data-deck>
-<h2>kuchinawa's Junk Rites</h2>
+<a id="kuchinawas_junk_rites"></a><h2>kuchinawa's Junk Rites</h2>
 <p class="archive-deck-subtitle">Standard – Top 8, Magic Online Premier, March 31</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -386,7 +394,7 @@ Initial versions of the deck have been evolving. It's becoming common for cards 
 
 
 <section class="archive-deck" data-deck>
-<h2>Yuchen-Liu's Junk Rites</h2>
+<a id="yuchen-lius_junk_rites"></a><h2>Yuchen-Liu's Junk Rites</h2>
 <p class="archive-deck-subtitle">Standard – Top 8, Magic Online Premier, March 31</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -451,7 +459,7 @@ Initial versions of the deck have been evolving. It's becoming common for cards 
 
 
 <section class="archive-deck" data-deck>
-<h2>aarongulevich's Junk Rites</h2>
+<a id="aarongulevichs_junk_rites"></a><h2>aarongulevich's Junk Rites</h2>
 <p class="archive-deck-subtitle">Standard – Top 8, Magic Online Premier, March 31</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -530,7 +538,7 @@ The deck has evolved over time and now some versions have traded in their Thunde
   
 
 <section class="archive-deck" data-deck>
-<h2>robgladiator90's UWR</h2>
+<a id="robgladiators_uwr"></a><h2>robgladiator90's UWR</h2>
 <p class="archive-deck-subtitle">Standard – Winner, Magic Online Premier, March 31</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -610,7 +618,7 @@ I've found that the best way to attack this deck is to aggressively one-for-one 
   
 
 <section class="archive-deck" data-deck>
-<h2>KosherSammich's Bant Delver</h2>
+<a id="koshersammichs_bant_delver"></a><h2>KosherSammich's Bant Delver</h2>
 <p class="archive-deck-subtitle">Standard – Top 8, Magic Online Premier, March 31</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -687,7 +695,7 @@ Rakdos was the deck of choice for pre-*Gatecrash* Standard. The deck has evolved
   
 
 <section class="archive-deck" data-deck>
-<h2>Deekaay's Rakdos</h2>
+<a id="deekaays_rakdos"></a><h2>Deekaay's Rakdos</h2>
 <p class="archive-deck-subtitle">Standard – Top 8, Magic Online Premier, March 31</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -768,7 +776,7 @@ Some lists have gone a little bigger as of late in order to include Hellrider or
   
 
 <section class="archive-deck" data-deck>
-<h2>PauloCabral_Br's Naya Blitz</h2>
+<a id="paulocabral_brs_naya_blitz"></a><h2>PauloCabral_Br's Naya Blitz</h2>
 <p class="archive-deck-subtitle">Standard – Top 8, Magic Online Premier, March 31</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -829,7 +837,7 @@ Some lists have gone a little bigger as of late in order to include Hellrider or
 
 
 <section class="archive-deck" data-deck>
-<h2>edmontonwizard's Naya Blitz</h2>
+<a id="edmontonwizards_naya_blitz"></a><h2>edmontonwizard's Naya Blitz</h2>
 <p class="archive-deck-subtitle">Standard – Top 8, Magic Online Premier, March 31</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -904,7 +912,7 @@ The Ghost Pants deck, as its lovingly called by those who play it, is a metagame
   
 
 <section class="archive-deck" data-deck>
-<h2>Kane49's Bant Enchantments</h2>
+<a id="kanes_bant_enchantments"></a><h2>Kane49's Bant Enchantments</h2>
 <p class="archive-deck-subtitle">Standard – Top 8, Magic Online Premier, March 31</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -977,7 +985,7 @@ Jund has managed to take on all comers and stay in the realm of tier one. Reid D
   
 
 <section class="archive-deck" data-deck>
-<h2>ARO78's Jund Midrange</h2>
+<a id="aros_jund_midrange"></a><h2>ARO78's Jund Midrange</h2>
 <p class="archive-deck-subtitle">Standard – Top 8, Magic Online Premier, March 31</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1061,7 +1069,7 @@ The Bant Wolf Run deck that Melissa DeTora piloted all the way to the Top 8 at [
   
 
 <section class="archive-deck" data-deck>
-<h2>Jokerstars Bant Control</h2>
+<a id="jokerstars_bant_control"></a><h2>Jokerstars Bant Control</h2>
 <p class="archive-deck-subtitle">Standard – Top 8, Magic Online Premier, March 31</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1143,7 +1151,7 @@ I recommend learning this deck well so you're prepared to beat it by disrupting 
   
 
 <section class="archive-deck" data-deck>
-<h2>rex51515's Glory's Rise Reanimator</h2>
+<a id="rexs_glorys_rise_reanimator"></a><h2>rex51515's Glory's Rise Reanimator</h2>
 <p class="archive-deck-subtitle">Standard – Winner, Magic Online Premier, March 31</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1218,7 +1226,7 @@ Sometimes I see a deck and I really don't know where to put it. This white-black
   
 
 <section class="archive-deck" data-deck>
-<h2>pyromaniac4290's Borzhov Control</h2>
+<a id="pyromaniacs_borzhov_control"></a><h2>pyromaniac4290's Borzhov Control</h2>
 <p class="archive-deck-subtitle">Standard – Top 8, Magic Online Premier, March 31</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1304,7 +1312,7 @@ Esper Control is still the go-to control deck of the format. The deck can get ru
   
 
 <section class="archive-deck" data-deck>
-<h2>chienmingjen's Esper Control</h2>
+<a id="chienmingjens_esper_control"></a><h2>chienmingjen's Esper Control</h2>
 <p class="archive-deck-subtitle">Standard – Top 8, Magic Online Premier, March 31</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1387,7 +1395,7 @@ Aristocrats is my weapon of choice in the current Standard format. I played the 
 Next week, I'll post my decklist along with sideboarding plans. The deck has reasonable matchups across the board and simple changes can be made that drastically increase the favorability of the Junk Rites matchup. I may be biased, but I think Aristocrats is an excellent choice going forward. Here's a list that Top 8ed a Standard Premier Event on **Magic Online** last Sunday. 
 
 <section class="archive-deck" data-deck>
-<h2>MagicLair's Aristocrats</h2>
+<a id="magiclairs_aristocrats"></a><h2>MagicLair's Aristocrats</h2>
 <p class="archive-deck-subtitle">Standard – Top 8, Magic Online Premier, March 31</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

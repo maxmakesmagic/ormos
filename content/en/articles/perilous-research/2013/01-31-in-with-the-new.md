@@ -49,6 +49,14 @@ sources:
   captured_at: '2014-02-18 20:32:02+00'
   capture_id: 669768
   wayback_url: https://web.archive.org/web/20140218203202id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/pr/232
+- document_id: wcnyzym5
+  url: https://magic.wizards.com/en/articles/archive/top-decks/new-2013-01-31
+  page_key: magic.wizards.com/en/articles/archive/top-decks/new-2013-01-31
+  lang: en
+  template: drupal
+  captured_at: '2021-10-23 05:13:19+00'
+  capture_id: 1208026
+  wayback_url: https://web.archive.org/web/20211023051319id_/https://magic.wizards.com/en/articles/archive/top-decks/new-2013-01-31
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: b2jhkawz
@@ -184,7 +192,7 @@ Let's start by talking about the changes to Pauper. Pauper is a Constructed form
   
 
 <section class="archive-deck" data-deck>
-<h2>Avalanche_'s Eight Locus Teachings</h2>
+<a id="avalanche_s_eight_locus_teachings"></a><h2>Avalanche_'s Eight Locus Teachings</h2>
 <p class="archive-deck-subtitle">Pauper – 4–0, Magic Online Daily Event, January 27</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -261,7 +269,7 @@ Locus strategies have been rising in popularity since Glimmerpost was printed. T
   
 
 <section class="archive-deck" data-deck>
-<h2>Jherza3078's Mono-Green Aggro</h2>
+<a id="jherzas_mono-green_aggro"></a><h2>Jherza3078's Mono-Green Aggro</h2>
 <p class="archive-deck-subtitle">Pauper – 4–0, Magic Online Daily Event, January 27</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -327,7 +335,7 @@ Aggressive green decks have been a major force in Pauper for some time. This dec
   
 
 <section class="archive-deck" data-deck>
-<h2>Hollywood88's Disciple Affinity</h2>
+<a id="hollywoods_disciple_affinity"></a><h2>Hollywood88's Disciple Affinity</h2>
 <p class="archive-deck-subtitle">Pauper – 4–0, Magic Online Daily Event, January 27</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -394,7 +402,7 @@ Affinity has been a part of the Pauper metagame since the format first began. Th
   
 
 <section class="archive-deck" data-deck>
-<h2>rickp's Spire Blue</h2>
+<a id="rickps_spire_blue"></a><h2>rickp's Spire Blue</h2>
 <p class="archive-deck-subtitle">Pauper – 4–0, Magic Online Daily Event, January 27</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

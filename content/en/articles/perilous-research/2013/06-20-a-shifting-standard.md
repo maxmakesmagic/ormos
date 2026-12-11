@@ -49,6 +49,14 @@ sources:
   captured_at: '2014-05-05 16:31:31+00'
   capture_id: 671018
   wayback_url: https://web.archive.org/web/20140505163131id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/pr/252
+- document_id: 23ssb6nh
+  url: https://magic.wizards.com/en/articles/archive/top-decks/shifting-standard-2013-06-20
+  page_key: magic.wizards.com/en/articles/archive/top-decks/shifting-standard-2013-06-20
+  lang: en
+  template: drupal
+  captured_at: '2021-10-16 03:43:43+00'
+  capture_id: 1208730
+  wayback_url: https://web.archive.org/web/20211016034343id_/https://magic.wizards.com/en/articles/archive/top-decks/shifting-standard-2013-06-20
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 6a927b0k
@@ -223,7 +231,7 @@ Welcome back to Perilous Research, DailyMTG.com's exclusive **Magic Online** col
 Let's start by taking a look at the newest control decks:
 
 <section class="archive-deck" data-deck>
-<h2>Luereis's Red-White-Blue Control</h2>
+<a id="luereiss_red-white-blue_control"></a><h2>Luereis's Red-White-Blue Control</h2>
 <p class="archive-deck-subtitle">Standard – 2nd Place, Magic Online Premier #5561352</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -302,7 +310,7 @@ Two weeks ago, Red-White-Blue Control strategies were, without any doubt, the be
   
 
 <section class="archive-deck" data-deck>
-<h2>YellowGatorade's White-Blue Flash</h2>
+<a id="yellowgatorades_white-blue_flash"></a><h2>YellowGatorade's White-Blue Flash</h2>
 <p class="archive-deck-subtitle">Standard – 4–0, Magic Online Daily #5527585</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -378,7 +386,7 @@ White-Blue Flash may seem like a dinosaur. The deck was a dominant force in Stan
   
 
 <section class="archive-deck" data-deck>
-<h2>Cirosasa's Esper Control</h2>
+<a id="cirosasas_esper_control"></a><h2>Cirosasa's Esper Control</h2>
 <p class="archive-deck-subtitle">Standard – 4–0, Magic Online Daily #5561380</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -462,7 +470,7 @@ Esper decks prey on the other control strategies using the inevitability of Neph
 Control decks have evolved significantly over the last two weeks. The midrange decks have also undergone a pretty significant shift, though.
 
 <section class="archive-deck" data-deck>
-<h2>niamelus's Junk Tokens</h2>
+<a id="niameluss_junk_tokens"></a><h2>niamelus's Junk Tokens</h2>
 <p class="archive-deck-subtitle">Standard – 4–0, Magic Online Daily #5561380</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -546,7 +554,7 @@ Junk Tokens is another dinosaur of a deck that's beginning to make a comeback. T
   
 
 <section class="archive-deck" data-deck>
-<h2>DSacks08's Junk Rites</h2>
+<a id="dsackss_junk_rites"></a><h2>DSacks08's Junk Rites</h2>
 <p class="archive-deck-subtitle">Standard – 4–0, Magic Online Daily #5561380</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -622,7 +630,7 @@ Unburial Rites decks are finally starting to wane a bit in popularity. The deck 
   
 
 <section class="archive-deck" data-deck>
-<h2>malism's Naya Midrange</h2>
+<a id="malisms_naya_midrange"></a><h2>malism's Naya Midrange</h2>
 <p class="archive-deck-subtitle">Standard – 4–0, Magic Online Daily #5561380</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -702,7 +710,7 @@ Midrange Naya strategies have made a huge splash over the last two weeks. The de
   
 
 <section class="archive-deck" data-deck>
-<h2>krebrovich's Jund</h2>
+<a id="krebrovichs_jund"></a><h2>krebrovich's Jund</h2>
 <p class="archive-deck-subtitle">Standard – 1st Place, Magic Online Premier #5561373</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -791,7 +799,7 @@ Jund is getting cornered as of late. The deck can adapt and change for any forma
 The aggressive decks seem to have shifted slightly to improve their game plan against the new control decks. These decks are well-oiled machines designed to reduce the opponent's life total from 20 to 0 as fast as possible. Aggressive decks are difficult to tune without taking away at least some of their speed.
 
 <section class="archive-deck" data-deck>
-<h2>nielsen333's Naya Aggro</h2>
+<a id="nielsens_naya_aggro"></a><h2>nielsen333's Naya Aggro</h2>
 <p class="archive-deck-subtitle">Standard – 4–0, Magic Online Daily #5561380</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -863,7 +871,7 @@ Many aggressive Naya players have given up on Burning-Tree Emissary in favor of 
   
 
 <section class="archive-deck" data-deck>
-<h2>DIbarros22's Gruul Aggro</h2>
+<a id="dibarross_gruul_aggro"></a><h2>DIbarros22's Gruul Aggro</h2>
 <p class="archive-deck-subtitle">Standard – 4–0, Magic Online Daily #5561380</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

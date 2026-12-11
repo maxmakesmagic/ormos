@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-07-02 06:15:30+00'
   capture_id: 239294
   wayback_url: https://web.archive.org/web/20130702061530id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/pr/221&print=true
+- document_id: a2gd6cyb
+  url: https://magic.wizards.com/en/articles/archive/top-decks/introducing-standard-compendium-2012-11-15
+  page_key: magic.wizards.com/en/articles/archive/top-decks/introducing-standard-compendium-2012-11-15
+  lang: en
+  template: drupal
+  captured_at: '2022-05-22 20:47:21+00'
+  capture_id: 1207516
+  wayback_url: https://web.archive.org/web/20220522204721id_/https://magic.wizards.com/en/articles/archive/top-decks/introducing-standard-compendium-2012-11-15
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: kmgcyx9t
@@ -251,7 +259,7 @@ White-Blue Control is the flavor of the week on **Magic Online**. The deck is be
 Here's Todd Anderson's list that won the November 11 Standard Premier event: 
 
 <section class="archive-deck" data-deck>
-<h2>Strong Sad's White-Blue Control</h2>
+<a id="strong_sads_white-blue_control"></a><h2>Strong Sad's White-Blue Control</h2>
 <p class="archive-deck-subtitle">Standard – Winner, November 11 Magic Online Premier Event</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -325,7 +333,7 @@ Red-White-Blue Geist of Saint Traft decks didn't perform exceptionally well in t
 Here's a list that recently 4–0ed a Daily Event. 
 
 <section class="archive-deck" data-deck>
-<h2>MagicLair's Red-White-Blue Geist</h2>
+<a id="magiclairs_red-white-blue_geist"></a><h2>MagicLair's Red-White-Blue Geist</h2>
 <p class="archive-deck-subtitle">Standard – 4–0 Magic Online Daily Event, November 11</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -402,7 +410,7 @@ Jund Midrange had the best numbers for the first few weeks of the new Standard f
 Here's the latest Premier Event Top 8 version from ProtossX, a player we've seen have a lot of success with this archetype: 
 
 <section class="archive-deck" data-deck>
-<h2>ProtossX's Jund Midrange</h2>
+<a id="protossxs_jund_midrange"></a><h2>ProtossX's Jund Midrange</h2>
 <p class="archive-deck-subtitle">Standard – Top 8, November 11 Magic Online Premier Event</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -485,7 +493,7 @@ Thragtusk seems to be a lightning rod for debate as of late. Many players are co
 The following list recently Top 8ed a Premier Event: 
 
 <section class="archive-deck" data-deck>
-<h2>HermonHero's Mono-red</h2>
+<a id="hermonheros_mono-red"></a><h2>HermonHero's Mono-red</h2>
 <p class="archive-deck-subtitle">Standard – Top 8, November 11 Magic Online Premier Event</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -551,7 +559,7 @@ Bant Control seems to be a favorite among professionals recently; the deck absol
 Here's the list from a recent Daily Event Top 8: 
 
 <section class="archive-deck" data-deck>
-<h2>Don Juan Quixote's Bant Control</h2>
+<a id="don_juan_quixotes_bant_control"></a><h2>Don Juan Quixote's Bant Control</h2>
 <p class="archive-deck-subtitle">Standard – Top 8, November 11 Magic Online Premier Event</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -644,7 +652,7 @@ There's usually a new oddity being floated around in these decklists. This week 
 This is a list from the Top 8 of a recent Daily event: 
 
 <section class="archive-deck" data-deck>
-<h2>Kuthoht's Green-White Midrange</h2>
+<a id="kuthohts_green-white_midrange"></a><h2>Kuthoht's Green-White Midrange</h2>
 <p class="archive-deck-subtitle">Standard – Top 8, November 11 Magic Online Premier Event</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -722,7 +730,7 @@ Green-White Humans has been lingering on the sidelines for a few weeks, but the 
 Here's Jonathan's recent list from a Premier Event Top 8: 
 
 <section class="archive-deck" data-deck>
-<h2>Watchwolf92's Green-White Humans</h2>
+<a id="watchwolfs_green-white_humans"></a><h2>Watchwolf92's Green-White Humans</h2>
 <p class="archive-deck-subtitle">Standard – Top 8, November 11 Magic Online Premier Event</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -792,7 +800,7 @@ Black-Green Zombies was the first big deck when *Return to Ravnica* first rotate
 Here's the list from Optimus that won a Standard Premier Event. 
 
 <section class="archive-deck" data-deck>
-<h2>Optimus's Green-Black Zombies</h2>
+<a id="optimuss_green-black_zombies"></a><h2>Optimus's Green-Black Zombies</h2>
 <p class="archive-deck-subtitle">Standard – Top 8, November 12 Magic Online Premier Event</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -867,7 +875,7 @@ Standard has a lot of control decks and Unburial Rites decks. Some players have 
 Here's ManuGodineau's list from a recent Daily Event: 
 
 <section class="archive-deck" data-deck>
-<h2>ManuGodineau's White-Blue Delver</h2>
+<a id="manugodineaus_white-blue_delver"></a><h2>ManuGodineau's White-Blue Delver</h2>
 <p class="archive-deck-subtitle">Standard – 3–1 Magic Online Daily Event, November 11</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -937,7 +945,7 @@ Black-Red Zombies has become better positioned for many of the same reasons as t
 Here's a Black-Red Zombies list that recently Top 8ed a Premier Event: 
 
 <section class="archive-deck" data-deck>
-<h2>Suczi's Black-Red Zombies</h2>
+<a id="suczis_black-red_zombies"></a><h2>Suczi's Black-Red Zombies</h2>
 <p class="archive-deck-subtitle">Standard – Top 8, November 12 Magic Online Premier Event</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1008,7 +1016,7 @@ Unburial Rites decks are underperforming in Premier Events, but the archetypes s
 Here are two of the more recent Unburial Rites decks to do well in Daily Events: 
 
 <section class="archive-deck" data-deck>
-<h2>MasamuneK's Four-Color Rites (no red)</h2>
+<a id="masamuneks_four-color_rites_no_red"></a><h2>MasamuneK's Four-Color Rites (no red)</h2>
 <p class="archive-deck-subtitle">Standard – 4–0 Magic Online Daily Event, November 10</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1074,7 +1082,7 @@ Here are two of the more recent Unburial Rites decks to do well in Daily Events:
 
 
 <section class="archive-deck" data-deck>
-<h2>arbor_p's Four Color Rites (no blue)</h2>
+<a id="arbor_ps_four_color_rites_no_blue"></a><h2>arbor_p's Four Color Rites (no blue)</h2>
 <p class="archive-deck-subtitle">Standard – 3–1 Magic Online Daily Event, November 10</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1154,7 +1162,7 @@ Esper Planeswalkers is criminally underplayed, but the deck continues to have su
 Here's ovmlcabrera's list from a recent Daily Event:
 
 <section class="archive-deck" data-deck>
-<h2>ovmlcabrera's Esper Planeswalkers</h2>
+<a id="ovmlcabreras_esper_planeswalkers"></a><h2>ovmlcabrera's Esper Planeswalkers</h2>
 <p class="archive-deck-subtitle">Standard – 3–1 Magic Online Daily Event, November 10</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

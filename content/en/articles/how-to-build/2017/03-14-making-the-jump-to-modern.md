@@ -49,6 +49,14 @@ sources:
   captured_at: '2017-08-16 19:03:45+00'
   capture_id: 707706
   wayback_url: https://web.archive.org/web/20170816190345id_/http://magic.wizards.com/en/articles/archive/how-build/making-jump-modern-2017-03-14
+- document_id: myka6wrm
+  url: https://magic.wizards.com/en/news/feature/making-jump-modern-2017-03-14
+  page_key: magic.wizards.com/en/news/feature/making-jump-modern-2017-03-14
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 02:56:27+00'
+  capture_id: 187241
+  wayback_url: https://web.archive.org/web/20240518025627id_/https://magic.wizards.com/en/news/feature/making-jump-modern-2017-03-14
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 0xbcxxfr

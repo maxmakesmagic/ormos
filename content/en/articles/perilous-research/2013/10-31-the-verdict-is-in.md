@@ -49,6 +49,14 @@ sources:
   captured_at: '2014-02-15 00:25:43+00'
   capture_id: 671205
   wayback_url: https://web.archive.org/web/20140215002543id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/pr/271
+- document_id: rjzv67b9
+  url: https://magic.wizards.com/en/articles/archive/top-decks/verdict-2013-10-31
+  page_key: magic.wizards.com/en/articles/archive/top-decks/verdict-2013-10-31
+  lang: en
+  template: drupal
+  captured_at: '2022-05-26 09:21:30+00'
+  capture_id: 1210667
+  wayback_url: https://web.archive.org/web/20220526092130id_/https://magic.wizards.com/en/articles/archive/top-decks/verdict-2013-10-31
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 4cprm7st
@@ -164,7 +172,7 @@ The rise of Supreme Verdict strategies has made Blue Devotion strategies signifi
 Today, we'll be taking a look at the many faces of control in the new Standard. Most players are familiar with the Esper decks that play one or two Ætherlings as win conditions, but the lesser-known control strategies are enjoying a lot of success under the radar. Let's check out some decklists!
 
 <section class="archive-deck" data-deck>
-<h2>Butakov's Esper Control</h2>
+<a id="butakovs_esper_control"></a><h2>Butakov's Esper Control</h2>
 <p class="archive-deck-subtitle">Standard – 4–0, Magic Online Daily #6162840</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -251,7 +259,7 @@ Ashiok, Nightmare Weaver isn't just for control mirrors. The midrange creature s
   
 
 <section class="archive-deck" data-deck>
-<h2>sfida's Green-Blue-Black Control</h2>
+<a id="sfidas_green-blue-black_control"></a><h2>sfida's Green-Blue-Black Control</h2>
 <p class="archive-deck-subtitle">Standard – 4–0, Magic Online Daily #6162840</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -328,7 +336,7 @@ Here we venture into the **Magic Online** freak show. Green-Blue-Black Control h
   
 
 <section class="archive-deck" data-deck>
-<h2>Inglish's Azorius Devotion</h2>
+<a id="inglishs_azorius_devotion"></a><h2>Inglish's Azorius Devotion</h2>
 <p class="archive-deck-subtitle">Standard – 4–0, Magic Online Daily #6162840</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -413,7 +421,7 @@ This version of Azorius Control can play the Supreme Verdict/Sphinx's Revelation
   
 
 <section class="archive-deck" data-deck>
-<h2>GoleadoR9's Esper Control</h2>
+<a id="goleadors_esper_control"></a><h2>GoleadoR9's Esper Control</h2>
 <p class="archive-deck-subtitle">Standard – 4–0, Magic Online Daily #6162840</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -497,7 +505,7 @@ That being said, this deck gets a lot of free wins from the Black-White Midrange
   
 
 <section class="archive-deck" data-deck>
-<h2>Katsushika's White-Blue-red Control</h2>
+<a id="katsushikas_white-blue-red_control"></a><h2>Katsushika's White-Blue-red Control</h2>
 <p class="archive-deck-subtitle">Standard – 4–0, Magic Online Daily #6162840</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -582,7 +590,7 @@ Many players have begun playing Naya strategies with all multicolor creatures in
   
 
 <section class="archive-deck" data-deck>
-<h2>MR_Thompson's Esper</h2>
+<a id="mr_thompsons_esper"></a><h2>MR_Thompson's Esper</h2>
 <p class="archive-deck-subtitle">Standard – 4–0, Magic Online Daily #6162795</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -656,7 +664,7 @@ Creatureless Esper—it's what all the cool kids are doing these days. Here's th
   
 
 <section class="archive-deck" data-deck>
-<h2>BGrindborg's Naya Control</h2>
+<a id="bgrindborgs_naya_control"></a><h2>BGrindborg's Naya Control</h2>
 <p class="archive-deck-subtitle">Standard – 4–0, Magic Online Daily #6162795</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

@@ -59,6 +59,14 @@ sources:
   captured_at: '2015-10-22 08:54:44+00'
   capture_id: 1131242
   wayback_url: https://web.archive.org/web/20151022085444id_/http://magic.wizards.com/en/articles/archive/perilous-research/running-maze-2013-05-16
+- document_id: vbx84wk3
+  url: https://magic.wizards.com/en/articles/archive/top-decks/running-maze-2013-05-16
+  page_key: magic.wizards.com/en/articles/archive/top-decks/running-maze-2013-05-16
+  lang: en
+  template: drupal
+  captured_at: '2022-01-27 10:12:07+00'
+  capture_id: 1208668
+  wayback_url: https://web.archive.org/web/20220127101207id_/https://magic.wizards.com/en/articles/archive/top-decks/running-maze-2013-05-16
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: be3ehpd4
@@ -181,7 +189,7 @@ Welcome back to Perilous Research, DailyMTG.com's exclusive **Magic Online** col
 The first results of post-*Dragon's Maze Return to Ravnica* Block Constructed are in! We finally have some groundwork for the upcoming PT that should help us set the stage for all the action. The best players in the world will be using these decklists to establish a metagame. Let's get right into it with some decklists: 
 
 <section class="archive-deck" data-deck>
-<h2>Severus's Golgari</h2>
+<a id="severuss_golgari"></a><h2>Severus's Golgari</h2>
 <p class="archive-deck-subtitle">Block Constructed – 4–0, Magic Online Daily, May 12</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -252,7 +260,7 @@ Black-Green-White decks get access to Voice of Resurgence, Advent of the Wurm, B
   
 
 <section class="archive-deck" data-deck>
-<h2>smalltownmagic's Mono-Red</h2>
+<a id="smalltownmagics_mono-red"></a><h2>smalltownmagic's Mono-Red</h2>
 <p class="archive-deck-subtitle">Block Constructed – 3–1, Magic Online Daily, May 12</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -314,7 +322,7 @@ Mono-Red is showing up in huge numbers in the latest Daily Event results, but we
   
 
 <section class="archive-deck" data-deck>
-<h2>Mult4ni's Esper</h2>
+<a id="multnis_esper"></a><h2>Mult4ni's Esper</h2>
 <p class="archive-deck-subtitle">Block Constructed – 3–1, Magic Online Daily, May 12</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -395,7 +403,7 @@ Esper decks are still a huge force to be reckoned with. Notion Thief didn't seem
   
 
 <section class="archive-deck" data-deck>
-<h2>seymourws's Selesnya</h2>
+<a id="seymourwss_selesnya"></a><h2>seymourws's Selesnya</h2>
 <p class="archive-deck-subtitle">Block Constructed – 3–1, Magic Online Daily, May 12</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -461,7 +469,7 @@ The Selesnya deck got an absurd boost of power with *Dragon's Maze*. Voice of Re
   
 
 <section class="archive-deck" data-deck>
-<h2>Dasklumpital's Black-Green-White splashing Red</h2>
+<a id="dasklumpitals_black-green-white_splashing_red"></a><h2>Dasklumpital's Black-Green-White splashing Red</h2>
 <p class="archive-deck-subtitle">Block Constructed – 3–1, Magic Online Daily, May 12</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -548,7 +556,7 @@ The deck is a beast against more aggressive strategies: Voice of Resurgence cont
   
 
 <section class="archive-deck" data-deck>
-<h2>ehhh's Go-Fog</h2>
+<a id="ehhhs_go-fog"></a><h2>ehhh's Go-Fog</h2>
 <p class="archive-deck-subtitle">Block Constructed – 4–0, Magic Online Daily, May 12</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

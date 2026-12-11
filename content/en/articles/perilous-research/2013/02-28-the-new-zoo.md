@@ -49,6 +49,14 @@ sources:
   captured_at: '2014-05-11 08:02:44+00'
   capture_id: 670835
   wayback_url: https://web.archive.org/web/20140511080244id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/pr/236
+- document_id: 2qa1zyq6
+  url: https://magic.wizards.com/en/articles/archive/top-decks/new-zoo-2013-02-28
+  page_key: magic.wizards.com/en/articles/archive/top-decks/new-zoo-2013-02-28
+  lang: en
+  template: drupal
+  captured_at: '2022-05-23 12:15:39+00'
+  capture_id: 1208106
+  wayback_url: https://web.archive.org/web/20220523121539id_/https://magic.wizards.com/en/articles/archive/top-decks/new-zoo-2013-02-28
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: xv8jdmmt
@@ -188,7 +196,7 @@ Welcome back to Perilous Research, DailyMTG.com's exclusive **Magic Online** col
 These changes to the Modern format have a lot of implications for the format's direction. Today, I'm going to look at the latest aggressive strategies in Modern and discuss the changes they might incur on the format. Let's start by taking a look at some decklists.
 
 <section class="archive-deck" data-deck>
-<h2>MattesCZ's Gruul</h2>
+<a id="mattesczs_gruul"></a><h2>MattesCZ's Gruul</h2>
 <p class="archive-deck-subtitle">Modern – 4–0, Magic Online Daily Event, February 23</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -258,7 +266,7 @@ The Modern Gruul deck picked up a lot of new toys with *Gatecrash*. Ghor-Clan Ra
   
 
 <section class="archive-deck" data-deck>
-<h2>billy's Zoo</h2>
+<a id="billys_zoo"></a><h2>billy's Zoo</h2>
 <p class="archive-deck-subtitle">Modern – 4–0, Magic Online Daily Event, February 24</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -397,7 +405,7 @@ Gifts Ungiven and Mystical Teachings strategies can be tuned to beat whatever de
 Some of the throwbacks are already beginning to show up on **Magic Online**. I'd like to take a look at a new Gifts Ungiven deck that seems like it's well prepared for Zoo and Gruul: 
 
 <section class="archive-deck" data-deck>
-<h2>MattiasNL's Gifts</h2>
+<a id="mattiasnls_gifts"></a><h2>MattiasNL's Gifts</h2>
 <p class="archive-deck-subtitle">Modern – 4–0, Magic Online Daily Event, February 24</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -492,7 +500,7 @@ Jund seems to have made an aggressive shift. The new Jund deck significantly red
   
 
 <section class="archive-deck" data-deck>
-<h2>CPal90's Jund Aggro</h2>
+<a id="cpals_jund_aggro"></a><h2>CPal90's Jund Aggro</h2>
 <p class="archive-deck-subtitle">Modern – Winner, Magic Online Premier Event, February 25</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

@@ -49,6 +49,14 @@ sources:
   captured_at: '2014-04-09 07:31:31+00'
   capture_id: 671127
   wayback_url: https://web.archive.org/web/20140409073131id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/pr/262
+- document_id: gda927nm
+  url: https://magic.wizards.com/en/articles/archive/top-decks/less-explored-side-magic-online-magic-online-pauper-and-legacy-primer
+  page_key: magic.wizards.com/en/articles/archive/top-decks/less-explored-side-magic-online-magic-online-pauper-and-legacy-primer
+  lang: en
+  template: drupal
+  captured_at: '2022-05-25 08:09:10+00'
+  capture_id: 1207651
+  wayback_url: https://web.archive.org/web/20220525080910id_/https://magic.wizards.com/en/articles/archive/top-decks/less-explored-side-magic-online-magic-online-pauper-and-legacy-primer
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: p46035xh
@@ -262,7 +270,7 @@ We'll start by examining Pauper. Storm has become less of a metagame-defining de
   
 
 <section class="archive-deck" data-deck>
-<h2>EightSixEightSix's Mono-Blue Cloudpost</h2>
+<a id="eightsixeightsixs_mono-blue_cloudpost"></a><h2>EightSixEightSix's Mono-Blue Cloudpost</h2>
 <p class="archive-deck-subtitle">Pauper – 4–0, Magic Online Daily #5866448</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -330,7 +338,7 @@ The Mono-Blue version of the Cloudpost deck has been a force to be reckoned with
   
 
 <section class="archive-deck" data-deck>
-<h2>jsiri84's Stompy</h2>
+<a id="jsiris_stompy"></a><h2>jsiri84's Stompy</h2>
 <p class="archive-deck-subtitle">Pauper – 4–0, Magic Online Daily #5866448</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -399,7 +407,7 @@ There's something nostalgic about crushing people with a Mono-Green aggro deck. 
   
 
 <section class="archive-deck" data-deck>
-<h2>Mezzel's Mono-Blue Tempo</h2>
+<a id="mezzels_mono-blue_tempo"></a><h2>Mezzel's Mono-Blue Tempo</h2>
 <p class="archive-deck-subtitle">Pauper – 4–0, Magic Online Daily #5866448</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -463,7 +471,7 @@ Blue gets some really nice commons over the entirety of **Magic**'s history. The
   
 
 <section class="archive-deck" data-deck>
-<h2>mjanous's Goblin Sligh</h2>
+<a id="mjanouss_goblin_sligh"></a><h2>mjanous's Goblin Sligh</h2>
 <p class="archive-deck-subtitle">Pauper – 4–0, Magic Online Daily #5866435</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -530,7 +538,7 @@ The Goblin Sligh deck looks a lot like something I would have played in Standard
   
 
 <section class="archive-deck" data-deck>
-<h2>deluxeicoff's Hexproof</h2>
+<a id="deluxeicoffs_hexproof"></a><h2>deluxeicoff's Hexproof</h2>
 <p class="archive-deck-subtitle">Pauper – 4–0, Magic Online Daily #5866435</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -594,7 +602,7 @@ Pauper's popularity continues to grow, and it remains the only format that's alm
 Legacy has become extremely popular despite the card availability issues that might exist. In recent weeks, Green-Blue-Black (BUG) Control strategies and White-Blue Miracle decks have proven themselves to exhibit the highest win percentage out of all the widely played strategies. Combo strategies like Omniscience and interactive aggro decks like Maverick are still strong contenders that have the ability to defeat any foe with reasonable percentages. Let's take a look at some of the decks that have been doing well in Legacy on **Magic Online**: 
 
 <section class="archive-deck" data-deck>
-<h2>ISHIN_Yamaguchi's BUG Control</h2>
+<a id="ishin_yamaguchis_bug_control"></a><h2>ISHIN_Yamaguchi's BUG Control</h2>
 <p class="archive-deck-subtitle">Legacy – 4–0, Magic Online Daily #5866443</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -674,7 +682,7 @@ Black-Blue-Green Control decks have gone from fringe to first over the last mont
   
 
 <section class="archive-deck" data-deck>
-<h2>shufflerpwned's Red-White-Blue Miracles</h2>
+<a id="shufflerpwneds_red-white-blue_miracles"></a><h2>shufflerpwned's Red-White-Blue Miracles</h2>
 <p class="archive-deck-subtitle">Legacy – 4–0, Magic Online Daily #5866433</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -754,7 +762,7 @@ Sensei's Divining Top combos very nicely with miracles. You can set up and draw 
   
 
 <section class="archive-deck" data-deck>
-<h2>ayedub's Show and Tell Omniscience</h2>
+<a id="ayedubs_show_and_tell_omniscience"></a><h2>ayedub's Show and Tell Omniscience</h2>
 <p class="archive-deck-subtitle">Legacy – 4–0, Magic Online Daily #5866433</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -832,7 +840,7 @@ It's pretty impressive when someone casts Show and Tell, drops Omniscience into 
   
 
 <section class="archive-deck" data-deck>
-<h2>die butsu's Retainers Maverick</h2>
+<a id="die_butsus_retainers_maverick"></a><h2>die butsu's Retainers Maverick</h2>
 <p class="archive-deck-subtitle">Legacy – 4–0, Magic Online Daily #5866334</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

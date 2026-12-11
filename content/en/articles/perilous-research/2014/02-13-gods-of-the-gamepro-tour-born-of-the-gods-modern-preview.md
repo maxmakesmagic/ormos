@@ -67,6 +67,14 @@ sources:
   captured_at: '2014-10-01 01:19:44+00'
   capture_id: 700198
   wayback_url: https://web.archive.org/web/20141001011944id_/http://magic.wizards.com/en/articles/archive/gods-game-pro-tour-born-gods-modern-preview-2014-02-14
+- document_id: fx5fhkex
+  url: https://magic.wizards.com/en/articles/archive/top-decks/gods-game%E2%80%94pro-tour-born-gods-modern-preview-2014-02-13
+  page_key: magic.wizards.com/en/articles/archive/top-decks/gods-game%E2%80%94pro-tour-born-gods-modern-preview-2014-02-13
+  lang: en
+  template: drupal
+  captured_at: '2021-10-28 18:02:49+00'
+  capture_id: 1207111
+  wayback_url: https://web.archive.org/web/20211028180249id_/https://magic.wizards.com/en/articles/archive/top-decks/gods-game%E2%80%94pro-tour-born-gods-modern-preview-2014-02-13
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: 86frwbck

@@ -59,6 +59,14 @@ sources:
   captured_at: '2013-07-02 01:45:32+00'
   capture_id: 239291
   wayback_url: https://web.archive.org/web/20130702014532id_/https://www.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/pr/220&print=true
+- document_id: 4frq38j8
+  url: https://magic.wizards.com/en/articles/archive/top-decks/planeswalking-through-standard-2012-11-08
+  page_key: magic.wizards.com/en/articles/archive/top-decks/planeswalking-through-standard-2012-11-08
+  lang: en
+  template: drupal
+  captured_at: '2022-05-19 00:18:45+00'
+  capture_id: 1208289
+  wayback_url: https://web.archive.org/web/20220519001845id_/https://magic.wizards.com/en/articles/archive/top-decks/planeswalking-through-standard-2012-11-08
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: 1wswq1bh

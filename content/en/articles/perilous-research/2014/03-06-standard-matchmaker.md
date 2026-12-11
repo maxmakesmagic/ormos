@@ -49,6 +49,14 @@ sources:
   captured_at: '2014-03-13 04:55:56+00'
   capture_id: 239623
   wayback_url: https://web.archive.org/web/20140313045556id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/pr/289&print=true
+- document_id: q4ar4v8y
+  url: https://magic.wizards.com/en/articles/archive/top-decks/standard-matchmaker-2014-03-06
+  page_key: magic.wizards.com/en/articles/archive/top-decks/standard-matchmaker-2014-03-06
+  lang: en
+  template: drupal
+  captured_at: '2022-05-16 15:07:52+00'
+  capture_id: 1210203
+  wayback_url: https://web.archive.org/web/20220516150752id_/https://magic.wizards.com/en/articles/archive/top-decks/standard-matchmaker-2014-03-06
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 7m6vt280
@@ -225,7 +233,7 @@ Tolstoy spoke of players who preferred being aggressive, controlling, or somewhe
 Let's take a look at the handsome suitors Standard has to offer:
 
 <section class="archive-deck" data-deck>
-<h2>aytor_92's White-Black Control</h2>
+<a id="aytor_s_white-black_control"></a><h2>aytor_92's White-Black Control</h2>
 <p class="archive-deck-subtitle">Standard – 1st Place, Magic Online Premier #6800314</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -300,7 +308,7 @@ Our first potential mate comes from the end of last season, but continues to mak
   
 
 <section class="archive-deck" data-deck>
-<h2>BobbySapphire's Esper Control</h2>
+<a id="bobbysapphires_esper_control"></a><h2>BobbySapphire's Esper Control</h2>
 <p class="archive-deck-subtitle">Standard – 2nd Place, Magic Online Premier #6800314</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -380,7 +388,7 @@ Maybe we're looking to take things slow. Esper Control is the shy romantic that 
   
 
 <section class="archive-deck" data-deck>
-<h2>Rindsgerd's Naya Auras</h2>
+<a id="rindsgerds_naya_auras"></a><h2>Rindsgerd's Naya Auras</h2>
 <p class="archive-deck-subtitle">Standard – 3rd Place, Magic Online Premier #6800314</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -455,7 +463,7 @@ Some of us are just looking for that perfect magical connection. As Devour Flesh
   
 
 <section class="archive-deck" data-deck>
-<h2>Pwnyxpress's Esper Tempo</h2>
+<a id="pwnyxpresss_esper_tempo"></a><h2>Pwnyxpress's Esper Tempo</h2>
 <p class="archive-deck-subtitle">Standard – 4th Place, Magic Online Premier #6800314</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -534,7 +542,7 @@ The chemistry of the mana can be rough at times, but the best draws from the Esp
   
 
 <section class="archive-deck" data-deck>
-<h2>kaOz.Zeh's Jund Monsters</h2>
+<a id="kaozzehs_jund_monsters"></a><h2>kaOz.Zeh's Jund Monsters</h2>
 <p class="archive-deck-subtitle">Standard – 5th Place, Magic Online Premier #6800314</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -611,7 +619,7 @@ Jund Monsters is for that hopeful lovebird who wants to grind out creature mirro
   
 
 <section class="archive-deck" data-deck>
-<h2>BigJake64's Boros Burn</h2>
+<a id="bigjakes_boros_burn"></a><h2>BigJake64's Boros Burn</h2>
 <p class="archive-deck-subtitle">Standard – 6th Place, Magic Online Premier #6800314</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -679,7 +687,7 @@ Burn is our perfect match if we're looking for a hot and steamy fly-by-night aff
   
 
 <section class="archive-deck" data-deck>
-<h2>Garruk17's Blue Devotion</h2>
+<a id="garruks_blue_devotion"></a><h2>Garruk17's Blue Devotion</h2>
 <p class="archive-deck-subtitle">Standard – 4–0, Magic Online Daily #6800295</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -745,7 +753,7 @@ Maybe our surfing soul mate is riding the waves of tempo offered by the latest v
   
 
 <section class="archive-deck" data-deck>
-<h2>Whiles's Black Devotion</h2>
+<a id="whiless_black_devotion"></a><h2>Whiles's Black Devotion</h2>
 <p class="archive-deck-subtitle">Standard – 4–0, Magic Online Daily #6800295</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -812,7 +820,7 @@ Are we looking to rekindle old flames? Black Devotion continues to be the most s
   
 
 <section class="archive-deck" data-deck>
-<h2>Suken's Gruul Monsters</h2>
+<a id="sukens_gruul_monsters"></a><h2>Suken's Gruul Monsters</h2>
 <p class="archive-deck-subtitle">Standard – 4–0, Magic Online Daily #6800295</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -889,7 +897,7 @@ Maybe we just need to chill out with some fatties and take big hits out of our o
   
 
 <section class="archive-deck" data-deck>
-<h2>bladeogre58's Azorius Control</h2>
+<a id="bladeogres_azorius_control"></a><h2>bladeogre58's Azorius Control</h2>
 <p class="archive-deck-subtitle">Standard – 4–0, Magic Online Daily #6800295</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -970,7 +978,7 @@ Perhaps we're just not looking for anything physical. Azorius Control, the most 
   
 
 <section class="archive-deck" data-deck>
-<h2>myyamagat's Rakdos Midrange</h2>
+<a id="myyamagats_rakdos_midrange"></a><h2>myyamagat's Rakdos Midrange</h2>
 <p class="archive-deck-subtitle">Standard – 6th Place, Magic Online Premier #6800282</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1043,7 +1051,7 @@ Are we looking to come in hot and only heat up with time? It was only a matter o
   
 
 <section class="archive-deck" data-deck>
-<h2>BuenGordo's Bant Control</h2>
+<a id="buengordos_bant_control"></a><h2>BuenGordo's Bant Control</h2>
 <p class="archive-deck-subtitle">Standard – 4–0, Magic Online Daily #6800264</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

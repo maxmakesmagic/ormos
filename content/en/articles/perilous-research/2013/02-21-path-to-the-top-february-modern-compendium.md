@@ -59,6 +59,14 @@ sources:
   captured_at: '2013-07-07 17:45:17+00'
   capture_id: 239393
   wayback_url: https://web.archive.org/web/20130707174517id_/https://www.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/pr/235&print=true
+- document_id: znzdj4dp
+  url: https://magic.wizards.com/en/articles/archive/top-decks/path-top-february-modern-compendium-2013-02-21
+  page_key: magic.wizards.com/en/articles/archive/top-decks/path-top-february-modern-compendium-2013-02-21
+  lang: en
+  template: drupal
+  captured_at: '2022-05-19 21:09:57+00'
+  capture_id: 1208273
+  wayback_url: https://web.archive.org/web/20220519210957id_/https://magic.wizards.com/en/articles/archive/top-decks/path-top-february-modern-compendium-2013-02-21
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: 1thws1b3

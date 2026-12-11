@@ -60,6 +60,14 @@ sources:
   captured_at: '2021-10-25 10:02:37+00'
   capture_id: 240168
   wayback_url: https://web.archive.org/web/20211025100237id_/https://magic.wizards.com/en/articles/archive/building-budget/urge-feed-2010-01-20
+- document_id: jxt0tsbx
+  url: http://magic.wizards.com/en/articles/archive/feature/urge-feed-2010-01-20
+  page_key: magic.wizards.com/en/articles/archive/feature/urge-feed-2010-01-20
+  lang: en
+  template: drupal
+  captured_at: '2017-05-12 22:40:10+00'
+  capture_id: 688244
+  wayback_url: https://web.archive.org/web/20170512224010id_/http://magic.wizards.com/en/articles/archive/feature/urge-feed-2010-01-20
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: bb7mpf36

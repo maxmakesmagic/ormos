@@ -59,6 +59,14 @@ sources:
   captured_at: '2021-10-19 05:13:25+00'
   capture_id: 1131237
   wayback_url: https://web.archive.org/web/20211019051325id_/https://magic.wizards.com/en/articles/archive/perilous-research/rampage-2013-01-08
+- document_id: 028ssdh6
+  url: https://magic.wizards.com/en/articles/archive/top-decks/rampage-2013-01-10
+  page_key: magic.wizards.com/en/articles/archive/top-decks/rampage-2013-01-10
+  lang: en
+  template: drupal
+  captured_at: '2022-05-19 18:48:17+00'
+  capture_id: 1208417
+  wayback_url: https://web.archive.org/web/20220519184817id_/https://magic.wizards.com/en/articles/archive/top-decks/rampage-2013-01-10
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: 2jwragme
@@ -139,7 +147,7 @@ I'd like to spend a moment examining the most recent Standard Premier Event on *
 Naya Midrange and Naya Humans have gone from being appropriate metagame calls to actual tier-one strategies over the last few weeks. The decks have all the appropriate tools that are necessary in the control matchups, and they manage to completely destroy most creature-based strategies without sacrificing much in other matchups. Here's Saruyama's winning decklist:
 
 <section class="archive-deck" data-deck>
-<h2>Saruyama's Naya Midrange</h2>
+<a id="saruyamas_naya_midrange"></a><h2>Saruyama's Naya Midrange</h2>
 <p class="archive-deck-subtitle">Standard – Winner, Magic Online Premier Event, January 6</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -277,7 +285,7 @@ Last we have Selesnya Charm, a card whose importance will increase dramatically 
 Once we put it all together, the deck looks like this.
 
 <section class="archive-deck" data-deck>
-<h2>Naya Double Strike</h2>
+<a id="naya_double_strike"></a><h2>Naya Double Strike</h2>
 <p class="archive-deck-subtitle">Post-Gatecrash Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

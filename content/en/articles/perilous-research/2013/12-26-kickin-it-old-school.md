@@ -59,6 +59,14 @@ sources:
   captured_at: '2021-10-22 13:47:01+00'
   capture_id: 1130798
   wayback_url: https://web.archive.org/web/20211022134701id_/https://magic.wizards.com/en/articles/archive/perilous-research/kickin-it-old-school-2013-12-19
+- document_id: ststpe1q
+  url: https://magic.wizards.com/en/articles/archive/top-decks/kickin-it-old-school-2013-12-26
+  page_key: magic.wizards.com/en/articles/archive/top-decks/kickin-it-old-school-2013-12-26
+  lang: en
+  template: drupal
+  captured_at: '2022-05-26 07:14:46+00'
+  capture_id: 1207638
+  wayback_url: https://web.archive.org/web/20220526071446id_/https://magic.wizards.com/en/articles/archive/top-decks/kickin-it-old-school-2013-12-26
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: tvcbbc2w
@@ -253,7 +261,7 @@ Last weekend, the game's most devout [Legacy](/en/events/2013/eternal13/legacy-c
 Decks that combine Sensei's Divining Top with Counterbalance and Entreat the Angels are enjoying success both on **Magic Online** and in high-level face-to-face competition. Blue-Red-Green Delver of Secrets strategies and their variants are another huge portion of the metagame. Many other strategies that were believed to be dominant forces in the Legacy metagame were proven or disproved in the flurry of action from last weekend. Let's jump right into some decklists! 
 
 <section class="archive-deck" data-deck>
-<h2>Brad Jarmin's RUG Delver</h2>
+<a id="brad_jarmins_rug_delver"></a><h2>Brad Jarmin's RUG Delver</h2>
 <p class="archive-deck-subtitle">Legacy – Top 8, Eternal Weekend</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -326,7 +334,7 @@ Blue-Red-Green Delver of Secrets tempo decks have been a dominant force in the L
   
 
 <section class="archive-deck" data-deck>
-<h2>Bayou364364's Esper Stoneforge</h2>
+<a id="bayous_esper_stoneforge"></a><h2>Bayou364364's Esper Stoneforge</h2>
 <p class="archive-deck-subtitle">Legacy – 4–0, Magic Online Daily #6210818</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -402,7 +410,7 @@ The first Dailies deck we'll be looking at today is an Esper Stoneforge Mystic d
   
 
 <section class="archive-deck" data-deck>
-<h2>rufusmcdufus's Goblins!</h2>
+<a id="rufusmcdufuss_goblins"></a><h2>rufusmcdufus's Goblins!</h2>
 <p class="archive-deck-subtitle">Legacy – 4–0, Magic Online Daily #6210749</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -473,7 +481,7 @@ Goblins may seem like it's outdated at this point, but the deck is very consiste
   
 
 <section class="archive-deck" data-deck>
-<h2>oarsman's RWU Miracles</h2>
+<a id="oarsmans_rwu_miracles"></a><h2>oarsman's RWU Miracles</h2>
 <p class="archive-deck-subtitle">Legacy – 4–0, Magic Online Daily #6210674</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -553,7 +561,7 @@ Goblins may seem like it's outdated at this point, but the deck is very consiste
 
 
 <section class="archive-deck" data-deck>
-<h2>Paul Lynch's RWU Miracles</h2>
+<a id="paul_lynchs_rwu_miracles"></a><h2>Paul Lynch's RWU Miracles</h2>
 <p class="archive-deck-subtitle">Legacy – Top 8, Eternal Weekend</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -651,7 +659,7 @@ The deck is strong against Combo and creature-based Aggro strategies, but it str
   
 
 <section class="archive-deck" data-deck>
-<h2>Mark Tocco's Ad Nauseam Tendrils</h2>
+<a id="mark_toccos_ad_nauseam_tendrils"></a><h2>Mark Tocco's Ad Nauseam Tendrils</h2>
 <p class="archive-deck-subtitle">Legacy – Top 8, Eternal Weekend</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -722,7 +730,7 @@ Ad Nauseam Tendrils, or ANT, is one of the most explosive strategies in Legacy.
   
 
 <section class="archive-deck" data-deck>
-<h2>Greg Price's Legacy MUD</h2>
+<a id="greg_prices_legacy_mud"></a><h2>Greg Price's Legacy MUD</h2>
 <p class="archive-deck-subtitle">Legacy – Top 8, Eternal Weekend</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -797,7 +805,7 @@ Legacy MUD is one of the more interesting decks in Legacy. The deck uses Kuldoth
   
 
 <section class="archive-deck" data-deck>
-<h2>Osyp Lebedowicz's UR Delver</h2>
+<a id="osyp_lebedowiczs_ur_delver"></a><h2>Osyp Lebedowicz's UR Delver</h2>
 <p class="archive-deck-subtitle">Legacy – Finalist, Eternal Weekend</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -869,7 +877,7 @@ One of the biggest questions coming into Eternal Weekend was whether or not we w
   
 
 <section class="archive-deck" data-deck>
-<h2>Ari Lax's Death and Taxes</h2>
+<a id="ari_laxs_death_and_taxes"></a><h2>Ari Lax's Death and Taxes</h2>
 <p class="archive-deck-subtitle">Legacy – Winner, Eternal Weekend</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

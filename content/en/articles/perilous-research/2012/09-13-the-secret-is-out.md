@@ -59,6 +59,14 @@ sources:
   captured_at: '2021-10-28 02:08:39+00'
   capture_id: 1131266
   wayback_url: https://web.archive.org/web/20211028020839id_/https://magic.wizards.com/en/articles/archive/perilous-research/secret-out-2012-09-12
+- document_id: 1p0q8y2z
+  url: https://magic.wizards.com/en/articles/archive/top-decks/secret-out-2012-09-13
+  page_key: magic.wizards.com/en/articles/archive/top-decks/secret-out-2012-09-13
+  lang: en
+  template: drupal
+  captured_at: '2022-05-20 16:48:16+00'
+  capture_id: 1208669
+  wayback_url: https://web.archive.org/web/20220520164816id_/https://magic.wizards.com/en/articles/archive/top-decks/secret-out-2012-09-13
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: akn4wp28
@@ -225,7 +233,7 @@ The curse is broken. This week, Delver severely underperformed. It's still the m
   
 
 <section class="archive-deck" data-deck>
-<h2>sai_2011's Blue Black Zombies</h2>
+<a id="sai_s_blue_black_zombies"></a><h2>sai_2011's Blue Black Zombies</h2>
 <p class="archive-deck-subtitle">Standard – 4–0 Magic Online Daily Event, September 8</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -298,7 +306,7 @@ Blue-Black Zombies was the big winner this week. This version of Zombies alone w
 Sai\_2011's version of the deck has some fancy stuff going on. Havengul Lich makes its first appearance at 4–0 since I started writing this column, providing the pilot with untold amounts of card advantage and inevitability. The rest of the main deck is similar to versions of Blue-Black Zombies we've seen in previous weeks. Sai\_2011's sideboard provides access to Melira, Sylvok Outcast, allowing the pilot to best infect decks unless he or she can find a pair of Gut Shots before going down to 4 life. Mimic Vat is a very powerful sideboard card here that works especially well with cards like Massacre Wurm and Blood Artist.
 
 <section class="archive-deck" data-deck>
-<h2>DarkestMage's Splashed Zombies</h2>
+<a id="darkestmages_splashed_zombies"></a><h2>DarkestMage's Splashed Zombies</h2>
 <p class="archive-deck-subtitle">Standard – 4–0 Magic Online Daily Event, September 8</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -375,7 +383,7 @@ There's a new version of Zombies in town, and although it might have only been p
 Thedarkestmage is essentially playing a Black Zombies deck that splashes for Falkenrath Aristocrat and Thragtusk; the deck seems like it has all the necessary angles needed to beat virtually any deck in the metagame. The sideboard seems like it was thrown together, but the numbers all look very solid. I should probably know who Thedarkestmage is, but I don't, and I'm really impressed with the deck-building skills that went into these numbers. I'd recommend playing this for the last couple weeks of Standard before *Return to Ravnica* gets released—the deck seems like a lot of fun and the red-green splash closes up all the holes in the mono-black versions of the deck.
 
 <section class="archive-deck" data-deck>
-<h2>Manwiththeplan's Naya Pod</h2>
+<a id="manwiththeplans_naya_pod"></a><h2>Manwiththeplan's Naya Pod</h2>
 <p class="archive-deck-subtitle">Standard – 4–0 Magic Online Daily Event, September 8</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -452,7 +460,7 @@ This deck might not look like a normal Naya Pod list, but this is what we're sta
 After sideboarding, Manwiththeplan gets to become a Naya Bonfire deck by removing the Birthing Pods and adding an extra pair of Bonfire of the Damned. This might make the opponent sideboard in dead artifact removal. Three copies of Celestial Purge augment the Blade Splicers in the main deck and make this deck have an incredibly strong Zombies matchup. This is the perfect deck to play if you expect the Zombie apocalypse to continue.
 
 <section class="archive-deck" data-deck>
-<h2>kuoeric1983's Red Green Aggro</h2>
+<a id="kuoerics_red_green_aggro"></a><h2>kuoeric1983's Red Green Aggro</h2>
 <p class="archive-deck-subtitle">Standard – 4–0 Magic Online Daily Event, September 8</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -526,7 +534,7 @@ Red-Green Aggro has lost a lot of its bad matchups recently. Control decks with 
 Kuoeric1983's Red-Green Aggro list seems really solid in the current metagame. Sword of Feast and Famine is extremely difficult for the Zombies deck to deal with. Most versions of Zombies are Blue-Black or Mono-Black right now and they have no way of getting the Sword off the table. Four copies of Bonfire of the Damned make all the creatures and Equipment better. This deck can go very big and it seems to be well positioned for the current setup of the metagame. The deck is favorable against Delver when it wins the die roll and probably a slight dog when it loses. Chaining Strangleroot Geists is still a very powerful strategy and it's nice to see people doing that again. I'd play this deck if I expected a mix of Zombies and Delver in the coming week.
 
 <section class="archive-deck" data-deck>
-<h2>Voidstalker's White-Black Tokens</h2>
+<a id="voidstalkers_white-black_tokens"></a><h2>Voidstalker's White-Black Tokens</h2>
 <p class="archive-deck-subtitle">Standard – 4–0 Magic Online Daily Event, September 8</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

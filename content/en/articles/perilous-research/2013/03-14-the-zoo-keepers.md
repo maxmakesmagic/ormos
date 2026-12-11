@@ -59,6 +59,14 @@ sources:
   captured_at: '2013-07-03 05:51:25+00'
   capture_id: 239430
   wayback_url: https://web.archive.org/web/20130703055125id_/https://www.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/pr/238&print=true
+- document_id: facn5r7g
+  url: https://magic.wizards.com/en/articles/archive/top-decks/zoo-keepers-2013-03-14
+  page_key: magic.wizards.com/en/articles/archive/top-decks/zoo-keepers-2013-03-14
+  lang: en
+  template: drupal
+  captured_at: '2022-05-21 22:54:54+00'
+  capture_id: 1210992
+  wayback_url: https://web.archive.org/web/20220521225454id_/https://magic.wizards.com/en/articles/archive/top-decks/zoo-keepers-2013-03-14
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: 5r6bt52k

@@ -59,6 +59,14 @@ sources:
   captured_at: '2021-10-27 06:40:08+00'
   capture_id: 1132842
   wayback_url: https://web.archive.org/web/20211027064008id_/https://magic.wizards.com/en/articles/archive/perilous-research/wild-and-free-2013-04-16
+- document_id: jc34vrvg
+  url: https://magic.wizards.com/en/articles/archive/top-decks/wild-and-free-2013-04-18
+  page_key: magic.wizards.com/en/articles/archive/top-decks/wild-and-free-2013-04-18
+  lang: en
+  template: drupal
+  captured_at: '2022-05-28 16:29:16+00'
+  capture_id: 1210964
+  wayback_url: https://web.archive.org/web/20220528162916id_/https://magic.wizards.com/en/articles/archive/top-decks/wild-and-free-2013-04-18
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: 84qdfe49
@@ -142,7 +150,7 @@ It stands to reason that the most successful Red decks throughout **Magic**'s hi
 These cards were so effective that Mark Le Pine was able to take them all the way to the finals of the World Championship, where he would finally lose to the German Juggernaut, Kai Budde. 
 
 <section class="archive-deck" data-deck>
-<h2>Mark Le Pine</h2>
+<a id="mark_le_pine"></a><h2>Mark Le Pine</h2>
 <p class="archive-deck-subtitle">Standard – Finalist, 1999 World Championships</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -215,7 +223,7 @@ Pyrewild Shaman is always on the case. It only costs two mana to bloodrush and w
 The true strength of Pyrewild Shaman is revealed in the aggressive-creature mirror match. **Magic** isn't quite like it used to be. Current midrange or control strategies have extremely powerful endgames that will likely be able to ignore a card like Pyrewild Shaman, even if it comes back three or four times over the course of a game. Pyrewild Shaman will, however, be a great tool for decks like Naya Blitz when fighting mirror matches. 
 
 <section class="archive-deck" data-deck>
-<h2>Zozul's Naya Blitz</h2>
+<a id="zozuls_naya_blitz"></a><h2>Zozul's Naya Blitz</h2>
 <p class="archive-deck-subtitle">Standard – 3–1, Daily Event, March 14</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -318,7 +326,7 @@ Sprinkle on some Frontline Medics and Searing Spears and we have a powerful deck
 Here's what the deck looks like when we put it all together.
 
 <section class="archive-deck" data-deck>
-<h2>Naya Blitz with Pyrewild Shaman</h2>
+<a id="naya_blitz_with_pyrewild_shaman"></a><h2>Naya Blitz with Pyrewild Shaman</h2>
 <p class="archive-deck-subtitle">Dragon's Maze Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

@@ -59,6 +59,14 @@ sources:
   captured_at: '2014-02-18 21:04:03+00'
   capture_id: 671211
   wayback_url: https://web.archive.org/web/20140218210403id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/pr/272
+- document_id: 2j3ys6j8
+  url: https://magic.wizards.com/en/articles/archive/top-decks/kickin-it-old-school-2013-11-07
+  page_key: magic.wizards.com/en/articles/archive/top-decks/kickin-it-old-school-2013-11-07
+  lang: en
+  template: drupal
+  captured_at: '2022-05-24 10:04:47+00'
+  capture_id: 1207637
+  wayback_url: https://web.archive.org/web/20220524100447id_/https://magic.wizards.com/en/articles/archive/top-decks/kickin-it-old-school-2013-11-07
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: c80tstdt

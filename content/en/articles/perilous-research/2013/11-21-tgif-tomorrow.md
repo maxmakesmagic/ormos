@@ -49,6 +49,14 @@ sources:
   captured_at: '2014-02-17 01:15:54+00'
   capture_id: 671217
   wayback_url: https://web.archive.org/web/20140217011554id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/pr/274
+- document_id: pgg61eh0
+  url: https://magic.wizards.com/en/articles/archive/top-decks/tgif-tomorrow-2013-11-21
+  page_key: magic.wizards.com/en/articles/archive/top-decks/tgif-tomorrow-2013-11-21
+  lang: en
+  template: drupal
+  captured_at: '2022-01-17 03:49:58+00'
+  capture_id: 1210379
+  wayback_url: https://web.archive.org/web/20220117034958id_/https://magic.wizards.com/en/articles/archive/top-decks/tgif-tomorrow-2013-11-21
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 642ffn9x
@@ -234,7 +242,7 @@ Let's start by looking at some of the newer decks that have been popping up rece
 ### A Whole New World
 
 <section class="archive-deck" data-deck>
-<h2>Adrian Sullivan's Boros Midrange</h2>
+<a id="adrian_sullivans_boros_midrange"></a><h2>Adrian Sullivan's Boros Midrange</h2>
 <p class="archive-deck-subtitle">Standard – 1st Place, TCGplayer Open 5K, Columbus</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -307,7 +315,7 @@ The first new deck we'll be looking at today is an aggressive Red strategy that 
   
 
 <section class="archive-deck" data-deck>
-<h2>Frank Fields's Bant Control</h2>
+<a id="frank_fieldss_bant_control"></a><h2>Frank Fields's Bant Control</h2>
 <p class="archive-deck-subtitle">Standard – Top 8, TCGplayer Open 5K, Columbus</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -387,7 +395,7 @@ My favorite new strategy for this weekend's Standard FNMs is this Bant Control d
   
 
 <section class="archive-deck" data-deck>
-<h2>Luis Navas's Rakdos Aggro</h2>
+<a id="luis_navass_rakdos_aggro"></a><h2>Luis Navas's Rakdos Aggro</h2>
 <p class="archive-deck-subtitle">Standard – 1st Place, Grand Prix Santiago</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -454,7 +462,7 @@ Rakdos Aggro winning [Grand Prix Santiago](/en/events/2013/gpsnt13/chilean-navas
   
 
 <section class="archive-deck" data-deck>
-<h2>Dylon Jeffrey's Junk Midrange</h2>
+<a id="dylon_jeffreys_junk_midrange"></a><h2>Dylon Jeffrey's Junk Midrange</h2>
 <p class="archive-deck-subtitle">Standard – Top 16, TCGplayer Open 5K, Columbus</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -538,7 +546,7 @@ The new Junk Midrange strategies are similar to the deck I played at [Pro Tour *
   
 
 <section class="archive-deck" data-deck>
-<h2>Dennis Bogdanov's BW Devotion</h2>
+<a id="dennis_bogdanovs_bw_devotion"></a><h2>Dennis Bogdanov's BW Devotion</h2>
 <p class="archive-deck-subtitle">Standard – Top 8, TCGplayer Open 5K, Columbus</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -616,7 +624,7 @@ The White Devotion deck always seemed strong to me. We tested the deck prior to 
 There are many established decks in Standard that have been receiving facelifts over the last few weeks. Playing the same deck every week helps players learn all the interactions that can occur, it helps them become comfortable in a tournament setting over a number of events and matches, and it allows the players to experiment with bold card choices to make improvements that could only be discovered by true devotees of the archetype. Let's take a look at some new takes on some old hits in this Standard format.
 
 <section class="archive-deck" data-deck>
-<h2>Kinny Fain's Blue Devotion splashing Green</h2>
+<a id="kinny_fains_blue_devotion_splashing_green"></a><h2>Kinny Fain's Blue Devotion splashing Green</h2>
 <p class="archive-deck-subtitle">Standard – Top 8, StarCityGames Open, Dallas</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -695,7 +703,7 @@ Listen up, Blue Devotion players, because there's some new tech for your old sta
   
 
 <section class="archive-deck" data-deck>
-<h2>Jody Keith's BG Devotion</h2>
+<a id="jody_keiths_bg_devotion"></a><h2>Jody Keith's BG Devotion</h2>
 <p class="archive-deck-subtitle">Standard – Top 8, StarCityGames Open, Dallas</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -767,7 +775,7 @@ Here's a new and exciting take on the Black Devotion deck. Adding green to Black
   
 
 <section class="archive-deck" data-deck>
-<h2>Ben Stark's Red Devotion Splashing Green</h2>
+<a id="ben_starks_red_devotion_splashing_green"></a><h2>Ben Stark's Red Devotion Splashing Green</h2>
 <p class="archive-deck-subtitle">Standard – 2nd Place, StarCityGames Super IQ, Lutz</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -838,7 +846,7 @@ Hall of Famer Ben Stark decided to attend a local Super IQ event last weekend pl
   
 
 <section class="archive-deck" data-deck>
-<h2>Jared LaCombe's Red-White Devotion</h2>
+<a id="jared_lacombes_red-white_devotion"></a><h2>Jared LaCombe's Red-White Devotion</h2>
 <p class="archive-deck-subtitle">Standard – Top 8, StarCityGames Open, Dallas</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -909,7 +917,7 @@ New takes on Red Devotion have been having a great deal of success lately. This 
   
 
 <section class="archive-deck" data-deck>
-<h2>John Nader's Green-Blue Devotion</h2>
+<a id="john_naders_green-blue_devotion"></a><h2>John Nader's Green-Blue Devotion</h2>
 <p class="archive-deck-subtitle">Standard – Top 16, TCGplayer Open 5K, Columbus</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
