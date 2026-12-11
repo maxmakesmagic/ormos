@@ -58,6 +58,14 @@ sources:
   captured_at: '2008-06-21 08:29:24+00'
   capture_id: 1947365
   wayback_url: https://web.archive.org/web/20080621082924id_/http://www.wizards.com/default.asp?x=mtgcom/daily/cm37
+- document_id: 06kcypxh
+  url: https://magic.wizards.com/en/articles/archive/feature/i-have-found-it-2006-09-20
+  page_key: magic.wizards.com/en/articles/archive/feature/i-have-found-it-2006-09-20
+  lang: en
+  template: drupal
+  captured_at: '2022-07-02 21:36:55+00'
+  capture_id: 634468
+  wayback_url: https://web.archive.org/web/20220702213655id_/https://magic.wizards.com/en/articles/archive/feature/i-have-found-it-2006-09-20
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: 0f1px7b9

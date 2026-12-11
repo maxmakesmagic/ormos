@@ -68,6 +68,14 @@ sources:
   captured_at: '2010-10-18 23:42:43+00'
   capture_id: 787598
   wayback_url: https://web.archive.org/web/20101018234243id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/cm93
+- document_id: p6ynenfw
+  url: https://magic.wizards.com/en/articles/archive/metamerfosis-2007-10-18
+  page_key: magic.wizards.com/en/articles/archive/metamerfosis-2007-10-18
+  lang: en
+  template: drupal
+  captured_at: '2022-01-17 20:38:33+00'
+  capture_id: 940290
+  wayback_url: https://web.archive.org/web/20220117203833id_/https://magic.wizards.com/en/articles/archive/metamerfosis-2007-10-18
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: 1yv7728p

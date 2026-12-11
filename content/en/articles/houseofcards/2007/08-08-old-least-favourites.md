@@ -58,6 +58,14 @@ sources:
   captured_at: '2007-10-22 07:29:25+00'
   capture_id: 1948136
   wayback_url: https://web.archive.org/web/20071022072925id_/http://wizards.com/default.asp?x=mtgcom/daily/cm83
+- document_id: e64y6v0m
+  url: https://magic.wizards.com/en/articles/archive/old-least-favourites-2007-08-08
+  page_key: magic.wizards.com/en/articles/archive/old-least-favourites-2007-08-08
+  lang: en
+  template: drupal
+  captured_at: '2022-01-27 00:08:34+00'
+  capture_id: 1122470
+  wayback_url: https://web.archive.org/web/20220127000834id_/https://magic.wizards.com/en/articles/archive/old-least-favourites-2007-08-08
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: gnwdbfzq
@@ -605,6 +613,9 @@ render_recovery:
   - Privileged Position
   occurrences: 1
 ---
+
+## Decks inspired by some old nemeses.
+
 * * *
 
 Welcome to Old Favo(u)rites Week! Whew. Finally, an opportunity to get nostalgic.

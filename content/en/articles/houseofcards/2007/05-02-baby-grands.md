@@ -58,6 +58,14 @@ sources:
   captured_at: '2008-02-07 01:16:19+00'
   capture_id: 1947769
   wayback_url: https://web.archive.org/web/20080207011619id_/http://www.wizards.com/default.asp?x=mtgcom/daily/cm69
+- document_id: y0g3y91b
+  url: https://magic.wizards.com/en/articles/archive/baby-grands-2007-05-02
+  page_key: magic.wizards.com/en/articles/archive/baby-grands-2007-05-02
+  lang: en
+  template: drupal
+  captured_at: '2022-01-18 07:30:24+00'
+  capture_id: 225943
+  wayback_url: https://web.archive.org/web/20220118073024id_/https://magic.wizards.com/en/articles/archive/baby-grands-2007-05-02
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: pnwwc7v8

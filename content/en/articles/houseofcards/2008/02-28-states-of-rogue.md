@@ -66,6 +66,14 @@ sources:
   captured_at: '2008-04-25 20:32:31+00'
   capture_id: 1946761
   wayback_url: https://web.archive.org/web/20080425203231id_/http://www.wizards.com/default.asp?x=mtgcom/daily/cm112
+- document_id: tqzzasmf
+  url: https://magic.wizards.com/en/articles/archive/feature/states-rogue-2008-02-28
+  page_key: magic.wizards.com/en/articles/archive/feature/states-rogue-2008-02-28
+  lang: en
+  template: drupal
+  captured_at: '2022-01-18 08:09:10+00'
+  capture_id: 682309
+  wayback_url: https://web.archive.org/web/20220118080910id_/https://magic.wizards.com/en/articles/archive/feature/states-rogue-2008-02-28
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: srwq1h59

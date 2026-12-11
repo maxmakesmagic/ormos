@@ -68,6 +68,14 @@ sources:
   captured_at: '2009-06-04 14:40:21+00'
   capture_id: 254431
   wayback_url: https://web.archive.org/web/20090604144021id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/cm59&print=true
+- document_id: pxvv93js
+  url: https://magic.wizards.com/en/articles/archive/breaking-mold-2007-02-21
+  page_key: magic.wizards.com/en/articles/archive/breaking-mold-2007-02-21
+  lang: en
+  template: drupal
+  captured_at: '2022-01-26 06:22:08+00'
+  capture_id: 230240
+  wayback_url: https://web.archive.org/web/20220126062208id_/https://magic.wizards.com/en/articles/archive/breaking-mold-2007-02-21
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: fjvjb6qt
@@ -974,6 +982,9 @@ render_recovery:
   - Life from the Loam
   occurrences: 1
 ---
+
+## Hey, it's the yeast I could do (and other atrocious puns).
+
 * * *
 
 Welcome, Johnnies. It's not every day that a particular card inspires a whole bunch of readers to build crazy decks. Often when that happens, the decks end up being riffs on the same basic concept. I'm looking at you, Ink-Treader Nephilim. So it's even rarer when a card inspires crazy decks that are both wild and wildly different. The card I'm going to look at today is one such card. It's flying pretty far under the radar right now, so you won't have to pay an arm and a leg for a playset. Just a leg will do.

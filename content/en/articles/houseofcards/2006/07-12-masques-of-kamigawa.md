@@ -58,6 +58,14 @@ sources:
   captured_at: '2007-05-13 13:17:47+00'
   capture_id: 1947297
   wayback_url: https://web.archive.org/web/20070513131747id_/http://www.wizards.com/default.asp?x=mtgcom/daily/cm27
+- document_id: jzksdprd
+  url: https://magic.wizards.com/en/articles/archive/feature/masques-kamigawa-2006-07-12
+  page_key: magic.wizards.com/en/articles/archive/feature/masques-kamigawa-2006-07-12
+  lang: en
+  template: drupal
+  captured_at: '2022-01-18 07:13:28+00'
+  capture_id: 644635
+  wayback_url: https://web.archive.org/web/20220118071328id_/https://magic.wizards.com/en/articles/archive/feature/masques-kamigawa-2006-07-12
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: 314s3asn

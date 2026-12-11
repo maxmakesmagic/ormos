@@ -66,6 +66,14 @@ sources:
   captured_at: '2008-08-26 06:28:21+00'
   capture_id: 1947166
   wayback_url: https://web.archive.org/web/20080826062821id_/http://www.wizards.com/default.asp?x=mtgcom/daily/cm137
+- document_id: w6cxxb7r
+  url: https://magic.wizards.com/en/articles/archive/feature/three-letters-2008-08-21
+  page_key: magic.wizards.com/en/articles/archive/feature/three-letters-2008-08-21
+  lang: en
+  template: drupal
+  captured_at: '2022-01-27 04:39:36+00'
+  capture_id: 686704
+  wayback_url: https://web.archive.org/web/20220127043936id_/https://magic.wizards.com/en/articles/archive/feature/three-letters-2008-08-21
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: camv26sa

@@ -58,6 +58,14 @@ sources:
   captured_at: '2007-10-22 07:27:42+00'
   capture_id: 1947471
   wayback_url: https://web.archive.org/web/20071022072742id_/http://wizards.com/default.asp?x=mtgcom/daily/cm52
+- document_id: q5kpcbc0
+  url: https://magic.wizards.com/en/articles/archive/feature/new-year%E2%80%99s-evil-2007-01-03
+  page_key: magic.wizards.com/en/articles/archive/feature/new-year%E2%80%99s-evil-2007-01-03
+  lang: en
+  template: drupal
+  captured_at: '2022-01-18 07:02:08+00'
+  capture_id: 650798
+  wayback_url: https://web.archive.org/web/20220118070208id_/https://magic.wizards.com/en/articles/archive/feature/new-year%E2%80%99s-evil-2007-01-03
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: h30tb9f0

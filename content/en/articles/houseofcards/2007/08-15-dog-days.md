@@ -58,6 +58,14 @@ sources:
   captured_at: '2007-10-22 07:29:30+00'
   capture_id: 1948139
   wayback_url: https://web.archive.org/web/20071022072930id_/http://wizards.com/default.asp?x=mtgcom/daily/cm84
+- document_id: 9h1cr7jb
+  url: https://magic.wizards.com/en/articles/archive/dog-days-2007-08-15
+  page_key: magic.wizards.com/en/articles/archive/dog-days-2007-08-15
+  lang: en
+  template: drupal
+  captured_at: '2022-01-21 23:50:10+00'
+  capture_id: 302007
+  wayback_url: https://web.archive.org/web/20220121235010id_/https://magic.wizards.com/en/articles/archive/dog-days-2007-08-15
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: 2j790398
@@ -620,6 +628,9 @@ render_recovery:
   - Ink-Eyes, Servant of Oni
   occurrences: 1
 ---
+
+## A trio of decks to beat the heat.
+
 * * *
 
 It's that time again, folks. Ah, 6:30. Er, I mean, August.

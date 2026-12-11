@@ -58,6 +58,14 @@ sources:
   captured_at: '2007-07-13 17:56:53+00'
   capture_id: 1947781
   wayback_url: https://web.archive.org/web/20070713175653id_/http://www.wizards.com/default.asp?x=mtgcom/daily/cm70
+- document_id: ccersfqq
+  url: https://magic.wizards.com/en/articles/archive/feature/speculating-futures-2007-05-09
+  page_key: magic.wizards.com/en/articles/archive/feature/speculating-futures-2007-05-09
+  lang: en
+  template: drupal
+  captured_at: '2022-01-26 11:16:19+00'
+  capture_id: 681956
+  wayback_url: https://web.archive.org/web/20220126111619id_/https://magic.wizards.com/en/articles/archive/feature/speculating-futures-2007-05-09
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: cf02723d

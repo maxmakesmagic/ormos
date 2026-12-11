@@ -68,6 +68,22 @@ sources:
   captured_at: '2008-05-16 11:03:58+00'
   capture_id: 1946740
   wayback_url: https://web.archive.org/web/20080516110358id_/http://www.wizards.com/default.asp?x=mtgcom/daily/cm110
+- document_id: vvg86xh0
+  url: http://magic.wizards.com/en/articles/archive/feature/making-11-counter-culture-2008-02-14
+  page_key: magic.wizards.com/en/articles/archive/feature/making-11-counter-culture-2008-02-14
+  lang: en
+  template: drupal
+  captured_at: '2017-08-16 19:34:06+00'
+  capture_id: 644320
+  wayback_url: https://web.archive.org/web/20170816193406id_/http://magic.wizards.com/en/articles/archive/feature/making-11-counter-culture-2008-02-14
+- document_id: fce5rsac
+  url: https://magic.wizards.com/en/articles/archive/lab/making-1-1-counter-culture-2008-02-14
+  page_key: magic.wizards.com/en/articles/archive/lab/making-1-1-counter-culture-2008-02-14
+  lang: en
+  template: drupal
+  captured_at: '2022-09-25 16:30:40+00'
+  capture_id: 716548
+  wayback_url: https://web.archive.org/web/20220925163040id_/https://magic.wizards.com/en/articles/archive/lab/making-1-1-counter-culture-2008-02-14
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: a5qnehkf

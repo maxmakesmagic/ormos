@@ -66,6 +66,14 @@ sources:
   captured_at: '2008-02-12 05:08:44+00'
   capture_id: 1948279
   wayback_url: https://web.archive.org/web/20080212050844id_/http://www.wizards.com/default.asp?x=mtgcom/daily/cm96
+- document_id: cwrtd8pq
+  url: https://magic.wizards.com/en/articles/archive/militias-advice-2007-11-08
+  page_key: magic.wizards.com/en/articles/archive/militias-advice-2007-11-08
+  lang: en
+  template: drupal
+  captured_at: '2022-01-26 22:46:33+00'
+  capture_id: 941732
+  wayback_url: https://web.archive.org/web/20220126224633id_/https://magic.wizards.com/en/articles/archive/militias-advice-2007-11-08
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: 13fgk45s

@@ -58,6 +58,14 @@ sources:
   captured_at: '2007-10-30 20:52:11+00'
   capture_id: 1947654
   wayback_url: https://web.archive.org/web/20071030205211id_/http://www.wizards.com/default.asp?x=mtgcom/daily/cm67
+- document_id: czp3yes5
+  url: http://magic.wizards.com/en/articles/archive/feature/gibber-jabber-2007-04-18
+  page_key: magic.wizards.com/en/articles/archive/feature/gibber-jabber-2007-04-18
+  lang: en
+  template: drupal
+  captured_at: '2017-07-19 22:34:20+00'
+  capture_id: 628513
+  wayback_url: https://web.archive.org/web/20170719223420id_/http://magic.wizards.com/en/articles/archive/feature/gibber-jabber-2007-04-18
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: kfeb14e6

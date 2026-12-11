@@ -58,6 +58,14 @@ sources:
   captured_at: '2007-07-01 20:40:01+00'
   capture_id: 1946834
   wayback_url: https://web.archive.org/web/20070701204001id_/http://www.wizards.com/default.asp?x=mtgcom/daily/cm12
+- document_id: 71sd97gx
+  url: https://magic.wizards.com/en/articles/archive/feature/sindication-2006-03-29
+  page_key: magic.wizards.com/en/articles/archive/feature/sindication-2006-03-29
+  lang: en
+  template: drupal
+  captured_at: '2022-01-21 19:44:05+00'
+  capture_id: 670202
+  wayback_url: https://web.archive.org/web/20220121194405id_/https://magic.wizards.com/en/articles/archive/feature/sindication-2006-03-29
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: jts0yj37

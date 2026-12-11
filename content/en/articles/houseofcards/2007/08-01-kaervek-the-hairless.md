@@ -68,6 +68,14 @@ sources:
   captured_at: '2009-12-23 07:38:08+00'
   capture_id: 786553
   wayback_url: https://web.archive.org/web/20091223073808id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtgcom/daily/cm82
+- document_id: mc4636qd
+  url: https://magic.wizards.com/en/articles/archive/kaervek-hairless-2007-08-01
+  page_key: magic.wizards.com/en/articles/archive/kaervek-hairless-2007-08-01
+  lang: en
+  template: drupal
+  captured_at: '2022-01-21 21:07:02+00'
+  capture_id: 715182
+  wayback_url: https://web.archive.org/web/20220121210702id_/https://magic.wizards.com/en/articles/archive/kaervek-hairless-2007-08-01
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: 1z23p8et
@@ -941,6 +949,9 @@ render_recovery:
   - Terror
   occurrences: 1
 ---
+
+## It's Wedding Season, and a few eager pairs of Tenth Edition cards were simply made for each other...
+
 * * *
 
 (sniffs)

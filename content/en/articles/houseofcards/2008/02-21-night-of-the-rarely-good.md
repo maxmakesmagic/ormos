@@ -66,6 +66,14 @@ sources:
   captured_at: '2008-05-16 11:04:03+00'
   capture_id: 1946750
   wayback_url: https://web.archive.org/web/20080516110403id_/http://www.wizards.com/default.asp?x=mtgcom/daily/cm111
+- document_id: ctyvkaaz
+  url: https://magic.wizards.com/en/articles/archive/feature/night-rarely-good-2008-02-21
+  page_key: magic.wizards.com/en/articles/archive/feature/night-rarely-good-2008-02-21
+  lang: en
+  template: drupal
+  captured_at: '2022-01-21 22:42:46+00'
+  capture_id: 650870
+  wayback_url: https://web.archive.org/web/20220121224246id_/https://magic.wizards.com/en/articles/archive/feature/night-rarely-good-2008-02-21
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: fgb2c79m

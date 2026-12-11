@@ -58,6 +58,14 @@ sources:
   captured_at: '2007-05-19 02:40:31+00'
   capture_id: 1947556
   wayback_url: https://web.archive.org/web/20070519024031id_/http://www.wizards.com/default.asp?x=mtgcom/daily/cm63
+- document_id: gknmans2
+  url: https://magic.wizards.com/en/articles/archive/wont-you-take-me-monkeytown-2007-03-21
+  page_key: magic.wizards.com/en/articles/archive/wont-you-take-me-monkeytown-2007-03-21
+  lang: en
+  template: drupal
+  captured_at: '2022-01-20 19:54:58+00'
+  capture_id: 1244218
+  wayback_url: https://web.archive.org/web/20220120195458id_/https://magic.wizards.com/en/articles/archive/wont-you-take-me-monkeytown-2007-03-21
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: j6hn8dy0
@@ -501,6 +509,9 @@ render_recovery:
   - Spellbane Centaur
   occurrences: 1
 ---
+
+## Going ape with a certain Planar Chaos uncommon.
+
 * * *
 
 ![aisling_leprechaun](https://i.ormos.uk/01/42/0142f758426b937b5892a49659835319617aeefc6bf25f418e653e687ef2bb08.jpg)

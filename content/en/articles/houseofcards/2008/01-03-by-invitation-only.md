@@ -68,6 +68,14 @@ sources:
   captured_at: '2008-01-04 09:28:42+00'
   capture_id: 1261142
   wayback_url: https://web.archive.org/web/20080104092842id_/http://www.wizards.com/default.asp?x=mtgcom/daily/cm104&=RSS-MTGCOM
+- document_id: rdnmz6qx
+  url: https://magic.wizards.com/en/articles/archive/feature/invitation-only-2008-01-03
+  page_key: magic.wizards.com/en/articles/archive/feature/invitation-only-2008-01-03
+  lang: en
+  template: drupal
+  captured_at: '2022-01-22 14:53:47+00'
+  capture_id: 636427
+  wayback_url: https://web.archive.org/web/20220122145347id_/https://magic.wizards.com/en/articles/archive/feature/invitation-only-2008-01-03
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: qpdq63ye

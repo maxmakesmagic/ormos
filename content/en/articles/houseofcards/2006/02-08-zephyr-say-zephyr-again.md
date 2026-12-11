@@ -68,6 +68,14 @@ sources:
   captured_at: '2006-03-13 11:06:08+00'
   capture_id: 1335805
   wayback_url: https://web.archive.org/web/20060313110608id_/http://www.wizards.com/default.asp?x=mtgcom/daily/cm5&amp;=RSS-MTGCOM
+- document_id: 3w1c1nj0
+  url: https://magic.wizards.com/en/articles/archive/feature/zephyr-say-zephyr-again-2006-02-08
+  page_key: magic.wizards.com/en/articles/archive/feature/zephyr-say-zephyr-again-2006-02-08
+  lang: en
+  template: drupal
+  captured_at: '2022-01-19 16:03:55+00'
+  capture_id: 696358
+  wayback_url: https://web.archive.org/web/20220119160355id_/https://magic.wizards.com/en/articles/archive/feature/zephyr-say-zephyr-again-2006-02-08
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: 7n30adha

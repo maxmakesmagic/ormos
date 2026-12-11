@@ -58,6 +58,14 @@ sources:
   captured_at: '2007-01-03 03:13:09+00'
   capture_id: 1260335
   wayback_url: https://web.archive.org/web/20070103031309id_/http://www.wizards.com/default.asp?x=mtgcom/daily/cm2&
+- document_id: dbxz26qj
+  url: https://magic.wizards.com/en/articles/archive/feature/medium-double-double-2006-01-17
+  page_key: magic.wizards.com/en/articles/archive/feature/medium-double-double-2006-01-17
+  lang: en
+  template: drupal
+  captured_at: '2022-01-25 10:24:48+00'
+  capture_id: 646661
+  wayback_url: https://web.archive.org/web/20220125102448id_/https://magic.wizards.com/en/articles/archive/feature/medium-double-double-2006-01-17
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: yynznns9

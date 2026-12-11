@@ -58,6 +58,14 @@ sources:
   captured_at: '2007-10-22 07:26:28+00'
   capture_id: 1947396
   wayback_url: https://web.archive.org/web/20071022072628id_/http://wizards.com/default.asp?x=mtgcom/daily/cm40
+- document_id: wv74h9c6
+  url: https://magic.wizards.com/en/articles/archive/feature/steal-combo-2006-10-11
+  page_key: magic.wizards.com/en/articles/archive/feature/steal-combo-2006-10-11
+  lang: en
+  template: drupal
+  captured_at: '2022-01-28 05:21:31+00'
+  capture_id: 682312
+  wayback_url: https://web.archive.org/web/20220128052131id_/https://magic.wizards.com/en/articles/archive/feature/steal-combo-2006-10-11
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: e07ddscs

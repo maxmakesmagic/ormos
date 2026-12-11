@@ -58,6 +58,14 @@ sources:
   captured_at: '2008-02-11 19:06:15+00'
   capture_id: 1948114
   wayback_url: https://web.archive.org/web/20080211190615id_/http://www.wizards.com/default.asp?x=mtgcom/daily/cm81
+- document_id: 85sk23fq
+  url: https://magic.wizards.com/en/articles/archive/x-appeal-2007-07-25
+  page_key: magic.wizards.com/en/articles/archive/x-appeal-2007-07-25
+  lang: en
+  template: drupal
+  captured_at: '2022-01-29 13:59:11+00'
+  capture_id: 1244609
+  wayback_url: https://web.archive.org/web/20220129135911id_/https://magic.wizards.com/en/articles/archive/x-appeal-2007-07-25
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: p2fqyw33
@@ -531,6 +539,9 @@ render_recovery:
   - Jushi Apprentice
   occurrences: 1
 ---
+
+## Tenth Edition craziness, your chance to build a deck for the Magic Invitational, and a deck title you won't want to miss.
+
 * * *
 
 Howdy, folks, and welcome to X Week! As my fellow columnists have no doubt discussed, the letter X has a number of important uses. It's great for describing groups of mutant superheroes, for example. Everyone's heard of the X-Men. The B-Men? Not so much. The letter X also comes in handy when you are short on time and you need to summarize your movie collection. If you need to mark a spot for some reason, you wouldn't consider using any other letter. X also happens to be the Roman numeral for ten. Coincidentally, the *Tenth Edition* of **Magic**'s Core Set was recently released, so this is the wacky angle I'm going to pursue for my column this week.

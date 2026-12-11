@@ -58,6 +58,14 @@ sources:
   captured_at: '2007-07-16 05:09:24+00'
   capture_id: 1947494
   wayback_url: https://web.archive.org/web/20070716050924id_/http://www.wizards.com/default.asp?x=mtgcom/daily/cm55
+- document_id: f7s6a1fm
+  url: https://magic.wizards.com/en/articles/archive/feature/2-rarely-2-good-2007-01-24
+  page_key: magic.wizards.com/en/articles/archive/feature/2-rarely-2-good-2007-01-24
+  lang: en
+  template: drupal
+  captured_at: '2022-01-17 23:25:03+00'
+  capture_id: 600337
+  wayback_url: https://web.archive.org/web/20220117232503id_/https://magic.wizards.com/en/articles/archive/feature/2-rarely-2-good-2007-01-24
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: sqbyndch

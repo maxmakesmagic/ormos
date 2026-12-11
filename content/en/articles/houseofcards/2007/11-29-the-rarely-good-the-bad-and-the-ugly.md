@@ -66,6 +66,14 @@ sources:
   captured_at: '2008-04-19 10:55:11+00'
   capture_id: 1948306
   wayback_url: https://web.archive.org/web/20080419105511id_/http://www.wizards.com/default.asp?x=mtgcom/daily/cm99
+- document_id: x2wt5hhp
+  url: https://magic.wizards.com/en/articles/archive/rarely-good-bad-and-ugly-2007-11-29
+  page_key: magic.wizards.com/en/articles/archive/rarely-good-bad-and-ugly-2007-11-29
+  lang: en
+  template: drupal
+  captured_at: '2022-01-28 22:28:56+00'
+  capture_id: 1145772
+  wayback_url: https://web.archive.org/web/20220128222856id_/https://magic.wizards.com/en/articles/archive/rarely-good-bad-and-ugly-2007-11-29
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: ha7abs5w

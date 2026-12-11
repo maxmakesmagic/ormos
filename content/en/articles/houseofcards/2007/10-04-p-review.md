@@ -58,6 +58,14 @@ sources:
   captured_at: '2008-02-12 01:17:57+00'
   capture_id: 1948193
   wayback_url: https://web.archive.org/web/20080212011757id_/http://www.wizards.com/default.asp?x=mtgcom/daily/cm91
+- document_id: dtaj5vxg
+  url: https://magic.wizards.com/en/articles/archive/preview-2007-10-04
+  page_key: magic.wizards.com/en/articles/archive/preview-2007-10-04
+  lang: en
+  template: drupal
+  captured_at: '2022-01-22 17:12:14+00'
+  capture_id: 1144141
+  wayback_url: https://web.archive.org/web/20220122171214id_/https://magic.wizards.com/en/articles/archive/preview-2007-10-04
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: vdnwanwk

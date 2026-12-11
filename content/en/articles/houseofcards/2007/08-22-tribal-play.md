@@ -68,6 +68,14 @@ sources:
   captured_at: '2012-11-05 13:47:14+00'
   capture_id: 786560
   wayback_url: https://web.archive.org/web/20121105134714id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/cm85
+- document_id: qr176yr1
+  url: https://magic.wizards.com/en/articles/archive/tribal-play-2007-08-22
+  page_key: magic.wizards.com/en/articles/archive/tribal-play-2007-08-22
+  lang: en
+  template: drupal
+  captured_at: '2022-01-26 04:35:27+00'
+  capture_id: 1212322
+  wayback_url: https://web.archive.org/web/20220126043527id_/https://magic.wizards.com/en/articles/archive/tribal-play-2007-08-22
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: 5ak0qjm8
@@ -952,6 +960,7 @@ render_recovery:
   - Ashes of the Fallen
   occurrences: 1
 ---
+
 * * *
 
 Welcome to Don Slaught Week here at **magicthegathering.com**! 

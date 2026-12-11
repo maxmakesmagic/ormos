@@ -66,6 +66,14 @@ sources:
   captured_at: '2008-04-25 20:32:36+00'
   capture_id: 1946770
   wayback_url: https://web.archive.org/web/20080425203236id_/http://www.wizards.com/default.asp?x=mtgcom/daily/cm113
+- document_id: 53dsf2d5
+  url: https://magic.wizards.com/en/articles/archive/feature/mastering-commander-2008-03-06
+  page_key: magic.wizards.com/en/articles/archive/feature/mastering-commander-2008-03-06
+  lang: en
+  template: drupal
+  captured_at: '2022-04-14 18:16:08+00'
+  capture_id: 644653
+  wayback_url: https://web.archive.org/web/20220414181608id_/https://magic.wizards.com/en/articles/archive/feature/mastering-commander-2008-03-06
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: c1cv0pf9

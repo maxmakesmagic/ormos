@@ -58,6 +58,14 @@ sources:
   captured_at: '2008-04-18 07:11:29+00'
   capture_id: 1947378
   wayback_url: https://web.archive.org/web/20080418071129id_/http://www.wizards.com/default.asp?x=mtgcom/daily/cm39
+- document_id: rc6efade
+  url: https://magic.wizards.com/en/articles/archive/tim-shifted-2006-10-04
+  page_key: magic.wizards.com/en/articles/archive/tim-shifted-2006-10-04
+  lang: en
+  template: drupal
+  captured_at: '2022-01-24 03:50:29+00'
+  capture_id: 1198768
+  wayback_url: https://web.archive.org/web/20220124035029id_/https://magic.wizards.com/en/articles/archive/tim-shifted-2006-10-04
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: mp43ewd6

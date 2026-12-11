@@ -68,6 +68,14 @@ sources:
   captured_at: '2009-06-04 14:50:26+00'
   capture_id: 254332
   wayback_url: https://web.archive.org/web/20090604145026id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/cm20&print=true
+- document_id: nc77q2rz
+  url: https://magic.wizards.com/en/articles/archive/feature/rarely-good-now-2006-05-24
+  page_key: magic.wizards.com/en/articles/archive/feature/rarely-good-now-2006-05-24
+  lang: en
+  template: drupal
+  captured_at: '2022-01-17 17:23:54+00'
+  capture_id: 661297
+  wayback_url: https://web.archive.org/web/20220117172354id_/https://magic.wizards.com/en/articles/archive/feature/rarely-good-now-2006-05-24
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: kb7b3tv7

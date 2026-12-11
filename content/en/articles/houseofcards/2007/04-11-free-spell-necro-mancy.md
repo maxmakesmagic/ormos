@@ -58,6 +58,14 @@ sources:
   captured_at: '2007-06-25 09:12:11+00'
   capture_id: 1947625
   wayback_url: https://web.archive.org/web/20070625091211id_/http://www.wizards.com/default.asp?x=mtgcom/daily/cm66
+- document_id: hekm0yhr
+  url: https://magic.wizards.com/en/articles/archive/free-spell-necromancy-2007-04-11
+  page_key: magic.wizards.com/en/articles/archive/free-spell-necromancy-2007-04-11
+  lang: en
+  template: drupal
+  captured_at: '2021-05-03 07:04:26+00'
+  capture_id: 698048
+  wayback_url: https://web.archive.org/web/20210503070426id_/https://magic.wizards.com/en/articles/archive/free-spell-necromancy-2007-04-11
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: qm3f8hyc

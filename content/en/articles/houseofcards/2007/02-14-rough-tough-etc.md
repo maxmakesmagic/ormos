@@ -68,6 +68,14 @@ sources:
   captured_at: '2007-02-19 10:13:37+00'
   capture_id: 1261239
   wayback_url: https://web.archive.org/web/20070219101337id_/http://www.wizards.com/default.asp?x=mtgcom/daily/cm58&=RSS-MTGCOM
+- document_id: wnapz300
+  url: https://magic.wizards.com/en/articles/archive/rough-tough-etc-2007-02-14
+  page_key: magic.wizards.com/en/articles/archive/rough-tough-etc-2007-02-14
+  lang: en
+  template: drupal
+  captured_at: '2022-01-22 16:14:17+00'
+  capture_id: 1151301
+  wayback_url: https://web.archive.org/web/20220122161417id_/https://magic.wizards.com/en/articles/archive/rough-tough-etc-2007-02-14
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: a5g5mxnm

@@ -58,6 +58,14 @@ sources:
   captured_at: '2007-07-15 23:57:57+00'
   capture_id: 1947504
   wayback_url: https://web.archive.org/web/20070715235757id_/http://www.wizards.com/default.asp?x=mtgcom/daily/cm56
+- document_id: xksc3m20
+  url: https://magic.wizards.com/en/articles/archive/feature/chaos-plane-2007-01-31
+  page_key: magic.wizards.com/en/articles/archive/feature/chaos-plane-2007-01-31
+  lang: en
+  template: drupal
+  captured_at: '2022-01-18 07:15:45+00'
+  capture_id: 613936
+  wayback_url: https://web.archive.org/web/20220118071545id_/https://magic.wizards.com/en/articles/archive/feature/chaos-plane-2007-01-31
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: dpdq6bye

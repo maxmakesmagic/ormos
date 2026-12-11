@@ -58,6 +58,14 @@ sources:
   captured_at: '2008-06-16 00:53:03+00'
   capture_id: 1948186
   wayback_url: https://web.archive.org/web/20080616005303id_/http://www.wizards.com/default.asp?x=mtgcom/daily/cm90
+- document_id: 8pgww7ve
+  url: https://magic.wizards.com/en/articles/archive/whistle-angry-tune-2007-09-26
+  page_key: magic.wizards.com/en/articles/archive/whistle-angry-tune-2007-09-26
+  lang: en
+  template: drupal
+  captured_at: '2022-01-21 17:40:31+00'
+  capture_id: 1242403
+  wayback_url: https://web.archive.org/web/20220121174031id_/https://magic.wizards.com/en/articles/archive/whistle-angry-tune-2007-09-26
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: 888mj7c0

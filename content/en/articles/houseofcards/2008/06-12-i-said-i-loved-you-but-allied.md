@@ -66,15 +66,31 @@ sources:
   captured_at: '2008-06-14 21:56:25+00'
   capture_id: 1946873
   wayback_url: https://web.archive.org/web/20080614215625id_/http://www.wizards.com/default.asp?x=mtgcom/daily/cm127
-source_selection: An alternate source supplies a usable body or more table rows.
-archive_source:
-  document_id: 0shrsy8w
-  capture_id: 1946873
-  url: http://www.wizards.com/default.asp?x=mtgcom/daily/cm127
-  wayback_url: https://web.archive.org/web/20080614215625id_/http://www.wizards.com/default.asp?x=mtgcom/daily/cm127
-  captured_at: '2008-06-14 21:56:25+00'
+- document_id: g2z8yf1q
+  url: https://magic.wizards.com/en/articles/archive/feature/i-said-i-loved-you-allied-2008-06-12
+  page_key: magic.wizards.com/en/articles/archive/feature/i-said-i-loved-you-allied-2008-06-12
+  lang: en
+  template: drupal
+  captured_at: '2022-01-25 04:07:41+00'
+  capture_id: 634481
+  wayback_url: https://web.archive.org/web/20220125040741id_/https://magic.wizards.com/en/articles/archive/feature/i-said-i-loved-you-allied-2008-06-12
+- document_id: 8742wym0
+  url: http://www.wizards.com/default.asp?x=mtgcom/daily/cm127&=RSS-MTGCOM,0
+  page_key: wizards.com/default.asp?=RSS-MTGCOM,0&x=mtgcom/daily/cm127
+  lang: en
   template: classic_asp
-  sha256: 8b16bdc45b13ea5a672938b2f1eb61fa3d84a1f6b179867502ad7643f037cf35
+  captured_at: '2008-06-17 19:05:50+00'
+  capture_id: 1262118
+  wayback_url: https://web.archive.org/web/20080617190550id_/http://www.wizards.com/default.asp?x=mtgcom/daily/cm127&=RSS-MTGCOM,0
+source_selection: Use the more complete archived capture and retain the matching sources.
+archive_source:
+  document_id: 8742wym0
+  capture_id: 1262118
+  url: http://www.wizards.com/default.asp?x=mtgcom/daily/cm127&=RSS-MTGCOM,0
+  wayback_url: https://web.archive.org/web/20080617190550id_/http://www.wizards.com/default.asp?x=mtgcom/daily/cm127&=RSS-MTGCOM,0
+  captured_at: '2008-06-17 19:05:50+00'
+  template: classic_asp
+  sha256: 0608c06e3d7072276a85146d7cc03b2b6fbf2d30cbaefac84892e1616790cc1f
 render_recovery:
 - code: legacy_card_link
   element: a
@@ -1116,6 +1132,10 @@ render_recovery:
   - Prismatic Lens
   occurrences: 1
 ---
+  
+**It's probably best to get the Michael Bolton reference out of the way as soon as possible.**  
+  
+
 * * *
 
 Welcome, Johnnies, to Allied Colour Week! Finally, a week devoted to my favourite New Zealand-based chemical plant. I guess we've got to cover the important themes first, like [Mulligans](/en/articles/houseofcards/2004/09-30-parts-and-parcel), [Squirrels](/en/articles/houseofcards/2002/07-25-an-army-of-squirrels), and Allied Colours. Meanwhile, Elf-boy here is still waiting for Elf Week. Sigh.
@@ -1351,7 +1371,7 @@ Eschewing little men in fat pants in favour of demonic teaching-assistants and g
 
 First brought to my attention in [an old forum thread of mine](http://forums.gleemax.com/showthread.php?t=1018724) by (*the* not *a*) Tyrannosaurus, and then later by Christian M. via email, it combines *Shadowmoor*'s Puca's Mischief with perhaps the most unloved rare in all of *Lorwyn*, Colfenor's Plans, to prevent your opponent from ever drawing cards again. Basically, what you do is play Colfenor's Plans, hopefully digging up a Puca's Mischief in the process. Play the cards that you "drew" with the Plans, then "donate" it to your opponent with Puca's Mischief. Your opponent had better have an answer in hand, because there will be none forthcoming from his or her library. Christian preferred combining Puca's Mischief with even nastier cards like Forbidden Crypt, Nefarious Lich, and Symbiotic Deployment, but I want to keep today's decks Standard-legal because it's been a while since I've done that. Feel free to cause mischief with larger card pools.
 
-<table><tbody><tr><td>&#10;<figure class="card-frame"><a><img alt="Colfenor's Plans" src="https://i.ormos.uk/b2/15/b2152e3a07dffaab83c44584c5f073a1e5cc880811f65828bf714cb5935e86fb.jpg"></a></figure>&#10;</td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Puca's Mischief" src="https://i.ormos.uk/bd/e7/bde7ecb552e62300d457e847c001b46aa1a8bb0ad1ca144eac50680b4086943b.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><a><img alt="Colfenor's Plans" src="https://i.ormos.uk/b2/15/b2152e3a07dffaab83c44584c5f073a1e5cc880811f65828bf714cb5935e86fb.jpg"></a></figure>&#10;</td>&#10;<td><figure class="card-frame"><a><img alt="Puca's Mischief" src="https://i.ormos.uk/bd/e7/bde7ecb552e62300d457e847c001b46aa1a8bb0ad1ca144eac50680b4086943b.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
 
 There are many other ways to come out ahead when you perform a trade with Puca's Mischief. You could give your opponent a creature with "islandhome" or an "islandhome-like" ability that requires its controller to sacrifice it if he or she doesn't control a permanent of a certain type. Dandân, Pirate Ship, Slipstream Serpent, Ronom Serpent, Lurebound Scarecrow, and Stenchskipper all fit the bill. You could also "donate" permanents that have about to die anyway, like those with vanishing or cumulative upkeep. Phyrexian Etchings and Krovikan Whispers are particularly punishing cards to give away if your opponent will not be able to pay the upkeep. Another thing you can trade are cards like Serrated Arrows, which becomes a four-mana blank once you've used up all of its -1/-1 counters.
 

@@ -58,6 +58,14 @@ sources:
   captured_at: '2007-10-22 07:28:38+00'
   capture_id: 1947597
   wayback_url: https://web.archive.org/web/20071022072838id_/http://wizards.com/default.asp?x=mtgcom/daily/cm64
+- document_id: gkzdpg0t
+  url: https://magic.wizards.com/en/articles/archive/feature/fat-old-and-firebreathing-2007-03-28
+  page_key: magic.wizards.com/en/articles/archive/feature/fat-old-and-firebreathing-2007-03-28
+  lang: en
+  template: drupal
+  captured_at: '2022-01-27 08:38:08+00'
+  capture_id: 625926
+  wayback_url: https://web.archive.org/web/20220127083808id_/https://magic.wizards.com/en/articles/archive/feature/fat-old-and-firebreathing-2007-03-28
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: 6dxf84xj

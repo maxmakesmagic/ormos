@@ -58,6 +58,14 @@ sources:
   captured_at: '2007-10-22 07:29:40+00'
   capture_id: 1948145
   wayback_url: https://web.archive.org/web/20071022072940id_/http://wizards.com/default.asp?x=mtgcom/daily/cm86
+- document_id: 6b9s8zr5
+  url: https://magic.wizards.com/en/articles/archive/midnight-rarely-good-garden-evil-2007-08-29
+  page_key: magic.wizards.com/en/articles/archive/midnight-rarely-good-garden-evil-2007-08-29
+  lang: en
+  template: drupal
+  captured_at: '2022-01-26 22:48:35+00'
+  capture_id: 940972
+  wayback_url: https://web.archive.org/web/20220126224835id_/https://magic.wizards.com/en/articles/archive/midnight-rarely-good-garden-evil-2007-08-29
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: 98bgxs5n
@@ -893,6 +901,9 @@ render_recovery:
   - Imperial Mask
   occurrences: 1
 ---
+
+## A look back at Future Sight previews.
+
 * * *
 
 Welcome to another edition of House of Cards! Before I begin this week's deck-stivities with arguably the worst coinage ever (oops, too late.), I'd like to spend a little time discussing something near and dear to all of our hearts. No, not our bicuspid valves. I'm talking about baseball.

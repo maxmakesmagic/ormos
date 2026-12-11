@@ -66,6 +66,14 @@ sources:
   captured_at: '2008-08-03 02:30:44+00'
   capture_id: 1948258
   wayback_url: https://web.archive.org/web/20080803023044id_/http://www.wizards.com/default.asp?x=mtgcom/daily/cm95
+- document_id: mq339a9t
+  url: https://magic.wizards.com/en/articles/archive/clash-session-2007-11-01
+  page_key: magic.wizards.com/en/articles/archive/clash-session-2007-11-01
+  lang: en
+  template: drupal
+  captured_at: '2022-01-26 10:55:43+00'
+  capture_id: 267596
+  wayback_url: https://web.archive.org/web/20220126105543id_/https://magic.wizards.com/en/articles/archive/clash-session-2007-11-01
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: kqx2vzq6

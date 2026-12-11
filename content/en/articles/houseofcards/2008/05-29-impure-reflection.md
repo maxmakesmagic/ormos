@@ -66,6 +66,14 @@ sources:
   captured_at: '2008-06-01 05:02:54+00'
   capture_id: 1946868
   wayback_url: https://web.archive.org/web/20080601050254id_/http://www.wizards.com/default.asp?x=mtgcom/daily/cm125,0
+- document_id: 95h883b1
+  url: https://magic.wizards.com/en/articles/archive/feature/impure-reflection-2008-05-29
+  page_key: magic.wizards.com/en/articles/archive/feature/impure-reflection-2008-05-29
+  lang: en
+  template: drupal
+  captured_at: '2022-07-06 11:16:30+00'
+  capture_id: 634773
+  wayback_url: https://web.archive.org/web/20220706111630id_/https://magic.wizards.com/en/articles/archive/feature/impure-reflection-2008-05-29
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: emwhbkfw

@@ -58,6 +58,14 @@ sources:
   captured_at: '2007-05-13 11:36:40+00'
   capture_id: 1947252
   wayback_url: https://web.archive.org/web/20070513113640id_/http://www.wizards.com/default.asp?x=mtgcom/daily/cm21
+- document_id: s6nz2na2
+  url: https://magic.wizards.com/en/articles/archive/feature/domo-arigato-mr-mutato-2006-05-31
+  page_key: magic.wizards.com/en/articles/archive/feature/domo-arigato-mr-mutato-2006-05-31
+  lang: en
+  template: drupal
+  captured_at: '2022-01-18 11:16:56+00'
+  capture_id: 619593
+  wayback_url: https://web.archive.org/web/20220118111656id_/https://magic.wizards.com/en/articles/archive/feature/domo-arigato-mr-mutato-2006-05-31
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: sb8xrqg8

@@ -66,6 +66,14 @@ sources:
   captured_at: '2008-04-25 20:32:41+00'
   capture_id: 1946779
   wayback_url: https://web.archive.org/web/20080425203241id_/http://www.wizards.com/default.asp?x=mtgcom/daily/cm114
+- document_id: qd26q61d
+  url: https://magic.wizards.com/en/articles/archive/feature/look-look-way-2008-03-13
+  page_key: magic.wizards.com/en/articles/archive/feature/look-look-way-2008-03-13
+  lang: en
+  template: drupal
+  captured_at: '2022-01-27 23:46:43+00'
+  capture_id: 640820
+  wayback_url: https://web.archive.org/web/20220127234643id_/https://magic.wizards.com/en/articles/archive/feature/look-look-way-2008-03-13
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: k1ya5zer

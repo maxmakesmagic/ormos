@@ -66,6 +66,14 @@ sources:
   captured_at: '2008-08-21 16:29:10+00'
   capture_id: 1946699
   wayback_url: https://web.archive.org/web/20080821162910id_/http://www.wizards.com/default.asp?x=mtgcom/daily/cm105
+- document_id: 4s4ha3dt
+  url: https://magic.wizards.com/en/articles/archive/feature/house-commons-blowout-spectacular-2008-01-10
+  page_key: magic.wizards.com/en/articles/archive/feature/house-commons-blowout-spectacular-2008-01-10
+  lang: en
+  template: drupal
+  captured_at: '2022-01-19 01:34:33+00'
+  capture_id: 634219
+  wayback_url: https://web.archive.org/web/20220119013433id_/https://magic.wizards.com/en/articles/archive/feature/house-commons-blowout-spectacular-2008-01-10
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: 44646yyj

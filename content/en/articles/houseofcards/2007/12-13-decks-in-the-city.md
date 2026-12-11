@@ -66,6 +66,14 @@ sources:
   captured_at: '2008-05-14 05:50:21+00'
   capture_id: 1946653
   wayback_url: https://web.archive.org/web/20080514055021id_/http://www.wizards.com/default.asp?x=mtgcom/daily/cm101
+- document_id: 30tx787d
+  url: https://magic.wizards.com/en/articles/archive/feature/decks-city-2007-12-13
+  page_key: magic.wizards.com/en/articles/archive/feature/decks-city-2007-12-13
+  lang: en
+  template: drupal
+  captured_at: '2022-01-24 13:00:39+00'
+  capture_id: 617397
+  wayback_url: https://web.archive.org/web/20220124130039id_/https://magic.wizards.com/en/articles/archive/feature/decks-city-2007-12-13
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: dy9xrt9e

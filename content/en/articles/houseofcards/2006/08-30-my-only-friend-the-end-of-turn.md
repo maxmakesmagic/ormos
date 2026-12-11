@@ -68,6 +68,14 @@ sources:
   captured_at: '2006-09-01 06:53:34+00'
   capture_id: 1335803
   wayback_url: https://web.archive.org/web/20060901065334id_/http://www.wizards.com/default.asp?x=mtgcom/daily/cm34&amp;=RSS-MTGCOM
+- document_id: xykxbc79
+  url: https://magic.wizards.com/en/articles/archive/feature/my-only-friend-end-turn-2006-08-30
+  page_key: magic.wizards.com/en/articles/archive/feature/my-only-friend-end-turn-2006-08-30
+  lang: en
+  template: drupal
+  captured_at: '2022-01-27 18:16:01+00'
+  capture_id: 649260
+  wayback_url: https://web.archive.org/web/20220127181601id_/https://magic.wizards.com/en/articles/archive/feature/my-only-friend-end-turn-2006-08-30
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: awmjrach

@@ -58,6 +58,14 @@ sources:
   captured_at: '2007-10-22 07:26:03+00'
   capture_id: 1947332
   wayback_url: https://web.archive.org/web/20071022072603id_/http://wizards.com/default.asp?x=mtgcom/daily/cm33
+- document_id: dqtjerga
+  url: https://magic.wizards.com/en/articles/archive/feature/rarely-good-space-2006-08-23
+  page_key: magic.wizards.com/en/articles/archive/feature/rarely-good-space-2006-08-23
+  lang: en
+  template: drupal
+  captured_at: '2022-01-27 10:12:18+00'
+  capture_id: 661298
+  wayback_url: https://web.archive.org/web/20220127101218id_/https://magic.wizards.com/en/articles/archive/feature/rarely-good-space-2006-08-23
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: hqzw36ph

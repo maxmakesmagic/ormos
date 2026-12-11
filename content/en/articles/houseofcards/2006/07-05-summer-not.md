@@ -68,6 +68,14 @@ sources:
   captured_at: '2006-07-12 10:31:27+00'
   capture_id: 1261232
   wayback_url: https://web.archive.org/web/20060712103127id_/http://www.wizards.com/default.asp?x=mtgcom/daily/cm26&=RSS-MTGCOM
+- document_id: 7nrp7qbw
+  url: https://magic.wizards.com/en/articles/archive/feature/summer-not-2006-07-05
+  page_key: magic.wizards.com/en/articles/archive/feature/summer-not-2006-07-05
+  lang: en
+  template: drupal
+  captured_at: '2022-01-27 01:56:28+00'
+  capture_id: 682667
+  wayback_url: https://web.archive.org/web/20220127015628id_/https://magic.wizards.com/en/articles/archive/feature/summer-not-2006-07-05
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: 4a1073gq

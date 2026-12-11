@@ -66,6 +66,14 @@ sources:
   captured_at: '2008-02-11 19:06:21+00'
   capture_id: 1948288
   wayback_url: https://web.archive.org/web/20080211190621id_/http://www.wizards.com/default.asp?x=mtgcom/daily/cm97
+- document_id: vezrwdqg
+  url: https://magic.wizards.com/en/articles/archive/changeling-guard-2007-11-15
+  page_key: magic.wizards.com/en/articles/archive/changeling-guard-2007-11-15
+  lang: en
+  template: drupal
+  captured_at: '2022-01-24 18:01:09+00'
+  capture_id: 267433
+  wayback_url: https://web.archive.org/web/20220124180109id_/https://magic.wizards.com/en/articles/archive/changeling-guard-2007-11-15
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: kjzj04j2

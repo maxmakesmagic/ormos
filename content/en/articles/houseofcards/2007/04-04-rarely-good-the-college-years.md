@@ -58,6 +58,14 @@ sources:
   captured_at: '2007-07-06 22:17:47+00'
   capture_id: 1947617
   wayback_url: https://web.archive.org/web/20070706221747id_/http://www.wizards.com/default.asp?x=mtgcom/daily/cm65
+- document_id: 142swh9x
+  url: http://magic.wizards.com/en/articles/archive/rarely-good-college-years-2007-04-04
+  page_key: magic.wizards.com/en/articles/archive/rarely-good-college-years-2007-04-04
+  lang: en
+  template: drupal
+  captured_at: '2016-07-30 18:17:02+00'
+  capture_id: 1145774
+  wayback_url: https://web.archive.org/web/20160730181702id_/http://magic.wizards.com/en/articles/archive/rarely-good-college-years-2007-04-04
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: '85423881'
@@ -669,6 +677,9 @@ render_recovery:
   - Castigate
   occurrences: 1
 ---
+
+## What's that smell? Why, it's the fragrance of underutilized Planar Chaos rares!
+
 * * *
 
 Welcome to my underground lair! 

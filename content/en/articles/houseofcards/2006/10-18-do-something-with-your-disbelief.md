@@ -58,6 +58,14 @@ sources:
   captured_at: '2007-10-22 07:26:34+00'
   capture_id: 1947401
   wayback_url: https://web.archive.org/web/20071022072634id_/http://wizards.com/default.asp?x=mtgcom/daily/cm41
+- document_id: 0j6x6e6z
+  url: https://magic.wizards.com/en/articles/archive/feature/do-something-your-disbelief-2006-10-18
+  page_key: magic.wizards.com/en/articles/archive/feature/do-something-your-disbelief-2006-10-18
+  lang: en
+  template: drupal
+  captured_at: '2022-01-21 08:41:34+00'
+  capture_id: 619400
+  wayback_url: https://web.archive.org/web/20220121084134id_/https://magic.wizards.com/en/articles/archive/feature/do-something-your-disbelief-2006-10-18
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: kgeaw859

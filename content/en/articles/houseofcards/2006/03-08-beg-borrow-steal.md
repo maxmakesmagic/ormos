@@ -58,6 +58,14 @@ sources:
   captured_at: '2007-03-16 05:24:24+00'
   capture_id: 1948176
   wayback_url: https://web.archive.org/web/20070316052424id_/http://www.wizards.com/default.asp?x=mtgcom/daily/cm9
+- document_id: y72c8gbq
+  url: https://magic.wizards.com/en/articles/archive/beg-borrow-steal-2006-03-08
+  page_key: magic.wizards.com/en/articles/archive/beg-borrow-steal-2006-03-08
+  lang: en
+  template: drupal
+  captured_at: '2022-01-20 11:30:56+00'
+  capture_id: 226217
+  wayback_url: https://web.archive.org/web/20220120113056id_/https://magic.wizards.com/en/articles/archive/beg-borrow-steal-2006-03-08
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: 3pbgfrdq

@@ -66,6 +66,14 @@ sources:
   captured_at: '2008-07-08 12:14:43+00'
   capture_id: 1946884
   wayback_url: https://web.archive.org/web/20080708121443id_/http://www.wizards.com/default.asp?x=mtgcom/daily/cm128,0
+- document_id: e827c4h8
+  url: https://magic.wizards.com/en/articles/archive/feature/series-rarely-good-events-2008-06-19
+  page_key: magic.wizards.com/en/articles/archive/feature/series-rarely-good-events-2008-06-19
+  lang: en
+  template: drupal
+  captured_at: '2022-01-26 07:35:46+00'
+  capture_id: 667947
+  wayback_url: https://web.archive.org/web/20220126073546id_/https://magic.wizards.com/en/articles/archive/feature/series-rarely-good-events-2008-06-19
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: 8f5hhnj1

@@ -58,6 +58,14 @@ sources:
   captured_at: '2007-07-05 02:22:08+00'
   capture_id: 1947418
   wayback_url: https://web.archive.org/web/20070705022208id_/http://www.wizards.com/default.asp?x=mtgcom/daily/cm44
+- document_id: jj594dn3
+  url: https://magic.wizards.com/en/articles/archive/feature/dralnu-deck-challenge-2006-11-08
+  page_key: magic.wizards.com/en/articles/archive/feature/dralnu-deck-challenge-2006-11-08
+  lang: en
+  template: drupal
+  captured_at: '2022-01-17 08:29:54+00'
+  capture_id: 621420
+  wayback_url: https://web.archive.org/web/20220117082954id_/https://magic.wizards.com/en/articles/archive/feature/dralnu-deck-challenge-2006-11-08
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: vaymjfvg

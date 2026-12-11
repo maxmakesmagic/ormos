@@ -58,6 +58,14 @@ sources:
   captured_at: '2008-06-16 20:24:27+00'
   capture_id: 1946711
   wayback_url: https://web.archive.org/web/20080616202427id_/http://www.wizards.com/default.asp?x=mtgcom/daily/cm108
+- document_id: wxwqyn33
+  url: https://magic.wizards.com/en/articles/archive/feature/can-you-dig-it-2008-01-31
+  page_key: magic.wizards.com/en/articles/archive/feature/can-you-dig-it-2008-01-31
+  lang: en
+  template: drupal
+  captured_at: '2022-01-27 12:38:06+00'
+  capture_id: 611693
+  wayback_url: https://web.archive.org/web/20220127123806id_/https://magic.wizards.com/en/articles/archive/feature/can-you-dig-it-2008-01-31
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: 5qdxfnpj

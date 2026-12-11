@@ -58,6 +58,14 @@ sources:
   captured_at: '2007-10-22 07:26:13+00'
   capture_id: 1947368
   wayback_url: https://web.archive.org/web/20071022072613id_/http://wizards.com/default.asp?x=mtgcom/daily/cm38
+- document_id: sm8b4aaq
+  url: https://magic.wizards.com/en/articles/archive/feature/king-and-ice-2006-09-27
+  page_key: magic.wizards.com/en/articles/archive/feature/king-and-ice-2006-09-27
+  lang: en
+  template: drupal
+  captured_at: '2022-01-24 05:05:54+00'
+  capture_id: 640040
+  wayback_url: https://web.archive.org/web/20220124050554id_/https://magic.wizards.com/en/articles/archive/feature/king-and-ice-2006-09-27
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: awfx0dvq
