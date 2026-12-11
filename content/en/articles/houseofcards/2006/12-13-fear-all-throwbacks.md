@@ -58,6 +58,14 @@ sources:
   captured_at: '2007-10-22 07:27:22+00'
   capture_id: 1947454
   wayback_url: https://web.archive.org/web/20071022072722id_/http://wizards.com/default.asp?x=mtgcom/daily/cm49
+- document_id: f0gjdgq9
+  url: https://magic.wizards.com/en/articles/archive/feature/fear-all-throwbacks-2006-12-13
+  page_key: magic.wizards.com/en/articles/archive/feature/fear-all-throwbacks-2006-12-13
+  lang: en
+  template: drupal
+  captured_at: '2022-01-20 02:11:28+00'
+  capture_id: 626127
+  wayback_url: https://web.archive.org/web/20220120021128id_/https://magic.wizards.com/en/articles/archive/feature/fear-all-throwbacks-2006-12-13
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: qescpysp

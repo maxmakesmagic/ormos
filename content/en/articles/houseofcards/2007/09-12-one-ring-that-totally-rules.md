@@ -58,6 +58,22 @@ sources:
   captured_at: '2008-06-16 00:52:58+00'
   capture_id: 1948158
   wayback_url: https://web.archive.org/web/20080616005258id_/http://www.wizards.com/default.asp?x=mtgcom/daily/cm88
+- document_id: 1gt9z60k
+  url: http://magic.wizards.com/en/articles/archive/one-ring-totally-rules-2007-09-12
+  page_key: magic.wizards.com/en/articles/archive/one-ring-totally-rules-2007-09-12
+  lang: en
+  template: drupal
+  captured_at: '2017-05-14 16:00:11+00'
+  capture_id: 1122526
+  wayback_url: https://web.archive.org/web/20170514160011id_/http://magic.wizards.com/en/articles/archive/one-ring-totally-rules-2007-09-12
+- document_id: xrwm5ne6
+  url: https://magic.wizards.com/en/news/feature/one-ring-totally-rules-2007-09-12
+  page_key: magic.wizards.com/en/news/feature/one-ring-totally-rules-2007-09-12
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 04:11:52+00'
+  capture_id: 188412
+  wayback_url: https://web.archive.org/web/20240518041152id_/https://magic.wizards.com/en/news/feature/one-ring-totally-rules-2007-09-12
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: 7735cqhe
@@ -1319,6 +1335,9 @@ render_recovery:
   - Stifle
   occurrences: 1
 ---
+
+## Today’s preview card proves that imitation really is the sincerest form of flattery.
+
 * * *
 
 G’day, Johnnies and preview-seeking interlopers. It’s Day Three of Week One of Set Sixty-Something Previews. That’s *Lorwyn*, by the way. I figured it out from the banner. 

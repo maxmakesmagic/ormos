@@ -58,6 +58,14 @@ sources:
   captured_at: '2007-01-02 05:50:55+00'
   capture_id: 1260345
   wayback_url: https://web.archive.org/web/20070102055055id_/http://www.wizards.com/default.asp?x=mtgcom/daily/cm8&
+- document_id: 1357cxkt
+  url: https://magic.wizards.com/en/articles/archive/makin%E2%80%99-copies-2006-03-01
+  page_key: magic.wizards.com/en/articles/archive/makin%E2%80%99-copies-2006-03-01
+  lang: en
+  template: drupal
+  captured_at: '2022-01-23 07:05:00+00'
+  capture_id: 863080
+  wayback_url: https://web.archive.org/web/20220123070500id_/https://magic.wizards.com/en/articles/archive/makin%E2%80%99-copies-2006-03-01
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: jd9apn7q
@@ -597,6 +605,9 @@ render_recovery:
   - Flame Rift
   occurrences: 1
 ---
+
+## Welcome to The Izzet Copy Service, guaranteed to both annoy and delight.
+
 * * *
 
 ![](https://i.ormos.uk/f7/34/f734417066fd61636e8e7c7bcbd1ee565452185467b57499087d776000ad99d5.jpg)

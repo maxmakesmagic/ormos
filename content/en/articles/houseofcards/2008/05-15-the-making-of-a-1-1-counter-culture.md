@@ -66,6 +66,14 @@ sources:
   captured_at: '2008-05-19 11:21:08+00'
   capture_id: 1946854
   wayback_url: https://web.archive.org/web/20080519112108id_/http://www.wizards.com/default.asp?x=mtgcom/daily/cm123
+- document_id: yr3rwffe
+  url: https://magic.wizards.com/en/articles/archive/feature/making-1-1-counter-culture-2008-05-15
+  page_key: magic.wizards.com/en/articles/archive/feature/making-1-1-counter-culture-2008-05-15
+  lang: en
+  template: drupal
+  captured_at: '2021-05-03 05:40:21+00'
+  capture_id: 644312
+  wayback_url: https://web.archive.org/web/20210503054021id_/https://magic.wizards.com/en/articles/archive/feature/making-1-1-counter-culture-2008-05-15
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: hh3mb1fh

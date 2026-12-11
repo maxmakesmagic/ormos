@@ -66,6 +66,14 @@ sources:
   captured_at: '2008-06-16 21:58:05+00'
   capture_id: 1946706
   wayback_url: https://web.archive.org/web/20080616215805id_/http://www.wizards.com/default.asp?x=mtgcom/daily/cm107
+- document_id: 00cynfwt
+  url: https://magic.wizards.com/en/articles/archive/feature/now-morn-ever-2008-01-24
+  page_key: magic.wizards.com/en/articles/archive/feature/now-morn-ever-2008-01-24
+  lang: en
+  template: drupal
+  captured_at: '2022-05-24 09:12:48+00'
+  capture_id: 650910
+  wayback_url: https://web.archive.org/web/20220524091248id_/https://magic.wizards.com/en/articles/archive/feature/now-morn-ever-2008-01-24
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: e1zqgmxb

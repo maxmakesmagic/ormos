@@ -66,6 +66,14 @@ sources:
   captured_at: '2008-08-01 17:43:39+00'
   capture_id: 1946939
   wayback_url: https://web.archive.org/web/20080801174339id_/http://www.wizards.com/default.asp?x=mtgcom/daily/cm130
+- document_id: 90dpnnvq
+  url: https://magic.wizards.com/en/articles/archive/feature/oupherkill-2008-07-03
+  page_key: magic.wizards.com/en/articles/archive/feature/oupherkill-2008-07-03
+  lang: en
+  template: drupal
+  captured_at: '2022-01-17 03:55:29+00'
+  capture_id: 651477
+  wayback_url: https://web.archive.org/web/20220117035529id_/https://magic.wizards.com/en/articles/archive/feature/oupherkill-2008-07-03
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: b6ghzvqj

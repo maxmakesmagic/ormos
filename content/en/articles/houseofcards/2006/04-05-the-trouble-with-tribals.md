@@ -68,6 +68,14 @@ sources:
   captured_at: '2006-05-12 20:05:54+00'
   capture_id: 1261179
   wayback_url: https://web.archive.org/web/20060512200554id_/http://www.wizards.com/default.asp?x=mtgcom/daily/cm13&=RSS-MTGCOM
+- document_id: 1hqfmyzm
+  url: https://magic.wizards.com/en/articles/archive/feature/trouble-tribals-2006-04-05
+  page_key: magic.wizards.com/en/articles/archive/feature/trouble-tribals-2006-04-05
+  lang: en
+  template: drupal
+  captured_at: '2022-01-21 17:18:10+00'
+  capture_id: 687492
+  wayback_url: https://web.archive.org/web/20220121171810id_/https://magic.wizards.com/en/articles/archive/feature/trouble-tribals-2006-04-05
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: 19jz0hpz

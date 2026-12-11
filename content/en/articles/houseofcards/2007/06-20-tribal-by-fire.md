@@ -58,6 +58,14 @@ sources:
   captured_at: '2007-10-18 17:53:33+00'
   capture_id: 1947946
   wayback_url: https://web.archive.org/web/20071018175333id_/http://wizards.com/default.asp?x=mtgcom/daily/cm76
+- document_id: vkcx4ee8
+  url: https://magic.wizards.com/en/articles/archive/feature/tribal-fire-2007-06-20
+  page_key: magic.wizards.com/en/articles/archive/feature/tribal-fire-2007-06-20
+  lang: en
+  template: drupal
+  captured_at: '2022-01-22 17:19:56+00'
+  capture_id: 687456
+  wayback_url: https://web.archive.org/web/20220122171956id_/https://magic.wizards.com/en/articles/archive/feature/tribal-fire-2007-06-20
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: 48gmsqzn

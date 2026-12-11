@@ -66,6 +66,14 @@ sources:
   captured_at: '2008-05-16 11:04:08+00'
   capture_id: 1946807
   wayback_url: https://web.archive.org/web/20080516110408id_/http://www.wizards.com/default.asp?x=mtgcom/daily/cm117
+- document_id: j00wjn8m
+  url: https://magic.wizards.com/en/articles/archive/feature/something-old-new-borrowed-and-colourless-2008-04-03
+  page_key: magic.wizards.com/en/articles/archive/feature/something-old-new-borrowed-and-colourless-2008-04-03
+  lang: en
+  template: drupal
+  captured_at: '2022-01-28 13:00:55+00'
+  capture_id: 681679
+  wayback_url: https://web.archive.org/web/20220128130055id_/https://magic.wizards.com/en/articles/archive/feature/something-old-new-borrowed-and-colourless-2008-04-03
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: tcf7bh48

@@ -58,6 +58,14 @@ sources:
   captured_at: '2007-10-22 07:28:58+00'
   capture_id: 1947910
   wayback_url: https://web.archive.org/web/20071022072858id_/http://wizards.com/default.asp?x=mtgcom/daily/cm75
+- document_id: gytt4k8y
+  url: https://magic.wizards.com/en/articles/archive/feature/birds-and-trees-2007-06-13
+  page_key: magic.wizards.com/en/articles/archive/feature/birds-and-trees-2007-06-13
+  lang: en
+  template: drupal
+  captured_at: '2022-05-23 01:33:36+00'
+  capture_id: 610022
+  wayback_url: https://web.archive.org/web/20220523013336id_/https://magic.wizards.com/en/articles/archive/feature/birds-and-trees-2007-06-13
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: 33ba1x73

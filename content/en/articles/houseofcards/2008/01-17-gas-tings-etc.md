@@ -58,6 +58,14 @@ sources:
   captured_at: '2008-02-12 05:21:36+00'
   capture_id: 1946702
   wayback_url: https://web.archive.org/web/20080212052136id_/http://www.wizards.com/default.asp?x=mtgcom/daily/cm106
+- document_id: qegezzvv
+  url: https://magic.wizards.com/en/articles/archive/feature/gas-tings-etc-2008-01-17
+  page_key: magic.wizards.com/en/articles/archive/feature/gas-tings-etc-2008-01-17
+  lang: en
+  template: drupal
+  captured_at: '2022-01-19 08:33:27+00'
+  capture_id: 628211
+  wayback_url: https://web.archive.org/web/20220119083327id_/https://magic.wizards.com/en/articles/archive/feature/gas-tings-etc-2008-01-17
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: thnymjn1

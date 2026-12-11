@@ -66,6 +66,14 @@ sources:
   captured_at: '2008-02-12 08:28:46+00'
   capture_id: 1946669
   wayback_url: https://web.archive.org/web/20080212082846id_/http://www.wizards.com/default.asp?x=mtgcom/daily/cm103
+- document_id: 34ntejds
+  url: https://magic.wizards.com/en/articles/archive/feature/tribal-play-2007-12-27
+  page_key: magic.wizards.com/en/articles/archive/feature/tribal-play-2007-12-27
+  lang: en
+  template: drupal
+  captured_at: '2022-01-26 14:59:31+00'
+  capture_id: 687457
+  wayback_url: https://web.archive.org/web/20220126145931id_/https://magic.wizards.com/en/articles/archive/feature/tribal-play-2007-12-27
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: cr5t43mr

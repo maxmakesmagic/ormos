@@ -66,6 +66,14 @@ sources:
   captured_at: '2008-05-14 10:00:42+00'
   capture_id: 1946828
   wayback_url: https://web.archive.org/web/20080514100042id_/http://www.wizards.com/default.asp?x=mtgcom/daily/cm119
+- document_id: mv6xhyjj
+  url: http://magic.wizards.com/en/articles/archive/feature/bridging-gap-2008-04-17
+  page_key: magic.wizards.com/en/articles/archive/feature/bridging-gap-2008-04-17
+  lang: en
+  template: drupal
+  captured_at: '2016-08-06 04:11:25+00'
+  capture_id: 611457
+  wayback_url: https://web.archive.org/web/20160806041125id_/http://magic.wizards.com/en/articles/archive/feature/bridging-gap-2008-04-17
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: ma4n23sq

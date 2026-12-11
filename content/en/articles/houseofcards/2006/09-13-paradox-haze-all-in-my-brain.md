@@ -58,6 +58,14 @@ sources:
   captured_at: '2008-06-21 08:29:19+00'
   capture_id: 1947357
   wayback_url: https://web.archive.org/web/20080621082919id_/http://www.wizards.com/default.asp?x=mtgcom/daily/cm36
+- document_id: j7e3gtb1
+  url: http://magic.wizards.com/en/articles/archive/feature/paradox-haze-all-my-brain-2006-09-13
+  page_key: magic.wizards.com/en/articles/archive/feature/paradox-haze-all-my-brain-2006-09-13
+  lang: en
+  template: drupal
+  captured_at: '2017-08-21 23:06:09+00'
+  capture_id: 651682
+  wayback_url: https://web.archive.org/web/20170821230609id_/http://magic.wizards.com/en/articles/archive/feature/paradox-haze-all-my-brain-2006-09-13
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: dywfh16r

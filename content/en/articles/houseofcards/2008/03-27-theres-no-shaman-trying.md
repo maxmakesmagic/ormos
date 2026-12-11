@@ -66,6 +66,14 @@ sources:
   captured_at: '2008-05-01 01:37:03+00'
   capture_id: 1946795
   wayback_url: https://web.archive.org/web/20080501013703id_/http://www.wizards.com/default.asp?x=mtgcom/daily/cm116
+- document_id: hav5q2ag
+  url: https://magic.wizards.com/en/articles/archive/feature/theres-no-shaman-trying-2008-03-27
+  page_key: magic.wizards.com/en/articles/archive/feature/theres-no-shaman-trying-2008-03-27
+  lang: en
+  template: drupal
+  captured_at: '2022-01-25 09:04:47+00'
+  capture_id: 686421
+  wayback_url: https://web.archive.org/web/20220125090447id_/https://magic.wizards.com/en/articles/archive/feature/theres-no-shaman-trying-2008-03-27
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: r2dn85k0

@@ -68,6 +68,14 @@ sources:
   captured_at: '2009-06-04 14:50:21+00'
   capture_id: 254432
   wayback_url: https://web.archive.org/web/20090604145021id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/cm6&print=true
+- document_id: 81k5zxga
+  url: https://magic.wizards.com/en/articles/archive/fangs-no-fangs-2006-02-15
+  page_key: magic.wizards.com/en/articles/archive/fangs-no-fangs-2006-02-15
+  lang: en
+  template: drupal
+  captured_at: '2022-01-26 10:49:48+00'
+  capture_id: 599793
+  wayback_url: https://web.archive.org/web/20220126104948id_/https://magic.wizards.com/en/articles/archive/fangs-no-fangs-2006-02-15
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: med41xkt
@@ -743,6 +751,9 @@ render_recovery:
   - Reclaim
   occurrences: 1
 ---
+
+## From the silly to the sublime, Millar's decks do a little of everything.
+
 * * *
 
 Welcome Johns, Jonathans, Joes, Jacks, and Johnnies! In case you missed the bloodsoaked memo, it's Vampire Week! The one week of the year you can sleep in your coffin without everybody getting weird on you. And what better week to schedule the celebration of **Magic's** soulless bloodsucking night-stalkers than the same week as Valentine's Day? Er … Is there something you're not telling us, editors? 

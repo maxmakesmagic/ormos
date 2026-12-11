@@ -66,6 +66,14 @@ sources:
   captured_at: '2008-05-18 03:09:26+00'
   capture_id: 1946850
   wayback_url: https://web.archive.org/web/20080518030926id_/http://www.wizards.com/default.asp?x=mtgcom/daily/cm122
+- document_id: j046apem
+  url: https://magic.wizards.com/en/articles/archive/feature/something-quite-palette-able-2008-05-08
+  page_key: magic.wizards.com/en/articles/archive/feature/something-quite-palette-able-2008-05-08
+  lang: en
+  template: drupal
+  captured_at: '2022-01-17 02:30:05+00'
+  capture_id: 681680
+  wayback_url: https://web.archive.org/web/20220117023005id_/https://magic.wizards.com/en/articles/archive/feature/something-quite-palette-able-2008-05-08
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: ze5xdnry

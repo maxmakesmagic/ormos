@@ -66,6 +66,14 @@ sources:
   captured_at: '2008-02-12 05:08:29+00'
   capture_id: 1946643
   wayback_url: https://web.archive.org/web/20080212050829id_/http://www.wizards.com/default.asp?x=mtgcom/daily/cm100
+- document_id: qk50yavk
+  url: https://magic.wizards.com/en/articles/archive/feature/crews-control-2007-12-06
+  page_key: magic.wizards.com/en/articles/archive/feature/crews-control-2007-12-06
+  lang: en
+  template: drupal
+  captured_at: '2022-01-23 06:31:57+00'
+  capture_id: 616789
+  wayback_url: https://web.archive.org/web/20220123063157id_/https://magic.wizards.com/en/articles/archive/feature/crews-control-2007-12-06
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: f1dnc0sh

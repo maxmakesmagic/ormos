@@ -58,6 +58,14 @@ sources:
   captured_at: '2007-06-30 21:18:18+00'
   capture_id: 1947407
   wayback_url: https://web.archive.org/web/20070630211818id_/http://www.wizards.com/default.asp?x=mtgcom/daily/cm42
+- document_id: 1jxn70v0
+  url: https://magic.wizards.com/en/articles/archive/dare-be-rarely-good-2006-10-25
+  page_key: magic.wizards.com/en/articles/archive/dare-be-rarely-good-2006-10-25
+  lang: en
+  template: drupal
+  captured_at: '2022-01-18 19:02:55+00'
+  capture_id: 294941
+  wayback_url: https://web.archive.org/web/20220118190255id_/https://magic.wizards.com/en/articles/archive/dare-be-rarely-good-2006-10-25
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: ar8rspk9

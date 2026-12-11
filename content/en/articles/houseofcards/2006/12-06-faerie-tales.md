@@ -58,6 +58,14 @@ sources:
   captured_at: '2007-03-06 02:52:42+00'
   capture_id: 1947448
   wayback_url: https://web.archive.org/web/20070306025242id_/http://www.wizards.com/default.asp?x=mtgcom/daily/cm48
+- document_id: wy5x9cmd
+  url: https://magic.wizards.com/en/articles/archive/feature/faerie-tales-2006-12-06
+  page_key: magic.wizards.com/en/articles/archive/feature/faerie-tales-2006-12-06
+  lang: en
+  template: drupal
+  captured_at: '2022-01-21 05:38:46+00'
+  capture_id: 625785
+  wayback_url: https://web.archive.org/web/20220121053846id_/https://magic.wizards.com/en/articles/archive/feature/faerie-tales-2006-12-06
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: ejfrrxw5

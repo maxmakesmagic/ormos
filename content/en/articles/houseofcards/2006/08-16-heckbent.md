@@ -68,6 +68,14 @@ sources:
   captured_at: '2009-06-04 14:30:20+00'
   capture_id: 254354
   wayback_url: https://web.archive.org/web/20090604143020id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/cm32&print=true
+- document_id: 878tm9b1
+  url: http://magic.wizards.com/en/articles/archive/feature/heckbent-2006-08-16
+  page_key: magic.wizards.com/en/articles/archive/feature/heckbent-2006-08-16
+  lang: en
+  template: drupal
+  captured_at: '2017-09-04 07:10:42+00'
+  capture_id: 633827
+  wayback_url: https://web.archive.org/web/20170904071042id_/http://magic.wizards.com/en/articles/archive/feature/heckbent-2006-08-16
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: 0z0vc6kv

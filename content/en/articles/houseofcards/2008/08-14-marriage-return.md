@@ -58,6 +58,14 @@ sources:
   captured_at: '2008-08-26 13:08:21+00'
   capture_id: 1947129
   wayback_url: https://web.archive.org/web/20080826130821id_/http://www.wizards.com/default.asp?x=mtgcom/daily/cm136
+- document_id: 5xrqw3x9
+  url: https://magic.wizards.com/en/articles/archive/feature/marriage-return-2008-08-14
+  page_key: magic.wizards.com/en/articles/archive/feature/marriage-return-2008-08-14
+  lang: en
+  template: drupal
+  captured_at: '2022-01-26 14:04:55+00'
+  capture_id: 644589
+  wayback_url: https://web.archive.org/web/20220126140455id_/https://magic.wizards.com/en/articles/archive/feature/marriage-return-2008-08-14
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: 141pc2v9

@@ -58,6 +58,14 @@ sources:
   captured_at: '2007-10-18 17:53:28+00'
   capture_id: 1947880
   wayback_url: https://web.archive.org/web/20071018175328id_/http://wizards.com/default.asp?x=mtgcom/daily/cm73
+- document_id: 0qyjd1f5
+  url: https://magic.wizards.com/en/articles/archive/feature/elf-employment-2007-05-30
+  page_key: magic.wizards.com/en/articles/archive/feature/elf-employment-2007-05-30
+  lang: en
+  template: drupal
+  captured_at: '2021-05-03 05:39:38+00'
+  capture_id: 622758
+  wayback_url: https://web.archive.org/web/20210503053938id_/https://magic.wizards.com/en/articles/archive/feature/elf-employment-2007-05-30
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: n8d9tsvt

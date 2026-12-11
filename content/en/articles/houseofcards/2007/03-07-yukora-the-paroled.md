@@ -68,6 +68,14 @@ sources:
   captured_at: '2009-06-04 14:42:23+00'
   capture_id: 254446
   wayback_url: https://web.archive.org/web/20090604144223id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/cm61&print=true
+- document_id: 7m56jk87
+  url: https://magic.wizards.com/en/articles/archive/yukora-paroled-2007-03-07
+  page_key: magic.wizards.com/en/articles/archive/yukora-paroled-2007-03-07
+  lang: en
+  template: drupal
+  captured_at: '2022-01-27 18:46:56+00'
+  capture_id: 1244858
+  wayback_url: https://web.archive.org/web/20220127184656id_/https://magic.wizards.com/en/articles/archive/yukora-paroled-2007-03-07
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: 9bpgxfd6
@@ -1175,6 +1183,9 @@ render_recovery:
   - Altar of Shadows
   occurrences: 1
 ---
+
+## Chris and friends get together for a good, old-fashioned Reject Rare Draft.
+
 * * *
 
 ![Eager_Cadet](https://i.ormos.uk/4d/89/4d89a390edc0cd541084ee2daefa3971eed8677d77328bd18b24634d4a26bee5.jpg)

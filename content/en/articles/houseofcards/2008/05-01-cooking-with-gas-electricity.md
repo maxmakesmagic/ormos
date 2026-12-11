@@ -66,6 +66,14 @@ sources:
   captured_at: '2008-05-18 03:09:21+00'
   capture_id: 1946845
   wayback_url: https://web.archive.org/web/20080518030921id_/http://www.wizards.com/default.asp?x=mtgcom/daily/cm121
+- document_id: 18xn82kf
+  url: https://magic.wizards.com/en/articles/archive/feature/cooking-gas-electricity-2008-05-01
+  page_key: magic.wizards.com/en/articles/archive/feature/cooking-gas-electricity-2008-05-01
+  lang: en
+  template: drupal
+  captured_at: '2022-01-22 15:33:01+00'
+  capture_id: 616367
+  wayback_url: https://web.archive.org/web/20220122153301id_/https://magic.wizards.com/en/articles/archive/feature/cooking-gas-electricity-2008-05-01
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: 3w2v9kng

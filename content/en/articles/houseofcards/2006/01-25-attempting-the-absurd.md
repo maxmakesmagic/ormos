@@ -68,6 +68,14 @@ sources:
   captured_at: '2006-03-28 09:12:10+00'
   capture_id: 1335797
   wayback_url: https://web.archive.org/web/20060328091210id_/http://www.wizards.com/default.asp?x=mtgcom/daily/cm3&amp;=RSS-MTGCOM
+- document_id: 43n3390f
+  url: https://magic.wizards.com/en/articles/archive/feature/attempting-absurd-2006-01-25
+  page_key: magic.wizards.com/en/articles/archive/feature/attempting-absurd-2006-01-25
+  lang: en
+  template: drupal
+  captured_at: '2022-01-18 20:58:54+00'
+  capture_id: 607710
+  wayback_url: https://web.archive.org/web/20220118205854id_/https://magic.wizards.com/en/articles/archive/feature/attempting-absurd-2006-01-25
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: 26grcwf9

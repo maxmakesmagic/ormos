@@ -58,6 +58,14 @@ sources:
   captured_at: '2007-07-14 14:56:20+00'
   capture_id: 1948051
   wayback_url: https://web.archive.org/web/20070714145620id_/http://wizards.com/default.asp?x=mtgcom/daily/cm79
+- document_id: 7xyq7zrp
+  url: https://magic.wizards.com/en/articles/archive/reductio-ad-absurdum-2007-07-11
+  page_key: magic.wizards.com/en/articles/archive/reductio-ad-absurdum-2007-07-11
+  lang: en
+  template: drupal
+  captured_at: '2022-01-29 13:38:44+00'
+  capture_id: 1150771
+  wayback_url: https://web.archive.org/web/20220129133844id_/https://magic.wizards.com/en/articles/archive/reductio-ad-absurdum-2007-07-11
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: abcdrvzy
@@ -643,6 +651,9 @@ render_recovery:
   - Mishra, Artificer Prodigy
   occurrences: 1
 ---
+
+## Some decks with mana costs reduced so low, it's ridiculous!
+
 * * *
 
 Welcome back to House of Cards, faithful Johnnies! You've gone two weeks without your hump-day dose of cornball humour and nutball decks. I applaud those who have managed to survive until today. You've all been real troopers. I promise to deliver extra-corny jokes and exceptionally nutty decks in under thirty minutes or they're free.

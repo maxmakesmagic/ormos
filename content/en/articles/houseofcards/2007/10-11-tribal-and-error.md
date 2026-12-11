@@ -68,6 +68,14 @@ sources:
   captured_at: '2009-06-04 14:46:37+00'
   capture_id: 254532
   wayback_url: https://web.archive.org/web/20090604144637id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/cm92&print=true
+- document_id: djs11swq
+  url: https://magic.wizards.com/en/articles/archive/feature/tribal-and-error-2007-10-11
+  page_key: magic.wizards.com/en/articles/archive/feature/tribal-and-error-2007-10-11
+  lang: en
+  template: drupal
+  captured_at: '2022-01-22 15:57:54+00'
+  capture_id: 687455
+  wayback_url: https://web.archive.org/web/20220122155754id_/https://magic.wizards.com/en/articles/archive/feature/tribal-and-error-2007-10-11
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: 0s7qy9yw

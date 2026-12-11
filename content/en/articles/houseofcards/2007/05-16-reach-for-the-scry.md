@@ -58,6 +58,14 @@ sources:
   captured_at: '2007-10-22 07:28:48+00'
   capture_id: 1947836
   wayback_url: https://web.archive.org/web/20071022072848id_/http://wizards.com/default.asp?x=mtgcom/daily/cm71
+- document_id: 4vs3fn06
+  url: https://magic.wizards.com/en/articles/archive/feature/reach-scry-2007-05-16
+  page_key: magic.wizards.com/en/articles/archive/feature/reach-scry-2007-05-16
+  lang: en
+  template: drupal
+  captured_at: '2022-01-26 23:16:54+00'
+  capture_id: 661619
+  wayback_url: https://web.archive.org/web/20220126231654id_/https://magic.wizards.com/en/articles/archive/feature/reach-scry-2007-05-16
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: hjmwqfhv

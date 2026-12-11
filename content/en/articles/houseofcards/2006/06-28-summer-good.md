@@ -58,6 +58,14 @@ sources:
   captured_at: '2007-05-19 02:24:54+00'
   capture_id: 1947281
   wayback_url: https://web.archive.org/web/20070519022454id_/http://www.wizards.com/default.asp?x=mtgcom/daily/cm25
+- document_id: 89q5tjc5
+  url: https://magic.wizards.com/en/articles/archive/feature/summer-good-2006-06-28
+  page_key: magic.wizards.com/en/articles/archive/feature/summer-good-2006-06-28
+  lang: en
+  template: drupal
+  captured_at: '2022-01-24 20:03:52+00'
+  capture_id: 682646
+  wayback_url: https://web.archive.org/web/20220124200352id_/https://magic.wizards.com/en/articles/archive/feature/summer-good-2006-06-28
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: jtt8f41t

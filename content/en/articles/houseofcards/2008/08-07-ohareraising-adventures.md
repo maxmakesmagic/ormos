@@ -58,6 +58,14 @@ sources:
   captured_at: '2008-08-26 06:34:33+00'
   capture_id: 1947091
   wayback_url: https://web.archive.org/web/20080826063433id_/http://www.wizards.com/default.asp?x=mtgcom/daily/cm135
+- document_id: 9s6jhwe6
+  url: https://magic.wizards.com/en/articles/archive/feature/ohareraising-adventures-2008-08-07
+  page_key: magic.wizards.com/en/articles/archive/feature/ohareraising-adventures-2008-08-07
+  lang: en
+  template: drupal
+  captured_at: '2022-01-18 16:35:15+00'
+  capture_id: 651274
+  wayback_url: https://web.archive.org/web/20220118163515id_/https://magic.wizards.com/en/articles/archive/feature/ohareraising-adventures-2008-08-07
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: cqm3zehs

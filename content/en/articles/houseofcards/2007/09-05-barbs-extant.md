@@ -58,6 +58,14 @@ sources:
   captured_at: '2007-10-22 07:29:45+00'
   capture_id: 1948150
   wayback_url: https://web.archive.org/web/20071022072945id_/http://wizards.com/default.asp?x=mtgcom/daily/cm87
+- document_id: e8p8ngxr
+  url: https://magic.wizards.com/en/articles/archive/barbs-extant-2007-09-05
+  page_key: magic.wizards.com/en/articles/archive/barbs-extant-2007-09-05
+  lang: en
+  template: drupal
+  captured_at: '2022-01-17 02:33:57+00'
+  capture_id: 226001
+  wayback_url: https://web.archive.org/web/20220117023357id_/https://magic.wizards.com/en/articles/archive/barbs-extant-2007-09-05
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: 6h5zz6gg
@@ -709,6 +717,9 @@ render_recovery:
   - Shivan Reef
   occurrences: 1
 ---
+
+## Revisiting an elegant combo for a more civilized age.
+
 * * *
 
 They say that bad news comes in threes. Just ask Goldilocks. So with the recent departures of [Taste the Magic's Matt Cavotta](/en/articles/feature/2007/08-30-wizardcycling-3) and [Latest Developments' Aaron Forsythe](/en/articles/latestdevelopments/2007/08-31-a-round-of-goodbyes), you just new that the proverbial third shoe would have to drop. I would like to announce right now that not only does my country boast some unusual proverbs, but I'm also leaving. Yes, it's true. If I don't get out the door right away, I'm going to be late for *Evil Dead: The Musical*. Don't worry, though. I'll be back in less than a paragraph.

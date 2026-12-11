@@ -58,6 +58,14 @@ sources:
   captured_at: '2007-10-22 07:26:57+00'
   capture_id: 1947432
   wayback_url: https://web.archive.org/web/20071022072657id_/http://wizards.com/default.asp?x=mtgcom/daily/cm46
+- document_id: afw1jxeb
+  url: https://magic.wizards.com/en/articles/archive/feature/winter%E2%80%99s-chill-2006-11-22
+  page_key: magic.wizards.com/en/articles/archive/feature/winter%E2%80%99s-chill-2006-11-22
+  lang: en
+  template: drupal
+  captured_at: '2022-01-26 20:51:36+00'
+  capture_id: 693159
+  wayback_url: https://web.archive.org/web/20220126205136id_/https://magic.wizards.com/en/articles/archive/feature/winter%E2%80%99s-chill-2006-11-22
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: 2d29t10y

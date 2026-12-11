@@ -58,6 +58,14 @@ sources:
   captured_at: '2007-10-17 02:15:47+00'
   capture_id: 1948102
   wayback_url: https://web.archive.org/web/20071017021547id_/http://www.wizards.com/default.asp?x=mtgcom/daily/cm80
+- document_id: 3evgwyj6
+  url: https://magic.wizards.com/en/articles/archive/auction-you-2007-07-18
+  page_key: magic.wizards.com/en/articles/archive/auction-you-2007-07-18
+  lang: en
+  template: drupal
+  captured_at: '2022-01-20 02:47:14+00'
+  capture_id: 225837
+  wayback_url: https://web.archive.org/web/20220120024714id_/https://magic.wizards.com/en/articles/archive/auction-you-2007-07-18
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: y9jf2bnz
@@ -676,6 +684,9 @@ render_recovery:
   - Pardic Dragon
   occurrences: 1
 ---
+
+## Two decks for one low price, and announcing the 2007 Auction of the People!
+
 * * *
 
 Welcome, everybody! I hope you took my advice last week and gave your Johnny muscles a good workout. You're going to be using them very soon and we don't want you pulling up lame with a Johnny Horse. The reason you will need to be at your Johnniest is because of a special deckbuilding challenge that I'm going to announce in an upcoming paragraph!

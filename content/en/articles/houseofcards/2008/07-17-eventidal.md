@@ -66,6 +66,14 @@ sources:
   captured_at: '2008-08-13 03:16:57+00'
   capture_id: 1946997
   wayback_url: https://web.archive.org/web/20080813031657id_/http://www.wizards.com/default.asp?x=mtgcom/daily/cm132
+- document_id: gqzb2s38
+  url: https://magic.wizards.com/en/articles/archive/eventidal-2008-07-17
+  page_key: magic.wizards.com/en/articles/archive/eventidal-2008-07-17
+  lang: en
+  template: drupal
+  captured_at: '2022-01-24 02:42:52+00'
+  capture_id: 598866
+  wayback_url: https://web.archive.org/web/20220124024252id_/https://magic.wizards.com/en/articles/archive/eventidal-2008-07-17
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: ep49sy4d

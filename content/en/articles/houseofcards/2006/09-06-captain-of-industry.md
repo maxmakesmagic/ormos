@@ -58,6 +58,14 @@ sources:
   captured_at: '2008-06-21 08:29:14+00'
   capture_id: 1947349
   wayback_url: https://web.archive.org/web/20080621082914id_/http://www.wizards.com/default.asp?x=mtgcom/daily/cm35
+- document_id: 7wa3swgx
+  url: https://magic.wizards.com/en/articles/archive/feature/captain-industry-2006-09-06
+  page_key: magic.wizards.com/en/articles/archive/feature/captain-industry-2006-09-06
+  lang: en
+  template: drupal
+  captured_at: '2022-07-02 21:45:25+00'
+  capture_id: 611701
+  wayback_url: https://web.archive.org/web/20220702214525id_/https://magic.wizards.com/en/articles/archive/feature/captain-industry-2006-09-06
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: 0zvkbdwc

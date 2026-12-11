@@ -58,6 +58,14 @@ sources:
   captured_at: '2007-10-22 07:25:12+00'
   capture_id: 1947274
   wayback_url: https://web.archive.org/web/20071022072512id_/http://wizards.com/default.asp?x=mtgcom/daily/cm24
+- document_id: h4m4zvnj
+  url: https://magic.wizards.com/en/articles/archive/feature/trading-barbs-2006-06-21
+  page_key: magic.wizards.com/en/articles/archive/feature/trading-barbs-2006-06-21
+  lang: en
+  template: drupal
+  captured_at: '2022-01-29 00:49:33+00'
+  capture_id: 687417
+  wayback_url: https://web.archive.org/web/20220129004933id_/https://magic.wizards.com/en/articles/archive/feature/trading-barbs-2006-06-21
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: ydwxxyn4

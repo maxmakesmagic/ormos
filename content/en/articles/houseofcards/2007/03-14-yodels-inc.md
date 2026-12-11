@@ -68,6 +68,14 @@ sources:
   captured_at: '2007-03-17 13:05:16+00'
   capture_id: 1261243
   wayback_url: https://web.archive.org/web/20070317130516id_/http://www.wizards.com/default.asp?x=mtgcom/daily/cm62&=RSS-MTGCOM
+- document_id: vbqw4j5s
+  url: https://magic.wizards.com/en/articles/archive/yodels-inc-2007-03-14
+  page_key: magic.wizards.com/en/articles/archive/yodels-inc-2007-03-14
+  lang: en
+  template: drupal
+  captured_at: '2022-01-26 23:33:26+00'
+  capture_id: 1244625
+  wayback_url: https://web.archive.org/web/20220126233326id_/https://magic.wizards.com/en/articles/archive/yodels-inc-2007-03-14
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: 32t8h7s4

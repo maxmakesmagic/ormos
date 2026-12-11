@@ -68,6 +68,14 @@ sources:
   captured_at: '2006-02-09 05:27:24+00'
   capture_id: 1335804
   wayback_url: https://web.archive.org/web/20060209052724id_/http://www.wizards.com/default.asp?x=mtgcom/daily/cm4&amp;=RSS-MTGCOM
+- document_id: taznkrhv
+  url: https://magic.wizards.com/en/articles/archive/feature/goodbye-gruul-world-2006-02-01
+  page_key: magic.wizards.com/en/articles/archive/feature/goodbye-gruul-world-2006-02-01
+  lang: en
+  template: drupal
+  captured_at: '2022-01-19 13:33:10+00'
+  capture_id: 628903
+  wayback_url: https://web.archive.org/web/20220119133310id_/https://magic.wizards.com/en/articles/archive/feature/goodbye-gruul-world-2006-02-01
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: e7msbx01

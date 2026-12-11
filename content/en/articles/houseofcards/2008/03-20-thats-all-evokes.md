@@ -66,6 +66,14 @@ sources:
   captured_at: '2008-05-06 03:07:53+00'
   capture_id: 1946788
   wayback_url: https://web.archive.org/web/20080506030753id_/http://www.wizards.com/default.asp?x=mtgcom/daily/cm115
+- document_id: whtcq2s0
+  url: https://magic.wizards.com/en/articles/archive/feature/thats-all-evokes-2008-03-20
+  page_key: magic.wizards.com/en/articles/archive/feature/thats-all-evokes-2008-03-20
+  lang: en
+  template: drupal
+  captured_at: '2022-01-23 12:57:16+00'
+  capture_id: 686383
+  wayback_url: https://web.archive.org/web/20220123125716id_/https://magic.wizards.com/en/articles/archive/feature/thats-all-evokes-2008-03-20
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: 0hqdceh2

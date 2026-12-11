@@ -58,6 +58,14 @@ sources:
   captured_at: '2007-07-16 02:36:15+00'
   capture_id: 1947268
   wayback_url: https://web.archive.org/web/20070716023615id_/http://www.wizards.com/default.asp?x=mtgcom/daily/cm23
+- document_id: n841a4xj
+  url: https://magic.wizards.com/en/articles/archive/oklakroma-2006-06-14
+  page_key: magic.wizards.com/en/articles/archive/oklakroma-2006-06-14
+  lang: en
+  template: drupal
+  captured_at: '2022-01-18 10:13:37+00'
+  capture_id: 1122469
+  wayback_url: https://web.archive.org/web/20220118101337id_/https://magic.wizards.com/en/articles/archive/oklakroma-2006-06-14
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: n6ccfxzp

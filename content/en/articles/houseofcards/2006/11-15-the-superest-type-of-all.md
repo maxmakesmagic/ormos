@@ -58,6 +58,14 @@ sources:
   captured_at: '2007-07-15 23:48:26+00'
   capture_id: 1947425
   wayback_url: https://web.archive.org/web/20070715234826id_/http://www.wizards.com/default.asp?x=mtgcom/daily/cm45
+- document_id: czcyjkjn
+  url: https://magic.wizards.com/en/articles/archive/feature/superest-type-all-2006-11-15
+  page_key: magic.wizards.com/en/articles/archive/feature/superest-type-all-2006-11-15
+  lang: en
+  template: drupal
+  captured_at: '2022-01-22 21:26:11+00'
+  capture_id: 685788
+  wayback_url: https://web.archive.org/web/20220122212611id_/https://magic.wizards.com/en/articles/archive/feature/superest-type-all-2006-11-15
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: gr7spcxk

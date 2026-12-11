@@ -68,6 +68,14 @@ sources:
   captured_at: '2013-02-19 03:42:04+00'
   capture_id: 786470
   wayback_url: https://web.archive.org/web/20130219034204id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/cm60
+- document_id: 137wk9vj
+  url: https://magic.wizards.com/en/articles/archive/invitation-only-2007-02-28
+  page_key: magic.wizards.com/en/articles/archive/invitation-only-2007-02-28
+  lang: en
+  template: drupal
+  captured_at: '2022-01-25 14:40:51+00'
+  capture_id: 714574
+  wayback_url: https://web.archive.org/web/20220125144051id_/https://magic.wizards.com/en/articles/archive/invitation-only-2007-02-28
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: gccf4npw
@@ -2086,6 +2094,9 @@ render_recovery:
   - What is 'What If?' Week?
   occurrences: 1
 ---
+
+## Tales from the Magic Invitational!
+
 * * *
 
 I'm just as shocked as you are. 

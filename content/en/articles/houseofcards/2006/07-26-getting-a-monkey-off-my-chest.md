@@ -58,6 +58,14 @@ sources:
   captured_at: '2008-02-07 18:28:49+00'
   capture_id: 1947309
   wayback_url: https://web.archive.org/web/20080207182849id_/http://www.wizards.com/default.asp?x=mtgcom/daily/cm29
+- document_id: q288bkge
+  url: https://magic.wizards.com/en/articles/archive/feature/getting-monkey-my-chest-2006-07-26
+  page_key: magic.wizards.com/en/articles/archive/feature/getting-monkey-my-chest-2006-07-26
+  lang: en
+  template: drupal
+  captured_at: '2022-01-20 15:34:16+00'
+  capture_id: 628502
+  wayback_url: https://web.archive.org/web/20220120153416id_/https://magic.wizards.com/en/articles/archive/feature/getting-monkey-my-chest-2006-07-26
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: zy3e14p4

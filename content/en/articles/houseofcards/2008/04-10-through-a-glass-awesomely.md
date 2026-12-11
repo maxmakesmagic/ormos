@@ -66,6 +66,14 @@ sources:
   captured_at: '2008-05-14 11:15:01+00'
   capture_id: 1946818
   wayback_url: https://web.archive.org/web/20080514111501id_/http://www.wizards.com/default.asp?x=mtgcom/daily/cm118
+- document_id: n156sdjd
+  url: https://magic.wizards.com/en/articles/archive/feature/through-glass-awesomely-2008-04-10
+  page_key: magic.wizards.com/en/articles/archive/feature/through-glass-awesomely-2008-04-10
+  lang: en
+  template: drupal
+  captured_at: '2022-01-22 03:52:21+00'
+  capture_id: 686799
+  wayback_url: https://web.archive.org/web/20220122035221id_/https://magic.wizards.com/en/articles/archive/feature/through-glass-awesomely-2008-04-10
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: 35dfqnn9

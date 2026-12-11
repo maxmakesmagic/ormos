@@ -58,6 +58,14 @@ sources:
   captured_at: '2008-04-25 20:32:26+00'
   capture_id: 1946662
   wayback_url: https://web.archive.org/web/20080425203226id_/http://www.wizards.com/default.asp?x=mtgcom/daily/cm102
+- document_id: esw7m5rd
+  url: https://magic.wizards.com/en/articles/archive/feature/pithy-title-2007-12-20
+  page_key: magic.wizards.com/en/articles/archive/feature/pithy-title-2007-12-20
+  lang: en
+  template: drupal
+  captured_at: '2022-05-25 22:43:08+00'
+  capture_id: 655279
+  wayback_url: https://web.archive.org/web/20220525224308id_/https://magic.wizards.com/en/articles/archive/feature/pithy-title-2007-12-20
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: yddwbfdz

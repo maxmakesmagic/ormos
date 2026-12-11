@@ -66,6 +66,14 @@ sources:
   captured_at: '2008-06-16 11:53:34+00'
   capture_id: 1947491
   wayback_url: https://web.archive.org/web/20080616115334id_/http://www.wizards.com/default.asp?x=mtgcom/daily/cm54
+- document_id: t46vbzdj
+  url: https://magic.wizards.com/en/articles/archive/reduce-reuse-null-profusion-2007-01-17
+  page_key: magic.wizards.com/en/articles/archive/reduce-reuse-null-profusion-2007-01-17
+  lang: en
+  template: drupal
+  captured_at: '2022-01-20 11:57:54+00'
+  capture_id: 1150770
+  wayback_url: https://web.archive.org/web/20220120115754id_/https://magic.wizards.com/en/articles/archive/reduce-reuse-null-profusion-2007-01-17
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: 0402e2bs

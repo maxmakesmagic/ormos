@@ -58,6 +58,14 @@ sources:
   captured_at: '2007-10-22 07:25:53+00'
   capture_id: 1947321
   wayback_url: https://web.archive.org/web/20071022072553id_/http://wizards.com/default.asp?x=mtgcom/daily/cm31
+- document_id: 6ppap4gc
+  url: https://magic.wizards.com/en/articles/archive/feature/praetor-bloody-praetor-2006-08-09
+  page_key: magic.wizards.com/en/articles/archive/feature/praetor-bloody-praetor-2006-08-09
+  lang: en
+  template: drupal
+  captured_at: '2022-01-26 13:57:15+00'
+  capture_id: 656959
+  wayback_url: https://web.archive.org/web/20220126135715id_/https://magic.wizards.com/en/articles/archive/feature/praetor-bloody-praetor-2006-08-09
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: n9nc7q0p

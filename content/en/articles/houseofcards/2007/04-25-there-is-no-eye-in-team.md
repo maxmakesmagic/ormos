@@ -58,6 +58,14 @@ sources:
   captured_at: '2007-10-18 17:53:08+00'
   capture_id: 1947716
   wayback_url: https://web.archive.org/web/20071018175308id_/http://wizards.com/default.asp?x=mtgcom/daily/cm68
+- document_id: yswaa4pw
+  url: http://magic.wizards.com/en/articles/archive/feature/there-no-eye-team-2007-04-25
+  page_key: magic.wizards.com/en/articles/archive/feature/there-no-eye-team-2007-04-25
+  lang: en
+  template: drupal
+  captured_at: '2017-07-07 18:35:40+00'
+  capture_id: 686418
+  wayback_url: https://web.archive.org/web/20170707183540id_/http://magic.wizards.com/en/articles/archive/feature/there-no-eye-team-2007-04-25
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: 9jwex32p

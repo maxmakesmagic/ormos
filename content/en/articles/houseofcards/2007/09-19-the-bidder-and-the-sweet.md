@@ -58,6 +58,14 @@ sources:
   captured_at: '2008-05-13 01:20:21+00'
   capture_id: 1948170
   wayback_url: https://web.archive.org/web/20080513012021id_/http://www.wizards.com/default.asp?x=mtgcom/daily/cm89
+- document_id: 64m8dken
+  url: https://magic.wizards.com/en/articles/archive/bidder-and-sweet-2007-09-19
+  page_key: magic.wizards.com/en/articles/archive/bidder-and-sweet-2007-09-19
+  lang: en
+  template: drupal
+  captured_at: '2022-01-21 06:14:47+00'
+  capture_id: 229787
+  wayback_url: https://web.archive.org/web/20220121061447id_/https://magic.wizards.com/en/articles/archive/bidder-and-sweet-2007-09-19
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: 9pfyb0v1
@@ -3009,6 +3017,9 @@ render_recovery:
     card text.
   occurrences: 1
 ---
+
+## Unveiling the 2007 Auction of the People decks!
+
 * * *
 
 ![Thieves_Auction](http://www.wizards.com/magic/images/cardart/MM/Thieves_Auction.jpg)

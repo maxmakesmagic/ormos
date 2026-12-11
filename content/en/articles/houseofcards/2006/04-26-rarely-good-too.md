@@ -68,6 +68,14 @@ sources:
   captured_at: '2009-06-04 14:49:53+00'
   capture_id: 254330
   wayback_url: https://web.archive.org/web/20090604144953id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/cm16&print=true
+- document_id: webdc1c6
+  url: https://magic.wizards.com/en/articles/archive/feature/rarely-good-too-2006-04-26
+  page_key: magic.wizards.com/en/articles/archive/feature/rarely-good-too-2006-04-26
+  lang: en
+  template: drupal
+  captured_at: '2022-05-25 21:59:03+00'
+  capture_id: 661301
+  wayback_url: https://web.archive.org/web/20220525215903id_/https://magic.wizards.com/en/articles/archive/feature/rarely-good-too-2006-04-26
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: 9dbzbx4k

@@ -66,6 +66,14 @@ sources:
   captured_at: '2008-06-08 08:25:48+00'
   capture_id: 1946872
   wayback_url: https://web.archive.org/web/20080608082548id_/http://www.wizards.com/default.asp?x=mtgcom/daily/cm126,0
+- document_id: brav4rcg
+  url: https://magic.wizards.com/en/articles/archive/feature/down-river-2008-06-05
+  page_key: magic.wizards.com/en/articles/archive/feature/down-river-2008-06-05
+  lang: en
+  template: drupal
+  captured_at: '2022-01-21 02:19:32+00'
+  capture_id: 619726
+  wayback_url: https://web.archive.org/web/20220121021932id_/https://magic.wizards.com/en/articles/archive/feature/down-river-2008-06-05
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: b43k78gz

@@ -58,6 +58,14 @@ sources:
   captured_at: '2007-10-18 17:53:23+00'
   capture_id: 1947846
   wayback_url: https://web.archive.org/web/20071018175323id_/http://wizards.com/default.asp?x=mtgcom/daily/cm72
+- document_id: hpe367xv
+  url: https://magic.wizards.com/en/articles/archive/feature/gold-silver-and-black-2007-05-23
+  page_key: magic.wizards.com/en/articles/archive/feature/gold-silver-and-black-2007-05-23
+  lang: en
+  template: drupal
+  captured_at: '2022-01-17 20:08:42+00'
+  capture_id: 628811
+  wayback_url: https://web.archive.org/web/20220117200842id_/https://magic.wizards.com/en/articles/archive/feature/gold-silver-and-black-2007-05-23
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: qa5m9evb

@@ -68,6 +68,14 @@ sources:
   captured_at: '2013-07-03 22:04:21+00'
   capture_id: 786442
   wayback_url: https://web.archive.org/web/20130703220421id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/cm53
+- document_id: j92a1rar
+  url: https://magic.wizards.com/en/articles/archive/feature/wash-rinse-retether-2007-01-10
+  page_key: magic.wizards.com/en/articles/archive/feature/wash-rinse-retether-2007-01-10
+  lang: en
+  template: drupal
+  captured_at: '2022-01-20 00:16:06+00'
+  capture_id: 690911
+  wayback_url: https://web.archive.org/web/20220120001606id_/https://magic.wizards.com/en/articles/archive/feature/wash-rinse-retether-2007-01-10
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: 1ndxetmp
