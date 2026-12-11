@@ -66,6 +66,14 @@ sources:
   captured_at: '2005-03-18 22:16:13+00'
   capture_id: 1928932
   wayback_url: https://web.archive.org/web/20050318221613id_/http://www.wizards.com/default.asp?x=mtgcom/daily/af52
+- document_id: 6e9pa359
+  url: https://magic.wizards.com/en/articles/archive/you-should-have-blocked-2005-02-04
+  page_key: magic.wizards.com/en/articles/archive/you-should-have-blocked-2005-02-04
+  lang: en
+  template: drupal
+  captured_at: '2021-10-26 22:56:12+00'
+  capture_id: 1244818
+  wayback_url: https://web.archive.org/web/20211026225612id_/https://magic.wizards.com/en/articles/archive/you-should-have-blocked-2005-02-04
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: tz2s1y1t

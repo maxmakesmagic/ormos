@@ -61,6 +61,14 @@ sources:
   captured_at: '2013-05-20 06:39:52+00'
   capture_id: 782376
   wayback_url: https://web.archive.org/web/20130520063952id_/http://www.wizards.com/magic/magazine/Article.aspx?x=mtgcom/daily/bb45
+- document_id: 663typaj
+  url: http://magic.wizards.com/en/articles/archive/feature/decks-horsepower-2002-11-06
+  page_key: magic.wizards.com/en/articles/archive/feature/decks-horsepower-2002-11-06
+  lang: en
+  template: drupal
+  captured_at: '2016-05-07 09:38:57+00'
+  capture_id: 617446
+  wayback_url: https://web.archive.org/web/20160507093857id_/http://magic.wizards.com/en/articles/archive/feature/decks-horsepower-2002-11-06
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: r9xk1rt5

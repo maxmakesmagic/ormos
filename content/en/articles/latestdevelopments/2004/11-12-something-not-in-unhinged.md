@@ -66,6 +66,14 @@ sources:
   captured_at: '2005-02-18 02:54:52+00'
   capture_id: 1928651
   wayback_url: https://web.archive.org/web/20050218025452id_/http://www.wizards.com/default.asp?x=mtgcom/daily/af40,,pt
+- document_id: xf2c683b
+  url: https://magic.wizards.com/en/articles/archive/something-not-unhinged%E2%80%A6-2004-11-12
+  page_key: magic.wizards.com/en/articles/archive/something-not-unhinged%E2%80%A6-2004-11-12
+  lang: en
+  template: drupal
+  captured_at: '2022-05-29 05:13:22+00'
+  capture_id: 1195721
+  wayback_url: https://web.archive.org/web/20220529051322id_/https://magic.wizards.com/en/articles/archive/something-not-unhinged%E2%80%A6-2004-11-12
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: 61ygrj9h

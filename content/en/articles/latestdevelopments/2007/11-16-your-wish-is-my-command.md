@@ -109,6 +109,14 @@ sources:
   captured_at: '2022-01-19 16:50:40+00'
   capture_id: 736396
   wayback_url: https://web.archive.org/web/20220119165040id_/https://magic.wizards.com/en/articles/archive/latest-developments/your-wish-my-command-2007-11-16
+- document_id: evg13vxw
+  url: https://magic.wizards.com/en/articles/archive/your-wish-my-command-2007-11-16
+  page_key: magic.wizards.com/en/articles/archive/your-wish-my-command-2007-11-16
+  lang: en
+  template: drupal
+  captured_at: '2022-08-14 03:59:24+00'
+  capture_id: 1244839
+  wayback_url: https://web.archive.org/web/20220814035924id_/https://magic.wizards.com/en/articles/archive/your-wish-my-command-2007-11-16
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: 3bajn48m

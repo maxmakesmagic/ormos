@@ -66,6 +66,14 @@ sources:
   captured_at: '2005-02-18 03:09:26+00'
   capture_id: 1928456
   wayback_url: https://web.archive.org/web/20050218030926id_/http://www.wizards.com/default.asp?x=mtgcom/daily/af35,,it
+- document_id: fcqpjynm
+  url: https://magic.wizards.com/en/articles/archive/feature/not-good-we-thought-2004-10-08
+  page_key: magic.wizards.com/en/articles/archive/feature/not-good-we-thought-2004-10-08
+  lang: en
+  template: drupal
+  captured_at: '2022-08-17 20:39:18+00'
+  capture_id: 650902
+  wayback_url: https://web.archive.org/web/20220817203918id_/https://magic.wizards.com/en/articles/archive/feature/not-good-we-thought-2004-10-08
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: d0cf2x0z
