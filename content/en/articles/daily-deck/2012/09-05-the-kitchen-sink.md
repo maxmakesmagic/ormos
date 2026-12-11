@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-01-23 19:43:15+00'
   capture_id: 384049
   wayback_url: https://web.archive.org/web/20130123194315id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1053
+- document_id: ck0cmzkp
+  url: https://magic.wizards.com/en/articles/archive/feature/kitchen-sink-2012-09-05
+  page_key: magic.wizards.com/en/articles/archive/feature/kitchen-sink-2012-09-05
+  lang: en
+  template: drupal
+  captured_at: '2022-06-30 10:13:04+00'
+  capture_id: 640046
+  wayback_url: https://web.archive.org/web/20220630101304id_/https://magic.wizards.com/en/articles/archive/feature/kitchen-sink-2012-09-05
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: pvsqrana
@@ -102,7 +110,7 @@ By dipping his toes into so many different waters, Jonathan can take full advant
 
   
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="jonathan_caros_mono-black_midrange">
 <h2>Jonathan Caro's Mono-Black Midrange</h2>
 <p class="archive-deck-subtitle">Standard – Winner, TCGplayer Open 5K, Dallas</p>
 <div class="archive-deck-lists">

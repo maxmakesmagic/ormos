@@ -49,6 +49,14 @@ sources:
   captured_at: '2014-02-17 20:04:13+00'
   capture_id: 384527
   wayback_url: https://web.archive.org/web/20140217200413id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1105
+- document_id: nm4em01m
+  url: https://magic.wizards.com/en/articles/archive/feature/armies-can-2012-11-16
+  page_key: magic.wizards.com/en/articles/archive/feature/armies-can-2012-11-16
+  lang: en
+  template: drupal
+  captured_at: '2022-06-25 02:20:15+00'
+  capture_id: 605193
+  wayback_url: https://web.archive.org/web/20220625022015id_/https://magic.wizards.com/en/articles/archive/feature/armies-can-2012-11-16
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: swjn4tz7
@@ -101,7 +109,7 @@ Multiple bodies generally mean good things when you have Crusade effects, like H
 
 Lingering Souls is obviously the best thing since sliced bread in this list and Intangible Virtue just puts your team through the roof. But the most interesting card in this list is not a new one, just a newly played one. Auriok Champion is quite interesting, as it lets you live against all of the opposing aggro decks, sometimes even climbing out of lethal range against a Storm deck. Also, Splinter Twin can't actually win while Auriok Champion sits in play unless it gets Zealous Conscripts online. This list could be attacking the metagame from a really neat place, so check it out! 
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="mtgdancebattles_wb_tokens">
 <h2>MTGDanceBattle's WB Tokens</h2>
 <p class="archive-deck-subtitle">Modern – 4–0 Magic Online Daily Event, November 7</p>
 <div class="archive-deck-lists">

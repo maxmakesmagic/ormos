@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-05-19 04:41:38+00'
   capture_id: 384632
   wayback_url: https://web.archive.org/web/20130519044138id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1116
+- document_id: 6k8tebzw
+  url: https://magic.wizards.com/en/articles/archive/feature/buy-one-get-one-free-2012-12-03
+  page_key: magic.wizards.com/en/articles/archive/feature/buy-one-get-one-free-2012-12-03
+  lang: en
+  template: drupal
+  captured_at: '2021-10-27 20:48:06+00'
+  capture_id: 611670
+  wayback_url: https://web.archive.org/web/20211027204806id_/https://magic.wizards.com/en/articles/archive/feature/buy-one-get-one-free-2012-12-03
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: z3fcg65w
@@ -110,7 +118,7 @@ The Standard metagame has evolved to the point of having pretty well-defined arc
 
 In my four-color list from San Antonio, Unburial Rites is very much just a value card. Almost every creature in the deck provides some sort of two-for-one effect. This means that each creature is generating some effect that is roughly worth a card. Therefore, while the deck might not be drawing extra cards, every 5 life from a Thragtusk or 5/5 trampler from an Armada Wurm generates an advantage similar to a card drawn. With Unburial Rites in the deck, once your awesome creatures have died, you get additional shots at bringing back these powerful effects. And because Unburial Rites has flashback and the creatures you are bringing back are two-for-ones, that "combo" card is actually similar to a four-for-one! The metagame is sure to change, but this list is proactive enough that with the correct tweaks, it should be an awesome option for your local Friday Night **Magic**! 
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="conley_woodss_c_midrange">
 <h2>Conley Woods's 4C Midrange</h2>
 <p class="archive-deck-subtitle">Standard – Top 8, Grand Prix San Antonio</p>
 <div class="archive-deck-lists">

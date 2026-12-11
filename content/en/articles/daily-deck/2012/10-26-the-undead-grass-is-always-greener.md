@@ -49,6 +49,14 @@ sources:
   captured_at: '2014-02-19 06:33:15+00'
   capture_id: 384370
   wayback_url: https://web.archive.org/web/20140219063315id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1090
+- document_id: 5ree593h
+  url: https://magic.wizards.com/en/articles/archive/feature/undead-grass-always-greener-2012-10-26
+  page_key: magic.wizards.com/en/articles/archive/feature/undead-grass-always-greener-2012-10-26
+  lang: en
+  template: drupal
+  captured_at: '2022-01-17 10:05:37+00'
+  capture_id: 687899
+  wayback_url: https://web.archive.org/web/20220117100537id_/https://magic.wizards.com/en/articles/archive/feature/undead-grass-always-greener-2012-10-26
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 6mk9y4rj
@@ -97,7 +105,7 @@ Gerry put away the Falkenrath Aristocrats and picked up Lotleth Trolls, securing
 
 Of course, Lotleth Troll is not the only green card in the deck. Dreg Mangler gives the list another scary three-drop that is also a Zombie. Geralf's Messenger has always been powerful, but now there are two threats that present immediate damage once turn three shows up. And, of course, longtime beatdown staple Rancor gives back the reach the deck lost when red left it. This list is just another deadly way to take your Zombies to FNM, so be prepared for a whole lot of walking dead! 
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="gerry_thompsons_bg_zombies">
 <h2>Gerry Thompson's BG Zombies</h2>
 <p class="archive-deck-subtitle">Standard – Top 8, 2012 States: California</p>
 <div class="archive-deck-lists">

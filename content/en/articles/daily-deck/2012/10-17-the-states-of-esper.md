@@ -49,6 +49,14 @@ sources:
   captured_at: '2014-05-31 01:04:02+00'
   capture_id: 384297
   wayback_url: https://web.archive.org/web/20140531010402id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1083
+- document_id: mp2fkfw2
+  url: https://magic.wizards.com/en/articles/archive/feature/states-esper-2012-10-17
+  page_key: magic.wizards.com/en/articles/archive/feature/states-esper-2012-10-17
+  lang: en
+  template: drupal
+  captured_at: '2022-07-03 02:18:27+00'
+  capture_id: 682304
+  wayback_url: https://web.archive.org/web/20220703021827id_/https://magic.wizards.com/en/articles/archive/feature/states-esper-2012-10-17
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: ga7y887v
@@ -105,7 +113,7 @@ Today, we take a look at what Esper Control looks like now that Mana Leak and Da
 
 Other new additions include Detention Sphere, which is an upgrade on Oblivion Ring assuming you have no trouble casting it. Azorius Charm is an interesting addition to the deck. On one level, putting a creature on top of its owner's library does not actually deal with the threat permanently, but with 5 sweepers in the deck, buying time is likely all that is needed. Mainstays like Lingering Souls and Curse of Death's Hold are still here to hold down the fort, but *Return to Ravnica* definitely had a huge impact on the success of the deck. 
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="ryan_sabin_-_esper_control">
 <h2>Ryan Sabin - Esper Control</h2>
 <p class="archive-deck-subtitle">2012 States - Wisconsin Standard</p>
 <div class="archive-deck-lists">

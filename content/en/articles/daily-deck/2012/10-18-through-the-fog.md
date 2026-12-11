@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-05-20 02:50:29+00'
   capture_id: 384305
   wayback_url: https://web.archive.org/web/20130520025029id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1084
+- document_id: d31adsqq
+  url: https://magic.wizards.com/en/articles/archive/feature/through-fog-2012-10-18
+  page_key: magic.wizards.com/en/articles/archive/feature/through-fog-2012-10-18
+  lang: en
+  template: drupal
+  captured_at: '2022-07-02 09:20:09+00'
+  capture_id: 686798
+  wayback_url: https://web.archive.org/web/20220702092009id_/https://magic.wizards.com/en/articles/archive/feature/through-fog-2012-10-18
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: a07kmc4b
@@ -99,7 +107,7 @@ Turbo Fog is a deck that has 3 real goals behind it. The first is to just stay a
 
 From there, Turbo Fog needs to find a way to win though. Because the deck devotes so much of its space toward Fog effects and drawing more of them, it cannot really turn to conventional methods to win. Just a few creatures would be prone to removal, and there isn't a chance to fit in enough burn to actually win with, so instead Fog turns to much of the same. All of that card advantage, like Otherworld Atlas, turn from your engine into your win condition. With a little help from a planeswalker or two, the Howling Mine effects eventually catch up to your opponent, forcing them to draw their entire deck. You may be wondering how the Turbo Fog player does not also deck, but that is solved by shuffling your graveyard into your library by things like Elixir of Immortality. With *Return to Ravnica*, the deck picked up the perfect tool to accomplish both of these things in Psychic Spiral, which is probably why Eric decided to give the deck another shot. 
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="eric_weeden_-_turbo_fog">
 <h2>Eric Weeden - Turbo Fog</h2>
 <p class="archive-deck-subtitle">2012 States - Colorado Standard</p>
 <div class="archive-deck-lists">

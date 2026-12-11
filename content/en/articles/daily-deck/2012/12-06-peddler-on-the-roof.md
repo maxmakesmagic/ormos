@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-05-20 06:07:04+00'
   capture_id: 384650
   wayback_url: https://web.archive.org/web/20130520060704id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1119
+- document_id: 6ps4qf8k
+  url: https://magic.wizards.com/en/articles/archive/feature/peddler-roof-2012-12-06
+  page_key: magic.wizards.com/en/articles/archive/feature/peddler-roof-2012-12-06
+  lang: en
+  template: drupal
+  captured_at: '2021-12-03 19:15:30+00'
+  capture_id: 654664
+  wayback_url: https://web.archive.org/web/20211203191530id_/https://magic.wizards.com/en/articles/archive/feature/peddler-roof-2012-12-06
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: m20cn6ps
@@ -106,7 +114,7 @@ Chris Benzinger recognized the hidden potential of Nightshade Peddler in this ve
 
 Izzet Staticaster has been seeing play all by its lonesome as a metagame weapon. Whether it is ripping apart a squad of Lingering Souls tokens or holding at bay a pack of Thalia, Thraben Guardians and Mayor of Avabrucks, the card is quite solid. With deathtouch now on its side, though, it has no problem picking off Thundermaw Hellkites and Restoration Angels. Be careful not to target a creature you also happen to own, though! For further deathtouch combos, Olivia Voldaren and Huntmaster of the Fells perform nicely. If you want to go even deeper, try out cards like the aforementioned Thundermaw Hellkite; Daybreak Ranger; or Niv-Mizzet, Dracogenius! 
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="chris_benzingers_c_peddler">
 <h2>Chris Benzinger's 4C Peddler</h2>
 <p class="archive-deck-subtitle">Standard – Top 8, TCGPlayer MaxPoint 50k Championship, December 1</p>
 <div class="archive-deck-lists">

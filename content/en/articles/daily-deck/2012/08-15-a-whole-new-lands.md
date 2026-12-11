@@ -49,6 +49,14 @@ sources:
   captured_at: '2012-12-23 04:39:24+00'
   capture_id: 383857
   wayback_url: https://web.archive.org/web/20121223043924id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1038
+- document_id: 318bcjj4
+  url: https://magic.wizards.com/en/articles/archive/feature/whole-new-lands-2012-08-15
+  page_key: magic.wizards.com/en/articles/archive/feature/whole-new-lands-2012-08-15
+  lang: en
+  template: drupal
+  captured_at: '2022-08-09 20:09:19+00'
+  capture_id: 692886
+  wayback_url: https://web.archive.org/web/20220809200919id_/https://magic.wizards.com/en/articles/archive/feature/whole-new-lands-2012-08-15
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: ze509gpz
@@ -110,7 +118,7 @@ Lands, the deck, had a bunch of success when it first came out, but hard-to-find
 
 Still, the focal point of any Lands deck is clearly on the lands themselves. Alex is able to take over control of a game without ever casting a spell in some cases. Cards such as Wasteland and Rishadan Port are able to constrict opposing mana bases, depriving them of certain colors or key activated abilities of lands. To combat creatures, Alex uses Maze of Ith as his primary tool, but singleton copies of The Tabernacle at Pendrell Vale, Glacial Chasm, and Karakas allow him to impact the board and keep creature pressure off of him. Cycle lands like Tranquil Thicket, tutors like Tolaria West, and fetchlands like Misty Rainforest all provide great targets for Life from the Loam and give the deck much-needed consistency. Winning is often a grind, though, as only Mishra's Factory and Creeping Tar Pit can accomplish that, but with the pressure point on from other lock components, that is usually going to be enough, even if it takes a while. The deck is certainly a unique one to play, but that is the type of environment Legacy offers!
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="alex_olsons_lands">
 <h2>Alex Olson's Lands</h2>
 <p class="archive-deck-subtitle">Legacy – Top 8, StarCityGames Open, Kansas City</p>
 <div class="archive-deck-lists">

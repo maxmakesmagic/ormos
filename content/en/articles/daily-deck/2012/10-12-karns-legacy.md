@@ -49,6 +49,14 @@ sources:
   captured_at: '2014-02-17 12:15:11+00'
   capture_id: 384268
   wayback_url: https://web.archive.org/web/20140217121511id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1080
+- document_id: qqstt6j4
+  url: https://magic.wizards.com/en/articles/archive/feature/karns-legacy-2012-10-12
+  page_key: magic.wizards.com/en/articles/archive/feature/karns-legacy-2012-10-12
+  lang: en
+  template: drupal
+  captured_at: '2022-08-08 20:14:06+00'
+  capture_id: 639865
+  wayback_url: https://web.archive.org/web/20220808201406id_/https://magic.wizards.com/en/articles/archive/feature/karns-legacy-2012-10-12
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: avha20kw
@@ -113,7 +121,7 @@ Not only did Caleb win the recent StarCityGames Open in Cincinnati with a blue d
 
 Caleb actually managed to play multiple cards that I have never seen grace a Legacy list before (although they very well might have). Solemn Simulacrum, Dimir Signet, and Talisman of Dominance are all pretty novel, which is an exciting thing to say for the Legacy community. Caleb can just treat his deck like a ramp deck, similar to Urzatron strategies, but Tezzeret, Agent of Bolas also gives him an explosive clock when need be. This is a refreshing take on Legacy and I would expect a lot of similar strategies to be tried over the next few weeks. 
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="caleb_durwards_tezzeret_control">
 <h2>Caleb Durward's Tezzeret Control</h2>
 <p class="archive-deck-subtitle">Legacy – Winner, StarCityGames Open, Cincinnati</p>
 <div class="archive-deck-lists">

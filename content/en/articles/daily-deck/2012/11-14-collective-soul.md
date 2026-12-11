@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-05-07 07:28:45+00'
   capture_id: 384509
   wayback_url: https://web.archive.org/web/20130507072845id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1103
+- document_id: vpkvz2wr
+  url: https://magic.wizards.com/en/articles/archive/feature/collective-soul-2012-11-14
+  page_key: magic.wizards.com/en/articles/archive/feature/collective-soul-2012-11-14
+  lang: en
+  template: drupal
+  captured_at: '2022-06-30 02:10:55+00'
+  capture_id: 615078
+  wayback_url: https://web.archive.org/web/20220630021055id_/https://magic.wizards.com/en/articles/archive/feature/collective-soul-2012-11-14
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: re19pz97
@@ -108,7 +116,7 @@ We still have plenty of things putting plenty of other things into play, though.
 
 Perhaps there is even another color combination rocking the token approach out there?
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="matthew_longs_junk_tokens">
 <h2>Matthew Long's Junk Tokens</h2>
 <p class="archive-deck-subtitle">Standard – Top 16, StarCityGames Open, Dallas</p>
 <div class="archive-deck-lists">

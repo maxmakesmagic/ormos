@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-05-21 05:13:37+00'
   capture_id: 384331
   wayback_url: https://web.archive.org/web/20130521051337id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1087
+- document_id: b718btwa
+  url: https://magic.wizards.com/en/articles/archive/feature/we-will-we-will-rak-you-2012-10-23
+  page_key: magic.wizards.com/en/articles/archive/feature/we-will-we-will-rak-you-2012-10-23
+  lang: en
+  template: drupal
+  captured_at: '2022-06-28 18:30:20+00'
+  capture_id: 690958
+  wayback_url: https://web.archive.org/web/20220628183020id_/https://magic.wizards.com/en/articles/archive/feature/we-will-we-will-rak-you-2012-10-23
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: bftdp4rk
@@ -97,7 +105,7 @@ RJ did not want to be held back by the mana requirements on Geralf's Messenger. 
 
 Both Rakdos Cackler and Rakdos Shred-Freak can be found in play by turn two if RJ has his way about it. While I am not sure on the long term viability of the Shred-Freak in Standard, RJ was confident enough in the 2/1 haste to include a full play set of the hybrid card. Falkenrath Aristocrat is still ending games in here just as she did in Zombies, except now there are actually some humans to fuel the bloodthirsty nature of the vampire. And any opponent cannot rest easy when at low life, as a Brimstone Volley or Thunderous Wrath off the top can just end the game for an unsuspecting opponent. 
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="rj_perry_-_rakdos_aggro">
 <h2>RJ Perry - Rakdos Aggro</h2>
 <p class="archive-deck-subtitle">2012 States - Maine - Colorado Standard</p>
 <div class="archive-deck-lists">

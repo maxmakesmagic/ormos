@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-05-19 14:35:12+00'
   capture_id: 384338
   wayback_url: https://web.archive.org/web/20130519143512id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1088
+- document_id: xdhx9hs6
+  url: https://magic.wizards.com/en/articles/archive/feature/junk-ramp-2012-10-24
+  page_key: magic.wizards.com/en/articles/archive/feature/junk-ramp-2012-10-24
+  lang: en
+  template: drupal
+  captured_at: '2022-07-06 08:09:09+00'
+  capture_id: 637432
+  wayback_url: https://web.archive.org/web/20220706080909id_/https://magic.wizards.com/en/articles/archive/feature/junk-ramp-2012-10-24
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: hgtft8tj
@@ -105,7 +113,7 @@ The list features many of the traditional things found in Junk. Creatures with "
 
   
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="marshall_candelaria_-_junk_midrange">
 <h2>Marshall Candelaria - Junk Midrange</h2>
 <p class="archive-deck-subtitle">2012 States - Idaho - Colorado Standard</p>
 <div class="archive-deck-lists">

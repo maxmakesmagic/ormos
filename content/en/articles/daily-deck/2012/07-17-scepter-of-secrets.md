@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-01-23 13:55:15+00'
   capture_id: 383686
   wayback_url: https://web.archive.org/web/20130123135515id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1017
+- document_id: j5gvz7gz
+  url: https://magic.wizards.com/en/articles/archive/feature/scepter-secrets-2012-07-17
+  page_key: magic.wizards.com/en/articles/archive/feature/scepter-secrets-2012-07-17
+  lang: en
+  template: drupal
+  captured_at: '2022-08-10 11:24:36+00'
+  capture_id: 666369
+  wayback_url: https://web.archive.org/web/20220810112436id_/https://magic.wizards.com/en/articles/archive/feature/scepter-secrets-2012-07-17
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: fyfe9d62
@@ -110,7 +118,7 @@ Delver of Secrets presents the opponent with a clock while Isochron Scepter prov
 
 Old Scepter decks have been lock decks that looked to shut down the opposing game plan with something like Orim's Chant and Teferi, Mage of Zhalfir, but KWay is just looking for tempo and speed. Lightning Helix on a stick ends a game pretty quickly when your Delver of Secrets already connected two or three times. Be sure to look for a few more Modern decks here at Daily Decks leading up to the Grand Prix!
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="kways_scepter_of_secrets">
 <h2>KWay's Scepter of Secrets</h2>
 <p class="archive-deck-subtitle">Modern – 4–0, Magic Online Modern Daily, Week of 5/7</p>
 <div class="archive-deck-lists">

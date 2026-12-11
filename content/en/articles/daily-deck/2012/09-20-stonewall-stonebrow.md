@@ -49,6 +49,14 @@ sources:
   captured_at: '2014-02-18 01:42:46+00'
   capture_id: 384137
   wayback_url: https://web.archive.org/web/20140218014246id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1064
+- document_id: yeq6sats
+  url: https://magic.wizards.com/en/articles/archive/feature/stonewall-stonebrow-2012-09-20
+  page_key: magic.wizards.com/en/articles/archive/feature/stonewall-stonebrow-2012-09-20
+  lang: en
+  template: drupal
+  captured_at: '2022-07-05 06:46:47+00'
+  capture_id: 682359
+  wayback_url: https://web.archive.org/web/20220705064647id_/https://magic.wizards.com/en/articles/archive/feature/stonewall-stonebrow-2012-09-20
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: v9cyq7v2
@@ -155,7 +163,7 @@ Over at GatheringMagic.com, Abe Sargent recently wrote about a Commander list wi
 
 Abe included plenty of powerful tramplers from **Magic**'s rich history. Primeval Titan can be found, being busted as always and still getting pumped up by Stonebrow. Panglacial Wurm helps turn your fetch lands into threats in the late game. And Boartusk Liege provides you with a different type of lord, while benefiting from Stonebrow himself. Even if you manage to end up with a creature without trample, like say Acidic Slime, Abe included some trample granters, such as Kessig Wolf Run, in the deck as well. Make room for Rancor or Loxodon Warhammer if you feel the need and be sure to go read about the deck in more depth [here](http://www.gatheringmagic.com/abesargent-080712-homebrew-stonebrow/)!
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="abe_sargents_homebrew_stonebrow">
 <h2>Abe Sargent's Homebrew Stonebrow</h2>
 <p class="archive-deck-subtitle">Commander – Stonebrow, Krosan Hero</p>
 <div class="archive-deck-lists">

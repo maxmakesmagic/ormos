@@ -49,6 +49,14 @@ sources:
   captured_at: '2012-12-23 00:56:27+00'
   capture_id: 383731
   wayback_url: https://web.archive.org/web/20121223005627id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1023
+- document_id: a2n09sje
+  url: https://magic.wizards.com/en/articles/archive/feature/stung-2012-07-25
+  page_key: magic.wizards.com/en/articles/archive/feature/stung-2012-07-25
+  lang: en
+  template: drupal
+  captured_at: '2022-08-18 05:02:48+00'
+  capture_id: 682628
+  wayback_url: https://web.archive.org/web/20220818050248id_/https://magic.wizards.com/en/articles/archive/feature/stung-2012-07-25
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: chhkrw7n
@@ -104,7 +112,7 @@ Instead of moving all in on a single target as quickly as possible, Javier Remy'
 
 Against another aggressive deck, Mono-Black Infect can unload its suite of removal and sit back waiting for the right moment to turn it into offense mode. Virulent Wound and Tezzeret's Gambit help make sure you are still piling on the infect while you control the board, setting up a single lethal attack. This is available to you through Lashwrithe, much in the same way that Runechanter's Pike got the job done in Mono-Blue. Lashwrithe offers a free equip cost, though, which is vital for speed's sake, and a body on the cast, which is vital for the control portion of the deck. Javier was able to get what he wanted out of infect at last weekend's TCGPlayer Open in Orlando. Have you found which variety you like best?
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="javier_remys_mono-black_infect">
 <h2>Javier Remy's Mono-Black Infect</h2>
 <p class="archive-deck-subtitle">Standard – Top 16, TCGPlayer Open 5K, Orlando</p>
 <div class="archive-deck-lists">

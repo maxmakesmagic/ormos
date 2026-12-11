@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-05-21 04:10:13+00'
   capture_id: 384284
   wayback_url: https://web.archive.org/web/20130521041013id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1082
+- document_id: rqyx3q0h
+  url: https://magic.wizards.com/en/articles/archive/feature/enchanted-2012-10-16
+  page_key: magic.wizards.com/en/articles/archive/feature/enchanted-2012-10-16
+  lang: en
+  template: drupal
+  captured_at: '2022-08-10 23:19:54+00'
+  capture_id: 622858
+  wayback_url: https://web.archive.org/web/20220810231954id_/https://magic.wizards.com/en/articles/archive/feature/enchanted-2012-10-16
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 2yydx866
@@ -106,7 +114,7 @@ Unlike other strategies in Legacy, Enchantress wins through casting enchantments
 
 The white version of the deck looks to win using Sigil of the Empty Throne. This allows you to turn all of your enchantments into 4/4 flying win conditions, and because the deck plays out like a prison deck, the speed at which you win is not that important. Christoffer decided that blue was more valuable, so instead of Sigil, he turned to Words of Wind. As he casts enchantments, triggering a draw off of something, he is able to pay one mana and have each player bounce something. He begins looping Cloud of Faeries along with other enchantments, generating mana and cards while his opponent is forced to constantly pick up permanents without the ability to put them back into play. Once the board has been completely locked out, Christoffer can win with any assortment of 1/1s at his leisure or cast Living Wish for Emrakul, winning the game much more quickly! 
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="christoffer_andersens_enchantress">
 <h2>Christoffer Andersen's Enchantress</h2>
 <p class="archive-deck-subtitle">Legacy – Top 8, StarCityGames Open, Cincinnati</p>
 <div class="archive-deck-lists">

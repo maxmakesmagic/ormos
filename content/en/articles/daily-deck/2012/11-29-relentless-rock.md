@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-05-20 04:58:56+00'
   capture_id: 384611
   wayback_url: https://web.archive.org/web/20130520045856id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1114
+- document_id: c5wxganq
+  url: https://magic.wizards.com/en/articles/archive/feature/relentless-rock-2012-11-29
+  page_key: magic.wizards.com/en/articles/archive/feature/relentless-rock-2012-11-29
+  lang: en
+  template: drupal
+  captured_at: '2022-07-01 01:32:15+00'
+  capture_id: 663571
+  wayback_url: https://web.archive.org/web/20220701013215id_/https://magic.wizards.com/en/articles/archive/feature/relentless-rock-2012-11-29
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 7wajvz4q
@@ -101,7 +109,7 @@ With Dark Confidant not available, Eric turned to a different source that would 
 
 Against aggro decks, Eric has all of the tools to keep their creature populations down. Solid removal like Abrupt Decay, Ultimate Price, and Sever the Bloodline all keep problem creatures in check and, in the case of Sever the Bloodline, also brings some card advantage to the table. In the meantime, the squad of extremely efficient creatures can either make short work of your opponent's life total or defend you until you reach the tipping point where you are once again in control. Like most Rock decks, this list makes up in versatility what it lost in raw power. 
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="eric_fields_golgari_midrange">
 <h2>Eric Field's Golgari Midrange</h2>
 <p class="archive-deck-subtitle">Standard – Top 8, Silver TCQ, Pitman</p>
 <div class="archive-deck-lists">

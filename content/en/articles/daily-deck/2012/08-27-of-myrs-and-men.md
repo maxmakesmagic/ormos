@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-05-23 12:08:53+00'
   capture_id: 383945
   wayback_url: https://web.archive.org/web/20130523120853id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1046
+- document_id: 0edpsk0m
+  url: https://magic.wizards.com/en/articles/archive/feature/myrs-and-men-2012-08-27
+  page_key: magic.wizards.com/en/articles/archive/feature/myrs-and-men-2012-08-27
+  lang: en
+  template: drupal
+  captured_at: '2021-10-27 14:04:19+00'
+  capture_id: 649274
+  wayback_url: https://web.archive.org/web/20211027140419id_/https://magic.wizards.com/en/articles/archive/feature/myrs-and-men-2012-08-27
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: edt72j0e
@@ -100,7 +108,7 @@ The deck looks to use the cross section between Grand Architect and Heartless Su
 
 This is the type of list with a huge toolbox to work from, allowing you to adapt to most situations or environments. This makes the deck a great FNM standby and, as Josh showed us, maybe even a PTQ weapon.
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="josh_becks_grand_summoning">
 <h2>Josh Beck's Grand Summoning</h2>
 <p class="archive-deck-subtitle">Standard – Pro Tour Return to Ravnica PTQ, Portland, OR</p>
 <div class="archive-deck-lists">

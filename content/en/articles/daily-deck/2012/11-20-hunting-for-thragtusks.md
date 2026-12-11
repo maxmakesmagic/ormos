@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-05-19 03:39:05+00'
   capture_id: 384549
   wayback_url: https://web.archive.org/web/20130519033905id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1107
+- document_id: 0zyyt04g
+  url: https://magic.wizards.com/en/articles/archive/feature/hunting-thragtusks-2012-11-20
+  page_key: magic.wizards.com/en/articles/archive/feature/hunting-thragtusks-2012-11-20
+  lang: en
+  template: drupal
+  captured_at: '2022-07-03 06:00:43+00'
+  capture_id: 634419
+  wayback_url: https://web.archive.org/web/20220703060043id_/https://magic.wizards.com/en/articles/archive/feature/hunting-thragtusks-2012-11-20
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: e5kya8a7
@@ -101,7 +109,7 @@ Bant decks have seemingly become the go-to midrange deck of the format, but if y
 
 Of course, all of the normal green-white powerhouses are in the deck still. From Garruk, Primal Hunter to Angel of Serenity, the deck is not lacking in haymakers. Red provides great resources against aggro decks, though, as Huntmaster and both sweepers apply a ton of pressure to an overcommitted board. While I think it would be foolish to declare this deck a better version of Bant, I do think it is another viable option that has not been as thoroughly explored, so give it a shot! 
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="junis_naya_midrange">
 <h2>Jun.I's Naya Midrange</h2>
 <p class="archive-deck-subtitle">Standard – 4–0 Magic Online Daily Event, November 6</p>
 <div class="archive-deck-lists">

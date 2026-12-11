@@ -49,6 +49,14 @@ sources:
   captured_at: '2012-07-06 12:02:54+00'
   capture_id: 383600
   wayback_url: https://web.archive.org/web/20120706120254id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1008
+- document_id: k7rc1sbx
+  url: http://magic.wizards.com/en/articles/archive/feature/zombie-bombardment-2012-07-04
+  page_key: magic.wizards.com/en/articles/archive/feature/zombie-bombardment-2012-07-04
+  lang: en
+  template: drupal
+  captured_at: '2017-07-19 22:30:07+00'
+  capture_id: 696374
+  wayback_url: https://web.archive.org/web/20170719223007id_/http://magic.wizards.com/en/articles/archive/feature/zombie-bombardment-2012-07-04
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: e1kpce3z
@@ -103,7 +111,7 @@ Sam's deck starts off by generating big creature advantage through recursion or 
 
 With Legacy in the spotlight, being able to showcase the range of the format through a deck like Sam's is great! The format may reward those who enjoy their Griselbrands and those who enjoy their Delver of Secrets, but there is still a little left for the Goblin Bombardment lover too! Check out the full coverage of [Grand Prix Atlanta here](/en/events/2012/gpatl12/vidugiris-wins-third-grand-prix-title).
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="sam_blacks_zombie_bombardment">
 <h2>Sam Black's Zombie Bombardment</h2>
 <p class="archive-deck-subtitle">Legacy – Top 8, Grand Prix Atlanta</p>
 <div class="archive-deck-lists">

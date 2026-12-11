@@ -49,6 +49,14 @@ sources:
   captured_at: '2012-07-14 00:51:46+00'
   capture_id: 383653
   wayback_url: https://web.archive.org/web/20120714005146id_/http://www.wizards.com/magic/Magazine/Article.aspx?x=mtg/daily/deck/1014
+- document_id: w1t8wn6f
+  url: https://magic.wizards.com/en/articles/archive/feature/cat-breath-infinite-2012-07-12
+  page_key: magic.wizards.com/en/articles/archive/feature/cat-breath-infinite-2012-07-12
+  lang: en
+  template: drupal
+  captured_at: '2022-07-03 14:33:40+00'
+  capture_id: 612247
+  wayback_url: https://web.archive.org/web/20220703143340id_/https://magic.wizards.com/en/articles/archive/feature/cat-breath-infinite-2012-07-12
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 8tzcjc6d
@@ -159,7 +167,7 @@ While Bennie's topics of choice have changed over the years, with Commander at a
 
 Breath of Fury on your Nacatl War-Pride, so long as you have established a way to make sure your Aura-wielder can connect, should result in enough attacks to kill all of your opponents' creatures and all of your opponents! Bennie goes through the steps he took to make sure your opponents actually do have creatures in play to trigger the War-Pride, as well as all of the ways to assemble and then protect the combo in the first place. Be sure to check out [the full article](http://www.starcitygames.com/magic/commander/24430-Cat-Breath-Of-The-Infinite.html), where Bennie delivers plenty of Cat Breath. Some might even say an infinite amount!
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="bennie_smiths_cat_breath_of_the_infinite">
 <h2>Bennie Smith's Cat Breath Of The Infinite</h2>
 <p class="archive-deck-subtitle">Commander - Johan</p>
 <div class="archive-deck-lists">

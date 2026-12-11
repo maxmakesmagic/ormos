@@ -49,6 +49,14 @@ sources:
   captured_at: '2014-02-17 22:17:17+00'
   capture_id: 383676
   wayback_url: https://web.archive.org/web/20140217221717id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1016
+- document_id: 4jeaws4w
+  url: https://magic.wizards.com/en/articles/archive/feature/die-hard-vengeance-2012-07-16
+  page_key: magic.wizards.com/en/articles/archive/feature/die-hard-vengeance-2012-07-16
+  lang: en
+  template: drupal
+  captured_at: '2022-08-17 15:54:50+00'
+  capture_id: 619249
+  wayback_url: https://web.archive.org/web/20220817155450id_/https://magic.wizards.com/en/articles/archive/feature/die-hard-vengeance-2012-07-16
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: s0qw3yeq
@@ -101,7 +109,7 @@ Ultimately, the deck looks to clear the way for the big one-two punch of both So
 
 Those two spell an immediate victory for the one casting the powerful seven-mana sorcery, which is a fine combo to just end a game after total control or win a race against a swarm when you have not drawn your sweepers. This deck incorporates a lot of synergistic cards that have never really gotten their shot in the sun, like Ichor Wellspring and Phyrexia's Core—which have been on the mind of the common deck builder ever since *Scars of Mirrodin* block! Frank Lepore takes this deck on a journey in video form over on TCGPlayer.com, so [head on over and check out](http://magic.tcgplayer.com/db/article.asp?ID=10573) a more in-depth exploration of the archetype!
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="rinazinas_white-black_vengeance_control">
 <h2>rinazina's White-Black Vengeance Control</h2>
 <p class="archive-deck-subtitle">Standard – Magic Online Standard Premier, 6/23</p>
 <div class="archive-deck-lists">

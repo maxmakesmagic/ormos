@@ -49,6 +49,14 @@ sources:
   captured_at: '2014-04-28 09:04:33+00'
   capture_id: 384499
   wayback_url: https://web.archive.org/web/20140428090433id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1102
+- document_id: 6fr885n5
+  url: https://magic.wizards.com/en/articles/archive/feature/soul-searching-2012-11-13
+  page_key: magic.wizards.com/en/articles/archive/feature/soul-searching-2012-11-13
+  lang: en
+  template: drupal
+  captured_at: '2022-01-22 05:02:38+00'
+  capture_id: 681881
+  wayback_url: https://web.archive.org/web/20220122050238id_/https://magic.wizards.com/en/articles/archive/feature/soul-searching-2012-11-13
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 3ft31b6y
@@ -117,7 +125,7 @@ Nightshade Peddler? Ever heard of it? In this list, if the Peddler gets bonded u
 
   
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="josh_hendrickss_rug_soulbond">
 <h2>Josh Hendricks's RUG Soulbond</h2>
 <p class="archive-deck-subtitle">Standard – Top 16, StarCityGames Open, St. Louis</p>
 <div class="archive-deck-lists">

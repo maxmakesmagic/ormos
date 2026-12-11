@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-05-19 23:57:33+00'
   capture_id: 384099
   wayback_url: https://web.archive.org/web/20130519235733id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1060
+- document_id: b69xy88v
+  url: https://magic.wizards.com/en/articles/archive/feature/keep-it-simple-stoneforge-2012-09-14
+  page_key: magic.wizards.com/en/articles/archive/feature/keep-it-simple-stoneforge-2012-09-14
+  lang: en
+  template: drupal
+  captured_at: '2021-10-28 10:32:19+00'
+  capture_id: 639872
+  wayback_url: https://web.archive.org/web/20211028103219id_/https://magic.wizards.com/en/articles/archive/feature/keep-it-simple-stoneforge-2012-09-14
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: ej3a3681
@@ -109,7 +117,7 @@ The deck plays a ton of really interesting small creatures that contain value be
 
 Outside of the Karakas and the Wastelands, this list is pretty friendly to anyone building on a budget, so if you have been contemplating trying out Legacy but don't want to spend a bunch, give this a shot!
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="ben_nashs_white_weenie">
 <h2>Ben Nash's White Weenie</h2>
 <p class="archive-deck-subtitle">Legacy – Winner, StarCityGames Open, Portland</p>
 <div class="archive-deck-lists">

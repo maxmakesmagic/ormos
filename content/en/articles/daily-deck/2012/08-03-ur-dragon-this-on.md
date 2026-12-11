@@ -57,6 +57,14 @@ sources:
   captured_at: '2012-09-07 05:01:16+00'
   capture_id: 383786
   wayback_url: https://web.archive.org/web/20120907050116id_/http://www.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/deck/1030
+- document_id: wvemkb5z
+  url: http://magic.wizards.com/en/articles/archive/feature/ur-dragon-2012-08-03
+  page_key: magic.wizards.com/en/articles/archive/feature/ur-dragon-2012-08-03
+  lang: en
+  template: drupal
+  captured_at: '2017-08-29 04:41:30+00'
+  capture_id: 688237
+  wayback_url: https://web.archive.org/web/20170829044130id_/http://magic.wizards.com/en/articles/archive/feature/ur-dragon-2012-08-03
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: amsm2ewp
@@ -179,7 +187,7 @@ Scion of the Ur-Dragon is a really cool card for Commander, because he is one of
 
 In this list, Scion of the Ur-Dragon is doing many of the things I remember from my first Commander list. For example, one of the faster ways to actually take out someone with the deck is simply to fetch out a Dragon Tyrant with your Scion and pump it up as much as possible. Without the need for any upkeep costs or high upfront costs, Dragon Tyrant's abilities seem pretty nifty! This list looks to stall the game long enough to get Scion into play, where the fun begins. Check out the column and check back here for more Commander lists in the future!
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="scion_of_the_ur-dragon_commander">
 <h2>Scion of the Ur-Dragon Commander</h2>
 <p class="archive-deck-subtitle">Commander – Scion of the Ur-Dragon</p>
 <div class="archive-deck-lists">

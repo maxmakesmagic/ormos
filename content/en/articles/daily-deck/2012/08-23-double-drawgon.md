@@ -49,6 +49,14 @@ sources:
   captured_at: '2012-12-20 01:34:32+00'
   capture_id: 383929
   wayback_url: https://web.archive.org/web/20121220013432id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1044
+- document_id: bfp01eay
+  url: https://magic.wizards.com/en/articles/archive/feature/double-drawgon-2012-08-23
+  page_key: magic.wizards.com/en/articles/archive/feature/double-drawgon-2012-08-23
+  lang: en
+  template: drupal
+  captured_at: '2022-08-17 08:19:37+00'
+  capture_id: 619628
+  wayback_url: https://web.archive.org/web/20220817081937id_/https://magic.wizards.com/en/articles/archive/feature/double-drawgon-2012-08-23
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 2dk10361
@@ -160,7 +168,7 @@ Naturally, the combo works by Curiosity drawing a card upon damage being dealt, 
 
 Remember that in Commander, you have easier access to your general than any other card in your deck, allowing decks that are built around a single card to still exist. In this case, Niv-Mizzet turns most of the cards in your deck into powerhouses, so having access to him whenever you have the mana to cast him is quite nice. Now, where did I put those Spellbooks...
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="hanyous_drawn_out">
 <h2>Hanyou's Drawn Out</h2>
 <p class="archive-deck-subtitle">Commander – Niv-Mizzet, the Firemind</p>
 <div class="archive-deck-lists">

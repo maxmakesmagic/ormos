@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-05-20 02:23:27+00'
   capture_id: 384485
   wayback_url: https://web.archive.org/web/20130520022327id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1100
+- document_id: zg574k2b
+  url: https://magic.wizards.com/en/articles/archive/feature/blue-bots-2012-11-09
+  page_key: magic.wizards.com/en/articles/archive/feature/blue-bots-2012-11-09
+  lang: en
+  template: drupal
+  captured_at: '2021-10-21 06:43:45+00'
+  capture_id: 610159
+  wayback_url: https://web.archive.org/web/20211021064345id_/https://magic.wizards.com/en/articles/archive/feature/blue-bots-2012-11-09
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: crh94c24
@@ -98,7 +106,7 @@ Affinity was one of the most feared Standard decks of all time. Its raw speed an
 
 The deck wants to deploy as many cheap or undercosted threats as possible. Arcbound Ravager, Steel Overseer, and Master of Etherium all act as lords for all of your robotic friends.And that isn't even counting Signal Pest. As you dig through your deck with Thoughtcasts, one card specifically tends to be desired more than others: Cranial Plating. Just as it always has, Plating comes down and ends the game shortly thereafter, giving this deck the potential speed of a combo deck while it can still win a longer game, especially with the use of utility lands. 
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="davide_collas_robots">
 <h2>Davide Colla's Robots</h2>
 <p class="archive-deck-subtitle">Modern – Top 8, Grand Prix Lyon</p>
 <div class="archive-deck-lists">

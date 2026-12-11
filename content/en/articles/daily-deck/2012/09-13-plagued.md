@@ -49,6 +49,14 @@ sources:
   captured_at: '2012-11-04 05:09:15+00'
   capture_id: 384079
   wayback_url: https://web.archive.org/web/20121104050915id_/http://www.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/deck/1059
+- document_id: mpz44tdx
+  url: https://magic.wizards.com/en/articles/archive/feature/plagued-2012-09-13
+  page_key: magic.wizards.com/en/articles/archive/feature/plagued-2012-09-13
+  lang: en
+  template: drupal
+  captured_at: '2022-08-11 11:55:37+00'
+  capture_id: 655281
+  wayback_url: https://web.archive.org/web/20220811115537id_/https://magic.wizards.com/en/articles/archive/feature/plagued-2012-09-13
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 71e1yv6t
@@ -160,7 +168,7 @@ Most combos in Commander were pretty unfun, though. Two-card combos that win the
 
 Instead of focusing on the combo aspects of Grixis, though, or even the "good stuff" aspect that Grixis often turns into, this particular list has an emphasis on Specters! From Alpha, the idea of hitting your opponent and generating a cool effect has been a loved one. Traditional Specters naturally appear in this list, giving you discard control, but there are plenty of other "connect and profit" mechanics, such as Ophidian, Lightning Reaver, and even Silent-Blade Oni. The deck focuses on getting its creatures to damage foes and, from there, all that's left to be done is profit!
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="beauty_queen">
 <h2>Beauty Queen</h2>
 <p class="archive-deck-subtitle">Commander – Garza Zol, Plague Queen</p>
 <div class="archive-deck-lists">

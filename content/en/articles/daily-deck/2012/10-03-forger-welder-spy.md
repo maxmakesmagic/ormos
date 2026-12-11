@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-05-19 13:18:02+00'
   capture_id: 384197
   wayback_url: https://web.archive.org/web/20130519131802id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1073
+- document_id: tj9ey9qa
+  url: https://magic.wizards.com/en/articles/archive/feature/forger-welder-spy-2012-10-03
+  page_key: magic.wizards.com/en/articles/archive/feature/forger-welder-spy-2012-10-03
+  lang: en
+  template: drupal
+  captured_at: '2022-06-29 15:32:29+00'
+  capture_id: 627279
+  wayback_url: https://web.archive.org/web/20220629153229id_/https://magic.wizards.com/en/articles/archive/feature/forger-welder-spy-2012-10-03
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: b1pamxm2
@@ -109,7 +117,7 @@ Chris Cornwell-Shiel piloted the modern-day version of the Legacy edition at a r
 
 And fatties in Legacy are unlike fatties in other formats. Each win condition in the deck offers a ton of utility in addition to just having scary stats. Myr Battlesphere is strong against spot removal. Sundering Titan can cripple a multicolor control deck's mana base. And Steel Hellkite can make sure that army of Empty the Warrens doesn't get the chance to come over and say high. Kuldotha Forgemaster really enables each of these singleton targets by being a walking tutor for them. Lightning Greaves can even make sure this happens the turn you cast him, allowing crazy plays with Blightsteel Colossus. The deck has some crazy interactions and crazy powerful turns and yet, in Legacy, it is just another deck! Fun! 
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="chris_cornwell-shiels_forgemaster_mud">
 <h2>Chris Cornwell-Shiel's Forgemaster MUD</h2>
 <p class="archive-deck-subtitle">Legacy – Top 16, StarCityGames Open, Atlanta</p>
 <div class="archive-deck-lists">

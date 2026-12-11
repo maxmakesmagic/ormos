@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-05-17 11:14:49+00'
   capture_id: 383745
   wayback_url: https://web.archive.org/web/20130517111449id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1025
+- document_id: 77ycpsg9
+  url: https://magic.wizards.com/en/articles/archive/feature/bobs-and-braids-2012-07-27
+  page_key: magic.wizards.com/en/articles/archive/feature/bobs-and-braids-2012-07-27
+  lang: en
+  template: drupal
+  captured_at: '2022-06-29 18:32:40+00'
+  capture_id: 610241
+  wayback_url: https://web.archive.org/web/20220629183240id_/https://magic.wizards.com/en/articles/archive/feature/bobs-and-braids-2012-07-27
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 85zdg9yx
@@ -110,7 +118,7 @@ Jund was the big bad wolf for over a year as it evolved and adapted, all the whi
 
 The list gets powered up with a deeper card pool, including additions like Dark Confidant (popularly known as Bob after invitational winner Bob Maher, who designed it), Grim Lavamancer, and Liliana of the Veil. Orin even went deeper into the tank, playing Terry Soh's invitational design, Rakdos Augermage. Some of the same old Jund tricks stuck around, like Lightning Bolt and Terminate, but really, the show belongs to Bloodbraid Elf, still one of the most powerful and swingy effects in the format! Check out other lists from Grand Prix Columbus [here](/en/events/2012/gpcol12/rookie-maynard-ravages-modern-in-columbus)!
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="orin_beasleys_new_school_jund">
 <h2>Orin Beasley's New School Jund</h2>
 <p class="archive-deck-subtitle">Modern – Top 8, Grand Prix Columbus</p>
 <div class="archive-deck-lists">

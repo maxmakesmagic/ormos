@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-05-19 04:55:21+00'
   capture_id: 384637
   wayback_url: https://web.archive.org/web/20130519045521id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1117
+- document_id: k4pxzh78
+  url: http://magic.wizards.com/en/articles/archive/feature/dead-or-alive-2012-12-04
+  page_key: magic.wizards.com/en/articles/archive/feature/dead-or-alive-2012-12-04
+  lang: en
+  template: drupal
+  captured_at: '2016-07-21 01:31:00+00'
+  capture_id: 617251
+  wayback_url: https://web.archive.org/web/20160721013100id_/http://magic.wizards.com/en/articles/archive/feature/dead-or-alive-2012-12-04
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: deq7mz1y
@@ -234,7 +242,7 @@ The idea was to start from two opposite places and to then support each legend i
 
 With Iname, Death Aspect, you could play your Commander, dump a ton of Spirits into the 'yard and then, for example, cast Patriarch's Bidding. Iname, Life Aspect was a bit harder to harness, but Jules decided to play the deck in a way that had it Raise Dead a bunch of guys only to be able to cast as many of them as possible right away through mana acceleration and other methods of cheating things into play. Together, the two decks make for a great pairing for any duo-deck type of Commander variant. And if you ever want to extend your squadron of decks to include a third? Well, there is always Iname as One still on the table! Check out both of Jules's articles [here (Life)](http://www.gatheringmagic.com/jules-robins-iname-life-aspect-commander-edh-elder-dragon-highlander-112612-the-aspect-of-life/) and [here (Death)](http://www.gatheringmagic.com/jules-robins-iname-death-aspect-commander-edh-111912-the-aspect-of-death/)! 
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="jules_robinss_cycle_of_life">
 <h2>Jules Robins's Cycle of Life</h2>
 <p class="archive-deck-subtitle">Commander – Iname, Life Aspect</p>
 <div class="archive-deck-lists">
@@ -345,7 +353,7 @@ With Iname, Death Aspect, you could play your Commander, dump a ton of Spirits i
 
 
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="jules_robinss_a-s-p-e-c-t_find_out_how_its_so_deadly">
 <h2>Jules Robins's A-S-P-E-C-T, Find out How It’s So Deadly</h2>
 <p class="archive-deck-subtitle">Commander – Iname, Death Aspect</p>
 <div class="archive-deck-lists">

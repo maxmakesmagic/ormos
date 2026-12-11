@@ -49,6 +49,14 @@ sources:
   captured_at: '2012-12-22 13:30:32+00'
   capture_id: 383951
   wayback_url: https://web.archive.org/web/20121222133032id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1047
+- document_id: jeqzm23j
+  url: https://magic.wizards.com/en/articles/archive/feature/turbo-time-out-2012-08-28
+  page_key: magic.wizards.com/en/articles/archive/feature/turbo-time-out-2012-08-28
+  lang: en
+  template: drupal
+  captured_at: '2022-07-02 21:09:14+00'
+  capture_id: 687604
+  wayback_url: https://web.archive.org/web/20220702210914id_/https://magic.wizards.com/en/articles/archive/feature/turbo-time-out-2012-08-28
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 4m31jvz0
@@ -105,7 +113,7 @@ The strategy I am speaking of has developed the more common label of "TurboFog."
 
 This particular list has all three of those elements and turns the draw into its win condition, saving space in the list. You see, early on, this list just wants to sit back, cast Ponder, and play mana. At some point, a Howling Mine effect gets played, like Rites of Flourishing, and the deck's card-advantage engine is online. At this point, the deck just wants to mitigate damage for the rest of the game while deploying more Howling Mine effects. After turns of casting Fogs and drawing cards, the deck ends the game by casting a big Blue Sun's Zenith at its opponent, decking him or her in the process. The deck certainly attracts a specific crowd, but whether you fall in that crowd or not, some practice against this before your next Friday Night **Magic** might not be a bad idea.
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="tonetts_turbo_fog">
 <h2>Tonett's Turbo Fog</h2>
 <p class="archive-deck-subtitle">Standard – 4–0, Magic Online Daily, Week of August 6</p>
 <div class="archive-deck-lists">

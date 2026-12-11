@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-05-16 06:01:55+00'
   capture_id: 384682
   wayback_url: https://web.archive.org/web/20130516060155id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1123
+- document_id: dk3e6nv0
+  url: https://magic.wizards.com/en/articles/archive/feature/burning-command-2012-12-12
+  page_key: magic.wizards.com/en/articles/archive/feature/burning-command-2012-12-12
+  lang: en
+  template: drupal
+  captured_at: '2022-07-06 19:46:33+00'
+  capture_id: 611665
+  wayback_url: https://web.archive.org/web/20220706194633id_/https://magic.wizards.com/en/articles/archive/feature/burning-command-2012-12-12
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: x2gmgfgr
@@ -98,7 +106,7 @@ But, sometimes, a deck comes together from a bunch of cards that makes the viewe
 
 The main play pattern of the deck is to get a bunch of tokens into play. You can build them up over time, or dump a squad of guys into play in a single turn using rituals and Electromancers. From there, a Battle Hymn or two, maybe even cast off of a Past in Flames, supplies the deck with a ton of mana to continue dumping guys into play as you refill your hand with Reforge the Soul. At some point, with a critical mass of creatures, Burn at the Stake gets to go to the head for an instant win, or you might cast Rally the Peasants if your team was fortunate enough to break through its bout with summoning sickness. This is a really good deck idea that has a ton of potential to grow! 
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="cjlacks_combo_tokens">
 <h2>Cjlack92's Combo Tokens</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">

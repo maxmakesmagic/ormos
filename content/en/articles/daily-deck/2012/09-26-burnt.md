@@ -49,6 +49,14 @@ sources:
   captured_at: '2012-11-20 00:01:06+00'
   capture_id: 201064
   wayback_url: https://web.archive.org/web/20121120000106id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1068&print=true
+- document_id: rjajydpc
+  url: https://magic.wizards.com/en/articles/archive/feature/burnt-2012-09-26
+  page_key: magic.wizards.com/en/articles/archive/feature/burnt-2012-09-26
+  lang: en
+  template: drupal
+  captured_at: '2022-06-28 04:10:33+00'
+  capture_id: 611666
+  wayback_url: https://web.archive.org/web/20220628041033id_/https://magic.wizards.com/en/articles/archive/feature/burnt-2012-09-26
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 9kw64gtn
@@ -104,7 +112,7 @@ Christian Calcano noted just that as he took the following blue-red control deck
 
 Tamiyo, the Moon Sage has seen some Standard play, but mostly out of sideboards in control mirrors or specific matchups. Here, she serves much of the same purpose as a strong card against control in a color combination that has a lot of weapons against aggro. Lone Revenant is another interesting choice. The card is quite potent when you can get it to trigger, and Christian thought this deck could muster up just that. Finish off the list with a bunch of sweet burn spells and counterspells and you have a successful list!
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="christian_calcanos_blue-red_control">
 <h2>Christian Calcano's Blue-Red Control</h2>
 <p class="archive-deck-subtitle">Standard – Top 16, StarCityGames Open, Atlanta</p>
 <div class="archive-deck-lists">
