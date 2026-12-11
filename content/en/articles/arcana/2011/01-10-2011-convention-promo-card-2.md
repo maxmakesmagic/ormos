@@ -50,6 +50,14 @@ sources:
   captured_at: '2011-05-10 04:03:23+00'
   capture_id: 368938
   wayback_url: https://web.archive.org/web/20110510040323id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/621
+- document_id: j5wnh0e3
+  url: https://magic.wizards.com/en/articles/archive/arcana/2011-convention-promo-card-2011-01-10
+  page_key: magic.wizards.com/en/articles/archive/arcana/2011-convention-promo-card-2011-01-10
+  lang: en
+  template: drupal
+  captured_at: '2022-08-15 22:47:38+00'
+  capture_id: 146449
+  wayback_url: https://web.archive.org/web/20220815224738id_/https://magic.wizards.com/en/articles/archive/arcana/2011-convention-promo-card-2011-01-10
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: jc28w28q

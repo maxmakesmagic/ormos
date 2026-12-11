@@ -58,6 +58,14 @@ sources:
   captured_at: '2008-08-26 06:28:08+00'
   capture_id: 1916529
   wayback_url: https://web.archive.org/web/20080826062808id_/http://www.wizards.com/default.asp?x=mtgcom/daily/20080806
+- document_id: 1w0qqttc
+  url: https://magic.wizards.com/en/articles/archive/feature/formats-new-set-celebrations-2008-08-06
+  page_key: magic.wizards.com/en/articles/archive/feature/formats-new-set-celebrations-2008-08-06
+  lang: en
+  template: drupal
+  captured_at: '2021-10-21 02:28:38+00'
+  capture_id: 627361
+  wayback_url: https://web.archive.org/web/20211021022838id_/https://magic.wizards.com/en/articles/archive/feature/formats-new-set-celebrations-2008-08-06
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: a8gkhy47

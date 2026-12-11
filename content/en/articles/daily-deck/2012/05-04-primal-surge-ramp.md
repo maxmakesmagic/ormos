@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-05-11 12:00:49+00'
   capture_id: 393450
   wayback_url: https://web.archive.org/web/20130511120049id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/965
+- document_id: jhyf6wb0
+  url: https://magic.wizards.com/en/articles/archive/feature/primal-surge-ramp-2012-05-04
+  page_key: magic.wizards.com/en/articles/archive/feature/primal-surge-ramp-2012-05-04
+  lang: en
+  template: drupal
+  captured_at: '2021-04-29 05:53:11+00'
+  capture_id: 657294
+  wayback_url: https://web.archive.org/web/20210429055311id_/https://magic.wizards.com/en/articles/archive/feature/primal-surge-ramp-2012-05-04
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: np86r5sw
@@ -93,7 +101,7 @@ Primal Surging into Craterhoof Behemoths should usually be more than enough defe
 Check out Steve's decklist below. If you've been looking to tweak your ramp decks to make use of this new ten-mana sorcery, Steve's deck is right up your alley!
 
 <section class="archive-deck" data-deck>
-<h2>Steve Warner's Primal Surge Ramp</h2>
+<a id="steve_warners_primal_surge_ramp"></a><h2>Steve Warner's Primal Surge Ramp</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

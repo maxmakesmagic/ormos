@@ -58,6 +58,14 @@ sources:
   captured_at: '2008-08-18 20:57:37+00'
   capture_id: 1860416
   wayback_url: https://web.archive.org/web/20080818205737id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1628
+- document_id: 6326c00e
+  url: https://magic.wizards.com/en/articles/archive/arcana/eventide-fat-pack-2008-07-08
+  page_key: magic.wizards.com/en/articles/archive/arcana/eventide-fat-pack-2008-07-08
+  lang: en
+  template: drupal
+  captured_at: '2022-08-16 01:38:25+00'
+  capture_id: 162711
+  wayback_url: https://web.archive.org/web/20220816013825id_/https://magic.wizards.com/en/articles/archive/arcana/eventide-fat-pack-2008-07-08
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: jvth4kky

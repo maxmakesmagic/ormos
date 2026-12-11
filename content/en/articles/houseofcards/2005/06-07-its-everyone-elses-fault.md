@@ -58,6 +58,14 @@ sources:
   captured_at: '2007-10-22 07:41:10+00'
   capture_id: 1965735
   wayback_url: https://web.archive.org/web/20071022074110id_/http://wizards.com/default.asp?x=mtgcom/daily/mg179
+- document_id: nj78kbf6
+  url: https://magic.wizards.com/en/articles/archive/feature/it%E2%80%99s-everyone-else%E2%80%99s-fault-2005-06-07
+  page_key: magic.wizards.com/en/articles/archive/feature/it%E2%80%99s-everyone-else%E2%80%99s-fault-2005-06-07
+  lang: en
+  template: drupal
+  captured_at: '2022-08-09 00:57:06+00'
+  capture_id: 636440
+  wayback_url: https://web.archive.org/web/20220809005706id_/https://magic.wizards.com/en/articles/archive/feature/it%E2%80%99s-everyone-else%E2%80%99s-fault-2005-06-07
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: 1n5tx33d
@@ -588,7 +596,7 @@ Scott and Jamie Hennessey sent me a different Freed from the Real combo that use
 Lars Lüdicke included *both* combos in the deck he sent me! His deck and Isaac's deck were the primary influences on the deck I built. Surprisingly, I opted to only go for one combo even though two were available. I'm getting a little tired of Meloku (he's ridiculous, I *get* it) and I saw no reason to give my opponent access to Heartbeat of Spring this time out. Instead, I concentrated on searching and redundancies to try to get the main combo up and running as soon as possible. Commune with Nature or Enshrined Memories can help find one of the necessary creatures, Sensei's Divining Top does its thing, Fabricate can fetch a Goblin Cannon (you need something to do with all that infinite mana, right?), and Petals of Insight lets you find whatever you want. Before you assemble the combo, Petals digs up that last necessary piece. After you assemble the combo and you have a billion mana, a single Petals will let you spin through your entire deck until you find a Goblin Cannon.
 
 <section class="archive-deck" data-deck>
-<h2>Freed from the Leafcaller</h2>
+<a id="freed_from_the_leafcaller"></a><h2>Freed from the Leafcaller</h2>
 <p class="archive-deck-subtitle">Standard Freed from the Real deck</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -650,7 +658,7 @@ Some of the contributors suggested Eternal Dominion as a victory condition once 
 When going for the 4-spell turn, it's OK if Erayo herself is part of the sequence as long as she's not spell #4 (she can be #1, 2, or 3, though). It's also OK if spell #4 is an Unsummon targeting Erayo (necessary if there are no other creatures on the table)—she'll flip into an enchantment before Unsummon resolves, so the Unsummon will be countered. Here's where to be careful: *Don't* play Rule of Law before Erayo flips, or she'll be stuck as a Moonfolk forever! At best, you can play Rule of Law as card #4 of the turn. This is one combo where the order you play out the pieces matters.
 
 <section class="archive-deck" data-deck>
-<h2>Rule of Erayo</h2>
+<a id="rule_of_erayo"></a><h2>Rule of Erayo</h2>
 <p class="archive-deck-subtitle">Standard Erayo deck</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -712,7 +720,7 @@ Howling Mine, once again, seemed to fit well with the theme. If my opponent can'
 For even more lockdown fun, pop Ravenous Rats into a Soul Foundry and crank them out during your opponent's draw step. 
 
 <section class="archive-deck" data-deck>
-<h2>Miser Foundry</h2>
+<a id="miser_foundry"></a><h2>Miser Foundry</h2>
 <p class="archive-deck-subtitle">Standard Miser deck</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

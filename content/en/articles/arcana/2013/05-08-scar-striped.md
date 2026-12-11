@@ -50,6 +50,14 @@ sources:
   captured_at: '2013-07-03 04:35:17+00'
   capture_id: 338590
   wayback_url: https://web.archive.org/web/20130703043517id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1228
+- document_id: 93s83f8f
+  url: https://magic.wizards.com/en/articles/archive/feature/scar-striped-2013-05-08
+  page_key: magic.wizards.com/en/articles/archive/feature/scar-striped-2013-05-08
+  lang: en
+  template: drupal
+  captured_at: '2022-06-29 07:09:31+00'
+  capture_id: 666146
+  wayback_url: https://web.archive.org/web/20220629070931id_/https://magic.wizards.com/en/articles/archive/feature/scar-striped-2013-05-08
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: pdczgkds

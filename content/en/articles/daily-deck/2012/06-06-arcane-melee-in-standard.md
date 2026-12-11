@@ -49,6 +49,14 @@ sources:
   captured_at: '2012-12-20 03:09:54+00'
   capture_id: 393630
   wayback_url: https://web.archive.org/web/20121220030954id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/988
+- document_id: bbnrbq7t
+  url: https://magic.wizards.com/en/articles/archive/feature/arcane-melee-standard-2012-06-06
+  page_key: magic.wizards.com/en/articles/archive/feature/arcane-melee-standard-2012-06-06
+  lang: en
+  template: drupal
+  captured_at: '2021-10-21 21:38:54+00'
+  capture_id: 604896
+  wayback_url: https://web.archive.org/web/20211021213854id_/https://magic.wizards.com/en/articles/archive/feature/arcane-melee-standard-2012-06-06
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: h8jevgdq
@@ -113,7 +121,7 @@ Grand Prix Anaheim was our second chance to see the *Innistrad* block on display
 > That's a Regrowth (well, Call to Mind) with buyback for ![1 Mana](https://i.ormos.uk/6b/4c/6b4cf558eab279fb9414f146ebdd0e0705ec92984fec530597dd2a3bce43ce24.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif). Establishing this game state quickly becomes a lock when you've got a few removal spells in hand. Without Arcane Melee? The loop costs ![7 Mana](https://i.ormos.uk/59/66/5966f494b39aae798102b737bdee28ed44a3bdfdaa8deb0f44fa798d7bf12603.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif), and so you're spending all your mana each turn for a single Regrowth.
 
 <section class="archive-deck" data-deck>
-<h2>Steve Guillerm's Arcane Melee</h2>
+<a id="steve_guillerms_arcane_melee"></a><h2>Steve Guillerm's Arcane Melee</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

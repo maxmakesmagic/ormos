@@ -66,6 +66,14 @@ sources:
   captured_at: '2008-06-22 04:31:18+00'
   capture_id: 1974690
   wayback_url: https://web.archive.org/web/20080622043118id_/http://www.wizards.com/default.asp?x=mtgcom/daily/mr235
+- document_id: tdcafega
+  url: https://magic.wizards.com/en/news/making-magic/ice-and-men-2006-07-03
+  page_key: magic.wizards.com/en/news/making-magic/ice-and-men-2006-07-03
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 04:16:45+00'
+  capture_id: 221056
+  wayback_url: https://web.archive.org/web/20240518041645id_/https://magic.wizards.com/en/news/making-magic/ice-and-men-2006-07-03
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: v4apknk1
@@ -76,6 +84,7 @@ archive_source:
   template: drupal
   sha256: 52e93941e510c5e04d859110f19be0f1adea49cb7dd6b39617d482d3565bfdf0
 render_recovery: []
+display_title: Of <i>Ice</i> and Men
 ---
 Welcome to Week Two of the *Coldsnap* Previews. I have another exciting preview card for you (there are some perks to being one of the “insider” columns), but as with last week's card, I'm not going to show it to you just yet. I'm going to make you work for it. Well, work for it or just scroll down and look at it. But don't do that. Give me a chance to set up the card before you take a peek.
 

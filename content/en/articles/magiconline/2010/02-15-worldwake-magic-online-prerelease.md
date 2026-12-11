@@ -50,6 +50,14 @@ sources:
   captured_at: '2022-05-25 13:15:11+00'
   capture_id: 828181
   wayback_url: https://web.archive.org/web/20220525131511id_/https://magic.wizards.com/en/articles/archive/magic-online/worldwake-magic-online-prerelease-2010-02-15
+- document_id: pksq55jc
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/021510a
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/other/021510a
+  lang: en
+  template: aspx
+  captured_at: '2010-05-30 13:39:57+00'
+  capture_id: 659609
+  wayback_url: https://web.archive.org/web/20100530133957id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/021510a
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 4g64zdpr

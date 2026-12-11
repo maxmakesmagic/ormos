@@ -50,6 +50,14 @@ sources:
   captured_at: '2007-05-13 01:30:02+00'
   capture_id: 1946038
   wayback_url: https://web.archive.org/web/20070513013002id_/http://www.wizards.com/default.asp?x=mtgcom/daily/bs71
+- document_id: 6aggvdzd
+  url: https://magic.wizards.com/en/articles/archive/feature/replay%E2%80%99s-thing-2006-07-27
+  page_key: magic.wizards.com/en/articles/archive/feature/replay%E2%80%99s-thing-2006-07-27
+  lang: en
+  template: drupal
+  captured_at: '2022-01-25 15:01:23+00'
+  capture_id: 663611
+  wayback_url: https://web.archive.org/web/20220125150123id_/https://magic.wizards.com/en/articles/archive/feature/replay%E2%80%99s-thing-2006-07-27
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: gd9keybb
@@ -1009,7 +1017,7 @@ I think it's going to be interesting studying the decks that do well in these la
 
 Only one of the Top 4 players got back to me with a full decklist; thanks szach!
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="greenblackblue_control_by_szach_nd_place__block_constructed">
 <h2>Green/Black/Blue Control by szach, 2nd place (Ravnica Block Constructed)</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1086,7 +1094,7 @@ Rounding out the Top 8 was a Tooth and Nail deck (with nifty Sky Hussar tech), B
 
 Three of the Top 4 players offered to share their decklists, and some offered their thoughts on the Extended metagame.
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="boros_deck_wins_by_ober_nd_place_extended">
 <h2>Boros Deck Wins by Ober, 2nd place (Extended)</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1149,7 +1157,7 @@ Three of the Top 4 players offered to share their decklists, and some offered th
 
 
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="tog_by_bajka_th_place_extended">
 <h2>Tog by Bajka, 4th place (Extended)</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1213,7 +1221,7 @@ Bajka: “About the metagame? Well I think the metagame became more interesting 
 
 *(Note: While I'm very familiar with tequila and sombreros, I had to ask Bajka what SER I MAJONEZ was. “It's Polish tech” was the reply, which didn't really answer my question and only deepened the mystery – Bennie)*
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="tooth_and_nail_by_undeniably_th_place_extended">
 <h2>Tooth and Nail by undeniably, 4th place (Extended)</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

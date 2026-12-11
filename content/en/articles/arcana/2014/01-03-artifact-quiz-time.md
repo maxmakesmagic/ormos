@@ -50,6 +50,14 @@ sources:
   captured_at: '2014-02-15 12:14:05+00'
   capture_id: 343910
   wayback_url: https://web.archive.org/web/20140215121405id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1400
+- document_id: nbc5zfa2
+  url: https://magic.wizards.com/en/articles/archive/daily-deck/artifact-quiz-time-2013-12-19
+  page_key: magic.wizards.com/en/articles/archive/daily-deck/artifact-quiz-time-2013-12-19
+  lang: en
+  template: drupal
+  captured_at: '2022-07-07 11:14:19+00'
+  capture_id: 273612
+  wayback_url: https://web.archive.org/web/20220707111419id_/https://magic.wizards.com/en/articles/archive/daily-deck/artifact-quiz-time-2013-12-19
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: a56tmwk9

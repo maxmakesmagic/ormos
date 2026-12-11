@@ -58,6 +58,14 @@ sources:
   captured_at: '2008-06-16 00:24:11+00'
   capture_id: 1852133
   wayback_url: https://web.archive.org/web/20080616002411id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1249
+- document_id: pshnkmzz
+  url: https://magic.wizards.com/en/articles/archive/arcana/planar-chaos-prerelease-card-2007-01-16
+  page_key: magic.wizards.com/en/articles/archive/arcana/planar-chaos-prerelease-card-2007-01-16
+  lang: en
+  template: drupal
+  captured_at: '2022-01-23 00:13:20+00'
+  capture_id: 188201
+  wayback_url: https://web.archive.org/web/20220123001320id_/https://magic.wizards.com/en/articles/archive/arcana/planar-chaos-prerelease-card-2007-01-16
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 8d5f08gq

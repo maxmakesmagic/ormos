@@ -50,6 +50,14 @@ sources:
   captured_at: '2014-02-16 23:07:24+00'
   capture_id: 334872
   wayback_url: https://web.archive.org/web/20140216230724id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1132
+- document_id: 5p6n3mvb
+  url: https://magic.wizards.com/en/articles/archive/arcana/duelist-cover-art-2012-12-25
+  page_key: magic.wizards.com/en/articles/archive/arcana/duelist-cover-art-2012-12-25
+  lang: en
+  template: drupal
+  captured_at: '2022-07-03 15:11:34+00'
+  capture_id: 159626
+  wayback_url: https://web.archive.org/web/20220703151134id_/https://magic.wizards.com/en/articles/archive/arcana/duelist-cover-art-2012-12-25
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 5wkj377z

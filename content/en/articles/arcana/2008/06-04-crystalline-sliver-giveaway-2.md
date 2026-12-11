@@ -58,6 +58,14 @@ sources:
   captured_at: '2008-06-07 07:33:14+00'
   capture_id: 1859705
   wayback_url: https://web.archive.org/web/20080607073314id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1604,0
+- document_id: 90qf5wdj
+  url: https://magic.wizards.com/en/articles/archive/arcana/crystalline-sliver-giveaway-2008-06-04
+  page_key: magic.wizards.com/en/articles/archive/arcana/crystalline-sliver-giveaway-2008-06-04
+  lang: en
+  template: drupal
+  captured_at: '2022-08-31 13:47:26+00'
+  capture_id: 155444
+  wayback_url: https://web.archive.org/web/20220831134726id_/https://magic.wizards.com/en/articles/archive/arcana/crystalline-sliver-giveaway-2008-06-04
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: vy1rj4gn

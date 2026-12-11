@@ -59,6 +59,14 @@ sources:
   captured_at: '2022-10-01 15:14:18+00'
   capture_id: 280653
   wayback_url: https://web.archive.org/web/20221001151418id_/https://magic.wizards.com/en/articles/archive/daily-deck/reid-thunes-2014-04-11
+- document_id: c85w6km7
+  url: https://magic.wizards.com/en/articles/archive/feature/reid-thunes-2014-04-11
+  page_key: magic.wizards.com/en/articles/archive/feature/reid-thunes-2014-04-11
+  lang: en
+  template: drupal
+  captured_at: '2022-08-13 16:01:26+00'
+  capture_id: 663399
+  wayback_url: https://web.archive.org/web/20220813160126id_/https://magic.wizards.com/en/articles/archive/feature/reid-thunes-2014-04-11
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: axxn3nkh
@@ -117,7 +125,7 @@ Other than that, Duke's deck is a perfectly reasonable midrange deck—some remo
   
 
 <section class="archive-deck" data-deck>
-<h2>Reid Duke's BGW</h2>
+<a id="reid_dukes_bgw"></a><h2>Reid Duke's BGW</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

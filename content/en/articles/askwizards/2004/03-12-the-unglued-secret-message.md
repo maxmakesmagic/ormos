@@ -58,6 +58,14 @@ sources:
   captured_at: '2004-09-19 16:05:18+00'
   capture_id: 1912452
   wayback_url: https://web.archive.org/web/20040919160518id_/http://www.wizards.com/default.asp?x=mtgcom/askwizards/ungluedsecret,,pt,0
+- document_id: j31b4wvf
+  url: http://magic.wizards.com/en/articles/archive/feature/unglued-secret-message-2004-03-12
+  page_key: magic.wizards.com/en/articles/archive/feature/unglued-secret-message-2004-03-12
+  lang: en
+  template: drupal
+  captured_at: '2017-08-27 08:57:21+00'
+  capture_id: 687988
+  wayback_url: https://web.archive.org/web/20170827085721id_/http://magic.wizards.com/en/articles/archive/feature/unglued-secret-message-2004-03-12
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: yqr2fpp7

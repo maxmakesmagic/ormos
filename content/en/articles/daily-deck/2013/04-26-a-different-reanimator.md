@@ -49,6 +49,14 @@ sources:
   captured_at: '2014-02-19 09:08:10+00'
   capture_id: 385539
   wayback_url: https://web.archive.org/web/20140219090810id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1220
+- document_id: frnz3hky
+  url: https://magic.wizards.com/en/articles/archive/feature/different-reanimator-2013-04-26
+  page_key: magic.wizards.com/en/articles/archive/feature/different-reanimator-2013-04-26
+  lang: en
+  template: drupal
+  captured_at: '2022-05-20 21:58:56+00'
+  capture_id: 619267
+  wayback_url: https://web.archive.org/web/20220520215856id_/https://magic.wizards.com/en/articles/archive/feature/different-reanimator-2013-04-26
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 245amcp6
@@ -107,7 +115,7 @@ Matsumoto's deck essentially looks like the deck that Human Reanimator sides int
 This leaves Matsumoto with space to actually have a sideboard with removal, even more diverse threats, and Slaughter Games (to accompany Acidic Slime) to beat other Unburial Rites or control players. 
 
 <section class="archive-deck" data-deck>
-<h2>Matsumoto Yuuki's Hybrid Reanimator</h2>
+<a id="matsumoto_yuukis_hybrid_reanimator"></a><h2>Matsumoto Yuuki's Hybrid Reanimator</h2>
 <p class="archive-deck-subtitle">Standard – 1st Place, Tokyo PTQ, April 6</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

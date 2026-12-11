@@ -58,6 +58,14 @@ sources:
   captured_at: '2007-10-22 07:34:48+00'
   capture_id: 1958188
   wayback_url: https://web.archive.org/web/20071022073448id_/http://wizards.com/default.asp?x=mtgcom/daily/mc30
+- document_id: d0dkyk3m
+  url: https://magic.wizards.com/en/articles/archive/feature/he-builds-guilds-2006-03-15
+  page_key: magic.wizards.com/en/articles/archive/feature/he-builds-guilds-2006-03-15
+  lang: en
+  template: drupal
+  captured_at: '2021-09-27 04:41:58+00'
+  capture_id: 633773
+  wayback_url: https://web.archive.org/web/20210927044158id_/https://magic.wizards.com/en/articles/archive/feature/he-builds-guilds-2006-03-15
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: 4y9e8fbx
@@ -634,7 +642,7 @@ The driving question that these decks ask is, “What cards from **Magic’s** h
  —Ghut Rak, Gruul guildmage*
 
 <section class="archive-deck" data-deck>
-<h2>The Torch Pigs</h2>
+<a id="the_torch_pigs"></a><h2>The Torch Pigs</h2>
 <p class="archive-deck-subtitle">(The Gruul don’t care about format legality)</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -703,7 +711,7 @@ If you have your own ideas for rounding out this stomp and chomp deck, have at i
   
 
 <section class="archive-deck" data-deck>
-<h2>It’s The Cops!</h2>
+<a id="its_the_cops"></a><h2>It’s The Cops!</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -755,7 +763,7 @@ Whenever you play a Wojek creature card (Border Patrol, or Defender of Law), you
 So the “Badge” is not enough of a power trip for you. Try the “cloth” and the “offer you can’t refuse.” The Orzhov concoct a devious blend of religion and organized crime that really puts the little man in his place. Bow Down is a deck that oppresses the opponent while you sit and enjoy the spoils as your lackeys collect the daily tithes and protection money. (This is not a deck you should play against folks you’d like to play with in the future. It may make you enemies.) 
 
 <section class="archive-deck" data-deck>
-<h2>Bow Down!</h2>
+<a id="bow_down"></a><h2>Bow Down!</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>

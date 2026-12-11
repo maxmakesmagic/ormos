@@ -50,6 +50,14 @@ sources:
   captured_at: '2013-04-12 03:23:11+00'
   capture_id: 369159
   wayback_url: https://web.archive.org/web/20130412032311id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/631
+- document_id: 37zwtr22
+  url: https://magic.wizards.com/en/articles/archive/arcana/history-swords-2011-01-24
+  page_key: magic.wizards.com/en/articles/archive/arcana/history-swords-2011-01-24
+  lang: en
+  template: drupal
+  captured_at: '2022-01-19 11:50:27+00'
+  capture_id: 170789
+  wayback_url: https://web.archive.org/web/20220119115027id_/https://magic.wizards.com/en/articles/archive/arcana/history-swords-2011-01-24
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: dv440j7d

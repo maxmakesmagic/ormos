@@ -59,6 +59,14 @@ sources:
   captured_at: '2014-02-17 00:13:35+00'
   capture_id: 386207
   wayback_url: https://web.archive.org/web/20140217001335id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1280
+- document_id: wee2x79j
+  url: https://magic.wizards.com/en/articles/archive/feature/dragonmaster-jund-2013-07-19
+  page_key: magic.wizards.com/en/articles/archive/feature/dragonmaster-jund-2013-07-19
+  lang: en
+  template: drupal
+  captured_at: '2022-05-26 12:30:55+00'
+  capture_id: 621054
+  wayback_url: https://web.archive.org/web/20220526123055id_/https://magic.wizards.com/en/articles/archive/feature/dragonmaster-jund-2013-07-19
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: g6hc6pk9

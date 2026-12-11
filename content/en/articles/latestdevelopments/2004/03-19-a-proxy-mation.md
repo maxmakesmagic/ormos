@@ -236,6 +236,22 @@ sources:
   captured_at: '2005-02-18 23:56:05+00'
   capture_id: 1929170
   wayback_url: https://web.archive.org/web/20050218235605id_/http://www.wizards.com/default.asp?x=mtgcom/daily/af6,,es
+- document_id: hyk71pqx
+  url: https://magic.wizards.com/en/news/feature/proxy-mation-2004-03-19
+  page_key: magic.wizards.com/en/news/feature/proxy-mation-2004-03-19
+  lang: en
+  template: contentful
+  captured_at: '2023-10-02 15:33:42+00'
+  capture_id: 189664
+  wayback_url: https://web.archive.org/web/20231002153342id_/https://magic.wizards.com/en/news/feature/proxy-mation-2004-03-19
+- document_id: hyk71pqx
+  url: http://magic.wizards.com/en/articles/archive/latest-developments/proxy-mation-2004-03-19
+  page_key: magic.wizards.com/en/articles/archive/latest-developments/proxy-mation-2004-03-19
+  lang: en
+  template: drupal
+  captured_at: '2016-09-03 16:12:24+00'
+  capture_id: 730017
+  wayback_url: https://web.archive.org/web/20160903161224id_/http://magic.wizards.com/en/articles/archive/latest-developments/proxy-mation-2004-03-19
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: nxw13rs5

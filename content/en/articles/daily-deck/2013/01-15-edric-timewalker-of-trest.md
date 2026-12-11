@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-05-20 11:01:52+00'
   capture_id: 384861
   wayback_url: https://web.archive.org/web/20130520110152id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1147
+- document_id: kz6ytbjb
+  url: https://magic.wizards.com/en/articles/archive/feature/edric-timewalker-trest-2013-01-15
+  page_key: magic.wizards.com/en/articles/archive/feature/edric-timewalker-trest-2013-01-15
+  lang: en
+  template: drupal
+  captured_at: '2022-01-28 20:52:49+00'
+  capture_id: 622124
+  wayback_url: https://web.archive.org/web/20220128205249id_/https://magic.wizards.com/en/articles/archive/feature/edric-timewalker-trest-2013-01-15
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: qfwefnjy
@@ -168,7 +176,7 @@ This deck is built to exploit Edric, Spymaster of Trest, and it does an excellen
 Instead of ramping up to big spells, which I've found to be a traditionally effective strategy, this deck just plays as many cheap creatures as possible in order to draw cards with Edric. As many of those cards as possible include the phrase "extra turn," so each attack step can find another card like that, which will let you take yet another turn... so the deck actually plays like a combo deck, with just enough disruption in the form of cheap counterspells to ensure that its plan is safe.
 
 <section class="archive-deck" data-deck>
-<h2>David Williams's Edric Commander</h2>
+<a id="david_williamss_edric_commander"></a><h2>David Williams's Edric Commander</h2>
 <p class="archive-deck-subtitle">Commander – Edric, Spymaster of Trest</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

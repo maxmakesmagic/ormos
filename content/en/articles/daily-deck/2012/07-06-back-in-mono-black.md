@@ -49,6 +49,14 @@ sources:
   captured_at: '2012-12-23 06:01:22+00'
   capture_id: 383626
   wayback_url: https://web.archive.org/web/20121223060122id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1010
+- document_id: nkqswv5w
+  url: https://magic.wizards.com/en/articles/archive/feature/back-mono-black-2012-07-06
+  page_key: magic.wizards.com/en/articles/archive/feature/back-mono-black-2012-07-06
+  lang: en
+  template: drupal
+  captured_at: '2022-07-01 16:03:12+00'
+  capture_id: 608023
+  wayback_url: https://web.archive.org/web/20220701160312id_/https://magic.wizards.com/en/articles/archive/feature/back-mono-black-2012-07-06
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: ah022agn
@@ -100,7 +108,7 @@ Last weekend, Phillip Johnson took Mono-Black Control all the way to a Top 8 fin
 
 The fact that this list was able to put up a performance in the current metagame is especially inspiring due to the information we have from [***Magic** 2013*](https://web.archive.org/web/20121223022158/http://www.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/magic2013/cig). Mutilate is being reprinted and the four-casting-cost sweeper has always been crucial to the archetype, whether that be Damnation or the original Mutilate. And since you are playing with all of those Swamps anyway, why not try out the newest of Lilianas: Liliana of the Dark Realms! This will sure to be a smash at Friday Night **Magic** around the world!
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="phillip_johnsons_mono_black_control">
 <h2>Phillip Johnson's Mono Black Control</h2>
 <p class="archive-deck-subtitle">Standard – Top 8, StarCityGames Open, Seattle, 6/30</p>
 <div class="archive-deck-lists">

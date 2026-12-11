@@ -59,6 +59,14 @@ sources:
   captured_at: '2014-06-04 01:23:24+00'
   capture_id: 671330
   wayback_url: https://web.archive.org/web/20140604012324id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/pr/301
+- document_id: 33s3h6rg
+  url: https://magic.wizards.com/en/articles/archive/top-decks/state-standard-2014-05-29
+  page_key: magic.wizards.com/en/articles/archive/top-decks/state-standard-2014-05-29
+  lang: en
+  template: drupal
+  captured_at: '2022-05-28 07:57:26+00'
+  capture_id: 1210275
+  wayback_url: https://web.archive.org/web/20220528075726id_/https://magic.wizards.com/en/articles/archive/top-decks/state-standard-2014-05-29
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: 8abyhkmr

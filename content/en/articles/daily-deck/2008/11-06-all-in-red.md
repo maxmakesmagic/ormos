@@ -49,6 +49,14 @@ sources:
   captured_at: '2009-06-04 07:44:52+00'
   capture_id: 389878
   wayback_url: https://web.archive.org/web/20090604074452id_/http://www.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/deck/54
+- document_id: v3nv05ax
+  url: https://magic.wizards.com/en/articles/archive/feature/all-red-2008-11-06
+  page_key: magic.wizards.com/en/articles/archive/feature/all-red-2008-11-06
+  lang: en
+  template: drupal
+  captured_at: '2021-10-20 09:50:25+00'
+  capture_id: 603758
+  wayback_url: https://web.archive.org/web/20211020095025id_/https://magic.wizards.com/en/articles/archive/feature/all-red-2008-11-06
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: zg2amyf9
@@ -197,7 +205,7 @@ render_recovery:
   occurrences: 1
 ---
 <section class="archive-deck" data-deck>
-<h2>Rashad Miller's All-in Red</h2>
+<a id="rashad_millers_all-in_red"></a><h2>Rashad Miller's All-in Red</h2>
 <p class="archive-deck-subtitle">Pro Tour–Berlin, Extended</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

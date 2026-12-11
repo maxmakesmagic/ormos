@@ -49,6 +49,14 @@ sources:
   captured_at: '2014-02-17 01:26:50+00'
   capture_id: 383047
   wayback_url: https://web.archive.org/web/20140217012650id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/ct/244
+- document_id: czszrffx
+  url: http://magic.wizards.com/en/articles/archive/top-decks/going-big-and-going-home-2013-04-25
+  page_key: magic.wizards.com/en/articles/archive/top-decks/going-big-and-going-home-2013-04-25
+  lang: en
+  template: drupal
+  captured_at: '2017-08-11 13:22:40+00'
+  capture_id: 1207118
+  wayback_url: https://web.archive.org/web/20170811132240id_/http://magic.wizards.com/en/articles/archive/top-decks/going-big-and-going-home-2013-04-25
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 55nv3yxt
@@ -356,7 +364,7 @@ Tucking—putting an opponent's card into his or her library—is a strong way t
 So where do we end up? Between our first encounter and today's cross-section of Commander choices, there are far too many choices to put into one deck. While you should try things not included as well, this is the final list that I would put together, taking your thoughts into account.
 
 <section class="archive-deck" data-deck>
-<h2>The Community Varolz Deck</h2>
+<a id="the_community_varolz_deck"></a><h2>The Community Varolz Deck</h2>
 <p class="archive-deck-subtitle">Commander – Varolz, the Scar-Striped</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

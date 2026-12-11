@@ -50,6 +50,14 @@ sources:
   captured_at: '2017-08-16 05:28:51+00'
   capture_id: 686022
   wayback_url: https://web.archive.org/web/20170816052851id_/http://magic.wizards.com/en/articles/archive/feature/team-america-2011-03-03
+- document_id: 4va6sbk9
+  url: https://magic.wizards.com/en/news/feature/team-america-2011-03-03
+  page_key: magic.wizards.com/en/news/feature/team-america-2011-03-03
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 04:07:51+00'
+  capture_id: 192354
+  wayback_url: https://web.archive.org/web/20240518040751id_/https://magic.wizards.com/en/news/feature/team-america-2011-03-03
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 23z4psvr

@@ -50,6 +50,14 @@ sources:
   captured_at: '2016-09-20 17:45:14+00'
   capture_id: 642510
   wayback_url: https://web.archive.org/web/20160920174514id_/http://magic.wizards.com/en/articles/archive/feature/magic-origins-mechanics-article-2015-06-22
+- document_id: gpeq27ma
+  url: https://magic.wizards.com/en/news/feature/magic-origins-mechanics
+  page_key: magic.wizards.com/en/news/feature/magic-origins-mechanics
+  lang: en
+  template: contentful
+  captured_at: '2024-05-20 07:07:50+00'
+  capture_id: 187167
+  wayback_url: https://web.archive.org/web/20240520070750id_/https://magic.wizards.com/en/news/feature/magic-origins-mechanics
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 5e26n69s

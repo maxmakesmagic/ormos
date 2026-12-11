@@ -50,6 +50,14 @@ sources:
   captured_at: '2010-01-21 04:23:32+00'
   capture_id: 355257
   wayback_url: https://web.archive.org/web/20100121042332id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/302
+- document_id: mtj2cyj0
+  url: https://magic.wizards.com/en/articles/archive/arcana/inside-cage-2009-10-20
+  page_key: magic.wizards.com/en/articles/archive/arcana/inside-cage-2009-10-20
+  lang: en
+  template: drupal
+  captured_at: '2021-12-01 00:46:17+00'
+  capture_id: 171134
+  wayback_url: https://web.archive.org/web/20211201004617id_/https://magic.wizards.com/en/articles/archive/arcana/inside-cage-2009-10-20
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 1kp1a0sg

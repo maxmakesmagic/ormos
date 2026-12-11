@@ -50,6 +50,14 @@ sources:
   captured_at: '2007-02-23 20:48:37+00'
   capture_id: 1945904
   wayback_url: https://web.archive.org/web/20070223204837id_/http://www.wizards.com/default.asp?x=mtgcom/daily/bs56
+- document_id: p0744vrt
+  url: https://magic.wizards.com/en/articles/archive/feature/aether-checks-e3-contest-champ-2006-04-13
+  page_key: magic.wizards.com/en/articles/archive/feature/aether-checks-e3-contest-champ-2006-04-13
+  lang: en
+  template: drupal
+  captured_at: '2022-05-25 22:50:09+00'
+  capture_id: 601352
+  wayback_url: https://web.archive.org/web/20220525225009id_/https://magic.wizards.com/en/articles/archive/feature/aether-checks-e3-contest-champ-2006-04-13
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: gk1n4q4z
@@ -1031,7 +1039,7 @@ The [2006 **Magic** Invitational](/en/events/2006/mi06/2006-magic-invitational-v
 
 *Fun, Przemysław? Fun for whom?! Your deck is brutal! Here's the list:*
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="przemysaw_woowiec">
 <h2>Przemysław Wołowiec</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1125,7 +1133,7 @@ Overall, it was a rather diverse mix of decks. Here were the final standings:
 >  8th Place: tg\_chn, G/B/w Rock  
 >  8th Place: prolepsis9, Tooth and Nail
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="boros_deck_wins_nd_place_by_marcin_karolczak_extended">
 <h2>Boros Deck Wins 2nd Place by Marcin Karolczak (Extended)</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1192,7 +1200,7 @@ Marcin:
 > 
 > “Most of my mirror matches were won because I actually lost the roll, which made it easier knowing your opponent has the same plan. The sideboard is quite important, as shown in the second and third game with \_operator (another excellent Polish player). In other matches I had more luck than my opponents.”
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="stifle_tog_th_place_by_rungee_extended">
 <h2>Stifle Tog 4th Place by Rungee (Extended)</h2>
 <p class="archive-deck-subtitle">&quot;Stifle Tog&quot;</p>
 <div class="archive-deck-lists">
@@ -1260,7 +1268,7 @@ Dan Skinner (A.K.A. Rungee):
 > 
 > “I enjoy this deck a lot, and not only because I've done quite well with it. Every game is close, but this deck rewards tight play splendidly with long stretches of winning. There are many subtle decisions to make every turn, based on considerations of tempo, card advantage, life total, mana development, and Tog size. Overall I think this deck is a great choice for a wide-open Extended metagame.”
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="boros_deck_wins_th_place_by__operator__extended">
 <h2>Boros Deck Wins 4th Place by _operator_ (Extended)</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1358,7 +1366,7 @@ Thanks, Rachel!
 
 Yes, Kobolds are back, of a sort, in Standard [Vanguard](/en/articles/faq/2005/04-28-magic-online-vanguard) with the advent of the Nekrataal avatar. [Last week](/en/articles/intotheaether/2006/04-06-visions-release-events) I proposed a weenie beatdown approach, but a few people on the forums, in emails and through PMs mentioned to me Nekrataal could get much more broken than that through one specific card: Glimpse of Nature! Here's the “combo” kill version of the Kobolds deck:
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="kobolds_attack_standard_vanguard">
 <h2>Kobolds Attack! (Standard Vanguard)</h2>
 <p class="archive-deck-subtitle">Avatar - Nekrataal</p>
 <div class="archive-deck-lists">

@@ -58,6 +58,14 @@ sources:
   captured_at: '2007-10-23 00:40:22+00'
   capture_id: 1960067
   wayback_url: https://web.archive.org/web/20071023004022id_/http://wizards.com/default.asp?x=mtgcom/daily/mf149
+- document_id: s5m1f6ws
+  url: https://magic.wizards.com/en/articles/archive/feature/all-you-can-do-aim-2007-06-07
+  page_key: magic.wizards.com/en/articles/archive/feature/all-you-can-do-aim-2007-06-07
+  lang: en
+  template: drupal
+  captured_at: '2021-12-07 15:29:36+00'
+  capture_id: 603769
+  wayback_url: https://web.archive.org/web/20211207152936id_/https://magic.wizards.com/en/articles/archive/feature/all-you-can-do-aim-2007-06-07
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: 0h0spbsh
@@ -1116,7 +1124,7 @@ While a great many decks will appear on Saturday, I predict that the following f
 ### Dragonstorm
 
 <section class="archive-deck" data-deck>
-<h2>Makahito Mihara's Dragonstorm</h2>
+<a id="makahito_miharas_dragonstorm"></a><h2>Makahito Mihara's Dragonstorm</h2>
 <p class="archive-deck-subtitle">2006 Worlds – Top 8</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1201,7 +1209,7 @@ Dragonstorm is not the only Storm deck in the metagame. Frank Karsten recently m
 ### Gruul
 
 <section class="archive-deck" data-deck>
-<h2>Peter Akeley's Gruul</h2>
+<a id="peter_akeleys_gruul"></a><h2>Peter Akeley's Gruul</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -1280,7 +1288,7 @@ While all the decks fall under a greater Gruul naming umbrella, you will undoubt
   
 
 <section class="archive-deck" data-deck>
-<h2>Benjamin Peebles-Mundy's Red-Green Aggro</h2>
+<a id="benjamin_peebles-mundys_red-green_aggro"></a><h2>Benjamin Peebles-Mundy's Red-Green Aggro</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -1342,7 +1350,7 @@ Pat Sullivan has put together quite the little Gruul package that seems to be ga
 ### Dralnu
 
 <section class="archive-deck" data-deck>
-<h2>islands's Dralnu du Louvre</h2>
+<a id="islandss_dralnu_du_louvre"></a><h2>islands's Dralnu du Louvre</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -1431,7 +1439,7 @@ While it doesn't have the same level of strategic customization as Gruul, two Dr
 ### Dredge
 
 <section class="archive-deck" data-deck>
-<h2>Hiroki Ootsuka's Dredge</h2>
+<a id="hiroki_ootsukas_dredge"></a><h2>Hiroki Ootsuka's Dredge</h2>
 <p class="archive-deck-subtitle">Quarterfinalist - 2007 Japan Regional Championship</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

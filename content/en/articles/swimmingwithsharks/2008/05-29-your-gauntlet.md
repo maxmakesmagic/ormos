@@ -66,6 +66,14 @@ sources:
   captured_at: '2008-06-01 05:02:59+00'
   capture_id: 1960916
   wayback_url: https://web.archive.org/web/20080601050259id_/http://www.wizards.com/default.asp?x=mtgcom/daily/mf200,0
+- document_id: hzymjffw
+  url: https://magic.wizards.com/en/articles/archive/your-gauntlet-2008-05-29
+  page_key: magic.wizards.com/en/articles/archive/your-gauntlet-2008-05-29
+  lang: en
+  template: drupal
+  captured_at: '2021-11-27 11:58:43+00'
+  capture_id: 1244834
+  wayback_url: https://web.archive.org/web/20211127115843id_/https://magic.wizards.com/en/articles/archive/your-gauntlet-2008-05-29
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: sfq832aw
@@ -1162,7 +1170,7 @@ Faeries was the most popular deck of the tournament—more than 1 in 4 players w
 We might as well start at the top of the tournament. Despite a heavy bias towards Faeries in both the online media and the minds of many players going into Pro Tour–Hollywood, it was a different *Lorwyn* tribe that not only claimed twice as many spots in the Top 8, but won the tournament entirely.
 
 <section class="archive-deck" data-deck>
-<h2>Charles Gindy</h2>
+<a id="charles_gindy"></a><h2>Charles Gindy</h2>
 <p class="archive-deck-subtitle">Pro Tour-Hollywood Top 8</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1241,7 +1249,7 @@ This deck suffers essentially no collateral damage from Cloudthresher, but it ca
 Gain 7 life, go get Kitchen Finks? Neither one of those is Elves-stamped, but they put quite a footprint on a Red Deck's face.
 
 <section class="archive-deck" data-deck>
-<h2>Shuhei Nakamura</h2>
+<a id="shuhei_nakamura"></a><h2>Shuhei Nakamura</h2>
 <p class="archive-deck-subtitle">Pro Tour-Hollywood Top 8</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1314,7 +1322,7 @@ If I were interested in Elves, I would test both of these decks and figure out f
 ### Merfolk
 
 <section class="archive-deck" data-deck>
-<h2>Jan Ruess</h2>
+<a id="jan_ruess"></a><h2>Jan Ruess</h2>
 <p class="archive-deck-subtitle">Pro Tour-Hollywood Top 8</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1380,7 +1388,7 @@ Merfolk may be coming into their own in Standard. Jon Finkel himself chose Merfo
 ### Reveillark
 
 <section class="archive-deck" data-deck>
-<h2>Makihito Mihara</h2>
+<a id="makihito_mihara"></a><h2>Makihito Mihara</h2>
 <p class="archive-deck-subtitle">Pro Tour-Hollywood Top 8</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1445,7 +1453,7 @@ Merfolk may be coming into their own in Standard. Jon Finkel himself chose Merfo
 
 
 <section class="archive-deck" data-deck>
-<h2>Yong Han Choo</h2>
+<a id="yong_han_choo"></a><h2>Yong Han Choo</h2>
 <p class="archive-deck-subtitle">Pro Tour-Hollywood Top 8</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1529,7 +1537,7 @@ Assuming you have Greater Gargadon suspended, and Body Double and, say, Venser, 
 Paulo Vitor Damo da Rosa is no stranger to Constructed Top 8 performances; this time he came with the pre-tournament consensus "best deck" in Faeries.
 
 <section class="archive-deck" data-deck>
-<h2>Paulo Vitor Damo da Rosa</h2>
+<a id="paulo_vitor_damo_da_rosa"></a><h2>Paulo Vitor Damo da Rosa</h2>
 <p class="archive-deck-subtitle">Pro Tour-Hollywood Top 8</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1597,7 +1605,7 @@ From a preparation perspective, I would assume that most Faeries decks will appr
 ### Red-Green Mana Ramp
 
 <section class="archive-deck" data-deck>
-<h2>Marijn Lybaert</h2>
+<a id="marijn_lybaert"></a><h2>Marijn Lybaert</h2>
 <p class="archive-deck-subtitle">Pro Tour-Hollywood Top 8</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1676,7 +1684,7 @@ As always, the Red-Green Ramp deck gets to play many of the best cards in the fo
 ### Doran
 
 <section class="archive-deck" data-deck>
-<h2>Nico Bohny</h2>
+<a id="nico_bohny"></a><h2>Nico Bohny</h2>
 <p class="archive-deck-subtitle">Pro Tour-Hollywood Top 8</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1748,7 +1756,7 @@ Doran, the Siege Tower itself has many important interactions. Besides being ess
 ### Honorable Mention: Quick 'n Toast
 
 <section class="archive-deck" data-deck>
-<h2>Guillaume Wafo-Tapa</h2>
+<a id="guillaume_wafo-tapa"></a><h2>Guillaume Wafo-Tapa</h2>
 <p class="archive-deck-subtitle">Pro Tour-Hollywood 2008</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

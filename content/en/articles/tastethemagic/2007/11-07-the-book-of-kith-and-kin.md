@@ -50,6 +50,22 @@ sources:
   captured_at: '2008-01-09 01:38:39+00'
   capture_id: 1261333
   wayback_url: https://web.archive.org/web/20080109013839id_/http://www.wizards.com/default.asp?x=mtgcom/daily/db9&=RSS-MTGCOM
+- document_id: 8vntd777
+  url: https://www.wizards.com/magic/magazine/Article.aspx?x=mtgcom/daily/db9
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtgcom/daily/db9
+  lang: en
+  template: aspx
+  captured_at: '2013-07-07 12:22:53+00'
+  capture_id: 788265
+  wayback_url: https://web.archive.org/web/20130707122253id_/https://www.wizards.com/magic/magazine/Article.aspx?x=mtgcom/daily/db9
+- document_id: 8vntd777
+  url: http://www.wizards.com/default.asp?x=mtgcom/daily/db9
+  page_key: wizards.com/default.asp?x=mtgcom/daily/db9
+  lang: en
+  template: classic_asp
+  captured_at: '2008-05-08 19:58:08+00'
+  capture_id: 1949161
+  wayback_url: https://web.archive.org/web/20080508195808id_/http://www.wizards.com/default.asp?x=mtgcom/daily/db9
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: q47eh4s4

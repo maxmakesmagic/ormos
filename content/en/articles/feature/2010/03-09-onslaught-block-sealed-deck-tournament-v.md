@@ -50,6 +50,14 @@ sources:
   captured_at: '2022-05-22 05:39:31+00'
   capture_id: 651329
   wayback_url: https://web.archive.org/web/20220522053931id_/https://magic.wizards.com/en/articles/archive/feature/onslaught-block-sealed-deck-tournament-v-2010-03-09
+- document_id: ajf737r9
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/030910f
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/other/030910f
+  lang: en
+  template: aspx
+  captured_at: '2010-03-26 00:27:40+00'
+  capture_id: 659805
+  wayback_url: https://web.archive.org/web/20100326002740id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/030910f
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: e0cjrp4x

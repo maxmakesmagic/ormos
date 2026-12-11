@@ -50,6 +50,14 @@ sources:
   captured_at: '2007-05-19 02:39:02+00'
   capture_id: 1930991
   wayback_url: https://web.archive.org/web/20070519023902id_/http://www.wizards.com/default.asp?x=mtgcom/daily/as48
+- document_id: xcxapxw1
+  url: https://magic.wizards.com/en/articles/archive/feature/heartbeat-spring-2005-01-05
+  page_key: magic.wizards.com/en/articles/archive/feature/heartbeat-spring-2005-01-05
+  lang: en
+  template: drupal
+  captured_at: '2022-07-05 18:16:29+00'
+  capture_id: 633812
+  wayback_url: https://web.archive.org/web/20220705181629id_/https://magic.wizards.com/en/articles/archive/feature/heartbeat-spring-2005-01-05
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: k7tp0gj3
@@ -462,7 +470,7 @@ One Standard legal variant you could use would be Call of the Wild. While oftent
 All this talk of Jungle Book makes me nostalgic for the good old days when I used to play with Call of the Wild/Mana Flare. Let's revisit this fun archetype!
 
 <section class="archive-deck" data-deck>
-<h2>Jungle Book</h2>
+<a id="jungle_book"></a><h2>Jungle Book</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>

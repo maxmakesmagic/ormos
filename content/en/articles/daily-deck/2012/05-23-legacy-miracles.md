@@ -49,6 +49,14 @@ sources:
   captured_at: '2014-02-17 10:32:35+00'
   capture_id: 393540
   wayback_url: https://web.archive.org/web/20140217103235id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/978
+- document_id: 3eygr16e
+  url: https://magic.wizards.com/en/articles/archive/feature/legacy-miracles-2012-05-23
+  page_key: magic.wizards.com/en/articles/archive/feature/legacy-miracles-2012-05-23
+  lang: en
+  template: drupal
+  captured_at: '2021-10-18 18:36:07+00'
+  capture_id: 640380
+  wayback_url: https://web.archive.org/web/20211018183607id_/https://magic.wizards.com/en/articles/archive/feature/legacy-miracles-2012-05-23
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: zvtbtews
@@ -103,7 +111,7 @@ Or an Entreat the Angels! By using miracles alongside Brainstorm, Ponder, Jace, 
 With a Counterbalance sideboard to fight storm and cheap beatdown decks, this deck tries to keep all of its bases covered. If you're looking for an update of a classic Legacy deck, this might be just what you're looking for!
 
 <section class="archive-deck" data-deck>
-<h2>Shawn French's Blue-White Miracles</h2>
+<a id="shawn_frenchs_blue-white_miracles"></a><h2>Shawn French's Blue-White Miracles</h2>
 <p class="archive-deck-subtitle">Legacy – Top 8, StarCityGames.com Open Series Orlando</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

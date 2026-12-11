@@ -66,6 +66,14 @@ sources:
   captured_at: '2005-02-15 05:17:39+00'
   capture_id: 1972171
   wayback_url: https://web.archive.org/web/20050215051739id_/http://www.wizards.com/default.asp?x=mtgcom/daily/mr149,,pt
+- document_id: n08e264d
+  url: https://magic.wizards.com/en/news/making-magic/un-starts-now-2004-11-08
+  page_key: magic.wizards.com/en/news/making-magic/un-starts-now-2004-11-08
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 04:22:51+00'
+  capture_id: 233537
+  wayback_url: https://web.archive.org/web/20240518042251id_/https://magic.wizards.com/en/news/making-magic/un-starts-now-2004-11-08
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: kkg4md56
@@ -83,6 +91,7 @@ render_recovery:
   labels:
   - Show me the card
   occurrences: 1
+display_title: The <i>Un</i> Starts Now
 ---
 Welcome to the first *Unhinged* Preview Week! That felt good. Let's try that again. Welcome to the first *Unhinged* Preview Week! Still feels awesome. Man, I could probably entertain myself doing this for most of the column, but I think I've used up my allotment of weird columns for the year, so let's get to what everyone wants to hear - the story of the design of *Unhinged*. Oh yes, and I'll preview a card. (And not just any card. One of the most controversial cards of the set.)
 

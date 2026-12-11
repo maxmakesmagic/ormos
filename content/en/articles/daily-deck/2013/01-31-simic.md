@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-06-05 09:36:40+00'
   capture_id: 384964
   wayback_url: https://web.archive.org/web/20130605093640id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1159
+- document_id: 8b6y1t94
+  url: https://magic.wizards.com/en/articles/archive/feature/simic-2013-01-31
+  page_key: magic.wizards.com/en/articles/archive/feature/simic-2013-01-31
+  lang: en
+  template: drupal
+  captured_at: '2022-08-19 14:43:36+00'
+  capture_id: 670197
+  wayback_url: https://web.archive.org/web/20220819144336id_/https://magic.wizards.com/en/articles/archive/feature/simic-2013-01-31
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 1nq5tqey
@@ -104,7 +112,7 @@ This deck is mostly built to exploit Master Biomancer. My early creatures make m
   
 
 <section class="archive-deck" data-deck>
-<h2>Biomastery</h2>
+<a id="biomastery"></a><h2>Biomastery</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

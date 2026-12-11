@@ -59,6 +59,14 @@ sources:
   captured_at: '2014-02-09 19:39:35+00'
   capture_id: 386752
   wayback_url: https://web.archive.org/web/20140209193935id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1360
+- document_id: 3fnxb4y5
+  url: https://magic.wizards.com/en/articles/archive/feature/young-electromancer-2013-11-08
+  page_key: magic.wizards.com/en/articles/archive/feature/young-electromancer-2013-11-08
+  lang: en
+  template: drupal
+  captured_at: '2022-08-13 01:19:33+00'
+  capture_id: 696048
+  wayback_url: https://web.archive.org/web/20220813011933id_/https://magic.wizards.com/en/articles/archive/feature/young-electromancer-2013-11-08
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: fvjr61cw

@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-07-02 10:29:01+00'
   capture_id: 385381
   wayback_url: https://web.archive.org/web/20130702102901id_/https://www.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/deck/1206
+- document_id: 39tp2619
+  url: https://magic.wizards.com/en/articles/archive/feature/ireland-2013-04-08
+  page_key: magic.wizards.com/en/articles/archive/feature/ireland-2013-04-08
+  lang: en
+  template: drupal
+  captured_at: '2022-05-23 19:12:59+00'
+  capture_id: 636430
+  wayback_url: https://web.archive.org/web/20220523191259id_/https://magic.wizards.com/en/articles/archive/feature/ireland-2013-04-08
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 83xbxc57
@@ -110,7 +118,7 @@ Overall, this is a great choice in a control-heavy field, but it also has excell
 And if you're interested in joining David Tuite at the World **Magic** Cup this year in Amsterdam, look up your country's next WMCQ on April 20–21 [here](https://web.archive.org/web/20130626034244/https://www.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/worldmagiccup/qualifierlist).
 
 <section class="archive-deck" data-deck>
-<h2>David Tuite's Esper Control</h2>
+<a id="david_tuites_esper_control"></a><h2>David Tuite's Esper Control</h2>
 <p class="archive-deck-subtitle">Standard – Winner, Irish WMCQ, Dublin</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

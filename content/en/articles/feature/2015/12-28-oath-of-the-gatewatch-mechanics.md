@@ -50,6 +50,14 @@ sources:
   captured_at: '2022-09-08 04:10:10+00'
   capture_id: 651060
   wayback_url: https://web.archive.org/web/20220908041010id_/https://magic.wizards.com/en/articles/archive/feature/oath-gatewatch-mechanics-2015-12-28
+- document_id: b9qxxkkr
+  url: https://magic.wizards.com/en/news/feature/oath-gatewatch-mechanics-2015-12-28
+  page_key: magic.wizards.com/en/news/feature/oath-gatewatch-mechanics-2015-12-28
+  lang: en
+  template: contentful
+  captured_at: '2024-05-21 00:29:34+00'
+  capture_id: 188351
+  wayback_url: https://web.archive.org/web/20240521002934id_/https://magic.wizards.com/en/news/feature/oath-gatewatch-mechanics-2015-12-28
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 4b6vr7zz

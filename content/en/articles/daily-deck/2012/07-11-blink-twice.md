@@ -49,6 +49,14 @@ sources:
   captured_at: '2012-12-20 01:53:44+00'
   capture_id: 383651
   wayback_url: https://web.archive.org/web/20121220015344id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1013
+- document_id: vyb8gh19
+  url: https://magic.wizards.com/en/articles/archive/feature/blink-twice-2012-07-11
+  page_key: magic.wizards.com/en/articles/archive/feature/blink-twice-2012-07-11
+  lang: en
+  template: drupal
+  captured_at: '2021-10-25 17:42:57+00'
+  capture_id: 610092
+  wayback_url: https://web.archive.org/web/20211025174257id_/https://magic.wizards.com/en/articles/archive/feature/blink-twice-2012-07-11
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 4d3n0v76
@@ -104,7 +112,7 @@ This list might not have as much of an emphasis on the blinking action as you wo
 
 Not a believer? Well, there is only one way to prove the power level of this deck and that is to play. So sleeve up and enjoy this at your local Friday Night **Magic**, or go digital with **Magic Online**. Just be sure to take it easy on all of those aggro decks!
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="llowles_venser_control">
 <h2>Llowle's Venser Control</h2>
 <p class="archive-deck-subtitle">Standard – Magic Online Standard Premier, 6/22</p>
 <div class="archive-deck-lists">

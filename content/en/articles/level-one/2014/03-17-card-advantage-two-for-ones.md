@@ -67,6 +67,30 @@ sources:
   captured_at: '2014-11-19 18:22:35+00'
   capture_id: 240577
   wayback_url: https://web.archive.org/web/20141119182235id_/http://magic.wizards.com/en/articles/archive/card-advantage-two-ones-2014-03-17
+- document_id: kc8zcjd5
+  url: https://magic.wizards.com/en/news/making-magic/card-advantage-two-ones-2014-03-17
+  page_key: magic.wizards.com/en/news/making-magic/card-advantage-two-ones-2014-03-17
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 03:37:28+00'
+  capture_id: 212841
+  wayback_url: https://web.archive.org/web/20240518033728id_/https://magic.wizards.com/en/news/making-magic/card-advantage-two-ones-2014-03-17
+- document_id: ny9gr3ax
+  url: https://magic.wizards.com/en/articles/archive/making-magic/card-advantage%E2%80%94two-ones-2014-03-17
+  page_key: magic.wizards.com/en/articles/archive/making-magic/card-advantage%E2%80%94two-ones-2014-03-17
+  lang: en
+  template: drupal
+  captured_at: '2021-05-03 07:53:05+00'
+  capture_id: 870058
+  wayback_url: https://web.archive.org/web/20210503075305id_/https://magic.wizards.com/en/articles/archive/making-magic/card-advantage%E2%80%94two-ones-2014-03-17
+- document_id: ny9gr3ax
+  url: https://magic.wizards.com/en/articles/archive/daily-deck/card-advantage-two-ones-2014-03-14
+  page_key: magic.wizards.com/en/articles/archive/daily-deck/card-advantage-two-ones-2014-03-14
+  lang: en
+  template: drupal
+  captured_at: '2021-05-02 10:14:14+00'
+  capture_id: 274055
+  wayback_url: https://web.archive.org/web/20210502101414id_/https://magic.wizards.com/en/articles/archive/daily-deck/card-advantage-two-ones-2014-03-14
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: 9jfmad1s
@@ -187,7 +211,7 @@ Two-for-ones like these can make for very exciting cards to play. Often, they ar
 If a format is slow enough, you will sometimes see players specializing in playing many two-for-ones for just this reason. Shota Yasooka's Æther Vial deck from last year's Players Championship is a great example of a dedicated two-for-one strategy: 
 
 <section class="archive-deck" data-deck>
-<h2>Shouta Yasooka</h2>
+<a id="shouta_yasooka"></a><h2>Shouta Yasooka</h2>
 <p class="archive-deck-subtitle">2012 Players Championship Top 4, Modern</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

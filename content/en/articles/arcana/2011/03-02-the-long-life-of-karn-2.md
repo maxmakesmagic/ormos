@@ -50,6 +50,14 @@ sources:
   captured_at: '2011-09-15 19:49:23+00'
   capture_id: 3723693
   wayback_url: https://web.archive.org/web/20110915194923id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/658&print=true
+- document_id: geyfye16
+  url: http://magic.wizards.com/en/articles/archive/arcana/long-life-karn-2011-03-02-0
+  page_key: magic.wizards.com/en/articles/archive/arcana/long-life-karn-2011-03-02-0
+  lang: en
+  template: drupal
+  captured_at: '2017-08-21 23:18:23+00'
+  capture_id: 173513
+  wayback_url: https://web.archive.org/web/20170821231823id_/http://magic.wizards.com/en/articles/archive/arcana/long-life-karn-2011-03-02-0
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: pkbp3bxa

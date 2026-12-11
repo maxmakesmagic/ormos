@@ -58,6 +58,14 @@ sources:
   captured_at: '2005-04-15 09:29:56+00'
   capture_id: 1936560
   wayback_url: https://web.archive.org/web/20050415092956id_/http://www.wizards.com/default.asp?x=mtgcom/daily/bb42,,ja
+- document_id: dw0xy9xc
+  url: http://magic.wizards.com/en/articles/archive/feature/lost-fog-2002-10-16
+  page_key: magic.wizards.com/en/articles/archive/feature/lost-fog-2002-10-16
+  lang: en
+  template: drupal
+  captured_at: '2017-08-21 07:58:15+00'
+  capture_id: 641046
+  wayback_url: https://web.archive.org/web/20170821075815id_/http://magic.wizards.com/en/articles/archive/feature/lost-fog-2002-10-16
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: 7xfv8bna
@@ -838,7 +846,7 @@ Notably missing above are any green cards. Fog didn’t hit its green stride unt
 
 Spike Weaver itself proved especially strong in the Oath of Druids deck. Both Chris Benafel and Justin Gary piloted such decks to top four finishes at the [Nice Masters tournament](/en/articles/event-coverage/2002/05-04-pro-tour-nice-masters-coverage) this past May.
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="oath_of_druids_-_finalist_-_nice_masters_event">
 <h2>Oath of Druids - Finalist - Nice Masters event</h2>
 <p class="archive-deck-subtitle">Justin Gary - Extended</p>
 <div class="archive-deck-lists">
@@ -901,7 +909,7 @@ Spike Weaver itself proved especially strong in the Oath of Druids deck. Both Ch
 
 Two other green Fog variants of note are Tangle and Moment's Peace. When the Fires of Yavimaya deck ruled the tournament scene, Tangle stepped up as a way to win the mirror match. Your opponent would swing with their team, and you would Tangle said creatures, keeping them helpless for a full two turns. This made Tangle the first tournament-worthy Fog card which was neither a permanent nor reusable. Moment's Peace saw extensive play during Odyssey Block constructed season, as it could be fetched using Quiet Speculation.
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="wake_-_top__-_grand_prix_hamburg">
 <h2>Wake - Top 16 - Grand Prix Hamburg</h2>
 <p class="archive-deck-subtitle">Jan Doise - Odyssey Block Constructed</p>
 <div class="archive-deck-lists">

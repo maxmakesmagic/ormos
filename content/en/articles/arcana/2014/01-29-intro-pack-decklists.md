@@ -50,6 +50,14 @@ sources:
   captured_at: '2021-05-03 04:44:18+00'
   capture_id: 171251
   wayback_url: https://web.archive.org/web/20210503044418id_/https://magic.wizards.com/en/articles/archive/arcana/intro-pack-decklists-2014-01-29
+- document_id: x52aahn5
+  url: https://magic.wizards.com/en/articles/archive/daily-deck/born-gods-intro-pack-decklists-2014-01-28
+  page_key: magic.wizards.com/en/articles/archive/daily-deck/born-gods-intro-pack-decklists-2014-01-28
+  lang: en
+  template: drupal
+  captured_at: '2022-06-26 20:02:53+00'
+  capture_id: 273912
+  wayback_url: https://web.archive.org/web/20220626200253id_/https://magic.wizards.com/en/articles/archive/daily-deck/born-gods-intro-pack-decklists-2014-01-28
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: qje7ejny

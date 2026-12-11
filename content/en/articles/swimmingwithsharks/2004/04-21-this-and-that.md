@@ -50,6 +50,14 @@ sources:
   captured_at: '2005-04-04 05:30:28+00'
   capture_id: 1939271
   wayback_url: https://web.archive.org/web/20050404053028id_/http://www.wizards.com/default.asp?x=mtgcom/daily/bd120
+- document_id: r3pmvgpp
+  url: https://magic.wizards.com/en/articles/archive/learning-curve/and-2004-04-21
+  page_key: magic.wizards.com/en/articles/archive/learning-curve/and-2004-04-21
+  lang: en
+  template: drupal
+  captured_at: '2022-09-26 03:42:11+00'
+  capture_id: 738098
+  wayback_url: https://web.archive.org/web/20220926034211id_/https://magic.wizards.com/en/articles/archive/learning-curve/and-2004-04-21
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: yvdykhhe
@@ -333,7 +341,7 @@ Eventually the tournaments fell by wayside for a variety of reasons and nothing 
 The name Josh Meckes keeps popping up with a variety of blue-white builds. I know from the correspondence from a number of my readers that Proteus Belcher decks are a popular choice among the **magicthegathering.com** community. Josh recently made the semi-finals of a Neutral Ground event with the following build that you might want to add to your Regionals testing. 
 
 <section class="archive-deck" data-deck>
-<h2>Proteus Belcher</h2>
+<a id="proteus_belcher"></a><h2>Proteus Belcher</h2>
 <p class="archive-deck-subtitle">Josh Meckes - Semi-Finalist - Neutral Ground Standard tournament</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

@@ -66,6 +66,14 @@ sources:
   captured_at: '2013-09-21 21:26:51+00'
   capture_id: 580991
   wayback_url: https://web.archive.org/web/20130921212651id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/159b
+- document_id: 0gak8gtf
+  url: https://magic.wizards.com/en/articles/archive/feature/introducing-planeswalker-points-2011-09-06
+  page_key: magic.wizards.com/en/articles/archive/feature/introducing-planeswalker-points-2011-09-06
+  lang: en
+  template: drupal
+  captured_at: '2022-07-07 18:06:22+00'
+  capture_id: 636392
+  wayback_url: https://web.archive.org/web/20220707180622id_/https://magic.wizards.com/en/articles/archive/feature/introducing-planeswalker-points-2011-09-06
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 9dzwm587

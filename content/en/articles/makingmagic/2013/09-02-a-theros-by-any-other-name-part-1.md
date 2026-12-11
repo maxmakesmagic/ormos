@@ -74,6 +74,14 @@ sources:
   captured_at: '2022-05-23 16:09:51+00'
   capture_id: 927817
   wayback_url: https://web.archive.org/web/20220523160951id_/https://magic.wizards.com/en/articles/archive/making-magic/theros-any-other-name-part-1-2013-09-02
+- document_id: cg8gmeck
+  url: https://magic.wizards.com/en/news/making-magic/theros-any-other-name-part-1-2013-09-02
+  page_key: magic.wizards.com/en/news/making-magic/theros-any-other-name-part-1-2013-09-02
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 04:07:47+00'
+  capture_id: 230945
+  wayback_url: https://web.archive.org/web/20240518040747id_/https://magic.wizards.com/en/news/making-magic/theros-any-other-name-part-1-2013-09-02
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 9309jqnq
@@ -88,6 +96,7 @@ render_recovery:
   element: img
   reason: The preview omitted the image because it had no usable source address.
   occurrences: 1
+display_title: A <i>Theros</i> By Any Other Name, Part 1
 ---
 Welcome to the first *Theros* Preview Week! I finally get to talk about the design of *Theros*. I was very proud when I handed off this set sixteen months ago and the fact that I've had to wait so long to be able to talk about it with all of you has been torture. Gladly, today is the day where I get to share with you the origin story of one of my favorite sets I've ever designed. And don't worry, I have a saucy preview card to show off as well. 
 
@@ -271,3 +280,17 @@ With that out of the way, let's meet Heliod.
 I'm sure you have a lot of questions about how we ended up making the gods as we did. Luckily for you, you can join me next week when, I talk about that in part two, along with how we captured the feeling of the heroes and the monsters. 
 
 Until then, may the gods be on your side... of the battlefield.
+
+### Drive to Work #49—*Scars of Mirrodin*, Part 2
+
+Last week, I began talking about the design of*Scars of Mirrodin*. Today is part two of this series.
+
+  
+
+*   [**Episode 49**](https://media.ormos.uk/b8/ca/b8ca81397e0d25d4e0f9b0c2061288152cd8e0252947845b65ea3a4e579151b5.mp3) : *Scars of Mirrodin, Part 2*
+*   [**Episode 48**](https://media.ormos.uk/6e/f9/6ef96a1c1f56b7f4a0c6a5ce8e9e481009dec2a170087c1786d0fc3337a99a83.mp3) : *Scars of Mirrodin, Part 1* (12.5 MB)
+*   [**Episode 47**](https://media.ormos.uk/12/3c/123ce100054df964a6fec1abea190dce4cf7654ab4a5058c04715e37b156b727.mp3) : *Lessons Learned, Part 4* (17.7 MB)
+*   [**Episode 46**](https://media.ormos.uk/88/bd/88bd03a64df15c12ccff840d42e587bc6770e25280aa671534e417db015b7eca.mp3) : *Instants and Sorceries* (12.9 MB)
+*   [**Episode 45**](https://media.ormos.uk/30/3c/303c8a5c7e958112066dcb3b11de04dce2ba31d1aecdd82654b2234ba2dcdc75.mp3) : *Meet My Dad* (10.0 MB)  
+
+*   [**Complete Drive To Work Podcast Archive**](/en/articles/makingmagic/undated/drive-to-work-podcast-archive)

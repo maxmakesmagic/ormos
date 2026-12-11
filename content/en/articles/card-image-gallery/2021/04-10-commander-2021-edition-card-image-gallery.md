@@ -49,6 +49,22 @@ sources:
   captured_at: '2024-05-18 02:05:31+00'
   capture_id: 157013
   wayback_url: https://web.archive.org/web/20240518020531id_/https://magic.wizards.com/en/news/card-image-gallery/commander-2021-edition-card-image-gallery
+- document_id: 02mqe372
+  url: https://magic.wizards.com/en/articles/archive/card-image-gallery/commander-2021-edition
+  page_key: magic.wizards.com/en/articles/archive/card-image-gallery/commander-2021-edition
+  lang: en
+  template: drupal
+  captured_at: '2022-05-24 03:51:26+00'
+  capture_id: 241759
+  wayback_url: https://web.archive.org/web/20220524035126id_/https://magic.wizards.com/en/articles/archive/card-image-gallery/commander-2021-edition
+- document_id: 02mqe372
+  url: https://magic.wizards.com//en/articles/archive/card-image-gallery/commander-2021-edition
+  page_key: magic.wizards.com//en/articles/archive/card-image-gallery/commander-2021-edition
+  lang: en
+  template: drupal
+  captured_at: '2021-04-03 09:35:17+00'
+  capture_id: 241748
+  wayback_url: https://web.archive.org/web/20210403093517id_/https://magic.wizards.com//en/articles/archive/card-image-gallery/commander-2021-edition
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 1f9s771t

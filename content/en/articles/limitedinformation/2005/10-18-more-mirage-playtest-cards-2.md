@@ -58,6 +58,14 @@ sources:
   captured_at: '2008-05-13 13:04:24+00'
   capture_id: 2001865
   wayback_url: https://web.archive.org/web/20080513130424id_/http://www.wizards.com/default.asp?x=mtgcom/daily/sw88
+- document_id: s9f336mt
+  url: https://magic.wizards.com/en/articles/archive/limited-information/more-mirage-playtest-cards-2005-10-18
+  page_key: magic.wizards.com/en/articles/archive/limited-information/more-mirage-playtest-cards-2005-10-18
+  lang: en
+  template: drupal
+  captured_at: '2022-01-21 06:08:36+00'
+  capture_id: 750302
+  wayback_url: https://web.archive.org/web/20220121060836id_/https://magic.wizards.com/en/articles/archive/limited-information/more-mirage-playtest-cards-2005-10-18
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: zre42yyv

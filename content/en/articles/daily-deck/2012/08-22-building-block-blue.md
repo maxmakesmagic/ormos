@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-05-21 07:08:29+00'
   capture_id: 383921
   wayback_url: https://web.archive.org/web/20130521070829id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1043
+- document_id: 17q16h5j
+  url: https://magic.wizards.com/en/articles/archive/feature/building-block-blue-2012-08-22
+  page_key: magic.wizards.com/en/articles/archive/feature/building-block-blue-2012-08-22
+  lang: en
+  template: drupal
+  captured_at: '2022-07-04 15:24:34+00'
+  capture_id: 611534
+  wayback_url: https://web.archive.org/web/20220704152434id_/https://magic.wizards.com/en/articles/archive/feature/building-block-blue-2012-08-22
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: y1jxxd2m
@@ -96,7 +104,7 @@ Segue (quite poorly) to Grand Architect. This has been one of my favorite cards 
 
 Talrand, Sky Summoner has made appearances in Delver quite often by this point, but when it gets combined with Grand Architect, those 2/2 Drakes become a little bit scarier. While ziguyan's list does not have much synergy with artifacts, it does have a trio of Equipment main and another trio in the sideboard that all get cheaper with an active Architect, not to mention Phyrexian Metamorph and Inkmoth Nexus as additional synergy cards. This has enough of the elements of Delver to be competitive, but enough quirky components that it also feels unique, which is a great place to be! So give the deck a whirl—Grand Architect doesn't have long before he heads to the Modern card pool, after all!
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="ziguyans_architect_aggro">
 <h2>Ziguyan's Architect Aggro</h2>
 <p class="archive-deck-subtitle">Standard – Magic Online PTQ, August 12</p>
 <div class="archive-deck-lists">

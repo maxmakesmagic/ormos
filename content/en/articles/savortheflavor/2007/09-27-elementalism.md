@@ -58,6 +58,14 @@ sources:
   captured_at: '2008-06-03 14:35:03+00'
   capture_id: 1948550
   wayback_url: https://web.archive.org/web/20080603143503id_/http://www.wizards.com/default.asp?x=mtgcom/daily/db3,,en
+- document_id: z5nm9479
+  url: https://magic.wizards.com/en/articles/archive/feature/elementalism-2007-09-27
+  page_key: magic.wizards.com/en/articles/archive/feature/elementalism-2007-09-27
+  lang: en
+  template: drupal
+  captured_at: '2022-06-30 14:38:43+00'
+  capture_id: 622719
+  wayback_url: https://web.archive.org/web/20220630143843id_/https://magic.wizards.com/en/articles/archive/feature/elementalism-2007-09-27
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 6tknjspk

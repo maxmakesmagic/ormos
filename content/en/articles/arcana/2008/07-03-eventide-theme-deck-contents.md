@@ -60,6 +60,14 @@ sources:
   captured_at: '2011-01-01 01:04:52+00'
   capture_id: 749492
   wayback_url: https://web.archive.org/web/20110101010452id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/1625
+- document_id: bcqjc2pc
+  url: http://magic.wizards.com/en/articles/archive/feature/eventide-theme-deck-contents-2008-07-03
+  page_key: magic.wizards.com/en/articles/archive/feature/eventide-theme-deck-contents-2008-07-03
+  lang: en
+  template: drupal
+  captured_at: '2017-07-16 07:27:11+00'
+  capture_id: 625074
+  wayback_url: https://web.archive.org/web/20170716072711id_/http://magic.wizards.com/en/articles/archive/feature/eventide-theme-deck-contents-2008-07-03
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: 7wvr1760

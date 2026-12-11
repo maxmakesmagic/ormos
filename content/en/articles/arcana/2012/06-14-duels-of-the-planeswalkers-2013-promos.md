@@ -60,6 +60,14 @@ sources:
   captured_at: '2013-06-28 02:17:41+00'
   capture_id: 200468
   wayback_url: https://web.archive.org/web/20130628021741id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/994&print=true
+- document_id: r6h24p2j
+  url: http://magic.wizards.com/en/articles/archive/duels-planeswalkers-2013-promos-2014-02-13
+  page_key: magic.wizards.com/en/articles/archive/duels-planeswalkers-2013-promos-2014-02-13
+  lang: en
+  template: drupal
+  captured_at: '2017-07-15 20:41:48+00'
+  capture_id: 302753
+  wayback_url: https://web.archive.org/web/20170715204148id_/http://magic.wizards.com/en/articles/archive/duels-planeswalkers-2013-promos-2014-02-13
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: 01z994ns

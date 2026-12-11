@@ -50,6 +50,14 @@ sources:
   captured_at: '2007-02-17 22:07:09+00'
   capture_id: 1945885
   wayback_url: https://web.archive.org/web/20070217220709id_/http://www.wizards.com/default.asp?x=mtgcom/daily/bs53
+- document_id: kjfymjss
+  url: https://magic.wizards.com/en/articles/archive/feature/post-guildpact-pdc-2006-03-23
+  page_key: magic.wizards.com/en/articles/archive/feature/post-guildpact-pdc-2006-03-23
+  lang: en
+  template: drupal
+  captured_at: '2022-05-28 14:10:55+00'
+  capture_id: 656930
+  wayback_url: https://web.archive.org/web/20220528141055id_/https://magic.wizards.com/en/articles/archive/feature/post-guildpact-pdc-2006-03-23
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 24mddk33
@@ -553,7 +561,7 @@ GloinOin and SpikeBoyM gave us their thoughts on Guildpact for PDC:
 
 > *GloinOin*: I think the main cards that will develop into staples are the ones which bring entirely new elements to PDC. Obviously the “karoo” lands help two-color decks and Scab-Clan Mauler will see a lot of play in Red/Green beats. My personal standouts so far have been Izzet Chronarch and Steamcore Weird; they helped me to win mini PDC recently with a 12-0 game record. It's a basic Red/Blue counter-burn deck with *Guildpact* added. Evu came up with the idea of running Cloudposts to provide additional mana boosts to Kaervek's Torch and Condescend.
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="counter-burn_pdc_by_gloinoin">
 <h2>Counter-burn (PDC) by GloinOin</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -611,7 +619,7 @@ GloinOin and SpikeBoyM gave us their thoughts on Guildpact for PDC:
 > 
 > *SpikeBoyM*: Some of the early heavy hitters now are the “karoo” lands (which we love) and Blind Hunter because it is in colors that don't get used often, and it's just a nutty card in a creature-based format like PDC. A lot of people are going to try and make Wee Dragonauts work because they can get ridiculous fast. I feel the best place for them is in the Ire of Kaminari decks floating around, with the Dragonauts as an alternate win condition. There's nothing like Lava Spike spliced with Glacial Ray, then cast Glacial Ray, then attacking for 5.
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="ire_dragonauts_pdc_by_spikeboym">
 <h2>Ire Dragonauts (PDC) by SpikeBoyM</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

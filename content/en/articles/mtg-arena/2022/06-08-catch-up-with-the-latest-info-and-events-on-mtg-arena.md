@@ -49,6 +49,22 @@ sources:
   captured_at: '2024-05-18 01:39:29+00'
   capture_id: 235957
   wayback_url: https://web.archive.org/web/20240518013929id_/https://magic.wizards.com/en/news/mtg-arena/catch-up-with-the-latest-info-and-events-on-mtg-arena
+- document_id: 959ma295
+  url: https://magic.wizards.com/en/articles/archive/magic-digital/mtg-arena-announcements-june-08-2022
+  page_key: magic.wizards.com/en/articles/archive/magic-digital/mtg-arena-announcements-june-08-2022
+  lang: en
+  template: drupal
+  captured_at: '2022-06-24 23:50:28+00'
+  capture_id: 766267
+  wayback_url: https://web.archive.org/web/20220624235028id_/https://magic.wizards.com/en/articles/archive/magic-digital/mtg-arena-announcements-june-08-2022
+- document_id: 959ma295
+  url: https://magic.wizards.com//en/articles/archive/magic-digital/mtg-arena-announcements-june-08-2022
+  page_key: magic.wizards.com//en/articles/archive/magic-digital/mtg-arena-announcements-june-08-2022
+  lang: en
+  template: drupal
+  captured_at: '2022-06-09 10:32:43+00'
+  capture_id: 766264
+  wayback_url: https://web.archive.org/web/20220609103243id_/https://magic.wizards.com//en/articles/archive/magic-digital/mtg-arena-announcements-june-08-2022
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: rjz8chb5

@@ -66,6 +66,14 @@ sources:
   captured_at: '2008-06-22 04:31:07+00'
   capture_id: 1959212
   wayback_url: https://web.archive.org/web/20080622043107id_/http://www.wizards.com/default.asp?x=mtgcom/daily/mf101
+- document_id: c7w5gcs5
+  url: https://magic.wizards.com/en/articles/archive/feature/white-hat-versus-oiled-mustache-round-thirteen-2006-07-06
+  page_key: magic.wizards.com/en/articles/archive/feature/white-hat-versus-oiled-mustache-round-thirteen-2006-07-06
+  lang: en
+  template: drupal
+  captured_at: '2021-11-30 22:19:04+00'
+  capture_id: 692817
+  wayback_url: https://web.archive.org/web/20211130221904id_/https://magic.wizards.com/en/articles/archive/feature/white-hat-versus-oiled-mustache-round-thirteen-2006-07-06
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: jy4y39qg
@@ -606,7 +614,7 @@ The most iconic mirror images in all of **Magic** have got to be White Knight an
 Last summer's *Saviors of Kamigawa* gave us the most recent look at White Knight, and surprisingly, Black Knight. While Black was never at a loss for quality creatures, the tradition started in Alpha seemed heavily weighted towards White, especially in the most recent years. Black got no analogue to Silver Knight in *Onslaught* Block whereas White got the extra Stoic Champion; *Champions of Kamigawa* gave White a monopoly on 2/2 Bushido two drops up until Hand of Cruelty appeared to remind us just what one of these models of violent efficiency is supposed to look like. When I did [the preview](/en/articles/swimmingwithsharks/2005/05-19-rebirth-of-the-villain) a year back, no one knew that Hand of Honor was going to join Hand of Cruelty, or what *Ravnica* Block had in store for us in terms of mana. While I suspected that the card might usher in a new tradition of two drop-driven Black offense (mostly in anticipation of Dark Confidant) - and let's not forget the success of "Black Hand" in *Kamigawa* Block PTQs - no one could have predicted the extremes of the Orzhov Guild.
 
 <section class="archive-deck" data-deck>
-<h2>Olivier Ruel – Hand in Hand</h2>
+<a id="olivier_ruel__hand_in_hand"></a><h2>Olivier Ruel – Hand in Hand</h2>
 <p class="archive-deck-subtitle">Pro Tour-Honolulu 2006</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

@@ -50,6 +50,22 @@ sources:
   captured_at: '2008-05-17 04:20:39+00'
   capture_id: 1262008
   wayback_url: https://web.archive.org/web/20080517042039id_/http://www.wizards.com/default.asp?x=mtgcom/feature/448a&=RSS-MTGCOM
+- document_id: a563ptp0
+  url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/448a&print=true&print=true
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtgcom/feature/448a
+  lang: en
+  template: aspx
+  captured_at: '2009-06-03 19:07:21+00'
+  capture_id: 177220
+  wayback_url: https://web.archive.org/web/20090603190721id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/448a&print=true&print=true
+- document_id: a563ptp0
+  url: http://www.wizards.com/default.asp?x=mtgcom/feature/448a
+  page_key: wizards.com/default.asp?x=mtgcom/feature/448a
+  lang: en
+  template: classic_asp
+  captured_at: '2008-05-03 14:18:44+00'
+  capture_id: 2019642
+  wayback_url: https://web.archive.org/web/20080503141844id_/http://www.wizards.com/default.asp?x=mtgcom/feature/448a
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 3zm2j1zb

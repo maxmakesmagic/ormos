@@ -59,6 +59,14 @@ sources:
   captured_at: '2021-10-22 04:46:10+00'
   capture_id: 279442
   wayback_url: https://web.archive.org/web/20211022044610id_/https://magic.wizards.com/en/articles/archive/daily-deck/mono-black-aggro-2013-11-07
+- document_id: 8qcemhnz
+  url: https://magic.wizards.com/en/articles/archive/feature/mono-black-aggro-2013-11-15
+  page_key: magic.wizards.com/en/articles/archive/feature/mono-black-aggro-2013-11-15
+  lang: en
+  template: drupal
+  captured_at: '2022-05-26 09:17:38+00'
+  capture_id: 648714
+  wayback_url: https://web.archive.org/web/20220526091738id_/https://magic.wizards.com/en/articles/archive/feature/mono-black-aggro-2013-11-15
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: azcqm1zj
@@ -104,7 +112,7 @@ I also like that, when you lead with turn-one Thoughtseize into turn-two Pack Ra
 
 As Owen mentions, there are some tricks to the deck. Pack Rat combines very well with Mutavault, your removal spells can target your own Tormented Hero, and you don't need to just spew out Thoughtseizes on turn one. This is an aggro deck, but aggro decks aren't brainless by any stretch, and they reward tight play just as much as control decks. 
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="owen_turtenwalds_mono-black_aggro">
 <h2>Owen Turtenwald's Mono-Black Aggro</h2>
 <p class="archive-deck-subtitle">Theros Block – 4–0, Magic Online Daily Event</p>
 <div class="archive-deck-lists">

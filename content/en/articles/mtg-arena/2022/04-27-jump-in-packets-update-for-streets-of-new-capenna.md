@@ -49,6 +49,22 @@ sources:
   captured_at: '2024-05-18 01:41:44+00'
   capture_id: 237307
   wayback_url: https://web.archive.org/web/20240518014144id_/https://magic.wizards.com/en/news/mtg-arena/jump-in-packets-update-for-streets-of-new-capenna
+- document_id: jcqncew9
+  url: https://magic.wizards.com/en/articles/archive/magic-digital/jump-packets-update-streets-new-capenna-2022-04-27
+  page_key: magic.wizards.com/en/articles/archive/magic-digital/jump-packets-update-streets-new-capenna-2022-04-27
+  lang: en
+  template: drupal
+  captured_at: '2022-11-10 04:49:12+00'
+  capture_id: 764592
+  wayback_url: https://web.archive.org/web/20221110044912id_/https://magic.wizards.com/en/articles/archive/magic-digital/jump-packets-update-streets-new-capenna-2022-04-27
+- document_id: jcqncew9
+  url: https://magic.wizards.com//en/articles/archive/magic-digital/jump-packets-update-streets-new-capenna-2022-04-27
+  page_key: magic.wizards.com//en/articles/archive/magic-digital/jump-packets-update-streets-new-capenna-2022-04-27
+  lang: en
+  template: drupal
+  captured_at: '2022-04-28 09:34:41+00'
+  capture_id: 764587
+  wayback_url: https://web.archive.org/web/20220428093441id_/https://magic.wizards.com//en/articles/archive/magic-digital/jump-packets-update-streets-new-capenna-2022-04-27
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: bezjg4ee
@@ -111,7 +127,7 @@ View packet details from previous *Jump In!* updates:
 ***(Editor's Note: The packet lists below pull the newest printing of each card automatically from*** [***Gatherer***](https://web.archive.org/web/20220427000000/https://gatherer.wizards.com/Pages/Default.aspx)***, including printings which are not in this product. These packet lists are not card-for-card product displays but rather interactive lists of the cards included in each packet.)***
 
 <section class="archive-deck" data-deck>
-<h2>Counters</h2>
+<a id="counters"></a><h2>Counters</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -146,7 +162,7 @@ View packet details from previous *Jump In!* updates:
 | Boon of Safety | 50% | Slip Out the Back | 50% | – | – | – | – |
 
 <section class="archive-deck" data-deck>
-<h2>Graveyard</h2>
+<a id="graveyard"></a><h2>Graveyard</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -180,7 +196,7 @@ View packet details from previous *Jump In!* updates:
 | Fear of Death | 50% | Extract the Truth | 50% | – | – | – | – |
 
 <section class="archive-deck" data-deck>
-<h2>Sacrifice</h2>
+<a id="sacrifice"></a><h2>Sacrifice</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -215,7 +231,7 @@ View packet details from previous *Jump In!* updates:
 | Fake Your Own Death | 50% | Daring Escape | 50% | – | – | – | – |
 
 <section class="archive-deck" data-deck>
-<h2>Treasure</h2>
+<a id="treasure"></a><h2>Treasure</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -250,7 +266,7 @@ View packet details from previous *Jump In!* updates:
 | Stimulus Package | 67% | Courier's Briefcase | 33% | – | – | – | – |
 
 <section class="archive-deck" data-deck>
-<h2>Citizens</h2>
+<a id="citizens"></a><h2>Citizens</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -285,7 +301,7 @@ View packet details from previous *Jump In!* updates:
 | For the Family | 50% | Boon of Safety | 50% | – | – | – | – |
 
 <section class="archive-deck" data-deck>
-<h2>Brokers</h2>
+<a id="brokers"></a><h2>Brokers</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -319,7 +335,7 @@ View packet details from previous *Jump In!* updates:
 | Swooping Protector | 50% | Mage's Attendant | 50% | - | - | – | – |
 
 <section class="archive-deck" data-deck>
-<h2>Obscura</h2>
+<a id="obscura"></a><h2>Obscura</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -354,7 +370,7 @@ View packet details from previous *Jump In!* updates:
 | Fake Your Own Death | 67% | Revelation of Power | 33% | – | – | – | – |
 
 <section class="archive-deck" data-deck>
-<h2>Maestros</h2>
+<a id="maestros"></a><h2>Maestros</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -389,7 +405,7 @@ View packet details from previous *Jump In!* updates:
 | Light 'Em Up | 50% | Rooftop Nuisance | 50% | – | – | – | – |
 
 <section class="archive-deck" data-deck>
-<h2>Riveteers</h2>
+<a id="riveteers"></a><h2>Riveteers</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -423,7 +439,7 @@ View packet details from previous *Jump In!* updates:
 | Antagonize | 50% | Fake Your Own Death | 50% | - | - | – | – |
 
 <section class="archive-deck" data-deck>
-<h2>Cabaretti</h2>
+<a id="cabaretti"></a><h2>Cabaretti</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

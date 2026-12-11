@@ -50,6 +50,14 @@ sources:
   captured_at: '2014-02-17 07:19:15+00'
   capture_id: 339364
   wayback_url: https://web.archive.org/web/20140217071915id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1277
+- document_id: 9faxaj85
+  url: https://magic.wizards.com/en/articles/archive/feature/international-crack-pack-day-2013-07-16
+  page_key: magic.wizards.com/en/articles/archive/feature/international-crack-pack-day-2013-07-16
+  lang: en
+  template: drupal
+  captured_at: '2022-08-02 19:42:24+00'
+  capture_id: 636175
+  wayback_url: https://web.archive.org/web/20220802194224id_/https://magic.wizards.com/en/articles/archive/feature/international-crack-pack-day-2013-07-16
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: s86ypt8a

@@ -58,6 +58,14 @@ sources:
   captured_at: '2008-05-03 20:35:45+00'
   capture_id: 1907689
   wayback_url: https://web.archive.org/web/20080503203545id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/923
+- document_id: 0csfe1cd
+  url: https://magic.wizards.com/en/articles/archive/feature/back-alley-ravnica-2005-10-10
+  page_key: magic.wizards.com/en/articles/archive/feature/back-alley-ravnica-2005-10-10
+  lang: en
+  template: drupal
+  captured_at: '2022-05-22 14:07:06+00'
+  capture_id: 608008
+  wayback_url: https://web.archive.org/web/20220522140706id_/https://magic.wizards.com/en/articles/archive/feature/back-alley-ravnica-2005-10-10
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: jy18xm1g

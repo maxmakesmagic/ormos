@@ -58,6 +58,14 @@ sources:
   captured_at: '2007-03-16 13:17:00+00'
   capture_id: 1931352
   wayback_url: https://web.archive.org/web/20070316131700id_/http://www.wizards.com/default.asp?x=mtgcom/daily/as75
+- document_id: xmdw5h72
+  url: https://magic.wizards.com/en/articles/archive/feature/fist-suns-2005-07-13
+  page_key: magic.wizards.com/en/articles/archive/feature/fist-suns-2005-07-13
+  lang: en
+  template: drupal
+  captured_at: '2022-01-19 07:08:35+00'
+  capture_id: 626949
+  wayback_url: https://web.archive.org/web/20220119070835id_/https://magic.wizards.com/en/articles/archive/feature/fist-suns-2005-07-13
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: 59jhm2sz
@@ -834,7 +842,7 @@ While we're here, still Over the Rainbow, let's see what we can mix together for
   
 
 <section class="archive-deck" data-deck>
-<h2>Friendly Fists</h2>
+<a id="friendly_fists"></a><h2>Friendly Fists</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -896,7 +904,7 @@ And so, here we are back in the real world. At some point when I was writing thi
 Of course, the most famous early Constructed rainbow deck will probably always be the first Five-color Green, but to me there will always be something awesome about watching little red creatures attack and get help from the other four colors of **Magic** to boot. My own dabbling with all of the colors of **Magic** was the exact opposite style of deck. It came out during *Invasion* (surprise, surprise), where I put together Sunny D, my white-based Domain deck that Brian Davis piloted to a Top 8 way back at [Grand Prix Minneapolis 2001](https://web.archive.org/web/20050713000000/http://www.wizards.com/sideboard/article.asp?x=GPMINN01). It's a deck that I'm pretty proud of; English deck designer Ben Ronaldson would later admit grudgingly that it did a fine job of smashing on normal domain.
 
 <section class="archive-deck" data-deck>
-<h2>Brian Davis</h2>
+<a id="brian_davis"></a><h2>Brian Davis</h2>
 <p class="archive-deck-subtitle">Grand Prix-Minneapolis 2001 Top 8</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

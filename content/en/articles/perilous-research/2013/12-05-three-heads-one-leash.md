@@ -59,6 +59,14 @@ sources:
   captured_at: '2021-10-16 13:22:35+00'
   capture_id: 1132772
   wayback_url: https://web.archive.org/web/20211016132235id_/https://magic.wizards.com/en/articles/archive/perilous-research/three-heads-one-leash-2013-12-04
+- document_id: hhprjzgp
+  url: https://magic.wizards.com/en/articles/archive/top-decks/three-heads-one-leash-2013-12-05
+  page_key: magic.wizards.com/en/articles/archive/top-decks/three-heads-one-leash-2013-12-05
+  lang: en
+  template: drupal
+  captured_at: '2022-05-20 19:48:08+00'
+  capture_id: 1210402
+  wayback_url: https://web.archive.org/web/20220520194808id_/https://magic.wizards.com/en/articles/archive/top-decks/three-heads-one-leash-2013-12-05
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: x953jk2h
@@ -167,7 +175,7 @@ Find an FNM Near You!
 The weekend before last, Owen Turtenwald made history by winning his second Grand Prix in as many weeks in [Albuquerque](/en/events/2013/gpabq13/owen-runs-it-back). The Top 8 in Albuquerque was dominated by two distinct archetypes: mono-blue and mono-black decks have firmly established themselves as the decks to beat in the current Standard format. 
 
 <section class="archive-deck" data-deck>
-<h2>Samuel Pardee's Mono-Blue Devotion</h2>
+<a id="samuel_pardees_mono-blue_devotion"></a><h2>Samuel Pardee's Mono-Blue Devotion</h2>
 <p class="archive-deck-subtitle">Standard – 2nd Place, Grand Prix Albuquerque</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -234,7 +242,7 @@ The weekend before last, Owen Turtenwald made history by winning his second Gran
 
 
 <section class="archive-deck" data-deck>
-<h2>Owen Turtenwald's Mono-Black Devotion</h2>
+<a id="owen_turtenwalds_mono-black_devotion"></a><h2>Owen Turtenwald's Mono-Black Devotion</h2>
 <p class="archive-deck-subtitle">Standard – Winner, Grand Prix Albuquerque</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -297,7 +305,7 @@ The weekend before last, Owen Turtenwald made history by winning his second Gran
 Going forward, we can expect control strategies to enjoy some level of success in the coming weeks. The latest versions of Esper tend to fare well against Mono-Black Devotion and Mono-Blue Devotion strategies are weak to most decks that include Supreme Verdict. The Esper Control deck plays a lot of cards that interact with the board and makes it difficult for an opponent to establish any sort of devotion presence. Let's take a look at William Jensen's Esper list from [Grand Prix Louisville](/en/events/2013/gplou13/braun-duin-is-leader-of-the-pack-in-louisville): 
 
 <section class="archive-deck" data-deck>
-<h2>William Jensen's Esper Control</h2>
+<a id="william_jensens_esper_control"></a><h2>William Jensen's Esper Control</h2>
 <p class="archive-deck-subtitle">Standard – Top 8, Grand Prix Louisville</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -376,7 +384,7 @@ One of the more interesting strategies that's been popping up as of late is a ve
   
 
 <section class="archive-deck" data-deck>
-<h2>Jacob Van Lunen's Esper (Blue) Devotion</h2>
+<a id="jacob_van_lunens_esper_blue_devotion"></a><h2>Jacob Van Lunen's Esper (Blue) Devotion</h2>
 <p class="archive-deck-subtitle">Standard – Top 8, Grand Prix Louisville</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -479,7 +487,7 @@ We'll need some removal spells if we want to stand a chance against Mono-Blue wi
 Here's what the final list looks like when we shove all these decks together.
 
 <section class="archive-deck" data-deck>
-<h2>Jacob Van Lunen's Jund</h2>
+<a id="jacob_van_lunens_jund"></a><h2>Jacob Van Lunen's Jund</h2>
 <p class="archive-deck-subtitle">Standard – Top 8, Grand Prix Louisville</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

@@ -50,6 +50,14 @@ sources:
   captured_at: '2011-09-14 07:56:39+00'
   capture_id: 374281
   wayback_url: https://web.archive.org/web/20110914075639id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/771
+- document_id: s1grbrrh
+  url: https://magic.wizards.com/en/articles/archive/arcana/magic-2012-sketch-quickies-2011-08-08
+  page_key: magic.wizards.com/en/articles/archive/arcana/magic-2012-sketch-quickies-2011-08-08
+  lang: en
+  template: drupal
+  captured_at: '2022-06-25 13:56:19+00'
+  capture_id: 174951
+  wayback_url: https://web.archive.org/web/20220625135619id_/https://magic.wizards.com/en/articles/archive/arcana/magic-2012-sketch-quickies-2011-08-08
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: zw0rpmq7

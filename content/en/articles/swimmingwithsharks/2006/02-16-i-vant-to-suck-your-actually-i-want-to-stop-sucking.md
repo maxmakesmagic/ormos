@@ -77,6 +77,14 @@ sources:
   captured_at: '2006-03-10 22:03:30+00'
   capture_id: 1335903
   wayback_url: https://web.archive.org/web/20060310220330id_/http://www.wizards.com/default.asp?x=mtgcom/daily/mf81&amp;=RSS-MTGCOM,0
+- document_id: qk5csa89
+  url: https://magic.wizards.com/en/articles/archive/feature/i-vant-suck-your-actually-i-want-stop-sucking-2006-02-16
+  page_key: magic.wizards.com/en/articles/archive/feature/i-vant-suck-your-actually-i-want-stop-sucking-2006-02-16
+  lang: en
+  template: drupal
+  captured_at: '2021-12-02 07:55:44+00'
+  capture_id: 634482
+  wayback_url: https://web.archive.org/web/20211202075544id_/https://magic.wizards.com/en/articles/archive/feature/i-vant-suck-your-actually-i-want-stop-sucking-2006-02-16
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: ejm6khs8
@@ -1241,7 +1249,7 @@ Vampires are perhaps the most iconic monsters in all the worlds of fancy. They a
 Let's start at the very beginning. At the very first Pro Tour, Vampires - two copies of one Vampire in particular - showed up proud as anything. It wasn't good enough for our first representative to just fumble about the room... In the hands of George Baxter, Sengir Vampire contributed to a squad that led the Swiss (Baxter and his twin Sengirs made Top 8):
 
 <section class="archive-deck" data-deck>
-<h2>George Baxter</h2>
+<a id="george_baxter"></a><h2>George Baxter</h2>
 <p class="archive-deck-subtitle">Good Stuff</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1306,7 +1314,7 @@ Good Stuff got out of the gates early. Baxter could open on a first turn Hypnoti
 Sengir Vampire had an even more impressive finish just four Pro Tours later. While it was a member of the best Swiss deck of the first big dance, in Paul McCabe's "Toronto Deck," twin Sengirs actually wrapped their hands, fangs, and lolling tongues around first place gold.
 
 <section class="archive-deck" data-deck>
-<h2>Paul McCabe</h2>
+<a id="paul_mccabe"></a><h2>Paul McCabe</h2>
 <p class="archive-deck-subtitle">The Toronto Deck – PT Dallas 1996</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1376,7 +1384,7 @@ Sengir Vampire left competitive play with Fourth Edition. A quick Gatherer searc
 We generally remember Pro Tour Los Angeles 1998 for Dave Price's House of Red; it was at this tournament that perennial PTQ Champion and Fire God Price really came into his own as a beatdown master. LA '98 was the inevitable descendent to Price's undefeated Lava Hounds record at U.S. Nationals 1997 and the prequel to his Top 8 there the next year. Even though Deadguy Red was the top finisher in LA '98, from the Vampire perspective, it is anything but the most memorable deck list. 
 
 <section class="archive-deck" data-deck>
-<h2>Adam Katz</h2>
+<a id="adam_katz"></a><h2>Adam Katz</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -1437,7 +1445,7 @@ If you examine Skyshroud Vampire as merely a smaller Sengir Vampire - with what 
 Baxter's ghost resurfaced in a different Block Constructed format when twin 4/4 Vampires once again lifted conventional cards to the top of the Swiss. Even though iconic Sengir Vampire was once again legal in competitive **Magic** (having been reprinted in *Torment*), Rob Dougherty selected *Stalking Bloodsucker* as his Vamp of choice. Now almost every Mono-Black Control deck ran the full four Nantuko Shades, and many had Shambling Swarm tech... But what would possess Rob to run Stalking Bloodsucker when other players, like Road Warrior Olivier Ruel, went with Laquatus's Champion instead?
 
 <section class="archive-deck" data-deck>
-<h2>Robert Dougherty</h2>
+<a id="robert_dougherty"></a><h2>Robert Dougherty</h2>
 <p class="archive-deck-subtitle">Mono Black Control</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1495,7 +1503,7 @@ More than that, Stalking Bloodsucker *flew for the win*. This was a creature tha
 In a tradition as old as Sengir stepping aside for Skyshroud, Stalking Bloodsucker - already bloated to six mana - made way for the next tournament Vampire of note at the same mana cost... and one less power. Mephidross Vampire, and its position in **Magic** history, is one of the most interesting of all the Vampires. It is the only member of the creature type to be featured primarily in decks that could not cast it.
 
 <section class="archive-deck" data-deck>
-<h2>Jeff Garza</h2>
+<a id="jeff_garza"></a><h2>Jeff Garza</h2>
 <p class="archive-deck-subtitle">Tooth and Nail</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1559,7 +1567,7 @@ Basically, Mephidross Vampire + Triskelion was a one-sided Wrath of God. Unless 
 The popularity of this combination became infectious. Not only were Mephidross Vampire and Triskelion a great squad against any opposing creature forces, they were being piggybacked and expanded upon by new and different decks... incapable of playing Mephidross Vampire. While similar enhancements were accomplished in different decks using Kiki-Jiki, Mirror Breaker and other options, probably the most sophisticated inclusion of this 3/4 came at the hands of a Mono-Blue Control deck.
 
 <section class="archive-deck" data-deck>
-<h2>Neil Reeves</h2>
+<a id="neil_reeves"></a><h2>Neil Reeves</h2>
 <p class="archive-deck-subtitle">2005 U.S. Nationals Top 8</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1628,7 +1636,7 @@ Most recently, Team Vampire has completely changed gears. Rather than giving us 
 Moroii hasn't made a big splash on the Premiere Event stage just yet, but this Vampiric love child of Waterspout and Juzam Djinns *did* make quite a few Top 8s at the 2005 Champs tournaments around the world (top finish being a second place in Alberta, Canada to "threat diversity" advocate Jim Roy). Moroii has generally been played as a finisher in BUG behind Hypnotic Specter and Dimir Cutpurse, or in the so-called "Blue Bob" aggro-control decks. Here is a version that Gerard Fabiano played to Top 8 at New Jersey States:
 
 <section class="archive-deck" data-deck>
-<h2>Gerard Fabiano -</h2>
+<a id="gerard_fabiano_-"></a><h2>Gerard Fabiano -</h2>
 <p class="archive-deck-subtitle">Blue Bob</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

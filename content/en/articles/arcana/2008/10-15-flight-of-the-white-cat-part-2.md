@@ -50,6 +50,14 @@ sources:
   captured_at: '2010-08-15 20:04:43+00'
   capture_id: 350615
   wayback_url: https://web.archive.org/web/20100815200443id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1699
+- document_id: x9bgc9ev
+  url: https://magic.wizards.com/en/articles/archive/arcana/flight-white-cat-part-2-2008-10-15
+  page_key: magic.wizards.com/en/articles/archive/arcana/flight-white-cat-part-2-2008-10-15
+  lang: en
+  template: drupal
+  captured_at: '2021-12-01 07:50:49+00'
+  capture_id: 167010
+  wayback_url: https://web.archive.org/web/20211201075049id_/https://magic.wizards.com/en/articles/archive/arcana/flight-white-cat-part-2-2008-10-15
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 194cr3yq

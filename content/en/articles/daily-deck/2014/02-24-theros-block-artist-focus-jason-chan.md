@@ -49,6 +49,14 @@ sources:
   captured_at: '2021-10-23 09:07:26+00'
   capture_id: 282723
   wayback_url: https://web.archive.org/web/20211023090726id_/https://magic.wizards.com/en/articles/archive/daily-deck/theros-block-artist-focus-jason-chan-2014-02-21
+- document_id: zcmcdvf3
+  url: https://magic.wizards.com/en/articles/archive/feature/theros-block-artist-focus-jason-chan-2014-02-24
+  page_key: magic.wizards.com/en/articles/archive/feature/theros-block-artist-focus-jason-chan-2014-02-24
+  lang: en
+  template: drupal
+  captured_at: '2021-10-23 10:02:32+00'
+  capture_id: 686544
+  wayback_url: https://web.archive.org/web/20211023100232id_/https://magic.wizards.com/en/articles/archive/feature/theros-block-artist-focus-jason-chan-2014-02-24
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: ar9x3pjh

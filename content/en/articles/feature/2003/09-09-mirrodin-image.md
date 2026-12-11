@@ -58,6 +58,14 @@ sources:
   captured_at: '2005-02-18 04:43:54+00'
   capture_id: 2010960
   wayback_url: https://web.archive.org/web/20050218044354id_/http://www.wizards.com/default.asp?x=mtgcom/feature/174,0
+- document_id: c3a98qq7
+  url: http://magic.wizards.com/en/articles/archive/feature/image-2003-09-09
+  page_key: magic.wizards.com/en/articles/archive/feature/image-2003-09-09
+  lang: en
+  template: drupal
+  captured_at: '2017-08-16 20:02:32+00'
+  capture_id: 634686
+  wayback_url: https://web.archive.org/web/20170816200232id_/http://magic.wizards.com/en/articles/archive/feature/image-2003-09-09
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: ypgvwswm

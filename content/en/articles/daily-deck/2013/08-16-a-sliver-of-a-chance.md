@@ -49,6 +49,22 @@ sources:
   captured_at: '2014-04-24 04:16:53+00'
   capture_id: 386391
   wayback_url: https://web.archive.org/web/20140424041653id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1300
+- document_id: 60nx4btw
+  url: https://magic.wizards.com/en/articles/archive/daily-deck/sliver-chance-2013-08-09
+  page_key: magic.wizards.com/en/articles/archive/daily-deck/sliver-chance-2013-08-09
+  lang: en
+  template: drupal
+  captured_at: '2022-01-28 20:20:33+00'
+  capture_id: 281485
+  wayback_url: https://web.archive.org/web/20220128202033id_/https://magic.wizards.com/en/articles/archive/daily-deck/sliver-chance-2013-08-09
+- document_id: 60nx4btw
+  url: https://magic.wizards.com/en/articles/archive/feature/sliver-chance-2013-08-16
+  page_key: magic.wizards.com/en/articles/archive/feature/sliver-chance-2013-08-16
+  lang: en
+  template: drupal
+  captured_at: '2022-01-24 22:07:57+00'
+  capture_id: 681414
+  wayback_url: https://web.archive.org/web/20220124220757id_/https://magic.wizards.com/en/articles/archive/feature/sliver-chance-2013-08-16
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 7yrrp01y
@@ -105,7 +121,7 @@ Part of the reason this deck gets to use Wasteland and, much more importantly, M
 
 I'm not going to claim that other decks have not advanced in the last fourteen years, but fast, giant, shrouded, flying Slivers backed by free counters still might be able to get their hooks into Legacy.
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="peter_tragoss_meathooks">
 <h2>Peter Tragos's Meathooks</h2>
 <p class="archive-deck-subtitle">Legacy</p>
 <div class="archive-deck-lists">

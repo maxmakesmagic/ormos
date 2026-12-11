@@ -66,6 +66,14 @@ sources:
   captured_at: '2008-05-27 20:33:51+00'
   capture_id: 1960559
   wayback_url: https://web.archive.org/web/20080527203351id_/http://www.wizards.com/default.asp?x=mtgcom/daily/mf174
+- document_id: zq240rz1
+  url: https://magic.wizards.com/en/articles/archive/feature/speed-inevitability-and-futility-2007-11-29
+  page_key: magic.wizards.com/en/articles/archive/feature/speed-inevitability-and-futility-2007-11-29
+  lang: en
+  template: drupal
+  captured_at: '2021-12-08 19:43:38+00'
+  capture_id: 681958
+  wayback_url: https://web.archive.org/web/20211208194338id_/https://magic.wizards.com/en/articles/archive/feature/speed-inevitability-and-futility-2007-11-29
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: fpt50vhk
@@ -1266,7 +1274,7 @@ Two different Quarterfinals matchups both illustrate this notion of futility. Le
 **Lucas Glavin 2-0 over Osyp Lebedowicz**
 
 <section class="archive-deck" data-deck>
-<h2>Lucas Glavin</h2>
+<a id="lucas_glavin"></a><h2>Lucas Glavin</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -1354,7 +1362,7 @@ The Life combo, conveniently, also involved busy *en*-Kor creatures... They woul
   
 
 <section class="archive-deck" data-deck>
-<h2>Osyp Lebedowicz</h2>
+<a id="osyp_lebedowicz"></a><h2>Osyp Lebedowicz</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -1435,7 +1443,7 @@ While Osyp's matchup with Lucas was rough, it was not an exercise in sheer impos
 **Masashi Oiso 2-0 over Masahiko Morita**
 
 <section class="archive-deck" data-deck>
-<h2>Masahiko Morita</h2>
+<a id="masahiko_morita"></a><h2>Masahiko Morita</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -1506,7 +1514,7 @@ While Osyp's matchup with Lucas was rough, it was not an exercise in sheer impos
 Morita's Loop Junktion (Life) deck functioned like the second half of Glavin's combo deck. The difference is that Morita's deck was so much more redundant than Lucas's... Because he did not have to fit the Cephalid combo, Morita had room for more *en*-Kors, four copies of Worthy Cause in the store itself, and a finisher in Test of Endurance. The big question mark from Loop Junktion was what happened *after* Morita got what he wanted. Obviously a deck like Red Deck Wins or Goblins would be unable to do anything and Morita would eventually be able to win with a Serra Avatar or Genesis, but a fast combo deck—even one that had been pre-empted by Morita's combo—would be able to take the time in between his successful plan execution and the *actual* end of the game and combo back. It isn't a great stretch of the imagination that an opponent like Osyp would welcome opposition from Morita.
 
 <section class="archive-deck" data-deck>
-<h2>Masashi Oiso</h2>
+<a id="masashi_oiso"></a><h2>Masashi Oiso</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>

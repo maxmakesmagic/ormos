@@ -74,6 +74,14 @@ sources:
   captured_at: '2008-05-13 11:36:21+00'
   capture_id: 1949358
   wayback_url: https://web.archive.org/web/20080513113621id_/http://www.wizards.com/default.asp?x=mtgcom/daily/dl27,,en
+- document_id: n26rdbvs
+  url: https://magic.wizards.com/en/articles/archive/latest-developments/more-consistent-extended-rotation-2008-03-07
+  page_key: magic.wizards.com/en/articles/archive/latest-developments/more-consistent-extended-rotation-2008-03-07
+  lang: en
+  template: drupal
+  captured_at: '2022-01-24 14:56:37+00'
+  capture_id: 728971
+  wayback_url: https://web.archive.org/web/20220124145637id_/https://magic.wizards.com/en/articles/archive/latest-developments/more-consistent-extended-rotation-2008-03-07
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: z7c20b4g

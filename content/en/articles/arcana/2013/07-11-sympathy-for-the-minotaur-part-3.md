@@ -50,6 +50,14 @@ sources:
   captured_at: '2014-02-19 09:20:37+00'
   capture_id: 339325
   wayback_url: https://web.archive.org/web/20140219092037id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1274
+- document_id: wv7a0b0g
+  url: https://magic.wizards.com/en/articles/archive/arcana/sympathy-minotaur-part-3-2013-07-11
+  page_key: magic.wizards.com/en/articles/archive/arcana/sympathy-minotaur-part-3-2013-07-11
+  lang: en
+  template: drupal
+  captured_at: '2022-06-28 09:12:13+00'
+  capture_id: 215708
+  wayback_url: https://web.archive.org/web/20220628091213id_/https://magic.wizards.com/en/articles/archive/arcana/sympathy-minotaur-part-3-2013-07-11
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 6kkr9y4q

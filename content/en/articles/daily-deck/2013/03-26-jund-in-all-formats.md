@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-06-01 01:38:07+00'
   capture_id: 385296
   wayback_url: https://web.archive.org/web/20130601013807id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/deck/1196
+- document_id: q06qf24j
+  url: https://magic.wizards.com/en/articles/archive/feature/jund-all-formats-2013-03-26
+  page_key: magic.wizards.com/en/articles/archive/feature/jund-all-formats-2013-03-26
+  lang: en
+  template: drupal
+  captured_at: '2022-05-26 17:36:30+00'
+  capture_id: 637250
+  wayback_url: https://web.archive.org/web/20220526173630id_/https://magic.wizards.com/en/articles/archive/feature/jund-all-formats-2013-03-26
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: w90nm0e1
@@ -109,7 +117,7 @@ The spells closely mirror the spells in Standard, except that Flinthoof Boar has
 Interestingly, this strategy that first succeeded in Standard had already been successfully ported to Modern, so perhaps it's no surprise that it can succeed in the much-weaker Block format, where it gets to keep a surprising number of its cards. This deck is an excellent example of how portable strategies often are between formats these days.
 
 <section class="archive-deck" data-deck>
-<h2>Gui_BR's Block Jund Aggro</h2>
+<a id="gui_brs_block_jund_aggro"></a><h2>Gui_BR's Block Jund Aggro</h2>
 <p class="archive-deck-subtitle">RTR Block Constructed – Winner, Magic OnlinePremier #5163826</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

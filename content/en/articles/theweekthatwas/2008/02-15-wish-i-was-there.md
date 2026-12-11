@@ -66,6 +66,14 @@ sources:
   captured_at: '2008-05-08 04:11:13+00'
   capture_id: 1942447
   wayback_url: https://web.archive.org/web/20080508041113id_/http://www.wizards.com/default.asp?x=mtgcom/daily/bd319
+- document_id: szewg0ht
+  url: https://magic.wizards.com/en/articles/archive/week-was/wish-i-was-there-2008-02-15
+  page_key: magic.wizards.com/en/articles/archive/week-was/wish-i-was-there-2008-02-15
+  lang: en
+  template: drupal
+  captured_at: '2022-01-18 17:49:09+00'
+  capture_id: 1241860
+  wayback_url: https://web.archive.org/web/20220118174909id_/https://magic.wizards.com/en/articles/archive/week-was/wish-i-was-there-2008-02-15
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: bckzbn51

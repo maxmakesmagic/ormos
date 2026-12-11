@@ -58,6 +58,14 @@ sources:
   captured_at: '2005-09-02 12:11:18+00'
   capture_id: 1961813
   wayback_url: https://web.archive.org/web/20050902121118id_/http://www.wizards.com/default.asp?x=mtgcom/daily/mf40,,ja,0
+- document_id: na8mknng
+  url: https://magic.wizards.com/en/articles/archive/feature/four-leaf-clover-2005-05-05
+  page_key: magic.wizards.com/en/articles/archive/feature/four-leaf-clover-2005-05-05
+  lang: en
+  template: drupal
+  captured_at: '2021-12-03 00:36:15+00'
+  capture_id: 627391
+  wayback_url: https://web.archive.org/web/20211203003615id_/https://magic.wizards.com/en/articles/archive/feature/four-leaf-clover-2005-05-05
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: 05b7cpnq
@@ -1034,7 +1042,7 @@ The number one place players complain about getting unlucky is in the mana depar
 First of all, there is a difference between being able to play your basic game and getting actively lucky. Some years ago I wrote an article called [This Deck is Insane](/en/articles/event-coverage/2002/04-18-this-deck-is-insane), which chronicled a deck built by Brian Kibler, tuned by myself and John Shuler, and ultimately played at Northeast Regionals by me and the Apprentices, Josh Ravitz and Paul Jordan.
 
 <section class="archive-deck" data-deck>
-<h2>Kibler's Rug</h2>
+<a id="kiblers_rug"></a><h2>Kibler's Rug</h2>
 <p class="archive-deck-subtitle">Joshua Ravitz</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1102,7 +1110,7 @@ This deck somehow required having ![Green Mana](https://i.ormos.uk/d9/d5/d9d5562
 In sharp contrast, here is the deck that I played at Regionals 1999, designed by future R&D bigwigs Brian Schneider and Worth Wollpert (who were back then just my friends):
 
 <section class="archive-deck" data-deck>
-<h2>Mike Flores</h2>
+<a id="mike_flores"></a><h2>Mike Flores</h2>
 <p class="archive-deck-subtitle">1999 US Regionals</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1211,7 +1219,7 @@ In Limited, I am pretty sure the worst element of my game is correctly attacking
 By ignoring huge parts of the game, blocking, the opponent's creature or artifact hate, or even the other guy's life total, you can zero your deck on the rest of the elements that matter, that much more. Let's look at basically the scariest deck of all time:
 
 <section class="archive-deck" data-deck>
-<h2>Scott McCord</h2>
+<a id="scott_mccord"></a><h2>Scott McCord</h2>
 <p class="archive-deck-subtitle">Grand Prix Philadelphia</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1281,7 +1289,7 @@ If you don't add a land, you increase the risk of losing to Ponza. Who wants to 
 I know that it is tempting, when you are trying to cram everything you want into your deck, to shave a land. Resist the temptation… add another one instead. If ever you find yourself wavering, ask yourself, *is my deck better than Randy's 6-1 Standard deck from Worlds 1998?*
 
 <section class="archive-deck" data-deck>
-<h2>Randy Buehler</h2>
+<a id="randy_buehler"></a><h2>Randy Buehler</h2>
 <p class="archive-deck-subtitle">Worlds 1998 - Type 2</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1336,5 +1344,7 @@ I know that it is tempting, when you are trying to cram everything you want into
 This masterful and influential True Control deck had Impulse *and* Whispers of the Muse a la UB Trippin… *and still played 26 land!* And on top of that, it sided up to 30(!) in the control mirror. While not exactly a Suicide Black deck, Randy's deck had a quite a low operating curve. So what did he do with all that land? I'm pretty sure losing to land destruction was not high on Randy's list.
 
 ### Last Thing:
+
+[![](https://i.ormos.uk/3f/52/3f521fd1612df682884057e7a9493029e91f40431fe3cac224563411c54b7560.jpg)](https://web.archive.org/web/20050505000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/authorarchive&author=MatthewVienneau)
 
 I just want to shout out to my ancient enemy GP Champ Matt Vienneau who subbed for Scott Wills the past couple of weeks. One of Matt's fill-ins served as the catalyst for this article, one that I really enjoyed researching and writing. Thanks to Matt, and I hope this helped everyone else.

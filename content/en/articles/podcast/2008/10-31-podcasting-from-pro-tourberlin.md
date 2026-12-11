@@ -42,6 +42,14 @@ sources:
   captured_at: '2013-07-01 17:01:30+00'
   capture_id: 668828
   wayback_url: https://web.archive.org/web/20130701170130id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/podcast/29
+- document_id: jw4f1ajq
+  url: https://magic.wizards.com/en/articles/archive/podcasting-pro-tour%E2%80%93berlin-2008-10-31
+  page_key: magic.wizards.com/en/articles/archive/podcasting-pro-tour%E2%80%93berlin-2008-10-31
+  lang: en
+  template: drupal
+  captured_at: '2022-05-25 10:54:05+00'
+  capture_id: 1141386
+  wayback_url: https://web.archive.org/web/20220525105405id_/https://magic.wizards.com/en/articles/archive/podcasting-pro-tour%E2%80%93berlin-2008-10-31
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: w59rd6yr

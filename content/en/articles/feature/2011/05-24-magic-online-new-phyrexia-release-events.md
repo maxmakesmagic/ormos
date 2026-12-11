@@ -50,6 +50,14 @@ sources:
   captured_at: '2014-05-24 12:20:00+00'
   capture_id: 661926
   wayback_url: https://web.archive.org/web/20140524122000id_/http://www.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/other/05242011e
+- document_id: 2zea4p03
+  url: https://magic.wizards.com/en/articles/archive/magic-onlinenew-phyrexia-release-events-2011-05-24
+  page_key: magic.wizards.com/en/articles/archive/magic-onlinenew-phyrexia-release-events-2011-05-24
+  lang: en
+  template: drupal
+  captured_at: '2022-05-17 21:57:16+00'
+  capture_id: 832597
+  wayback_url: https://web.archive.org/web/20220517215716id_/https://magic.wizards.com/en/articles/archive/magic-onlinenew-phyrexia-release-events-2011-05-24
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 6qcn6ydz

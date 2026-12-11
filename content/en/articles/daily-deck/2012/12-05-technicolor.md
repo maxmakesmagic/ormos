@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-05-20 06:07:00+00'
   capture_id: 384643
   wayback_url: https://web.archive.org/web/20130520060700id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1118
+- document_id: gde13ze4
+  url: https://magic.wizards.com/en/articles/archive/feature/technicolor-2012-12-05
+  page_key: magic.wizards.com/en/articles/archive/feature/technicolor-2012-12-05
+  lang: en
+  template: drupal
+  captured_at: '2022-06-29 16:23:09+00'
+  capture_id: 686179
+  wayback_url: https://web.archive.org/web/20220629162309id_/https://magic.wizards.com/en/articles/archive/feature/technicolor-2012-12-05
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: pztgdz2z
@@ -115,7 +123,7 @@ Ali built the same Farseek package I was using, but when he went to include thin
 
 But with a free rein on mana, what do we want to be doing with our spell suite? Theoretically, we have access to anything and everything, so how do we give our deck definition and identity? Ali chose to run a control deck, as it better fits the mana fixing and acceleration of the deck. An aggro deck wants to deploy as many threats as possible quickly—something that awkward early mana prevents. With awkward early mana and great late-game mana, cards like Nicol Bolas, Planeswalker and Sphinx's Revelation are quite appealing. While the exact spells can certainly shift around, the notion of a control deck is a solid one that Ali picked up on. 
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="ali_aintrazis_c_control">
 <h2>Ali Aintrazi's 5C Control</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">

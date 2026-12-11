@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-05-20 06:36:25+00'
   capture_id: 384930
   wayback_url: https://web.archive.org/web/20130520063625id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1154
+- document_id: tf4te751
+  url: https://magic.wizards.com/en/articles/archive/feature/kill-it-fire-2013-01-24
+  page_key: magic.wizards.com/en/articles/archive/feature/kill-it-fire-2013-01-24
+  lang: en
+  template: drupal
+  captured_at: '2022-05-27 00:17:36+00'
+  capture_id: 640039
+  wayback_url: https://web.archive.org/web/20220527001736id_/https://magic.wizards.com/en/articles/archive/feature/kill-it-fire-2013-01-24
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 9z79saqe
@@ -98,7 +106,7 @@ Ari's deck focuses on swarming the opponent with cheap and/or hasty creatures, a
 And when all else fails, there's always a Dragon to bail him out.
 
 <section class="archive-deck" data-deck>
-<h2>Ari Lax's Mono-Red</h2>
+<a id="ari_laxs_mono-red"></a><h2>Ari Lax's Mono-Red</h2>
 <p class="archive-deck-subtitle">Standard – 4th Place, Grand Prix Atlantic City</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

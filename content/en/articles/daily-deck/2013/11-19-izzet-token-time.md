@@ -49,6 +49,14 @@ sources:
   captured_at: '2014-04-09 05:34:15+00'
   capture_id: 386788
   wayback_url: https://web.archive.org/web/20140409053415id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1367
+- document_id: y7w6f4r5
+  url: https://magic.wizards.com/en/articles/archive/feature/izzet-token-time-2013-11-19
+  page_key: magic.wizards.com/en/articles/archive/feature/izzet-token-time-2013-11-19
+  lang: en
+  template: drupal
+  captured_at: '2022-08-08 23:18:34+00'
+  capture_id: 636784
+  wayback_url: https://web.archive.org/web/20220808231834id_/https://magic.wizards.com/en/articles/archive/feature/izzet-token-time-2013-11-19
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: xhfcsdrs
@@ -96,7 +104,7 @@ Now that we have our superteam of Elementals, all that's missing are the spells.
 
 The mana in this deck is solid, and with only Shocks as realistic turn-one plays, the deck can afford to play four Izzet Guildgates, which are definitely important. Mutavault is also a nice way to get to twenty-four lands without flooding, and it's possible the deck could even run three without much trouble, although I like to start out on the safe side. 
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="jean_rs_u_elementalry">
 <h2>Jean R's U Elementalry</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">

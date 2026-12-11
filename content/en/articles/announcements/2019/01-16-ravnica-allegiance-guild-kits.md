@@ -49,6 +49,14 @@ sources:
   captured_at: '2024-05-18 02:34:59+00'
   capture_id: 142851
   wayback_url: https://web.archive.org/web/20240518023459id_/https://magic.wizards.com/en/news/announcements/ravnica-allegiance-guild-kits-2019-01-15
+- document_id: qaznmcm9
+  url: https://magic.wizards.com/en/articles/archive/news/ravnica-allegiance-guild-kits-2019-01-15
+  page_key: magic.wizards.com/en/articles/archive/news/ravnica-allegiance-guild-kits-2019-01-15
+  lang: en
+  template: drupal
+  captured_at: '2021-09-24 00:07:04+00'
+  capture_id: 1106629
+  wayback_url: https://web.archive.org/web/20210924000704id_/https://magic.wizards.com/en/articles/archive/news/ravnica-allegiance-guild-kits-2019-01-15
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: pefaxx8j

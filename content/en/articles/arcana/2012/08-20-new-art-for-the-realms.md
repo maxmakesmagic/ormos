@@ -50,6 +50,14 @@ sources:
   captured_at: '2012-12-21 08:36:19+00'
   capture_id: 333400
   wayback_url: https://web.archive.org/web/20121221083619id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1041
+- document_id: r80h2379
+  url: https://magic.wizards.com/en/articles/archive/arcana/new-art-realms-2012-08-20
+  page_key: magic.wizards.com/en/articles/archive/arcana/new-art-realms-2012-08-20
+  lang: en
+  template: drupal
+  captured_at: '2022-09-27 16:36:03+00'
+  capture_id: 185835
+  wayback_url: https://web.archive.org/web/20220927163603id_/https://magic.wizards.com/en/articles/archive/arcana/new-art-realms-2012-08-20
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 14jmx9n4

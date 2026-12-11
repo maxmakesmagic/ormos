@@ -58,6 +58,14 @@ sources:
   captured_at: '2014-05-08 18:09:20+00'
   capture_id: 590771
   wayback_url: https://web.archive.org/web/20140508180920id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/202
+- document_id: hy1779q4
+  url: https://magic.wizards.com/en/articles/archive/feature/prerelease-primer-2012-07-02
+  page_key: magic.wizards.com/en/articles/archive/feature/prerelease-primer-2012-07-02
+  lang: en
+  template: drupal
+  captured_at: '2022-10-04 07:44:06+00'
+  capture_id: 657216
+  wayback_url: https://web.archive.org/web/20221004074406id_/https://magic.wizards.com/en/articles/archive/feature/prerelease-primer-2012-07-02
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: xwzjv8md

@@ -58,6 +58,14 @@ sources:
   captured_at: '2022-05-16 05:33:36+00'
   capture_id: 890833
   wayback_url: https://web.archive.org/web/20220516053336id_/https://magic.wizards.com/en/articles/archive/making-magic/journey-center-set-part-2-2014-05-05-0
+- document_id: mhcewyhh
+  url: https://magic.wizards.com/en/news/making-magic/journey-center-set-part-2-2014-05-05-0
+  page_key: magic.wizards.com/en/news/making-magic/journey-center-set-part-2-2014-05-05-0
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 03:36:18+00'
+  capture_id: 221289
+  wayback_url: https://web.archive.org/web/20240518033618id_/https://magic.wizards.com/en/news/making-magic/journey-center-set-part-2-2014-05-05-0
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: b6wpk115
@@ -68,6 +76,7 @@ archive_source:
   template: drupal
   sha256: 384531b0a5dd5f94c14b1b7da1633f8c5808a79d87e46b1a23f0337847f4a42d
 render_recovery: []
+display_title: <i>Journey</i> to the Center of the Set, Part 2
 ---
 Two weeks ago, [I started telling some card-by-card stories](https://web.archive.org/web/20140505000000/http://archive.wizards.com/Magic/magazine/Article.aspx?x=mtg/daily/mm/296) about *Journey into Nyx*. I only got to G and thought maybe I'd just stop there, but then I realized, "Right, pattern completion; readers might get upset if I don't finish." So here is part number 2.
 
@@ -206,3 +215,21 @@ I hope you enjoyed all my stories from two weeks ago and today. *Journey into Ny
 Join me next week, when a third of what I say will be a lie.
 
 Until then, may you take *Journey into Nyx* and create some of your own stories.
+
+### "Drive to Work #118—*Zendikar* Cards, Part 2"
+
+Last week, I started a podcast telling some card-by-card stories from *Zendikar* design. Today is the second part of that four-part series.
+
+### "Drive to Work #119—1999"
+
+To have a little breather from *Zendikar* stories, my second podcast today is the next podcast in my "20 Years in 20 Podcasts" series, where I am going through each year of **Magic**'s life. Today I talk 1999.
+
+  
+
+*   [**Episode 119**](https://media.ormos.uk/12/e2/12e2f7c3f99c8cec75461366349705a825ba69f05c3ddb169f89c9af979710e3.mp3) : *1999* (13.6 MB)
+*   [**Episode 118**](https://media.ormos.uk/bc/b5/bcb50e4890eccadc6f811ee5565f20e395a7541d084377ecbb9f9973a13a3f78.mp3) : *Zendikar, Part 2* (20.1 MB)
+*   [**Episode 117**](https://media.ormos.uk/d3/dc/d3dc2091d0901b54c73f4a1315ef32e35285649b5d7d94b72a9642f29c8e3945.mp3) : *Zendikar, Part 1* (14.3 MB)
+*   [**Episode 116**](https://media.ormos.uk/51/a4/51a4bdb3025991dfa4b35bd3775f23d6695259d5570b86032b39da97372ffc85.mp3) : *Pro Tour Coverage* (21.4 MB)
+*   [**Episode 115**](https://media.ormos.uk/68/22/68229b67c1516b27d2607d4a2acff8feb107685a1b3b389c897e27d9b3e18890.mp3) : *20 Things That Were Going to Kill Magic, Part 2* (22.8 MB)  
+
+*   [**Complete Drive To Work Podcast Archive**](/en/articles/makingmagic/undated/drive-to-work-podcast-archive)

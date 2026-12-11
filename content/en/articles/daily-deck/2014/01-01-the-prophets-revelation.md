@@ -49,6 +49,14 @@ sources:
   captured_at: '2022-06-30 06:40:42+00'
   capture_id: 280477
   wayback_url: https://web.archive.org/web/20220630064042id_/https://magic.wizards.com/en/articles/archive/daily-deck/prophets-revelation-2013-12-19
+- document_id: j68c8f4y
+  url: https://magic.wizards.com/en/articles/archive/feature/prophets-revelation-2014-01-01
+  page_key: magic.wizards.com/en/articles/archive/feature/prophets-revelation-2014-01-01
+  lang: en
+  template: drupal
+  captured_at: '2021-10-16 01:57:07+00'
+  capture_id: 660955
+  wayback_url: https://web.archive.org/web/20211016015707id_/https://magic.wizards.com/en/articles/archive/feature/prophets-revelation-2014-01-01
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: xrxm0kre

@@ -50,6 +50,14 @@ sources:
   captured_at: '2010-01-22 01:45:00+00'
   capture_id: 351767
   wayback_url: https://web.archive.org/web/20100122014500id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1742
+- document_id: mrspwp54
+  url: http://magic.wizards.com/en/articles/archive/arcana/conflux-fat-pack-2008-12-17
+  page_key: magic.wizards.com/en/articles/archive/arcana/conflux-fat-pack-2008-12-17
+  lang: en
+  template: drupal
+  captured_at: '2017-08-16 04:08:33+00'
+  capture_id: 155280
+  wayback_url: https://web.archive.org/web/20170816040833id_/http://magic.wizards.com/en/articles/archive/arcana/conflux-fat-pack-2008-12-17
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 4fzk7p29

@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-05-09 14:39:45+00'
   capture_id: 384980
   wayback_url: https://web.archive.org/web/20130509143945id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1161
+- document_id: 3nne0c7w
+  url: https://magic.wizards.com/en/articles/archive/feature/justice-legion-2013-02-04
+  page_key: magic.wizards.com/en/articles/archive/feature/justice-legion-2013-02-04
+  lang: en
+  template: drupal
+  captured_at: '2022-05-24 16:07:02+00'
+  capture_id: 637442
+  wayback_url: https://web.archive.org/web/20220524160702id_/https://magic.wizards.com/en/articles/archive/feature/justice-legion-2013-02-04
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: wy5094w1
@@ -108,7 +116,7 @@ This particular deck comes from a **Magic Online** Daily, where it 4–0ed right
 What will this deck get from *Gatecrash*? It's hard to say for sure, but there are plenty of options. Certainly, Boros Charm is an early candidate, providing some protection against removal as well as another way to close the gap between your opponent's life total and 0. Legion Loyalist and Boros Elite (combined with adding Goblin Guide to the deck) are options for pushing down the deck's converted mana cost and speeding up the clock even more, and Skullcrack is a perfect sideboard card for decks that attempt to resort to lifegain to escape the justice of the Legion. 
 
 <section class="archive-deck" data-deck>
-<h2>Whiterknight's Boros</h2>
+<a id="whiterknights_boros"></a><h2>Whiterknight's Boros</h2>
 <p class="archive-deck-subtitle">Modern – 4–0, Magic Online Daily Event</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

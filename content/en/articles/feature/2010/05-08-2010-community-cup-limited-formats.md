@@ -50,6 +50,14 @@ sources:
   captured_at: '2021-11-30 19:07:59+00'
   capture_id: 600643
   wayback_url: https://web.archive.org/web/20211130190759id_/https://magic.wizards.com/en/articles/archive/feature/2010-community-cup-limited-formats-2010-05-08
+- document_id: 82pbs4ze
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/05082010e
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/other/05082010e
+  lang: en
+  template: aspx
+  captured_at: '2013-06-28 00:11:17+00'
+  capture_id: 660722
+  wayback_url: https://web.archive.org/web/20130628001117id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/05082010e
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: cns2qxjd

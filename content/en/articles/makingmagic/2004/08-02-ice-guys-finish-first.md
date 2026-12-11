@@ -66,6 +66,14 @@ sources:
   captured_at: '2005-04-15 07:01:14+00'
   capture_id: 1971132
   wayback_url: https://web.archive.org/web/20050415070114id_/http://www.wizards.com/default.asp?x=mtgcom/daily/mr135,,de
+- document_id: qf77ngqf
+  url: https://magic.wizards.com/en/news/making-magic/ice-guys-finish-first-2004-08-02
+  page_key: magic.wizards.com/en/news/making-magic/ice-guys-finish-first-2004-08-02
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 04:21:38+00'
+  capture_id: 221061
+  wayback_url: https://web.archive.org/web/20240518042138id_/https://magic.wizards.com/en/news/making-magic/ice-guys-finish-first-2004-08-02
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: 51qb15nn
@@ -252,6 +260,7 @@ render_recovery:
   - fix
   - Yawgmoth's Bargain
   occurrences: 2
+display_title: <i>Ice</i> Guys Finish First
 ---
 * * *
 

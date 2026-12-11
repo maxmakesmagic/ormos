@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-05-15 11:55:17+00'
   capture_id: 384823
   wayback_url: https://web.archive.org/web/20130515115517id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1142
+- document_id: 0re80c1d
+  url: https://magic.wizards.com/en/articles/archive/feature/no-one-bids-walls-2013-01-08
+  page_key: magic.wizards.com/en/articles/archive/feature/no-one-bids-walls-2013-01-08
+  lang: en
+  template: drupal
+  captured_at: '2021-09-25 03:31:22+00'
+  capture_id: 650892
+  wayback_url: https://web.archive.org/web/20210925033122id_/https://magic.wizards.com/en/articles/archive/feature/no-one-bids-walls-2013-01-08
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 9r4rz99h
@@ -110,7 +118,7 @@ Here's what Mark Rosewater had to say on selecting it:
 Here's the deck, with the explanation below, in case you want to follow Mark's suggestion to figure it out for yourself:
 
 <section class="archive-deck" data-deck>
-<h2>Andrew Cuneo's When Walls Fight</h2>
+<a id="andrew_cuneos_when_walls_fight"></a><h2>Andrew Cuneo's When Walls Fight</h2>
 <p class="archive-deck-subtitle">Auction of the People – Magic: The Gathering Invitational, 2001</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

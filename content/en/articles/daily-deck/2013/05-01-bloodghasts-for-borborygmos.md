@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-07-01 16:14:02+00'
   capture_id: 385566
   wayback_url: https://web.archive.org/web/20130701161402id_/https://www.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/deck/1223
+- document_id: 546mqm7c
+  url: https://magic.wizards.com/en/articles/archive/feature/bloodghasts-borborygmos-2013-05-01
+  page_key: magic.wizards.com/en/articles/archive/feature/bloodghasts-borborygmos-2013-05-01
+  lang: en
+  template: drupal
+  captured_at: '2022-05-18 11:16:56+00'
+  capture_id: 610129
+  wayback_url: https://web.archive.org/web/20220518111656id_/https://magic.wizards.com/en/articles/archive/feature/bloodghasts-borborygmos-2013-05-01
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: gssgc1dq
@@ -124,7 +132,7 @@ The single Gravecrawler looks particularly out of place in a deck with no other 
 The sideboard offers a full complement of Lightning Bolts to assist the Abrupt Decays in controlling the opponent's Deathrite Shaman population, which is one of the best weapons against this kind of strategy. Dark Confidant can replace the reanimation package against opponents who will be good at disrupting that plan, but it's risky to include both in the deck at the same time, as Dark Confidant could hit you for 8 at any time if they're both in the deck. 
 
 <section class="archive-deck" data-deck>
-<h2>Bloody Loam</h2>
+<a id="bloody_loam"></a><h2>Bloody Loam</h2>
 <p class="archive-deck-subtitle">Legacy</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

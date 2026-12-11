@@ -49,6 +49,14 @@ sources:
   captured_at: '2009-06-04 07:46:08+00'
   capture_id: 388776
   wayback_url: https://web.archive.org/web/20090604074608id_/http://www.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/deck/36
+- document_id: mvpy1ayz
+  url: https://magic.wizards.com/en/articles/archive/feature/uri-peleg-2007-world-champ-2008-10-13
+  page_key: magic.wizards.com/en/articles/archive/feature/uri-peleg-2007-world-champ-2008-10-13
+  lang: en
+  template: drupal
+  captured_at: '2022-08-08 23:06:40+00'
+  capture_id: 688248
+  wayback_url: https://web.archive.org/web/20220808230640id_/https://magic.wizards.com/en/articles/archive/feature/uri-peleg-2007-world-champ-2008-10-13
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: wt6jw5sx
@@ -301,7 +309,7 @@ render_recovery:
   occurrences: 1
 ---
 <section class="archive-deck" data-deck>
-<h2>Uri Peleg's Doran</h2>
+<a id="uri_pelegs_doran"></a><h2>Uri Peleg's Doran</h2>
 <p class="archive-deck-subtitle">Worlds 2007: Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

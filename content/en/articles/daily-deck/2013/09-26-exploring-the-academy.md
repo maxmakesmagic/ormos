@@ -59,6 +59,14 @@ sources:
   captured_at: '2022-01-27 09:47:57+00'
   capture_id: 275120
   wayback_url: https://web.archive.org/web/20220127094757id_/https://magic.wizards.com/en/articles/archive/daily-deck/exploring-academy-2013-09-20
+- document_id: hq1qkwvy
+  url: http://magic.wizards.com/en/articles/archive/feature/exploring-academy-2013-09-26
+  page_key: magic.wizards.com/en/articles/archive/feature/exploring-academy-2013-09-26
+  lang: en
+  template: drupal
+  captured_at: '2017-08-10 04:20:19+00'
+  capture_id: 625455
+  wayback_url: https://web.archive.org/web/20170810042019id_/http://magic.wizards.com/en/articles/archive/feature/exploring-academy-2013-09-26
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: xkejj81h
@@ -128,7 +136,7 @@ Another piece of the puzzle is Green Sun's Zenith. It starts by fetching Veteran
 
 Lastly, I must mention the trio of Sensei's Divining Tops. It's nice to see the card outside Counterbalance decks, and with all the shuffling, this deck is a nice fit for it. 
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="crichs_bgw_nic_fit">
 <h2>CRich3's BGW Nic Fit</h2>
 <p class="archive-deck-subtitle">Legacy – 3–1, Magic Online Daily Event</p>
 <div class="archive-deck-lists">

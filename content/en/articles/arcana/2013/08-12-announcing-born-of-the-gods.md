@@ -50,6 +50,22 @@ sources:
   captured_at: '2014-04-24 04:17:03+00'
   capture_id: 341226
   wayback_url: https://web.archive.org/web/20140424041703id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/1296
+- document_id: axprw1b3
+  url: https://magic.wizards.com/en/articles/archive/daily-deck/announcing-born-gods-2013-08-09
+  page_key: magic.wizards.com/en/articles/archive/daily-deck/announcing-born-gods-2013-08-09
+  lang: en
+  template: drupal
+  captured_at: '2021-10-19 19:24:52+00'
+  capture_id: 273437
+  wayback_url: https://web.archive.org/web/20211019192452id_/https://magic.wizards.com/en/articles/archive/daily-deck/announcing-born-gods-2013-08-09
+- document_id: 30vcg2ty
+  url: https://magic.wizards.com/en/articles/archive/feature/announcing-born-gods-2013-08-12
+  page_key: magic.wizards.com/en/articles/archive/feature/announcing-born-gods-2013-08-12
+  lang: en
+  template: drupal
+  captured_at: '2022-01-25 21:18:31+00'
+  capture_id: 604563
+  wayback_url: https://web.archive.org/web/20220125211831id_/https://magic.wizards.com/en/articles/archive/feature/announcing-born-gods-2013-08-12
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: gy1w8kyp

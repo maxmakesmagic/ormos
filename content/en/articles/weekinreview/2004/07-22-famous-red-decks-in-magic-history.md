@@ -58,6 +58,30 @@ sources:
   captured_at: '2005-03-02 20:09:13+00'
   capture_id: 1932336
   wayback_url: https://web.archive.org/web/20050302200913id_/http://www.wizards.com/default.asp?x=mtgcom/daily/ash24
+- document_id: dgxs78w8
+  url: http://magic.wizards.com/en/articles/archive/feature/famous-red-decks-magic-history-2004-07-22
+  page_key: magic.wizards.com/en/articles/archive/feature/famous-red-decks-magic-history-2004-07-22
+  lang: en
+  template: drupal
+  captured_at: '2015-09-23 15:48:14+00'
+  capture_id: 625842
+  wayback_url: https://web.archive.org/web/20150923154814id_/http://magic.wizards.com/en/articles/archive/feature/famous-red-decks-magic-history-2004-07-22
+- document_id: je9d7sxf
+  url: https://magic.wizards.com/en/articles/archive/feature/famous-red-decks-magic-history-2004-07-22-0
+  page_key: magic.wizards.com/en/articles/archive/feature/famous-red-decks-magic-history-2004-07-22-0
+  lang: en
+  template: drupal
+  captured_at: '2019-09-07 04:43:00+00'
+  capture_id: 625909
+  wayback_url: https://web.archive.org/web/20190907044300id_/https://magic.wizards.com/en/articles/archive/feature/famous-red-decks-magic-history-2004-07-22-0
+- document_id: tg53djgx
+  url: https://magic.wizards.com/en/news/feature/famous-red-decks-magic-history-2004-07-22-0
+  page_key: magic.wizards.com/en/news/feature/famous-red-decks-magic-history-2004-07-22-0
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 04:21:42+00'
+  capture_id: 183672
+  wayback_url: https://web.archive.org/web/20240518042142id_/https://magic.wizards.com/en/news/feature/famous-red-decks-magic-history-2004-07-22-0
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: kye6dqmc

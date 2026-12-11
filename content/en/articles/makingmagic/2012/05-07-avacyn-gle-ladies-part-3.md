@@ -66,6 +66,14 @@ sources:
   captured_at: '2021-12-05 02:46:16+00'
   capture_id: 866899
   wayback_url: https://web.archive.org/web/20211205024616id_/https://magic.wizards.com/en/articles/archive/making-magic/avacyn-gle-ladies-part-3-2012-05-03
+- document_id: 6t86v8gh
+  url: https://magic.wizards.com/en/articles/archive/feature/gle-ladies-part-3-2012-05-07
+  page_key: magic.wizards.com/en/articles/archive/feature/gle-ladies-part-3-2012-05-07
+  lang: en
+  template: drupal
+  captured_at: '2022-07-02 09:24:10+00'
+  capture_id: 628576
+  wayback_url: https://web.archive.org/web/20220702092410id_/https://magic.wizards.com/en/articles/archive/feature/gle-ladies-part-3-2012-05-07
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 9c60bkhq

@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-11-12 02:41:57+00'
   capture_id: 383307
   wayback_url: https://web.archive.org/web/20131112024157id_/http://www.wizards.com/Magic/magazine/Article.aspx?x=mtg/daily/ct/271
+- document_id: ydy13k2q
+  url: https://magic.wizards.com/en/articles/archive/top-decks/tricks-and-treats-2013-10-31
+  page_key: magic.wizards.com/en/articles/archive/top-decks/tricks-and-treats-2013-10-31
+  lang: en
+  template: drupal
+  captured_at: '2022-08-15 14:03:10+00'
+  capture_id: 1210525
+  wayback_url: https://web.archive.org/web/20220815140310id_/https://magic.wizards.com/en/articles/archive/top-decks/tricks-and-treats-2013-10-31
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: kr309ecx
@@ -331,7 +339,7 @@ Let's look at an example. I asked for your ideas around building a Roon of the H
 > *   Eternal Witness
 
 <section class="archive-deck" data-deck>
-<h2>Galen's Roon of the Hidden Realm</h2>
+<a id="galens_roon_of_the_hidden_realm"></a><h2>Galen's Roon of the Hidden Realm</h2>
 <p class="archive-deck-subtitle">Commander - Roon of the Hidden Realm</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -480,7 +488,7 @@ Galen's deck is the archetypical approach, focusing on maximizing the benefit cr
 > Here's the full decklist for those interested. Quick note: there are some notable cards excluded (e.g., Solemn Simulacrum) since other decks have laid claim already.
 
 <section class="archive-deck" data-deck>
-<h2>Aric's Roon of the Hidden Realm</h2>
+<a id="arics_roon_of_the_hidden_realm"></a><h2>Aric's Roon of the Hidden Realm</h2>
 <p class="archive-deck-subtitle">Commander - Roon of the Hidden Realm</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -622,7 +630,7 @@ What if strictly bouncing/flickering wasn't your cup of tea. Is there another Ro
 > Here's my first shot at a decklist. Since the vast majority of Soldier creature and support cards are white, the deck is focused on that color with only a splash of green and blue for Roon and one other card.
 
 <section class="archive-deck" data-deck>
-<h2>John's Roon of the Hidden Realm</h2>
+<a id="johns_roon_of_the_hidden_realm"></a><h2>John's Roon of the Hidden Realm</h2>
 <p class="archive-deck-subtitle">Commander - Roon of the Hidden Realm</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

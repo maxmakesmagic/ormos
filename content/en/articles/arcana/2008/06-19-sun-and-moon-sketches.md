@@ -58,6 +58,14 @@ sources:
   captured_at: '2008-07-04 11:31:27+00'
   capture_id: 1859875
   wayback_url: https://web.archive.org/web/20080704113127id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1615,0
+- document_id: f41624q7
+  url: https://magic.wizards.com/en/articles/archive/arcana/sun-and-moon-sketches-2008-06-19
+  page_key: magic.wizards.com/en/articles/archive/arcana/sun-and-moon-sketches-2008-06-19
+  lang: en
+  template: drupal
+  captured_at: '2021-10-26 09:37:31+00'
+  capture_id: 215605
+  wayback_url: https://web.archive.org/web/20211026093731id_/https://magic.wizards.com/en/articles/archive/arcana/sun-and-moon-sketches-2008-06-19
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: 4zwksxnt

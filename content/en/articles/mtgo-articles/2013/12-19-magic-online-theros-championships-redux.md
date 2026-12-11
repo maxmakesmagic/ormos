@@ -57,6 +57,14 @@ sources:
   captured_at: '2021-10-25 01:06:56+00'
   capture_id: 779600
   wayback_url: https://web.archive.org/web/20211025010656id_/https://magic.wizards.com/en/articles/archive/magic-online-theros-championships-redux-2013-12-19
+- document_id: 3246xm1s
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/12232013/theroschampionships
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/other/12232013/theroschampionships
+  lang: en
+  template: aspx
+  captured_at: '2014-01-04 15:36:50+00'
+  capture_id: 667691
+  wayback_url: https://web.archive.org/web/20140104153650id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/12232013/theroschampionships
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 0a4rdjyw

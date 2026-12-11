@@ -58,6 +58,14 @@ sources:
   captured_at: '2008-05-27 20:34:36+00'
   capture_id: 1961188
   wayback_url: https://web.archive.org/web/20080527203436id_/http://www.wizards.com/default.asp?x=mtgcom/daily/mf21
+- document_id: vre5ns55
+  url: https://magic.wizards.com/en/articles/archive/feature/memories-snow-covered-swampwalk-2004-12-22
+  page_key: magic.wizards.com/en/articles/archive/feature/memories-snow-covered-swampwalk-2004-12-22
+  lang: en
+  template: drupal
+  captured_at: '2021-12-08 21:51:01+00'
+  capture_id: 646692
+  wayback_url: https://web.archive.org/web/20211208215101id_/https://magic.wizards.com/en/articles/archive/feature/memories-snow-covered-swampwalk-2004-12-22
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: rfmmcfbm
@@ -692,7 +700,7 @@ When *Ice Age* came out, there were two cards in particular that were poorly rev
 That magazine said that they couldn't see a reason for anyone to play Elkin Bottle. Almost in protest, the then-reigning US National Champion (and first legend of the Pro Tour), Mark Justice, took this deck to the first Pro Tour:
 
 <section class="archive-deck" data-deck>
-<h2>Mark Justice</h2>
+<a id="mark_justice"></a><h2>Mark Justice</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -761,7 +769,7 @@ The more famous low card ranking belongs to a much more famous three mana cost c
 Now Necropotence is almost surely the most important, powerful, format altering, paradigm changing, card to have come out of *Ice Age*. Necropotence dominated most formats in which it was legal, and continued to innovate half a decade after *Ice Age* itself was released. Necropotence is most famous for the so-called "classic Necro" deck of Nevyinyrral's Disk, Necropotence itself, disruption, and black creatures, but has contributed to templated multicolored decks of similar concept, been shoved into beatdown decks, and, perhaps most importantly, restructured how combination decks were built. Arguably as famous as classic Necro itself is Trix, a combination deck that ruled the Extended format as long as it was legal.
 
 <section class="archive-deck" data-deck>
-<h2>Trix</h2>
+<a id="trix"></a><h2>Trix</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>

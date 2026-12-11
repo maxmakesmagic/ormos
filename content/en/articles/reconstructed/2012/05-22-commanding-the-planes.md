@@ -59,6 +59,14 @@ sources:
   captured_at: '2014-02-28 03:56:28+00'
   capture_id: 671539
   wayback_url: https://web.archive.org/web/20140228035628id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/rc/196
+- document_id: gtfj5rqz
+  url: https://magic.wizards.com/en/articles/archive/commanding-planes-2012-05-22
+  page_key: magic.wizards.com/en/articles/archive/commanding-planes-2012-05-22
+  lang: en
+  template: drupal
+  captured_at: '2021-10-22 11:06:26+00'
+  capture_id: 268149
+  wayback_url: https://web.archive.org/web/20211022110626id_/https://magic.wizards.com/en/articles/archive/commanding-planes-2012-05-22
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: js5j3fkr
@@ -141,7 +149,7 @@ The air around me dissipated as I vanished, the scroll's contents running throug
 <h2>Jon Palmer's Maelstrom Wanderer Commander</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
-<h3>Main deck (99)</h3>
+<h3>Main deck (100)</h3>
 <div class="archive-deck-groups">
 <div class="archive-deck-group">
 <h4>Planeswalker (1)</h4>
@@ -150,8 +158,9 @@ The air around me dissipated as I vanished, the scroll's contents running throug
 </ul>
 </div>
 <div class="archive-deck-group">
-<h4>Creature (24)</h4>
+<h4>Creature (25)</h4>
 <ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaelstrom%5D+%5BWanderer%5D">Maelstrom Wanderer</a></li>
 <li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVenser,%5D+%5BShaper%5D+%5BSavant%5D">Venser, Shaper Savant</a></li>
 <li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeadwood%5D+%5BTreefolk%5D">Deadwood Treefolk</a></li>
 <li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIntet,%5D+%5Bthe%5D+%5BDreamer%5D">Intet, the Dreamer</a></li>
@@ -430,7 +439,7 @@ In the end, I would go with a scroll that looked something like this:
 <h2>Gavin Verhey's &quot;...Then Do it Again&quot;</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
-<h3>Main deck (98)</h3>
+<h3>Main deck (99)</h3>
 <div class="archive-deck-groups">
 <div class="archive-deck-group">
 <h4>Planeswalker (1)</h4>
@@ -439,8 +448,9 @@ In the end, I would go with a scroll that looked something like this:
 </ul>
 </div>
 <div class="archive-deck-group">
-<h4>Creature (21)</h4>
+<h4>Creature (22)</h4>
 <ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaelstrom%5D+%5BWanderer%5D">Maelstrom Wanderer</a></li>
 <li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVenser,%5D+%5BShaper%5D+%5BSavant%5D">Venser, Shaper Savant</a></li>
 <li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeadwood%5D+%5BTreefolk%5D">Deadwood Treefolk</a></li>
 <li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIntet,%5D+%5Bthe%5D+%5BDreamer%5D">Intet, the Dreamer</a></li>

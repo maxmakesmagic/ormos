@@ -59,6 +59,14 @@ sources:
   captured_at: '2014-02-19 21:02:50+00'
   capture_id: 386331
   wayback_url: https://web.archive.org/web/20140219210250id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1294
+- document_id: ks8v3zrc
+  url: https://magic.wizards.com/en/articles/archive/feature/apostle-hustle-2013-08-08
+  page_key: magic.wizards.com/en/articles/archive/feature/apostle-hustle-2013-08-08
+  lang: en
+  template: drupal
+  captured_at: '2022-08-10 17:39:58+00'
+  capture_id: 604806
+  wayback_url: https://web.archive.org/web/20220810173958id_/https://magic.wizards.com/en/articles/archive/feature/apostle-hustle-2013-08-08
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: 695sstvv

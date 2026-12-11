@@ -50,6 +50,14 @@ sources:
   captured_at: '2011-11-04 19:23:01+00'
   capture_id: 333953
   wayback_url: https://web.archive.org/web/20111104192301id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/107
+- document_id: kwedcs43
+  url: https://magic.wizards.com/en/articles/archive/novel-quiz-2009-01-20
+  page_key: magic.wizards.com/en/articles/archive/novel-quiz-2009-01-20
+  lang: en
+  template: drupal
+  captured_at: '2022-08-11 17:45:44+00'
+  capture_id: 1122120
+  wayback_url: https://web.archive.org/web/20220811174544id_/https://magic.wizards.com/en/articles/archive/novel-quiz-2009-01-20
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: mz32zdag

@@ -50,6 +50,14 @@ sources:
   captured_at: '2014-05-13 12:58:35+00'
   capture_id: 189449
   wayback_url: https://web.archive.org/web/20140513125835id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1154&print=true
+- document_id: 6dh3n592
+  url: https://magic.wizards.com/en/articles/archive/arcana/noah-bradleys-notebook-2013-01-24
+  page_key: magic.wizards.com/en/articles/archive/arcana/noah-bradleys-notebook-2013-01-24
+  lang: en
+  template: drupal
+  captured_at: '2022-07-03 11:20:57+00'
+  capture_id: 186160
+  wayback_url: https://web.archive.org/web/20220703112057id_/https://magic.wizards.com/en/articles/archive/arcana/noah-bradleys-notebook-2013-01-24
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: jg17hwer

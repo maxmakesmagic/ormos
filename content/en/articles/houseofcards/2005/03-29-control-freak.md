@@ -58,6 +58,14 @@ sources:
   captured_at: '2005-12-22 14:24:21+00'
   capture_id: 1965581
   wayback_url: https://web.archive.org/web/20051222142421id_/http://www.wizards.com/default.asp?x=mtgcom/daily/mg169
+- document_id: yapy2p6e
+  url: https://magic.wizards.com/en/articles/archive/feature/control-freak-2005-03-29
+  page_key: magic.wizards.com/en/articles/archive/feature/control-freak-2005-03-29
+  lang: en
+  template: drupal
+  captured_at: '2021-10-19 16:41:57+00'
+  capture_id: 616287
+  wayback_url: https://web.archive.org/web/20211019164157id_/https://magic.wizards.com/en/articles/archive/feature/control-freak-2005-03-29
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: 3ehc62ys
@@ -1063,7 +1071,7 @@ Ertai is white, blue, and black. The token generators it feeds off of are green 
 There are dangers inherent in this deck. Once you have one of the two legendary creatures on the table, Reweaving a token carries the danger that you'll find its one other copy of that legend in the deck, thus annihilating them both. Oops. I know I'll get a dozen emails suggesting Mirror Gallery (multiple Ertais can counter multiple spells a turn), so I'll beat everyone to the punch and suggest it myself. But I didn't use it; I felt I'd have to pull out something better to make room for it. The other danger in the Ertai plan is that your opponent might have two really good spells in her hand. If you tap Ertai to counter the first one, the second one might knock you out—you'd have just lost control. That sets up an interesting quandary—although you *can* counter a spell a turn, you *should* counter only when absolutely necessary. If you've found a Minamo, you'll naturally be in much better shape; after all, Ertai was at his best at wizard school.
 
 <section class="archive-deck" data-deck>
-<h2>Ertai's Weave</h2>
+<a id="ertais_weave"></a><h2>Ertai's Weave</h2>
 <p class="archive-deck-subtitle">Online Extended Reweave deck</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1141,7 +1149,7 @@ Deck components:
 So it turns out that only 4 cards mill away a giant deck? Yup. Mesmeric Orb does a ridiculous amount of work for a tiny artifact. It helps me as well: Ancestral Tribute, Holistic Wisdom, Recoup, and Deep Analysis like a fat graveyard. Tower of Murmurs whaling away at a deck with 250 cards is very similar to Prodigal Sorcerer pinging away at an opponent with 20 life. Traumatize is the breadwinner, of course, as it will take down 100+ cards on the first shot. Recoup on Traumatize is nice, but the real combo is with Holistic Wisdom. After the game is under control, I can start pitching those sorcery-speed Wraths to bring back Traumatize over and over, often twice a turn. Haunting Echoes is cleans up the mess started by any of the three other cards—and it takes care of any pesky cards you've put in your opponent's graveyard (Anger? Genesis?) along the way.
 
 <section class="archive-deck" data-deck>
-<h2>Deck 'Em All</h2>
+<a id="deck_em_all"></a><h2>Deck 'Em All</h2>
 <p class="archive-deck-subtitle">Prismatic milling deck</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

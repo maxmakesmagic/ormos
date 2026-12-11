@@ -58,6 +58,14 @@ sources:
   captured_at: '2008-05-03 20:41:30+00'
   capture_id: 1908679
   wayback_url: https://web.archive.org/web/20080503204130id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/988
+- document_id: pymwpfw7
+  url: https://magic.wizards.com/en/articles/archive/arcana/hellion-headed-hydra-2006-01-09
+  page_key: magic.wizards.com/en/articles/archive/arcana/hellion-headed-hydra-2006-01-09
+  lang: en
+  template: drupal
+  captured_at: '2021-09-25 00:50:35+00'
+  capture_id: 170580
+  wayback_url: https://web.archive.org/web/20210925005035id_/https://magic.wizards.com/en/articles/archive/arcana/hellion-headed-hydra-2006-01-09
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 3pnz11tw

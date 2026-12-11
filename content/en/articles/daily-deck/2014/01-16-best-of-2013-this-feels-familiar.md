@@ -57,6 +57,14 @@ sources:
   captured_at: '2021-10-18 09:58:29+00'
   capture_id: 273697
   wayback_url: https://web.archive.org/web/20211018095829id_/https://magic.wizards.com/en/articles/archive/daily-deck/best-2013-feels-familiar%E2%80%A6-2014-01-10
+- document_id: n6ex8b15
+  url: https://magic.wizards.com/en/articles/archive/feature/best-2013-feels-familiar%E2%80%A6-2014-01-16
+  page_key: magic.wizards.com/en/articles/archive/feature/best-2013-feels-familiar%E2%80%A6-2014-01-16
+  lang: en
+  template: drupal
+  captured_at: '2022-08-08 04:00:05+00'
+  capture_id: 609855
+  wayback_url: https://web.archive.org/web/20220808040005id_/https://magic.wizards.com/en/articles/archive/feature/best-2013-feels-familiar%E2%80%A6-2014-01-16
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 61bqbg1t

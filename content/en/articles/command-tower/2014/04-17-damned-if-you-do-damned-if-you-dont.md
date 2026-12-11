@@ -67,6 +67,14 @@ sources:
   captured_at: '2015-03-29 03:19:15+00'
   capture_id: 294901
   wayback_url: https://web.archive.org/web/20150329031915id_/http://magic.wizards.com/en/articles/archive/damned-if-you-do-damned-if-you-dont-2014-04-17
+- document_id: j968r0sh
+  url: https://magic.wizards.com/en/articles/archive/top-decks/damned-if-you-do-damned-if-you-dont-2014-04-17
+  page_key: magic.wizards.com/en/articles/archive/top-decks/damned-if-you-do-damned-if-you-dont-2014-04-17
+  lang: en
+  template: drupal
+  captured_at: '2022-08-09 02:21:57+00'
+  capture_id: 1205700
+  wayback_url: https://web.archive.org/web/20220809022157id_/https://magic.wizards.com/en/articles/archive/top-decks/damned-if-you-do-damned-if-you-dont-2014-04-17
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: cppd3nh6
@@ -466,7 +474,7 @@ Ed's Lyzolda, the Blood Witch deck doesn't use Purphoros, but the ideas are all 
 > —Ed
 
 <section class="archive-deck" data-deck>
-<h2>Ed's Lyzolda</h2>
+<a id="eds_lyzolda"></a><h2>Ed's Lyzolda</h2>
 <p class="archive-deck-subtitle">Commander - Lyzolda, the Blood Witch</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -612,7 +620,7 @@ There are other ways to sacrifice for value, of course. Those of Orzhov inclinat
 > —Tyler
 
 <section class="archive-deck" data-deck>
-<h2>Tyler's Teysa</h2>
+<a id="tylers_teysa"></a><h2>Tyler's Teysa</h2>
 <p class="archive-deck-subtitle">Commander - Teysa, Orzhov Scion</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -741,7 +749,7 @@ Another color combination that loves to recycle the dead and the living is black
 > Ultimately, however, green and black are the best colors for sacrificing my guys for fun and/or profit, and after a lot of time and consideration, I finally put together a deck based around Savra, Queen of the Golgari. It quickly turned into one of my favorite decks.
 
 <section class="archive-deck" data-deck>
-<h2>Oren's Savra</h2>
+<a id="orens_savra"></a><h2>Oren's Savra</h2>
 <p class="archive-deck-subtitle">Commander - Savra, Queen of the Golgari</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -884,7 +892,7 @@ We're not stuck on two colors either. John went to the skies with his deck:
 > —John
 
 <section class="archive-deck" data-deck>
-<h2>John's Sky Attack</h2>
+<a id="johns_sky_attack"></a><h2>John's Sky Attack</h2>
 <p class="archive-deck-subtitle">Prossh, Skyraider of Kher</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

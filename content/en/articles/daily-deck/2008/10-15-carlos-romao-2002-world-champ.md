@@ -49,6 +49,14 @@ sources:
   captured_at: '2009-06-04 07:45:29+00'
   capture_id: 388849
   wayback_url: https://web.archive.org/web/20090604074529id_/http://www.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/deck/38
+- document_id: dpvvphr9
+  url: https://magic.wizards.com/en/articles/archive/feature/carlos-romao-2002-world-champ-2008-10-15
+  page_key: magic.wizards.com/en/articles/archive/feature/carlos-romao-2002-world-champ-2008-10-15
+  lang: en
+  template: drupal
+  captured_at: '2022-08-11 20:38:49+00'
+  capture_id: 612185
+  wayback_url: https://web.archive.org/web/20220811203849id_/https://magic.wizards.com/en/articles/archive/feature/carlos-romao-2002-world-champ-2008-10-15
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 8ped5p69
@@ -269,7 +277,7 @@ render_recovery:
   occurrences: 1
 ---
 <section class="archive-deck" data-deck>
-<h2>Carlos Romão's Blue-Black Psychatog</h2>
+<a id="carlos_romos_blue-black_psychatog"></a><h2>Carlos Romão's Blue-Black Psychatog</h2>
 <p class="archive-deck-subtitle">2002 World Champion</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

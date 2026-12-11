@@ -49,6 +49,14 @@ sources:
   captured_at: '2014-05-08 21:05:38+00'
   capture_id: 385929
   wayback_url: https://web.archive.org/web/20140508210538id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1258
+- document_id: a3szgmay
+  url: http://magic.wizards.com/en/articles/archive/feature/goblin-storm-modern-2013-06-19
+  page_key: magic.wizards.com/en/articles/archive/feature/goblin-storm-modern-2013-06-19
+  lang: en
+  template: drupal
+  captured_at: '2017-08-16 21:46:20+00'
+  capture_id: 628733
+  wayback_url: https://web.archive.org/web/20170816214620id_/http://magic.wizards.com/en/articles/archive/feature/goblin-storm-modern-2013-06-19
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: cwbc3njv
@@ -99,7 +107,7 @@ Seething Song was recently banned in Modern, which took a lot of power away from
 Since Young Pyromancer doesn't exist yet, it's hard for me to test this deck. At the moment, it's just built to play Young Pyromancer on turn two and empty its hand (and, ideally, the Warrens) on turn three, and win either that turn or over the next few turns by attacking with tokens. I'm not sure if this deck needs some other card-draw spell, like Faithless Looting, Desperate Ravings, Goblin Lore, or Reforge the Soul. It's entirely possible that it does, but I think this is a good starting point to make the deck as fast as possible. 
 
 <section class="archive-deck" data-deck>
-<h2>Goblin Storm</h2>
+<a id="goblin_storm"></a><h2>Goblin Storm</h2>
 <p class="archive-deck-subtitle">Modern</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

@@ -83,6 +83,14 @@ sources:
   captured_at: '2008-05-29 04:21:22+00'
   capture_id: 1977090
   wayback_url: https://web.archive.org/web/20080529042122id_/http://www.wizards.com/default.asp?x=mtgcom/daily/mr333,0
+- document_id: ad2yp23m
+  url: http://www.wizards.com/default.asp?x=mtgcom/daily/mr333&=RSS-MTGCOM,0
+  page_key: wizards.com/default.asp?=RSS-MTGCOM,0&x=mtgcom/daily/mr333
+  lang: en
+  template: classic_asp
+  captured_at: '2008-05-30 06:57:23+00'
+  capture_id: 1262134
+  wayback_url: https://web.archive.org/web/20080530065723id_/http://www.wizards.com/default.asp?x=mtgcom/daily/mr333&=RSS-MTGCOM,0
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: 8e4kyk7j

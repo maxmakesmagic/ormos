@@ -60,6 +60,14 @@ sources:
   captured_at: '2022-07-02 05:21:28+00'
   capture_id: 173687
   wayback_url: https://web.archive.org/web/20220702052128id_/https://magic.wizards.com/en/articles/archive/arcana/looking-mogis-2014-01-10
+- document_id: 90te6135
+  url: https://magic.wizards.com/en/articles/archive/daily-deck/looking-mogis-2014-01-09
+  page_key: magic.wizards.com/en/articles/archive/daily-deck/looking-mogis-2014-01-09
+  lang: en
+  template: drupal
+  captured_at: '2022-07-07 18:02:15+00'
+  capture_id: 277913
+  wayback_url: https://web.archive.org/web/20220707180215id_/https://magic.wizards.com/en/articles/archive/daily-deck/looking-mogis-2014-01-09
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: 6epacmta

@@ -49,6 +49,14 @@ sources:
   captured_at: '2014-05-01 07:53:57+00'
   capture_id: 385555
   wayback_url: https://web.archive.org/web/20140501075357id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1221
+- document_id: 08y026z8
+  url: https://magic.wizards.com/en/articles/archive/feature/naya-miracles-2013-04-29
+  page_key: magic.wizards.com/en/articles/archive/feature/naya-miracles-2013-04-29
+  lang: en
+  template: drupal
+  captured_at: '2022-08-17 04:45:45+00'
+  capture_id: 649484
+  wayback_url: https://web.archive.org/web/20220817044545id_/https://magic.wizards.com/en/articles/archive/feature/naya-miracles-2013-04-29
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: ahwrqz95
@@ -114,7 +122,7 @@ Daybreak Ranger and Huntmaster of the Fells allow the deck to skip a turn after 
 I don't know how this deck might change with the additional options from *Dragon's Maze*, but this is a pretty spectacular late-season twist from slymudaly. 
 
 <section class="archive-deck" data-deck>
-<h2>slymudaly's Naya Miracles</h2>
+<a id="slymudalys_naya_miracles"></a><h2>slymudaly's Naya Miracles</h2>
 <p class="archive-deck-subtitle">Standard – 4–0, Magic Online Daily #5323569</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

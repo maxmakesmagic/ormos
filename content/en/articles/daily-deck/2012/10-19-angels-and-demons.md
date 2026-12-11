@@ -49,6 +49,14 @@ sources:
   captured_at: '2014-02-18 23:42:14+00'
   capture_id: 384319
   wayback_url: https://web.archive.org/web/20140218234214id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1085
+- document_id: vvt4hpyc
+  url: https://magic.wizards.com/en/articles/archive/feature/angels-and-demons-2012-10-19
+  page_key: magic.wizards.com/en/articles/archive/feature/angels-and-demons-2012-10-19
+  lang: en
+  template: drupal
+  captured_at: '2021-10-27 09:40:17+00'
+  capture_id: 604217
+  wayback_url: https://web.archive.org/web/20211027094017id_/https://magic.wizards.com/en/articles/archive/feature/angels-and-demons-2012-10-19
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: gnckvjbs
@@ -103,7 +111,7 @@ Cameron Leehey decided to pick up the popular Frites deck that existed prior to 
 
 The Angel has the benefit of essentially drawing you 3 cards when it dies, or being a Plague Wind for the opponent's half of the board. Outside of the enablers in the deck, those cards that get your big targets into the graveyard, the rest of the deck is basically about staying alive long enough to let that happen. Centaur Healer and Thragtusk are both going to give you enough life to survive as well as being great targets for Angel of Serenity, ensuring that if your angel does die, she brings back some friends in the process. Cameron's list may be the new standard for this archetype, but expect a lot of variations to emerge over the next few weeks! 
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="cameron_leehey_-_c_rites">
 <h2>Cameron Leehey - 4C Rites</h2>
 <p class="archive-deck-subtitle">2012 States - Iowa - Colorado Standard</p>
 <div class="archive-deck-lists">

@@ -59,6 +59,14 @@ sources:
   captured_at: '2013-07-02 03:24:39+00'
   capture_id: 671633
   wayback_url: https://web.archive.org/web/20130702032439id_/https://www.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/rc/201
+- document_id: nyktmy37
+  url: https://magic.wizards.com/en/articles/archive/whats-behind-door-number-one-2012-06-26
+  page_key: magic.wizards.com/en/articles/archive/whats-behind-door-number-one-2012-06-26
+  lang: en
+  template: drupal
+  captured_at: '2021-10-19 05:21:23+00'
+  capture_id: 1242210
+  wayback_url: https://web.archive.org/web/20211019052123id_/https://magic.wizards.com/en/articles/archive/whats-behind-door-number-one-2012-06-26
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: b1aen15k
@@ -314,7 +322,7 @@ After all those changes, what does the final decklist look like? Just like this:
 <h2>Five Color Nothingness</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
-<h3>Main deck (59)</h3>
+<h3>Main deck (60)</h3>
 <div class="archive-deck-groups">
 <div class="archive-deck-group">
 <h4>Planeswalker (3)</h4>
@@ -338,8 +346,9 @@ After all those changes, what does the final decklist look like? Just like this:
 </ul>
 </div>
 <div class="archive-deck-group">
-<h4>Instant (7)</h4>
+<h4>Instant (8)</h4>
 <ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagmaquake%5D">Magmaquake</a></li>
 <li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDissipate%5D">Dissipate</a></li>
 <li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesperate%5D+%5BRavings%5D">Desperate Ravings</a></li>
 <li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThink%5D+%5BTwice%5D">Think Twice</a></li>

@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-05-16 05:27:48+00'
   capture_id: 384116
   wayback_url: https://web.archive.org/web/20130516052748id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1062
+- document_id: 532tf9pc
+  url: https://magic.wizards.com/en/articles/archive/feature/hunted-humans-2012-09-18
+  page_key: magic.wizards.com/en/articles/archive/feature/hunted-humans-2012-09-18
+  lang: en
+  template: drupal
+  captured_at: '2022-08-18 04:57:14+00'
+  capture_id: 634334
+  wayback_url: https://web.archive.org/web/20220818045714id_/https://magic.wizards.com/en/articles/archive/feature/hunted-humans-2012-09-18
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: zkcgny11
@@ -100,7 +108,7 @@ At a recent TCQ in Massachusetts, Brian decided to try out GW Humans. While the 
 
 Moving down to the spells, though, there are a few exciting things to talk about. Rancor should come as a surprise to no one, as it has been winning matches for over a decade. Angelic Destiny is interesting, though, as it replaces the last two Rancors and gives the deck a better finisher than Rancor, albeit at four times the price. Revenge of the Hunted is really awesome in here, though. While we have seen the miracle make small appearances before, imagine throwing it on to your Silverblade Paladin or Loyal Cathar. The Lure is almost a free roll at that point! Unfortunately, you cannot target Mirran Crusader, but I don't think the deck minds that much!
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="brian_emeralds_gw_humans">
 <h2>Brian Emerald's GW Humans</h2>
 <p class="archive-deck-subtitle">Standard – 2nd Place, TCGPlayer Gold TCQ, Leominster</p>
 <div class="archive-deck-lists">

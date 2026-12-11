@@ -50,6 +50,14 @@ sources:
   captured_at: '2014-04-28 10:07:50+00'
   capture_id: 594923
   wayback_url: https://web.archive.org/web/20140428100750id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/240b
+- document_id: 8vns56tn
+  url: https://magic.wizards.com/en/articles/archive/making-magic/introducing-command-tower-2013-03-25
+  page_key: magic.wizards.com/en/articles/archive/making-magic/introducing-command-tower-2013-03-25
+  lang: en
+  template: drupal
+  captured_at: '2022-10-03 20:57:35+00'
+  capture_id: 890442
+  wayback_url: https://web.archive.org/web/20221003205735id_/https://magic.wizards.com/en/articles/archive/making-magic/introducing-command-tower-2013-03-25
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 9k9ssw0k

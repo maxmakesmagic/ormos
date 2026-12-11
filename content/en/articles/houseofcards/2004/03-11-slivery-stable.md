@@ -58,6 +58,14 @@ sources:
   captured_at: '2005-02-27 06:24:20+00'
   capture_id: 1963546
   wayback_url: https://web.archive.org/web/20050227062420id_/http://www.wizards.com/default.asp?x=mtgcom/daily/mg114,,fr
+- document_id: yfyn9vbk
+  url: https://magic.wizards.com/en/articles/archive/feature/slivery-stable-2004-03-11
+  page_key: magic.wizards.com/en/articles/archive/feature/slivery-stable-2004-03-11
+  lang: en
+  template: drupal
+  captured_at: '2021-12-07 00:30:41+00'
+  capture_id: 681458
+  wayback_url: https://web.archive.org/web/20211207003041id_/https://magic.wizards.com/en/articles/archive/feature/slivery-stable-2004-03-11
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: nrhw708p
@@ -745,7 +753,7 @@ I'm glad I asked, because I know the answer. There are two benefits. The first i
 I've combined the black and red Slivers before. I love that mixing provoke, regeneration, and Toxin Sliver's ability turns all your Slivers into reusable combat-based assassins. Boost its power with other Slivers and/or Equipment and add double strike via Fireshrieker and even a Crypt Sliver can take out an opposing army all at once. Mask of Memory on a toxic attacker forces your opponent to make an unpleasant choice. The Patriarch's Biddings let you come back from a Wrath or Vengeance, or just pick up the Slivers you lost to Mask of Memory discards and kamikaze attacks. After all, why shouldn't one creature have five abilities on it? It worked for Akroma and Morphling.
 
 <section class="archive-deck" data-deck>
-<h2>Masked Slivers</h2>
+<a id="masked_slivers"></a><h2>Masked Slivers</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -808,7 +816,7 @@ Pop a Muscle Sliver into the Soul Foundry and you can crank out critters with bu
 What else? We want to share all that Muscle Sliver goodness with other Slivers, and it doesn't matter if those pump recipients do nothing on their own: Size and numbers are the keys to this deck, not crazy conglomerations of abilities. Brood Sliver makes Sliver tokens, but it's hard to pull off. Sliver Queen makes Sliver tokens, but it's hard to get into play. Time for some genetic engineering! Artificial Evolution, meet Nuisance Engine. Or Mobilization. Or (my favorite) Pentavus. When Pentavus lets you put flying Sliver tokens into play *and* sacrifice Slivers to add counters to it, you've entered Gottlieb country (despite the fact that the UN *still* refuses to recognize my sovereignty).
 
 <section class="archive-deck" data-deck>
-<h2>Sliver Hatchery</h2>
+<a id="sliver_hatchery"></a><h2>Sliver Hatchery</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -877,7 +885,7 @@ Speaking of absolutely nothing (yes, I'm the king of segues), that's how much yo
 The other delightfully colorless combo in this deck is Well of Lost Dreams with either Victual Sliver or Essence Sliver. (No, those Slivers aren't colorless, but both their abilities and Aether Vial are.) The extra life makes Hibernation Sliver's ability easily affordable, and the extra cards make you win the game. The other other colorless combo is Aether Vial plus Power Conduit, which slurps off the Vial's free counters to beef up your Slivers. If you skip adding charge counters to the Vial over a few upkeeps, the Conduit can even let it shrink from five counters back down to two. This version of the deck has fourteen 2-mana Slivers to go along with six 5-mana Slivers, four 4-mana Slivers, and no 3-mana Slivers at all, so having a Vial with two charge counters on it leaves you happily flush with options. 
 
 <section class="archive-deck" data-deck>
-<h2>Vial Slivers</h2>
+<a id="vial_slivers"></a><h2>Vial Slivers</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>

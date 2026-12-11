@@ -58,6 +58,14 @@ sources:
   captured_at: '2006-06-28 22:23:17+00'
   capture_id: 1945571
   wayback_url: https://web.archive.org/web/20060628222317id_/http://wizards.com/default.asp?x=mtgcom/daily/bs18
+- document_id: dw5jnny7
+  url: https://magic.wizards.com/en/articles/archive/feature/spotlight-pdc-survivor-magic-2005-07-21
+  page_key: magic.wizards.com/en/articles/archive/feature/spotlight-pdc-survivor-magic-2005-07-21
+  lang: en
+  template: drupal
+  captured_at: '2022-05-25 08:00:12+00'
+  capture_id: 682006
+  wayback_url: https://web.archive.org/web/20220525080012id_/https://magic.wizards.com/en/articles/archive/feature/spotlight-pdc-survivor-magic-2005-07-21
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: mfw779kn
@@ -837,7 +845,7 @@ Anyway, the Pauper Deck Challenge looks like a lot of fun. I thought I'd share t
 
 **MacKenzieIII**: "Went undefeated in the Swiss, dropping just 1 game. In the end I lost to a bunch of direct damage dealing zombies (TheOrangeMitten's deck). And then lost to the Elf tribe in the 3rd/4th game."
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="the_human_tribe_by_mackenzieiii">
 <h2>The Human Tribe by MacKenzieIII</h2>
 <p class="archive-deck-subtitle">Fourth Place Deck PDC 3.16(Tribal) MTGO TRIBAL PDC DECK</p>
 <div class="archive-deck-lists">
@@ -882,7 +890,7 @@ Anyway, the Pauper Deck Challenge looks like a lot of fun. I thought I'd share t
 
 **Calathan**: "Here is my 3rd place deck. It is tribal elves, with some shamans to help out. I went undefeated in the Swiss (not losing a single game), but then lost to Frisxo's goblins in the semifinals. I had beaten Frisxo in the Swiss, but I had gotten lucky then, and wasn't quite as lucky in the rematch."
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="tribal_elves_by_calathan">
 <h2>Tribal Elves by Calathan</h2>
 <p class="archive-deck-subtitle">Third Place Deck PDC 3.16(Tribal) MTGO TRIBAL PDC DECK</p>
 <div class="archive-deck-lists">
@@ -924,7 +932,7 @@ Anyway, the Pauper Deck Challenge looks like a lot of fun. I thought I'd share t
 
 **TheOrangeMitten**: "Based off one of my regular MBC(mono black control) PDC decks, this version was changed many times while in testing due to metagame decisions. I ended up with a deck that was not to fast, nor to slow. It usually had enough to damage them enough, then stall them until I could top a DD(direct damage) spell to lock the win."
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="corrupt_zombie_polititions_by_theorangemitten">
 <h2>Corrupt Zombie Polititions by TheOrangeMitten</h2>
 <p class="archive-deck-subtitle">Second Place Deck PDC 3.16(Tribal) MTGO TRIBAL PDC DECK</p>
 <div class="archive-deck-lists">
@@ -993,7 +1001,7 @@ Anyway, the Pauper Deck Challenge looks like a lot of fun. I thought I'd share t
 
 **Share with the readers some tips on running your deck? What are its strengths and weaknesses?** The deck operates well on pretty much every level. It is wicked fast, goes up the middle, to the dome, efficient casting, has many 2 for 1 cards, operates on little mana, can use excess mana, and can decently survive sweeping removal (tremors/decays). It works well very well in tribal because there are no sideboards in tribal. So no CoP: Reds or other red hate. Though it seems easy to play it can be tricky. Depending on the opponent deck you need to know when to sac land to Avalanchers and dart, which creatures to bolt with which spells, how to best kill big stuff, when to go for creatures, when to swarm, and when to go to dome. But mainly when you are playing Red Goblins you are all-in. Don't play conservatively and don't get distracted or you will die. I've won games with 2 life left, zero land and 1 goblin.
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="run_and_gun_goblins_by_frisxo">
 <h2>Run and Gun Goblins by Frisxo</h2>
 <p class="archive-deck-subtitle">First Place Deck PDC 3.16(Tribal) MTGO TRIBAL PDC DECK</p>
 <div class="archive-deck-lists">
@@ -1039,7 +1047,7 @@ Anyway, the Pauper Deck Challenge looks like a lot of fun. I thought I'd share t
 
 Okay, I fibbed. I just had to show you two other nifty decks from the Top 8, Dacarnix's Shaman deck and especially CoolHandLuke's Mutant deck!
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="shamanic_wisdomby_dacarnix">
 <h2>Shamanic Wisdomby Dacarnix</h2>
 <p class="archive-deck-subtitle">Seventh Place Deck PDC 3.16(Tribal) MTGO TRIBAL PDC DECK</p>
 <div class="archive-deck-lists">
@@ -1081,7 +1089,7 @@ Okay, I fibbed. I just had to show you two other nifty decks from the Top 8, Dac
 
 **Dacarnix**: "The plan is for the 16 removal spells and a couple of Vitality Charms to allow a Spellblade to swing in for a big hit. The Barrels help you fill up your hand at the end of an opponent's turn so that a single activation of the Spellblade can be quite potent. Plinking away with the weak creatures (or a Charm/Strong Spikeshot) or sending a Spiraling Embers (or 2) to the head can also work quite nicely."
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="mutants_by_coolhandluke">
 <h2>Mutants by CoolHandLuke</h2>
 <p class="archive-deck-subtitle">Eighth Place Deck PDC 3.16(Tribal) MTGO TRIBAL PDC DECK</p>
 <div class="archive-deck-lists">
@@ -1212,7 +1220,7 @@ Yes, there are 190+ spirit tokens. I think he ends up creating somewhere in the 
 
 I asked Malk to send me the deck, so he sent me the 40 card "solitaire version" and a play deck based on the combos.
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="infinite_spirits_solitaire">
 <h2>Infinite Spirits &quot;Solitaire&quot;</h2>
 <p class="archive-deck-subtitle">by Malkavian311</p>
 <div class="archive-deck-lists">
@@ -1247,7 +1255,7 @@ I asked Malk to send me the deck, so he sent me the 40 card "solitaire version" 
 
 **Malkavian311**: "In order to make tons of tokens simply attack with Sekki, and block with the Kodama. While Sekki is in your graveyard use Reito Lantern to put him back in you library, then fish him out with a Lifespinner, while eating three of the colorless spirits he made."
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="infinite_spirits_play_deck">
 <h2>Infinite Spirits &quot;Play deck&quot;</h2>
 <p class="archive-deck-subtitle">by Malkavian311</p>
 <div class="archive-deck-lists">

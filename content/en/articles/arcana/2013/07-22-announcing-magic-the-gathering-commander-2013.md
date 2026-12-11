@@ -50,6 +50,14 @@ sources:
   captured_at: '2014-03-26 04:58:45+00'
   capture_id: 189613
   wayback_url: https://web.archive.org/web/20140326045845id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/1281&print=true
+- document_id: ce6azrg0
+  url: https://magic.wizards.com/en/articles/archive/feature/announcing-magic-gathering-commander-2013-2013-07-22
+  page_key: magic.wizards.com/en/articles/archive/feature/announcing-magic-gathering-commander-2013-2013-07-22
+  lang: en
+  template: drupal
+  captured_at: '2022-09-28 04:12:43+00'
+  capture_id: 604719
+  wayback_url: https://web.archive.org/web/20220928041243id_/https://magic.wizards.com/en/articles/archive/feature/announcing-magic-gathering-commander-2013-2013-07-22
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: p5cn8ymb

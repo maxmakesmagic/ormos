@@ -50,6 +50,14 @@ sources:
   captured_at: '2022-10-07 05:48:53+00'
   capture_id: 934765
   wayback_url: https://web.archive.org/web/20221007054853id_/https://magic.wizards.com/en/articles/archive/making-magic/video-conspiracy-2014-05-19
+- document_id: e5j8kjy2
+  url: https://magic.wizards.com/en/articles/archive/feature/video-conspiracy-2014-05-19
+  page_key: magic.wizards.com/en/articles/archive/feature/video-conspiracy-2014-05-19
+  lang: en
+  template: drupal
+  captured_at: '2022-01-21 04:23:58+00'
+  capture_id: 688778
+  wayback_url: https://web.archive.org/web/20220121042358id_/https://magic.wizards.com/en/articles/archive/feature/video-conspiracy-2014-05-19
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: ktjbfnvn

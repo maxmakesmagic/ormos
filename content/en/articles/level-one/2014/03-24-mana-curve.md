@@ -57,6 +57,30 @@ sources:
   captured_at: '2014-03-28 13:43:52+00'
   capture_id: 232112
   wayback_url: https://web.archive.org/web/20140328134352id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/lo/292&print=true
+- document_id: ae3e7b1s
+  url: https://magic.wizards.com/en/articles/archive/mana-curve-2014-03-24
+  page_key: magic.wizards.com/en/articles/archive/mana-curve-2014-03-24
+  lang: en
+  template: drupal
+  captured_at: '2021-05-03 09:32:45+00'
+  capture_id: 939913
+  wayback_url: https://web.archive.org/web/20210503093245id_/https://magic.wizards.com/en/articles/archive/mana-curve-2014-03-24
+- document_id: qmer50bk
+  url: https://magic.wizards.com/en/news/making-magic/mana-curve-2014-03-24
+  page_key: magic.wizards.com/en/news/making-magic/mana-curve-2014-03-24
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 03:38:44+00'
+  capture_id: 222954
+  wayback_url: https://web.archive.org/web/20240518033844id_/https://magic.wizards.com/en/news/making-magic/mana-curve-2014-03-24
+- document_id: w9b1emrr
+  url: https://magic.wizards.com/en/articles/archive/making-magic/mana-curve-2014-03-24
+  page_key: magic.wizards.com/en/articles/archive/making-magic/mana-curve-2014-03-24
+  lang: en
+  template: drupal
+  captured_at: '2021-06-06 11:32:53+00'
+  capture_id: 893524
+  wayback_url: https://web.archive.org/web/20210606113253id_/https://magic.wizards.com/en/articles/archive/making-magic/mana-curve-2014-03-24
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: s4jhnbhd
@@ -223,7 +247,7 @@ Quite simply, Edgar's opponent Gabby made great use of the notion of *mana curve
 The mana curve is a concept that entered the **Magic** canon shortly after the first Pro Tour. Mana curve's original implementation was closely related to [redundancy](/en/articles/level-one/2014/03-10-redundancy)—the idea of playing a land every turn and tapping all your mana every turn. In its original form, mana curve asked players to look at the cards in their decks not (just) as unique spells, but around their collective and similar casting costs. 
 
 <section class="archive-deck" data-deck>
-<h2>Paul Sligh's Orcish Librarian Deck</h2>
+<a id="paul_slighs_orcish_librarian_deck"></a><h2>Paul Sligh's Orcish Librarian Deck</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (61)</h3>
@@ -346,7 +370,7 @@ Edgar had cards.
 But given our scenario... he just didn't tap his mana to play many cards (while his opponent curved out perfectly).
 
 <section class="archive-deck" data-deck>
-<h2>Draw, Go</h2>
+<a id="draw_go"></a><h2>Draw, Go</h2>
 <p class="archive-deck-subtitle">Randy Buehler's 1998 World Championships Standard Deck</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -417,7 +441,7 @@ What might be subtle is that even though Randy's main tops up on only four mana,
 Have you got at least a basic grasp of hitting your land drops, and tapping most or all of it every turn, hopefully including the early ones? Let's take a moment to visualize mana curves, then and more recently:
 
 <section class="archive-deck" data-deck>
-<h2>George Baxter's Good Stuff</h2>
+<a id="george_baxters_good_stuff"></a><h2>George Baxter's Good Stuff</h2>
 <p class="archive-deck-subtitle">Standard – 5th Place at Pro Tour on 2/18/1996</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -500,7 +524,7 @@ Now, between Hymn to Tourach and his eight copies of Knight of Stromgald and Ord
 This is Paul Rietzl's deck from [Pro Tour Amsterdam](/en/events/2010/ptams10/rietzl-sweeps-to-victory-in-amsterdam) in 2010: 
 
 <section class="archive-deck" data-deck>
-<h2>Paul Rietzl</h2>
+<a id="paul_rietzl"></a><h2>Paul Rietzl</h2>
 <p class="archive-deck-subtitle">Pro Tour-Amsterdam, Top 8 (Extended)</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

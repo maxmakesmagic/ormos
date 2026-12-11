@@ -57,6 +57,14 @@ sources:
   captured_at: '2015-02-02 01:49:44+00'
   capture_id: 1144035
   wayback_url: https://web.archive.org/web/20150202014944id_/http://magic.wizards.com/en/articles/archive/premeditated-murder-2014-05-08
+- document_id: twz0wygz
+  url: https://magic.wizards.com/en/articles/archive/top-decks/premeditated-murder-2014-05-08
+  page_key: magic.wizards.com/en/articles/archive/top-decks/premeditated-murder-2014-05-08
+  lang: en
+  template: drupal
+  captured_at: '2022-06-28 15:16:09+00'
+  capture_id: 1208324
+  wayback_url: https://web.archive.org/web/20220628151609id_/https://magic.wizards.com/en/articles/archive/top-decks/premeditated-murder-2014-05-08
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: qrdcty6r

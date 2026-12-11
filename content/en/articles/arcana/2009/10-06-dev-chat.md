@@ -50,6 +50,14 @@ sources:
   captured_at: '2010-01-14 08:52:45+00'
   capture_id: 355069
   wayback_url: https://web.archive.org/web/20100114085245id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/292
+- document_id: xdmrp2tr
+  url: https://magic.wizards.com/en/articles/archive/arcana/dev-chat-2009-10-06
+  page_key: magic.wizards.com/en/articles/archive/arcana/dev-chat-2009-10-06
+  lang: en
+  template: drupal
+  captured_at: '2021-12-01 03:01:53+00'
+  capture_id: 158120
+  wayback_url: https://web.archive.org/web/20211201030153id_/https://magic.wizards.com/en/articles/archive/arcana/dev-chat-2009-10-06
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: dgtcp7jv

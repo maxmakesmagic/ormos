@@ -59,6 +59,14 @@ sources:
   captured_at: '2005-01-23 00:20:15+00'
   capture_id: 2017242
   wayback_url: https://web.archive.org/web/20050123002015id_/http://www.wizards.com/default.asp?x=mtgcom/feature/35,0
+- document_id: b4nsf7x2
+  url: https://magic.wizards.com/en/articles/archive/magic-puzzling-2002-04-18
+  page_key: magic.wizards.com/en/articles/archive/magic-puzzling-2002-04-18
+  lang: en
+  template: drupal
+  captured_at: '2021-05-03 07:18:56+00'
+  capture_id: 832722
+  wayback_url: https://web.archive.org/web/20210503071856id_/https://magic.wizards.com/en/articles/archive/magic-puzzling-2002-04-18
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 0429abze

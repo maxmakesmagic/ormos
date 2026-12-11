@@ -49,6 +49,14 @@ sources:
   captured_at: '2012-12-23 05:04:29+00'
   capture_id: 384077
   wayback_url: https://web.archive.org/web/20121223050429id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1058
+- document_id: e0m9q018
+  url: https://magic.wizards.com/en/articles/archive/feature/jack-all-tezz-2012-09-12
+  page_key: magic.wizards.com/en/articles/archive/feature/jack-all-tezz-2012-09-12
+  lang: en
+  template: drupal
+  captured_at: '2022-06-29 20:16:04+00'
+  capture_id: 636806
+  wayback_url: https://web.archive.org/web/20220629201604id_/https://magic.wizards.com/en/articles/archive/feature/jack-all-tezz-2012-09-12
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: xqne4a57
@@ -107,7 +115,7 @@ A few weeks ago, we talked about [a Tezzeret list](/en/articles/daily-deck/2012/
 
 If you look at Tyler's list, you can see quite a few cards that we tend to think of as sideboard material found in low quantities in the main deck. Nihil Spellbomb is there for the random graveyard blowouts in certain match ups and cycles everywhere else. Torpor Orb is a potent weapon against Birthing Pod and Ramp decks but can be turned into a card via Trading Post or a 5/5 creature via Tezzeret. Grafdigger's Cage provides additional support against the graveyard as well as Birthing Pod and Green Sun's Zenith. Tyler has extra copies of most of those in the sideboard to shore up said matchups, but because some number are in the main deck, you can catch certain archetypes completely off guard and end up with a pretty good finish under your belt, as Tyler can attest to.
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="tyler_bennetts_blue-black_tezzeret">
 <h2>Tyler Bennett's Blue-Black Tezzeret</h2>
 <p class="archive-deck-subtitle">Standard – Top 16, TCGplayer Open 5K, Atlanta</p>
 <div class="archive-deck-lists">

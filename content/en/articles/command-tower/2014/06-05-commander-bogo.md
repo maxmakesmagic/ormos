@@ -49,6 +49,14 @@ sources:
   captured_at: '2022-05-21 20:18:28+00'
   capture_id: 268032
   wayback_url: https://web.archive.org/web/20220521201828id_/https://magic.wizards.com/en/articles/archive/command-tower/commander-bogo-2014-06-06
+- document_id: nyez26fr
+  url: https://magic.wizards.com/en/articles/archive/top-decks/commander-bogo-2014-06-05
+  page_key: magic.wizards.com/en/articles/archive/top-decks/commander-bogo-2014-06-05
+  lang: en
+  template: drupal
+  captured_at: '2022-06-26 23:22:58+00'
+  capture_id: 1205635
+  wayback_url: https://web.archive.org/web/20220626232258id_/https://magic.wizards.com/en/articles/archive/top-decks/commander-bogo-2014-06-05
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 8emfmkg7

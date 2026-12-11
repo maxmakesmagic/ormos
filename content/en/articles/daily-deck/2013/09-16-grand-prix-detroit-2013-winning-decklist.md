@@ -49,6 +49,14 @@ sources:
   captured_at: '2021-10-16 21:39:48+00'
   capture_id: 275674
   wayback_url: https://web.archive.org/web/20211016213948id_/https://magic.wizards.com/en/articles/archive/daily-deck/grand-prix-detroit-2013-winning-decklist-2013-09-13
+- document_id: z0n9q09a
+  url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-detroit-2013-winning-decklist-2013-09-16
+  page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-detroit-2013-winning-decklist-2013-09-16
+  lang: en
+  template: drupal
+  captured_at: '2022-08-09 13:10:51+00'
+  capture_id: 629855
+  wayback_url: https://web.archive.org/web/20220809131051id_/https://magic.wizards.com/en/articles/archive/feature/grand-prix-detroit-2013-winning-decklist-2013-09-16
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 8fbbgt0r

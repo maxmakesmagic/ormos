@@ -50,6 +50,14 @@ sources:
   captured_at: '2017-09-06 15:30:26+00'
   capture_id: 686606
   wayback_url: https://web.archive.org/web/20170906153026id_/http://magic.wizards.com/en/articles/archive/feature/theros-release-notes-2013-09-16
+- document_id: t8bm2swp
+  url: https://magic.wizards.com/en/articles/archive/feature/release-notes-2013-09-16
+  page_key: magic.wizards.com/en/articles/archive/feature/release-notes-2013-09-16
+  lang: en
+  template: drupal
+  captured_at: '2021-12-03 23:51:56+00'
+  capture_id: 663476
+  wayback_url: https://web.archive.org/web/20211203235156id_/https://magic.wizards.com/en/articles/archive/feature/release-notes-2013-09-16
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: jgbx2e5n

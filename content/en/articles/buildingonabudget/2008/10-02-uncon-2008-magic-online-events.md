@@ -49,6 +49,14 @@ sources:
   captured_at: '2022-05-25 22:16:59+00'
   capture_id: 240152
   wayback_url: https://web.archive.org/web/20220525221659id_/https://magic.wizards.com/en/articles/archive/building-budget/uncon-2008-magic-online-events-2008-10-02
+- document_id: x60vdy20
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/100208
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/other/100208
+  lang: en
+  template: aspx
+  captured_at: '2009-06-03 17:06:34+00'
+  capture_id: 663659
+  wayback_url: https://web.archive.org/web/20090603170634id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/100208
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: s6by7khj

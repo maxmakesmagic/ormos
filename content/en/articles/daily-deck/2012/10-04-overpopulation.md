@@ -49,6 +49,14 @@ sources:
   captured_at: '2012-12-20 15:15:58+00'
   capture_id: 384203
   wayback_url: https://web.archive.org/web/20121220151558id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1074
+- document_id: a6ss1t4r
+  url: https://magic.wizards.com/en/articles/archive/feature/overpopulation-2012-10-04
+  page_key: magic.wizards.com/en/articles/archive/feature/overpopulation-2012-10-04
+  lang: en
+  template: drupal
+  captured_at: '2021-12-06 18:49:33+00'
+  capture_id: 651550
+  wayback_url: https://web.archive.org/web/20211206184933id_/https://magic.wizards.com/en/articles/archive/feature/overpopulation-2012-10-04
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 9a0d6814
@@ -151,7 +159,7 @@ This week's list comes to us courtesy of Bennie Smith over at StarCityGames.com.
 
 Bennie knows and jammed a bunch of awesome token makers into the deck as a result. If you want one-shot token making, we've got it. Armada Wurm, Bestial Menace, and Selesnya Charm all give you the instant gratification of a token in play, ready to be populated. Or you can turn to a more sustained token generating approach. Cards like Jade Mage, Hornet Queen, and Thraben Doomsayer all help to ensure you have enough tokens to turn on all of the tokens-matter cards still in your deck. And where would tokens be without a way to get them angry and more powerful? Collective Blessing, Gavony Township, and Eldrazi Monument, among others, turn all of your 1/1 Insects, Squirrels, and Saprolings into Beasts with an attitude. Selesnya definitely believes in strength in numbers and this list delivers. For a full breakdown of Bennie's list, check out his article on the subject [here](http://www.starcitygames.com/magic/commander/24937-give-commander-a-try-with-trostani-selesnyas-voice.html). 
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="bennie_smiths_trostani">
 <h2>Bennie Smith's Trostani</h2>
 <p class="archive-deck-subtitle">Commander – Trostani, Selesnya's Voice</p>
 <div class="archive-deck-lists">

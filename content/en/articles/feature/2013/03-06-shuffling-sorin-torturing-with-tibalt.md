@@ -58,6 +58,22 @@ sources:
   captured_at: '2014-04-22 05:17:08+00'
   capture_id: 594613
   wayback_url: https://web.archive.org/web/20140422051708id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/237b
+- document_id: ee6pfzht
+  url: https://magic.wizards.com/en/news/making-magic/shuffling-sorin-torturing-tibalt-2013-03-06
+  page_key: magic.wizards.com/en/news/making-magic/shuffling-sorin-torturing-tibalt-2013-03-06
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 03:47:33+00'
+  capture_id: 229074
+  wayback_url: https://web.archive.org/web/20240518034733id_/https://magic.wizards.com/en/news/making-magic/shuffling-sorin-torturing-tibalt-2013-03-06
+- document_id: w91ssy9e
+  url: https://magic.wizards.com/en/articles/archive/making-magic/shuffling-sorin-torturing-tibalt-2013-03-06
+  page_key: magic.wizards.com/en/articles/archive/making-magic/shuffling-sorin-torturing-tibalt-2013-03-06
+  lang: en
+  template: drupal
+  captured_at: '2021-05-02 06:22:42+00'
+  capture_id: 908039
+  wayback_url: https://web.archive.org/web/20210502062242id_/https://magic.wizards.com/en/articles/archive/making-magic/shuffling-sorin-torturing-tibalt-2013-03-06
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: 3y9c21y2
@@ -184,7 +200,7 @@ Which leads us to one of the other benefits that Kelly enjoyed as lead designer 
  
 
 <section class="archive-deck" data-deck>
-<h2>Tibalt Deck</h2>
+<a id="tibalt_deck"></a><h2>Tibalt Deck</h2>
 <p class="archive-deck-subtitle">Duel Decks: Sorin vs. Tibalt</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -272,7 +288,7 @@ Brian's a great guy I work with. He's happy, energetic, and always positive. He'
 So we shuffled up and this time I started with the Sorin deck.
 
 <section class="archive-deck" data-deck>
-<h2>Sorin Deck</h2>
+<a id="sorin_deck"></a><h2>Sorin Deck</h2>
 <p class="archive-deck-subtitle">Duel Decks: Sorin vs. Tibalt</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

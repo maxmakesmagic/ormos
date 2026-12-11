@@ -58,6 +58,14 @@ sources:
   captured_at: '2014-03-21 16:46:32+00'
   capture_id: 189795
   wayback_url: https://web.archive.org/web/20140321164632id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1425&print=true
+- document_id: gvt0y9tj
+  url: https://magic.wizards.com/en/articles/archive/arcana/monster-menagerie-manticores-2014-02-07
+  page_key: magic.wizards.com/en/articles/archive/arcana/monster-menagerie-manticores-2014-02-07
+  lang: en
+  template: drupal
+  captured_at: '2022-08-13 18:27:46+00'
+  capture_id: 185474
+  wayback_url: https://web.archive.org/web/20220813182746id_/https://magic.wizards.com/en/articles/archive/arcana/monster-menagerie-manticores-2014-02-07
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: 9w8bd916

@@ -49,6 +49,14 @@ sources:
   captured_at: '2012-09-09 06:01:17+00'
   capture_id: 383787
   wayback_url: https://web.archive.org/web/20120909060117id_/http://www.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/deck/1031
+- document_id: 5vfg9je9
+  url: https://magic.wizards.com/en/articles/archive/feature/titan-mastery-2012-08-06
+  page_key: magic.wizards.com/en/articles/archive/feature/titan-mastery-2012-08-06
+  lang: en
+  template: drupal
+  captured_at: '2022-08-10 17:44:14+00'
+  capture_id: 686940
+  wayback_url: https://web.archive.org/web/20220810174414id_/https://magic.wizards.com/en/articles/archive/feature/titan-mastery-2012-08-06
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: xtjbrsp7
@@ -107,7 +115,7 @@ Synergy\_Man plays the role of flag-bearer this week, as his particular list is 
 
 Temporal Mastery fits great into Ramp for a few reasons. First, naturally a Ramp deck is going to have a faster and more reliable hard-cast of Temporal Mastery. Sometimes you do draw it in your opening hand, or without blue mana available, and it is nice to know it isn't a dead card. Second, though, is that Temporal Mastery plays like an Explore in the early turns. You get the chance to play an additional land and draw a card at least, and that is not considering later turns where Rampant Growths are involved or even just Ponder. Plus, any deck packing nine—yes, nine—Titans has got to be pretty good, right?
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="synergy_mans_wolf_run_rug">
 <h2>Synergy_Man's Wolf Run RUG</h2>
 <p class="archive-deck-subtitle">Standard – Magic Online Premier, July 20</p>
 <div class="archive-deck-lists">

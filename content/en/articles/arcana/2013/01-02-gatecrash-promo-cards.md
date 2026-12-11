@@ -50,6 +50,22 @@ sources:
   captured_at: '2014-02-18 19:54:29+00'
   capture_id: 334948
   wayback_url: https://web.archive.org/web/20140218195429id_/http://www.wizards.com/Magic/magazine/Article.aspx?x=mtg/daily/arcana/1138
+- document_id: f5rmhw2f
+  url: https://magic.wizards.com/en/articles/archive/feature/promo-cards-2013-01-02
+  page_key: magic.wizards.com/en/articles/archive/feature/promo-cards-2013-01-02
+  lang: en
+  template: drupal
+  captured_at: '2022-05-22 14:08:59+00'
+  capture_id: 660894
+  wayback_url: https://web.archive.org/web/20220522140859id_/https://magic.wizards.com/en/articles/archive/feature/promo-cards-2013-01-02
+- document_id: fta5gfk5
+  url: https://magic.wizards.com/en/news/feature/promo-cards-2013-01-02
+  page_key: magic.wizards.com/en/news/feature/promo-cards-2013-01-02
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 03:49:30+00'
+  capture_id: 191659
+  wayback_url: https://web.archive.org/web/20240518034930id_/https://magic.wizards.com/en/news/feature/promo-cards-2013-01-02
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 30j26v8b

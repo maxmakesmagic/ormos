@@ -58,6 +58,14 @@ sources:
   captured_at: '2007-10-18 17:55:33+00'
   capture_id: 1959865
   wayback_url: https://web.archive.org/web/20071018175533id_/http://wizards.com/default.asp?x=mtgcom/daily/mf143
+- document_id: t9h3fpmb
+  url: https://magic.wizards.com/en/articles/archive/feature/wheres-beats-2007-04-26
+  page_key: magic.wizards.com/en/articles/archive/feature/wheres-beats-2007-04-26
+  lang: en
+  template: drupal
+  captured_at: '2021-11-28 13:05:36+00'
+  capture_id: 692735
+  wayback_url: https://web.archive.org/web/20211128130536id_/https://magic.wizards.com/en/articles/archive/feature/wheres-beats-2007-04-26
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: s4vkh5k9
@@ -826,7 +834,7 @@ For the answer, check out this little number by Pro Tour Hall of Famer Raphael L
   
 
 <section class="archive-deck" data-deck>
-<h2>Raphael Levy</h2>
+<a id="raphael_levy"></a><h2>Raphael Levy</h2>
 <p class="archive-deck-subtitle">Pro Tour-Yokohama Top 8</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -889,7 +897,7 @@ This is pretty significant. because Levy was "just" playing a Red Deck. This isn
 When playing against someone other than poor White Weenie, Levy's deck is largely a burn deck. He has only 18 creatures, and four of them are the Cursed Scroll-like Magus of the Scroll and four others are the Lava Axe-reminiscent Keldon Marauders. Keldon Marauders is two mana that typically gets in 5 damage. No one wants to trade with it, not when it is going to die "anyway," and Levy packs 18 burn spells to finish the job. One of the things I really like about his deck is the mix of Molten Slagheaps and Fungal Reaches. If the opponent doesn't know his deck list, he might be confused seeing one or the other or both, not sure what Raph's second color is (he doesn't have one). Either land pumps up a giant Disintegrate.
 
 <section class="archive-deck" data-deck>
-<h2>Tomoharu Saito</h2>
+<a id="tomoharu_saito"></a><h2>Tomoharu Saito</h2>
 <p class="archive-deck-subtitle">Pro Tour-Yokohama Top 8</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -950,7 +958,7 @@ Like Levy's, Saito's deck is a very aggressive green-red, very different from so
 Rather than playing the most aggressive red or red-green deck possible, many players opted for big mana threats. Sebastian Thaler played a black-touching green-red that was Randy Buehler's favorite deck of the Top 8, and one of the "top two or three deck lists in the tournament" according to BDM.
 
 <section class="archive-deck" data-deck>
-<h2>Sebastian Thaler</h2>
+<a id="sebastian_thaler"></a><h2>Sebastian Thaler</h2>
 <p class="archive-deck-subtitle">Pro Tour-Yokohama Top 8</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1020,7 +1028,7 @@ In contrast to Saito's aggressive little package, a deck like Thaler's can't act
 Guess who's still here?
 
 <section class="archive-deck" data-deck>
-<h2>Masashi Oiso</h2>
+<a id="masashi_oiso"></a><h2>Masashi Oiso</h2>
 <p class="archive-deck-subtitle">Pro Tour-Yokohama Top 8</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1081,7 +1089,7 @@ Masashi Oiso, once considered the most technically proficient player on the Pro 
 Here is a deck that, like Thaler's, can't afford to play Stormbind. It is all about mana ramp and big threats. Because of this, Oiso can play out lots of lands in the long game and take advantage of multiple copies of Urza's Factory. Running around black-blue decks with a stack of 2/2 Assembly Workers was instrumental in his making Top 8.
 
 <section class="archive-deck" data-deck>
-<h2>Paulo Carvalho</h2>
+<a id="paulo_carvalho"></a><h2>Paulo Carvalho</h2>
 <p class="archive-deck-subtitle">Pro Tour-Yokohama Top 8</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1144,7 +1152,7 @@ A second-turn Radha allows Carvalho to take any number of explosive early turns 
 Radha can play vanilla mana accelerator right next to Wall of Roots, too. Turn-two Radha makes turn-three Mwonvuli Acid-Moss or turn-three Harmonize easy. 
 
 <section class="archive-deck" data-deck>
-<h2>Kazuya Mitamura</h2>
+<a id="kazuya_mitamura"></a><h2>Kazuya Mitamura</h2>
 <p class="archive-deck-subtitle">Pro Tour-Yokohama Top 8</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1214,7 +1222,7 @@ Pickles differs from other black-blue in its inclusion of the tricky Brine Eleme
 Mitamura's Pickles is a strong metagame choice in a format with a great deal of control, where greedy players are likely to spend a lot of mana on their own turns for cards like Careful Consideration, Aeon Chronicler, and Damnation. It is probably less robust against beatdown because of no strong Tendrils of Corruption defense.
 
 <section class="archive-deck" data-deck>
-<h2>Guillaume Wafo-Tapa</h2>
+<a id="guillaume_wafo-tapa"></a><h2>Guillaume Wafo-Tapa</h2>
 <p class="archive-deck-subtitle">Pro Tour-Yokohama Top 8</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1288,7 +1296,7 @@ So what is the irony?
 Guillaume didn't like his package against control, and stated that he would not have played the Academy Ruins + Triskelavus combination if he had the tournament to run again, instead going with something along the lines of a second Urza's Factory, or incorporating Phyrexian Totem with Plague Slivers out of the side. Again... What's the irony? *The Academy Ruins may well have bought Wafo-Tapa his Pro Tour win.* Semifinals opponent Mark Herberholz fell to the Triskelavus recursion even after sticking a Haunting Hymn and Extirpating all of Wafo-Tapa's Cancels. Heezy lost to damage, but was forced to play a particular way because of the Academy Ruins... it would have surprised no one if Mark had just been decked. 
 
 <section class="archive-deck" data-deck>
-<h2>Mark Herberholz</h2>
+<a id="mark_herberholz"></a><h2>Mark Herberholz</h2>
 <p class="archive-deck-subtitle">Pro Tour-Yokohama Top 8</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

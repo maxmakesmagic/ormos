@@ -50,6 +50,14 @@ sources:
   captured_at: '2022-01-24 09:46:29+00'
   capture_id: 787277
   wayback_url: https://web.archive.org/web/20220124094629id_/https://magic.wizards.com/en/articles/archive/magic-online/kamigawa-block-cbs-sealed-deck-tournament-iv-2010-02-01
+- document_id: n7c5rjsd
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/020110f
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/other/020110f
+  lang: en
+  template: aspx
+  captured_at: '2010-04-14 19:18:27+00'
+  capture_id: 659407
+  wayback_url: https://web.archive.org/web/20100414191827id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/020110f
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 4d90eve3

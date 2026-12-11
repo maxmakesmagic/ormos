@@ -58,6 +58,14 @@ sources:
   captured_at: '2007-10-23 00:49:31+00'
   capture_id: 1962497
   wayback_url: https://web.archive.org/web/20071023004931id_/http://wizards.com/default.asp?x=mtgcom/daily/mf94
+- document_id: c18x28q1
+  url: https://magic.wizards.com/en/articles/archive/feature/extremes-metagaming-regionals-2006-2006-05-18
+  page_key: magic.wizards.com/en/articles/archive/feature/extremes-metagaming-regionals-2006-2006-05-18
+  lang: en
+  template: drupal
+  captured_at: '2021-11-27 03:11:51+00'
+  capture_id: 625751
+  wayback_url: https://web.archive.org/web/20211127031151id_/https://magic.wizards.com/en/articles/archive/feature/extremes-metagaming-regionals-2006-2006-05-18
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: 7x8kv41h
@@ -1161,7 +1169,7 @@ I am going to group decks in clusters of some like-minded element (usually mana 
 ### Godless Shrine
 
 <section class="archive-deck" data-deck>
-<h2>Ghost Husk</h2>
+<a id="ghost_husk"></a><h2>Ghost Husk</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -1228,7 +1236,7 @@ Though this deck started with Michael Diezel in Honolulu and passed through the 
 ### Stomping Ground
 
 <section class="archive-deck" data-deck>
-<h2>Heezy Street</h2>
+<a id="heezy_street"></a><h2>Heezy Street</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -1295,7 +1303,7 @@ I know there are Simic mages out there preparing for Regionals. I think you as a
 I consider Mark's deck the best of the Stomping Ground archetypes, but that said, playing against Heezy Street and playing against Zoo are two very different animals. The conventional wisdom says that Mark's deck is better against creatures (he wins fights and has fewer painlands), and that Zoo decks are better against control (the creatures are only responsible for the opening salvo). Rather than recommend Craig Jones's or Billy Moreno's Zoo decks, I am listing Tsuyoshi Fujita's for testing:
 
 <section class="archive-deck" data-deck>
-<h2>Tsuyoshi Fujita</h2>
+<a id="tsuyoshi_fujita"></a><h2>Tsuyoshi Fujita</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -1359,7 +1367,7 @@ Tsuyoshi didn't do particularly well with his own deck in Honolulu, but the goal
 Going into Pro Tour--Honolulu I thought Steam Vents were the bee's knees. All the most interesting decks, from AnnexWildfire, to updated versions of Jushi Blue with Red rather than Black splashes, to the URzaTron deck that we finally settled on, packed four copies of the *Guildpact* chase rare. Godless Shrine was ultimately the most popular dual land of the Pro Tour, and B/W decks have only gotten more popular in both Team Trios and ***Magic** Online* 8-man tournaments since then... But U/R decks remain not just viable, but among the most challenging opponents to beat.
 
 <section class="archive-deck" data-deck>
-<h2>Nikolas Nygaard</h2>
+<a id="nikolas_nygaard"></a><h2>Nikolas Nygaard</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -1418,7 +1426,7 @@ Going into Pro Tour--Honolulu I thought Steam Vents were the bee's knees. All th
 I consider Nikolas Nygaard's version of Vore to be the best of the U/R decks in the current Standard. Vore is a frustrating opponent because when it is on its game, Vore tests the opponent's ability to play without optimal resource availability. More than that, it can be a strong choice to play because players complain constantly about getting manascrewed and this deck exacerbates those kinds of bad draws like no other option in the format. Generally speaking, Vore is behind against the first tier of aggressive decks, but remains a strong litmus test deck even if you approach Regionals with the assumption that you are going to be ahead. Vore is a good place to establish a baseline for your skills... If you consistently fail to beat Vore with beatdown in testing, it either means your playtest partner should definitely be playing Vore this weekend or that you need more practice (or a better deck). 
 
 <section class="archive-deck" data-deck>
-<h2>Guillaume Wafo-tapa - Counter Mizzet</h2>
+<a id="guillaume_wafo-tapa_-_counter_mizzet"></a><h2>Guillaume Wafo-tapa - Counter Mizzet</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -1480,7 +1488,7 @@ My personal opinion is that Blue's best game plan in the current Standard is to 
  Pierre Canali said that he never lost a game where he hit four land; he therefore suggested adding one. Many players have moved away from Niv-Mizzet for Meloku and other more traditional threats. The former is something you might consider if you want to run Wafo-Tapa yourself, the latter something that you can toggle in order to get a more accurate read on the pulse of the metagame.
 
 <section class="archive-deck" data-deck>
-<h2>Kamiel Cornelissen</h2>
+<a id="kamiel_cornelissen"></a><h2>Kamiel Cornelissen</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (61)</h3>
@@ -1547,7 +1555,7 @@ While they are generally longer on raw power than the other Steam Vents adherent
 ### Sakura-Tribe Elder
 
 <section class="archive-deck" data-deck>
-<h2>Maximilian Bracht - Jomesy's Savage Heartbeat</h2>
+<a id="maximilian_bracht_-_jomesys_savage_heartbeat"></a><h2>Maximilian Bracht - Jomesy's Savage Heartbeat</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>

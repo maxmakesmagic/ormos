@@ -49,6 +49,14 @@ sources:
   captured_at: '2022-07-05 19:35:52+00'
   capture_id: 278692
   wayback_url: https://web.archive.org/web/20220705193552id_/https://magic.wizards.com/en/articles/archive/daily-deck/modern-owling-mine-2013-12-13
+- document_id: 03bs72hs
+  url: http://magic.wizards.com/en/articles/archive/feature/modern-owling-mine-2013-12-16
+  page_key: magic.wizards.com/en/articles/archive/feature/modern-owling-mine-2013-12-16
+  lang: en
+  template: drupal
+  captured_at: '2017-08-16 21:46:35+00'
+  capture_id: 648592
+  wayback_url: https://web.archive.org/web/20170816214635id_/http://magic.wizards.com/en/articles/archive/feature/modern-owling-mine-2013-12-16
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: g4t16p2d

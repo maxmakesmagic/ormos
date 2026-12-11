@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-05-19 14:06:31+00'
   capture_id: 393056
   wayback_url: https://web.archive.org/web/20130519140631id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/929
+- document_id: b2eajm22
+  url: http://magic.wizards.com/en/articles/archive/feature/rubinia-commander-2012-03-15
+  page_key: magic.wizards.com/en/articles/archive/feature/rubinia-commander-2012-03-15
+  lang: en
+  template: drupal
+  captured_at: '2017-06-14 03:44:13+00'
+  capture_id: 665586
+  wayback_url: https://web.archive.org/web/20170614034413id_/http://magic.wizards.com/en/articles/archive/feature/rubinia-commander-2012-03-15
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: nm73p9hn
@@ -173,7 +181,7 @@ While Rubinia is busy dealing with opponents' creatures, the deck packs plenty o
 Check out the decklist below and see what inspiration you can draw from it!
 
 <section class="archive-deck" data-deck>
-<h2>Sean McKeown's Rubinia Soulsinger</h2>
+<a id="sean_mckeowns_rubinia_soulsinger"></a><h2>Sean McKeown's Rubinia Soulsinger</h2>
 <p class="archive-deck-subtitle">Commander</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

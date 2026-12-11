@@ -49,6 +49,22 @@ sources:
   captured_at: '2013-04-11 20:43:37+00'
   capture_id: 392787
   wayback_url: https://web.archive.org/web/20130411204337id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/904
+- document_id: 85wxhh5q
+  url: https://magic.wizards.com/en/articles/archive/daily-deck/ezuri-commander-2012-02-09
+  page_key: magic.wizards.com/en/articles/archive/daily-deck/ezuri-commander-2012-02-09
+  lang: en
+  template: drupal
+  captured_at: '2021-12-03 20:01:14+00'
+  capture_id: 275122
+  wayback_url: https://web.archive.org/web/20211203200114id_/https://magic.wizards.com/en/articles/archive/daily-deck/ezuri-commander-2012-02-09
+- document_id: 85wxhh5q
+  url: http://magic.wizards.com/en/articles/archive/feature/ezuri-commander-2012-02-09
+  page_key: magic.wizards.com/en/articles/archive/feature/ezuri-commander-2012-02-09
+  lang: en
+  template: drupal
+  captured_at: '2017-02-11 19:20:22+00'
+  capture_id: 625763
+  wayback_url: https://web.archive.org/web/20170211192022id_/http://magic.wizards.com/en/articles/archive/feature/ezuri-commander-2012-02-09
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: gnaggsfw

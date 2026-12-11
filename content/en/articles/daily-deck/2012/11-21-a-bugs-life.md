@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-05-19 16:40:21+00'
   capture_id: 384555
   wayback_url: https://web.archive.org/web/20130519164021id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1108
+- document_id: gme0yhys
+  url: https://magic.wizards.com/en/articles/archive/feature/bugs-life-2012-11-21
+  page_key: magic.wizards.com/en/articles/archive/feature/bugs-life-2012-11-21
+  lang: en
+  template: drupal
+  captured_at: '2022-07-03 09:15:10+00'
+  capture_id: 611492
+  wayback_url: https://web.archive.org/web/20220703091510id_/https://magic.wizards.com/en/articles/archive/feature/bugs-life-2012-11-21
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: f1c4kshy
@@ -106,7 +114,7 @@ Last week, I played a Green-Blue-Black Midrange deck in Modern that featured car
 
 Now, instead of rocking a play set of Mana Leak, you get to use Force of Will as your counterspell of choice. Instead of Shadow of Doubt cantripping for you, you have Brainstorm. And instead of Kitchen Finks holding down the fort, you get access to the powerful Jace, the Mind Sculptor. BUG is awesome in that it generally has answers to any problem due to its cards being so versatile. If you are in the camp looking for a solid deck for the upcoming Legacy premier events, this is a pretty sweet place to start! 
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="blake_mccrackens_bug_aggro">
 <h2>Blake McCracken's BUG Aggro</h2>
 <p class="archive-deck-subtitle">Legacy – Top 16, StarCityGames Open, Dallas</p>
 <div class="archive-deck-lists">

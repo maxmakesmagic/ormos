@@ -50,6 +50,14 @@ sources:
   captured_at: '2007-07-04 05:14:53+00'
   capture_id: 1950825
   wayback_url: https://web.archive.org/web/20070704051453id_/http://www.wizards.com/default.asp?x=mtgcom/daily/fk36
+- document_id: xph8cycs
+  url: https://magic.wizards.com/en/articles/archive/feature/time-check-2007-04-25
+  page_key: magic.wizards.com/en/articles/archive/feature/time-check-2007-04-25
+  lang: en
+  template: drupal
+  captured_at: '2022-08-18 14:18:33+00'
+  capture_id: 686839
+  wayback_url: https://web.archive.org/web/20220818141833id_/https://magic.wizards.com/en/articles/archive/feature/time-check-2007-04-25
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: svgcp5w6
@@ -410,7 +418,7 @@ Dragonstorm remains the defining combo deck, and Red-Green Aggro has now clearly
 The format is getting a bit stale now, as it is clear what the decks to beat are. If you don't like to copy one of the top decks, then this is the perfect opportunity to go rogue! I got many emails on my article from two weeks ago where I showed a rogue deck, and I received many nice ideas. One of the cards that many people tried to break is Wildfire (a fantastic card that isn't in many decks right now), so today I have something new to show again. 
 
 <section class="archive-deck" data-deck>
-<h2>R/G Wildfire</h2>
+<a id="rg_wildfire"></a><h2>R/G Wildfire</h2>
 <p class="archive-deck-subtitle">By Jason Tams and Micah Elliott</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

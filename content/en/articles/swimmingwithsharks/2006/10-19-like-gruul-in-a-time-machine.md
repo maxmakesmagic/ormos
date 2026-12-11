@@ -50,6 +50,14 @@ sources:
   captured_at: '2007-07-04 03:56:49+00'
   capture_id: 1959395
   wayback_url: https://web.archive.org/web/20070704035649id_/http://www.wizards.com/default.asp?x=mtgcom/daily/mf116
+- document_id: 80p2dyk3
+  url: https://magic.wizards.com/en/articles/archive/feature/gruul-time-machine%E2%80%A6-2006-10-19
+  page_key: magic.wizards.com/en/articles/archive/feature/gruul-time-machine%E2%80%A6-2006-10-19
+  lang: en
+  template: drupal
+  captured_at: '2022-01-16 22:52:50+00'
+  capture_id: 633447
+  wayback_url: https://web.archive.org/web/20220116225250id_/https://magic.wizards.com/en/articles/archive/feature/gruul-time-machine%E2%80%A6-2006-10-19
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 1gcxxxm3
@@ -3000,7 +3008,7 @@ Whirling Dervish
 As far as I can tell, literally the only reason anyone would ever want to read a **Magic** article, let alone write one, is the opportunity to look up old, oftentimes obscure deck lists (relating them, if at all, to modern strategy being just “gravy”). Below are notes on most or all of the decks I mentioned, even in passing, up there. Enjoy.
 
 <section class="archive-deck" data-deck>
-<h2>My Fires</h2>
+<a id="my_fires"></a><h2>My Fires</h2>
 <p class="archive-deck-subtitle">Zvi Mowshowitz, Top 8, Pro Tour – Chicago 2000</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -3063,7 +3071,7 @@ The Top 8 of Pro Tour Chicago was littered with Fires of Yavimaya variants. Pro 
 Zvi's version was not the most versatile, but certainly the most efficient, of the Top 8 decks. His was the only deck with Assault for the opponent's Birds and Battery for those terribly depressing days with no Blastoderm. Unlike the other base-G/R decks, all full-on with mana and more mana, Zvi actually had something – being Dust Bowl – to do with his excess lands (25 plus eight accelerators being “a lot”). A testament to the raw power of the Fires mana base, Zvi's Two-Headed Dragon was not even the biggest Dragon played in the Top 8.
 
 <section class="archive-deck" data-deck>
-<h2>Sped Red</h2>
+<a id="sped_red"></a><h2>Sped Red</h2>
 <p class="archive-deck-subtitle">Jamie Parke, Top 8, 1999 World Championship</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -3123,7 +3131,7 @@ Jamie followed up his 1999 U.S. Open win with a Top 8 at Worlds. He didn't win t
 Jamie's deck hybridized the aggressive Deadguy Red strategy, leading on Jackal Pups, with a medium-speed mana denial plan. Ancient Tomb was good for the second-turn Stone Rain after the game opened on “best Pup,” which would invariably crumble any chances an opponent would have of winning, so behind would he be on the board. Avalanche Riders played Stone Rain 9-12 here, though they could also block green creatures short term or deal a couple of points of damage going into the endgame burn suite.
 
 <section class="archive-deck" data-deck>
-<h2>ANGRY Hermit</h2>
+<a id="angry_hermit"></a><h2>ANGRY Hermit</h2>
 <p class="archive-deck-subtitle">Aaron Forsythe, Top 8, 2000 U.S. National Championship</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -3186,7 +3194,7 @@ It's a good thing Renton, WA snapped up Aaron Forsythe to be **Magic's** Lead De
 Main deck, Avalanche Riders helped to create a tempo advantage alongside Plow Under, and out of the sideboard, it did a couple of damage, which was important for a Blastoderm that could only hit for 15.
 
 <section class="archive-deck" data-deck>
-<h2>U/R Thaw Control</h2>
+<a id="ur_thaw_control"></a><h2>U/R Thaw Control</h2>
 <p class="archive-deck-subtitle">Justin Gary, 1997 U.S. National Champion</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -3253,7 +3261,7 @@ In the world before Whispers of the Muse, let alone Fact or Fiction, decks like 
 As far as our “relevant cards” here, Disintegrate was a murderer of River Boas and Ivory Gargoyles, and Wildfire Emissary started off armored against the resurgent Swords to Plowshares (the introduction of the block system, specifically *Alliances* and then *Homelands* as part of *Ice Age* Block, reintroduced Swords to Plowshares to Standard, where it had been absent at 1997 Regionals).
 
 <section class="archive-deck" data-deck>
-<h2>Dallas Sligh</h2>
+<a id="dallas_sligh"></a><h2>Dallas Sligh</h2>
 <p class="archive-deck-subtitle">Patrick Chapin, Top 8, Pro Tour – Dallas (Junior Division)</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -3316,7 +3324,7 @@ Pat Chapin teethed his first Top 8 in the Dallas Juniors, where he finished “o
 As we said before, Dragon Whelp was Pat's least favorite card (though David Price would up the count to four for his Paris PTQ version in essentially the same format), while crediting Orcish Librarian with his college tuition (remember, this was Junior Division).
 
 <section class="archive-deck" data-deck>
-<h2>G/R Beatdown</h2>
+<a id="gr_beatdown"></a><h2>G/R Beatdown</h2>
 <p class="archive-deck-subtitle">Jeff Cunningham, 2003 Standard Masters</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -3378,7 +3386,7 @@ Though it was by no means universally accepted, the thinking at this time was th
 I picked ffej's version of G/R beatdown from the 2003 Chicago Masters event just because it was one of the few that actually played Fiery Temper (Violent Eruption was stock, but not all versions ran both madness burn spells). Of the three (that played Fiery Temper), only ffej escaped the first round, with a win over John Larkin.
 
 <section class="archive-deck" data-deck>
-<h2>Five-color Green</h2>
+<a id="five-color_green"></a><h2>Five-color Green</h2>
 <p class="archive-deck-subtitle">Raphael Levy, Top 8, Pro Tour – Chicago 1999</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -3457,7 +3465,7 @@ Survival decks in general are the most difficult decks in all of **Magic** to pl
 Like the other interwoven elements of this unique look (Squee and Survival of the Fittest, Tradewind Rider and Gilded Drake), Fire Whip was individually reasonable, but especially strong with Quirion Ranger setting up the reload. 
 
 <section class="archive-deck" data-deck>
-<h2>Dred Panda Roberts</h2>
+<a id="dred_panda_roberts"></a><h2>Dred Panda Roberts</h2>
 <p class="archive-deck-subtitle">Adrian Sullivan, Top 32, Pro Tour – Rome 1998</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -3508,7 +3516,7 @@ I've written about this deck a couple of times before, and a couple of times bef
 Please just believe me that, at least in 1998, *this combination worked.* Thank you for your time.
 
 <section class="archive-deck" data-deck>
-<h2>Celerity Red</h2>
+<a id="celerity_red"></a><h2>Celerity Red</h2>
 <p class="archive-deck-subtitle">Andrew Pacifico, Top 8, 1998 U.S. National Championship</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -3565,7 +3573,7 @@ Please just believe me that, at least in 1998, *this combination worked.* Thank 
 Pacifico ran a straightforward and aggressive Red Deck. His focused more on the haste element, with not just four Ball Lightnings but two Sandstalkers and – especially for our purposes – three Suq'Ata Lancers, which were all together placed to get his turn two Mogg Flunkies reliably into the red zone even if his one drop had been killed. Obviously heavily focused on offense and early game beatdown, Andrew's deck finished on any of several burn spells, may of which dealt four individually.
 
 <section class="archive-deck" data-deck>
-<h2>The Untouchables</h2>
+<a id="the_untouchables"></a><h2>The Untouchables</h2>
 <p class="archive-deck-subtitle">Jason Moungey, Top 8, Pro Tour – Dallas (Junior Division)</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -3634,7 +3642,7 @@ By in large, the Top 8 of the Dallas Junior Division was more interesting than t
 The nickname “The Untouchables” came from the fact that Moungey's Insects and Wildfire Emissaries *could not be touched* with conventional removal (Swords to Plowshares, Lightning Bolt – at least one – or Icy Manipulator). He was therefore blanking the opponent's cards while dominating the board with powerful threats and answers. Because he had many Bolts, Plows, and Manipulators himself… It was not unlike the predicament a Giant Solifuge puts the opponent – flush with removal but short on blockers – into today.
 
 <section class="archive-deck" data-deck>
-<h2>Secret Force</h2>
+<a id="secret_force"></a><h2>Secret Force</h2>
 <p class="archive-deck-subtitle">Jamie Wakefield, Extended PTQ Winner, 1999</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -3697,7 +3705,7 @@ Spike Feeder was just ideal against beatdown, but also a key to Jamie's beating 
 Wall of Roots was just great given Jamie's strategy. Believe it or not, Secret Force's default plan was to put out a guy and then play Natural Order to get Verdant Force, kind of like a proto-Tinker deck but with green creatures instead of Darksteel Colossus or Mindslaver (ironically, Jamie would beat Alan Comer's Tinker deck in the first round of Maher's PT Chicago, though Comer would be the one to make Top 8, where he would lose to Raphael Levy's aforementioned Five-Color Green deck). With Wall of Roots, Jamie could play a relatively robust creature on turn two that would not get Shocked to death like a Fyndhorn Elves, then immediately go to four mana for the Natural Order using the Wall for both sides of the cost.
 
 <section class="archive-deck" data-deck>
-<h2>VGC Moa Boa</h2>
+<a id="vgc_moa_boa"></a><h2>VGC Moa Boa</h2>
 <p class="archive-deck-subtitle">Bill Macey, U.S. Open Winner, 1999</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -3762,7 +3770,7 @@ This deck was an aggressive racer. It fought in the Shadow world with eight Solt
 He never made that mistake again.
 
 <section class="archive-deck" data-deck>
-<h2>The Rock, featuring Disco Queen</h2>
+<a id="the_rock_featuring_disco_queen"></a><h2>The Rock, featuring Disco Queen</h2>
 <p class="archive-deck-subtitle">Jon Becker, Grand Prix – New Orleans 2003</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -3841,7 +3849,7 @@ Zvi (who incidentally playtested with Becker and eventually won the Grand Prix i
 I already talked about how his Legendary Green Monster (the only Jolrael, Empress of Beasts on Day 2 of this particular event, according to ctrl+f, by the by) was a hair faster than Ben Rubin's Kamahl, Fist of Krosa, but if you want all the gory details, [here](https://web.archive.org/web/20061019000000/http://www.wizards.com/leaving.asp?url=http://www.starcitygames.com/php/news/print.php?Article=4268&origin=mtgcom_daily_mf116) is the Feature Match report, care of Serious Fun's The Ferrett.
 
 <section class="archive-deck" data-deck>
-<h2>Cephalid Brunch</h2>
+<a id="cephalid_brunch"></a><h2>Cephalid Brunch</h2>
 <p class="archive-deck-subtitle">Lucas Glavin, Top 8, Grand Prix – Boston 2005</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

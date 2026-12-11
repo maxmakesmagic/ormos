@@ -50,6 +50,14 @@ sources:
   captured_at: '2022-05-21 20:08:47+00'
   capture_id: 784732
   wayback_url: https://web.archive.org/web/20220521200847id_/https://magic.wizards.com/en/articles/archive/magic-online/invasion-block-ipa-sealed-deck-tournament-xv-2009-11-23
+- document_id: y1wtcaaw
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/112309f
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/other/112309f
+  lang: en
+  template: aspx
+  captured_at: '2009-12-03 11:16:28+00'
+  capture_id: 666913
+  wayback_url: https://web.archive.org/web/20091203111628id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/112309f
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: efpqp6sh

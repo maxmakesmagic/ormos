@@ -49,6 +49,14 @@ sources:
   captured_at: '2024-05-18 03:38:35+00'
   capture_id: 156974
   wayback_url: https://web.archive.org/web/20240518033835id_/https://magic.wizards.com/en/news/card-image-gallery/card-image-gallery-2014-04-07
+- document_id: hf92eejb
+  url: http://magic.wizards.com/en/articles/archive/feature/card-image-gallery-2014-04-07
+  page_key: magic.wizards.com/en/articles/archive/feature/card-image-gallery-2014-04-07
+  lang: en
+  template: drupal
+  captured_at: '2017-09-04 14:12:10+00'
+  capture_id: 612111
+  wayback_url: https://web.archive.org/web/20170904141210id_/http://magic.wizards.com/en/articles/archive/feature/card-image-gallery-2014-04-07
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: angrf0qc

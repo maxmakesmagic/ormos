@@ -49,6 +49,14 @@ sources:
   captured_at: '2014-02-17 18:39:44+00'
   capture_id: 385255
   wayback_url: https://web.archive.org/web/20140217183944id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1192
+- document_id: rnb22rfs
+  url: https://magic.wizards.com/en/articles/archive/feature/sealed-deck-exercise-2013-03-19
+  page_key: magic.wizards.com/en/articles/archive/feature/sealed-deck-exercise-2013-03-19
+  lang: en
+  template: drupal
+  captured_at: '2022-05-26 01:56:40+00'
+  capture_id: 666673
+  wayback_url: https://web.archive.org/web/20220526015640id_/https://magic.wizards.com/en/articles/archive/feature/sealed-deck-exercise-2013-03-19
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: h70ng4wd
@@ -113,7 +121,7 @@ The other card I wasn't sure about was Court Street Denizen. I don't like it ver
 The mana is a little stretched, which means Stolen Identity is a little hard to cast, and Crypt Ghast isn't quite as bomby as he'd otherwise be, but I think he's still going to be very good when he lives if you have one or two swamps, and I think it will still be possible to cast most spells because of the Guildgates and Keyrunes. It's possible that Thespian's Stage could be played main as a mana fixer because you can trust most people to be the same colors as you (it would be over a Plains, because almost everyone will have that), but I think it's a little too slow to bother with. It's also possible there should be one fewer Plains and one more Island or Swamp. 
 
 <section class="archive-deck" data-deck>
-<h2>Sam Black's Orzhov Sealed</h2>
+<a id="sam_blacks_orzhov_sealed"></a><h2>Sam Black's Orzhov Sealed</h2>
 <p class="archive-deck-subtitle">Gatecrash Sealed</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

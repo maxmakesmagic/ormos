@@ -49,6 +49,22 @@ sources:
   captured_at: '2014-06-14 05:40:23+00'
   capture_id: 201326
   wayback_url: https://web.archive.org/web/20140614054023id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1512&print=true
+- document_id: 4rmmwvdv
+  url: https://magic.wizards.com/en/articles/archive/feature/god-storms-2014-06-10
+  page_key: magic.wizards.com/en/articles/archive/feature/god-storms-2014-06-10
+  lang: en
+  template: drupal
+  captured_at: '2022-08-19 15:33:28+00'
+  capture_id: 628770
+  wayback_url: https://web.archive.org/web/20220819153328id_/https://magic.wizards.com/en/articles/archive/feature/god-storms-2014-06-10
+- document_id: 4rmmwvdv
+  url: https://magic.wizards.com/en/articles/archive/daily-deck/god-storms-2014-06-10
+  page_key: magic.wizards.com/en/articles/archive/daily-deck/god-storms-2014-06-10
+  lang: en
+  template: drupal
+  captured_at: '2022-08-10 05:45:05+00'
+  capture_id: 275326
+  wayback_url: https://web.archive.org/web/20220810054505id_/https://magic.wizards.com/en/articles/archive/daily-deck/god-storms-2014-06-10
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: espm8apr
@@ -103,7 +119,7 @@ The new twist on the deck comes from the blue splash, primarily enabled by Keran
   
 
 <section class="archive-deck" data-deck>
-<h2>bwj's Red-blue Devotion</h2>
+<a id="bwjs_red-blue_devotion"></a><h2>bwj's Red-blue Devotion</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

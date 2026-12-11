@@ -50,6 +50,30 @@ sources:
   captured_at: '2022-08-19 08:52:42+00'
   capture_id: 892013
   wayback_url: https://web.archive.org/web/20220819085242id_/https://magic.wizards.com/en/articles/archive/making-magic/life-lessons-parts-i-ii-2007-01-01
+- document_id: qj38h783
+  url: https://magic.wizards.com/en/news/making-magic/life-lessons-parts-i-ii-2007-01-01
+  page_key: magic.wizards.com/en/news/making-magic/life-lessons-parts-i-ii-2007-01-01
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 04:16:49+00'
+  capture_id: 222649
+  wayback_url: https://web.archive.org/web/20240518041649id_/https://magic.wizards.com/en/news/making-magic/life-lessons-parts-i-ii-2007-01-01
+- document_id: 9e4t97fn
+  url: http://www.wizards.com/magic/magazine/Article.aspx?x=mtgcom/daily/mr260
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtgcom/daily/mr260
+  lang: en
+  template: aspx
+  captured_at: '2012-07-04 20:19:00+00'
+  capture_id: 800088
+  wayback_url: https://web.archive.org/web/20120704201900id_/http://www.wizards.com/magic/magazine/Article.aspx?x=mtgcom/daily/mr260
+- document_id: 9e4t97fn
+  url: http://www.wizards.com/default.asp?x=mtgcom/daily/mr260
+  page_key: wizards.com/default.asp?x=mtgcom/daily/mr260
+  lang: en
+  template: classic_asp
+  captured_at: '2008-03-12 07:14:40+00'
+  capture_id: 1975165
+  wayback_url: https://web.archive.org/web/20080312071440id_/http://www.wizards.com/default.asp?x=mtgcom/daily/mr260
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 4h359j0w

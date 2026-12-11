@@ -49,6 +49,14 @@ sources:
   captured_at: '2014-02-15 04:29:27+00'
   capture_id: 385763
   wayback_url: https://web.archive.org/web/20140215042927id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1242
+- document_id: 8fwyb31y
+  url: https://magic.wizards.com/en/articles/archive/feature/exhausting-possibilities-2013-05-28
+  page_key: magic.wizards.com/en/articles/archive/feature/exhausting-possibilities-2013-05-28
+  lang: en
+  template: drupal
+  captured_at: '2022-05-19 13:38:28+00'
+  capture_id: 625234
+  wayback_url: https://web.archive.org/web/20220519133828id_/https://magic.wizards.com/en/articles/archive/feature/exhausting-possibilities-2013-05-28
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 1xcmp6hp
@@ -109,7 +117,7 @@ This deck was submitted by Zev Chasan, and I like it because it uses Possibility
 The deck was presented without a sideboard, and there are a few changes I would suggest for it. Zev sent in the following:
 
 <section class="archive-deck" data-deck>
-<h2>Zev Chasan's Possibility Storm</h2>
+<a id="zev_chasans_possibility_storm"></a><h2>Zev Chasan's Possibility Storm</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -166,7 +174,7 @@ I've also swapped Runner's Bane for more Agoraphobias because I think it's a bet
   
 
 <section class="archive-deck" data-deck>
-<h2>Zev and Sam's Possible Exhaustion</h2>
+<a id="zev_and_sams_possible_exhaustion"></a><h2>Zev and Sam's Possible Exhaustion</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

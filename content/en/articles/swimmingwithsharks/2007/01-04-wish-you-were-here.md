@@ -58,6 +58,14 @@ sources:
   captured_at: '2008-05-27 20:30:34+00'
   capture_id: 1959545
   wayback_url: https://web.archive.org/web/20080527203034id_/http://www.wizards.com/default.asp?x=mtgcom/daily/mf127
+- document_id: 4pjvtkfy
+  url: http://magic.wizards.com/en/articles/archive/feature/wish-you-were-here-2007-01-04
+  page_key: magic.wizards.com/en/articles/archive/feature/wish-you-were-here-2007-01-04
+  lang: en
+  template: drupal
+  captured_at: '2017-07-12 03:55:47+00'
+  capture_id: 693163
+  wayback_url: https://web.archive.org/web/20170712035547id_/http://magic.wizards.com/en/articles/archive/feature/wish-you-were-here-2007-01-04
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: 4rwe8nt9
@@ -1828,7 +1836,7 @@ There are both positives and sacrifices associated with playing a Wish suite. Wi
 ### Living Wish in Action
 
 <section class="archive-deck" data-deck>
-<h2>Gary Wise</h2>
+<a id="gary_wise"></a><h2>Gary Wise</h2>
 <p class="archive-deck-subtitle">Beats – PT Chicago Masters 2003</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1898,7 +1906,7 @@ Gary's deck from the Top 8 of the 2003 Chicago Masters is actually one of my fav
 The first one, which bears mention because we are taking an unusual deck list *way* out of context for an initial discussion, is the issue of speed we mentioned earlier. Gary's deck is positively *glass* when compared with the default G/R creature deck from its era. As a point of comparison, here is the G/R deck played by [The Magic Academy](https://web.archive.org/web/20080502022935/http://www.wizards.com/default.asp?x=mtgcom/columnarchive&column=MagicAcademy)'s Jeff Cunningham (ffej) at the same tournament:
 
 <section class="archive-deck" data-deck>
-<h2>Jeff Cunningham</h2>
+<a id="jeff_cunningham"></a><h2>Jeff Cunningham</h2>
 <p class="archive-deck-subtitle">R/G Beatdown – PT Chicago Masters 2003</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1966,7 +1974,7 @@ A fair number of Gary's sideboard cards were dedicated to *his* Wild Mongrels...
 A deck that was clearly influenced by Gary's and got the mention for "best sideboard in recent memory" by Randy Buehler showed up at last year's [Extended Pro Tour](/en/events/2006/pthon06/living-on-heezy-street): 
 
 <section class="archive-deck" data-deck>
-<h2>Jeff Novekoff</h2>
+<a id="jeff_novekoff"></a><h2>Jeff Novekoff</h2>
 <p class="archive-deck-subtitle">BigNTasty – PT Chicago Masters 2003</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -2047,7 +2055,7 @@ Jeff's creature selection is more of a toolbox than Gary's. He has the hate crea
 Normally **Magic** decks can only play four copies of any one spell, four Spiritmongers or four Eternal Witnesses, say. By playing four Living Wishes, Jeff actually ups his potential Spiritmongers to seven (three actual Spiritmongers and four shots to get another one), and he gets more potential Eternal Witnesses (six) than he would *by actually playing four main*. This will be a recurring theme among Wish decks, especially those with particular key cards.
 
 <section class="archive-deck" data-deck>
-<h2>Cephalid Brunch</h2>
+<a id="cephalid_brunch"></a><h2>Cephalid Brunch</h2>
 <p class="archive-deck-subtitle">Lucas Glavin</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -2138,7 +2146,7 @@ Here Living Wish does everything. It is a toolbox (Kami of Ancient Law for Alure
 I could have run any of a number of historical Burning Wish decks here, but I thought that it might be nice to actually show some current and relevant decks and discuss how they roll.
 
 <section class="archive-deck" data-deck>
-<h2>Emilio Lopez Campos</h2>
+<a id="emilio_lopez_campos"></a><h2>Emilio Lopez Campos</h2>
 <p class="archive-deck-subtitle">2006 World Championships – Extended</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -2206,7 +2214,7 @@ Emilio's deck can play like a "regular" Loam deck, drawing a ton of cards with L
 The Campos deck runs Burning Wish for a light toolbox (Duress access main, singleton breakers like Chainer's Edict for big threats, Shattering Spree for Affinity, Nostalgic Dreams for big Loam value), but the main goal here is breaking the Rule of Four with specifically Life from the Loam and Devastating Dreams. As we have seen in the Novekoff and Glavin deck lists, it is desirable to play as many copies as possible of one's key spells. Emilio's deck basically doesn't run without Life from the Loam, and Devastating Dreams is his big breaker with Terravore... He's got seven of each, kind of.
 
 <section class="archive-deck" data-deck>
-<h2>Raphael Levy</h2>
+<a id="raphael_levy"></a><h2>Raphael Levy</h2>
 <p class="archive-deck-subtitle">2006 World Championships – Extended</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -2273,7 +2281,7 @@ Ultimately, for our purposes, the Burning Wishes here look to break the Rule of 
 There are a couple of interesting things to note here for a combo deck: 1) Raph has some answers he can set up with his Wish, Pyroclasm against beatdown and Hull Breach against something along the lines of an Ivory Mask, and 2) even though this deck is a combo deck with a hyper-dedicated Wish sideboard of twelve sorceries, he has still got three instants.
 
 <section class="archive-deck" data-deck>
-<h2>Pierre Canali</h2>
+<a id="pierre_canali"></a><h2>Pierre Canali</h2>
 <p class="archive-deck-subtitle">2005 World Championships – Extended</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -2350,7 +2358,7 @@ Burning Wish is actually arguably better than Cunning Wish in 'Tog because you c
 ### Cunning Wish in action
 
 <section class="archive-deck" data-deck>
-<h2>Eugene Harvey</h2>
+<a id="eugene_harvey"></a><h2>Eugene Harvey</h2>
 <p class="archive-deck-subtitle">Grand Prix – New Orleans</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -2438,7 +2446,7 @@ This is actually the most devious of the group. We said earlier that Burning Wis
 Because it is an instant, you will tend to see Cunning Wish skewing more towards the endgame or setting up multiple plays than either of the other tournament caliber Wishes. There are no hard and fast rules, but Living Wish is much more of an early game card due to its ability to get a second or third land, or make even a "first" play, and the nature of sorceries as a class makes Burning Wish more of a middle turns card (get a strategic Duress or Pyroclasm); the mighty Cunning Wish, as an instant, can end games in the ways illustrated above with Eugene's deck, or ramp up storm to cheat the rules and out-play opponents who expect to be at the advantage.
 
 <section class="archive-deck" data-deck>
-<h2>Osyp Lebedowicz</h2>
+<a id="osyp_lebedowicz"></a><h2>Osyp Lebedowicz</h2>
 <p class="archive-deck-subtitle">Pro Tour – Boston</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -2512,7 +2520,7 @@ This is actually the purest Cunning Wish – or *any* Wish – sideboard I could
 I wanted to point this deck out not just because of the purity of its sideboard, but because, to me, it is the quintessential Extended Mind's Desire deck, forerunner to both the Heartbeat and TEPS schools. While it was a "Mind's Desire" combo deck, the key card was actually Cunning Wish. What many inexperienced but fairly well read opponents might have not understood was that this deck didn't actually need Mind's Desire to win. An uncommon, but deadly, plan was to just play Cunning Wish for ![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif) with two copies of Sunscape Familiar and / or Sapphire Medallion in play, Wishing for Cunning Wish repeatedly to jack the Storm count, then win with one or two Brain Freezes. This play is significant because it takes an inherent limitation of the Wishes (being removed from game instead of put in the graveyard) and makes a bonus out of it. Rumor has it that Chris McDaniel actually won a game with his *Heartbeat* Desire deck in this way at Pro Tour – L.A. while Orim's Chant was on the stack, through two Counterspells, using the Wish / instants rather than card draw / Mind's Desire game plan.
 
 <section class="archive-deck" data-deck>
-<h2>Rob Dougherty</h2>
+<a id="rob_dougherty"></a><h2>Rob Dougherty</h2>
 <p class="archive-deck-subtitle">Grand Prix – Cleveland</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

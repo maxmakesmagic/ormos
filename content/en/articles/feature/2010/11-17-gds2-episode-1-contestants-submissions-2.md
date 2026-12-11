@@ -50,6 +50,14 @@ sources:
   captured_at: '2012-10-30 11:59:08+00'
   capture_id: 576687
   wayback_url: https://web.archive.org/web/20121030115908id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/117z
+- document_id: af7n62x3
+  url: https://magic.wizards.com/en/articles/archive/gds2-episode-1-contestants-submissions-2010-11-17
+  page_key: magic.wizards.com/en/articles/archive/gds2-episode-1-contestants-submissions-2010-11-17
+  lang: en
+  template: drupal
+  captured_at: '2022-01-28 12:40:22+00'
+  capture_id: 699576
+  wayback_url: https://web.archive.org/web/20220128124022id_/https://magic.wizards.com/en/articles/archive/gds2-episode-1-contestants-submissions-2010-11-17
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: pkj9e0fr

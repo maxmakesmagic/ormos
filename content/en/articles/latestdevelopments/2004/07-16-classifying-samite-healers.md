@@ -50,6 +50,30 @@ sources:
   captured_at: '2022-09-29 20:04:35+00'
   capture_id: 719654
   wayback_url: https://web.archive.org/web/20220929200435id_/https://magic.wizards.com/en/articles/archive/latest-developments/classifying-samite-healers-2004-07-16
+- document_id: 1qcpjr9y
+  url: https://magic.wizards.com/en/articles/archive/latest-developments/classifying-samite-healer-2004-07-16
+  page_key: magic.wizards.com/en/articles/archive/latest-developments/classifying-samite-healer-2004-07-16
+  lang: en
+  template: drupal
+  captured_at: '2022-08-19 05:22:40+00'
+  capture_id: 719647
+  wayback_url: https://web.archive.org/web/20220819052240id_/https://magic.wizards.com/en/articles/archive/latest-developments/classifying-samite-healer-2004-07-16
+- document_id: s3n7fx8v
+  url: http://www.wizards.com/default.asp?x=mtgcom/daily/af23
+  page_key: wizards.com/default.asp?x=mtgcom/daily/af23
+  lang: en
+  template: classic_asp
+  captured_at: '2005-03-23 09:28:36+00'
+  capture_id: 1927905
+  wayback_url: https://web.archive.org/web/20050323092836id_/http://www.wizards.com/default.asp?x=mtgcom/daily/af23
+- document_id: s3n7fx8v
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/af23
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtgcom/daily/af23
+  lang: en
+  template: aspx
+  captured_at: '2009-08-31 13:55:25+00'
+  capture_id: 780706
+  wayback_url: https://web.archive.org/web/20090831135525id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/af23
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: nn9wstar

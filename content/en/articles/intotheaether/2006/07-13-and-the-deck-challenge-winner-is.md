@@ -68,6 +68,14 @@ sources:
   captured_at: '2006-07-17 19:34:01+00'
   capture_id: 1261136
   wayback_url: https://web.archive.org/web/20060717193401id_/http://www.wizards.com/default.asp?x=mtgcom/daily/bs69&=RSS-MTGCOM
+- document_id: dm6vaxxw
+  url: http://magic.wizards.com/en/articles/archive/feature/and-deck-challenge-winner-%E2%80%A6-2006-07-13
+  page_key: magic.wizards.com/en/articles/archive/feature/and-deck-challenge-winner-%E2%80%A6-2006-07-13
+  lang: en
+  template: drupal
+  captured_at: '2017-08-16 04:53:02+00'
+  capture_id: 604172
+  wayback_url: https://web.archive.org/web/20170816045302id_/http://magic.wizards.com/en/articles/archive/feature/and-deck-challenge-winner-%E2%80%A6-2006-07-13
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: 2vbwanf7
@@ -812,7 +820,7 @@ Real quick, before I get started, are you or do you know players who use the MTG
 
 I just want to say a big thank you to all the voters: these four decks have all been a lot of fun to play! While it's been much more difficult to choose between the decks, I value fun quite highly and have had a real good time getting to know each deck. In order by the highest vote getters, here's how the decks played out.
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="deck_leveler_possession_extended_by_agentkirb">
 <h2>Deck#7: Leveler Possession (Extended) by Agentkirb</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -887,7 +895,7 @@ Of course, some of those losses come from the wild and chaotic nature of the Cas
 
 I actually felt pretty good about this game before my opponent dropped Rhox. Even then, I thought I might be able to pull it out by Cunning Wish for Research and setting up 4 Aether Bursts to draw while smashing face with Leveler. Screaming Fury on Rhox shaved off a turn. The one he cast right after this one shaved off another turn—the current one. If Rhox says take 15, you take 15.
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="deck_chronatog_possession_vanguard_by_crusader">
 <h2>Deck#10: Chronatog Possession (Vanguard) by Crusader</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -957,7 +965,7 @@ This deck wants a certain set-up to function well, but the nice thing is that it
 
 With this set up, you basically just live during your opponent's turn; untapping during his untap phase with Seedborn Muse, drawing during their draw phase, playing lands with Scouts and Gardener, playing creatures and sorceries at instant speed with Orrery, and getting a free Ancestral Recall each turn from your Avatar. One slight kink in the decklist I discovered was Seismic Assault: the entire deck is really geared towards getting lands into play so you can flip the Gardener or play a huge Invoke the Firemind or Skyscribing, so you typically won't have lands in hand to keep pitching. I think swapping them for Words of Worship might be a good call.
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="deck__niv-mizzet_possession_rbc_by_kiendrid">
 <h2>Deck #1: Niv-Mizzet Possession (RBC) by Kiendrid601</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1020,7 +1028,7 @@ This star of this deck ended up being Niv Mizzet, and really who can resist the 
 
 Niv-Mizzet + Psychic Possession + Skyscribing = a shload of damage. Odds // Ends was a fun and surprisingly effective split card that I hadn't had the opportunity to play before, so I was definitely pleased with that. I had a pretty good record with this deck against other RBC decks in the Casual room, and the deck creator insisted the deck was at least Tier 2 competitive, so if you want to try something a little off the beaten path for RBC give this a whirl.
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="deck_puzzlebox_possession_standard_by_rd">
 <h2>Deck#5: Puzzlebox Possession (Standard) by R41d</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

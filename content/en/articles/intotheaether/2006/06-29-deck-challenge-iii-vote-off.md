@@ -50,6 +50,14 @@ sources:
   captured_at: '2007-09-05 12:19:05+00'
   capture_id: 1946004
   wayback_url: https://web.archive.org/web/20070905121905id_/http://www.wizards.com/default.asp?x=mtgcom/daily/bs67
+- document_id: ftj4p02b
+  url: https://magic.wizards.com/en/articles/archive/feature/deck-challenge-iii-vote-2006-06-29
+  page_key: magic.wizards.com/en/articles/archive/feature/deck-challenge-iii-vote-2006-06-29
+  lang: en
+  template: drupal
+  captured_at: '2022-01-16 19:42:03+00'
+  capture_id: 617332
+  wayback_url: https://web.archive.org/web/20220116194203id_/https://magic.wizards.com/en/articles/archive/feature/deck-challenge-iii-vote-2006-06-29
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: r809stfg
@@ -1616,7 +1624,7 @@ Before I get to the decks, I did want to mention one thing. While there are a lo
 
 Okay, let's get to the semi-finalists. Below are the 10 decks that made the first cut, and my reasons for picking them. At the end of this section there will be a poll where you can vote for your favorite. The top 4 vote getters will make the second cut and I will then playtest them and pick one of them as the winner. The deck designer will get four premium copies of Psychic Possession for the ***Magic** Online* account, and the runners-up will get the three booster packs of their choice, currently available to purchase on ***Magic** Online*'s shop.
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="deck__niv-mizzet_possession">
 <h2>Deck #1: NIV-MIZZET POSSESSION</h2>
 <p class="archive-deck-subtitle">by Kiendrid601 (Ravnica Block Constructed)</p>
 <div class="archive-deck-lists">
@@ -1673,7 +1681,7 @@ Okay, let's get to the semi-finalists. Below are the 10 decks that made the firs
 
 **Why I picked Kiendrid601's deck**: This was one of the few *Ravnica* Block decks submitted, so that naturally helped it stand out from the pack. Kiendrid601 also mentioned that he's tested this quite a bit and has had some success with it in the format. His deck doesn't try to “break off” Possession so much as uses it to enhance already strong synergies. This was my “Spike” pick.
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="deck_niv-mizzet_wizards">
 <h2>Deck#2: NIV-MIZZET WIZARDS</h2>
 <p class="archive-deck-subtitle">by amethystmage (Tribal Wars)</p>
 <div class="archive-deck-lists">
@@ -1721,7 +1729,7 @@ Okay, let's get to the semi-finalists. Below are the 10 decks that made the firs
 
 **Why I picked amethystmage's deck**: This was the only Tribal Wars deck submission, so it naturally stood out from the pack. While it might not be the strongest Niv-Mizzet Possession deck out there, I thought it did a good job working on Psychic Possession synergies within the constraints of the rules of Tribal Wars. 
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="deck_enchanting_possession">
 <h2>Deck#3: ENCHANTING POSSESSION</h2>
 <p class="archive-deck-subtitle">by IntoTheRain (Extended)</p>
 <div class="archive-deck-lists">
@@ -1785,7 +1793,7 @@ Okay, let's get to the semi-finalists. Below are the 10 decks that made the firs
 
 **Why I picked IntoTheRain's deck**: While I haven't had the best success playing them myself, I've always had a fondness for Enchantress decks, so when this hit my inbox I was intrigued. IntoTheRain takes advantage of the Possession/Confinement synergy alongside Sterling Grove to find the combo, protect it, and also give the deck a toolbox capacity. I particularly like Elfhame Sanctuary here. Since you're skipping your draw step anyway, why not go fetch out a basic land instead?
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="deck_wasting_possession">
 <h2>Deck#4: WASTING POSSESSION</h2>
 <p class="archive-deck-subtitle">by omenofthephoenix (Extended)</p>
 <div class="archive-deck-lists">
@@ -1854,7 +1862,7 @@ Okay, let's get to the semi-finalists. Below are the 10 decks that made the firs
 
 **Why I picked omenofthephoenix's deck**: Most of the Words of Waste Possession decks I received also used Megrim, often as the win condition, but omenofthephoenix didn't and has a lot of other things going on instead. I like the inclusion of Seizan, Perverter of Truth, since under a Possession he turns into a powerful card drawing engine in addition to being a large beatdown creature. I also really like Geth's Grimoire, which I find to be a much more effective companion to the Words of Waste/Possession lock. Last, I also liked Clutch of the Undercity as a nice utility spell that can also transmute to tutor for the signature card.
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="deck_puzzlebox_possession">
 <h2>Deck#5: PUZZLEBOX POSSESSION</h2>
 <p class="archive-deck-subtitle">by R41d (Standard)</p>
 <div class="archive-deck-lists">
@@ -1978,7 +1986,7 @@ Okay, let's get to the semi-finalists. Below are the 10 decks that made the firs
 
 **Why I picked Amethyst Shadow's deck**: Fire // Ice, Electrolyze, Counterspell and Remand gives the deck a nice Spike appeal, while still allowing room for Possession cards. Amethyst Shadow foregoes Spiraling Embers and just relies on Niv-Mizzet or Cerebral Vortex for the kill under a Possession/Puzzle Box set-up. I also like Mind's Eye as virtual copies #5 and #6 of Psychic Possession. 
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="deck_leveler_possession">
 <h2>Deck#7: LEVELER POSSESSION</h2>
 <p class="archive-deck-subtitle">by Agentkirb (Extended)</p>
 <div class="archive-deck-lists">
@@ -2043,7 +2051,7 @@ Okay, let's get to the semi-finalists. Below are the 10 decks that made the firs
 
 **Why I picked Agentkirb's deck**: Agentkirb had by far the most unique deck submission; in his quest to break off Possession he naturally went for the Words enchantments… but then somehow made the leap to include Leveler! Like the Words, you can actually use Possession to keep from losing to your own Leveler since it skips your draw step, and drawing cards when your opponent does is a “may” ability. Agentkirb didn't stop there, however. He went ahead and turned Leveler's massive drawback into a kind of benefit by using Research // Development to restock your library after Leveler removes it. In his email, Agentkirb mentioned choosing cards removed by the Leveler with Research or the Wish but didn't include a sideboard; I think a deck running Research // Development and Cunning Wish ideally needs a sideboard, so this is the sideboard I would run if this deck makes the final 4. If Agentkirb has a different sideboard in mind, I hope he can post it in the forums and I will switch it out.
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="deck_descendant_possession">
 <h2>Deck#8: DESCENDANT POSSESSION</h2>
 <p class="archive-deck-subtitle">by russel_lunt (Standard)</p>
 <div class="archive-deck-lists">
@@ -2095,7 +2103,7 @@ Okay, let's get to the semi-finalists. Below are the 10 decks that made the firs
 
 **Why I chose russel\_lunt's deck**: Descendant of Kiyomaro has proven to be quite a powerful creature in tournament decks that draw a decent amount of cards, and russel\_lunt was one of the only submissions to utilize it. Like some of my other picks, I thought he did a good job of balancing Possession elements with solid cards that recognize you'll be interacting with an opponent; Kira, Great Glass-Spinner is a nice touch.
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="deck_malignifant_possession">
 <h2>Deck#9: MALIGNIFANT POSSESSION</h2>
 <p class="archive-deck-subtitle">by mejes (Classic)</p>
 <div class="archive-deck-lists">
@@ -2140,7 +2148,7 @@ Okay, let's get to the semi-finalists. Below are the 10 decks that made the firs
 
 **Why I chose mejes' deck**: How could I *not* pick a deck featuring Malignant Growth and Questing Phelddagrif? Both of these eccentric cards get a boost with a Possession out, as does the odd utility spell Oblation. Rule of Law also performs as a nice way to blunt your opponent's ability to benefit from the extra cards he'll be drawing. I imagine winning with this deck will be quite the interesting journey.
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="deck_chronatog_possession">
 <h2>Deck#10: CHRONATOG POSSESSION</h2>
 <p class="archive-deck-subtitle">Chronatog Avatar: -1 Hand, +1 Life You have no maximum hand size. 0: Draw three cards. You skip your next turn. Play this ability only once each turn. by Crusader (Vanguard, Extended)</p>
 <div class="archive-deck-lists">

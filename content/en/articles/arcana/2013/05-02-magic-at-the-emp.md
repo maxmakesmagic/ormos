@@ -50,6 +50,14 @@ sources:
   captured_at: '2013-07-02 08:58:37+00'
   capture_id: 338542
   wayback_url: https://web.archive.org/web/20130702085837id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1224
+- document_id: 0eefx5rm
+  url: https://magic.wizards.com/en/articles/archive/feature/magic-emp-2013-05-02
+  page_key: magic.wizards.com/en/articles/archive/feature/magic-emp-2013-05-02
+  lang: en
+  template: drupal
+  captured_at: '2022-06-24 22:10:09+00'
+  capture_id: 641773
+  wayback_url: https://web.archive.org/web/20220624221009id_/https://magic.wizards.com/en/articles/archive/feature/magic-emp-2013-05-02
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: scn28nm3

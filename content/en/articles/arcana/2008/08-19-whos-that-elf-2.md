@@ -58,6 +58,14 @@ sources:
   captured_at: '2008-08-26 06:34:02+00'
   capture_id: 1861614
   wayback_url: https://web.archive.org/web/20080826063402id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1658
+- document_id: 29ys3bbh
+  url: https://magic.wizards.com/en/articles/archive/whos-elf-2008-08-19
+  page_key: magic.wizards.com/en/articles/archive/whos-elf-2008-08-19
+  lang: en
+  template: drupal
+  captured_at: '2021-09-24 06:29:01+00'
+  capture_id: 1242567
+  wayback_url: https://web.archive.org/web/20210924062901id_/https://magic.wizards.com/en/articles/archive/whos-elf-2008-08-19
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: phfn68es

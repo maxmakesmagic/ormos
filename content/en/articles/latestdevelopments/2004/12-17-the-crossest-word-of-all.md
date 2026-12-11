@@ -66,6 +66,14 @@ sources:
   captured_at: '2008-03-24 15:03:56+00'
   capture_id: 1928764
   wayback_url: https://web.archive.org/web/20080324150356id_/http://www.wizards.com/default.asp?x=mtgcom/daily/af45
+- document_id: ktfnn8ey
+  url: https://magic.wizards.com/en/articles/archive/crossest-word-all-2004-12-17
+  page_key: magic.wizards.com/en/articles/archive/crossest-word-all-2004-12-17
+  lang: en
+  template: drupal
+  captured_at: '2022-08-17 11:25:03+00'
+  capture_id: 272759
+  wayback_url: https://web.archive.org/web/20220817112503id_/https://magic.wizards.com/en/articles/archive/crossest-word-all-2004-12-17
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: hmcfv746

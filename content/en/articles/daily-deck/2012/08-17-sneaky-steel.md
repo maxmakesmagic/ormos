@@ -49,6 +49,14 @@ sources:
   captured_at: '2014-02-18 01:45:26+00'
   capture_id: 383895
   wayback_url: https://web.archive.org/web/20140218014526id_/http://www.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/deck/1040
+- document_id: dhmhywny
+  url: https://magic.wizards.com/en/articles/archive/feature/sneaky-steel-2012-08-17
+  page_key: magic.wizards.com/en/articles/archive/feature/sneaky-steel-2012-08-17
+  lang: en
+  template: drupal
+  captured_at: '2022-08-13 20:42:23+00'
+  capture_id: 681522
+  wayback_url: https://web.archive.org/web/20220813204223id_/https://magic.wizards.com/en/articles/archive/feature/sneaky-steel-2012-08-17
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 7hk9w1mv
@@ -100,7 +108,7 @@ In this case, **Magic Online** user HowardStern decided to revive a lost relic o
 
   
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="howardsterns_puresteel_equipment">
 <h2>HowardStern's Puresteel Equipment</h2>
 <p class="archive-deck-subtitle">Standard – 4–0, Magic Online Daily, Week of August 6</p>
 <div class="archive-deck-lists">

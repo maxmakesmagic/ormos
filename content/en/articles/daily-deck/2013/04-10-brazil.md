@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-07-02 10:40:53+00'
   capture_id: 385397
   wayback_url: https://web.archive.org/web/20130702104053id_/https://www.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/deck/1208
+- document_id: g8yk9akr
+  url: https://magic.wizards.com/en/articles/archive/feature/brazil-2013-04-10
+  page_key: magic.wizards.com/en/articles/archive/feature/brazil-2013-04-10
+  lang: en
+  template: drupal
+  captured_at: '2021-10-24 16:28:40+00'
+  capture_id: 611437
+  wayback_url: https://web.archive.org/web/20211024162840id_/https://magic.wizards.com/en/articles/archive/feature/brazil-2013-04-10
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 7snnjph9
@@ -114,7 +122,7 @@ I don't know if Davi is the designer of this deck, but if he is, he's earned my 
 Maybe this is a deck you should try out, possibly to prepare for your own [World **Magic** Cup Qualifier on April 20–21](https://web.archive.org/web/20130626034244/https://www.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/worldmagiccup/qualifierlist). Even if it's not for you, it still shows that there's always room for innovation in **Magic** in general, and in this Standard format in particular. 
 
 <section class="archive-deck" data-deck>
-<h2>Davi Cisne's BUG Aggro</h2>
+<a id="davi_cisnes_bug_aggro"></a><h2>Davi Cisne's BUG Aggro</h2>
 <p class="archive-deck-subtitle">Standard—Winner, Brazilian WMCQ</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

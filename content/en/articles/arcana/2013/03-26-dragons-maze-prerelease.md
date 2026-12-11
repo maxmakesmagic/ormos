@@ -50,6 +50,14 @@ sources:
   captured_at: '2014-05-11 08:54:44+00'
   capture_id: 337063
   wayback_url: https://web.archive.org/web/20140511085444id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1197
+- document_id: 416bj9ac
+  url: https://magic.wizards.com/en/articles/archive/feature/dragons-maze-prerelease-2013-03-26
+  page_key: magic.wizards.com/en/articles/archive/feature/dragons-maze-prerelease-2013-03-26
+  lang: en
+  template: drupal
+  captured_at: '2022-06-27 14:37:36+00'
+  capture_id: 621156
+  wayback_url: https://web.archive.org/web/20220627143736id_/https://magic.wizards.com/en/articles/archive/feature/dragons-maze-prerelease-2013-03-26
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 9emvh753

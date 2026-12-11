@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-05-19 23:53:32+00'
   capture_id: 384953
   wayback_url: https://web.archive.org/web/20130519235332id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1156
+- document_id: yfaq1rdt
+  url: https://magic.wizards.com/en/articles/archive/feature/orzhov-2013-01-28
+  page_key: magic.wizards.com/en/articles/archive/feature/orzhov-2013-01-28
+  lang: en
+  template: drupal
+  captured_at: '2022-07-02 20:53:14+00'
+  capture_id: 651458
+  wayback_url: https://web.archive.org/web/20220702205314id_/https://magic.wizards.com/en/articles/archive/feature/orzhov-2013-01-28
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: s9320ej6
@@ -107,7 +115,7 @@ The most exciting Orzhov card to me is Obzedat, Ghost Council, which is a very a
 However, with Vizkopa Guildmage and Exquisite Blood, gaining a single life actually does create an infinite loop that will win the game by itself. Exquisite Blood isn't a great card by itself, so I don't want to draw a lot of it, but I want my Vizkopa Guildmage to be good even without it. Fortunately, with other lifegain (importantly, lifegain that doesn't cost mana the turn I'm gaining life, so I have mana to use the Guildmage's ability), I can just use the Guildmage to make my opponent lose a huge amount of life. Rhox Faithmender combines with Blood Artist and lifelink to get completely out of control pretty easily—and all the life I'll gain means I'll have plenty of time to find my combo! 
 
 <section class="archive-deck" data-deck>
-<h2>The Tax Man</h2>
+<a id="the_tax_man"></a><h2>The Tax Man</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

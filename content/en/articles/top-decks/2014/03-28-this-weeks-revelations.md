@@ -59,6 +59,14 @@ sources:
   captured_at: '2014-04-11 15:22:58+00'
   capture_id: 701530
   wayback_url: https://web.archive.org/web/20140411152258id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/td/292
+- document_id: 7gj3qg7j
+  url: https://magic.wizards.com/en/articles/archive/weeks-revelations-2014-03-27
+  page_key: magic.wizards.com/en/articles/archive/weeks-revelations-2014-03-27
+  lang: en
+  template: drupal
+  captured_at: '2022-08-14 09:22:20+00'
+  capture_id: 1242005
+  wayback_url: https://web.archive.org/web/20220814092220id_/https://magic.wizards.com/en/articles/archive/weeks-revelations-2014-03-27
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: a18qbah0

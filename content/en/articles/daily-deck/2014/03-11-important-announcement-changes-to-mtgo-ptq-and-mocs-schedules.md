@@ -49,6 +49,38 @@ sources:
   captured_at: '2022-05-18 21:11:30+00'
   capture_id: 277196
   wayback_url: https://web.archive.org/web/20220518211130id_/https://magic.wizards.com/en/articles/archive/daily-deck/important-announcement-changes-mtgo-ptq-and-mocs-schedules-2014-03-11
+- document_id: q64dt7y0
+  url: https://magic.wizards.com/en/articles/archive/mtgo-articles/important-announcement-changes-mtgo-ptq-and-mocs-schedules-2014-06-04
+  page_key: magic.wizards.com/en/articles/archive/mtgo-articles/important-announcement-changes-mtgo-ptq-and-mocs-schedules-2014-06-04
+  lang: en
+  template: drupal
+  captured_at: '2021-10-23 19:05:17+00'
+  capture_id: 948153
+  wayback_url: https://web.archive.org/web/20211023190517id_/https://magic.wizards.com/en/articles/archive/mtgo-articles/important-announcement-changes-mtgo-ptq-and-mocs-schedules-2014-06-04
+- document_id: q64dt7y0
+  url: https://magic.wizards.com/en/articles/archive/feature/important-announcement-changes-mtgo-ptq-and-mocs-schedules-2014-03-11
+  page_key: magic.wizards.com/en/articles/archive/feature/important-announcement-changes-mtgo-ptq-and-mocs-schedules-2014-03-11
+  lang: en
+  template: drupal
+  captured_at: '2021-10-19 11:46:10+00'
+  capture_id: 634737
+  wayback_url: https://web.archive.org/web/20211019114610id_/https://magic.wizards.com/en/articles/archive/feature/important-announcement-changes-mtgo-ptq-and-mocs-schedules-2014-03-11
+- document_id: q64dt7y0
+  url: http://magic.wizards.com/en/articles/archive/important-announcement-changes-mtgo-ptq-and-mocs-schedules-2014-06-04
+  page_key: magic.wizards.com/en/articles/archive/important-announcement-changes-mtgo-ptq-and-mocs-schedules-2014-06-04
+  lang: en
+  template: drupal
+  captured_at: '2014-07-02 17:04:58+00'
+  capture_id: 711434
+  wayback_url: https://web.archive.org/web/20140702170458id_/http://magic.wizards.com/en/articles/archive/important-announcement-changes-mtgo-ptq-and-mocs-schedules-2014-06-04
+- document_id: s4cw6vfv
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/03112014/ptqannouncement
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/other/03112014/ptqannouncement
+  lang: en
+  template: aspx
+  captured_at: '2014-05-28 21:35:45+00'
+  capture_id: 659864
+  wayback_url: https://web.archive.org/web/20140528213545id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/03112014/ptqannouncement
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: g4aezayb

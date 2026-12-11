@@ -42,6 +42,14 @@ sources:
   captured_at: '2012-08-02 05:36:44+00'
   capture_id: 659743
   wayback_url: https://web.archive.org/web/20120802053644id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/030209b
+- document_id: mebsa2y5
+  url: https://magic.wizards.com/en/articles/archive/agents-artifice-fan-art-contest-winners-announced-2009-06-08
+  page_key: magic.wizards.com/en/articles/archive/agents-artifice-fan-art-contest-winners-announced-2009-06-08
+  lang: en
+  template: drupal
+  captured_at: '2022-05-18 01:23:52+00'
+  capture_id: 141687
+  wayback_url: https://web.archive.org/web/20220518012352id_/https://magic.wizards.com/en/articles/archive/agents-artifice-fan-art-contest-winners-announced-2009-06-08
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: fbj8wr2p

@@ -66,6 +66,22 @@ sources:
   captured_at: '2022-07-24 07:46:45+00'
   capture_id: 1119919
   wayback_url: https://web.archive.org/web/20220724074645id_/https://magic.wizards.com/en/articles/archive/news/symbiotic-swarm-2020-04-06?c
+- document_id: ryeqak7q
+  url: https://magic.wizards.com/en/articles/archive/news/symbiotic-swarm-2020-04-06
+  page_key: magic.wizards.com/en/articles/archive/news/symbiotic-swarm-2020-04-06
+  lang: en
+  template: drupal
+  captured_at: '2021-05-01 01:15:08+00'
+  capture_id: 1119889
+  wayback_url: https://web.archive.org/web/20210501011508id_/https://magic.wizards.com/en/articles/archive/news/symbiotic-swarm-2020-04-06
+- document_id: ryeqak7q
+  url: https://magic.wizards.com/en/articles/archive/news/symbiotic-swarm-2020-04-06?Dmr
+  page_key: magic.wizards.com/en/articles/archive/news/symbiotic-swarm-2020-04-06?Dmr
+  lang: en
+  template: drupal
+  captured_at: '2021-01-25 18:18:42+00'
+  capture_id: 1119921
+  wayback_url: https://web.archive.org/web/20210125181842id_/https://magic.wizards.com/en/articles/archive/news/symbiotic-swarm-2020-04-06?Dmr
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: c4mh0jfe

@@ -58,6 +58,14 @@ sources:
   captured_at: '2008-04-27 04:03:02+00'
   capture_id: 1887270
   wayback_url: https://web.archive.org/web/20080427040302id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/470
+- document_id: n034yk0n
+  url: https://magic.wizards.com/en/articles/archive/lexicon-mirrodin-edition-2003-12-15
+  page_key: magic.wizards.com/en/articles/archive/lexicon-mirrodin-edition-2003-12-15
+  lang: en
+  template: drupal
+  captured_at: '2022-01-20 18:19:20+00'
+  capture_id: 744465
+  wayback_url: https://web.archive.org/web/20220120181920id_/https://magic.wizards.com/en/articles/archive/lexicon-mirrodin-edition-2003-12-15
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 516y9p7w

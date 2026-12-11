@@ -49,6 +49,14 @@ sources:
   captured_at: '2020-11-12 00:18:22+00'
   capture_id: 755918
   wayback_url: https://web.archive.org/web/20201112001822id_/https://magic.wizards.com/en/articles/archive/lo/aggro-decks-2014-09-29
+- document_id: b7d4cfb5
+  url: https://magic.wizards.com/en/news/feature/aggro-decks-2014-09-29
+  page_key: magic.wizards.com/en/news/feature/aggro-decks-2014-09-29
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 03:23:21+00'
+  capture_id: 164449
+  wayback_url: https://web.archive.org/web/20240518032321id_/https://magic.wizards.com/en/news/feature/aggro-decks-2014-09-29
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 8sd2cky5

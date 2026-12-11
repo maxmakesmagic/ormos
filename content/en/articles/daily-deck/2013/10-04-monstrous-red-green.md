@@ -49,6 +49,22 @@ sources:
   captured_at: '2013-10-06 15:09:55+00'
   capture_id: 386599
   wayback_url: https://web.archive.org/web/20131006150955id_/http://www.wizards.com/Magic/magazine/Article.aspx?x=mtg/daily/deck/1335
+- document_id: b48b964e
+  url: http://magic.wizards.com/en/articles/archive/feature/monstrous-red-green-2013-10-04
+  page_key: magic.wizards.com/en/articles/archive/feature/monstrous-red-green-2013-10-04
+  lang: en
+  template: drupal
+  captured_at: '2017-08-16 19:22:58+00'
+  capture_id: 648888
+  wayback_url: https://web.archive.org/web/20170816192258id_/http://magic.wizards.com/en/articles/archive/feature/monstrous-red-green-2013-10-04
+- document_id: b48b964e
+  url: http://magic.wizards.com/en/articles/archive/daily-deck/monstrous-red-green-2013-10-02
+  page_key: magic.wizards.com/en/articles/archive/daily-deck/monstrous-red-green-2013-10-02
+  lang: en
+  template: drupal
+  captured_at: '2017-07-02 20:04:21+00'
+  capture_id: 279653
+  wayback_url: https://web.archive.org/web/20170702200421id_/http://magic.wizards.com/en/articles/archive/daily-deck/monstrous-red-green-2013-10-02
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: r2pr9sxg
@@ -102,7 +118,7 @@ Of course, not literally every card is a mana source or a huge threat, as someti
 
 If you like casting large creatures and bashing, it doesn't get much better than this deck, and I challenge you to find a more monstrous assortment of threats.
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="christopher_posporeliss_rg_monsters">
 <h2>Christopher Posporelis's RG Monsters</h2>
 <p class="archive-deck-subtitle">Standard – Top 8, StarCityGames Open in Worcester</p>
 <div class="archive-deck-lists">

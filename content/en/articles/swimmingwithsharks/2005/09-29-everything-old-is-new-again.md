@@ -58,6 +58,14 @@ sources:
   captured_at: '2008-05-27 20:37:36+00'
   capture_id: 1962183
   wayback_url: https://web.archive.org/web/20080527203736id_/http://www.wizards.com/default.asp?x=mtgcom/daily/mf61
+- document_id: e75caytb
+  url: https://magic.wizards.com/en/articles/archive/feature/everything-old-new-again-2005-09-29
+  page_key: magic.wizards.com/en/articles/archive/feature/everything-old-new-again-2005-09-29
+  lang: en
+  template: drupal
+  captured_at: '2021-05-15 14:58:27+00'
+  capture_id: 625116
+  wayback_url: https://web.archive.org/web/20210515145827id_/https://magic.wizards.com/en/articles/archive/feature/everything-old-new-again-2005-09-29
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: qxz24gna
@@ -884,7 +892,7 @@ Players who have been slugging it out in competitive **Magic** tournaments for o
 Though not particularly germane to our topic today, it seems appropriate at this point to give props to the first of **Magic's** great control decks:
 
 <section class="archive-deck" data-deck>
-<h2>The Deck, Brian Weissman (circa April 1996)</h2>
+<a id="the_deck_brian_weissman_circa_april_"></a><h2>The Deck, Brian Weissman (circa April 1996)</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -968,7 +976,7 @@ The Weissman deck seeks to hide behind Moat and set up Disrupting Scepter and Am
 A good example of such a deck is Hammer Regnier's from the first Pro Tour in New York. Though it was Mike Loconto who won PT1 with U/W control, history looks more fondly on Hammer's deck than the champion's. Unlike Loconto's, Hammer's deck stuck to 60 cards and had a more focused overall plan of countering his opponent's threats. For our purposes, it is important to note that Hammer killed not with the accepted finisher Serra Angel, but Millstone:
 
 <section class="archive-deck" data-deck>
-<h2>U/W Control, Shawn &quot;Hammer&quot; Regnier - Pro Tour I</h2>
+<a id="uw_control_shawn_hammer_regnier_-_pro_tour_i"></a><h2>U/W Control, Shawn &quot;Hammer&quot; Regnier - Pro Tour I</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -1043,7 +1051,7 @@ Best of all, Kjeldoran Outpost combined the merits of Serra Angel with a natural
 Not surprisingly, Kjeldoran Outpost was a favorite of many successful sharks. During one of his many famous runs, Jon Finkel showed up for the midnight US Open at Nationals 1997, won that, and executed on a run that earned him Top 8 and very nearly a spot on the 1997 National Team. Here is the deck he played:
 
 <section class="archive-deck" data-deck>
-<h2>Counter-Post, Jon Finkel - US Open 1997</h2>
+<a id="counter-post_jon_finkel_-_us_open_"></a><h2>Counter-Post, Jon Finkel - US Open 1997</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>

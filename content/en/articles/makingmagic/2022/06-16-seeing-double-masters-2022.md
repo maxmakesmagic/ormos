@@ -58,6 +58,14 @@ sources:
   captured_at: '2022-06-29 16:50:28+00'
   capture_id: 907669
   wayback_url: https://web.archive.org/web/20220629165028id_/https://magic.wizards.com/en/articles/archive/making-magic/seeing-double-masters-2022-06-16
+- document_id: hr49cz1x
+  url: https://magic.wizards.com/en/news/making-magic/seeing-double-masters-2022-or-magic-the-gathering
+  page_key: magic.wizards.com/en/news/making-magic/seeing-double-masters-2022-or-magic-the-gathering
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 02:00:22+00'
+  capture_id: 228983
+  wayback_url: https://web.archive.org/web/20240518020022id_/https://magic.wizards.com/en/news/making-magic/seeing-double-masters-2022-or-magic-the-gathering
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: w25t5a98

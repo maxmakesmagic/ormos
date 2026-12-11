@@ -49,6 +49,14 @@ sources:
   captured_at: '2021-07-28 16:19:58+00'
   capture_id: 707085
   wayback_url: https://web.archive.org/web/20210728161958id_/https://magic.wizards.com/en/articles/archive/how-build/gavin-verheys-no-longer-secret-lair-year-rat-commander-deck-2020-01-27
+- document_id: rkzwweqr
+  url: https://magic.wizards.com/en/news/feature/gavin-verheys-no-longer-secret-lair-year-rat-commander-deck-2020-01-27
+  page_key: magic.wizards.com/en/news/feature/gavin-verheys-no-longer-secret-lair-year-rat-commander-deck-2020-01-27
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 02:26:34+00'
+  capture_id: 183970
+  wayback_url: https://web.archive.org/web/20240518022634id_/https://magic.wizards.com/en/news/feature/gavin-verheys-no-longer-secret-lair-year-rat-commander-deck-2020-01-27
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: j61w3ka8

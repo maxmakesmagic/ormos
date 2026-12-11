@@ -50,6 +50,14 @@ sources:
   captured_at: '2004-02-16 05:55:05+00'
   capture_id: 2026869
   wayback_url: https://web.archive.org/web/20040216055505id_/http://www.wizards.com/default.asp?x=mtgcom/lexicon/3,0
+- document_id: c672wwdr
+  url: https://magic.wizards.com/en/articles/archive/feature/row%C2%B7en-pa%C2%B7ta%C2%B7gi%C2%B7um-can%C2%B7ti%C2%B7vore-2002-01-18
+  page_key: magic.wizards.com/en/articles/archive/feature/row%C2%B7en-pa%C2%B7ta%C2%B7gi%C2%B7um-can%C2%B7ti%C2%B7vore-2002-01-18
+  lang: en
+  template: drupal
+  captured_at: '2021-10-18 08:44:15+00'
+  capture_id: 665522
+  wayback_url: https://web.archive.org/web/20211018084415id_/https://magic.wizards.com/en/articles/archive/feature/row%C2%B7en-pa%C2%B7ta%C2%B7gi%C2%B7um-can%C2%B7ti%C2%B7vore-2002-01-18
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: gxp0nnqd

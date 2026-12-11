@@ -49,6 +49,14 @@ sources:
   captured_at: '2014-02-18 20:25:53+00'
   capture_id: 386700
   wayback_url: https://web.archive.org/web/20140218202553id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1352
+- document_id: banxb290
+  url: https://magic.wizards.com/en/articles/archive/feature/propheting-wildly-2013-10-29
+  page_key: magic.wizards.com/en/articles/archive/feature/propheting-wildly-2013-10-29
+  lang: en
+  template: drupal
+  captured_at: '2022-08-13 03:08:45+00'
+  capture_id: 660952
+  wayback_url: https://web.archive.org/web/20220813030845id_/https://magic.wizards.com/en/articles/archive/feature/propheting-wildly-2013-10-29
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: ppf5tdte
@@ -103,7 +111,7 @@ Simic Charm is another interesting addition, although this deck does feel a litt
 
 (Bonus points for Opportunity, Mystic Genesis, and Staff of the Mind Magus in the sideboard). 
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="mybuddes_ug_devotion">
 <h2>mybudde's UG Devotion</h2>
 <p class="archive-deck-subtitle">Standard – 3–1, Magic Online Daily Event</p>
 <div class="archive-deck-lists">

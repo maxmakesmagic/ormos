@@ -50,6 +50,14 @@ sources:
   captured_at: '2012-02-29 18:15:27+00'
   capture_id: 342164
   wayback_url: https://web.archive.org/web/20120229181527id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/133
+- document_id: h51ks5d1
+  url: https://magic.wizards.com/en/articles/archive/arcana/divine-vs-demonic-packaging-2009-02-25
+  page_key: magic.wizards.com/en/articles/archive/arcana/divine-vs-demonic-packaging-2009-02-25
+  lang: en
+  template: drupal
+  captured_at: '2022-06-27 15:32:29+00'
+  capture_id: 158354
+  wayback_url: https://web.archive.org/web/20220627153229id_/https://magic.wizards.com/en/articles/archive/arcana/divine-vs-demonic-packaging-2009-02-25
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: asahjg59

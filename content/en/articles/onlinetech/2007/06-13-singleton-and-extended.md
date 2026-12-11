@@ -58,6 +58,14 @@ sources:
   captured_at: '2007-07-03 05:45:03+00'
   capture_id: 1261434
   wayback_url: https://web.archive.org/web/20070703054503id_/http://www.wizards.com/default.asp?x=mtgcom/daily/fk43&=RSS-MTGCOM
+- document_id: ve0dngp0
+  url: https://magic.wizards.com/en/articles/archive/feature/singleton-and-extended-2007-06-13
+  page_key: magic.wizards.com/en/articles/archive/feature/singleton-and-extended-2007-06-13
+  lang: en
+  template: drupal
+  captured_at: '2022-08-14 04:42:26+00'
+  capture_id: 670208
+  wayback_url: https://web.archive.org/web/20220814044226id_/https://magic.wizards.com/en/articles/archive/feature/singleton-and-extended-2007-06-13
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 1xee71k9
@@ -1397,7 +1405,7 @@ Even though decks are always different, ranging from five-color domain to blue-r
 **OnlineTech:** Could you share a sample decklist of the deck you played most lately?
 
 <section class="archive-deck" data-deck>
-<h2>U/B/w Control</h2>
+<a id="ubw_control"></a><h2>U/B/w Control</h2>
 <p class="archive-deck-subtitle">By prolepsis9</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1505,7 +1513,7 @@ Even though decks are always different, ranging from five-color domain to blue-r
 **prolepsis9:** Winning off of Desertion or Mind Harness is great every time. Desertion is wonderful in the green control matchup. The Riptide Pilferer/Cabal Interrogator helps win the mirror, but they are bad vs UWr control, where Brain Freeze is usually the better trump.
 
 <section class="archive-deck" data-deck>
-<h2>R/G Aggro</h2>
+<a id="rg_aggro"></a><h2>R/G Aggro</h2>
 <p class="archive-deck-subtitle">By Island Go</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

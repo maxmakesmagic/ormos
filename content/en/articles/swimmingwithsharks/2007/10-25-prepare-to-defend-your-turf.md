@@ -66,6 +66,14 @@ sources:
   captured_at: '2008-05-27 20:33:36+00'
   capture_id: 1960395
   wayback_url: https://web.archive.org/web/20080527203336id_/http://www.wizards.com/default.asp?x=mtgcom/daily/mf169
+- document_id: p0td7t20
+  url: https://magic.wizards.com/en/articles/archive/feature/prepare-defend-your-turf-2007-10-25
+  page_key: magic.wizards.com/en/articles/archive/feature/prepare-defend-your-turf-2007-10-25
+  lang: en
+  template: drupal
+  captured_at: '2021-12-07 21:27:33+00'
+  capture_id: 657082
+  wayback_url: https://web.archive.org/web/20211207212733id_/https://magic.wizards.com/en/articles/archive/feature/prepare-defend-your-turf-2007-10-25
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: smm7hqn5
@@ -1174,7 +1182,7 @@ Following is a spread of the decks that I used to prepare for this year's States
 The only controlling deck I tested against this year (for the most part) was Teachings with Nameless Inversion. I initially tested against a deck suggested by my friend Pat Chapin, but the gauntlet deck I am going to present is instead a Top 16 deck from the recent Star City event:
 
 <section class="archive-deck" data-deck>
-<h2>Kenny Mayer's Blue-Black-White Teachings</h2>
+<a id="kenny_mayers_blue-black-white_teachings"></a><h2>Kenny Mayer's Blue-Black-White Teachings</h2>
 <p class="archive-deck-subtitle">16th place, Star City Standard Open tournament</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1248,7 +1256,7 @@ The special something that this deck brings to the table is Haakon, Stromgald Sc
 Top8Magic.com recently held a so-called "Mockvitational" which included multiple fun formats, culminating in *Lorwyn* Standard. The finals was Teachings over Predator.dec... Kind of like the end of *Time Spiral* Block, where Teachings both started and finished as the best, but the developed Predator.dec was right behind it.
 
 <section class="archive-deck" data-deck>
-<h2>David Irvine's Predator.dec</h2>
+<a id="david_irvines_predatordec"></a><h2>David Irvine's Predator.dec</h2>
 <p class="archive-deck-subtitle">Top 8, Grand Prix–San Francisco 2007</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1322,7 +1330,7 @@ I thought it was important to test against this because my deck of choice at the
 I got this deck from a tournament listing, but apologize that I can't seem to find it, and can therefore not credit the deck's pilot.
 
 <section class="archive-deck" data-deck>
-<h2>Sample Green-White Kithkin</h2>
+<a id="sample_green-white_kithkin"></a><h2>Sample Green-White Kithkin</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -1372,7 +1380,7 @@ When playing *against* Kithkin, watch out for Mana Tithe! No one expects the Spa
 Indy Watson's is a different look at White Weenie... No green, no Teeg, but a planeswalker there to help the beatdown cause (Top 16 last week at Star City):
 
 <section class="archive-deck" data-deck>
-<h2>Indy Watson's White Weenie</h2>
+<a id="indy_watsons_white_weenie"></a><h2>Indy Watson's White Weenie</h2>
 <p class="archive-deck-subtitle">11th place, Star City Standard Open tournament</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1425,7 +1433,7 @@ Indy Watson's is a different look at White Weenie... No green, no Teeg, but a pl
 My friend Mark Young dispatched me at the aforementioned Mockvitational with a Red-Black Goblins list. I tested a fair amount against his updated version:
 
 <section class="archive-deck" data-deck>
-<h2>Mark Young's Goblins</h2>
+<a id="mark_youngs_goblins"></a><h2>Mark Young's Goblins</h2>
 <p class="archive-deck-subtitle">Top8Magic.com Mockvitational</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1489,7 +1497,7 @@ Sadin-Style Red-Green
 I made this myself, based on the principles of my friend Steve Sadin's deck from Ravnica / Coldsnap / Time Spiral Standard.... Nothing too innovative here; the goal is to have a playtest deck that can present a certain number of relevant threats, specifically Greater Gargadon alongside Mogg War Marshal (combo) and the ubiquitous Tarmogoyf.
 
 <section class="archive-deck" data-deck>
-<h2>Sadin-Style Red-Green</h2>
+<a id="sadin-style_red-green"></a><h2>Sadin-Style Red-Green</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -1538,7 +1546,7 @@ Against: Fighting this kind of deck in Games 2 and 3, you should have a solution
 I'd be remiss in any kind of a States prep without mentioning the deck that won last week's event at Star City, the Solar Pox of the year, as it were. 
 
 <section class="archive-deck" data-deck>
-<h2>Drue Dorsey's Elves</h2>
+<a id="drue_dorseys_elves"></a><h2>Drue Dorsey's Elves</h2>
 <p class="archive-deck-subtitle">1st place, Star City Standard Open tournament</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

@@ -49,6 +49,14 @@ sources:
   captured_at: '2014-02-18 21:05:11+00'
   capture_id: 671004
   wayback_url: https://web.archive.org/web/20140218210511id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/pr/251
+- document_id: mk5dwb0p
+  url: https://magic.wizards.com/en/articles/archive/top-decks/modern-romance-2013-06-13
+  page_key: magic.wizards.com/en/articles/archive/top-decks/modern-romance-2013-06-13
+  lang: en
+  template: drupal
+  captured_at: '2021-10-18 05:19:39+00'
+  capture_id: 1207971
+  wayback_url: https://web.archive.org/web/20211018051939id_/https://magic.wizards.com/en/articles/archive/top-decks/modern-romance-2013-06-13
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: b7dygdz2
@@ -285,7 +293,7 @@ Modern has the most diverse tier one of any format. At any given moment, there a
 ### Aggro
 
 <section class="archive-deck" data-deck>
-<h2>OKWilson's White Weenie</h2>
+<a id="okwilsons_white_weenie"></a><h2>OKWilson's White Weenie</h2>
 <p class="archive-deck-subtitle">Modern – 4–0, Daily #5527508</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -351,7 +359,7 @@ White Weenie may seem like it would be unpowered in a format like Modern, where 
   
 
 <section class="archive-deck" data-deck>
-<h2>Gadin's Robots</h2>
+<a id="gadins_robots"></a><h2>Gadin's Robots</h2>
 <p class="archive-deck-subtitle">Modern – 4–0, Magic Online Daily #5527508</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -426,7 +434,7 @@ Ravager is still a deck after all these years. The deck is easily the most strea
 ### Combo
 
 <section class="archive-deck" data-deck>
-<h2>ferrugem's Ghost Pants</h2>
+<a id="ferrugems_ghost_pants"></a><h2>ferrugem's Ghost Pants</h2>
 <p class="archive-deck-subtitle">Modern – 2nd Place, Magic Online Premier #5527515</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -496,7 +504,7 @@ Ghost Pants is pretty scary. Liliana is only being played by Jund decks these da
   
 
 <section class="archive-deck" data-deck>
-<h2>alex321's Living End</h2>
+<a id="alexs_living_end"></a><h2>alex321's Living End</h2>
 <p class="archive-deck-subtitle">Modern – 4–0, Magic Online Daily #5527546</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -573,7 +581,7 @@ With decks like Splinter Twin and Pyromancer Ascension on the decline, the Moder
   
 
 <section class="archive-deck" data-deck>
-<h2>enzoreal's Scapeshift</h2>
+<a id="enzoreals_scapeshift"></a><h2>enzoreal's Scapeshift</h2>
 <p class="archive-deck-subtitle">Modern – 4–0, Magic Online Daily #5527546</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -646,7 +654,7 @@ Scapeshift strategies are back! This deck uses Scapeshift and Primeval Titan wit
 ### Control
 
 <section class="archive-deck" data-deck>
-<h2>youhavenogame's Red-White-Blue Tempo</h2>
+<a id="youhavenogames_red-white-blue_tempo"></a><h2>youhavenogame's Red-White-Blue Tempo</h2>
 <p class="archive-deck-subtitle">Modern – 4–0, Magic Online Daily #5527546</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -725,7 +733,7 @@ Red-White-Blue Tempo decks were rising in popularity toward the end of the last 
   
 
 <section class="archive-deck" data-deck>
-<h2>shoktroopa's Blue Tron</h2>
+<a id="shoktroopas_blue_tron"></a><h2>shoktroopa's Blue Tron</h2>
 <p class="archive-deck-subtitle">Modern – 3rd Place, Magic Online Premier #5527515</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -800,7 +808,7 @@ Tron strategies have been around forever, but it looks like the blue versions of
   
 
 <section class="archive-deck" data-deck>
-<h2>trunks132's Red-White-Blue Control</h2>
+<a id="trunkss_red-white-blue_control"></a><h2>trunks132's Red-White-Blue Control</h2>
 <p class="archive-deck-subtitle">Modern – 4–0, Magic Online Daily #5527546</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -888,7 +896,7 @@ The Red-White-Blue Control deck has become the control strategy of choice in **M
 ### Midrange
 
 <section class="archive-deck" data-deck>
-<h2>RandomDrooler's Jund</h2>
+<a id="randomdroolers_jund"></a><h2>RandomDrooler's Jund</h2>
 <p class="archive-deck-subtitle">Modern – 1st Place, Magic Online Premier #5527515</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -970,7 +978,7 @@ Despite Bloodbraid Elf being banned, Jund continues to be one of the better deck
   
 
 <section class="archive-deck" data-deck>
-<h2>jbreau's Melira Pod</h2>
+<a id="jbreaus_melira_pod"></a><h2>jbreau's Melira Pod</h2>
 <p class="archive-deck-subtitle">Modern – 4th Place, Magic Online Premier #5527515</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

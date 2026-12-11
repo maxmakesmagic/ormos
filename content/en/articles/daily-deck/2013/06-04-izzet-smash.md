@@ -49,6 +49,14 @@ sources:
   captured_at: '2014-02-15 08:45:47+00'
   capture_id: 385812
   wayback_url: https://web.archive.org/web/20140215084547id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1247
+- document_id: 3g3e6v83
+  url: https://magic.wizards.com/en/articles/archive/feature/izzet-smash-2013-06-04
+  page_key: magic.wizards.com/en/articles/archive/feature/izzet-smash-2013-06-04
+  lang: en
+  template: drupal
+  captured_at: '2022-01-19 09:09:38+00'
+  capture_id: 636773
+  wayback_url: https://web.archive.org/web/20220119090938id_/https://magic.wizards.com/en/articles/archive/feature/izzet-smash-2013-06-04
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: eb6pvpaf
@@ -102,7 +110,7 @@ Delver of Secrets is awesome with so many spells, especially with ways to set th
   
 
 <section class="archive-deck" data-deck>
-<h2>RulerofChaos's Kiln Fiend Combo</h2>
+<a id="rulerofchaoss_kiln_fiend_combo"></a><h2>RulerofChaos's Kiln Fiend Combo</h2>
 <p class="archive-deck-subtitle">Pauper – 4–0, Magic Online Daily #5457889</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

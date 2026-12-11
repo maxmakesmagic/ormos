@@ -50,6 +50,14 @@ sources:
   captured_at: '2014-04-10 12:46:34+00'
   capture_id: 339387
   wayback_url: https://web.archive.org/web/20140410124634id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1279
+- document_id: bdcp4948
+  url: https://magic.wizards.com/en/articles/archive/feature/starry-eyed-2013-07-18
+  page_key: magic.wizards.com/en/articles/archive/feature/starry-eyed-2013-07-18
+  lang: en
+  template: drupal
+  captured_at: '2022-10-07 06:57:19+00'
+  capture_id: 682203
+  wayback_url: https://web.archive.org/web/20221007065719id_/https://magic.wizards.com/en/articles/archive/feature/starry-eyed-2013-07-18
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: kgdegqbw

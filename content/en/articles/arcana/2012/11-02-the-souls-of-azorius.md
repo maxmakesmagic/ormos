@@ -50,6 +50,14 @@ sources:
   captured_at: '2013-05-15 12:16:38+00'
   capture_id: 334337
   wayback_url: https://web.archive.org/web/20130515121638id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1095
+- document_id: ydwrn2sj
+  url: https://magic.wizards.com/en/articles/archive/arcana/souls-azorius-2012-11-02
+  page_key: magic.wizards.com/en/articles/archive/arcana/souls-azorius-2012-11-02
+  lang: en
+  template: drupal
+  captured_at: '2022-07-04 02:11:05+00'
+  capture_id: 189092
+  wayback_url: https://web.archive.org/web/20220704021105id_/https://magic.wizards.com/en/articles/archive/arcana/souls-azorius-2012-11-02
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: tkqnhpp4

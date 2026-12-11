@@ -50,6 +50,14 @@ sources:
   captured_at: '2014-05-01 03:54:27+00'
   capture_id: 334629
   wayback_url: https://web.archive.org/web/20140501035427id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1113
+- document_id: v939a2de
+  url: https://magic.wizards.com/en/articles/archive/arcana/return-ravnica-lexicon-2012-11-28
+  page_key: magic.wizards.com/en/articles/archive/arcana/return-ravnica-lexicon-2012-11-28
+  lang: en
+  template: drupal
+  captured_at: '2022-07-06 00:20:49+00'
+  capture_id: 190831
+  wayback_url: https://web.archive.org/web/20220706002049id_/https://magic.wizards.com/en/articles/archive/arcana/return-ravnica-lexicon-2012-11-28
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 4rj5thxs

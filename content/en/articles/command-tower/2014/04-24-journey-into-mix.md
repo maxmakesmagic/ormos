@@ -67,6 +67,14 @@ sources:
   captured_at: '2014-12-01 07:27:13+00'
   capture_id: 714623
   wayback_url: https://web.archive.org/web/20141201072713id_/http://magic.wizards.com/en/articles/archive/journey-mix-2014-04-24
+- document_id: 6f0cq5fr
+  url: https://magic.wizards.com/en/articles/archive/top-decks/journey-mix-2014-04-24
+  page_key: magic.wizards.com/en/articles/archive/top-decks/journey-mix-2014-04-24
+  lang: en
+  template: drupal
+  captured_at: '2021-10-25 08:50:35+00'
+  capture_id: 1207595
+  wayback_url: https://web.archive.org/web/20211025085035id_/https://magic.wizards.com/en/articles/archive/top-decks/journey-mix-2014-04-24
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: 44hyybka
@@ -290,7 +298,7 @@ Today, we take a look at the things you've found exciting in the new set as well
 > Here is my deck:
 
 <section class="archive-deck" data-deck>
-<h2>Ian's Intet</h2>
+<a id="ians_intet"></a><h2>Ian's Intet</h2>
 <p class="archive-deck-subtitle">Commander - Intet, the Dreamer</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -475,7 +483,7 @@ One card that isn't on my list is Launch the Fleet, but Spencer may have changed
 > If you're interested in a decklist:
 
 <section class="archive-deck" data-deck>
-<h2>Spencer's Aurelia</h2>
+<a id="spencers_aurelia"></a><h2>Spencer's Aurelia</h2>
 <p class="archive-deck-subtitle">Commander - Aurelia, the Warleader</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

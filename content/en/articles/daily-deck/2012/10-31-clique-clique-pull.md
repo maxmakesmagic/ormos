@@ -49,6 +49,14 @@ sources:
   captured_at: '2014-02-18 11:41:08+00'
   capture_id: 384408
   wayback_url: https://web.archive.org/web/20140218114108id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1093
+- document_id: 2530ckmt
+  url: https://magic.wizards.com/en/articles/archive/feature/clique-clique-pull-2012-10-31
+  page_key: magic.wizards.com/en/articles/archive/feature/clique-clique-pull-2012-10-31
+  lang: en
+  template: drupal
+  captured_at: '2022-06-30 19:41:12+00'
+  capture_id: 614473
+  wayback_url: https://web.archive.org/web/20220630194112id_/https://magic.wizards.com/en/articles/archive/feature/clique-clique-pull-2012-10-31
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: k66398ct
@@ -106,7 +114,7 @@ Eduardo Sajgalik managed to pull off an amazing Top 8 finish in [Pro Tour *Retur
 
 But white-blue is usually not noted for its creatures. While that has shifted over the past few years, Modern contains cards more than a few years old, so you can and should expect quite a few powerful spells as well. Eduardo brought awesome spells in just about every category needed. Path to Exile remains oneof the most powerful removal spells in the format, with Dismember joining it. Mana Leak, Spell Snare, and Cryptic Command reward the deck for passing with open mana, which is something it wants to be doing anyway thanks to Restoration Angel, Snapcaster, and Clique. A fairly straightforward, but also powerful, strategy makes this a solid choice for any upcoming Modern events, such as [Grand Prix Chicago](/en/events/2012/chicago12/grand-prix-chicago-event-information)! 
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="eduardo_sajgaliks_azorius_midrange">
 <h2>Eduardo Sajgalik's Azorius Midrange</h2>
 <p class="archive-deck-subtitle">Modern – Top 8, Pro Tour Return to Ravnica</p>
 <div class="archive-deck-lists">

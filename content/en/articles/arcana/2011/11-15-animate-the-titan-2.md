@@ -50,6 +50,14 @@ sources:
   captured_at: '2013-04-11 17:44:58+00'
   capture_id: 375789
   wayback_url: https://web.archive.org/web/20130411174458id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/842
+- document_id: 57jwg18r
+  url: https://magic.wizards.com/en/articles/archive/arcana/animate-titan-2011-11-15
+  page_key: magic.wizards.com/en/articles/archive/arcana/animate-titan-2011-11-15
+  lang: en
+  template: drupal
+  captured_at: '2022-06-26 18:09:49+00'
+  capture_id: 148182
+  wayback_url: https://web.archive.org/web/20220626180949id_/https://magic.wizards.com/en/articles/archive/arcana/animate-titan-2011-11-15
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: a48s1snm

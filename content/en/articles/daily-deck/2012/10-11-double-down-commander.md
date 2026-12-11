@@ -49,6 +49,14 @@ sources:
   captured_at: '2014-02-17 19:59:41+00'
   capture_id: 384235
   wayback_url: https://web.archive.org/web/20140217195941id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1079
+- document_id: yran6jeh
+  url: https://magic.wizards.com/en/articles/archive/feature/double-down-commander-2012-10-11
+  page_key: magic.wizards.com/en/articles/archive/feature/double-down-commander-2012-10-11
+  lang: en
+  template: drupal
+  captured_at: '2022-06-26 04:25:16+00'
+  capture_id: 619626
+  wayback_url: https://web.archive.org/web/20220626042516id_/https://magic.wizards.com/en/articles/archive/feature/double-down-commander-2012-10-11
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: zshv1npt
@@ -162,7 +170,7 @@ He decided to delve into the variant using the Golgari guild and its themes of d
 
 There are plenty of Yins to the Yangs in the deck beyond just the duo of Commanders, though. For every Soul of the Harvest, there is a Harvester of Souls.For every Creakwood Ghoul, there is a Sewer Nemesis. The list is all about the graveyard, though, remaining true to both the scavenge and dredge mechanics that Golgari has offered us. Of course, if you want to play this as a traditional Commander decklist, you could just choose one of the two commanders! To read more about the decklist or this variant on Commander, [check out Devon's article](http://www.gatheringmagic.com/devonrule-100812-life-and-death-the-wonder-twins/). 
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="devon_rules_golgari_duality">
 <h2>Devon Rule's Golgari Duality</h2>
 <p class="archive-deck-subtitle">Commander – Jarad, Golgari Lich Lord &amp; Savra, Queen of the Golgari (Variant Commanders)</p>
 <div class="archive-deck-lists">

@@ -58,6 +58,14 @@ sources:
   captured_at: '2005-04-04 06:38:07+00'
   capture_id: 1961345
   wayback_url: https://web.archive.org/web/20050404063807id_/http://www.wizards.com/default.asp?x=mtgcom/daily/mf22,,fr
+- document_id: pejpw15z
+  url: https://magic.wizards.com/en/articles/archive/feature/breaking-white-control-2004-12-29
+  page_key: magic.wizards.com/en/articles/archive/feature/breaking-white-control-2004-12-29
+  lang: en
+  template: drupal
+  captured_at: '2021-12-08 23:52:29+00'
+  capture_id: 611448
+  wayback_url: https://web.archive.org/web/20211208235229id_/https://magic.wizards.com/en/articles/archive/feature/breaking-white-control-2004-12-29
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: fp2pmcmy
@@ -449,7 +457,7 @@ As far back as 1996, onetime great George Baxter transitioned the Titania's Song
 In pre-*Darksteel* Standard, White Control has once again stepped up as one of the top contenders in a powerful format that includes Goblins, Astral Slide, and Affinity. This version, played by Deadguy Tony Tsai to a recent tournament win at Neutral Ground, was designed by Mike McGee:
 
 <section class="archive-deck" data-deck>
-<h2>Mono-White Control</h2>
+<a id="mono-white_control"></a><h2>Mono-White Control</h2>
 <p class="archive-deck-subtitle">Mirrodin Standard deck by Mike McGee</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

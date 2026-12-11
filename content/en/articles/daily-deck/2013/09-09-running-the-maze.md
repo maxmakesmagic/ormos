@@ -49,6 +49,14 @@ sources:
   captured_at: '2021-10-19 19:15:25+00'
   capture_id: 280745
   wayback_url: https://web.archive.org/web/20211019191525id_/https://magic.wizards.com/en/articles/archive/daily-deck/running-maze-2013-09-05
+- document_id: dxsrfqab
+  url: https://magic.wizards.com/en/articles/archive/feature/running-maze-2013-09-09
+  page_key: magic.wizards.com/en/articles/archive/feature/running-maze-2013-09-09
+  lang: en
+  template: drupal
+  captured_at: '2022-08-13 05:58:36+00'
+  capture_id: 665805
+  wayback_url: https://web.archive.org/web/20220813055836id_/https://magic.wizards.com/en/articles/archive/feature/running-maze-2013-09-09
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 4pgy4h9k
@@ -154,7 +162,7 @@ Once you have successfully hidden in the fog, all that's left is to search out a
 <li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrackling%5D+%5BPerimeter%5D">Crackling Perimeter</a></li>
 <li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDetention%5D+%5BSphere%5D">Detention Sphere</a></li>
 <li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSupreme%5D+%5BVerdict%5D">Supreme Verdict</a></li>
-<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wear+amp%3B+Tear">Wear amp; Tear</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWear%5D+%5B&amp;%5D+%5BTear%5D">Wear // Tear</a></li>
 <li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWitchbane%5D+%5BOrb%5D">Witchbane Orb</a></li>
 </ul>
 </div>

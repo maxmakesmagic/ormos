@@ -58,6 +58,14 @@ sources:
   captured_at: '2008-05-03 18:47:12+00'
   capture_id: 1856231
   wayback_url: https://web.archive.org/web/20080503184712id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1418
+- document_id: qzd4ajgf
+  url: https://magic.wizards.com/en/articles/archive/arcana/tenth-edition-token-art-2007-09-13
+  page_key: magic.wizards.com/en/articles/archive/arcana/tenth-edition-token-art-2007-09-13
+  lang: en
+  template: drupal
+  captured_at: '2021-12-03 03:50:19+00'
+  capture_id: 215880
+  wayback_url: https://web.archive.org/web/20211203035019id_/https://magic.wizards.com/en/articles/archive/arcana/tenth-edition-token-art-2007-09-13
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 7mbacr4m

@@ -59,6 +59,14 @@ sources:
   captured_at: '2004-11-30 22:47:34+00'
   capture_id: 2007401
   wayback_url: https://web.archive.org/web/20041130224734id_/http://www.wizards.com/default.asp?x=mtgcom/feature/125,,fr,0
+- document_id: tnncmh0v
+  url: https://magic.wizards.com/en/articles/archive/feature/you-make-card-2-2003-01-31
+  page_key: magic.wizards.com/en/articles/archive/feature/you-make-card-2-2003-01-31
+  lang: en
+  template: drupal
+  captured_at: '2021-05-03 04:40:16+00'
+  capture_id: 696008
+  wayback_url: https://web.archive.org/web/20210503044016id_/https://magic.wizards.com/en/articles/archive/feature/you-make-card-2-2003-01-31
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: g6qeav26

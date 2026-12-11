@@ -50,6 +50,14 @@ sources:
   captured_at: '2022-05-24 22:32:27+00'
   capture_id: 782712
   wayback_url: https://web.archive.org/web/20220524223227id_/https://magic.wizards.com/en/articles/archive/magic-online/exodus-magic-online-prerelease-events-2009-12-02
+- document_id: dr0fwgds
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/120209f
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/other/120209f
+  lang: en
+  template: aspx
+  captured_at: '2010-01-07 11:22:27+00'
+  capture_id: 667173
+  wayback_url: https://web.archive.org/web/20100107112227id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/120209f
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 0w64rvfb

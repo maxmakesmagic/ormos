@@ -59,6 +59,14 @@ sources:
   captured_at: '2021-11-28 06:29:42+00'
   capture_id: 1148202
   wayback_url: https://web.archive.org/web/20211128062942id_/https://magic.wizards.com/en/articles/archive/reconstructed/i-challenge-you-2012-07-09
+- document_id: pew8fgka
+  url: https://magic.wizards.com/en/articles/archive/i-challenge-you-2012-07-10
+  page_key: magic.wizards.com/en/articles/archive/i-challenge-you-2012-07-10
+  lang: en
+  template: drupal
+  captured_at: '2022-05-21 09:34:47+00'
+  capture_id: 711385
+  wayback_url: https://web.archive.org/web/20220521093447id_/https://magic.wizards.com/en/articles/archive/i-challenge-you-2012-07-10
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: qqqmakpy
@@ -352,7 +360,7 @@ Three plucky readers sent me their Battle of Wits decklists. Let's start this we
 First up, Jack Champagne's take on the archetype:
 
 <section class="archive-deck" data-deck>
-<h2>Jack Champagne's Battle of Wits</h2>
+<a id="jack_champagnes_battle_of_wits"></a><h2>Jack Champagne's Battle of Wits</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -434,7 +442,7 @@ Impressively, Jack managed to do it all within blue! Considering Standard's size
 Next up is an Esper version by Luke Paulsen:
 
 <section class="archive-deck" data-deck>
-<h2>Luke Paulsen's Battle of Wits</h2>
+<a id="luke_paulsens_battle_of_wits"></a><h2>Luke Paulsen's Battle of Wits</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -523,7 +531,7 @@ In Luke's list you see many of the same blue cards to support the enchantment, b
 Finally, the *Horde of Notion* podcast's weapon of choice:
 
 <section class="archive-deck" data-deck>
-<h2>Horde of Notion's Battle of Wits</h2>
+<a id="horde_of_notions_battle_of_wits"></a><h2>Horde of Notion's Battle of Wits</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -792,7 +800,7 @@ And although I doubt it will ever happen, since the scenario where this is right
 Round that out with some artifact acceleration and a more appropriate number of lands, and you end up with this:
 
 <section class="archive-deck" data-deck>
-<h2>Blue-Black Battle</h2>
+<a id="blue-black_battle"></a><h2>Blue-Black Battle</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -883,7 +891,7 @@ There are plenty of ways you can take this deck and plenty of individual card ch
 Although Battle of Wits is a ton of fun to build around, I received several great submissions for this week. Let's take a look at some of them!
 
 <section class="archive-deck" data-deck>
-<h2>Robert Denton's Faith's Reward Combo</h2>
+<a id="robert_dentons_faiths_reward_combo"></a><h2>Robert Denton's Faith's Reward Combo</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -932,7 +940,7 @@ Although Battle of Wits is a ton of fun to build around, I received several grea
 
 
 <section class="archive-deck" data-deck>
-<h2>Jack's Bolas Control</h2>
+<a id="jacks_bolas_control"></a><h2>Jack's Bolas Control</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -999,7 +1007,7 @@ Although Battle of Wits is a ton of fun to build around, I received several grea
 
 
 <section class="archive-deck" data-deck>
-<h2>Noah Stafford's Green-Red Beatdown</h2>
+<a id="noah_staffords_green-red_beatdown"></a><h2>Noah Stafford's Green-Red Beatdown</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1070,7 +1078,7 @@ Although Battle of Wits is a ton of fun to build around, I received several grea
 
 
 <section class="archive-deck" data-deck>
-<h2>Matthew Robinson's Naya Dragon</h2>
+<a id="matthew_robinsons_naya_dragon"></a><h2>Matthew Robinson's Naya Dragon</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1117,7 +1125,7 @@ Although Battle of Wits is a ton of fun to build around, I received several grea
 
 
 <section class="archive-deck" data-deck>
-<h2>Greg Peck's Rancorwolves</h2>
+<a id="greg_pecks_rancorwolves"></a><h2>Greg Peck's Rancorwolves</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1183,7 +1191,7 @@ Although Battle of Wits is a ton of fun to build around, I received several grea
 
 
 <section class="archive-deck" data-deck>
-<h2>David Eversmeyer's Voodoo Tezzeret</h2>
+<a id="david_eversmeyers_voodoo_tezzeret"></a><h2>David Eversmeyer's Voodoo Tezzeret</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

@@ -58,6 +58,14 @@ sources:
   captured_at: '2007-05-03 01:36:55+00'
   capture_id: 1959605
   wayback_url: https://web.archive.org/web/20070503013655id_/http://www.wizards.com/default.asp?x=mtgcom/daily/mf130
+- document_id: w41q1fdx
+  url: https://magic.wizards.com/en/articles/archive/feature/second-inning-stretch-2007-01-25
+  page_key: magic.wizards.com/en/articles/archive/feature/second-inning-stretch-2007-01-25
+  lang: en
+  template: drupal
+  captured_at: '2021-12-08 23:35:57+00'
+  capture_id: 666760
+  wayback_url: https://web.archive.org/web/20211208233557id_/https://magic.wizards.com/en/articles/archive/feature/second-inning-stretch-2007-01-25
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 5tgkd0cs
@@ -1159,7 +1167,7 @@ There are, in fact, far too many decks to analyze all of them exhaustively in a 
 TEPS is an extremely simple deck to play in the abstract. You should definitely test it, or at least against it, because some version is *also* almost certainly the best deck in the format. The Hall of Fame's Raphael Levy called his version the best deck he had ever played after an awesome performance at the World Championships. The glory of TEPS is that it wins on the fourth turn essentially every game. My personal testing says that Levy's version will win on the second turn as many as two games in ten. It is extremely good against beatdown decks, and can overpower certain control decks, even the popular U/W 'Tron / big mana school.
 
 <section class="archive-deck" data-deck>
-<h2>Mark Dean</h2>
+<a id="mark_dean"></a><h2>Mark Dean</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -1223,7 +1231,7 @@ This version is very much in the Levy camp. With four copies of Burning Wish, TE
 I actually *like* that Dean removed Raph's Duresses entirely from the sideboard (Frank Karsten moved two copies to the main over Plunge into Darkness). Duress is actually kind of bad in this deck. I've played games where the opponent had a double Duress hand to "disrupt my disruption" in the early turns, but then didn't have enough storm to win, even when he hit third- or fourth-turn Mind's Desire. Plunge into Darkness is actually pretty absurd in this deck. The opponent taps out, you pay eighteen life at the end of his turn, untap, and win.
 
 <section class="archive-deck" data-deck>
-<h2>Ryan Gin</h2>
+<a id="ryan_gin"></a><h2>Ryan Gin</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -1287,7 +1295,7 @@ Ryan's deck is based on a Japanese list from The Finals. While fundamentally sim
 ### G/W Haterator
 
 <section class="archive-deck" data-deck>
-<h2>Trevor Jones</h2>
+<a id="trevor_jones"></a><h2>Trevor Jones</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -1356,7 +1364,7 @@ Troll Ascetic plus Worship, if not a hard lock in Game 1, will usually buy a dec
 ### Aggro Loam
 
 <section class="archive-deck" data-deck>
-<h2>Scott Schauf</h2>
+<a id="scott_schauf"></a><h2>Scott Schauf</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -1434,7 +1442,7 @@ Aggro Loam is another one of the decks that makes Burning Wish look good. Three 
 ### NO Stick
 
 <section class="archive-deck" data-deck>
-<h2>John Alesi-Mullen</h2>
+<a id="john_alesi-mullen"></a><h2>John Alesi-Mullen</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -1514,7 +1522,7 @@ All that said, the most popular big slice of the metagame pie to play against in
 Just for argument's sake, and because I like hybrid decks, I am going to use Steve Locke's second-place deck from the Minneapolis Top 8 for discussion.
 
 <section class="archive-deck" data-deck>
-<h2>Steve Locke</h2>
+<a id="steve_locke"></a><h2>Steve Locke</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>

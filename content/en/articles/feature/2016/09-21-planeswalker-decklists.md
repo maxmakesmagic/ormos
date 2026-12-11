@@ -50,6 +50,22 @@ sources:
   captured_at: '2024-05-18 02:57:58+00'
   capture_id: 189111
   wayback_url: https://web.archive.org/web/20240518025758id_/https://magic.wizards.com/en/news/feature/planeswalker-decklists-2016-09-21
+- document_id: mvvv3300
+  url: http://magic.wizards.com/en/articles/archive/feature/planeswalker-decklists-2016-09-21
+  page_key: magic.wizards.com/en/articles/archive/feature/planeswalker-decklists-2016-09-21
+  lang: en
+  template: drupal
+  captured_at: '2017-08-30 21:44:01+00'
+  capture_id: 655728
+  wayback_url: https://web.archive.org/web/20170830214401id_/http://magic.wizards.com/en/articles/archive/feature/planeswalker-decklists-2016-09-21
+- document_id: mvvv3300
+  url: http://magic.wizards.com/en/articles/archive/feature/planeswalker-deck-lists-2016-09-21
+  page_key: magic.wizards.com/en/articles/archive/feature/planeswalker-deck-lists-2016-09-21
+  lang: en
+  template: drupal
+  captured_at: '2016-11-21 10:48:36+00'
+  capture_id: 655713
+  wayback_url: https://web.archive.org/web/20161121104836id_/http://magic.wizards.com/en/articles/archive/feature/planeswalker-deck-lists-2016-09-21
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: da4y66zm

@@ -50,6 +50,14 @@ sources:
   captured_at: '2005-04-04 07:29:30+00'
   capture_id: 1940003
   wayback_url: https://web.archive.org/web/20050404072930id_/http://www.wizards.com/default.asp?x=mtgcom/daily/bd134,,en
+- document_id: pxcps0h2
+  url: https://magic.wizards.com/en/articles/archive/learning-curve/round-and-round-2004-07-28
+  page_key: magic.wizards.com/en/articles/archive/learning-curve/round-and-round-2004-07-28
+  lang: en
+  template: drupal
+  captured_at: '2021-10-26 10:09:16+00'
+  capture_id: 738234
+  wayback_url: https://web.archive.org/web/20211026100916id_/https://magic.wizards.com/en/articles/archive/learning-curve/round-and-round-2004-07-28
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: bykce59q
@@ -852,7 +860,7 @@ I mentioned that things didn't turn out like I planned, right? I left my house a
 Fortunately Seth Burn had the fixings for about half an Affinity deck that wasn't the half I already had with me and I was able to cobble something together with a couple of Arcbound Ravagers courtesy of Neutral Ground. The idea was to build the Affinity deck with Aether Vial but there were a couple of key cards missing--Atog and My Retriever. If I wanted to get into the tournament I needed to get the list done and I ended up playing with a less than ideal build.
 
 <section class="archive-deck" data-deck>
-<h2>Last Minute Affinity</h2>
+<a id="last_minute_affinity"></a><h2>Last Minute Affinity</h2>
 <p class="archive-deck-subtitle">Brian David-Marshall</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -923,7 +931,7 @@ Record: 1-0 matches and 2-0 games
 ### Round Two -- Mike Jones playing Angel Control
 
 <section class="archive-deck" data-deck>
-<h2>Mike Jones</h2>
+<a id="mike_jones"></a><h2>Mike Jones</h2>
 <p class="archive-deck-subtitle">Angel Control</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -984,7 +992,7 @@ Record: 2-0 matches and 4-0 games
 ### Round three --David Wallin playing Blue-Black March Lattice
 
 <section class="archive-deck" data-deck>
-<h2>David Wallin</h2>
+<a id="david_wallin"></a><h2>David Wallin</h2>
 <p class="archive-deck-subtitle">Death March</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1045,7 +1053,7 @@ Record: 3-0 matches and 6-0 games
 ### Round four -- Eric Swain playing Crystal Witness
 
 <section class="archive-deck" data-deck>
-<h2>Eric Swain</h2>
+<a id="eric_swain"></a><h2>Eric Swain</h2>
 <p class="archive-deck-subtitle">Crystal Witness</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1106,7 +1114,7 @@ Record: 4-0 matches and 8-0 games
 ### Round five -- TJ Impellizieri playing Counter Tooth
 
 <section class="archive-deck" data-deck>
-<h2>TJ Impellizieri</h2>
+<a id="tj_impellizieri"></a><h2>TJ Impellizieri</h2>
 <p class="archive-deck-subtitle">Counter Tooth</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1171,7 +1179,7 @@ Record: 5-0 matches and 10-0 games (with 198 of a possible 200 life points still
 ### Round six -- Mike McGee playing Mono-Red
 
 <section class="archive-deck" data-deck>
-<h2>Mike McGee</h2>
+<a id="mike_mcgee"></a><h2>Mike McGee</h2>
 <p class="archive-deck-subtitle">Mono-Red</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1227,7 +1235,7 @@ Record: 5-1 matches and 10-2 games
 ### Round seven -- Matt Nash playing Mono-Red
 
 <section class="archive-deck" data-deck>
-<h2>Matt Nash</h2>
+<a id="matt_nash"></a><h2>Matt Nash</h2>
 <p class="archive-deck-subtitle">Mono-Red</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1292,7 +1300,7 @@ Record: 5-2 matches and 11-4 games
 ### Round eight -- Tim Gillam playing Affinity
 
 <section class="archive-deck" data-deck>
-<h2>Tim Gillam</h2>
+<a id="tim_gillam"></a><h2>Tim Gillam</h2>
 <p class="archive-deck-subtitle">Affinity</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1354,7 +1362,7 @@ Record: 6-2 matches and 12-5 games
 Both Mike McGee and Matt Nash went on to make the Top 8. TJ Impellizieri finished ninth and I ended up in twelfth. There were actually four red decks in the Top 8. Joining them were two Affinity decks, one Mono-Green, and one Counter Tooth. Matt Boccio ended up emerging on top with his Vial Affinity deck. I am not going to put all the Top 8 decks into this article but I thought you deserved to see a good Affinity deck for taking the time to read this far.
 
 <section class="archive-deck" data-deck>
-<h2>Matt Boccio</h2>
+<a id="matt_boccio"></a><h2>Matt Boccio</h2>
 <p class="archive-deck-subtitle">Vial Affinity - Winner</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

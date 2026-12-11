@@ -50,6 +50,14 @@ sources:
   captured_at: '2005-06-27 08:29:48+00'
   capture_id: 1930461
   wayback_url: https://web.archive.org/web/20050627082948id_/http://www.wizards.com/default.asp?x=mtgcom/daily/as27
+- document_id: g52xavys
+  url: https://magic.wizards.com/en/articles/archive/feature/smokestack-2004-08-11
+  page_key: magic.wizards.com/en/articles/archive/feature/smokestack-2004-08-11
+  lang: en
+  template: drupal
+  captured_at: '2021-10-21 15:16:09+00'
+  capture_id: 681466
+  wayback_url: https://web.archive.org/web/20211021151609id_/https://magic.wizards.com/en/articles/archive/feature/smokestack-2004-08-11
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 2pkppfaq
@@ -789,7 +797,7 @@ This can be accomplished in any number of ways. The most blunt way is to simply 
 
 Another great way is to change the Smokestack into something else. Goblin Welder is an amazing card because it can do just that. Christian Luhrs used a deck based around just this idea for an early [Extended Masters event](/en/articles/event-coverage/2002/06-11-building-the-new-extended-part-4). 
 
-<table><tbody><tr><td><img src="https://i.ormos.uk/dc/12/dc12b9c1e939289f6bee35666f67243cf213e7e463c41a5b1bfaaf30fa343ae2.jpg"></td><td><img src="https://i.ormos.uk/38/ff/38ffb626620d9bd97eb2e5a38f393ef8df8f46f3dea283a2c2e2f94cc092773f.jpg"></td><td><img src="https://i.ormos.uk/32/5e/325e174c0225ae0d3af86e47ee0fb571531bf284ace88b2b896e9599fd027c27.jpg"></td></tr>&#10;<tr><td><img src="https://i.ormos.uk/0a/72/0a72a998d97c36b5cf4d1301f2d7ccefceef07606590bfea8079f36a75eb5f74.jpg"></td><td>&#10;<table>&#10;<tbody><tr>&#10;<td colspan="3">&#10;<p><b>Christian Luhrs</b><br><br>60 cards&#10;</p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td colspan="3"></td>&#10;</tr>&#10;<tr>&#10;<td>4 &#10;	<a>Ancient Tomb</a><br>4 &#10;	<a>City of Traitors</a><br>12 &#10;	<a>Mountain</a><br><hr>20 land&#10;&#10; &#10;            </td>&#10;<td>4 &#10;	<a>Goblin Welder</a><br>4 &#10;	<a>Masticore</a><br><hr>8 creatures&#10;&#10; &#10;            </td>&#10;<td>4 &#10;	<a>Grim Monolith</a><br>4 &#10;	<a>Mind Stone</a><br>4 &#10;	<a>Phyrexian Furnace</a><br>4 &#10;	<a>Smokestack</a><br>4 &#10;	<a>Sphere of Resistance</a><br>4 &#10;	<a>Tangle Wire</a><br>4 &#10;	<a>Tsabo's Web</a><br>4 &#10;	<a>Urza's Bauble</a><br><hr>32 other spells&#10;&#10; &#10;            </td>&#10;</tr>&#10;</tbody></table>&#10;</td><td><img src="https://i.ormos.uk/67/d9/67d900e12213f689bdf605cf2c381fa91a32dd523050b5c0578e97908ada0ef8.jpg"></td></tr>&#10;<tr><td><img src="https://i.ormos.uk/c6/f8/c6f8d56b8b03dc3f42dd27f8009b8f96f45c517be16c894ba2ba4ed7f5fa26bb.jpg"></td><td><img src="https://i.ormos.uk/cf/28/cf28ee9cfec87fd7f73e406189f200b43515c2fe9faf07bc50acdde49dbd2bbe.jpg"></td><td><img src="https://i.ormos.uk/74/06/740650ba45b3ea48732dd5a4f68e29e4cdf7d6deead7ed98425e1ccdd08bc023.jpg"></td></tr>&#10;</tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/dc/12/dc12b9c1e939289f6bee35666f67243cf213e7e463c41a5b1bfaaf30fa343ae2.jpg"></td><td><img src="https://i.ormos.uk/38/ff/38ffb626620d9bd97eb2e5a38f393ef8df8f46f3dea283a2c2e2f94cc092773f.jpg"></td><td><img src="https://i.ormos.uk/32/5e/325e174c0225ae0d3af86e47ee0fb571531bf284ace88b2b896e9599fd027c27.jpg"></td></tr>&#10;<tr><td><img src="https://i.ormos.uk/0a/72/0a72a998d97c36b5cf4d1301f2d7ccefceef07606590bfea8079f36a75eb5f74.jpg"></td><td>&#10;<table>&#10;<tbody><tr>&#10;<td colspan="3">&#10;<p><a id="christian_luhrs"></a><b>Christian Luhrs</b><br><br>60 cards&#10;</p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td colspan="3"></td>&#10;</tr>&#10;<tr>&#10;<td>4 &#10;	<a>Ancient Tomb</a><br>4 &#10;	<a>City of Traitors</a><br>12 &#10;	<a>Mountain</a><br><hr>20 land&#10;&#10; &#10;            </td>&#10;<td>4 &#10;	<a>Goblin Welder</a><br>4 &#10;	<a>Masticore</a><br><hr>8 creatures&#10;&#10; &#10;            </td>&#10;<td>4 &#10;	<a>Grim Monolith</a><br>4 &#10;	<a>Mind Stone</a><br>4 &#10;	<a>Phyrexian Furnace</a><br>4 &#10;	<a>Smokestack</a><br>4 &#10;	<a>Sphere of Resistance</a><br>4 &#10;	<a>Tangle Wire</a><br>4 &#10;	<a>Tsabo's Web</a><br>4 &#10;	<a>Urza's Bauble</a><br><hr>32 other spells&#10;&#10; &#10;            </td>&#10;</tr>&#10;</tbody></table>&#10;</td><td><img src="https://i.ormos.uk/67/d9/67d900e12213f689bdf605cf2c381fa91a32dd523050b5c0578e97908ada0ef8.jpg"></td></tr>&#10;<tr><td><img src="https://i.ormos.uk/c6/f8/c6f8d56b8b03dc3f42dd27f8009b8f96f45c517be16c894ba2ba4ed7f5fa26bb.jpg"></td><td><img src="https://i.ormos.uk/cf/28/cf28ee9cfec87fd7f73e406189f200b43515c2fe9faf07bc50acdde49dbd2bbe.jpg"></td><td><img src="https://i.ormos.uk/74/06/740650ba45b3ea48732dd5a4f68e29e4cdf7d6deead7ed98425e1ccdd08bc023.jpg"></td></tr>&#10;</tbody></table>
 
   
 
@@ -812,7 +820,7 @@ There are a bunch of individual cards that can be used to great effect with the 
 Overall, Smokestack is one of my favorite cards in a long time. I even spent time working on an Extended deck for one of the Pro Tour Kobe Qualifier season. In the end, I did qualify with an Isochron Scepter / Orim's Chant deck, but here is the deck I *almost* tried to qualify with:
 
 <section class="archive-deck" data-deck>
-<h2>Nether-Deed-Stack</h2>
+<a id="nether-deed-stack"></a><h2>Nether-Deed-Stack</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>

@@ -59,6 +59,14 @@ sources:
   captured_at: '2021-10-25 13:35:30+00'
   capture_id: 277206
   wayback_url: https://web.archive.org/web/20211025133530id_/https://magic.wizards.com/en/articles/archive/daily-deck/infecting-legacy-2014-03-06
+- document_id: tpvcqa2a
+  url: https://magic.wizards.com/en/articles/archive/feature/infecting-legacy-2014-03-14
+  page_key: magic.wizards.com/en/articles/archive/feature/infecting-legacy-2014-03-14
+  lang: en
+  template: drupal
+  captured_at: '2022-08-19 00:22:08+00'
+  capture_id: 634810
+  wayback_url: https://web.archive.org/web/20220819002208id_/https://magic.wizards.com/en/articles/archive/feature/infecting-legacy-2014-03-14
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: qv8xr38q
@@ -123,7 +131,7 @@ In his Top 8 interview, Tom mentioned adding more Berserks and Stifles, both of 
   
 
 <section class="archive-deck" data-deck>
-<h2>Tom Ross's GU Infect</h2>
+<a id="tom_rosss_gu_infect"></a><h2>Tom Ross's GU Infect</h2>
 <p class="archive-deck-subtitle">Legacy</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

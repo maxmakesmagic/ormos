@@ -49,6 +49,14 @@ sources:
   captured_at: '2022-07-03 05:45:06+00'
   capture_id: 278406
   wayback_url: https://web.archive.org/web/20220703054506id_/https://magic.wizards.com/en/articles/archive/daily-deck/modern-glossary-%E2%80%93-big-decks-pro-tour-born-gods-2014-02-21
+- document_id: 7qj26c5h
+  url: https://magic.wizards.com/en/articles/archive/modern-glossary-2014-02-21
+  page_key: magic.wizards.com/en/articles/archive/modern-glossary-2014-02-21
+  lang: en
+  template: drupal
+  captured_at: '2022-06-26 09:10:07+00'
+  capture_id: 947206
+  wayback_url: https://web.archive.org/web/20220626091007id_/https://magic.wizards.com/en/articles/archive/modern-glossary-2014-02-21
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: gx11xexf

@@ -58,6 +58,14 @@ sources:
   captured_at: '2005-04-16 10:33:43+00'
   capture_id: 1937205
   wayback_url: https://web.archive.org/web/20050416103343id_/http://www.wizards.com/default.asp?x=mtgcom/daily/bb51,,fr
+- document_id: qqjtz5fm
+  url: https://magic.wizards.com/en/articles/archive/feature/lost-tempest-2002-12-18
+  page_key: magic.wizards.com/en/articles/archive/feature/lost-tempest-2002-12-18
+  lang: en
+  template: drupal
+  captured_at: '2022-08-15 15:35:16+00'
+  capture_id: 641212
+  wayback_url: https://web.archive.org/web/20220815153516id_/https://magic.wizards.com/en/articles/archive/feature/lost-tempest-2002-12-18
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: 6w5wfz32
@@ -917,7 +925,7 @@ I was going to submit a "[Break This Card!](/en/articles/seriousfun/2002/12-10-a
 
 ![Broken Animal Magnetism](https://i.ormos.uk/14/09/14095914e17e28605699fe9d57b5917f812b5b8660c7b989a2ed5979870f3f35.jpg)
 
-<table><tbody><tr><td><img src="https://i.ormos.uk/dc/12/dc12b9c1e939289f6bee35666f67243cf213e7e463c41a5b1bfaaf30fa343ae2.jpg"></td><td><img src="https://i.ormos.uk/38/ff/38ffb626620d9bd97eb2e5a38f393ef8df8f46f3dea283a2c2e2f94cc092773f.jpg"></td><td><img src="https://i.ormos.uk/32/5e/325e174c0225ae0d3af86e47ee0fb571531bf284ace88b2b896e9599fd027c27.jpg"></td></tr>&#10;<tr><td><img src="https://i.ormos.uk/0a/72/0a72a998d97c36b5cf4d1301f2d7ccefceef07606590bfea8079f36a75eb5f74.jpg"></td><td>&#10;<table>&#10;<tbody><tr>&#10;<td colspan="3">&#10;<p><b>Break This Card Contest: Animal Magnetism</b><br>Dr. U. Knowledge</p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td colspan="3"></td>&#10;</tr>&#10;<tr><td colspan="2"><b>Main Deck</b><br>2 cards&#10;</td><td><b>Sideboard</b></td></tr>&#10;<tr>&#10;<td>0 &#10;	Nope. No artifact mana either. No Elves, no Birds, no Dark Ritual. What a crappy deck.<br><hr>0 land<br><br>0 &#10;	I say thee nay! Who needs to win, anyhow?<br><hr>0 creatures</td>&#10;<td>1 &#10;	Top half of Animal Magnetism<br>1 &#10;	Bottom half of Animal Magnetism<br><hr>2 other spells</td>&#10;<td>0 &#10;	We don’t need no stinking sideboard, Stimpy!<br><hr>0 sideboard cards</td>&#10;</tr>&#10;</tbody></table>&#10;</td><td><img src="https://i.ormos.uk/67/d9/67d900e12213f689bdf605cf2c381fa91a32dd523050b5c0578e97908ada0ef8.jpg"></td></tr>&#10;<tr><td><img src="https://i.ormos.uk/c6/f8/c6f8d56b8b03dc3f42dd27f8009b8f96f45c517be16c894ba2ba4ed7f5fa26bb.jpg"></td><td><img src="https://i.ormos.uk/cf/28/cf28ee9cfec87fd7f73e406189f200b43515c2fe9faf07bc50acdde49dbd2bbe.jpg"></td><td><img src="https://i.ormos.uk/74/06/740650ba45b3ea48732dd5a4f68e29e4cdf7d6deead7ed98425e1ccdd08bc023.jpg"></td></tr>&#10;</tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/dc/12/dc12b9c1e939289f6bee35666f67243cf213e7e463c41a5b1bfaaf30fa343ae2.jpg"></td><td><img src="https://i.ormos.uk/38/ff/38ffb626620d9bd97eb2e5a38f393ef8df8f46f3dea283a2c2e2f94cc092773f.jpg"></td><td><img src="https://i.ormos.uk/32/5e/325e174c0225ae0d3af86e47ee0fb571531bf284ace88b2b896e9599fd027c27.jpg"></td></tr>&#10;<tr><td><img src="https://i.ormos.uk/0a/72/0a72a998d97c36b5cf4d1301f2d7ccefceef07606590bfea8079f36a75eb5f74.jpg"></td><td>&#10;<table>&#10;<tbody><tr>&#10;<td colspan="3"><a id="break_this_card_contest_animal_magnetism"></a>&#10;<p><b>Break This Card Contest: Animal Magnetism</b><br>Dr. U. Knowledge</p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td colspan="3"></td>&#10;</tr>&#10;<tr><td colspan="2"><b>Main Deck</b><br>2 cards&#10;</td><td><b>Sideboard</b></td></tr>&#10;<tr>&#10;<td>0 &#10;	Nope. No artifact mana either. No Elves, no Birds, no Dark Ritual. What a crappy deck.<br><hr>0 land<br><br>0 &#10;	I say thee nay! Who needs to win, anyhow?<br><hr>0 creatures</td>&#10;<td>1 &#10;	Top half of Animal Magnetism<br>1 &#10;	Bottom half of Animal Magnetism<br><hr>2 other spells</td>&#10;<td>0 &#10;	We don’t need no stinking sideboard, Stimpy!<br><hr>0 sideboard cards</td>&#10;</tr>&#10;</tbody></table>&#10;</td><td><img src="https://i.ormos.uk/67/d9/67d900e12213f689bdf605cf2c381fa91a32dd523050b5c0578e97908ada0ef8.jpg"></td></tr>&#10;<tr><td><img src="https://i.ormos.uk/c6/f8/c6f8d56b8b03dc3f42dd27f8009b8f96f45c517be16c894ba2ba4ed7f5fa26bb.jpg"></td><td><img src="https://i.ormos.uk/cf/28/cf28ee9cfec87fd7f73e406189f200b43515c2fe9faf07bc50acdde49dbd2bbe.jpg"></td><td><img src="https://i.ormos.uk/74/06/740650ba45b3ea48732dd5a4f68e29e4cdf7d6deead7ed98425e1ccdd08bc023.jpg"></td></tr>&#10;</tbody></table>
 
 * * *
 

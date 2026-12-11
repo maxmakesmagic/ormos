@@ -49,6 +49,14 @@ sources:
   captured_at: '2012-12-22 23:57:50+00'
   capture_id: 383697
   wayback_url: https://web.archive.org/web/20121222235750id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1019
+- document_id: m8x0cv9a
+  url: https://magic.wizards.com/en/articles/archive/feature/elf-surge-2012-07-19
+  page_key: magic.wizards.com/en/articles/archive/feature/elf-surge-2012-07-19
+  lang: en
+  template: drupal
+  captured_at: '2022-08-17 07:50:26+00'
+  capture_id: 622762
+  wayback_url: https://web.archive.org/web/20220817075026id_/https://magic.wizards.com/en/articles/archive/feature/elf-surge-2012-07-19
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: yrjdxn36
@@ -100,7 +108,7 @@ Primal Surge might be the most powerful effect in Standard, but at a price tag t
 
 The list plays similar to the previous Elfball strategy that looked to fuel out a big Tooth and Nail as quickly as possible. This one needs to get an additional mana, though, and the restrictions on your deck certainly hurt, but this is definitely the most viable home for Primal Surge I have seen yet. Gilded Lotus and Thragtusk pitch in from ***Magic** 2013*, but appearances by Shrine of Boundless Growth and Palladium Myr might be the most startling, as we haven't seen those guys since *Scars of Mirrodin* Limited! This deck looks like a ton of fun, though, for both the FNM crowd as well as the tournament hopeful!
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="josh_blackborows_primal_surge">
 <h2>Josh Blackborow's Primal Surge</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">

@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-04-11 18:25:40+00'
   capture_id: 393422
   wayback_url: https://web.archive.org/web/20130411182540id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/962
+- document_id: 1ptfhpkh
+  url: https://magic.wizards.com/en/articles/archive/feature/goblin-burn-2012-05-01
+  page_key: magic.wizards.com/en/articles/archive/feature/goblin-burn-2012-05-01
+  lang: en
+  template: drupal
+  captured_at: '2021-07-07 16:19:55+00'
+  capture_id: 628662
+  wayback_url: https://web.archive.org/web/20210707161955id_/https://magic.wizards.com/en/articles/archive/feature/goblin-burn-2012-05-01
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: st8kf0yt
@@ -90,7 +98,7 @@ One mana for 5 damage is a burn deck's dream, and Thunderous Wrath offers exactl
 It looks like burn might have been given some fresh legs with *Avacyn Restored*! Check out David's deck below, and stay tuned all week for more R&D decklists featuring *Avacyn Restored*!
 
 <section class="archive-deck" data-deck>
-<h2>Dave Humphreys's Goblin Burn</h2>
+<a id="dave_humphreyss_goblin_burn"></a><h2>Dave Humphreys's Goblin Burn</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

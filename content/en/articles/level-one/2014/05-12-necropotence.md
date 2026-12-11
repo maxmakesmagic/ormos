@@ -57,6 +57,22 @@ sources:
   captured_at: '2015-02-20 04:44:41+00'
   capture_id: 1082266
   wayback_url: https://web.archive.org/web/20150220044441id_/http://magic.wizards.com/en/articles/archive/necropotence-2014-05-12
+- document_id: 2nbr1689
+  url: https://magic.wizards.com/en/news/making-magic/necropotence-2014-05-12
+  page_key: magic.wizards.com/en/news/making-magic/necropotence-2014-05-12
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 03:40:00+00'
+  capture_id: 224301
+  wayback_url: https://web.archive.org/web/20240518034000id_/https://magic.wizards.com/en/news/making-magic/necropotence-2014-05-12
+- document_id: nwt6jemy
+  url: http://magic.wizards.com/en/articles/archive/making-magic/necropotence-2014-05-12
+  page_key: magic.wizards.com/en/articles/archive/making-magic/necropotence-2014-05-12
+  lang: en
+  template: drupal
+  captured_at: '2017-09-06 15:45:26+00'
+  capture_id: 896560
+  wayback_url: https://web.archive.org/web/20170906154526id_/http://magic.wizards.com/en/articles/archive/making-magic/necropotence-2014-05-12
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: kkp8h6v1

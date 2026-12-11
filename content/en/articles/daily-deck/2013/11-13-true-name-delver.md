@@ -49,6 +49,14 @@ sources:
   captured_at: '2017-06-07 12:03:24+00'
   capture_id: 282769
   wayback_url: https://web.archive.org/web/20170607120324id_/http://magic.wizards.com/en/articles/archive/daily-deck/true-name-delver-2013-11-07
+- document_id: 9y7ewpyp
+  url: https://magic.wizards.com/en/articles/archive/feature/true-name-delver-2013-11-13
+  page_key: magic.wizards.com/en/articles/archive/feature/true-name-delver-2013-11-13
+  lang: en
+  template: drupal
+  captured_at: '2021-10-26 22:33:19+00'
+  capture_id: 687500
+  wayback_url: https://web.archive.org/web/20211026223319id_/https://magic.wizards.com/en/articles/archive/feature/true-name-delver-2013-11-13
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: dtqjn31m

@@ -66,6 +66,14 @@ sources:
   captured_at: '2008-07-27 09:49:35+00'
   capture_id: 1960957
   wayback_url: https://web.archive.org/web/20080727094935id_/http://www.wizards.com/default.asp?x=mtgcom/daily/mf204
+- document_id: mcpeykhg
+  url: https://magic.wizards.com/en/articles/archive/variations-two-common-themes-2008-06-26
+  page_key: magic.wizards.com/en/articles/archive/variations-two-common-themes-2008-06-26
+  lang: en
+  template: drupal
+  captured_at: '2021-12-02 13:47:04+00'
+  capture_id: 1226533
+  wayback_url: https://web.archive.org/web/20211202134704id_/https://magic.wizards.com/en/articles/archive/variations-two-common-themes-2008-06-26
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: wwf5heey
@@ -813,7 +821,7 @@ As always, the blue box is the PTQ win; the white boxes are Top 8 near misses. C
 Last week we had a PTQ win from a Quick ‘n Toast variant with Fulminator Mage main deck, like the one played by Thomas Huteson in Portland...
 
 <section class="archive-deck" data-deck>
-<h2>Thomas Huteson</h2>
+<a id="thomas_huteson"></a><h2>Thomas Huteson</h2>
 <p class="archive-deck-subtitle">7th Place - Oregon - Portland - 6/21</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -879,7 +887,7 @@ Last week we had a PTQ win from a Quick ‘n Toast variant with Fulminator Mage 
 ...But this PTQ’s winner winner was good old regular Quick ‘n Toast, played by Bryan Eleyet:
 
 <section class="archive-deck" data-deck>
-<h2>Bryan Eleyet</h2>
+<a id="bryan_eleyet"></a><h2>Bryan Eleyet</h2>
 <p class="archive-deck-subtitle">1st Place - Oregon - Portland - 6/21</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -950,7 +958,7 @@ Cool new tech for this week seems to be more permission out of the sideboard. Ne
 We are used to typical Faeries decks winning and placing highly at PTQs, such as the one piloted to third position by Ryan Ward...
 
 <section class="archive-deck" data-deck>
-<h2>Ryan Ward</h2>
+<a id="ryan_ward"></a><h2>Ryan Ward</h2>
 <p class="archive-deck-subtitle">3rd Place - Oregon - Portland - 6/21</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1009,7 +1017,7 @@ We are used to typical Faeries decks winning and placing highly at PTQs, such as
 ...But what we haven’t looked at in recent editions of this column is a more broadly polychromatic Faeries (reminiscent of a build by [PT–Hollywood](/en/events/2008/pthol08/gindy-puts-name-in-lights) Mana Ramp standout Marijn Lybaert), like the eighth place finisher, Martin Goldman-Kirst:
 
 <section class="archive-deck" data-deck>
-<h2>Martin Goldman-Kirst</h2>
+<a id="martin_goldman-kirst"></a><h2>Martin Goldman-Kirst</h2>
 <p class="archive-deck-subtitle">8th Place - Oregon - Portland - 6/21</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1081,7 +1089,7 @@ The eight Vivid lands also let him splash a trio of Wispmares out of the sideboa
 ### Doran Shaman
 
 <section class="archive-deck" data-deck>
-<h2>Christopher Pauly</h2>
+<a id="christopher_pauly"></a><h2>Christopher Pauly</h2>
 <p class="archive-deck-subtitle">2nd Place - Oregon - Portland - 6/21</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1159,7 +1167,7 @@ This deck is a testament to just how cool the mana in Block can be, and just how
 ### "Little Kid" Green-White
 
 <section class="archive-deck" data-deck>
-<h2>Camran Ahmad</h2>
+<a id="camran_ahmad"></a><h2>Camran Ahmad</h2>
 <p class="archive-deck-subtitle">6th Place - Oregon - Portland - 6/21</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1241,7 +1249,7 @@ Now while we only have the one Portland PTQ to analyze deck-by-deck, I have it o
 **1\. List, please?**
 
 <section class="archive-deck" data-deck>
-<h2>Gabe Carlton-Barnes's Faeries</h2>
+<a id="gabe_carlton-barness_faeries"></a><h2>Gabe Carlton-Barnes's Faeries</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>

@@ -58,6 +58,14 @@ sources:
   captured_at: '2007-06-30 20:54:41+00'
   capture_id: 1965726
   wayback_url: https://web.archive.org/web/20070630205441id_/http://www.wizards.com/default.asp?x=mtgcom/daily/mg177
+- document_id: scf78kh9
+  url: https://magic.wizards.com/en/articles/archive/feature/neuron-neuroff-2005-05-24
+  page_key: magic.wizards.com/en/articles/archive/feature/neuron-neuroff-2005-05-24
+  lang: en
+  template: drupal
+  captured_at: '2022-08-19 01:25:42+00'
+  capture_id: 649557
+  wayback_url: https://web.archive.org/web/20220819012542id_/https://magic.wizards.com/en/articles/archive/feature/neuron-neuroff-2005-05-24
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: m39jtse4
@@ -554,7 +562,7 @@ For no reason whatsoever, I'm going to kick things off with some of the Onnas. T
 Haru-Onna and Kiri-Onna, meet Isochron Scepter. With these creatures, you want to play cheap Arcane instants. Well, why not play the same Arcane instant over and over? And why not splice more effects onto it? To pull this off effectively, you'll want a lot of land. That's where Elder Pine of Jukai saunters in; each time you replay an Onna or play another Arcane instant, you slurp up more lands from your deck. Here's where the deck throws the hammer down: With all the lands you'll be putting in your hand, and all the Arcane spells you'll be keeping in your hand because you've spliced them onto copies of Arcane spells, and all the Onna bouncing you can do, you'll wind up with a full hand, a ton of land, and an easy-to-implement Dampen Thoughts victory condition—perfect conditions for Meishin, the Mind Cage. Negate your opponent's creatures permanently.
 
 <section class="archive-deck" data-deck>
-<h2>Cage Match</h2>
+<a id="cage_match"></a><h2>Cage Match</h2>
 <p class="archive-deck-subtitle">Standard Arcane deck</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -611,7 +619,7 @@ Kuon wants three creatures to die. Promise of Bunrei wants one of your creatures
 The entire deck creates creatures to sacrifice, helps you sacrifice them, takes advantage of your sacrifice effects, or (in the case of Ink-Eyes) takes advantage of your opponent's well-stocked graveyard. Auramancer is there to retrieve a spent Promise of Bunrei, then can be sacrificed to trigger the Promise and make more token creatures. 
 
 <section class="archive-deck" data-deck>
-<h2>Kuon's Promise</h2>
+<a id="kuons_promise"></a><h2>Kuon's Promise</h2>
 <p class="archive-deck-subtitle">Online Extended Kuon deck</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -670,7 +678,7 @@ I built this deck, modified it a little since Mike's decklist contained 70 cards
 What does *Saviors* add? Minamo Scrollkeeper is a 2-mana, 3-toughness Wizard that increases my maximum hand size. Freed from the Real says “![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif): Draw a card” if Azami is in play. Ivory Crane Netsuke lets my life total start climbing. Oboro, Palace in the Clouds is an Island with a bonus hand-size pumping ability. Erayo, Soratami Ascendant is a 2-mana flying creature that's eminently Empyrial Platable and flips into a ridiculous control card if you can build up a 4-spell turn, which is what you're trying to do anyway. Since the hopes for a fat hand are so strong, I couldn't resist tossing in a couple of the new “Maro” cards as potential finishers.
 
 <section class="archive-deck" data-deck>
-<h2>Leonin Battlemage Goes to School v.2</h2>
+<a id="leonin_battlemage_goes_to_school_v"></a><h2>Leonin Battlemage Goes to School v.2</h2>
 <p class="archive-deck-subtitle">Standard Azami deck</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

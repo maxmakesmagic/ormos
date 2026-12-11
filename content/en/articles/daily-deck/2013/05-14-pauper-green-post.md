@@ -49,6 +49,14 @@ sources:
   captured_at: '2014-05-08 19:49:58+00'
   capture_id: 385654
   wayback_url: https://web.archive.org/web/20140508194958id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1232
+- document_id: tkb0ba3j
+  url: https://magic.wizards.com/en/articles/archive/feature/pauper-green-post-2013-05-14
+  page_key: magic.wizards.com/en/articles/archive/feature/pauper-green-post-2013-05-14
+  lang: en
+  template: drupal
+  captured_at: '2022-05-26 17:27:18+00'
+  capture_id: 654373
+  wayback_url: https://web.archive.org/web/20220526172718id_/https://magic.wizards.com/en/articles/archive/feature/pauper-green-post-2013-05-14
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: nv88rz6a
@@ -98,7 +106,7 @@ Aurochs Herd is an interesting choice, but it offers a lot of card advantage tha
 I'm surprised by some of the cards this deck doesn't play. Llanowar Elves are awesome, because they allow a turn-two Thermokarst to get the land destruction going, but they're not supported by Fyndhorn Elves here. Wall of Roots is used instead, which still accelerates to most of the expensive spells, but it's interesting that blocking is apparently more important than getting the third mana on the second turn. Quirion Ranger is another card that would seem to have a place given the low land count, but it would require Fyndhorn Elves to have enough creatures to let it consistently generate mana, since untapping Wall of Roots doesn't do anything. 
 
 <section class="archive-deck" data-deck>
-<h2>BLUEDEVIL's Reap and Sow</h2>
+<a id="bluedevils_reap_and_sow"></a><h2>BLUEDEVIL's Reap and Sow</h2>
 <p class="archive-deck-subtitle">Pauper – 4–0, Magic Online Daily #5399584</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

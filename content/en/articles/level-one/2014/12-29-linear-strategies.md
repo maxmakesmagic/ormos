@@ -49,6 +49,14 @@ sources:
   captured_at: '2021-10-27 16:35:06+00'
   capture_id: 741478
   wayback_url: https://web.archive.org/web/20211027163506id_/https://magic.wizards.com/en/articles/archive/level-one/linear-strategies-2014-12-29
+- document_id: 5r7hkym6
+  url: https://magic.wizards.com/en/news/feature/linear-strategies-2014-12-29
+  page_key: magic.wizards.com/en/news/feature/linear-strategies-2014-12-29
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 03:21:44+00'
+  capture_id: 186960
+  wayback_url: https://web.archive.org/web/20240518032144id_/https://magic.wizards.com/en/news/feature/linear-strategies-2014-12-29
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: gy32m8ne

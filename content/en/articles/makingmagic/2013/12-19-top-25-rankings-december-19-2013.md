@@ -50,6 +50,14 @@ sources:
   captured_at: '2022-05-16 05:12:50+00'
   capture_id: 929297
   wayback_url: https://web.archive.org/web/20220516051250id_/https://magic.wizards.com/en/articles/archive/making-magic/top-25-rankings-december-19-2013-2013-12-19
+- document_id: 7gwfjemw
+  url: https://magic.wizards.com/en/articles/archive/daily-deck/top-25-rankings-december-19-2013-2013-12-17
+  page_key: magic.wizards.com/en/articles/archive/daily-deck/top-25-rankings-december-19-2013-2013-12-17
+  lang: en
+  template: drupal
+  captured_at: '2021-10-28 17:54:40+00'
+  capture_id: 282752
+  wayback_url: https://web.archive.org/web/20211028175440id_/https://magic.wizards.com/en/articles/archive/daily-deck/top-25-rankings-december-19-2013-2013-12-17
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 91wqdjgc

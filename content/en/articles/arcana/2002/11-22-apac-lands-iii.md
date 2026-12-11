@@ -58,6 +58,14 @@ sources:
   captured_at: '2008-05-03 19:01:42+00'
   capture_id: 1867578
   wayback_url: https://web.archive.org/web/20080503190142id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/233
+- document_id: sanyxcq5
+  url: http://magic.wizards.com/en/articles/archive/arcana/apac-lands-iii-2002-11-22
+  page_key: magic.wizards.com/en/articles/archive/arcana/apac-lands-iii-2002-11-22
+  lang: en
+  template: drupal
+  captured_at: '2017-09-06 15:28:59+00'
+  capture_id: 151688
+  wayback_url: https://web.archive.org/web/20170906152859id_/http://magic.wizards.com/en/articles/archive/arcana/apac-lands-iii-2002-11-22
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: dtm1e8az

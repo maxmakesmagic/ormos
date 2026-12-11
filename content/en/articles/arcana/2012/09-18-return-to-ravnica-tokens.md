@@ -58,6 +58,14 @@ sources:
   captured_at: '2012-10-18 12:14:02+00'
   capture_id: 333790
   wayback_url: https://web.archive.org/web/20121018121402id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg%2Fdaily%2Farcana%2F1062
+- document_id: crtx2zf7
+  url: https://magic.wizards.com/en/articles/archive/arcana/tokens-2012-09-18
+  page_key: magic.wizards.com/en/articles/archive/arcana/tokens-2012-09-18
+  lang: en
+  template: drupal
+  captured_at: '2022-08-15 19:19:50+00'
+  capture_id: 216228
+  wayback_url: https://web.archive.org/web/20220815191950id_/https://magic.wizards.com/en/articles/archive/arcana/tokens-2012-09-18
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 2mkk801y

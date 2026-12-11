@@ -59,6 +59,14 @@ sources:
   captured_at: '2013-10-18 01:11:51+00'
   capture_id: 386639
   wayback_url: https://web.archive.org/web/20131018011151id_/http://www.wizards.com/Magic/magazine/Article.aspx?x=mtg/daily/deck/1343
+- document_id: 1ydbyyje
+  url: https://magic.wizards.com/en/articles/archive/feature/brainstorming-birthing-pod-2013-10-16
+  page_key: magic.wizards.com/en/articles/archive/feature/brainstorming-birthing-pod-2013-10-16
+  lang: en
+  template: drupal
+  captured_at: '2022-08-16 17:06:46+00'
+  capture_id: 611405
+  wayback_url: https://web.archive.org/web/20220816170646id_/https://magic.wizards.com/en/articles/archive/feature/brainstorming-birthing-pod-2013-10-16
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: 29s3fs85

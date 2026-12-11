@@ -50,6 +50,14 @@ sources:
   captured_at: '2013-05-20 05:45:41+00'
   capture_id: 334389
   wayback_url: https://web.archive.org/web/20130520054541id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1099
+- document_id: 3vbg3dm5
+  url: https://magic.wizards.com/en/articles/archive/arcana/guildmages-then-and-now-2012-11-08
+  page_key: magic.wizards.com/en/articles/archive/arcana/guildmages-then-and-now-2012-11-08
+  lang: en
+  template: drupal
+  captured_at: '2022-06-26 20:36:42+00'
+  capture_id: 168444
+  wayback_url: https://web.archive.org/web/20220626203642id_/https://magic.wizards.com/en/articles/archive/arcana/guildmages-then-and-now-2012-11-08
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 201xmbt1

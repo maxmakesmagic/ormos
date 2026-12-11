@@ -66,6 +66,14 @@ sources:
   captured_at: '2008-05-18 07:11:34+00'
   capture_id: 1948640
   wayback_url: https://web.archive.org/web/20080518071134id_/http://www.wizards.com/default.asp?x=mtgcom/daily/db35
+- document_id: gthkxy4x
+  url: https://magic.wizards.com/en/articles/archive/feature/im-ur-column-tasting-ur-magic-2008-05-07
+  page_key: magic.wizards.com/en/articles/archive/feature/im-ur-column-tasting-ur-magic-2008-05-07
+  lang: en
+  template: drupal
+  captured_at: '2022-06-30 13:29:14+00'
+  capture_id: 634681
+  wayback_url: https://web.archive.org/web/20220630132914id_/https://magic.wizards.com/en/articles/archive/feature/im-ur-column-tasting-ur-magic-2008-05-07
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: 02qfw6wn

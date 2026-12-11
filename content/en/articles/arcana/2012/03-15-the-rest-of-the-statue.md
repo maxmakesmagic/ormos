@@ -50,6 +50,14 @@ sources:
   captured_at: '2013-01-23 20:10:06+00'
   capture_id: 377785
   wayback_url: https://web.archive.org/web/20130123201006id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/929
+- document_id: xerg5956
+  url: https://magic.wizards.com/en/articles/archive/arcana/rest-statue-2012-03-15
+  page_key: magic.wizards.com/en/articles/archive/arcana/rest-statue-2012-03-15
+  lang: en
+  template: drupal
+  captured_at: '2022-05-18 12:17:06+00'
+  capture_id: 189832
+  wayback_url: https://web.archive.org/web/20220518121706id_/https://magic.wizards.com/en/articles/archive/arcana/rest-statue-2012-03-15
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: vfx6jr02

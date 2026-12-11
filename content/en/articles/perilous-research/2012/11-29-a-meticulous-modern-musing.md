@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-07-06 08:51:54+00'
   capture_id: 239301
   wayback_url: https://web.archive.org/web/20130706085154id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/pr/223&print=true
+- document_id: 2zn08fkn
+  url: https://magic.wizards.com/en/articles/archive/top-decks/meticulous-modern-musing-2012-11-29
+  page_key: magic.wizards.com/en/articles/archive/top-decks/meticulous-modern-musing-2012-11-29
+  lang: en
+  template: drupal
+  captured_at: '2022-05-27 05:32:56+00'
+  capture_id: 1207833
+  wayback_url: https://web.archive.org/web/20220527053256id_/https://magic.wizards.com/en/articles/archive/top-decks/meticulous-modern-musing-2012-11-29
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: pkqe6e1k
@@ -238,7 +246,7 @@ Jund's tier one status offers a unique problem for deck builders to overcome. Ju
 Here's a recent 4–0 Jund list from a daily event:
 
 <section class="archive-deck" data-deck>
-<h2>youhavenogame's Spirit Jund</h2>
+<a id="youhavenogames_spirit_jund"></a><h2>youhavenogame's Spirit Jund</h2>
 <p class="archive-deck-subtitle">Modern</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -324,7 +332,7 @@ Tron is the only deck that's currently outperforming Jund. The most recent itera
 Here's a list that recently finished second in a premier event. (Losing to another Tron deck in the finals!)
 
 <section class="archive-deck" data-deck>
-<h2>Mtgmulligan's Red-Green Tron</h2>
+<a id="mtgmulligans_red-green_tron"></a><h2>Mtgmulligan's Red-Green Tron</h2>
 <p class="archive-deck-subtitle">Modern</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -404,7 +412,7 @@ Robots was one of the best-performing decks at [Pro Tour *Return to Ravnica*](/e
 Here's a list that recently 4–0ed a daily event.
 
 <section class="archive-deck" data-deck>
-<h2>kred321's Robots</h2>
+<a id="kreds_robots"></a><h2>kred321's Robots</h2>
 <p class="archive-deck-subtitle">Modern</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -478,7 +486,7 @@ Birthing Pod decks that abuse Melira, Sylvok Outcast's interaction with persist 
 Here's a list that recently 4–0ed a daily event:
 
 <section class="archive-deck" data-deck>
-<h2>Gainsay's Melira Pod</h2>
+<a id="gainsays_melira_pod"></a><h2>Gainsay's Melira Pod</h2>
 <p class="archive-deck-subtitle">Modern</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -566,7 +574,7 @@ The Delver deck of choice seems to change every few weeks. This week, Delver pla
 Here's a recent 4–0 list:
 
 <section class="archive-deck" data-deck>
-<h2>Beria's Raka Delver</h2>
+<a id="berias_raka_delver"></a><h2>Beria's Raka Delver</h2>
 <p class="archive-deck-subtitle">Modern</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -646,7 +654,7 @@ White Weenie may seem like a sword at a gun fight, but the deck is surprisingly 
 Here's a 4–0 list:
 
 <section class="archive-deck" data-deck>
-<h2>largebrandon's White Weenie</h2>
+<a id="largebrandons_white_weenie"></a><h2>largebrandon's White Weenie</h2>
 <p class="archive-deck-subtitle">Modern</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -713,7 +721,7 @@ White-Blue Angels has been quietly amassing solid finishes both on **Magic Onlin
 Here's a list that recently Top 8ed a Premier Event:
 
 <section class="archive-deck" data-deck>
-<h2>Chagsal0t's White-Blue Angels</h2>
+<a id="chagsalts_white-blue_angels"></a><h2>Chagsal0t's White-Blue Angels</h2>
 <p class="archive-deck-subtitle">Modern</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

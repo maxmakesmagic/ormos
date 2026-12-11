@@ -59,6 +59,14 @@ sources:
   captured_at: '2013-07-02 18:06:34+00'
   capture_id: 671615
   wayback_url: https://web.archive.org/web/20130702180634id_/https://www.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/rc/200
+- document_id: 8kj33w1q
+  url: https://magic.wizards.com/en/articles/archive/feature/unlocking-mill-2012-06-19
+  page_key: magic.wizards.com/en/articles/archive/feature/unlocking-mill-2012-06-19
+  lang: en
+  template: drupal
+  captured_at: '2021-10-16 19:22:57+00'
+  capture_id: 688043
+  wayback_url: https://web.archive.org/web/20211016192257id_/https://magic.wizards.com/en/articles/archive/feature/unlocking-mill-2012-06-19
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: gv9z2rz7

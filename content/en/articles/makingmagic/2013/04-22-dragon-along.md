@@ -66,6 +66,14 @@ sources:
   captured_at: '2022-01-20 21:16:54+00'
   capture_id: 877279
   wayback_url: https://web.archive.org/web/20220120211654id_/https://magic.wizards.com/en/articles/archive/making-magic/dragon-along-2013-04-22
+- document_id: zxrcw81e
+  url: https://magic.wizards.com/en/news/making-magic/dragon-along-2013-04-22
+  page_key: magic.wizards.com/en/news/making-magic/dragon-along-2013-04-22
+  lang: en
+  template: contentful
+  captured_at: '2024-05-20 19:11:11+00'
+  capture_id: 215041
+  wayback_url: https://web.archive.org/web/20240520191111id_/https://magic.wizards.com/en/news/making-magic/dragon-along-2013-04-22
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: mqyt3xsn
@@ -91,6 +99,7 @@ render_recovery:
   - Lightning Helix
   - Firemane Avenger
   occurrences: 32
+display_title: <i>Dragon</i> Along
 ---
 The *Dragon's Maze* previews are over, so it's time to start talking cards or, in my case, stories about cards. Today, I'm going to flip through the Player's Guide and tell whatever stories of *Dragon's Maze* design that pop into my head. Hopefully, that sounds like fun. Let's get to it. 
 

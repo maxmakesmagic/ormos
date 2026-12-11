@@ -50,6 +50,14 @@ sources:
   captured_at: '2014-04-28 22:39:45+00'
   capture_id: 595816
   wayback_url: https://web.archive.org/web/20140428223945id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/253
+- document_id: chf6wqzf
+  url: https://magic.wizards.com/en/articles/archive/making-magic/i-fight-dragons-2013-06-24
+  page_key: magic.wizards.com/en/articles/archive/making-magic/i-fight-dragons-2013-06-24
+  lang: en
+  template: drupal
+  captured_at: '2022-09-25 01:00:16+00'
+  capture_id: 889914
+  wayback_url: https://web.archive.org/web/20220925010016id_/https://magic.wizards.com/en/articles/archive/making-magic/i-fight-dragons-2013-06-24
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 00xcvnae

@@ -49,6 +49,22 @@ sources:
   captured_at: '2024-07-12 14:23:10+00'
   capture_id: 373196
   wayback_url: https://web.archive.org/web/20240712142310id_/https://magic.wizards.com/en/news/announcements/warhammer-40000-commander-decklists
+- document_id: gct9b1pv
+  url: https://magic.wizards.com/en/articles/archive/news/warhammer-40000-commander-decklists
+  page_key: magic.wizards.com/en/articles/archive/news/warhammer-40000-commander-decklists
+  lang: en
+  template: drupal
+  captured_at: '2022-10-06 10:09:05+00'
+  capture_id: 1121493
+  wayback_url: https://web.archive.org/web/20221006100905id_/https://magic.wizards.com/en/articles/archive/news/warhammer-40000-commander-decklists
+- document_id: gct9b1pv
+  url: https://magic.wizards.com//en/articles/archive/news/warhammer-40000-commander-decklists
+  page_key: magic.wizards.com//en/articles/archive/news/warhammer-40000-commander-decklists
+  lang: en
+  template: drupal
+  captured_at: '2022-09-16 10:32:17+00'
+  capture_id: 1121482
+  wayback_url: https://web.archive.org/web/20220916103217id_/https://magic.wizards.com//en/articles/archive/news/warhammer-40000-commander-decklists
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: mbcsrra3

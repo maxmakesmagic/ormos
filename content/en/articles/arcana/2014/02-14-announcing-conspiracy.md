@@ -60,6 +60,22 @@ sources:
   captured_at: '2014-04-09 07:31:48+00'
   capture_id: 344307
   wayback_url: https://web.archive.org/web/20140409073148id_/http://www.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/arcana/1430
+- document_id: yjqtrtd5
+  url: https://magic.wizards.com/en/articles/archive/daily-deck/announcing-conspiracy-2014-02-12
+  page_key: magic.wizards.com/en/articles/archive/daily-deck/announcing-conspiracy-2014-02-12
+  lang: en
+  template: drupal
+  captured_at: '2021-10-17 18:28:28+00'
+  capture_id: 273438
+  wayback_url: https://web.archive.org/web/20211017182828id_/https://magic.wizards.com/en/articles/archive/daily-deck/announcing-conspiracy-2014-02-12
+- document_id: 27fhqb2t
+  url: https://magic.wizards.com/en/articles/archive/feature/announcing-2014-02-14
+  page_key: magic.wizards.com/en/articles/archive/feature/announcing-2014-02-14
+  lang: en
+  template: drupal
+  captured_at: '2021-12-06 09:58:30+00'
+  capture_id: 604427
+  wayback_url: https://web.archive.org/web/20211206095830id_/https://magic.wizards.com/en/articles/archive/feature/announcing-2014-02-14
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: 92d6mtph

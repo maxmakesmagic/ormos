@@ -50,6 +50,14 @@ sources:
   captured_at: '2005-03-02 20:00:42+00'
   capture_id: 1932250
   wayback_url: https://web.archive.org/web/20050302200042id_/http://www.wizards.com/default.asp?x=mtgcom/daily/ash22
+- document_id: 3r42jkbr
+  url: https://magic.wizards.com/en/articles/archive/feature/pt-seattle-preview-and-more-standard-decks-2004-07-08
+  page_key: magic.wizards.com/en/articles/archive/feature/pt-seattle-preview-and-more-standard-decks-2004-07-08
+  lang: en
+  template: drupal
+  captured_at: '2022-05-26 22:12:31+00'
+  capture_id: 660982
+  wayback_url: https://web.archive.org/web/20220526221231id_/https://magic.wizards.com/en/articles/archive/feature/pt-seattle-preview-and-more-standard-decks-2004-07-08
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: zqqx8wrp
@@ -1052,7 +1060,7 @@ Arguably the best performance in Standard was by 6th place finisher Mike Viner. 
  8. Felix Tse (Tooth and Nail)
 
 <section class="archive-deck" data-deck>
-<h2>Michael Thicke</h2>
+<a id="michael_thicke"></a><h2>Michael Thicke</h2>
 <p class="archive-deck-subtitle">Obliterate</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1103,7 +1111,7 @@ Arguably the best performance in Standard was by 6th place finisher Mike Viner. 
 
 
 <section class="archive-deck" data-deck>
-<h2>Sacha Bakht</h2>
+<a id="sacha_bakht"></a><h2>Sacha Bakht</h2>
 <p class="archive-deck-subtitle">Affinity</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1160,7 +1168,7 @@ Arguably the best performance in Standard was by 6th place finisher Mike Viner. 
 
 
 <section class="archive-deck" data-deck>
-<h2>Mike Viner</h2>
+<a id="mike_viner"></a><h2>Mike Viner</h2>
 <p class="archive-deck-subtitle">Blue-White Control</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1217,7 +1225,7 @@ Arguably the best performance in Standard was by 6th place finisher Mike Viner. 
 
 
 <section class="archive-deck" data-deck>
-<h2>Murray Evans</h2>
+<a id="murray_evans"></a><h2>Murray Evans</h2>
 <p class="archive-deck-subtitle">Affinity</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1276,7 +1284,7 @@ Arguably the best performance in Standard was by 6th place finisher Mike Viner. 
 
 
 <section class="archive-deck" data-deck>
-<h2>Felix Tse</h2>
+<a id="felix_tse"></a><h2>Felix Tse</h2>
 <p class="archive-deck-subtitle">Tooth &amp; Nail</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1339,7 +1347,7 @@ Arguably the best performance in Standard was by 6th place finisher Mike Viner. 
 
 
 <section class="archive-deck" data-deck>
-<h2>Jason Howden</h2>
+<a id="jason_howden"></a><h2>Jason Howden</h2>
 <p class="archive-deck-subtitle">Proteus Control</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1400,7 +1408,7 @@ Arguably the best performance in Standard was by 6th place finisher Mike Viner. 
 
 
 <section class="archive-deck" data-deck>
-<h2>Jingpeng Zhang</h2>
+<a id="jingpeng_zhang"></a><h2>Jingpeng Zhang</h2>
 <p class="archive-deck-subtitle">Obliterate</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1454,7 +1462,7 @@ Arguably the best performance in Standard was by 6th place finisher Mike Viner. 
 
 
 <section class="archive-deck" data-deck>
-<h2>David Rood</h2>
+<a id="david_rood"></a><h2>David Rood</h2>
 <p class="archive-deck-subtitle">Affinity</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1530,7 +1538,7 @@ The final player to gain an entry to Worlds was 14 year old Cole Swannack, who w
 The New Zealand team is quite possibly the strongest and most experienced team to ever come out of the country, and they will be hoping for some great results, as will the rest of the country."
 
 <section class="archive-deck" data-deck>
-<h2>Richard Grace</h2>
+<a id="richard_grace"></a><h2>Richard Grace</h2>
 <p class="archive-deck-subtitle">2004 NZ Nationals National Champion</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1588,7 +1596,7 @@ The New Zealand team is quite possibly the strongest and most experienced team t
 
 
 <section class="archive-deck" data-deck>
-<h2>Roger Miller</h2>
+<a id="roger_miller"></a><h2>Roger Miller</h2>
 <p class="archive-deck-subtitle">2004 NZ Nationals Runner-Up</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1653,7 +1661,7 @@ The New Zealand team is quite possibly the strongest and most experienced team t
 Notable is the burn deck played by Carson and Rogers. Nothing similar has succeeded in the current metagame elsewhere, so it's worth testing to see if it may be a tier one deck:
 
 <section class="archive-deck" data-deck>
-<h2>Paul Carson</h2>
+<a id="paul_carson"></a><h2>Paul Carson</h2>
 <p class="archive-deck-subtitle">2004 NZ Nationals Quarterfinalist</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1727,7 +1735,7 @@ Reporting by Rune Horvik:
  8. Tarjei Kvalø, Trondheim (U/R Obliterate/March)
 
 <section class="archive-deck" data-deck>
-<h2>Aleksander Dahl</h2>
+<a id="aleksander_dahl"></a><h2>Aleksander Dahl</h2>
 <p class="archive-deck-subtitle">Norway Nationals 1st place</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1785,7 +1793,7 @@ Reporting by Rune Horvik:
 
 
 <section class="archive-deck" data-deck>
-<h2>Truls Stokka</h2>
+<a id="truls_stokka"></a><h2>Truls Stokka</h2>
 <p class="archive-deck-subtitle">Norway Nationals 2nd place</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

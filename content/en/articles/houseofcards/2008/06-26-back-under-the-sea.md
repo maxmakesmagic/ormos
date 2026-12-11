@@ -66,6 +66,14 @@ sources:
   captured_at: '2008-07-23 11:48:45+00'
   capture_id: 1946905
   wayback_url: https://web.archive.org/web/20080723114845id_/http://www.wizards.com/default.asp?x=mtgcom/daily/cm129
+- document_id: 074xsswc
+  url: https://magic.wizards.com/en/articles/archive/feature/back-under-sea-2008-06-26
+  page_key: magic.wizards.com/en/articles/archive/feature/back-under-sea-2008-06-26
+  lang: en
+  template: drupal
+  captured_at: '2022-01-24 02:45:12+00'
+  capture_id: 608028
+  wayback_url: https://web.archive.org/web/20220124024512id_/https://magic.wizards.com/en/articles/archive/feature/back-under-sea-2008-06-26
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: bzw2krrq
@@ -655,7 +663,7 @@ The aforementioned Inkfathom Witch can make your unblocked army instantly lethal
 Lord of Atlantis pumps your creatures out of Festercreep range while also granting unblockablity to creatures like Riptide Pilferer, who can quickly put the hurt on your opponent’s hand. The deck itself is, besides the 4 Lord of Atlantis (who can be easily replaced with Merrow Reejereys), entirely sans rares, or as its called in House of Cards-ese, Lite!
 
 <section class="archive-deck" data-deck>
-<h2>Cross-Unblock Synergy</h2>
+<a id="cross-unblock_synergy"></a><h2>Cross-Unblock Synergy</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -718,7 +726,7 @@ I fell back on Lavaborn Muse, which got me excited because I love building red-b
 I added a set of The Rack to keep the pressure on your opponent as well as provide Lavaborn Muses 5–8. The pesky artifact can certainly help with Sygg’s trigger, and it’s often a win condition as well. Dream Salvage seems fine here. Imagine swinging with three Blackguard-enabled Rogues; Dream Salvage becomes Ancestral Recall! Of course, those situations don’t always happen, so I only threw in two. To round off the deck, Spiteflame Witch can help Sygg out if the board is locked up, as well as provide an early beater.
 
 <section class="archive-deck" data-deck>
-<h2>Hysteria</h2>
+<a id="hysteria"></a><h2>Hysteria</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -766,7 +774,7 @@ The single Void is there not only because it’s one of my favorite cards, but a
 If anyone likes the idea of the Stormscale Anarch deck I described above, here’s where I left off. The deck can be a blast to play with, but is inconsistent most of the time. I left it chock-full off random ideas so you guys can shape it into something you like.
 
 <section class="archive-deck" data-deck>
-<h2>Anarchy in the mUltiKolors (with Sygg Vicious)</h2>
+<a id="anarchy_in_the_multikolors_with_sygg_vicious"></a><h2>Anarchy in the mUltiKolors (with Sygg Vicious)</h2>
 <p class="archive-deck-subtitle">Extended</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -834,7 +842,7 @@ The deck really needs to find Cauldron of Souls to work, so to that end I added 
 I always like to add singletons to decks. They make playing the deck more fun (it might play differently every time, which sounds fun to me!), and sometimes they inspire completely different decks. For this deck, I was looking for a way to abuse Sage of Fables’s second ability when I came across Mindless Automaton, which seems abusable alongside the Sage. Likewise, Grim Poppet plays well with Leech Bonder, upping the counter craziness while acting as an ace-in-the-hole of sorts. Here’s the deck.
 
 <section class="archive-deck" data-deck>
-<h2>Grim Prophets</h2>
+<a id="grim_prophets"></a><h2>Grim Prophets</h2>
 <p class="archive-deck-subtitle">Standard Legal</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

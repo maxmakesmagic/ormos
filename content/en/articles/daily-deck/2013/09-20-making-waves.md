@@ -59,6 +59,14 @@ sources:
   captured_at: '2013-09-22 17:24:19+00'
   capture_id: 386557
   wayback_url: https://web.archive.org/web/20130922172419id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1325
+- document_id: krqbfd0z
+  url: https://magic.wizards.com/en/articles/archive/feature/making-waves-2013-09-20
+  page_key: magic.wizards.com/en/articles/archive/feature/making-waves-2013-09-20
+  lang: en
+  template: drupal
+  captured_at: '2022-08-11 09:25:13+00'
+  capture_id: 644370
+  wayback_url: https://web.archive.org/web/20220811092513id_/https://magic.wizards.com/en/articles/archive/feature/making-waves-2013-09-20
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: 1st0wd98
@@ -95,7 +103,7 @@ I liked the curve Caleb laid out, and was especially happy with how well [Frostb
 <h2>Mono-Blue Aggro</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
-<h3>Main deck (47)</h3>
+<h3>Main deck (60)</h3>
 <div class="archive-deck-groups">
 <div class="archive-deck-group">
 <h4>Planeswalker (1)</h4>
@@ -104,20 +112,30 @@ I liked the curve Caleb laid out, and was especially happy with how well [Frostb
 </ul>
 </div>
 <div class="archive-deck-group">
-<h4>Creature (17)</h4>
+<h4>Creature (24)</h4>
 <ul>
 <li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloudfin%5D+%5BRaptor%5D">Cloudfin Raptor</a></li>
 <li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJudge%5D+%5BFamiliar%5D">Judge's Familiar</a></li>
 <li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrostburn%5D+%5BWeird%5D">Frostburn Weird</a></li>
 <li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightveil%5D+%5BSpecter%5D">Nightveil Specter</a></li>
 <li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%C3%86therling%5D">Ætherling</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaster%5D+%5Bof%5D+%5BWaves%5D">Master of Waves</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThassa,%5D+%5BGod%5D+%5Bof%5D+%5Bthe%5D+%5BSea%5D">Thassa, God of the Sea</a></li>
 </ul>
 </div>
 <div class="archive-deck-group">
-<h4>Instant (4)</h4>
+<h4>Instant (8)</h4>
 <ul>
 <li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEssence%5D+%5BScatter%5D">Essence Scatter</a></li>
 <li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCyclonic%5D+%5BRift%5D">Cyclonic Rift</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDissolve%5D">Dissolve</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoyage%5D+%5BEnd%5D">Voyage's End</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBident%5D+%5Bof%5D+%5BThassa%5D">Bident of Thassa</a></li>
 </ul>
 </div>
 <div class="archive-deck-group">

@@ -57,6 +57,14 @@ sources:
   captured_at: '2015-08-12 23:45:01+00'
   capture_id: 1186328
   wayback_url: https://web.archive.org/web/20150812234501id_/http://magic.wizards.com/en/articles/archive/sideboard-2015-08-10
+- document_id: z3jbdx4a
+  url: https://magic.wizards.com/en/news/feature/sideboard-2015-08-10
+  page_key: magic.wizards.com/en/news/feature/sideboard-2015-08-10
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 03:10:42+00'
+  capture_id: 192072
+  wayback_url: https://web.archive.org/web/20240518031042id_/https://magic.wizards.com/en/news/feature/sideboard-2015-08-10
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: f446dger

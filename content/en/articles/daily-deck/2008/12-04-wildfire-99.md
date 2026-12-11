@@ -49,6 +49,14 @@ sources:
   captured_at: '2009-06-04 07:45:08+00'
   capture_id: 391135
   wayback_url: https://web.archive.org/web/20090604074508id_/http://www.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/deck/74
+- document_id: f42hevbg
+  url: http://magic.wizards.com/en/articles/archive/feature/wildfire-99-2008-12-04
+  page_key: magic.wizards.com/en/articles/archive/feature/wildfire-99-2008-12-04
+  lang: en
+  template: drupal
+  captured_at: '2017-08-17 14:15:19+00'
+  capture_id: 693126
+  wayback_url: https://web.archive.org/web/20170817141519id_/http://magic.wizards.com/en/articles/archive/feature/wildfire-99-2008-12-04
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: bx2affbz
@@ -229,7 +237,7 @@ render_recovery:
   occurrences: 1
 ---
 <section class="archive-deck" data-deck>
-<h2>Kai Budde's Wildfire</h2>
+<a id="kai_buddes_wildfire"></a><h2>Kai Budde's Wildfire</h2>
 <p class="archive-deck-subtitle">Worlds 1999</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

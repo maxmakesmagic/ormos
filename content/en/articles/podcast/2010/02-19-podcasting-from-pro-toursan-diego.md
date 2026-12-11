@@ -42,6 +42,14 @@ sources:
   captured_at: '2013-07-07 16:00:11+00'
   capture_id: 239177
   wayback_url: https://web.archive.org/web/20130707160011id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/podcast/35&print=true
+- document_id: 75hmtcyx
+  url: https://magic.wizards.com/en/articles/archive/feature/podcasting-pro-tour%E2%80%93san-diego-2010-02-19
+  page_key: magic.wizards.com/en/articles/archive/feature/podcasting-pro-tour%E2%80%93san-diego-2010-02-19
+  lang: en
+  template: drupal
+  captured_at: '2022-05-28 05:26:49+00'
+  capture_id: 656891
+  wayback_url: https://web.archive.org/web/20220528052649id_/https://magic.wizards.com/en/articles/archive/feature/podcasting-pro-tour%E2%80%93san-diego-2010-02-19
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: rngh4sje

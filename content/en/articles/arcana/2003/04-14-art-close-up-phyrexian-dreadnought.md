@@ -58,6 +58,14 @@ sources:
   captured_at: '2008-05-03 19:10:47+00'
   capture_id: 1875601
   wayback_url: https://web.archive.org/web/20080503191047id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/327
+- document_id: q05wq89k
+  url: https://magic.wizards.com/en/articles/archive/arcana/art-close-phyrexian-dreadnought-2003-04-14
+  page_key: magic.wizards.com/en/articles/archive/arcana/art-close-phyrexian-dreadnought-2003-04-14
+  lang: en
+  template: drupal
+  captured_at: '2021-10-22 20:35:36+00'
+  capture_id: 152052
+  wayback_url: https://web.archive.org/web/20211022203536id_/https://magic.wizards.com/en/articles/archive/arcana/art-close-phyrexian-dreadnought-2003-04-14
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 2jsw8wm8

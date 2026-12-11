@@ -58,6 +58,14 @@ sources:
   captured_at: '2008-05-03 19:50:29+00'
   capture_id: 1891658
   wayback_url: https://web.archive.org/web/20080503195029id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/526
+- document_id: 801fcvmk
+  url: https://magic.wizards.com/en/articles/archive/arcana/odyssey-style-guide-nantuko-2004-03-18
+  page_key: magic.wizards.com/en/articles/archive/arcana/odyssey-style-guide-nantuko-2004-03-18
+  lang: en
+  template: drupal
+  captured_at: '2021-09-27 03:45:40+00'
+  capture_id: 186333
+  wayback_url: https://web.archive.org/web/20210927034540id_/https://magic.wizards.com/en/articles/archive/arcana/odyssey-style-guide-nantuko-2004-03-18
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: m7e38rc5

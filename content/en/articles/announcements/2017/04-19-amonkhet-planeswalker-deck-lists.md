@@ -49,6 +49,14 @@ sources:
   captured_at: '2024-05-18 02:54:53+00'
   capture_id: 125821
   wayback_url: https://web.archive.org/web/20240518025453id_/https://magic.wizards.com/en/news/announcements/amonkhet-planeswalker-deck-lists-2017-04-19
+- document_id: d8kgb5ns
+  url: http://magic.wizards.com/en/articles/archive/news/amonkhet-planeswalker-deck-lists-2017-04-19
+  page_key: magic.wizards.com/en/articles/archive/news/amonkhet-planeswalker-deck-lists-2017-04-19
+  lang: en
+  template: drupal
+  captured_at: '2017-08-27 20:02:11+00'
+  capture_id: 1083154
+  wayback_url: https://web.archive.org/web/20170827200211id_/http://magic.wizards.com/en/articles/archive/news/amonkhet-planeswalker-deck-lists-2017-04-19
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: q3s16hpy

@@ -50,6 +50,14 @@ sources:
   captured_at: '2013-07-24 10:37:54+00'
   capture_id: 340835
   wayback_url: https://web.archive.org/web/20130724103754id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1282
+- document_id: 667x91fx
+  url: https://magic.wizards.com/en/articles/archive/feature/matter-scale-2013-07-23
+  page_key: magic.wizards.com/en/articles/archive/feature/matter-scale-2013-07-23
+  lang: en
+  template: drupal
+  captured_at: '2022-07-07 04:04:56+00'
+  capture_id: 645816
+  wayback_url: https://web.archive.org/web/20220707040456id_/https://magic.wizards.com/en/articles/archive/feature/matter-scale-2013-07-23
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: qqxa1c53

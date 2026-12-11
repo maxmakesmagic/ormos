@@ -49,6 +49,14 @@ sources:
   captured_at: '2014-02-18 19:37:33+00'
   capture_id: 384038
   wayback_url: https://web.archive.org/web/20140218193733id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1052
+- document_id: a5m2kp45
+  url: https://magic.wizards.com/en/articles/archive/feature/white-wolf-run-2012-09-04
+  page_key: magic.wizards.com/en/articles/archive/feature/white-wolf-run-2012-09-04
+  lang: en
+  template: drupal
+  captured_at: '2022-06-28 10:08:03+00'
+  capture_id: 692824
+  wayback_url: https://web.archive.org/web/20220628100803id_/https://magic.wizards.com/en/articles/archive/feature/white-wolf-run-2012-09-04
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 8xqm13ne
@@ -110,7 +118,7 @@ Last weekend in Denver, though, Campbell rolled out a Wolf Run variant that not 
 
 By shifting the deck to white, Donald gained access to a ton of powerful effects. Day of Judgment is no stranger to success, of course, and it provides the deck with a catch-all sweeper that Bonfire of the Damned nor Slagstorm can't claim. Gideon Jura and Sigarda, Host of Herons both provide resilient threats in the five-drop slot to complement Thragtusk nicely. White then allows the deck to add Elesh Norn to its host of threats, providing additional board control as well. It looks like now is the time to experiment with those Primeval Titans before they rotate. I know I haven't searched up a Slayers' Stronghold with it yet...
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="donald_campbells_green-white_wolf_run">
 <h2>Donald Campbell's Green-White Wolf Run</h2>
 <p class="archive-deck-subtitle">Standard – Top 16, StarCityGames Open, Denver</p>
 <div class="archive-deck-lists">

@@ -58,6 +58,14 @@ sources:
   captured_at: '2008-06-03 03:25:47+00'
   capture_id: 1974500
   wayback_url: https://web.archive.org/web/20080603032547id_/http://www.wizards.com/default.asp?x=mtgcom/daily/mr227
+- document_id: 040msnk9
+  url: https://magic.wizards.com/en/news/making-magic/dissension-design-documented-2006-05-08
+  page_key: magic.wizards.com/en/news/making-magic/dissension-design-documented-2006-05-08
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 04:15:52+00'
+  capture_id: 214935
+  wayback_url: https://web.archive.org/web/20240518041552id_/https://magic.wizards.com/en/news/making-magic/dissension-design-documented-2006-05-08
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: kwa1b26p

@@ -67,6 +67,30 @@ sources:
   captured_at: '2014-05-05 08:03:09+00'
   capture_id: 232109
   wayback_url: https://web.archive.org/web/20140505080309id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/lo/287&print=true
+- document_id: 56srs2hn
+  url: https://magic.wizards.com/en/articles/archive/daily-deck/deck-2014-02-14
+  page_key: magic.wizards.com/en/articles/archive/daily-deck/deck-2014-02-14
+  lang: en
+  template: drupal
+  captured_at: '2021-05-02 10:14:20+00'
+  capture_id: 274887
+  wayback_url: https://web.archive.org/web/20210502101420id_/https://magic.wizards.com/en/articles/archive/daily-deck/deck-2014-02-14
+- document_id: eatcakgn
+  url: http://magic.wizards.com/en/articles/archive/making-magic/deck-2014-02-17
+  page_key: magic.wizards.com/en/articles/archive/making-magic/deck-2014-02-17
+  lang: en
+  template: drupal
+  captured_at: '2017-07-16 19:11:33+00'
+  capture_id: 874963
+  wayback_url: https://web.archive.org/web/20170716191133id_/http://magic.wizards.com/en/articles/archive/making-magic/deck-2014-02-17
+- document_id: kqjn4v18
+  url: https://magic.wizards.com/en/news/making-magic/deck-2014-02-17
+  page_key: magic.wizards.com/en/news/making-magic/deck-2014-02-17
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 03:37:36+00'
+  capture_id: 214708
+  wayback_url: https://web.archive.org/web/20240518033736id_/https://magic.wizards.com/en/news/making-magic/deck-2014-02-17
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: 56623pk6

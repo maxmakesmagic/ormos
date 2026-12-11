@@ -3,7 +3,7 @@ id: 4dsr3cmq
 kind: article
 lang: en
 path: /en/articles/makingmagic/2014/04-07-the-incredible-journey-part-1
-title: The Incredible Journey , Part 1
+title: The Incredible Journey, Part 1
 published: '2014-04-07'
 column_slug: makingmagic
 column: Making Magic
@@ -60,6 +60,22 @@ sources:
   captured_at: '2022-05-23 03:15:10+00'
   capture_id: 890286
   wayback_url: https://web.archive.org/web/20220523031510id_/https://magic.wizards.com/en/articles/archive/making-magic/incredible-journey-part-1-2014-04-07
+- document_id: z1d9gkhz
+  url: https://magic.wizards.com/en/articles/archive/incredible-journey-part-1-2014-04-06
+  page_key: magic.wizards.com/en/articles/archive/incredible-journey-part-1-2014-04-06
+  lang: en
+  template: drupal
+  captured_at: '2022-01-25 03:02:28+00'
+  capture_id: 711556
+  wayback_url: https://web.archive.org/web/20220125030228id_/https://magic.wizards.com/en/articles/archive/incredible-journey-part-1-2014-04-06
+- document_id: qd4r86ss
+  url: https://magic.wizards.com/en/news/making-magic/incredible-journey-part-1-2014-04-07
+  page_key: magic.wizards.com/en/news/making-magic/incredible-journey-part-1-2014-04-07
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 03:38:33+00'
+  capture_id: 221132
+  wayback_url: https://web.archive.org/web/20240518033833id_/https://magic.wizards.com/en/news/making-magic/incredible-journey-part-1-2014-04-07
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: 4dsr3cmq
@@ -75,6 +91,7 @@ render_recovery:
   target: http://vine.co/v/MAUOUiBrBMT/card
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
+display_title: The Incredible <i>Journey</i>, Part 1
 ---
 Welcome to the first week of *Journey into Nyx* previews. All this week and next, we'll be previewing the third and final set of the *Theros* block. As I write the design column, it seems like perhaps I should tell the story of how *Journey into Nyx* got designed. It even ties directly into my preview card. Convenient how that all works out. There's a lot to talk about, so let's get started. 
 

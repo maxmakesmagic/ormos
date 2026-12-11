@@ -50,6 +50,14 @@ sources:
   captured_at: '2014-06-12 11:01:48+00'
   capture_id: 595750
   wayback_url: https://web.archive.org/web/20140612110148id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/251
+- document_id: 45ybsp47
+  url: https://magic.wizards.com/en/articles/archive/making-magic/updating-planeswalkerpointscom-magic-2014-2013-06-11
+  page_key: magic.wizards.com/en/articles/archive/making-magic/updating-planeswalkerpointscom-magic-2014-2013-06-11
+  lang: en
+  template: drupal
+  captured_at: '2022-10-07 20:03:21+00'
+  capture_id: 934501
+  wayback_url: https://web.archive.org/web/20221007200321id_/https://magic.wizards.com/en/articles/archive/making-magic/updating-planeswalkerpointscom-magic-2014-2013-06-11
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: msd2f9ct

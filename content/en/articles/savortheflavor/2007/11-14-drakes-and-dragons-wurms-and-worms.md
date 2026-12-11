@@ -66,6 +66,14 @@ sources:
   captured_at: '2008-05-08 19:57:20+00'
   capture_id: 1948343
   wayback_url: https://web.archive.org/web/20080508195720id_/http://www.wizards.com/default.asp?x=mtgcom/daily/db10
+- document_id: raa2wm85
+  url: https://magic.wizards.com/en/articles/archive/drakes-and-dragons-wurms-and-worms-2007-11-14
+  page_key: magic.wizards.com/en/articles/archive/drakes-and-dragons-wurms-and-worms-2007-11-14
+  lang: en
+  template: drupal
+  captured_at: '2022-01-23 04:20:24+00'
+  capture_id: 302570
+  wayback_url: https://web.archive.org/web/20220123042024id_/https://magic.wizards.com/en/articles/archive/drakes-and-dragons-wurms-and-worms-2007-11-14
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: ay85t7x0

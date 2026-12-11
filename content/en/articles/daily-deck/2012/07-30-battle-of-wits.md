@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-05-19 02:21:18+00'
   capture_id: 383755
   wayback_url: https://web.archive.org/web/20130519022118id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1026
+- document_id: edbb3gp2
+  url: http://magic.wizards.com/en/articles/archive/feature/battle-wits-2012-07-30
+  page_key: magic.wizards.com/en/articles/archive/feature/battle-wits-2012-07-30
+  lang: en
+  template: drupal
+  captured_at: '2017-08-16 20:07:20+00'
+  capture_id: 608368
+  wayback_url: https://web.archive.org/web/20170816200720id_/http://magic.wizards.com/en/articles/archive/feature/battle-wits-2012-07-30
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 74vytmtw
@@ -139,7 +147,7 @@ In Standard, the issue with Battle of Wits is that the card pool tends to be too
 
 Oh, and if you couldn't pick up on my excitement around a potentially tournament-viable Battle of Wits archetype in Standard, that kid from earlier was me!
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="nolan_blackwelders_battle_of_wits">
 <h2>Nolan Blackwelder's Battle of Wits</h2>
 <p class="archive-deck-subtitle">Standard – TCGplayer Open 5K, Orlando</p>
 <div class="archive-deck-lists">

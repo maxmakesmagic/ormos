@@ -49,6 +49,14 @@ sources:
   captured_at: '2012-11-15 11:51:00+00'
   capture_id: 384441
   wayback_url: https://web.archive.org/web/20121115115100id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/deck/1098
+- document_id: 8h4g9xy0
+  url: https://magic.wizards.com/en/articles/archive/feature/s%C3%A9ance-rite-2012-11-07
+  page_key: magic.wizards.com/en/articles/archive/feature/s%C3%A9ance-rite-2012-11-07
+  lang: en
+  template: drupal
+  captured_at: '2022-07-07 01:58:27+00'
+  capture_id: 665853
+  wayback_url: https://web.archive.org/web/20220707015827id_/https://magic.wizards.com/en/articles/archive/feature/s%C3%A9ance-rite-2012-11-07
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: bvjfm5kt
@@ -99,7 +107,7 @@ We have discussed various Reanimator lists here on Daily Decks many times. From 
 
 As Dylan Brown showed us in Grand Prix Auckland, that strategy can be a winning one as well. While this list can play like a traditional Unburial Rites deck, the cool new feature is in Séance. Séance only allows the creature to enter the battlefield for a turn, though, meaning you need to get as much value of out that creature usually without an attack. Cards like Thragtusk and Angel of Serenity give the deck big swings with just enters-the-battlefield and/or dies triggers. The real gem in here, though, comes in the form of Craterhoof Behemoth. Because it has haste, when Séance returns it to the battlefield, the Behemoth often enables the immediate win. And on top of all of that, if you want to get cute and start populating Séance tokens, Trostani is the legend for you! 
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="dylan_browns_sance_rites">
 <h2>Dylan Brown's Séance Rites</h2>
 <p class="archive-deck-subtitle">Standard – Top 8, Grand Prix Auckland</p>
 <div class="archive-deck-lists">

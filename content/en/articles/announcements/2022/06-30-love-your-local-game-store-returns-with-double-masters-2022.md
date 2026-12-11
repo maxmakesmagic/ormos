@@ -49,6 +49,22 @@ sources:
   captured_at: '2024-05-18 01:42:17+00'
   capture_id: 135848
   wayback_url: https://web.archive.org/web/20240518014217id_/https://magic.wizards.com/en/news/announcements/love-your-local-game-store-returns-with-double-masters-2022
+- document_id: dtqb3vne
+  url: https://magic.wizards.com/en/articles/archive/news/love-your-local-game-store-returns-double-masters-2022-06-30
+  page_key: magic.wizards.com/en/articles/archive/news/love-your-local-game-store-returns-double-masters-2022-06-30
+  lang: en
+  template: drupal
+  captured_at: '2022-08-08 20:29:05+00'
+  capture_id: 1100774
+  wayback_url: https://web.archive.org/web/20220808202905id_/https://magic.wizards.com/en/articles/archive/news/love-your-local-game-store-returns-double-masters-2022-06-30
+- document_id: dtqb3vne
+  url: https://magic.wizards.com//en/articles/archive/news/love-your-local-game-store-returns-double-masters-2022-06-30
+  page_key: magic.wizards.com//en/articles/archive/news/love-your-local-game-store-returns-double-masters-2022-06-30
+  lang: en
+  template: drupal
+  captured_at: '2022-07-15 10:23:16+00'
+  capture_id: 1100773
+  wayback_url: https://web.archive.org/web/20220715102316id_/https://magic.wizards.com//en/articles/archive/news/love-your-local-game-store-returns-double-masters-2022-06-30
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: hpzfr8g4

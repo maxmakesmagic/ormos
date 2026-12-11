@@ -59,6 +59,14 @@ sources:
   captured_at: '2004-08-15 19:17:39+00'
   capture_id: 2010389
   wayback_url: https://web.archive.org/web/20040815191739id_/http://www.wizards.com/default.asp?x=mtgcom/feature/167,,fr
+- document_id: 9a5ptrfr
+  url: https://magic.wizards.com/en/articles/archive/feature/you-make-card-2-step-9-2003-08-13
+  page_key: magic.wizards.com/en/articles/archive/feature/you-make-card-2-step-9-2003-08-13
+  lang: en
+  template: drupal
+  captured_at: '2021-10-23 19:05:50+00'
+  capture_id: 696012
+  wayback_url: https://web.archive.org/web/20211023190550id_/https://magic.wizards.com/en/articles/archive/feature/you-make-card-2-step-9-2003-08-13
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: g3mstazf

@@ -50,6 +50,22 @@ sources:
   captured_at: '2014-02-18 19:33:38+00'
   capture_id: 343751
   wayback_url: https://web.archive.org/web/20140218193338id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1377
+- document_id: fwcvw85h
+  url: https://magic.wizards.com/en/articles/archive/daily-deck/magic-2014-deck-pack-2-2013-12-02
+  page_key: magic.wizards.com/en/articles/archive/daily-deck/magic-2014-deck-pack-2-2013-12-02
+  lang: en
+  template: drupal
+  captured_at: '2021-10-20 14:38:55+00'
+  capture_id: 277939
+  wayback_url: https://web.archive.org/web/20211020143855id_/https://magic.wizards.com/en/articles/archive/daily-deck/magic-2014-deck-pack-2-2013-12-02
+- document_id: bjxawxef
+  url: http://magic.wizards.com/en/articles/archive/feature/magic-2014-deck-pack-2-2013-12-03
+  page_key: magic.wizards.com/en/articles/archive/feature/magic-2014-deck-pack-2-2013-12-03
+  lang: en
+  template: drupal
+  captured_at: '2017-08-29 03:05:45+00'
+  capture_id: 641434
+  wayback_url: https://web.archive.org/web/20170829030545id_/http://magic.wizards.com/en/articles/archive/feature/magic-2014-deck-pack-2-2013-12-03
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 7393c36b
@@ -165,7 +181,7 @@ So at some time on the above days the updates will begin to roll out, the exact 
 Here are the two deck lists for this Deck Pack. After each deck you'll see your list of thirty unlockable cards, and then the ten promotional unlocks that require codes that have been distributed to the community and online. I'm sure you all can find some codes to unlock the goodies.
 
 <section class="archive-deck" data-deck>
-<h2>Enchanter's Arsenal</h2>
+<a id="enchanters_arsenal"></a><h2>Enchanter's Arsenal</h2>
 <p class="archive-deck-subtitle">Magic 2014 Deck Pack 2</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -227,7 +243,7 @@ Here are the two deck lists for this Deck Pack. After each deck you'll see your 
   
 
 <section class="archive-deck" data-deck>
-<h2>Up To Mischief</h2>
+<a id="up_to_mischief"></a><h2>Up To Mischief</h2>
 <p class="archive-deck-subtitle">Magic 2014 Deck Pack 2</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

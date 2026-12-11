@@ -50,6 +50,14 @@ sources:
   captured_at: '2004-11-30 12:27:58+00'
   capture_id: 1932678
   wayback_url: https://web.archive.org/web/20041130122758id_/http://www.wizards.com/default.asp?x=mtgcom/daily/ash7,,pt,0
+- document_id: stnn31x8
+  url: https://magic.wizards.com/en/articles/archive/feature/revisiting-type-2-2004-03-25
+  page_key: magic.wizards.com/en/articles/archive/feature/revisiting-type-2-2004-03-25
+  lang: en
+  template: drupal
+  captured_at: '2022-08-16 11:12:14+00'
+  capture_id: 664010
+  wayback_url: https://web.archive.org/web/20220816111214id_/https://magic.wizards.com/en/articles/archive/feature/revisiting-type-2-2004-03-25
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: j2p22bnr
@@ -1132,7 +1140,7 @@ While top 64 players were battling it out for the Grand Prix champion title, oth
 A total of 76 players competed in the swiss-style event. When the dust cleared, Abe Masashi was the winner, piloting his Goblin deck to a first place finish:
 
 <section class="archive-deck" data-deck>
-<h2>Abe Masashi</h2>
+<a id="abe_masashi"></a><h2>Abe Masashi</h2>
 <p class="archive-deck-subtitle">Michinoku Open Touney 1st</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1185,7 +1193,7 @@ A total of 76 players competed in the swiss-style event. When the dust cleared, 
 A very standard Goblin build except for a pair of Chrome Mox that Masashi used to speed up his deck, the real surprise is the complete lack of today's much-lauded Skullclamps – a card that seems like a perfect fit for this archetype. In the finals, Masashi defeated Takamatsu Hiroomi, who brought a mono-white control deck to the table:
 
 <section class="archive-deck" data-deck>
-<h2>Takamatsu Hiroomi</h2>
+<a id="takamatsu_hiroomi"></a><h2>Takamatsu Hiroomi</h2>
 <p class="archive-deck-subtitle">Michinoku Open Touney 2nd</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1241,7 +1249,7 @@ A very standard Goblin build except for a pair of Chrome Mox that Masashi used t
 Pulse of the Fields and Renewed Faith are the cards that seem to allow this deck to pursue its slow, deliberate strategy against an aggressive field. With four Eternal Dragons, this deck is willing to play fewer Plains to make room for lands like Cloudpost and Temple of the False God, as it needs to generate massive amounts of mana to win via Decree of Justice. It is a reasonably simple build that can do very well against creature strategies but will fall short against other control decks, since so many of its cards are dedicated to defeating the more aggressive opponents. Note the four main-deck Damping Matrix - Hiroomi was prepared for a heavily Affinity-weighted metagame. 
 
 <section class="archive-deck" data-deck>
-<h2>Michinoku Open Touney 3rd</h2>
+<a id="michinoku_open_touney_rd"></a><h2>Michinoku Open Touney 3rd</h2>
 <p class="archive-deck-subtitle">Harada Satoshi</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1300,7 +1308,7 @@ Pulse of the Fields and Renewed Faith are the cards that seem to allow this deck
 Speaking of Affinity, that is the archetype third place finisher Satoshi Harada utilized in this tournament. His entire deck consists of Block cards except City of Brass in the main and Mana Leak in the sideboard. With Genesis Chamber and Skullclamp already in the deck, it is highly surprising that Harada elected to avoid the Auriok Steelshaper / Brain Freeze combo. Adding five cards to his deck would have made it far stronger, and he could easily sacrifice Shrapnel Blasts and one of the Enforcers to squeeze these in. Without this combo, I am not convinced Genesis Chamber belongs in the main deck.
 
 <section class="archive-deck" data-deck>
-<h2>Hiraki Kazuhiro</h2>
+<a id="hiraki_kazuhiro"></a><h2>Hiraki Kazuhiro</h2>
 <p class="archive-deck-subtitle">Michinoku Open Touney 4th</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1361,7 +1369,7 @@ Speaking of Affinity, that is the archetype third place finisher Satoshi Harada 
 Hiraki's deck is exactly the kind of strategy that would give major problems to the finalist. He pursues a similar strategy, choosing to sacrifice some of the consistency in favor of being able to defeat non-creature based decks more consistently. Blue-White Control emerged as probably the most powerful archetype in Standard prior to Darksteel, and Hiraki shows that it remains highly viable now. Damping Matrix makes an appearance in his main deck as well.
 
 <section class="archive-deck" data-deck>
-<h2>Se Atsuo</h2>
+<a id="se_atsuo"></a><h2>Se Atsuo</h2>
 <p class="archive-deck-subtitle">Michinoku Open Touney 5th</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1417,7 +1425,7 @@ Hiraki's deck is exactly the kind of strategy that would give major problems to 
 Japanese players love their Goblin Bidding decks and this one is a solid example of the archetype. Se does not neglect to take advantage of Skullclamp. Also note the main-deck Shatters – once again, it seems many of the successful players in this tournament took extra steps to deal with Affinity decks along the way. Oversold Cemetery in the sideboard is an interesting touch – an extra problem card for the control decks.
 
 <section class="archive-deck" data-deck>
-<h2>Mochizuki Takahito</h2>
+<a id="mochizuki_takahito"></a><h2>Mochizuki Takahito</h2>
 <p class="archive-deck-subtitle">Michinoku Open Touney 6th</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1485,7 +1493,7 @@ We've seen this archetype perform well at the Last Chance qualifier at Pro Tour:
 For those of you not familiar with this archetype, its goal is to quickly generate mana (often using Sylvan Scrying and/or Reap and Sow to find the missing Urza land) to cast Tooth and Nail with entwine, putting some ridiculously large creatures like Akroma and Darksteel Colossus into play quickly. 
 
 <section class="archive-deck" data-deck>
-<h2>Kataoka Asami</h2>
+<a id="kataoka_asami"></a><h2>Kataoka Asami</h2>
 <p class="archive-deck-subtitle">Michinoku Open Touney 7th</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1541,7 +1549,7 @@ For those of you not familiar with this archetype, its goal is to quickly genera
 
 
 <section class="archive-deck" data-deck>
-<h2>Michinoku Open Touney 8th</h2>
+<a id="michinoku_open_touney_th"></a><h2>Michinoku Open Touney 8th</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (61)</h3>

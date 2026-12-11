@@ -49,6 +49,14 @@ sources:
   captured_at: '2014-02-17 20:23:00+00'
   capture_id: 386871
   wayback_url: https://web.archive.org/web/20140217202300id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1383
+- document_id: pcgqqjfd
+  url: http://magic.wizards.com/en/articles/archive/feature/7-land-belcher-2013-12-11
+  page_key: magic.wizards.com/en/articles/archive/feature/7-land-belcher-2013-12-11
+  lang: en
+  template: drupal
+  captured_at: '2017-08-30 10:38:22+00'
+  capture_id: 601088
+  wayback_url: https://web.archive.org/web/20170830103822id_/http://magic.wizards.com/en/articles/archive/feature/7-land-belcher-2013-12-11
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 1heyg6wm
@@ -103,7 +111,7 @@ In order to find Goblin Charbelcher, which is this deck's only realistic win con
 
 This is one of the most unique Modern decks I've seen, and I wish anyone playing it good luck in releasing a giant belch as quickly as possible.
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="yqms_-land_belcher">
 <h2>YQM's 7-Land Belcher</h2>
 <p class="archive-deck-subtitle">Modern – Magic Online Modern Event</p>
 <div class="archive-deck-lists">

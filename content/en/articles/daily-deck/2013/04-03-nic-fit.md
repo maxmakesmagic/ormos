@@ -49,6 +49,22 @@ sources:
   captured_at: '2013-06-09 06:22:31+00'
   capture_id: 201177
   wayback_url: https://web.archive.org/web/20130609062231id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1203&print=true
+- document_id: 17tez5bf
+  url: https://magic.wizards.com/en/news/feature/nic-fit-2013-04-03
+  page_key: magic.wizards.com/en/news/feature/nic-fit-2013-04-03
+  lang: en
+  template: contentful
+  captured_at: '2024-05-21 17:29:33+00'
+  capture_id: 373271
+  wayback_url: https://web.archive.org/web/20240521172933id_/https://magic.wizards.com/en/news/feature/nic-fit-2013-04-03
+- document_id: jc990xe9
+  url: https://magic.wizards.com/en/articles/archive/feature/nic-fit-2013-04-03
+  page_key: magic.wizards.com/en/articles/archive/feature/nic-fit-2013-04-03
+  lang: en
+  template: drupal
+  captured_at: '2022-05-27 04:41:47+00'
+  capture_id: 650815
+  wayback_url: https://web.archive.org/web/20220527044147id_/https://magic.wizards.com/en/articles/archive/feature/nic-fit-2013-04-03
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 68p57csr
@@ -116,7 +132,7 @@ I think it's awesome that this deck has a Broodmate Dragon and a couple Huntmast
 The point is that this is a fun deck that has good disruptive elements and ramp, which let you play much sweeter big spells than other Legacy decks.
 
 <section class="archive-deck" data-deck>
-<h2>Tim Wilson's Nic Fit</h2>
+<a id="tim_wilsons_nic_fit"></a><h2>Tim Wilson's Nic Fit</h2>
 <p class="archive-deck-subtitle">Legacy – Top 8, StarCityGames.com Open: Kansas City</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

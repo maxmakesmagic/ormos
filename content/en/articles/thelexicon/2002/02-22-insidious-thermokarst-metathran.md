@@ -50,6 +50,14 @@ sources:
   captured_at: '2004-02-16 14:06:06+00'
   capture_id: 2026958
   wayback_url: https://web.archive.org/web/20040216140606id_/http://www.wizards.com/default.asp?x=mtgcom/lexicon/8,0
+- document_id: wm77pvja
+  url: https://magic.wizards.com/en/articles/archive/feature/%C2%B7sid%C2%B7i%C2%B7ous-ther%C2%B7mo%C2%B7karst-me%C2%B7ta%C2%B7thran-2002-02-22
+  page_key: magic.wizards.com/en/articles/archive/feature/%C2%B7sid%C2%B7i%C2%B7ous-ther%C2%B7mo%C2%B7karst-me%C2%B7ta%C2%B7thran-2002-02-22
+  lang: en
+  template: drupal
+  captured_at: '2021-10-23 18:10:20+00'
+  capture_id: 600166
+  wayback_url: https://web.archive.org/web/20211023181020id_/https://magic.wizards.com/en/articles/archive/feature/%C2%B7sid%C2%B7i%C2%B7ous-ther%C2%B7mo%C2%B7karst-me%C2%B7ta%C2%B7thran-2002-02-22
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: ret6f4hx

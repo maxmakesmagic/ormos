@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-05-20 02:33:24+00'
   capture_id: 384515
   wayback_url: https://web.archive.org/web/20130520023324id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1104
+- document_id: k3t1d3av
+  url: https://magic.wizards.com/en/articles/archive/feature/izzet-genius-2012-11-15
+  page_key: magic.wizards.com/en/articles/archive/feature/izzet-genius-2012-11-15
+  lang: en
+  template: drupal
+  captured_at: '2022-07-01 02:19:02+00'
+  capture_id: 636762
+  wayback_url: https://web.archive.org/web/20220701021902id_/https://magic.wizards.com/en/articles/archive/feature/izzet-genius-2012-11-15
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: wx735gah
@@ -162,7 +170,7 @@ If there is one thing Niv-Mizzet is good at, its drawing cards, and Jules is qui
 
 With all these cards in your hand, though, yet no mana to cast them, what is a Planeswalker to do? Jules thought of that, too, as he included cards like Reliquary Tower to keep you from discarding all of those spells, but, better yet, he also included a lot of mana cheats. For example, think about drawing all of those cards with a Dream Halls in play! Now you are casting a big portion of your deck! Or, if you want to dream really big, you can always turn to the biggest free enabler in the game: Omniscience! 
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="jules_robinss_pure_dracogenius">
 <h2>Jules Robins's Pure Dracogenius</h2>
 <p class="archive-deck-subtitle">Commander – Niv-Mizzet, Dracogenius</p>
 <div class="archive-deck-lists">

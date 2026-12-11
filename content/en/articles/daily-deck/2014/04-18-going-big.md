@@ -59,6 +59,14 @@ sources:
   captured_at: '2014-04-23 05:32:14+00'
   capture_id: 387165
   wayback_url: https://web.archive.org/web/20140423053214id_/http://www.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/deck/1475
+- document_id: zny17ekw
+  url: https://magic.wizards.com/en/articles/archive/feature/going-big-2014-04-18
+  page_key: magic.wizards.com/en/articles/archive/feature/going-big-2014-04-18
+  lang: en
+  template: drupal
+  captured_at: '2022-08-10 08:39:20+00'
+  capture_id: 628777
+  wayback_url: https://web.archive.org/web/20220810083920id_/https://magic.wizards.com/en/articles/archive/feature/going-big-2014-04-18
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: mtha9w19

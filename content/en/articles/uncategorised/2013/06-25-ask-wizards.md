@@ -56,6 +56,14 @@ sources:
   captured_at: '2014-02-18 01:32:24+00'
   capture_id: 321347
   wayback_url: https://web.archive.org/web/20140218013224id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/activity/1262
+- document_id: pzmdnv1g
+  url: https://magic.wizards.com/en/articles/archive/feature/ask-wizards-2013-06-25
+  page_key: magic.wizards.com/en/articles/archive/feature/ask-wizards-2013-06-25
+  lang: en
+  template: drupal
+  captured_at: '2022-01-22 16:56:46+00'
+  capture_id: 607488
+  wayback_url: https://web.archive.org/web/20220122165646id_/https://magic.wizards.com/en/articles/archive/feature/ask-wizards-2013-06-25
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: x6weea5c

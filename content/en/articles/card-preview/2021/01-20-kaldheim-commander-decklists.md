@@ -49,6 +49,22 @@ sources:
   captured_at: '2024-05-18 02:13:46+00'
   capture_id: 163561
   wayback_url: https://web.archive.org/web/20240518021346id_/https://magic.wizards.com/en/news/card-preview/kaldheim-commander-decklists-2021-01-20
+- document_id: sfwv4q1p
+  url: https://magic.wizards.com/en/articles/archive/card-preview/kaldheim-commander-decklists-2021-01-20
+  page_key: magic.wizards.com/en/articles/archive/card-preview/kaldheim-commander-decklists-2021-01-20
+  lang: en
+  template: drupal
+  captured_at: '2021-05-01 17:59:18+00'
+  capture_id: 258365
+  wayback_url: https://web.archive.org/web/20210501175918id_/https://magic.wizards.com/en/articles/archive/card-preview/kaldheim-commander-decklists-2021-01-20
+- document_id: sfwv4q1p
+  url: https://magic.wizards.com//en/articles/archive/card-preview/kaldheim-commander-decklists-2021-01-20
+  page_key: magic.wizards.com//en/articles/archive/card-preview/kaldheim-commander-decklists-2021-01-20
+  lang: en
+  template: drupal
+  captured_at: '2021-01-20 18:36:08+00'
+  capture_id: 258356
+  wayback_url: https://web.archive.org/web/20210120183608id_/https://magic.wizards.com//en/articles/archive/card-preview/kaldheim-commander-decklists-2021-01-20
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: h7s2rtar

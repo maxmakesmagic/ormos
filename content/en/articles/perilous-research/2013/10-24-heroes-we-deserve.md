@@ -49,6 +49,14 @@ sources:
   captured_at: '2014-04-08 15:08:26+00'
   capture_id: 671200
   wayback_url: https://web.archive.org/web/20140408150826id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/pr/270
+- document_id: 82j4eq0m
+  url: https://magic.wizards.com/en/articles/archive/top-decks/heroes-we-deserve-2013-10-24
+  page_key: magic.wizards.com/en/articles/archive/top-decks/heroes-we-deserve-2013-10-24
+  lang: en
+  template: drupal
+  captured_at: '2021-10-19 15:06:58+00'
+  capture_id: 1207402
+  wayback_url: https://web.archive.org/web/20211019150658id_/https://magic.wizards.com/en/articles/archive/top-decks/heroes-we-deserve-2013-10-24
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: xnahjjt7
@@ -184,7 +192,7 @@ Today, we'll be taking a look at the Standard format in the wake of Grand Prix L
 Let's look at some decklists!
 
 <section class="archive-deck" data-deck>
-<h2>Brian Braun-Duin Mono-black Devotion</h2>
+<a id="brian_braun-duin_mono-black_devotion"></a><h2>Brian Braun-Duin Mono-black Devotion</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -259,7 +267,7 @@ Nightveil Specter gives us three blue devotion even though we're spending black 
   
 
 <section class="archive-deck" data-deck>
-<h2>mar1zzle's Mono-Blue Devotion</h2>
+<a id="marzzles_mono-blue_devotion"></a><h2>mar1zzle's Mono-Blue Devotion</h2>
 <p class="archive-deck-subtitle">Standard – 4–0, Magic Online Daily #6118347</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -332,7 +340,7 @@ The Blue Devotion decks are getting beat up as of late on **Magic Online**, but 
   
 
 <section class="archive-deck" data-deck>
-<h2>Nercon's Azorius Devotion</h2>
+<a id="nercons_azorius_devotion"></a><h2>Nercon's Azorius Devotion</h2>
 <p class="archive-deck-subtitle">Standard – 4–0, Magic Online Daily #6118347</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -406,7 +414,7 @@ This deck is a less-aggressive style of Blue Devotion. The deck's Supreme Verdic
   
 
 <section class="archive-deck" data-deck>
-<h2>Diefi00's Black Aggro</h2>
+<a id="diefis_black_aggro"></a><h2>Diefi00's Black Aggro</h2>
 <p class="archive-deck-subtitle">Standard – 4–0, Magic Online Daily #6118347</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -471,7 +479,7 @@ It's strange seeing a Suicide Black deck at 4–0 in a Standard Daily event, but
   
 
 <section class="archive-deck" data-deck>
-<h2>aubartender's Gruul Devotion</h2>
+<a id="aubartenders_gruul_devotion"></a><h2>aubartender's Gruul Devotion</h2>
 <p class="archive-deck-subtitle">Standard – 4–0, Magic Online Daily #6118347</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -541,7 +549,7 @@ I'm a HUGE fan of the Gruul Devotion strategy. The deck goes bigger faster than 
   
 
 <section class="archive-deck" data-deck>
-<h2>Racador's Red Devotion</h2>
+<a id="racadors_red_devotion"></a><h2>Racador's Red Devotion</h2>
 <p class="archive-deck-subtitle">Standard – 4–0, Magic Online Daily #6118347</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -614,7 +622,7 @@ Despite a poor performance at Pro Tour *Theros*, Red Devotion decks like the one
   
 
 <section class="archive-deck" data-deck>
-<h2>Jedi_Knight's Roros (As opposed to Woros) Aggro</h2>
+<a id="jedi_knights_roros_as_opposed_to_woros_aggro"></a><h2>Jedi_Knight's Roros (As opposed to Woros) Aggro</h2>
 <p class="archive-deck-subtitle">Standard – 4–0, Magic Online Daily #6118347</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

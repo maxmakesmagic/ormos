@@ -50,6 +50,14 @@ sources:
   captured_at: '2014-06-15 23:01:44+00'
   capture_id: 378214
   wayback_url: https://web.archive.org/web/20140615230144id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/946
+- document_id: qycrftyh
+  url: https://magic.wizards.com/en/articles/archive/arcana/announcing-return-ravnica-2012-04-09
+  page_key: magic.wizards.com/en/articles/archive/arcana/announcing-return-ravnica-2012-04-09
+  lang: en
+  template: drupal
+  captured_at: '2022-08-17 14:26:04+00'
+  capture_id: 150470
+  wayback_url: https://web.archive.org/web/20220817142604id_/https://magic.wizards.com/en/articles/archive/arcana/announcing-return-ravnica-2012-04-09
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 1zs0znsm

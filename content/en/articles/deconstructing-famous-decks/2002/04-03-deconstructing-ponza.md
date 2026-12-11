@@ -49,6 +49,14 @@ sources:
   captured_at: '2005-01-22 16:13:02+00'
   capture_id: 2015502
   wayback_url: https://web.archive.org/web/20050122161302id_/http://wizards.com/default.asp?x=mtgcom/feature/31,0
+- document_id: 56s83as4
+  url: http://magic.wizards.com/en/articles/archive/deconstructing-ponza-2002-04-03
+  page_key: magic.wizards.com/en/articles/archive/deconstructing-ponza-2002-04-03
+  lang: en
+  template: drupal
+  captured_at: '2017-08-16 17:58:07+00'
+  capture_id: 300655
+  wayback_url: https://web.archive.org/web/20170816175807id_/http://magic.wizards.com/en/articles/archive/deconstructing-ponza-2002-04-03
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: t4fc50jj
@@ -550,7 +558,7 @@ Even the land chips in when it can. Strip Mine, Wasteland, and Rishadan Port hav
 As you can see, there is a dizzying array of options to choose from. Perhaps if we stopped to analyze a specific deck we could determine what made it tick and maybe try to recreate it using today's Standard card pool.
 
 <section class="archive-deck" data-deck>
-<h2>Ponza</h2>
+<a id="ponza"></a><h2>Ponza</h2>
 <p class="archive-deck-subtitle">Chris Benafel - 2nd place - US Nationals 2000</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -653,7 +661,7 @@ The non-basic lands are a large part of this deck's success and none of them are
 Lets see if we can't build a Wildfire deck using today's cards.
 
 <section class="archive-deck" data-deck>
-<h2>The Magni-Fire</h2>
+<a id="the_magni-fire"></a><h2>The Magni-Fire</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>

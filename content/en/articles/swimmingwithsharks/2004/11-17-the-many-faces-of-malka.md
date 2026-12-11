@@ -58,6 +58,14 @@ sources:
   captured_at: '2005-04-04 05:41:11+00'
   capture_id: 1960267
   wayback_url: https://web.archive.org/web/20050404054111id_/http://www.wizards.com/default.asp?x=mtgcom/daily/mf16
+- document_id: wcksav8z
+  url: https://magic.wizards.com/en/articles/archive/feature/many-faces-malka-2004-11-17
+  page_key: magic.wizards.com/en/articles/archive/feature/many-faces-malka-2004-11-17
+  lang: en
+  template: drupal
+  captured_at: '2021-12-08 23:26:01+00'
+  capture_id: 644411
+  wayback_url: https://web.archive.org/web/20211208232601id_/https://magic.wizards.com/en/articles/archive/feature/many-faces-malka-2004-11-17
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: q47rsryt
@@ -580,7 +588,7 @@ Now for players interested in statistical performance, this should tell you that
 Now unlike previous years, the PT Columbus crowd showed us several legitimately different looks at Sol Malka's baby. The most basic is probably exemplified by the version played by Joe "Mouth" Kambourakis: 
 
 <section class="archive-deck" data-deck>
-<h2>Joseph Kambourakis - The Rock</h2>
+<a id="joseph_kambourakis_-_the_rock"></a><h2>Joseph Kambourakis - The Rock</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -647,7 +655,7 @@ Mouth's deck shows off a combination of new innovations without ever deviating f
 Contrast this very basic deck to the one played by Jeroen Remie:
 
 <section class="archive-deck" data-deck>
-<h2>Jeroen Remie</h2>
+<a id="jeroen_remie"></a><h2>Jeroen Remie</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -725,7 +733,7 @@ Jeroen can wipe away blockers with Diabolic Edict, and has a good long game with
 For a complete departure from classic The Rock design, check out the version played by the current best player on the planet:
 
 <section class="archive-deck" data-deck>
-<h2>Gabriel Nassif – The Rock</h2>
+<a id="gabriel_nassif__the_rock"></a><h2>Gabriel Nassif – The Rock</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -802,7 +810,7 @@ One mistake too many of The Rock's adherents made in Columbus was to underrate A
 That said, we saved the best for last. Torben Twiefel made Top 16 with Red Rock. 
 
 <section class="archive-deck" data-deck>
-<h2>Torben Twiefel</h2>
+<a id="torben_twiefel"></a><h2>Torben Twiefel</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -879,7 +887,7 @@ I am guessing that any Malka players out there who want to go the way of Mr. Twi
 For yet another completely different look at Red Rock, here is a deck that Kai Budde used to finish in the money at GP Reims two years ago. Kai's deck is obviously several sets removed, but what I think is interesting is his choice to splash red for Terminate main and nothing else; while Flametongue Kavu is good at fighting creatures, Terminate is a lot better at killing enemy Spiritmongers.
 
 <section class="archive-deck" data-deck>
-<h2>Kai Budde</h2>
+<a id="kai_budde"></a><h2>Kai Budde</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>

@@ -50,6 +50,14 @@ sources:
   captured_at: '2011-02-07 10:02:02+00'
   capture_id: 363261
   wayback_url: https://web.archive.org/web/20110207100202id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/572
+- document_id: 3ne65wx3
+  url: https://magic.wizards.com/en/articles/archive/who-said-part-two-2010-11-02
+  page_key: magic.wizards.com/en/articles/archive/who-said-part-two-2010-11-02
+  lang: en
+  template: drupal
+  captured_at: '2022-07-04 14:33:47+00'
+  capture_id: 1242562
+  wayback_url: https://web.archive.org/web/20220704143347id_/https://magic.wizards.com/en/articles/archive/who-said-part-two-2010-11-02
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: r46t2qmp

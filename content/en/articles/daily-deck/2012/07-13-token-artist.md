@@ -49,6 +49,14 @@ sources:
   captured_at: '2012-12-23 05:34:24+00'
   capture_id: 383660
   wayback_url: https://web.archive.org/web/20121223053424id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1015
+- document_id: 8pfd4n1p
+  url: https://magic.wizards.com/en/articles/archive/feature/token-artist-2012-07-13
+  page_key: magic.wizards.com/en/articles/archive/feature/token-artist-2012-07-13
+  lang: en
+  template: drupal
+  captured_at: '2022-08-08 10:54:11+00'
+  capture_id: 686950
+  wayback_url: https://web.archive.org/web/20220808105411id_/https://magic.wizards.com/en/articles/archive/feature/token-artist-2012-07-13
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: wqrtatfw
@@ -98,7 +106,7 @@ Instead of relying on the recurring token production of Sorin, Eldriam has turne
 
 Blood Artist is really where this list shines compared to others, though. Token decks are known for being a sort of all-in strategy that, at its core, revolves around creatures. As a result, these decks tend to be weak to mass removal. Blood Artist threatens revenge on these sweepers, though, as he punishes the opponent for each "creature" that he or she manages to deal with. That life loss adds up quickly, especially on top of the normal combat damage you have already dealt! Vampires and Humans working together... who knew?
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="eidriams_white-black_tokens">
 <h2>Eidriam's White-Black Tokens</h2>
 <p class="archive-deck-subtitle">Standard – 4–0, Magic Online Standard Daily, Week of 6/25</p>
 <div class="archive-deck-lists">

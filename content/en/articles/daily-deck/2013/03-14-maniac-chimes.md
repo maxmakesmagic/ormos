@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-05-20 06:10:46+00'
   capture_id: 385223
   wayback_url: https://web.archive.org/web/20130520061046id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1189
+- document_id: cczn72s8
+  url: https://magic.wizards.com/en/articles/archive/feature/maniac-chimes-2013-03-14
+  page_key: magic.wizards.com/en/articles/archive/feature/maniac-chimes-2013-03-14
+  lang: en
+  template: drupal
+  captured_at: '2022-05-18 09:51:40+00'
+  capture_id: 644409
+  wayback_url: https://web.archive.org/web/20220518095140id_/https://magic.wizards.com/en/articles/archive/feature/maniac-chimes-2013-03-14
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 758a5jt3
@@ -110,7 +118,7 @@ Since you need a sizeable hand to actually win with Sphinx of the Chimes, I woul
 The sideboard is also mine, since it was submitted without one.
 
 <section class="archive-deck" data-deck>
-<h2>Francisco Jose Ronquillo Marroquin's Sphinx of the Chimes Combo</h2>
+<a id="francisco_jose_ronquillo_marroquins_sphinx_of_the_chimes_combo"></a><h2>Francisco Jose Ronquillo Marroquin's Sphinx of the Chimes Combo</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

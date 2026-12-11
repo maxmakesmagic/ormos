@@ -50,6 +50,14 @@ sources:
   captured_at: '2007-03-06 02:49:54+00'
   capture_id: 1945701
   wayback_url: https://web.archive.org/web/20070306024954id_/http://www.wizards.com/default.asp?x=mtgcom/daily/bs32
+- document_id: 6f8svc9j
+  url: https://magic.wizards.com/en/articles/archive/feature/50-reasons-play-ravnica-release-events-2005-10-27
+  page_key: magic.wizards.com/en/articles/archive/feature/50-reasons-play-ravnica-release-events-2005-10-27
+  lang: en
+  template: drupal
+  captured_at: '2022-01-23 05:29:40+00'
+  capture_id: 601074
+  wayback_url: https://web.archive.org/web/20220123052940id_/https://magic.wizards.com/en/articles/archive/feature/50-reasons-play-ravnica-release-events-2005-10-27
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: se13h6dd
@@ -964,7 +972,7 @@ Ah, here we go! Ahem.
 24.  I double dare you.
 25.  During the tournament, Wizards of the Coast staff (marked with the Wizards logo beside their online name) may ask you for your name and/or contact information, and affiliation status to the Cult of Mark Gottlieb. Do not panic, but you're kind of a big deal.
 
-<table><tbody><tr><td><img src="https://i.ormos.uk/dc/12/dc12b9c1e939289f6bee35666f67243cf213e7e463c41a5b1bfaaf30fa343ae2.jpg"></td><td><img src="https://i.ormos.uk/38/ff/38ffb626620d9bd97eb2e5a38f393ef8df8f46f3dea283a2c2e2f94cc092773f.jpg"></td><td><img src="https://i.ormos.uk/32/5e/325e174c0225ae0d3af86e47ee0fb571531bf284ace88b2b896e9599fd027c27.jpg"></td></tr>&#10;<tr><td><img src="https://i.ormos.uk/0a/72/0a72a998d97c36b5cf4d1301f2d7ccefceef07606590bfea8079f36a75eb5f74.jpg"></td><td>&#10;<table>&#10;<tbody><tr>&#10;<td colspan="3"><a href="https://web.archive.org/web/20051027000000/http://www.wizards.com/magic/samplehand.asp?x=mtgcom/daily/bs32&amp;decknum=1"><img alt="View a sample hand of this deck" src="https://i.ormos.uk/89/ee/89eebd5ce5d06d74c9ba059ac0595ba3e248212a27cb4e6d0fedc5dfc936cb40.gif"></a><a href="https://web.archive.org/web/20051027000000/http://www.wizards.com/magic/decks/bs32_WarpWorldCombo.txt"><img alt="Right-click and select 'Save Target As' to download this deck as a Magic Online .txt file" src="https://i.ormos.uk/96/6c/966c29a05cf5f01106411dba2fe3bb7e4a053759c1fb80fb51c866471bc65002.gif"></a><p><b>Warp World Combo by thisguy</b><br></p><br>60 cards&#10;</td>&#10;</tr>&#10;<tr>&#10;<td colspan="3"></td>&#10;</tr>&#10;<tr>&#10;<td>5 &#10;	<a>Forest</a><br>4 &#10;	<a>Karplusan Forest</a><br>4 &#10;	<a>Forbidden Orchard</a><br>4 &#10;	<a>Tendo Ice Bridge</a><br>5 &#10;	<a>Mountain</a><br><hr>22 land<br><br>3 &#10;	<a>Birds of Paradise</a><br>4 &#10;	<a>Anarchist</a><br>2 &#10;	<a>Hunted Dragon</a><br>4 &#10;	<a>Sakura-Tribe Elder</a><br>4 &#10;	<a>Wood Elves</a><br>1 &#10;	<a>Kiki-Jiki, Mirror Breaker</a><br><hr>18 creatures<br><br>4 &#10;	<a>Warp World</a><br>3 &#10;	<a>Sensei's Divining Top</a><br>2 &#10;	<a>Galvanic Arc</a><br>4 &#10;	<a>Fists of Ironwood</a><br>4 &#10;	<a>Overgrowth</a><br>3 &#10;	<a>Heartbeat of Spring</a><br><hr>20 other spells</td>&#10;</tr>&#10;</tbody></table>&#10;</td><td><img src="https://i.ormos.uk/67/d9/67d900e12213f689bdf605cf2c381fa91a32dd523050b5c0578e97908ada0ef8.jpg"></td></tr>&#10;<tr><td><img src="https://i.ormos.uk/c6/f8/c6f8d56b8b03dc3f42dd27f8009b8f96f45c517be16c894ba2ba4ed7f5fa26bb.jpg"></td><td><img src="https://i.ormos.uk/cf/28/cf28ee9cfec87fd7f73e406189f200b43515c2fe9faf07bc50acdde49dbd2bbe.jpg"></td><td><img src="https://i.ormos.uk/74/06/740650ba45b3ea48732dd5a4f68e29e4cdf7d6deead7ed98425e1ccdd08bc023.jpg"></td></tr>&#10;</tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/dc/12/dc12b9c1e939289f6bee35666f67243cf213e7e463c41a5b1bfaaf30fa343ae2.jpg"></td><td><img src="https://i.ormos.uk/38/ff/38ffb626620d9bd97eb2e5a38f393ef8df8f46f3dea283a2c2e2f94cc092773f.jpg"></td><td><img src="https://i.ormos.uk/32/5e/325e174c0225ae0d3af86e47ee0fb571531bf284ace88b2b896e9599fd027c27.jpg"></td></tr>&#10;<tr><td><img src="https://i.ormos.uk/0a/72/0a72a998d97c36b5cf4d1301f2d7ccefceef07606590bfea8079f36a75eb5f74.jpg"></td><td>&#10;<table>&#10;<tbody><tr>&#10;<td colspan="3"><a id="warp_world_combo_by_thisguy"></a><a href="https://web.archive.org/web/20051027000000/http://www.wizards.com/magic/samplehand.asp?x=mtgcom/daily/bs32&amp;decknum=1"><img alt="View a sample hand of this deck" src="https://i.ormos.uk/89/ee/89eebd5ce5d06d74c9ba059ac0595ba3e248212a27cb4e6d0fedc5dfc936cb40.gif"></a><a href="https://web.archive.org/web/20051027000000/http://www.wizards.com/magic/decks/bs32_WarpWorldCombo.txt"><img alt="Right-click and select 'Save Target As' to download this deck as a Magic Online .txt file" src="https://i.ormos.uk/96/6c/966c29a05cf5f01106411dba2fe3bb7e4a053759c1fb80fb51c866471bc65002.gif"></a><p><b>Warp World Combo by thisguy</b><br></p><br>60 cards&#10;</td>&#10;</tr>&#10;<tr>&#10;<td colspan="3"></td>&#10;</tr>&#10;<tr>&#10;<td>5 &#10;	<a>Forest</a><br>4 &#10;	<a>Karplusan Forest</a><br>4 &#10;	<a>Forbidden Orchard</a><br>4 &#10;	<a>Tendo Ice Bridge</a><br>5 &#10;	<a>Mountain</a><br><hr>22 land<br><br>3 &#10;	<a>Birds of Paradise</a><br>4 &#10;	<a>Anarchist</a><br>2 &#10;	<a>Hunted Dragon</a><br>4 &#10;	<a>Sakura-Tribe Elder</a><br>4 &#10;	<a>Wood Elves</a><br>1 &#10;	<a>Kiki-Jiki, Mirror Breaker</a><br><hr>18 creatures<br><br>4 &#10;	<a>Warp World</a><br>3 &#10;	<a>Sensei's Divining Top</a><br>2 &#10;	<a>Galvanic Arc</a><br>4 &#10;	<a>Fists of Ironwood</a><br>4 &#10;	<a>Overgrowth</a><br>3 &#10;	<a>Heartbeat of Spring</a><br><hr>20 other spells</td>&#10;</tr>&#10;</tbody></table>&#10;</td><td><img src="https://i.ormos.uk/67/d9/67d900e12213f689bdf605cf2c381fa91a32dd523050b5c0578e97908ada0ef8.jpg"></td></tr>&#10;<tr><td><img src="https://i.ormos.uk/c6/f8/c6f8d56b8b03dc3f42dd27f8009b8f96f45c517be16c894ba2ba4ed7f5fa26bb.jpg"></td><td><img src="https://i.ormos.uk/cf/28/cf28ee9cfec87fd7f73e406189f200b43515c2fe9faf07bc50acdde49dbd2bbe.jpg"></td><td><img src="https://i.ormos.uk/74/06/740650ba45b3ea48732dd5a4f68e29e4cdf7d6deead7ed98425e1ccdd08bc023.jpg"></td></tr>&#10;</tbody></table>
 
 26.  Pick up a couple Brainspoils for the Battle of Wits deck you've been quietly putting together online because it's much easier to let the auto shuffler handle that big beast.
 27.  Start filling out the cards you need for that wacky fun Warp World deck that's been floating around the forums.
@@ -1010,7 +1018,7 @@ Then there's sacrificing for fun and profit, of which there are a ton of cards t
 
 Spreading Algae is interesting—put it on your own swamp and sacrifice it as a steady supply of regeneration—and the idea led me to noodling around with an enchantress deck. I ended up making an Aura deck that didn't feature Spreading Algae, but this looks fun anyway! Many of the key creatures in this deck would otherwise be vulnerable to direct damage, so being able to regenerate is handy. I particularly like the ability to sacrifice an enchantment for a regeneration shield and then bring it back with Nomad Mythmaker. Fetching a Followed Footsteps to enchant the first Auratouched Mage is bound to be fun, too! Enchanting Bramble Elemental provides a steady supply of Saproling tokens ready to sacrifice and regenerate some of your other players.
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="auratouched_online_extended_-_vanguard_by_bennie_smith">
 <h2>Auratouched (Online Extended - Vanguard) by Bennie Smith</h2>
 <p class="archive-deck-subtitle">Avatar - Loxodon Hierarch</p>
 <div class="archive-deck-lists">
@@ -1069,7 +1077,7 @@ Goblin Elite Infantry and Leery Fogbeasts? You've got to stay home, fellas. Sorr
 
 Here's a little beater that should be able to keep your opponent rocked back on his heels for most of the game (so long as he's actually playing a creature deck) while your attackers mix it up and come out victorious!
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="gorgone_blockers_online_extended_-_vanguard_by_bennie_smith">
 <h2>Gorgone Blockers! (Online Extended - Vanguard) by Bennie Smith</h2>
 <p class="archive-deck-subtitle">Avatar- Sisters of Stone Death</p>
 <div class="archive-deck-lists">

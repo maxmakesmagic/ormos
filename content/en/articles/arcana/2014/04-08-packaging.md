@@ -50,6 +50,14 @@ sources:
   captured_at: '2022-06-25 23:10:33+00'
   capture_id: 187831
   wayback_url: https://web.archive.org/web/20220625231033id_/https://magic.wizards.com/en/articles/archive/arcana/packaging-2014-04-08
+- document_id: c3et0ngd
+  url: https://magic.wizards.com/en/articles/archive/arcana/journey-nyx-packaging-2014-04-08
+  page_key: magic.wizards.com/en/articles/archive/arcana/journey-nyx-packaging-2014-04-08
+  lang: en
+  template: drupal
+  captured_at: '2022-08-10 21:19:06+00'
+  capture_id: 172639
+  wayback_url: https://web.archive.org/web/20220810211906id_/https://magic.wizards.com/en/articles/archive/arcana/journey-nyx-packaging-2014-04-08
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: jsfxn59x

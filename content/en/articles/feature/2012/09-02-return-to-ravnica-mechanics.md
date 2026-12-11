@@ -58,6 +58,14 @@ sources:
   captured_at: '2014-02-18 12:04:51+00'
   capture_id: 591128
   wayback_url: https://web.archive.org/web/20140218120451id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/211
+- document_id: s86tr8n8
+  url: https://magic.wizards.com/en/articles/archive/feature/mechanics-2012-09-02
+  page_key: magic.wizards.com/en/articles/archive/feature/mechanics-2012-09-02
+  lang: en
+  template: drupal
+  captured_at: '2022-08-13 18:09:42+00'
+  capture_id: 646170
+  wayback_url: https://web.archive.org/web/20220813180942id_/https://magic.wizards.com/en/articles/archive/feature/mechanics-2012-09-02
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 04pb941m

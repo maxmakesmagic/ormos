@@ -50,6 +50,14 @@ sources:
   captured_at: '2011-09-15 00:52:18+00'
   capture_id: 198868
   wayback_url: https://web.archive.org/web/20110915005218id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/697&print=true
+- document_id: yr0dj7pq
+  url: http://magic.wizards.com/en/articles/archive/arcana/free-comic-book-2011-04-26
+  page_key: magic.wizards.com/en/articles/archive/arcana/free-comic-book-2011-04-26
+  lang: en
+  template: drupal
+  captured_at: '2017-09-06 14:25:58+00'
+  capture_id: 167169
+  wayback_url: https://web.archive.org/web/20170906142558id_/http://magic.wizards.com/en/articles/archive/arcana/free-comic-book-2011-04-26
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 3c8w61mc

@@ -49,6 +49,14 @@ sources:
   captured_at: '2014-02-16 21:49:35+00'
   capture_id: 386129
   wayback_url: https://web.archive.org/web/20140216214935id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1274
+- document_id: 6s6fdp02
+  url: https://magic.wizards.com/en/articles/archive/feature/lich-lord-rises-2013-07-11
+  page_key: magic.wizards.com/en/articles/archive/feature/lich-lord-rises-2013-07-11
+  lang: en
+  template: drupal
+  captured_at: '2022-05-25 07:27:00+00'
+  capture_id: 640616
+  wayback_url: https://web.archive.org/web/20220525072700id_/https://magic.wizards.com/en/articles/archive/feature/lich-lord-rises-2013-07-11
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: jc2w2bh4
@@ -157,7 +165,7 @@ I also like playing a lot of lands, because Lich Lords always want to cast power
 
 I've had a lot of fun playing this deck, and if your play group frowns on counters, you can certainly cut down on the number. They are mainly to protect Dralnu, because getting Fireballed is just so painful (and usually game-ending). Still, drawing cards and playing spells out of my graveyard appeals to me, and doing silly things with Praetor's Grasp, Gruesome Encore, and Dralnu is good times. 
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="dralnu_lich_lord">
 <h2>Dralnu, Lich Lord</h2>
 <p class="archive-deck-subtitle">Commander - Dralnu, Lich Lord</p>
 <div class="archive-deck-lists">

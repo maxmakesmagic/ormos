@@ -49,6 +49,14 @@ sources:
   captured_at: '2014-04-30 14:16:14+00'
   capture_id: 385218
   wayback_url: https://web.archive.org/web/20140430141614id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1188
+- document_id: 14555jrz
+  url: http://magic.wizards.com/en/articles/archive/feature/extremely-vigorous-titans-2013-03-13
+  page_key: magic.wizards.com/en/articles/archive/feature/extremely-vigorous-titans-2013-03-13
+  lang: en
+  template: drupal
+  captured_at: '2017-07-19 22:32:03+00'
+  capture_id: 625749
+  wayback_url: https://web.archive.org/web/20170719223203id_/http://magic.wizards.com/en/articles/archive/feature/extremely-vigorous-titans-2013-03-13
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: txmxm7ty
@@ -109,7 +117,7 @@ Where this deck gets really amazing is in what it can do with Primeval Titan. Fi
 Gerry Thompson wrote about the deck in much more detail on StarCityGames.com, but the deck was just too new and awesome for me not to repost it here.
 
 <section class="archive-deck" data-deck>
-<h2>Gerry Thompson's Amulet Combo</h2>
+<a id="gerry_thompsons_amulet_combo"></a><h2>Gerry Thompson's Amulet Combo</h2>
 <p class="archive-deck-subtitle">Modern</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

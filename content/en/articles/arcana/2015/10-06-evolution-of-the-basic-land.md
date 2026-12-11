@@ -50,6 +50,14 @@ sources:
   captured_at: '2016-05-04 14:35:19+00'
   capture_id: 162787
   wayback_url: https://web.archive.org/web/20160504143519id_/http://magic.wizards.com/en/articles/archive/arcana/evolution-basic-land-2015-10-06
+- document_id: w757ktb1
+  url: https://magic.wizards.com/en/news/feature/evolution-basic-land-2015-10-06
+  page_key: magic.wizards.com/en/news/feature/evolution-basic-land-2015-10-06
+  lang: en
+  template: contentful
+  captured_at: '2024-05-21 17:13:09+00'
+  capture_id: 183640
+  wayback_url: https://web.archive.org/web/20240521171309id_/https://magic.wizards.com/en/news/feature/evolution-basic-land-2015-10-06
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: thjbfdr6

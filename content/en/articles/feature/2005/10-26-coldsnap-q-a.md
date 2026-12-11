@@ -66,6 +66,14 @@ sources:
   captured_at: '2008-06-22 02:27:40+00'
   capture_id: 2016344
   wayback_url: https://web.archive.org/web/20080622022740id_/http://www.wizards.com/default.asp?x=mtgcom/feature/291
+- document_id: ne1f9vy0
+  url: https://magic.wizards.com/en/articles/archive/feature/qa-2005-10-26
+  page_key: magic.wizards.com/en/articles/archive/feature/qa-2005-10-26
+  lang: en
+  template: drupal
+  captured_at: '2021-10-17 20:04:44+00'
+  capture_id: 655333
+  wayback_url: https://web.archive.org/web/20211017200444id_/https://magic.wizards.com/en/articles/archive/feature/qa-2005-10-26
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: bcgjhvhc

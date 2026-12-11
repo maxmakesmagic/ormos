@@ -50,6 +50,14 @@ sources:
   captured_at: '2010-08-15 01:03:19+00'
   capture_id: 197584
   wayback_url: https://web.archive.org/web/20100815010319id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/424&print=true
+- document_id: 219gw630
+  url: https://magic.wizards.com/en/articles/archive/arcana/knight-what-2010-04-08
+  page_key: magic.wizards.com/en/articles/archive/arcana/knight-what-2010-04-08
+  lang: en
+  template: drupal
+  captured_at: '2021-09-28 07:07:17+00'
+  capture_id: 173095
+  wayback_url: https://web.archive.org/web/20210928070717id_/https://magic.wizards.com/en/articles/archive/arcana/knight-what-2010-04-08
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 86y762xb

@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-05-20 03:00:39+00'
   capture_id: 384924
   wayback_url: https://web.archive.org/web/20130520030039id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1153
+- document_id: fj0m2dfg
+  url: http://magic.wizards.com/en/articles/archive/feature/phyrexian-crusade-2013-01-23
+  page_key: magic.wizards.com/en/articles/archive/feature/phyrexian-crusade-2013-01-23
+  lang: en
+  template: drupal
+  captured_at: '2017-09-06 14:26:33+00'
+  capture_id: 654954
+  wayback_url: https://web.archive.org/web/20170906142633id_/http://magic.wizards.com/en/articles/archive/feature/phyrexian-crusade-2013-01-23
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: v1y3kzwv
@@ -100,7 +108,7 @@ Runechanter's Pike serves to dramatically increase the rate at which these infec
   
 
 <section class="archive-deck" data-deck>
-<h2>Clyde the Glide Drexler's Mono-Black Infect</h2>
+<a id="clyde_the_glide_drexlers_mono-black_infect"></a><h2>Clyde the Glide Drexler's Mono-Black Infect</h2>
 <p class="archive-deck-subtitle">Modern – 4–0, Modern Daily #4877479</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

@@ -74,6 +74,14 @@ sources:
   captured_at: '2008-03-24 15:01:37+00'
   capture_id: 1927572
   wayback_url: https://web.archive.org/web/20080324150137id_/http://www.wizards.com/default.asp?x=mtgcom/daily/af184
+- document_id: vpw6c1wn
+  url: https://magic.wizards.com/en/articles/archive/basically-good-enough-2007-08-17
+  page_key: magic.wizards.com/en/articles/archive/basically-good-enough-2007-08-17
+  lang: en
+  template: drupal
+  captured_at: '2022-08-14 03:48:47+00'
+  capture_id: 226040
+  wayback_url: https://web.archive.org/web/20220814034847id_/https://magic.wizards.com/en/articles/archive/basically-good-enough-2007-08-17
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: cg6ysmhn

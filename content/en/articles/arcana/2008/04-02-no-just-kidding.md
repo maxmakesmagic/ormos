@@ -58,6 +58,14 @@ sources:
   captured_at: '2008-05-14 11:14:56+00'
   capture_id: 1859020
   wayback_url: https://web.archive.org/web/20080514111456id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1560
+- document_id: vh8jk8gw
+  url: https://magic.wizards.com/en/articles/archive/no-just-kidding-2008-04-02
+  page_key: magic.wizards.com/en/articles/archive/no-just-kidding-2008-04-02
+  lang: en
+  template: drupal
+  captured_at: '2022-07-01 21:24:30+00'
+  capture_id: 1122089
+  wayback_url: https://web.archive.org/web/20220701212430id_/https://magic.wizards.com/en/articles/archive/no-just-kidding-2008-04-02
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: va65w9d5

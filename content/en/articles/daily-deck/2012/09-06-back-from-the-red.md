@@ -49,6 +49,14 @@ sources:
   captured_at: '2012-11-04 05:09:05+00'
   capture_id: 384051
   wayback_url: https://web.archive.org/web/20121104050905id_/http://www.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/deck/1054
+- document_id: 8enky24z
+  url: https://magic.wizards.com/en/articles/archive/feature/back-red-2012-09-06
+  page_key: magic.wizards.com/en/articles/archive/feature/back-red-2012-09-06
+  lang: en
+  template: drupal
+  captured_at: '2022-07-03 05:09:37+00'
+  capture_id: 608026
+  wayback_url: https://web.archive.org/web/20220703050937id_/https://magic.wizards.com/en/articles/archive/feature/back-red-2012-09-06
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: fk6vwp29
@@ -97,7 +105,7 @@ One of the solid decks in that metagame was a Black-Red Zombies list using the n
 
 En route to his victory at the StarCityGames Open in Minneapolis this past weekend, Stephen even got to add a few new additions to the deck. Flames of the Firebrand is the notable one, replacing Arc Trail from before and also moving to the main deck. Stephen's list has an emphasis on one-drops and actually doesn't even play a two-drop with any power. Mortarpod and Blood Artist are both fantastic cards, but hardly the pressure makers on turn two. If Stephen happens to stumble, his late game of Sign in Bloods, Blood Artists, and Falkenrath Aristocrats can still win some games for him, making this a little more robust of an aggro option.
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="stephan_hinks_black-red_zombies">
 <h2>Stephan Hink's Black-Red Zombies</h2>
 <p class="archive-deck-subtitle">Standard – Winner, StarCityGames Open, Minneapolis</p>
 <div class="archive-deck-lists">

@@ -49,6 +49,14 @@ sources:
   captured_at: '2012-12-20 11:32:29+00'
   capture_id: 392944
   wayback_url: https://web.archive.org/web/20121220113229id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/918
+- document_id: e3t7346h
+  url: https://magic.wizards.com/en/articles/archive/feature/aggro-rock-2012-02-29
+  page_key: magic.wizards.com/en/articles/archive/feature/aggro-rock-2012-02-29
+  lang: en
+  template: drupal
+  captured_at: '2021-10-16 18:43:10+00'
+  capture_id: 603641
+  wayback_url: https://web.archive.org/web/20211016184310id_/https://magic.wizards.com/en/articles/archive/feature/aggro-rock-2012-02-29
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 82n8g844
@@ -102,7 +110,7 @@ If anything slips through the cracks, Smother, Maelstrom Pulse, and Profane Comm
 Take a look at the decklist below, and stay tuned to the [Modern PTQ results](/en/events/2012/barcelona12ptq/pro-tour-avacyn-restored-qualifier-season-top-8-modern-decklists-50) to follow the exciting, evolving state of Modern!
 
 <section class="archive-deck" data-deck>
-<h2>Junh.I's Aggro Rock</h2>
+<a id="junhis_aggro_rock"></a><h2>Junh.I's Aggro Rock</h2>
 <p class="archive-deck-subtitle">Modern – Top 8, Magic Online PTQ #3457026</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

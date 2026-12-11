@@ -58,6 +58,14 @@ sources:
   captured_at: '2013-07-04 05:34:04+00'
   capture_id: 618596
   wayback_url: https://web.archive.org/web/20130704053404id_/https://www.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/ld/202
+- document_id: b4nh4xe1
+  url: https://magic.wizards.com/en/articles/archive/latest-developments/cards-part-1-2012-07-06
+  page_key: magic.wizards.com/en/articles/archive/latest-developments/cards-part-1-2012-07-06
+  lang: en
+  template: drupal
+  captured_at: '2022-09-30 14:06:00+00'
+  capture_id: 719377
+  wayback_url: https://web.archive.org/web/20220930140600id_/https://magic.wizards.com/en/articles/archive/latest-developments/cards-part-1-2012-07-06
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: t2yyxspa
@@ -81,7 +89,7 @@ Pearl Trident | Art by [Ryan Pancoast](https://web.archive.org/web/2012070600000
 
 Introducing the Guy on the Development Team Who Has His Own Column and Can Give Himself a Heading Because Why Not
 
-![](http://archive.wizards.com/magic/images/mtgcom/authorpics/authorpic_zachill.jpg)
+![](https://i.ormos.uk/98/ff/98ff84c36158a8091193fe55e8d3028e6e766bb343fd8e5051e08a78fcb62548.jpg)
 
 **Zac Hill**
 
@@ -91,13 +99,13 @@ Hi, I'm ***Magic** 2013's* Lead Developer, Zac. \*waves\*
 
 Introducing the Rest of the M13 Development Team Who Aren't So Lucky As to Lord Their Friday Mouthpiece Despotically Over Everyone Else
 
-![](http://archive.wizards.com/magic/images/mtgcom/authorpics/authorpic_tomlapille.jpg)
+![](https://i.ormos.uk/bc/df/bcdf4b16b64014da6e91f4589e9d89fc4a883b0d88977709b0ce75e68e8ef0a3.jpg)
 
 **Tom LaPille**
 
 If you've been reading this column for a while, you already know [Tom](https://web.archive.org/web/20120706000000/http://archive.wizards.com/Magic/Magazine/Archive.aspx?author=Tom%20Lapille). He was the development lead for ***Magic** 2012* and guided me through a lot of the process-oriented portions of running my own team. A huge part of **Magic's** recent success has come about because of how seriously we take the fusion of flavor and mechanics, and Tom might be the person in Ramp;D who most strongly leads that charge. He took a brief hiatus from **Magic** to work on the latest iteration of the **Dungeons amp; Dragons** experience, but we're happy to have him back on the "Friends" development team and look forward to what he comes up with in the future.
 
-![](http://archive.wizards.com/magic/images/mtgcom/authorpics/authorpic_ethanfleischer.jpg)
+![](https://i.ormos.uk/71/7e/717ec8ea013fe26416594283aa203c8c086fe7db5bfeb02641f7c432994f20bb.jpg)
 
 **Ethan Fleischer**
 
@@ -105,19 +113,19 @@ If you've been reading this column for a while, you already know [Tom](https://w
 
 Great Designer Search 2 winner [Ethan Fleischer](https://web.archive.org/web/20120706000000/http://archive.wizards.com/Magic/Magazine/Archive.aspx?author=Ethan%20Fleischer) donned a developer hat for ***Magic** 2013* and came up with some of our most awesome individual card designs. He blends an unparalleled aesthetic understanding of well-crafted cards with a refined intuitive sense of fun play patterns, and lent what I would describe as a certain "crispness" to the set that it could not have had otherwise. He also sounds exactly like a Mooninite from *Aqua Teen Hunger Force*, but that is neither here nor there.
 
-![](http://archive.wizards.com/magic/images/mtgcom/authorpics/authorpic_maxmccall.jpg)
+![](https://i.ormos.uk/36/2b/362b9b8902548d4692f09924d01f0429d5ba1494d3c33b8acce1eeff05988df7.jpg)
 
 **Max McCall**
 
 [Max](https://web.archive.org/web/20120706000000/http://archive.wizards.com/Magic/Magazine/Archive.aspx?author=Max%20McCall) is a former Pro Tour player and Grand Prix Top 8 competitor who works inside Ramp;D's digital wing. What I appreciate most about Max is how little patience he has for bad ideas, and how keen his sense of what makes a bad idea really is. Oftentimes, I get so immersed in a set that I can't see the bigger picture, and I end up thinking every arcane twist is a stroke of unparalleled brilliance. Max is awesome at bringing you back down to Earth and keeping you on track, while managing to solve the problem you're approaching clumsily with a far more deft touch.
 
-![](http://archive.wizards.com/magic/images/mtgcom/authorpics/authorpic_ryanmiller.jpg)
+![](https://i.ormos.uk/1b/e6/1be6726c717240b1a5368e24c38654f8b62141c4eb54a6d557ef3610cd66b2aa.jpg)
 
 **Ryan Miller**
 
 [Ryan](https://web.archive.org/web/20120706000000/http://archive.wizards.com/Magic/Magazine/Archive.aspx?author=Ryan%20Miller) was the "design representative" on the set from the ***Magic** 2013* design team, and made sure we were adhering to [Doug Beyer](https://web.archive.org/web/20120706000000/http://archive.wizards.com/Magic/Magazine/Archive.aspx?author=Doug%20Beyer)'s overall vision. He also contributed some totally sweet rares, but to me the best part of having Ryan on a team is how insistent he is upon having fun. This probably seems silly at first glance—after all, we're making games, so they had *better* be fun, right?—but sometimes after you've been playing for a while you aren't able to see the forest for the trees. Ryan is passionate about not letting mechanics get in the way of the experience, and much of what I'd call M13's "purity" emerged because of him.
 
-![](http://archive.wizards.com/magic/images/mtgcom/authorpics/authorpic_markgottlieb.jpg)
+![](https://i.ormos.uk/2c/91/2c91c356c244bac703be5454524033ba3e82399c4aa0766ca588b15370ade280.jpg)
 
 **Mark Gottlieb**
 

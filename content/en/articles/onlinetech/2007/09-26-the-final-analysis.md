@@ -58,6 +58,14 @@ sources:
   captured_at: '2008-05-31 12:00:20+00'
   capture_id: 1951201
   wayback_url: https://web.archive.org/web/20080531120020id_/http://www.wizards.com/default.asp?x=mtgcom/daily/fk58
+- document_id: wba06h4z
+  url: https://magic.wizards.com/en/articles/archive/feature/final-analysis-2007-09-26
+  page_key: magic.wizards.com/en/articles/archive/feature/final-analysis-2007-09-26
+  lang: en
+  template: drupal
+  captured_at: '2021-05-03 01:57:36+00'
+  capture_id: 626508
+  wayback_url: https://web.archive.org/web/20210503015736id_/https://magic.wizards.com/en/articles/archive/feature/final-analysis-2007-09-26
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: 27wtad58
@@ -1598,7 +1606,7 @@ The decks that have come out of the Block Constructed Grand Prix in recent weeks
 Another interesting thing is that for the first time, Blue-White Pickles has overtaken Mono-Blue Pickles in the charts. 
 
 <section class="archive-deck" data-deck>
-<h2>cicciomerluzzo1987 (Federico Del Basso)'s Blue-White Pickles</h2>
+<a id="cicciomerluzzo_federico_del_bassos_blue-white_pickles"></a><h2>cicciomerluzzo1987 (Federico Del Basso)'s Blue-White Pickles</h2>
 <p class="archive-deck-subtitle">Block Constructed</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1661,7 +1669,7 @@ If we can believe the online results, then adding white mana and Momentary Blink
 But the deck that this Block Constructed season will be remembered for the most is Blue-Black-X Teachings. It has been the best deck all along, sporting the best card draw and the best creature removal. If you are interested in this deck, you will be familiar with the decklist that Luis Scott-Vargas used to win GP–San Francisco. I made a couple tweaks to it and played the following in GP–Florence to a 20th place finish:
 
 <section class="archive-deck" data-deck>
-<h2>Frank Karsten's Blue-Black-Red Teachings</h2>
+<a id="frank_karstens_blue-black-red_teachings"></a><h2>Frank Karsten's Blue-Black-Red Teachings</h2>
 <p class="archive-deck-subtitle">Block Constructed</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1767,7 +1775,7 @@ The following is a total overview of all Extended Premier Events Top 8s of the l
 Blue-Black CounterTop Tog is establishing itself as the deck to beat, although a recent version by Gerry Thompson and Luis Scott-Vargas that has been doing quite well recently in online events doesn't even play the trademark creature:
 
 <section class="archive-deck" data-deck>
-<h2>gelgep's Green-Blue-Black Counterbalance</h2>
+<a id="gelgeps_green-blue-black_counterbalance"></a><h2>gelgep's Green-Blue-Black Counterbalance</h2>
 <p class="archive-deck-subtitle">Extended</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1846,7 +1854,7 @@ This CounterTop Tog Goyf list is more a mid-range version than a control version
 Yes, this deck has white cards in the board too (and even Vindicate maindeck). Adding Loxodon Hierarch to a base black-blue deck may seem a bit awkward, but there is enough mana fixing around to make it viable. This deck may very well be better than traditional CounterTop Tog, but we will have to wait until the Extended Pro Tour to find out for sure. Speaking of the Pro Tour... there is one deck that is certainly going to have a major (if not defining) impact on that tournament, one way or another.
 
 <section class="archive-deck" data-deck>
-<h2>mystilplix's NarcoBridge Ichorid</h2>
+<a id="mystilplixs_narcobridge_ichorid"></a><h2>mystilplix's NarcoBridge Ichorid</h2>
 <p class="archive-deck-subtitle">Extended</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1919,7 +1927,7 @@ If people want to dedicate themselves to hating it, then NarcoBridge Ichorid wil
 On to the "fair" decks: traditional aggro. Kird Ape and Incinerate are still doing well. Affinity and Boros Deck Wins with Tarmogoyf have fallen down in the popularity rankings, while Goblins and Red Deck Wins with Tarmogoyf are on the rise. A good reason for this may be the addition of Mogg Fanatic with *Tenth Edition*. It is a Goblin, so it is a very nice fit for the Goblin deck for obvious reasons. Mogg Fanatic has also made Red Deck Wins with Tarmogoyf much better. These decks used to be worse than Boros Deck Wins, simply because the white version had more and better one-drops (Savannah Lions and Isamaru). Now Mogg Fanatic has lessened to need to play white for good one-drops.
 
 <section class="archive-deck" data-deck>
-<h2>Owen Turtenwald's Red Deck Wins + Goyf</h2>
+<a id="owen_turtenwalds_red_deck_wins__goyf"></a><h2>Owen Turtenwald's Red Deck Wins + Goyf</h2>
 <p class="archive-deck-subtitle">Extended (Winner Gen Con Extended $1000 tournament)</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1979,7 +1987,7 @@ This is the most popular aggro deck online right now, and it looks solid. Rift B
 I want to round up my discussion of Extended with an interesting Haterator deck:
 
 <section class="archive-deck" data-deck>
-<h2>SOS_Brigade's GW Turbo Hate</h2>
+<a id="sos_brigades_gw_turbo_hate"></a><h2>SOS_Brigade's GW Turbo Hate</h2>
 <p class="archive-deck-subtitle">Extended</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -2047,7 +2055,7 @@ I'll now go over the Standard Premier Events Top 8s of the last three weeks comb
 NarcoBridge Dredge (usually the green-based control version with the Nantuko Husk + Stalking Vengeance kill, rather than the blue-based combo version with the Flame-Kin Zealot kill) and Green-Black TarmoRack have been the two defining decks of the Standard landscape in recent weeks. Even though they have been falling in the standings since last week, I would still not cut those Tormod's Crypts or Dodecapods from your sideboard. You need them if you want to beat these decks. I would guess that you have heard enough about Golgari Grave-Trolls and Dread Returns by now, so let's take a look at the TarmoRack deck.
 
 <section class="archive-deck" data-deck>
-<h2>Kitayama Masaya's Green-Black TarmoRack</h2>
+<a id="kitayama_masayas_green-black_tarmorack"></a><h2>Kitayama Masaya's Green-Black TarmoRack</h2>
 <p class="archive-deck-subtitle">Standard (Winner 2007 Japanese Nationals)</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -2109,7 +2117,7 @@ This deck tears away your hand with Stupor, Augur of Skulls, and Cry of Contriti
 In other news, Siege-Gang Commander is getting played in more and more decks, pretty much in every red deck it seems. But one of those in particular was special. Here is some new tech coming out of the **Magic Online** Premier Events.
 
 <section class="archive-deck" data-deck>
-<h2>juju_dawg's Red-Green Token Aggro</h2>
+<a id="juju_dawgs_red-green_token_aggro"></a><h2>juju_dawg's Red-Green Token Aggro</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

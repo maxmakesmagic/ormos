@@ -49,6 +49,30 @@ sources:
   captured_at: '2014-03-06 21:55:20+00'
   capture_id: 201291
   wayback_url: https://web.archive.org/web/20140306215520id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1432&print=true
+- document_id: xnc50ys6
+  url: https://magic.wizards.com/en/articles/archive/feature/perfect-curve-2014-02-18
+  page_key: magic.wizards.com/en/articles/archive/feature/perfect-curve-2014-02-18
+  lang: en
+  template: drupal
+  captured_at: '2022-08-11 15:31:02+00'
+  capture_id: 654735
+  wayback_url: https://web.archive.org/web/20220811153102id_/https://magic.wizards.com/en/articles/archive/feature/perfect-curve-2014-02-18
+- document_id: xnc50ys6
+  url: https://magic.wizards.com/en/articles/archive/daily-deck/perfect-curve-2014-02-17
+  page_key: magic.wizards.com/en/articles/archive/daily-deck/perfect-curve-2014-02-17
+  lang: en
+  template: drupal
+  captured_at: '2022-07-07 17:42:05+00'
+  capture_id: 280041
+  wayback_url: https://web.archive.org/web/20220707174205id_/https://magic.wizards.com/en/articles/archive/daily-deck/perfect-curve-2014-02-17
+- document_id: xnc50ys6
+  url: https://magic.wizards.com/en/articles/archive/daily-deck/perfect-curve-2014-02-18
+  page_key: magic.wizards.com/en/articles/archive/daily-deck/perfect-curve-2014-02-18
+  lang: en
+  template: drupal
+  captured_at: '2022-07-03 08:32:36+00'
+  capture_id: 280042
+  wayback_url: https://web.archive.org/web/20220703083236id_/https://magic.wizards.com/en/articles/archive/daily-deck/perfect-curve-2014-02-18
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: bajfhh77
@@ -107,7 +131,7 @@ Is it an aggro Human deck? Is it an aggro-control deck? I'm guessing neither or 
   
 
 <section class="archive-deck" data-deck>
-<h2>Makihito Mihara's Esper Midrange</h2>
+<a id="makihito_miharas_esper_midrange"></a><h2>Makihito Mihara's Esper Midrange</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

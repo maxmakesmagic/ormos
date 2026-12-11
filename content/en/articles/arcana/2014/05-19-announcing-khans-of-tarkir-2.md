@@ -50,6 +50,22 @@ sources:
   captured_at: '2014-06-10 03:41:23+00'
   capture_id: 344993
   wayback_url: https://web.archive.org/web/20140610034123id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/1496
+- document_id: 9frbb49s
+  url: https://magic.wizards.com/en/articles/archive/arcana/announcing-khans-tarkir-2014-05-19
+  page_key: magic.wizards.com/en/articles/archive/arcana/announcing-khans-tarkir-2014-05-19
+  lang: en
+  template: drupal
+  captured_at: '2022-01-25 15:23:04+00'
+  capture_id: 149972
+  wayback_url: https://web.archive.org/web/20220125152304id_/https://magic.wizards.com/en/articles/archive/arcana/announcing-khans-tarkir-2014-05-19
+- document_id: 9frbb49s
+  url: http://magic.wizards.com/en/articles/archive/announcing-khans-tarkir-2014-05-19
+  page_key: magic.wizards.com/en/articles/archive/announcing-khans-tarkir-2014-05-19
+  lang: en
+  template: drupal
+  captured_at: '2014-11-22 09:32:18+00'
+  capture_id: 142268
+  wayback_url: https://web.archive.org/web/20141122093218id_/http://magic.wizards.com/en/articles/archive/announcing-khans-tarkir-2014-05-19
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: c8q5nf8m

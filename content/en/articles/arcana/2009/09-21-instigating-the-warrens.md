@@ -50,6 +50,14 @@ sources:
   captured_at: '2010-01-15 15:47:08+00'
   capture_id: 354912
   wayback_url: https://web.archive.org/web/20100115154708id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/281
+- document_id: q3naqzgb
+  url: https://magic.wizards.com/en/articles/archive/arcana/instigating-warrens-2009-09-21
+  page_key: magic.wizards.com/en/articles/archive/arcana/instigating-warrens-2009-09-21
+  lang: en
+  template: drupal
+  captured_at: '2021-12-01 01:15:57+00'
+  capture_id: 171199
+  wayback_url: https://web.archive.org/web/20211201011557id_/https://magic.wizards.com/en/articles/archive/arcana/instigating-warrens-2009-09-21
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: e9ter9ts

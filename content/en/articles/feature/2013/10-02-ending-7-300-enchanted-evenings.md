@@ -50,6 +50,14 @@ sources:
   captured_at: '2014-02-18 21:50:24+00'
   capture_id: 598311
   wayback_url: https://web.archive.org/web/20140218215024id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/267
+- document_id: ty0h3t9q
+  url: https://magic.wizards.com/en/articles/archive/making-magic/ending-7300-enchanted-evenings-2013-10-02
+  page_key: magic.wizards.com/en/articles/archive/making-magic/ending-7300-enchanted-evenings-2013-10-02
+  lang: en
+  template: drupal
+  captured_at: '2022-05-23 03:13:22+00'
+  capture_id: 877876
+  wayback_url: https://web.archive.org/web/20220523031322id_/https://magic.wizards.com/en/articles/archive/making-magic/ending-7300-enchanted-evenings-2013-10-02
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: t7gq0a1d
@@ -248,7 +256,7 @@ In the beginning, we might have given *too much* respect to enchantments, main d
 Where today's preeminent White Weenie player Craig Wescoe might play zero Disenchants in his main deck, the 1996 World Champion Tom Champheng played not only the full four copies of Disenchant in his main deck... but a Sleight of Mind he couldn't cast. 
 
 <section class="archive-deck" data-deck>
-<h2>Tom Chanpheng</h2>
+<a id="tom_chanpheng"></a><h2>Tom Chanpheng</h2>
 <p class="archive-deck-subtitle">World Champion 1996</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -354,7 +362,7 @@ Although what these cards did for you—and how to gain card advantage with them
 A redundant Necropotence was a different thing than a redundant Survival of the Fittest. Over his Pro Tour Chicago win, eventual Rookie of the Year, Hall of Famer, and Grand Poobah of **Magic: The Gathering** [Randy Buehler](https://web.archive.org/web/20130921193149/http://www.wizards.com/Magic/Magazine/Archive.aspx?author=Randy%20Buehler) would often Demonic Consultation for a Necropotence *even if he had a Necropotence* to make sure he could survive an opponent's hand destruction for turn three. 
 
 <section class="archive-deck" data-deck>
-<h2>Randy Buehler's WBR &quot;Lauer-Potence&quot;</h2>
+<a id="randy_buehlers_wbr_lauer-potence"></a><h2>Randy Buehler's WBR &quot;Lauer-Potence&quot;</h2>
 <p class="archive-deck-subtitle">Extended – Winner, Pro Tour Chicago 1997</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -434,7 +442,7 @@ A more powerful version of the same was developed a few short months later with 
 When Standard and Extended were bound on one side by these kinds of enchantments—each with a particular vulnerability—we had some very specific reactions:
 
 <section class="archive-deck" data-deck>
-<h2>Kyle Rose's White Lightning</h2>
+<a id="kyle_roses_white_lightning"></a><h2>Kyle Rose's White Lightning</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -499,7 +507,7 @@ Disenchant allowed a player to play Delusions of Mediocrity, put the "gain 10" o
 Rose was successful because he could (1) put the opponent on a clock, while (2) presenting a fairly compelling answer to enchantments. Allay was an interesting redundancy on Disenchant: A combo player could not really stock up and try to overwhelm a fair deck over time. Erase was a popular sideboard option that gave White Weenie more flexibility. Not only could the player answer an enchantment a turn earlier but play more actively by being allowed to leave up only one mana rather than two. 
 
 <section class="archive-deck" data-deck>
-<h2>Trey Van Cleave's Three-Deuce</h2>
+<a id="trey_van_cleaves_three-deuce"></a><h2>Trey Van Cleave's Three-Deuce</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (61)</h3>
@@ -568,7 +576,7 @@ In Trey Van Cleave's Three-Deuce deck—a deck that won the then-largest-ever Gr
 Over the course of tournament **Magic** history, reaction to enchantments has largely come hand-in-hand with a level of perceived danger. Cards like Gloom, working in concert with cards like Necropotence, might spur a mage to playing more answers—and more answers main deck—than one from a less-enchantment-heavy-handed format. Tournament winners like Champheng and Rose played lots of answers main deck and sideboard, while contemporary White Weenie players like Craig Wescoe have shown the ability to score Top 8s with nothing in the enchantment-hating department at all: 
 
 <section class="archive-deck" data-deck>
-<h2>Craig Wescoe (USA)</h2>
+<a id="craig_wescoe_usa"></a><h2>Craig Wescoe (USA)</h2>
 <p class="archive-deck-subtitle">Pro Tour–San Diego Top 8</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

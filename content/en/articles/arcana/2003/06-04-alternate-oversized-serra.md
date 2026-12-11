@@ -58,6 +58,14 @@ sources:
   captured_at: '2008-05-03 19:13:53+00'
   capture_id: 1878431
   wayback_url: https://web.archive.org/web/20080503191353id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/361
+- document_id: kh6qava5
+  url: https://magic.wizards.com/en/articles/archive/arcana/alternate-oversized-serra-2003-06-04
+  page_key: magic.wizards.com/en/articles/archive/arcana/alternate-oversized-serra-2003-06-04
+  lang: en
+  template: drupal
+  captured_at: '2022-06-25 18:07:53+00'
+  capture_id: 148119
+  wayback_url: https://web.archive.org/web/20220625180753id_/https://magic.wizards.com/en/articles/archive/arcana/alternate-oversized-serra-2003-06-04
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: g615geg3

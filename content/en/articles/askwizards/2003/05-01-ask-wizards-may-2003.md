@@ -50,6 +50,14 @@ sources:
   captured_at: '2005-11-30 13:16:08+00'
   capture_id: 1910630
   wayback_url: https://web.archive.org/web/20051130131608id_/http://wizards.com/default.asp?x=mtgcom/askwizards/0503,0
+- document_id: djjme1gf
+  url: https://magic.wizards.com/en/articles/archive/ask-wizards-may-2003-2003-05-01
+  page_key: magic.wizards.com/en/articles/archive/ask-wizards-may-2003-2003-05-01
+  lang: en
+  template: drupal
+  captured_at: '2021-10-18 08:17:01+00'
+  capture_id: 225530
+  wayback_url: https://web.archive.org/web/20211018081701id_/https://magic.wizards.com/en/articles/archive/ask-wizards-may-2003-2003-05-01
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: xdz3mzg5

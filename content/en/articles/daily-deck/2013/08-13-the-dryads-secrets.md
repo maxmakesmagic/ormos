@@ -49,6 +49,14 @@ sources:
   captured_at: '2014-02-22 03:32:44+00'
   capture_id: 386352
   wayback_url: https://web.archive.org/web/20140222033244id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1297
+- document_id: 98dch67w
+  url: https://magic.wizards.com/en/articles/archive/feature/dryads-secrets-2013-08-13
+  page_key: magic.wizards.com/en/articles/archive/feature/dryads-secrets-2013-08-13
+  lang: en
+  template: drupal
+  captured_at: '2022-08-16 16:36:56+00'
+  capture_id: 621464
+  wayback_url: https://web.archive.org/web/20220816163656id_/https://magic.wizards.com/en/articles/archive/feature/dryads-secrets-2013-08-13
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 0xc4234r
@@ -108,7 +116,7 @@ A deck like this also relies heavily on card flow, because it wants more than an
 
 Spell Rupture and Simic Charm also protect your valuable creatures, and it's especially cute that casting Spell Rupture grows your Dryad, thus making it even harder for your opponent to pay. After sideboard, you get even more protection in Dispel and Negate, both of which are crucial to keeping the action going. 
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="immapwners_rug_dryad">
 <h2>immapwner's RUG Dryad</h2>
 <p class="archive-deck-subtitle">Standard – 3–1, Magic Online Daily Event</p>
 <div class="archive-deck-lists">

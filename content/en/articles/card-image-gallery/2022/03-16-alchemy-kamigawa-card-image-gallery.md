@@ -49,6 +49,22 @@ sources:
   captured_at: '2024-05-18 01:45:39+00'
   capture_id: 156882
   wayback_url: https://web.archive.org/web/20240518014539id_/https://magic.wizards.com/en/news/card-image-gallery/alchemy-kamigawa
+- document_id: w3c31yme
+  url: https://magic.wizards.com/en/articles/archive/card-image-gallery/alchemy-kamigawa
+  page_key: magic.wizards.com/en/articles/archive/card-image-gallery/alchemy-kamigawa
+  lang: en
+  template: drupal
+  captured_at: '2022-05-24 11:09:59+00'
+  capture_id: 241241
+  wayback_url: https://web.archive.org/web/20220524110959id_/https://magic.wizards.com/en/articles/archive/card-image-gallery/alchemy-kamigawa
+- document_id: w3c31yme
+  url: https://magic.wizards.com//en/articles/archive/card-image-gallery/alchemy-kamigawa
+  page_key: magic.wizards.com//en/articles/archive/card-image-gallery/alchemy-kamigawa
+  lang: en
+  template: drupal
+  captured_at: '2022-03-17 09:32:54+00'
+  capture_id: 241238
+  wayback_url: https://web.archive.org/web/20220317093254id_/https://magic.wizards.com//en/articles/archive/card-image-gallery/alchemy-kamigawa
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: fc9hf3qz

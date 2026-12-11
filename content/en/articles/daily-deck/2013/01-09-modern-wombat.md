@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-05-19 02:50:20+00'
   capture_id: 384832
   wayback_url: https://web.archive.org/web/20130519025020id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1143
+- document_id: drp16mmb
+  url: https://magic.wizards.com/en/articles/archive/feature/modern-wombat-2013-01-09
+  page_key: magic.wizards.com/en/articles/archive/feature/modern-wombat-2013-01-09
+  lang: en
+  template: drupal
+  captured_at: '2022-01-24 10:33:27+00'
+  capture_id: 648637
+  wayback_url: https://web.archive.org/web/20220124103327id_/https://magic.wizards.com/en/articles/archive/feature/modern-wombat-2013-01-09
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: gn0nx5fm
@@ -103,7 +111,7 @@ I personally have something of a soft spot for this deck, both because (1) I tri
   
 
 <section class="archive-deck" data-deck>
-<h2>Phresh87's That Slippery Bogle</h2>
+<a id="phreshs_that_slippery_bogle"></a><h2>Phresh87's That Slippery Bogle</h2>
 <p class="archive-deck-subtitle">Modern – 4th Place, Magic Online PTQ, December 31</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-05-07 08:48:13+00'
   capture_id: 393293
   wayback_url: https://web.archive.org/web/20130507084813id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/950
+- document_id: nb709jjb
+  url: http://magic.wizards.com/en/articles/archive/feature/grixis-artifact-control-2012-04-13
+  page_key: magic.wizards.com/en/articles/archive/feature/grixis-artifact-control-2012-04-13
+  lang: en
+  template: drupal
+  captured_at: '2017-08-09 11:19:20+00'
+  capture_id: 633427
+  wayback_url: https://web.archive.org/web/20170809111920id_/http://magic.wizards.com/en/articles/archive/feature/grixis-artifact-control-2012-04-13
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: v2kc8ctp
@@ -102,7 +110,7 @@ All of that discarding is put to good use with the deck's main finisher: Kuldoth
 This deck combines some great elements of *Scars of Mirrodin* block with much of what *Innistrad* has had to offer. The blend of the old and new makes for a fun deck to play, and is perfect to try out at Friday Night **Magic** tonight. Give it a look!
 
 <section class="archive-deck" data-deck>
-<h2>JesseTN's Grixis Control</h2>
+<a id="jessetns_grixis_control"></a><h2>JesseTN's Grixis Control</h2>
 <p class="archive-deck-subtitle">Standard – 3–1 in Magic Online Daily Event #3681550</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

@@ -49,6 +49,22 @@ sources:
   captured_at: '2022-06-26 07:43:27+00'
   capture_id: 280500
   wayback_url: https://web.archive.org/web/20220626074327id_/https://magic.wizards.com/en/articles/archive/daily-deck/qualifier-season-pro-tour-magic-2015-announced-2014-02-12
+- document_id: 9tr7h2fe
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/02172014
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/other/02172014
+  lang: en
+  template: aspx
+  captured_at: '2014-03-21 17:02:10+00'
+  capture_id: 659676
+  wayback_url: https://web.archive.org/web/20140321170210id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/02172014
+- document_id: w6hv3ym1
+  url: https://magic.wizards.com/en/articles/archive/feature/qualifier-season-pro-tour-magic-2015-announced-2014-02-18
+  page_key: magic.wizards.com/en/articles/archive/feature/qualifier-season-pro-tour-magic-2015-announced-2014-02-18
+  lang: en
+  template: drupal
+  captured_at: '2022-05-17 10:29:56+00'
+  capture_id: 661127
+  wayback_url: https://web.archive.org/web/20220517102956id_/https://magic.wizards.com/en/articles/archive/feature/qualifier-season-pro-tour-magic-2015-announced-2014-02-18
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 8nqy0epe

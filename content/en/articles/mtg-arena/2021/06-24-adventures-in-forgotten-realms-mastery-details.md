@@ -49,6 +49,22 @@ sources:
   captured_at: '2024-05-18 02:03:10+00'
   capture_id: 235504
   wayback_url: https://web.archive.org/web/20240518020310id_/https://magic.wizards.com/en/news/mtg-arena/adventures-forgotten-realms-mastery-details-2021-06-24
+- document_id: f3q3ayma
+  url: https://magic.wizards.com/en/articles/archive/magic-digital/adventures-forgotten-realms-mastery-details-2021-06-24
+  page_key: magic.wizards.com/en/articles/archive/magic-digital/adventures-forgotten-realms-mastery-details-2021-06-24
+  lang: en
+  template: drupal
+  captured_at: '2021-08-27 19:50:57+00'
+  capture_id: 763287
+  wayback_url: https://web.archive.org/web/20210827195057id_/https://magic.wizards.com/en/articles/archive/magic-digital/adventures-forgotten-realms-mastery-details-2021-06-24
+- document_id: f3q3ayma
+  url: https://magic.wizards.com//en/articles/archive/magic-digital/adventures-forgotten-realms-mastery-details-2021-06-24
+  page_key: magic.wizards.com//en/articles/archive/magic-digital/adventures-forgotten-realms-mastery-details-2021-06-24
+  lang: en
+  template: drupal
+  captured_at: '2021-06-25 09:36:18+00'
+  capture_id: 763281
+  wayback_url: https://web.archive.org/web/20210625093618id_/https://magic.wizards.com//en/articles/archive/magic-digital/adventures-forgotten-realms-mastery-details-2021-06-24
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 7rm3day7

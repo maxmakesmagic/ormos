@@ -68,6 +68,14 @@ sources:
   captured_at: '2016-08-26 16:43:06+00'
   capture_id: 185868
   wayback_url: https://web.archive.org/web/20160826164306id_/http://magic.wizards.com/en/articles/archive/arcana/new-jace-vs-vraska-2014-03-10
+- document_id: tc55kyj0
+  url: http://magic.wizards.com/en/articles/archive/daily-deck/new-jace-vs-vraska-2014-03-07
+  page_key: magic.wizards.com/en/articles/archive/daily-deck/new-jace-vs-vraska-2014-03-07
+  lang: en
+  template: drupal
+  captured_at: '2016-08-26 16:44:54+00'
+  capture_id: 279771
+  wayback_url: https://web.archive.org/web/20160826164454id_/http://magic.wizards.com/en/articles/archive/daily-deck/new-jace-vs-vraska-2014-03-07
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: 7et2ce5b

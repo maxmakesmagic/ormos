@@ -10,6 +10,7 @@ column: You Make the Card
 authors:
 - slug: markrosewater
   name: Mark Rosewater
+  byline: Mark Rosewater, R&D senior designer
 detected_lang: en
 metadata_evidence:
   title:
@@ -50,6 +51,14 @@ sources:
   captured_at: '2005-04-20 10:58:24+00'
   capture_id: 2021686
   wayback_url: https://web.archive.org/web/20050420105824id_/http://www.wizards.com/default.asp?x=mtgcom/feature/64
+- document_id: jczvwdm9
+  url: https://magic.wizards.com/en/articles/archive/feature/you-make-card-step-15-2002-07-02
+  page_key: magic.wizards.com/en/articles/archive/feature/you-make-card-step-15-2002-07-02
+  lang: en
+  template: drupal
+  captured_at: '2021-10-16 10:06:38+00'
+  capture_id: 696032
+  wayback_url: https://web.archive.org/web/20211016100638id_/https://magic.wizards.com/en/articles/archive/feature/you-make-card-step-15-2002-07-02
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: gzy00zf4

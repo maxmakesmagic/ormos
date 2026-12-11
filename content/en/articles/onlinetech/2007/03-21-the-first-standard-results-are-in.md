@@ -50,6 +50,14 @@ sources:
   captured_at: '2007-07-02 22:59:40+00'
   capture_id: 1950734
   wayback_url: https://web.archive.org/web/20070702225940id_/http://www.wizards.com/default.asp?x=mtgcom/daily/fk31
+- document_id: qycsr5ma
+  url: https://magic.wizards.com/en/articles/archive/feature/first-standard-results-are-2007-03-21
+  page_key: magic.wizards.com/en/articles/archive/feature/first-standard-results-are-2007-03-21
+  lang: en
+  template: drupal
+  captured_at: '2022-08-09 08:25:51+00'
+  capture_id: 626915
+  wayback_url: https://web.archive.org/web/20220809082551id_/https://magic.wizards.com/en/articles/archive/feature/first-standard-results-are-2007-03-21
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: v5cwgyy9
@@ -998,7 +1006,7 @@ The Constructed Premier events started again last week after their break during 
 Dralnu du Louvre still remains the dominant deck. *Planar Chaos* has done nothing to change that. In fact, it has only added value to Dralnu du Louvre. Damnation in particular is responsible for this, but Urborg, Tomb of Yawgmoth and Extirpate have also proven to be fine additions. Traditional Dralnu du Louvre is in first place and a version that also includes Vesuvan Shapeshifter and Brine Elemental is in third. I'll talk about that distinction later. Let's check out *Planar Chaos* fueled Dralnu du Louvre builds. First, a traditional one.
 
 <section class="archive-deck" data-deck>
-<h2>Dralnu du Louvre (traditional)</h2>
+<a id="dralnu_du_louvre_traditional"></a><h2>Dralnu du Louvre (traditional)</h2>
 <p class="archive-deck-subtitle">By islands</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1076,7 +1084,7 @@ The above version has a couple elements which are not shared by all Dralnu du Lo
 Now, on to the other Dralnu du Louvre version. 
 
 <section class="archive-deck" data-deck>
-<h2>Dralnu du Louvre (with Pickles combo)</h2>
+<a id="dralnu_du_louvre_with_pickles_combo"></a><h2>Dralnu du Louvre (with Pickles combo)</h2>
 <p class="archive-deck-subtitle">By first_1st</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1152,7 +1160,7 @@ Okay, enough talk about Dralnu du Louvre for now. How about the other decks? Fra
 Now let's consider the two most popular decks without Rewind and Damnation, and check out how they look like after *Planar Chaos*. 
 
 <section class="archive-deck" data-deck>
-<h2>Dragonstorm</h2>
+<a id="dragonstorm"></a><h2>Dragonstorm</h2>
 <p class="archive-deck-subtitle">By sneakattackkid</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1211,7 +1219,7 @@ The idea behind this deck is to play Dragonstorm with a storm count of four and 
 So what's new? Nothing at all. The maindeck of this Dragonstorm list is still identical to Makahito Mihara's World Championships winning list. sneakattackkid's Premier Event–winning list has some cute new stuff: Tormod's Crypt and Tickbind instead of the usual Repeal and Ignorant Bliss. But that's as far as Dragonstorm innovations go, and I even doubt whether sneakattackkid's deviations from Mihara's list are for the better. Dragonstorm is the best combo deck in Standard. It is as consistent as ever and there is no need to change anything. The only *Planar Chaos* card that I can see as worth considering is Sulfur Elemental. More on this 3/2 later.
 
 <section class="archive-deck" data-deck>
-<h2>Mono Green Aggro</h2>
+<a id="mono_green_aggro"></a><h2>Mono Green Aggro</h2>
 <p class="archive-deck-subtitle">By zyklone</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1270,7 +1278,7 @@ It's the same good old strategy as before. Put a Moldervine Cloak or Blanchwood 
 I'll conclude my discussion of the Magic Online Standard metagame by showcasing a more innovative, off-the-radar archetype. We saw a bunch of interesting deck designs this week, including a G/B/U Dredge/Reanimate that exploited Magus of the Bazaar and a U/R/B Tron deck with Demonfire and Damnation. But a deck that caught my eye in particular was this one. 
 
 <section class="archive-deck" data-deck>
-<h2>R/B Gargadon</h2>
+<a id="rb_gargadon"></a><h2>R/B Gargadon</h2>
 <p class="archive-deck-subtitle">By GrosseBank</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

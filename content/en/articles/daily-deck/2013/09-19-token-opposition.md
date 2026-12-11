@@ -59,6 +59,14 @@ sources:
   captured_at: '2021-10-17 01:36:40+00'
   capture_id: 282749
   wayback_url: https://web.archive.org/web/20211017013640id_/https://magic.wizards.com/en/articles/archive/daily-deck/token-opposition-2013-09-13
+- document_id: dqw3vy5a
+  url: https://magic.wizards.com/en/articles/archive/feature/token-opposition-2013-09-19
+  page_key: magic.wizards.com/en/articles/archive/feature/token-opposition-2013-09-19
+  lang: en
+  template: drupal
+  captured_at: '2022-08-09 01:56:46+00'
+  capture_id: 686953
+  wayback_url: https://web.archive.org/web/20220809015646id_/https://magic.wizards.com/en/articles/archive/feature/token-opposition-2013-09-19
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: 7tp1rvt4
@@ -119,7 +127,7 @@ The card selection makes it all work, with Brainstorm and Ponder playing their n
 
 Overall, this looks like quite the fantastical machine, and one that can do a lot of powerful things. The mana is likely its biggest weakness, as being four colors is certainly a cost, but that's something Deathrite Shaman is very good at dealing with. 
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="athesmoss_-color_opposition">
 <h2>Athesmos's 4-Color Opposition</h2>
 <p class="archive-deck-subtitle">Legacy – 3–1, Magic Online Daily Event</p>
 <div class="archive-deck-lists">

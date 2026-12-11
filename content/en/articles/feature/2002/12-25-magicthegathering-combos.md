@@ -51,6 +51,22 @@ sources:
   captured_at: '2017-08-29 17:35:34+00'
   capture_id: 644233
   wayback_url: https://web.archive.org/web/20170829173534id_/http://magic.wizards.com/en/articles/archive/feature/magicthegatheringcombos-2002-12-25
+- document_id: d7687w5y
+  url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/116
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtgcom/feature/116
+  lang: en
+  template: aspx
+  captured_at: '2009-06-03 16:52:13+00'
+  capture_id: 808694
+  wayback_url: https://web.archive.org/web/20090603165213id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/116
+- document_id: d7687w5y
+  url: http://www.wizards.com/default.asp?x=mtgcom/feature/116
+  page_key: wizards.com/default.asp?x=mtgcom/feature/116
+  lang: en
+  template: classic_asp
+  captured_at: '2005-03-02 22:39:05+00'
+  capture_id: 2006768
+  wayback_url: https://web.archive.org/web/20050302223905id_/http://www.wizards.com/default.asp?x=mtgcom/feature/116
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: eckq1y00

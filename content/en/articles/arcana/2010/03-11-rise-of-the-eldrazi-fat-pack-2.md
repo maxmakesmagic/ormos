@@ -50,6 +50,14 @@ sources:
   captured_at: '2013-09-22 06:46:40+00'
   capture_id: 358983
   wayback_url: https://web.archive.org/web/20130922064640id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/404
+- document_id: 2ghrj03p
+  url: https://magic.wizards.com/en/articles/archive/arcana/rise-eldrazi-fat-pack-2010-03-11
+  page_key: magic.wizards.com/en/articles/archive/arcana/rise-eldrazi-fat-pack-2010-03-11
+  lang: en
+  template: drupal
+  captured_at: '2022-05-29 03:02:19+00'
+  capture_id: 190923
+  wayback_url: https://web.archive.org/web/20220529030219id_/https://magic.wizards.com/en/articles/archive/arcana/rise-eldrazi-fat-pack-2010-03-11
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 2wp5386n

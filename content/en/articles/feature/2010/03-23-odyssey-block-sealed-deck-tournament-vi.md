@@ -50,6 +50,14 @@ sources:
   captured_at: '2021-10-16 12:13:38+00'
   capture_id: 651238
   wayback_url: https://web.archive.org/web/20211016121338id_/https://magic.wizards.com/en/articles/archive/feature/odyssey-block-sealed-deck-tournament-vi-2010-03-23
+- document_id: px1mfgbs
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/032310f
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/other/032310f
+  lang: en
+  template: aspx
+  captured_at: '2013-06-30 07:10:43+00'
+  capture_id: 660030
+  wayback_url: https://web.archive.org/web/20130630071043id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/032310f
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: s8t42gxa

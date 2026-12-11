@@ -50,6 +50,14 @@ sources:
   captured_at: '2010-12-02 13:13:01+00'
   capture_id: 361916
   wayback_url: https://web.archive.org/web/20101202131301id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/522
+- document_id: x9k30371
+  url: https://magic.wizards.com/en/articles/archive/arcana/duels-expansion-pack-2-pc-2010-08-24
+  page_key: magic.wizards.com/en/articles/archive/arcana/duels-expansion-pack-2-pc-2010-08-24
+  lang: en
+  template: drupal
+  captured_at: '2022-09-25 17:20:48+00'
+  capture_id: 161836
+  wayback_url: https://web.archive.org/web/20220925172048id_/https://magic.wizards.com/en/articles/archive/arcana/duels-expansion-pack-2-pc-2010-08-24
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: v020yr2w

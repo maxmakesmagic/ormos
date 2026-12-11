@@ -50,6 +50,14 @@ sources:
   captured_at: '2005-01-11 14:08:09+00'
   capture_id: 1931730
   wayback_url: https://web.archive.org/web/20050111140809id_/http://www.wizards.com/default.asp?x=mtgcom/daily/ash13,,en,0
+- document_id: bcbm3dtr
+  url: https://magic.wizards.com/en/articles/archive/feature/regionals-results-2004-05-06
+  page_key: magic.wizards.com/en/articles/archive/feature/regionals-results-2004-05-06
+  lang: en
+  template: drupal
+  captured_at: '2022-11-07 10:35:14+00'
+  capture_id: 663395
+  wayback_url: https://web.archive.org/web/20221107103514id_/https://magic.wizards.com/en/articles/archive/feature/regionals-results-2004-05-06
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: z8de6wyt
@@ -844,7 +852,7 @@ Goblin decks were the only other heavily represented archetype in the top 8s acr
 Considering many of the Regional tournaments drew over 500 players, these numbers are an excellent indication as to the state of Standard at the moment. 
 
 <section class="archive-deck" data-deck>
-<h2>James White – Northeast Regionals 1st place</h2>
+<a id="james_white__northeast_regionals_st_place"></a><h2>James White – Northeast Regionals 1st place</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -907,7 +915,7 @@ So what is it about Ravager Affinity that makes it so successful? Obviously the 
 In [last week's column](/en/articles/weekinreview/2004/04-29-regionals) I was able to correctly identify the top 3 archetypes of this Regionals for you. This week we can look at some of the interesting rogue decks that were able to succeed in this field.
 
 <section class="archive-deck" data-deck>
-<h2>Clay Pierce, Southeast Regional 1st Place</h2>
+<a id="clay_pierce_southeast_regional_st_place"></a><h2>Clay Pierce, Southeast Regional 1st Place</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -968,7 +976,7 @@ Not only did Pierce qualify for Nationals using this highly unorthodox strategy,
   
 
 <section class="archive-deck" data-deck>
-<h2>Josh Wiitanen, Mountain Regionals 2nd place</h2>
+<a id="josh_wiitanen_mountain_regionals_nd_place"></a><h2>Josh Wiitanen, Mountain Regionals 2nd place</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -1025,7 +1033,7 @@ Worship might be something most players overlooked in this metagame, but it is a
 
 Finally, let me show you the deck I would have played if I was playing at Regionals. A friend suggested the archetype to me on the way to GP Washington and I put together a version of the deck and was impressed with it (though I've done very little testing):
 
-<table><tbody><tr><td><img src="https://i.ormos.uk/dc/12/dc12b9c1e939289f6bee35666f67243cf213e7e463c41a5b1bfaaf30fa343ae2.jpg"></td><td><img src="https://i.ormos.uk/38/ff/38ffb626620d9bd97eb2e5a38f393ef8df8f46f3dea283a2c2e2f94cc092773f.jpg"></td><td><img src="https://i.ormos.uk/32/5e/325e174c0225ae0d3af86e47ee0fb571531bf284ace88b2b896e9599fd027c27.jpg"></td></tr>&#10;<tr><td><img src="https://i.ormos.uk/0a/72/0a72a998d97c36b5cf4d1301f2d7ccefceef07606590bfea8079f36a75eb5f74.jpg"></td><td>&#10;<table>&#10;<tbody><tr>&#10;<td colspan="3">&#10;<p><b>Alex Shvartsman, March of the Machines</b><br><br>60 cards&#10;</p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td colspan="3"></td>&#10;</tr>&#10;<tr>&#10;<td>4 &#10;	<a>Coastal Tower</a><br>4 &#10;	<a>Darksteel Citadel</a><br>7 &#10;	<a>Plains</a><br>5 &#10;	<a>Island</a><br><hr>20 land&#10;&#10; &#10;            </td>&#10;<td>&#10;<hr>0 creatures&#10;&#10; &#10;            </td>&#10;<td>4 &#10;	<a>Talisman of Progress</a><br>4 &#10;	<a>Talisman of Unity</a><br>4 &#10;	<a>March of the Machines</a><br>4 &#10;	<a>Mycosynth Lattice</a><br>4 &#10;	<a>Wrath of God</a><br>2 &#10;	<a>Akroma's Vengeance</a><br>4 &#10;	<a>Renewed Faith</a><br>4 &#10;	<a>Pulse of the Fields</a><br>4 &#10;	<a>Mana Leak</a><br>4 &#10;	<a>Thirst for Knowledge</a><br>2 &#10;	<a>Thoughtcast</a><br><hr>40 other spells&#10;&#10; &#10;            </td>&#10;</tr>&#10;</tbody></table>&#10;</td><td><img src="https://i.ormos.uk/67/d9/67d900e12213f689bdf605cf2c381fa91a32dd523050b5c0578e97908ada0ef8.jpg"></td></tr>&#10;<tr><td><img src="https://i.ormos.uk/c6/f8/c6f8d56b8b03dc3f42dd27f8009b8f96f45c517be16c894ba2ba4ed7f5fa26bb.jpg"></td><td><img src="https://i.ormos.uk/cf/28/cf28ee9cfec87fd7f73e406189f200b43515c2fe9faf07bc50acdde49dbd2bbe.jpg"></td><td><img src="https://i.ormos.uk/74/06/740650ba45b3ea48732dd5a4f68e29e4cdf7d6deead7ed98425e1ccdd08bc023.jpg"></td></tr>&#10;</tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/dc/12/dc12b9c1e939289f6bee35666f67243cf213e7e463c41a5b1bfaaf30fa343ae2.jpg"></td><td><img src="https://i.ormos.uk/38/ff/38ffb626620d9bd97eb2e5a38f393ef8df8f46f3dea283a2c2e2f94cc092773f.jpg"></td><td><img src="https://i.ormos.uk/32/5e/325e174c0225ae0d3af86e47ee0fb571531bf284ace88b2b896e9599fd027c27.jpg"></td></tr>&#10;<tr><td><img src="https://i.ormos.uk/0a/72/0a72a998d97c36b5cf4d1301f2d7ccefceef07606590bfea8079f36a75eb5f74.jpg"></td><td>&#10;<table>&#10;<tbody><tr>&#10;<td colspan="3">&#10;<p><a id="alex_shvartsman_march_of_the_machines"></a><b>Alex Shvartsman, March of the Machines</b><br><br>60 cards&#10;</p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td colspan="3"></td>&#10;</tr>&#10;<tr>&#10;<td>4 &#10;	<a>Coastal Tower</a><br>4 &#10;	<a>Darksteel Citadel</a><br>7 &#10;	<a>Plains</a><br>5 &#10;	<a>Island</a><br><hr>20 land&#10;&#10; &#10;            </td>&#10;<td>&#10;<hr>0 creatures&#10;&#10; &#10;            </td>&#10;<td>4 &#10;	<a>Talisman of Progress</a><br>4 &#10;	<a>Talisman of Unity</a><br>4 &#10;	<a>March of the Machines</a><br>4 &#10;	<a>Mycosynth Lattice</a><br>4 &#10;	<a>Wrath of God</a><br>2 &#10;	<a>Akroma's Vengeance</a><br>4 &#10;	<a>Renewed Faith</a><br>4 &#10;	<a>Pulse of the Fields</a><br>4 &#10;	<a>Mana Leak</a><br>4 &#10;	<a>Thirst for Knowledge</a><br>2 &#10;	<a>Thoughtcast</a><br><hr>40 other spells&#10;&#10; &#10;            </td>&#10;</tr>&#10;</tbody></table>&#10;</td><td><img src="https://i.ormos.uk/67/d9/67d900e12213f689bdf605cf2c381fa91a32dd523050b5c0578e97908ada0ef8.jpg"></td></tr>&#10;<tr><td><img src="https://i.ormos.uk/c6/f8/c6f8d56b8b03dc3f42dd27f8009b8f96f45c517be16c894ba2ba4ed7f5fa26bb.jpg"></td><td><img src="https://i.ormos.uk/cf/28/cf28ee9cfec87fd7f73e406189f200b43515c2fe9faf07bc50acdde49dbd2bbe.jpg"></td><td><img src="https://i.ormos.uk/74/06/740650ba45b3ea48732dd5a4f68e29e4cdf7d6deead7ed98425e1ccdd08bc023.jpg"></td></tr>&#10;</tbody></table>
 
 This deck is particularly nasty against Affinity, since March of the Machines (which you can often cast on turn 3) effectively Armageddons then, not to mention prevents them from using Skullclamp. Once Lattice comes into play, it's Armageddon for everyone! At that point lands just won't stay in play, and you are left with a 6/6 artifact creature to beat up on your opponent with. 
 

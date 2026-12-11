@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-07-01 22:11:48+00'
   capture_id: 669406
   wayback_url: https://web.archive.org/web/20130701221148id_/https://www.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/pr/208
+- document_id: efzvxamh
+  url: https://magic.wizards.com/en/articles/archive/top-decks/there-and-back-again-2012-08-16
+  page_key: magic.wizards.com/en/articles/archive/top-decks/there-and-back-again-2012-08-16
+  lang: en
+  template: drupal
+  captured_at: '2022-05-25 16:23:29+00'
+  capture_id: 1210393
+  wayback_url: https://web.archive.org/web/20220525162329id_/https://magic.wizards.com/en/articles/archive/top-decks/there-and-back-again-2012-08-16
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 7198ezbt
@@ -230,7 +238,7 @@ Delver is by far the most played deck in **Magic Online** Standard events, so th
 <table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <div>&#10;            <a>&#10;              <img alt="Runechanter's Pike" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Runechanter%27s%20Pike&amp;options=">&#10;            </a>&#10;          </div>&#10;        </div>&#10;      </td>&#10;      <td>&#10;        <div>&#10;          <div>&#10;            <a>&#10;              <img alt="Augur of Bolas" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Augur%20of%20Bolas&amp;options=">&#10;            </a>&#10;          </div>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 <section class="archive-deck" data-deck>
-<h2>shtaket's Delver</h2>
+<a id="shtakets_delver"></a><h2>shtaket's Delver</h2>
 <p class="archive-deck-subtitle">Standard – 4–0 Magic Online Daily Event, August 11</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -301,7 +309,7 @@ At least one Delver player decided to blaze a new path this week. HeyPharaoh rec
 <table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <div>&#10;            <a>&#10;              <img alt="Bonfire of the Damned" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Bonfire%20of%20the%20Damned&amp;options=">&#10;            </a>&#10;          </div>&#10;        </div>&#10;      </td>&#10;      <td>&#10;        <div>&#10;          <div>&#10;            <a>&#10;              <img alt="Blade Splicer" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Blade%20Splicer&amp;options=">&#10;            </a>&#10;          </div>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 <section class="archive-deck" data-deck>
-<h2>HeyPharaoh's Red Delver</h2>
+<a id="heypharaohs_red_delver"></a><h2>HeyPharaoh's Red Delver</h2>
 <p class="archive-deck-subtitle">Standard – 4–0 Magic Online Daily Event, August 11</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -376,7 +384,7 @@ One of the biggest surprises this week is the incredible performance of Infect s
 <table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <div>&#10;            <a>&#10;              <img alt="Cathedral of War" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Cathedral%20of%20War&amp;options=">&#10;            </a>&#10;          </div>&#10;        </div>&#10;      </td>&#10;      <td>&#10;        <div>&#10;          <div>&#10;            <a>&#10;              <img alt="Blight Mamba" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Blight%20Mamba&amp;options=">&#10;            </a>&#10;          </div>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 <section class="archive-deck" data-deck>
-<h2>bolov0's Infect</h2>
+<a id="bolovs_infect"></a><h2>bolov0's Infect</h2>
 <p class="archive-deck-subtitle">Standard – 4–0 Magic Online Daily Event, August 11</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -441,7 +449,7 @@ Green-Blue-Black Pod broke onto the scene last weekend and started to make a lot
 <table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <div>&#10;            <a>&#10;              <img alt="Nihil Spellbomb" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Nihil%20Spellbomb&amp;options=">&#10;            </a>&#10;          </div>&#10;        </div>&#10;      </td>&#10;      <td>&#10;        <div>&#10;          <div>&#10;            <a>&#10;              <img alt="Sylvok Lifestaff" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Sylvok%20Lifestaff&amp;options=">&#10;            </a>&#10;          </div>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 <section class="archive-deck" data-deck>
-<h2>Hartmann's Green-Blue-Black Pod</h2>
+<a id="hartmanns_green-blue-black_pod"></a><h2>Hartmann's Green-Blue-Black Pod</h2>
 <p class="archive-deck-subtitle">Standard – 4–0 Magic Online Daily Event, August 11</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -520,7 +528,7 @@ Not all Zombie variants are taking advantage of Birthing Pod. The black-red aggr
 <table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <div>&#10;            <a>&#10;              <img alt="Falkenrath Aristocrat" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Falkenrath%20Aristocrat&amp;options=">&#10;            </a>&#10;          </div>&#10;        </div>&#10;      </td>&#10;      <td>&#10;        <div>&#10;          <div>&#10;            <a>&#10;              <img alt="Skirsdag High Priest" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Skirsdag%20High%20Priest&amp;options=">&#10;            </a>&#10;          </div>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 <section class="archive-deck" data-deck>
-<h2>kubosek's Black-Red Aggro</h2>
+<a id="kuboseks_black-red_aggro"></a><h2>kubosek's Black-Red Aggro</h2>
 <p class="archive-deck-subtitle">Standard – 4–0 Magic Online Daily Event, August 11</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -589,7 +597,7 @@ Dungrove Elder seemed to have been forgotten, but the namesake deck was resurrec
 <table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <div>&#10;            <a>&#10;              <img alt="Dungrove Elder" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Dungrove%20Elder&amp;options=">&#10;            </a>&#10;          </div>&#10;        </div>&#10;      </td>&#10;      <td>&#10;        <div>&#10;          <div>&#10;            <a>&#10;              <img alt="Wolfir Silverheart" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Wolfir%20Silverheart&amp;options=">&#10;            </a>&#10;          </div>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 <section class="archive-deck" data-deck>
-<h2>Yorick's Dungrove Green</h2>
+<a id="yoricks_dungrove_green"></a><h2>Yorick's Dungrove Green</h2>
 <p class="archive-deck-subtitle">Standard – 4–0 Magic Online Daily Event, August 11</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -667,7 +675,7 @@ Pauper has been gaining a lot of popularity in the last few weeks. The format is
 Eight Post has been around since Glimmerpost got printed, but the deck seemed to be on hiatus from Pauper tournaments until this last week. The Eight Post control deck can dominate a late game like no other. Capsize eventually begins bouncing every permanent on the opposing side of the table. I played a few matches with this list and I was very happy with how it performed. If you enjoy true control decks then I strongly urge you to take Wisnia's Eight Post deck for a test drive.
 
 <section class="archive-deck" data-deck>
-<h2>Wisnia's Eight Post</h2>
+<a id="wisnias_eight_post"></a><h2>Wisnia's Eight Post</h2>
 <p class="archive-deck-subtitle">Pauper – 4–0 Magic Online Daily Event, August 11</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -738,7 +746,7 @@ Infect isn't just finding its way into Standard, but the deck is starting to blo
 <table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <div>&#10;            <a>&#10;              <img alt="Invigorate" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Invigorate&amp;options=">&#10;            </a>&#10;          </div>&#10;        </div>&#10;      </td>&#10;      <td>&#10;        <div>&#10;          <div>&#10;            <a>&#10;              <img alt="Groundswell" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Groundswell&amp;options=">&#10;            </a>&#10;          </div>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 <section class="archive-deck" data-deck>
-<h2>JDreylick's Infect</h2>
+<a id="jdreylicks_infect"></a><h2>JDreylick's Infect</h2>
 <p class="archive-deck-subtitle">Pauper – 4–0 Magic Online Daily Event, August 11</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

@@ -49,6 +49,38 @@ sources:
   captured_at: '2024-05-18 02:09:07+00'
   capture_id: 160280
   wayback_url: https://web.archive.org/web/20240518020907id_/https://magic.wizards.com/en/news/card-image-gallery/time-spiral-remastered-bonus-sheet
+- document_id: sd24fr9y
+  url: https://magic.wizards.com/en/articles/archive/card-image-gallery/time-spiral-remastered-bonus-sheet?c7
+  page_key: magic.wizards.com/en/articles/archive/card-image-gallery/time-spiral-remastered-bonus-sheet?c7
+  lang: en
+  template: drupal
+  captured_at: '2022-09-18 05:48:07+00'
+  capture_id: 252506
+  wayback_url: https://web.archive.org/web/20220918054807id_/https://magic.wizards.com/en/articles/archive/card-image-gallery/time-spiral-remastered-bonus-sheet?c7
+- document_id: sd24fr9y
+  url: https://magic.wizards.com//en/articles/archive/card-image-gallery/time-spiral-remastered-bonus-sheet
+  page_key: magic.wizards.com//en/articles/archive/card-image-gallery/time-spiral-remastered-bonus-sheet
+  lang: en
+  template: drupal
+  captured_at: '2021-03-03 23:27:01+00'
+  capture_id: 252492
+  wayback_url: https://web.archive.org/web/20210303232701id_/https://magic.wizards.com//en/articles/archive/card-image-gallery/time-spiral-remastered-bonus-sheet
+- document_id: sd24fr9y
+  url: https://magic.wizards.com/en/articles/archive/card-image-gallery/time-spiral-remastered-bonus-sheet
+  page_key: magic.wizards.com/en/articles/archive/card-image-gallery/time-spiral-remastered-bonus-sheet
+  lang: en
+  template: drupal
+  captured_at: '2022-02-18 17:32:42+00'
+  capture_id: 252503
+  wayback_url: https://web.archive.org/web/20220218173242id_/https://magic.wizards.com/en/articles/archive/card-image-gallery/time-spiral-remastered-bonus-sheet
+- document_id: sd24fr9y
+  url: https://magic.wizards.com/en/articles/archive/card-image-gallery/time-spiral-remastered-bonus-sheet?ubb
+  page_key: magic.wizards.com/en/articles/archive/card-image-gallery/time-spiral-remastered-bonus-sheet?ubb
+  lang: en
+  template: drupal
+  captured_at: '2021-03-08 23:27:46+00'
+  capture_id: 252508
+  wayback_url: https://web.archive.org/web/20210308232746id_/https://magic.wizards.com/en/articles/archive/card-image-gallery/time-spiral-remastered-bonus-sheet?ubb
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 491jt0tb

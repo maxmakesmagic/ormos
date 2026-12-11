@@ -59,6 +59,14 @@ sources:
   captured_at: '2013-06-30 13:42:05+00'
   capture_id: 239298
   wayback_url: https://web.archive.org/web/20130630134205id_/https://www.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/pr/222&print=true
+- document_id: x53v2aas
+  url: https://magic.wizards.com/en/articles/archive/top-decks/introducing-standard-compendium-2012-11-22
+  page_key: magic.wizards.com/en/articles/archive/top-decks/introducing-standard-compendium-2012-11-22
+  lang: en
+  template: drupal
+  captured_at: '2022-05-26 21:05:29+00'
+  capture_id: 1207517
+  wayback_url: https://web.archive.org/web/20220526210529id_/https://magic.wizards.com/en/articles/archive/top-decks/introducing-standard-compendium-2012-11-22
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: 0b2dkr5r

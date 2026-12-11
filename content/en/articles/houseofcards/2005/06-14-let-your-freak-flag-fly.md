@@ -58,6 +58,14 @@ sources:
   captured_at: '2007-06-03 14:16:20+00'
   capture_id: 1965740
   wayback_url: https://web.archive.org/web/20070603141620id_/http://www.wizards.com/default.asp?x=mtgcom/daily/mg180
+- document_id: wxpqpdez
+  url: https://magic.wizards.com/en/articles/archive/let-your-freak-flag-fly-2005-06-14
+  page_key: magic.wizards.com/en/articles/archive/let-your-freak-flag-fly-2005-06-14
+  lang: en
+  template: drupal
+  captured_at: '2022-08-19 12:16:10+00'
+  capture_id: 739809
+  wayback_url: https://web.archive.org/web/20220819121610id_/https://magic.wizards.com/en/articles/archive/let-your-freak-flag-fly-2005-06-14
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: wh6r0fe3
@@ -740,7 +748,7 @@ If you get this going, you and your opponent will be *under* the table, but your
 > I have created a deck that will let me conquer the world. Behold!
 
 <section class="archive-deck" data-deck>
-<h2>Dehydrate.dec</h2>
+<a id="dehydratedec"></a><h2>Dehydrate.dec</h2>
 <p class="archive-deck-subtitle">Casual World Domination deck</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -807,7 +815,7 @@ What you may not realize is that One with Nothing is a direct-line descendant of
 The first One with Nothing deck I saw was posted on the House of Cards message boards a couple of weeks ago. I know not everyone reads the message boards, so many of you missed this deck. It is brilliant, and the best use of One with Nothing I've seen so far. Here's Landman's deck:
 
 <section class="archive-deck" data-deck>
-<h2>Nothing But Cheese</h2>
+<a id="nothing_but_cheese"></a><h2>Nothing But Cheese</h2>
 <p class="archive-deck-subtitle">Casual The Cheese Stands Alone deck</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -906,7 +914,7 @@ Robby Bullis was so enchanted with One with Nothing that he sent me the followin
 >  "Luke, a letter come for you."
 
 <section class="archive-deck" data-deck>
-<h2>Cool Hand Luke Deck</h2>
+<a id="cool_hand_luke_deck"></a><h2>Cool Hand Luke Deck</h2>
 <p class="archive-deck-subtitle">Standard theme deck</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1101,7 +1109,7 @@ That seems like enough arcane stuff for one day, no? Well, no. Pharmalade sent m
 > Here's a rough (emphasis on ROUGH; sandpaper's got nothing on this) decklist.
 
 <section class="archive-deck" data-deck>
-<h2>Kataki, War's Wage</h2>
+<a id="kataki_wars_wage"></a><h2>Kataki, War's Wage</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>

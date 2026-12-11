@@ -49,6 +49,14 @@ sources:
   captured_at: '2014-02-19 05:28:30+00'
   capture_id: 386661
   wayback_url: https://web.archive.org/web/20140219052830id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1348
+- document_id: sp0hs52k
+  url: http://magic.wizards.com/en/articles/archive/feature/merchants-and-paupers-2013-10-23
+  page_key: magic.wizards.com/en/articles/archive/feature/merchants-and-paupers-2013-10-23
+  lang: en
+  template: drupal
+  captured_at: '2017-08-16 05:28:41+00'
+  capture_id: 646729
+  wayback_url: https://web.archive.org/web/20170816052841id_/http://magic.wizards.com/en/articles/archive/feature/merchants-and-paupers-2013-10-23
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 0sq4rv1y
@@ -101,7 +109,7 @@ The spells in the deck are also well-suited to this plan. Sign in Blood is the b
 
 I'm still keeping my eye on Pauper for sweet new lists, although I like this *Theros*-inspired update to the mono-black deck that has been around for years. 
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="flushpuppytrbs_mono-black_mercantile_association">
 <h2>flushpuppyTRB's Mono-Black Mercantile Association</h2>
 <p class="archive-deck-subtitle">Pauper – 4–0, Magic Online Daily Event</p>
 <div class="archive-deck-lists">

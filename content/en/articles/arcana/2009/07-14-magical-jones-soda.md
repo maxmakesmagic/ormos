@@ -50,6 +50,14 @@ sources:
   captured_at: '2013-08-13 04:37:41+00'
   capture_id: 352939
   wayback_url: https://web.archive.org/web/20130813043741id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/232
+- document_id: s2v9q2pp
+  url: https://magic.wizards.com/en/articles/archive/arcana/magical-jones-soda-2009-07-14
+  page_key: magic.wizards.com/en/articles/archive/arcana/magical-jones-soda-2009-07-14
+  lang: en
+  template: drupal
+  captured_at: '2022-07-04 22:55:57+00'
+  capture_id: 179714
+  wayback_url: https://web.archive.org/web/20220704225557id_/https://magic.wizards.com/en/articles/archive/arcana/magical-jones-soda-2009-07-14
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 4m1t6vmh

@@ -49,6 +49,14 @@ sources:
   captured_at: '2020-11-12 02:14:00+00'
   capture_id: 756747
   wayback_url: https://web.archive.org/web/20201112021400id_/https://magic.wizards.com/en/articles/archive/lo/midrange-decks-2014-10-27
+- document_id: 1g37sf3r
+  url: https://magic.wizards.com/en/news/feature/midrange-decks-2014-10-27
+  page_key: magic.wizards.com/en/news/feature/midrange-decks-2014-10-27
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 03:21:48+00'
+  capture_id: 187508
+  wayback_url: https://web.archive.org/web/20240518032148id_/https://magic.wizards.com/en/news/feature/midrange-decks-2014-10-27
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 1hshqvyp

@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-05-17 22:28:14+00'
   capture_id: 393175
   wayback_url: https://web.archive.org/web/20130517222814id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/939
+- document_id: 0d8pmzz8
+  url: https://magic.wizards.com/en/articles/archive/feature/nicol-bolas-commander-2012-03-29
+  page_key: magic.wizards.com/en/articles/archive/feature/nicol-bolas-commander-2012-03-29
+  lang: en
+  template: drupal
+  captured_at: '2018-12-01 12:58:20+00'
+  capture_id: 650837
+  wayback_url: https://web.archive.org/web/20181201125820id_/https://magic.wizards.com/en/articles/archive/feature/nicol-bolas-commander-2012-03-29
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: xvyq8597
@@ -165,7 +173,7 @@ The deck slowly broods and plots, just like the mighty dragon himself, until it 
 If you've been looking at building a Commander control deck, a Nicol Bolas Commander deck, or even both, this is a great place to draw some inspiration! Take a look for yourself, check out the CMDR decks column, and watch their videos for more information on their decks!
 
 <section class="archive-deck" data-deck>
-<h2>Nicol Bolas Commander</h2>
+<a id="nicol_bolas_commander"></a><h2>Nicol Bolas Commander</h2>
 <p class="archive-deck-subtitle">Commander</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

@@ -59,6 +59,14 @@ sources:
   captured_at: '2014-02-17 23:25:07+00'
   capture_id: 386594
   wayback_url: https://web.archive.org/web/20140217232507id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1333
+- document_id: txrffqr7
+  url: https://magic.wizards.com/en/articles/archive/feature/full-moon-over-legacy-2013-10-02
+  page_key: magic.wizards.com/en/articles/archive/feature/full-moon-over-legacy-2013-10-02
+  lang: en
+  template: drupal
+  captured_at: '2022-08-09 01:49:28+00'
+  capture_id: 628066
+  wayback_url: https://web.archive.org/web/20220809014928id_/https://magic.wizards.com/en/articles/archive/feature/full-moon-over-legacy-2013-10-02
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: 3dbwa2ep

@@ -50,6 +50,14 @@ sources:
   captured_at: '2014-02-17 09:07:58+00'
   capture_id: 590747
   wayback_url: https://web.archive.org/web/20140217090758id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/201a
+- document_id: ckdmc2dk
+  url: https://magic.wizards.com/en/articles/archive/feature/coming-home-flavor-2012-06-25
+  page_key: magic.wizards.com/en/articles/archive/feature/coming-home-flavor-2012-06-25
+  lang: en
+  template: drupal
+  captured_at: '2022-10-05 21:50:52+00'
+  capture_id: 615135
+  wayback_url: https://web.archive.org/web/20221005215052id_/https://magic.wizards.com/en/articles/archive/feature/coming-home-flavor-2012-06-25
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: rzgazbr2

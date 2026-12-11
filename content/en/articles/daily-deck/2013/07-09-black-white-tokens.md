@@ -49,6 +49,14 @@ sources:
   captured_at: '2014-05-09 21:47:52+00'
   capture_id: 386105
   wayback_url: https://web.archive.org/web/20140509214752id_/http://www.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/deck/1272
+- document_id: 9a8hnpcy
+  url: https://magic.wizards.com/en/articles/archive/feature/black-white-tokens-2013-07-09
+  page_key: magic.wizards.com/en/articles/archive/feature/black-white-tokens-2013-07-09
+  lang: en
+  template: drupal
+  captured_at: '2020-11-11 21:05:08+00'
+  capture_id: 610048
+  wayback_url: https://web.archive.org/web/20201111210508id_/https://magic.wizards.com/en/articles/archive/feature/black-white-tokens-2013-07-09
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: jwt2qanx
@@ -107,7 +115,7 @@ Past the token part, this deck also gets to play a ton of cards that are awesome
   
   
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="george_w_fishs_bw_tokens">
 <h2>George_W_Fish's BW Tokens</h2>
 <p class="archive-deck-subtitle">Modern – 3–1, Magic Online Daily Event</p>
 <div class="archive-deck-lists">

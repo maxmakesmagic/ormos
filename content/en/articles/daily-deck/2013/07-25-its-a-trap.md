@@ -49,6 +49,14 @@ sources:
   captured_at: '2014-02-17 21:23:28+00'
   capture_id: 386241
   wayback_url: https://web.archive.org/web/20140217212328id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1284
+- document_id: 3m3w5jrh
+  url: https://magic.wizards.com/en/articles/archive/feature/its-trap-2013-07-25
+  page_key: magic.wizards.com/en/articles/archive/feature/its-trap-2013-07-25
+  lang: en
+  template: drupal
+  captured_at: '2022-08-18 06:21:13+00'
+  capture_id: 636553
+  wayback_url: https://web.archive.org/web/20220818062113id_/https://magic.wizards.com/en/articles/archive/feature/its-trap-2013-07-25
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: xv55kadj
@@ -104,7 +112,7 @@ I like all the intricate synergies present, too. Ghost Quarter not only double-t
 
 As a hybrid combo/aggro deck with a solid amount of disruption, this looks like an interesting addition to the Modern format.
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="dafrkins_bug_mill">
 <h2>DAfRk3iN's BUG Mill</h2>
 <p class="archive-deck-subtitle">Modern – 4–0 in a Magic Online Daily Event</p>
 <div class="archive-deck-lists">

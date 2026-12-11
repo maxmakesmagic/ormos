@@ -50,6 +50,14 @@ sources:
   captured_at: '2011-02-23 21:52:47+00'
   capture_id: 366920
   wayback_url: https://web.archive.org/web/20110223215247id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/581
+- document_id: kzh9qjjy
+  url: https://magic.wizards.com/en/articles/archive/arcana/magic-pumpkins-2010-11-15
+  page_key: magic.wizards.com/en/articles/archive/arcana/magic-pumpkins-2010-11-15
+  lang: en
+  template: drupal
+  captured_at: '2022-07-01 13:22:39+00'
+  capture_id: 179593
+  wayback_url: https://web.archive.org/web/20220701132239id_/https://magic.wizards.com/en/articles/archive/arcana/magic-pumpkins-2010-11-15
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: q9svn7wk

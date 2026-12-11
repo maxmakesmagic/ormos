@@ -50,6 +50,14 @@ sources:
   captured_at: '2011-01-30 16:15:00+00'
   capture_id: 363196
   wayback_url: https://web.archive.org/web/20110130161500id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/566
+- document_id: fg21hfps
+  url: https://magic.wizards.com/en/articles/archive/arcana/scars-mirrodin-rd-chat-2010-10-25
+  page_key: magic.wizards.com/en/articles/archive/arcana/scars-mirrodin-rd-chat-2010-10-25
+  lang: en
+  template: drupal
+  captured_at: '2022-09-28 09:58:22+00'
+  capture_id: 191178
+  wayback_url: https://web.archive.org/web/20220928095822id_/https://magic.wizards.com/en/articles/archive/arcana/scars-mirrodin-rd-chat-2010-10-25
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: hb7vmewc

@@ -49,6 +49,14 @@ sources:
   captured_at: '2014-02-19 09:08:05+00'
   capture_id: 385373
   wayback_url: https://web.archive.org/web/20140219090805id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1205
+- document_id: 5dkav8aj
+  url: https://magic.wizards.com/en/articles/archive/feature/golgari-2013-04-05
+  page_key: magic.wizards.com/en/articles/archive/feature/golgari-2013-04-05
+  lang: en
+  template: drupal
+  captured_at: '2022-01-17 00:13:56+00'
+  capture_id: 628864
+  wayback_url: https://web.archive.org/web/20220117001356id_/https://magic.wizards.com/en/articles/archive/feature/golgari-2013-04-05
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 52jdwa0w
@@ -109,7 +117,7 @@ The sideboard has all the best hate—Deathrite Shaman for Reanimator, Duress fo
 My compliments to Kevin, as I like seeing people win with less-common decks, especially if those decks contain Disciple of Bolas. 
 
 <section class="archive-deck" data-deck>
-<h2>Kevin Florio's Golgari</h2>
+<a id="kevin_florios_golgari"></a><h2>Kevin Florio's Golgari</h2>
 <p class="archive-deck-subtitle">Standard – Winner, Grand Prix Pittsburgh Trial</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

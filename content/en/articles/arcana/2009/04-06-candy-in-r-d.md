@@ -50,6 +50,14 @@ sources:
   captured_at: '2010-01-19 14:28:18+00'
   capture_id: 347562
   wayback_url: https://web.archive.org/web/20100119142818id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/161
+- document_id: t5586amm
+  url: http://magic.wizards.com/en/articles/archive/arcana/candy-rd-2009-04-06
+  page_key: magic.wizards.com/en/articles/archive/arcana/candy-rd-2009-04-06
+  lang: en
+  template: drupal
+  captured_at: '2016-05-11 03:05:35+00'
+  capture_id: 154266
+  wayback_url: https://web.archive.org/web/20160511030535id_/http://magic.wizards.com/en/articles/archive/arcana/candy-rd-2009-04-06
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 839hqqxj

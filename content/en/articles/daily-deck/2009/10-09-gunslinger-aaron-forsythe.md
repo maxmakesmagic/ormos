@@ -49,6 +49,14 @@ sources:
   captured_at: '2010-01-19 08:22:00+00'
   capture_id: 388524
   wayback_url: https://web.archive.org/web/20100119082200id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/295
+- document_id: zb0y51mx
+  url: https://magic.wizards.com/en/articles/archive/feature/gunslinger-aaron-forsythe-2009-10-09
+  page_key: magic.wizards.com/en/articles/archive/feature/gunslinger-aaron-forsythe-2009-10-09
+  lang: en
+  template: drupal
+  captured_at: '2022-08-11 15:11:36+00'
+  capture_id: 633616
+  wayback_url: https://web.archive.org/web/20220811151136id_/https://magic.wizards.com/en/articles/archive/feature/gunslinger-aaron-forsythe-2009-10-09
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 98342szx
@@ -233,7 +241,7 @@ render_recovery:
 *Aaron Forsythe played in the Champion Challenge at the Houston, TX Prerelease:* 
 
 <section class="archive-deck" data-deck>
-<h2>Aaron Forsythe's Green-Blue-Black</h2>
+<a id="aaron_forsythes_green-blue-black"></a><h2>Aaron Forsythe's Green-Blue-Black</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>

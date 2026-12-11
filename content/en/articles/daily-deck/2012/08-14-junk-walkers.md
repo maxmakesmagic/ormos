@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-05-14 07:58:40+00'
   capture_id: 383852
   wayback_url: https://web.archive.org/web/20130514075840id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1037
+- document_id: 5t2a3430
+  url: https://magic.wizards.com/en/articles/archive/feature/junk-walkers-2012-08-14
+  page_key: magic.wizards.com/en/articles/archive/feature/junk-walkers-2012-08-14
+  lang: en
+  template: drupal
+  captured_at: '2022-08-10 23:28:22+00'
+  capture_id: 637437
+  wayback_url: https://web.archive.org/web/20220810232822id_/https://magic.wizards.com/en/articles/archive/feature/junk-walkers-2012-08-14
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: cg029n3n
@@ -106,7 +114,7 @@ Of course, someone had to change that, and Tacks decided to be that person. Putt
 
 Harmless cards like Elvish Visionary, which will usually just draw a card and chump block something, become a lot scarier when Sun Titan begins returning it each turn or Ajani starts ticking up its size. Other synergies push the deck over the top in the late game as well. Restoration Angel plus Thragtusk can be just dirty in most situations. Mortarpod turns most of your walkers into machine guns, adding to the versatility of them even further. This deck can do a little bit of just about everything, making it an awesome pick for a more open metagame like Friday Night **Magic**. Because honestly, how long do you think they could really keep Garruk away from the party?
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="tackss_junk_superfriends">
 <h2>Tacks's Junk Superfriends</h2>
 <p class="archive-deck-subtitle">Standard – 4–0, Magic Online Daily, Week of July 30</p>
 <div class="archive-deck-lists">

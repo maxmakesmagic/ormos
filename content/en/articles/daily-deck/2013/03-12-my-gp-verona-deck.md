@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-05-16 07:50:40+00'
   capture_id: 385214
   wayback_url: https://web.archive.org/web/20130516075040id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1187
+- document_id: j625nwv3
+  url: https://magic.wizards.com/en/articles/archive/feature/my-gp-verona-deck-2013-03-12
+  page_key: magic.wizards.com/en/articles/archive/feature/my-gp-verona-deck-2013-03-12
+  lang: en
+  template: drupal
+  captured_at: '2022-08-10 12:37:04+00'
+  capture_id: 649255
+  wayback_url: https://web.archive.org/web/20220810123704id_/https://magic.wizards.com/en/articles/archive/feature/my-gp-verona-deck-2013-03-12
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: p4s9mkqx
@@ -107,7 +115,7 @@ The deck doesn't usually instantly win a game when it casts Unburial Rites the w
 The great part about this is that it makes the deck much less susceptible to graveyard hate, particularly since most of that comes after sideboarding, when I usually side out most of my Lingering Souls, Craterhoof Behemoths, and a few Unburial Rites. 
 
 <section class="archive-deck" data-deck>
-<h2>Matt Sperling's Junk Rites</h2>
+<a id="matt_sperlings_junk_rites"></a><h2>Matt Sperling's Junk Rites</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

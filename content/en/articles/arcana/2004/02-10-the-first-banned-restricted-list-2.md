@@ -58,6 +58,14 @@ sources:
   captured_at: '2008-05-03 19:48:27+00'
   capture_id: 1889419
   wayback_url: https://web.archive.org/web/20080503194827id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/499
+- document_id: mfzprw4g
+  url: https://magic.wizards.com/en/articles/archive/first-banned-restricted-list-2004-02-10
+  page_key: magic.wizards.com/en/articles/archive/first-banned-restricted-list-2004-02-10
+  lang: en
+  template: drupal
+  captured_at: '2022-05-18 12:21:03+00'
+  capture_id: 697821
+  wayback_url: https://web.archive.org/web/20220518122103id_/https://magic.wizards.com/en/articles/archive/first-banned-restricted-list-2004-02-10
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: n42awht1

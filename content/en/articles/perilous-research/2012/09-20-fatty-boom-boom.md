@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-07-07 20:23:08+00'
   capture_id: 669490
   wayback_url: https://web.archive.org/web/20130707202308id_/https://www.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/pr/213
+- document_id: 60rtjp3g
+  url: https://magic.wizards.com/en/articles/archive/top-decks/fatty-boom-boom-2012-09-20
+  page_key: magic.wizards.com/en/articles/archive/top-decks/fatty-boom-boom-2012-09-20
+  lang: en
+  template: drupal
+  captured_at: '2022-05-21 19:10:47+00'
+  capture_id: 1205977
+  wayback_url: https://web.archive.org/web/20220521191047id_/https://magic.wizards.com/en/articles/archive/top-decks/fatty-boom-boom-2012-09-20
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 2qcpwest
@@ -219,7 +227,7 @@ The Modern format is wide open. There's no dominant deck and even the most estab
 Let's examine some of the decks that went undefeated in last Saturday's Daily Events!
 
 <section class="archive-deck" data-deck>
-<h2>Trollcat's RUG Delver</h2>
+<a id="trollcats_rug_delver"></a><h2>Trollcat's RUG Delver</h2>
 <p class="archive-deck-subtitle">Modern – 4–0 Magic Online Daily Event, September 15</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -298,7 +306,7 @@ RUG Delver is the deck to beat in Legacy. The Modern version of the deck isn't q
 Despite being three colors, Trollcat's RUG Delver list manages to play a lot of basic lands; this gives Trollcat an incredible sideboard plan against Tron strategies (decks that play Urza's Tower, Urza's Power Plant, and Urza's Mine) and other multicolor monstrosities. Trollcat can take out the most color-intensive cards, like Cryptic Command, and sideboard in three copies of Blood Moon. I once won a PTQ playing a combo Elves deck that had four Blood Moons and three Magus of the Moon in the sideboard, so I'm definitely on board to Blood Moon people out of the game. This is an interesting take on a well-established archetype, and I'll be excited to see if RUG Delver strategies continue using this many basic lands and Blood Moon in future weeks.
 
 <section class="archive-deck" data-deck>
-<h2>Flying Man's Second Sunrise Combo</h2>
+<a id="flying_mans_second_sunrise_combo"></a><h2>Flying Man's Second Sunrise Combo</h2>
 <p class="archive-deck-subtitle">Modern – 4–0 Magic Online Daily Event, September 15</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -363,7 +371,7 @@ I've always been a fan of Second Sunrise combo decks. The latest Second Sunrise,
 This is one of the most math-intensive strategies in the history of competitive **Magic**. The correct line of play is different every game based on what you need to achieve your combo. For example, if you're going off and you don't have a second copy of Second Sunrise or Faith's Reward, you're definitely going to want to use Conjurer's Bauble on Second Sunrise or Faith's Reward and use an effect that shuffles your library before you draw the bulk of your cards. (This will drastically increase your chances of drawing into another copy.) The same can be done with Reshape if you have plenty of Second Sunrises but not enough mana to get exponential card drawing from the combo iterations. I've discussed this type of deck at length in the past. [Here's a link to my "Eggs" primer](/en/articles/buildingonabudget/2009/07-01-breaking-a-few-eggs) from four years ago. A lot of the cards in that version of the deck are outdated, but the column can give you a much better grasp on the best way to approach the math of the combo. (A Modern version is [here](/en/articles/buildingonabudget/2011/08-17-modern-by-popular-demand).)
 
 <section class="archive-deck" data-deck>
-<h2>JohnnyHotSauce's White-Black Tokens</h2>
+<a id="johnnyhotsauces_white-black_tokens"></a><h2>JohnnyHotSauce's White-Black Tokens</h2>
 <p class="archive-deck-subtitle">Modern – 4–0 Magic Online Daily Event, September 15</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -436,7 +444,7 @@ White-Black Tokens has a surprising amount of success in the **Magic Online** Mo
 JohnnyHotSauce's dedicated token deck gets a lot of mileage out of Zealous Persecution, many times killing a big portion of the opposing board while making his attack that much more potent. Zealous Persecution is an incredible combat trick. Attacking with an army of tokens will likely elicit quick blocks all over the place; the Orzhov Pontiff effect is a drastic change in combat math that often demolishes the opposing player's board. I'd recommend this deck to anyone who enjoys token strategies; it has a nice mix of disruption and threats. I do, however, fear that this deck might lose a lot of games because of how poorly it mulligans.
 
 <section class="archive-deck" data-deck>
-<h2>DreamKing20XX's Four-Color Birthing Pod</h2>
+<a id="dreamkingxxs_four-color_birthing_pod"></a><h2>DreamKing20XX's Four-Color Birthing Pod</h2>
 <p class="archive-deck-subtitle">Modern – 4–0 Magic Online Daily Event, September 15</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

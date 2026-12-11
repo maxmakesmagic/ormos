@@ -58,6 +58,14 @@ sources:
   captured_at: '2013-04-05 15:38:41+00'
   capture_id: 334485
   wayback_url: https://web.archive.org/web/20130405153841id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg%2Fdaily%2Farcana%2F1101
+- document_id: c0gz5b9b
+  url: https://magic.wizards.com/en/articles/archive/arcana/announcing-dragons-maze-2012-11-12
+  page_key: magic.wizards.com/en/articles/archive/arcana/announcing-dragons-maze-2012-11-12
+  lang: en
+  template: drupal
+  captured_at: '2021-12-05 03:10:35+00'
+  capture_id: 149635
+  wayback_url: https://web.archive.org/web/20211205031035id_/https://magic.wizards.com/en/articles/archive/arcana/announcing-dragons-maze-2012-11-12
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: pjgkfbdj

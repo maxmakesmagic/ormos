@@ -58,6 +58,14 @@ sources:
   captured_at: '2008-04-27 10:32:46+00'
   capture_id: 1858341
   wayback_url: https://web.archive.org/web/20080427103246id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1524
+- document_id: xxpkwws3
+  url: https://magic.wizards.com/en/articles/archive/arcana/announcing-eventide-2008-02-12
+  page_key: magic.wizards.com/en/articles/archive/arcana/announcing-eventide-2008-02-12
+  lang: en
+  template: drupal
+  captured_at: '2022-08-11 11:56:00+00'
+  capture_id: 149920
+  wayback_url: https://web.archive.org/web/20220811115600id_/https://magic.wizards.com/en/articles/archive/arcana/announcing-eventide-2008-02-12
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: wvrp0q4x

@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-05-11 10:27:32+00'
   capture_id: 384600
   wayback_url: https://web.archive.org/web/20130511102732id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1112
+- document_id: 6hezhery
+  url: https://magic.wizards.com/en/articles/archive/feature/prison-pox-2012-11-27
+  page_key: magic.wizards.com/en/articles/archive/feature/prison-pox-2012-11-27
+  lang: en
+  template: drupal
+  captured_at: '2022-08-10 23:21:41+00'
+  capture_id: 657307
+  wayback_url: https://web.archive.org/web/20220810232141id_/https://magic.wizards.com/en/articles/archive/feature/prison-pox-2012-11-27
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: my3eygze
@@ -99,7 +107,7 @@ So, as any seasoned player knows, most symmetrical effects can be taken advantag
 
 You might be looking for the win condition right now and find yourself a bit confused. The deck plays no creatures, has a Planeswalker that can't literally win the game, and contains a bunch of disruptive instants and sorceries.How does it win? Well, like most prison decks, the road need not be quick, as the deck is so good at denying the opponent resources you get to win on your own terms. In this case, a pair of Cursed Scrolls and a playset of Mishra's Factory should do the trick! It isn't fast, but it does the trick! 
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="shawn_riggins_mono-black_pox">
 <h2>Shawn Riggin's Mono-Black Pox</h2>
 <p class="archive-deck-subtitle">Legacy – Top 16, StarCityGames Open, St. Louis</p>
 <div class="archive-deck-lists">

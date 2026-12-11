@@ -42,6 +42,14 @@ sources:
   captured_at: '2009-01-19 13:16:14+00'
   capture_id: 781273
   wayback_url: https://web.archive.org/web/20090119131614id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/as53
+- document_id: 7wex0vdd
+  url: https://magic.wizards.com/en/articles/archive/forbidden-crypt-2005-02-09
+  page_key: magic.wizards.com/en/articles/archive/forbidden-crypt-2005-02-09
+  lang: en
+  template: drupal
+  captured_at: '2022-01-28 19:35:39+00'
+  capture_id: 697966
+  wayback_url: https://web.archive.org/web/20220128193539id_/https://magic.wizards.com/en/articles/archive/forbidden-crypt-2005-02-09
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: n5dgg8kh
@@ -566,7 +574,7 @@ Picking up Mike's ProspBloom deck was a new experience. Nowadays, there are plen
 For reference, here is his decklist:
 
 <section class="archive-deck" data-deck>
-<h2>Mike Long's ProspBloom deck:</h2>
+<a id="mike_longs_prospbloom_deck"></a><h2>Mike Long's ProspBloom deck:</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -676,7 +684,7 @@ You can also run dedicated "point-and-click" kill for a Crypt. Of course, if you
 To bring a lot of these concepts together, I put together the following three-color control deck. 
 
 <section class="archive-deck" data-deck>
-<h2>BUG Control/Crypt</h2>
+<a id="bug_controlcrypt"></a><h2>BUG Control/Crypt</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>

@@ -50,6 +50,14 @@ sources:
   captured_at: '2013-05-19 18:56:42+00'
   capture_id: 334110
   wayback_url: https://web.archive.org/web/20130519185642id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1080
+- document_id: jqa4ee35
+  url: https://magic.wizards.com/en/articles/archive/arcana/truant-carnivore-2012-10-12
+  page_key: magic.wizards.com/en/articles/archive/arcana/truant-carnivore-2012-10-12
+  lang: en
+  template: drupal
+  captured_at: '2022-09-26 03:21:43+00'
+  capture_id: 217249
+  wayback_url: https://web.archive.org/web/20220926032143id_/https://magic.wizards.com/en/articles/archive/arcana/truant-carnivore-2012-10-12
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: mhjwjvgq

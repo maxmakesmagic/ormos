@@ -50,6 +50,14 @@ sources:
   captured_at: '2022-06-27 08:32:35+00'
   capture_id: 215458
   wayback_url: https://web.archive.org/web/20220627083235id_/https://magic.wizards.com/en/articles/archive/arcana/storyboarding-bob-2010-12-20
+- document_id: bbdv2ges
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/606
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/606
+  lang: en
+  template: aspx
+  captured_at: '2011-02-24 07:04:15+00'
+  capture_id: 368746
+  wayback_url: https://web.archive.org/web/20110224070415id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/606
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 743pd6fe

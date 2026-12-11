@@ -69,6 +69,14 @@ sources:
   captured_at: '2022-09-27 20:18:16+00'
   capture_id: 1234768
   wayback_url: https://web.archive.org/web/20220927201816id_/https://magic.wizards.com/en/articles/archive/week-was/are-you-ready-some-futbol-2008-10-16
+- document_id: 2apgr4ak
+  url: https://magic.wizards.com/en/news/feature/are-you-ready-some-futbol-2008-10-17
+  page_key: magic.wizards.com/en/news/feature/are-you-ready-some-futbol-2008-10-17
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 04:08:55+00'
+  capture_id: 165641
+  wayback_url: https://web.archive.org/web/20240518040855id_/https://magic.wizards.com/en/news/feature/are-you-ready-some-futbol-2008-10-17
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: g19373gq
@@ -191,7 +199,7 @@ However, outside of my PTQ, several teammates did well. Kenny Mayer won in Roano
 Gavin: Sure do!
 
 <section class="archive-deck" data-deck>
-<h2>Gavin Verhey</h2>
+<a id="gavin_verhey"></a><h2>Gavin Verhey</h2>
 <p class="archive-deck-subtitle">Shards of Alara Sealed</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

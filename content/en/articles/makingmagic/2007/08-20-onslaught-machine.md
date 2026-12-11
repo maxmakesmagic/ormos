@@ -74,6 +74,14 @@ sources:
   captured_at: '2008-03-12 07:16:37+00'
   capture_id: 1976259
   wayback_url: https://web.archive.org/web/20080312071637id_/http://www.wizards.com/default.asp?x=mtgcom/daily/mr293
+- document_id: mdcvq5dv
+  url: https://magic.wizards.com/en/news/making-magic/onslaught-machine-2007-08-20
+  page_key: magic.wizards.com/en/news/making-magic/onslaught-machine-2007-08-20
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 04:12:30+00'
+  capture_id: 225264
+  wayback_url: https://web.archive.org/web/20240518041230id_/https://magic.wizards.com/en/news/making-magic/onslaught-machine-2007-08-20
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: c5kqt70v
@@ -84,6 +92,7 @@ archive_source:
   template: drupal
   sha256: d5188a0fcd4e01b07db8323caa63cc6a548533bae1eb096afbb0c07cb88748d3
 render_recovery: []
+display_title: <i>Onslaught</i> Machine
 ---
 ![](https://i.ormos.uk/53/12/5312ffae830f21e9a4afa3c7718c5f67063035a467ec4b780ce5e346a88b46fc.jpg)
 

@@ -49,6 +49,14 @@ sources:
   captured_at: '2014-05-20 07:05:07+00'
   capture_id: 673215
   wayback_url: https://web.archive.org/web/20140520070507id_/http://www.wizards.com/Magic/magazine/Article.aspx?x=mtg/daily/rc/231
+- document_id: nprvpnnd
+  url: http://magic.wizards.com/en/articles/archive/reconstructed/zero-sixtygatecrashing-standard-2013-01-22
+  page_key: magic.wizards.com/en/articles/archive/reconstructed/zero-sixtygatecrashing-standard-2013-01-22
+  lang: en
+  template: drupal
+  captured_at: '2016-10-10 07:25:55+00'
+  capture_id: 1150737
+  wayback_url: https://web.archive.org/web/20161010072555id_/http://magic.wizards.com/en/articles/archive/reconstructed/zero-sixtygatecrashing-standard-2013-01-22
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 2dwsxayg
@@ -224,7 +232,7 @@ Let's get right to it, starting with the decks that faced off in the finals of t
 At Grand Prix Atlantic City, the Bant Auras deck came out of absolutely nowhere and sent two people straight into the end of the tournament. Let's take a look at the champion's decklist:
 
 <section class="archive-deck" data-deck>
-<h2>Jon Stern's Bant Auras</h2>
+<a id="jon_sterns_bant_auras"></a><h2>Jon Stern's Bant Auras</h2>
 <p class="archive-deck-subtitle">Standard – Winner, Grand Prix Atlantic City</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -326,7 +334,7 @@ Selesnya Charm in the winning decklist is a versatile way to take down creatures
 Where should you start? Well, I might try something like this:
 
 <section class="archive-deck" data-deck>
-<h2>Gavin Verhey's Aura Update</h2>
+<a id="gavin_verheys_aura_update"></a><h2>Gavin Verhey's Aura Update</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -388,7 +396,7 @@ The only other deck with two copies in the Top 8 was the Jund deck. This deck re
 Here's Ryan Leverone's decklist, which ultimately fell in the quarterfinals:
 
 <section class="archive-deck" data-deck>
-<h2>Ryan Leverone's Jund Midrange</h2>
+<a id="ryan_leverones_jund_midrange"></a><h2>Ryan Leverone's Jund Midrange</h2>
 <p class="archive-deck-subtitle">Standard – Top 8, Grand Prix Atlantic City</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -470,7 +478,7 @@ If you're looking to help fight off the hexproof menace, Devour Flesh is a reaso
 The deck does end up looking quite a bit different and relies on speed and long-term card advantage to disrupt the opponent.
 
 <section class="archive-deck" data-deck>
-<h2>Gavin Verhey's Aggro Jund</h2>
+<a id="gavin_verheys_aggro_jund"></a><h2>Gavin Verhey's Aggro Jund</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -534,7 +542,7 @@ With Domri you want to minimize your spells, which definitely takes Jund in a di
 Although this is a much different take on Jund, we saw similar decks succeed at the beginning of the season. Perhaps with the card-drawing, creature-fighting, ability-granting Domri in its stables, it will once again take hold of the format over the more grindy version of Jund you see being played now.
 
 <section class="archive-deck" data-deck>
-<h2>Brad Nelson's Pedal to the Metal</h2>
+<a id="brad_nelsons_pedal_to_the_metal"></a><h2>Brad Nelson's Pedal to the Metal</h2>
 <p class="archive-deck-subtitle">Standard – Top 8, Grand Prix Atlantic City</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -615,7 +623,7 @@ Another card worth trying is Prime Speaker Zegana. While she's admittedly not gr
 The mana might be horrendous without Farseek (oh the irony—Avacyn's Pilgrim fixes the one color you don't play!) so I would start with something like this and see how far you can stretch to make the mana work: 
 
 <section class="archive-deck" data-deck>
-<h2>Gavin Verhey's Domri to the Metal</h2>
+<a id="gavin_verheys_domri_to_the_metal"></a><h2>Gavin Verhey's Domri to the Metal</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -678,7 +686,7 @@ Domri is a powerful card, and in such a creature-focused deck he could have a ho
 The Red deck has taken off in Standard recently—and just in time to receive several fantastic *Gatecrash* cards. Let's take a look at the decklist Ari Lax used to make Top 4 of the Grand Prix: 
 
 <section class="archive-deck" data-deck>
-<h2>Ari Lax's Mono-Red</h2>
+<a id="ari_laxs_mono-red"></a><h2>Ari Lax's Mono-Red</h2>
 <p class="archive-deck-subtitle">Standard – Top 4, Grand Prix Atlantic City</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -754,7 +762,7 @@ Splashing is pretty easy in this format, and Boros Charm is a great card to spla
 Consider something like this:
 
 <section class="archive-deck" data-deck>
-<h2>Gavin Verhey's Nearly Red Deck Might Be Victorious</h2>
+<a id="gavin_verheys_nearly_red_deck_might_be_victorious"></a><h2>Gavin Verhey's Nearly Red Deck Might Be Victorious</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -812,7 +820,7 @@ However, regardless of the exact direction you take, Skullcrack and Boros Charm 
 The Esper Control deck stands quite a bit to gain with *Gatecrash*, because two of its three guilds release in this set. It just made Top 8 of a Grand Prix—and it's only getting better from here. Let's take a look: 
 
 <section class="archive-deck" data-deck>
-<h2>Lloyd Kurth's Esper Control</h2>
+<a id="lloyd_kurths_esper_control"></a><h2>Lloyd Kurth's Esper Control</h2>
 <p class="archive-deck-subtitle">Standard – Top 8, Grand Prix Atlantic City</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -907,7 +915,7 @@ Finally, Blind Obedience is great against many of the hasted threats that people
 Perhaps you could try something like this as a starting point:
 
 <section class="archive-deck" data-deck>
-<h2>Gavin Verhey's Esper Update</h2>
+<a id="gavin_verheys_esper_update"></a><h2>Gavin Verhey's Esper Update</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -974,7 +982,7 @@ Perhaps you could try something like this as a starting point:
 Finally, we reach the other control deck in the Top 8: Red-White-Blue. Let's take a look at Matt Costa's decklist:
 
 <section class="archive-deck" data-deck>
-<h2>Matt Costa's Red-White-Blue Control</h2>
+<a id="matt_costas_red-white-blue_control"></a><h2>Matt Costa's Red-White-Blue Control</h2>
 <p class="archive-deck-subtitle">Standard – Top 8, Grand Prix Atlantic City</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1063,7 +1071,7 @@ Finally, I might also try one Aurelia, the Warleader. She can end games out of n
 So I would consider something like:
 
 <section class="archive-deck" data-deck>
-<h2>Gavin Verhey's Aurelia Blue</h2>
+<a id="gavin_verheys_aurelia_blue"></a><h2>Gavin Verhey's Aurelia Blue</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

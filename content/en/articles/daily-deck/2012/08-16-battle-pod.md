@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-05-17 23:21:06+00'
   capture_id: 383866
   wayback_url: https://web.archive.org/web/20130517232106id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1039
+- document_id: htmvyrdg
+  url: https://magic.wizards.com/en/articles/archive/feature/battle-pod-2012-08-16
+  page_key: magic.wizards.com/en/articles/archive/feature/battle-pod-2012-08-16
+  lang: en
+  template: drupal
+  captured_at: '2022-06-27 23:37:05+00'
+  capture_id: 608363
+  wayback_url: https://web.archive.org/web/20220627233705id_/https://magic.wizards.com/en/articles/archive/feature/battle-pod-2012-08-16
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: bpnznb2p
@@ -154,7 +162,7 @@ This particular list gets to play some of my favorite cards that have never had 
 
 Battle of Wits is hardly a solved deck, or even close to one, allowing new and unique versions to constantly be evolved. While I doubt it will be in the tier one range, well, ever, it is a lot of fun and, as Rich showed us, it can even do some winning from time to time!
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="rich_lisitzas_birth_of_battle">
 <h2>Rich Lisitza's Birth of Battle</h2>
 <p class="archive-deck-subtitle">Standard – Top 8, TCGplayer Silver Qualifier, Lindenhurst</p>
 <div class="archive-deck-lists">

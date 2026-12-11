@@ -50,6 +50,14 @@ sources:
   captured_at: '2010-01-17 12:05:49+00'
   capture_id: 354874
   wayback_url: https://web.archive.org/web/20100117120549id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/279
+- document_id: k6sbbgha
+  url: https://magic.wizards.com/en/articles/archive/arcana/planeswalker-costumes-2009-09-17
+  page_key: magic.wizards.com/en/articles/archive/arcana/planeswalker-costumes-2009-09-17
+  lang: en
+  template: drupal
+  captured_at: '2021-12-02 04:34:26+00'
+  capture_id: 188311
+  wayback_url: https://web.archive.org/web/20211202043426id_/https://magic.wizards.com/en/articles/archive/arcana/planeswalker-costumes-2009-09-17
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 8d7vm79z

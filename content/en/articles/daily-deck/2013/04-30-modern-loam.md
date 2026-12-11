@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-07-04 03:40:18+00'
   capture_id: 385560
   wayback_url: https://web.archive.org/web/20130704034018id_/https://www.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/deck/1222
+- document_id: t2gbdkax
+  url: https://magic.wizards.com/en/articles/archive/feature/modern-loam-2013-04-30
+  page_key: magic.wizards.com/en/articles/archive/feature/modern-loam-2013-04-30
+  lang: en
+  template: drupal
+  captured_at: '2022-05-22 03:40:55+00'
+  capture_id: 648456
+  wayback_url: https://web.archive.org/web/20220522034055id_/https://magic.wizards.com/en/articles/archive/feature/modern-loam-2013-04-30
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 7rw9d5e5
@@ -114,7 +122,7 @@ So far, all I've said that this deck does is spend mana and discard cards. So, h
 The most amusing part of all of this to me might be the Relic of Progenitus in the sideboard of a deck that uses its graveyard so much. I'm surprised to see it over Nihil Spellbomb, but on further reflection, it makes some sense. Because the game is going so long, the opponent could rebuild a graveyard after Nihil Spellbomb, but in the attrition game this deck is creating, Relic of Progenitus should stop opponents who are grinding similarly from keeping up. This is a great example of looking past obvious shorthands (like "avoid symmetrical graveyard hate if I'm using my graveyard) to think about what's actually going on in the games you're expecting to play. 
 
 <section class="archive-deck" data-deck>
-<h2>Jaberwocki's Loam Pox</h2>
+<a id="jaberwockis_loam_pox"></a><h2>Jaberwocki's Loam Pox</h2>
 <p class="archive-deck-subtitle">Modern – 7th Place, Magic Online Premier #5323500</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

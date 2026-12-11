@@ -49,6 +49,14 @@ sources:
   captured_at: '2014-05-01 07:53:52+00'
   capture_id: 383824
   wayback_url: https://web.archive.org/web/20140501075352id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1034
+- document_id: 54pyeshf
+  url: https://magic.wizards.com/en/articles/archive/feature/veiled-unburial-2012-08-09
+  page_key: magic.wizards.com/en/articles/archive/feature/veiled-unburial-2012-08-09
+  lang: en
+  template: drupal
+  captured_at: '2022-07-05 10:16:34+00'
+  capture_id: 688669
+  wayback_url: https://web.archive.org/web/20220705101634id_/https://magic.wizards.com/en/articles/archive/feature/veiled-unburial-2012-08-09
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: m147gm4e
@@ -94,7 +102,7 @@ We have seen five-color reanimation strategies enjoy some success, as well as So
 
 Liliana of the Veil is the perfect example of this type of card in this list. With Liliana, you have the pressure of a powerful Planeswalker on turn three who can tear apart a control player's hand or eat the first creature out of a midrange deck. Beyond that, though, Liliana also acts as the perfect discard outlet for your Griselbrand or Elesh Norn. Similar cards, such as Smallpox, allow for the same strategy. Lingering Souls and Ravenous Rats give the deck additional technology, buying time for your primary combo to come online. You might be worried about cards like Nihil Spellbomb or Tormod's Crypt, but Clyde even has that covered with a pair of Stony Silence in his sideboard!
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="clyde_the_glide_drexlers_white-black_reanimator">
 <h2>Clyde The Glide Drexler's White-Black Reanimator</h2>
 <p class="archive-deck-subtitle">Standard – 4–0, Magic Online Daily, Week of July 30</p>
 <div class="archive-deck-lists">

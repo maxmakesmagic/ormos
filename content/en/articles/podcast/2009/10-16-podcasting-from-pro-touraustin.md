@@ -42,6 +42,14 @@ sources:
   captured_at: '2014-03-30 19:47:24+00'
   capture_id: 668948
   wayback_url: https://web.archive.org/web/20140330194724id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/podcast/33
+- document_id: c368xshh
+  url: https://magic.wizards.com/en/articles/archive/feature/podcasting-pro-tour%E2%80%93austin-2009-10-16
+  page_key: magic.wizards.com/en/articles/archive/feature/podcasting-pro-tour%E2%80%93austin-2009-10-16
+  lang: en
+  template: drupal
+  captured_at: '2022-05-23 11:41:54+00'
+  capture_id: 656889
+  wayback_url: https://web.archive.org/web/20220523114154id_/https://magic.wizards.com/en/articles/archive/feature/podcasting-pro-tour%E2%80%93austin-2009-10-16
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: j1zj6k8f

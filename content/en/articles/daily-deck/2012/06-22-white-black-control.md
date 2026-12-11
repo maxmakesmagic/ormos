@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-01-23 18:05:12+00'
   capture_id: 383512
   wayback_url: https://web.archive.org/web/20130123180512id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1000
+- document_id: 9r5jjnr4
+  url: https://magic.wizards.com/en/articles/archive/feature/white-black-control-2012-06-22
+  page_key: magic.wizards.com/en/articles/archive/feature/white-black-control-2012-06-22
+  lang: en
+  template: drupal
+  captured_at: '2022-07-05 10:40:48+00'
+  capture_id: 692743
+  wayback_url: https://web.archive.org/web/20220705104048id_/https://magic.wizards.com/en/articles/archive/feature/white-black-control-2012-06-22
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: zv6yw1b9
@@ -102,7 +110,7 @@ The deck also has a neat artifact package as well. Solemn Simulacrum and Ichor W
 Black-based control is always a lot of fun to play and can consistently answer creature after creature. You won't want to miss this decklist—give it a try at Friday Night **Magic** tonight!
 
 <section class="archive-deck" data-deck>
-<h2>AliEnWaRe_'s White-Black Control</h2>
+<a id="alienware_s_white-black_control"></a><h2>AliEnWaRe_'s White-Black Control</h2>
 <p class="archive-deck-subtitle">Standard – Magic Online Daily Event #3974610</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

@@ -50,6 +50,14 @@ sources:
   captured_at: '2017-08-12 11:47:27+00'
   capture_id: 660958
   wayback_url: https://web.archive.org/web/20170812114727id_/http://magic.wizards.com/en/articles/archive/feature/pros-bloom-2009-01-08
+- document_id: ykt8r8qd
+  url: https://magic.wizards.com/en/news/feature/pros-bloom-2009-01-08
+  page_key: magic.wizards.com/en/news/feature/pros-bloom-2009-01-08
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 04:07:47+00'
+  capture_id: 189622
+  wayback_url: https://web.archive.org/web/20240518040747id_/https://magic.wizards.com/en/news/feature/pros-bloom-2009-01-08
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 085d1paa

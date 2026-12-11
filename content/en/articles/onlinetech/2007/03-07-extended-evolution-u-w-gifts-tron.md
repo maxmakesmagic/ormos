@@ -66,6 +66,14 @@ sources:
   captured_at: '2007-05-13 07:25:37+00'
   capture_id: 1950713
   wayback_url: https://web.archive.org/web/20070513072537id_/http://www.wizards.com/default.asp?x=mtgcom/daily/fk29
+- document_id: rv6yrrt2
+  url: https://magic.wizards.com/en/articles/archive/feature/extended-evolution-uw-gifts-tron-2007-03-07
+  page_key: magic.wizards.com/en/articles/archive/feature/extended-evolution-uw-gifts-tron-2007-03-07
+  lang: en
+  template: drupal
+  captured_at: '2022-10-05 09:14:17+00'
+  capture_id: 625700
+  wayback_url: https://web.archive.org/web/20221005091417id_/https://magic.wizards.com/en/articles/archive/feature/extended-evolution-uw-gifts-tron-2007-03-07
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: qf06gvbd
@@ -818,7 +826,7 @@ Hey, I hadn't gotten to Aggro Loam and U/W Gifts-Tron yet. I had saved the best 
 As you may have guessed from the title of this article, I settled on U/W Gifts-Tron. The main reason for that choice was that I didn't want to pass up a chance of playing with Gifts Ungiven again. It is my favorite card of all time. Gifts had served me well in the Kamigawa Block season and the resulting Standard format. I loved the way U/W Gifts-Tron made use of Gifts Ungiven, will all the redundant one-ofs, and the deck's strategy was a perfect match for my playing style. For reference, this is Richard Feldman's original version that I started testing with:
 
 <section class="archive-deck" data-deck>
-<h2>U/W GiftsTron</h2>
+<a id="uw_giftstron"></a><a id="uw_gifts_tron"></a><h2>U/W GiftsTron</h2>
 <p class="archive-deck-subtitle">By Richard Feldman</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

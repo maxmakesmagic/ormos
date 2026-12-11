@@ -82,6 +82,14 @@ sources:
   captured_at: '2008-07-02 04:06:13+00'
   capture_id: 1949539
   wayback_url: https://web.archive.org/web/20080702040613id_/http://www.wizards.com/default.asp?x=mtgcom/daily/dl41,0
+- document_id: rsxffbsc
+  url: http://www.wizards.com/default.asp?x=mtgcom/daily/dl41&=RSS-MTGCOM,0
+  page_key: wizards.com/default.asp?=RSS-MTGCOM,0&x=mtgcom/daily/dl41
+  lang: en
+  template: classic_asp
+  captured_at: '2008-06-18 20:50:48+00'
+  capture_id: 1262127
+  wayback_url: https://web.archive.org/web/20080618205048id_/http://www.wizards.com/default.asp?x=mtgcom/daily/dl41&=RSS-MTGCOM,0
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: 32xet5jm

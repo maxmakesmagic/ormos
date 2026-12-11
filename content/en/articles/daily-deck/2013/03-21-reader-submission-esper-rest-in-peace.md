@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-05-26 16:19:32+00'
   capture_id: 385268
   wayback_url: https://web.archive.org/web/20130526161932id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/deck/1194
+- document_id: tv1qg2c8
+  url: https://magic.wizards.com/en/articles/archive/feature/reader-submission-esper-rest-peace-2013-03-21
+  page_key: magic.wizards.com/en/articles/archive/feature/reader-submission-esper-rest-peace-2013-03-21
+  lang: en
+  template: drupal
+  captured_at: '2022-08-14 10:32:05+00'
+  capture_id: 661623
+  wayback_url: https://web.archive.org/web/20220814103205id_/https://magic.wizards.com/en/articles/archive/feature/reader-submission-esper-rest-peace-2013-03-21
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: nkasq1rn
@@ -106,7 +114,7 @@ This is the email Keegan Kennedy sent me that I'll be working with today:
 > I came up with this original deck when I watched the latest Grand Prix and saw how much people rely on the graveyard. Not even just the Reanimators, but all control decks use flashbacks constantly. It got me thinking about using Rest in Peace offensively. This deck is an Esper control deck with Rest in Peace that is focused on mill. Psychic Spiral can't touch it, the other control decks can't touch it, and I think that it would have a serious impact on the Standard metagame. It also gets basically unkillable Griffins and gets a remarkable amount of use out of Jace. I am very worried about its matchup vs. aggro, but maybe you could help me with that. Without further ado, the deck:
 
 <section class="archive-deck" data-deck>
-<h2>Keegan Kennedy's Misthollow Control</h2>
+<a id="keegan_kennedys_misthollow_control"></a><h2>Keegan Kennedy's Misthollow Control</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -190,7 +198,7 @@ One Mind Grind doesn’t really do much. You’re going to need to take control 
 My version, trying to leave as much intact as possible when there’s not a good reason to change something:
 
 <section class="archive-deck" data-deck>
-<h2>Sam Black's Misthollow Esper (after Keegan Kennedy)</h2>
+<a id="sam_blacks_misthollow_esper_after_keegan_kennedy"></a><h2>Sam Black's Misthollow Esper (after Keegan Kennedy)</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

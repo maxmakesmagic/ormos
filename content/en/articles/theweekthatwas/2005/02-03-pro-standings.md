@@ -90,6 +90,14 @@ sources:
   captured_at: '2005-12-01 20:06:58+00'
   capture_id: 1353962
   wayback_url: https://web.archive.org/web/20051201200658id_/http://www.wizards.com/default.asp?x=mtgcom/daily/bd161b,,it&amp;tablesort=5
+- document_id: ax65wc7k
+  url: https://magic.wizards.com/en/articles/archive/week-was/pro-standings-2005-02-03
+  page_key: magic.wizards.com/en/articles/archive/week-was/pro-standings-2005-02-03
+  lang: en
+  template: drupal
+  captured_at: '2022-10-02 13:24:37+00'
+  capture_id: 1239982
+  wayback_url: https://web.archive.org/web/20221002132437id_/https://magic.wizards.com/en/articles/archive/week-was/pro-standings-2005-02-03
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 6f87yjn6

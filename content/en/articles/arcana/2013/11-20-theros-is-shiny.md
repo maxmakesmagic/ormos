@@ -50,6 +50,14 @@ sources:
   captured_at: '2014-03-06 13:10:05+00'
   capture_id: 343625
   wayback_url: https://web.archive.org/web/20140306131005id_/http://www.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/arcana/1368
+- document_id: 4831hmxy
+  url: https://magic.wizards.com/en/articles/archive/feature/theros-shiny-2013-11-20
+  page_key: magic.wizards.com/en/articles/archive/feature/theros-shiny-2013-11-20
+  lang: en
+  template: drupal
+  captured_at: '2022-06-25 11:02:59+00'
+  capture_id: 686631
+  wayback_url: https://web.archive.org/web/20220625110259id_/https://magic.wizards.com/en/articles/archive/feature/theros-shiny-2013-11-20
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 48c5k4pb

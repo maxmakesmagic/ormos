@@ -74,6 +74,14 @@ sources:
   captured_at: '2008-05-12 02:43:55+00'
   capture_id: 1976905
   wayback_url: https://web.archive.org/web/20080512024355id_/http://www.wizards.com/default.asp?x=mtgcom/daily/mr325
+- document_id: b5efgp2a
+  url: https://magic.wizards.com/en/news/making-magic/shadowmoor-meets-eye-part-i-2008-03-31
+  page_key: magic.wizards.com/en/news/making-magic/shadowmoor-meets-eye-part-i-2008-03-31
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 04:10:58+00'
+  capture_id: 229047
+  wayback_url: https://web.archive.org/web/20240518041058id_/https://magic.wizards.com/en/news/making-magic/shadowmoor-meets-eye-part-i-2008-03-31
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: 7tfmyrvj
@@ -121,6 +129,7 @@ render_recovery:
   labels:
   - here
   occurrences: 1
+display_title: <i>Shadowmoor</i> than Meets The Eye, Part I
 ---
 * * *
 

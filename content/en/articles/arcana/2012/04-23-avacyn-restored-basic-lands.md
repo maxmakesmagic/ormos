@@ -50,6 +50,14 @@ sources:
   captured_at: '2012-12-23 03:01:52+00'
   capture_id: 378444
   wayback_url: https://web.archive.org/web/20121223030152id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/956
+- document_id: ppg2gg5k
+  url: https://magic.wizards.com/en/articles/archive/arcana/avacyn-restored-basic-lands-2012-04-23
+  page_key: magic.wizards.com/en/articles/archive/arcana/avacyn-restored-basic-lands-2012-04-23
+  lang: en
+  template: drupal
+  captured_at: '2022-05-24 18:23:54+00'
+  capture_id: 152560
+  wayback_url: https://web.archive.org/web/20220524182354id_/https://magic.wizards.com/en/articles/archive/arcana/avacyn-restored-basic-lands-2012-04-23
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 519n9fsh

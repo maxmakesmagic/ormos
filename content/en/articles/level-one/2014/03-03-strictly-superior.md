@@ -59,6 +59,30 @@ sources:
   captured_at: '2014-03-15 00:30:35+00'
   capture_id: 638870
   wayback_url: https://web.archive.org/web/20140315003035id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/lo/289
+- document_id: 5xr3hmv6
+  url: https://magic.wizards.com/en/news/making-magic/strictly-superior-2014-03-03
+  page_key: magic.wizards.com/en/news/making-magic/strictly-superior-2014-03-03
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 03:37:33+00'
+  capture_id: 230664
+  wayback_url: https://web.archive.org/web/20240518033733id_/https://magic.wizards.com/en/news/making-magic/strictly-superior-2014-03-03
+- document_id: 7bg3ax16
+  url: https://magic.wizards.com/en/articles/archive/making-magic/strictly-superior-2014-03-03
+  page_key: magic.wizards.com/en/articles/archive/making-magic/strictly-superior-2014-03-03
+  lang: en
+  template: drupal
+  captured_at: '2021-05-02 22:25:59+00'
+  capture_id: 926710
+  wayback_url: https://web.archive.org/web/20210502222559id_/https://magic.wizards.com/en/articles/archive/making-magic/strictly-superior-2014-03-03
+- document_id: 7bg3ax16
+  url: https://magic.wizards.com/en/articles/archive/daily-deck/strictly-superior-2014-02-28
+  page_key: magic.wizards.com/en/articles/archive/daily-deck/strictly-superior-2014-02-28
+  lang: en
+  template: drupal
+  captured_at: '2021-05-02 10:12:26+00'
+  capture_id: 282545
+  wayback_url: https://web.archive.org/web/20210502101226id_/https://magic.wizards.com/en/articles/archive/daily-deck/strictly-superior-2014-02-28
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: 0dtx9nds

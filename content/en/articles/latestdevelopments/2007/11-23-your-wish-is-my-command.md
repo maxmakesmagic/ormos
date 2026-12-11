@@ -76,6 +76,14 @@ sources:
   captured_at: '2008-03-24 15:08:50+00'
   capture_id: 1949209
   wayback_url: https://web.archive.org/web/20080324150850id_/http://www.wizards.com/default.asp?x=mtgcom/daily/dl12
+- document_id: sgja53c4
+  url: https://magic.wizards.com/en/articles/archive/your-wish-my-command-2007-10-23
+  page_key: magic.wizards.com/en/articles/archive/your-wish-my-command-2007-10-23
+  lang: en
+  template: drupal
+  captured_at: '2022-08-13 09:46:34+00'
+  capture_id: 1244838
+  wayback_url: https://web.archive.org/web/20220813094634id_/https://magic.wizards.com/en/articles/archive/your-wish-my-command-2007-10-23
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: 8ay6stqq

@@ -49,6 +49,22 @@ sources:
   captured_at: '2024-05-18 03:38:41+00'
   capture_id: 205511
   wayback_url: https://web.archive.org/web/20240518033841id_/https://magic.wizards.com/en/news/magic-story/gods-born-gods-2014-01-29
+- document_id: b3fkct33
+  url: http://magic.wizards.com/en/articles/archive/magic-story/gods-born-gods-2014-01-29
+  page_key: magic.wizards.com/en/articles/archive/magic-story/gods-born-gods-2014-01-29
+  lang: en
+  template: drupal
+  captured_at: '2017-08-16 17:03:15+00'
+  capture_id: 840212
+  wayback_url: https://web.archive.org/web/20170816170315id_/http://magic.wizards.com/en/articles/archive/magic-story/gods-born-gods-2014-01-29
+- document_id: b3fkct33
+  url: http://magic.wizards.com/en/articles/archive/uncharted-realms/gods-born-gods-2014-01-29
+  page_key: magic.wizards.com/en/articles/archive/uncharted-realms/gods-born-gods-2014-01-29
+  lang: en
+  template: drupal
+  captured_at: '2015-11-22 07:32:51+00'
+  capture_id: 1216726
+  wayback_url: https://web.archive.org/web/20151122073251id_/http://magic.wizards.com/en/articles/archive/uncharted-realms/gods-born-gods-2014-01-29
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: hadrh518

@@ -50,6 +50,38 @@ sources:
   captured_at: '2006-07-28 11:21:56+00'
   capture_id: 1338666
   wayback_url: https://web.archive.org/web/20060728112156id_/http://www.wizards.com/default.asp?x=mtgcom/daily/jc97&amp;amp;=RSS-MTGCOM,0
+- document_id: 0ps422e3
+  url: https://magic.wizards.com/en/articles/archive/feature/pt-charleston-and-ss-sunset-2006-06-17
+  page_key: magic.wizards.com/en/articles/archive/feature/pt-charleston-and-ss-sunset-2006-06-17
+  lang: en
+  template: drupal
+  captured_at: '2022-05-19 06:52:43+00'
+  capture_id: 660976
+  wayback_url: https://web.archive.org/web/20220519065243id_/https://magic.wizards.com/en/articles/archive/feature/pt-charleston-and-ss-sunset-2006-06-17
+- document_id: 0ps422e3
+  url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/jc97
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtgcom/daily/jc97
+  lang: en
+  template: aspx
+  captured_at: '2009-06-03 13:28:07+00'
+  capture_id: 791933
+  wayback_url: https://web.archive.org/web/20090603132807id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/jc97
+- document_id: 0ps422e3
+  url: http://www.wizards.com/default.asp?x=mtgcom/daily/jc97&amp;=RSS-MTGCOM
+  page_key: wizards.com/default.asp?=RSS-MTGCOM&x=mtgcom/daily/jc97
+  lang: en
+  template: classic_asp
+  captured_at: '2006-06-29 21:59:07+00'
+  capture_id: 1335821
+  wayback_url: https://web.archive.org/web/20060629215907id_/http://www.wizards.com/default.asp?x=mtgcom/daily/jc97&amp;=RSS-MTGCOM
+- document_id: 0ps422e3
+  url: http://www.wizards.com/default.asp?x=mtgcom/daily/jc97
+  page_key: wizards.com/default.asp?x=mtgcom/daily/jc97
+  lang: en
+  template: classic_asp
+  captured_at: '2007-09-09 20:00:37+00'
+  capture_id: 1952411
+  wayback_url: https://web.archive.org/web/20070909200037id_/http://www.wizards.com/default.asp?x=mtgcom/daily/jc97
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: dqqa5ede

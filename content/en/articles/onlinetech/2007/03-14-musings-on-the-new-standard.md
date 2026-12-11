@@ -66,6 +66,14 @@ sources:
   captured_at: '2007-07-06 00:57:58+00'
   capture_id: 1950729
   wayback_url: https://web.archive.org/web/20070706005758id_/http://www.wizards.com/default.asp?x=mtgcom/daily/fk30
+- document_id: 3f9hnpvd
+  url: https://magic.wizards.com/en/articles/archive/feature/musings-new-standard-2007-03-14
+  page_key: magic.wizards.com/en/articles/archive/feature/musings-new-standard-2007-03-14
+  lang: en
+  template: drupal
+  captured_at: '2022-08-13 16:20:45+00'
+  capture_id: 649228
+  wayback_url: https://web.archive.org/web/20220813162045id_/https://magic.wizards.com/en/articles/archive/feature/musings-new-standard-2007-03-14
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: ebb682s1
@@ -685,7 +693,7 @@ So far we have added Teferi, Mage of Zhalfir, [Boom/Bust](https://web.archive.or
 Putting all of this together, this is the list I have right now.
 
 <section class="archive-deck" data-deck>
-<h2>Angelfire</h2>
+<a id="angelfire"></a><h2>Angelfire</h2>
 <p class="archive-deck-subtitle">By Frank Karsten</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -767,7 +775,7 @@ Now … imagine that we could somehow turn opposing counterspells into dead card
 Watch…and weep.
 
 <section class="archive-deck" data-deck>
-<h2>Counter This!</h2>
+<a id="counter_this"></a><h2>Counter This!</h2>
 <p class="archive-deck-subtitle">By Frank Karsten</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

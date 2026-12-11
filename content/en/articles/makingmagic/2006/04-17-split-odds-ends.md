@@ -66,6 +66,14 @@ sources:
   captured_at: '2008-04-28 20:05:32+00'
   capture_id: 1974462
   wayback_url: https://web.archive.org/web/20080428200532id_/http://www.wizards.com/default.asp?x=mtgcom/daily/mr224
+- document_id: 7vk210ma
+  url: https://magic.wizards.com/en/news/making-magic/split-odds-ends-2006-04-17
+  page_key: magic.wizards.com/en/news/making-magic/split-odds-ends-2006-04-17
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 04:15:42+00'
+  capture_id: 229267
+  wayback_url: https://web.archive.org/web/20240518041542id_/https://magic.wizards.com/en/news/making-magic/split-odds-ends-2006-04-17
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: vdwsek2a

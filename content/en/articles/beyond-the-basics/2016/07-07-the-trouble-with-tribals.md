@@ -57,6 +57,14 @@ sources:
   captured_at: '2016-07-12 07:12:37+00'
   capture_id: 2478630
   wayback_url: https://web.archive.org/web/20160712071237id_/http://magic.wizards.com/en/node/1033276
+- document_id: 141zzj4q
+  url: https://magic.wizards.com/en/news/feature/trouble-tribals-2016-07-07
+  page_key: magic.wizards.com/en/news/feature/trouble-tribals-2016-07-07
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 03:03:49+00'
+  capture_id: 193026
+  wayback_url: https://web.archive.org/web/20240518030349id_/https://magic.wizards.com/en/news/feature/trouble-tribals-2016-07-07
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: q5ae7xaq

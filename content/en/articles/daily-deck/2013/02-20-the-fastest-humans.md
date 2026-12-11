@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-05-15 13:00:47+00'
   capture_id: 385123
   wayback_url: https://web.archive.org/web/20130515130047id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1174
+- document_id: 73txv6sk
+  url: https://magic.wizards.com/en/articles/archive/feature/fastest-humans-2013-02-20
+  page_key: magic.wizards.com/en/articles/archive/feature/fastest-humans-2013-02-20
+  lang: en
+  template: drupal
+  captured_at: '2022-01-17 02:09:58+00'
+  capture_id: 625923
+  wayback_url: https://web.archive.org/web/20220117020958id_/https://magic.wizards.com/en/articles/archive/feature/fastest-humans-2013-02-20
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: ydwscsr5
@@ -107,7 +115,7 @@ Ultimately, we found this deck to be slightly too fragile if the opponent was pr
   
 
 <section class="archive-deck" data-deck>
-<h2>Fast Naya Humans</h2>
+<a id="fast_naya_humans"></a><h2>Fast Naya Humans</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

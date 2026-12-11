@@ -49,6 +49,14 @@ sources:
   captured_at: '2014-02-18 22:16:37+00'
   capture_id: 385344
   wayback_url: https://web.archive.org/web/20140218221637id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1200
+- document_id: hmet4066
+  url: https://magic.wizards.com/en/articles/archive/feature/hexproof-2013-04-01
+  page_key: magic.wizards.com/en/articles/archive/feature/hexproof-2013-04-01
+  lang: en
+  template: drupal
+  captured_at: '2022-08-10 11:56:04+00'
+  capture_id: 633858
+  wayback_url: https://web.archive.org/web/20220810115604id_/https://magic.wizards.com/en/articles/archive/feature/hexproof-2013-04-01
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: rzjete3w
@@ -108,7 +116,7 @@ This deck's primary weakness in the new Standard metagame has been an inability 
 Control decks are at a relative low, so this deck could be a great choice.
 
 <section class="archive-deck" data-deck>
-<h2>_Slippery_'s Bant Hexproof</h2>
+<a id="_slippery_s_bant_hexproof"></a><h2>_Slippery_'s Bant Hexproof</h2>
 <p class="archive-deck-subtitle">Standard – 3–1, Magic Online Daily #5163859</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

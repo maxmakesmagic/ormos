@@ -50,6 +50,14 @@ sources:
   captured_at: '2013-03-08 19:18:25+00'
   capture_id: 350846
   wayback_url: https://web.archive.org/web/20130308191825id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1702
+- document_id: dpzqqx82
+  url: https://magic.wizards.com/en/articles/archive/feature/announcing-alara-reborn-2008-10-20
+  page_key: magic.wizards.com/en/articles/archive/feature/announcing-alara-reborn-2008-10-20
+  lang: en
+  template: drupal
+  captured_at: '2022-08-07 01:31:41+00'
+  capture_id: 604446
+  wayback_url: https://web.archive.org/web/20220807013141id_/https://magic.wizards.com/en/articles/archive/feature/announcing-alara-reborn-2008-10-20
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: dj7ff5c1

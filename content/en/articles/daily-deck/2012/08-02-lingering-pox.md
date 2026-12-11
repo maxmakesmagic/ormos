@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-04-11 23:56:17+00'
   capture_id: 383779
   wayback_url: https://web.archive.org/web/20130411235617id_/http://www.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/deck/1029
+- document_id: xvv0e8tm
+  url: https://magic.wizards.com/en/articles/archive/feature/lingering-pox-2012-08-02
+  page_key: magic.wizards.com/en/articles/archive/feature/lingering-pox-2012-08-02
+  lang: en
+  template: drupal
+  captured_at: '2022-08-18 04:15:02+00'
+  capture_id: 640675
+  wayback_url: https://web.archive.org/web/20220818041502id_/https://magic.wizards.com/en/articles/archive/feature/lingering-pox-2012-08-02
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: h6xnjkph
@@ -100,7 +108,7 @@ Obviously, with a modern-day set of cards and environment, the deck had to evolv
 
 Sorin, Lord of Innistrad makes an appearance as a reliable finisher and a source of card advantage that works pretty well with Smallpox. Of course, no white-black deck would be fully powered up without the addition of a play set of Lingering Souls, which Joseph made sure to include. With only six sources of white mana, the deck is able to reliably cash in a turn-three Geralf's Messenger, even if that does mean some white cards get stuck in Joseph's hand. Luckily, with a card like Lingering Souls, Joseph can simply discard the spell to fulfill the cost of a Smallpox or Liliana and then conveniently cast the spell out of the graveyard for just black mana. This tool allows the deck to function even when kept off of a color. With the two exalted Knights now seeing print, it will be interesting to see if Hand in Hand, more similar to how we remember it, can be reborn, but Joseph's attempt is still welcomed. The list was solid enough to Top 8 the TCGPlayer Open in Providence, so give it a shot at your local Friday Night **Magic**!
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="joseph_snyders_white-black_hand">
 <h2>Joseph Snyder's White-Black Hand</h2>
 <p class="archive-deck-subtitle">Standard – Top 8, TCGplayer Open 5K, Providence</p>
 <div class="archive-deck-lists">

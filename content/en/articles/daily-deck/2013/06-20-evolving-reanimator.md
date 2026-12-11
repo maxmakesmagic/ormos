@@ -49,6 +49,14 @@ sources:
   captured_at: '2014-02-17 11:01:06+00'
   capture_id: 385940
   wayback_url: https://web.archive.org/web/20140217110106id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1259
+- document_id: erpnt344
+  url: http://magic.wizards.com/en/articles/archive/feature/evolving-reanimator-2013-06-20
+  page_key: magic.wizards.com/en/articles/archive/feature/evolving-reanimator-2013-06-20
+  lang: en
+  template: drupal
+  captured_at: '2016-07-16 13:23:20+00'
+  capture_id: 625165
+  wayback_url: https://web.archive.org/web/20160716132320id_/http://magic.wizards.com/en/articles/archive/feature/evolving-reanimator-2013-06-20
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 4mrcfb1y
@@ -107,7 +115,7 @@ Aside from that, the creatures are chosen to support a heavy Restoration Angel t
   
 
 <section class="archive-deck" data-deck>
-<h2>L1X0's Granite Rites</h2>
+<a id="lxs_granite_rites"></a><h2>L1X0's Granite Rites</h2>
 <p class="archive-deck-subtitle">Standard – 4–0, Magic Online Daily #5561445</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

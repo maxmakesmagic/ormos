@@ -49,6 +49,22 @@ sources:
   captured_at: '2014-04-12 05:20:53+00'
   capture_id: 387118
   wayback_url: https://web.archive.org/web/20140412052053id_/http://www.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/deck/1462
+- document_id: 3wj7ysrv
+  url: https://magic.wizards.com/en/articles/archive/new-flavor-devotion-2014-04-01
+  page_key: magic.wizards.com/en/articles/archive/new-flavor-devotion-2014-04-01
+  lang: en
+  template: drupal
+  captured_at: '2022-08-13 22:25:49+00'
+  capture_id: 1082375
+  wayback_url: https://web.archive.org/web/20220813222549id_/https://magic.wizards.com/en/articles/archive/new-flavor-devotion-2014-04-01
+- document_id: wjn3e6qt
+  url: https://magic.wizards.com/en/articles/archive/feature/new-flavor-devotion-2014-04-01
+  page_key: magic.wizards.com/en/articles/archive/feature/new-flavor-devotion-2014-04-01
+  lang: en
+  template: drupal
+  captured_at: '2021-10-25 16:18:29+00'
+  capture_id: 649647
+  wayback_url: https://web.archive.org/web/20211025161829id_/https://magic.wizards.com/en/articles/archive/feature/new-flavor-devotion-2014-04-01
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 6t7cm8xx
@@ -102,7 +118,7 @@ In this case, it seemed to work out for them. Eric Froehlich put up a solid Top 
 Consider this a lesson in deck building. A card that used to be the backbone of an archetype can be considered unplayable the next week. Don't be afraid to kill your darlings.
 
 <section class="archive-deck" data-deck>
-<h2>Eric Froehlich's BR Devotion</h2>
+<a id="eric_froehlichs_br_devotion"></a><h2>Eric Froehlich's BR Devotion</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

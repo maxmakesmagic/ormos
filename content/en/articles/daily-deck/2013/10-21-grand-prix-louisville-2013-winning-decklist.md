@@ -49,6 +49,14 @@ sources:
   captured_at: '2021-10-24 05:57:17+00'
   capture_id: 275785
   wayback_url: https://web.archive.org/web/20211024055717id_/https://magic.wizards.com/en/articles/archive/daily-deck/grand-prix-louisville-2013-winning-decklist-2013-10-20
+- document_id: e478cd0c
+  url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-louisville-2013-winning-decklist-2013-10-21
+  page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-louisville-2013-winning-decklist-2013-10-21
+  lang: en
+  template: drupal
+  captured_at: '2022-08-18 16:11:56+00'
+  capture_id: 631145
+  wayback_url: https://web.archive.org/web/20220818161156id_/https://magic.wizards.com/en/articles/archive/feature/grand-prix-louisville-2013-winning-decklist-2013-10-21
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: erg2873w

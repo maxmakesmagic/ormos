@@ -50,6 +50,14 @@ sources:
   captured_at: '2004-12-29 15:46:49+00'
   capture_id: 2026800
   wayback_url: https://web.archive.org/web/20041229154649id_/http://www.wizards.com/default.asp?x=mtgcom/lexicon/25,0
+- document_id: a5thed8k
+  url: https://magic.wizards.com/en/articles/archive/feature/pitch%E2%80%A2stone-tar%E2%80%A2pan-pulse%E2%80%A2mage-2002-06-25
+  page_key: magic.wizards.com/en/articles/archive/feature/pitch%E2%80%A2stone-tar%E2%80%A2pan-pulse%E2%80%A2mage-2002-06-25
+  lang: en
+  template: drupal
+  captured_at: '2021-10-28 11:26:02+00'
+  capture_id: 655262
+  wayback_url: https://web.archive.org/web/20211028112602id_/https://magic.wizards.com/en/articles/archive/feature/pitch%E2%80%A2stone-tar%E2%80%A2pan-pulse%E2%80%A2mage-2002-06-25
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: nm85jnta

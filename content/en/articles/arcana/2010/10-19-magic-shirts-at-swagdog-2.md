@@ -50,6 +50,14 @@ sources:
   captured_at: '2011-01-20 05:46:31+00'
   capture_id: 363139
   wayback_url: https://web.archive.org/web/20110120054631id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/562
+- document_id: 8kckrhr9
+  url: https://magic.wizards.com/en/articles/archive/arcana/magic-shirts-swagdog-2010-10-19
+  page_key: magic.wizards.com/en/articles/archive/arcana/magic-shirts-swagdog-2010-10-19
+  lang: en
+  template: drupal
+  captured_at: '2022-06-27 09:33:52+00'
+  capture_id: 179659
+  wayback_url: https://web.archive.org/web/20220627093352id_/https://magic.wizards.com/en/articles/archive/arcana/magic-shirts-swagdog-2010-10-19
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: ej9jp8bd

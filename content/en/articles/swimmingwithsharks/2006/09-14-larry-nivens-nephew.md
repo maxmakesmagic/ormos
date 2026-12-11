@@ -58,6 +58,14 @@ sources:
   captured_at: '2008-06-21 08:29:52+00'
   capture_id: 1959337
   wayback_url: https://web.archive.org/web/20080621082952id_/http://www.wizards.com/default.asp?x=mtgcom/daily/mf111
+- document_id: cgjnzy2m
+  url: https://magic.wizards.com/en/articles/archive/feature/larry-niven%E2%80%99s-nephew-2006-09-14
+  page_key: magic.wizards.com/en/articles/archive/feature/larry-niven%E2%80%99s-nephew-2006-09-14
+  lang: en
+  template: drupal
+  captured_at: '2022-07-02 21:47:18+00'
+  capture_id: 640211
+  wayback_url: https://web.archive.org/web/20220702214718id_/https://magic.wizards.com/en/articles/archive/feature/larry-niven%E2%80%99s-nephew-2006-09-14
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: ne51ge85
@@ -1015,7 +1023,7 @@ Not surprisingly, this star of early **Magic** found a home in the most importan
   
 
 <section class="archive-deck" data-deck>
-<h2>Leon Lindback PT1 Necro/Circa February '96</h2>
+<a id="leon_lindback_pt_necrocirca_february_"></a><h2>Leon Lindback PT1 Necro/Circa February '96</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -1090,7 +1098,7 @@ The Necropotence deck wanted creature defense in a world full of Whirling Dervis
 Future R&D superstar Mike Donais was once merely the terror of the online **Magic** universe, long before ***Magic** Online* was a glimmer in the back of Wizards' eye. Mike was a master deck designer, member of the Canadian National Team, and respected rogue throughout the 1990s. Here is an example of his Standard work close to a decade back:
 
 <section class="archive-deck" data-deck>
-<h2>Mike Donais</h2>
+<a id="mike_donais"></a><h2>Mike Donais</h2>
 <p class="archive-deck-subtitle">Ghost Ship</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1158,7 +1166,7 @@ Ghost Ship wasn't as big as some of the other creatures you could play at the ti
 Even with builds like the Ghost Ship deck as historical artifacts, we still credit Team CMU vet and Car Acrobatic Team superstar Andrew Cuneo as the originator of the Draw-Go strategy.
 
 <section class="archive-deck" data-deck>
-<h2>&quot;Draw-Go!&quot; by A. Cuneo</h2>
+<a id="draw-go_by_a_cuneo"></a><h2>&quot;Draw-Go!&quot; by A. Cuneo</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -1227,7 +1235,7 @@ This deck was a terror: Dancing Scimitars or no, there's a reason we remember Cu
 Randy Buehler credited his commemorative [Worlds 1998 deck as "Cuneo" Blue](/en/articles/latestdevelopments/2003/03-21-an-avalanche-of-card-advantage) despite playing rather a different cadre of specifics:
 
 <section class="archive-deck" data-deck>
-<h2>Draw, Go</h2>
+<a id="draw_go"></a><h2>Draw, Go</h2>
 <p class="archive-deck-subtitle">Randy Buehler's 1998 World Championships Standard Deck</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1294,7 +1302,7 @@ I didn't really need the answer I got. In [Unlikely Flavorful Inspiration](/en/a
 Most people looked at Akroma's Vengeance and saw *Onslaught* Block's answer to Wrath of God when in fact - just compare the action text on both cards - it was a tip of the hat to the Disk. Despite costing two more mana than Wrath of God in *Standard*, Akroma's Vengeance was a key player in various decks in that format specifically because it was a Disk and not "just" a Wrath update. Unlike a card keyed just to kill creatures, Vengeance hearkened back to the Prison-breaking days of 1997 or so, and mopped up artifact *lands* along with any actual threats the sickening and cheesy Ravager Affinity player may have deployed. Here is my favorite Vengeance deck, which maximized the use of both that card and the ![2 Mana](https://i.ormos.uk/f9/cc/f9cc8a15b009997919d58ad79964384351495d1b6c9231f938316577453038a8.gif)![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif)![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif) version, along with spot artifact removal (though Kibler removed the *actual* copies of Akroma, Angel of Wrath in favor of Decree of Justice, which was admittedly probably right):
 
 <section class="archive-deck" data-deck>
-<h2>Brian Kibler</h2>
+<a id="brian_kibler"></a><h2>Brian Kibler</h2>
 <p class="archive-deck-subtitle">G/W Control</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

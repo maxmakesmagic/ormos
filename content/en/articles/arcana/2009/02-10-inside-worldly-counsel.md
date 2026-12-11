@@ -50,6 +50,14 @@ sources:
   captured_at: '2010-01-15 03:20:08+00'
   capture_id: 338488
   wayback_url: https://web.archive.org/web/20100115032008id_/http://wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/122
+- document_id: vnw853qn
+  url: https://magic.wizards.com/en/articles/archive/feature/inside-worldly-counsel-2009-02-10
+  page_key: magic.wizards.com/en/articles/archive/feature/inside-worldly-counsel-2009-02-10
+  lang: en
+  template: drupal
+  captured_at: '2022-09-24 19:08:58+00'
+  capture_id: 636149
+  wayback_url: https://web.archive.org/web/20220924190858id_/https://magic.wizards.com/en/articles/archive/feature/inside-worldly-counsel-2009-02-10
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: f6p0591c

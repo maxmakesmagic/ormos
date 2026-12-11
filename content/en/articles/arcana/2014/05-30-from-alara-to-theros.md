@@ -50,6 +50,22 @@ sources:
   captured_at: '2021-10-24 17:06:55+00'
   capture_id: 147757
   wayback_url: https://web.archive.org/web/20211024170655id_/https://magic.wizards.com/en/articles/archive/arcana/alara-theros-2014-05-30-0
+- document_id: qr8za9fs
+  url: https://magic.wizards.com/en/articles/archive/arcana/alara-theros-2014-05-30
+  page_key: magic.wizards.com/en/articles/archive/arcana/alara-theros-2014-05-30
+  lang: en
+  template: drupal
+  captured_at: '2022-01-27 12:57:23+00'
+  capture_id: 147750
+  wayback_url: https://web.archive.org/web/20220127125723id_/https://magic.wizards.com/en/articles/archive/arcana/alara-theros-2014-05-30
+- document_id: qr8za9fs
+  url: http://magic.wizards.com/en/articles/archive/alara-theros-2014-05-30
+  page_key: magic.wizards.com/en/articles/archive/alara-theros-2014-05-30
+  lang: en
+  template: drupal
+  captured_at: '2015-02-24 02:04:46+00'
+  capture_id: 141837
+  wayback_url: https://web.archive.org/web/20150224020446id_/http://magic.wizards.com/en/articles/archive/alara-theros-2014-05-30
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: hj2xps94

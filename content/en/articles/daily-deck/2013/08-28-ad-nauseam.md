@@ -49,6 +49,14 @@ sources:
   captured_at: '2014-04-24 15:41:50+00'
   capture_id: 386448
   wayback_url: https://web.archive.org/web/20140424154150id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1308
+- document_id: 05xkccn2
+  url: https://magic.wizards.com/en/articles/archive/feature/ad-nauseam-2013-08-28
+  page_key: magic.wizards.com/en/articles/archive/feature/ad-nauseam-2013-08-28
+  lang: en
+  template: drupal
+  captured_at: '2022-08-08 13:40:06+00'
+  capture_id: 601212
+  wayback_url: https://web.archive.org/web/20220808134006id_/https://magic.wizards.com/en/articles/archive/feature/ad-nauseam-2013-08-28
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: yq3d4pgm
@@ -114,7 +122,7 @@ The deck is a bit of a one-trick pony, but it's a really good trick, and I only 
 
   
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="hunsakrs_ad_nauseam_combo">
 <h2>hunsakr's Ad Nauseam Combo</h2>
 <p class="archive-deck-subtitle">Modern – 4–0, Magic Online Daily Event</p>
 <div class="archive-deck-lists">

@@ -50,6 +50,14 @@ sources:
   captured_at: '2004-10-18 08:16:27+00'
   capture_id: 1934771
   wayback_url: https://web.archive.org/web/20041018081627id_/http://www.wizards.com/default.asp?x=mtgcom/daily/bb18,,fr
+- document_id: tsk5z8y2
+  url: https://magic.wizards.com/en/articles/archive/feature/making-history-living-wish-2002-05-01
+  page_key: magic.wizards.com/en/articles/archive/feature/making-history-living-wish-2002-05-01
+  lang: en
+  template: drupal
+  captured_at: '2022-05-17 14:09:13+00'
+  capture_id: 644338
+  wayback_url: https://web.archive.org/web/20220517140913id_/https://magic.wizards.com/en/articles/archive/feature/making-history-living-wish-2002-05-01
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: w4e9ww8s
@@ -809,7 +817,7 @@ Utility versus consistency. Players argue all the time whether it's better for y
 
 The two deck lists I've included this week, old-school Extended Survival and "Napster," illustrate the idea of a utility deck to a "T." Both rely on being able to run one of a particular card, with the option to grab it as the need arises via Survival of the Fittest or Vampiric Tutor. With Living Wish, you circumvent one of the drawbacks inherent to both decks: you *can't* draw a card you don't need at the wrong time. There's no chance of drawing that potentially useless Stromgald Cabal or Uktabi Orangutan, since they will both be safely nestled in your sideboard.
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="survival_old_extended">
 <h2>Survival (old Extended)</h2>
 <p class="archive-deck-subtitle">Nate Heiss - 13th place - Pro Tour - Rome 1998</p>
 <div class="archive-deck-lists">
@@ -887,7 +895,7 @@ The two deck lists I've included this week, old-school Extended Survival and "Na
 
 
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="napster_or_flores_black_old_standard">
 <h2>Napster (or Flores Black) (old Standard)</h2>
 <p class="archive-deck-subtitle">Jon Finkel - Champion - US Nationals 2000</p>
 <div class="archive-deck-lists">

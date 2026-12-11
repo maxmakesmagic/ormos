@@ -58,6 +58,14 @@ sources:
   captured_at: '2008-05-04 10:10:06+00'
   capture_id: 1941127
   wayback_url: https://web.archive.org/web/20080504101006id_/http://www.wizards.com/default.asp?x=mtgcom/daily/bd191
+- document_id: 0b11p5ns
+  url: https://magic.wizards.com/en/articles/archive/week-was/week-wasn%E2%80%99t-2005-09-02
+  page_key: magic.wizards.com/en/articles/archive/week-was/week-wasn%E2%80%99t-2005-09-02
+  lang: en
+  template: drupal
+  captured_at: '2022-05-22 04:10:50+00'
+  capture_id: 1241818
+  wayback_url: https://web.archive.org/web/20220522041050id_/https://magic.wizards.com/en/articles/archive/week-was/week-wasn%E2%80%99t-2005-09-02
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: xkr211ay

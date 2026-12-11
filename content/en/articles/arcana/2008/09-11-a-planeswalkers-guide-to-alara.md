@@ -50,6 +50,14 @@ sources:
   captured_at: '2009-06-04 16:45:39+00'
   capture_id: 175763
   wayback_url: https://web.archive.org/web/20090604164539id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1675&print=true&print=true
+- document_id: wgp6v1km
+  url: http://magic.wizards.com/en/articles/archive/arcana/planeswalkers-guide-alara-2008-09-11
+  page_key: magic.wizards.com/en/articles/archive/arcana/planeswalkers-guide-alara-2008-09-11
+  lang: en
+  template: drupal
+  captured_at: '2017-01-07 02:43:51+00'
+  capture_id: 188353
+  wayback_url: https://web.archive.org/web/20170107024351id_/http://magic.wizards.com/en/articles/archive/arcana/planeswalkers-guide-alara-2008-09-11
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: dm2gnqkd

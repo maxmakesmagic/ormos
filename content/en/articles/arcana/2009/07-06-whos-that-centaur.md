@@ -50,6 +50,14 @@ sources:
   captured_at: '2010-01-16 03:16:58+00'
   capture_id: 352846
   wayback_url: https://web.archive.org/web/20100116031658id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/226
+- document_id: ed6nnnng
+  url: https://magic.wizards.com/en/articles/archive/feature/whos-centaur-2009-07-06
+  page_key: magic.wizards.com/en/articles/archive/feature/whos-centaur-2009-07-06
+  lang: en
+  template: drupal
+  captured_at: '2021-09-29 01:45:08+00'
+  capture_id: 692891
+  wayback_url: https://web.archive.org/web/20210929014508id_/https://magic.wizards.com/en/articles/archive/feature/whos-centaur-2009-07-06
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 6kyabtxc

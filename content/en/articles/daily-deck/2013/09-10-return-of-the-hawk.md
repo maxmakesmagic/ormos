@@ -49,6 +49,14 @@ sources:
   captured_at: '2014-04-10 04:51:27+00'
   capture_id: 386510
   wayback_url: https://web.archive.org/web/20140410045127id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1317
+- document_id: xv94f7hh
+  url: https://magic.wizards.com/en/articles/archive/feature/return-hawk-2013-09-10
+  page_key: magic.wizards.com/en/articles/archive/feature/return-hawk-2013-09-10
+  lang: en
+  template: drupal
+  captured_at: '2022-01-25 13:20:04+00'
+  capture_id: 663695
+  wayback_url: https://web.archive.org/web/20220125132004id_/https://magic.wizards.com/en/articles/archive/feature/return-hawk-2013-09-10
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: kc3y72cq
@@ -112,7 +120,7 @@ Elspeth and Lingering Souls provide more bodies for Sword purposes, as well as j
 
 Speaking of sweet one-ofs, check out the sideboard: one Blessed Reversal (which I'm sure you had to check to see what it does), one Fracturing Gust, one Mana Leak, and one Mortify, among others. I've always been a big fan of lots of one-of sideboard cards, just to make sure as many bases are covered as possible. I have to admit, I don't exactly know what Blessed Reversal is for, but much like this deck, it seems sweet. 
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="thepekays_esper_caw-blade">
 <h2>thepekay's Esper Caw-Blade</h2>
 <p class="archive-deck-subtitle">Modern – 3–1, Magic Online Daily Event</p>
 <div class="archive-deck-lists">

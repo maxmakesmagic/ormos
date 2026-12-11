@@ -58,6 +58,14 @@ sources:
   captured_at: '2008-05-03 20:36:32+00'
   capture_id: 1907827
   wayback_url: https://web.archive.org/web/20080503203632id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/931
+- document_id: c425njm7
+  url: https://magic.wizards.com/en/articles/archive/feature/artifact-dragons-2005-10-20
+  page_key: magic.wizards.com/en/articles/archive/feature/artifact-dragons-2005-10-20
+  lang: en
+  template: drupal
+  captured_at: '2022-01-17 20:30:44+00'
+  capture_id: 605328
+  wayback_url: https://web.archive.org/web/20220117203044id_/https://magic.wizards.com/en/articles/archive/feature/artifact-dragons-2005-10-20
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: n1s5bkpe

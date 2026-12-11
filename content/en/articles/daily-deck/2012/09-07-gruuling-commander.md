@@ -49,6 +49,14 @@ sources:
   captured_at: '2012-12-23 01:06:07+00'
   capture_id: 384057
   wayback_url: https://web.archive.org/web/20121223010607id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1055
+- document_id: etsg81dj
+  url: https://magic.wizards.com/en/articles/archive/feature/gruuling-commander-2012-09-07
+  page_key: magic.wizards.com/en/articles/archive/feature/gruuling-commander-2012-09-07
+  lang: en
+  template: drupal
+  captured_at: '2022-07-07 17:29:18+00'
+  capture_id: 633451
+  wayback_url: https://web.archive.org/web/20220707172918id_/https://magic.wizards.com/en/articles/archive/feature/gruuling-commander-2012-09-07
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 5p58bpa7
@@ -161,7 +169,7 @@ Flash forward some six years or so, and I can officially tell you I was never ab
 
 In Commander, with a much more forgiving metagame, you can abuse Radha starting as soon as turn three, due to her popping out of the command zone. There are activated abilities to be used and creatures with flash to be played. Even the old-fashioned instant has been spotted. While the deck shows off a lot of red's and green's powerhouse cards, there are plenty of fun elusive stuff too, such as Lurking Predators. If you fancy the Gruul guild and are looking to show support, I think Radha would appreciate the gesture!
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="sean_mckeowns_radha_heir_to_keld_commander">
 <h2>Sean McKeown's Radha, Heir to Keld Commander</h2>
 <p class="archive-deck-subtitle">Commander – Radha, Heir to Keld</p>
 <div class="archive-deck-lists">

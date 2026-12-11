@@ -59,6 +59,14 @@ sources:
   captured_at: '2014-02-18 22:35:00+00'
   capture_id: 386270
   wayback_url: https://web.archive.org/web/20140218223500id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1288
+- document_id: yvg81h4q
+  url: https://magic.wizards.com/en/articles/archive/feature/unbowed-unbroken-2013-07-31
+  page_key: magic.wizards.com/en/articles/archive/feature/unbowed-unbroken-2013-07-31
+  lang: en
+  template: drupal
+  captured_at: '2022-08-07 23:24:21+00'
+  capture_id: 687878
+  wayback_url: https://web.archive.org/web/20220807232421id_/https://magic.wizards.com/en/articles/archive/feature/unbowed-unbroken-2013-07-31
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: 9b6b3h12

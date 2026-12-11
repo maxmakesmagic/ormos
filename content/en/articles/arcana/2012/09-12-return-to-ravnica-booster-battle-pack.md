@@ -50,6 +50,14 @@ sources:
   captured_at: '2013-05-19 17:17:36+00'
   capture_id: 333719
   wayback_url: https://web.archive.org/web/20130519171736id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1058
+- document_id: cgjkh5r9
+  url: https://magic.wizards.com/en/articles/archive/arcana/booster-battle-pack-2012-09-12
+  page_key: magic.wizards.com/en/articles/archive/arcana/booster-battle-pack-2012-09-12
+  lang: en
+  template: drupal
+  captured_at: '2022-08-14 07:09:32+00'
+  capture_id: 153673
+  wayback_url: https://web.archive.org/web/20220814070932id_/https://magic.wizards.com/en/articles/archive/arcana/booster-battle-pack-2012-09-12
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: mrkr8694

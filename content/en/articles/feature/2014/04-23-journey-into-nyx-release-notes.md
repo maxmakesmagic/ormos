@@ -50,6 +50,14 @@ sources:
   captured_at: '2016-05-02 14:14:47+00'
   capture_id: 637041
   wayback_url: https://web.archive.org/web/20160502141447id_/http://magic.wizards.com/en/articles/archive/feature/journey-nyx-release-notes-2014-04-23
+- document_id: wvtf074v
+  url: https://magic.wizards.com/en/articles/archive/feature/release-notes-2014-04-23
+  page_key: magic.wizards.com/en/articles/archive/feature/release-notes-2014-04-23
+  lang: en
+  template: drupal
+  captured_at: '2021-10-18 09:05:43+00'
+  capture_id: 663507
+  wayback_url: https://web.archive.org/web/20211018090543id_/https://magic.wizards.com/en/articles/archive/feature/release-notes-2014-04-23
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: n4m5d2wj

@@ -49,6 +49,14 @@ sources:
   captured_at: '2012-04-13 14:26:50+00'
   capture_id: 393259
   wayback_url: https://web.archive.org/web/20120413142650id_/http://www.wizards.com/magic/Magazine/Article.aspx?x=mtg/daily/deck/948
+- document_id: kbh8yyss
+  url: http://magic.wizards.com/en/articles/archive/feature/thalia-zoo-2012-04-11
+  page_key: magic.wizards.com/en/articles/archive/feature/thalia-zoo-2012-04-11
+  lang: en
+  template: drupal
+  captured_at: '2017-07-05 04:08:19+00'
+  capture_id: 686333
+  wayback_url: https://web.archive.org/web/20170705040819id_/http://magic.wizards.com/en/articles/archive/feature/thalia-zoo-2012-04-11
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: qn3m5kzj
@@ -104,7 +112,7 @@ In addition to Thalia, the Zoo deck still has all of the classic non-Nacatl piec
 If you like attacking and sending fire to the opponent's face in Modern, this is going to be a deck to keep an eye on. Don't miss the decklist below!
 
 <section class="archive-deck" data-deck>
-<h2>Rous Ita's Zoo</h2>
+<a id="rous_itas_zoo"></a><h2>Rous Ita's Zoo</h2>
 <p class="archive-deck-subtitle">Modern – 3-1 in Magic Online Daily Event #3681526</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

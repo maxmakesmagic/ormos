@@ -49,6 +49,30 @@ sources:
   captured_at: '2014-05-07 17:15:21+00'
   capture_id: 638821
   wayback_url: https://web.archive.org/web/20140507171521id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/lo/284
+- document_id: dca9ypje
+  url: https://magic.wizards.com/en/articles/archive/feature/strategy-2014-01-27
+  page_key: magic.wizards.com/en/articles/archive/feature/strategy-2014-01-27
+  lang: en
+  template: drupal
+  captured_at: '2022-05-21 09:05:55+00'
+  capture_id: 682470
+  wayback_url: https://web.archive.org/web/20220521090555id_/https://magic.wizards.com/en/articles/archive/feature/strategy-2014-01-27
+- document_id: b0zsdvvb
+  url: https://magic.wizards.com/en/articles/archive/latest-developments/strategy-2014-01-27
+  page_key: magic.wizards.com/en/articles/archive/latest-developments/strategy-2014-01-27
+  lang: en
+  template: drupal
+  captured_at: '2021-06-19 15:59:51+00'
+  capture_id: 735146
+  wayback_url: https://web.archive.org/web/20210619155951id_/https://magic.wizards.com/en/articles/archive/latest-developments/strategy-2014-01-27
+- document_id: b0zsdvvb
+  url: https://magic.wizards.com/en/articles/archive/daily-deck/strategy-2014-01-23
+  page_key: magic.wizards.com/en/articles/archive/daily-deck/strategy-2014-01-23
+  lang: en
+  template: drupal
+  captured_at: '2021-05-02 10:14:00+00'
+  capture_id: 282541
+  wayback_url: https://web.archive.org/web/20210502101400id_/https://magic.wizards.com/en/articles/archive/daily-deck/strategy-2014-01-23
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 58p1svv9
@@ -164,7 +188,7 @@ Like a lot of the names mentioned above, Dan's friend was a Pro Tour and Grand P
 Dan's friend (who will for our purposes remain nameless) attempted his comeback armed with a recent PT-winning archetype. Something better than this:
 
 <section class="archive-deck" data-deck>
-<h2>Osyp Lebedowicz's Astral Slide</h2>
+<a id="osyp_lebedowiczs_astral_slide"></a><h2>Osyp Lebedowicz's Astral Slide</h2>
 <p class="archive-deck-subtitle">Block Constructed – Winner, Pro Tour Venice</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -252,7 +276,7 @@ For us, "strategy" is more than a decklist. It is more than a report of a match 
 When we talk about strategy, we will talk about repeatable sequences of actions—illustrated via decks old and new—that lead to particular, predictable results.
 
 <section class="archive-deck" data-deck>
-<h2>Carlos Romão</h2>
+<a id="carlos_romo"></a><h2>Carlos Romão</h2>
 <p class="archive-deck-subtitle">2002 World Championship</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

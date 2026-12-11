@@ -50,6 +50,14 @@ sources:
   captured_at: '2005-04-05 16:00:47+00'
   capture_id: 1845666
   wayback_url: https://web.archive.org/web/20050405160047id_/http://wizards.com/default.asp?x=mtgcom/8erollout/judgment,0
+- document_id: k1sgat0g
+  url: https://magic.wizards.com/en/articles/archive/eighth-edition-rollout-judgment-2003-06-10
+  page_key: magic.wizards.com/en/articles/archive/eighth-edition-rollout-judgment-2003-06-10
+  lang: en
+  template: drupal
+  captured_at: '2021-10-20 07:55:19+00'
+  capture_id: 305058
+  wayback_url: https://web.archive.org/web/20211020075519id_/https://magic.wizards.com/en/articles/archive/eighth-edition-rollout-judgment-2003-06-10
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 92ffdmvt

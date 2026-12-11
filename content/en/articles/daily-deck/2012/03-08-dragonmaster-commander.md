@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-05-21 07:08:39+00'
   capture_id: 393004
   wayback_url: https://web.archive.org/web/20130521070839id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/924
+- document_id: b8c8xtwm
+  url: http://magic.wizards.com/en/articles/archive/feature/dragonmaster-commander-2012-03-08
+  page_key: magic.wizards.com/en/articles/archive/feature/dragonmaster-commander-2012-03-08
+  lang: en
+  template: drupal
+  captured_at: '2017-07-15 20:42:09+00'
+  capture_id: 621053
+  wayback_url: https://web.archive.org/web/20170715204209id_/http://magic.wizards.com/en/articles/archive/feature/dragonmaster-commander-2012-03-08
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: xsstyavy
@@ -164,7 +172,7 @@ Plenty of Dragon helpers fill out the deck, including Dragon Breath, Dragon Fang
 Building a Commander deck around an actual person seems like a fun exercise! Who is someone you can think of who would be fun to build a deck around? A celebrity, politician, or even another **Magic** player could make for a fun theme! Take a note from Commander founder Sheldon and give this unique exercise a try!
 
 <section class="archive-deck" data-deck>
-<h2>Sheldon Menery's Karrthus Commander</h2>
+<a id="sheldon_menerys_karrthus_commander"></a><h2>Sheldon Menery's Karrthus Commander</h2>
 <p class="archive-deck-subtitle">Commander</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

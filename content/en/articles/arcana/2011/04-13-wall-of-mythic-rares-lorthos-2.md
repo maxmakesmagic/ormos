@@ -50,6 +50,14 @@ sources:
   captured_at: '2012-01-09 05:20:04+00'
   capture_id: 372403
   wayback_url: https://web.archive.org/web/20120109052004id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/688
+- document_id: 6z5k3ghm
+  url: https://magic.wizards.com/en/articles/archive/arcana/wall-mythic-rares-lorthos-2011-04-13
+  page_key: magic.wizards.com/en/articles/archive/arcana/wall-mythic-rares-lorthos-2011-04-13
+  lang: en
+  template: drupal
+  captured_at: '2022-06-30 22:01:43+00'
+  capture_id: 218259
+  wayback_url: https://web.archive.org/web/20220630220143id_/https://magic.wizards.com/en/articles/archive/arcana/wall-mythic-rares-lorthos-2011-04-13
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: xmzkwt93

@@ -50,6 +50,14 @@ sources:
   captured_at: '2013-07-02 00:00:35+00'
   capture_id: 351562
   wayback_url: https://web.archive.org/web/20130702000035id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/1737
+- document_id: 6m885cvt
+  url: https://magic.wizards.com/en/articles/archive/arcana/announcing-duel-decks-divine-vs-demonic-2008-12-10
+  page_key: magic.wizards.com/en/articles/archive/arcana/announcing-duel-decks-divine-vs-demonic-2008-12-10
+  lang: en
+  template: drupal
+  captured_at: '2021-11-29 06:43:24+00'
+  capture_id: 149753
+  wayback_url: https://web.archive.org/web/20211129064324id_/https://magic.wizards.com/en/articles/archive/arcana/announcing-duel-decks-divine-vs-demonic-2008-12-10
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: gfeys5tq

@@ -50,6 +50,14 @@ sources:
   captured_at: '2014-02-18 22:16:32+00'
   capture_id: 338410
   wayback_url: https://web.archive.org/web/20140218221632id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1215
+- document_id: 57z3bxhe
+  url: https://magic.wizards.com/en/articles/archive/feature/vorel-hull-clade-2013-04-19
+  page_key: magic.wizards.com/en/articles/archive/feature/vorel-hull-clade-2013-04-19
+  lang: en
+  template: drupal
+  captured_at: '2022-09-25 15:31:16+00'
+  capture_id: 689867
+  wayback_url: https://web.archive.org/web/20220925153116id_/https://magic.wizards.com/en/articles/archive/feature/vorel-hull-clade-2013-04-19
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: ax26j2n5

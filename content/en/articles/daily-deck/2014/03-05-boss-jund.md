@@ -67,6 +67,14 @@ sources:
   captured_at: '2021-10-20 14:40:48+00'
   capture_id: 273985
   wayback_url: https://web.archive.org/web/20211020144048id_/https://magic.wizards.com/en/articles/archive/daily-deck/boss-jund-2014-03-05
+- document_id: 37k5r2d8
+  url: https://magic.wizards.com/en/articles/archive/feature/boss-jund-2014-03-05
+  page_key: magic.wizards.com/en/articles/archive/feature/boss-jund-2014-03-05
+  lang: en
+  template: drupal
+  captured_at: '2022-08-13 12:58:10+00'
+  capture_id: 611334
+  wayback_url: https://web.archive.org/web/20220813125810id_/https://magic.wizards.com/en/articles/archive/feature/boss-jund-2014-03-05
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: 71hp7npz
@@ -122,7 +130,7 @@ This deck does a lot of what Mono-Black Devotion does, just in a different way. 
 I know that plenty of players out there would like to have their powerful Jund deck back. While this isn't exactly the same thing, those players will feel at home with this deck.
 
 <section class="archive-deck" data-deck>
-<h2>TBxGreenguy's Jund</h2>
+<a id="tbxgreenguys_jund"></a><h2>TBxGreenguy's Jund</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

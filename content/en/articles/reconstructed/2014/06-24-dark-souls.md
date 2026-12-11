@@ -49,6 +49,14 @@ sources:
   captured_at: '2017-08-16 18:02:04+00'
   capture_id: 1147674
   wayback_url: https://web.archive.org/web/20170816180204id_/http://magic.wizards.com/en/articles/archive/reconstructed/dark-souls-2014-06-24
+- document_id: 9b1hf6rg
+  url: https://magic.wizards.com/en/news/feature/dark-souls-2014-06-24
+  page_key: magic.wizards.com/en/news/feature/dark-souls-2014-06-24
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 03:35:58+00'
+  capture_id: 170148
+  wayback_url: https://web.archive.org/web/20240518033558id_/https://magic.wizards.com/en/news/feature/dark-souls-2014-06-24
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 7vmqhkph

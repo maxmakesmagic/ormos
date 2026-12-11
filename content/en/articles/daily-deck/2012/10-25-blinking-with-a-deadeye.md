@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-05-21 06:06:51+00'
   capture_id: 384345
   wayback_url: https://web.archive.org/web/20130521060651id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1089
+- document_id: 6ff8rchd
+  url: https://magic.wizards.com/en/articles/archive/feature/blinking-deadeye-2012-10-25
+  page_key: magic.wizards.com/en/articles/archive/feature/blinking-deadeye-2012-10-25
+  lang: en
+  template: drupal
+  captured_at: '2022-07-01 22:51:52+00'
+  capture_id: 610093
+  wayback_url: https://web.archive.org/web/20220701225152id_/https://magic.wizards.com/en/articles/archive/feature/blinking-deadeye-2012-10-25
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 5bgnz43b
@@ -103,7 +111,7 @@ Now, traditionally, you probably wouldn't think of a six-mana 5/5 that needs oth
 
 Of course, basing your entire deck around a single card can be tricky if you don't draw that certain card, but Fergus tried to make sure to avoid this trap with the inclusion of Restoration Angel. Now, instead of only four creatures that synergize with your primary plan, you have eight! Of course, its not like any of the creatures in here are bad without a blink effect, making the deck play fine even if you don't draw Angel or Navigator. Throw in some solid removal and mana fixing and you have yourself a Top 8-quality list! 
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="fergus_brown-obyrnes_deadeye_midrange">
 <h2>Fergus Brown-O'Byrne's Deadeye Midrange</h2>
 <p class="archive-deck-subtitle">Standard – Top 8, 2012 States: Newfoundland</p>
 <div class="archive-deck-lists">

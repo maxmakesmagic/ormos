@@ -49,6 +49,14 @@ sources:
   captured_at: '2016-08-03 02:13:50+00'
   capture_id: 280860
   wayback_url: https://web.archive.org/web/20160803021350id_/http://magic.wizards.com/en/articles/archive/daily-deck/seth-manfield-grand-prix-kansas-city-winning-decklist-2013-07-03
+- document_id: xqjd4vxa
+  url: https://magic.wizards.com/en/articles/archive/feature/seth-manfield-grand-prix-kansas-city-winning-decklist-2013-07-08
+  page_key: magic.wizards.com/en/articles/archive/feature/seth-manfield-grand-prix-kansas-city-winning-decklist-2013-07-08
+  lang: en
+  template: drupal
+  captured_at: '2022-05-25 10:55:16+00'
+  capture_id: 667961
+  wayback_url: https://web.archive.org/web/20220525105516id_/https://magic.wizards.com/en/articles/archive/feature/seth-manfield-grand-prix-kansas-city-winning-decklist-2013-07-08
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: f4s275y7

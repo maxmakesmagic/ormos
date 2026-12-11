@@ -50,6 +50,14 @@ sources:
   captured_at: '2010-08-06 11:36:35+00'
   capture_id: 359823
   wayback_url: https://web.archive.org/web/20100806113635id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/446
+- document_id: bnhgtrtp
+  url: https://magic.wizards.com/en/articles/archive/arcana/alternate-moxen-2010-05-10
+  page_key: magic.wizards.com/en/articles/archive/arcana/alternate-moxen-2010-05-10
+  lang: en
+  template: drupal
+  captured_at: '2022-05-29 03:35:22+00'
+  capture_id: 148104
+  wayback_url: https://web.archive.org/web/20220529033522id_/https://magic.wizards.com/en/articles/archive/arcana/alternate-moxen-2010-05-10
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: mqzgmqfe

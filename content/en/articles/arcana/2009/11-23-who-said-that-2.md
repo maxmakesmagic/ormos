@@ -50,6 +50,14 @@ sources:
   captured_at: '2010-01-24 17:48:26+00'
   capture_id: 356773
   wayback_url: https://web.archive.org/web/20100124174826id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/326
+- document_id: 7zmz1x8t
+  url: https://magic.wizards.com/en/articles/archive/arcana/who-said-2009-11-23
+  page_key: magic.wizards.com/en/articles/archive/arcana/who-said-2009-11-23
+  lang: en
+  template: drupal
+  captured_at: '2021-12-02 04:58:43+00'
+  capture_id: 220150
+  wayback_url: https://web.archive.org/web/20211202045843id_/https://magic.wizards.com/en/articles/archive/arcana/who-said-2009-11-23
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: s0nqfa3c

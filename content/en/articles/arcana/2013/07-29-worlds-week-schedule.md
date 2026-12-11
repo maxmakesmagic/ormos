@@ -58,6 +58,22 @@ sources:
   captured_at: '2014-02-17 23:13:30+00'
   capture_id: 340969
   wayback_url: https://web.archive.org/web/20140217231330id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1287
+- document_id: 06tve0b0
+  url: https://magic.wizards.com/en/articles/archive/feature/worlds-week-schedule-2013-07-29
+  page_key: magic.wizards.com/en/articles/archive/feature/worlds-week-schedule-2013-07-29
+  lang: en
+  template: drupal
+  captured_at: '2022-06-29 07:12:35+00'
+  capture_id: 695735
+  wayback_url: https://web.archive.org/web/20220629071235id_/https://magic.wizards.com/en/articles/archive/feature/worlds-week-schedule-2013-07-29
+- document_id: 06tve0b0
+  url: https://magic.wizards.com/en/articles/archive/feature/worlds-week-schedule-2013-07-30
+  page_key: magic.wizards.com/en/articles/archive/feature/worlds-week-schedule-2013-07-30
+  lang: en
+  template: drupal
+  captured_at: '2022-06-25 11:02:24+00'
+  capture_id: 695736
+  wayback_url: https://web.archive.org/web/20220625110224id_/https://magic.wizards.com/en/articles/archive/feature/worlds-week-schedule-2013-07-30
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: rkpd1wgv

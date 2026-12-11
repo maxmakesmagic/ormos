@@ -49,6 +49,14 @@ sources:
   captured_at: '2014-02-22 15:28:44+00'
   capture_id: 385005
   wayback_url: https://web.archive.org/web/20140222152844id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/deck/1163
+- document_id: kmpvaa3n
+  url: https://magic.wizards.com/en/articles/archive/feature/mountain-racing-2013-02-06
+  page_key: magic.wizards.com/en/articles/archive/feature/mountain-racing-2013-02-06
+  lang: en
+  template: drupal
+  captured_at: '2021-10-23 20:48:40+00'
+  capture_id: 648962
+  wayback_url: https://web.archive.org/web/20211023204840id_/https://magic.wizards.com/en/articles/archive/feature/mountain-racing-2013-02-06
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: m5v4zf2m
@@ -96,7 +104,7 @@ The sideboard comes with Volcanic Strength for the mirror, Flames of the Firebra
   
 
 <section class="archive-deck" data-deck>
-<h2>Tomoharu Saito's RG Aggro</h2>
+<a id="tomoharu_saitos_rg_aggro"></a><h2>Tomoharu Saito's RG Aggro</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

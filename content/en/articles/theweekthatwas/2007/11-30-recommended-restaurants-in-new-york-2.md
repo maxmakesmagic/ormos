@@ -58,6 +58,14 @@ sources:
   captured_at: '2008-02-07 05:37:13+00'
   capture_id: 1942363
   wayback_url: https://web.archive.org/web/20080207053713id_/http://www.wizards.com/default.asp?x=mtgcom/daily/bd308a
+- document_id: 2vw0azzz
+  url: https://magic.wizards.com/en/articles/archive/week-was/recommended-restaurants-new-york-2007-11-30
+  page_key: magic.wizards.com/en/articles/archive/week-was/recommended-restaurants-new-york-2007-11-30
+  lang: en
+  template: drupal
+  captured_at: '2022-09-26 23:19:48+00'
+  capture_id: 1240113
+  wayback_url: https://web.archive.org/web/20220926231948id_/https://magic.wizards.com/en/articles/archive/week-was/recommended-restaurants-new-york-2007-11-30
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 31nmpjbj

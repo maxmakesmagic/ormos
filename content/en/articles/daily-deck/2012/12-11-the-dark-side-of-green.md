@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-05-18 13:23:15+00'
   capture_id: 384675
   wayback_url: https://web.archive.org/web/20130518132315id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1122
+- document_id: teqe1dwj
+  url: https://magic.wizards.com/en/articles/archive/feature/dark-side-green-2012-12-11
+  page_key: magic.wizards.com/en/articles/archive/feature/dark-side-green-2012-12-11
+  lang: en
+  template: drupal
+  captured_at: '2022-07-07 04:34:20+00'
+  capture_id: 617150
+  wayback_url: https://web.archive.org/web/20220707043420id_/https://magic.wizards.com/en/articles/archive/feature/dark-side-green-2012-12-11
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: wkhjzdvq
@@ -98,7 +106,7 @@ Just ask Lukas Carlson, who played a Golgari list in one of the TCGPlayer MaxPoi
 
 Gone are the days of trying to find a third black mana for your Geralf's Messenger. Instead, we have Predator Ooze taking the wheel. With green as the base color, Arbor Elf allows you to make big plays earlier and Strangleroot Geist actually gives you a two-drop worth mentioning. Rancor is still extremely powerful and is a big incentive to go green. Try loosening up on the black a bit and give Golgari another spin! 
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="lukas_carlsons_golgari_aggro">
 <h2>Lukas Carlson's Golgari Aggro</h2>
 <p class="archive-deck-subtitle">Standard – Top 8, 2012 MaxPoint Grinders</p>
 <div class="archive-deck-lists">

@@ -50,6 +50,14 @@ sources:
   captured_at: '2013-05-15 16:30:27+00'
   capture_id: 334325
   wayback_url: https://web.archive.org/web/20130515163027id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1093
+- document_id: 0m4c6j47
+  url: https://magic.wizards.com/en/articles/archive/arcana/magic-coloring-contest-employee-division-2012-10-31
+  page_key: magic.wizards.com/en/articles/archive/arcana/magic-coloring-contest-employee-division-2012-10-31
+  lang: en
+  template: drupal
+  captured_at: '2022-08-15 09:33:49+00'
+  capture_id: 175460
+  wayback_url: https://web.archive.org/web/20220815093349id_/https://magic.wizards.com/en/articles/archive/arcana/magic-coloring-contest-employee-division-2012-10-31
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: x0714z3z

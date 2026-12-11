@@ -50,6 +50,14 @@ sources:
   captured_at: '2005-11-10 05:19:54+00'
   capture_id: 1931416
   wayback_url: https://web.archive.org/web/20051110051954id_/http://wizards.com/default.asp?x=mtgcom/daily/as80
+- document_id: 6jzsjty9
+  url: https://magic.wizards.com/en/articles/archive/feature/single-card-strategies-takes-bow-2005-08-17
+  page_key: magic.wizards.com/en/articles/archive/feature/single-card-strategies-takes-bow-2005-08-17
+  lang: en
+  template: drupal
+  captured_at: '2022-05-27 17:52:03+00'
+  capture_id: 670204
+  wayback_url: https://web.archive.org/web/20220527175203id_/https://magic.wizards.com/en/articles/archive/feature/single-card-strategies-takes-bow-2005-08-17
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: a52xsqng
@@ -530,7 +538,7 @@ With all of that in mind, I'm using this last column to explore a bit of how one
 Zvi has always talked about how he prefers to not fight fair. If you're going to play a deck in a game that is all about breaking the rules of the game, you want to break them as much as possible if you plan on winning. Now, I'm not talking about underhanded shadiness, I'm talking about doing things that are simply unfair in terms of power level. Take this deck, a classic, from Jamie Wakefield:
 
 <section class="archive-deck" data-deck>
-<h2>Jamie Wakefield</h2>
+<a id="jamie_wakefield"></a><h2>Jamie Wakefield</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>

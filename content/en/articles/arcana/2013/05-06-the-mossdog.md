@@ -50,6 +50,14 @@ sources:
   captured_at: '2013-07-02 15:53:35+00'
   capture_id: 338566
   wayback_url: https://web.archive.org/web/20130702155335id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1226
+- document_id: hw3wmc6h
+  url: https://magic.wizards.com/en/articles/archive/feature/mossdog-2013-05-06
+  page_key: magic.wizards.com/en/articles/archive/feature/mossdog-2013-05-06
+  lang: en
+  template: drupal
+  captured_at: '2022-08-15 22:40:03+00'
+  capture_id: 648958
+  wayback_url: https://web.archive.org/web/20220815224003id_/https://magic.wizards.com/en/articles/archive/feature/mossdog-2013-05-06
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: czhdc54w

@@ -50,6 +50,14 @@ sources:
   captured_at: '2014-02-19 07:32:35+00'
   capture_id: 343714
   wayback_url: https://web.archive.org/web/20140219073235id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1370
+- document_id: nzqy15zt
+  url: https://magic.wizards.com/en/articles/archive/feature/quiz-birds-magic-2013-11-22
+  page_key: magic.wizards.com/en/articles/archive/feature/quiz-birds-magic-2013-11-22
+  lang: en
+  template: drupal
+  captured_at: '2022-06-25 14:04:06+00'
+  capture_id: 661213
+  wayback_url: https://web.archive.org/web/20220625140406id_/https://magic.wizards.com/en/articles/archive/feature/quiz-birds-magic-2013-11-22
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: bchmwj83

@@ -58,6 +58,14 @@ sources:
   captured_at: '2007-02-23 20:57:17+00'
   capture_id: 1959495
   wayback_url: https://web.archive.org/web/20070223205717id_/http://www.wizards.com/default.asp?x=mtgcom/daily/mf122
+- document_id: ggjh72ae
+  url: https://magic.wizards.com/en/articles/archive/feature/swimming-seine-2006-11-30
+  page_key: magic.wizards.com/en/articles/archive/feature/swimming-seine-2006-11-30
+  lang: en
+  template: drupal
+  captured_at: '2021-07-26 18:50:50+00'
+  capture_id: 685821
+  wayback_url: https://web.archive.org/web/20210726185050id_/https://magic.wizards.com/en/articles/archive/feature/swimming-seine-2006-11-30
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: mw2x668c
@@ -221,7 +229,7 @@ I am fighting against the clock to get this done so there may not be as much mat
 Boros Deck Wins was both one of the most played and most successful decks for the Day One field. Thirty-three players chose the popular red-white archetype with its parade of efficient beaters and downpour of burn. At least three different players took the deck to perfect 6-0 records. There should be little surprise from the readers at home that Tsuyoshi Fujita righted his ship with his favorite archetype. Back-to-back Pro Tour finalist Willy Edel also built a version for the Brazilian National team to use. It has carried him (although he is not on the team) and captain Paulo Vitor Damo De Rosa to sterling records. 
 
 <section class="archive-deck" data-deck>
-<h2>Boros Deck Wins – Standard – 2006 World Championship</h2>
+<a id="boros_deck_wins__standard___world_championship"></a><h2>Boros Deck Wins – Standard – 2006 World Championship</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -407,7 +415,7 @@ Nicolas chose to run four copies of the metagame-savvy Wildfire Emissary. Emissa
 At last year’s World Championships the Japanese portion of the field all ran GhaziGlare to a dominating finish. This year 13 Japanese players chose to run a blue-white tron deck that touched black for Mystical Teachings. The kill card? Triskelavus…hence the name TriscuitTron. Itaru Ishida was the overall leader on Day One playing the deck that was designed by World Champion Katsuhiro Mori. 
 
 <section class="archive-deck" data-deck>
-<h2>TriscuitTron – Standard – 2006 World Championship</h2>
+<a id="triscuittron__standard___world_championship"></a><h2>TriscuitTron – Standard – 2006 World Championship</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -481,7 +489,7 @@ On Tuesday afternoon we paid a visit to Gabriel Nassif’s house to get an insid
 There were a number of other variants on the same idea – and plenty of straight-up Snow White builds – but Nassif’s was the most successful of the whole lot. 
 
 <section class="archive-deck" data-deck>
-<h2>MartyrTron – Standard – 2006 World Championship</h2>
+<a id="martyrtron__standard___world_championship"></a><h2>MartyrTron – Standard – 2006 World Championship</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -549,7 +557,7 @@ There were a number of other variants on the same idea – and plenty of straigh
 Tied with Nassif at 5-0-1 was Norwegian National Team Captain Øyvind Anderson. His deck was one of the first I saw this weekend when a player – I think it was Rasmus Sibast – cast Wrath of God and then followed it up with Savannah Lions and Hypnotic Specter. Øyvind designed the deck and as such chose the name Panda Connection – much to the consternation of his teammate Nicolai Herzog. Herzog seemed even more concerned with the deck’s mana requirements on both sides of the black/white axis. Øyvind seemed perfectly fine with it on the day.
 
 <section class="archive-deck" data-deck>
-<h2>Panda Connection – Standard – 2006 World Championship</h2>
+<a id="panda_connection__standard___world_championship"></a><h2>Panda Connection – Standard – 2006 World Championship</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -615,7 +623,7 @@ Tied with Nassif at 5-0-1 was Norwegian National Team Captain Øyvind Anderson. 
 There were a number of other exciting decks, including the Frank Karsten-designed deck that is heaped under Good Color Control since it plays, you know, the good colors – red, white, and blue. Karsten’s deck is basically a three-color CounterMesa deck that touches red for Angels and Demonfire. Tiago Chan continued his recent streak of Pro Tour success by piloting the deck to a 5-1 record on Day One.
 
 <section class="archive-deck" data-deck>
-<h2>Good Color Control – Standard – 2006 World Championship</h2>
+<a id="good_color_control__standard___world_championship"></a><h2>Good Color Control – Standard – 2006 World Championship</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -682,7 +690,7 @@ There were a number of other exciting decks, including the Frank Karsten-designe
 Rookie of the Year candidate Jan-Moritz Merkel followed up his winning Kobe performance with a 5-1 kickoff to his World Championships (then immediately hopped in a side draft, or so my sources tell me). The deck he was playing looked pretty similar to his draft deck from Kobe, actually, with blue and green beatdown. Based on the Scryb and Force deck designed by Naoki Shimizu, Simic Beatdown decks were very popular this week, with over 30 players choosing to untap their Spectral Force by bouncing a Forest. 
 
 <section class="archive-deck" data-deck>
-<h2>Simic Beats: Scryb and Force – Standard – 2006 World Championship</h2>
+<a id="simic_beats_scryb_and_force__standard___world_championship"></a><h2>Simic Beats: Scryb and Force – Standard – 2006 World Championship</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -741,7 +749,7 @@ Rookie of the Year candidate Jan-Moritz Merkel followed up his winning Kobe perf
 Another player who has been making a name for himself has been Guillaume Wafo-Tapa, whose eponymous Wafo-Tapo decks were made famous in the pages of your regularly scheduled Thursday column. Guillaume was at it again this weekend and concocted a blue-black control monstrosity that features the unexpected Dralnu, Lich Lord and his Bosium Strip routine (Gasp! In the Louvre no less!). The deck was played by most of the name French players, but it was the deck’s progenitor who had the most success with it. 
 
 <section class="archive-deck" data-deck>
-<h2>Dralnu du Louvre – Standard – 2006 World Championship</h2>
+<a id="dralnu_du_louvre__standard___world_championship"></a><h2>Dralnu du Louvre – Standard – 2006 World Championship</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>

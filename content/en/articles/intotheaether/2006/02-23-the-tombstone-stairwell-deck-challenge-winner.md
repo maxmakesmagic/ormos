@@ -68,6 +68,14 @@ sources:
   captured_at: '2006-03-22 13:45:50+00'
   capture_id: 1335792
   wayback_url: https://web.archive.org/web/20060322134550id_/http://www.wizards.com/default.asp?x=mtgcom/daily/bs49&amp;=RSS-MTGCOM
+- document_id: 9r1k6p49
+  url: https://magic.wizards.com/en/articles/archive/feature/tombstone-stairwell-deck-challenge-winner-2006-02-23
+  page_key: magic.wizards.com/en/articles/archive/feature/tombstone-stairwell-deck-challenge-winner-2006-02-23
+  lang: en
+  template: drupal
+  captured_at: '2022-05-23 01:30:44+00'
+  capture_id: 687117
+  wayback_url: https://web.archive.org/web/20220523013044id_/https://magic.wizards.com/en/articles/archive/feature/tombstone-stairwell-deck-challenge-winner-2006-02-23
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: haezy4s2
@@ -683,7 +691,7 @@ render_recovery:
 
 Has anyone else noticed Tombstone Stairwell looks a lot like the abyssal pit that Imhotep tossed himself into at the end of [The Mummy Returns](https://web.archive.org/web/20060223000000/http://www.wizards.com/leaving.asp?url=http://www.imdb.com/title/tt0209163/&origin=mtgcom_daily_bs49) because his woman ran off? Someone in the visual effects crew was a fan of either the artist Dom! or **Magic: The Gathering**, I just know it. At any rate, after a month, dozens of deck submissions, plus several cuts, we finally have a winner in my second Deck Challenge (the [first Deck Challenge](/en/articles/intotheaether/2005/08-04-randyb-reveals-more-on-mirage) was with Greater Good)! Before announcing the winner, I'm going to go over my experiences with each deck.
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="deck__by_bobby_hunter">
 <h2>Deck #1 by Bobby Hunter</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -738,7 +746,7 @@ Confusion in the Ranks! Obviously, the tension between the two enchantments was 
 
 It took a little while to set up, but once he had no creatures in play, I dropped Withered Wretch to clear out his graveyard, so I could play my second Stairwell with relative impunity. My traitorous and confused Spawning Pits (and his timely Naturalize) kept things interesting for a few more turns before I finally transmuted for my third Stairwell and ended it the following turn. Props to EntropyGuardian's offbeat deck, which kept me on the edge of my seat the entire game!
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="deck__by_orderlychaos">
 <h2>Deck #5 by Orderlychaos7</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -793,7 +801,7 @@ The mana gods were kind, and my opponent was even kinder, dropping a Howling Min
 
 It took a little more work than I would have liked, since the deck only has 21 creatures in it. Luckily, my opponent took a bit of time getting his plan to come together, and it ends up he's playing Elves. A Darkblast killed his Wellwisher in order to keep his life total low enough to try and get a lethal strike through. He ended up playing a Coat of Arms, making his Elves go large, but the kicker was that it made our Tombspawn Zombie tokens *huge*! I managed to create more tokens with the Stairwell than he had blockers, and got in for the kill.
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="deck__by_leo_van_nierop">
 <h2>Deck #8 by Leo van Nierop</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -851,7 +859,7 @@ Across the board, nemesisinfinity dropped Bringer of the Blue Dawn... ah, I can 
 
 The Blue Bringer has other plans, digging up a Platinum Angel for my friend nemesisinfinity. I wrack my brains trying to remember if this deck has any way to deal with that. It's packing Green, surely there must be something in it? I draw into another Diabolic Intent and go fishing through the deck. Nada. Zip. Nothing. Man, with Intents and Dimir House Guard, this build could really use a Grave Pact or Nullmage Shepherd, which could have made all the difference. 
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="deck__flaming_zombie_death_for_the_win_classic_vanguard_by_bateleur">
 <h2>Deck #10 &quot;Flaming Zombie Death For The Win&quot; (Classic Vanguard) by bateleur</h2>
 <p class="archive-deck-subtitle">Avatar - Birds of Paradise</p>
 <div class="archive-deck-lists">

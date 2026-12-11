@@ -49,6 +49,14 @@ sources:
   captured_at: '2014-04-25 05:33:38+00'
   capture_id: 671294
   wayback_url: https://web.archive.org/web/20140425053338id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/pr/295
+- document_id: 3rpgbpmg
+  url: http://magic.wizards.com/en/articles/archive/top-decks/light-banishing-2014-04-17
+  page_key: magic.wizards.com/en/articles/archive/top-decks/light-banishing-2014-04-17
+  lang: en
+  template: drupal
+  captured_at: '2016-06-11 01:09:39+00'
+  capture_id: 1207717
+  wayback_url: https://web.archive.org/web/20160611010939id_/http://magic.wizards.com/en/articles/archive/top-decks/light-banishing-2014-04-17
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: ezptbdx9
@@ -184,7 +192,7 @@ Voice of Resurgence gets to replace Ethereal Armor in post-boarded games against
 Here's what the deck would look like!
 
 <section class="archive-deck" data-deck>
-<h2>Jacob Van Lunen's Bantchantments!</h2>
+<a id="jacob_van_lunens_bantchantments"></a><h2>Jacob Van Lunen's Bantchantments!</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -255,7 +263,7 @@ With Banishing Light, we no longer need to play red in our Hexproof deck. Instea
 Luckily, there's already been a great deal of work put into the Hexproof strategy. This list, played to the [Top 8 of Grand Prix Cincinnati](/en/events/2014/gpcin14/boggemes-breaks-through-in-bearcat-country#1) by Jacob Maynard, has been doing well on **Magic Online** for the last few months: 
 
 <section class="archive-deck" data-deck>
-<h2>Jacob Maynard</h2>
+<a id="jacob_maynard"></a><h2>Jacob Maynard</h2>
 <p class="archive-deck-subtitle">Grand Prix Cincinnati 2014 – Standard - Top 8</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -337,7 +345,7 @@ Ajani's Presence serves as a way to save hexproof creatures from spells like Sup
 Here's how the deck would look:
 
 <section class="archive-deck" data-deck>
-<h2>Jacob Van Lunen's GW Hexproof</h2>
+<a id="jacob_van_lunens_gw_hexproof"></a><h2>Jacob Van Lunen's GW Hexproof</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>

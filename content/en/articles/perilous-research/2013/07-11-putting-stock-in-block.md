@@ -49,6 +49,14 @@ sources:
   captured_at: '2014-02-16 23:54:27+00'
   capture_id: 671055
   wayback_url: https://web.archive.org/web/20140216235427id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/pr/255
+- document_id: 5kdjesfk
+  url: https://magic.wizards.com/en/articles/archive/top-decks/putting-stock-block-2013-07-11
+  page_key: magic.wizards.com/en/articles/archive/top-decks/putting-stock-block-2013-07-11
+  lang: en
+  template: drupal
+  captured_at: '2021-10-28 00:10:36+00'
+  capture_id: 1208414
+  wayback_url: https://web.archive.org/web/20211028001036id_/https://magic.wizards.com/en/articles/archive/top-decks/putting-stock-block-2013-07-11
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: dyz8sb9x
@@ -193,7 +201,7 @@ Today, I'd like to take a look at the big dogs of *Return to Ravnica* Block Cons
 Aggressive decks have enjoyed great success in the current Block format. Initially, many believed Selesnya would be the only aggressive strategy worth its salt. The other aggressive strategies would have to battle through Centaur Healer and Trostani, Selesnya's Voice. However, the Selesnya decks ended up being very weak to Grixis and Esper control strategies while other aggressive strategies, like Mono-Red and Golgari, punished the control decks. The subsequent format shake out resulted in a very healthy format. Let's take a look at the aggressive decks of *Return to Ravnica* Block Constructed. 
 
 <section class="archive-deck" data-deck>
-<h2>DaKriket's Selesnya</h2>
+<a id="dakrikets_selesnya"></a><h2>DaKriket's Selesnya</h2>
 <p class="archive-deck-subtitle">RTR Block Constructed – 4–0, Magic Online Daily #5656592</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -259,7 +267,7 @@ In my opinion, the Selesnya deck has the most raw power of any deck in the forma
   
 
 <section class="archive-deck" data-deck>
-<h2>felske's Golgari</h2>
+<a id="felskes_golgari"></a><h2>felske's Golgari</h2>
 <p class="archive-deck-subtitle">RTR Block Constructed – 4–0, Magic Online Daily #5656630</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -327,7 +335,7 @@ Golgari decks were, hands down, the best aggressive decks prior to *Dragon's Maz
   
 
 <section class="archive-deck" data-deck>
-<h2>Migrat's Mono-Red</h2>
+<a id="migrats_mono-red"></a><h2>Migrat's Mono-Red</h2>
 <p class="archive-deck-subtitle">RTR Block Constructed – 1st Place, Magic Online Premier #5656549</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -391,7 +399,7 @@ Block Constructed Mono-Red is all about inexpensive creatures that flood the boa
   
 
 <section class="archive-deck" data-deck>
-<h2>kaOz.Zeh's Naya</h2>
+<a id="kaozzehs_naya"></a><h2>kaOz.Zeh's Naya</h2>
 <p class="archive-deck-subtitle">RTR Block Constructed – 4th Place, Magic Online Premier #5656549</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -479,7 +487,7 @@ Naya decks are, surprisingly, a relatively new phenomenon. The mana base is roug
 Supreme Verdict and a host of other powerful removal spells make *Return to Ravnica* Block Constructed Control strategies extremely viable. Far & Away is almost always a two-for-one when cast for full value because of the presence of Call of the Conclave and Advent of the Wurm. Ætherling is the most common finisher being used by these decks, but Maze's End continues to make waves as an uncounterable victory condition that allows a player to focus solely on a reactive game plan. 
 
 <section class="archive-deck" data-deck>
-<h2>Yuffie's Maze's End</h2>
+<a id="yuffies_mazes_end"></a><h2>Yuffie's Maze's End</h2>
 <p class="archive-deck-subtitle">RTR Block Constructed – 4–0, Magic Online Daily #5656592</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -554,7 +562,7 @@ Maze's End is still one of the best decks in the Block format. The deck plays en
   
 
 <section class="archive-deck" data-deck>
-<h2>GOTYOU189's Grixis Control</h2>
+<a id="gotyous_grixis_control"></a><h2>GOTYOU189's Grixis Control</h2>
 <p class="archive-deck-subtitle">RTR Block Constructed – 4–0, Magic Online Daily #5656630</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -632,7 +640,7 @@ Grixis Control strategies are relatively new in their current form. The deck is 
   
 
 <section class="archive-deck" data-deck>
-<h2>Mult4ni's Esper Control</h2>
+<a id="multnis_esper_control"></a><h2>Mult4ni's Esper Control</h2>
 <p class="archive-deck-subtitle">RTR Block Constructed – 4–0, Magic Online Daily #5656630</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

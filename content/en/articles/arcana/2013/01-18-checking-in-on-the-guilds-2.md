@@ -50,6 +50,14 @@ sources:
   captured_at: '2014-02-18 18:19:07+00'
   capture_id: 335278
   wayback_url: https://web.archive.org/web/20140218181907id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1150
+- document_id: kfafh1t7
+  url: https://magic.wizards.com/en/articles/archive/arcana/checking-guilds-2013-01-18
+  page_key: magic.wizards.com/en/articles/archive/arcana/checking-guilds-2013-01-18
+  lang: en
+  template: drupal
+  captured_at: '2022-06-25 10:33:45+00'
+  capture_id: 154647
+  wayback_url: https://web.archive.org/web/20220625103345id_/https://magic.wizards.com/en/articles/archive/arcana/checking-guilds-2013-01-18
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: tfhpzjmw

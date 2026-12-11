@@ -50,6 +50,22 @@ sources:
   captured_at: '2014-04-24 02:54:15+00'
   capture_id: 344585
   wayback_url: https://web.archive.org/web/20140424025415id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1455
+- document_id: t4svjpjq
+  url: https://magic.wizards.com/en/articles/archive/aether-words-2014-03-20
+  page_key: magic.wizards.com/en/articles/archive/aether-words-2014-03-20
+  lang: en
+  template: drupal
+  captured_at: '2022-07-07 11:06:25+00'
+  capture_id: 141684
+  wayback_url: https://web.archive.org/web/20220707110625id_/https://magic.wizards.com/en/articles/archive/aether-words-2014-03-20
+- document_id: t4svjpjq
+  url: https://magic.wizards.com/en/articles/archive/%C3%A6ther-words%E2%80%A6-2014-03-21
+  page_key: magic.wizards.com/en/articles/archive/%C3%A6ther-words%E2%80%A6-2014-03-21
+  lang: en
+  template: drupal
+  captured_at: '2022-06-27 05:03:57+00'
+  capture_id: 128871
+  wayback_url: https://web.archive.org/web/20220627050357id_/https://magic.wizards.com/en/articles/archive/%C3%A6ther-words%E2%80%A6-2014-03-21
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 0j2w30na

@@ -58,6 +58,14 @@ sources:
   captured_at: '2004-08-15 18:34:40+00'
   capture_id: 1937020
   wayback_url: https://web.archive.org/web/20040815183440id_/http://www.wizards.com/default.asp?x=mtgcom/daily/bb49,,pt
+- document_id: 8g72yjmt
+  url: https://magic.wizards.com/en/articles/archive/feature/driving-mages-insane-2002-12-04
+  page_key: magic.wizards.com/en/articles/archive/feature/driving-mages-insane-2002-12-04
+  lang: en
+  template: drupal
+  captured_at: '2021-10-26 21:57:13+00'
+  capture_id: 621444
+  wayback_url: https://web.archive.org/web/20211026215713id_/https://magic.wizards.com/en/articles/archive/feature/driving-mages-insane-2002-12-04
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 0bmrgdhg
@@ -166,7 +174,7 @@ The New Orleans **Magic** scene has always been a bit lacking, and in those days
 
 Quickly, my collection of cards grew. I traded for cards from *Legends,* bought my first set of power nine off the Internet. (Take a look here in the [Google archives](https://web.archive.org/web/20021204000000/http://ww2.wizards.com/Site/LeavingWizards.aspx?url=http://groups.google.com/groups?q=bleiweiss+mox&hl=en&lr=&ie=UTF-8&oe=UTF-8&selm=395kkd%242gu%40canopus.cc.umanitoba.ca&rnum=7&origin=), and you can see where I won my first two Moxes and a Lotus for a grand total of $135) and proceeded to own the tournament scene in New Orleans. I played red-black-green land destruction using Ice Storm, Stone Rain, and Sinkhole. I played decks based around The Abyss and artifact creatures, decks based around Deathlace and protection from black critters. And I played my favorite deck of all—an Orcish Spy/Millstone deck. 
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="bens_orcish_spymillstone_deck_from_">
 <h2>Ben's Orcish Spy/Millstone deck from 12/12/1994</h2>
 <p class="archive-deck-subtitle">Ben Bleiweiss, who's been playing Magic forever</p>
 <div class="archive-deck-lists">

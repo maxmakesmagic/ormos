@@ -50,6 +50,14 @@ sources:
   captured_at: '2014-02-17 10:34:57+00'
   capture_id: 339155
   wayback_url: https://web.archive.org/web/20140217103457id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1266
+- document_id: 2aad8rna
+  url: https://magic.wizards.com/en/articles/archive/feature/looking-garruk-2013-07-01
+  page_key: magic.wizards.com/en/articles/archive/feature/looking-garruk-2013-07-01
+  lang: en
+  template: drupal
+  captured_at: '2022-10-01 15:12:03+00'
+  capture_id: 640906
+  wayback_url: https://web.archive.org/web/20221001151203id_/https://magic.wizards.com/en/articles/archive/feature/looking-garruk-2013-07-01
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 01r4q18k

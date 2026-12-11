@@ -50,6 +50,30 @@ sources:
   captured_at: '2024-05-18 03:49:22+00'
   capture_id: 228850
   wayback_url: https://web.archive.org/web/20240518034922id_/https://magic.wizards.com/en/news/making-magic/return-ravnica-secretist-part-one-2012-11-28
+- document_id: fhd1mh5c
+  url: https://magic.wizards.com/en/articles/archive/feature/return-ravnica-secretist-part-one-2012-11-28
+  page_key: magic.wizards.com/en/articles/archive/feature/return-ravnica-secretist-part-one-2012-11-28
+  lang: en
+  template: drupal
+  captured_at: '2022-09-27 02:09:36+00'
+  capture_id: 663745
+  wayback_url: https://web.archive.org/web/20220927020936id_/https://magic.wizards.com/en/articles/archive/feature/return-ravnica-secretist-part-one-2012-11-28
+- document_id: fhd1mh5c
+  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/223c
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/223c
+  lang: en
+  template: aspx
+  captured_at: '2014-03-16 19:38:48+00'
+  capture_id: 592855
+  wayback_url: https://web.archive.org/web/20140316193848id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/223c
+- document_id: fhd1mh5c
+  url: https://magic.wizards.com/en/articles/archive/making-magic/return-ravnica-secretist-part-one-2012-11-28
+  page_key: magic.wizards.com/en/articles/archive/making-magic/return-ravnica-secretist-part-one-2012-11-28
+  lang: en
+  template: drupal
+  captured_at: '2022-05-17 11:37:55+00'
+  capture_id: 906451
+  wayback_url: https://web.archive.org/web/20220517113755id_/https://magic.wizards.com/en/articles/archive/making-magic/return-ravnica-secretist-part-one-2012-11-28
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: y9w7keey

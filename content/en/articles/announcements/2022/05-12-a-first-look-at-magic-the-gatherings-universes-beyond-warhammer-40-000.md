@@ -50,6 +50,22 @@ sources:
   captured_at: '2024-05-18 01:40:42+00'
   capture_id: 130165
   wayback_url: https://web.archive.org/web/20240518014042id_/https://magic.wizards.com/en/news/announcements/first-look-magic-gatherings-universes-beyond-warhammer-40000-collaboration
+- document_id: rq3rh1c2
+  url: https://magic.wizards.com/en/articles/archive/news/first-look-magic-gatherings-universes-beyond-warhammer-40000-collaboration
+  page_key: magic.wizards.com/en/articles/archive/news/first-look-magic-gatherings-universes-beyond-warhammer-40000-collaboration
+  lang: en
+  template: drupal
+  captured_at: '2022-07-01 20:24:40+00'
+  capture_id: 1097158
+  wayback_url: https://web.archive.org/web/20220701202440id_/https://magic.wizards.com/en/articles/archive/news/first-look-magic-gatherings-universes-beyond-warhammer-40000-collaboration
+- document_id: rq3rh1c2
+  url: https://magic.wizards.com//en/articles/archive/news/first-look-magic-gatherings-universes-beyond-warhammer-40000-collaboration
+  page_key: magic.wizards.com//en/articles/archive/news/first-look-magic-gatherings-universes-beyond-warhammer-40000-collaboration
+  lang: en
+  template: drupal
+  captured_at: '2022-05-16 02:28:38+00'
+  capture_id: 1097149
+  wayback_url: https://web.archive.org/web/20220516022838id_/https://magic.wizards.com//en/articles/archive/news/first-look-magic-gatherings-universes-beyond-warhammer-40000-collaboration
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: ztaywjn3

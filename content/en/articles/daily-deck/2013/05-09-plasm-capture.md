@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-07-04 04:37:38+00'
   capture_id: 385618
   wayback_url: https://web.archive.org/web/20130704043738id_/https://www.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/deck/1229
+- document_id: 9ynnhbzy
+  url: https://magic.wizards.com/en/articles/archive/feature/plasm-capture-2013-05-09
+  page_key: magic.wizards.com/en/articles/archive/feature/plasm-capture-2013-05-09
+  lang: en
+  template: drupal
+  captured_at: '2022-05-27 23:16:00+00'
+  capture_id: 656589
+  wayback_url: https://web.archive.org/web/20220527231600id_/https://magic.wizards.com/en/articles/archive/feature/plasm-capture-2013-05-09
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: gz1wnkp7
@@ -107,7 +115,7 @@ This deck is designed to play as much as possible at instant speed, and especial
 The sideboard offers Trostani against aggressive decks, which can populate tokens from Advent of the Wurm, Thragtusk, or the Voice of Resurgence that I'll bring in to block early. Voice of Resurgence also makes things extremely difficult for my opponent if I play against another control deck. 
 
 <section class="archive-deck" data-deck>
-<h2>Bant Flash</h2>
+<a id="bant_flash"></a><h2>Bant Flash</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

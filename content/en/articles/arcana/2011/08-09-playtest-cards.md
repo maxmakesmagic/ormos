@@ -50,6 +50,14 @@ sources:
   captured_at: '2012-10-31 14:24:06+00'
   capture_id: 374284
   wayback_url: https://web.archive.org/web/20121031142406id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/772
+- document_id: rt0d0s6n
+  url: https://magic.wizards.com/en/articles/archive/playtest-cards-2011-08-09
+  page_key: magic.wizards.com/en/articles/archive/playtest-cards-2011-08-09
+  lang: en
+  template: drupal
+  captured_at: '2021-12-05 00:28:10+00'
+  capture_id: 1141307
+  wayback_url: https://web.archive.org/web/20211205002810id_/https://magic.wizards.com/en/articles/archive/playtest-cards-2011-08-09
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 9rqts0kv

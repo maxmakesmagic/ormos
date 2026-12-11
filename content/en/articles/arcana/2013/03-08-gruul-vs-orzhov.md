@@ -50,6 +50,14 @@ sources:
   captured_at: '2014-02-18 18:12:23+00'
   capture_id: 336802
   wayback_url: https://web.archive.org/web/20140218181223id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1185
+- document_id: vt3tqpt2
+  url: https://magic.wizards.com/en/articles/archive/feature/gruul-vs-orzhov-2013-03-08
+  page_key: magic.wizards.com/en/articles/archive/feature/gruul-vs-orzhov-2013-03-08
+  lang: en
+  template: drupal
+  captured_at: '2022-07-07 14:05:37+00'
+  capture_id: 633449
+  wayback_url: https://web.archive.org/web/20220707140537id_/https://magic.wizards.com/en/articles/archive/feature/gruul-vs-orzhov-2013-03-08
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: t4kdhr91

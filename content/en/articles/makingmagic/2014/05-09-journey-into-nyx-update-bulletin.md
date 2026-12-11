@@ -50,6 +50,14 @@ sources:
   captured_at: '2022-01-26 00:01:47+00'
   capture_id: 890841
   wayback_url: https://web.archive.org/web/20220126000147id_/https://magic.wizards.com/en/articles/archive/making-magic/journey-nyx-update-bulletin-2014-05-09
+- document_id: x23crry6
+  url: https://magic.wizards.com/en/news/making-magic/journey-nyx-update-bulletin-2014-05-09
+  page_key: magic.wizards.com/en/news/making-magic/journey-nyx-update-bulletin-2014-05-09
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 03:36:27+00'
+  capture_id: 221296
+  wayback_url: https://web.archive.org/web/20240518033627id_/https://magic.wizards.com/en/news/making-magic/journey-nyx-update-bulletin-2014-05-09
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 7tbw9wrq

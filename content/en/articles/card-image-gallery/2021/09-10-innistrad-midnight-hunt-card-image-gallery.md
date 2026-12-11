@@ -49,6 +49,38 @@ sources:
   captured_at: '2024-05-18 01:56:32+00'
   capture_id: 157395
   wayback_url: https://web.archive.org/web/20240518015632id_/https://magic.wizards.com/en/news/card-image-gallery/innistrad-midnight-hunt-card-image-gallery
+- document_id: xr8nfpv5
+  url: https://magic.wizards.com/en/articles/archive/card-image-gallery/innistrad-midnight-hunt
+  page_key: magic.wizards.com/en/articles/archive/card-image-gallery/innistrad-midnight-hunt
+  lang: en
+  template: drupal
+  captured_at: '2022-10-02 19:47:07+00'
+  capture_id: 247411
+  wayback_url: https://web.archive.org/web/20221002194707id_/https://magic.wizards.com/en/articles/archive/card-image-gallery/innistrad-midnight-hunt
+- document_id: xr8nfpv5
+  url: https://magic.wizards.com//en/articles/archive/card-image-gallery/innistrad-midnight-hunt
+  page_key: magic.wizards.com//en/articles/archive/card-image-gallery/innistrad-midnight-hunt
+  lang: en
+  template: drupal
+  captured_at: '2021-08-06 09:35:39+00'
+  capture_id: 247393
+  wayback_url: https://web.archive.org/web/20210806093539id_/https://magic.wizards.com//en/articles/archive/card-image-gallery/innistrad-midnight-hunt
+- document_id: xr8nfpv5
+  url: https://magic.wizards.com/en/articles/archive/card-image-gallery/innistrad-midnight-hunt?dsfa
+  page_key: magic.wizards.com/en/articles/archive/card-image-gallery/innistrad-midnight-hunt?dsfa
+  lang: en
+  template: drupal
+  captured_at: '2021-10-24 00:49:26+00'
+  capture_id: 247441
+  wayback_url: https://web.archive.org/web/20211024004926id_/https://magic.wizards.com/en/articles/archive/card-image-gallery/innistrad-midnight-hunt?dsfa
+- document_id: xr8nfpv5
+  url: https://magic.wizards.com/en/articles/archive/card-image-gallery/innistrad-midnight-hunt?src=mtgarena
+  page_key: magic.wizards.com/en/articles/archive/card-image-gallery/innistrad-midnight-hunt?src=mtgarena
+  lang: en
+  template: drupal
+  captured_at: '2021-10-31 20:19:40+00'
+  capture_id: 247446
+  wayback_url: https://web.archive.org/web/20211031201940id_/https://magic.wizards.com/en/articles/archive/card-image-gallery/innistrad-midnight-hunt?src=mtgarena
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: rv9c389s

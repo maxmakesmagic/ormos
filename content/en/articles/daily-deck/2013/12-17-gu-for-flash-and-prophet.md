@@ -49,6 +49,14 @@ sources:
   captured_at: '2022-06-27 21:16:56+00'
   capture_id: 277143
   wayback_url: https://web.archive.org/web/20220627211656id_/https://magic.wizards.com/en/articles/archive/daily-deck/gu-flash-and-prophet-2013-12-16
+- document_id: pww8n6db
+  url: https://magic.wizards.com/en/articles/archive/feature/gu-flash-and-prophet-2013-12-17
+  page_key: magic.wizards.com/en/articles/archive/feature/gu-flash-and-prophet-2013-12-17
+  lang: en
+  template: drupal
+  captured_at: '2021-10-24 19:40:48+00'
+  capture_id: 633457
+  wayback_url: https://web.archive.org/web/20211024194048id_/https://magic.wizards.com/en/articles/archive/feature/gu-flash-and-prophet-2013-12-17
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: cgfcsaz3

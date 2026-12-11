@@ -50,6 +50,14 @@ sources:
   captured_at: '2013-05-22 16:33:27+00'
   capture_id: 378850
   wayback_url: https://web.archive.org/web/20130522163327id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/979
+- document_id: edea4d59
+  url: https://magic.wizards.com/en/articles/archive/arcana/looking-takenuma-2012-05-24
+  page_key: magic.wizards.com/en/articles/archive/arcana/looking-takenuma-2012-05-24
+  lang: en
+  template: drupal
+  captured_at: '2022-05-20 10:44:42+00'
+  capture_id: 173693
+  wayback_url: https://web.archive.org/web/20220520104442id_/https://magic.wizards.com/en/articles/archive/arcana/looking-takenuma-2012-05-24
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 7rh3r6jp

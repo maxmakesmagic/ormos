@@ -3,7 +3,7 @@ id: 003s696a
 kind: article
 lang: en
 path: /en/articles/perilous-research/2012/08-02-magic-2013-s-online-debut
-title: Magic 2013 's Online Debut!
+title: Magic 2013's Online Debut!
 published: '2012-08-02'
 column_slug: perilous-research
 column: Perilous Research
@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-07-02 04:58:27+00'
   capture_id: 669377
   wayback_url: https://web.archive.org/web/20130702045827id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/pr/206
+- document_id: n5mxqvbs
+  url: https://magic.wizards.com/en/articles/archive/top-decks/magic-2013s-online-debut-2012-08-02
+  page_key: magic.wizards.com/en/articles/archive/top-decks/magic-2013s-online-debut-2012-08-02
+  lang: en
+  template: drupal
+  captured_at: '2021-10-24 19:09:28+00'
+  capture_id: 1207769
+  wayback_url: https://web.archive.org/web/20211024190928id_/https://magic.wizards.com/en/articles/archive/top-decks/magic-2013s-online-debut-2012-08-02
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 003s696a
@@ -191,6 +199,7 @@ render_recovery:
   - Livewire Lash
   - Spellskite
   occurrences: 240
+display_title: Magic 2013's Online Debut!
 ---
 M***agic** 2013* is finally available on **Magic Online**. Last week, we had an opportunity to see what the last days of pre-M13 Standard looked like. This week, we get to see how players on **Magic Online** have decided to approach the new format. ***Magic** 2013*'s **Magic Online** release was just this Monday, meaning that last Saturday's daily events were still pre-M13. I've decided to look at the 4–0 daily lists from Monday, July 30, instead of the results from last Saturday's events. This ensures that I'm not giving you old information.
 
@@ -213,7 +222,7 @@ Let's take a look at the decks that managed to go 4–0 in Daily events on Monda
 It's normal for the most well-established deck to perform well in the first week of a new format, but Delver posted exceptionally impressive results this time around. To be fair, a lot of this has to do with card availability. The new format looks like it has a great deal of promise. These are just the results from the release day, so there will be a lot more information [available here](https://web.archive.org/web/20130717053745/http://www.wizards.com/magic/digital/magiconline.aspx?x=mtg/digital/magiconline/whatshappening) by the time of this publication. ***Magic** 2013* has breathed new life into old archetypes like Infect and Tezzeret and paved the way for new strategies like Genesis Wave Combo. I'm impressed with the ingenuity of **Magic Online**'s player base; it's rare that a format looks this diverse on the release day of a new set.
 
 <section class="archive-deck" data-deck>
-<h2>ShaSha's Delver</h2>
+<a id="shashas_delver"></a><h2>ShaSha's Delver</h2>
 <p class="archive-deck-subtitle">Standard – 4–0 Magic Online Daily Event, July 30</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -283,7 +292,7 @@ There are a number of small changes that seem to be occurring sporadically in th
 The most noticeable common thread among new Delver decks is the inclusion of three or (usually) four copies of Gut Shot. Gut Shot gives Delver the tempo boost necessary to compete with a green deck's best starts even when on the draw; the card seems to have targets against everyone these days and I wouldn't be surprised if four copies of Gut Shot became stock, at least until M13's effect on Standard is better understood. ShaSha's Delver list is pretty basic, but it does a better job of exemplifying what makes a successful Delver deck win right now than any other available list from Monday's Daily Events. I would recommend trying one of the black-based aggressive strategies like Black-Red Zombies or White-Black Pod if you're having a lot of trouble dealing with the latest Delver menace.
 
 <section class="archive-deck" data-deck>
-<h2>Gorman87's White-Black Birthing Pod</h2>
+<a id="gormans_white-black_birthing_pod"></a><h2>Gorman87's White-Black Birthing Pod</h2>
 <p class="archive-deck-subtitle">Standard – 4–0 Magic Online Daily Event, July 30</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -358,7 +367,7 @@ In order to best attack the White-Black Pod deck, you're going to need to repeat
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Bloodthrone Vampire" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Bloodthrone%20Vampire&amp;options=">&#10;          </a>&#10;        </div>&#10;      </div>&#10;    </td>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Disciple of Bolas" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Disciple%20of%20Bolas&amp;options=">&#10;          </a>&#10;        </div>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 <section class="archive-deck" data-deck>
-<h2>Mad03's Red-Green Aggro</h2>
+<a id="mads_red-green_aggro"></a><h2>Mad03's Red-Green Aggro</h2>
 <p class="archive-deck-subtitle">Standard – 4–0 Magic Online Daily Event, July 30</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -424,7 +433,7 @@ Mad03 has an interesting take on one of the most well-established archetypes in 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Rancor" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Rancor&amp;options=">&#10;          </a>&#10;        </div>&#10;      </div>&#10;    </td>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Hound of Griselbrand" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Hound%20of%20Griselbrand&amp;options=">&#10;          </a>&#10;        </div>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 <section class="archive-deck" data-deck>
-<h2>FeeFyFohFum's Bant Pod</h2>
+<a id="feefyfohfums_bant_pod"></a><h2>FeeFyFohFum's Bant Pod</h2>
 <p class="archive-deck-subtitle">Standard – 4–0 Magic Online Daily Event, July 30</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -503,7 +512,7 @@ Green-White-Blue Birthing Pod decks have had scattered success in the past few w
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Thragtusk" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Thragtusk&amp;options=">&#10;          </a>&#10;        </div>&#10;      </div>&#10;    </td>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Deadeye Navigator" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Deadeye%20Navigator&amp;options=">&#10;          </a>&#10;        </div>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 <section class="archive-deck" data-deck>
-<h2>Batterskull's Esper Tezzeret</h2>
+<a id="batterskulls_esper_tezzeret"></a><h2>Batterskull's Esper Tezzeret</h2>
 <p class="archive-deck-subtitle">Standard – 4–0 Magic Online Daily Event, July 30</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -587,7 +596,7 @@ The most exciting deck to go 4–0 this week is an Esper Tezzeret brew piloted b
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Staff of Nin" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Staff%20of%20Nin&amp;options=">&#10;          </a>&#10;        </div>&#10;      </div>&#10;    </td>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Trading Post" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Trading%20Post&amp;options=">&#10;          </a>&#10;        </div>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 <section class="archive-deck" data-deck>
-<h2>Jroleksy's Infect</h2>
+<a id="jroleksys_infect"></a><h2>Jroleksy's Infect</h2>
 <p class="archive-deck-subtitle">Standard – 4–0 Magic Online Daily Event, July 30</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

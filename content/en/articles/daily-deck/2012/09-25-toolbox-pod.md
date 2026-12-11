@@ -49,6 +49,14 @@ sources:
   captured_at: '2012-10-07 08:18:50+00'
   capture_id: 384157
   wayback_url: https://web.archive.org/web/20121007081850id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1067
+- document_id: xgshtgvz
+  url: https://magic.wizards.com/en/articles/archive/feature/toolbox-pod-2012-09-25
+  page_key: magic.wizards.com/en/articles/archive/feature/toolbox-pod-2012-09-25
+  lang: en
+  template: drupal
+  captured_at: '2021-10-26 09:58:46+00'
+  capture_id: 687133
+  wayback_url: https://web.archive.org/web/20211026095846id_/https://magic.wizards.com/en/articles/archive/feature/toolbox-pod-2012-09-25
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: jv3gc1qq
@@ -109,7 +117,7 @@ Dylan Petze hadn't forgotten about this, though, as he took a four-color Birthin
 
 Once Birthing Pod kicks in though, the deck goes to a whole new level. Is there a problem artifact, enchantment, or land ruining your day? Why not turn that Solemn Simulacrum into an Acidic Slime. Geist of Saint Traft getting you down? Phyrexian Metamorph, Phantasmal Image, or Elesh Norn got your back. Aggro barking up your tree? Show them a glimpse of Thragtusk and they are sure to back down. But what about that Titan that is about to kill you? Zealous Conscripts can turn that tide pretty quickly. The deck is a lot of fun to play and with only a few weeks before it rotates, be sure to get in an FNM or two with it!
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="dylan_petzes_c_birthing_pod">
 <h2>Dylan Petze's 4C Birthing Pod</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

@@ -49,6 +49,22 @@ sources:
   captured_at: '2024-05-18 01:32:27+00'
   capture_id: 235945
   wayback_url: https://web.archive.org/web/20240518013227id_/https://magic.wizards.com/en/news/mtg-arena/bonus-play-championship-showcase-event-2022-09-22
+- document_id: hjnf7cp4
+  url: https://magic.wizards.com/en/articles/archive/magic-digital/bonus-play-championship-showcase-event-2022-09-22
+  page_key: magic.wizards.com/en/articles/archive/magic-digital/bonus-play-championship-showcase-event-2022-09-22
+  lang: en
+  template: drupal
+  captured_at: '2022-11-09 15:58:19+00'
+  capture_id: 763801
+  wayback_url: https://web.archive.org/web/20221109155819id_/https://magic.wizards.com/en/articles/archive/magic-digital/bonus-play-championship-showcase-event-2022-09-22
+- document_id: hjnf7cp4
+  url: https://magic.wizards.com//en/articles/archive/magic-digital/bonus-play-championship-showcase-event-2022-09-22
+  page_key: magic.wizards.com//en/articles/archive/magic-digital/bonus-play-championship-showcase-event-2022-09-22
+  lang: en
+  template: drupal
+  captured_at: '2022-09-23 09:32:53+00'
+  capture_id: 763797
+  wayback_url: https://web.archive.org/web/20220923093253id_/https://magic.wizards.com//en/articles/archive/magic-digital/bonus-play-championship-showcase-event-2022-09-22
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: w5ewcgzb

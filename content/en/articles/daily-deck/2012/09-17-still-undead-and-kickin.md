@@ -49,6 +49,14 @@ sources:
   captured_at: '2012-12-20 04:01:04+00'
   capture_id: 384106
   wayback_url: https://web.archive.org/web/20121220040104id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1061
+- document_id: 45jhvb71
+  url: https://magic.wizards.com/en/articles/archive/feature/still-undead-and-kickin-2012-09-17
+  page_key: magic.wizards.com/en/articles/archive/feature/still-undead-and-kickin-2012-09-17
+  lang: en
+  template: drupal
+  captured_at: '2022-08-14 08:43:59+00'
+  capture_id: 682351
+  wayback_url: https://web.archive.org/web/20220814084359id_/https://magic.wizards.com/en/articles/archive/feature/still-undead-and-kickin-2012-09-17
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 03dbzg5x
@@ -102,7 +110,7 @@ The backbone of any Zombie Pod deck is, in fact, the Zombies. Both Gravecrawler 
 
 Similar power levels on other one-ofs exist in here as well. Skinrender and Thragtusk are both monsters against aggressive decks. Phyrexian Metamorph is great against Ramp or just as your own enabler. A cool addition to the deck with M13 is Disciple of Bolas. Even just sacrificing a Gravecrawler gives you a reverse Night's Whisper, which is fine, but it scales from there, hitting Geralf's Messenger or Thragtusk for extra value. Blood Artist helps to keep your life total high while Birthing Pod does the opposite. This list can really take on any form, going long against a deck through card advantage or trying to win early with an onslaught of one-mana 2/2s. And as a bonus, even though the deck is technically three colors, there isn't a land in the deck that doesn't cast Geralf's Messenger!
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="peter_tragoss_ub_zombie_pod">
 <h2>Peter Tragos's UB Zombie Pod</h2>
 <p class="archive-deck-subtitle">Standard – Top 4, TCGPlayer Platinum Qualifier</p>
 <div class="archive-deck-lists">

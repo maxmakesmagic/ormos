@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-05-19 04:02:42+00'
   capture_id: 384277
   wayback_url: https://web.archive.org/web/20130519040242id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1081
+- document_id: swwb1qgw
+  url: https://magic.wizards.com/en/articles/archive/feature/artistic-zombie-aristocrats-2012-10-15
+  page_key: magic.wizards.com/en/articles/archive/feature/artistic-zombie-aristocrats-2012-10-15
+  lang: en
+  template: drupal
+  captured_at: '2022-05-28 15:13:08+00'
+  capture_id: 605357
+  wayback_url: https://web.archive.org/web/20220528151308id_/https://magic.wizards.com/en/articles/archive/feature/artistic-zombie-aristocrats-2012-10-15
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: gyrgs414
@@ -99,7 +107,7 @@ Green offers the new kids on the block in both Lotleth Troll and Abrupt Decay—
 
 Over the next few weeks, I expect various versions of Jund Zombies to be tried out until a more universally accepted list becomes established. One thing is for sure, though, Zombies are back, and they look pretty hungry!
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="jonathan_delanos_jund_zombies">
 <h2>Jonathan Delano's Jund Zombies</h2>
 <p class="archive-deck-subtitle">Standard – Top 8, TCGplayer Open 5K, Hartford</p>
 <div class="archive-deck-lists">

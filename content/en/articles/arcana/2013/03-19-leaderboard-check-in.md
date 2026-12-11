@@ -50,6 +50,14 @@ sources:
   captured_at: '2013-05-28 07:54:06+00'
   capture_id: 189494
   wayback_url: https://web.archive.org/web/20130528075406id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1192&print=true
+- document_id: g877v7qp
+  url: https://magic.wizards.com/en/articles/archive/feature/leaderboard-check-2013-03-19
+  page_key: magic.wizards.com/en/articles/archive/feature/leaderboard-check-2013-03-19
+  lang: en
+  template: drupal
+  captured_at: '2022-06-26 05:24:32+00'
+  capture_id: 640273
+  wayback_url: https://web.archive.org/web/20220626052432id_/https://magic.wizards.com/en/articles/archive/feature/leaderboard-check-2013-03-19
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: ayywt69j

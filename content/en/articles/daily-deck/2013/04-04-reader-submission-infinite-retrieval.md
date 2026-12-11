@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-06-09 06:57:41+00'
   capture_id: 385360
   wayback_url: https://web.archive.org/web/20130609065741id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/deck/1204
+- document_id: 0bbj2hc5
+  url: http://magic.wizards.com/en/articles/archive/feature/reader-submission-infinite-retrieval-2013-04-04
+  page_key: magic.wizards.com/en/articles/archive/feature/reader-submission-infinite-retrieval-2013-04-04
+  lang: en
+  template: drupal
+  captured_at: '2017-09-04 13:27:50+00'
+  capture_id: 661627
+  wayback_url: https://web.archive.org/web/20170904132750id_/http://magic.wizards.com/en/articles/archive/feature/reader-submission-infinite-retrieval-2013-04-04
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: c9c5s2rr
@@ -128,7 +136,7 @@ Yiffy Savanah sent this deck in and I had to put it together on **Magic Online**
   
 
 <section class="archive-deck" data-deck>
-<h2>Yiffy Savanah's French Toast</h2>
+<a id="yiffy_savanahs_french_toast"></a><h2>Yiffy Savanah's French Toast</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -228,7 +236,7 @@ As Yiffy says, the goal is to use Runic Repetition and Mystic Retrieval to cast 
 I'd start with something like this:
 
 <section class="archive-deck" data-deck>
-<h2>Yiffy Savanah and Sam Black's French Toast</h2>
+<a id="yiffy_savanah_and_sam_blacks_french_toast"></a><h2>Yiffy Savanah and Sam Black's French Toast</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

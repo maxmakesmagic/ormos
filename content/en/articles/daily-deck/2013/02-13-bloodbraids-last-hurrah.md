@@ -49,6 +49,14 @@ sources:
   captured_at: '2014-04-10 04:10:00+00'
   capture_id: 385062
   wayback_url: https://web.archive.org/web/20140410041000id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1168
+- document_id: 45ybw6rf
+  url: https://magic.wizards.com/en/articles/archive/feature/bloodbraids-last-hurrah-2013-02-13
+  page_key: magic.wizards.com/en/articles/archive/feature/bloodbraids-last-hurrah-2013-02-13
+  lang: en
+  template: drupal
+  captured_at: '2022-05-16 12:34:56+00'
+  capture_id: 610127
+  wayback_url: https://web.archive.org/web/20220516123456id_/https://magic.wizards.com/en/articles/archive/feature/bloodbraids-last-hurrah-2013-02-13
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 9en9taf1
@@ -110,7 +118,7 @@ It may seem odd to feature a deck that's no longer legal, but as Bloodbraid Elf 
 That this continues yesterday's theme of "decks you shouldn't play" is entirely coincidental.
 
 <section class="archive-deck" data-deck>
-<h2>xMiMx's Blood Moon Naya</h2>
+<a id="xmimxs_blood_moon_naya"></a><h2>xMiMx's Blood Moon Naya</h2>
 <p class="archive-deck-subtitle">Modern – Magic Online PTQ #4981512, February 4, 2013</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

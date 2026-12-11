@@ -50,6 +50,14 @@ sources:
   captured_at: '2014-02-26 06:47:44+00'
   capture_id: 344136
   wayback_url: https://web.archive.org/web/20140226064744id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1414
+- document_id: v7rrgd44
+  url: https://magic.wizards.com/en/articles/archive/daily-deck/existence-revoked-2014-01-22
+  page_key: magic.wizards.com/en/articles/archive/daily-deck/existence-revoked-2014-01-22
+  lang: en
+  template: drupal
+  captured_at: '2022-07-01 21:08:13+00'
+  capture_id: 275119
+  wayback_url: https://web.archive.org/web/20220701210813id_/https://magic.wizards.com/en/articles/archive/daily-deck/existence-revoked-2014-01-22
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: eskydvze

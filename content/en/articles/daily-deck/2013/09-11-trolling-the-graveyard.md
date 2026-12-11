@@ -49,6 +49,22 @@ sources:
   captured_at: '2014-02-18 12:04:24+00'
   capture_id: 386517
   wayback_url: https://web.archive.org/web/20140218120424id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1318
+- document_id: b0vt9zff
+  url: https://magic.wizards.com/en/articles/archive/feature/trolling-graveyard-2013-09-11
+  page_key: magic.wizards.com/en/articles/archive/feature/trolling-graveyard-2013-09-11
+  lang: en
+  template: drupal
+  captured_at: '2021-10-24 18:39:39+00'
+  capture_id: 687486
+  wayback_url: https://web.archive.org/web/20211024183939id_/https://magic.wizards.com/en/articles/archive/feature/trolling-graveyard-2013-09-11
+- document_id: b0vt9zff
+  url: https://magic.wizards.com/en/articles/archive/daily-deck/trolling-graveyard-2013-09-05
+  page_key: magic.wizards.com/en/articles/archive/daily-deck/trolling-graveyard-2013-09-05
+  lang: en
+  template: drupal
+  captured_at: '2021-10-16 13:23:38+00'
+  capture_id: 282767
+  wayback_url: https://web.archive.org/web/20211016132338id_/https://magic.wizards.com/en/articles/archive/daily-deck/trolling-graveyard-2013-09-05
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 9ft9tjae
@@ -156,7 +172,7 @@ While you don't really have to do much more to have a sweet Varolz deck, Lord\_R
 
   
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="lord_rakdoss_varolz_scavenge_deck">
 <h2>Lord_Rakdos's Varolz Scavenge Deck</h2>
 <p class="archive-deck-subtitle">Commander – Varolz, the Scar-Striped</p>
 <div class="archive-deck-lists">

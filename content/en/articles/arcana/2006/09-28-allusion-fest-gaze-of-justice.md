@@ -58,6 +58,14 @@ sources:
   captured_at: '2008-05-03 18:31:18+00'
   capture_id: 1850972
   wayback_url: https://web.archive.org/web/20080503183118id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1173
+- document_id: wmw0akmw
+  url: https://magic.wizards.com/en/articles/archive/arcana/allusion-fest-gaze-justice-2006-09-28
+  page_key: magic.wizards.com/en/articles/archive/arcana/allusion-fest-gaze-justice-2006-09-28
+  lang: en
+  template: drupal
+  captured_at: '2022-09-27 08:34:44+00'
+  capture_id: 147887
+  wayback_url: https://web.archive.org/web/20220927083444id_/https://magic.wizards.com/en/articles/archive/arcana/allusion-fest-gaze-justice-2006-09-28
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: 1jkpkyc5

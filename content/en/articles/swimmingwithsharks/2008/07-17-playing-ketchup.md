@@ -66,6 +66,14 @@ sources:
   captured_at: '2008-08-26 16:48:11+00'
   capture_id: 1961086
   wayback_url: https://web.archive.org/web/20080826164811id_/http://www.wizards.com/default.asp?x=mtgcom/daily/mf207
+- document_id: bf6a0mfz
+  url: https://magic.wizards.com/en/articles/archive/playing-ketchup-2008-07-17
+  page_key: magic.wizards.com/en/articles/archive/playing-ketchup-2008-07-17
+  lang: en
+  template: drupal
+  captured_at: '2021-12-06 06:30:28+00'
+  capture_id: 1141250
+  wayback_url: https://web.archive.org/web/20211206063028id_/https://magic.wizards.com/en/articles/archive/playing-ketchup-2008-07-17
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: fdb1yrpa
@@ -1276,7 +1284,7 @@ What is clear from the last two weeks of PTQ results is that Faeries has gone fr
 Certainly you are too clever to consider playing Faeries (its performance being so weak, with so few Top 8 appearances and a commensurately pitiable number of Pro Tour invitations acquired), but in the unlikely case that you might find yourself paired against someone five or six weeks out of date (remote as that possibility may be), you may want to consider some of the recent developments in this nearly forgotten archetype (you know, in the off chance that a black cat crossed some wretch's path and he accidentally found four Bitterblossoms and had no other cards to play)... but probably not.
 
 <section class="archive-deck" data-deck>
-<h2>Gavin Verhey</h2>
+<a id="gavin_verhey"></a><h2>Gavin Verhey</h2>
 <p class="archive-deck-subtitle">1st Place - British Columbia - Vancouver - 7/5</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1352,7 +1360,7 @@ All kidding aside, Faeries was hands-down the most successful deck of the last t
 We've highlighted Faeries—and more or less *every* article regarding this format has highlighted Faeries—from the beginning... So let's focus on some of the other qualifying and all-around interesting decks from around the Internet.
 
 <section class="archive-deck" data-deck>
-<h2>Daniel Hanson</h2>
+<a id="daniel_hanson"></a><h2>Daniel Hanson</h2>
 <p class="archive-deck-subtitle">6th Place - Washington - Seattle - 6/28</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1423,7 +1431,7 @@ A lot of players like Doran due to its ability to play lots of different kinds o
 A card that is seeing more and more play is Scarblade Elite. In *this* deck it is mostly a small but efficient body, but don't discount the long run ability to extract additional value from Chameleon Colossus, Crib Swap, and Nameless Inversion all.
 
 <section class="archive-deck" data-deck>
-<h2>Anthony Wilson</h2>
+<a id="anthony_wilson"></a><h2>Anthony Wilson</h2>
 <p class="archive-deck-subtitle">3rd Place - Virginia - Roanoke - 6/28</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1490,7 +1498,7 @@ None of these three creature-hating creatures is going to win any land speed rec
 Wilson's spell suite is a study in efficient instants... Everything but Incendiary Command that is; take 4, by the way.
 
 <section class="archive-deck" data-deck>
-<h2>Michael Rooks</h2>
+<a id="michael_rooks"></a><h2>Michael Rooks</h2>
 <p class="archive-deck-subtitle">6th Place - Virginia - Roanoke - 6/28</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1549,7 +1557,7 @@ Basically everyone is a Shaman, meaning that when Rage Forger hits play a little
 Again, the spells are all kinds of efficient, all Standard- (or even Extended-) quality. Take 4.
 
 <section class="archive-deck" data-deck>
-<h2>Blair Simpson</h2>
+<a id="blair_simpson"></a><h2>Blair Simpson</h2>
 <p class="archive-deck-subtitle">2nd Place - Georgia - Atlanta - 6/28</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1618,7 +1626,7 @@ Again, the spells are all kinds of efficient, all Standard- (or even Extended-) 
 The main innovation in Simpson's look at Quick 'n Toast is the inclusion of Devoted Druid. This little Druid's presence is there to play a faster Mulldrifter or Shriekmaw (turn three) at full value, or to steal a little extra from Mind Spring.
 
 <section class="archive-deck" data-deck>
-<h2>Christopher Pauly</h2>
+<a id="christopher_pauly"></a><h2>Christopher Pauly</h2>
 <p class="archive-deck-subtitle">2nd Place - British Columbia - Vancouver - 7/5</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1689,7 +1697,7 @@ Overall, I think this is my pick for the most exciting new deck.
 ...Though that title could easily go to Pat Chapin's Witch Solar Flare, a unique contraption if ever there was one in this format:
 
 <section class="archive-deck" data-deck>
-<h2>Patrick Chapin</h2>
+<a id="patrick_chapin"></a><h2>Patrick Chapin</h2>
 <p class="archive-deck-subtitle">4th Place - Michigan - Detroit - 7/5</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1756,7 +1764,7 @@ Mistmeadow Witch can point in either direction, but in a deck like this one, wit
 Playing Doran in this sort of a deck also gives Patrick the excuse to run Murmuring Bosk. We think of Murmuring Bosk as a "green" card, but two of the three colors it produces are black and white, two colors both central to the traditional Solar Flare. In this case, green is mostly gravy.
 
 <section class="archive-deck" data-deck>
-<h2>Evan Erwin</h2>
+<a id="evan_erwin"></a><h2>Evan Erwin</h2>
 <p class="archive-deck-subtitle">7th Place - Tennessee - Nashville - 7/5</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1824,7 +1832,7 @@ In addition to a Faeries-full PTQ weekend, the Saturday-Sunday combination of Ju
   
 
 <section class="archive-deck" data-deck>
-<h2>Francisco Braga</h2>
+<a id="francisco_braga"></a><h2>Francisco Braga</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -1885,7 +1893,7 @@ In addition to a Faeries-full PTQ weekend, the Saturday-Sunday combination of Ju
 As an echo of the Standard Pro Tour in [Hollywood](/en/events/2008/pthol08/gindy-puts-name-in-lights), the day was won by Black-Green Elves.
 
 <section class="archive-deck" data-deck>
-<h2>Olivier Ruel</h2>
+<a id="olivier_ruel"></a><h2>Olivier Ruel</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (61)</h3>
@@ -1957,7 +1965,7 @@ Pro Tour superstar Olivier Ruel racked up yet another Grand Prix Top 8 with a Qu
 My favorite deck from the Buenos Aires coverage was the Mono-Red deck played by Tomoharu Saito and Shuuhei Nakamura; both Japanese players finished in the money, albeit out of the Top 8.
 
 <section class="archive-deck" data-deck>
-<h2>Shuhei Nakamura</h2>
+<a id="shuhei_nakamura"></a><h2>Shuhei Nakamura</h2>
 <p class="archive-deck-subtitle">Grand Prix - Buenos Aires - Top 64 Decks</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

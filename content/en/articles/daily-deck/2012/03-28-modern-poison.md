@@ -49,6 +49,14 @@ sources:
   captured_at: '2012-12-23 01:00:59+00'
   capture_id: 393148
   wayback_url: https://web.archive.org/web/20121223010059id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/938
+- document_id: 9p0n20t4
+  url: http://magic.wizards.com/en/articles/archive/feature/modern-poison-2012-03-28
+  page_key: magic.wizards.com/en/articles/archive/feature/modern-poison-2012-03-28
+  lang: en
+  template: drupal
+  captured_at: '2017-08-16 16:56:35+00'
+  capture_id: 648598
+  wayback_url: https://web.archive.org/web/20170816165635id_/http://magic.wizards.com/en/articles/archive/feature/modern-poison-2012-03-28
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 0x448bfp
@@ -101,7 +109,7 @@ Once an infect creature is on the battlefield, the deck is all about killing the
 The deck is certainly fragile, relying on a bunch of 1/1s to survive. But if you're looking for some Modern fun that can kill with poison counters on turn two, give this deck a try!
 
 <section class="archive-deck" data-deck>
-<h2>Black_Generation's Poison!</h2>
+<a id="black_generations_poison"></a><h2>Black_Generation's Poison!</h2>
 <p class="archive-deck-subtitle">Modern – 10th, Magic Online PTQ #3606620</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

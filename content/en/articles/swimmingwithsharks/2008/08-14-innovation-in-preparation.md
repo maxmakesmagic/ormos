@@ -58,6 +58,14 @@ sources:
   captured_at: '2008-08-26 13:08:27+00'
   capture_id: 1961246
   wayback_url: https://web.archive.org/web/20080826130827id_/http://www.wizards.com/default.asp?x=mtgcom/daily/mf211
+- document_id: x04tgnkv
+  url: https://magic.wizards.com/en/articles/archive/innovation-preparation-2008-08-14
+  page_key: magic.wizards.com/en/articles/archive/innovation-preparation-2008-08-14
+  lang: en
+  template: drupal
+  captured_at: '2021-12-08 00:16:45+00'
+  capture_id: 713341
+  wayback_url: https://web.archive.org/web/20211208001645id_/https://magic.wizards.com/en/articles/archive/innovation-preparation-2008-08-14
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: 77x750de
@@ -846,7 +854,7 @@ Despite coming late in the season, [Grand Prix–Denver](/en/events/2008/gpden08
 There is an awful lot to talk about in this Top 8, but we might as well start out at the top, with the Quick 'n Toast ("Justice Toast") variants played by Grand Prix Denver Champion Gerry Thompson and Justice Toast compatriot, Antonino De Rosa:
 
 <section class="archive-deck" data-deck>
-<h2>Gerry Thompson</h2>
+<a id="gerry_thompson"></a><h2>Gerry Thompson</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -908,7 +916,7 @@ There is an awful lot to talk about in this Top 8, but we might as well start ou
 
 
 <section class="archive-deck" data-deck>
-<h2>Antonino De Rosa</h2>
+<a id="antonino_de_rosa"></a><h2>Antonino De Rosa</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -993,7 +1001,7 @@ The other main point of differentiation between the Justice Toast version and ty
 The rest of the Justice Toast deck is built on a versatile control model... It boasts a hefty land count, multiple routes to card advantage (essentially all self-contained), a touch of speed thanks to evoke, sweepers in Austere Command and Firespout, and a fair permission suite including the best of breed, Cryptic Command. Quick 'n Toast is a deck that can literally do everything. Unlike most modern control decks, it actually has recursive elements thanks to Makeshift Mannequin (Antonino played all four), and even main-deck life gain thanks to Kitchen Finks (De Rosa's deck bolsters the Finks—both ways—with Primal Command out of the board). All in all, a superbly innovative and rich winning deck.
 
 <section class="archive-deck" data-deck>
-<h2>Kyle Bundgaard</h2>
+<a id="kyle_bundgaard"></a><h2>Kyle Bundgaard</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -1058,7 +1066,7 @@ Budgaard's deck is built on similar foundations to Quick 'n Toast, but shares a 
 As such, Bundgaard focuses on very different high-end cards; Oona, Queen of the Fae is still probably the scariest end-game card, and he packs a pair of the expensive legendary Faerie Wizard. Soul Snuffers is a powerful card that is especially useful in Spectral Procession suppression but has applications across the various creature decks. Soul Snuffers and Sower of Temptation help to make up for the missing Austere Command in this essentially nonwhite take.
 
 <section class="archive-deck" data-deck>
-<h2>Hunter Burton</h2>
+<a id="hunter_burton"></a><h2>Hunter Burton</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -1129,7 +1137,7 @@ Again we see the Soul Snuffers in the sideboard. Doran is very good at holding t
 The last deck I want to highlight from this Top 8 is Kenny Castor's multicolor Merfolk deck:
 
 <section class="archive-deck" data-deck>
-<h2>Kenny Castor</h2>
+<a id="kenny_castor"></a><h2>Kenny Castor</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -1198,7 +1206,7 @@ One of the things that is really great about the Grand Prix–Denver Top 8 is th
 Rounding it out:
 
 <section class="archive-deck" data-deck>
-<h2>Lee Steht</h2>
+<a id="lee_steht"></a><h2>Lee Steht</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -1255,7 +1263,7 @@ Rounding it out:
 
 
 <section class="archive-deck" data-deck>
-<h2>AJ Sacher</h2>
+<a id="aj_sacher"></a><h2>AJ Sacher</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -1312,7 +1320,7 @@ Rounding it out:
 
 
 <section class="archive-deck" data-deck>
-<h2>Nathan Elkins</h2>
+<a id="nathan_elkins"></a><h2>Nathan Elkins</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>

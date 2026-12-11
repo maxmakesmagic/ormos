@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-05-21 05:24:17+00'
   capture_id: 392877
   wayback_url: https://web.archive.org/web/20130521052417id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/910
+- document_id: j4j3rn8t
+  url: https://magic.wizards.com/en/articles/archive/feature/mono-black-2012-02-17
+  page_key: magic.wizards.com/en/articles/archive/feature/mono-black-2012-02-17
+  lang: en
+  template: drupal
+  captured_at: '2021-10-16 13:11:53+00'
+  capture_id: 648712
+  wayback_url: https://web.archive.org/web/20211016131153id_/https://magic.wizards.com/en/articles/archive/feature/mono-black-2012-02-17
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 4zzmjs45
@@ -102,7 +110,7 @@ Between aggressive creatures, quality removal, and a strong long game, Jasper Jo
   
 
 <section class="archive-deck" data-deck>
-<h2>Jasper Johnson-Epstein's Mono Black</h2>
+<a id="jasper_johnson-epsteins_mono_black"></a><h2>Jasper Johnson-Epstein's Mono Black</h2>
 <p class="archive-deck-subtitle">Standard – Pro Tour Dark Ascension</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

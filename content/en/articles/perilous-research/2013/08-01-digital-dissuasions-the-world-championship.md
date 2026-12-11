@@ -49,6 +49,14 @@ sources:
   captured_at: '2014-02-18 20:26:08+00'
   capture_id: 671089
   wayback_url: https://web.archive.org/web/20140218202608id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/pr/258
+- document_id: pdpvvha9
+  url: https://magic.wizards.com/en/articles/archive/top-decks/digital-dissuasions-world-championship-2013-08-01
+  page_key: magic.wizards.com/en/articles/archive/top-decks/digital-dissuasions-world-championship-2013-08-01
+  lang: en
+  template: drupal
+  captured_at: '2022-01-27 09:25:41+00'
+  capture_id: 1205759
+  wayback_url: https://web.archive.org/web/20220127092541id_/https://magic.wizards.com/en/articles/archive/top-decks/digital-dissuasions-world-championship-2013-08-01
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: r6rh3pt3
@@ -273,7 +281,7 @@ Today, we'll be taking a look at the Constructed formats being played at the Wor
 ### Standard
 
 <section class="archive-deck" data-deck>
-<h2>krebrovich's Jund</h2>
+<a id="krebrovichs_jund"></a><h2>krebrovich's Jund</h2>
 <p class="archive-deck-subtitle">Standard – 2nd Place, Magic Online Premier Event #5738650</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -362,7 +370,7 @@ Olivia Voldaren and Huntmaster of the Fells both have the ability to win a game 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <div>&#10;            <a>&#10;              <img alt="Olivia Voldaren" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Olivia%20Voldaren&amp;options=">&#10;            </a>&#10;          </div>&#10;        </div>&#10;      </div>&#10;    </td>&#10;    <td>&#10;      &#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 <section class="archive-deck" data-deck>
-<h2>kingsammycat's Human Aristocrats</h2>
+<a id="kingsammycats_human_aristocrats"></a><h2>kingsammycat's Human Aristocrats</h2>
 <p class="archive-deck-subtitle">Standard – 1st Place, Magic Online Premier Event #5738650</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -439,7 +447,7 @@ Black-White Human decks picked up a lot of steam when AJ Sacher [used the innova
   
 
 <section class="archive-deck" data-deck>
-<h2>LMBee's Green Caller</h2>
+<a id="lmbees_green_caller"></a><h2>LMBee's Green Caller</h2>
 <p class="archive-deck-subtitle">Standard – 4th Place, Magic Online Premier Event #5738650</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -505,7 +513,7 @@ Black-White Human decks picked up a lot of steam when AJ Sacher [used the innova
   
 
 <section class="archive-deck" data-deck>
-<h2>Banky409's Mono-Red</h2>
+<a id="bankys_mono-red"></a><h2>Banky409's Mono-Red</h2>
 <p class="archive-deck-subtitle">Standard – 6th Place, Magic Online Premier Event #5738650</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -578,7 +586,7 @@ Black-White Human decks picked up a lot of steam when AJ Sacher [used the innova
 Today, we'll be watching Modern in the second day of competition. The final three rounds of Swiss and the Top 4 elimination matches will be Modern Constructed. Since the printing of Voice of Resurgence, the Modern format has been defined by Birthing Pod strategies on **Magic Online**. Modern is a wide-open format, and it's the format of the Top 4, so most players competing in the World Championship will likely test it more than other formats. Let's take a look at what we can expect to see on the tables. 
 
 <section class="archive-deck" data-deck>
-<h2>_Nukesaku_'s Robots</h2>
+<a id="_nukesaku_s_robots"></a><h2>_Nukesaku_'s Robots</h2>
 <p class="archive-deck-subtitle">Modern – 4–0, Magic Online Daily Event #5738651</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -649,7 +657,7 @@ Robot aggro decks have reestablished themselves as the aggressive decks to beat 
   
 
 <section class="archive-deck" data-deck>
-<h2>Asmodeius's Jund</h2>
+<a id="asmodeiuss_jund"></a><h2>Asmodeius's Jund</h2>
 <p class="archive-deck-subtitle">Modern – 4–0, Magic Online Daily Event #5738651</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -737,7 +745,7 @@ Chicken Littles of the world have been proven wrong for the ten-millionth time i
   
 
 <section class="archive-deck" data-deck>
-<h2>pellenik's Melira Pod</h2>
+<a id="pelleniks_melira_pod"></a><h2>pellenik's Melira Pod</h2>
 <p class="archive-deck-subtitle">Modern – 4–0, Magic Online Daily Event #5738651</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -824,7 +832,7 @@ Birthing Pod decks have been enjoying a lot of success in Modern since they adde
   
 
 <section class="archive-deck" data-deck>
-<h2>Dragner's Red-White-Blue Control</h2>
+<a id="dragners_red-white-blue_control"></a><h2>Dragner's Red-White-Blue Control</h2>
 <p class="archive-deck-subtitle">Modern – 4–0, Magic Online Daily Event #5738651</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

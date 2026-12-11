@@ -49,6 +49,14 @@ sources:
   captured_at: '2021-10-18 18:20:03+00'
   capture_id: 282763
   wayback_url: https://web.archive.org/web/20211018182003id_/https://magic.wizards.com/en/articles/archive/daily-deck/top-5-cards-pro-tour-born-gods-2014-02-23
+- document_id: 03xzqext
+  url: https://magic.wizards.com/en/articles/archive/top-5-cards-2014-02-23
+  page_key: magic.wizards.com/en/articles/archive/top-5-cards-2014-02-23
+  lang: en
+  template: drupal
+  captured_at: '2022-10-02 07:35:34+00'
+  capture_id: 1202566
+  wayback_url: https://web.archive.org/web/20221002073534id_/https://magic.wizards.com/en/articles/archive/top-5-cards-2014-02-23
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: ee40ew11

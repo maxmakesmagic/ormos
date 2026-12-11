@@ -66,6 +66,14 @@ sources:
   captured_at: '2008-05-25 18:48:19+00'
   capture_id: 1946862
   wayback_url: https://web.archive.org/web/20080525184819id_/http://www.wizards.com/default.asp?x=mtgcom/daily/cm124
+- document_id: sn5vcwmt
+  url: https://magic.wizards.com/en/articles/archive/feature/start-guest-tivities-2008-05-22
+  page_key: magic.wizards.com/en/articles/archive/feature/start-guest-tivities-2008-05-22
+  lang: en
+  template: drupal
+  captured_at: '2022-05-26 00:06:24+00'
+  capture_id: 682205
+  wayback_url: https://web.archive.org/web/20220526000624id_/https://magic.wizards.com/en/articles/archive/feature/start-guest-tivities-2008-05-22
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: kw0zxept
@@ -818,7 +826,7 @@ One thing I haven't mentioned yet is using Savor the Moment alongside creatures 
 Finally, I threw in a Panoptic Mirror for kicks. Unlike the costly Walk the Aeons or the risky Stitch in Time, Savor the Moment works well with the Mirror. Only three mana is necessary for imprinting, and the Mirror doesn't tap as it plays the spell's copies. A match made in **Magic**! (Feel free to imprint Summon the School as well.)
 
 <section class="archive-deck" data-deck>
-<h2>Moments of Mist</h2>
+<a id="moments_of_mist"></a><h2>Moments of Mist</h2>
 <p class="archive-deck-subtitle">Extended</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -886,7 +894,7 @@ Wheel of Sun and Moon is definitely one of those cards that allows you to break 
 Enslaved Horror can give the deck a much-needed four drop minus a drawback, but I couldn't resist adding Yavimaya Enchantress. With all the cheap enchantments in the deck, the Enchantress should be a lethal weapon. And just for fun, I added a Gorilla Titan, who gives you a reason to enchant yourself with the Wheel. Sure, it's counteractive with the rest of the deck's plan, but who cares? Besides, how can anyone resist that flavor text?
 
 <section class="archive-deck" data-deck>
-<h2>Killer Wheel</h2>
+<a id="killer_wheel"></a><h2>Killer Wheel</h2>
 <p class="archive-deck-subtitle">Legacy</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -945,7 +953,7 @@ With a Wheel spinning around your opponent, Web of Inertia provides another immo
 Mesa Enchantress ensures that your grip will be stocked, while Celestial Ancient can go after your opponent's life total. And if anything goes wrong, Auramancer can help pick up the pieces.
 
 <section class="archive-deck" data-deck>
-<h2>Energy, Wheeled</h2>
+<a id="energy_wheeled"></a><h2>Energy, Wheeled</h2>
 <p class="archive-deck-subtitle">Legacy</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1003,7 +1011,7 @@ Shivan Wumpus seems like a really mean creature to Raid out. If your opponent wo
 Countryside Crusher can ensure that you won't miss very much with the Raid, as it gobbles up all your tasty land from your deck. And to spruce up the fatty count, I added a set of Demigod of Revenge. Now, granted, the Demigod's ability won't trigger if you Raid it out (it has to be actually played) but it's a decent beater on its own, and if you do actually play one, the others pop out of the graveyard. 
 
 <section class="archive-deck" data-deck>
-<h2>Power-Raid</h2>
+<a id="power-raid"></a><h2>Power-Raid</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

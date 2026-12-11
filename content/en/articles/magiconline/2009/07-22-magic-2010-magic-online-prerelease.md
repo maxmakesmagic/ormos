@@ -50,6 +50,14 @@ sources:
   captured_at: '2022-01-27 11:11:35+00'
   capture_id: 789474
   wayback_url: https://web.archive.org/web/20220127111135id_/https://magic.wizards.com/en/articles/archive/magic-online/magic-2010-magic-online-prerelease-2009-07-22
+- document_id: 478r17ag
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/072209b
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/other/072209b
+  lang: en
+  template: aspx
+  captured_at: '2010-01-15 15:47:18+00'
+  capture_id: 662676
+  wayback_url: https://web.archive.org/web/20100115154718id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/072209b
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: xchadh4g

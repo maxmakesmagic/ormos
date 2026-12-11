@@ -66,6 +66,14 @@ sources:
   captured_at: '2008-05-13 03:46:45+00'
   capture_id: 1976313
   wayback_url: https://web.archive.org/web/20080513034645id_/http://www.wizards.com/default.asp?x=mtgcom/daily/mr298
+- document_id: nkmtaknr
+  url: https://magic.wizards.com/en/news/making-magic/lorwyn-one-team-2007-09-24
+  page_key: magic.wizards.com/en/news/making-magic/lorwyn-one-team-2007-09-24
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 04:11:41+00'
+  capture_id: 222730
+  wayback_url: https://web.archive.org/web/20240518041141id_/https://magic.wizards.com/en/news/making-magic/lorwyn-one-team-2007-09-24
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 8bcs3ywa
@@ -76,6 +84,7 @@ archive_source:
   template: drupal
   sha256: 595a7d5fd07208bfd63691254955ac9df3d8157069c234dfbfb64c65d4cd2b93
 render_recovery: []
+display_title: <i>Lorwyn</i> One for the Team
 ---
 Welcome to the third (and final) *Lorwyn* Preview Week! Today I'm going to show you another preview card, talk a bit more about what you can expect in *Lorwyn* and then make a few not-so-subtle hints that perhaps you want to go to the [prerelease](https://web.archive.org/web/20070924000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/events/prereleases) this weekend. You want to know why I'm personally extra pumped on *Lorwyn*? Because I drafted it today and I had a blast.
 

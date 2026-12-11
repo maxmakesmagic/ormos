@@ -50,6 +50,14 @@ sources:
   captured_at: '2014-02-18 01:26:56+00'
   capture_id: 339200
   wayback_url: https://web.archive.org/web/20140218012656id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1269
+- document_id: eryc7vj8
+  url: https://magic.wizards.com/en/articles/archive/feature/fourth-july-2013-07-04
+  page_key: magic.wizards.com/en/articles/archive/feature/fourth-july-2013-07-04
+  lang: en
+  template: drupal
+  captured_at: '2022-07-05 10:32:12+00'
+  capture_id: 627420
+  wayback_url: https://web.archive.org/web/20220705103212id_/https://magic.wizards.com/en/articles/archive/feature/fourth-july-2013-07-04
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: h4yx1nsy

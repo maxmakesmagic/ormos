@@ -58,6 +58,14 @@ sources:
   captured_at: '2008-05-03 19:26:17+00'
   capture_id: 1883358
   wayback_url: https://web.archive.org/web/20080503192617id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/422
+- document_id: fbf8cxgr
+  url: https://magic.wizards.com/en/articles/archive/arcana/new-look-tokens-2003-09-24
+  page_key: magic.wizards.com/en/articles/archive/arcana/new-look-tokens-2003-09-24
+  lang: en
+  template: drupal
+  captured_at: '2022-05-29 02:05:22+00'
+  capture_id: 185883
+  wayback_url: https://web.archive.org/web/20220529020522id_/https://magic.wizards.com/en/articles/archive/arcana/new-look-tokens-2003-09-24
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: b93ajqx7
@@ -77,7 +85,7 @@ render_recovery:
   - Promise of Power
   occurrences: 2
 ---
-[![Player Rewards program (click for more info)](http://www.wizards.com/dci/images/Magic_PlayerRewards_Logo.jpg)](https://web.archive.org/web/20030924000000/http://www.wizards.com/dci/rewards.asp?x=rewards) Two new tokens have been created for the Magic Player Rewards program, and those of you that have played in several tournaments lately may have gotten some in the mail already. The big news is that there has been a change in the token card frame to match the change in the normal card frames.
+[![Player Rewards program (click for more info)](https://i.ormos.uk/bb/58/bb5837ceaa7e1394a9d29d1a1fb8bac68c4915f3ca99939e09e8e6c7db069316.jpg)](https://web.archive.org/web/20030924000000/http://www.wizards.com/dci/rewards.asp?x=rewards) Two new tokens have been created for the Magic Player Rewards program, and those of you that have played in several tournaments lately may have gotten some in the mail already. The big news is that there has been a change in the token card frame to match the change in the normal card frames.
 
   
  ![Rukh and Demon tokens](https://i.ormos.uk/d7/2f/d72f97eb4106b6a0df5887d7321d68609cb4972e934eb7594535faab3e3ccb5f.jpg)

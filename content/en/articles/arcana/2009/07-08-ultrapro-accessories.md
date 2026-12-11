@@ -50,6 +50,14 @@ sources:
   captured_at: '2010-01-22 14:50:58+00'
   capture_id: 167786
   wayback_url: https://web.archive.org/web/20100122145058id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/228&dcmp=ilc-mtgrss
+- document_id: tfgt034w
+  url: https://magic.wizards.com/en/articles/archive/feature/ultra%E2%80%A2pro-accessories-2009-07-08
+  page_key: magic.wizards.com/en/articles/archive/feature/ultra%E2%80%A2pro-accessories-2009-07-08
+  lang: en
+  template: drupal
+  captured_at: '2021-12-07 16:01:11+00'
+  capture_id: 687810
+  wayback_url: https://web.archive.org/web/20211207160111id_/https://magic.wizards.com/en/articles/archive/feature/ultra%E2%80%A2pro-accessories-2009-07-08
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: bmxxsxkf

@@ -58,6 +58,14 @@ sources:
   captured_at: '2007-10-21 02:23:15+00'
   capture_id: 1957958
   wayback_url: https://web.archive.org/web/20071021022315id_/http://wizards.com/default.asp?x=mtgcom/daily/mc12
+- document_id: d77xcf6t
+  url: https://magic.wizards.com/en/articles/archive/feature/house-lies-built-2005-11-09
+  page_key: magic.wizards.com/en/articles/archive/feature/house-lies-built-2005-11-09
+  lang: en
+  template: drupal
+  captured_at: '2022-08-15 21:44:32+00'
+  capture_id: 634217
+  wayback_url: https://web.archive.org/web/20220815214432id_/https://magic.wizards.com/en/articles/archive/feature/house-lies-built-2005-11-09
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 0fx71qws

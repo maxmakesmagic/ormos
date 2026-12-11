@@ -59,6 +59,14 @@ sources:
   captured_at: '2022-01-28 12:43:00+00'
   capture_id: 279777
   wayback_url: https://web.archive.org/web/20220128124300id_/https://magic.wizards.com/en/articles/archive/daily-deck/norin-brave-2013-09-25
+- document_id: weyd5w70
+  url: https://magic.wizards.com/en/articles/archive/feature/norin-brave-2013-10-01
+  page_key: magic.wizards.com/en/articles/archive/feature/norin-brave-2013-10-01
+  lang: en
+  template: drupal
+  captured_at: '2022-08-13 21:40:32+00'
+  capture_id: 650899
+  wayback_url: https://web.archive.org/web/20220813214032id_/https://magic.wizards.com/en/articles/archive/feature/norin-brave-2013-10-01
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: 076c37kh
@@ -121,7 +129,7 @@ The addition of red also adds a few more tools to the deck's arsenal, with Grim 
 
 I'm a little wary of playing this deck without testing, but it looks pretty sweet, and I have to give GFSnl credit for finding a way to use Norin at long last.
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="gfsnls_norin_the_wary">
 <h2>GFSnl’s Norin the Wary</h2>
 <p class="archive-deck-subtitle">3–1 in a Magic Online Daily Event</p>
 <div class="archive-deck-lists">

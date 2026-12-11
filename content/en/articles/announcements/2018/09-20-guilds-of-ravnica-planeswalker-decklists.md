@@ -49,6 +49,14 @@ sources:
   captured_at: '2024-05-18 02:36:52+00'
   capture_id: 130364
   wayback_url: https://web.archive.org/web/20240518023652id_/https://magic.wizards.com/en/news/announcements/guilds-ravnica-planeswalker-decklists-2018-09-20
+- document_id: he1h7qm2
+  url: https://magic.wizards.com/en/articles/archive/news/guilds-ravnica-planeswalker-decklists-2018-09-20
+  page_key: magic.wizards.com/en/articles/archive/news/guilds-ravnica-planeswalker-decklists-2018-09-20
+  lang: en
+  template: drupal
+  captured_at: '2021-12-05 11:43:41+00'
+  capture_id: 1097636
+  wayback_url: https://web.archive.org/web/20211205114341id_/https://magic.wizards.com/en/articles/archive/news/guilds-ravnica-planeswalker-decklists-2018-09-20
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: hgqdm8bn

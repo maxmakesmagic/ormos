@@ -49,6 +49,14 @@ sources:
   captured_at: '2015-12-24 12:11:29+00'
   capture_id: 1148096
   wayback_url: https://web.archive.org/web/20151224121129id_/http://magic.wizards.com/en/articles/archive/reconstructed/here-be-dragons-decks-2015-03-17
+- document_id: 9mf5hq7k
+  url: https://magic.wizards.com/en/news/feature/here-be-dragons-decks-2015-03-17
+  page_key: magic.wizards.com/en/news/feature/here-be-dragons-decks-2015-03-17
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 03:16:46+00'
+  capture_id: 184144
+  wayback_url: https://web.archive.org/web/20240518031646id_/https://magic.wizards.com/en/news/feature/here-be-dragons-decks-2015-03-17
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 64fmzbwa

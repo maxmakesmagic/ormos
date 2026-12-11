@@ -68,6 +68,30 @@ sources:
   captured_at: '2021-11-29 19:21:05+00'
   capture_id: 614516
   wayback_url: https://web.archive.org/web/20211129192105id_/https://magic.wizards.com/en/articles/archive/feature/clone-1-headline-change-2004-08-04
+- document_id: 7emdm2vy
+  url: https://magic.wizards.com/en/articles/archive/feature/clone-2-headline-change-2004-08-04
+  page_key: magic.wizards.com/en/articles/archive/feature/clone-2-headline-change-2004-08-04
+  lang: en
+  template: drupal
+  captured_at: '2021-12-09 08:27:32+00'
+  capture_id: 614517
+  wayback_url: https://web.archive.org/web/20211209082732id_/https://magic.wizards.com/en/articles/archive/feature/clone-2-headline-change-2004-08-04
+- document_id: 9a374yk0
+  url: https://magic.wizards.com/en/articles/archive/feature/memories-snow-covered-swampwalk-2004-08-04
+  page_key: magic.wizards.com/en/articles/archive/feature/memories-snow-covered-swampwalk-2004-08-04
+  lang: en
+  template: drupal
+  captured_at: '2021-12-05 00:32:57+00'
+  capture_id: 646691
+  wayback_url: https://web.archive.org/web/20211205003257id_/https://magic.wizards.com/en/articles/archive/feature/memories-snow-covered-swampwalk-2004-08-04
+- document_id: 9a374yk0
+  url: https://magic.wizards.com/en/articles/archive/memories-snow-covered-swampwalk-2004-08-04
+  page_key: magic.wizards.com/en/articles/archive/memories-snow-covered-swampwalk-2004-08-04
+  lang: en
+  template: drupal
+  captured_at: '2021-12-01 20:01:47+00'
+  capture_id: 940160
+  wayback_url: https://web.archive.org/web/20211201200147id_/https://magic.wizards.com/en/articles/archive/memories-snow-covered-swampwalk-2004-08-04
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: cbp2p3fx
@@ -694,7 +718,7 @@ When *Ice Age* came out, there were two cards in particular that were poorly rev
 That magazine said that they couldn't see a reason for anyone to play Elkin Bottle. Almost in protest, the then-reigning US National Champion (and first legend of the Pro Tour), Mark Justice, took this deck to the first Pro Tour:
 
 <section class="archive-deck" data-deck>
-<h2>Mark Justice</h2>
+<a id="mark_justice"></a><h2>Mark Justice</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -763,7 +787,7 @@ The more famous low card ranking belongs to a much more famous three mana cost c
 Now Necropotence is almost surely the most important, powerful, format altering, paradigm changing, card to have come out of *Ice Age*. Necropotence dominated most formats in which it was legal, and continued to innovate half a decade after *Ice Age* itself was released. Necropotence is most famous for the so-called "classic Necro" deck of Nevyinyrral's Disk, Necropotence itself, disruption, and black creatures, but has contributed to templated multicolored decks of similar concept, been shoved into beatdown decks, and, perhaps most importantly, restructured how combination decks were built. Arguably as famous as classic Necro itself is Trix, a combination deck that ruled the Extended format as long as it was legal.
 
 <section class="archive-deck" data-deck>
-<h2>Trix</h2>
+<a id="trix"></a><h2>Trix</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>

@@ -50,6 +50,14 @@ sources:
   captured_at: '2014-02-17 22:34:28+00'
   capture_id: 339030
   wayback_url: https://web.archive.org/web/20140217223428id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1256
+- document_id: ggxgkxa4
+  url: https://magic.wizards.com/en/articles/archive/feature/ivory-giants-art-2013-06-17
+  page_key: magic.wizards.com/en/articles/archive/feature/ivory-giants-art-2013-06-17
+  lang: en
+  template: drupal
+  captured_at: '2022-07-03 06:11:33+00'
+  capture_id: 636554
+  wayback_url: https://web.archive.org/web/20220703061133id_/https://magic.wizards.com/en/articles/archive/feature/ivory-giants-art-2013-06-17
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: k924z4wd

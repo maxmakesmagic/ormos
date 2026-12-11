@@ -49,6 +49,14 @@ sources:
   captured_at: '2014-02-16 14:10:22+00'
   capture_id: 383310
   wayback_url: https://web.archive.org/web/20140216141022id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/ct/272
+- document_id: 1kzhw1rf
+  url: https://magic.wizards.com/en/articles/archive/top-decks/quick-opal-palace-2013-11-07
+  page_key: magic.wizards.com/en/articles/archive/top-decks/quick-opal-palace-2013-11-07
+  lang: en
+  template: drupal
+  captured_at: '2022-07-01 20:28:55+00'
+  capture_id: 1208415
+  wayback_url: https://web.archive.org/web/20220701202855id_/https://magic.wizards.com/en/articles/archive/top-decks/quick-opal-palace-2013-11-07
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: kypyvhx4
@@ -357,7 +365,7 @@ New commanders are one of the best ways to try a different type of deck. Several
 > That being said, here is Nekusar's Boon for you:
 
 <section class="archive-deck" data-deck>
-<h2>Samuel's Nekusar's Boon</h2>
+<a id="samuels_nekusars_boon"></a><h2>Samuel's Nekusar's Boon</h2>
 <p class="archive-deck-subtitle">Commander: Nekusar, the Mindrazer</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -501,7 +509,7 @@ Or avoid punishing players at all.
 > The rest of the deck that isn't Dragons is fleshed out with the better devour creatures (like Mycoloth), to make use of the Kobolds Prossh makes; land ramp; and tutors in order to find the pieces for the combo. The idea is that the deck doesn't actually need the combo to win but will try and assemble it.
 
 <section class="archive-deck" data-deck>
-<h2>Archie's Prossh, Skyraider of Kher</h2>
+<a id="archies_prossh_skyraider_of_kher"></a><h2>Archie's Prossh, Skyraider of Kher</h2>
 <p class="archive-deck-subtitle">Commander: Prossh, Skyraider of Kher</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -630,7 +638,7 @@ I mean, where else can you pack in flavor and typical Commander action?
 > My current decklist, for reference:
 
 <section class="archive-deck" data-deck>
-<h2>Johann's Sydri, Galvanic Genius</h2>
+<a id="johanns_sydri_galvanic_genius"></a><h2>Johann's Sydri, Galvanic Genius</h2>
 <p class="archive-deck-subtitle">Commander: Sydri, Galvanic Genius</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

@@ -58,6 +58,14 @@ sources:
   captured_at: '2005-04-04 05:29:56+00'
   capture_id: 1959436
   wayback_url: https://web.archive.org/web/20050404052956id_/http://www.wizards.com/default.asp?x=mtgcom/daily/mf12
+- document_id: vssaefw7
+  url: https://magic.wizards.com/en/articles/archive/feature/preparing-champs-2004-10-20
+  page_key: magic.wizards.com/en/articles/archive/feature/preparing-champs-2004-10-20
+  lang: en
+  template: drupal
+  captured_at: '2022-01-27 18:43:48+00'
+  capture_id: 657091
+  wayback_url: https://web.archive.org/web/20220127184348id_/https://magic.wizards.com/en/articles/archive/feature/preparing-champs-2004-10-20
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: ds9j4424
@@ -912,7 +920,7 @@ Affinity is the fastest beatdown deck currently available in Standard. It comes 
 Affinity originally hit the scene with giant Broodstars pumped forward with Lightning Greaves. Today, it is a much more streamlined offensive deck that comes, typically, in one of two flavors. Though they have many cards and proactive tactics in common, playing against the two builds is quite different.
 
 <section class="archive-deck" data-deck>
-<h2>Kamiel Cornelissen</h2>
+<a id="kamiel_cornelissen"></a><h2>Kamiel Cornelissen</h2>
 <p class="archive-deck-subtitle">Worlds 2004 Top 8 / Affinity</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -971,7 +979,7 @@ Affinity originally hit the scene with giant Broodstars pumped forward with Ligh
 
 
 <section class="archive-deck" data-deck>
-<h2>Aeo Paquette</h2>
+<a id="aeo_paquette"></a><h2>Aeo Paquette</h2>
 <p class="archive-deck-subtitle">Worlds Top 8 / Affinity</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1061,7 +1069,7 @@ Tooth and Nail is the Limiting Factor because even though testing against Affini
 The deck that actually won the *Mirrodin* Block Pro Tour rounds out the grandfathered decks. Big Red can come in multiple flavors, even as a block strategy. On the one hand, you have an artifact-hostile deck like Kuroda's:
 
 <section class="archive-deck" data-deck>
-<h2>Kuroda Masashiro</h2>
+<a id="kuroda_masashiro"></a><h2>Kuroda Masashiro</h2>
 <p class="archive-deck-subtitle">Anan Go Deck</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1114,7 +1122,7 @@ The deck that actually won the *Mirrodin* Block Pro Tour rounds out the grandfat
 On the other hand, you will see decks that are far less dedicated to beating artifacts:
 
 <section class="archive-deck" data-deck>
-<h2>Champs Big Red – Osyp Lebedowicz</h2>
+<a id="champs_big_red__osyp_lebedowicz"></a><h2>Champs Big Red – Osyp Lebedowicz</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -1180,7 +1188,7 @@ I find Big Red to be a tough opponent to test against. While Affinity is known f
 
 B/G innovator and former strategy writer Sol Malka shared an initial look at B/G with me. Here is how The Rock's daddy would initially approach the competing – and complimentary – forces of Life and Death:
 
-<table><tbody><tr><td><img src="https://i.ormos.uk/dc/12/dc12b9c1e939289f6bee35666f67243cf213e7e463c41a5b1bfaaf30fa343ae2.jpg"></td><td><img src="https://i.ormos.uk/38/ff/38ffb626620d9bd97eb2e5a38f393ef8df8f46f3dea283a2c2e2f94cc092773f.jpg"></td><td><img src="https://i.ormos.uk/32/5e/325e174c0225ae0d3af86e47ee0fb571531bf284ace88b2b896e9599fd027c27.jpg"></td></tr>&#10;<tr><td><img src="https://i.ormos.uk/0a/72/0a72a998d97c36b5cf4d1301f2d7ccefceef07606590bfea8079f36a75eb5f74.jpg"></td><td>&#10;<table>&#10;<tbody><tr>&#10;<td colspan="3">&#10;<p><b>B/G Death Cloud</b><br><br>60 cards&#10;</p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td colspan="3"></td>&#10;</tr>&#10;<tr>&#10;<td>11 &#10;	<a>Forest</a><br>9 &#10;	<a>Swamp</a><br><hr>20 land&#10;&#10; &#10;            </td>&#10;<td>4 &#10;	<a>Solemn Simulacrum</a><br>4 &#10;	<a>Nezumi Shortfang</a><br>4 &#10;	<a>Phyrexian Plaguelord</a><br>4 &#10;	<a>Birds of Paradise</a><br>4 &#10;	<a>Sakura-Tribe Elder</a><br>4 &#10;	<a>Eternal Witness</a><br><hr>24 creatures&#10;&#10; &#10;            </td>&#10;<td>4 &#10;	<a>Chrome Mox</a><br>4 &#10;	<a>Death Cloud</a><br>4 &#10;	<a>Night's Whisper</a><br>4 &#10;	<a>Oxidize</a><br><hr>16 other spells&#10;&#10; &#10;            </td>&#10;</tr>&#10;</tbody></table>&#10;</td><td><img src="https://i.ormos.uk/67/d9/67d900e12213f689bdf605cf2c381fa91a32dd523050b5c0578e97908ada0ef8.jpg"></td></tr>&#10;<tr><td><img src="https://i.ormos.uk/c6/f8/c6f8d56b8b03dc3f42dd27f8009b8f96f45c517be16c894ba2ba4ed7f5fa26bb.jpg"></td><td><img src="https://i.ormos.uk/cf/28/cf28ee9cfec87fd7f73e406189f200b43515c2fe9faf07bc50acdde49dbd2bbe.jpg"></td><td><img src="https://i.ormos.uk/74/06/740650ba45b3ea48732dd5a4f68e29e4cdf7d6deead7ed98425e1ccdd08bc023.jpg"></td></tr>&#10;</tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/dc/12/dc12b9c1e939289f6bee35666f67243cf213e7e463c41a5b1bfaaf30fa343ae2.jpg"></td><td><img src="https://i.ormos.uk/38/ff/38ffb626620d9bd97eb2e5a38f393ef8df8f46f3dea283a2c2e2f94cc092773f.jpg"></td><td><img src="https://i.ormos.uk/32/5e/325e174c0225ae0d3af86e47ee0fb571531bf284ace88b2b896e9599fd027c27.jpg"></td></tr>&#10;<tr><td><img src="https://i.ormos.uk/0a/72/0a72a998d97c36b5cf4d1301f2d7ccefceef07606590bfea8079f36a75eb5f74.jpg"></td><td>&#10;<table>&#10;<tbody><tr>&#10;<td colspan="3">&#10;<p><a id="bg_death_cloud"></a><b>B/G Death Cloud</b><br><br>60 cards&#10;</p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td colspan="3"></td>&#10;</tr>&#10;<tr>&#10;<td>11 &#10;	<a>Forest</a><br>9 &#10;	<a>Swamp</a><br><hr>20 land&#10;&#10; &#10;            </td>&#10;<td>4 &#10;	<a>Solemn Simulacrum</a><br>4 &#10;	<a>Nezumi Shortfang</a><br>4 &#10;	<a>Phyrexian Plaguelord</a><br>4 &#10;	<a>Birds of Paradise</a><br>4 &#10;	<a>Sakura-Tribe Elder</a><br>4 &#10;	<a>Eternal Witness</a><br><hr>24 creatures&#10;&#10; &#10;            </td>&#10;<td>4 &#10;	<a>Chrome Mox</a><br>4 &#10;	<a>Death Cloud</a><br>4 &#10;	<a>Night's Whisper</a><br>4 &#10;	<a>Oxidize</a><br><hr>16 other spells&#10;&#10; &#10;            </td>&#10;</tr>&#10;</tbody></table>&#10;</td><td><img src="https://i.ormos.uk/67/d9/67d900e12213f689bdf605cf2c381fa91a32dd523050b5c0578e97908ada0ef8.jpg"></td></tr>&#10;<tr><td><img src="https://i.ormos.uk/c6/f8/c6f8d56b8b03dc3f42dd27f8009b8f96f45c517be16c894ba2ba4ed7f5fa26bb.jpg"></td><td><img src="https://i.ormos.uk/cf/28/cf28ee9cfec87fd7f73e406189f200b43515c2fe9faf07bc50acdde49dbd2bbe.jpg"></td><td><img src="https://i.ormos.uk/74/06/740650ba45b3ea48732dd5a4f68e29e4cdf7d6deead7ed98425e1ccdd08bc023.jpg"></td></tr>&#10;</tbody></table>
 
   
 
@@ -1188,7 +1196,7 @@ Sol would consider removing the Chrome Moxes depending on the format's interacti
 
 *Champions of Kamigawa* also brings with it a renaissance of Rats. Never before have Rats been as strong as a team. Though it lacks the pedigree of some of the other decks discussed in this article, I think that a dedicated Rats deck may have some virtue in the new Standard:
 
-<table><tbody><tr><td><img src="https://i.ormos.uk/dc/12/dc12b9c1e939289f6bee35666f67243cf213e7e463c41a5b1bfaaf30fa343ae2.jpg"></td><td><img src="https://i.ormos.uk/38/ff/38ffb626620d9bd97eb2e5a38f393ef8df8f46f3dea283a2c2e2f94cc092773f.jpg"></td><td><img src="https://i.ormos.uk/32/5e/325e174c0225ae0d3af86e47ee0fb571531bf284ace88b2b896e9599fd027c27.jpg"></td></tr>&#10;<tr><td><img src="https://i.ormos.uk/0a/72/0a72a998d97c36b5cf4d1301f2d7ccefceef07606590bfea8079f36a75eb5f74.jpg"></td><td>&#10;<table>&#10;<tbody><tr>&#10;<td colspan="3">&#10;<p><b>Rats</b><br><br>60 cards&#10;</p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td colspan="3"></td>&#10;</tr>&#10;<tr>&#10;<td>4 &#10;	<a>Blinkmoth Nexus</a><br>1 &#10;	<a>Shizo, Death's Storehouse</a><br>15 &#10;	<a>Swamp</a><br><hr>20 land&#10;&#10; &#10;            </td>&#10;<td>4 &#10;	<a>Chittering Rats</a><br>4 &#10;	<a>Horobi, Death's Wail</a><br>4 &#10;	<a>Nezumi Graverobber</a><br>4 &#10;	<a>Nezumi Shortfang</a><br>4 &#10;	<a>Ravenous Rats</a><br><hr>20 creatures&#10;&#10; &#10;            </td>&#10;<td>4 &#10;	<a>Chrome Mox</a><br>4 &#10;	<a>Relic Barrier</a><br>4 &#10;	<a>Echoing Decay</a><br>4 &#10;	<a>Night's Whisper</a><br>4 &#10;	<a>Rend Flesh</a><br><hr>20 other spells&#10;&#10; &#10;            </td>&#10;</tr>&#10;</tbody></table>&#10;</td><td><img src="https://i.ormos.uk/67/d9/67d900e12213f689bdf605cf2c381fa91a32dd523050b5c0578e97908ada0ef8.jpg"></td></tr>&#10;<tr><td><img src="https://i.ormos.uk/c6/f8/c6f8d56b8b03dc3f42dd27f8009b8f96f45c517be16c894ba2ba4ed7f5fa26bb.jpg"></td><td><img src="https://i.ormos.uk/cf/28/cf28ee9cfec87fd7f73e406189f200b43515c2fe9faf07bc50acdde49dbd2bbe.jpg"></td><td><img src="https://i.ormos.uk/74/06/740650ba45b3ea48732dd5a4f68e29e4cdf7d6deead7ed98425e1ccdd08bc023.jpg"></td></tr>&#10;</tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/dc/12/dc12b9c1e939289f6bee35666f67243cf213e7e463c41a5b1bfaaf30fa343ae2.jpg"></td><td><img src="https://i.ormos.uk/38/ff/38ffb626620d9bd97eb2e5a38f393ef8df8f46f3dea283a2c2e2f94cc092773f.jpg"></td><td><img src="https://i.ormos.uk/32/5e/325e174c0225ae0d3af86e47ee0fb571531bf284ace88b2b896e9599fd027c27.jpg"></td></tr>&#10;<tr><td><img src="https://i.ormos.uk/0a/72/0a72a998d97c36b5cf4d1301f2d7ccefceef07606590bfea8079f36a75eb5f74.jpg"></td><td>&#10;<table>&#10;<tbody><tr>&#10;<td colspan="3">&#10;<p><a id="rats"></a><b>Rats</b><br><br>60 cards&#10;</p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td colspan="3"></td>&#10;</tr>&#10;<tr>&#10;<td>4 &#10;	<a>Blinkmoth Nexus</a><br>1 &#10;	<a>Shizo, Death's Storehouse</a><br>15 &#10;	<a>Swamp</a><br><hr>20 land&#10;&#10; &#10;            </td>&#10;<td>4 &#10;	<a>Chittering Rats</a><br>4 &#10;	<a>Horobi, Death's Wail</a><br>4 &#10;	<a>Nezumi Graverobber</a><br>4 &#10;	<a>Nezumi Shortfang</a><br>4 &#10;	<a>Ravenous Rats</a><br><hr>20 creatures&#10;&#10; &#10;            </td>&#10;<td>4 &#10;	<a>Chrome Mox</a><br>4 &#10;	<a>Relic Barrier</a><br>4 &#10;	<a>Echoing Decay</a><br>4 &#10;	<a>Night's Whisper</a><br>4 &#10;	<a>Rend Flesh</a><br><hr>20 other spells&#10;&#10; &#10;            </td>&#10;</tr>&#10;</tbody></table>&#10;</td><td><img src="https://i.ormos.uk/67/d9/67d900e12213f689bdf605cf2c381fa91a32dd523050b5c0578e97908ada0ef8.jpg"></td></tr>&#10;<tr><td><img src="https://i.ormos.uk/c6/f8/c6f8d56b8b03dc3f42dd27f8009b8f96f45c517be16c894ba2ba4ed7f5fa26bb.jpg"></td><td><img src="https://i.ormos.uk/cf/28/cf28ee9cfec87fd7f73e406189f200b43515c2fe9faf07bc50acdde49dbd2bbe.jpg"></td><td><img src="https://i.ormos.uk/74/06/740650ba45b3ea48732dd5a4f68e29e4cdf7d6deead7ed98425e1ccdd08bc023.jpg"></td></tr>&#10;</tbody></table>
 
 There are some clunky choices, notably Relic Barrier… but I figure if a Goblin deck can afford to play Oxidize, then a Rats deck can afford to play Relic Barrier. Relic Barrier is in fact amazing in combination with Horobi, Death's Wail. Horobi shuts down Affinity's Cranial Platings and Modular counters all by itself; in concert with Relic Barrier, this Legendary Spirit can set up an artifact bloodbath. 
 
@@ -1198,7 +1206,7 @@ That said, the sideboard will be very important. I am guessing Persecute will re
 
 My favorite deck right now, though, is U/G Control. Another holdover from *Mirrodin* Block, U/G Control makes arguably the best use of new cards Gifts Ungiven and Sakura-Tribe Elder. 
 
-<table><tbody><tr><td><img src="https://i.ormos.uk/dc/12/dc12b9c1e939289f6bee35666f67243cf213e7e463c41a5b1bfaaf30fa343ae2.jpg"></td><td><img src="https://i.ormos.uk/38/ff/38ffb626620d9bd97eb2e5a38f393ef8df8f46f3dea283a2c2e2f94cc092773f.jpg"></td><td><img src="https://i.ormos.uk/32/5e/325e174c0225ae0d3af86e47ee0fb571531bf284ace88b2b896e9599fd027c27.jpg"></td></tr>&#10;<tr><td><img src="https://i.ormos.uk/0a/72/0a72a998d97c36b5cf4d1301f2d7ccefceef07606590bfea8079f36a75eb5f74.jpg"></td><td>&#10;<table>&#10;<tbody><tr>&#10;<td colspan="3">&#10;<p><b>U/G Control</b><br><br>60 cards&#10;</p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td colspan="3"></td>&#10;</tr>&#10;<tr>&#10;<td>14 &#10;	<a>Forest</a><br>10 &#10;	<a>Island</a><br><hr>24 land&#10;&#10; &#10;            </td>&#10;<td>4 &#10;	<a>Thought Courier</a><br>4 &#10;	<a>Eternal Witness</a><br>4 &#10;	<a>Molder Slug</a><br>4 &#10;	<a>Sakura-Tribe Elder</a><br>4 &#10;	<a>Viridian Shaman</a><br><hr>20 creatures&#10;&#10; &#10;            </td>&#10;<td>4 &#10;	<a>Gifts Ungiven</a><br>2 &#10;	<a>March of the Machines</a><br>4 &#10;	<a>Oxidize</a><br>4 &#10;	<a>Plow Under</a><br>2 &#10;	<a>Rude Awakening</a><br><hr>16 other spells&#10;&#10; &#10;            </td>&#10;</tr>&#10;</tbody></table>&#10;</td><td><img src="https://i.ormos.uk/67/d9/67d900e12213f689bdf605cf2c381fa91a32dd523050b5c0578e97908ada0ef8.jpg"></td></tr>&#10;<tr><td><img src="https://i.ormos.uk/c6/f8/c6f8d56b8b03dc3f42dd27f8009b8f96f45c517be16c894ba2ba4ed7f5fa26bb.jpg"></td><td><img src="https://i.ormos.uk/cf/28/cf28ee9cfec87fd7f73e406189f200b43515c2fe9faf07bc50acdde49dbd2bbe.jpg"></td><td><img src="https://i.ormos.uk/74/06/740650ba45b3ea48732dd5a4f68e29e4cdf7d6deead7ed98425e1ccdd08bc023.jpg"></td></tr>&#10;</tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/dc/12/dc12b9c1e939289f6bee35666f67243cf213e7e463c41a5b1bfaaf30fa343ae2.jpg"></td><td><img src="https://i.ormos.uk/38/ff/38ffb626620d9bd97eb2e5a38f393ef8df8f46f3dea283a2c2e2f94cc092773f.jpg"></td><td><img src="https://i.ormos.uk/32/5e/325e174c0225ae0d3af86e47ee0fb571531bf284ace88b2b896e9599fd027c27.jpg"></td></tr>&#10;<tr><td><img src="https://i.ormos.uk/0a/72/0a72a998d97c36b5cf4d1301f2d7ccefceef07606590bfea8079f36a75eb5f74.jpg"></td><td>&#10;<table>&#10;<tbody><tr>&#10;<td colspan="3">&#10;<p><a id="ug_control"></a><b>U/G Control</b><br><br>60 cards&#10;</p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td colspan="3"></td>&#10;</tr>&#10;<tr>&#10;<td>14 &#10;	<a>Forest</a><br>10 &#10;	<a>Island</a><br><hr>24 land&#10;&#10; &#10;            </td>&#10;<td>4 &#10;	<a>Thought Courier</a><br>4 &#10;	<a>Eternal Witness</a><br>4 &#10;	<a>Molder Slug</a><br>4 &#10;	<a>Sakura-Tribe Elder</a><br>4 &#10;	<a>Viridian Shaman</a><br><hr>20 creatures&#10;&#10; &#10;            </td>&#10;<td>4 &#10;	<a>Gifts Ungiven</a><br>2 &#10;	<a>March of the Machines</a><br>4 &#10;	<a>Oxidize</a><br>4 &#10;	<a>Plow Under</a><br>2 &#10;	<a>Rude Awakening</a><br><hr>16 other spells&#10;&#10; &#10;            </td>&#10;</tr>&#10;</tbody></table>&#10;</td><td><img src="https://i.ormos.uk/67/d9/67d900e12213f689bdf605cf2c381fa91a32dd523050b5c0578e97908ada0ef8.jpg"></td></tr>&#10;<tr><td><img src="https://i.ormos.uk/c6/f8/c6f8d56b8b03dc3f42dd27f8009b8f96f45c517be16c894ba2ba4ed7f5fa26bb.jpg"></td><td><img src="https://i.ormos.uk/cf/28/cf28ee9cfec87fd7f73e406189f200b43515c2fe9faf07bc50acdde49dbd2bbe.jpg"></td><td><img src="https://i.ormos.uk/74/06/740650ba45b3ea48732dd5a4f68e29e4cdf7d6deead7ed98425e1ccdd08bc023.jpg"></td></tr>&#10;</tbody></table>
 
 Gifts Ungiven is a tricky spell to play. In concert with U/G's Eternal Witness, it hits much more reliably, and can set up the cards it needs to win the game with great frequency. This version has strong game against Affinity with its multiple fronts of anti-artifact cards, and can break up Tooth and Nail's mana base with Plow Under. It is not particularly strong against Big Red.
 

@@ -50,6 +50,14 @@ sources:
   captured_at: '2024-05-18 03:56:39+00'
   capture_id: 184652
   wayback_url: https://web.archive.org/web/20240518035639id_/https://magic.wizards.com/en/news/feature/innistrad-mechanics
+- document_id: 8nff2xpq
+  url: https://magic.wizards.com/en/articles/archive/feature/mechanics-2011-08-29
+  page_key: magic.wizards.com/en/articles/archive/feature/mechanics-2011-08-29
+  lang: en
+  template: drupal
+  captured_at: '2021-12-08 07:40:06+00'
+  capture_id: 646141
+  wayback_url: https://web.archive.org/web/20211208074006id_/https://magic.wizards.com/en/articles/archive/feature/mechanics-2011-08-29
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: jqwzfxrx

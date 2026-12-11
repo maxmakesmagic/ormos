@@ -50,6 +50,14 @@ sources:
   captured_at: '2007-05-13 11:44:46+00'
   capture_id: 1946002
   wayback_url: https://web.archive.org/web/20070513114446id_/http://www.wizards.com/default.asp?x=mtgcom/daily/bs66
+- document_id: t9cp1pe5
+  url: https://magic.wizards.com/en/articles/archive/feature/deck-challenge-iii-2006-06-22
+  page_key: magic.wizards.com/en/articles/archive/feature/deck-challenge-iii-2006-06-22
+  lang: en
+  template: drupal
+  captured_at: '2022-01-26 12:05:58+00'
+  capture_id: 617331
+  wayback_url: https://web.archive.org/web/20220126120558id_/https://magic.wizards.com/en/articles/archive/feature/deck-challenge-iii-2006-06-22
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 0p3096qx
@@ -1431,7 +1439,7 @@ Navin Ram:
 > 
 > “I was also blessed with some good luck in the Top 8, as one of my opponents timed out, and in game 3 of the finals, my opponent got mana screwed.”
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="x_championship_sealed_deck_ravnica_block_limited">
 <h2>4x Championship Sealed Deck (Ravnica Block Limited)</h2>
 <p class="archive-deck-subtitle">by Navin Ram</p>
 <div class="archive-deck-lists">
@@ -1562,7 +1570,7 @@ Navin Ram:
 
 
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="x_championship_top__draft_st_place_ravnica_block_limited">
 <h2>4x Championship Top 8 Draft (1st place, Ravnica Block Limited)</h2>
 <p class="archive-deck-subtitle">by Navin Ram</p>
 <div class="archive-deck-lists">

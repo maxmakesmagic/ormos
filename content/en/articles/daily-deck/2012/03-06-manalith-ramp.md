@@ -49,6 +49,14 @@ sources:
   captured_at: '2012-12-20 13:15:45+00'
   capture_id: 392982
   wayback_url: https://web.archive.org/web/20121220131545id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/922
+- document_id: fvpt7q98
+  url: https://magic.wizards.com/en/articles/archive/feature/manalith-ramp-2012-03-06
+  page_key: magic.wizards.com/en/articles/archive/feature/manalith-ramp-2012-03-06
+  lang: en
+  template: drupal
+  captured_at: '2021-10-25 20:25:56+00'
+  capture_id: 644408
+  wayback_url: https://web.archive.org/web/20211025202556id_/https://magic.wizards.com/en/articles/archive/feature/manalith-ramp-2012-03-06
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 70hkt5hw
@@ -107,7 +115,7 @@ But what might be most interesting about this deck is what it *doesn't* feature.
 If you like decks that ramp up mana into huge threats but also have a little more flexibility, this could be right up your alley. Take a look at the decklist:
 
 <section class="archive-deck" data-deck>
-<h2>Ron Xidea's Black-Green-White Ramp</h2>
+<a id="ron_xideas_black-green-white_ramp"></a><h2>Ron Xidea's Black-Green-White Ramp</h2>
 <p class="archive-deck-subtitle">Standard – 9th, StarCityGames.com Open Series Tampa</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

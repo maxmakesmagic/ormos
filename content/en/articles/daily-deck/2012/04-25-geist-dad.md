@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-05-07 07:55:09+00'
   capture_id: 393376
   wayback_url: https://web.archive.org/web/20130507075509id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/958
+- document_id: w92zhn8x
+  url: https://magic.wizards.com/en/articles/archive/feature/geist-dad-2012-04-25
+  page_key: magic.wizards.com/en/articles/archive/feature/geist-dad-2012-04-25
+  lang: en
+  template: drupal
+  captured_at: '2021-10-21 05:33:33+00'
+  capture_id: 628439
+  wayback_url: https://web.archive.org/web/20211021053333id_/https://magic.wizards.com/en/articles/archive/feature/geist-dad-2012-04-25
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: qts3k4w3
@@ -108,7 +116,7 @@ But the card that *really* makes this deck stand out is Daybreak Coronet. The cr
 This deck looks like a complete blast to play and fuses some incredibly neat elements of Modern together. Give it a try!
 
 <section class="archive-deck" data-deck>
-<h2>KWay's Geist Dad</h2>
+<a id="kways_geist_dad"></a><h2>KWay's Geist Dad</h2>
 <p class="archive-deck-subtitle">Modern – Magic Online Daily Event #3753997</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

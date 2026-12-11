@@ -49,6 +49,14 @@ sources:
   captured_at: '2014-02-18 21:56:57+00'
   capture_id: 385777
   wayback_url: https://web.archive.org/web/20140218215657id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1244
+- document_id: n5a3f5mt
+  url: https://magic.wizards.com/en/articles/archive/feature/blue-varolz-2013-05-30
+  page_key: magic.wizards.com/en/articles/archive/feature/blue-varolz-2013-05-30
+  lang: en
+  template: drupal
+  captured_at: '2022-05-23 03:38:37+00'
+  capture_id: 610199
+  wayback_url: https://web.archive.org/web/20220523033837id_/https://magic.wizards.com/en/articles/archive/feature/blue-varolz-2013-05-30
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 6ba3f8ex
@@ -107,7 +115,7 @@ I'd start by lowering the curve—I don't like Thragtusks in the main deck of a 
 I'd look to further lower the curve and cut some combination of Evil Twin and Soul Ransom, both of which I think are a little better in the sideboard, and I'd probably play Experiment One. This deck was submitted without a sideboard, so the sideboard is my own suggestions. The sideboard is what I would play with my version of the main deck, just to avoid using sideboard slots on the fourth Young Wolf and Rapid Hybridization. 
 
 <section class="archive-deck" data-deck>
-<h2>Gertjan Schreur's BUG Varolz</h2>
+<a id="gertjan_schreurs_bug_varolz"></a><h2>Gertjan Schreur's BUG Varolz</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

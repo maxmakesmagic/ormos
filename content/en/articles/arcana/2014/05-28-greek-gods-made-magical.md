@@ -68,6 +68,14 @@ sources:
   captured_at: '2021-12-07 13:01:19+00'
   capture_id: 633328
   wayback_url: https://web.archive.org/web/20211207130119id_/https://magic.wizards.com/en/articles/archive/feature/greek-gods-made-magical-2014-05-28
+- document_id: 8fbhz759
+  url: https://magic.wizards.com/en/news/feature/greek-gods-made-magical-2014-05-28
+  page_key: magic.wizards.com/en/news/feature/greek-gods-made-magical-2014-05-28
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 03:36:23+00'
+  capture_id: 184066
+  wayback_url: https://web.archive.org/web/20240518033623id_/https://magic.wizards.com/en/news/feature/greek-gods-made-magical-2014-05-28
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: 2hw3kex6

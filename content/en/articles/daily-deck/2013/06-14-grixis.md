@@ -49,6 +49,14 @@ sources:
   captured_at: '2014-04-10 09:27:00+00'
   capture_id: 385907
   wayback_url: https://web.archive.org/web/20140410092700id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1255
+- document_id: b21hz4km
+  url: https://magic.wizards.com/en/articles/archive/feature/grixis-2013-06-14
+  page_key: magic.wizards.com/en/articles/archive/feature/grixis-2013-06-14
+  lang: en
+  template: drupal
+  captured_at: '2022-05-17 04:24:49+00'
+  capture_id: 633423
+  wayback_url: https://web.archive.org/web/20220517042449id_/https://magic.wizards.com/en/articles/archive/feature/grixis-2013-06-14
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: a9g9q2f8
@@ -116,7 +124,7 @@ The notable exclusions to me are Liliana of the Veil and Ætherling. Without Sph
   
 
 <section class="archive-deck" data-deck>
-<h2>Purpler's Grixis Control</h2>
+<a id="purplers_grixis_control"></a><h2>Purpler's Grixis Control</h2>
 <p class="archive-deck-subtitle">Standard – 4–0, Magic Online Daily #5492690</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

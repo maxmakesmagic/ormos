@@ -49,6 +49,14 @@ sources:
   captured_at: '2014-02-19 07:10:29+00'
   capture_id: 384384
   wayback_url: https://web.archive.org/web/20140219071029id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1091
+- document_id: jvc5ykhq
+  url: https://magic.wizards.com/en/articles/archive/feature/feel-burn-2012-10-29
+  page_key: magic.wizards.com/en/articles/archive/feature/feel-burn-2012-10-29
+  lang: en
+  template: drupal
+  captured_at: '2022-08-14 00:00:27+00'
+  capture_id: 626385
+  wayback_url: https://web.archive.org/web/20220814000027id_/https://magic.wizards.com/en/articles/archive/feature/feel-burn-2012-10-29
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: bhdt527x
@@ -102,7 +110,7 @@ Now, there is something to be said for the fact that this is not a true Mono-Red
 
 After all, what is scarier than something that goes Bump in the Night? 
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="blaine_millers_rakdos_aggro">
 <h2>Blaine Miller's Rakdos Aggro</h2>
 <p class="archive-deck-subtitle">Standard – Top 8, 2012 States: Tennessee</p>
 <div class="archive-deck-lists">

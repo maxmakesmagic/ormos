@@ -49,6 +49,14 @@ sources:
   captured_at: '2022-06-28 02:25:03+00'
   capture_id: 279920
   wayback_url: https://web.archive.org/web/20220628022503id_/https://magic.wizards.com/en/articles/archive/daily-deck/path-vizkopa-2013-12-19
+- document_id: 6f1g8hf5
+  url: https://magic.wizards.com/en/articles/archive/feature/path-vizkopa-2013-12-30
+  page_key: magic.wizards.com/en/articles/archive/feature/path-vizkopa-2013-12-30
+  lang: en
+  template: drupal
+  captured_at: '2022-08-12 19:05:55+00'
+  capture_id: 654248
+  wayback_url: https://web.archive.org/web/20220812190555id_/https://magic.wizards.com/en/articles/archive/feature/path-vizkopa-2013-12-30
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: p2kfky9r
@@ -115,16 +123,18 @@ The sideboard is mostly aimed toward beating control decks, since I’m hoping t
 <h2>Orzhov Lifelink</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
-<h3>Main deck (49)</h3>
+<h3>Main deck (60)</h3>
 <div class="archive-deck-groups">
 <div class="archive-deck-group">
-<h4>Creature (19)</h4>
+<h4>Creature (26)</h4>
 <ul>
 <li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrained%5D+%5BCaracal%5D">Trained Caracal</a></li>
 <li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVizkopa%5D+%5BGuildmage%5D">Vizkopa Guildmage</a></li>
 <li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTithe%5D+%5BDrinker%5D">Tithe Drinker</a></li>
 <li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampire%5D+%5BNighthawk%5D">Vampire Nighthawk</a></li>
 <li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRhox%5D+%5BFaithmender%5D">Rhox Faithmender</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiendslayer%5D+%5BPaladin%5D">Fiendslayer Paladin</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArchangel%5D+%5Bof%5D+%5BThune%5D">Archangel of Thune</a></li>
 </ul>
 </div>
 <div class="archive-deck-group">
@@ -132,6 +142,12 @@ The sideboard is mostly aimed toward beating control decks, since I’m hoping t
 <ul>
 <li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrzhov%5D+%5BCharm%5D">Orzhov Charm</a></li>
 <li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrave%5D+%5Bthe%5D+%5BElements%5D">Brave the Elements</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPath%5D+%5Bof%5D+%5BBravery%5D">Path of Bravery</a></li>
 </ul>
 </div>
 <div class="archive-deck-group">
@@ -148,7 +164,7 @@ The sideboard is mostly aimed toward beating control decks, since I’m hoping t
 </div>
 <div class="archive-deck-extra">
 <div class="archive-deck-section">
-<h3>Sideboard (11)</h3>
+<h3>Sideboard (15)</h3>
 <ul>
 <li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BBaron%5D+%5Bof%5D+%5BVizkopa%5D">Blood Baron of Vizkopa</a></li>
 <li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BObzedat,%5D+%5BGhost%5D+%5BCouncil%5D">Obzedat, Ghost Council</a></li>
@@ -156,6 +172,7 @@ The sideboard is mostly aimed toward beating control decks, since I’m hoping t
 <li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D">Duress</a></li>
 <li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSin%5D+%5BCollector%5D">Sin Collector</a></li>
 <li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoom%5D+%5BBlade%5D">Doom Blade</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLifebane%5D+%5BZombie%5D">Lifebane Zombie</a></li>
 </ul>
 </div>
 </div>

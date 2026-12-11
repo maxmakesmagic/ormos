@@ -50,6 +50,14 @@ sources:
   captured_at: '2012-02-29 18:04:41+00'
   capture_id: 362131
   wayback_url: https://web.archive.org/web/20120229180441id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/528
+- document_id: jsg1jxf4
+  url: https://magic.wizards.com/en/articles/archive/arcana/mighty-return-2010-09-01
+  page_key: magic.wizards.com/en/articles/archive/arcana/mighty-return-2010-09-01
+  lang: en
+  template: drupal
+  captured_at: '2022-10-04 20:58:42+00'
+  capture_id: 182203
+  wayback_url: https://web.archive.org/web/20221004205842id_/https://magic.wizards.com/en/articles/archive/arcana/mighty-return-2010-09-01
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 1d8ws8e8

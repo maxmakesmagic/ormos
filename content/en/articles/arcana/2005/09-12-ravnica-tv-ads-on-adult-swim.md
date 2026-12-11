@@ -58,6 +58,14 @@ sources:
   captured_at: '2008-05-03 20:34:30+00'
   capture_id: 1907359
   wayback_url: https://web.archive.org/web/20080503203430id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/903
+- document_id: w7gw2f4j
+  url: http://magic.wizards.com/en/articles/archive/arcana/ravnica-tv-ads-adult-swim-2005-09-12
+  page_key: magic.wizards.com/en/articles/archive/arcana/ravnica-tv-ads-adult-swim-2005-09-12
+  lang: en
+  template: drupal
+  captured_at: '2016-11-08 17:41:22+00'
+  capture_id: 190601
+  wayback_url: https://web.archive.org/web/20161108174122id_/http://magic.wizards.com/en/articles/archive/arcana/ravnica-tv-ads-adult-swim-2005-09-12
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: ejzgq5kt

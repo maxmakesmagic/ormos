@@ -59,6 +59,14 @@ sources:
   captured_at: '2022-01-27 03:19:58+00'
   capture_id: 279757
   wayback_url: https://web.archive.org/web/20220127031958id_/https://magic.wizards.com/en/articles/archive/daily-deck/new-enemy-2014-05-13
+- document_id: cvk65mc9
+  url: https://magic.wizards.com/en/articles/archive/feature/new-enemy-2014-05-13
+  page_key: magic.wizards.com/en/articles/archive/feature/new-enemy-2014-05-13
+  lang: en
+  template: drupal
+  captured_at: '2022-08-18 14:11:29+00'
+  capture_id: 649628
+  wayback_url: https://web.archive.org/web/20220818141129id_/https://magic.wizards.com/en/articles/archive/feature/new-enemy-2014-05-13
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: 1ge7g2jn
@@ -109,7 +117,7 @@ The appeal of a green splash becomes apparent when you look at other new options
   
 
 <section class="archive-deck" data-deck>
-<h2>Andrew Tenjum's Black-Green Devotion</h2>
+<a id="andrew_tenjums_black-green_devotion"></a><h2>Andrew Tenjum's Black-Green Devotion</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

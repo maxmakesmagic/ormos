@@ -59,6 +59,14 @@ sources:
   captured_at: '2014-02-17 23:07:10+00'
   capture_id: 386826
   wayback_url: https://web.archive.org/web/20140217230710id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1375
+- document_id: k16ta60d
+  url: https://magic.wizards.com/en/articles/archive/feature/prophets-revelation-2013-11-29
+  page_key: magic.wizards.com/en/articles/archive/feature/prophets-revelation-2013-11-29
+  lang: en
+  template: drupal
+  captured_at: '2022-08-16 07:26:15+00'
+  capture_id: 660953
+  wayback_url: https://web.archive.org/web/20220816072615id_/https://magic.wizards.com/en/articles/archive/feature/prophets-revelation-2013-11-29
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: 0qxzse91

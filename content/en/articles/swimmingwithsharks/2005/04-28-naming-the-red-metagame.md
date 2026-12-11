@@ -58,6 +58,14 @@ sources:
   captured_at: '2008-05-27 20:36:06+00'
   capture_id: 1961729
   wayback_url: https://web.archive.org/web/20080527203606id_/http://www.wizards.com/default.asp?x=mtgcom/daily/mf39
+- document_id: fp2bhyej
+  url: http://magic.wizards.com/en/articles/archive/feature/naming-red-metagame-2005-04-28
+  page_key: magic.wizards.com/en/articles/archive/feature/naming-red-metagame-2005-04-28
+  lang: en
+  template: drupal
+  captured_at: '2016-11-05 13:18:46+00'
+  capture_id: 649442
+  wayback_url: https://web.archive.org/web/20161105131846id_/http://magic.wizards.com/en/articles/archive/feature/naming-red-metagame-2005-04-28
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: ct66zykj
@@ -1183,7 +1191,7 @@ One of the most influential decks of all time also carries with it one of the mo
 The Deck that Started it All:
 
 <section class="archive-deck" data-deck>
-<h2>Sligh/Geeba, Atlanta PTQ</h2>
+<a id="slighgeeba_atlanta_ptq"></a><h2>Sligh/Geeba, Atlanta PTQ</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -1255,7 +1263,7 @@ Sligh, on the other hand, started playing **Magic** on turn one. It had essentia
 The Sligh deck in essentially the above form was adopted by Pro Tour greats Pat Chapin and Dave Price. Pat added a lone Ball Lightning and made third place at the 1996 PT Dallas Juniors (this was before the advent of the modern JSS). Dave began his transformation of the deck from its Orcish Cannoneers board-control focus to beatdown by going all out with the damage sources. Price's version had four Ball Lightnings and ignored any kind of mid-game card advantage plan. Dave started off his Red Deck legend by winning a Paris PTQ and then followed up with a perfect 7-0 at U.S. Nationals 1997:
 
 <section class="archive-deck" data-deck>
-<h2>Deadguy Red, U.S. Nationals 1997</h2>
+<a id="deadguy_red_us_nationals_"></a><h2>Deadguy Red, U.S. Nationals 1997</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -1309,7 +1317,7 @@ This deck was perfectly suited to fighting the U.S. Nationals 1997 metagame. Pri
 Now about a year later, legendary Internet writer Jamie Wakefield unleashed his own brand of Sligh on the realms of Dominia. While Price's innovations led to a Pro Tour win in L.A. and a follow-up Top 8 at U.S. Nationals 1998, there is actually a pretty good reason to look at Jamie's Regionals deck.
 
 <section class="archive-deck" data-deck>
-<h2>Wakefield Sligh, New England Regionals 1998</h2>
+<a id="wakefield_sligh_new_england_regionals_"></a><h2>Wakefield Sligh, New England Regionals 1998</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (62)</h3>
@@ -1355,7 +1363,7 @@ There are two kooky and influential things about this deck. First of all, it is 
 Kowal's Ponza Rotta Red, or simply “Ponza” as it would later be called, was born on the Wakefield principles of 26/62. Probably you are wondering what a Ponza is, and why someone would want to name a deck after it. The answer to the first question is that it's kind of like a calzone, but deep fried; the answer to the second is that it is split up into different classes of cards -- crust (land), meat (creatures), and of course cheese -- i.e. “no one will ever know and we have to live with it.”
 
 <section class="archive-deck" data-deck>
-<h2>Ponza Red, Wisconsin States 1998</h2>
+<a id="ponza_red_wisconsin_states_"></a><h2>Ponza Red, Wisconsin States 1998</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (62)</h3>
@@ -1416,7 +1424,7 @@ Welch's win occurred when Tolarian Academy was the best deck in the **Magic** un
 I suppose the Stone Rain element of the deck caught on with whoever is in charge of calling decks what, because subsequent to this period of time in Wisconsin, every red deck with any kind of land destruction, dedicated or light, has acquired the same moniker. As such, either of the following decks can be, or more properly, have been, called Ponza.
 
 <section class="archive-deck" data-deck>
-<h2>Chris Benafel – U.S. National Finalist 2000</h2>
+<a id="chris_benafel__us_national_finalist_"></a><h2>Chris Benafel – U.S. National Finalist 2000</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -1471,7 +1479,7 @@ I suppose the Stone Rain element of the deck caught on with whoever is in charge
 
 
 <section class="archive-deck" data-deck>
-<h2>Adrian Sullivan – Wisconsin State Champion 2003</h2>
+<a id="adrian_sullivan__wisconsin_state_champion_"></a><h2>Adrian Sullivan – Wisconsin State Champion 2003</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -1531,7 +1539,7 @@ I suppose the Stone Rain element of the deck caught on with whoever is in charge
 Now the purpose of names is to help us differentiate which deck is which, but as you can see, red decks are sometimes as confused as someone trying to figure out Furnace of Rath damage with a couple of tramplers in play. Case in point, a different Sullivan deck:
 
 <section class="archive-deck" data-deck>
-<h2>Veggie Ponza, Midwest Regionals 1999</h2>
+<a id="veggie_ponza_midwest_regionals_"></a><h2>Veggie Ponza, Midwest Regionals 1999</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -1593,7 +1601,7 @@ Veggie Ponza is a funny deck because, as the name indicates, it really cuts out 
 For most modern players, the most recognizable red deck is this one:
 
 <section class="archive-deck" data-deck>
-<h2>Shuhei Nakamura – Pro Tour Columbus Finalist</h2>
+<a id="shuhei_nakamura__pro_tour_columbus_finalist"></a><h2>Shuhei Nakamura – Pro Tour Columbus Finalist</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -1647,7 +1655,7 @@ For most modern players, the most recognizable red deck is this one:
 When we think of “Red Deck Wins,” this is the deck that, due to the recent Extended format, appears in our collective mind's eye. But before this deck, Red Deck Wins looked very different:
 
 <section class="archive-deck" data-deck>
-<h2>Mark Wraith – U.K. National Champion 1999</h2>
+<a id="mark_wraith__uk_national_champion_"></a><h2>Mark Wraith – U.K. National Champion 1999</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>

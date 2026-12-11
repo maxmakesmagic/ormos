@@ -57,6 +57,14 @@ sources:
   captured_at: '2022-01-13 10:38:35+00'
   capture_id: 768896
   wayback_url: https://web.archive.org/web/20220113103835id_/https://magic.wizards.com//en/articles/archive/magic-digital/mtg-arena-mad-science-event-2022-01-10
+- document_id: jej0ktg5
+  url: https://magic.wizards.com/en/news/mtg-arena/mtg-arena-mad-science-event-2022-01-10
+  page_key: magic.wizards.com/en/news/mtg-arena/mtg-arena-mad-science-event-2022-01-10
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 01:49:37+00'
+  capture_id: 238942
+  wayback_url: https://web.archive.org/web/20240518014937id_/https://magic.wizards.com/en/news/mtg-arena/mtg-arena-mad-science-event-2022-01-10
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 3d7v28s0

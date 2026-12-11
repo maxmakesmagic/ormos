@@ -50,6 +50,14 @@ sources:
   captured_at: '2022-05-21 03:47:19+00'
   capture_id: 832587
   wayback_url: https://web.archive.org/web/20220521034719id_/https://magic.wizards.com/en/articles/archive/magic-online/zendikar-magic-online-prerelease-2009-10-11
+- document_id: 0apax4hz
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/101209a
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/other/101209a
+  lang: en
+  template: aspx
+  captured_at: '2010-01-17 12:30:25+00'
+  capture_id: 664029
+  wayback_url: https://web.archive.org/web/20100117123025id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/101209a
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 8ry2ft63

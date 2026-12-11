@@ -58,6 +58,14 @@ sources:
   captured_at: '2008-05-03 18:38:33+00'
   capture_id: 1852719
   wayback_url: https://web.archive.org/web/20080503183833id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/128
+- document_id: ncv578ag
+  url: https://magic.wizards.com/en/articles/archive/arcana/sylvan-mug-shot-2002-07-01
+  page_key: magic.wizards.com/en/articles/archive/arcana/sylvan-mug-shot-2002-07-01
+  lang: en
+  template: drupal
+  captured_at: '2021-12-01 13:44:06+00'
+  capture_id: 215625
+  wayback_url: https://web.archive.org/web/20211201134406id_/https://magic.wizards.com/en/articles/archive/arcana/sylvan-mug-shot-2002-07-01
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: jchwbnk7

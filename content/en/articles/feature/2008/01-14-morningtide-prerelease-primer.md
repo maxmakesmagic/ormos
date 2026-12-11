@@ -74,6 +74,14 @@ sources:
   captured_at: '2008-04-17 11:31:27+00'
   capture_id: 2019550
   wayback_url: https://web.archive.org/web/20080417113127id_/http://www.wizards.com/default.asp?x=mtgcom/feature/440
+- document_id: 7n01341p
+  url: https://magic.wizards.com/en/articles/archive/prerelease-primer-2008-01-14
+  page_key: magic.wizards.com/en/articles/archive/prerelease-primer-2008-01-14
+  lang: en
+  template: drupal
+  captured_at: '2021-10-21 06:48:25+00'
+  capture_id: 1144132
+  wayback_url: https://web.archive.org/web/20211021064825id_/https://magic.wizards.com/en/articles/archive/prerelease-primer-2008-01-14
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: dws4b49k

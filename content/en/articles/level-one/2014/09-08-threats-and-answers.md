@@ -49,6 +49,14 @@ sources:
   captured_at: '2021-09-25 02:35:46+00'
   capture_id: 758184
   wayback_url: https://web.archive.org/web/20210925023546id_/https://magic.wizards.com/en/articles/archive/lo/threats-and-answers-2014-09-08
+- document_id: mgqh0spa
+  url: https://magic.wizards.com/en/news/feature/threats-and-answers-2014-09-08
+  page_key: magic.wizards.com/en/news/feature/threats-and-answers-2014-09-08
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 03:23:17+00'
+  capture_id: 194740
+  wayback_url: https://web.archive.org/web/20240518032317id_/https://magic.wizards.com/en/news/feature/threats-and-answers-2014-09-08
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 2et2p08s

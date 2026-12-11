@@ -66,6 +66,14 @@ sources:
   captured_at: '2007-06-02 21:04:12+00'
   capture_id: 1962526
   wayback_url: https://web.archive.org/web/20070602210412id_/http://www.wizards.com/default.asp?x=mtgcom/daily/mf97
+- document_id: 0a15g15x
+  url: https://magic.wizards.com/en/articles/archive/feature/serenity-2006-06-08
+  page_key: magic.wizards.com/en/articles/archive/feature/serenity-2006-06-08
+  lang: en
+  template: drupal
+  captured_at: '2021-11-30 13:25:35+00'
+  capture_id: 667940
+  wayback_url: https://web.archive.org/web/20211130132535id_/https://magic.wizards.com/en/articles/archive/feature/serenity-2006-06-08
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: v624717c
@@ -852,7 +860,7 @@ Having “won” only my third PTQ ever, I was pretty full of myself afterward�
 *The Deck*: Suicide King
 
 <section class="archive-deck" data-deck>
-<h2>Suicide King</h2>
+<a id="suicide_king"></a><h2>Suicide King</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -942,7 +950,7 @@ To wit: to win a PTQ, you pretty much have to a) have a good deck, but more impo
 *The Deck*: Napster / Flores Black / Finkel Black / whatever you want to call it
 
 <section class="archive-deck" data-deck>
-<h2>Napster / Flores Black / Finkel Black</h2>
+<a id="napster__flores_black__finkel_black"></a><h2>Napster / Flores Black / Finkel Black</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -1027,7 +1035,7 @@ When your edge is large, the onus is actually *more* significant that you play p
 *The Deck*: The Rock
 
 <section class="archive-deck" data-deck>
-<h2>The Rock</h2>
+<a id="the_rock"></a><h2>The Rock</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>

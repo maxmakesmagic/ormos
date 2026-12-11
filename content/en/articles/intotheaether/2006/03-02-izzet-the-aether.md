@@ -58,6 +58,14 @@ sources:
   captured_at: '2007-01-04 01:57:59+00'
   capture_id: 1338374
   wayback_url: https://web.archive.org/web/20070104015759id_/http://www.wizards.com/default.asp?x=mtgcom/daily/bs50&amp;amp;
+- document_id: 07b2sks8
+  url: https://magic.wizards.com/en/articles/archive/feature/izzet-aether-2006-03-02
+  page_key: magic.wizards.com/en/articles/archive/feature/izzet-aether-2006-03-02
+  lang: en
+  template: drupal
+  captured_at: '2022-01-17 11:38:22+00'
+  capture_id: 636738
+  wayback_url: https://web.archive.org/web/20220117113822id_/https://magic.wizards.com/en/articles/archive/feature/izzet-aether-2006-03-02
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: gf3w11hy
@@ -713,7 +721,7 @@ render_recovery:
 
 What I thought I'd do was to take two decks made possible by *Guildpact's* Izzet Guild and determine what might be the “best” Vanguard avatar to make the deck competitive in Vanguard Standard. First up is the Izzet's Big Daddy, the Master of Disaster, the Myth, the Legend: Niv-Mizzet, the Firemind. Sadly for combo enthusiasts, Curiosity was not reprinted into *9th Edition*, so we'll need to break our lovable dragon another way. Here's one for size:
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="hellraiser_by_bennie_smith_standard">
 <h2>Hellraiser by Bennie Smith (Standard)</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -781,7 +789,7 @@ The verdict? I think I'll go out on a limb and say Elvish Champion. Getting that
 
 Next up, that wacky cross-block love child, Arcane McIzzet (though friends just call him Infinibolt). At the heart of the combo are Izzet Guildmage and Lava Spike, with Desperate Ritual spliced on for one helluva spiky ride to Winsville. [John Carter talked about it](/en/articles/feature/2006/01-21-the-days-are-just-pact#spike) is his Saturday school a week or so back: *“Play Lava Spike with a spliced Desperate Ritual and then copy it with Izzet Guildmage, the copy will give you ![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif) as it resolves, and you can spend that mana to make another copy of the original spell since it will still be on the stack.”* So with the combo in hand, it would take eight mana to kick things off, though if you hang Izzet Guildmage out there earlier you'd only need six mana. Luckily for us, *9th Edition* brings Seething Song for the fast mana infusion that combo players everywhere just love. That's a potential turn 4 combo kill. I've seen a lot of builds floating around the net, but here's my version:
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="arcane_mcizzet_by_bennie_smith_standard">
 <h2>Arcane McIzzet by Bennie Smith (Standard)</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -917,7 +925,7 @@ MagicDevil666 appeared to be playing a pretty standard version of one of the dec
 
 Charles Mendis A.K.A. musique (4th place): “Ghazi-glare is IMHO the best deck in Standard, so I picked up the World's deck and made some tweaks for the metagame (sideboard Sacred Ground, Kami of Ancient Law, added Watchwolf main for the Pyroclasm).”
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="ghazi-glare_by_musique">
 <h2>Ghazi-Glare by musique</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

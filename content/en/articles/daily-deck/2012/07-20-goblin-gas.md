@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-01-23 18:21:16+00'
   capture_id: 383708
   wayback_url: https://web.archive.org/web/20130123182116id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1020
+- document_id: dg8xpkbj
+  url: https://magic.wizards.com/en/articles/archive/feature/goblin-gas-2012-07-20
+  page_key: magic.wizards.com/en/articles/archive/feature/goblin-gas-2012-07-20
+  lang: en
+  template: drupal
+  captured_at: '2022-07-06 16:12:02+00'
+  capture_id: 628693
+  wayback_url: https://web.archive.org/web/20220706161202id_/https://magic.wizards.com/en/articles/archive/feature/goblin-gas-2012-07-20
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 92skbpv7
@@ -94,7 +102,7 @@ Well, there is, and it is commonly referred to as Belcher, after namesake card G
 
 You see, the list plays only a single land, which maximizes the damage Charbelcher can do. Land Grant helps to make sure you don't even get unlucky and hit that single land, though, all the while adding to your storm count for free and almost turning into a Ritual. Speaking of Rituals, the deck plays plenty of them, along with just about every free cantrip you can think of. The deck does not fare all that well against decks playing Force of Will or Duress effects, though, which is easily the biggest weakness. Corbin Rudnick took this list all the way to the finals of an StarCityGames Open in St. Louis recently, and if you look closely, you might even notice one peculiar trait about the list. No sideboard!
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="corbin_rudnicks_belcher">
 <h2>Corbin Rudnick's Belcher</h2>
 <p class="archive-deck-subtitle">Legacy – Top 8, StarCityGames Open, St. Louis</p>
 <div class="archive-deck-lists">

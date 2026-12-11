@@ -49,6 +49,14 @@ sources:
   captured_at: '2014-02-18 11:56:34+00'
   capture_id: 669653
   wayback_url: https://web.archive.org/web/20140218115634id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/pr/224
+- document_id: j6jreb9h
+  url: https://magic.wizards.com/en/articles/archive/top-decks/overcoming-black-red-standard-2012-12-06
+  page_key: magic.wizards.com/en/articles/archive/top-decks/overcoming-black-red-standard-2012-12-06
+  lang: en
+  template: drupal
+  captured_at: '2022-05-27 21:41:27+00'
+  capture_id: 1208270
+  wayback_url: https://web.archive.org/web/20220527214127id_/https://magic.wizards.com/en/articles/archive/top-decks/overcoming-black-red-standard-2012-12-06
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: t453grps
@@ -175,7 +183,7 @@ Knight of Infamy | Art by [Peter Mohrbacher](https://web.archive.org/web/2012120
 Black-Red Midrange decks weren't just winning Grand Prix. **Magic Online** was quickly inundated with the strategy and the deck began winning most Premier Events and posting 4–0 or 3–1 finishes with some level of consistency in the Daily Events. The deck seems to be very difficult to push out of the metagame. Let's take a look at one of the most recent Black-Red lists and discuss its strengths and weaknesses in the current Standard environment. 
 
 <section class="archive-deck" data-deck>
-<h2>drewg's Black-Red Midrange</h2>
+<a id="drewgs_black-red_midrange"></a><h2>drewg's Black-Red Midrange</h2>
 <p class="archive-deck-subtitle">Standard – 3rd Place, Magic Online Premier Event, December 2</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -251,7 +259,7 @@ Why is this deck so menacing? The deck operates optimally at virtually every sta
 So, where's the weakness? A quick look at the creature base in the Black-Red deck paints a very clear picture of the deck's major weakness. Diregraf Ghoul, Geralf's Messenger, and Gravecrawler are all terrible on defense. These creatures either enter the battlefield tapped or can't block at all. As a result, many players have decided they can beat Black-Red by going underneath. The Black-Red deck will often stumble a bit in the early turns because it plays so many high-end cards. By applying extremely aggressive pressure in the earliest turns of the game you can put the Black-Red deck on its heels, force it off its aggressive midgame, and close the game with some type of reach. The deck that accomplishes this goal with the most consistency has proven itself to be Red: 
 
 <section class="archive-deck" data-deck>
-<h2>Sylenced1's Mono-Red</h2>
+<a id="sylenceds_mono-red"></a><h2>Sylenced1's Mono-Red</h2>
 <p class="archive-deck-subtitle">Standard – Winner, Magic Online Premier Event, December 2</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -335,7 +343,7 @@ Being more aggressive is definitely the best plan against Black-Red, but that st
 The original Gravecrawler decks fell out of favor when Jund Midrange became the dominant strategy. Jund Midrange still sees some scattered success on **Magic Online**. The numbers are getting better and it's quickly becoming quite clear that Jund Midrange is a bit of a favorite against Black-Red Midrange. The deck has many angles of attack and disruption: 
 
 <section class="archive-deck" data-deck>
-<h2>Saitology's Jund Midrange</h2>
+<a id="saitologys_jund_midrange"></a><h2>Saitology's Jund Midrange</h2>
 <p class="archive-deck-subtitle">Standard – Top 8, Magic Online Premier Event, December 1</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -419,7 +427,7 @@ Once the dust settles, I expect Jund Midrange to be considered tier one for quit
 The tools are available to a player who wants to beat creatures, and some players have gone so far that they're leaning on the interaction between Nightshade Peddler and Izzet Staticaster. This type of strategy is strong against most Standard strategies, but can often find itself outmatched by Angel of Serenity: 
 
 <section class="archive-deck" data-deck>
-<h2>ihugiu's Nightshade Staticasters</h2>
+<a id="ihugius_nightshade_staticasters"></a><h2>ihugiu's Nightshade Staticasters</h2>
 <p class="archive-deck-subtitle">Standard – Top 8, Magic Online Premier Event, December 1</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -501,7 +509,7 @@ As we've previously discussed, it's extremely difficult to fight Black-Red with 
 The Five-Color Control deck may seem like it's a disaster against Black-Red Aggro. Surprisingly, the deck performs much better than White-Blue Flash or Bant Control when trying to beat Black-Red. The matchup isn't necessarily good, but it's not quite as bad as Bant Control in this matchup, either. Two players with reasonable draws will probably find themselves in skill-testing matches that are usually won by the tightest pilot. However, if Five-Color draws multiple Lingering Souls and the Black-Red deck is able to find a timely Thundermaw Hellkite, the game may end out of nowhere. Here's a recent list: 
 
 <section class="archive-deck" data-deck>
-<h2>DaDawson's Five-Color Control</h2>
+<a id="dadawsons_five-color_control"></a><h2>DaDawson's Five-Color Control</h2>
 <p class="archive-deck-subtitle">Standard – 2nd Place, Magic Online Premier Event, December 2</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

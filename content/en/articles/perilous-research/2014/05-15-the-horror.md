@@ -59,6 +59,14 @@ sources:
   captured_at: '2014-05-19 07:11:35+00'
   capture_id: 239627
   wayback_url: https://web.archive.org/web/20140519071135id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/pr/299&print=true
+- document_id: 2jd0gkqf
+  url: https://magic.wizards.com/en/articles/archive/top-decks/horror-2014-05-15
+  page_key: magic.wizards.com/en/articles/archive/top-decks/horror-2014-05-15
+  lang: en
+  template: drupal
+  captured_at: '2021-10-22 08:12:40+00'
+  capture_id: 1207409
+  wayback_url: https://web.archive.org/web/20211022081240id_/https://magic.wizards.com/en/articles/archive/top-decks/horror-2014-05-15
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: 8nrwvrc1

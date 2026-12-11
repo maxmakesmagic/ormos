@@ -49,6 +49,14 @@ sources:
   captured_at: '2014-06-12 14:43:43+00'
   capture_id: 385147
   wayback_url: https://web.archive.org/web/20140612144343id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1177
+- document_id: 8gcnahf1
+  url: https://magic.wizards.com/en/articles/archive/feature/general-pain-2013-02-26
+  page_key: magic.wizards.com/en/articles/archive/feature/general-pain-2013-02-26
+  lang: en
+  template: drupal
+  captured_at: '2022-08-18 23:41:42+00'
+  capture_id: 628472
+  wayback_url: https://web.archive.org/web/20220818234142id_/https://magic.wizards.com/en/articles/archive/feature/general-pain-2013-02-26
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 8d845err
@@ -174,7 +182,7 @@ This deck is an example of a deck with extremely strong fundamentals: Lots of ma
 It's just too bad that the color identity rules prevent me from playing Boros Reckoner and Spitemare, which would be perfect for this deck. 
 
 <section class="archive-deck" data-deck>
-<h2>Nin, the Pain Artist</h2>
+<a id="nin_the_pain_artist"></a><h2>Nin, the Pain Artist</h2>
 <p class="archive-deck-subtitle">Commander – Nin, the Pain Artist</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

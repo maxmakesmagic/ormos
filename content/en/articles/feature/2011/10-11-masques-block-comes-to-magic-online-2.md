@@ -50,6 +50,14 @@ sources:
   captured_at: '2013-06-30 08:26:10+00'
   capture_id: 663886
   wayback_url: https://web.archive.org/web/20130630082610id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/10042011f
+- document_id: 2v297fxm
+  url: https://magic.wizards.com/en/articles/archive/feature/masques-block-comes-magic-online-2011-10-11
+  page_key: magic.wizards.com/en/articles/archive/feature/masques-block-comes-magic-online-2011-10-11
+  lang: en
+  template: drupal
+  captured_at: '2022-08-11 11:20:20+00'
+  capture_id: 644633
+  wayback_url: https://web.archive.org/web/20220811112020id_/https://magic.wizards.com/en/articles/archive/feature/masques-block-comes-magic-online-2011-10-11
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: b2ejzj7w

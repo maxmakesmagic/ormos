@@ -116,6 +116,14 @@ sources:
   captured_at: '2005-11-27 17:19:39+00'
   capture_id: 1343021
   wayback_url: https://web.archive.org/web/20051127171939id_/http://www.wizards.com/default.asp?x=mtgcom/daily/bd132,,de&amp;tablesort=2
+- document_id: mtfqjd44
+  url: https://magic.wizards.com/en/articles/archive/learning-curve/top-bottom-2004-07-14
+  page_key: magic.wizards.com/en/articles/archive/learning-curve/top-bottom-2004-07-14
+  lang: en
+  template: drupal
+  captured_at: '2022-01-21 12:44:26+00'
+  capture_id: 738491
+  wayback_url: https://web.archive.org/web/20220121124426id_/https://magic.wizards.com/en/articles/archive/learning-curve/top-bottom-2004-07-14
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: 8txb6v40
@@ -1269,7 +1277,7 @@ For the past few weeks this column has examined the Top 8 decklists from a numbe
 On to the decklists! I am going to list the top finishing decklist from each archetype on the list as opposed to the more traditional Top 8 listings.
 
 <section class="archive-deck" data-deck>
-<h2>Phil Freneau</h2>
+<a id="phil_freneau"></a><h2>Phil Freneau</h2>
 <p class="archive-deck-subtitle">Counter Tooth - PTQ Columbus (7/11/04, Mirrodin Block Constructed) - 1st after Swiss/Winner</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1327,7 +1335,7 @@ On to the decklists! I am going to list the top finishing decklist from each arc
 
 
 <section class="archive-deck" data-deck>
-<h2>Wenzel Krautman</h2>
+<a id="wenzel_krautman"></a><h2>Wenzel Krautman</h2>
 <p class="archive-deck-subtitle">Tooth and Nail - PTQ Columbus (7/11/04, Mirrodin Block Constructed) - 2nd after Swiss/Quarterfinalist</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1383,7 +1391,7 @@ On to the decklists! I am going to list the top finishing decklist from each arc
 
 
 <section class="archive-deck" data-deck>
-<h2>Hannu Vallin</h2>
+<a id="hannu_vallin"></a><h2>Hannu Vallin</h2>
 <p class="archive-deck-subtitle">Mono-Green - PTQ Columbus (7/11/04, Mirrodin Block Constructed) - 3rd after Swiss/Semifinalist</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1436,7 +1444,7 @@ On to the decklists! I am going to list the top finishing decklist from each arc
 
 
 <section class="archive-deck" data-deck>
-<h2>Tim Bulger</h2>
+<a id="tim_bulger"></a><h2>Tim Bulger</h2>
 <p class="archive-deck-subtitle">Crystal Witness - PTQ Columbus (7/11/04, Mirrodin Block Constructed) - 4th after Swiss/Semifinalist</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1491,7 +1499,7 @@ On to the decklists! I am going to list the top finishing decklist from each arc
 
 
 <section class="archive-deck" data-deck>
-<h2>Grant Struck</h2>
+<a id="grant_struck"></a><h2>Grant Struck</h2>
 <p class="archive-deck-subtitle">Green-Red - PTQ Columbus (7/11/04, Mirrodin Block Constructed) - 8th after Swiss/Quarterfinalist</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1546,7 +1554,7 @@ On to the decklists! I am going to list the top finishing decklist from each arc
 
 
 <section class="archive-deck" data-deck>
-<h2>Jason Adams</h2>
+<a id="jason_adams"></a><h2>Jason Adams</h2>
 <p class="archive-deck-subtitle">Big Red - PTQ Columbus (7/11/04, Mirrodin Block Constructed) - 9th after Swiss</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1602,7 +1610,7 @@ On to the decklists! I am going to list the top finishing decklist from each arc
 
 
 <section class="archive-deck" data-deck>
-<h2>James Davis</h2>
+<a id="james_davis"></a><h2>James Davis</h2>
 <p class="archive-deck-subtitle">Affinity - PTQ Columbus (7/11/04, Mirrodin Block Constructed) - 10th after Swiss</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1660,7 +1668,7 @@ On to the decklists! I am going to list the top finishing decklist from each arc
 
 
 <section class="archive-deck" data-deck>
-<h2>Jonathan Job</h2>
+<a id="jonathan_job"></a><h2>Jonathan Job</h2>
 <p class="archive-deck-subtitle">Angel Control - PTQ Columbus (7/11/04, Mirrodin Block Constructed) - 16th after Swiss</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1716,7 +1724,7 @@ On to the decklists! I am going to list the top finishing decklist from each arc
 
 
 <section class="archive-deck" data-deck>
-<h2>Justin Ling</h2>
+<a id="justin_ling"></a><h2>Justin Ling</h2>
 <p class="archive-deck-subtitle">Blue-Red March - PTQ Columbus (7/11/04, Mirrodin Block Constructed) - 18th after Swiss</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1772,7 +1780,7 @@ On to the decklists! I am going to list the top finishing decklist from each arc
 
 
 <section class="archive-deck" data-deck>
-<h2>Anthony Avitollo</h2>
+<a id="anthony_avitollo"></a><h2>Anthony Avitollo</h2>
 <p class="archive-deck-subtitle">Ironworks - PTQ Columbus (7/11/04, Mirrodin Block Constructed) - 36th after Swiss/Winner</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1828,7 +1836,7 @@ On to the decklists! I am going to list the top finishing decklist from each arc
 
 
 <section class="archive-deck" data-deck>
-<h2>Bryan McGraw</h2>
+<a id="bryan_mcgraw"></a><h2>Bryan McGraw</h2>
 <p class="archive-deck-subtitle">Mono-Black Cloud - PTQ Columbus (7/11/04, Mirrodin Block Constructed) - 40th after Swiss</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1881,7 +1889,7 @@ On to the decklists! I am going to list the top finishing decklist from each arc
 
 
 <section class="archive-deck" data-deck>
-<h2>Dennison Adkins</h2>
+<a id="dennison_adkins"></a><h2>Dennison Adkins</h2>
 <p class="archive-deck-subtitle">White Weenie-equip - PTQ Columbus (7/11/04, Mirrodin Block Constructed) - 58th after Swiss</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1938,7 +1946,7 @@ On to the decklists! I am going to list the top finishing decklist from each arc
 
 
 <section class="archive-deck" data-deck>
-<h2>Brian Coghlan</h2>
+<a id="brian_coghlan"></a><h2>Brian Coghlan</h2>
 <p class="archive-deck-subtitle">Inquest Mass Hysteria - PTQ Columbus (7/11/04, Mirrodin Block Constructed) - 85th after Swiss/Winner</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

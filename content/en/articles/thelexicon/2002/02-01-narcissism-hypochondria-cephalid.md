@@ -50,6 +50,14 @@ sources:
   captured_at: '2004-12-29 13:26:40+00'
   capture_id: 2026908
   wayback_url: https://web.archive.org/web/20041229132640id_/http://www.wizards.com/default.asp?x=mtgcom/lexicon/5,0
+- document_id: aesmmwfb
+  url: https://magic.wizards.com/en/articles/archive/feature/nar%C2%B7cis%C2%B7sism-hy%C2%B7po%C2%B7chon%C2%B7dria-ceph%C2%B7%C2%B7lid-2002-02-01
+  page_key: magic.wizards.com/en/articles/archive/feature/nar%C2%B7cis%C2%B7sism-hy%C2%B7po%C2%B7chon%C2%B7dria-ceph%C2%B7%C2%B7lid-2002-02-01
+  lang: en
+  template: drupal
+  captured_at: '2021-10-18 11:26:12+00'
+  capture_id: 649449
+  wayback_url: https://web.archive.org/web/20211018112612id_/https://magic.wizards.com/en/articles/archive/feature/nar%C2%B7cis%C2%B7sism-hy%C2%B7po%C2%B7chon%C2%B7dria-ceph%C2%B7%C2%B7lid-2002-02-01
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: zphngvzf

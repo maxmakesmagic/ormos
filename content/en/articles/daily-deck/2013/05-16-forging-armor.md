@@ -49,6 +49,14 @@ sources:
   captured_at: '2014-02-17 12:31:41+00'
   capture_id: 385665
   wayback_url: https://web.archive.org/web/20140217123141id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1233
+- document_id: z552ggzk
+  url: https://magic.wizards.com/en/articles/archive/feature/forging-armor-2013-05-16
+  page_key: magic.wizards.com/en/articles/archive/feature/forging-armor-2013-05-16
+  lang: en
+  template: drupal
+  captured_at: '2022-05-19 11:23:29+00'
+  capture_id: 627280
+  wayback_url: https://web.archive.org/web/20220519112329id_/https://magic.wizards.com/en/articles/archive/feature/forging-armor-2013-05-16
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: nzetj13t
@@ -107,7 +115,7 @@ Previously, decks like this could use Rest in Peace against graveyard strategies
 In many matches, the opponent can't interact with this deck, short of killing the player, and the creatures don't really want to block, since the plan is generally to win with a single attacker and none of the other creatures will be very big. As a result, Fog and lifegain are the primary defenses against other aggressive decks. 
 
 <section class="archive-deck" data-deck>
-<h2>Robert Rusch's Bant Hexproof</h2>
+<a id="robert_ruschs_bant_hexproof"></a><h2>Robert Rusch's Bant Hexproof</h2>
 <p class="archive-deck-subtitle">Standard – 4th place, StarCityGames Open, Charlotte</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

@@ -58,6 +58,14 @@ sources:
   captured_at: '2008-02-13 13:21:57+00'
   capture_id: 1965436
   wayback_url: https://web.archive.org/web/20080213132157id_/http://www.wizards.com/default.asp?x=mtgcom/daily/mg162
+- document_id: 0gdrnz3g
+  url: https://magic.wizards.com/en/articles/archive/mistake-identity-2005-02-10
+  page_key: magic.wizards.com/en/articles/archive/mistake-identity-2005-02-10
+  lang: en
+  template: drupal
+  captured_at: '2022-08-12 12:09:44+00'
+  capture_id: 942505
+  wayback_url: https://web.archive.org/web/20220812120944id_/https://magic.wizards.com/en/articles/archive/mistake-identity-2005-02-10
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: 9p737bvy
@@ -507,7 +515,7 @@ Turn 1: Land, Orochi Leafcaller
 That's right—if your opponent doesn't pay the Leafcaller enough respect, it'll plink away for 20 damage in one turn. If you can't find a Nature's Will, then Sakiko, Mother of Summer, will do a similar thing. You'd have to have creatures totaling 5 power and you'd definitely need a Leafcaller to turn your green mana into red mana, but as long as your opponent had no available blockers or spot removal, you'd win that turn.
 
 <section class="archive-deck" data-deck>
-<h2>Aggravated Snakes</h2>
+<a id="aggravated_snakes"></a><h2>Aggravated Snakes</h2>
 <p class="archive-deck-subtitle">Online Extended Aggravated Assault deck</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -570,7 +578,7 @@ Aether Vial: Consider it a family heirloom.
 There was no particular theme justification for the Diabolic Tutors, but if his play group is cool with it, who am I to judge? 
 
 <section class="archive-deck" data-deck>
-<h2>Family Reunion</h2>
+<a id="family_reunion"></a><h2>Family Reunion</h2>
 <p class="archive-deck-subtitle">Casual theme deck</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -628,7 +636,7 @@ Now the effects of Mana Severance can be recreated in Standard! How? Well, inste
 That's why I say aim the combo at yourself. It's not easy playing Splinter in a monoblack deck, but when did I ever make anything easy?
 
 <section class="archive-deck" data-deck>
-<h2>Severance Pay</h2>
+<a id="severance_pay"></a><h2>Severance Pay</h2>
 <p class="archive-deck-subtitle">Standard Goblin Charbelcher deck</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

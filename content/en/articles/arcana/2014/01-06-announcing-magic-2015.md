@@ -50,6 +50,14 @@ sources:
   captured_at: '2014-03-13 20:36:08+00'
   capture_id: 343916
   wayback_url: https://web.archive.org/web/20140313203608id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/1401
+- document_id: mbq2xx0c
+  url: https://magic.wizards.com/en/articles/archive/feature/announcing-magic-2015-2014-01-06
+  page_key: magic.wizards.com/en/articles/archive/feature/announcing-magic-2015-2014-01-06
+  lang: en
+  template: drupal
+  captured_at: '2021-11-28 05:26:13+00'
+  capture_id: 604697
+  wayback_url: https://web.archive.org/web/20211128052613id_/https://magic.wizards.com/en/articles/archive/feature/announcing-magic-2015-2014-01-06
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: hja3ghjm

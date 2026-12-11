@@ -50,6 +50,14 @@ sources:
   captured_at: '2017-08-12 15:55:26+00'
   capture_id: 642411
   wayback_url: https://web.archive.org/web/20170812155526id_/http://magic.wizards.com/en/articles/archive/feature/magic-online-newsletter-2010-08-27
+- document_id: nrsprk4e
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/activity/525
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/activity/525
+  lang: en
+  template: aspx
+  captured_at: '2013-06-26 11:53:00+00'
+  capture_id: 326665
+  wayback_url: https://web.archive.org/web/20130626115300id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/activity/525
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: kb55f5we

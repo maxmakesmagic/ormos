@@ -50,6 +50,14 @@ sources:
   captured_at: '2022-06-30 14:36:39+00'
   capture_id: 221438
   wayback_url: https://web.archive.org/web/20220630143639id_/https://magic.wizards.com/en/articles/archive/arcana/wraths-god-2014-03-25
+- document_id: 6a80p8j7
+  url: https://magic.wizards.com/en/articles/archive/wraths-god-2014-03-25
+  page_key: magic.wizards.com/en/articles/archive/wraths-god-2014-03-25
+  lang: en
+  template: drupal
+  captured_at: '2022-06-25 20:08:46+00'
+  capture_id: 1244553
+  wayback_url: https://web.archive.org/web/20220625200846id_/https://magic.wizards.com/en/articles/archive/wraths-god-2014-03-25
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: acvejvpm

@@ -58,6 +58,14 @@ sources:
   captured_at: '2008-05-03 20:02:28+00'
   capture_id: 1897349
   wayback_url: https://web.archive.org/web/20080503200228id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/604
+- document_id: na7xk36t
+  url: https://magic.wizards.com/en/articles/archive/changing-tap-symbol-2004-07-12
+  page_key: magic.wizards.com/en/articles/archive/changing-tap-symbol-2004-07-12
+  lang: en
+  template: drupal
+  captured_at: '2022-06-30 14:56:13+00'
+  capture_id: 267459
+  wayback_url: https://web.archive.org/web/20220630145613id_/https://magic.wizards.com/en/articles/archive/changing-tap-symbol-2004-07-12
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: nmhk63j9

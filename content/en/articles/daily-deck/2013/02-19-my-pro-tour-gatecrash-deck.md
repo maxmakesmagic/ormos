@@ -49,6 +49,14 @@ sources:
   captured_at: '2014-02-17 13:03:47+00'
   capture_id: 385114
   wayback_url: https://web.archive.org/web/20140217130347id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1172
+- document_id: h3xgnwgz
+  url: https://magic.wizards.com/en/articles/archive/feature/my-pro-tour-gatecrash-deck-2013-02-19
+  page_key: magic.wizards.com/en/articles/archive/feature/my-pro-tour-gatecrash-deck-2013-02-19
+  lang: en
+  template: drupal
+  captured_at: '2021-11-11 09:43:35+00'
+  capture_id: 649262
+  wayback_url: https://web.archive.org/web/20211111094335id_/https://magic.wizards.com/en/articles/archive/feature/my-pro-tour-gatecrash-deck-2013-02-19
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: pvtjnn0p
@@ -124,7 +132,7 @@ Zealous Conscripts deals a huge amount of damage, and, with eight creatures that
 Orzhov Charm is an amazing removal spell in a format where most removal is extremely limited, and this can double as a threat against control decks that don't have creatures I need to kill. I believe it's a criminally overlooked card at the moment. 
 
 <section class="archive-deck" data-deck>
-<h2>The Aristocrats</h2>
+<a id="the_aristocrats"></a><h2>The Aristocrats</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

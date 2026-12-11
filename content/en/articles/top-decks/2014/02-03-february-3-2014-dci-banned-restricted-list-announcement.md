@@ -49,6 +49,46 @@ sources:
   captured_at: '2022-05-23 16:08:41+00'
   capture_id: 1206019
   wayback_url: https://web.archive.org/web/20220523160841id_/https://magic.wizards.com/en/articles/archive/top-decks/february-3-2014-dci-banned-restricted-list-announcement-2014-02-03
+- document_id: 5y0h06tt
+  url: https://magic.wizards.com/en/articles/archive/daily-deck/february-3-2014-dci-banned-%1A-restricted-list-announcement-2014-01-30
+  page_key: magic.wizards.com/en/articles/archive/daily-deck/february-3-2014-dci-banned-%1A-restricted-list-announcement-2014-01-30
+  lang: en
+  template: drupal
+  captured_at: '2022-06-28 02:47:09+00'
+  capture_id: 275167
+  wayback_url: https://web.archive.org/web/20220628024709id_/https://magic.wizards.com/en/articles/archive/daily-deck/february-3-2014-dci-banned-%1A-restricted-list-announcement-2014-01-30
+- document_id: 165q24m3
+  url: https://magic.wizards.com/en/news/feature/february-3-2014-dci-banned-restricted-list-announcement-2014-02-03
+  page_key: magic.wizards.com/en/news/feature/february-3-2014-dci-banned-restricted-list-announcement-2014-02-03
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 03:38:37+00'
+  capture_id: 183689
+  wayback_url: https://web.archive.org/web/20240518033837id_/https://magic.wizards.com/en/news/feature/february-3-2014-dci-banned-restricted-list-announcement-2014-02-03
+- document_id: rhvgzrbx
+  url: https://magic.wizards.com/en/articles/archive/feature/february-3-2014-dci-banned-restricted-list-announcement-2014-02-03
+  page_key: magic.wizards.com/en/articles/archive/feature/february-3-2014-dci-banned-restricted-list-announcement-2014-02-03
+  lang: en
+  template: drupal
+  captured_at: '2022-05-20 17:11:29+00'
+  capture_id: 626320
+  wayback_url: https://web.archive.org/web/20220520171129id_/https://magic.wizards.com/en/articles/archive/feature/february-3-2014-dci-banned-restricted-list-announcement-2014-02-03
+- document_id: rhvgzrbx
+  url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/285
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/285
+  lang: en
+  template: aspx
+  captured_at: '2014-04-30 14:11:04+00'
+  capture_id: 599418
+  wayback_url: https://web.archive.org/web/20140430141104id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/285
+- document_id: rhvgzrbx
+  url: http://magic.wizards.com/en/articles/archive/february-3-2014-dci-banned-restricted-list-announcement-2014-02-03
+  page_key: magic.wizards.com/en/articles/archive/february-3-2014-dci-banned-restricted-list-announcement-2014-02-03
+  lang: en
+  template: drupal
+  captured_at: '2015-02-24 03:29:12+00'
+  capture_id: 696398
+  wayback_url: https://web.archive.org/web/20150224032912id_/http://magic.wizards.com/en/articles/archive/february-3-2014-dci-banned-restricted-list-announcement-2014-02-03
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: e7dqmc5e

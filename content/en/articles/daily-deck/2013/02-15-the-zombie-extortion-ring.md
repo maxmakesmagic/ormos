@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-06-05 10:12:05+00'
   capture_id: 385100
   wayback_url: https://web.archive.org/web/20130605101205id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1170
+- document_id: h56km5r7
+  url: https://magic.wizards.com/en/articles/archive/feature/zombie-extortion-ring-2013-02-15
+  page_key: magic.wizards.com/en/articles/archive/feature/zombie-extortion-ring-2013-02-15
+  lang: en
+  template: drupal
+  captured_at: '2022-05-16 16:09:11+00'
+  capture_id: 696376
+  wayback_url: https://web.archive.org/web/20220516160911id_/https://magic.wizards.com/en/articles/archive/feature/zombie-extortion-ring-2013-02-15
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: gtvbrc6n
@@ -99,7 +107,7 @@ You'll notice that white is splashed exclusively for Cartel Aristocrat. This all
 Honestly, I've been blown away by the card. I was happy when I saw it previewed because it's just my kind of card (really, there's nothing I like more than sacrificing my own creatures), but it has greatly exceeded my expectations. It's awesome that the opponent can't kill your sacrifice outlet, since that's the card that lets all your other cards work, and it's an excellent blocker that can also get in through blockers in a pinch.
 
 <section class="archive-deck" data-deck>
-<h2>Demonic Zombie Cult</h2>
+<a id="demonic_zombie_cult"></a><h2>Demonic Zombie Cult</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

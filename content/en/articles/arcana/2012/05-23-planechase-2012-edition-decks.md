@@ -50,6 +50,14 @@ sources:
   captured_at: '2013-05-19 17:01:40+00'
   capture_id: 378833
   wayback_url: https://web.archive.org/web/20130519170140id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/978
+- document_id: 0h8w646j
+  url: https://magic.wizards.com/en/articles/archive/arcana/2012-edition-decks-2012-05-23
+  page_key: magic.wizards.com/en/articles/archive/arcana/2012-edition-decks-2012-05-23
+  lang: en
+  template: drupal
+  captured_at: '2022-05-25 13:22:52+00'
+  capture_id: 146558
+  wayback_url: https://web.archive.org/web/20220525132252id_/https://magic.wizards.com/en/articles/archive/arcana/2012-edition-decks-2012-05-23
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: ryeng6tf

@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-01-29 13:27:52+00'
   capture_id: 384799
   wayback_url: https://web.archive.org/web/20130129132752id_/http://www.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/deck/1139
+- document_id: t833r2bg
+  url: https://magic.wizards.com/en/articles/archive/feature/breakfast-champions-2013-01-03
+  page_key: magic.wizards.com/en/articles/archive/feature/breakfast-champions-2013-01-03
+  lang: en
+  template: drupal
+  captured_at: '2022-07-14 01:21:18+00'
+  capture_id: 611443
+  wayback_url: https://web.archive.org/web/20220714012118id_/https://magic.wizards.com/en/articles/archive/feature/breakfast-champions-2013-01-03
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: c5srgxky
@@ -101,7 +109,7 @@ The deck is an evolution of a much older deck called Eggs that uses a cycle of a
 The Egg Combo deck (also called Second Sunrise Combo or Second Breakfast) builds up a board full of "eggs" like Chromatic Sphere, Chromatic Star, and Conjurer's Bauble before beginning a big turn in which the player sacrifices all of them, and anything else in play, to draw more cards and generate whatever effects happen to be available before playing a Second Sunrise... which returns them all to play, letting the player sacrifice them all again. Lotus Bloom can be sacrificed for three mana, which is enough to cast Second Sunrise, and the eggs draw you to more copies of Second Sunrise or its sister, Faith's Reward. After reiterating this loop several times, the opponent will usually fall asleep, at which point the Second Sunrise player can declare him- or herself the victor. (Failing that, it's possible to actually deal lethal damage by reusing Pyrite Spellbomb.) 
 
 <section class="archive-deck" data-deck>
-<h2>Stanislav Cifka's Second Sunrise</h2>
+<a id="stanislav_cifkas_second_sunrise"></a><h2>Stanislav Cifka's Second Sunrise</h2>
 <p class="archive-deck-subtitle">Modern – Winner, Pro Tour Return to Ravnica</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

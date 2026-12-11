@@ -58,6 +58,14 @@ sources:
   captured_at: '2008-05-27 15:58:22+00'
   capture_id: 1962326
   wayback_url: https://web.archive.org/web/20080527155822id_/http://www.wizards.com/default.asp?x=mtgcom/daily/mf79
+- document_id: aw4kwmkt
+  url: https://magic.wizards.com/en/articles/archive/feature/gruul-translation-2006-02-02
+  page_key: magic.wizards.com/en/articles/archive/feature/gruul-translation-2006-02-02
+  lang: en
+  template: drupal
+  captured_at: '2021-12-03 01:33:32+00'
+  capture_id: 633448
+  wayback_url: https://web.archive.org/web/20211203013332id_/https://magic.wizards.com/en/articles/archive/feature/gruul-translation-2006-02-02
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: 29e940p0
@@ -1167,7 +1175,7 @@ My Freshman English teacher in high school used to say that the smartest person 
 ### Meta-Weenie - Regionals 1997
 
 <section class="archive-deck" data-deck>
-<h2>Scott Johns</h2>
+<a id="scott_johns"></a><h2>Scott Johns</h2>
 <p class="archive-deck-subtitle">Meta-Weenie - Regionals 1997</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1238,7 +1246,7 @@ Meta-Weenie is differentiated from the other G/R decks by thusly:
 *   Almost no dedicated utility
 
 <section class="archive-deck" data-deck>
-<h2>Meta-Weenie Update</h2>
+<a id="meta-weenie_update"></a><h2>Meta-Weenie Update</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -1351,7 +1359,7 @@ There were many Fires of Yavimaya decks that came to PT Chicago 2000, but the Mo
 *   Essentially no dedicated direct damage
 
 <section class="archive-deck" data-deck>
-<h2>&quot;Our&quot; Fires Update</h2>
+<a id="our_fires_update"></a><h2>&quot;Our&quot; Fires Update</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -1407,7 +1415,7 @@ The Fires archetype is kind of an odd deck to update given the fact that it was 
 ### Angry Hermit - 2000 U.S. Regionals and Nationals
 
 <section class="archive-deck" data-deck>
-<h2>Aaron Forsythe</h2>
+<a id="aaron_forsythe"></a><h2>Aaron Forsythe</h2>
 <p class="archive-deck-subtitle">Angry Hermit - 2000 U.S. Regionals</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1512,7 +1520,7 @@ The Fires archetype is kind of an odd deck to update given the fact that it was 
 We could modify the 2000 Regionals deck to a mana control deck with Wreak Havoc and Creeping Mold, but I fear that would not a competitive deck make in today's Standard featuring Life from the Loam and Sakura-Tribe Elder as two (or more) for ones. Instead I want to focus on the *transition* from version to version and the addition of the recurring search element to the deck. In many ways, Fires of Yavimaya was the fulfillment of the promise that Angry Hermit made the summer before - boosting Blastoderm to lethal territory - we can focus on that same essential link the other direction and add deck manipulation to our Alpha fatty deck.
 
 <section class="archive-deck" data-deck>
-<h2>Angry Hermit Update (now with 100% fewer Hermits)</h2>
+<a id="angry_hermit_update_now_with__fewer_hermits"></a><h2>Angry Hermit Update (now with 100% fewer Hermits)</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -1649,7 +1657,7 @@ The main difference between The Zoo and Meta-Weenie is that Scott's 1996 deck ha
 Instead, I decided to look at the early and late game attention to tempo and higher burn count for this one. All the other decks in this article have biased Green; this time I wanted to try going Gruul Red:
 
 <section class="archive-deck" data-deck>
-<h2>Zoo Update (believe it or not)</h2>
+<a id="zoo_update_believe_it_or_not"></a><h2>Zoo Update (believe it or not)</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>

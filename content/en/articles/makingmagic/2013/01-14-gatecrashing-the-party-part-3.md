@@ -58,6 +58,22 @@ sources:
   captured_at: '2022-10-04 21:14:23+00'
   capture_id: 883004
   wayback_url: https://web.archive.org/web/20221004211423id_/https://magic.wizards.com/en/articles/archive/making-magic/gatecrashing-party-part-3-2013-01-14
+- document_id: btqx802z
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/mm/230
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/mm/230
+  lang: en
+  template: aspx
+  captured_at: '2014-05-11 10:17:27+00'
+  capture_id: 650303
+  wayback_url: https://web.archive.org/web/20140511101727id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/mm/230
+- document_id: 0hrz03j4
+  url: https://magic.wizards.com/en/news/making-magic/gatecrashing-party-part-3-2013-01-14
+  page_key: magic.wizards.com/en/news/making-magic/gatecrashing-party-part-3-2013-01-14
+  lang: en
+  template: contentful
+  captured_at: '2024-05-21 12:38:36+00'
+  capture_id: 220605
+  wayback_url: https://web.archive.org/web/20240521123836id_/https://magic.wizards.com/en/news/making-magic/gatecrashing-party-part-3-2013-01-14
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 32gwnjqf
@@ -72,6 +88,7 @@ render_recovery:
   element: img
   reason: The preview omitted the image because it had no usable source address.
   occurrences: 1
+display_title: <i>Gatecrash</i>ing the Party, Part 3
 ---
 Welcome to week three of *Gatecrash* previews. Today I'm going to talk about the last two guilds, Orzhov and Gruul. I even have a fun preview card to show you (well, fun for you; your opponent may not agree). If you haven't read [Part 1](https://web.archive.org/web/20130114000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/mm/228) and [Part 2](https://web.archive.org/web/20130114000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/mm/229), you might want to check them out first, because I'll be writing assuming you have. 
 
@@ -183,9 +200,9 @@ This week, I explore a set that I served on both the design and development team
 
   
 
-![](http://archive.wizards.com/mtg/images/widgets/storelocator/SmallStoreLocator_Background_Left.png)
+![](https://i.ormos.uk/0d/4d/0d4df1c86071a2369ed32d2ce0f183a1e651fa13b450a88aabd3ff47a77244e5.png)
 
-![](http://archive.wizards.com/mtg/images/widgets/storelocator/EN_SmallStoreLocatorGOText.png)
+![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png)
 
 ![](http://media.wizards.com/images/magic/daily/footers/EN_GTC_ArticleFooter_Prerelease_Top_2.jpg)
 

@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-07-07 17:22:07+00'
   capture_id: 669563
   wayback_url: https://web.archive.org/web/20130707172207id_/https://www.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/pr/218
+- document_id: b6njk23t
+  url: https://magic.wizards.com/en/articles/archive/top-decks/return-standard-2012-10-25
+  page_key: magic.wizards.com/en/articles/archive/top-decks/return-standard-2012-10-25
+  lang: en
+  template: drupal
+  captured_at: '2022-05-23 02:00:30+00'
+  capture_id: 1208540
+  wayback_url: https://web.archive.org/web/20220523020030id_/https://magic.wizards.com/en/articles/archive/top-decks/return-standard-2012-10-25
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: wyjc3e3d
@@ -198,7 +206,7 @@ Jund Midrange decks are the big winner this week. The new big dog on the block i
 Olivia Voldaren is also being seen in some number across the board. Now that Lightning Bolt is gone from Standard, 3 toughness is the new 4 toughness, and Olivia Voldaren is the type of card that can completely dominate a game when an opponent gets caught without an appropriate removal spell. Underworld Connections proves itself to be Constructed worthy, finding its way into most lists. Let's take a look at one of the 4–0 decklists from last weekend's Standard daily events: 
 
 <section class="archive-deck" data-deck>
-<h2>i_b_TRUE's Jund Midrange</h2>
+<a id="i_b_trues_jund_midrange"></a><h2>i_b_TRUE's Jund Midrange</h2>
 <p class="archive-deck-subtitle">Standard – 4–0 Magic Online Daily Event, October 20</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -274,7 +282,7 @@ i\_b\_TRUE's list seems to be exactly what I'd want to play in a relatively unkn
 Jund Midrange was a reasonably obvious deck for the new format, given its success in the previous Block Constructed season. The next most successful archetype was made possible by *Return to Ravnica*'s deceptively powerful Grisly Salvage. Unburial Rites has been used and abused since it first entered the fray of Constructed last year, but the latest version of the deck seems to be more consistent and less combo-driven than its predecessors. The newest Unburial Rites deck plays enough ramp to reliably cast Thragtusk by turn four. The deck takes advantage of Standard's newest default top-end, Angel of Serenity. Angel of Serenity had been popping up in a lot of different lists and this deck seems to abuse it more than any other. Here's an example of one of the 4–0 lists from last weekend: 
 
 <section class="archive-deck" data-deck>
-<h2>hyenaCJY's Junk Rites</h2>
+<a id="hyenacjys_junk_rites"></a><h2>hyenaCJY's Junk Rites</h2>
 <p class="archive-deck-subtitle">Standard – 4–0 Magic Online Daily Event, October 20</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -358,7 +366,7 @@ HyenaCJY's version of the deck is incredibly powerful. Garruk, Primal Hunter pro
 Some players have opted to play red in their Unburial Rites decks. This gives the pilot access to Mizzium Mortars; Huntmaster of the Fells; Faithless Looting; and Gisela, Blade of Goldnight. Sai199orz managed to go undefeated in multiple daily events this past weekend using this version of the deck. The deck might look like it's sacrificing consistency for power, but the Faithless Lootings actually improve the deck's ability to reliably do broken things very early. This 4–0 version of the deck aims to close the game out much faster than the non-red version: 
 
 <section class="archive-deck" data-deck>
-<h2>sai199orz's Four-Color Unburial Rites</h2>
+<a id="saiorzs_four-color_unburial_rites"></a><h2>sai199orz's Four-Color Unburial Rites</h2>
 <p class="archive-deck-subtitle">Standard – 4–0 Magic Online Daily Event, October 20</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -435,7 +443,7 @@ Some players have opted to play red in their Unburial Rites decks. This gives th
 Aggressive strategies are being put to the Thragtusk test and, for the most part, they're failing. However, a few copies of Mono-Red and Black-Red Zombies still managed to post undefeated records last weekend. Let's take a look at some of these 4–0 lists and discuss some of the changes that we've seen in the aggressive game plan: 
 
 <section class="archive-deck" data-deck>
-<h2>kazenoelf130's Black-Red Zombies</h2>
+<a id="kazenoelfs_black-red_zombies"></a><h2>kazenoelf130's Black-Red Zombies</h2>
 <p class="archive-deck-subtitle">Standard – 4–0 Magic Online Daily Event, October 20</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -496,7 +504,7 @@ Aggressive strategies are being put to the Thragtusk test and, for the most part
 
 
 <section class="archive-deck" data-deck>
-<h2>Rabidkiwi's Mono-Red</h2>
+<a id="rabidkiwis_mono-red"></a><h2>Rabidkiwi's Mono-Red</h2>
 <p class="archive-deck-subtitle">Standard – 4–0 Magic Online Daily Event, October 19</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -561,7 +569,7 @@ Aggressive red strategies have been lacking the necessary number of one-drops ne
 Standard seems to be dominated by midrange decks at the moment, and if Delver taught us anything, it's that a good tempo strategy will always be well-positioned in a midrange format. I've ran into a few Red-White-Blue Tempo decks this week in the heads-up queues, and I was surprised to only see a single copy of the deck in the 4–0 club. The deck is a lot different than what you might expect, so I'll start with a list: 
 
 <section class="archive-deck" data-deck>
-<h2>iammrj0j0's Red-White-Blue Tempo</h2>
+<a id="iammrjjs_red-white-blue_tempo"></a><h2>iammrj0j0's Red-White-Blue Tempo</h2>
 <p class="archive-deck-subtitle">Standard – 4–0 Magic Online Daily Event, October 21</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -637,7 +645,7 @@ If you're worried that Standard is about to be about board stalls and a race to 
 One of the most exciting cards for the new Standard from *Return to Ravnica* is Jace, Architect of Thought. The card is being utilized by some of the more eclectic ramp decks and a lot of Bant Control decks. Don Juan Quixote's Bant Control deck is a fine example of a power archetype—a deck that plays exclusively powerful cards with minimal synergy and relies on the strict power level gap between the cards in his or her deck over the opponent's. Here's the list: 
 
 <section class="archive-deck" data-deck>
-<h2>Don Juan Quixote's Bant Control</h2>
+<a id="don_juan_quixotes_bant_control"></a><h2>Don Juan Quixote's Bant Control</h2>
 <p class="archive-deck-subtitle">Standard – 4–0 Magic Online Daily Event, October 21</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

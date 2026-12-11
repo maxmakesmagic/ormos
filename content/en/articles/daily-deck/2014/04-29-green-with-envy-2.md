@@ -49,6 +49,14 @@ sources:
   captured_at: '2014-05-03 10:37:57+00'
   capture_id: 201316
   wayback_url: https://web.archive.org/web/20140503103757id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1482&print=true
+- document_id: 4j8dbfzd
+  url: https://magic.wizards.com/en/articles/archive/feature/green-envy-2014-04-29
+  page_key: magic.wizards.com/en/articles/archive/feature/green-envy-2014-04-29
+  lang: en
+  template: drupal
+  captured_at: '2022-08-10 09:04:10+00'
+  capture_id: 633384
+  wayback_url: https://web.archive.org/web/20220810090410id_/https://magic.wizards.com/en/articles/archive/feature/green-envy-2014-04-29
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: wnfsa9b7
@@ -99,7 +107,7 @@ One of the most powerful devotion cards is Nykthos, Shrine to Nyx, which allows 
   
 
 <section class="archive-deck" data-deck>
-<h2>Gray Eyed Wanderer's Green-Red Devotion</h2>
+<a id="gray_eyed_wanderers_green-red_devotion"></a><h2>Gray Eyed Wanderer's Green-Red Devotion</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

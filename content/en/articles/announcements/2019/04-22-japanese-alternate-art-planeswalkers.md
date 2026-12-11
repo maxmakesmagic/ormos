@@ -49,6 +49,14 @@ sources:
   captured_at: '2024-05-18 02:40:57+00'
   capture_id: 130602
   wayback_url: https://web.archive.org/web/20240518024057id_/https://magic.wizards.com/en/news/announcements/japanese-alternate-art-planeswalkers-2019-04-22
+- document_id: 6m0gx3rz
+  url: https://magic.wizards.com/en/articles/archive/news/japanese-alternate-art-planeswalkers-2019-04-22
+  page_key: magic.wizards.com/en/articles/archive/news/japanese-alternate-art-planeswalkers-2019-04-22
+  lang: en
+  template: drupal
+  captured_at: '2022-09-15 19:14:22+00'
+  capture_id: 1098738
+  wayback_url: https://web.archive.org/web/20220915191422id_/https://magic.wizards.com/en/articles/archive/news/japanese-alternate-art-planeswalkers-2019-04-22
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: xzwdk9by

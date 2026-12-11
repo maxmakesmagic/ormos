@@ -49,6 +49,14 @@ sources:
   captured_at: '2010-01-15 01:51:53+00'
   capture_id: 388504
   wayback_url: https://web.archive.org/web/20100115015153id_/http://www.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/deck/292
+- document_id: wvnc7pf5
+  url: https://magic.wizards.com/en/articles/archive/feature/gunslinger-mike-turian-2009-10-06
+  page_key: magic.wizards.com/en/articles/archive/feature/gunslinger-mike-turian-2009-10-06
+  lang: en
+  template: drupal
+  captured_at: '2022-01-27 10:05:56+00'
+  capture_id: 633624
+  wayback_url: https://web.archive.org/web/20220127100556id_/https://magic.wizards.com/en/articles/archive/feature/gunslinger-mike-turian-2009-10-06
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 1pfq0bnc
@@ -177,7 +185,7 @@ render_recovery:
 *Mike Turian was gunslinging at the Los Angeles, CA Prerelease:* 
 
 <section class="archive-deck" data-deck>
-<h2>Mike Turian's Mono-Black Vampires</h2>
+<a id="mike_turians_mono-black_vampires"></a><h2>Mike Turian's Mono-Black Vampires</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>

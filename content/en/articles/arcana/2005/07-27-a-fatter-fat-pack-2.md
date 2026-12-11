@@ -58,6 +58,14 @@ sources:
   captured_at: '2008-05-03 06:23:05+00'
   capture_id: 1906742
   wayback_url: https://web.archive.org/web/20080503062305id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/871
+- document_id: bx4pq9n4
+  url: https://magic.wizards.com/en/articles/archive/arcana/fatter-fat-pack-2005-07-27
+  page_key: magic.wizards.com/en/articles/archive/arcana/fatter-fat-pack-2005-07-27
+  lang: en
+  template: drupal
+  captured_at: '2021-09-24 03:09:50+00'
+  capture_id: 166504
+  wayback_url: https://web.archive.org/web/20210924030950id_/https://magic.wizards.com/en/articles/archive/arcana/fatter-fat-pack-2005-07-27
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: ejhyzn91

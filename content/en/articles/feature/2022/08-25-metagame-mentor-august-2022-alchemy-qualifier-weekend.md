@@ -50,6 +50,22 @@ sources:
   captured_at: '2024-05-18 01:37:52+00'
   capture_id: 187396
   wayback_url: https://web.archive.org/web/20240518013752id_/https://magic.wizards.com/en/news/feature/metagame-mentor-august-2022-alchemy-qualifier-weekend
+- document_id: c4qhqyka
+  url: https://magic.wizards.com/en/articles/archive/metagame-mentor-august-2022-alchemy-qualifier-weekend
+  page_key: magic.wizards.com/en/articles/archive/metagame-mentor-august-2022-alchemy-qualifier-weekend
+  lang: en
+  template: drupal
+  captured_at: '2022-09-27 06:10:35+00'
+  capture_id: 940237
+  wayback_url: https://web.archive.org/web/20220927061035id_/https://magic.wizards.com/en/articles/archive/metagame-mentor-august-2022-alchemy-qualifier-weekend
+- document_id: c4qhqyka
+  url: https://magic.wizards.com//en/articles/archive/metagame-mentor-august-2022-alchemy-qualifier-weekend
+  page_key: magic.wizards.com//en/articles/archive/metagame-mentor-august-2022-alchemy-qualifier-weekend
+  lang: en
+  template: drupal
+  captured_at: '2022-08-26 09:33:03+00'
+  capture_id: 940234
+  wayback_url: https://web.archive.org/web/20220826093303id_/https://magic.wizards.com//en/articles/archive/metagame-mentor-august-2022-alchemy-qualifier-weekend
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: ax25ezes

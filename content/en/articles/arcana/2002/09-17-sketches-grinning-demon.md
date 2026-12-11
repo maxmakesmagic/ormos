@@ -58,6 +58,14 @@ sources:
   captured_at: '2008-05-03 18:57:12+00'
   capture_id: 1863336
   wayback_url: https://web.archive.org/web/20080503185712id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/185
+- document_id: bv6vsgka
+  url: https://magic.wizards.com/en/articles/archive/arcana/sketches-grinning-demon-2002-09-17
+  page_key: magic.wizards.com/en/articles/archive/arcana/sketches-grinning-demon-2002-09-17
+  lang: en
+  template: drupal
+  captured_at: '2021-10-28 00:18:43+00'
+  capture_id: 213103
+  wayback_url: https://web.archive.org/web/20211028001843id_/https://magic.wizards.com/en/articles/archive/arcana/sketches-grinning-demon-2002-09-17
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 8k7pwc9w

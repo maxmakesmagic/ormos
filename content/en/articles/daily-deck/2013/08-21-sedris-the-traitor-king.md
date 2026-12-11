@@ -49,6 +49,14 @@ sources:
   captured_at: '2021-10-23 03:13:37+00'
   capture_id: 280850
   wayback_url: https://web.archive.org/web/20211023031337id_/https://magic.wizards.com/en/articles/archive/daily-deck/sedris-traitor-king-2013-08-19
+- document_id: c73nztz4
+  url: https://magic.wizards.com/en/articles/archive/feature/sedris-traitor-king-2013-08-21
+  page_key: magic.wizards.com/en/articles/archive/feature/sedris-traitor-king-2013-08-21
+  lang: en
+  template: drupal
+  captured_at: '2022-08-18 01:47:44+00'
+  capture_id: 666821
+  wayback_url: https://web.archive.org/web/20220818014744id_/https://magic.wizards.com/en/articles/archive/feature/sedris-traitor-king-2013-08-21
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 43ag0tr9

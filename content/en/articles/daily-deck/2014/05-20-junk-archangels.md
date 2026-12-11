@@ -49,6 +49,14 @@ sources:
   captured_at: '2022-01-17 18:54:42+00'
   capture_id: 277485
   wayback_url: https://web.archive.org/web/20220117185442id_/https://magic.wizards.com/en/articles/archive/daily-deck/junk-archangels-2014-05-20
+- document_id: cf4yf79s
+  url: https://magic.wizards.com/en/articles/archive/feature/junk-archangels-2014-05-20
+  page_key: magic.wizards.com/en/articles/archive/feature/junk-archangels-2014-05-20
+  lang: en
+  template: drupal
+  captured_at: '2022-08-15 04:21:09+00'
+  capture_id: 637430
+  wayback_url: https://web.archive.org/web/20220815042109id_/https://magic.wizards.com/en/articles/archive/feature/junk-archangels-2014-05-20
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 6gcfrmww

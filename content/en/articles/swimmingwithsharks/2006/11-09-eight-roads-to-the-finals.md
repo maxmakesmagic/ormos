@@ -58,6 +58,14 @@ sources:
   captured_at: '2008-05-27 20:29:53+00'
   capture_id: 1959432
   wayback_url: https://web.archive.org/web/20080527202953id_/http://www.wizards.com/default.asp?x=mtgcom/daily/mf119
+- document_id: 2sn4ppvf
+  url: https://magic.wizards.com/en/articles/archive/feature/eight-roads-finals-2006-11-09
+  page_key: magic.wizards.com/en/articles/archive/feature/eight-roads-finals-2006-11-09
+  lang: en
+  template: drupal
+  captured_at: '2021-12-09 01:16:56+00'
+  capture_id: 622130
+  wayback_url: https://web.archive.org/web/20211209011656id_/https://magic.wizards.com/en/articles/archive/feature/eight-roads-finals-2006-11-09
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: 17ma06ta
@@ -1472,7 +1480,7 @@ The Finals: If you haven't heard of it, the Finals is Japan's most prestigious i
 The previous year had no less impressive a finale. While it wasn't quite the first Japanese Pro Tour Champion once more collecting top honors, Akira Asahara was no slouch as the Finals winner. The tournament took place at the height of Affinity's dominance, and the Standard portion was more than one-quarter Arcbound Ravagers. Beating the best with a then-unusual u/G deck must have been all the sweeter for deck designer Asahara. His win over the legendary Erhnam, Jin Okamoto, was made with a rogue forerunner to what (in Affinity's absence) would itself become a Deck to Beat.
 
 <section class="archive-deck" data-deck>
-<h2>Masashiro Kuroda – Annex Wildfire</h2>
+<a id="masashiro_kuroda__annex_wildfire"></a><h2>Masashiro Kuroda – Annex Wildfire</h2>
 <p class="archive-deck-subtitle">The Finals Champion 2005</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1540,7 +1548,7 @@ The previous year had no less impressive a finale. While it wasn't quite the fir
 
 
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="akira_asahara__gu_control">
 <h2>Akira Asahara – G/U Control</h2>
 <p class="archive-deck-subtitle">The Finals Champion 2004</p>
 <div class="archive-deck-lists">
@@ -1579,13 +1587,25 @@ The previous year had no less impressive a finale. While it wasn't quite the fir
 </div>
 </div>
 </div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOxidize%5D">Oxidize</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTel-Jilad%5D+%5BJustice%5D">Tel-Jilad Justice</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCreeping%5D+%5BMold%5D">Creeping Mold</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuplicant%5D">Duplicant</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5Bof%5D+%5Bthe%5D+%5BNorth%5D+%5BTree%5D">Kodama of the North Tree</a></li>
+</ul>
+</div>
+</div>
 </div>
 </section>
 
 This year, a stack of players is once again gathering to be the next Asahara, the next Kuroda. They are sticking it out in [Pro Tour Qualifier](/en/articles/event-coverage/undated/magic-the-gathering-pro-tour-qualifiers-2)-like events for the opportunity to battle in The Finals 2006. Here are the Top 8 decks from a recent Standard Qualifier at [Pro Tour - Kobe](/en/events/2006/ptkob06/merkels-time-is-now).
 
 <section class="archive-deck" data-deck>
-<h2>Yuuma Shiota – Boros Deck Wins</h2>
+<a id="yuuma_shiota__boros_deck_wins"></a><h2>Yuuma Shiota – Boros Deck Wins</h2>
 <p class="archive-deck-subtitle">Finals Qualifier Top 8</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1645,7 +1665,7 @@ This Boros deck is built on a 19/20/21 model but, unlike most that bias against 
 What is not unusual - but also not stock - is Shiota's two-drop suite of Knight of the Holy Nimbus and Soltari Priest (together hell on other Red Decks), but his choice of four-drops. I don't think I've seen Giant Solifuge main in a Boros deck outside of Pro Tour - Charleston...In this deck, the Solifuge is essentially another burn spell, a very good one that is the perfect post-Wrath of God play.
 
 <section class="archive-deck" data-deck>
-<h2>Yoshito Kawabata – Boros Deck Wins</h2>
+<a id="yoshito_kawabata__boros_deck_wins"></a><h2>Yoshito Kawabata – Boros Deck Wins</h2>
 <p class="archive-deck-subtitle">Finals Qualifier Top 8</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1711,7 +1731,7 @@ Kawabata's deck is really unusual. It is not, like most Boros decks these days, 
 One thing to be aware of in tuning your own Boros decks is to err your manabase's 21 (or so) lands more to the Kawabata model than older land bases. Obviously you want to play Boros Garrison - it's one of the main reasons you would go Boros over Zoo *at all* - but whether you play two, three, or all four guild-stamped Karoos is less important than figuring a different specialty land. This format is one where Smallpox is a key threat, especially for small creatures in the early game. If you aren't prepared with one of the best cards in the format *for* one of the best cards in the format, don't bother showing up. Kawabata played four copies of Flagstones of Trokair; if you go Boros, you probably should, too.
 
 <section class="archive-deck" data-deck>
-<h2>Kyouhei Kawaguchi – Glare of Subdual</h2>
+<a id="kyouhei_kawaguchi__glare_of_subdual"></a><h2>Kyouhei Kawaguchi – Glare of Subdual</h2>
 <p class="archive-deck-subtitle">Finals Qualifier Top 8</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1777,7 +1797,7 @@ The defining element of this deck is obviously Scryb Ranger synergy. Turn-one Ll
 One thing that I don't know if I've mentioned before but is probably important to point out is that Spectral Force tramples all over Akroma, Angel of Wrath. Glare is generally a dog to Solar Flare, but if Solar Flare's eggs are all in the 6/6 basket, there are worse spots for the beatdown deck to be in than smashing with an 8/8 monstrosity, especially gripping Stonewood Invocation.
 
 <section class="archive-deck" data-deck>
-<h2>Ryou Tamura – Glare X</h2>
+<a id="ryou_tamura__glare_x"></a><h2>Ryou Tamura – Glare X</h2>
 <p class="archive-deck-subtitle">Finals Qualifier Top 8</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1846,7 +1866,7 @@ Unlike many Glare of Subdual decks that sometimes stop on 19 when they can no lo
 He's obviously got to cheat on the numbers (only two Selesnya Guildmages for instance), and I'm not actually sure it's *better* to splash Red, but Ryou certainly creates a wrinkle that the opponent can't ignore. Unless he is forced to expose his plan prematurely (showing a Stomping Ground, say), Tamura should be able to manipulate his opponent's expectations and steal games with this classic roguish tweak. I know more than one magician who would probably have slapped down Fortune Thief and expected a concession, only to bite it long to some nasty surprise.
 
 <section class="archive-deck" data-deck>
-<h2>Kenjiro Goto – Scryb &amp; Force</h2>
+<a id="kenjiro_goto__scryb_amp_force"></a><h2>Kenjiro Goto – Scryb &amp; Force</h2>
 <p class="archive-deck-subtitle">Finals Qualifier Top 8</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1907,7 +1927,7 @@ As congruous as Goto's maindeck is with other Scryb & Force decks from Lord of *
 How fair is it, really, when one guy packs an 8/8 for five?
 
 <section class="archive-deck" data-deck>
-<h2>Masaya Honda – Tron-Wildfire</h2>
+<a id="masaya_honda__tron-wildfire"></a><h2>Masaya Honda – Tron-Wildfire</h2>
 <p class="archive-deck-subtitle">Finals Qualifier Top 8</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1978,7 +1998,7 @@ The question for *Time Spiral* UrzaTron players is *what are my Keiga and Meloku
 Bogardan Hellkite is obviously an amazing creature, and with the UrzaTron bankrolling it, can be more deadly to weenie strategies than even the Clouded Mirror of Victory. While in some sense ideal for 'Tron, there is still the question of hitting *eight* excruciating mana. No one is saying 'Tron can't hit...The question is whether the tempo shift can or will occur before an aggressive opponent has the big spell deck in burn range. While flash makes Bogardan Hellkite a reasonable test spell, eight mana is still a lot to ask against an opposing Island.
 
 <section class="archive-deck" data-deck>
-<h2>Kazuhisa Nishiwaki – U/W Control</h2>
+<a id="kazuhisa_nishiwaki__uw_control"></a><h2>Kazuhisa Nishiwaki – U/W Control</h2>
 <p class="archive-deck-subtitle">Finals Qualifier Top 8</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -2046,7 +2066,7 @@ This is one of the many looks at U/W Control available for Standard play. The ro
 Sacred Mesa is one of those cards that has really improved since its initial run. You can create a Pegasus token on upkeep and sacrifice the new one, which will allow you to swing with all your remaining flyers under Classic rules (in the old days you couldn't activate the Mesa until you had paid the upkeep). Especially with room for five basic Plains, I would rate U/W Control as another candidate for four Flagstones of Trokair.
 
 <section class="archive-deck" data-deck>
-<h2>Tetsuya Okano – Solar Flare</h2>
+<a id="tetsuya_okano__solar_flare"></a><h2>Tetsuya Okano – Solar Flare</h2>
 <p class="archive-deck-subtitle">Finals Qualifier Top 8</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

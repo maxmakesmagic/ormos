@@ -50,6 +50,14 @@ sources:
   captured_at: '2022-05-28 01:55:58+00'
   capture_id: 793982
   wayback_url: https://web.archive.org/web/20220528015558id_/https://magic.wizards.com/en/articles/archive/magic-online/masters-edition-iii-magic-online-prerelease-event-2009-08-27
+- document_id: 9tzpfdk2
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/082809b
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/other/082809b
+  lang: en
+  template: aspx
+  captured_at: '2010-01-22 16:43:58+00'
+  capture_id: 663059
+  wayback_url: https://web.archive.org/web/20100122164358id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/082809b
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: m3fanrkj

@@ -50,6 +50,14 @@ sources:
   captured_at: '2021-10-18 08:52:25+00'
   capture_id: 668127
   wayback_url: https://web.archive.org/web/20211018085225id_/https://magic.wizards.com/en/articles/archive/feature/seventh-edition-sealed-deck-tournament-i-2010-04-06
+- document_id: jebbpfrm
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/04062010f
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/other/04062010f
+  lang: en
+  template: aspx
+  captured_at: '2013-06-28 00:58:12+00'
+  capture_id: 660288
+  wayback_url: https://web.archive.org/web/20130628005812id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/04062010f
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 3qyema2q

@@ -49,6 +49,14 @@ sources:
   captured_at: '2022-08-18 14:25:55+00'
   capture_id: 1230366
   wayback_url: https://web.archive.org/web/20220818142555id_/https://magic.wizards.com/en/articles/archive/wallpaper/magic-cell-phone-wallpaper-2005-10-20
+- document_id: y4k8jdm0
+  url: http://www.wizards.com/default.asp?x=mtgcom/default/proteuscellwallpaper
+  page_key: wizards.com/default.asp?x=mtgcom/default/proteuscellwallpaper
+  lang: en
+  template: classic_asp
+  captured_at: '2008-02-07 18:31:35+00'
+  capture_id: 2003611
+  wayback_url: https://web.archive.org/web/20080207183135id_/http://www.wizards.com/default.asp?x=mtgcom/default/proteuscellwallpaper
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: z9yjr72b

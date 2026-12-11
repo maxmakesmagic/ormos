@@ -59,6 +59,14 @@ sources:
   captured_at: '2014-04-24 17:05:51+00'
   capture_id: 386219
   wayback_url: https://web.archive.org/web/20140424170551id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1281
+- document_id: jd6k3q85
+  url: https://magic.wizards.com/en/articles/archive/feature/lost-fog-2013-07-22
+  page_key: magic.wizards.com/en/articles/archive/feature/lost-fog-2013-07-22
+  lang: en
+  template: drupal
+  captured_at: '2022-09-28 21:27:32+00'
+  capture_id: 641074
+  wayback_url: https://web.archive.org/web/20220928212732id_/https://magic.wizards.com/en/articles/archive/feature/lost-fog-2013-07-22
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: 1rzhsb0s

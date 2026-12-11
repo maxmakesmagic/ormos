@@ -49,6 +49,14 @@ sources:
   captured_at: '2014-02-18 01:42:56+00'
   capture_id: 386001
   wayback_url: https://web.archive.org/web/20140218014256id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1263
+- document_id: zy5r5fph
+  url: https://magic.wizards.com/en/articles/archive/feature/sygg-river-guide-commander-2013-06-26
+  page_key: magic.wizards.com/en/articles/archive/feature/sygg-river-guide-commander-2013-06-26
+  lang: en
+  template: drupal
+  captured_at: '2021-10-25 13:16:10+00'
+  capture_id: 685826
+  wayback_url: https://web.archive.org/web/20211025131610id_/https://magic.wizards.com/en/articles/archive/feature/sygg-river-guide-commander-2013-06-26
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: x7k14xzt
@@ -181,7 +189,7 @@ Aside from being well-positioned politically, by appearing to be a fair deck and
 I find this deck particularly fun to play because you get to play so many relatively weak cards and take so many actions without disrupting or dominating the game. It's very easy to be an active participant in a long, political game, which I find fun in a casual multiplayer game.
 
 <section class="archive-deck" data-deck>
-<h2>Sygg, River Guide</h2>
+<a id="sygg_river_guide"></a><h2>Sygg, River Guide</h2>
 <p class="archive-deck-subtitle">Commander</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

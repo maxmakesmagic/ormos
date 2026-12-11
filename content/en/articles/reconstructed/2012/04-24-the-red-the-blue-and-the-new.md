@@ -49,6 +49,22 @@ sources:
   captured_at: '2013-07-02 18:10:53+00'
   capture_id: 671453
   wayback_url: https://web.archive.org/web/20130702181053id_/https://www.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/rc/192
+- document_id: t4xp8gc2
+  url: https://magic.wizards.com/en/articles/archive/reconstructed/red-blue-and-new-2012-04-23
+  page_key: magic.wizards.com/en/articles/archive/reconstructed/red-blue-and-new-2012-04-23
+  lang: en
+  template: drupal
+  captured_at: '2022-06-28 16:06:14+00'
+  capture_id: 1149820
+  wayback_url: https://web.archive.org/web/20220628160614id_/https://magic.wizards.com/en/articles/archive/reconstructed/red-blue-and-new-2012-04-23
+- document_id: t4xp8gc2
+  url: https://magic.wizards.com/en/articles/archive/feature/red-blue-and-new-2012-04-24
+  page_key: magic.wizards.com/en/articles/archive/feature/red-blue-and-new-2012-04-24
+  lang: en
+  template: drupal
+  captured_at: '2022-05-22 07:54:34+00'
+  capture_id: 661709
+  wayback_url: https://web.archive.org/web/20220522075434id_/https://magic.wizards.com/en/articles/archive/feature/red-blue-and-new-2012-04-24
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: qmedj485
@@ -201,7 +217,7 @@ After spending plenty of time narrowing it down, I eventually settled on this de
 This was his decklist:
 
 <section class="archive-deck" data-deck>
-<h2>Ryan Schwenk's Red-Blue Burn Control</h2>
+<a id="ryan_schwenks_red-blue_burn_control"></a><h2>Ryan Schwenk's Red-Blue Burn Control</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -455,7 +471,7 @@ Locking down a creature is solid against beatdown, and against control, setting 
 With all of that said, this is the decklist I would look into playing:
 
 <section class="archive-deck" data-deck>
-<h2>Avacyn Restored Red-Blue Burn</h2>
+<a id="avacyn_restored_red-blue_burn"></a><h2>Avacyn Restored Red-Blue Burn</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -584,7 +600,7 @@ Against combo, just play the control game early on, halting your opponent's game
 Each week, I list several decks that nearly made the cut. This week, I'm focusing on decks that have a lot to gain from the new set. Look over these, and think about what you might add from *Avacyn Restored*!
 
 <section class="archive-deck" data-deck>
-<h2>James Mullen's Green-White Tokens</h2>
+<a id="james_mullens_green-white_tokens"></a><h2>James Mullen's Green-White Tokens</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -641,7 +657,7 @@ Each week, I list several decks that nearly made the cut. This week, I'm focusin
 
 
 <section class="archive-deck" data-deck>
-<h2>Joey Thibodeaux's Mono-White Control</h2>
+<a id="joey_thibodeauxs_mono-white_control"></a><h2>Joey Thibodeaux's Mono-White Control</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -707,7 +723,7 @@ Each week, I list several decks that nearly made the cut. This week, I'm focusin
 
 
 <section class="archive-deck" data-deck>
-<h2>Gordon Choo's White-Blue Blink</h2>
+<a id="gordon_choos_white-blue_blink"></a><h2>Gordon Choo's White-Blue Blink</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -770,7 +786,7 @@ Each week, I list several decks that nearly made the cut. This week, I'm focusin
 
 
 <section class="archive-deck" data-deck>
-<h2>Joseph Berkley's Green-White Humans</h2>
+<a id="joseph_berkleys_green-white_humans"></a><h2>Joseph Berkley's Green-White Humans</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -830,7 +846,7 @@ Each week, I list several decks that nearly made the cut. This week, I'm focusin
 
 
 <section class="archive-deck" data-deck>
-<h2>Greg Peck's Rred-Green Werewolves</h2>
+<a id="greg_pecks_rred-green_werewolves"></a><h2>Greg Peck's Rred-Green Werewolves</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

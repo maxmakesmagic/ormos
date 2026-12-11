@@ -50,6 +50,14 @@ sources:
   captured_at: '2022-01-17 05:36:59+00'
   capture_id: 813765
   wayback_url: https://web.archive.org/web/20220117053659id_/https://magic.wizards.com/en/articles/archive/magic-online/ravnica-block-rgd-sealed-deck-tournament-v-2010-01-06
+- document_id: bvskr31v
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/010609f
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/other/010609f
+  lang: en
+  template: aspx
+  captured_at: '2010-03-26 00:27:39+00'
+  capture_id: 658757
+  wayback_url: https://web.archive.org/web/20100326002739id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/010609f
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: x24jj2re

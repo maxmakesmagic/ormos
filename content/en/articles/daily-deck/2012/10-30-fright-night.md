@@ -49,6 +49,14 @@ sources:
   captured_at: '2013-05-19 14:37:59+00'
   capture_id: 384394
   wayback_url: https://web.archive.org/web/20130519143759id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1092
+- document_id: 4jhrg9af
+  url: https://magic.wizards.com/en/articles/archive/feature/fright-night-2012-10-30
+  page_key: magic.wizards.com/en/articles/archive/feature/fright-night-2012-10-30
+  lang: en
+  template: drupal
+  captured_at: '2022-06-27 09:20:45+00'
+  capture_id: 627944
+  wayback_url: https://web.archive.org/web/20220627092045id_/https://magic.wizards.com/en/articles/archive/feature/fright-night-2012-10-30
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 3rkcs2n7
@@ -100,7 +108,7 @@ Christopher Murray played the following innovative list in the Manitoba 2012s. I
 
 At this point, Unburial Rites can bring back some giant flying monster that can just take over the game, or you could just get value off of Thragtusk a bunch of times. This deck is hard to hate out because traditional aggro hate only takes care of half of the deck, while traditional reanimator hate only takes care of the other half. Even if your opponent happens to have both of those things in the sideboard, the demand to take out ten or twelve cards is probably too big of a strain on his or her core game plan, allowing you to pick up some nice wins off of surprise alone. 
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="christopher_murrays_junk_rites">
 <h2>Christopher Murray's Junk Rites</h2>
 <p class="archive-deck-subtitle">Standard – Top 8, 2012 States: Manitoba</p>
 <div class="archive-deck-lists">

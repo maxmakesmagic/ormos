@@ -50,6 +50,14 @@ sources:
   captured_at: '2004-11-04 02:37:34+00'
   capture_id: 2026769
   wayback_url: https://web.archive.org/web/20041104023734id_/http://www.wizards.com/default.asp?x=mtgcom/lexicon/23,0
+- document_id: 1cy8yrre
+  url: https://magic.wizards.com/en/articles/archive/feature/rev%C2%B7e%C2%B7nant-lea-ee%C2%B7sha-2002-06-04
+  page_key: magic.wizards.com/en/articles/archive/feature/rev%C2%B7e%C2%B7nant-lea-ee%C2%B7sha-2002-06-04
+  lang: en
+  template: drupal
+  captured_at: '2021-10-16 17:23:57+00'
+  capture_id: 663899
+  wayback_url: https://web.archive.org/web/20211016172357id_/https://magic.wizards.com/en/articles/archive/feature/rev%C2%B7e%C2%B7nant-lea-ee%C2%B7sha-2002-06-04
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 148yxthv

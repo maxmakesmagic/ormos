@@ -50,6 +50,22 @@ sources:
   captured_at: '2013-07-02 04:58:41+00'
   capture_id: 685016
   wayback_url: https://web.archive.org/web/20130702045841id_/https://www.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/sf/81
+- document_id: pb1f5mar
+  url: https://magic.wizards.com/en/articles/archive/serious-fun/islandwalk-or-how-ilearned-stop-worrying-and-forgive-counterspell-2010
+  page_key: magic.wizards.com/en/articles/archive/serious-fun/islandwalk-or-how-ilearned-stop-worrying-and-forgive-counterspell-2010
+  lang: en
+  template: drupal
+  captured_at: '2022-08-11 11:53:52+00'
+  capture_id: 1175965
+  wayback_url: https://web.archive.org/web/20220811115352id_/https://magic.wizards.com/en/articles/archive/serious-fun/islandwalk-or-how-ilearned-stop-worrying-and-forgive-counterspell-2010
+- document_id: pb1f5mar
+  url: https://magic.wizards.com/en/articles/archive/serious-fun/islandwalk-or-how-ilearned-stop-worrying-and-forgive-counterspell-201-2
+  page_key: magic.wizards.com/en/articles/archive/serious-fun/islandwalk-or-how-ilearned-stop-worrying-and-forgive-counterspell-201-2
+  lang: en
+  template: drupal
+  captured_at: '2021-10-27 14:30:48+00'
+  capture_id: 1175962
+  wayback_url: https://web.archive.org/web/20211027143048id_/https://magic.wizards.com/en/articles/archive/serious-fun/islandwalk-or-how-ilearned-stop-worrying-and-forgive-counterspell-201-2
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 08vf5e8m

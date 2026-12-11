@@ -50,6 +50,14 @@ sources:
   captured_at: '2013-05-17 20:49:09+00'
   capture_id: 334609
   wayback_url: https://web.archive.org/web/20130517204909id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1111
+- document_id: kywbggsx
+  url: https://magic.wizards.com/en/articles/archive/arcana/my-colors-my-guild-my-hat-2012-11-26
+  page_key: magic.wizards.com/en/articles/archive/arcana/my-colors-my-guild-my-hat-2012-11-26
+  lang: en
+  template: drupal
+  captured_at: '2022-08-13 17:36:35+00'
+  capture_id: 185729
+  wayback_url: https://web.archive.org/web/20220813173635id_/https://magic.wizards.com/en/articles/archive/arcana/my-colors-my-guild-my-hat-2012-11-26
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: ecqezz40

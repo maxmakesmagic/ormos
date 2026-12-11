@@ -43,6 +43,22 @@ sources:
   captured_at: '2022-09-25 16:48:26+00'
   capture_id: 1171215
   wayback_url: https://web.archive.org/web/20220925164826id_/https://magic.wizards.com/en/articles/archive/selecting-eighth-edition-2002-07-25
+- document_id: d1pty5wj
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/74
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtgcom/feature/74
+  lang: en
+  template: aspx
+  captured_at: '2009-02-19 20:34:53+00'
+  capture_id: 815638
+  wayback_url: https://web.archive.org/web/20090219203453id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/74
+- document_id: d1pty5wj
+  url: http://www.wizards.com/default.asp?x=mtgcom/feature/74
+  page_key: wizards.com/default.asp?x=mtgcom/feature/74
+  lang: en
+  template: classic_asp
+  captured_at: '2005-03-01 06:42:54+00'
+  capture_id: 2022381
+  wayback_url: https://web.archive.org/web/20050301064254id_/http://www.wizards.com/default.asp?x=mtgcom/feature/74
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: yg5c70nq

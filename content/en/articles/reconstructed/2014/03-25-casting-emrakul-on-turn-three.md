@@ -59,6 +59,14 @@ sources:
   captured_at: '2022-05-22 17:16:11+00'
   capture_id: 1146497
   wayback_url: https://web.archive.org/web/20220522171611id_/https://magic.wizards.com/en/articles/archive/reconstructed/casting-emrakul-turn-three-2014-03-25
+- document_id: 1tstqp3f
+  url: https://magic.wizards.com/en/articles/archive/casting-emrakul-turn-three-2014-03-24
+  page_key: magic.wizards.com/en/articles/archive/casting-emrakul-turn-three-2014-03-24
+  lang: en
+  template: drupal
+  captured_at: '2021-10-21 13:39:55+00'
+  capture_id: 267253
+  wayback_url: https://web.archive.org/web/20211021133955id_/https://magic.wizards.com/en/articles/archive/casting-emrakul-turn-three-2014-03-24
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: bfg0phw5
@@ -372,7 +380,7 @@ There are so many cards tucked away in the format that every time you dig deep i
 I received a lot of awesome decks this week—and be sure to check out the honorable mentions list at the end to see several fresh bases to build your own decks from. But one deck (quite appropriately) grabbed me and pulled me into its clutches. Check out Kyle Casey's Fist of the Suns deck!
 
 <section class="archive-deck" data-deck>
-<h2>Kyle Casey's Eldrazi Fist</h2>
+<a id="kyle_caseys_eldrazi_fist"></a><h2>Kyle Casey's Eldrazi Fist</h2>
 <p class="archive-deck-subtitle">Modern</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -544,7 +552,7 @@ If you're spending five mana on something in Modern, it has better be really goo
 With all of those changes in mind, that brings the deck to:
 
 <section class="archive-deck" data-deck>
-<h2>Gavin Verhey's Sun of Emrakul</h2>
+<a id="gavin_verheys_sun_of_emrakul"></a><h2>Gavin Verhey's Sun of Emrakul</h2>
 <p class="archive-deck-subtitle">Modern</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -608,7 +616,7 @@ In any case, this deck is a blast to play—not many decks can create the kind o
 What fantastic Modern decks didn't quite make the cut? Take a look at some of these for your own inspiration!
 
 <section class="archive-deck" data-deck>
-<h2>Walter McManigal's Heroic Storm</h2>
+<a id="walter_mcmanigals_heroic_storm"></a><h2>Walter McManigal's Heroic Storm</h2>
 <p class="archive-deck-subtitle">Modern</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -657,7 +665,7 @@ What fantastic Modern decks didn't quite make the cut? Take a look at some of th
 
 
 <section class="archive-deck" data-deck>
-<h2>Gabriel Flores's Boros Burn</h2>
+<a id="gabriel_floress_boros_burn"></a><h2>Gabriel Flores's Boros Burn</h2>
 <p class="archive-deck-subtitle">Modern</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -708,7 +716,7 @@ What fantastic Modern decks didn't quite make the cut? Take a look at some of th
 
 
 <section class="archive-deck" data-deck>
-<h2>Austin B's Gifts Vine</h2>
+<a id="austin_bs_gifts_vine"></a><h2>Austin B's Gifts Vine</h2>
 <p class="archive-deck-subtitle">Modern</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -767,7 +775,7 @@ What fantastic Modern decks didn't quite make the cut? Take a look at some of th
 
 
 <section class="archive-deck" data-deck>
-<h2>Ethan Raffman's Beck Elves</h2>
+<a id="ethan_raffmans_beck_elves"></a><h2>Ethan Raffman's Beck Elves</h2>
 <p class="archive-deck-subtitle">Modern</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -814,7 +822,7 @@ What fantastic Modern decks didn't quite make the cut? Take a look at some of th
 
 
 <section class="archive-deck" data-deck>
-<h2>Jack Watters's Akroma's Initiative</h2>
+<a id="jack_watterss_akromas_initiative"></a><h2>Jack Watters's Akroma's Initiative</h2>
 <p class="archive-deck-subtitle">Modern</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -865,7 +873,7 @@ What fantastic Modern decks didn't quite make the cut? Take a look at some of th
 
 
 <section class="archive-deck" data-deck>
-<h2>Ross McClure's Tibalt Recursion</h2>
+<a id="ross_mcclures_tibalt_recursion"></a><h2>Ross McClure's Tibalt Recursion</h2>
 <p class="archive-deck-subtitle">Modern</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -916,7 +924,7 @@ What fantastic Modern decks didn't quite make the cut? Take a look at some of th
 
 
 <section class="archive-deck" data-deck>
-<h2>Dawn's GW Hatebears</h2>
+<a id="dawns_gw_hatebears"></a><h2>Dawn's GW Hatebears</h2>
 <p class="archive-deck-subtitle">Modern</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -966,7 +974,7 @@ What fantastic Modern decks didn't quite make the cut? Take a look at some of th
 
 
 <section class="archive-deck" data-deck>
-<h2>John Lee's Tezzeret's Staff</h2>
+<a id="john_lees_tezzerets_staff"></a><h2>John Lee's Tezzeret's Staff</h2>
 <p class="archive-deck-subtitle">Modern</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1019,7 +1027,7 @@ What fantastic Modern decks didn't quite make the cut? Take a look at some of th
 
 
 <section class="archive-deck" data-deck>
-<h2>Adam Minniear's Pox-Rock</h2>
+<a id="adam_minniears_pox-rock"></a><h2>Adam Minniear's Pox-Rock</h2>
 <p class="archive-deck-subtitle">Modern</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1073,7 +1081,7 @@ What fantastic Modern decks didn't quite make the cut? Take a look at some of th
 
 
 <section class="archive-deck" data-deck>
-<h2>Nelson Rosenberg's Feeding The Pack</h2>
+<a id="nelson_rosenbergs_feeding_the_pack"></a><h2>Nelson Rosenberg's Feeding The Pack</h2>
 <p class="archive-deck-subtitle">Modern</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1123,7 +1131,7 @@ What fantastic Modern decks didn't quite make the cut? Take a look at some of th
 
 
 <section class="archive-deck" data-deck>
-<h2>Chris Ingersoll's Ideal Prison</h2>
+<a id="chris_ingersolls_ideal_prison"></a><h2>Chris Ingersoll's Ideal Prison</h2>
 <p class="archive-deck-subtitle">Modern</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1181,7 +1189,7 @@ What fantastic Modern decks didn't quite make the cut? Take a look at some of th
 
 
 <section class="archive-deck" data-deck>
-<h2>Connor Shaffer's Shared Fate</h2>
+<a id="connor_shaffers_shared_fate"></a><h2>Connor Shaffer's Shared Fate</h2>
 <p class="archive-deck-subtitle">Modern</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1224,7 +1232,7 @@ What fantastic Modern decks didn't quite make the cut? Take a look at some of th
 
 
 <section class="archive-deck" data-deck>
-<h2>Scott Whitty's PyroBlossom</h2>
+<a id="scott_whittys_pyroblossom"></a><h2>Scott Whitty's PyroBlossom</h2>
 <p class="archive-deck-subtitle">Modern</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1274,7 +1282,7 @@ What fantastic Modern decks didn't quite make the cut? Take a look at some of th
 
 
 <section class="archive-deck" data-deck>
-<h2>Chase Turose's Joiner</h2>
+<a id="chase_turoses_joiner"></a><h2>Chase Turose's Joiner</h2>
 <p class="archive-deck-subtitle">Modern</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1317,7 +1325,7 @@ What fantastic Modern decks didn't quite make the cut? Take a look at some of th
 
 
 <section class="archive-deck" data-deck>
-<h2>Josh Spies's Myr-ciless Summoning</h2>
+<a id="josh_spiess_myr-ciless_summoning"></a><h2>Josh Spies's Myr-ciless Summoning</h2>
 <p class="archive-deck-subtitle">Modern</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1364,7 +1372,7 @@ What fantastic Modern decks didn't quite make the cut? Take a look at some of th
 
 
 <section class="archive-deck" data-deck>
-<h2>Laurence Adams's RUG Delver</h2>
+<a id="laurence_adamss_rug_delver"></a><h2>Laurence Adams's RUG Delver</h2>
 <p class="archive-deck-subtitle">Modern</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1418,7 +1426,7 @@ What fantastic Modern decks didn't quite make the cut? Take a look at some of th
 
 
 <section class="archive-deck" data-deck>
-<h2>Scott Morgan's Seismic Red Control</h2>
+<a id="scott_morgans_seismic_red_control"></a><h2>Scott Morgan's Seismic Red Control</h2>
 <p class="archive-deck-subtitle">Modern</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1472,7 +1480,7 @@ What fantastic Modern decks didn't quite make the cut? Take a look at some of th
 
 
 <section class="archive-deck" data-deck>
-<h2>Itou Kazunari's Battle Cry of Aura</h2>
+<a id="itou_kazunaris_battle_cry_of_aura"></a><h2>Itou Kazunari's Battle Cry of Aura</h2>
 <p class="archive-deck-subtitle">Modern</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1521,7 +1529,7 @@ What fantastic Modern decks didn't quite make the cut? Take a look at some of th
 
 
 <section class="archive-deck" data-deck>
-<h2>Khanman's Eidolon Chains</h2>
+<a id="khanmans_eidolon_chains"></a><h2>Khanman's Eidolon Chains</h2>
 <p class="archive-deck-subtitle">Modern</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1566,7 +1574,7 @@ What fantastic Modern decks didn't quite make the cut? Take a look at some of th
 
 
 <section class="archive-deck" data-deck>
-<h2>George Wolfe's Faerie Jump</h2>
+<a id="george_wolfes_faerie_jump"></a><h2>George Wolfe's Faerie Jump</h2>
 <p class="archive-deck-subtitle">Modern</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1617,7 +1625,7 @@ What fantastic Modern decks didn't quite make the cut? Take a look at some of th
 
 
 <section class="archive-deck" data-deck>
-<h2>Shao Middle's Time Lords</h2>
+<a id="shao_middles_time_lords"></a><h2>Shao Middle's Time Lords</h2>
 <p class="archive-deck-subtitle">Modern</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1673,7 +1681,7 @@ What fantastic Modern decks didn't quite make the cut? Take a look at some of th
 
 
 <section class="archive-deck" data-deck>
-<h2>Mo Holmes's Goryo's Gardener</h2>
+<a id="mo_holmess_goryos_gardener"></a><h2>Mo Holmes's Goryo's Gardener</h2>
 <p class="archive-deck-subtitle">Modern</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

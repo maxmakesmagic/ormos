@@ -50,6 +50,14 @@ sources:
   captured_at: '2008-06-22 18:06:23+00'
   capture_id: 1807296
   wayback_url: https://web.archive.org/web/20080622180623id_/http://www.wizards.com/default.asp?x=magic/cardlist/saviorsofkamigawa
+- document_id: 6axpx0gx
+  url: http://www.wizards.com/default.asp?x=magic/cardlist/saviorsofkamigawa,0&amp;tablesort=3
+  page_key: wizards.com/default.asp?x=magic/cardlist/saviorsofkamigawa,0
+  lang: en
+  template: classic_asp
+  captured_at: '2005-12-08 12:36:29+00'
+  capture_id: 1344103
+  wayback_url: https://web.archive.org/web/20051208123629id_/http://www.wizards.com/default.asp?x=magic/cardlist/saviorsofkamigawa,0&amp;tablesort=3
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: vy1f0cbb

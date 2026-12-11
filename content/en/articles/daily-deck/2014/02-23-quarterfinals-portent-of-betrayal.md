@@ -49,6 +49,14 @@ sources:
   captured_at: '2022-07-02 02:47:34+00'
   capture_id: 280506
   wayback_url: https://web.archive.org/web/20220702024734id_/https://magic.wizards.com/en/articles/archive/daily-deck/quarterfinals-portent-betrayal-2014-02-23
+- document_id: yc3n9mj3
+  url: https://magic.wizards.com/en/articles/archive/quarterfinals-shaun-mclaren-vs-tim-rivera-2014-02-23
+  page_key: magic.wizards.com/en/articles/archive/quarterfinals-shaun-mclaren-vs-tim-rivera-2014-02-23
+  lang: en
+  template: drupal
+  captured_at: '2022-05-26 19:06:42+00'
+  capture_id: 1145513
+  wayback_url: https://web.archive.org/web/20220526190642id_/https://magic.wizards.com/en/articles/archive/quarterfinals-shaun-mclaren-vs-tim-rivera-2014-02-23
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: tzy15rzt

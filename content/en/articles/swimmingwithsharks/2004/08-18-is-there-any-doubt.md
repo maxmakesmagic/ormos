@@ -58,6 +58,14 @@ sources:
   captured_at: '2005-04-04 14:55:58+00'
   capture_id: 1961544
   wayback_url: https://web.archive.org/web/20050404145558id_/http://www.wizards.com/default.asp?x=mtgcom/daily/mf3
+- document_id: 5htqwkk2
+  url: https://magic.wizards.com/en/articles/archive/feature/there-any-doubt-2004-08-18
+  page_key: magic.wizards.com/en/articles/archive/feature/there-any-doubt-2004-08-18
+  lang: en
+  template: drupal
+  captured_at: '2022-01-16 23:31:36+00'
+  capture_id: 686416
+  wayback_url: https://web.archive.org/web/20220116233136id_/https://magic.wizards.com/en/articles/archive/feature/there-any-doubt-2004-08-18
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: k14aafxk
@@ -162,7 +170,7 @@ render_recovery:
   - here
   occurrences: 1
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="http://www.wizards.comhttp//www.wizards.com/sideboard/images/gpnj04/fin.jpg">&#10;      <br>&#10;      <i>‘04 JSS Champion, and now GP NJ Champion, Jeff Garza</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/b8/48/b848373e0f26905547da473c1059cf897d52553633c44eef81da9508c3405e5a.jpg">&#10;      <br>&#10;      <i>‘04 JSS Champion, and now GP NJ Champion, Jeff Garza</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 If there was any doubt about the dominant deck in *Mirrodin* Block, this past week's Grand Prix New Jersey may have just eradicated it. As faithful sharks trying to sharpen your dorsal fins, I'm sure you all followed the New Jersey coverage here on magicthegathering.com. But if you missed it, you can go read up on the [event coverage](/en/events/2004/gpnj04/jss-champion-dominates-new-jersey) blow by blow in the Tournament Center. 
 
@@ -172,7 +180,7 @@ For the convenience of our discussion, I will list the Top 8 deck lists here:
   
 
 <section class="archive-deck" data-deck>
-<h2>Jeroen Remie</h2>
+<a id="jeroen_remie"></a><h2>Jeroen Remie</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -231,7 +239,7 @@ For the convenience of our discussion, I will list the Top 8 deck lists here:
 
 
 <section class="archive-deck" data-deck>
-<h2>Eugene Harvey</h2>
+<a id="eugene_harvey"></a><h2>Eugene Harvey</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -290,7 +298,7 @@ For the convenience of our discussion, I will list the Top 8 deck lists here:
 
 
 <section class="archive-deck" data-deck>
-<h2>Adam Horvath</h2>
+<a id="adam_horvath"></a><h2>Adam Horvath</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -349,7 +357,7 @@ For the convenience of our discussion, I will list the Top 8 deck lists here:
 
 
 <section class="archive-deck" data-deck>
-<h2>Ty Dobbertin</h2>
+<a id="ty_dobbertin"></a><h2>Ty Dobbertin</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -410,7 +418,7 @@ For the convenience of our discussion, I will list the Top 8 deck lists here:
 
 
 <section class="archive-deck" data-deck>
-<h2>Brian Kibler</h2>
+<a id="brian_kibler"></a><h2>Brian Kibler</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (61)</h3>
@@ -471,7 +479,7 @@ For the convenience of our discussion, I will list the Top 8 deck lists here:
 
 
 <section class="archive-deck" data-deck>
-<h2>Alexandre Peset</h2>
+<a id="alexandre_peset"></a><h2>Alexandre Peset</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (59)</h3>
@@ -531,7 +539,7 @@ For the convenience of our discussion, I will list the Top 8 deck lists here:
 
 
 <section class="archive-deck" data-deck>
-<h2>Jeff Garza</h2>
+<a id="jeff_garza"></a><h2>Jeff Garza</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -591,7 +599,7 @@ For the convenience of our discussion, I will list the Top 8 deck lists here:
 
 
 <section class="archive-deck" data-deck>
-<h2>Jan Holland</h2>
+<a id="jan_holland"></a><h2>Jan Holland</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -655,7 +663,7 @@ For the convenience of our discussion, I will list the Top 8 deck lists here:
 You saw that right. Of the Top 8 finishers, five of them were playing Ravager Affinity with Aether Vial. Even if broad Affinity had previously cemented itself as the top deck in *Mirrodin* Block, the correct build was still up in the air. For example, though Osyp Lebedowicz won [GP Orlando](/en/events/2004/gporl04/osyp-overwhelms-grand-prix-orlando) with Vial Affinity, that same Top 8 featured a Paradise Mantle based Affinity deck in the hands of Osyp's fellow PT Champion, Billy "Baby Huey" Jensen. If you recognize the awesome power of Ravager Affinity but want to break from the pack somewhat, you can try a deck like Baby's, from the [GP Orlando Top 8 decks page](/en/events/2004/gporl04/2004-grand-prix-orlando-top-8-decks):
 
 <section class="archive-deck" data-deck>
-<h2>William Jensen</h2>
+<a id="william_jensen"></a><h2>William Jensen</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>

@@ -49,6 +49,14 @@ sources:
   captured_at: '2022-05-22 21:28:18+00'
   capture_id: 1207673
   wayback_url: https://web.archive.org/web/20220522212818id_/https://magic.wizards.com/en/articles/archive/top-decks/lessons-magic-online-championship-2014-04-03
+- document_id: s8aec2r7
+  url: https://magic.wizards.com/en/articles/archive/lessons-magic-online-championship-2014-04-02
+  page_key: magic.wizards.com/en/articles/archive/lessons-magic-online-championship-2014-04-02
+  lang: en
+  template: drupal
+  captured_at: '2022-06-28 02:08:24+00'
+  capture_id: 739806
+  wayback_url: https://web.archive.org/web/20220628020824id_/https://magic.wizards.com/en/articles/archive/lessons-magic-online-championship-2014-04-02
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: mj565108

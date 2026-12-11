@@ -58,6 +58,14 @@ sources:
   captured_at: '2004-08-15 18:42:43+00'
   capture_id: 1966554
   wayback_url: https://web.archive.org/web/20040815184243id_/http://www.wizards.com/default.asp?x=mtgcom/daily/mg74,,fr
+- document_id: vmcydbqd
+  url: https://magic.wizards.com/en/articles/archive/feature/long-live-rock-part-1-2003-06-05
+  page_key: magic.wizards.com/en/articles/archive/feature/long-live-rock-part-1-2003-06-05
+  lang: en
+  template: drupal
+  captured_at: '2022-08-19 16:53:31+00'
+  capture_id: 640749
+  wayback_url: https://web.archive.org/web/20220819165331id_/https://magic.wizards.com/en/articles/archive/feature/long-live-rock-part-1-2003-06-05
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: s1bgsx9s
@@ -903,7 +911,7 @@ As you can see, some card-song connections were amazing, while others were a bit
 I love Pink Floyd. They're one of my favorite bands, and the following deck wound up being one of my favorites as well. While picking the decks to showcase here, I was, of course, very subjective. I looked for both how well the deck worked and how well the thematic connections worked, but since most people's decks were excellent on both counts, I fell back on how interesting I thought the deck was. This deck was created by an over-40 player who's been into **Magic** for less than a year. And although it needs more land, it's otherwise great. Check out his fantastic card-song connections, noting that some (like Vengeance) reference the art. In fact, Ron specified the basic lands to use so the pictures match the songs: *Odyssey* mountain #346/350 and *Seventh Edition* plains #344/350.
 
 <section class="archive-deck" data-deck>
-<h2>“The Narrow Way”</h2>
+<a id="the_narrow_way"></a><h2>“The Narrow Way”</h2>
 <p class="archive-deck-subtitle">Standard-legal Pink Floyd deck by Ron Wirth</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -979,7 +987,7 @@ Here's what Ron says about his deck: “The premise of the deck is to establish 
 I was surprised by Iron Maiden's popularity, but I shouldn't have been—the band itself is a **Magic** card! The only other submitted bands that share that distinction are the Rolling Stones and Oasis. Alex made sure he used at least one song from each Iron Maiden studio album when constructing this deck.
 
 <section class="archive-deck" data-deck>
-<h2>“The Edge of Darkness”</h2>
+<a id="the_edge_of_darkness"></a><h2>“The Edge of Darkness”</h2>
 <p class="archive-deck-subtitle">Type 1 Iron Maiden deck by Alex Kallend</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1035,7 +1043,7 @@ This deck revolves around Purgatory. The main combo is to sacrifice Highway Robb
 The decks I picked for both Queen and Metallica are monoblack decks, though they have quite different styles. I'd expect Metallica to provide a vicious, death-filled deck, but Queen's effectiveness at evil surprised me a bit. Check out the nice song-card connections on Chainer's Edict (great art reference), Smother, and Duress.
 
 <section class="archive-deck" data-deck>
-<h2>“The March of the Black Queen”</h2>
+<a id="the_march_of_the_black_queen"></a><h2>“The March of the Black Queen”</h2>
 <p class="archive-deck-subtitle">Standard-legal Queen deck by Jim Cawlo</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1089,7 +1097,7 @@ Here's the other monoblack deck, and the last of the four most popular bands. Th
 This deck includes the one card reference I changed in this whole column. Steven used “Fight Fire with Fire” for Corrupt. Sorry Steven, but that felt too much like a burn spell to me, especially with so many other great choices among Metallica's gloomy oeuvre: “Damage Inc.,” “Killing Time,” “Bleeding Me,” the song I used for the deck title, and the one I eventually substituted for Corrupt.
 
 <section class="archive-deck" data-deck>
-<h2>“Die, Die, My Darling”</h2>
+<a id="die_die_my_darling"></a><h2>“Die, Die, My Darling”</h2>
 <p class="archive-deck-subtitle">Standard-legal Metallica deck by Steven Powell</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
@@ -1139,7 +1147,7 @@ Steven's card-song connections are a little more conceptual, which is cool. For 
 A few people were adventuresome enough to base their decks not on the song titles of a band, but on the lyrics of a song. The “Stairway to Heaven” and “Bohemian Rhapsody” decks were very cool, but I was especially struck by BlackDiamondDragon's deck based on the emphatic anti-bigotry song “The Power of Equality” by the Red Hot Chili Peppers. The deck as a whole is thematic to the song because it's dedicated to preventing combat (although I don't know how the Peppers feel about pinging your opponent to death).
 
 <section class="archive-deck" data-deck>
-<h2>The Power of Equality</h2>
+<a id="the_power_of_equality"></a><h2>The Power of Equality</h2>
 <p class="archive-deck-subtitle">Type 1 Red Hot Chili Peppers deck by BlackDiamondDragon</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

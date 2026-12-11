@@ -50,6 +50,14 @@ sources:
   captured_at: '2013-11-27 14:26:38+00'
   capture_id: 376114
   wayback_url: https://web.archive.org/web/20131127142638id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/858
+- document_id: d1cmj48f
+  url: https://magic.wizards.com/en/articles/archive/arcana/zombie-identification-exercise-2011-12-07
+  page_key: magic.wizards.com/en/articles/archive/arcana/zombie-identification-exercise-2011-12-07
+  lang: en
+  template: drupal
+  captured_at: '2022-01-18 23:23:40+00'
+  capture_id: 221696
+  wayback_url: https://web.archive.org/web/20220118232340id_/https://magic.wizards.com/en/articles/archive/arcana/zombie-identification-exercise-2011-12-07
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 37vb1zf7

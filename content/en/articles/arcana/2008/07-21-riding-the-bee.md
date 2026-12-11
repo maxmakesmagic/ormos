@@ -58,6 +58,14 @@ sources:
   captured_at: '2008-08-16 01:49:53+00'
   capture_id: 1860741
   wayback_url: https://web.archive.org/web/20080816014953id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1637
+- document_id: d7mjctj8
+  url: https://magic.wizards.com/en/articles/archive/riding-bee-2008-07-21
+  page_key: magic.wizards.com/en/articles/archive/riding-bee-2008-07-21
+  lang: en
+  template: drupal
+  captured_at: '2022-06-25 20:12:24+00'
+  capture_id: 1151167
+  wayback_url: https://web.archive.org/web/20220625201224id_/https://magic.wizards.com/en/articles/archive/riding-bee-2008-07-21
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: ctnefzzt
