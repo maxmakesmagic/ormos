@@ -49,6 +49,14 @@ sources:
   captured_at: '2022-06-29 06:55:03+00'
   capture_id: 280742
   wayback_url: https://web.archive.org/web/20220629065503id_/https://magic.wizards.com/en/articles/archive/daily-deck/round-5-blood-water-2014-02-21
+- document_id: 2xtbr6ge
+  url: https://magic.wizards.com/en/articles/archive/round-5-feature-match-kai-budde-vs-alex-sittner-2014-02-21
+  page_key: magic.wizards.com/en/articles/archive/round-5-feature-match-kai-budde-vs-alex-sittner-2014-02-21
+  lang: en
+  template: drupal
+  captured_at: '2022-06-27 08:24:02+00'
+  capture_id: 1157237
+  wayback_url: https://web.archive.org/web/20220627082402id_/https://magic.wizards.com/en/articles/archive/round-5-feature-match-kai-budde-vs-alex-sittner-2014-02-21
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: wts379p9

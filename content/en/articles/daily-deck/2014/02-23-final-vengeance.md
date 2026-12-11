@@ -49,6 +49,14 @@ sources:
   captured_at: '2022-06-28 05:39:55+00'
   capture_id: 275172
   wayback_url: https://web.archive.org/web/20220628053955id_/https://magic.wizards.com/en/articles/archive/daily-deck/final-vengeance-2014-02-23
+- document_id: qrgb90h7
+  url: https://magic.wizards.com/en/articles/archive/finals-shaun-mclaren-vs-jacob-wilson-2014-02-23
+  page_key: magic.wizards.com/en/articles/archive/finals-shaun-mclaren-vs-jacob-wilson-2014-02-23
+  lang: en
+  template: drupal
+  captured_at: '2022-10-05 16:56:44+00'
+  capture_id: 696716
+  wayback_url: https://web.archive.org/web/20221005165644id_/https://magic.wizards.com/en/articles/archive/finals-shaun-mclaren-vs-jacob-wilson-2014-02-23
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: vt87j1w1

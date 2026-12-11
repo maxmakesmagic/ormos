@@ -49,6 +49,14 @@ sources:
   captured_at: '2021-10-22 09:30:41+00'
   capture_id: 280856
   wayback_url: https://web.archive.org/web/20211022093041id_/https://magic.wizards.com/en/articles/archive/daily-deck/semifinals-perfect-crime-2014-02-23
+- document_id: 3jed28gc
+  url: https://magic.wizards.com/en/articles/archive/semifinals-anssi-alkio-vs-jacob-wilson-2014-02-23
+  page_key: magic.wizards.com/en/articles/archive/semifinals-anssi-alkio-vs-jacob-wilson-2014-02-23
+  lang: en
+  template: drupal
+  captured_at: '2022-05-26 19:06:07+00'
+  capture_id: 1171543
+  wayback_url: https://web.archive.org/web/20220526190607id_/https://magic.wizards.com/en/articles/archive/semifinals-anssi-alkio-vs-jacob-wilson-2014-02-23
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: ddhvrdn0
