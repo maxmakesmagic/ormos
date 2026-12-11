@@ -58,6 +58,30 @@ sources:
   captured_at: '2022-05-20 20:06:42+00'
   capture_id: 893936
   wayback_url: https://web.archive.org/web/20220520200642id_/https://magic.wizards.com/en/articles/archive/making-magic/mechanics-2014-05-19
+- document_id: a2h5twp6
+  url: https://magic.wizards.com/en/articles/archive/feature/mechanics-conspiracy-2014-05-19
+  page_key: magic.wizards.com/en/articles/archive/feature/mechanics-conspiracy-2014-05-19
+  lang: en
+  template: drupal
+  captured_at: '2022-08-15 19:26:48+00'
+  capture_id: 646305
+  wayback_url: https://web.archive.org/web/20220815192648id_/https://magic.wizards.com/en/articles/archive/feature/mechanics-conspiracy-2014-05-19
+- document_id: a2h5twp6
+  url: http://magic.wizards.com/en/node/164721
+  page_key: magic.wizards.com/en/node/164721
+  lang: en
+  template: drupal
+  captured_at: '2016-07-10 14:04:34+00'
+  capture_id: 2498988
+  wayback_url: https://web.archive.org/web/20160710140434id_/http://magic.wizards.com/en/node/164721
+- document_id: qpfmm5gx
+  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/conspiracymechanics
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/conspiracymechanics
+  lang: en
+  template: aspx
+  captured_at: '2014-05-21 20:17:54+00'
+  capture_id: 605921
+  wayback_url: https://web.archive.org/web/20140521201754id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/conspiracymechanics
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: xw4c0gt2

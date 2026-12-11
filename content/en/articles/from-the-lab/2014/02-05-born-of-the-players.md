@@ -49,6 +49,22 @@ sources:
   captured_at: '2014-02-05 13:23:33+00'
   capture_id: 610794
   wayback_url: https://web.archive.org/web/20140205132333id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/ftl/285
+- document_id: 58nwm9nq
+  url: https://magic.wizards.com/en/articles/archive/lab/born-players-2014-02-04
+  page_key: magic.wizards.com/en/articles/archive/lab/born-players-2014-02-04
+  lang: en
+  template: drupal
+  captured_at: '2021-10-18 02:28:22+00'
+  capture_id: 715808
+  wayback_url: https://web.archive.org/web/20211018022822id_/https://magic.wizards.com/en/articles/archive/lab/born-players-2014-02-04
+- document_id: n3428g49
+  url: https://magic.wizards.com/en/articles/archive/lab/born-players-2014-02-05-0
+  page_key: magic.wizards.com/en/articles/archive/lab/born-players-2014-02-05-0
+  lang: en
+  template: drupal
+  captured_at: '2022-05-28 02:04:01+00'
+  capture_id: 715812
+  wayback_url: https://web.archive.org/web/20220528020401id_/https://magic.wizards.com/en/articles/archive/lab/born-players-2014-02-05-0
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 433ycn0h
@@ -145,7 +161,7 @@ Radiant's Judgment can deal with any large creatures that might get through befo
 Mage's Guile only costs one mana to cycle, and can protect Perplexing Chimera from removal no matter which side of the battlefield it's on. The final card I'll include is one that has often been used as a win condition in Astral Slide decks: Decree of Justice. When you cycle the Decree, you can pay whatever mana you have available to make that many Soldier tokens. You still get to draw a card, and now you have an army of creatures to attack with. Since you can cycle at the end of your opponent's turn, this can be quite the surprise. 
 
 <section class="archive-deck" data-deck>
-<h2>Astral Chimera</h2>
+<a id="astral_chimera"></a><h2>Astral Chimera</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -221,7 +237,7 @@ I've also included Damnation to clear away unwanted creatures before you cast Fa
 Finally, Ponder, Preordain, and Impulse help you dig through your deck to find the spells you need to establish the combo. They're cheap to cast, leaving you with mana open to counter any problematic spells your opponent might cast. Impulse can even be cast at instant speed, to prevent that two mana from going to waste. 
 
 <section class="archive-deck" data-deck>
-<h2>Forces of Fate</h2>
+<a id="forces_of_fate"></a><h2>Forces of Fate</h2>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>

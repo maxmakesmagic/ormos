@@ -66,6 +66,14 @@ sources:
   captured_at: '2014-06-12 14:44:09+00'
   capture_id: 595446
   wayback_url: https://web.archive.org/web/20140612144409id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/248e
+- document_id: m06hqr5a
+  url: https://magic.wizards.com/en/news/making-magic/magic-2014-core-set-rules-preview-2013-05-23
+  page_key: magic.wizards.com/en/news/making-magic/magic-2014-core-set-rules-preview-2013-05-23
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 03:44:58+00'
+  capture_id: 222743
+  wayback_url: https://web.archive.org/web/20240518034458id_/https://magic.wizards.com/en/news/making-magic/magic-2014-core-set-rules-preview-2013-05-23
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: 16byvzs2

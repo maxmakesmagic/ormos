@@ -76,6 +76,14 @@ sources:
   captured_at: '2008-04-30 13:58:52+00'
   capture_id: 1949310
   wayback_url: https://web.archive.org/web/20080430135852id_/http://www.wizards.com/default.asp?x=mtgcom/daily/dl24
+- document_id: ay0gkqdm
+  url: https://magic.wizards.com/en/articles/archive/counter-spells-2008-02-15
+  page_key: magic.wizards.com/en/articles/archive/counter-spells-2008-02-15
+  lang: en
+  template: drupal
+  captured_at: '2022-08-08 00:45:53+00'
+  capture_id: 272623
+  wayback_url: https://web.archive.org/web/20220808004553id_/https://magic.wizards.com/en/articles/archive/counter-spells-2008-02-15
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: 1jw0vwtf

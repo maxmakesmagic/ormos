@@ -67,6 +67,14 @@ sources:
   captured_at: '2017-07-10 11:15:07+00'
   capture_id: 717468
   wayback_url: https://web.archive.org/web/20170710111507id_/http://magic.wizards.com/en/articles/archive/lab/theres-door-2013-11-04
+- document_id: 7w5v09ph
+  url: https://magic.wizards.com/en/news/feature/theres-door-2013-10-31
+  page_key: magic.wizards.com/en/news/feature/theres-door-2013-10-31
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 03:42:41+00'
+  capture_id: 194677
+  wayback_url: https://web.archive.org/web/20240518034241id_/https://magic.wizards.com/en/news/feature/theres-door-2013-10-31
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: ebz8smq0
@@ -150,7 +158,7 @@ A few weeks ago, I received an email about an exciting and incredibly ambitious 
 That's certainly one of the most creative concepts I've heard in a while, and I was interested to see the execution. The deck turned out to be even more awesome than I had imagined. Here's the current list.
 
 <section class="archive-deck" data-deck>
-<h2>Untitled DDrew Bobulsky's Endless Possibilities: Show Yourself Outeck</h2>
+<a id="untitled_ddrew_bobulskys_endless_possibilities_show_yourself_outeck"></a><h2>Untitled DDrew Bobulsky's Endless Possibilities: Show Yourself Outeck</h2>
 <p class="archive-deck-subtitle">Casual</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>

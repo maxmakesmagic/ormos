@@ -49,6 +49,14 @@ sources:
   captured_at: '2015-09-29 05:37:20+00'
   capture_id: 716347
   wayback_url: https://web.archive.org/web/20150929053720id_/http://magic.wizards.com/en/articles/archive/lab/its-raining-dragons-2015-03-02
+- document_id: e99520aw
+  url: https://magic.wizards.com/en/news/feature/its-raining-dragons-2015-03-02
+  page_key: magic.wizards.com/en/news/feature/its-raining-dragons-2015-03-02
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 03:15:43+00'
+  capture_id: 186533
+  wayback_url: https://web.archive.org/web/20240518031543id_/https://magic.wizards.com/en/news/feature/its-raining-dragons-2015-03-02
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: t3reqp5x

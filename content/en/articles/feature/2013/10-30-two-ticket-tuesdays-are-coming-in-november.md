@@ -50,6 +50,14 @@ sources:
   captured_at: '2013-11-28 08:18:14+00'
   capture_id: 666332
   wayback_url: https://web.archive.org/web/20131128081814id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/10302013/twoticket
+- document_id: j4y8v130
+  url: https://magic.wizards.com/en/articles/archive/feature/two-ticket-tuesdays-are-coming-november-2013-10-30
+  page_key: magic.wizards.com/en/articles/archive/feature/two-ticket-tuesdays-are-coming-november-2013-10-30
+  lang: en
+  template: drupal
+  captured_at: '2022-05-24 23:00:22+00'
+  capture_id: 687653
+  wayback_url: https://web.archive.org/web/20220524230022id_/https://magic.wizards.com/en/articles/archive/feature/two-ticket-tuesdays-are-coming-november-2013-10-30
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 2nayd1qe
