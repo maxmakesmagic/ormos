@@ -91953,7 +91953,7 @@
 {"path": "/id/g7jvp2ah", "target": "/dan/events/2014/gpsto14/round-7-pairings", "kind": "permanent-id"}
 {"path": "/id/g7jyxpb0", "target": "/en/articles/decks-of-the-week/2009/06-10-magic-online-premier-event-top-8-decklists-21", "kind": "permanent-id"}
 {"path": "/id/g7k186pn", "target": "/en/articles/event-coverage/undated/2011-finland-national-championship", "kind": "permanent-id"}
-{"path": "/id/g7k3j8c7", "target": "/en/articles/feature/2012/02-01-buyer-beware", "kind": "retired-id"}
+{"path": "/id/g7k3j8c7", "target": "/en/articles/feature/2004/04-26-buyer-beware", "kind": "permanent-id"}
 {"path": "/id/g7kdd4wv", "target": "/en/events/2008/gbnat08/round-6-standings", "kind": "permanent-id"}
 {"path": "/id/g7kgjtpa", "target": "/en/articles/feature/2014/04-07-quarterfinals-robert-berni-vs-daniel-ward", "kind": "permanent-id"}
 {"path": "/id/g7kkwv43", "target": "/en/articles/event-coverage/2014/01-27-deck-spotlight-john-torrezs-mazes-end", "kind": "permanent-id"}
@@ -143235,7 +143235,7 @@
 {"path": "/id/sr8t31mk", "target": "/en/events/2016/gpla16/round-3-results", "kind": "permanent-id"}
 {"path": "/id/sr8t9xv9", "target": "/en/events/2015/gpsd15/final-standings", "kind": "permanent-id"}
 {"path": "/id/sr9581qz", "target": "/en/events/2010/gpnas10/green-bracket-round-5-pairings", "kind": "permanent-id"}
-{"path": "/id/sr9dnqg1", "target": "/en/articles/feature/2012/02-01-buyer-beware", "kind": "permanent-id"}
+{"path": "/id/sr9dnqg1", "target": "/en/articles/feature/2004/04-26-buyer-beware", "kind": "retired-id"}
 {"path": "/id/sr9mrkt4", "target": "/en/articles/magiconline/2013/02-22-standard-daily-505365813", "kind": "permanent-id"}
 {"path": "/id/sr9vpfw7", "target": "/en/articles/event-coverage/2008/01-07-pro-tourhollywood-qualifying-season-top-8-decklists-3", "kind": "permanent-id"}
 {"path": "/id/sr9wnn1x", "target": "/en/articles/event-coverage/undated/pro-tour-avacyn-restored-qualifier-season-top-8-modern-decklists-46", "kind": "permanent-id"}
@@ -181196,7 +181196,7 @@
 {"path": "/en/articles/uncategorised/2021/05-05-the-college-cup-is-here-for-strixhaven", "target": "/en/articles/mtg-arena/2021/05-05-the-college-cup-is-here-for-strixhaven", "kind": "path-history"}
 {"path": "/en/articles/arcana/2010/08-24-duels-expansion-pack-2-on-pc-2", "target": "/en/articles/arcana/2010/08-24-duels-expansion-pack-2-on-pc", "kind": "path-history"}
 {"path": "/en/articles/feature/2002/12-26-behind-the-canvas-john-avon", "target": "/en/articles/behind-the-canvas/2002/12-26-behind-the-canvas-john-avon", "kind": "path-history"}
-{"path": "/en/articles/feature/2004/04-26-buyer-beware", "target": "/en/articles/feature/2012/02-01-buyer-beware", "kind": "path-history"}
+{"path": "/en/articles/feature/2012/02-01-buyer-beware", "target": "/en/articles/feature/2004/04-26-buyer-beware", "kind": "path-history"}
 {"path": "/en/articles/feature/2006/11-04-the-dynamics-of-a-turn", "target": "/en/articles/academy/2006/11-04-the-dynamics-of-a-turn", "kind": "path-history"}
 {"path": "/en/articles/feature/2013/05-29-friday-night-countdown-pro-tour-dragons-maze", "target": "/en/articles/makingmagic/2013/05-29-friday-night-countdown-pro-tour-dragons-maze", "kind": "path-history"}
 {"path": "/en/articles/feature/2013/06-14-community-cup-2013-announcement", "target": "/en/articles/makingmagic/2013/06-14-community-cup-2013-announcement", "kind": "path-history"}

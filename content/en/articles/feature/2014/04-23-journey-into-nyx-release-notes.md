@@ -449,6 +449,7 @@ Under the previous rules, if there were two or more legendary permanents with th
 ![](https://i.ormos.uk/98/c4/98c49d53bd8207aa0136fd1bb411d8e7e4edd08699c76b3ef60d9dfa342ca03a.jpg)Deserter's Quarters  
 ![2 Mana](http://archive.wizards.com/images/Symbols/Symbol_2_mana.gif)  
  Artifact  
+You may choose not to untap Deserter's Quarters during your untap step.\
 ![6 Mana](http://archive.wizards.com/images/Symbols/Symbol_6_mana.gif), ![Tap](http://archive.wizards.com/images/Symbols/tap.gif): Tap target creature. It doesn't untap during its controller's untap step for as long as Deserter's Quarters remains tapped.
 
 *   The activated ability can target any creature, not just one that's untapped.

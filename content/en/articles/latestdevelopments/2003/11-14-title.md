@@ -3,7 +3,7 @@ id: zeqkrdtj
 kind: article
 lang: en
 path: /en/articles/latestdevelopments/2003/11-14-title
-title: title
+title: Extended Thoughts
 published: '2003-11-14'
 column_slug: latestdevelopments
 column: Latest Developments
@@ -13,11 +13,11 @@ authors:
 detected_lang: en
 metadata_evidence:
   title:
-    page_key: magic.wizards.com/en/articles/archive/latest-developments/title-2003-11-14
+    page_key: magic.wizards.com/en/articles/archive/extended-thoughts-2003-11-14
     lang_detected: en
-    capture_id: 735497
-    url: https://magic.wizards.com/en/articles/archive/latest-developments/title-2003-11-14
-    captured_at: '2022-01-21 04:23:13+00'
+    capture_id: 599702
+    url: https://magic.wizards.com/en/articles/archive/extended-thoughts-2003-11-14
+    captured_at: '2022-11-08 21:26:58+00'
     rule: meta.og_title
   published:
     page_key: magic.wizards.com/en/articles/archive/latest-developments/title-2003-11-14
@@ -107,6 +107,8 @@ Fair enough. Extended has always been one of my favorite formats so I've got ple
 
 The first point I want to clarify is the DCI's stand on "emergency bannings." (The DCI normally announces any changes to the Banned & Restricted Lists for all formats on March 1, June 1, September 1, and December 1 of each year, and those changes take effect one month later. An "emergency banning" is an announcement that doesn't follow this quarterly schedule.) I constantly see calls for emergency bans all over the 'Net. I also hear them from Pro Tour players at almost every Constructed event I attend. I even get phone calls from Pro Tour players before most major events in which those pros attempt to do their best Chicken Little impersonations. I think it's a real strength of the game that everyone cares so much. (Or maybe I just enjoy imagining Zvi Mowshowitz running around screaming, "The sky is falling!" (Wait a minute, I probably shouldn't say that out loud.)) However, there has only been *one* emergency banning in the long history of the DCI. Just one. And I don't think there will be another one unless some very special circumstances repeat themselves.
 
+![Memory Jar](https://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Memory%20Jar&options=)
+
 The one card that was ever subject to an emergency ban was [Memory Jar](https://web.archive.org/web/20031114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Memory+Jar), which has the unfortunate text "draw seven cards" on it. However, the power of [Memory Jar](https://web.archive.org/web/20031114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Memory+Jar) itself isn't why the DCI broke with its normal policy of quarterly changes. The only reason the DCI chose not to wait until the next regularly scheduled dates was because the very health of the **Magic** game was being threatened by "Combo Winter." *Urza's Saga* was four months old when [Memory Jar](https://web.archive.org/web/20031114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Memory+Jar) came out in *Urza's Legacy*. During those four months, there was a large and loud public outcry about the way the game was being ruined by all the "broken" cards in Saga. Since Saga was affecting all Constructed formats, not just Extended, there wasn't anywhere for Magic players who didn't like combos to go. They either played against a steady stream of combo decks, or they didn't play at all. The DCI's first round of bannings in December 1998 didn't fix things and players began leaving the game in droves. It was vitally important to the health of the game to clean things up before too many more players walked away, so quite a large number of cards were included in the DCI's March 1 1999, announcement, which would become effective April 1 of that year. Players were optimistic that Combo Winter was finally going to end.
 
 That's when *Urza's Legacy* came out and introduced yet another broken combo card to the environment. The stakes were high and the DCI did not want to see [Memory Jar](https://web.archive.org/web/20031114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Memory+Jar) undo all the work they were trying to do that March, so they issued an emergency ban. (Specifically, the Jar deck was discovered mere days after *Legacy* rotated into Standard on March 1st and about a week later it was retroactively added to the March 1 list.)
@@ -127,6 +129,8 @@ Now then, here's my take on how we got to the place we're currently in, year by 
 > 
 > 1998: *Urza's Saga* dominates Pro Tour–Rome. Tommi Hovi wins the Pro Tour with an artifact-heavy [Tolarian Academy](https://web.archive.org/web/20031114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tolarian+Academy) combo deck. Several rounds of bannings follow.
 > 
+> ![Necropotence is banned from Extended tournaments in 2000](https://media.wizards.com/legacy/global/images/mtgcom_daily_rb97_pic1_en.jpg)
+>
 > 1999: Bob Maher Jr. wins [Pro Tour–Chicago](https://web.archive.org/web/20031114000000/http://archive.wizards.com/sideboard/article.asp?x=PTCHICAGO9900/welcome) with a control deck based around [Oath of Druids](https://web.archive.org/web/20031114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oath+of+Druids), though many people believed the English had the best deck. The English innovation is to use Necropotence to fuel a combo deck. The ensuing PTQ season sees "Trix" rise to power as the "Fruity Pebbles" combo of [Goblin Bombardment](https://web.archive.org/web/20031114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Bombardment)/[Enduring Renewal](https://web.archive.org/web/20031114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Enduring+Renewal)/0-mana creature is replaced by the much more efficient [Illusions of Grandeur](https://web.archive.org/web/20031114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Illusions+of+Grandeur)/[Donate](https://web.archive.org/web/20031114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Donate) combo.
 > 
 > 2000: There is no Extended Pro Tour, but Trix continues to be the deck to beat in qualifier tournaments. Necropotence is finally banned.
@@ -142,6 +146,8 @@ Now then, here's my take on how we got to the place we're currently in, year by 
 > August 2003: It took a year, but the pros finally managed to break the new Extended format. Day 3 of the [World Championships](https://web.archive.org/web/20031114000000/http://archive.wizards.com/default.asp?x=sideboard/events/worlds03) uses Extended and the games are blisteringly fast, with everyone involved complaining that the format is terrible. The Japanese unleash their "Gobvantage" deck on the world, abusing [Goblin Recruiter](https://web.archive.org/web/20031114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Recruiter) along with the powerful Goblins from Scourge. [Mind's Desire](https://web.archive.org/web/20031114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind%27s+Desire) turns out to be no better than the other combo decks that were already around, but it's not exactly an endorsement of a format when people are defending it by saying "it's just one more turn-3 kill deck."
 
 The DCI is in a tough place because the pros have broken the format in half, but the general public hasn't really noticed yet. On paper, the format actually looks reasonable because there are quite a number of different strategies you could use to win on the third turn, but the games aren't played out on paper and in practice there is really only one strategy: Win by turn 3 or mulligan until you can.
+
+![Goblin Lackey is banned from Extended tournaments in 2003](https://media.wizards.com/legacy/global/images/mtgcom_daily_rb97_pic2_en.jpg)
 
 September 2003: Three cards are banned from Extended: [Goblin Lackey](https://web.archive.org/web/20031114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Lackey), [Entomb](https://web.archive.org/web/20031114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Entomb), and [Frantic Search](https://web.archive.org/web/20031114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frantic+Search). The goal of these bannings is to take away some of the speed from Extended and to shake things up so Pro Tour–New Orleans will be interesting. All the Tier 1 Extended decks from Worlds used one of these three cards, and no one wants to overreact (especially since the QT-level players still seem fond of the format) so the DCI stops at three cards.
 

@@ -1,10 +1,10 @@
 ---
-id: sr9dnqg1
+id: g7k3j8c7
 kind: article
 lang: en
-path: /en/articles/feature/2012/02-01-buyer-beware
+path: /en/articles/feature/2004/04-26-buyer-beware
 title: Buyer Beware
-published: '2012-02-01'
+published: '2004-04-26'
 column_slug: feature
 column: Feature
 authors:
@@ -13,43 +13,35 @@ authors:
 detected_lang: en
 metadata_evidence:
   title:
-    page_key: magic.wizards.com/en/articles/archive/feature/buyer-beware-2004-04-26
+    page_key: magic.wizards.com/en/news/feature/buyer-beware-2004-04-26
     lang_detected: en
-    capture_id: 611673
-    url: http://magic.wizards.com/en/articles/archive/feature/buyer-beware-2004-04-26
-    captured_at: '2017-08-11 13:02:19+00'
-    rule: meta.og_title
+    capture_id: 166638
+    url: https://magic.wizards.com/en/news/feature/buyer-beware-2004-04-26
+    captured_at: '2024-05-18 04:21:38+00'
+    rule: jsonld.headline
   published:
-    page_key: magic.wizards.com/en/articles/archive/feature/buyer-beware-2004-04-26
+    page_key: magic.wizards.com/en/news/feature/buyer-beware-2004-04-26
     lang_detected: en
-    capture_id: 611673
-    url: http://magic.wizards.com/en/articles/archive/feature/buyer-beware-2004-04-26
-    captured_at: '2017-08-11 13:02:19+00'
-    rule: drupal.posted_in_date
+    capture_id: 166638
+    url: https://magic.wizards.com/en/news/feature/buyer-beware-2004-04-26
+    captured_at: '2024-05-18 04:21:38+00'
+    rule: jsonld.date_published
   authors:
-    page_key: magic.wizards.com/en/articles/archive/feature/buyer-beware-2004-04-26
+    page_key: magic.wizards.com/en/news/feature/buyer-beware-2004-04-26
     lang_detected: en
-    capture_id: 611673
-    url: http://magic.wizards.com/en/articles/archive/feature/buyer-beware-2004-04-26
-    captured_at: '2017-08-11 13:02:19+00'
-    rule: drupal.div_author
+    capture_id: 166638
+    url: https://magic.wizards.com/en/news/feature/buyer-beware-2004-04-26
+    captured_at: '2024-05-18 04:21:38+00'
+    rule: jsonld.author
   column:
-    page_key: magic.wizards.com/en/articles/archive/feature/buyer-beware-2004-04-26
+    page_key: magic.wizards.com/en/news/feature/buyer-beware-2004-04-26
     lang_detected: en
-    capture_id: 611673
-    url: http://magic.wizards.com/en/articles/archive/feature/buyer-beware-2004-04-26
-    captured_at: '2017-08-11 13:02:19+00'
+    capture_id: 166638
+    url: https://magic.wizards.com/en/news/feature/buyer-beware-2004-04-26
+    captured_at: '2024-05-18 04:21:38+00'
     rule: url.article_section
     registry_match: registry.explicit
 sources:
-- document_id: sr9dnqg1
-  url: http://magic.wizards.com/en/articles/archive/feature/buyer-beware-2004-04-26
-  page_key: magic.wizards.com/en/articles/archive/feature/buyer-beware-2004-04-26
-  lang: en
-  template: drupal
-  captured_at: '2017-08-11 13:02:19+00'
-  capture_id: 611673
-  wayback_url: https://web.archive.org/web/20170811130219id_/http://magic.wizards.com/en/articles/archive/feature/buyer-beware-2004-04-26
 - document_id: g7k3j8c7
   url: https://magic.wizards.com/en/news/feature/buyer-beware-2004-04-26
   page_key: magic.wizards.com/en/news/feature/buyer-beware-2004-04-26
@@ -82,7 +74,15 @@ sources:
   captured_at: '2005-03-14 02:10:27+00'
   capture_id: 2013078
   wayback_url: https://web.archive.org/web/20050314021027id_/http://www.wizards.com/default.asp?x=mtgcom/feature/209
-source_selection: Use the archived capture with more complete content and retain the matching sources.
+- document_id: sr9dnqg1
+  url: http://magic.wizards.com/en/articles/archive/feature/buyer-beware-2004-04-26
+  page_key: magic.wizards.com/en/articles/archive/feature/buyer-beware-2004-04-26
+  lang: en
+  template: drupal
+  captured_at: '2017-08-11 13:02:19+00'
+  capture_id: 611673
+  wayback_url: https://web.archive.org/web/20170811130219id_/http://magic.wizards.com/en/articles/archive/feature/buyer-beware-2004-04-26
+source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: g7k3j8c7
   capture_id: 2013078

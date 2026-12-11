@@ -149,6 +149,16 @@ h3 { font-size: 1.33rem; }
 .archive-banner > img { grid-area: 1 / 1; }
 .archive-banner > img:first-child { width: 100%; height: 100%; object-fit: cover; }
 .archive-banner > img + img { width: min(58%, 24rem); }
+.archive-card-image-tiles {
+  display: grid;
+  justify-items: end;
+  max-width: 620px;
+}
+.archive-card-image-tiles > img { display: block; width: 100%; }
+.archive-card-image-tiles > img + img {
+  /* The lower tile completes the rightmost 257 pixels of the archival image. */
+  width: calc(100% * 257 / 620);
+}
 .article-body .image-reveals {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
