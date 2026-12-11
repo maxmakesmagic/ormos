@@ -58,6 +58,14 @@ sources:
   captured_at: '2007-10-22 07:26:59+00'
   capture_id: 1947436
   wayback_url: https://web.archive.org/web/20071022072659id_/http://wizards.com/default.asp?x=mtgcom/daily/cm47
+- document_id: hxvah099
+  url: https://magic.wizards.com/en/articles/archive/feature/return-bird-soldier-horror-2006-11-29
+  page_key: magic.wizards.com/en/articles/archive/feature/return-bird-soldier-horror-2006-11-29
+  lang: en
+  template: drupal
+  captured_at: '2022-01-27 23:08:24+00'
+  capture_id: 663693
+  wayback_url: https://web.archive.org/web/20220127230824id_/https://magic.wizards.com/en/articles/archive/feature/return-bird-soldier-horror-2006-11-29
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: 4w46pm39
@@ -843,7 +851,7 @@ What makes me slightly nervous about this posse is the lack of two-mana creature
 
 What's interesting is that as I started adding cards like Coiling Oracle (giving me a much-needed Turn 2 creature) and Wood Elves, my deck took on a different strategy than its pre-*Time Spiral* counterpart. Suddenly, with Hunting Moa and Plaxmanta in the mix, I had a whole slew of comes-into-play creatures. As a result, Peel from Reality became a major cornerstone of my funky Birds deck. Here is the final decklist as I've been playing it:
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="snow_birds">
 <h2>Snow Birds</h2>
 <p class="archive-deck-subtitle">Tribal Standard Bird deck</p>
 <div class="archive-deck-lists">
@@ -915,7 +923,7 @@ After my Soldier troupe, it was time for Chord of Calling and Congregation at Da
 
 Here's the result:
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="kjeldoran_army">
 <h2>Kjeldoran Army</h2>
 <p class="archive-deck-subtitle">Tribal Standard Soldier deck</p>
 <div class="archive-deck-lists">
@@ -982,7 +990,7 @@ The news isn't all bad with Horrors, though. Like I said, most of the creatures 
 
 My own horrific journey began by looking closely at the cheapest Horrors in terms of mana. I rejected Hunted Horror, which really needs a deck built around it, and instead looked at Faceless Devourer, Faceless Butcher, Abyssal Nocturnus, and Mindslicer. There's a nice little interaction between Abyssal Nocturnus and Mindslicer built in there, so I decided to gear my deck towards discard as a basic theme. In came Funeral Charm and Hellhole Rats, then Rakdos Guildmage to lower my mana curve, then I started having fun with my own discard by using Dark Withering (madness), Hell's Caretaker (creature revival, also fun with many of my creatures), and Dread Slag (Look Ma! No cards in hand!). True, my deck avoided a lot of those juicy, high-end Horrors, but this is arguably the most fun deck of today:
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="the_horror">
 <h2>The Horror!</h2>
 <p class="archive-deck-subtitle">Standard Tribal Horror deck</p>
 <div class="archive-deck-lists">

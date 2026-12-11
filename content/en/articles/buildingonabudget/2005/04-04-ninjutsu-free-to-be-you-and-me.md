@@ -58,6 +58,22 @@ sources:
   captured_at: '2008-06-24 03:46:49+00'
   capture_id: 1957780
   wayback_url: https://web.archive.org/web/20080624034649id_/http://www.wizards.com/default.asp?x=mtgcom/daily/jm94
+- document_id: m27v1rxr
+  url: https://magic.wizards.com/en/articles/archive/ninjutsu-free-be-you-and-me-2005-04-04
+  page_key: magic.wizards.com/en/articles/archive/ninjutsu-free-be-you-and-me-2005-04-04
+  lang: en
+  template: drupal
+  captured_at: '2019-07-17 02:02:51+00'
+  capture_id: 1122041
+  wayback_url: https://web.archive.org/web/20190717020251id_/https://magic.wizards.com/en/articles/archive/ninjutsu-free-be-you-and-me-2005-04-04
+- document_id: m27v1rxr
+  url: https://magic.wizards.com/en/articles/archive/building-budget/ninjutsu-free-be-you-and-me-2005-04-04
+  page_key: magic.wizards.com/en/articles/archive/building-budget/ninjutsu-free-be-you-and-me-2005-04-04
+  lang: en
+  template: drupal
+  captured_at: '2019-07-16 23:05:40+00'
+  capture_id: 236421
+  wayback_url: https://web.archive.org/web/20190716230540id_/https://magic.wizards.com/en/articles/archive/building-budget/ninjutsu-free-be-you-and-me-2005-04-04
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: 0pqmy20v
@@ -1146,11 +1162,11 @@ Next week will *not* be another preconstructed evolution. I think after such an 
 
 That said, we'll start up again in two weeks with another *Betrayers of Kamigawa* preconstructed deck. This will be the last *Betrayers* deck before I move onto other things, so choose wisely...
 
-<table>&#10;<tbody><tr>&#10;<td>&#10;<table>&#10;<tbody><tr>&#10;<td>&#10;                 <b>Poll 1: Which deck is Jay going to play and change next?</b></td>&#10;<td> </td>&#10;<td><img alt="" src="https://i.ormos.uk/7d/ea/7deab367d2187ba6dc0e8758afb21d975578affe86883947e65fa45de83cb2e0.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td colspan="3">&#10;<table>&#10;<tbody><tr>&#10;<td>&#10;<a href="https://web.archive.org/web/20080622015008/http://www.wizards.com/magic/displaythemedeck.asp?set=bok&amp;decknum=1&amp;lang=en">Dark Devotion</a><br><a href="https://web.archive.org/web/20080405151325/http://www.wizards.com/magic/displaythemedeck.asp?set=bok&amp;decknum=3&amp;lang=en">Rat's Nest</a><br><a href="https://web.archive.org/web/20080421221750/http://www.wizards.com/magic/displaythemedeck.asp?set=bok&amp;decknum=4&amp;lang=en">Spiritcraft</a><br><div></div>&#10;&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>
+<table>&#10;<tbody><tr>&#10;<td>&#10;<table>&#10;<tbody><tr>&#10;<td>&#10;                 <a id="pollmtgcom_JMS_2005Apr4_Deck"></a><b>Poll 1: Which deck is Jay going to play and change next?</b></td>&#10;<td> </td>&#10;<td><img alt="" src="https://i.ormos.uk/7d/ea/7deab367d2187ba6dc0e8758afb21d975578affe86883947e65fa45de83cb2e0.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td colspan="3">&#10;<table>&#10;<tbody><tr>&#10;<td>&#10;<a href="https://web.archive.org/web/20080622015008/http://www.wizards.com/magic/displaythemedeck.asp?set=bok&amp;decknum=1&amp;lang=en">Dark Devotion</a><br><a href="https://web.archive.org/web/20080405151325/http://www.wizards.com/magic/displaythemedeck.asp?set=bok&amp;decknum=3&amp;lang=en">Rat's Nest</a><br><a href="https://web.archive.org/web/20080421221750/http://www.wizards.com/magic/displaythemedeck.asp?set=bok&amp;decknum=4&amp;lang=en">Spiritcraft</a><br><div></div>&#10;&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>
 
   
 
-<table>&#10;<tbody><tr>&#10;<td>&#10;<table>&#10;<tbody><tr>&#10;<td>&#10;                 <b>Poll 2: For which format will Jay be building his deck?</b></td>&#10;<td> </td>&#10;<td><img alt="" src="https://i.ormos.uk/7d/ea/7deab367d2187ba6dc0e8758afb21d975578affe86883947e65fa45de83cb2e0.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td colspan="3">&#10;<table>&#10;<tbody><tr>&#10;<td>&#10;<i>Kamigawa</i> Block Constructed<br>Standard<br><div></div>&#10;&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>
+<table>&#10;<tbody><tr>&#10;<td>&#10;<table>&#10;<tbody><tr>&#10;<td>&#10;                 <a id="pollmtgcom_JMS_2005Apr4_Format"></a><b>Poll 2: For which format will Jay be building his deck?</b></td>&#10;<td> </td>&#10;<td><img alt="" src="https://i.ormos.uk/7d/ea/7deab367d2187ba6dc0e8758afb21d975578affe86883947e65fa45de83cb2e0.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td colspan="3">&#10;<table>&#10;<tbody><tr>&#10;<td>&#10;<i>Kamigawa</i> Block Constructed<br>Standard<br><div></div>&#10;&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>
 
 Have fun with your Ninja decks and see you next week!
 
