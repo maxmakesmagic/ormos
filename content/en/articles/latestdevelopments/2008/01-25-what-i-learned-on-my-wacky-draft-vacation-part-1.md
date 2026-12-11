@@ -76,6 +76,14 @@ sources:
   captured_at: '2008-05-14 05:50:36+00'
   capture_id: 1949284
   wayback_url: https://web.archive.org/web/20080514055036id_/http://www.wizards.com/default.asp?x=mtgcom/daily/dl21
+- document_id: jn2qdtk7
+  url: https://magic.wizards.com/en/articles/archive/what-i-learned-my-wacky-draft-vacation-part-1-2008-01-25
+  page_key: magic.wizards.com/en/articles/archive/what-i-learned-my-wacky-draft-vacation-part-1-2008-01-25
+  lang: en
+  template: drupal
+  captured_at: '2022-08-09 14:09:53+00'
+  capture_id: 1242124
+  wayback_url: https://web.archive.org/web/20220809140953id_/https://magic.wizards.com/en/articles/archive/what-i-learned-my-wacky-draft-vacation-part-1-2008-01-25
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: cmkxq1tt

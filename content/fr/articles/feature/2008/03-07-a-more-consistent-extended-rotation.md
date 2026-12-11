@@ -51,6 +51,14 @@ sources:
   captured_at: '2008-05-13 11:36:26+00'
   capture_id: 1949360
   wayback_url: https://web.archive.org/web/20080513113626id_/http://www.wizards.com/default.asp?x=mtgcom/daily/dl27,,fr
+- document_id: h9fr8ag9
+  url: http://www.wizards.com/default.asp?x=mtgcom/daily/dl27&=RSS-MTGCOM,0
+  page_key: wizards.com/default.asp?=RSS-MTGCOM,0&x=mtgcom/daily/dl27
+  lang: fr
+  template: classic_asp
+  captured_at: '2008-05-19 08:08:25+00'
+  capture_id: 1262123
+  wayback_url: https://web.archive.org/web/20080519080825id_/http://www.wizards.com/default.asp?x=mtgcom/daily/dl27&=RSS-MTGCOM,0
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: hnxm02x5
