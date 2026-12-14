@@ -64,7 +64,7 @@ render_recovery: []
 ---
 * * *
 
-Este é realmente um ano de mudanças para o **Magic: The Gathering**. Dando prosseguimento [ao comunicado do início de junho](/en/articles/feature/2008/06-02-changes-as-of-shards-of-alara) sobre as mudanças introduzidas no jogo de estampas ilustradas e seus produtos publicados, além do primeiro esboço [do Wizards Play Network](/en/articles/feature/2008/04-21-the-wizards-play-network), apresentamos o novo plano para os torneios de Pré-lançamento que terá início com *Fragmentos de Alara*, a coleção que será lançada em 3 de outubro de 2008.
+Este é realmente um ano de mudanças para o **Magic: The Gathering**. Dando prosseguimento [ao comunicado do início de junho](/en/articles/feature/2008/06-02-changes-as-of-shards-of-alara) sobre as mudanças introduzidas no jogo de estampas ilustradas e seus produtos publicados, além do primeiro esboço [do Wizards Play Network](/en/articles/announcement/2008/04-21-the-wizards-play-network), apresentamos o novo plano para os torneios de Pré-lançamento que terá início com *Fragmentos de Alara*, a coleção que será lançada em 3 de outubro de 2008.
 
 Estamos alterando as datas dos torneios de Pré-lançamento e aumentando significativamente o número de locais onde os Pré-lançamentos serão organizados em diversos países.
 

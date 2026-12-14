@@ -81,8 +81,8 @@ La Academia Magic es también genial para jugadores más experimentados que no e
 ### Índice de contenidos
 
 *   Artículo 1: "[Gratificación instantánea](/en/articles/academy/2006/07-15-instant-gratification)" – Aprendiendo a guardar tus efectos a velocidad instantánea.
-*   Artículo 2: "[Anatomía de una carta de **Magic**](/en/articles/feature/2006/10-21-anatomy-of-a-magic-card)" - Buscando el camino de la información de las cartas de **Magic**.
-*   Artículo 3: "[Construye tu Primer Mazo](/en/articles/feature/2006/10-28-building-your-first-deck)" - Consejos útiles para construir tu primer mazo.
+*   Artículo 2: "[Anatomía de una carta de **Magic**](/en/articles/academy/2006/10-21-anatomy-of-a-magic-card)" - Buscando el camino de la información de las cartas de **Magic**.
+*   Artículo 3: "[Construye tu Primer Mazo](/en/articles/academy/2006/10-28-building-your-first-deck)" - Consejos útiles para construir tu primer mazo.
 *   Artículo 4: "[Dinámica de un Turno](/en/articles/academy/2006/11-04-the-dynamics-of-a-turn)" - Entender la estructura de un turno y como usar la pila.
 *   Artículo 5: "[El Arte de Bloquear](/en/articles/academy/2006/11-11-the-art-of-the-block)" - Consejos sobre cuando y como bloquear criaturas atacantes.
 *   Artículo 6: "[Dar Cera, Pulir Cera](/en/articles/academy/2006/11-18-wax-on-wax-off)" - Ejemplos práticos de opciones de bloqueo.
@@ -92,12 +92,12 @@ La Academia Magic es también genial para jugadores más experimentados que no e
 *   Artículo 10: "[La isla de Mulligan](/en/articles/academy/2006/09-16-mulligans-island)" - Averiguando cuando quedarte tu mano de inicio.
 *   Artículo 11: "[Introduction to Card Advantage](/en/articles/academy/2006/09-23-introduction-to-card-advantage)" - Understanding one of **Magic's** most fundamental elements.
 *   Artículo 12: "[Introduction to Tempo](/en/articles/academy/2006/09-30-introduction-to-tempo)" - Guest lecturer Scott Johns talks tempo.
-*   Artículo 13: "[Feeling a Draft](/en/articles/feature/2006/10-07-feeling-a-draft-an-introduction-to-40-card-decks)" - An Introduction to 40-Card Decks
+*   Artículo 13: "[Feeling a Draft](/en/articles/academy/2006/10-07-feeling-a-draft-an-introduction-to-40-card-decks)" - An Introduction to 40-Card Decks
 *   Artículo 14: "[Your First Sealed Deck](/en/articles/academy/2006/12-02-your-first-sealed-deck)" - An introduction to playing (and succeeding at) Sealed Deck.
 *   Artículo 15: "[Mejorando en sellado](/en/articles/academy/2006/12-09-getting-better-at-sealed)" - Construyendo a partir de principios básicos de baraja sellada para mejorar tu dominio de la construcción de mazos.
 *   Artículo 16 : "[Visita guiada por baraja sellada](/en/articles/academy/2006/12-16-sealed-deck-walkthrough)" – Guia paso a paso por una baraja sellada.
 *   Artículo 17 : "[Introducción a la ventaja de cartas](/en/articles/academy/2006/09-23-introduction-to-card-advantage)" – Entendiendo uno de los aspectos más fundamentales de **Magic**.
-*   Article 18 : "[Sintiendo un Draft: Introducción a los mazos de 40 cartas](/en/articles/feature/2006/10-07-feeling-a-draft-an-introduction-to-40-card-decks)" – Un primer vistazo al elegante arte del draft.
+*   Article 18 : "[Sintiendo un Draft: Introducción a los mazos de 40 cartas](/en/articles/academy/2006/10-07-feeling-a-draft-an-introduction-to-40-card-decks)" – Un primer vistazo al elegante arte del draft.
 *   Artículo 19 : "[¿Qué es el metajuego?](/en/articles/academy/2007/01-06-what-is-the-metagame)" – Dominando el juego más allá del juego.
 *   Artículo 20 : "[Introduciendo banquillos](/en/articles/academy/2007/01-13-introducing-sideboards)" – Las “otras” 15 cartas que un mazo de Construido necesita para triunfar.
 *   Artículo 21 : "[¿Qué son los formatos?](/en/articles/academy/2007/01-20-what-are-the-formats)" – Una introducción a las muchas formas de jugar **Magic** Construido.
@@ -110,18 +110,18 @@ La Academia Magic es también genial para jugadores más experimentados que no e
 *   Artículo 28 : "[La base de maná paso a paso](/en/articles/academy/2007/03-10-mana-base-walkthrough)" – El método de los siete pasos de la base de maná en acción.
 *   Article 29 : "[Your first Control Deck](/en/articles/academy/2007/03-17-your-first-control-deck)" – All about control decks from a special guest author.
 *   Article 30 : "[Your First Aggro Deck](/en/articles/academy/2007/03-24-your-first-aggro-deck)" – Guest author Billy Moreno tackles the fine art of attacking.
-*   Article 31 : "[Your first Combo Deck](/en/articles/feature/2007/03-31-your-first-combo-deck)" – Guest author Shuhei Nakamura dissects combo decks.
+*   Article 31 : "[Your first Combo Deck](/en/articles/academy/2007/03-31-your-first-combo-deck)" – Guest author Shuhei Nakamura dissects combo decks.
 *   Article 32 : "[Tactical Protocol: Your Own Turn](/en/articles/academy/2007/04-07-tactical-protocol-your-own-turn)" – A step-by-step guide to navigating your turn.
-*   Article 33 : "[Tactical Protocol: Your Opponent's Turn](/en/articles/feature/2007/04-14-tactical-protocol-your-opponents-turn)" – A step-by-step guide to navigating your opponent's turn.
+*   Article 33 : "[Tactical Protocol: Your Opponent's Turn](/en/articles/academy/2007/04-14-tactical-protocol-your-opponents-turn)" – A step-by-step guide to navigating your opponent's turn.
 *   Article 34 : "[Tactical Protocol: Introduction to Information & Resources](/en/articles/academy/2007/04-21-tactical-protocol-introduction-to-information-resources)" – How do you decide when to play instant removal to get the most from it?
 *   Article 35 : "[Managing Mana Screw](/en/articles/academy/2007/04-28-managing-mana-screw) " – Compensating for a frustrating yet fundamental part of the game.
 *   Article 36 : "[Introduction to Inevitability](/en/articles/academy/2007/05-05-introduction-to-inevitability)" – When should you stall? When should you race? Inevitability holds the answers.
 *   Article 37 : "[Introduction to Bluffing](/en/articles/academy/2007/05-12-introduction-to-bluffing)" – Managing and manipulating hidden information.
 *   Article 29 : "[Your first Control Deck](/en/articles/academy/2007/03-17-your-first-control-deck)" – All about control decks from a special guest author.
 *   Article 30 : "[Your First Aggro Deck](/en/articles/academy/2007/03-24-your-first-aggro-deck)" – Guest author Billy Moreno tackles the fine art of attacking.
-*   Article 31 : "[Your first Combo Deck](/en/articles/feature/2007/03-31-your-first-combo-deck)" – Guest author Shuhei Nakamura dissects combo decks.
+*   Article 31 : "[Your first Combo Deck](/en/articles/academy/2007/03-31-your-first-combo-deck)" – Guest author Shuhei Nakamura dissects combo decks.
 *   Article 32 : "[Tactical Protocol: Your Own Turn](/en/articles/academy/2007/04-07-tactical-protocol-your-own-turn)" – A step-by-step guide to navigating your turn.
-*   Article 33 : "[Tactical Protocol: Your Opponent's Turn](/en/articles/feature/2007/04-14-tactical-protocol-your-opponents-turn)" – A step-by-step guide to navigating your opponent's turn.
+*   Article 33 : "[Tactical Protocol: Your Opponent's Turn](/en/articles/academy/2007/04-14-tactical-protocol-your-opponents-turn)" – A step-by-step guide to navigating your opponent's turn.
 *   Article 34 : "[Tactical Protocol: Introduction to Information & Resources](/en/articles/academy/2007/04-21-tactical-protocol-introduction-to-information-resources)" – How do you decide when to play instant removal to get the most from it?
 *   Article 35 : "[Managing Mana Screw](/en/articles/academy/2007/04-28-managing-mana-screw) " – Compensating for a frustrating yet fundamental part of the game.
 *   Article 36 : "[Introduction to Inevitability](/en/articles/academy/2007/05-05-introduction-to-inevitability)" – When should you stall? When should you race? Inevitability holds the answers.

@@ -81,8 +81,8 @@ Magic Academy est aussi excellent pour les joueurs plus expérimentés qui n'ont
 ### Sommaire
 
 *   Article 1 : "[Satisfaction immédiate](/en/articles/academy/2006/07-15-instant-gratification)" - Apprendre à utiliser au mieux vos effets d'éphémère.
-*   Article 2 : "[Anatomie d'une carte **Magic**](/en/articles/feature/2006/10-21-anatomy-of-a-magic-card)" - Décortiquer tous les renseignements contenus sur les cartes **Magic**.
-*   Article 3 : "[Construire son premier deck](/en/articles/feature/2006/10-28-building-your-first-deck)" – Savoir comment déployer ses armes.
+*   Article 2 : "[Anatomie d'une carte **Magic**](/en/articles/academy/2006/10-21-anatomy-of-a-magic-card)" - Décortiquer tous les renseignements contenus sur les cartes **Magic**.
+*   Article 3 : "[Construire son premier deck](/en/articles/academy/2006/10-28-building-your-first-deck)" – Savoir comment déployer ses armes.
 *   Article 4 : "[La dynamique d’un tour](/en/articles/academy/2006/11-04-the-dynamics-of-a-turn)" – Le tour, sa vie, son oeuvre.
 *   Article 5 : "[L’art du bloc](/en/articles/academy/2006/11-11-the-art-of-the-block)" – Le bloc, comment ça marche.
 *   Article 6 : "[C’est en forgeant…](/en/articles/academy/2006/11-18-wax-on-wax-off)" – … que l’on devient forgeron.
@@ -92,12 +92,12 @@ Magic Academy est aussi excellent pour les joueurs plus expérimentés qui n'ont
 *   Article 10 : "[L’île de Mulligan](/en/articles/academy/2006/09-16-mulligans-island)" – Un mulligan ca sert à quoi ?
 *   Article 11 : "[L’avantage des cartes](/en/articles/academy/2006/09-23-introduction-to-card-advantage)" – Piocher = la clé de la victoire ?
 *   Article 12 : "[Le tempo](/en/articles/academy/2006/09-30-introduction-to-tempo)" – Savoir jouer au bon moment.
-*   Article 13 : "[Drafter comme un pro](/en/articles/feature/2006/10-07-feeling-a-draft-an-introduction-to-40-card-decks)" – L’art du draft.
+*   Article 13 : "[Drafter comme un pro](/en/articles/academy/2006/10-07-feeling-a-draft-an-introduction-to-40-card-decks)" – L’art du draft.
 *   Article 14 : "[L’art du paquet scellé](/en/articles/academy/2006/12-02-your-first-sealed-deck)" – Savoir se sortir des pièges du paquet scellé.
 *   Article 15 : "[Progresser en paquet scellé](/en/articles/academy/2006/12-09-getting-better-at-sealed)" – Apprendre c’est bien, s’améliorer c’est mieux.
 *   Article 16 : "[Le paquet scellé en détails](/en/articles/academy/2006/12-16-sealed-deck-walkthrough)" – Etre encore meilleur en paquet scellé.
 *   Article 17 : "[L’avantage des cartes](/en/articles/academy/2006/09-23-introduction-to-card-advantage)" – Piocher = la clé de la victoire ?
-*   Article 18 : "[Drafter comme un pro](/en/articles/feature/2006/10-07-feeling-a-draft-an-introduction-to-40-card-decks)" – L’art du draft.
+*   Article 18 : "[Drafter comme un pro](/en/articles/academy/2006/10-07-feeling-a-draft-an-introduction-to-40-card-decks)" – L’art du draft.
 *   Article 19 : "[Qu'est ce que le métagame ?](/en/articles/academy/2007/01-06-what-is-the-metagame)" – Savoir où on met les pieds.
 *   Article 20 : "[Introduction à la réserve](/en/articles/academy/2007/01-13-introducing-sideboards)" – Tout sur le sideboard.
 *   Article 21 : "[Qu’appelle t-on les formats ?](/en/articles/academy/2007/01-20-what-are-the-formats)" – Tout savoir sur les formats de jeu de la DCI.
@@ -110,9 +110,9 @@ Magic Academy est aussi excellent pour les joueurs plus expérimentés qui n'ont
 *   Article 28 : "[Base de mana par la méthode](/en/articles/academy/2007/03-10-mana-base-walkthrough)" – Si on vous dit qu'il faut affiner, c'est qu'il faut affiner
 *   Article 29 : "[Votre premier deck Contrôle](/en/articles/academy/2007/03-17-your-first-control-deck)" – Synergie, plan à long terme et réponses appropriées
 *   Article 30 : "[Votre premier deck Agro](/en/articles/academy/2007/03-24-your-first-aggro-deck)" – Vos points de vie vont très vite être un vieux souvenir
-*   Article 31 : "[Votre premier deck Combo](/en/articles/feature/2007/03-31-your-first-combo-deck)" – Combinez et c’est gagné
+*   Article 31 : "[Votre premier deck Combo](/en/articles/academy/2007/03-31-your-first-combo-deck)" – Combinez et c’est gagné
 *   Article 32 : "[Votre tour](/en/articles/academy/2007/04-07-tactical-protocol-your-own-turn)" – Votre tour, ça marche comment ?
-*   Article 33 : "[Le tour de l’adversaire](/en/articles/feature/2007/04-14-tactical-protocol-your-opponents-turn)" – Le tour de votre adversaire, ça marche comment ?
+*   Article 33 : "[Le tour de l’adversaire](/en/articles/academy/2007/04-14-tactical-protocol-your-opponents-turn)" – Le tour de votre adversaire, ça marche comment ?
 *   Article 34 : "[Les informations et les ressources](/en/articles/academy/2007/04-21-tactical-protocol-introduction-to-information-resources)" – Encore des tactiques de base à maîtriser
 *   Article 35 : "[L'entubage de mana](/en/articles/academy/2007/04-28-managing-mana-screw)" – Pas de mana, pas de chocolat ?
 *   Article 36 : "[Introduction à l'inévitabilité](/en/articles/academy/2007/05-05-introduction-to-inevitability)" – Savoir quand on va gagner et quand on va perdre

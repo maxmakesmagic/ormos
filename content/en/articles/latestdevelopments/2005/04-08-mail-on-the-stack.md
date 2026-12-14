@@ -311,7 +311,7 @@ Sadly, Richard Garfield's name for Winston Draft isn't quite as profound as you 
 
 <table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/d2/a8/d2a8edcd37e08f26e9bfe4a0bd0e9dbd1e50e030448b5c595dfde98394339074.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/81/b2/81b25d31d57a840febf1bb928dad7785877d538d27c202b2fb513d5c36250610.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/82/8e/828e1b258c45956b4dfcf7c845615fe5438d3a5abfe41924eac2dd17ac3f17d5.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/4e/02/4e02de799db0661d48c6bebe0236ce19450e235fa0ffd78cdb1020e005094477.jpg"></td>&#10;<td><a><img alt="Imperial Seal" src="https://i.ormos.uk/b8/1b/b81b74012cd6f657591d453d504adf386a5fd79546b60d48aeb48d910845cb8e.jpg"></a></td>&#10;<td><img alt="" src="https://i.ormos.uk/1f/2e/1f2e15ffa4ff562b309115825209450a9a30f64b72b9f0981a43a3dbd04b7cb7.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/33/54/3354a42c7b89603c538b1b981942e781012db4791e3e0f368b48f79a18d13c9e.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/86/12/861268c55a3cfea18fe45f2a7dac904d3c36f5df336597d7ce7ebcceae513637.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/55/d0/55d0c7b06f91c98f072bf91c089463e4a2aace798bb3ac296634446b51616c7e.jpg"></td>&#10;</tr>&#10;</tbody></table>
 
-\[Regarding "[More About March 1st](/en/articles/feature/2005/03-11-more-about-march-1st)":\]
+\[Regarding "[More About March 1st](/en/articles/latestdevelopments/2005/03-11-more-about-march-1st)":\]
 
 > Do you have any plans of including the \[*Portal*\] tutors, particularly Imperial Seal, in future **Magic** expansions? I feel that Wizards should do this because these cards are hard to find (they're non-existent here in the Philippines) and their prices are so high, almost rivaling those of the Power 9 cards. I think this will help many **Magic** players."  
 >  –zoi
@@ -342,7 +342,7 @@ As for Sway of the Stars, tell your friends not to fear. Many designers submit c
 
 Now some bad beats for development:
 
-\[Regarding "[Eight Plus One](/en/articles/feature/2005/03-04-eight-plus-one)":\]
+\[Regarding "[Eight Plus One](/en/articles/latestdevelopments/2005/03-04-eight-plus-one)":\]
 
 > <figure class="card-frame"><a><img alt="Skullclamp" src="https://i.ormos.uk/39/93/3993058c19152fc36e529341182682747074529914a5948a0a2997ef7104a70f.jpg"></a></figure>
 > 
@@ -447,7 +447,7 @@ There's a good amount of back-and-forth here between design, development, and ed
 
 And yes, I remember taking part in some debates on random milling back when I was writing for StarCity, and I still maintain that it isn't very good. If you're going to mill someone, you should be doing so with an intent to win the game that way, not just to deny them a few random cards from their library.
 
-\[Regarding "[True, False, Tidbits, and Tricks](/en/articles/feature/2005/01-28-true-false-tidbits-and-tricks)":\]
+\[Regarding "[True, False, Tidbits, and Tricks](/en/articles/latestdevelopments/2005/01-28-true-false-tidbits-and-tricks)":\]
 
 > A shuriken is a throwing star. Why does the picture have throwing spears on it??? Didn't the artist know what they looked like? "Out of touch" might be an understatement.
 > 

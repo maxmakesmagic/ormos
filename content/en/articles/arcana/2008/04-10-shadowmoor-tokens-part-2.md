@@ -99,7 +99,7 @@ What's this? A 1/2 Spider token with reach! Somebody page guest columnist [Jon B
 
 ![](https://i.ormos.uk/87/4b/874bf80ce054c9368fd0e01dfed8df60be9d04c87232ca27f4fdb189b90be412.jpg) 
 
-[Oona's](/en/articles/feature/2008/04-09-saving-the-queen) Faerie Rogue children seem right at home here in *Shadowmoor*.
+[Oona's](/en/articles/savortheflavor/2008/04-09-saving-the-queen) Faerie Rogue children seem right at home here in *Shadowmoor*.
 
 ![](https://i.ormos.uk/32/67/326751833b7056fe0cc7e7b446eab78cb32349ab55516b678cdb37684917078e.jpg) 
 

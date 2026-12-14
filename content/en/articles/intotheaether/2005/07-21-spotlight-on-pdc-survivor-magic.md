@@ -1136,7 +1136,7 @@ Mutant tribal? How utterly cool! Props to CoolHandLuke for building it and playi
 
 ### Outwit, Outdraw, Outplay! Spotlight: Survivor Magic IV
 
-Two players involved in another player-created and player-run event also contacted me: Survivor Magic! A cool blending of ***Magic** Online* and the hit reality T.V. series Survivor, the next installment begins August 1st. I did a search of **magicthegathering.com** and only found two [short](/en/articles/feature/2004/07-20-the-envelope-please) [references](/en/articles/onlineandenjoyingit/2004/08-03-oscar-clans-for-icy-fun) to it in Chad Ellis' predecessor column to Into The Aether, so I thought I'd shine the spotlight on this clever and fun event.
+Two players involved in another player-created and player-run event also contacted me: Survivor Magic! A cool blending of ***Magic** Online* and the hit reality T.V. series Survivor, the next installment begins August 1st. I did a search of **magicthegathering.com** and only found two [short](/en/articles/onlineandenjoyingit/2004/07-20-the-envelope-please) [references](/en/articles/onlineandenjoyingit/2004/08-03-oscar-clans-for-icy-fun) to it in Chad Ellis' predecessor column to Into The Aether, so I thought I'd shine the spotlight on this clever and fun event.
 
 Here is the Premise of Survivor **Magic** from [Survivor **Magic** official rules](https://web.archive.org/web/20050721000000/http://boards1.wizards.com/showthread.php?t=455650):
 

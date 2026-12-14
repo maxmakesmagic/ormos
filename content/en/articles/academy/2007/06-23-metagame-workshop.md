@@ -219,7 +219,7 @@ The rewards of exploiting a metagame are great... but it is easier said than don
 
 **Tweak your deck against it:** Whether you adopt a deck you thing is good metagame choice in itself, or playing a deck you are familiar with and think is good in the abstract, you will have to balance it against the field. That is, let its natural strengths cover as much ground as they can, and then plug as many holes as possible.
 
-We looked at some of the general approaches to combating [aggro](/en/articles/feature/2007/06-09-playing-against-aggro), [combo](/en/articles/feature/2007/06-16-playing-against-combo), and [contro](/en/articles/feature/2007/06-02-playing-against-control) over the last three weeks. But how exactly to do this depends on the decks in the format and the cards available for you to use.
+We looked at some of the general approaches to combating [aggro](/en/articles/academy/2007/06-09-playing-against-aggro), [combo](/en/articles/feature/2007/06-16-playing-against-combo), and [contro](/en/articles/feature/2007/06-02-playing-against-control) over the last three weeks. But how exactly to do this depends on the decks in the format and the cards available for you to use.
 
 Next week we'll look at the game play article I mentioned last week. :-)
 

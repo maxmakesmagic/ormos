@@ -1033,7 +1033,7 @@ For now, let's check in with Alan Comer, ***Magic** Online's* lead card programm
 
 <table><tbody><tr><td><img src="https://i.ormos.uk/a7/74/a77411b52348304be78e7b605be53522ef1ed3be272f32f8da3a4afb3b85a1a8.jpg"><br><i>Alan Comer, PT Barcelona '01</i></td></tr></tbody></table>
 
-Tony from Savage, Minnesota (a neighboring town to Beats, Wisconsin, I think), sent in the following question to [Ask Wizards](/en/articles/saturdayschool/2004/09-01-ask-wizards-september-2004):
+Tony from Savage, Minnesota (a neighboring town to Beats, Wisconsin, I think), sent in the following question to [Ask Wizards](/en/articles/askwizards/2004/09-01-ask-wizards-september-2004):
 
 “What types of problems will Shortfang the Odious cause the programmers for ***Magic** Online*?”
 

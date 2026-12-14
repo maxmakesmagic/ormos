@@ -169,7 +169,7 @@ I could spent a lot more time and pixels discussing Extended if you guys are int
 
   
 
-### [Last Week's Poll](/en/articles/feature/2003/10-31-a-scary-card-frame-story)
+### [Last Week's Poll](/en/articles/latestdevelopments/2003/10-31-a-scary-card-frame-story)
 
 <table>&#10;  <tbody><tr>&#10;    <td colspan="3">&#10;      <b>What do you think of the new artifact frame?</b>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>Better</td>&#10;    <td>13878</td>&#10;    <td>89.4%</td>&#10;  </tr>&#10;  <tr>&#10;    <td>About the same</td>&#10;    <td>1058</td>&#10;    <td>6.8%</td>&#10;  </tr>&#10;  <tr>&#10;    <td>Worse</td>&#10;    <td>591</td>&#10;    <td>3.8%</td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <b>Total</b>&#10;    </td>&#10;    <td>&#10;      <b>15527</b>&#10;    </td>&#10;    <td>&#10;      <b>100.0%</b>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 

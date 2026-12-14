@@ -230,7 +230,7 @@ In case you don't have access to “Holy War”, here are the lyrics, peppered w
 >  Now we face the storm  
 >  A Holy War*
 
-Before I leave you all to continue your day shaking your fists and crying “War!” I must make an addendum to last week's [Mythbashing](/en/articles/feature/2005/11-30-mythbashing) article. In an interesting twist of irony, I wrote an article meant to dispel untruths and, in doing so, created a brand new one!
+Before I leave you all to continue your day shaking your fists and crying “War!” I must make an addendum to last week's [Mythbashing](/en/articles/savortheflavor/2005/11-30-mythbashing) article. In an interesting twist of irony, I wrote an article meant to dispel untruths and, in doing so, created a brand new one!
 
 ### Myth #6.
 

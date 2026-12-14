@@ -1015,7 +1015,7 @@ render_recovery:
 ---
 * * *
 
-Aaron Forsythe based his [last column](/en/articles/feature/2004/10-22-gottliebs-fan-mail) on a particularly harsh email that I got. Let me assure you, that message was unusual. Nearly all of the mail I get is positive. Some are *very* positive:
+Aaron Forsythe based his [last column](/en/articles/latestdevelopments/2004/10-22-gottliebs-fan-mail) on a particularly harsh email that I got. Let me assure you, that message was unusual. Nearly all of the mail I get is positive. Some are *very* positive:
 
 > Dear Mark Gottlieb,
 > 

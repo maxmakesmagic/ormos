@@ -1343,7 +1343,7 @@ While black did end up getting a card in *Darksteel* that can steal equipment (M
 **Card #4**  
 “This is going to cause work in MTGO…”
 
-If you read this website regularly, you know the answer to this one is Vedalken Engineer -- Dan Myers discussed it in [this article](/en/articles/magiconline/2004/03-02-clans-communication-managers-2). Programmer Alan Comer is still bitter about this card's existence.
+If you read this website regularly, you know the answer to this one is Vedalken Engineer -- Dan Myers discussed it in [this article](/en/articles/inside-magic-online/2004/03-02-clans-communication-managers-2). Programmer Alan Comer is still bitter about this card's existence.
 
 **Card #5**  
 “…it hoses pro-red because it says ‘can't be prevented' :)…”

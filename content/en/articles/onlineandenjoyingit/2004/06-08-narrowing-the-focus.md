@@ -785,7 +785,7 @@ render_recovery:
 
 This week we're going to follow what will probably be a pattern going forward. After a couple of articles that take a broad look at a subject, I'll follow up with a more detailed look at some part of it. Having talked about trading last week and the multiplayer casual room before that, this week we're going to look at the player-run "/join auction" room and multiplayer strategy, with Prismatic as an example.
 
-[Last week](/en/articles/feature/2004/06-01-trading-online) we looked at trading cards on MTGO and the focus was primarily on the "official" trading rooms, e.g. the Message Board (for listing your buy and/or sell prices for as long as you like) and the Marketplace (where players post offers on a rapidly-scrolling page). I mentioned the player-run /join auction, but I began with the main rooms because I think those are the best places to start.
+[Last week](/en/articles/onlineandenjoyingit/2004/06-01-trading-online) we looked at trading cards on MTGO and the focus was primarily on the "official" trading rooms, e.g. the Message Board (for listing your buy and/or sell prices for as long as you like) and the Marketplace (where players post offers on a rapidly-scrolling page). I mentioned the player-run /join auction, but I began with the main rooms because I think those are the best places to start.
 
 The auction room definitely has its good points as well, particularly for bargain-hunters and players wanting to turn cards into tickets as fast as possible. But before we get into the pros and cons, let's look at room etiquette and how it works.
 

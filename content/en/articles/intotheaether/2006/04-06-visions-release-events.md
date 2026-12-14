@@ -1599,7 +1599,7 @@ What cards are you looking forward to picking up and playing with from *Visions*
 
 Okay, apparently a few of you out there have paid more attention than I did and knew all about the addition of “substance” in the rules (I brought it up [last week](/en/articles/intotheaether/2006/03-30-orzhov-visions)). I dug around and found some more information about it:
 
-From [City for Sale](/en/articles/feature/2005/10-08-city-for-sale) (John Carter's Saturday School):
+From [City for Sale](/en/articles/saturdayschool/2005/10-08-city-for-sale) (John Carter's Saturday School):
 
 > *“Substance” is a new keyword added when the Comp Rules were updated for Ravnica. \[CR 502.49\] Substance isn't much—it's basically a placeholder. In order to figure out why substance exists, you have to look at the Oracle's most recent revisions. There you'll see* Mirage *block enchantments that you could play at any time that would blow up if you played them at odd times. These instant-ments give themselves substance until end of turn and then are sacrificed when the substance wears off. The key is that the card loses substance at the same time as damage wears off, and then losing substance causes it to be sacrificed. “At end of turn” would sacrifice the enchantment before damage wears off—a bad thing when Armor of Thorns is the only thing keeping your creature alive.*
 > 

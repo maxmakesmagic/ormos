@@ -2699,7 +2699,7 @@ Unfortunately, all of the prizes had to be sold off because it was entirely unfe
 
 Congratulations to Paulo Vitor Damo Da Rosa as the [Fan Favorite](/en/events/2007/mi07/paulo-vitor-damo-da-rosa-is-the-fan-favorite) for this year's [Magic Invitational](/en/events/2007/mi07/2007-magic-invitational-voting) at Spiel in Essen. Paulo was a runaway winner but the battle for the second and third positions was quite tight between Olivier Ruel, Craig Jones, and Andre Coimbra. That battle could be pretty relevant if the rumors that World Champion Makahito Mihara cannot attend turn out to be accurate.
 
-The R&D slot went to none other than the newly crowned Vintage Champion Stephen Menendian. Aaron Forsythe has [more on the selection in his column](/en/articles/feature/2007/08-24-looking-back-to-the-future).
+The R&D slot went to none other than the newly crowned Vintage Champion Stephen Menendian. Aaron Forsythe has [more on the selection in his column](/en/articles/latestdevelopments/2007/08-24-looking-back-to-the-future).
 
 ### South African Nationals: Bad Moon Rising
 

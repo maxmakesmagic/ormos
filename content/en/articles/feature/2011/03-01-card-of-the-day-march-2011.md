@@ -71,7 +71,7 @@ render_recovery: []
 
 ![Revelation](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Revelation)
 
-**[Revelation](https://web.archive.org/web/20110301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Revelation)** – *Chronicles* rare. [Revelation](https://web.archive.org/web/20110301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Revelation) is a World Enchantment (which was originally called an "Enchant World"), a special kind of permanent that works kind of like *Planechase*. See [this Arcana](/en/articles/feature/2007/06-28-world-enchantments) for the full scoop on how World Enchantments work.
+**[Revelation](https://web.archive.org/web/20110301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Revelation)** – *Chronicles* rare. [Revelation](https://web.archive.org/web/20110301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Revelation) is a World Enchantment (which was originally called an "Enchant World"), a special kind of permanent that works kind of like *Planechase*. See [this Arcana](/en/articles/arcana/2007/06-28-world-enchantments) for the full scoop on how World Enchantments work.
 
 ![Lightning Dragon](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lightning+Dragon)
 

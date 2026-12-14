@@ -118,7 +118,7 @@ render_recovery:
 ---
 * * *
 
-Welcome to another edition of [Sketches](https://web.archive.org/web/20080320035337/http://www.wizards.com/default.asp?x=mtgcom/fullarchive&tablefilter=sketches:)! *Champions of Kamigawa's* **Time Stop**, [previewed yesterday](/en/articles/feature/2004/09-01-the-end-of-time) by Mike Flores, is a splashy card with amazing art by veteran **Magic** artist Scott M. Fischer. Let's look behind the scenes of the creation of that piece. But first, some background on Scott's previous work.
+Welcome to another edition of [Sketches](https://web.archive.org/web/20080320035337/http://www.wizards.com/default.asp?x=mtgcom/fullarchive&tablefilter=sketches:)! *Champions of Kamigawa's* **Time Stop**, [previewed yesterday](/en/articles/swimmingwithsharks/2004/09-01-the-end-of-time) by Mike Flores, is a splashy card with amazing art by veteran **Magic** artist Scott M. Fischer. Let's look behind the scenes of the creation of that piece. But first, some background on Scott's previous work.
 
 ![Scott M. Fischer card fan](https://i.ormos.uk/63/f6/63f69d5f1ede10c2787669cc8ee77578dd4a77335d629ab36cf9603395fd29d3.jpg)
 

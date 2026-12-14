@@ -84,7 +84,7 @@ render_recovery:
 
 * * *
 
-Salut !, Je suis content de vous retrouver dans la petite chronique que nous aimons appeler Magic Academy. De nouveau, je suis votre hôte, Ted Knutson. Dans les deux articles précédents, nous avons étudié [la structure d’une carte de Magic](/en/articles/feature/2006/10-21-anatomy-of-a-magic-card) et nous avons discuté de [la construction de votre premier deck](/en/articles/feature/2006/10-28-building-your-first-deck) Maintenant que vous visualisez bien ce que font vos cartes et que vous avez un deck suffisamment abouti pour démarrer, il est temps de parler du jeu lui-même. Aujourd’hui, nous allons acquérir les bases du jeu en expliquant les phases et les étapes d’un tour, avant de vous faire jouer un ou deux tours contre un adversaire virtuel, afin de vous montrer comment se déroule une partie, en général. N’oubliez pas que, comme tous les autres articles de cette série, celui-ci n’a pas pour but de faire des merveilles. Vous n’aurez que bien peu de chances de remporter le championnat du monde si vous ne lisez pas les autres. Cet article va vous permettre de comprendre le fonctionnement d’un tour pour pouvoir suivre votre propre chemin dans le jeu et acquérir l’expérience dont vous aurez besoin pour en apprendre plus.
+Salut !, Je suis content de vous retrouver dans la petite chronique que nous aimons appeler Magic Academy. De nouveau, je suis votre hôte, Ted Knutson. Dans les deux articles précédents, nous avons étudié [la structure d’une carte de Magic](/en/articles/academy/2006/10-21-anatomy-of-a-magic-card) et nous avons discuté de [la construction de votre premier deck](/en/articles/academy/2006/10-28-building-your-first-deck) Maintenant que vous visualisez bien ce que font vos cartes et que vous avez un deck suffisamment abouti pour démarrer, il est temps de parler du jeu lui-même. Aujourd’hui, nous allons acquérir les bases du jeu en expliquant les phases et les étapes d’un tour, avant de vous faire jouer un ou deux tours contre un adversaire virtuel, afin de vous montrer comment se déroule une partie, en général. N’oubliez pas que, comme tous les autres articles de cette série, celui-ci n’a pas pour but de faire des merveilles. Vous n’aurez que bien peu de chances de remporter le championnat du monde si vous ne lisez pas les autres. Cet article va vous permettre de comprendre le fonctionnement d’un tour pour pouvoir suivre votre propre chemin dans le jeu et acquérir l’expérience dont vous aurez besoin pour en apprendre plus.
 
 ### Juste la FAQ, M’dame
 
@@ -218,7 +218,7 @@ c) Vous n’avez pas à changer les étapes, le jeu vous conduit naturellement d
 
 ### Application pratique
 
-Sur la table de la cuisine, Ben affronte Opie. Ben joue avec [notre deck Vert/Rouge de la semaine dernière](/en/articles/feature/2006/10-28-building-your-first-deck), tandis qu’Opie utilise un deck Noir/Blanc de son cru. Les cartes de chaque joueur sont les suivantes:
+Sur la table de la cuisine, Ben affronte Opie. Ben joue avec [notre deck Vert/Rouge de la semaine dernière](/en/articles/academy/2006/10-28-building-your-first-deck), tandis qu’Opie utilise un deck Noir/Blanc de son cru. Les cartes de chaque joueur sont les suivantes:
 
 **Ben** (cartes en main): Croissance gigantesque, Elfes de Llanowar, Armodon dressé, Force verdoyante, Forêt  
 ![](https://i.ormos.uk/a4/14/a414ac31967eae1dc066f7435b0d1c141454a6c9fed3f6d1427c7b7cd285c3cd.jpg)  

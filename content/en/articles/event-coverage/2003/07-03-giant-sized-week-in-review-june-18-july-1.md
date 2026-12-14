@@ -1304,7 +1304,7 @@ See that, Kai? Italy. As in Italians.
 
 I just *love* being right all the time!
 
-**Eighth Edition Rules Now Street Legal**: As of July 1st, the 8th Edition rules are now legal for tournament play. The changes are all extremely minute and should have little bearing on most games. Nevertheless, it’s probably good to know them. Paul Barclay sums up the tweaks [here](/en/articles/feature/2003/07-08-eighth-edition-rules-update).
+**Eighth Edition Rules Now Street Legal**: As of July 1st, the 8th Edition rules are now legal for tournament play. The changes are all extremely minute and should have little bearing on most games. Nevertheless, it’s probably good to know them. Paul Barclay sums up the tweaks [here](/en/articles/rules-update/2003/07-08-eighth-edition-rules-update).
 
 ### Lionized: Brian “The Lion” Bonnell Takes Offense at Pro Magic Clique:
 

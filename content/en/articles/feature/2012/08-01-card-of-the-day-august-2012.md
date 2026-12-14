@@ -114,7 +114,7 @@ render_recovery: []
 
 ![Goblin Sharpshooter](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin+Sharpshooter)
 
-**[Goblin Sharpshooter](https://web.archive.org/web/20120801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Sharpshooter)** – *Onslaught* rare. Richard Garfield's original concept for [Goblin Sharpshooter](https://web.archive.org/web/20120801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Sharpshooter) was "Goblin Gatling Gunner," a goblin with a clunky, crank-powered gun he couldn't control. The whole story behind the card was told [in this Latest Developments article](/en/articles/feature/2002/10-11-goblins-with-guns) ten years ago by Randy Buehler.
+**[Goblin Sharpshooter](https://web.archive.org/web/20120801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Sharpshooter)** – *Onslaught* rare. Richard Garfield's original concept for [Goblin Sharpshooter](https://web.archive.org/web/20120801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Sharpshooter) was "Goblin Gatling Gunner," a goblin with a clunky, crank-powered gun he couldn't control. The whole story behind the card was told [in this Latest Developments article](/en/articles/latestdevelopments/2002/10-11-goblins-with-guns) ten years ago by Randy Buehler.
 
 ![289098](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=289098)
 

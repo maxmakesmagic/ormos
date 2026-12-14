@@ -393,8 +393,8 @@ Most of the good development stories surrounding the various Sliver cards we've 
 *   ![](https://i.ormos.uk/93/42/9342bfe28dbd86524c9f11477800b6527311d5acaa180c13fa1caa2124b03c7a.jpg)“[Before the Storm](/en/articles/feature/2002/12-17-before-the-storm)” a Mark Rosewater article that originally appeared in the **Duelist**, discussed the design of *Tempest*.
 *   “[Sliver Me Timbers](/en/articles/makingmagic/2004/03-08-sliver-me-timbers)” was Mark's article this past Monday, and it went into the *Tempest*-era Slivers in more depth.
 *   “[One Part Ophidian, One Part Sliver](/en/articles/latestdevelopments/2003/01-24-one-part-ophidian-one-part-sliver)” by Randy Buehler talks about Synapse Sliver, and how card-drawing creatures have bounced between blue and green.
-*   “[Tales from the Crypt Sliver](/en/articles/feature/2003/01-31-tales-from-the-crypt-sliver)”, also by Randy, gives a card-by-card rundown of each of the *Legions* Slivers.
-*   “[Designing Legends](/en/articles/feature/2003/06-13-designing-legends)”, another Buehler number, talks about Sliver Overlord's creation in detail.
+*   “[Tales from the Crypt Sliver](/en/articles/latestdevelopments/2003/01-31-tales-from-the-crypt-sliver)”, also by Randy, gives a card-by-card rundown of each of the *Legions* Slivers.
+*   “[Designing Legends](/en/articles/latestdevelopments/2003/06-13-designing-legends)”, another Buehler number, talks about Sliver Overlord's creation in detail.
 
 If I was a man of questionable integrity, like, say, Randy Buehler, I would take this opportunity to ignore the theme week, and instead discuss something completely arbitrary, like ***Magic** Online*. But, lo, I am not Randy Buehler, and I refuse to torment this site's current editorial staff in the same way that Mr. Buehler so often tormented me with his flippancy concerning my carefully chosen themes. *Why do you torture me Randy Buehler of 12 Maple Lane?!* Ahem.
 

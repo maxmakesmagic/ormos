@@ -630,7 +630,7 @@ And I'm *still* trying to figure out what the vacuum-cleaner attached to their a
 
 ### … or Izzet just me?
 
-One of the cards that has generated more buzz than a nest of bees is the Izzet Guildmage. Much of it is based on the fact that Izzet Guildmage forms an infinite damage combo with Lava Spike and a spliced on Desperate Ritual. If you aren't familiar with the combo, I refer you to [John Carter's Saturday School from January 28th](/en/articles/feature/2006/01-28-guildpact-is-upon-us).
+One of the cards that has generated more buzz than a nest of bees is the Izzet Guildmage. Much of it is based on the fact that Izzet Guildmage forms an infinite damage combo with Lava Spike and a spliced on Desperate Ritual. If you aren't familiar with the combo, I refer you to [John Carter's Saturday School from January 28th](/en/articles/saturdayschool/2006/01-28-guildpact-is-upon-us).
 
 That said, I'm going to do something completely different.
 

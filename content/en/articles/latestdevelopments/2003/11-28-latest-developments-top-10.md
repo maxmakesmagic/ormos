@@ -217,7 +217,7 @@ As a former Pro Tour player, I know in my heart of hearts that cards which give 
 
 Most of you seemed to like the mechanic on Kai Budde’s Invitational card just fine, but the art has been the subject of much ridicule. Based on this feedback, we commissioned an alternate art version of the card and made it the **Magic** Player Rewards Program giveaway card for 2003.
 
-### [How do you feel about “Creature – Human \[Class\]?](/en/articles/feature/2002/11-29-human-nature)”
+### [How do you feel about “Creature – Human \[Class\]?](/en/articles/latestdevelopments/2002/11-29-human-nature)”
 
 Our creative guys spent a lot of time thinking about this issue and they concluded that it made a lot of sense to switch **Magic** creature types over to a Race-Class model (for sentient creatures anyway). At first even the developers didn’t like the idea, but the more we listened to their reasons, the more sense it all made. The weirdest ramification was definitely the introduction of the “Human” race. I fully admit that I gave you guys the hard sell here, giving you two articles (and a week to debate things on the message boards) and even invoking the name “Garfield” in my defense of “human.” In the end “Thumbs Up” got 54% of the vote and we implemented this change in *Mirrodin*. (I’m honestly not sure what we would have done if “Thumbs Down” had been a decisive victor.)
 
@@ -235,7 +235,7 @@ This result actually surprised me quite a bit. Many people inside R&D find it qu
 
 ### <figure class="card-frame"><a><img alt="Fireshrieker" src="https://i.ormos.uk/0d/38/0d388969965297e674a51a094a97a49324726da928c7846a7a2e78747ca4179c.jpg"></a></figure>
 
-[What do you think of double strike?](/en/articles/feature/2003/01-17-double-damage-double-fun)
+[What do you think of double strike?](/en/articles/latestdevelopments/2003/01-17-double-damage-double-fun)
 
 Double strike started out as an “Almost Mechanic” – Wayne Alward sent it in for the original You Make the Card, and we all loved its elegance, but it didn’t belong in green. We decided to put it onto a couple of red creatures in *Legions* and when the new mechanic got such a favorable response (including an 83% approval rating in my poll), we decided to make it a permanent part of **Magic**. It’s been quite a while since we added a new keyword that wasn’t block-specific, but as you can see from Fireshrieker, we’ve decided to use doublestrike pretty much whenever it strikes our fancy.
 

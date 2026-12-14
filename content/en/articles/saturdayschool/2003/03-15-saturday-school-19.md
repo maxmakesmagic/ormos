@@ -751,7 +751,7 @@ Here are the details:
 
 **A:** Turning a card face up is a special action that is instantaneous, it doesn't use the stack. The triggered ability from Skinthinner, however, is a triggered ability that goes on the stack (it starts with “whenever”). The only way to counter a triggered ability is to make the target illegal (either by removing it, making it untargetable or giving it protection from the appropriate color. Removing the source of an ability doesn't remove the ability on the stack, destroying Skinthinner doesn't save the target from being destroyed by its ability.
 
-Aaron Forsythe wrote an article about morph triggers [here](/en/articles/feature/2003/01-08-morph-trigger-rules-primer).
+Aaron Forsythe wrote an article about morph triggers [here](/en/articles/rules-update/2003/01-08-morph-trigger-rules-primer).
 
 * * *
 

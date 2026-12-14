@@ -81,7 +81,7 @@ render_recovery:
 
 ![Viscerid Armor](https://i.ormos.uk/91/20/9120675486c4d4795e91ee7ba576bc923965719ee54ddb1a7b834412639b6289.jpg)
 
-Homarids were a race of blue creatures from *Fallen Empires* (read more about them in [this article](/en/articles/feature/2002/02-06-under-the-sea)) whose powers were, shall we say, less than amazing.
+Homarids were a race of blue creatures from *Fallen Empires* (read more about them in [this article](/en/articles/uncommonknowledge/2002/02-06-under-the-sea)) whose powers were, shall we say, less than amazing.
 
 The *Alliances* team wanted to bring them back, with a few new cards like Homarid Armor, but the continuity people felt differently. "Players don't really like Homarids," they argued, "so why would we make more?"
 

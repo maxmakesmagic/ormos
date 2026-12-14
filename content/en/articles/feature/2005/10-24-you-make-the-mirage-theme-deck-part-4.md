@@ -12,6 +12,10 @@ authors:
   name: Frank Gilson
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    label: "Feature"
+    wayback_url: https://web.archive.org/web/20080518031038id_/http://www.wizards.com/default.asp?x=mtgcom/fullarchive
+    listing_line: 2526
   title:
     page_key: magic.wizards.com/en/articles/archive/feature/you-make-mirage-theme-deck-part-4-2005-10-24
     lang_detected: en
@@ -50,7 +54,15 @@ sources:
   captured_at: '2022-08-08 13:42:03+00'
   capture_id: 696045
   wayback_url: https://web.archive.org/web/20220808134203id_/https://magic.wizards.com/en/articles/archive/feature/you-make-mirage-theme-deck-part-4-2005-10-24
-source_selection: The catalog's primary source rendered.
+- document_id: 3jnm74jj
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/ymtmirage4
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtgcom/daily/ymtmirage4
+  lang: en
+  template: aspx
+  captured_at: '2013-02-01 12:11:31+00'
+  capture_id: 807591
+  wayback_url: https://web.archive.org/web/20130201121131id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/ymtmirage4
+source_selection: Combined matching captures and kept their sources.
 archive_source:
   document_id: c0cqry9r
   capture_id: 696045
@@ -75,4 +87,12 @@ Our winners are [Subterranean Spirit](https://web.archive.org/web/20051024000000
 
 The color pair is Red/Blue and our theme is "Two Elements: Fire and Air".
 
-\[The survey originally included in this article has been removed.\]
+You will now be voting on creatures to include in the theme deck.
+
+Listed for vote are the red and blue creatures that *could* be included. Some that just won't fit have been left out. Note that many will be more appropriate than others. See if you can stay on theme!
+
+They've been grouped by commonality. Vote for 6 out of 11 commons and 6 out of 12 uncommons.
+
+
+
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <table>&#10;        <tbody><tr>&#10;          <td>&#10;            <table>&#10;              <tbody><tr>&#10;                <td>&#10;                 <b> Choose six commons. </b></td>&#10;                <td> </td>&#10;                <td>&#10;                  <img alt="" src="https://i.ormos.uk/c7/c1/c7c1fe5cf49f58117fbd931561f1b60bd3183ad6276cf758a8fd3c7d6702fe27.jpg">&#10;                </td>&#10;              </tr>&#10;              <tr>&#10;                <td colspan="3">&#10;                  <table>&#10;                    <tbody><tr>&#10;                      <td>&#10;                        <div id="pollmtgcom_Gilson_2005Oct24_MirageThemeDeck4Commons">&#10;                          <div>&#10;                            &#10;                            &#10;                            <a>Azimaet Drake</a>&#10;                            <br>&#10;                            &#10;                            &#10;                            <a>Bay Falcon</a>&#10;                            <br>&#10;                            &#10;                            &#10;                            <a>Blistering Barrier</a>&#10;                            <br>&#10;                            &#10;                            &#10;                            <a>Dream Fighter</a>&#10;                            <br>&#10;                            &#10;                            &#10;                            <a>Ekundu Cyclops</a>&#10;                            <br>&#10;                            &#10;                            &#10;                            <a>Goblin Elite Infantry</a>&#10;                            <br>&#10;                            &#10;                            &#10;                            <a>Pyric Salamander</a>&#10;                            <br>&#10;                            &#10;                            &#10;                            <a>Raging Spirit</a>&#10;                            <br>&#10;                            &#10;                            &#10;                            <a>Talruum Minotaur</a>&#10;                            <br>&#10;                            &#10;                            &#10;                            <a>Teferi's Drake</a>&#10;                            <br>&#10;                            &#10;                            &#10;                            <a>Viashino Warrior</a>&#10;                            <br>&#10;                            &#10;                            &#10;                            &#10;                          </div>&#10;                          <div>&#10;                            &#10;                          </div>&#10;                        </div>&#10;                      </td>&#10;                    </tr>&#10;                  </tbody></table>&#10;                </td>&#10;              </tr>&#10;            </tbody></table>&#10;          </td>&#10;        </tr>&#10;      </tbody></table>&#10;      <br>&#10;    </td>&#10;    <td>&#10;    </td><td>&#10;      <table>&#10;        <tbody><tr>&#10;          <td>&#10;            <table>&#10;              <tbody><tr>&#10;                <td>&#10;                 <b> Choose six uncommons.</b></td>&#10;                <td> </td>&#10;                <td>&#10;                  <img alt="" src="https://i.ormos.uk/d5/77/d577174465a6216c4498875eafb3da2b3211ea99f3f114f05b0965ac4275f693.jpg">&#10;                </td>&#10;              </tr>&#10;              <tr>&#10;                <td colspan="3">&#10;                  <table>&#10;                    <tbody><tr>&#10;                      <td>&#10;                        <div id="pollmtgcom_Gilson_2005Oct24_MirageThemeDeck4Uncommons">&#10;                          <div>&#10;                            &#10;                            &#10;                            <a>Burning Palm Efreet</a>&#10;                            <br>&#10;                            &#10;                            &#10;                            <a>Cerulean Wyvern</a>&#10;                            <br>&#10;                            &#10;                            &#10;                            <a>Crimson Roc</a>&#10;                            <br>&#10;                            &#10;                            &#10;                            <a>Flame Elemental</a>&#10;                            <br>&#10;                            &#10;                            &#10;                            <a>Floodgate</a>&#10;                            <br>&#10;                            &#10;                            &#10;                            <a>Goblin Soothsayer</a>&#10;                            <br>&#10;                            &#10;                            &#10;                            <a>Harmattan Efreet</a>&#10;                            <br>&#10;                            &#10;                            &#10;                            <a>Igneous Golem</a>&#10;                            <br>&#10;                            &#10;                            &#10;                            <a>Patagia Golem</a>&#10;                            <br>&#10;                            &#10;                            &#10;                            <a>Suq'Ata Firewalker</a>&#10;                            <br>&#10;                            &#10;                            &#10;                            <a>Vaporous Djinn</a>&#10;                            <br>&#10;                            &#10;                            &#10;                            <a>Wildfire Emissary</a>&#10;                            <br>&#10;                            &#10;                            &#10;                            &#10;                          </div>&#10;                          <div>&#10;                            &#10;                          </div>&#10;                        </div>&#10;                      </td>&#10;                    </tr>&#10;                  </tbody></table>&#10;                </td>&#10;              </tr>&#10;            </tbody></table>&#10;          </td>&#10;        </tr>&#10;      </tbody></table>&#10;      <br>&#10;    </td>&#10;  </tr>&#10;</tbody></table>

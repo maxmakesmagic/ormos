@@ -754,7 +754,7 @@ The "for each card drawn"-clause means you won't have to discard or sacrifice un
 
 * * *
 
-**Q:** In [Saturday School #5](/en/articles/feature/2002/11-09-saturday-school-3), you answered a question about **Spelljack**, but here's one clarification that is needed: if the spell you Jacked removes itself from the game when cast, does it remove itself to the same "zone" where it went when Spelljacked, enabling it to be recast? If I Spelljack my opponent's **Time Spiral**, can I then cast it over and over and over as it continually returns itself to the Spelljack "zone"?
+**Q:** In [Saturday School #5](/en/articles/saturdayschool/2002/11-09-saturday-school-3), you answered a question about **Spelljack**, but here's one clarification that is needed: if the spell you Jacked removes itself from the game when cast, does it remove itself to the same "zone" where it went when Spelljacked, enabling it to be recast? If I Spelljack my opponent's **Time Spiral**, can I then cast it over and over and over as it continually returns itself to the Spelljack "zone"?
 
 **A:** Spelljack says you may play the spell "As long as the card is removed from the game". When you play the card, it stops being removed from the game, so that time has ended. You can no longer play it, even if the card would be removed again later.
 

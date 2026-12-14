@@ -91,7 +91,7 @@ Bonjour tout le monde, et re-bienvenue à Magic Academy ! J'espère que vous ave
 
 ![](https://i.ormos.uk/27/a8/27a87d8211d92d3fc354f8233a09b3357ce08b49a5615bddf6ae078a58322582.jpg)
 
-Une partie de Magic en format Construit nécessite au moins deux joueurs. Ce qui veut dire qu'un minimum de 120 cartes sont actives. Vous avez le contrôle de [votre sélection de cartes](/en/articles/feature/2006/10-28-building-your-first-deck), mais votre deck n'existe pas dans un environnement vide. La moitié d'une partie de Magic est constante, et l'autre est une variable qui change avec chaque adversaire. La prise en considération de cette variable dans votre construction de deck est une prise en considération du *metagame*.
+Une partie de Magic en format Construit nécessite au moins deux joueurs. Ce qui veut dire qu'un minimum de 120 cartes sont actives. Vous avez le contrôle de [votre sélection de cartes](/en/articles/academy/2006/10-28-building-your-first-deck), mais votre deck n'existe pas dans un environnement vide. La moitié d'une partie de Magic est constante, et l'autre est une variable qui change avec chaque adversaire. La prise en considération de cette variable dans votre construction de deck est une prise en considération du *metagame*.
 
 Laissez-moi vous donner un exemple tout simple. Chaque semaine, Eric joue contre Caroline et son deck Gobelins, et Marie et son deck Brûlure. Dans ce cas précis, il est clair que, plutôt que jouer un bon deck généraliste, il est plus important de jouer un bon deck spécialisé : en gros, un deck qui fonctionnera mieux contre des Gobelins et de la Brûlure. Quand cela motive la construction du deck joué par Eric, les cartes qu'il choisit d'y inclure et dans quelles quantités, c'est une prise en considération du *metagame.*
 

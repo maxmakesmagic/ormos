@@ -85,7 +85,7 @@ archive_source:
   sha256: 29535cf815df9f0d7d762fd33267d8cadf92e865b8359d376d051099dee738bb
 render_recovery: []
 ---
-[Last week](/en/articles/feature/2004/10-22-gottliebs-fan-mail), I talked about how developers and designers are different. Designers make cards, and developers massage them. I also mentioned that Mark Gottlieb has made cards, and I have mentioned time and again that I've made cards myself.
+[Last week](/en/articles/latestdevelopments/2004/10-22-gottliebs-fan-mail), I talked about how developers and designers are different. Designers make cards, and developers massage them. I also mentioned that Mark Gottlieb has made cards, and I have mentioned time and again that I've made cards myself.
 
 That's one of the perks of development—you often get to do a little design on the side. In fact, because developers understand the tournament environment better than designers, many of the cards that shake up or solidify metagames are created by developers.
 

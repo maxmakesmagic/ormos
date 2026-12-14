@@ -387,7 +387,7 @@ Sealed deck is a prehistoric format. It is the format that most closely emulates
 
 Sealed Deck is a sort of microcosm of the original **Magic** experience. The playing field is level but diverse. Everyone is given a certain amount of sealed product, usually one Tournament Pack and two Booster Packs. From that pool of cards, and adding in as many basic land as desired, each player must build a deck of at least 40 cards. Any opened cards not put in the main deck count as part of the sideboard. (We'll get to sideboards and sideboarding later.)
 
-In Booster Draft (see [Academy 13](/en/articles/feature/2006/10-07-feeling-a-draft-an-introduction-to-40-card-decks) for an intro to Booster Draft if that term is new to you) one has much control over what their pool is. In Sealed, the skill is making the best out of what you're given. So what approaches should one use to sculpt a card pool down into a *deck*?
+In Booster Draft (see [Academy 13](/en/articles/academy/2006/10-07-feeling-a-draft-an-introduction-to-40-card-decks) for an intro to Booster Draft if that term is new to you) one has much control over what their pool is. In Sealed, the skill is making the best out of what you're given. So what approaches should one use to sculpt a card pool down into a *deck*?
 
 Today we'll look at the basics.
 

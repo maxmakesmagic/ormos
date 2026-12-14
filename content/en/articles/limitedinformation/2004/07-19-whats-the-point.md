@@ -97,7 +97,7 @@ So this time we have a theme week I can take part in and it's a good one too:
 
 There are lots of articles I could have written for red week. *‘How to draft red in the current block', ‘Popular red archetypes from the past'* and so on. However rather than give you something to read, I think it's much more fun to give you something to do!
 
-![](https://i.ormos.uk/d9/d7/d9d737810c5ae6b6b4c639ee3ffb56461fa82a87470b858196baa71c95062396.jpg)*Developer Elaine Chase, still working on that sealed deck.*So this week I'm going to resurrect a very popular activity that Randy Buehler first showed way back in [February 2002](/en/articles/feature/2002/02-01-limited-pointing) – Limited Pointing!
+![](https://i.ormos.uk/d9/d7/d9d737810c5ae6b6b4c639ee3ffb56461fa82a87470b858196baa71c95062396.jpg)*Developer Elaine Chase, still working on that sealed deck.*So this week I'm going to resurrect a very popular activity that Randy Buehler first showed way back in [February 2002](/en/articles/latestdevelopments/2002/02-01-limited-pointing) – Limited Pointing!
 
 For those of you who weren't around back then you're probably wondering what on earth ‘Limited Pointing' is. Here's the run-down:
 

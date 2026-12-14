@@ -1156,7 +1156,7 @@ Now, where to begin?
 
 ### Parallel Universe
 
-I think the first task of updating a deck for a new format or set is a theoretical one. For Samurai Fish, I looked across Standard to see if any superior analogues existed to the cards I was already using. That is, by expending the card pool by four sets, were there cards that were functionally similar to what was in my deck, only more powerful, cheaper, or both? This is the same sort of advice Doug Beyer gave when [discussing Prismatic decks](/en/articles/uncategorised/2003/03-05-a-prismatic-primer), a format where analogues are king.
+I think the first task of updating a deck for a new format or set is a theoretical one. For Samurai Fish, I looked across Standard to see if any superior analogues existed to the cards I was already using. That is, by expending the card pool by four sets, were there cards that were functionally similar to what was in my deck, only more powerful, cheaper, or both? This is the same sort of advice Doug Beyer gave when [discussing Prismatic decks](/en/articles/prismatic/2003/03-05-a-prismatic-primer), a format where analogues are king.
 
 As far as I could tell, the Samurai were all staying put. Cards such as Leonin Skyhunter are very good, but they aren't Samurai, which is the dominant theme of my deck. I can't see any white Samurai in *Betrayers* that are strictly better –- or even as good -- as what I'm already playing. Indebted Samurai is a cute idea, but I'm happy with Nagao, Bound By Honor at the top of my mana curve.
 

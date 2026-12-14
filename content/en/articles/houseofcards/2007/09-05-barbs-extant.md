@@ -722,7 +722,7 @@ render_recovery:
 
 * * *
 
-They say that bad news comes in threes. Just ask Goldilocks. So with the recent departures of [Taste the Magic's Matt Cavotta](/en/articles/feature/2007/08-30-wizardcycling-3) and [Latest Developments' Aaron Forsythe](/en/articles/latestdevelopments/2007/08-31-a-round-of-goodbyes), you just new that the proverbial third shoe would have to drop. I would like to announce right now that not only does my country boast some unusual proverbs, but I'm also leaving. Yes, it's true. If I don't get out the door right away, I'm going to be late for *Evil Dead: The Musical*. Don't worry, though. I'll be back in less than a paragraph.
+They say that bad news comes in threes. Just ask Goldilocks. So with the recent departures of [Taste the Magic's Matt Cavotta](/en/articles/savortheflavor/2007/08-30-wizardcycling-3) and [Latest Developments' Aaron Forsythe](/en/articles/latestdevelopments/2007/08-31-a-round-of-goodbyes), you just new that the proverbial third shoe would have to drop. I would like to announce right now that not only does my country boast some unusual proverbs, but I'm also leaving. Yes, it's true. If I don't get out the door right away, I'm going to be late for *Evil Dead: The Musical*. Don't worry, though. I'll be back in less than a paragraph.
 
 ### Last Call for Nostalgia
 

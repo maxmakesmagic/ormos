@@ -165,7 +165,7 @@ Next is an article about why colors are allies with one another.
 
 Here are two articles talking about why the colors are enemies with one another.
 
-["Hate Is Enough"](/en/articles/makingmagic/2002/02-19-hate-is-enough)
+["Hate Is Enough"](/en/articles/feature/2002/02-19-hate-is-enough)
 
 ["Pie Fights"](/en/articles/makingmagic/2016/11-15-pie-fights)
 

@@ -99,7 +99,7 @@ render_recovery: []
 
 ![Crucible of Worlds](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Crucible+of+Worlds)
 
-**[Crucible of Worlds](https://web.archive.org/web/20101201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crucible+of+Worlds)** – *Fifth Dawn* rare. [Crucible of Worlds](https://web.archive.org/web/20101201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crucible+of+Worlds) was designed by the readers of **magicthegathering.com** under the guidance of Mark Rosewater as part of the second [You Make the Card](/en/articles/feature/2003/11-18-you-make-the-card-2-wrap-up) back in 2003.
+**[Crucible of Worlds](https://web.archive.org/web/20101201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crucible+of+Worlds)** – *Fifth Dawn* rare. [Crucible of Worlds](https://web.archive.org/web/20101201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crucible+of+Worlds) was designed by the readers of **magicthegathering.com** under the guidance of Mark Rosewater as part of the second [You Make the Card](/en/articles/youmakethecard2/2003/11-18-you-make-the-card-2-wrap-up) back in 2003.
 
 ![Imprison](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Imprison)
 

@@ -156,7 +156,7 @@ render_recovery:
   - latestdevelopments@wizards.com
   occurrences: 1
 ---
-Mark Rosewater mentioned [earlier this week](/en/articles/makingmagic/2003/09-01-someday-my-imprints-will-come) that there are a few new types of cards in *Mirrodin*. You saw one of them on Tuesday when Paul Barclay [introduced you to Equipment](/en/articles/feature/2003/09-02-rules-for-equipment) and now I get to preview the second: Artifact Land.
+Mark Rosewater mentioned [earlier this week](/en/articles/makingmagic/2003/09-01-someday-my-imprints-will-come) that there are a few new types of cards in *Mirrodin*. You saw one of them on Tuesday when Paul Barclay [introduced you to Equipment](/en/articles/rules-update/2003/09-02-rules-for-equipment) and now I get to preview the second: Artifact Land.
 
 ![Tree of Tales, Ancient Den, Seat of the Synod](https://i.ormos.uk/ea/d0/ead07413022672b0c4d97c8a598b4731aaad3036740da192bfedfd8cb583044f.jpg)
 

@@ -259,7 +259,7 @@ The merfolk Planeswalker Kiora believes that only by summoning the fierce kraken
 
 [Planeswalkers Unmasked](/en/articles/feature/2007/10-24-planeswalkers-unmasked) 
 
-[by Doug Beyer](/en/articles/feature/2007/10-24-planeswalkers-unmasked)
+[by Doug Beyer](/en/articles/savortheflavor/2007/10-24-planeswalkers-unmasked)
 
 We've had an entire minisite devoted to the five Lorwyn planeswalkers, yet we hardly know anything about them. You may have heard of them by reputation, your friends regaling you with tales of...
 

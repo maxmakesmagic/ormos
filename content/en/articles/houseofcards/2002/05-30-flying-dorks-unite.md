@@ -830,7 +830,7 @@ Two words: Parallel Evolution. Then please proceed back to Truth #1 for more opt
 
 Of course, I have not yet answered my own question; Should you make a deck stuffed to the gills with flying 1/1 tokens just because, thanks to *Judgment*, you can? I say go ahead and try it. Sure, beating an opponent with Squirrels or Saprolings might be more funny. Pounding an opponent with Wurms and Elephants might be more impressive. But none of these options lets you use Soulcatcher; or Radiant, Archangel; or Hazduhr the Abbot. That has to be good for some kind of entertainment value, right? I mean, come on: Hazduhr the freaking Abbot!
 
-The decks below attempt to exploit my new little flying dork friends. Undoubtedly you will find other fun and interesting ways to do likewise. Notice that none of the decks are legal submissions for the [Second House of Cards Deck Challenge](/en/articles/feature/2002/05-23-judgment-is-upon-us), although they will hopefully inspire a submission. If you haven't sent me a deck yet, you have until this Saturday. Please take the time to dazzle me with an original deck of your own creation.
+The decks below attempt to exploit my new little flying dork friends. Undoubtedly you will find other fun and interesting ways to do likewise. Notice that none of the decks are legal submissions for the [Second House of Cards Deck Challenge](/en/articles/houseofcards/2002/05-23-judgment-is-upon-us), although they will hopefully inspire a submission. If you haven't sent me a deck yet, you have until this Saturday. Please take the time to dazzle me with an original deck of your own creation.
 
 But hurry! Next week I'll unveil the truly interesting decks from the Deck Challenge!
 

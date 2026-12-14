@@ -129,7 +129,7 @@ Here's how it's going to work. Right now I'm going to give you a link to the [Gr
 
 The reason we're holding off on the exams is that we want to get a conversation going on the Wiki. The GDS2 is all about evaluating the design work of others, so in order to make sure that there is plenty for our applicants to sift through, we wanted to let all of you start creating it today. 
 
-Do you know how the double strike mechanic came to be? A man named Wayne Alward [submitted it](/en/articles/feature/2003/01-17-double-damage-double-fun) for the very first You Make the Card. I bring this up because the **Magic** Wiki is about more than just the GDS2. We aren't just looking for great designers, we're also looking for great designs. Even if you can't come work in Renton doesn't mean that your idea can't end up printed on a **Magic** card.
+Do you know how the double strike mechanic came to be? A man named Wayne Alward [submitted it](/en/articles/latestdevelopments/2003/01-17-double-damage-double-fun) for the very first You Make the Card. I bring this up because the **Magic** Wiki is about more than just the GDS2. We aren't just looking for great designers, we're also looking for great designs. Even if you can't come work in Renton doesn't mean that your idea can't end up printed on a **Magic** card.
 
 You see, the great designers of the GDS2 are not just the final applicants, but also all of you. This is a big change and one that I think will make the GDS2 a much different animal than the GDS1. I hope you all are up to the challenge.
 
