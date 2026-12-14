@@ -175,6 +175,24 @@ def test_reprint_links_to_original_and_keeps_its_publication_day() -> None:
     )
 
 
+def test_presentation_date_keeps_the_actual_publication_day() -> None:
+    """Label the presentation date and publish the actual date in the metadata."""
+    document = Document.read(
+        {
+            "id": "preview",
+            "kind": "article",
+            "path": "/en/articles/makingmagic/2007/02-26-preview",
+            "published": "2007-02-26",
+            "presentation_date": "1993-12-06",
+        }
+    )
+    page = ArticleSource(document, "Article text.").render()
+
+    assert '<meta property="article:published_time" content="2007-02-26">' in page
+    assert 'Published <time datetime="2007-02-26">26 February 2007</time>' in page
+    assert 'Presented as <time datetime="1993-12-06">6 December 1993</time>' in page
+
+
 def test_italic_titles_keep_plain_page_metadata() -> None:
     """Render publisher italics in the heading and keep the machine title plain."""
     metadata = {

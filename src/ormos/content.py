@@ -277,6 +277,7 @@ class Document:
     reprint_of: Reprint | None = None
     display_title: str = ""
     source_urls: tuple[str, ...] = ()
+    presentation_date: date | None = None
 
     @classmethod
     def read(cls, metadata: dict[str, Any]) -> Document:
@@ -291,6 +292,7 @@ class Document:
         )
         column_slug = metadata.get("column_slug")
         original_publication = metadata.get("reprint_of")
+        presentation_date = metadata.get("presentation_date")
         archived_title = str(metadata.get("title") or metadata["id"])
         title = _plain_title(archived_title)
         display_title = str(metadata.get("display_title") or archived_title)
@@ -332,6 +334,9 @@ class Document:
                     and url
                 )
             ),
+            presentation_date=date.fromisoformat(str(presentation_date))
+            if presentation_date
+            else None,
         )
 
     @property
