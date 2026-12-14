@@ -2,9 +2,9 @@
 id: 8whzyfcc
 kind: article
 lang: en
-path: /en/articles/feature/2003/09-17-mirrodin-prerelease-primer
+path: /en/articles/feature/2003/09-18-mirrodin-prerelease-primer
 title: Mirrodin Prerelease Primer
-published: '2003-09-17'
+published: '2003-09-18'
 column_slug: feature
 column: Feature
 authors:
@@ -12,6 +12,12 @@ authors:
   name: Brian David-Marshall
 detected_lang: en
 metadata_evidence:
+  publication_date_correction:
+    previous_date: '2003-09-17'
+    corrected_date: '2003-09-18'
+    byline_url: https://web.archive.org/web/20050301045226id_/http://www.wizards.com/default.asp?x=mtgcom/feature/177
+    listing_url: https://web.archive.org/web/20080518031038id_/http://www.wizards.com/default.asp?x=mtgcom/fullarchive
+    listing_markdown_line: 4438
   title:
     page_key: magic.wizards.com/en/news/feature/mirrodin-prerelease-primer
     lang_detected: en

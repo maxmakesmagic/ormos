@@ -81,7 +81,7 @@ render_recovery: []
 
 In case you somehow missed the news, the [*Lorwyn* Worldwide Prerelease Weekend](https://web.archive.org/web/20070928000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/events/prereleases-lor) is here! The new set won’t be sold in stores until October 12, but this special event is your chance to get your hands on *Lorwyn* early, experience **Magic**‘s new big set in all its glory, and play your new cards with other fans of the game in an environment that’s welcoming to players of all experience levels. 
 
-If you’re a newer player or just new to organized events, a great place to start is [the *Lorwyn* Prerelease Primer](/en/articles/feature/2007/09-23-lorwyn-prerelease-primer), a quick article that walks you through what to expect and all the basics you’ll need to know. By the time you’re done, you’ll see why so many of us look forward to prerelease and release events as high points of the year. 
+If you’re a newer player or just new to organized events, a great place to start is [the *Lorwyn* Prerelease Primer](/en/articles/feature/2007/09-24-lorwyn-prerelease-primer), a quick article that walks you through what to expect and all the basics you’ll need to know. By the time you’re done, you’ll see why so many of us look forward to prerelease and release events as high points of the year.
 
 ![](https://i.ormos.uk/d6/d1/d6d1c2a94becbcb10989169a9a0409fdff3ab5162f3acb1f41b4f118994afadc.jpg)
 

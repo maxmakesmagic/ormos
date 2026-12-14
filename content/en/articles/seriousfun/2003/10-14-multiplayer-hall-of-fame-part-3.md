@@ -2,9 +2,9 @@
 id: as85n378
 kind: article
 lang: en
-path: /en/articles/seriousfun/2003/10-15-multiplayer-hall-of-fame-part-3
+path: /en/articles/seriousfun/2003/10-14-multiplayer-hall-of-fame-part-3
 title: Multiplayer Hall of Fame, Part 3
-published: '2003-10-15'
+published: '2003-10-14'
 column_slug: seriousfun
 column: Serious Fun
 authors:
@@ -12,6 +12,12 @@ authors:
   name: Anthony Alongi
 detected_lang: en
 metadata_evidence:
+  publication_date_correction:
+    previous_date: '2003-10-15'
+    corrected_date: '2003-10-14'
+    byline_url: https://web.archive.org/web/20050122033931id_/http://www.wizards.com/default.asp?x=mtgcom/daily/aa93,,it
+    listing_url: https://web.archive.org/web/20080518031038id_/http://www.wizards.com/default.asp?x=mtgcom/fullarchive
+    listing_markdown_line: 4383
   title:
     page_key: magic.wizards.com/en/articles/archive/serious-fun/multiplayer-hall-fame-part-3-2003-10-14
     lang_detected: en

@@ -455,7 +455,7 @@ This deck first appeared in the German "Dülmen," in which over a hundred player
 
 This decklist played very similarly to the German build, but instead would accelerate out with Gilded Lotus and Mishra's Workshop to achieve the same Mindslaver lock. The difference is that it was playing with more fun restricted cards to achieve that goal more quickly. 
 
-Perhaps the most important thing to happen to the metagame as of January 1, 2004 was the restriction of Burning Wish and Lion's Eye Diamond. Very rarely does the DCI find something so abhorrent that it feels it necessary to restrict two parts to the deck. Well, that is precisely what happened to Long.dec. Randy Beuhler talked about the deck in his article on the bannings, [Classic Developments](/en/articles/latestdevelopments/2003/12-20-classic-developments).
+Perhaps the most important thing to happen to the metagame as of January 1, 2004 was the restriction of Burning Wish and Lion's Eye Diamond. Very rarely does the DCI find something so abhorrent that it feels it necessary to restrict two parts to the deck. Well, that is precisely what happened to Long.dec. Randy Beuhler talked about the deck in his article on the bannings, [Classic Developments](/en/articles/latestdevelopments/2003/12-19-classic-developments).
 
 ![Lion's Eye Diamond and Burning Wish](https://i.ormos.uk/dc/9d/dc9dad32ff5e2bef8f1fc984bd4f4a9d7ea1257f5cb8c9cb528221f4c5eb92df.jpg)
 

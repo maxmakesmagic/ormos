@@ -255,7 +255,7 @@ Over the past years, my job duties have changed to the point where I am no longe
 
 So I'm handing off the column to my successor as Head Developer, Devin Low, starting next week.
 
-I doubt you'll miss me. After all, aside from my three-part epic "How I Got Here" (Parts [One](/en/articles/latestdevelopments/2007/03-10-how-i-got-here-part-1), [Two](/en/articles/latestdevelopments/2007/03-23-how-i-got-here-part-2), and [Three](/en/articles/latestdevelopments/2007/04-06-how-i-got-here-part-3)), I've tried not to make this column about me, but rather about the cards and the game. Anyone with in-depth knowledge of the material can do just a good a job as I've done, and Devin certainly fits that bill.
+I doubt you'll miss me. After all, aside from my three-part epic "How I Got Here" (Parts [One](/en/articles/latestdevelopments/2007/03-09-how-i-got-here-part-1), [Two](/en/articles/latestdevelopments/2007/03-23-how-i-got-here-part-2), and [Three](/en/articles/latestdevelopments/2007/04-06-how-i-got-here-part-3)), I've tried not to make this column about me, but rather about the cards and the game. Anyone with in-depth knowledge of the material can do just a good a job as I've done, and Devin certainly fits that bill.
 
 I won't be invisible, that I promise you. I'm sure I'll be penning Feature Articles once in a while, and once [Gleemax](http://www.gleemax.com/) is up and running I plan on doing some blogging there, far from the structure and deadlines of a weekly column. Until then, I have a department to run.
 

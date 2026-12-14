@@ -543,7 +543,7 @@ render_recovery:
 ---
 * * *
 
-I'm not exactly sure how long I've been playing **Magic**. I know that Beta was out, but I don't know what month it was. *Arabian Nights* would soon be on the shelves, and I would make the smart decision to invest in my first large amount of cards: two boxes. I planned on cracking that first box open for cards, and the second box I was going to sell packs from at a profit! Oh, boy, did I make a profit, as well (I charged four dollars a pack. “[Impressive](/en/articles/latestdevelopments/2003/12-20-classic-developments)“, eh?). My hometown of La Crosse, Wisconsin was like a lot of towns around the world - we didn't really have enough cards to go around.
+I'm not exactly sure how long I've been playing **Magic**. I know that Beta was out, but I don't know what month it was. *Arabian Nights* would soon be on the shelves, and I would make the smart decision to invest in my first large amount of cards: two boxes. I planned on cracking that first box open for cards, and the second box I was going to sell packs from at a profit! Oh, boy, did I make a profit, as well (I charged four dollars a pack. “[Impressive](/en/articles/latestdevelopments/2003/12-19-classic-developments)“, eh?). My hometown of La Crosse, Wisconsin was like a lot of towns around the world - we didn't really have enough cards to go around.
 
 <figure class="card-frame"><a><img alt="Ali from Cairo" src="https://i.ormos.uk/51/df/51dfb11fdddf9743dcd5717a2fe00b6f003ea7e4b634461d70552c1c0642669a.jpg"></a></figure>
 

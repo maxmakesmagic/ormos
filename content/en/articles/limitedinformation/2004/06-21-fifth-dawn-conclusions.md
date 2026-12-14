@@ -77,7 +77,7 @@ archive_source:
   sha256: 35a24b3edc8cfe3b9ea8a9042663dd53f74a5a79eca69a9f223dd55d2fa1c913
 render_recovery: []
 ---
-This week I'll be finishing off my comments on **Fifth Dawn**. In case you haven't checked in recently I encourage you to go through the last two weeks articles which covered the [new mechanics](/en/articles/feature/2004/06-06-fifth-dawn-impact-of-the-new-mechanics) and the [coloured cards](/en/articles/limitedinformation/2004/06-14-the-colours-of-fifth-dawn) in the set. All that's left now are the artifacts and I'll be going through those and then giving some final thoughts on the implications the set will have on the various deck archetypes that are currently popular.
+This week I'll be finishing off my comments on **Fifth Dawn**. In case you haven't checked in recently I encourage you to go through the last two weeks articles which covered the [new mechanics](/en/articles/feature/2004/06-07-fifth-dawn-impact-of-the-new-mechanics) and the [coloured cards](/en/articles/limitedinformation/2004/06-14-the-colours-of-fifth-dawn) in the set. All that's left now are the artifacts and I'll be going through those and then giving some final thoughts on the implications the set will have on the various deck archetypes that are currently popular.
 
 ### Creatures
 

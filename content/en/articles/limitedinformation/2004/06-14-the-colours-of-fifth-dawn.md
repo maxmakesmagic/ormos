@@ -77,7 +77,7 @@ archive_source:
   sha256: 583095ed6b1ecca6e1752e0e771ed801d3a10e58ae1765804ed482e95db4f02f
 render_recovery: []
 ---
-Welcome once again to Limited Information. In [last week's article](/en/articles/feature/2004/06-06-fifth-dawn-impact-of-the-new-mechanics) I gave you all my initial thoughts on the main mechanics in *Fifth Dawn* and I'm going to continue today with the actual coloured cards in the set itself. I'll be primarily talking about draft formats here today; whilst the comments on individual cards will still apply to Sealed Deck the comments on the various deck archetypes don't apply there quite as much as there's no way of forcing a particular colour combination or deck-type in Sealed.
+Welcome once again to Limited Information. In [last week's article](/en/articles/feature/2004/06-07-fifth-dawn-impact-of-the-new-mechanics) I gave you all my initial thoughts on the main mechanics in *Fifth Dawn* and I'm going to continue today with the actual coloured cards in the set itself. I'll be primarily talking about draft formats here today; whilst the comments on individual cards will still apply to Sealed Deck the comments on the various deck archetypes don't apply there quite as much as there's no way of forcing a particular colour combination or deck-type in Sealed.
 
 <table><tbody><tr><td><br><i>Good removal will need to be valued even more highly…</i></td>&#10;		</tr></tbody></table>
 

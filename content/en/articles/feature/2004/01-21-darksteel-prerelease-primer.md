@@ -2,9 +2,9 @@
 id: 0bsy0hfc
 kind: article
 lang: en
-path: /en/articles/feature/2004/01-20-darksteel-prerelease-primer
+path: /en/articles/feature/2004/01-21-darksteel-prerelease-primer
 title: Darksteel Prerelease Primer
-published: '2004-01-20'
+published: '2004-01-21'
 column_slug: feature
 column: Feature
 authors:
@@ -12,6 +12,12 @@ authors:
   name: Brian David-Marshall
 detected_lang: en
 metadata_evidence:
+  publication_date_correction:
+    previous_date: '2004-01-20'
+    corrected_date: '2004-01-21'
+    byline_url: https://web.archive.org/web/20050302193208id_/http://www.wizards.com/default.asp?x=mtgcom/feature/193,,de
+    listing_url: https://web.archive.org/web/20080518031038id_/http://www.wizards.com/default.asp?x=mtgcom/fullarchive
+    listing_markdown_line: 4198
   title:
     page_key: magic.wizards.com/en/news/feature/darksteel-prerelease-primer
     lang_detected: en

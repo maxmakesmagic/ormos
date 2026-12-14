@@ -2,9 +2,9 @@
 id: mj5anncv
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2007/03-10-how-i-got-here-part-1
+path: /en/articles/latestdevelopments/2007/03-09-how-i-got-here-part-1
 title: How I Got Here, Part 1
-published: '2007-03-10'
+published: '2007-03-09'
 column_slug: latestdevelopments
 column: Latest Developments
 authors:
@@ -12,6 +12,12 @@ authors:
   name: Aaron Forsythe
 detected_lang: en
 metadata_evidence:
+  publication_date_correction:
+    previous_date: '2007-03-10'
+    corrected_date: '2007-03-09'
+    byline_url: https://web.archive.org/web/20070316170545id_/http://www.wizards.com/default.asp?x=mtgcom/daily/af161&=RSS-MTGCOM
+    listing_url: https://web.archive.org/web/20080518031038id_/http://www.wizards.com/default.asp?x=mtgcom/fullarchive
+    listing_markdown_line: 1116
   title:
     page_key: magic.wizards.com/en/articles/archive/latest-developments/how-i-got-here-part-1-2007-03-09
     lang_detected: en

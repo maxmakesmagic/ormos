@@ -2,9 +2,9 @@
 id: gry1xgrm
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2006/12-16-my-love-of-eggs
+path: /en/articles/latestdevelopments/2006/12-15-my-love-of-eggs
 title: My Love of Eggs
-published: '2006-12-16'
+published: '2006-12-15'
 column_slug: latestdevelopments
 column: Latest Developments
 authors:
@@ -12,6 +12,12 @@ authors:
   name: Aaron Forsythe
 detected_lang: en
 metadata_evidence:
+  publication_date_correction:
+    previous_date: '2006-12-16'
+    corrected_date: '2006-12-15'
+    byline_url: https://web.archive.org/web/20080324145852id_/http://www.wizards.com/default.asp?x=mtgcom/daily/af149
+    listing_url: https://web.archive.org/web/20080518031038id_/http://www.wizards.com/default.asp?x=mtgcom/fullarchive
+    listing_markdown_line: 1341
   title:
     page_key: magic.wizards.com/en/articles/archive/latest-developments/my-love-eggs-2006-12-15
     lang_detected: en

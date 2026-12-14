@@ -2,9 +2,9 @@
 id: n7e8eav8
 kind: article
 lang: en
-path: /en/articles/feature/2007/01-30-the-color-purple
+path: /en/articles/feature/2007/01-29-the-color-purple
 title: The Color Purple
-published: '2007-01-30'
+published: '2007-01-29'
 column_slug: feature
 column: Feature
 authors:
@@ -12,6 +12,12 @@ authors:
   name: Paul Sottosanti
 detected_lang: en
 metadata_evidence:
+  publication_date_correction:
+    previous_date: '2007-01-30'
+    corrected_date: '2007-01-29'
+    byline_url: https://web.archive.org/web/20080324125401id_/http://www.wizards.com/default.asp?x=mtgcom/feature/386
+    listing_url: https://web.archive.org/web/20080518031038id_/http://www.wizards.com/default.asp?x=mtgcom/fullarchive
+    listing_markdown_line: 1223
   title:
     page_key: magic.wizards.com/en/news/feature/color-purple-2007-01-29
     lang_detected: en

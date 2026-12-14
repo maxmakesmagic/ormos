@@ -2,9 +2,9 @@
 id: 5req0qp1
 kind: article
 lang: en
-path: /en/articles/feature/2003/05-11-scourge-prerelease-primer
+path: /en/articles/feature/2003/05-12-scourge-prerelease-primer
 title: Scourge Prerelease Primer
-published: '2003-05-11'
+published: '2003-05-12'
 column_slug: feature
 column: Feature
 authors:
@@ -12,6 +12,12 @@ authors:
   name: Brian David-Marshall
 detected_lang: en
 metadata_evidence:
+  publication_date_correction:
+    previous_date: '2003-05-11'
+    corrected_date: '2003-05-12'
+    byline_url: https://web.archive.org/web/20050122042445id_/http://www.wizards.com/default.asp?x=mtgcom/feature/153,,en
+    listing_url: https://web.archive.org/web/20080518031038id_/http://www.wizards.com/default.asp?x=mtgcom/fullarchive
+    listing_markdown_line: 4788
   title:
     page_key: magic.wizards.com/en/news/feature/scourge-prerelease-primer
     lang_detected: en

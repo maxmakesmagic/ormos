@@ -145,7 +145,7 @@ In *Lorwyn*, creature type matters more than ever before. Mischievous Boggarts, 
 *   [Soulbright Flamekin](/en/articles/feature/2007/09-26-whistle-an-angry-tune)
 *   [Wren's Run Packmaster](/en/articles/seriousfun/2007/09-25-running-with-the-pack)
 *   [Mirror Entity](/en/articles/makingmagic/2007/09-24-lorwyn-one-for-the-team)
-*   [Perstermite](/en/articles/feature/2007/09-23-lorwyn-prerelease-primer)
+*   [Perstermite](/en/articles/feature/2007/09-24-lorwyn-prerelease-primer)
 *   [Gilt-Leaf Palace](/en/articles/feature/2007/09-21-revenge-of-the-two-color-weenies)
 *   [Silvergill Adept](/en/articles/swimmingwithsharks/2007/09-20-no-jacket-required)
 *   [Thoughtweft Trio](https://web.archive.org/web/20080807000000/https://magic.wizards.com/en/node/622491)

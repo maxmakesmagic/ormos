@@ -2,9 +2,9 @@
 id: 44cfxcbx
 kind: article
 lang: en
-path: /en/articles/feature/2006/12-12-magic-a-gathering-of-easter-eggs
+path: /en/articles/feature/2006/12-11-magic-a-gathering-of-easter-eggs
 title: 'Magic: A Gathering of Easter Eggs'
-published: '2006-12-12'
+published: '2006-12-11'
 column_slug: feature
 column: Feature
 authors:
@@ -12,6 +12,12 @@ authors:
   name: Doug Beyer
 detected_lang: en
 metadata_evidence:
+  publication_date_correction:
+    previous_date: '2006-12-12'
+    corrected_date: '2006-12-11'
+    byline_url: https://web.archive.org/web/20080428075227id_/http://www.wizards.com/default.asp?x=mtgcom/feature/379
+    listing_url: https://web.archive.org/web/20080518031038id_/http://www.wizards.com/default.asp?x=mtgcom/fullarchive
+    listing_markdown_line: 1353
   title:
     page_key: magic.wizards.com/en/articles/archive/feature/magic-gathering-easter-eggs-2006-12-11
     lang_detected: en

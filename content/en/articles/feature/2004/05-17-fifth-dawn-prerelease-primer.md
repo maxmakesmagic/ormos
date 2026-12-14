@@ -2,9 +2,9 @@
 id: smv8bgp4
 kind: article
 lang: en
-path: /en/articles/feature/2004/05-16-fifth-dawn-prerelease-primer
+path: /en/articles/feature/2004/05-17-fifth-dawn-prerelease-primer
 title: Fifth Dawn Prerelease Primer
-published: '2004-05-16'
+published: '2004-05-17'
 column_slug: feature
 column: Feature
 authors:
@@ -12,6 +12,12 @@ authors:
   name: Brian David-Marshall
 detected_lang: en
 metadata_evidence:
+  publication_date_correction:
+    previous_date: '2004-05-16'
+    corrected_date: '2004-05-17'
+    byline_url: https://web.archive.org/web/20050702080713id_/http://www.wizards.com/default.asp?x=mtgcom/feature/212
+    listing_url: https://web.archive.org/web/20080518031038id_/http://www.wizards.com/default.asp?x=mtgcom/fullarchive
+    listing_markdown_line: 3904
   title:
     page_key: magic.wizards.com/en/news/feature/fifth-dawn-prerelease-primer
     lang_detected: en
