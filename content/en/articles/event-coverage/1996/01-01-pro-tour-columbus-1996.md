@@ -33,7 +33,15 @@ sources:
   captured_at: '2016-09-02 21:34:12+00'
   capture_id: 1452455
   wayback_url: https://web.archive.org/web/20160902213412id_/http://magic.wizards.com/en/events/coverage/ptcol96
-source_selection: The catalog's primary source rendered.
+- document_id: vc9ktanb
+  url: https://magic.wizards.com/en/events/coverage/ptcol96
+  page_key: magic.wizards.com/en/events/coverage/ptcol96
+  lang: nl
+  template: drupal
+  captured_at: '2022-06-30 06:42:13+00'
+  capture_id: 1452465
+  wayback_url: https://web.archive.org/web/20220630064213id_/https://magic.wizards.com/en/events/coverage/ptcol96
+source_selection: Kept the English record and preserved both matching captures.
 archive_source:
   document_id: 1787nhss
   capture_id: 1452455
