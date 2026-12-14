@@ -796,7 +796,7 @@ render_recovery:
 ---
 * * *
 
-Welcome to Easter Egg Week! It's the only week imaginable that could kick things off with a [feature article](/en/articles/feature/2006/12-12-magic-a-gathering-of-easter-eggs) talking about severed baby-heads and surfing. Sigh. There goes all of my material. 
+Welcome to Easter Egg Week! It's the only week imaginable that could kick things off with a [feature article](/en/articles/feature/2006/12-11-magic-a-gathering-of-easter-eggs) talking about severed baby-heads and surfing. Sigh. There goes all of my material.
 
 <table><tbody><tr><td><img alt="Vizzerdrix" src="https://i.ormos.uk/1e/fb/1efb3d1b723fe84b83a1b5890603a2812517576f644bc815a7981eb9525ee8d8.jpg"><br><i>Not your typical Easter bunny</i></td>&#10;</tr>&#10;</tbody></table>
 

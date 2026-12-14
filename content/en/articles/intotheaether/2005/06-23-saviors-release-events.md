@@ -419,7 +419,7 @@ Things really get cooking next Thursday, June 30th; that's when the [*Saviors* R
 
 Anyone who's played in paper **Magic** prerelease tournaments knows that these sorts of events are all about having fun. Most people are laid back; many are playing with these cards for the very first time and are looking for some games to get used to what the new set has to offer. Even the more competitive events feel more casual and fun, with players of all stripes jumping in to acquire new cards and see how they run.
 
-If you have not run in a Prerelease event or one of MTGO's Release events, check out [Brian David-Marshall's column on attending a Prerelease](/en/articles/feature/2005/05-15-saviors-of-kamigawa-prerelease-primer). Most of what he suggests applies to these events as well.
+If you have not run in a Prerelease event or one of MTGO's Release events, check out [Brian David-Marshall's column on attending a Prerelease](/en/articles/feature/2005/05-16-saviors-of-kamigawa-prerelease-primer). Most of what he suggests applies to these events as well.
 
 *Release Leagues*  
  These special leagues run for just 1 week; pick up a tournament pack of *Champions*, three *Saviors* boosters, two tix and jump in. Up to 256 players can play in each league, and 2x prizes are awarded.

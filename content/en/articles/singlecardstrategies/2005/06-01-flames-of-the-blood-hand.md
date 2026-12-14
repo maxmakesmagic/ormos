@@ -582,7 +582,7 @@ render_recovery:
 ---
 * * *
 
-Fire Week. By the time you read this, it will be half over, but as I'm writing this article now, I have to say, I have absolutely no idea what kind of exciting stuff the other columnists will be putting out this week. I almost wish I had a little time machine so I could gorge on all of it! (I'm aware I could do a lot more noteworthy stuff if I had a time machine – I could buy [a box of *Arabian Nights*](/en/articles/latestdevelopments/2003/12-20-classic-developments), for example.)
+Fire Week. By the time you read this, it will be half over, but as I'm writing this article now, I have to say, I have absolutely no idea what kind of exciting stuff the other columnists will be putting out this week. I almost wish I had a little time machine so I could gorge on all of it! (I'm aware I could do a lot more noteworthy stuff if I had a time machine – I could buy [a box of *Arabian Nights*](/en/articles/latestdevelopments/2003/12-19-classic-developments), for example.)
 
 There were so many possibilities when it came to Fire Week. I thought about doing Burning Cinder Fury of Crimson Chaos Fire or Skyfire Kirin. I thought a lot about Burn decks (if ever there was a week I could do that, surely Fire Week is it right?) and started laughing to myself in Beavis and Butthead fashion about “Fire! Fire!” In the end, the pop-culture geek in me was done in by a movie trailer for the upcoming Fantastic Four movie and I chose Flames of the Blood Hand. 
 

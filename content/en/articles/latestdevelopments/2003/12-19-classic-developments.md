@@ -2,9 +2,9 @@
 id: j0k4fq5n
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2003/12-20-classic-developments
+path: /en/articles/latestdevelopments/2003/12-19-classic-developments
 title: Classic Developments
-published: '2003-12-20'
+published: '2003-12-19'
 column_slug: latestdevelopments
 column: Latest Developments
 authors:
@@ -12,6 +12,12 @@ authors:
   name: Randy Buehler
 detected_lang: en
 metadata_evidence:
+  publication_date_correction:
+    previous_date: '2003-12-20'
+    corrected_date: '2003-12-19'
+    byline_url: https://web.archive.org/web/20100211035317id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/rb102
+    listing_url: https://web.archive.org/web/20080518031038id_/http://www.wizards.com/default.asp?x=mtgcom/fullarchive
+    listing_markdown_line: 4250
   title:
     page_key: magic.wizards.com/en/articles/archive/latest-developments/classic-developments-2003-12-19
     lang_detected: en

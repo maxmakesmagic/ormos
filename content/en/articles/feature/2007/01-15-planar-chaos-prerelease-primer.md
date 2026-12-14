@@ -2,9 +2,9 @@
 id: 98hmk49d
 kind: article
 lang: en
-path: /en/articles/feature/2007/01-14-planar-chaos-prerelease-primer
+path: /en/articles/feature/2007/01-15-planar-chaos-prerelease-primer
 title: Planar Chaos Prerelease Primer
-published: '2007-01-14'
+published: '2007-01-15'
 column_slug: feature
 column: Feature
 authors:
@@ -12,6 +12,12 @@ authors:
   name: Brian David-Marshall
 detected_lang: en
 metadata_evidence:
+  publication_date_correction:
+    previous_date: '2007-01-14'
+    corrected_date: '2007-01-15'
+    byline_url: https://web.archive.org/web/20080616115404id_/http://www.wizards.com/default.asp?x=mtgcom/feature/383
+    listing_url: https://web.archive.org/web/20080518031038id_/http://www.wizards.com/default.asp?x=mtgcom/fullarchive
+    listing_markdown_line: 1260
   title:
     page_key: magic.wizards.com/en/news/feature/planar-chaos-prerelease-primer
     lang_detected: en

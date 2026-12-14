@@ -2,9 +2,9 @@
 id: cm3p5wyn
 kind: article
 lang: en
-path: /en/articles/feature/2006/09-17-time-spiral-prerelease-primer
+path: /en/articles/feature/2006/09-18-time-spiral-prerelease-primer
 title: Time Spiral Prerelease Primer
-published: '2006-09-17'
+published: '2006-09-18'
 column_slug: feature
 column: Feature
 authors:
@@ -12,6 +12,12 @@ authors:
   name: Brian David-Marshall
 detected_lang: en
 metadata_evidence:
+  publication_date_correction:
+    previous_date: '2006-09-17'
+    corrected_date: '2006-09-18'
+    byline_url: https://web.archive.org/web/20080621083017id_/http://www.wizards.com/default.asp?x=mtgcom/feature/361
+    listing_url: https://web.archive.org/web/20080518031038id_/http://www.wizards.com/default.asp?x=mtgcom/fullarchive
+    listing_markdown_line: 1589
   title:
     page_key: magic.wizards.com/en/news/feature/time-spiral-prerelease-primer
     lang_detected: en

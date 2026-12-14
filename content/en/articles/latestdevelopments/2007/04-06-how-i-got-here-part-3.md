@@ -135,7 +135,7 @@ render_recovery:
 ---
 * * *
 
-This article is the final part in a three-part series. You can check out Part 1 [here](/en/articles/latestdevelopments/2007/03-10-how-i-got-here-part-1) and Part 2 [here](/en/articles/latestdevelopments/2007/03-23-how-i-got-here-part-2).
+This article is the final part in a three-part series. You can check out Part 1 [here](/en/articles/latestdevelopments/2007/03-09-how-i-got-here-part-1) and Part 2 [here](/en/articles/latestdevelopments/2007/03-23-how-i-got-here-part-2).
 
 ![Stonewood_Invocation](https://i.ormos.uk/8d/4b/8d4b0b6cb360d84c898ca11ae5c7de54f6d24683200eb611fce8743a77a47034.jpg)
 

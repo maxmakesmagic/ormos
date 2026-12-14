@@ -146,7 +146,7 @@ The future was uncertain, and after some more discussion, we determined that the
 
 ### Always Changing Is the Future
 
-Every time we reveal that R&D was seriously considering some idea that seems obviously doomed in hindsight (like, say, [adding a sixth color](/en/articles/feature/2007/01-30-the-color-purple)), there's inevitably a chorus of people asking, "How could you think even for a second that was going to work?"
+Every time we reveal that R&D was seriously considering some idea that seems obviously doomed in hindsight (like, say, [adding a sixth color](/en/articles/feature/2007/01-29-the-color-purple)), there's inevitably a chorus of people asking, "How could you think even for a second that was going to work?"
 
 ![](https://i.ormos.uk/e4/2c/e42cbdcfa705d96d925ddc03d5e99e5a66d49b34c67a116741629700d6adbd0f.jpg)
 

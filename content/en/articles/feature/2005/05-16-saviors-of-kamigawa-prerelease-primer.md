@@ -2,9 +2,9 @@
 id: e6ncyncb
 kind: article
 lang: en
-path: /en/articles/feature/2005/05-15-saviors-of-kamigawa-prerelease-primer
+path: /en/articles/feature/2005/05-16-saviors-of-kamigawa-prerelease-primer
 title: Saviors of Kamigawa Prerelease Primer
-published: '2005-05-15'
+published: '2005-05-16'
 column_slug: feature
 column: Feature
 authors:
@@ -12,6 +12,12 @@ authors:
   name: Brian David-Marshall
 detected_lang: en
 metadata_evidence:
+  publication_date_correction:
+    previous_date: '2005-05-15'
+    corrected_date: '2005-05-16'
+    byline_url: https://web.archive.org/web/20080624220652id_/http://www.wizards.com/default.asp?x=mtgcom/feature/265
+    listing_url: https://web.archive.org/web/20080518031038id_/http://www.wizards.com/default.asp?x=mtgcom/fullarchive
+    listing_markdown_line: 2958
   title:
     page_key: magic.wizards.com/en/news/feature/saviors-of-kamigawa-prerelease-primer
     lang_detected: en
