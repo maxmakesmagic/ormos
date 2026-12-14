@@ -2,10 +2,11 @@
 id: 9rn270gg
 kind: article
 lang: en
-path: /en/articles/makingmagic/1993/12-06-nights-of-the-round-table
+path: /en/articles/makingmagic/2007/02-26-nights-of-the-round-table-arabian-nights
 title: Nights of the Round Table
 display_title: <i>Nights</i> of the Round Table
-published: '1993-12-06'
+published: '2007-02-26'
+presentation_date: '1993-12-06'
 column_slug: makingmagic
 column: Making Magic
 authors:
@@ -21,6 +22,11 @@ metadata_evidence:
     captured_at: '2022-01-28 12:51:44+00'
     rule: meta.og_title
   published:
+    url: http://www.wizards.com/default.asp?x=mtgcom/fullarchive
+    captured_at: '2008-05-18 03:10:38+00'
+    wayback_url: https://web.archive.org/web/20080518031038/http://www.wizards.com/default.asp?x=mtgcom/fullarchive
+    note: The full archive lists the introduction to this preview on February 26, 2007.
+  presentation_date:
     page_key: magic.wizards.com/en/articles/archive/making-magic/nights-round-table-1993-12-06
     lang_detected: en
     capture_id: 896938

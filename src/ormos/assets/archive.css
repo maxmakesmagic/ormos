@@ -133,7 +133,7 @@ h3 { font-size: 1.33rem; }
   gap: .25rem 1rem;
   align-items: baseline;
 }
-.reprint-note { margin: .75rem 0 0; color: var(--muted); }
+.reprint-note, .presentation-note { margin: .75rem 0 0; color: var(--muted); }
 .article-body { font: 1.17rem/1.67 var(--serif); overflow-wrap: anywhere; }
 .article-body :where(b, strong) { font-weight: 600; }
 .article-body :where(figure, img, video) { max-width: 100%; }

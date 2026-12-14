@@ -44876,7 +44876,7 @@
 {"path": "/id/7e6hvmfw", "target": "/en/articles/magiconline/2011/09-09-standard-daily-280319011", "kind": "permanent-id"}
 {"path": "/id/7e6zhed6", "target": "/en/articles/arcana/2014/02-27-esther-morena-morales", "kind": "permanent-id"}
 {"path": "/id/7e7000t7", "target": "/en/articles/feature/2000/01-01-pro-tour-los-angeles-2000round-3-results", "kind": "permanent-id"}
-{"path": "/id/7e73azcg", "target": "/en/articles/makingmagic/1993/12-06-nights-of-the-round-table", "kind": "retired-id"}
+{"path": "/id/7e73azcg", "target": "/en/articles/makingmagic/2007/02-26-nights-of-the-round-table-arabian-nights", "kind": "retired-id"}
 {"path": "/id/7e78saa3", "target": "/en/events/2009/mtgoccup09/coverage-of-the-2009-magic-online-community-cup-challenge", "kind": "permanent-id"}
 {"path": "/id/7e7hgk4d", "target": "/tgl/events/2009/gpkob09/grand-prix-kobe-round-13-pairings", "kind": "permanent-id"}
 {"path": "/id/7e7r9s2y", "target": "/en/articles/feature/2016/01-05-semifinals-michal-marcik-versus-david-linder", "kind": "permanent-id"}
@@ -57419,7 +57419,7 @@
 {"path": "/id/9rmv780a", "target": "/en/events/2015/gpdet15/round-10-results", "kind": "permanent-id"}
 {"path": "/id/9rmvpbhr", "target": "/en/articles/buildingonabudget/2009/08-26-box-battle", "kind": "permanent-id"}
 {"path": "/id/9rmz7y04", "target": "/en/articles/intotheaether/2006/08-10-mtgo-changes-with-coldsnap-release", "kind": "retired-id"}
-{"path": "/id/9rn270gg", "target": "/en/articles/makingmagic/1993/12-06-nights-of-the-round-table", "kind": "permanent-id"}
+{"path": "/id/9rn270gg", "target": "/en/articles/makingmagic/2007/02-26-nights-of-the-round-table-arabian-nights", "kind": "permanent-id"}
 {"path": "/id/9rn4zhrm", "target": "/nob/events/2009/gpsea09/grand-prix-seatle-tacoma-round-2-pairings", "kind": "permanent-id"}
 {"path": "/id/9rn5gawb", "target": "/en/articles/arcana/2003/09-08-sketches-unburden-2", "kind": "permanent-id"}
 {"path": "/id/9rn5vs7w", "target": "/en/articles/magiconline/2013/05-01-pauper-daily-535258313", "kind": "permanent-id"}
@@ -176951,7 +176951,7 @@
 {"path": "/en/articles/feature/2022/10-04-celebrate-30-years-of-magic-the-gathering-with-30th-anniversary-edition", "target": "/en/articles/announcements/2022/10-04-celebrate-30-years-of-magic-the-gathering-with-30th-anniversary-edition", "kind": "path-history"}
 {"path": "/en/articles/feature/2022/10-05-warhammer-40-000-commander-decks-card-placement-update", "target": "/en/articles/announcements/2022/10-05-warhammer-40-000-commander-decks-card-placement-update", "kind": "path-history"}
 {"path": "/en/articles/feature/2022/10-06-transformers-arrives-with-the-brothers-war", "target": "/en/articles/announcements/2022/10-06-transformers-arrives-with-the-brothers-war", "kind": "path-history"}
-{"path": "/en/articles/makingmagic/1993/12-06-i-nights-i-of-the-round-table", "target": "/en/articles/makingmagic/1993/12-06-nights-of-the-round-table", "kind": "path-history"}
+{"path": "/en/articles/makingmagic/1993/12-06-i-nights-i-of-the-round-table", "target": "/en/articles/makingmagic/2007/02-26-nights-of-the-round-table-arabian-nights", "kind": "path-history"}
 {"path": "/en/articles/makingmagic/2002/04-22-r-amp-d-r-amp-r", "target": "/en/articles/makingmagic/2002/04-22-r-d-r-r", "kind": "path-history"}
 {"path": "/en/articles/makingmagic/2002/08-05-it-happened-one-i-nights-i", "target": "/en/articles/makingmagic/2002/08-05-it-happened-one-nights", "kind": "path-history"}
 {"path": "/en/articles/makingmagic/2007/02-26-i-nights-i-of-the-round-table", "target": "/en/articles/makingmagic/2007/02-26-nights-of-the-round-table", "kind": "path-history"}
@@ -181646,3 +181646,4 @@
 {"path": "/en/articles/top-decks/2014/03-06-always-be-closing", "target": "/en/articles/command-tower/2014/03-06-always-be-closing", "kind": "path-history"}
 {"path": "/en/articles/top-decks/2014/05-29-opening-moves", "target": "/en/articles/command-tower/2014/05-29-opening-moves", "kind": "path-history"}
 {"path": "/en/articles/uncategorised/2014/04-02-haste-not-always-makes-waste", "target": "/en/articles/top-decks/2014/04-03-haste-not-always-makes-waste", "kind": "path-history"}
+{"path": "/en/articles/makingmagic/1993/12-06-nights-of-the-round-table", "target": "/en/articles/makingmagic/2007/02-26-nights-of-the-round-table-arabian-nights", "kind": "path-history"}

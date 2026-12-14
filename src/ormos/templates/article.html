@@ -30,7 +30,7 @@
 <h1 data-pagefind-meta="title">{{ document.rendered_title }}</h1>
 {% if document.authors or day or document.column_slug or event_path %}<div class="byline">
 {%- if document.authors %}<span>By <span data-pagefind-meta="author">{{ author_links(document, use_byline=true) }}</span></span>{% endif -%}
-{{ publication_time(day) }}
+{% if day and document.presentation_date %}<span>Published {{ publication_time(day) }}</span>{% else %}{{ publication_time(day) }}{% endif %}
 {%- if document.column_slug -%}
 {{ link(document.column_route(), document.column, {"data-pagefind-meta": "column"}) }}
 {%- elif event_path -%}
@@ -40,7 +40,8 @@
 {% if document.reprint_of %}
 <p class="reprint-note" data-pagefind-ignore>Originally published <a href="{{ document.reprint_of.path | escape_html }}">{{ publication_time(document.reprint_of.published) }}</a>.</p>
 {% endif %}
-</header>
+{% if document.presentation_date %}<p class="presentation-note" data-pagefind-ignore>Presented as {{ publication_time(document.presentation_date) }}.</p>
+{% endif %}</header>
 <div class="article-body"{% if random_branches %} data-associated-pages="{{ random_branches | tojson | forceescape }}"{% endif %}>{{ body }}</div>{{ flash_after_body }}
 {% if article_parts %}
 <details class="article-parts" data-pagefind-ignore>

@@ -97,7 +97,7 @@ archive_source:
   sha256: 6afa14d69f592f01166096baa01f095fabb5281de1ec798eb28aa44eeabde3c7
 render_recovery: []
 associated_pages:
-- path: /en/articles/makingmagic/1993/12-06-nights-of-the-round-table
+- path: /en/articles/makingmagic/2007/02-26-nights-of-the-round-table-arabian-nights
   label: Click here to see that glimpse.
 ---
 Welcome to What If… Week! In honor of the alternate reality craziness that is *Planar Chaos*, we've decided to have a theme week all about alternate realities. Not one alternate reality mind you, but every column this week will be exploring a different what if scenario. And for each one, the author was allowed to pick the what if situation he wanted. 
@@ -108,7 +108,7 @@ What if… **Magicthegathering.com** (and "Making **Magic**") had been around in
 
 You see, I had always wondered what early **Magic** would had been like if **Magicthegathering.com** (and well I guess the internet as we know it today) was around when **Magic** began. My column today is a glimpse at what that might have been like. In case you need it, here's a link to the *Arabian Nights* [sortable spoiler](https://web.archive.org/web/20070226000000/http://ww2.wizards.com/gatherer/index.aspx?term=&setfilter=Arabian%20Nights&output=Spoiler). You'll understand why in a second.
 
-[Click here to see that glimpse.](/en/articles/makingmagic/1993/12-06-nights-of-the-round-table)
+[Click here to see that glimpse.](/en/articles/makingmagic/2007/02-26-nights-of-the-round-table-arabian-nights)
 
   
 
