@@ -5,13 +5,17 @@ lang: en
 path: /en/articles/feature/2005/03-11-more-about-march-1st
 title: More About March 1st
 published: '2005-03-11'
-column_slug: feature
-column: Feature
+column_slug: latestdevelopments
+column: "Latest Developments"
 authors:
 - slug: aaronforsythe
   name: Aaron Forsythe
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    label: "Latest Developments"
+    wayback_url: https://web.archive.org/web/20080518031038id_/http://www.wizards.com/default.asp?x=mtgcom/fullarchive
+    listing_line: 3128
   title:
     page_key: magic.wizards.com/en/articles/archive/more-about-march-1st-2005-03-11
     lang_detected: en

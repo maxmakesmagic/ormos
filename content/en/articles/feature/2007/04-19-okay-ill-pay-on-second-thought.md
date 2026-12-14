@@ -5,13 +5,17 @@ lang: en
 path: /en/articles/feature/2007/04-19-okay-ill-pay-on-second-thought
 title: Okay, I'll Pay! On Second Thought...
 published: '2007-04-19'
-column_slug: feature
-column: Feature
+column_slug: swimmingwithsharks
+column: "Swimming with Sharks"
 authors:
 - slug: mikeflores
   name: Mike Flores
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    label: "Swimming With Sharks"
+    wayback_url: https://web.archive.org/web/20080518031038id_/http://www.wizards.com/default.asp?x=mtgcom/fullarchive
+    listing_line: 1004
   title:
     page_key: magic.wizards.com/en/articles/archive/feature/okay-ill-pay-second-thought-2007-04-19
     lang_detected: en

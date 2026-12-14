@@ -5,13 +5,17 @@ lang: en
 path: /en/articles/feature/2007/01-24-data-mining-extended-tournaments-for-statistics
 title: Data-Mining Extended Tournaments for Statistics
 published: '2007-01-24'
-column_slug: feature
-column: Feature
+column_slug: onlinetech
+column: "Online Tech"
 authors:
 - slug: frankkarsten
   name: Frank Karsten
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    label: "Online Tech"
+    wayback_url: https://web.archive.org/web/20080518031038id_/http://www.wizards.com/default.asp?x=mtgcom/fullarchive
+    listing_line: 1237
   title:
     page_key: magic.wizards.com/en/articles/archive/feature/data-mining-extended-tournaments-statistics-2007-01-24
     lang_detected: en

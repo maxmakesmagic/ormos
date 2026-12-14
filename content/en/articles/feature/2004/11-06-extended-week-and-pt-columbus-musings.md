@@ -5,13 +5,17 @@ lang: en
 path: /en/articles/feature/2004/11-06-extended-week-and-pt-columbus-musings
 title: Extended Week and PT Columbus Musings
 published: '2004-11-06'
-column_slug: feature
-column: Feature
+column_slug: saturdayschool
+column: "Saturday School"
 authors:
 - slug: johncarter
   name: John Carter
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    label: "Saturday School"
+    wayback_url: https://web.archive.org/web/20080518031038id_/http://www.wizards.com/default.asp?x=mtgcom/fullarchive
+    listing_line: 3448
   title:
     page_key: magic.wizards.com/en/articles/archive/feature/extended-week-and-pt-columbus-musings-2004-11-06
     lang_detected: en

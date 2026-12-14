@@ -5,13 +5,17 @@ lang: en
 path: /en/articles/feature/2003/10-03-avatars-updates-accounts
 title: Avatars, Updates, Accounts...
 published: '2003-10-03'
-column_slug: feature
-column: Feature
+column_slug: editorial
+column: "Editorial"
 authors:
 - slug: danielmyers
   name: Daniel Myers
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    label: "OpEd"
+    wayback_url: https://web.archive.org/web/20080518031038id_/http://www.wizards.com/default.asp?x=mtgcom/fullarchive
+    listing_line: 4405
   title:
     page_key: wizards.com/default.asp?x=magic/magiconline/oped100303
     lang_detected: en

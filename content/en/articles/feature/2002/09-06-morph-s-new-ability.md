@@ -5,14 +5,18 @@ lang: en
 path: /en/articles/feature/2002/09-06-morph-s-new-ability
 title: 'Morph: ’s New Ability'
 published: '2002-09-06'
-column_slug: feature
-column: Feature
+column_slug: rules-update
+column: "Rules Update"
 authors:
 - slug: paulbarclay
   name: Paul Barclay
   byline: "Paul Barclay, TCG Rules Manager"
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    label: "Rules Update"
+    wayback_url: https://web.archive.org/web/20080518031038id_/http://www.wizards.com/default.asp?x=mtgcom/fullarchive
+    listing_line: 5348
   title:
     page_key: magic.wizards.com/en/articles/archive/feature/morph-%E2%80%99s-new-ability-2002-09-06
     lang_detected: en

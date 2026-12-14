@@ -5,13 +5,17 @@ lang: en
 path: /en/articles/feature/2006/10-07-feeling-a-draft-an-introduction-to-40-card-decks
 title: 'Feeling a Draft: An Introduction to 40-Card Decks'
 published: '2006-10-07'
-column_slug: feature
-column: Feature
+column_slug: academy
+column: "Magic Academy"
 authors:
 - slug: tedknutson
   name: Ted Knutson
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    label: "Magic Academy"
+    wayback_url: https://web.archive.org/web/20080518031038id_/http://www.wizards.com/default.asp?x=mtgcom/fullarchive
+    listing_line: 1537
   title:
     page_key: magic.wizards.com/en/news/feature/feeling-draft-introduction-40-card-decks-2006-10-07
     lang_detected: en

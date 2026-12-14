@@ -5,13 +5,17 @@ lang: en
 path: /en/articles/feature/2006/03-07-youre-deciding
 title: You're Deciding!
 published: '2006-03-07'
-column_slug: feature
-column: Feature
+column_slug: promotions
+column: "Promotions"
 authors:
 - slug: magicthegathering-com-staff-e1e04d6d
   name: magicthegathering.com Staff
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    label: "Promotion"
+    wayback_url: https://web.archive.org/web/20080518031038id_/http://www.wizards.com/default.asp?x=mtgcom/fullarchive
+    listing_line: 2160
   title:
     page_key: magic.wizards.com/en/articles/archive/feature/youre-deciding-2006-03-07
     lang_detected: en

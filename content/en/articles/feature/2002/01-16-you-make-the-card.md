@@ -5,14 +5,18 @@ lang: en
 path: /en/articles/feature/2002/01-16-you-make-the-card
 title: '"You Make The Card"'
 published: '2002-01-16'
-column_slug: feature
-column: Feature
+column_slug: youmakethecard
+column: "You Make the Card"
 authors:
 - slug: markrosewater
   name: Mark Rosewater
   byline: "Mark Rosewater, R&D senior designer"
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    label: "You Make The Card"
+    wayback_url: https://web.archive.org/web/20080518031038id_/http://www.wizards.com/default.asp?x=mtgcom/fullarchive
+    listing_line: 5832
   title:
     page_key: magic.wizards.com/en/articles/archive/feature/you-make-card-2002-01-16
     lang_detected: en

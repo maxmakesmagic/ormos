@@ -5,13 +5,17 @@ lang: en
 path: /en/articles/feature/2007/08-24-looking-back-to-the-future
 title: Looking Back to the Future
 published: '2007-08-24'
-column_slug: feature
-column: Feature
+column_slug: latestdevelopments
+column: "Latest Developments"
 authors:
 - slug: aaronforsythe
   name: Aaron Forsythe
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    label: "Latest Developments"
+    wayback_url: https://web.archive.org/web/20080518031038id_/http://www.wizards.com/default.asp?x=mtgcom/fullarchive
+    listing_line: 665
   title:
     page_key: magic.wizards.com/en/articles/archive/looking-back-future-2007-08-24
     lang_detected: en

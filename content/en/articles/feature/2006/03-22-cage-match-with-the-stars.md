@@ -5,13 +5,17 @@ lang: en
 path: /en/articles/feature/2006/03-22-cage-match-with-the-stars
 title: Cage Match With The Stars
 published: '2006-03-22'
-column_slug: feature
-column: Feature
+column_slug: savortheflavor
+column: "Savor the Flavor"
 authors:
 - slug: mattcavotta
   name: Matt Cavotta
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    label: "Taste the Magic"
+    wayback_url: https://web.archive.org/web/20080518031038id_/http://www.wizards.com/default.asp?x=mtgcom/fullarchive
+    listing_line: 2119
   title:
     page_key: magic.wizards.com/en/articles/archive/feature/cage-match-stars-2006-03-22
     lang_detected: en

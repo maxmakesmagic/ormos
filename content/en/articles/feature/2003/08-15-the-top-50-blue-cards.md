@@ -5,13 +5,17 @@ lang: en
 path: /en/articles/feature/2003/08-15-the-top-50-blue-cards
 title: The Top 50 Blue Cards
 published: '2003-08-15'
-column_slug: feature
-column: Feature
+column_slug: uncommonknowledge
+column: "Uncommon Knowledge"
 authors:
 - slug: benbleiweiss
   name: Ben Bleiweiss
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    label: "Uncommon Knowledge"
+    wayback_url: https://web.archive.org/web/20080518031038id_/http://www.wizards.com/default.asp?x=mtgcom/fullarchive
+    listing_line: 4514
   title:
     page_key: magic.wizards.com/en/news/feature/top-50-blue-cards-2003-08-15
     lang_detected: en

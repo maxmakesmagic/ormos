@@ -5,13 +5,17 @@ lang: en
 path: /en/articles/feature/2006/11-23-legends-whos-got-the-sauce
 title: Legends – Who’s Got The Sauce?
 published: '2006-11-23'
-column_slug: feature
-column: Feature
+column_slug: savortheflavor
+column: "Savor the Flavor"
 authors:
 - slug: mattcavotta
   name: Matt Cavotta
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    label: "Taste the Magic"
+    wayback_url: https://web.archive.org/web/20080518031038id_/http://www.wizards.com/default.asp?x=mtgcom/fullarchive
+    listing_line: 1406
   title:
     page_key: magic.wizards.com/en/articles/archive/feature/legends-%E2%80%93-who%E2%80%99s-got-sauce-2006-11-23
     lang_detected: en

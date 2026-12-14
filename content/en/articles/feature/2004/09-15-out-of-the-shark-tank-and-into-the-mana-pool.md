@@ -5,13 +5,17 @@ lang: en
 path: /en/articles/feature/2004/09-15-out-of-the-shark-tank-and-into-the-mana-pool
 title: Out of the Shark Tank and Into the Mana Pool
 published: '2004-09-15'
-column_slug: feature
-column: Feature
+column_slug: swimmingwithsharks
+column: "Swimming with Sharks"
 authors:
 - slug: mikeflores
   name: Mike Flores
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    label: "Swimming With Sharks"
+    wayback_url: https://web.archive.org/web/20080518031038id_/http://www.wizards.com/default.asp?x=mtgcom/fullarchive
+    listing_line: 3584
   title:
     page_key: magic.wizards.com/en/articles/archive/feature/out-shark-tank-and-mana-pool-2004-09-15
     lang_detected: en

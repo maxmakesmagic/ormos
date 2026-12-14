@@ -5,13 +5,17 @@ lang: en
 path: /en/articles/uncategorised/2004/01-17-live-coverage-of-2004-pro-tour-amsterdam
 title: Live Coverage of 2004 Pro Tour Amsterdam
 published: '2004-01-17'
-column_slug: uncategorised
-column: uncategorised
+column_slug: event-coverage
+column: "Event Coverage"
 authors:
 - slug: event-4e1f49a9
   name: Event
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    label: "Event"
+    wayback_url: https://web.archive.org/web/20080518031038id_/http://www.wizards.com/default.asp?x=mtgcom/fullarchive
+    listing_line: 4205
   title:
     page_key: wizards.com/default.asp?x=mtgcom/daily/ptamst04
     lang_detected: en

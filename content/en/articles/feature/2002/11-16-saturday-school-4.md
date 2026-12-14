@@ -5,13 +5,17 @@ lang: en
 path: /en/articles/feature/2002/11-16-saturday-school-4
 title: 'Saturday School #4'
 published: '2002-11-16'
-column_slug: feature
-column: Feature
+column_slug: saturdayschool
+column: "Saturday School"
 authors:
 - slug: runehorvik
   name: Rune Horvik
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    label: "Saturday School"
+    wayback_url: https://web.archive.org/web/20080518031038id_/http://www.wizards.com/default.asp?x=mtgcom/fullarchive
+    listing_line: 5195
   title:
     page_key: magic.wizards.com/en/articles/archive/feature/saturday-school-4-2002-11-16
     lang_detected: en

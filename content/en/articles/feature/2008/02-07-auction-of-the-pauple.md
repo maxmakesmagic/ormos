@@ -5,13 +5,17 @@ lang: en
 path: /en/articles/feature/2008/02-07-auction-of-the-pauple
 title: Auction of the Pauple
 published: '2008-02-07'
-column_slug: feature
-column: Feature
+column_slug: houseofcards
+column: "House of Cards"
 authors:
 - slug: chrismillar
   name: Chris Millar
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    label: "House of Cards"
+    wayback_url: https://web.archive.org/web/20080518031038id_/http://www.wizards.com/default.asp?x=mtgcom/fullarchive
+    listing_line: 247
   title:
     page_key: magic.wizards.com/en/articles/archive/feature/auction-pauple-2008-02-07
     lang_detected: en

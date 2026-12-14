@@ -5,13 +5,17 @@ lang: en
 path: /en/articles/feature/2005/10-19-the-love-song-of-night-and-day
 title: The Love Song of Night and Day
 published: '2005-10-19'
-column_slug: feature
-column: Feature
+column_slug: savortheflavor
+column: "Savor the Flavor"
 authors:
 - slug: magicthegathering-com-staff-e1e04d6d
   name: magicthegathering.com Staff
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    label: "Taste the Magic"
+    wayback_url: https://web.archive.org/web/20080518031038id_/http://www.wizards.com/default.asp?x=mtgcom/fullarchive
+    listing_line: 2537
   title:
     page_key: magic.wizards.com/en/articles/archive/feature/love-song-night-and-day-2005-10-19
     lang_detected: en

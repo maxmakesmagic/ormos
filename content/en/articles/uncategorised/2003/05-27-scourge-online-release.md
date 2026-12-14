@@ -5,13 +5,17 @@ lang: en
 path: /en/articles/uncategorised/2003/05-27-scourge-online-release
 title: Scourge Online Release
 published: '2003-05-27'
-column_slug: uncategorised
-column: uncategorised
+column_slug: scourge
+column: "Scourge"
 authors:
 - slug: scourge-3ffe93d1
   name: Scourge
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    label: "Scourge"
+    wayback_url: https://web.archive.org/web/20080518031038id_/http://www.wizards.com/default.asp?x=mtgcom/fullarchive
+    listing_line: 4751
   title:
     page_key: wizards.com/default.asp?x=magic/magiconline/newsscrrelease
     lang_detected: en

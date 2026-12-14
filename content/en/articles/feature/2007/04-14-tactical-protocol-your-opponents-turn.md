@@ -5,13 +5,17 @@ lang: en
 path: /en/articles/feature/2007/04-14-tactical-protocol-your-opponents-turn
 title: 'Tactical Protocol: Your Opponent''s Turn'
 published: '2007-04-14'
-column_slug: feature
-column: Feature
+column_slug: academy
+column: "Magic Academy"
 authors:
 - slug: jeffcunningham
   name: Jeff Cunningham
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    label: "Magic Academy"
+    wayback_url: https://web.archive.org/web/20080518031038id_/http://www.wizards.com/default.asp?x=mtgcom/fullarchive
+    listing_line: 1019
   title:
     page_key: magic.wizards.com/en/news/feature/tactical-protocol-your-opponents-turn-2007-04-14
     lang_detected: en

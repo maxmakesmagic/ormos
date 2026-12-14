@@ -5,13 +5,17 @@ lang: fr
 path: /fr/articles/uncategorised/2003/08-28-new-beta-server-instructions
 title: New Beta Server Instructions
 published: '2003-08-28'
-column_slug: uncategorised
-column: uncategorised
+column_slug: boards
+column: "Boards"
 authors:
 - slug: boards-4fcd39dd
   name: Boards
 detected_lang: fr
 metadata_evidence:
+  column_correction:
+    label: "Boards"
+    wayback_url: https://web.archive.org/web/20080518031038id_/http://www.wizards.com/default.asp?x=mtgcom/fullarchive
+    listing_line: 4484
   title:
     page_key: wizards.com/default.asp?x=magic/magiconline/boards082803
     lang_detected: fr

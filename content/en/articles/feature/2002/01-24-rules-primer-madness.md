@@ -5,14 +5,18 @@ lang: en
 path: /en/articles/feature/2002/01-24-rules-primer-madness
 title: 'Rules Primer: Madness'
 published: '2002-01-24'
-column_slug: feature
-column: Feature
+column_slug: rules-update
+column: "Rules Update"
 authors:
 - slug: paulbarclay
   name: Paul Barclay
   byline: "Paul Barclay, TCG Rules Creation & Writing"
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    label: "Rules Update"
+    wayback_url: https://web.archive.org/web/20080518031038id_/http://www.wizards.com/default.asp?x=mtgcom/fullarchive
+    listing_line: 5818
   title:
     page_key: magic.wizards.com/en/news/feature/rules-primer-madness-2002-01-24
     lang_detected: en

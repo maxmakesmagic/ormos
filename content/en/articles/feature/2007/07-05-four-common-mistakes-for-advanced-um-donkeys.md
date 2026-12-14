@@ -5,13 +5,17 @@ lang: en
 path: /en/articles/feature/2007/07-05-four-common-mistakes-for-advanced-um-donkeys
 title: Four Common Mistakes for Advanced, um, Donkeys
 published: '2007-07-05'
-column_slug: feature
-column: Feature
+column_slug: swimmingwithsharks
+column: "Swimming with Sharks"
 authors:
 - slug: mikeflores
   name: Mike Flores
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    label: "Swimming With Sharks"
+    wayback_url: https://web.archive.org/web/20080518031038id_/http://www.wizards.com/default.asp?x=mtgcom/fullarchive
+    listing_line: 799
   title:
     page_key: magic.wizards.com/en/articles/archive/feature/four-common-mistakes-advanced-um-donkeys-2007-07-05
     lang_detected: en

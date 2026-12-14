@@ -5,13 +5,17 @@ lang: en
 path: /en/articles/feature/2006/04-20-playing-a-different-deck-a-dissension-card-preview
 title: 'Playing a Different Deck: A Dissension Card Preview'
 published: '2006-04-20'
-column_slug: feature
-column: Feature
+column_slug: swimmingwithsharks
+column: "Swimming with Sharks"
 authors:
 - slug: mikeflores
   name: Mike Flores
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    label: "Swimming With Sharks"
+    wayback_url: https://web.archive.org/web/20080518031038id_/http://www.wizards.com/default.asp?x=mtgcom/fullarchive
+    listing_line: 2011
   title:
     page_key: magic.wizards.com/en/articles/archive/feature/playing-different-deck-dissension-card-preview-2006-04-20
     lang_detected: en

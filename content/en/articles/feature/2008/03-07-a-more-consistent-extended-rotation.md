@@ -5,13 +5,17 @@ lang: en
 path: /en/articles/feature/2008/03-07-a-more-consistent-extended-rotation
 title: A More Consistent Extended Rotation
 published: '2008-03-07'
-column_slug: feature
-column: Feature
+column_slug: latestdevelopments
+column: "Latest Developments"
 authors:
 - slug: devinlow
   name: Devin Low
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    label: "Latest Developments"
+    wayback_url: https://web.archive.org/web/20080518031038id_/http://www.wizards.com/default.asp?x=mtgcom/fullarchive
+    listing_line: 176
   title:
     page_key: magic.wizards.com/en/articles/archive/more-consistent-extended-rotation-2008-03-07
     lang_detected: en

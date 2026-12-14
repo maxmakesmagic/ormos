@@ -5,13 +5,17 @@ lang: en
 path: /en/articles/arcana/2006/07-20-magic-online-roundtable-plus-a-contest
 title: Magic Online Roundtable, plus a Contest!
 published: '2006-07-20'
-column_slug: arcana
-column: Arcana
+column_slug: feature
+column: "Feature"
 authors:
 - slug: justinziran
   name: Justin Ziran
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    label: "Feature"
+    wayback_url: https://web.archive.org/web/20080518031038id_/http://www.wizards.com/default.asp?x=mtgcom/fullarchive
+    listing_line: 1751
   title:
     page_key: wizards.com/default.asp?x=magic/magiconline/article072006
     lang_detected: en

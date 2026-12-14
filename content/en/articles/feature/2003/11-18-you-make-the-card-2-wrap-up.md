@@ -5,13 +5,17 @@ lang: en
 path: /en/articles/feature/2003/11-18-you-make-the-card-2-wrap-up
 title: You Make the Card 2 Wrap-up
 published: '2003-11-18'
-column_slug: feature
-column: Feature
+column_slug: youmakethecard2
+column: "You Make the Card 2"
 authors:
 - slug: markrosewater
   name: Mark Rosewater
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    label: "You Make the Card 2"
+    wayback_url: https://web.archive.org/web/20080518031038id_/http://www.wizards.com/default.asp?x=mtgcom/fullarchive
+    listing_line: 4313
   title:
     page_key: magic.wizards.com/en/articles/archive/you-make-card-2-wrap-2003-11-18
     lang_detected: en

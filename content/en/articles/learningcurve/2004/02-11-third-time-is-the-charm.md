@@ -5,13 +5,17 @@ lang: en
 path: /en/articles/learningcurve/2004/02-11-third-time-is-the-charm
 title: Third Time is the Charm
 published: '2004-02-11'
-column_slug: learningcurve
-column: Learning Curve
+column_slug: swimmingwithsharks
+column: "Swimming with Sharks"
 authors:
 - slug: briandavidmarshall
   name: Brian David-Marshall
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    label: "Swimming With Sharks"
+    wayback_url: https://web.archive.org/web/20080518031038id_/http://www.wizards.com/default.asp?x=mtgcom/fullarchive
+    listing_line: 4152
   title:
     page_key: magic.wizards.com/en/articles/archive/learning-curve/third-time-charm-2004-02-11
     lang_detected: en

@@ -5,13 +5,17 @@ lang: en
 path: /en/articles/feature/2005/09-14-magic-style-guide-part-1-5
 title: Magic Style Guide (Part 1.5)
 published: '2005-09-14'
-column_slug: feature
-column: Feature
+column_slug: savortheflavor
+column: "Savor the Flavor"
 authors:
 - slug: mattcavotta
   name: Matt Cavotta
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    label: "Taste the Magic"
+    wayback_url: https://web.archive.org/web/20080518031038id_/http://www.wizards.com/default.asp?x=mtgcom/fullarchive
+    listing_line: 2632
   title:
     page_key: magic.wizards.com/en/articles/archive/feature/magic-style-guide-part-15-2005-09-14
     lang_detected: en

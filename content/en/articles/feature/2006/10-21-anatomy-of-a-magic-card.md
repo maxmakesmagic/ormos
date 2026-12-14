@@ -5,13 +5,17 @@ lang: en
 path: /en/articles/feature/2006/10-21-anatomy-of-a-magic-card
 title: Anatomy of a Magic Card
 published: '2006-10-21'
-column_slug: feature
-column: Feature
+column_slug: academy
+column: "Magic Academy"
 authors:
 - slug: tedknutson
   name: Ted Knutson
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    label: "Magic Academy"
+    wayback_url: https://web.archive.org/web/20080518031038id_/http://www.wizards.com/default.asp?x=mtgcom/fullarchive
+    listing_line: 1498
   title:
     page_key: magic.wizards.com/en/news/feature/anatomy-magic-card-2006-10-21
     lang_detected: en

@@ -5,13 +5,17 @@ lang: en
 path: /en/articles/feature/2002/03-12-deconstructing-suicide-black
 title: Deconstructing Suicide Black
 published: '2002-03-12'
-column_slug: feature
-column: Feature
+column_slug: deconstructing-famous-decks
+column: "Deconstructing Famous Decks"
 authors:
 - slug: briandavidmarshall
   name: Brian David-Marshall
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    label: "Deconstructing Famous Decks"
+    wayback_url: https://web.archive.org/web/20080518031038id_/http://www.wizards.com/default.asp?x=mtgcom/fullarchive
+    listing_line: 5724
   title:
     page_key: magic.wizards.com/en/articles/archive/feature/deconstructing-suicide-black-2002-03-12
     lang_detected: en

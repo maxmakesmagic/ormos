@@ -5,13 +5,17 @@ lang: en
 path: /en/articles/feature/2005/01-07-my-year-in-r-d-2004
 title: 'My Year in R&D: 2004'
 published: '2005-01-07'
-column_slug: feature
-column: Feature
+column_slug: latestdevelopments
+column: "Latest Developments"
 authors:
 - slug: aaronforsythe
   name: Aaron Forsythe
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    label: "Latest Developments"
+    wayback_url: https://web.archive.org/web/20080518031038id_/http://www.wizards.com/default.asp?x=mtgcom/fullarchive
+    listing_line: 3291
   title:
     page_key: magic.wizards.com/en/articles/archive/my-year-rd-2004-2005-01-07
     lang_detected: en

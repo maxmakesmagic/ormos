@@ -5,14 +5,18 @@ lang: en
 path: /en/articles/updates/2002/10-18-october-rulings-and-errata
 title: October Rulings and Errata
 published: '2002-10-18'
-column_slug: updates
-column: Updates
+column_slug: rules-update
+column: "Rules Update"
 authors:
 - slug: paulbarclay
   name: Paul Barclay
   byline: "Paul Barclay, TCG Rules Manager"
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    label: "Rules Update"
+    wayback_url: https://web.archive.org/web/20080518031038id_/http://www.wizards.com/default.asp?x=mtgcom/fullarchive
+    listing_line: 5256
   title:
     page_key: magic.wizards.com/en/articles/archive/october-rulings-and-errata-2002-10-18
     lang_detected: en

@@ -5,13 +5,17 @@ lang: en
 path: /en/articles/feature/2006/10-28-building-your-first-deck
 title: Building Your First Deck
 published: '2006-10-28'
-column_slug: feature
-column: Feature
+column_slug: academy
+column: "Magic Academy"
 authors:
 - slug: tedknutson
   name: Ted Knutson
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    label: "Magic Academy"
+    wayback_url: https://web.archive.org/web/20080518031038id_/http://www.wizards.com/default.asp?x=mtgcom/fullarchive
+    listing_line: 1477
   title:
     page_key: magic.wizards.com/en/news/feature/building-your-first-deck-2006-10-28
     lang_detected: en

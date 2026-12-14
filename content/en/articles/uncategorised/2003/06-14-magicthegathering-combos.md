@@ -5,14 +5,18 @@ lang: en
 path: /en/articles/uncategorised/2003/06-14-magicthegathering-combos
 title: MagicTheGathering.Combos
 published: '2003-06-14'
-column_slug: uncategorised
-column: uncategorised
+column_slug: magicthegathering-combos
+column: "MagicTheGathering.Combos"
 authors:
 - slug: aaronforsythe
   name: Aaron Forsythe
   byline: "Aaron Forsythe, Content Manager"
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    label: "MagicTheGathering.Combos"
+    wayback_url: https://web.archive.org/web/20080518031038id_/http://www.wizards.com/default.asp?x=mtgcom/fullarchive
+    listing_line: 4690
   title:
     page_key: wizards.com/magic/magazine/article.aspx?x=mtgcom/feature/159
     lang_detected: en

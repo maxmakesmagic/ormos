@@ -5,13 +5,17 @@ lang: en
 path: /en/articles/uncategorised/2004/06-21-magicthegathering-combos-fifth-dawn-edition
 title: Magicthegathering .Combos - Fifth Dawn Edition
 published: '2004-06-21'
-column_slug: uncategorised
-column: uncategorised
+column_slug: magicthegathering-combos
+column: "MagicTheGathering.Combos"
 authors:
 - slug: benniesmith
   name: Bennie Smith
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    label: "MagicTheGathering.Combos"
+    wayback_url: https://web.archive.org/web/20080518031038id_/http://www.wizards.com/default.asp?x=mtgcom/fullarchive
+    listing_line: 3811
   title:
     page_key: wizards.com/magic/magazine/article.aspx?x=mtgcom/feature/217
     lang_detected: en

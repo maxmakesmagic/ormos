@@ -5,13 +5,17 @@ lang: en
 path: /en/articles/feature/2008/01-17-it-almost-speaks-for-itself
 title: It Almost Speaks for Itself
 published: '2008-01-17'
-column_slug: feature
-column: Feature
+column_slug: swimmingwithsharks
+column: "Swimming with Sharks"
 authors:
 - slug: mikeflores
   name: Mike Flores
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    label: "Swimming With Sharks"
+    wayback_url: https://web.archive.org/web/20080518031038id_/http://www.wizards.com/default.asp?x=mtgcom/fullarchive
+    listing_line: 299
   title:
     page_key: magic.wizards.com/en/articles/archive/feature/it-almost-speaks-itself-2008-01-17
     lang_detected: en

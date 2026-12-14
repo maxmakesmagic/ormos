@@ -5,13 +5,17 @@ lang: en
 path: /en/articles/feature/2003/01-31-tales-from-the-crypt-sliver
 title: Tales from the Crypt Sliver
 published: '2003-01-31'
-column_slug: feature
-column: Feature
+column_slug: latestdevelopments
+column: "Latest Developments"
 authors:
 - slug: randybuehler
   name: Randy Buehler
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    label: "Latest Developments"
+    wayback_url: https://web.archive.org/web/20080518031038id_/http://www.wizards.com/default.asp?x=mtgcom/fullarchive
+    listing_line: 5035
   title:
     page_key: magic.wizards.com/en/articles/archive/tales-crypt-sliver-2013-01-31
     lang_detected: en

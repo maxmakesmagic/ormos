@@ -5,14 +5,18 @@ lang: en
 path: /en/articles/youmakethecard/2003/01-31-you-make-the-card-2
 title: You Make The Card 2
 published: '2003-01-31'
-column_slug: youmakethecard
-column: You Make the Card
+column_slug: youmakethecard2
+column: "You Make the Card 2"
 authors:
 - slug: markrosewater
   name: Mark Rosewater
   byline: "Mark Rosewater, R&D senior designer"
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    label: "You Make The Card 2"
+    wayback_url: https://web.archive.org/web/20080518031038id_/http://www.wizards.com/default.asp?x=mtgcom/fullarchive
+    listing_line: 5034
   title:
     page_key: wizards.com/magic/magazine/article.aspx?x=mtgcom/feature/125
     lang_detected: en

@@ -5,13 +5,17 @@ lang: en
 path: /en/articles/feature/2003/10-23-i-am-ironman
 title: I . . . AM . . . IRONMAN!
 published: '2003-10-23'
-column_slug: feature
-column: Feature
+column_slug: houseofcards
+column: "House of Cards"
 authors:
 - slug: markgottlieb
   name: Mark Gottlieb
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    label: "House of Cards"
+    wayback_url: https://web.archive.org/web/20080518031038id_/http://www.wizards.com/default.asp?x=mtgcom/fullarchive
+    listing_line: 4366
   title:
     page_key: magic.wizards.com/en/articles/archive/feature/i-am-ironman-2003-10-23
     lang_detected: en

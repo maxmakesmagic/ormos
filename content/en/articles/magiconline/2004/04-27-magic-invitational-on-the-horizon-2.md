@@ -5,13 +5,17 @@ lang: en
 path: /en/articles/magiconline/2004/04-27-magic-invitational-on-the-horizon-2
 title: Magic Invitational on the Horizon
 published: '2004-04-27'
-column_slug: magiconline
-column: Magic Online
+column_slug: inside-magic-online
+column: "Inside Magic Online"
 authors:
 - slug: danielmyers
   name: Daniel Myers
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    label: "Inside Magic Online"
+    wayback_url: https://web.archive.org/web/20080518031038id_/http://www.wizards.com/default.asp?x=mtgcom/fullarchive
+    listing_line: 3954
   title:
     page_key: wizards.com/default.asp?x=mtgcom/daily/dm12
     lang_detected: en

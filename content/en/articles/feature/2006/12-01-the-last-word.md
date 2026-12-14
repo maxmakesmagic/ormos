@@ -5,13 +5,17 @@ lang: en
 path: /en/articles/feature/2006/12-01-the-last-word
 title: The Last Word
 published: '2006-12-01'
-column_slug: feature
-column: Feature
+column_slug: wise-words
+column: "Wise Words"
 authors:
 - slug: garywise
   name: Gary Wise
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    label: "Wise Words"
+    wayback_url: https://web.archive.org/web/20080518031038id_/http://www.wizards.com/default.asp?x=mtgcom/fullarchive
+    listing_line: 1383
   title:
     page_key: magic.wizards.com/en/articles/archive/feature/last-word-2006-12-01
     lang_detected: en

@@ -5,13 +5,17 @@ lang: en
 path: /en/articles/youmakethecard2/2003/09-01-ask-wizards-september-2003
 title: Ask Wizards - September, 2003
 published: '2003-09-01'
-column_slug: youmakethecard2
-column: You Make the Card 2
+column_slug: askwizards
+column: "Ask Wizards"
 authors:
 - slug: wizardsofthecoast
   name: Wizards of the Coast
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    label: "Ask Wizards"
+    wayback_url: https://web.archive.org/web/20080518031038id_/http://www.wizards.com/default.asp?x=mtgcom/fullarchive
+    listing_line: 4475
   title:
     page_key: wizards.com/magic/magazine/article.aspx?x=mtgcom/askwizards/0903
     lang_detected: en

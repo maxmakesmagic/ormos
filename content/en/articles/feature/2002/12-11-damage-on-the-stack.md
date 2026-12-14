@@ -5,13 +5,17 @@ lang: en
 path: /en/articles/feature/2002/12-11-damage-on-the-stack
 title: Damage on the Stack
 published: '2002-12-11'
-column_slug: feature
-column: Feature
+column_slug: uncommonknowledge
+column: "Uncommon Knowledge"
 authors:
 - slug: benbleiweiss
   name: Ben Bleiweiss
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    label: "Uncommon Knowledge"
+    wayback_url: https://web.archive.org/web/20080518031038id_/http://www.wizards.com/default.asp?x=mtgcom/fullarchive
+    listing_line: 5144
   title:
     page_key: magic.wizards.com/en/articles/archive/feature/damage-stack-2002-12-11
     lang_detected: en

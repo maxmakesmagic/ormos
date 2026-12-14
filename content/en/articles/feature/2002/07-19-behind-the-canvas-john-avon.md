@@ -5,13 +5,17 @@ lang: en
 path: /en/articles/feature/2002/07-19-behind-the-canvas-john-avon
 title: 'Behind the Canvas: John Avon'
 published: '2002-07-19'
-column_slug: feature
-column: Feature
+column_slug: behind-the-canvas
+column: "Behind the Canvas"
 authors:
 - slug: tobywachter
   name: Toby Wachter
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    label: "Behind the Canvas"
+    wayback_url: https://web.archive.org/web/20080518031038id_/http://www.wizards.com/default.asp?x=mtgcom/fullarchive
+    listing_line: 5454
   title:
     page_key: magic.wizards.com/en/articles/archive/behind-canvas-john-avon-2002-07-19-0
     lang_detected: en

@@ -5,13 +5,17 @@ lang: en
 path: /en/articles/feature/2002/05-23-judgment-is-upon-us
 title: Judgment Is Upon Us
 published: '2002-05-23'
-column_slug: feature
-column: Feature
+column_slug: houseofcards
+column: "House of Cards"
 authors:
 - slug: jaymoldenhausersalazar
   name: Jay Moldenhauer-Salazar
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    label: "House of Cards"
+    wayback_url: https://web.archive.org/web/20080518031038id_/http://www.wizards.com/default.asp?x=mtgcom/fullarchive
+    listing_line: 5572
   title:
     page_key: magic.wizards.com/en/articles/archive/feature/judgment-upon-us-2002-05-23
     lang_detected: en

@@ -5,13 +5,17 @@ lang: en
 path: /en/articles/savortheflavor/2006/03-15-he-builds-with-guilds
 title: He Builds With Guilds
 published: '2006-03-15'
-column_slug: savortheflavor
-column: Savor the Flavor
+column_slug: houseofcards
+column: "House of Cards"
 authors:
 - slug: mattcavotta
   name: Matt Cavotta
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    label: "House of Cards"
+    wayback_url: https://web.archive.org/web/20080518031038id_/http://www.wizards.com/default.asp?x=mtgcom/fullarchive
+    listing_line: 2138
   title:
     page_key: wizards.com/magic/magazine/article.aspx?x=mtgcom/daily/mc30
     lang_detected: en

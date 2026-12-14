@@ -5,13 +5,17 @@ lang: en
 path: /en/articles/feature/2007/12-21-context-is-everything
 title: Context is Everything
 published: '2007-12-21'
-column_slug: feature
-column: Feature
+column_slug: latestdevelopments
+column: "Latest Developments"
 authors:
 - slug: devinlow
   name: Devin Low
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    label: "Latest Developments"
+    wayback_url: https://web.archive.org/web/20080518031038id_/http://www.wizards.com/default.asp?x=mtgcom/fullarchive
+    listing_line: 363
   title:
     page_key: magic.wizards.com/en/articles/archive/context-everything-2007-12-21
     lang_detected: en

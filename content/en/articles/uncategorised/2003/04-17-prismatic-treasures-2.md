@@ -5,13 +5,17 @@ lang: en
 path: /en/articles/uncategorised/2003/04-17-prismatic-treasures-2
 title: Prismatic Treasures 2
 published: '2003-04-17'
-column_slug: uncategorised
-column: uncategorised
+column_slug: prismatic
+column: "Prismatic"
 authors:
 - slug: dougbeyer
   name: Doug Beyer
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    label: "Prismatic"
+    wayback_url: https://web.archive.org/web/20080518031038id_/http://www.wizards.com/default.asp?x=mtgcom/fullarchive
+    listing_line: 4856
   title:
     page_key: wizards.com/default.asp?x=magic/magiconline/prismatictreasures2
     lang_detected: en

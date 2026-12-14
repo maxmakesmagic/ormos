@@ -5,13 +5,17 @@ lang: en
 path: /en/articles/feature/2008/02-22-the-games-we-play
 title: The Games We Play
 published: '2008-02-22'
-column_slug: feature
-column: Feature
+column_slug: latestdevelopments
+column: "Latest Developments"
 authors:
 - slug: miketurian
   name: Mike Turian
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    label: "Latest Developments"
+    wayback_url: https://web.archive.org/web/20080518031038id_/http://www.wizards.com/default.asp?x=mtgcom/fullarchive
+    listing_line: 210
   title:
     page_key: magic.wizards.com/en/articles/archive/games-we-play-2008-02-22
     lang_detected: en

@@ -5,13 +5,17 @@ lang: en
 path: /en/articles/feature/2007/05-30-introduction-to-game-theory
 title: Introduction to Game Theory
 published: '2007-05-30'
-column_slug: feature
-column: Feature
+column_slug: onlinetech
+column: "Online Tech"
 authors:
 - slug: frankkarsten
   name: Frank Karsten
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    label: "Online Tech"
+    wayback_url: https://web.archive.org/web/20080518031038id_/http://www.wizards.com/default.asp?x=mtgcom/fullarchive
+    listing_line: 899
   title:
     page_key: magic.wizards.com/en/news/feature/introduction-game-theory-2007-05-30
     lang_detected: en

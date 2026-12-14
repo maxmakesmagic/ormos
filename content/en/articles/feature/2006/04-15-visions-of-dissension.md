@@ -5,13 +5,17 @@ lang: en
 path: /en/articles/feature/2006/04-15-visions-of-dissension
 title: Visions of Dissension
 published: '2006-04-15'
-column_slug: feature
-column: Feature
+column_slug: saturdayschool
+column: "Saturday School"
 authors:
 - slug: johncarter
   name: John Carter
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    label: "Saturday School"
+    wayback_url: https://web.archive.org/web/20080518031038id_/http://www.wizards.com/default.asp?x=mtgcom/fullarchive
+    listing_line: 2029
   title:
     page_key: magic.wizards.com/en/articles/archive/feature/visions-dissension-2006-04-15
     lang_detected: en

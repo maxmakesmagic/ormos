@@ -5,13 +5,17 @@ lang: en
 path: /en/articles/magiconline/2002/12-24-ask-magic-online
 title: Ask Magic Online
 published: '2002-12-24'
-column_slug: magiconline
-column: Magic Online
+column_slug: askmagiconline
+column: "Ask Magic Online"
 authors: []
 detected_lang: en
 unresolved_authors:
 - Ask Magic Online
 metadata_evidence:
+  column_correction:
+    label: "Ask Magic Online"
+    wayback_url: https://web.archive.org/web/20080518031038id_/http://www.wizards.com/default.asp?x=mtgcom/fullarchive
+    listing_line: 5112
   title:
     page_key: wizards.com/default.asp?x=magic/magiconline/askmagiconline
     lang_detected: en

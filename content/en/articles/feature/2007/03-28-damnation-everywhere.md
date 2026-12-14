@@ -5,13 +5,17 @@ lang: en
 path: /en/articles/feature/2007/03-28-damnation-everywhere
 title: Damnation Everywhere
 published: '2007-03-28'
-column_slug: feature
-column: Feature
+column_slug: onlinetech
+column: "Online Tech"
 authors:
 - slug: frankkarsten
   name: Frank Karsten
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    label: "Online Tech"
+    wayback_url: https://web.archive.org/web/20080518031038id_/http://www.wizards.com/default.asp?x=mtgcom/fullarchive
+    listing_line: 1067
   title:
     page_key: wizards.com/magic/magazine/article.aspx?x=mtgcom/daily/fk32
     lang_detected: en

@@ -5,13 +5,17 @@ lang: en
 path: /en/articles/feature/2006/05-03-makin-the-law-makin-the-law
 title: Makin’ the Law, Makin’ the Law
 published: '2006-05-03'
-column_slug: feature
-column: Feature
+column_slug: savortheflavor
+column: "Savor the Flavor"
 authors:
 - slug: mattcavotta
   name: Matt Cavotta
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    label: "Taste the Magic"
+    wayback_url: https://web.archive.org/web/20080518031038id_/http://www.wizards.com/default.asp?x=mtgcom/fullarchive
+    listing_line: 1971
   title:
     page_key: magic.wizards.com/en/articles/archive/feature/makin%E2%80%99-law-makin%E2%80%99-law-2006-05-03
     lang_detected: en

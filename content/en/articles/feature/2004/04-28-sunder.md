@@ -5,13 +5,17 @@ lang: en
 path: /en/articles/feature/2004/04-28-sunder
 title: Sunder
 published: '2004-04-28'
-column_slug: feature
-column: Feature
+column_slug: singlecardstrategies
+column: "Single-Card Strategies"
 authors:
 - slug: adriansullivan
   name: Adrian Sullivan
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    label: "Single-Card Strategies"
+    wayback_url: https://web.archive.org/web/20080518031038id_/http://www.wizards.com/default.asp?x=mtgcom/fullarchive
+    listing_line: 3950
   title:
     page_key: magic.wizards.com/en/articles/archive/feature/sunder-2004-04-28
     lang_detected: en

@@ -5,13 +5,17 @@ lang: en
 path: /en/articles/feature/2005/11-22-the-bake-a-cake-example
 title: The Bake a Cake Example
 published: '2005-11-22'
-column_slug: feature
-column: Feature
+column_slug: arcana
+column: "Arcana"
 authors:
 - slug: wizardsofthecoast
   name: Wizards of the Coast
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    label: "Magic Arcana"
+    wayback_url: https://web.archive.org/web/20080518031038id_/http://www.wizards.com/default.asp?x=mtgcom/fullarchive
+    listing_line: 2441
   title:
     page_key: magic.wizards.com/en/articles/archive/feature/bake-cake-example-2005-11-22
     lang_detected: en

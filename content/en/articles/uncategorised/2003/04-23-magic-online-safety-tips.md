@@ -5,13 +5,17 @@ lang: en
 path: /en/articles/uncategorised/2003/04-23-magic-online-safety-tips
 title: Magic Online Safety Tips
 published: '2003-04-23'
-column_slug: uncategorised
-column: uncategorised
+column_slug: customerservice
+column: "Customer Service"
 authors:
 - slug: customer-service-cdf7689a
   name: Customer Service
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    label: "Customer Service"
+    wayback_url: https://web.archive.org/web/20080518031038id_/http://www.wizards.com/default.asp?x=mtgcom/fullarchive
+    listing_line: 4844
   title:
     page_key: wizards.com/default.asp?x=magic/magiconline/safetyrules
     lang_detected: en

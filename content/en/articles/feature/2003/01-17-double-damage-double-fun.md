@@ -5,13 +5,17 @@ lang: en
 path: /en/articles/feature/2003/01-17-double-damage-double-fun
 title: Double Damage, Double Fun
 published: '2003-01-17'
-column_slug: feature
-column: Feature
+column_slug: latestdevelopments
+column: "Latest Developments"
 authors:
 - slug: randybuehler
   name: Randy Buehler
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    label: "Latest Developments"
+    wayback_url: https://web.archive.org/web/20080518031038id_/http://www.wizards.com/default.asp?x=mtgcom/fullarchive
+    listing_line: 5067
   title:
     page_key: magic.wizards.com/en/articles/archive/double-damage-double-fun-2003-01-17
     lang_detected: en

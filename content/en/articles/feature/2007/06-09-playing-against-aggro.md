@@ -5,11 +5,15 @@ lang: en
 path: /en/articles/feature/2007/06-09-playing-against-aggro
 title: Playing Against Aggro
 published: '2007-06-09'
-column_slug: feature
-column: Feature
+column_slug: academy
+column: "Magic Academy"
 authors: []
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    label: "Magic Academy"
+    wayback_url: https://web.archive.org/web/20080518031038id_/http://www.wizards.com/default.asp?x=mtgcom/fullarchive
+    listing_line: 869
   title:
     page_key: magic.wizards.com/en/news/feature/playing-against-aggro-2007-06-09
     lang_detected: en

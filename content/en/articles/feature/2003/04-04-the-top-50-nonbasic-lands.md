@@ -5,13 +5,17 @@ lang: en
 path: /en/articles/feature/2003/04-04-the-top-50-nonbasic-lands
 title: The Top 50 Nonbasic Lands
 published: '2003-04-04'
-column_slug: feature
-column: Feature
+column_slug: uncommonknowledge
+column: "Uncommon Knowledge"
 authors:
 - slug: benbleiweiss
   name: Ben Bleiweiss
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    label: "Uncommon Knowledge"
+    wayback_url: https://web.archive.org/web/20080518031038id_/http://www.wizards.com/default.asp?x=mtgcom/fullarchive
+    listing_line: 4886
   title:
     page_key: magic.wizards.com/en/news/feature/top-50-nonbasic-lands-2003-04-04
     lang_detected: en

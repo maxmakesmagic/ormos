@@ -5,13 +5,17 @@ lang: en
 path: /en/articles/feature/2006/01-07-back-in-session-for-2006
 title: Back in Session for 2006
 published: '2006-01-07'
-column_slug: feature
-column: Feature
+column_slug: saturdayschool
+column: "Saturday School"
 authors:
 - slug: johncarter
   name: John Carter
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    label: "Saturday School"
+    wayback_url: https://web.archive.org/web/20080518031038id_/http://www.wizards.com/default.asp?x=mtgcom/fullarchive
+    listing_line: 2317
   title:
     page_key: magic.wizards.com/en/articles/archive/feature/back-session-2006-2006-01-07
     lang_detected: en

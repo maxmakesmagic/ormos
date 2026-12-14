@@ -5,14 +5,18 @@ lang: en
 path: /en/articles/feature/2003/01-08-morph-trigger-rules-primer
 title: Morph Trigger Rules Primer
 published: '2003-01-08'
-column_slug: feature
-column: Feature
+column_slug: rules-update
+column: "Rules Update"
 authors:
 - slug: aaronforsythe
   name: Aaron Forsythe
   byline: "Aaron Forsythe, Content Manager"
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    label: "Rules Update"
+    wayback_url: https://web.archive.org/web/20080518031038id_/http://www.wizards.com/default.asp?x=mtgcom/fullarchive
+    listing_line: 5086
   title:
     page_key: magic.wizards.com/en/articles/archive/feature/morph-trigger-rules-primer-2003-01-08-0
     lang_detected: en

@@ -5,13 +5,17 @@ lang: en
 path: /en/articles/uncategorised/2002/06-11-the-choice-is-yours
 title: The Choice Is Yours
 published: '2002-06-11'
-column_slug: uncategorised
-column: uncategorised
+column_slug: promotions
+column: "Promotions"
 authors:
 - slug: magicthegathering-com-staff-78c2317f
   name: MagicTheGathering.com Staff
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    label: "Special Promotion"
+    wayback_url: https://web.archive.org/web/20080518031038id_/http://www.wizards.com/default.asp?x=mtgcom/fullarchive
+    listing_line: 5533
   title:
     page_key: wizards.com/default.asp?x=mtgcom/feature/57
     lang_detected: en

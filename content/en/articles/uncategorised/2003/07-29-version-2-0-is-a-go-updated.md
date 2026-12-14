@@ -5,13 +5,17 @@ lang: en
 path: /en/articles/uncategorised/2003/07-29-version-2-0-is-a-go-updated
 title: 'Version 2.0 Is A Go: Updated'
 published: '2003-07-29'
-column_slug: uncategorised
-column: uncategorised
+column_slug: version-2-0
+column: "Version 2.0"
 authors:
 - slug: danielmyers
   name: Daniel Myers
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    label: "Version 2.0"
+    wayback_url: https://web.archive.org/web/20080518031038id_/http://www.wizards.com/default.asp?x=mtgcom/fullarchive
+    listing_line: 4554
   title:
     page_key: wizards.com/default.asp?x=magic/magiconline/news072903
     lang_detected: en

@@ -5,13 +5,17 @@ lang: en
 path: /en/articles/magiconline/2003/06-20-magic-online-world-tour
 title: Magic Online World Tour
 published: '2003-06-20'
-column_slug: magiconline
-column: Magic Online
+column_slug: editorial
+column: "Editorial"
 authors:
 - slug: danielmyers
   name: Daniel Myers
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    label: "MTGO Editorial"
+    wayback_url: https://web.archive.org/web/20080518031038id_/http://www.wizards.com/default.asp?x=mtgcom/fullarchive
+    listing_line: 4667
   title:
     page_key: wizards.com/default.asp?x=magic/magiconline/editorial062003
     lang_detected: en

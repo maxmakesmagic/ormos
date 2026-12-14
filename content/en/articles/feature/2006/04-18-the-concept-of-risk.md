@@ -5,13 +5,17 @@ lang: en
 path: /en/articles/feature/2006/04-18-the-concept-of-risk
 title: The Concept of Risk
 published: '2006-04-18'
-column_slug: feature
-column: Feature
+column_slug: theplaysthething
+column: "The Play's the Thing"
 authors:
 - slug: zvimowshowitz
   name: Zvi Mowshowitz
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    label: "The Play's The Thing"
+    wayback_url: https://web.archive.org/web/20080518031038id_/http://www.wizards.com/default.asp?x=mtgcom/fullarchive
+    listing_line: 2023
   title:
     page_key: magic.wizards.com/en/articles/archive/feature/concept-risk-2006-04-18
     lang_detected: en

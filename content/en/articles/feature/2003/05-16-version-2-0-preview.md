@@ -5,13 +5,17 @@ lang: en
 path: /en/articles/feature/2003/05-16-version-2-0-preview
 title: Version 2.0 Preview
 published: '2003-05-16'
-column_slug: feature
-column: Feature
+column_slug: preview
+column: "Preview"
 authors:
 - slug: danielmyers
   name: Daniel Myers
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    label: "Preview"
+    wayback_url: https://web.archive.org/web/20080518031038id_/http://www.wizards.com/default.asp?x=mtgcom/fullarchive
+    listing_line: 4778
   title:
     page_key: wizards.com/default.asp?x=magic/magiconline/ver20preview
     lang_detected: en

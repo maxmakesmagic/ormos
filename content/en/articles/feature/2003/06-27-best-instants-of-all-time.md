@@ -5,13 +5,17 @@ lang: en
 path: /en/articles/feature/2003/06-27-best-instants-of-all-time
 title: Best Instants of All Time
 published: '2003-06-27'
-column_slug: feature
-column: Feature
+column_slug: uncommonknowledge
+column: "Uncommon Knowledge"
 authors:
 - slug: benbleiweiss
   name: Ben Bleiweiss
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    label: "Uncommon Knowledge"
+    wayback_url: https://web.archive.org/web/20080518031038id_/http://www.wizards.com/default.asp?x=mtgcom/fullarchive
+    listing_line: 4610
   title:
     page_key: magic.wizards.com/en/news/feature/best-instants-all-time-2003-06-27
     lang_detected: en

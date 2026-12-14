@@ -5,13 +5,17 @@ lang: en
 path: /en/articles/feature/2008/05-09-eight-trials-color-pie-in-the-courtroom-part-2
 title: 'Eight Trials: Color Pie in the Courtroom, Part 2'
 published: '2008-05-09'
-column_slug: feature
-column: Feature
+column_slug: latestdevelopments
+column: "Latest Developments"
 authors:
 - slug: devinlow
   name: Devin Low
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    label: "Latest Developments"
+    wayback_url: https://web.archive.org/web/20080518031038id_/http://www.wizards.com/default.asp?x=mtgcom/fullarchive
+    listing_line: 29
   title:
     page_key: magic.wizards.com/en/articles/archive/eight-trials-color-pie-courtroom-part-2-2008-05-09
     lang_detected: en

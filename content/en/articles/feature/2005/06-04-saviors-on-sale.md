@@ -5,13 +5,17 @@ lang: en
 path: /en/articles/feature/2005/06-04-saviors-on-sale
 title: Saviors on Sale
 published: '2005-06-04'
-column_slug: feature
-column: Feature
+column_slug: saturdayschool
+column: "Saturday School"
 authors:
 - slug: johncarter
   name: John Carter
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    label: "Saturday School"
+    wayback_url: https://web.archive.org/web/20080518031038id_/http://www.wizards.com/default.asp?x=mtgcom/fullarchive
+    listing_line: 2907
   title:
     page_key: magic.wizards.com/en/articles/archive/feature/saviors-sale-2005-06-04
     lang_detected: en

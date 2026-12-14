@@ -5,13 +5,17 @@ lang: en
 path: /en/articles/magiconline/2004/05-11-introducing-justin-ziran
 title: Introducing Justin Ziran
 published: '2004-05-11'
-column_slug: magiconline
-column: Magic Online
+column_slug: inside-magic-online
+column: "Inside Magic Online"
 authors:
 - slug: justinziran
   name: Justin Ziran
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    label: "Inside Magic Online"
+    wayback_url: https://web.archive.org/web/20080518031038id_/http://www.wizards.com/default.asp?x=mtgcom/fullarchive
+    listing_line: 3915
   title:
     page_key: magic.wizards.com/en/articles/archive/introducing-justin-ziran-2004-05-11
     lang_detected: en

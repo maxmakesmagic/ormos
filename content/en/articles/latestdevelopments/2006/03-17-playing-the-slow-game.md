@@ -5,13 +5,17 @@ lang: en
 path: /en/articles/latestdevelopments/2006/03-17-playing-the-slow-game
 title: Playing the Slow Game
 published: '2006-03-17'
-column_slug: latestdevelopments
-column: Latest Developments
+column_slug: theweekthatwas
+column: "The Week That Was"
 authors:
 - slug: aaronforsythe
   name: Aaron Forsythe
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    label: "The Week That Was"
+    wayback_url: https://web.archive.org/web/20080518031038id_/http://www.wizards.com/default.asp?x=mtgcom/fullarchive
+    listing_line: 2131
   title:
     page_key: magic.wizards.com/en/articles/archive/latest-developments/playing-slow-game-2006-03-17
     lang_detected: en

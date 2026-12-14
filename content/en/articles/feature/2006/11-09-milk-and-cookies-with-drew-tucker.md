@@ -5,13 +5,17 @@ lang: en
 path: /en/articles/feature/2006/11-09-milk-and-cookies-with-drew-tucker
 title: Milk and Cookies with Drew Tucker
 published: '2006-11-09'
-column_slug: feature
-column: Feature
+column_slug: savortheflavor
+column: "Savor the Flavor"
 authors:
 - slug: mattcavotta
   name: Matt Cavotta
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    label: "Taste the Magic"
+    wayback_url: https://web.archive.org/web/20080518031038id_/http://www.wizards.com/default.asp?x=mtgcom/fullarchive
+    listing_line: 1443
   title:
     page_key: magic.wizards.com/en/articles/archive/feature/milk-and-cookies-drew-tucker-2006-11-09
     lang_detected: en

@@ -5,13 +5,17 @@ lang: en
 path: /en/articles/feature/2007/12-06-the-weatherlight-cards-that-changed-the-world
 title: The Weatherlight Cards that Changed the World
 published: '2007-12-06'
-column_slug: feature
-column: Feature
+column_slug: swimmingwithsharks
+column: "Swimming with Sharks"
 authors:
 - slug: mikeflores
   name: Mike Flores
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    label: "Swimming With Sharks"
+    wayback_url: https://web.archive.org/web/20080518031038id_/http://www.wizards.com/default.asp?x=mtgcom/fullarchive
+    listing_line: 401
   title:
     page_key: magic.wizards.com/en/articles/archive/feature/weatherlight-cards-changed-world-2007-12-06
     lang_detected: en

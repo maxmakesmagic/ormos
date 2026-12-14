@@ -5,13 +5,17 @@ lang: en
 path: /en/articles/uncategorised/2003/08-11-eighth-edition-product-survey
 title: Eighth Edition Product Survey
 published: '2003-08-11'
-column_slug: uncategorised
-column: uncategorised
+column_slug: surveys
+column: "Surveys"
 authors:
 - slug: surveys-7c763b8f
   name: Surveys
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    label: "Surveys"
+    wayback_url: https://web.archive.org/web/20080518031038id_/http://www.wizards.com/default.asp?x=mtgcom/fullarchive
+    listing_line: 4526
   title:
     page_key: wizards.com/default.asp?x=magic/magiconline/8esurvey
     lang_detected: en

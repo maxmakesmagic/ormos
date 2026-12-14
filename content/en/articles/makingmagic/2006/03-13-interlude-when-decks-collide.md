@@ -5,13 +5,17 @@ lang: en
 path: /en/articles/makingmagic/2006/03-13-interlude-when-decks-collide
 title: 'Interlude: When Decks Collide'
 published: '2006-03-13'
-column_slug: makingmagic
-column: Making Magic
+column_slug: buildingonabudget
+column: "Building on a Budget"
 authors:
 - slug: markrosewater
   name: Mark Rosewater
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    label: "Building on a Budget"
+    wayback_url: https://web.archive.org/web/20080518031038id_/http://www.wizards.com/default.asp?x=mtgcom/fullarchive
+    listing_line: 2146
   title:
     page_key: wizards.com/magic/magazine/article.aspx?x=mtgcom/daily/mr219
     lang_detected: en

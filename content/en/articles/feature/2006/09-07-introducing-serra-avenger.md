@@ -5,13 +5,17 @@ lang: en
 path: /en/articles/feature/2006/09-07-introducing-serra-avenger
 title: Introducing Serra Avenger
 published: '2006-09-07'
-column_slug: feature
-column: Feature
+column_slug: swimmingwithsharks
+column: "Swimming with Sharks"
 authors:
 - slug: mikeflores
   name: Mike Flores
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    label: "Swimming With Sharks"
+    wayback_url: https://web.archive.org/web/20080518031038id_/http://www.wizards.com/default.asp?x=mtgcom/fullarchive
+    listing_line: 1619
   title:
     page_key: magic.wizards.com/en/articles/archive/feature/introducing-serra-avenger-2006-09-07
     lang_detected: en

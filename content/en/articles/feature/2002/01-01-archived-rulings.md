@@ -5,13 +5,17 @@ lang: en
 path: /en/articles/feature/2002/01-01-archived-rulings
 title: Archived Rulings
 published: '2002-01-01'
-column_slug: feature
-column: Feature
+column_slug: rules-update
+column: "Rules Update"
 authors:
 - slug: paulbarclay
   name: Paul Barclay
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    label: "Rules Update"
+    wayback_url: https://web.archive.org/web/20080518031038id_/http://www.wizards.com/default.asp?x=mtgcom/fullarchive
+    listing_line: 5863
   title:
     page_key: magic.wizards.com/en/articles/archive/feature/archived-rulings-2002-01-01
     lang_detected: en

@@ -5,13 +5,17 @@ lang: en
 path: /en/articles/saturdayschool/2004/09-01-ask-wizards-september-2004
 title: Ask Wizards - September, 2004
 published: '2004-09-01'
-column_slug: saturdayschool
-column: Saturday School
+column_slug: askwizards
+column: "Ask Wizards"
 authors:
 - slug: wizardsofthecoast
   name: Wizards of the Coast
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    label: "Ask Wizards"
+    wayback_url: https://web.archive.org/web/20080518031038id_/http://www.wizards.com/default.asp?x=mtgcom/fullarchive
+    listing_line: 3620
   title:
     page_key: wizards.com/default.asp?x=mtgcom/askwizards/0904
     lang_detected: en

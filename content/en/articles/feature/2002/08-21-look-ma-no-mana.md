@@ -5,13 +5,17 @@ lang: en
 path: /en/articles/feature/2002/08-21-look-ma-no-mana
 title: Look Ma, No Mana
 published: '2002-08-21'
-column_slug: feature
-column: Feature
+column_slug: uncommonknowledge
+column: "Uncommon Knowledge"
 authors:
 - slug: benbleiweiss
   name: Ben Bleiweiss
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    label: "Uncommon Knowledge"
+    wayback_url: https://web.archive.org/web/20080518031038id_/http://www.wizards.com/default.asp?x=mtgcom/fullarchive
+    listing_line: 5388
   title:
     page_key: magic.wizards.com/en/articles/archive/feature/look-ma-no-mana-2002-08-21
     lang_detected: en

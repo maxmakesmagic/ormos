@@ -5,13 +5,17 @@ lang: en
 path: /en/articles/feature/2008/04-29-allies-enemies-and-auras
 title: Allies, Enemies, and Auras
 published: '2008-04-29'
-column_slug: feature
-column: Feature
+column_slug: limitedinformation
+column: "Limited Information"
 authors:
 - slug: stevesadin
   name: Steve Sadin
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    label: "Limited Information"
+    wayback_url: https://web.archive.org/web/20080518031038id_/http://www.wizards.com/default.asp?x=mtgcom/fullarchive
+    listing_line: 55
   title:
     page_key: magic.wizards.com/en/news/feature/allies-enemies-and-auras-2008-04-29
     lang_detected: en

@@ -5,13 +5,17 @@ lang: en
 path: /en/articles/feature/2004/06-22-big-parties
 title: Big Parties
 published: '2004-06-22'
-column_slug: feature
-column: Feature
+column_slug: onlineandenjoyingit
+column: "Online and Enjoying It"
 authors:
 - slug: chadellis
   name: Chad Ellis
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    label: "Online and Enjoying It"
+    wayback_url: https://web.archive.org/web/20080518031038id_/http://www.wizards.com/default.asp?x=mtgcom/fullarchive
+    listing_line: 3807
   title:
     page_key: magic.wizards.com/en/articles/archive/feature/big-parties-2004-06-22
     lang_detected: en

@@ -5,13 +5,17 @@ lang: en
 path: /en/articles/uncategorised/2005/10-24-you-make-the-mirage-theme-deck-part-4
 title: You Make the Mirage Theme Deck - Part 4
 published: '2005-10-24'
-column_slug: uncategorised
-column: uncategorised
+column_slug: feature
+column: "Feature"
 authors:
 - slug: frankgilson
   name: Frank Gilson
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    label: "Feature"
+    wayback_url: https://web.archive.org/web/20080518031038id_/http://www.wizards.com/default.asp?x=mtgcom/fullarchive
+    listing_line: 2526
   title:
     page_key: wizards.com/magic/magazine/article.aspx?x=mtgcom/daily/ymtmirage4
     lang_detected: en

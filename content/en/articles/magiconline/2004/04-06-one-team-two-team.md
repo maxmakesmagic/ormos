@@ -5,13 +5,17 @@ lang: en
 path: /en/articles/magiconline/2004/04-06-one-team-two-team
 title: One Team, Two Team…
 published: '2004-04-06'
-column_slug: magiconline
-column: Magic Online
+column_slug: inside-magic-online
+column: "Inside Magic Online"
 authors:
 - slug: danielmyers
   name: Daniel Myers
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    label: "Inside Magic Online"
+    wayback_url: https://web.archive.org/web/20080518031038id_/http://www.wizards.com/default.asp?x=mtgcom/fullarchive
+    listing_line: 4002
   title:
     page_key: wizards.com/default.asp?x=mtgcom/daily/dm9
     lang_detected: en

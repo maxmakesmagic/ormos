@@ -5,13 +5,17 @@ lang: en
 path: /en/articles/uncategorised/2003/06-22-a-scourge-is-upon-us
 title: A Scourge Is Upon Us!
 published: '2003-06-22'
-column_slug: uncategorised
-column: uncategorised
+column_slug: adeptkhurr
+column: "Adept Khurr"
 authors:
 - slug: adeptkhurr
   name: Adept Khurr
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    label: "Adept Khurr"
+    wayback_url: https://web.archive.org/web/20080518031038id_/http://www.wizards.com/default.asp?x=mtgcom/fullarchive
+    listing_line: 4659
   title:
     page_key: wizards.com/default.asp?x=magic/magiconline/articleak062203
     lang_detected: en

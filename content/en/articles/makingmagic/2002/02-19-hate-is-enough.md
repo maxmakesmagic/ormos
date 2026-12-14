@@ -5,13 +5,17 @@ lang: en
 path: /en/articles/makingmagic/2002/02-19-hate-is-enough
 title: Hate Is Enough
 published: '2002-02-19'
-column_slug: makingmagic
-column: Making Magic
+column_slug: feature
+column: "Feature"
 authors:
 - slug: markrosewater
   name: Mark Rosewater
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    label: "Feature Article"
+    wayback_url: https://web.archive.org/web/20080518031038id_/http://www.wizards.com/default.asp?x=mtgcom/fullarchive
+    listing_line: 5768
   title:
     page_key: magic.wizards.com/en/news/making-magic/hate-is-enough
     lang_detected: en

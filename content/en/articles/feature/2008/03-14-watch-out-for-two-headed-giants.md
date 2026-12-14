@@ -5,13 +5,17 @@ lang: en
 path: /en/articles/feature/2008/03-14-watch-out-for-two-headed-giants
 title: Watch Out for Two-Headed Giants!
 published: '2008-03-14'
-column_slug: feature
-column: Feature
+column_slug: latestdevelopments
+column: "Latest Developments"
 authors:
 - slug: devinlow
   name: Devin Low
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    label: "Latest Developments"
+    wayback_url: https://web.archive.org/web/20080518031038id_/http://www.wizards.com/default.asp?x=mtgcom/fullarchive
+    listing_line: 161
   title:
     page_key: magic.wizards.com/en/articles/archive/feature/watch-out-two-headed-giants-2008-03-14
     lang_detected: en

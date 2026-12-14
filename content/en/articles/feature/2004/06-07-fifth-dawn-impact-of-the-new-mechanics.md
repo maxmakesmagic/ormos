@@ -5,13 +5,17 @@ lang: en
 path: /en/articles/feature/2004/06-07-fifth-dawn-impact-of-the-new-mechanics
 title: 'Fifth Dawn: Impact of the New Mechanics'
 published: '2004-06-07'
-column_slug: feature
-column: Feature
+column_slug: limitedinformation
+column: "Limited Information"
 authors:
 - slug: scottwills
   name: Scott Wills
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    label: "Limited Information"
+    wayback_url: https://web.archive.org/web/20080518031038id_/http://www.wizards.com/default.asp?x=mtgcom/fullarchive
+    listing_line: 3850
   publication_date_correction:
     previous_date: '2004-06-06'
     corrected_date: '2004-06-07'

@@ -5,13 +5,17 @@ lang: en
 path: /en/articles/feature/2006/05-02-player-profiles
 title: Player Profiles
 published: '2006-05-02'
-column_slug: feature
-column: Feature
+column_slug: olivierscorner
+column: "Olivier's Corner"
 authors:
 - slug: olivierruel
   name: Olivier Ruel
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    label: "Olivier's Corner"
+    wayback_url: https://web.archive.org/web/20080518031038id_/http://www.wizards.com/default.asp?x=mtgcom/fullarchive
+    listing_line: 1977
   title:
     page_key: magic.wizards.com/en/articles/archive/feature/player-profiles-2006-05-02
     lang_detected: en

@@ -5,13 +5,17 @@ lang: en
 path: /en/articles/feature/2003/06-09-summer-of-magic
 title: Summer of Magic
 published: '2003-06-09'
-column_slug: feature
-column: Feature
+column_slug: magic10
+column: "Magic's 10th Anniversary"
 authors:
 - slug: wizardsofthecoast
   name: Wizards of the Coast
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    label: "Magic's 10th Anniversary"
+    wayback_url: https://web.archive.org/web/20080518031038id_/http://www.wizards.com/default.asp?x=mtgcom/fullarchive
+    listing_line: 4714
   title:
     page_key: magic.wizards.com/en/articles/archive/feature/summer-magic-2003-06-09
     lang_detected: en

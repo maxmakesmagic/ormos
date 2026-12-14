@@ -5,14 +5,18 @@ lang: en
 path: /en/articles/feature/2002/03-14-latest-oracle-update
 title: Latest Oracle Update
 published: '2002-03-14'
-column_slug: feature
-column: Feature
+column_slug: rules-update
+column: "Rules Update"
 authors:
 - slug: paulbarclay
   name: Paul Barclay
   byline: "Paul Barclay, TCG Rules Creation & Writing"
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    label: "Rules Update"
+    wayback_url: https://web.archive.org/web/20080518031038id_/http://www.wizards.com/default.asp?x=mtgcom/fullarchive
+    listing_line: 5720
   title:
     page_key: magic.wizards.com/en/articles/archive/feature/latest-oracle-update-2002-03-14
     lang_detected: en

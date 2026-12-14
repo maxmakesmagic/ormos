@@ -5,14 +5,18 @@ lang: en
 path: /en/articles/feature/2003/09-02-rules-for-equipment
 title: Rules for Equipment
 published: '2003-09-02'
-column_slug: feature
-column: Feature
+column_slug: rules-update
+column: "Rules Update"
 authors:
 - slug: paulbarclay
   name: Paul Barclay
   byline: "Paul Barclay, Magic Rules Manager"
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    label: "Rules Update"
+    wayback_url: https://web.archive.org/web/20080518031038id_/http://www.wizards.com/default.asp?x=mtgcom/fullarchive
+    listing_line: 4472
   title:
     page_key: magic.wizards.com/en/articles/archive/feature/rules-equipment-2003-09-02
     lang_detected: en

@@ -5,13 +5,17 @@ lang: en
 path: /en/articles/feature/2003/10-17-apologies-updates-and-artifacts
 title: Apologies, Updates, And Artifacts
 published: '2003-10-17'
-column_slug: feature
-column: Feature
+column_slug: editorial
+column: "Editorial"
 authors:
 - slug: danielmyers
   name: Daniel Myers
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    label: "OpEd"
+    wayback_url: https://web.archive.org/web/20080518031038id_/http://www.wizards.com/default.asp?x=mtgcom/fullarchive
+    listing_line: 4377
   title:
     page_key: wizards.com/default.asp?x=magic/magiconline/oped101703
     lang_detected: en

@@ -5,13 +5,17 @@ lang: en
 path: /en/articles/feature/2002/02-01-limited-pointing
 title: Limited Pointing
 published: '2002-02-01'
-column_slug: feature
-column: Feature
+column_slug: latestdevelopments
+column: "Latest Developments"
 authors:
 - slug: randybuehler
   name: Randy Buehler
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    label: "Latest Developments"
+    wayback_url: https://web.archive.org/web/20080518031038id_/http://www.wizards.com/default.asp?x=mtgcom/fullarchive
+    listing_line: 5800
   title:
     page_key: magic.wizards.com/en/articles/archive/limited-pointing-2002-02-01
     lang_detected: en

@@ -5,13 +5,17 @@ lang: en
 path: /en/articles/feature/2005/12-31-frequently-asked-questions-for-mirage-take-ii
 title: 'Frequently Asked Questions for Mirage: Take II'
 published: '2005-12-31'
-column_slug: feature
-column: Feature
+column_slug: saturdayschool
+column: "Saturday School"
 authors:
 - slug: johncarter
   name: John Carter
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    label: "Saturday School"
+    wayback_url: https://web.archive.org/web/20080518031038id_/http://www.wizards.com/default.asp?x=mtgcom/fullarchive
+    listing_line: 2339
   title:
     page_key: magic.wizards.com/en/articles/archive/feature/frequently-asked-questions-mirage-take-ii-2005-12-31
     lang_detected: en

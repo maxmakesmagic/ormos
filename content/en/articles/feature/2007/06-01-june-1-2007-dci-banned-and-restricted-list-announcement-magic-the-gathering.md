@@ -5,13 +5,17 @@ lang: en
 path: /en/articles/feature/2007/06-01-june-1-2007-dci-banned-and-restricted-list-announcement-magic-the-gathering
 title: 'June 1, 2007 DCI Banned and Restricted List Announcement -- Magic: The Gathering'
 published: '2007-06-01'
-column_slug: feature
-column: Feature
+column_slug: announcement
+column: "Announcement"
 authors: []
 detected_lang: en
 unresolved_authors:
 - Announcement
 metadata_evidence:
+  column_correction:
+    label: "Announcement"
+    wayback_url: https://web.archive.org/web/20080518031038id_/http://www.wizards.com/default.asp?x=mtgcom/fullarchive
+    listing_line: 892
   title:
     page_key: wizards.com/magic/magazine/article.aspx?x=mtgcom/daily/brannounce20070601
     lang_detected: en

@@ -5,13 +5,17 @@ lang: en
 path: /en/articles/uncategorised/2003/11-12-mirrodin-release-date-change
 title: Mirrodin Release Date Change
 published: '2003-11-12'
-column_slug: uncategorised
-column: uncategorised
+column_slug: mirrodin
+column: "Mirrodin"
 authors:
 - slug: randybuehler
   name: Randy Buehler
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    label: "Mirrodin"
+    wayback_url: https://web.archive.org/web/20080518031038id_/http://www.wizards.com/default.asp?x=mtgcom/fullarchive
+    listing_line: 4325
   title:
     page_key: wizards.com/default.asp?x=magic/magiconline/news111303
     lang_detected: en

@@ -5,13 +5,17 @@ lang: en
 path: /en/articles/uncategorised/2003/05-07-mystake-free-magic
 title: Mystake-Free Magic
 published: '2003-05-07'
-column_slug: uncategorised
-column: uncategorised
+column_slug: adeptarticles
+column: "Adept Articles"
 authors:
 - slug: adeptkhurr
   name: Adept Khurr
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    label: "Adept Articles"
+    wayback_url: https://web.archive.org/web/20080518031038id_/http://www.wizards.com/default.asp?x=mtgcom/fullarchive
+    listing_line: 4799
   title:
     page_key: wizards.com/default.asp?x=magic/magiconline/articleak050703
     lang_detected: en

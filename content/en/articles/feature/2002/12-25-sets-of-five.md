@@ -5,13 +5,17 @@ lang: en
 path: /en/articles/feature/2002/12-25-sets-of-five
 title: Sets of Five
 published: '2002-12-25'
-column_slug: feature
-column: Feature
+column_slug: uncommonknowledge
+column: "Uncommon Knowledge"
 authors:
 - slug: benbleiweiss
   name: Ben Bleiweiss
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    label: "Uncommon Knowledge"
+    wayback_url: https://web.archive.org/web/20080518031038id_/http://www.wizards.com/default.asp?x=mtgcom/fullarchive
+    listing_line: 5106
   title:
     page_key: magic.wizards.com/en/articles/archive/feature/sets-five-2002-12-25-0
     lang_detected: en
