@@ -73,7 +73,7 @@ render_recovery: []
 ---
 * * *
 
-Miss the first two parts? Catch up here: [Part 1](/en/articles/feature/2002/01-16-you-make-the-card), [Part 2](/en/articles/youmakethecard/2002/02-06-you-make-the-card).
+Miss the first two parts? Catch up here: [Part 1](/en/articles/youmakethecard/2002/01-16-you-make-the-card), [Part 2](/en/articles/youmakethecard/2002/02-06-you-make-the-card).
 
 * * *
 

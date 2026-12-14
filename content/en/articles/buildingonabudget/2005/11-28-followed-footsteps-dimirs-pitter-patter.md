@@ -1110,7 +1110,7 @@ Here is how Followed Footsteps looks straight out of the booster pack.
 
 <figure class="card-frame"><a><img alt="Followed Footsteps" src="https://i.ormos.uk/6d/66/6d66fb5911eceefeef2002ec256409426f36a28e945446ffd7ff253a87fb4bd1.jpg"></a></figure>
 
-Matt Cavotta [described](/en/articles/feature/2005/10-12-going-going-gone-hey-thats-alliteration) Followed Footsteps as the elusive “home run,” a card where the mechanic, art, card name, and flavor text all align perfectly into a tasty package of, um, tastiness. Let's look beyond the flavor, though, and head straight to its deckbuilding potential.
+Matt Cavotta [described](/en/articles/savortheflavor/2005/10-12-going-going-gone-hey-thats-alliteration) Followed Footsteps as the elusive “home run,” a card where the mechanic, art, card name, and flavor text all align perfectly into a tasty package of, um, tastiness. Let's look beyond the flavor, though, and head straight to its deckbuilding potential.
 
 What do we have here? First thing to notice is that it's an Aura generally and an Enchant Creature specifically. This almost always means that there is a possibility of losing two cards (the Footsteps and my enchanted creature) for only one card from my opponent (like, say, Dark Banishing). A lot of Auras these days pack a bunch of side benefits to make this drawback less drawback-ish, such as Genju of the Fields (comes back to your hand), Fists of Ironwood (gives you creatures), Indomitable Will (played at instant speed), and Clinging Darkness (effectively a creature removal spell). Followed Footsteps has none of these benefits. It's simply an interesting effect that has just as many two-for-one dangers as a Blanchwood Armor or Spirit Link. 
 

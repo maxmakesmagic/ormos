@@ -90,7 +90,7 @@ Hello again everyone, it's been a while, I know. I don't want to bore you all wi
 
 Although there are lots of exciting *Champions of Kamigawa* previews going on it's still going to be a few weeks before we get to play with those cards and so today I'm going to re-visit the newest Limited mechanic we're currently still playing with: Sunburst.
 
-I've drafted a lot of Sunburst decks in the weeks since [my initial article](/en/articles/feature/2004/06-07-fifth-dawn-impact-of-the-new-mechanics) about this mechanic and, as to be expected, my opinions on the various Sunburst cards and the different Sunburst enablers have changed a fair bit in that time.
+I've drafted a lot of Sunburst decks in the weeks since [my initial article](/en/articles/limitedinformation/2004/06-07-fifth-dawn-impact-of-the-new-mechanics) about this mechanic and, as to be expected, my opinions on the various Sunburst cards and the different Sunburst enablers have changed a fair bit in that time.
 
 Why should you draft Sunburst at all? Well, when it works you get a lot of excellent draft picks that other players at your table aren't able to take advantage of. You get some incredible under-costed creatures and you're often able to support them with a lower land count than you would need in other decks due to the mana fixers you have. A lot of the time your mana fixers serve double duty, whether it's thinning your deck or providing small bodies to help out in other aspects of the game. A good Sunburst deck can do some truly unfair things and if your opponent doesn't have the right answer to the questions you pose they'll be in a lot of trouble very quickly.
 

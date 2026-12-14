@@ -64,7 +64,7 @@ render_recovery: []
 ---
 * * *
 
-Questo è decisamente un anno di cambiamenti per **Magic: The Gathering**. Di seguito [all'annuncio fatto all'inizio di Giugno](/en/articles/feature/2008/06-02-changes-as-of-shards-of-alara) riguardo alle modifiche al GCC e alle offerte editoriali e al primo abbozzo del [Wizards Play Network](/en/articles/feature/2008/04-21-the-wizards-play-network), presentiamo il nuovo programma dei tornei di Prerelease a partire da *Frammenti di Alara*, l'espansione che sarà pubblicata dal 3 Ottobre 2008.
+Questo è decisamente un anno di cambiamenti per **Magic: The Gathering**. Di seguito [all'annuncio fatto all'inizio di Giugno](/en/articles/feature/2008/06-02-changes-as-of-shards-of-alara) riguardo alle modifiche al GCC e alle offerte editoriali e al primo abbozzo del [Wizards Play Network](/en/articles/announcement/2008/04-21-the-wizards-play-network), presentiamo il nuovo programma dei tornei di Prerelease a partire da *Frammenti di Alara*, l'espansione che sarà pubblicata dal 3 Ottobre 2008.
 
 Stiamo modificando le date dei tornei di Prerelease e ampliando in modo significativo il numero di località in cui i tornei di Prerelease saranno organizzati in un certo numero di paesi.
 

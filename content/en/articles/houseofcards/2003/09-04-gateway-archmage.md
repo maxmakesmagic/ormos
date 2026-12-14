@@ -414,7 +414,7 @@ render_recovery:
 ---
 * * *
 
-Artifacts and enchantments are a lot alike. They both represent magical noncreature objects that just sit out on the board having some sort of effect. (Real specific, huh?) Artifacts just bridged much of the gap between the two card types with the [introduction of Equipment](/en/articles/feature/2003/09-02-rules-for-equipment) in *Mirrodin*, a kind of local artifact. The only difference between Equipment cards and local enchantments is that Equipment is *eight million* times better: It can move around, it doesn't set you up to be on the wrong end of a 2-for-1, and any color can use any Equipment. Now another advantage that enchantments used to enjoy exclusively has been wrested away by those greedy, greedy artifacts. Introducing . . . the artifact enchantress.
+Artifacts and enchantments are a lot alike. They both represent magical noncreature objects that just sit out on the board having some sort of effect. (Real specific, huh?) Artifacts just bridged much of the gap between the two card types with the [introduction of Equipment](/en/articles/rules-update/2003/09-02-rules-for-equipment) in *Mirrodin*, a kind of local artifact. The only difference between Equipment cards and local enchantments is that Equipment is *eight million* times better: It can move around, it doesn't set you up to be on the wrong end of a 2-for-1, and any color can use any Equipment. Now another advantage that enchantments used to enjoy exclusively has been wrested away by those greedy, greedy artifacts. Introducing . . . the artifact enchantress.
 
 ![Vedalken Archmage](https://i.ormos.uk/ca/34/ca345ba0f6857befeac3273a3791732f06d7f8e8330570191628c6ca72f021a1.jpg)
 

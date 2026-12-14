@@ -97,7 +97,7 @@ www.sunway.com.my/pyramid
 www.johnavon.com
 
 *   [Biography & Cards](https://web.archive.org/web/20130706022308/https://www.wizards.com/grandprix/artist_johnavon.asp)
-*   [Behind the Canvas: John Avon](/en/articles/feature/2002/07-19-behind-the-canvas-john-avon)
+*   [Behind the Canvas: John Avon](/en/articles/behind-the-canvas/2002/07-19-behind-the-canvas-john-avon)
 *   [Sketches: Decree of Annihilation](/en/articles/arcana/2003/06-26-sketches-decree-of-annihilation)
 *   [Sketches: Insidious Dreams](/en/articles/arcana/2002/04-09-sketches-insidious-dreams-2)
 *   [Sketches: Quick Sliver](/en/articles/arcana/2003/01-22-sketches-quick-sliver)

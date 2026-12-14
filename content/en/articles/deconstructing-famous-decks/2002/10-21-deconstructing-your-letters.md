@@ -545,7 +545,7 @@ One of the most gratifying aspects of writing the [Deconstructing Famous Decks](
 
 ### Feedback on My First, Err, Second Article
 
-The first article I wrote featured [Dave Price's "Hatred" deck](/en/articles/feature/2002/03-12-deconstructing-suicide-black) from Grand Prix - Seattle. Here's what some of you had to say about that piece . . .
+The first article I wrote featured [Dave Price's "Hatred" deck](/en/articles/deconstructing-famous-decks/2002/03-12-deconstructing-suicide-black) from Grand Prix - Seattle. Here's what some of you had to say about that piece . . .
 
 . . .
 

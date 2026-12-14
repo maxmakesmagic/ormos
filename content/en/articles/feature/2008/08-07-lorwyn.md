@@ -140,19 +140,19 @@ In *Lorwyn*, creature type matters more than ever before. Mischievous Boggarts, 
 
 ### Card Preview Articles
 
-*   [Gilt-Leaf Ambush](/en/articles/feature/2007/09-28-mixed-doubles-two-types-and-two-keywords)
+*   [Gilt-Leaf Ambush](/en/articles/latestdevelopments/2007/09-28-mixed-doubles-two-types-and-two-keywords)
 *   [Shriekmaw](/en/articles/swimmingwithsharks/2007/09-27-a-different-brand-of-flexible)
 *   [Soulbright Flamekin](/en/articles/feature/2007/09-26-whistle-an-angry-tune)
 *   [Wren's Run Packmaster](/en/articles/seriousfun/2007/09-25-running-with-the-pack)
 *   [Mirror Entity](/en/articles/makingmagic/2007/09-24-lorwyn-one-for-the-team)
 *   [Perstermite](/en/articles/feature/2007/09-24-lorwyn-prerelease-primer)
-*   [Gilt-Leaf Palace](/en/articles/feature/2007/09-21-revenge-of-the-two-color-weenies)
+*   [Gilt-Leaf Palace](/en/articles/latestdevelopments/2007/09-21-revenge-of-the-two-color-weenies)
 *   [Silvergill Adept](/en/articles/swimmingwithsharks/2007/09-20-no-jacket-required)
 *   [Thoughtweft Trio](https://web.archive.org/web/20080807000000/https://magic.wizards.com/en/node/622491)
 *   [Cloudthresher](/en/articles/onlinetech/2007/09-19-threshers-and-blades)
 *   [Hamletback Goliath](/en/articles/seriousfun/2007/09-18-what-a-timmy-wants)
 *   [Mad Auntie and Nath of the Gilt-Leaf](/en/articles/makingmagic/2007/09-17-lorwyn-at-all-costs)
-*   [Doran, the Siege Tower](/en/articles/feature/2007/09-14-gnarls-barkley)
+*   [Doran, the Siege Tower](/en/articles/latestdevelopments/2007/09-14-gnarls-barkley)
 *   [Cryptic Command](/en/articles/swimmingwithsharks/2007/09-13-a-swiss-army-knife-squared)
 *   [Rings of Brighthearth](/en/articles/feature/2007/09-12-one-ring-that-totally-rules)
 *   [Dread](/en/articles/seriousfun/2007/09-11-that-sinking-feeling)

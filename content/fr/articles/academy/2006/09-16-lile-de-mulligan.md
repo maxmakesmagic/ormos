@@ -206,7 +206,7 @@ Nous arrivons enfin aux cartes que vous avez en main. Personne n'y croyait plus,
 
 ### Catégories de mulligan
 
-Dans cette section, je vais détailler les types de main spécifiques que vous voudrez déclarer en mulligan et aussi des mains qui sont un peu limites, mais que vous devriez garder. Comme les détails sont importants, nous aurons besoin d'un deck spécifique. Le[deck Rouge/Vert que nous avons construit il y a un bout de temps](/en/articles/feature/2006/10-28-building-your-first-deck) devrait faire l'affaire.
+Dans cette section, je vais détailler les types de main spécifiques que vous voudrez déclarer en mulligan et aussi des mains qui sont un peu limites, mais que vous devriez garder. Comme les détails sont importants, nous aurons besoin d'un deck spécifique. Le[deck Rouge/Vert que nous avons construit il y a un bout de temps](/en/articles/academy/2006/10-28-building-your-first-deck) devrait faire l'affaire.
 
 <section class="archive-deck" data-deck>
 <h2>Magic Academy</h2>

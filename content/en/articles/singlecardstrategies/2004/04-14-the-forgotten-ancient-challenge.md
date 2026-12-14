@@ -510,7 +510,7 @@ render_recovery:
 ---
 * * *
 
-Two weeks ago, I sent out my [second Single Card Strategies challenge](/en/articles/feature/2004/03-31-forgotten-ancient) to all of the readers. The [first challenge](/en/articles/singlecardstrategies/2004/03-03-sundering-titan) was a smashing success, and hundreds upon hundreds of submissions got sent in. This time around instead of Sundering Titan, everyone would try their hand at Forgotten Ancient.
+Two weeks ago, I sent out my [second Single Card Strategies challenge](/en/articles/singlecardstrategies/2004/03-31-forgotten-ancient) to all of the readers. The [first challenge](/en/articles/singlecardstrategies/2004/03-03-sundering-titan) was a smashing success, and hundreds upon hundreds of submissions got sent in. This time around instead of Sundering Titan, everyone would try their hand at Forgotten Ancient.
 
 Sadly, there were some setbacks on my end this time around. I was being hit by around 3 to 4 Megabytes of spam a day, and it was only recently that I was able to devise a way around that huge problem. As a result, a huge amount of mail bounced back to their original senders, and though my editor Scott Johns was kind enough to try to let people know that there were problems with the e-mail, there was still a much smaller volume collected after I took care of the spam problem. I'm hoping that the measures I've taken are going to avoid this problem in the future, hopefully time will prove me right.
 

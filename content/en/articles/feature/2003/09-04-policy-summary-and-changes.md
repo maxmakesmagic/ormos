@@ -63,7 +63,7 @@ render_recovery: []
 ---
 * * *
 
-When you join the ***Magic** Online* community, you agree to both the [Terms of Service](https://web.archive.org/web/20030904000000/http://www.wizards.com/leaving.asp?url=http://magiconlinestore.wizards.com/help/tos.htm&origin=magic_magiconline_policies) and the [Code of Conduct](/en/articles/uncategorised/2003/12-15-magic-the-gathering-online). This not only means that you read both before joining initially, but also read and agree to any policy changes whenever they're made.
+When you join the ***Magic** Online* community, you agree to both the [Terms of Service](https://web.archive.org/web/20030904000000/http://www.wizards.com/leaving.asp?url=http://magiconlinestore.wizards.com/help/tos.htm&origin=magic_magiconline_policies) and the [Code of Conduct](/en/articles/policy/2003/12-15-magic-the-gathering-online). This not only means that you read both before joining initially, but also read and agree to any policy changes whenever they're made.
 
 This page is in two sections: 
 
@@ -72,7 +72,7 @@ This page is in two sections:
   
 
 *   [**The Code of Conduct Explained**](#coc_explained)
-     A brief explanation of why some things had to be put into the ***Magic** Online* [Code of Conduct](/en/articles/uncategorised/2003/12-15-magic-the-gathering-online).
+     A brief explanation of why some things had to be put into the ***Magic** Online* [Code of Conduct](/en/articles/policy/2003/12-15-magic-the-gathering-online).
 
 * * *
 
@@ -80,7 +80,7 @@ This page is in two sections:
 
 We understand that there's a lot to the Code of Conduct and Terms of Service, so here's a brief summary of some of the more important points. By following these general rules, you're pretty much assured of not violating either of these agreements.
 
-**Note:** Keep in mind that this is only a summary of these documents and doesn't include everything. By creating and/or using a ***Magic** Online* account, you agree to be held to the policies set forth in the full [Terms of Service](https://web.archive.org/web/20030904000000/http://www.wizards.com/leaving.asp?url=http://magiconlinestore.wizards.com/help/tos.htm&origin=magic_magiconline_policies) and [Code of Conduct](/en/articles/uncategorised/2003/12-15-magic-the-gathering-online).
+**Note:** Keep in mind that this is only a summary of these documents and doesn't include everything. By creating and/or using a ***Magic** Online* account, you agree to be held to the policies set forth in the full [Terms of Service](https://web.archive.org/web/20030904000000/http://www.wizards.com/leaving.asp?url=http://magiconlinestore.wizards.com/help/tos.htm&origin=magic_magiconline_policies) and [Code of Conduct](/en/articles/policy/2003/12-15-magic-the-gathering-online).
 
 1.  Do not advertise or otherwise approach people for trades outside of the designated trading areas.
 2.  Do not advertise "ante" matches or player-run prize tournaments.
@@ -95,7 +95,7 @@ We understand that there's a lot to the Code of Conduct and Terms of Service, so
 
 ### The Code of Conduct Explained
 
-After reading over the new version of the ***Magic** Online* [Code of Conduct](/en/articles/uncategorised/2003/12-15-magic-the-gathering-online), players have expressed concern over why we chose to add what we did to our statements. This is a brief explanation of why we felt we had to do things in this way.
+After reading over the new version of the ***Magic** Online* [Code of Conduct](/en/articles/policy/2003/12-15-magic-the-gathering-online), players have expressed concern over why we chose to add what we did to our statements. This is a brief explanation of why we felt we had to do things in this way.
 
 ### Trading Policy
 

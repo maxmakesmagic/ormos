@@ -1165,7 +1165,7 @@ What if you took the token-to-fatty part from the U/W deck and combined it with 
 
 Without the White necessary for Spiritual Visit, I turned to Baku Altar to provide the Reweaveable tokens. For the “fatty,” I turned to Replication-machine, Djinn Illuminatus. It's been said that if you can untap with the Djinn in play, you should win the game. I agree. In this deck, Reweave is a lot like *Visions* favourite Natural Order, except you can do it at Instant speed at the end of your opponent's turn. This makes it much easier to get to that untap step with your Djinn still intact. If you end up drawing both copies of the Djinn, you'll be unable to Reweave it into play, obviously. You'll have to hardcast it, but as with Form of the Dragon, Djinn Illuminatus' seven-mana price-tag means that a pair of Desperate Rituals can make this possible as early as turn 4 (turn 3 if you have all four Rituals). 
 
-Why Djinn Illuminatus? As Saturday School columnist [John Carter explained](/en/articles/feature/2006/01-14-guildpact-goodies):
+Why Djinn Illuminatus? As Saturday School columnist [John Carter explained](/en/articles/saturdayschool/2006/01-14-guildpact-goodies):
 
 > “Djinn Illuminatus loves splice. Replicate copies the spell, including choices such as additional splices. The Djinn lets you copy the fully-spliced spell for just the cost of the base spell. For example, if the play Kodama's Reach and splice on Glacial Ray and Horobi's Whisper, the Djinn will allow you spend ![2 Mana](https://i.ormos.uk/f9/cc/f9cc8a15b009997919d58ad79964384351495d1b6c9231f938316577453038a8.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif) (as many times as you can) to make a another Reach-Ray-Whisper.”
 

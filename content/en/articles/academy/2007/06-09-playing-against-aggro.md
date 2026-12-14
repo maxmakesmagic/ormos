@@ -12,6 +12,10 @@ authors:
   name: Jeff Cunningham
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    label: "Magic Academy"
+    wayback_url: https://web.archive.org/web/20080518031038id_/http://www.wizards.com/default.asp?x=mtgcom/fullarchive
+    listing_line: 869
   title:
     page_key: magic.wizards.com/en/articles/archive/magic-academy/playing-against-aggro-2007-06-09
     lang_detected: en
@@ -58,7 +62,31 @@ sources:
   captured_at: '2021-10-23 11:24:01+00'
   capture_id: 656731
   wayback_url: https://web.archive.org/web/20211023112401id_/https://magic.wizards.com/en/articles/archive/feature/playing-against-aggro-2007-06-09
-source_selection: The catalog's primary source rendered.
+- document_id: ggqh9292
+  url: https://magic.wizards.com/en/news/feature/playing-against-aggro-2007-06-09
+  page_key: magic.wizards.com/en/news/feature/playing-against-aggro-2007-06-09
+  lang: en
+  template: contentful
+  captured_at: '2024-06-10 06:52:59+00'
+  capture_id: 191336
+  wayback_url: https://web.archive.org/web/20240610065259id_/https://magic.wizards.com/en/news/feature/playing-against-aggro-2007-06-09
+- document_id: rant6kvb
+  url: http://www.wizards.com/default.asp?x=mtgcom/academy/41
+  page_key: wizards.com/default.asp?x=mtgcom/academy/41
+  lang: en
+  template: classic_asp
+  captured_at: '2007-10-10 05:37:56+00'
+  capture_id: 1847147
+  wayback_url: https://web.archive.org/web/20071010053756id_/http://www.wizards.com/default.asp?x=mtgcom/academy/41
+- document_id: rant6kvb
+  url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/academy/41
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtgcom/academy/41
+  lang: en
+  template: aspx
+  captured_at: '2013-07-02 14:44:41+00'
+  capture_id: 726073
+  wayback_url: https://web.archive.org/web/20130702144441id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/academy/41
+source_selection: Combined matching captures and kept their sources.
 archive_source:
   document_id: enqnmkk1
   capture_id: 762555

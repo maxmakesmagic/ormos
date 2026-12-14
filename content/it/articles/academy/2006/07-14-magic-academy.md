@@ -81,8 +81,8 @@ Magic Academy è altresì indicato per giocatori un pò più esperti che non han
 ### Tavola dei Contenuti
 
 *   Article 1: "[Soddisfazione Istantanea](/en/articles/academy/2006/07-15-instant-gratification)" - Se vuoi vincere a Magic, il tempo è fondamentale.
-*   Article 2: "[Anatomia di una carta di **Magic**](/en/articles/feature/2006/10-21-anatomy-of-a-magic-card)" - Scopri le informazioni sulle carte di **Magic**.
-*   Article 3: "[Costruisci il tuo primo mazzo](/en/articles/feature/2006/10-28-building-your-first-deck)" - Utili consigli su come costruire il tuo primo mazzo.
+*   Article 2: "[Anatomia di una carta di **Magic**](/en/articles/academy/2006/10-21-anatomy-of-a-magic-card)" - Scopri le informazioni sulle carte di **Magic**.
+*   Article 3: "[Costruisci il tuo primo mazzo](/en/articles/academy/2006/10-28-building-your-first-deck)" - Utili consigli su come costruire il tuo primo mazzo.
 *   Article 4: "[Dinamica del turno](/en/articles/academy/2006/11-04-the-dynamics-of-a-turn)" - Capire la struttura del turno e come usare la pila.
 *   Article 5: "[L'arte del blocco](/en/articles/academy/2006/11-11-the-art-of-the-block)" - Linee guida su quando e come bloccare le creature attaccanti.
 *   Article 6: "[Metti la cera, togli la cera](/en/articles/academy/2006/11-18-wax-on-wax-off)" - Esempi pratici di scelte di blocco.
@@ -92,6 +92,6 @@ Magic Academy è altresì indicato per giocatori un pò più esperti che non han
 *   Article 10: "[Mulligan’s Island](/en/articles/academy/2006/09-16-mulligans-island)" - Exploring when to keep your opening hand.
 *   Article 11: "[Introduction to Card Advantage](/en/articles/academy/2006/09-23-introduction-to-card-advantage)" - Understanding one of **Magic's** most fundamental elements.
 *   Article 12: "[Introduction to Tempo](/en/articles/academy/2006/09-30-introduction-to-tempo)" - Guest lecturer Scott Johns talks tempo.
-*   Article 13: "[Feeling a Draft](/en/articles/feature/2006/10-07-feeling-a-draft-an-introduction-to-40-card-decks)" - An Introduction to 40-Card Decks
+*   Article 13: "[Feeling a Draft](/en/articles/academy/2006/10-07-feeling-a-draft-an-introduction-to-40-card-decks)" - An Introduction to 40-Card Decks
 *   Article 14: "[Il tuo primo Sealed Deck](/en/articles/academy/2006/12-02-your-first-sealed-deck)" - Introduzione al gioco (e alla vittoria) nel Sealed Deck.
 *   Article 15: "[Migliora il tuo Sealed](/en/articles/academy/2006/12-09-getting-better-at-sealed)" - Continuare a costruire i principi di base del Sealed Deck per migliorare l’abilità di costruzione del mazzo.

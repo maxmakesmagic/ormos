@@ -86,7 +86,7 @@ The **Magic: The Gathering** Grand Prix tournament series is an international ci
 [www.johnavon.com](http://www.johnavon.com/)
 
 *   [Biography & Cards](https://web.archive.org/web/20040412000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=grandprix/Artist_JohnAvon.asp)
-*   [Behind the Canvas: John Avon](/en/articles/feature/2002/07-19-behind-the-canvas-john-avon)
+*   [Behind the Canvas: John Avon](/en/articles/behind-the-canvas/2002/07-19-behind-the-canvas-john-avon)
 *   [Sketches: Decree of Annihilation](https://web.archive.org/web/20040412000000/https://magic.wizards.com/en/articles/archive/sketches-decree-annihilation-2003-06-26)
 *   [Sketches: Insidious Dreams](https://web.archive.org/web/20040412000000/https://magic.wizards.com/en/articles/archive/sketches-insidious-dreams-2002-04-09)
 *   [Sketches: Quick Sliver](https://web.archive.org/web/20040412000000/https://magic.wizards.com/en/articles/archive/sketches-quick-sliver-2003-01-22)

@@ -178,7 +178,7 @@ render_recovery:
   - the angels
   occurrences: 1
 ---
-If you read my article, “[A Little Home Town Pride](/en/articles/feature/2005/11-02-a-little-home-town-pride),” you may recall how our topic was inspired by Dravin, a repentant soul with a chip on his shoulder for the guilds. His enthusiasm for the city and its unguilded populace led to an entire article about the mono-colored gems of *Ravnica*. Well, I've received a voice mail from another citizen who is equally sour at the guilds, but also a little bitter about the city, and a bit salty with its people. We have had plenty of articles propping the guilds, some about the guildless, and some about the city. This letter from Bougrat slops them all. It's a doozy, check it out.
+If you read my article, “[A Little Home Town Pride](/en/articles/savortheflavor/2005/11-02-a-little-home-town-pride),” you may recall how our topic was inspired by Dravin, a repentant soul with a chip on his shoulder for the guilds. His enthusiasm for the city and its unguilded populace led to an entire article about the mono-colored gems of *Ravnica*. Well, I've received a voice mail from another citizen who is equally sour at the guilds, but also a little bitter about the city, and a bit salty with its people. We have had plenty of articles propping the guilds, some about the guildless, and some about the city. This letter from Bougrat slops them all. It's a doozy, check it out.
 
 * * *
 

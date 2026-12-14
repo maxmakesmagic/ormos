@@ -575,7 +575,7 @@ But now, the exclusive club has swung open its doors, once and for all.
 
 ![Fireshrieker](https://i.ormos.uk/b0/bd/b0bddb26cd76f4a04a76752dd8213558bfe6d31099f66db974282d824abc73d7.jpg)
 
-There have already been a few previews of equipment, so I’m going to assume you all know how the mechanic works. If you don’t, go **[here](/en/articles/feature/2003/09-02-rules-for-equipment)**.
+There have already been a few previews of equipment, so I’m going to assume you all know how the mechanic works. If you don’t, go **[here](/en/articles/rules-update/2003/09-02-rules-for-equipment)**.
 
 My analysis of this card will make more sense if I explain what goes on in my head when I preview a card.
 

@@ -138,7 +138,7 @@ render_recovery:
   - latestdevelopments@wizards.com
   occurrences: 1
 ---
-I've been enjoying some vacation time this week. My brother is in town, and we've been playing lots of games. No matter what else we try, the gaming invariably always returns to **Magic**, probably because it's just better then every other game we could be playing. My brother's favorite way to play **Magic** is “draft from a giant box of cards.” (See [this Ben Bleiweiss article](/en/articles/feature/2002/08-14-big-draft-box-big-box-draft) for an explanation of this type of draft.) I'm still reeling from his Pain/Suffering followed by Plow Under; I died to Planeswalker's Fury holding the ultra-fat trio of Needleshot Gourna, Child of Gaea, and Two-Headed Dragon. Ouch.
+I've been enjoying some vacation time this week. My brother is in town, and we've been playing lots of games. No matter what else we try, the gaming invariably always returns to **Magic**, probably because it's just better then every other game we could be playing. My brother's favorite way to play **Magic** is “draft from a giant box of cards.” (See [this Ben Bleiweiss article](/en/articles/uncommonknowledge/2002/08-14-big-draft-box-big-box-draft) for an explanation of this type of draft.) I'm still reeling from his Pain/Suffering followed by Plow Under; I died to Planeswalker's Fury holding the ultra-fat trio of Needleshot Gourna, Child of Gaea, and Two-Headed Dragon. Ouch.
 
 ![](https://i.ormos.uk/4d/75/4d756e7ddb8ef17596245b7c18e625c615614c90fc17a2d360a10d001f6dae98.jpg)
 

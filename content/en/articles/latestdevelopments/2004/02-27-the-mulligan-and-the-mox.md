@@ -194,7 +194,7 @@ That’s enough poorly explained science for one day.
 
 <figure class="card-frame"><a><img alt="Serum Powder" src="https://i.ormos.uk/b6/4f/b64fcd19a7d88e996bc604b0857bf7d8748004b34f9a2d083a4d0fd3c72ce196.jpg"></a></figure>
 
-The *Darksteel* card that makes the most sense for me to talk about this week is Serum Powder, formerly known in these parts as “Mulligan Mox.” Adrian Sullivan went over some good uses for the card [on Wednesday](/en/articles/feature/2004/02-25-serum-powder), so I’ll just stick to the history lesson.
+The *Darksteel* card that makes the most sense for me to talk about this week is Serum Powder, formerly known in these parts as “Mulligan Mox.” Adrian Sullivan went over some good uses for the card [on Wednesday](/en/articles/singlecardstrategies/2004/02-25-serum-powder), so I’ll just stick to the history lesson.
 
 I mentioned [two weeks ago](/en/articles/latestdevelopments/2004/02-13-the-life-and-times-of-autospell) that Autospell Orb started in *Mirrodin* but was later moved to *Darksteel* to become Panoptic Mirror. The hole it left in *Mirrodin* was filled by a card called Mulligan Mox:
 
@@ -205,7 +205,7 @@ Mulligan Mox
 
 Because developers felt that it would be lost in a sea of cooler cards in *Mirrodin*, the Mox, too, was eventually was moved to *Darksteel* (opening up a hole that was eventually filled by the under-appreciated Tangleroot), and the functionality never really changed much. Not very exciting so far, I know.
 
-Who, you may be asking, was the mad genius in R&D that came up with this crazy ability? The same guy that invented Mindslaver? Or Platinum Angel? Actually no. No one in R&D came up with this ability; in fact, no one at Wizards of the Coast can lay claim to this idea. The credit goes to a fellow named Gerald Pfeifer who submitted it for the first “[You Make The Card](/en/articles/feature/2002/01-16-you-make-the-card)” promotion we ran back in 2002.
+Who, you may be asking, was the mad genius in R&D that came up with this crazy ability? The same guy that invented Mindslaver? Or Platinum Angel? Actually no. No one in R&D came up with this ability; in fact, no one at Wizards of the Coast can lay claim to this idea. The credit goes to a fellow named Gerald Pfeifer who submitted it for the first “[You Make The Card](/en/articles/youmakethecard/2002/01-16-you-make-the-card)” promotion we ran back in 2002.
 
 Randy Buehler actually discussed Pfeifer’s submission in an articled called “[The ‘Almost’ Mechanics](/en/articles/latestdevelopments/2002/03-29-the-almost-mechanics)” on this site many months ago. The original ability simply shuffled the old hand back into the deck, which raised a few eyebrows, so someone here simply changed that part to remove the old hand from the game. The new way felt a little safer to us as it is no longer a pure combo enabler, and the card saw print eight months after Forgotten Ancient, which was the card Gerald was designing for. A belated congrats to him, and a reminder to all of you out there… If you submit ideas to any of our contests, we do look at them and we will use them where we can!
 

@@ -406,7 +406,7 @@ c) Du kannst nicht einfach die Segmente wechseln – das Spiel selber gibt das T
 
 ### Praktische Anwendung
 
-Ben gleicht im Spiel gegen Opie aus. Er spielt [unser grün-rotes Deck](/en/articles/feature/2006/10-28-building-your-first-deck), das wir letzte Woche gebaut haben. Opie spielt eine eigene weiß-schwarze Kreation. Die Spielsituation sieht derzeit so aus:
+Ben gleicht im Spiel gegen Opie aus. Er spielt [unser grün-rotes Deck](/en/articles/academy/2006/10-28-building-your-first-deck), das wir letzte Woche gebaut haben. Opie spielt eine eigene weiß-schwarze Kreation. Die Spielsituation sieht derzeit so aus:
 
 **Ben** (Karten auf der Hand): Giant Growth (Riesenwuchs), Llanowar Elves (Llanowarelfen), Trained Armodon (Gezähmtes Armodon), Verdant Force (Grüne Kraft), Forest (Wälder)  
 ![](https://i.ormos.uk/a4/14/a414ac31967eae1dc066f7435b0d1c141454a6c9fed3f6d1427c7b7cd285c3cd.jpg)  

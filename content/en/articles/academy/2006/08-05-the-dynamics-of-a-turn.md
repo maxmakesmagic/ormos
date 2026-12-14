@@ -245,7 +245,7 @@ render_recovery:
 
 * * *
 
-Greetings and welcome back to the little column we like to call Magic Academy. Once again, I am your host Ted Knutson. In the past two articles, we have covered [the anatomy of a **Magic** card](/en/articles/feature/2006/10-21-anatomy-of-a-magic-card) and discussed [building your first deck](/en/articles/feature/2006/10-28-building-your-first-deck). Now that you've got a feel for your cards and have enough of a deck to get up and running, it's time to talk about actually playing. Today we are going to build on your knowledge by explaining the phases and steps of a turn, and then walking you through a turn or two against an imaginary opponent to show how a game typically progresses. Remember that, like the previous installments in this series, this one article isn't intended to do everything on it's own. You won't be a contender for the World Championships after this one article. But, what you *will* have is enough of a feel for how the turn works to start working your own way through games and getting the experience you need to learn more.
+Greetings and welcome back to the little column we like to call Magic Academy. Once again, I am your host Ted Knutson. In the past two articles, we have covered [the anatomy of a **Magic** card](/en/articles/academy/2006/10-21-anatomy-of-a-magic-card) and discussed [building your first deck](/en/articles/academy/2006/10-28-building-your-first-deck). Now that you've got a feel for your cards and have enough of a deck to get up and running, it's time to talk about actually playing. Today we are going to build on your knowledge by explaining the phases and steps of a turn, and then walking you through a turn or two against an imaginary opponent to show how a game typically progresses. Remember that, like the previous installments in this series, this one article isn't intended to do everything on it's own. You won't be a contender for the World Championships after this one article. But, what you *will* have is enough of a feel for how the turn works to start working your own way through games and getting the experience you need to learn more.
 
 ### Just the FAQs, ma'am
 
@@ -383,7 +383,7 @@ c) You don't get to just change steps - the game itself pulls you along. When al
 
 ### Practical Application
 
-Ben is squaring off against Opie in the battle of the kitchen table. Ben is playing [our Green/Red deck from last week](/en/articles/feature/2006/10-28-building-your-first-deck), while Opie has his own black/white concoction. The board currently looks like this:
+Ben is squaring off against Opie in the battle of the kitchen table. Ben is playing [our Green/Red deck from last week](/en/articles/academy/2006/10-28-building-your-first-deck), while Opie has his own black/white concoction. The board currently looks like this:
 
 **Ben** (cards in hand): Giant Growth, Llanowar Elves, Trained Armodon, Verdant Force, Forest  
 ![](https://i.ormos.uk/a4/14/a414ac31967eae1dc066f7435b0d1c141454a6c9fed3f6d1427c7b7cd285c3cd.jpg)  

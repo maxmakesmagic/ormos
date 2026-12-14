@@ -259,7 +259,7 @@ Then there is my generation which has Jeff Cunningham, Murray Evans, and Aeo Paq
 
 ![Mind's Desire](https://i.ormos.uk/33/bb/33bbf9062f4c49c68142511e8640f3dd620db69169184dadf2ef5af9c7c68705.jpg)
 
-This past weekend saw the kickoff of the Extended PTQ season for Pro Tour–Philadelphia. In [yesterday’s column](/en/articles/feature/2005/02-02-hi-yah-redux), Mike Flores promised a jaw-dropping development that was among the most exciting in the history of Internet coverage of the **Magic** metagame. If you were listening to this weekend’s webcast you already know what it is, but for the rest of you…[click here](/en/events/2005/phi05ptq/pro-tourphiladelphia-qualifying-season-extended-top-8-decklists-3).
+This past weekend saw the kickoff of the Extended PTQ season for Pro Tour–Philadelphia. In [yesterday’s column](/en/articles/swimmingwithsharks/2005/02-02-hi-yah-redux), Mike Flores promised a jaw-dropping development that was among the most exciting in the history of Internet coverage of the **Magic** metagame. If you were listening to this weekend’s webcast you already know what it is, but for the rest of you…[click here](/en/events/2005/phi05ptq/pro-tourphiladelphia-qualifying-season-extended-top-8-decklists-3).
 
 Every week for the remainder of the season, we are going to endeavor to bring you all the North American PTQ Top 8 deck lists from every event listed on that page. What this means for you, the player, is an unprecedented level of information about an incredibly diverse metagame. Whether you are looking or the most up-to-date decklist to play or simply want to be armed to the teeth for those aforementioned, filthy net-deckers, you must visit this page every week. 
 

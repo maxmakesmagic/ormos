@@ -766,7 +766,7 @@ I wouldn't normally include Sensei's Divining Top in a deck. It's not that it's 
 
 ### Live by the inferno, die by the inferno
 
-When building decks, don't hesitate to blatantly steal take inspiration from any source. I got the idea for the next deck from a [Saturday School question](/en/articles/feature/2006/04-01-its-not-all-black-and-white). It had to do with the interaction between Living Inferno and Cowardice. As John says, “With eight points of power to divide up, this means Living Inferno could bounce as many as eight creatures with each activation complements of Cowardice.”
+When building decks, don't hesitate to blatantly steal take inspiration from any source. I got the idea for the next deck from a [Saturday School question](/en/articles/saturdayschool/2006/04-01-its-not-all-black-and-white). It had to do with the interaction between Living Inferno and Cowardice. As John says, “With eight points of power to divide up, this means Living Inferno could bounce as many as eight creatures with each activation complements of Cowardice.”
 
 <figure class="card-frame"><a><img alt="Living Inferno" src="https://i.ormos.uk/62/5f/625fa3c27c8d6ac9c120ff9f3314633a58541066b5997e4b3962e555e42234c6.jpg"></a></figure>
 

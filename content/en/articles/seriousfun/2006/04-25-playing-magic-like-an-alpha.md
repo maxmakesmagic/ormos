@@ -267,7 +267,7 @@ Learning is okay, folks. Use those net decks. Learn why they're good. And you'll
 
 1.  Abe Sargent's Neo-Sneak Attack deck, which shows the value of abandoning a "key" card (in this case, Sneak Attack) to get the same effect in a more interesting and possibly more sustainable way;
 2.  Taran Lewis Kratz's analysis of tournament-level decks based in Greater Good, which would make excellent candidates for the sort of deck conversion The Boss [wrote about in recent weeks](/en/articles/seriousfun/2006/04-04-improving-your-tournament-deck); and
-3.  A different kind of research for those of you who prefer flavor-based decks – a [great build-up to Cytoplast Manipulator by this site's own Matt Cavotta](/en/articles/feature/2006/04-19-cytoplasts-the-other-blue-green-meat), who also smartly supplies many terrific combinations (but thoughtfully left Forgotten Ancient to me).
+3.  A different kind of research for those of you who prefer flavor-based decks – a [great build-up to Cytoplast Manipulator by this site's own Matt Cavotta](/en/articles/savortheflavor/2006/04-19-cytoplasts-the-other-blue-green-meat), who also smartly supplies many terrific combinations (but thoughtfully left Forgotten Ancient to me).
 
 ### *Lesson #2: No matter how cute and cuddly your friends look, they are still threats.*
 

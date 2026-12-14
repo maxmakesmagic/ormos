@@ -130,7 +130,7 @@ A few things to remember about Channel:
 
 Channel's best friend is Soulshift. It's great to be able to Hurricane once, Soulshift Arashi back to your hand, and then either Hurricane again or play him out as a 5/5. If you want to surprise your opponent by using Channel in response to him killing one of your Sprits with Soulshift, you'll have to play the Channel ability before the Soulshifting Spirit is actually put into you graveyard (such as in response to the Rend Spirit your opponent plays). Once the Soulshifter actually hits the ‘yard, you have to choose a target immediately to bring back; it will be too late to discard a Channel guy with hopes of pulling him back for reuse.
 
-If any of this sounds confusing, talk to one of your area judges at [the Prerelease](https://web.archive.org/web/20121104163509/http://www.wizards.com/Magic/Magazine/Article.aspx?x=events/magic/prereleases) this weekend, or bombard my man [Carter](/en/articles/feature/2005/05-14-the-ascension-begins) with some emails.
+If any of this sounds confusing, talk to one of your area judges at [the Prerelease](https://web.archive.org/web/20121104163509/http://www.wizards.com/Magic/Magazine/Article.aspx?x=events/magic/prereleases) this weekend, or bombard my man [Carter](/en/articles/saturdayschool/2005/05-14-the-ascension-begins) with some emails.
 
 ### Developing the Sky Asunder
 

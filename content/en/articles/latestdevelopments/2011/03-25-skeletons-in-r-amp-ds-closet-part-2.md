@@ -364,7 +364,7 @@ Here's another card I consider regrettable, although not cataclysmically so. Thi
 > D1 7/16: testing at 2.  
 >  D1 8/13: team concerned about power level, testing at 3.
 
-There are some mitigating factors on this card. It was the winner of a contest that was accurately named [You Make the Card](/en/articles/feature/2003/11-18-you-make-the-card-2-wrap-up). Because the public built the card from the ground up, the developers likely wanted to avoid making the card unplayable. Unfortunately, it had very little impact in Standard and has done unfortunate things in other competitive formats.
+There are some mitigating factors on this card. It was the winner of a contest that was accurately named [You Make the Card](/en/articles/youmakethecard2/2003/11-18-you-make-the-card-2-wrap-up). Because the public built the card from the ground up, the developers likely wanted to avoid making the card unplayable. Unfortunately, it had very little impact in Standard and has done unfortunate things in other competitive formats.
 
 Hrm. I got to the end of *Mirrodin*, but I'll let you in on a secret: none of the above comments were actually from Aaron. That hardly seems fair. Hold on a moment.
 

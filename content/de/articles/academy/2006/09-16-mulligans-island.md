@@ -215,7 +215,7 @@ Nun kommen wir zu den Karten die du auf der Hand hast. Damit hast du jetzt nicht
 
 ### Mulligan-Kategorien
 
-In diesem Abschnitt werde ich auf einige der spezifischen Arten von Händen eingehen, bei denen du einen Mulligan nehmen möchtest. Ich werde auch einige Hände zeigen, die zwar fast dazu gehören, aber trotzdem noch auf der Hand gehalten werden können. Da der Teufel hier im Detail steckt, benötigen wir ein richtiges Deck mit dem wir arbeiten können. Das aggressive rot-grüne [Deck](/en/articles/feature/2006/10-28-building-your-first-deck) dass wir vor einiger Zeit gebaut haben, ist hierfür ausreichend.
+In diesem Abschnitt werde ich auf einige der spezifischen Arten von Händen eingehen, bei denen du einen Mulligan nehmen möchtest. Ich werde auch einige Hände zeigen, die zwar fast dazu gehören, aber trotzdem noch auf der Hand gehalten werden können. Da der Teufel hier im Detail steckt, benötigen wir ein richtiges Deck mit dem wir arbeiten können. Das aggressive rot-grüne [Deck](/en/articles/academy/2006/10-28-building-your-first-deck) dass wir vor einiger Zeit gebaut haben, ist hierfür ausreichend.
 
 <section class="archive-deck" data-deck>
 <h2>Magic Academie</h2>

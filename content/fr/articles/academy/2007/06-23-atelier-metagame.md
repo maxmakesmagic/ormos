@@ -197,7 +197,7 @@ Les récompenses tirées de l'exploitation du metagame sont importantes, mais c'
 
 **Peaufiner le deck pour le contrer :** Que vous choisissiez un deck que vous pensez être parfait pour le metagame, ou un deck qui vous est familier et qui est bon dans l'absolu, vous devrez toujours l'équilibrer pour affronter le reste du metagame. Autrement dit, faites en sorte que ses forces naturelles couvrent le plus de terrain possible, puis bouchez les trous stratégiques autant que possible.
 
-Nous avons survolé les approches générale de combat de [l'agro](/en/articles/feature/2007/06-09-playing-against-aggro), [de la combo](/en/articles/feature/2007/06-16-playing-against-combo) et du [Contrôle](/en/articles/feature/2007/06-02-playing-against-control) ces trois dernières semaines. Mais votre stratégie dépend aussi des decks du format et des cartes à votre disposition.
+Nous avons survolé les approches générale de combat de [l'agro](/en/articles/academy/2007/06-09-playing-against-aggro), [de la combo](/en/articles/feature/2007/06-16-playing-against-combo) et du [Contrôle](/en/articles/feature/2007/06-02-playing-against-control) ces trois dernières semaines. Mais votre stratégie dépend aussi des decks du format et des cartes à votre disposition.
 
 La semaine prochaine, vous aurez droit à l’article sur le jeu dont je parlais la semaine dernière. 
 

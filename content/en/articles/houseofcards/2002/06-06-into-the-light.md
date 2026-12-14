@@ -1304,7 +1304,7 @@ render_recovery:
 ---
 ### Results of Deck Challenge II
 
-One word describes your [Second House of Cards Deck Challenge](/en/articles/feature/2002/05-23-judgment-is-upon-us) submissions:
+One word describes your [Second House of Cards Deck Challenge](/en/articles/houseofcards/2002/05-23-judgment-is-upon-us) submissions:
 
 Wow.
 

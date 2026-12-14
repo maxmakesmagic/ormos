@@ -62,7 +62,7 @@ archive_source:
   sha256: b4d68c631276cd0c5c0112913d814a0e884b66b9c3b3c6bd9589bff79463e3fa
 render_recovery: []
 ---
-[Deutsch](/de/articles/feature/2003/06-09-summer-of-magic) | [English](/en/articles/feature/2003/06-09-summer-of-magic) | [Español](/es/articles/feature/2003/06-09-summer-of-magic) | [Italiano](/it/articles/feature/2003/06-09-summer-of-magic)
+[Deutsch](/de/articles/feature/2003/06-09-summer-of-magic) | [English](/en/articles/magic10/2003/06-09-summer-of-magic) | [Español](/es/articles/feature/2003/06-09-summer-of-magic) | [Italiano](/it/articles/feature/2003/06-09-summer-of-magic)
 
 ![Magic's 10th Anniversary](https://i.ormos.uk/9a/36/9a36305cfa8ca6b66c24e5050aed5434a8d6348a3f96fc8b4ece7d435c8360a0.gif)
 

@@ -73,6 +73,6 @@ Today **magicthegathering.com**'s [*Guildpact* minisite](https://web.archive.org
 
 *   Exclusive high-resolution art preview of a moody Orzhov-controlled district structure
 
-*   Just in time for Zvi Mowshowitz's preview of the [Orzhov guild leader(s)](/en/articles/feature/2006/01-18-membership-has-its-privileges)
+*   Just in time for Zvi Mowshowitz's preview of the [Orzhov guild leader(s)](/en/articles/theplaysthething/2006/01-18-membership-has-its-privileges)
 
 So go [here](https://web.archive.org/web/20080222102519/http://www.wizards.com/default.asp?x=magic/guildpact/home), click on that Orzhov guild symbol on the right side of the page, and get the low-down on this new guild!

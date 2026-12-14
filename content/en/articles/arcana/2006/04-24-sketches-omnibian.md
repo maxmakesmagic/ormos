@@ -176,7 +176,7 @@ The creative team liked the frog as-is, so they had Jim submit the full-color fi
 
 ### Final Art
 
-Jim submitted this final art. Note the [cytoplasts](/en/articles/feature/2006/04-19-cytoplasts-the-other-blue-green-meat) on the frog's back and under its chin. Not quite enough to give this oversized amphibian the "Mutant" creature type, but an indication of its Simic experimental origins.
+Jim submitted this final art. Note the [cytoplasts](/en/articles/savortheflavor/2006/04-19-cytoplasts-the-other-blue-green-meat) on the frog's back and under its chin. Not quite enough to give this oversized amphibian the "Mutant" creature type, but an indication of its Simic experimental origins.
 
 ![Omnibian final art by Jim Nelson](https://i.ormos.uk/96/b1/96b16145f648d413e17381edab1980c3583089fbe8689342c2001f0b111473da.jpg "Omnibian final art by Jim Nelson")  
 *Omnibian final art by Jim Nelson*

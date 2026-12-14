@@ -199,7 +199,7 @@ If you do want some reading on the topic, I did answer [an Ask Wizards pertainin
 
 As the Director of **Magic** R&D, I have my hands in lots of things; as such, I'm the only guy on both the Rules Team that updates Oracle and the DCI Events Team that makes B&R changes. Both teams have wildly different goals, and I must act as a responsible member of both. So when, as a member of the DCI, I raise my arms to the roof and holler, "How did this ever happen?" I have to sheepishly raise my own hand as a member of the Rules Team and explain the process to myself again.
 
-I will remind everyone of the reality of the Rules Team's constant struggle with Oracle with a quote from my "[Power-Level-Errata-B-Gone](/en/articles/feature/2006/07-14-power-level-errata-b-gone)" article:
+I will remind everyone of the reality of the Rules Team's constant struggle with Oracle with a quote from my "[Power-Level-Errata-B-Gone](/en/articles/latestdevelopments/2006/07-14-power-level-errata-b-gone)" article:
 
 > *Making changes in Oracle is, unfortunately, not terribly scientific. \[...\] What usually happens is an editor, developer, judge, tournament organizer, or rules guru brings an issue regarding inconsistencies on older cards up to \[Rules Manager Mark\] Gottlieb, who then adds it to a list of "Oracle issues." Prior to each new set's release, a bunch of us meet to discuss all of Gottlieb's collected issues and weigh in on how he proposes to solve them. After all that, cards get updated in Oracle and the cycle begins anew.*
 

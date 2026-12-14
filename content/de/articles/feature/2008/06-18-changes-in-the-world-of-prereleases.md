@@ -64,7 +64,7 @@ render_recovery: []
 ---
 * * *
 
-Die ist wirklich ein Jahr der Veränderungen für **Magic: The Gathering**. Nachdem [wir Anfang Juni einige Veränderungen beim Sammelkartenspiel und den dazugehörigen Büchern angekündigt](/en/articles/feature/2008/06-02-changes-as-of-shards-of-alara) und einen ersten Überblick über das [Wizards Play Network](/en/articles/feature/2008/04-21-the-wizards-play-network) gegeben haben, stellen wir jetzt den neuen Plan für Prerelease-Veranstaltungen vor, der ab dem Set *Fragmente von Alara* gilt, das am 3. Oktober 2008 erscheint.
+Die ist wirklich ein Jahr der Veränderungen für **Magic: The Gathering**. Nachdem [wir Anfang Juni einige Veränderungen beim Sammelkartenspiel und den dazugehörigen Büchern angekündigt](/en/articles/feature/2008/06-02-changes-as-of-shards-of-alara) und einen ersten Überblick über das [Wizards Play Network](/en/articles/announcement/2008/04-21-the-wizards-play-network) gegeben haben, stellen wir jetzt den neuen Plan für Prerelease-Veranstaltungen vor, der ab dem Set *Fragmente von Alara* gilt, das am 3. Oktober 2008 erscheint.
 
 Wir verändern die Termine der Prerelease-Turniere und erweitern auch die Anzahl der Veranstaltungsorte rund um die Welt, wo du Prerelease-Turniere spielen kannst.
 

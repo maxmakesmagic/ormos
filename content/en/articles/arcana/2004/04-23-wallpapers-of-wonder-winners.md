@@ -101,7 +101,7 @@ render_recovery:
 ---
 ![Wallpapers of Wonder](https://i.ormos.uk/8d/5d/8d5d227de483492d7e5b3c10c0b71363e4f3dc9d200129dca2d0d336da89e02c.jpg)
 
-Congratulations! You (or **Magic** players very much like you) have decided what the next sixteen desktop wallpapers will be by [nominating](/en/articles/feature/2004/04-05-wallpapers-of-wonder) and then [voting on](/en/articles/feature/2004/04-16-wallpapers-of-wonder-runoff-polls) them in past steps of the Wallpapers of Wonder. Here are the winners:
+Congratulations! You (or **Magic** players very much like you) have decided what the next sixteen desktop wallpapers will be by [nominating](/en/articles/arcana/2004/04-05-wallpapers-of-wonder) and then [voting on](/en/articles/arcana/2004/04-16-wallpapers-of-wonder-runoff-polls) them in past steps of the Wallpapers of Wonder. Here are the winners:
 
   
 

@@ -192,7 +192,7 @@ First of all, I need to apologize for a missing Extended article. In part two of
 
 And now back to the real topic. 
 
-This preview introduces a beating of a Limited card: Bane of the Living. Dave Price already covered Skirk Marauder, a little goblin that can do so much when you unmorph him. This ability, ‘morph trigger’, is a new mechanic that is going to be introduced in *Legions*. Aaron Forsythe covered the rules regarding this ability [here](/en/articles/feature/2003/01-08-morph-trigger-rules-primer). While Skirk Marauder is going to be good in Limited and will definitely see play in Standard Sligh decks, Bane of the Living is going to rule supreme in Limited. Let’s take a closer look at this insect first:
+This preview introduces a beating of a Limited card: Bane of the Living. Dave Price already covered Skirk Marauder, a little goblin that can do so much when you unmorph him. This ability, ‘morph trigger’, is a new mechanic that is going to be introduced in *Legions*. Aaron Forsythe covered the rules regarding this ability [here](/en/articles/rules-update/2003/01-08-morph-trigger-rules-primer). While Skirk Marauder is going to be good in Limited and will definitely see play in Standard Sligh decks, Bane of the Living is going to rule supreme in Limited. Let’s take a closer look at this insect first:
 
 <figure class="card-frame"><a><img alt="Bane of the Living" src="https://i.ormos.uk/bd/6b/bd6bc2eb5d5a400b1577149a4731d0d879c35a6a9ed985123f403931ac3ae897.jpg"></a></figure>
 

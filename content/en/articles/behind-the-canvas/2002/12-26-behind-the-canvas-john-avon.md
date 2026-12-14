@@ -90,7 +90,7 @@ render_recovery:
   - editor@wizards.com
   occurrences: 1
 reprint_of:
-  path: /en/articles/feature/2002/07-19-behind-the-canvas-john-avon
+  path: /en/articles/behind-the-canvas/2002/07-19-behind-the-canvas-john-avon
   published: '2002-07-19'
   evidence: This article originally appeared on July 19, 2002.
 ---

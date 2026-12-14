@@ -87,9 +87,9 @@ It's Worlds Week, so we here at **Magic Arcana** Headquarters thought it would b
 
   
 
-As you might remember (if you were around [six years ago](/en/articles/feature/2003/11-18-you-make-the-card-2-wrap-up)), Crucible of Worlds was the result of the second You Make the Card. And after fourteen community votes, Crucible of Worlds was born!
+As you might remember (if you were around [six years ago](/en/articles/youmakethecard2/2003/11-18-you-make-the-card-2-wrap-up)), Crucible of Worlds was the result of the second You Make the Card. And after fourteen community votes, Crucible of Worlds was born!
 
-Most of the votes don't really lend themselves to retrospective Arcana-ifying. If you're really interested in the way "Artifact" won the first vote, check out [Mark Rosewater's wrap-up](/en/articles/feature/2003/11-18-you-make-the-card-2-wrap-up). But we thought it might be interesting to look back at Step 11: Picking a Sketch.
+Most of the votes don't really lend themselves to retrospective Arcana-ifying. If you're really interested in the way "Artifact" won the first vote, check out [Mark Rosewater's wrap-up](/en/articles/youmakethecard2/2003/11-18-you-make-the-card-2-wrap-up). But we thought it might be interesting to look back at Step 11: Picking a Sketch.
 
 In Step 9, the readers of **magicthegathering.com** selected Ron Spencer to draw the "Hourglass" concept that had been settled on in Step 8. And here are the sketches that people chose from!
 

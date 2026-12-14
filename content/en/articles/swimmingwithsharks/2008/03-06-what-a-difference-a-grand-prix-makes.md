@@ -1719,7 +1719,7 @@ Loam was always "good" and at certain points last year was getting the "best dec
 
 <figure class="card-frame"><a><img alt="Countryside Crusher" src="https://i.ormos.uk/ff/3f/ff3fd4937146a514aec2b6d7c5e9b59df5965013ef08d08b09c5ee95d54d9c1b.jpg"></a></figure>
 
-However, in recent weeks, a couple of players have made redundant their Terravores with Countryside Crushers (something we talked about way back when we [previewed that card](/en/articles/feature/2008/01-17-it-almost-speaks-for-itself)). What difference does this hybridization make?
+However, in recent weeks, a couple of players have made redundant their Terravores with Countryside Crushers (something we talked about way back when we [previewed that card](/en/articles/swimmingwithsharks/2008/01-17-it-almost-speaks-for-itself)). What difference does this hybridization make?
 
 It's simple: *speed.*
 

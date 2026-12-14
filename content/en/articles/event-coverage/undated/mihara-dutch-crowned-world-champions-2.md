@@ -305,7 +305,7 @@ Team Japan
 
     *by Randy Buehler*
 
-*   [Column](/en/articles/feature/2006/12-01-the-last-word): The Last Word
+*   [Column](/en/articles/wise-words/2006/12-01-the-last-word): The Last Word
 
     *by Gary Wise*
 

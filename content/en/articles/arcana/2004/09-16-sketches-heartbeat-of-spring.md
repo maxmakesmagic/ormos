@@ -159,7 +159,7 @@ render_recovery:
 ---
 * * *
 
-Welcome to another edition of [Sketches](https://web.archive.org/web/20080520181337/http://www.wizards.com/default.asp?x=mtgcom/fullarchive&tablefilter=sketches:)! *Champions of Kamigawa's* **Heartbeat of Spring**, [previewed yesterday](/en/articles/feature/2004/09-15-out-of-the-shark-tank-and-into-the-mana-pool) by Mike Flores, was illustrated by **Magic** art veteran and [Kamigawa concept artist](/en/articles/feature/2004/09-06-behind-the-scenes-creating-the-world-of-kamigawa) Rob Alexander. This green reimagining of red's Mana Flare is just one example of the stunning art in *Champions of Kamigawa*; let's look behind the scenes of the creation of that piece. But first, some background on Rob's previous work.
+Welcome to another edition of [Sketches](https://web.archive.org/web/20080520181337/http://www.wizards.com/default.asp?x=mtgcom/fullarchive&tablefilter=sketches:)! *Champions of Kamigawa's* **Heartbeat of Spring**, [previewed yesterday](/en/articles/swimmingwithsharks/2004/09-15-out-of-the-shark-tank-and-into-the-mana-pool) by Mike Flores, was illustrated by **Magic** art veteran and [Kamigawa concept artist](/en/articles/feature/2004/09-06-behind-the-scenes-creating-the-world-of-kamigawa) Rob Alexander. This green reimagining of red's Mana Flare is just one example of the stunning art in *Champions of Kamigawa*; let's look behind the scenes of the creation of that piece. But first, some background on Rob's previous work.
 
 ![Rob Alexander card fan](https://i.ormos.uk/7a/88/7a8819f77e0816f1b53d5564c95a0e6ad9a7246ba96b6ffa3251522d53fd8561.jpg)
 

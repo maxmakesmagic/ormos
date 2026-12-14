@@ -140,7 +140,7 @@ At the very first *Lorwyn* design meeting, I asked Aaron, the lead of the set, i
 
 ![Festering Goblin](https://i.ormos.uk/1e/5e/1e5e6cd2691883f1cbc1aded347d7ffac70edb0c0b490e15b92e0987eeff8a8d.jpg)
 
-Several weeks ago, during *Onslaught* Week, Aaron wrote a Latest Developments article ([Looking Back to the Future](/en/articles/feature/2007/08-24-looking-back-to-the-future)in which he looked back at old columns written about *Onslaught*. Among these was an old "Latest Developments" column written by Randy Buehler. Here's what Aaron said:
+Several weeks ago, during *Onslaught* Week, Aaron wrote a Latest Developments article ([Looking Back to the Future](/en/articles/latestdevelopments/2007/08-24-looking-back-to-the-future)in which he looked back at old columns written about *Onslaught*. Among these was an old "Latest Developments" column written by Randy Buehler. Here's what Aaron said:
 
 > **"[Old Uncle Fester](https://web.archive.org/web/20070917000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/rb50)" by Randy Buehler**
 > 

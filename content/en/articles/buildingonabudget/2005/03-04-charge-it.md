@@ -85,7 +85,7 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-Welcome to artifact week! Rather, welcome to the end of it, along with the end of a certain deck that has been abusing these trinkets to no end. Overall, I have high hopes for what Standard will look like post-bannings, but if you want the whole scoop make sure to check out [Aaron's article](/en/articles/feature/2005/03-04-eight-plus-one) today. I am not here to steal his thunder…I am here to play with toys.
+Welcome to artifact week! Rather, welcome to the end of it, along with the end of a certain deck that has been abusing these trinkets to no end. Overall, I have high hopes for what Standard will look like post-bannings, but if you want the whole scoop make sure to check out [Aaron's article](/en/articles/latestdevelopments/2005/03-04-eight-plus-one) today. I am not here to steal his thunder…I am here to play with toys.
 
 Charge it! No, I am not talking about credit cards, I am talking about charge counters! Now, I have done a charge counter deck in the past, and it was pretty cool, but now with the full power of *Mirrodin* and *8th Edition*, and the pesky Ravager deck out of the way…all new cool sorts of decks can come out of hiding.
 
