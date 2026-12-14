@@ -57541,7 +57541,7 @@
 {"path": "/id/9s9f1f5x", "target": "/en/events/2005/champs05/2005-champs-decklists-new-brunswick", "kind": "permanent-id"}
 {"path": "/id/9s9ggrv8", "target": "/en/events/2012/gpnas12/grand-prix-nashville-round-11-results", "kind": "permanent-id"}
 {"path": "/id/9sa60qae", "target": "/nl/articles/event-coverage/2012/10-27-grand-prix-philadelphia-round-5-blue-results", "kind": "permanent-id"}
-{"path": "/id/9sad6px4", "target": "/nl/articles/event-coverage/1996/01-01-pro-tour-new-york-1996", "kind": "permanent-id"}
+{"path": "/id/9sad6px4", "target": "/en/articles/event-coverage/1996/01-01-pro-tour-new-york-1996", "kind": "permanent-id"}
 {"path": "/id/9sak4e90", "target": "/en/articles/uncategorised/2015/08-15-round-9-white-pairings", "kind": "permanent-id"}
 {"path": "/id/9savdsve", "target": "/en/events/2003/gpana03/semifinals", "kind": "permanent-id"}
 {"path": "/id/9sb0wx95", "target": "/en/events/2020/gpsyd18/round-2-pairings", "kind": "permanent-id"}
@@ -152100,7 +152100,7 @@
 {"path": "/id/vc9a6jkr", "target": "/de/events/2018/gpmin18/round-5-standings", "kind": "permanent-id"}
 {"path": "/id/vc9jvfyn", "target": "/en/articles/swimmingwithsharks/2006/06-22-the-rewards-of-nonconformity", "kind": "permanent-id"}
 {"path": "/id/vc9kbtk0", "target": "/en/articles/swimmingwithsharks/2008/03-06-what-a-difference-a-grand-prix-makes", "kind": "retired-id"}
-{"path": "/id/vc9ktanb", "target": "/nl/articles/event-coverage/1996/01-01-pro-tour-columbus-1996", "kind": "permanent-id"}
+{"path": "/id/vc9ktanb", "target": "/en/articles/event-coverage/1996/01-01-pro-tour-columbus-1996", "kind": "retired-id"}
 {"path": "/id/vca140eq", "target": "/en/articles/columns/undated/serious-fun-archive", "kind": "permanent-id"}
 {"path": "/id/vca403hv", "target": "/en/events/2008/honolulu09ptq/pro-tourhonolulu-qualifying-season-top-8-decklists-79", "kind": "permanent-id"}
 {"path": "/id/vcagdy8g", "target": "/en/articles/event-coverage/2005/04-24-grand-prix-detroit-05-round-9-pods", "kind": "permanent-id"}
@@ -167298,7 +167298,7 @@
 {"path": "/id/y6phpm09", "target": "/de/events/2010/gpboch10/grand-prix-bochum-round-9-blue-standings", "kind": "permanent-id"}
 {"path": "/id/y6pkzj0x", "target": "/it/articles/event-coverage/2008/02-16-round-13-standings", "kind": "permanent-id"}
 {"path": "/id/y6psv66s", "target": "/en/articles/daily-magic-update/2016/10-20-the-october-20-2016-update", "kind": "permanent-id"}
-{"path": "/id/y6q88y3w", "target": "/nl/articles/event-coverage/1996/11-26-pro-tour-dallas-1996", "kind": "permanent-id"}
+{"path": "/id/y6q88y3w", "target": "/en/articles/event-coverage/1996/11-26-pro-tour-dallas-1996", "kind": "permanent-id"}
 {"path": "/id/y6qae5pf", "target": "/en/articles/arcana/2004/10-18-ninth-edition-grave-pact-art", "kind": "permanent-id"}
 {"path": "/id/y6qedgp4", "target": "/de/events/2013/gpant13/grand-prix-antwerp-2013-round-5-pairings", "kind": "permanent-id"}
 {"path": "/id/y6qjqw27", "target": "/en/articles/feature/2013/02-15-pods-draft-1", "kind": "permanent-id"}
@@ -182127,3 +182127,6 @@
 {"path": "/en/articles/youmakethecard/2003/01-31-you-make-the-card-2", "target": "/en/articles/youmakethecard2/2003/01-31-you-make-the-card-2", "kind": "path-history"}
 {"path": "/en/articles/youmakethecard2/2003/09-01-ask-wizards-september-2003", "target": "/en/articles/askwizards/2003/09-01-ask-wizards-september-2003", "kind": "path-history"}
 {"path": "/fr/articles/uncategorised/2003/08-28-new-beta-server-instructions", "target": "/fr/articles/boards/2003/08-28-new-beta-server-instructions", "kind": "path-history"}
+{"path": "/nl/articles/event-coverage/1996/01-01-pro-tour-columbus-1996", "target": "/en/articles/event-coverage/1996/01-01-pro-tour-columbus-1996", "kind": "path-history"}
+{"path": "/nl/articles/event-coverage/1996/01-01-pro-tour-new-york-1996", "target": "/en/articles/event-coverage/1996/01-01-pro-tour-new-york-1996", "kind": "path-history"}
+{"path": "/nl/articles/event-coverage/1996/11-26-pro-tour-dallas-1996", "target": "/en/articles/event-coverage/1996/11-26-pro-tour-dallas-1996", "kind": "path-history"}
