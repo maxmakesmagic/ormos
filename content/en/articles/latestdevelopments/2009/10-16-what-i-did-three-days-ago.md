@@ -129,6 +129,8 @@ Halfway through that game, developer Matt Place arrives at his desk with a bag o
 
 I get back to my desk and discover that those games were longer than I thought they were. It's almost lunch time! I also find an email from Serious Fun author Kelly Digges asking me if I want to go out for lunch and do some plotting. We're in the same RPG campaign, and our characters have some behind-the-scenes work to do. That sounds fun, so I respond in the affirmative. 
 
+![Chopsticks animation](/flash/f77236ff585343ee291181c5cf75a619dcc8ca20f1f35c53bf36b92bf6dc3444)
+
 Before I go, though, I have a few emails to send. I'm scheduled to attend the **Magic** World Championships in Rome this November, and there are things that I need to have others take care of while I am gone. I email Erik Lauer and Matt Place with specific requests. Hopefully they will say yes! 
 
 Okay, time for lunch. Hmm ... the "Lights" draft deck is still sitting there, but I'm supposed to meet Kelly in the lobby in two minutes. I'll put it away later. 
@@ -140,6 +142,8 @@ When we get back to the office, I go back up the stairs and through the airlock.
 Oh, this is strange. Mark Rosewater is walking away from his desk too, but not going the way I expect him to. "Mark, where are you going?" 
 
 "Downstairs the sneaky way."
+
+![The sneaky way downstairs](/flash/b1a7c7754b6476d4d6757d1ccfbb98555e2b548e8990d151591175e4d58bd7cd)
 
 I'm curious, so I follow him. It turns out there's a way to get from one of the side staircases to the Tuesday meeting room that I didn't know about before. It involves going down some twisty unmarked hallways, but I can handle that if it makes my weekly journey faster. The meeting hasn't started yet when I get there, so I retrace my steps a few times to make sure I remember the series of doors. 
 

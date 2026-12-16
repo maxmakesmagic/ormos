@@ -122,7 +122,7 @@ Chandra wasn't a woman who would appreciate his protectiveness.
     assert f'<a href="{document.path}">The Battle of Fort Keff</a>' in detail
 
 
-def test_flash_uses_source_links_and_catalog_associations(tmp_path: Path) -> None:
+def test_flash_uses_source_links_for_unplaced_movies(tmp_path: Path) -> None:
     """Use durable references and leave extraction warnings as metadata."""
     recovered = FlashItem.read(
         {
@@ -145,15 +145,7 @@ def test_flash_uses_source_links_and_catalog_associations(tmp_path: Path) -> Non
             "original_urls": ["http://wizards.com/other.swf"],
         }
     )
-    related = FlashItem.read(
-        {
-            "sha256": "d" * 64,
-            "title": "Related movie",
-            "original_urls": ["http://wizards.com/related.swf"],
-            "article_ids": ["example"],
-        }
-    )
-    flash = FlashLibrary((recovered, linked, unrelated, related)).references()
+    flash = FlashLibrary((recovered, linked, unrelated)).references()
     source = tmp_path / "article.md"
     source.write_text(
         """---
@@ -187,8 +179,8 @@ The **original body** is still here.
     document = render_document((source, output), flash=flash)
     article = site_file(output, document.path).read_text(encoding="utf-8")
 
-    assert document.flash_ids == (linked.id, related.id)
-    assert article.count("data-flash-embedded") == 2
+    assert document.flash_ids == (linked.id,)
+    assert article.count("data-flash-embedded") == 1
     assert "The <strong>original body</strong> is still here." in article
     assert "Watch the movie</a>" in article
     assert "Unrelated location</a>" in article

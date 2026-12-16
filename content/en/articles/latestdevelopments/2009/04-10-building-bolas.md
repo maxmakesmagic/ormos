@@ -133,6 +133,8 @@ I kept testing the card in the same deck at eight mana and found it to be just b
 
 ### How Many Turns Does It Take to Ultimate?
 
+![Nicol Bolas's ultimate ability](/flash/64ea05742f23a4ff15dfff623664a9626877f98b40a07cb0d6f992afd7fb17fa)
+
 The first version of [Nicol Bolas, Planeswalker](https://web.archive.org/web/20090410000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Nicol%2BBolas%252C%2BPlaneswalker) that we played with started at five loyalty. His plus ability was +3 and his Ultimate was -7 to match up with the other sevens in the Ultimate's text, so that meant that there was only one turn of ticking between his arrival and the annihilation of the opponent's hand and board.
 
 Some playtesters weren't thrilled with this even at eight mana. It played very much like a sorcery with the text box "Target player peeks at the top card of their deck. If it is not totally awesome, that player loses the game." I was one of the playtesters who was uncomfortable with that game play. I enjoy games of **Magic** that go back and forth, and I argued that one more turn of possible topdecks would increase the feeling that [Nicol Bolas, Planeswalker](https://web.archive.org/web/20090410000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Nicol%2BBolas%252C%2BPlaneswalker) was a planeswalker, not a complicated [Cruel Ultimatum](https://web.archive.org/web/20090410000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cruel+Ultimatum) variant.

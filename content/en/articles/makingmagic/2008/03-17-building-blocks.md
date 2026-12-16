@@ -146,7 +146,7 @@ Then before *Ravnica* previews, we thought it would be cool (oh, and props for t
 
 Suffice to say it went over well. This in turn led us to come up with other ways to do the "Week Zero preview." Probably the most famous to date was the *Planar Chaos* preview where the following graphic just popped up over the site one day (click the image to start the animation):
 
-![](https://i.ormos.uk/bc/8b/bc8bc04567cc9e930aa528593aabab0256aae1bcd56041886d0d526c499d1e0f.jpg)
+![Planar Chaos preview animation](/flash/e0aa3316a4f8c887a323ddbcb1553b1940097975611c35c6c371af8341145358)
 
 Anyway, the idea of a "Week Zero preview" is always on our brains, which leads us into the story of the promo pack preview. At first blush, the "Week Zero preview" for *Shadowmoor* seemed obvious. Show a hybrid card. While we have tons of cool hybrid cards in the set, my problem was that I didn't think one card could convey the message we wanted: That hybrid was coming back. No *really* coming back! I wanted to convey the volume of what we were doing. And the more I thought about it, the more I realized that there was no way one card could ever deliver the message.
 

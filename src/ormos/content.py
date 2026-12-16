@@ -503,7 +503,6 @@ def render_document(
     if flash is not None:
         linked = tuple(unescape(target) for target in _FLASH_LINK.findall(body))
         embeds = flash.matches(
-            document.id,
             article.source_url,
             linked,
             marker_ids=tuple(marker[1] for marker in _FLASH_MARKER.finditer(body)),
