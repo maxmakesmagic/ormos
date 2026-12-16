@@ -156,6 +156,8 @@ By forcing players to level up only on their own turns, we demand greater skill 
 
 The level up player has to do math ahead of time. Add one more counter, or leave mana open for removal or permission (or just plain bluffing)?
 
+![Bluffing with level up](/flash/ef73a33d375c68eeab1575c2a92a0728484762f79bbb233b7eb92b6bb7dec023)
+
  
 
  

@@ -162,6 +162,8 @@ And last but not least, here's an important question from Scott:
 > Sincerely,  
 >  Scott
 
+![Animation for Scott's letter about the Eye of Ugin](/flash/ddf290ef82ee1d05212a7811a513254db95217cc7d0543327ad3a68548910cf0)
+
 Some mysteries are [getting revealed](/en/articles/arcana/2010/03-01-the-secrets-of-the-eye) already, Scott, but as you guessed, I can't quite go into this without spoiling some of the surprises we've got coming up. I promise to go into [Ghostfire](https://web.archive.org/web/20100303000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghostfire), the [Eye of Ugin](https://web.archive.org/web/20100303000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eye+of+Ugin), and all the secrets of the Eldrazi when we get closer to the launch of *Rise of the Eldrazi*.
 
 [![](https://i.ormos.uk/5e/32/5e3290dee782c9ac8ca5a482206365d0efc643773751b5072579572723f1f8d4.jpg)](https://web.archive.org/web/20100303000000/http://www.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/events/gameday-facts%20)
