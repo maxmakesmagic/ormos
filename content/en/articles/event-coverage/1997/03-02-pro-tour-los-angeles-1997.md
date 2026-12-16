@@ -33,7 +33,15 @@ sources:
   captured_at: '2016-09-03 07:45:39+00'
   capture_id: 1285650
   wayback_url: https://web.archive.org/web/20160903074539id_/http://magic.wizards.com/en/events/coverage/ptla97
-source_selection: The catalog's primary source rendered.
+- document_id: ayj7tbh6
+  url: http://magic.wizards.com/en/events/coverage/ptla97
+  page_key: magic.wizards.com/en/events/coverage/ptla97
+  lang: de
+  template: drupal
+  captured_at: '2016-07-04 15:17:25+00'
+  capture_id: 1285495
+  wayback_url: https://web.archive.org/web/20160704151725id_/http://magic.wizards.com/en/events/coverage/ptla97
+source_selection: Kept the English record and preserved the matching captures.
 archive_source:
   document_id: shm8j7je
   capture_id: 1285650
