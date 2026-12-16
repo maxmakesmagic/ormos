@@ -33,7 +33,15 @@ sources:
   captured_at: '2016-09-02 21:30:45+00'
   capture_id: 25123
   wayback_url: https://web.archive.org/web/20160902213045id_/http://magic.wizards.com/en/events/coverage/gpbar99
-source_selection: The catalog's primary source rendered.
+- document_id: hxw6v9e0
+  url: http://magic.wizards.com/en/events/coverage/gpbar99
+  page_key: magic.wizards.com/en/events/coverage/gpbar99
+  lang: fr
+  template: drupal
+  captured_at: '2017-07-21 05:16:55+00'
+  capture_id: 25130
+  wayback_url: https://web.archive.org/web/20170721051655id_/http://magic.wizards.com/en/events/coverage/gpbar99
+source_selection: Kept the English record and preserved the matching captures.
 archive_source:
   document_id: v4vgpaf4
   capture_id: 25123

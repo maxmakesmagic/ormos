@@ -33,7 +33,23 @@ sources:
   captured_at: '2016-09-03 07:30:39+00'
   capture_id: 19397
   wayback_url: https://web.archive.org/web/20160903073039id_/http://magic.wizards.com/en/events/coverage/gpams99
-source_selection: The catalog's primary source rendered.
+- document_id: 2p05zf3b
+  url: http://magic.wizards.com/en/events/coverage/gpams99
+  page_key: magic.wizards.com/en/events/coverage/gpams99
+  lang: fr
+  template: drupal
+  captured_at: '2017-07-21 04:23:41+00'
+  capture_id: 19404
+  wayback_url: https://web.archive.org/web/20170721042341id_/http://magic.wizards.com/en/events/coverage/gpams99
+- document_id: 8mxedyg5
+  url: https://magic.wizards.com/en/events/coverage/gpams99
+  page_key: magic.wizards.com/en/events/coverage/gpams99
+  lang: nl
+  template: drupal
+  captured_at: '2022-06-28 15:23:30+00'
+  capture_id: 19408
+  wayback_url: https://web.archive.org/web/20220628152330id_/https://magic.wizards.com/en/events/coverage/gpams99
+source_selection: Kept the English record and preserved the matching captures.
 archive_source:
   document_id: 4g8y53zh
   capture_id: 19397
