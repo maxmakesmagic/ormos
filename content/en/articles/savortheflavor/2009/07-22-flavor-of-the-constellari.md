@@ -219,6 +219,8 @@ All that I'm getting from a couple of core set Auras? Yeah. That's the inexplica
 
 Since it's Favorite Flavor Week, I wanted to leave you today with a selection of some of my favorite new art from M10. I'd like to hear from you—what are your favorite new pieces in the set?
 
+![Doug Beyer's favorite Magic 2010 artwork](/flash/02c785201c3f6adf6c71b914e0c29cf09e306da0405f22144c70116916b645f9)
+
 ### Letter of the Week
 
 > Dear Doug Beyer,  

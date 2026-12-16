@@ -58,15 +58,13 @@ def _reference_url(target: str, base: str = "") -> FlashURL | None:
 
 @dataclass(slots=True)
 class FlashReferences:
-    """Look up movies by catalog ID, original URL, or related article."""
+    """Look up movies by catalog ID or original URL."""
 
     items: dict[str, FlashItem]
     urls: dict[FlashURL, FlashItem | None]
-    articles: dict[str, list[FlashItem]]
 
     def matches(
         self,
-        article_id: str,
         source_url: str,
         targets: tuple[str, ...],
         *,
@@ -82,8 +80,6 @@ class FlashReferences:
             key = _reference_url(target, source_url)
             if key is not None and (item := self.urls.get(key)):
                 matches.setdefault(item.id, item)
-        for item in self.articles.get(article_id, ()):
-            matches.setdefault(item.id, item)
         return tuple(matches.values())
 
 
@@ -98,7 +94,6 @@ class FlashItem:
     filename: str
     parameters: dict[str, str]
     image_digest: str
-    article_ids: tuple[str, ...] = ()
     wallpaper_url: str = ""
     wallpaper_archive_url: str = ""
     poster_url: str = ""
@@ -111,7 +106,6 @@ class FlashItem:
         urls = row.get("original_urls")
         title = row.get("title")
         image = row.get("image_sha256", "")
-        articles = row.get("article_ids", [])
         if (
             not isinstance(digest, str)
             or not CHECKSUM.fullmatch(digest)
@@ -122,8 +116,6 @@ class FlashItem:
             or not all(isinstance(url, str) and _reference_url(url) for url in urls)
             or not isinstance(title, str)
             or not title.strip()
-            or not isinstance(articles, list)
-            or not all(isinstance(article, str) for article in articles)
         ):
             raise ValueError(f"Invalid Flash catalog entry: {digest!r}")
         source = urlsplit(urls[0])
@@ -168,7 +160,6 @@ class FlashItem:
             filename,
             parameters,
             image,
-            tuple(component(article) for article in articles),
             wallpaper,
             wallpaper_archive,
             poster,
@@ -233,18 +224,14 @@ class FlashLibrary:
     def references(self) -> FlashReferences:
         """Index recorded references without guessing between ambiguous matches."""
         urls: dict[FlashURL, FlashItem | None] = {}
-        articles: defaultdict[str, list[FlashItem]] = defaultdict(list)
         for item in self.items:
             for url in item.source_urls:
                 key = _reference_url(url)
                 if key is not None and urls.setdefault(key, item) is not item:
                     urls[key] = None
-            for article in item.article_ids:
-                articles[article].append(item)
         return FlashReferences(
             items={item.id: item for item in self.items},
             urls=urls,
-            articles=dict(articles),
         )
 
     @staticmethod
