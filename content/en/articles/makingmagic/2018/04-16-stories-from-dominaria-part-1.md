@@ -128,7 +128,7 @@ For those unfamiliar with the Blackblade, its origins go all the way back to the
 
 Dakkon forged a mighty sword that drained the life essence from every creature it killed. The power of the sword was reflected in Dakkon's stats (power and toughness), which were each equal to the number of lands you controlled. The Blackblade got referenced many years later in *Future Sight* with a future-shifted card called [Korlash, Heir to Blackblade](https://web.archive.org/web/20180416000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Korlash%2C+Heir+to+Blackblade). Korlash's power and toughness were also tied to how many lands his controller had, although Korlash only cared about Swamps.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Korlash%2C+Heir+to+Blackblade)](https://web.archive.org/web/20180416000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Korlash%2C+Heir+to+Blackblade)
+[![](https://i.ormos.uk/16/e0/16e02013f021ac79bed292f387d301a46dc5b67ad4bff707c7bade03b7f7ffea.jpg)](https://web.archive.org/web/20180416000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Korlash%2C+Heir+to+Blackblade)
 
 The reasons we were excited to show the sword rather than another person wielding it were twofold: one, we now had Equipment as a card subtype, so we could let *your* creatures wield the Blackblade, and two, even though we hadn't yet landed on the theme of history, we understood that we wanted Dominaria to be a world where many things called back to the past. In addition, one of my concerns was making sure that newer players who wouldn't know of the history could appreciate the items in context. A powerful sword is cool even if you don't know its history.
 

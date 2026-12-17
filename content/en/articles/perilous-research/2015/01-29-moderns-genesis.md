@@ -159,9 +159,9 @@ This deck teaches us a valuable lesson about Modern—decks are capable of showi
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Flame+Jab)](https://web.archive.org/web/20150129000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flame+Jab)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Seismic+Assault)](https://web.archive.org/web/20150129000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seismic+Assault)
+[![](https://i.ormos.uk/14/3b/143b138d84505cf123364870df9bd45abe50d4adb12a9167c0febc3c3e5a91fc.jpg)](https://web.archive.org/web/20150129000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seismic+Assault)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Life+from+the+Loam)](https://web.archive.org/web/20150129000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Life+from+the+Loam)
+[![](https://i.ormos.uk/64/b2/64b264d8c6570e73ee043c06bcc274fd2f699bbd26373c6c842ea97ed62ee81e.jpg)](https://web.archive.org/web/20150129000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Life+from+the+Loam)
 
 This is exactly the type of midrange strategy that's been given breathing room with the banning of [Birthing Pod](https://web.archive.org/web/20150129000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birthing+Pod). So what would an Aggro Loam deck look like today?
 
@@ -241,7 +241,7 @@ This is exactly the type of midrange strategy that's been given breathing room w
 
 These days, cards like [Countryside Crusher](https://web.archive.org/web/20150129000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Countryside+Crusher) don't seem great in a world of [Abrupt Decay](https://web.archive.org/web/20150129000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abrupt+Decay). In general, creatures tend to die very fast in the current Modern. Here, our [Young Pyromancer](https://web.archive.org/web/20150129000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Young+Pyromancer) should be good for a few tokens on the turn we play it thanks to [Flame Jab](https://web.archive.org/web/20150129000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flame+Jab) and [Raven's Crime](https://web.archive.org/web/20150129000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Raven%27s+Crime). We can also take full advantage of [Smallpox](https://web.archive.org/web/20150129000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smallpox), which seems like the absolute best way to make Loam start working hard for us right away.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Countryside+Crusher)](https://web.archive.org/web/20150129000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Countryside+Crusher)
+[![](https://i.ormos.uk/ff/3f/ff3fd4937146a514aec2b6d7c5e9b59df5965013ef08d08b09c5ee95d54d9c1b.jpg)](https://web.archive.org/web/20150129000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Countryside+Crusher)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Young+Pyromancer)](https://web.archive.org/web/20150129000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Young+Pyromancer)
 

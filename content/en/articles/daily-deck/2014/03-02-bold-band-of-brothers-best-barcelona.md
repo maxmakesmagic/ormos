@@ -72,7 +72,7 @@ render_recovery:
   - Decklist
   occurrences: 14
 ---
-![](http://wizards.com//mtg/images/daily/events/gpbar14/trophyshot.jpg)  
+![](https://i.ormos.uk/f3/d6/f3d63aec419f9d0c79233441dc59540236a582c36cb8505c7a3074b56c4674b5.jpg)  
 
 One week after Pro Tour *Born of the Gods* in nearby Valencia, thousands of players had traveled to Barcelona for a weekend of *Born of the Gods*/*Theros* Team Limited, including several of **Magic**'s biggest names: For example (18) Martin Jůza, Paulo Vitor Damo da Rosa, and (9) Shuhei Nakamura teamed up to reach place 13, Raphaël Lévy, Melissa DeTora, and (1) Jérémy Dezani finished the tournament in seventh place, and (4) Reid Duke, (3) Owen Turtenwald, and William Jensen made it all the way to the semifinals. They were the big favorites going into the playoffs, but their run was cut short by Swiss team Olivier Duport, Wilson Lam, and Louis Ballivet. 
 
@@ -88,7 +88,7 @@ For Seibold, this was the second big success within just a few days. At the Pro 
   
   
 
-[![](http://wizards.com//mtg/images/daily/events/arrowR.png)  
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)  
  Day 2 Coverage](https://magic.wizards.com/en/articles/archive/daily-deck/mtg/daily/eventcoverage/gpbar14/day2) 
 
 [![](http://wizards.com//mtg/images/daily/events/arrowRR.png)  
@@ -99,7 +99,7 @@ For Seibold, this was the second big success within just a few days. At the Pro 
   
   
 
-<table><tbody><tr><td><img src="http://wizards.com//mtg/images/widgets/twitter/header_200.png"><img src="http://wizards.com//mtg/images/widgets/twitter/footer.png"></td></tr></tbody></table>
+<table><tbody><tr><td><img src="http://wizards.com//mtg/images/widgets/twitter/header_200.png"><img src="https://i.ormos.uk/3c/f2/3cf2cadb0a9b6400cca44acbba01f8f56535b9fdfb72681e1321ecfc281a51ae.png"></td></tr></tbody></table>
 
   
 
@@ -107,7 +107,7 @@ For Seibold, this was the second big success within just a few days. At the Pro 
 
   
 
-<table><tbody><tr><td><img src="http://wizards.com//mtg/images/daily/events/twitch_logo.png"></td><td></td><td> Streaming video coverage of Grand Prix Barcelona provided by Matej Zatlkaj, Pro Tour Hall of Famer Frank Karsten, Simon Görtzen, Rich Hagon, and Steven Leeming.</td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/aa/a6/aaa6465a53aacfdb12a5a532d77bb58e3c38686cf931a0eeda79f58391396e8b.png"></td><td></td><td> Streaming video coverage of Grand Prix Barcelona provided by Matej Zatlkaj, Pro Tour Hall of Famer Frank Karsten, Simon Görtzen, Rich Hagon, and Steven Leeming.</td></tr></tbody></table>
 
   
   
@@ -208,7 +208,7 @@ For Seibold, this was the second big success within just a few days. At the Pro 
 
     *by Oliver Gehrmann*
   
-![](http://wizards.com//mtg/images/daily/events/gpbar14/t8_hauck-schwarz-hauck.jpg)
+![](https://i.ormos.uk/03/88/03882d891207933267b49d9a4dab710002dcf78ad4e41f0d0a7dc914e7f2e46b.jpg)
 
 *Manuel Hauck, Stephan Schwarz, Christian Hauck (L–R)*
 
@@ -273,7 +273,7 @@ For Seibold, this was the second big success within just a few days. At the Pro 
 
   
   
-![](http://wizards.com//mtg/images/daily/events/gpbar14/t8_duport-lam-ballivet.jpg)
+![](https://i.ormos.uk/2a/4b/2a4b7227dfc208b83dc13430bcbbe10e7f48685fe6e3c01217592127e5417ba2.jpg)
 
 *Olivier Duport, Wilson Lam, Louis Ballivet (L–R)*
 
@@ -338,7 +338,7 @@ For Seibold, this was the second big success within just a few days. At the Pro 
 
   
   
-![](http://wizards.com//mtg/images/daily/events/gpbar14/t8_seibold-graefensteiner-graefensteiner.jpg)
+![](https://i.ormos.uk/78/16/78161747971718cc25b7b0556c6b51c2f973aac99d7f7dcaf274ef47faef32cd.jpg)
 
 *Christian Seibold, Tobias Gräfensteiner, Daniel Gräfensteiner (L–R)*
 
@@ -403,7 +403,7 @@ For Seibold, this was the second big success within just a few days. At the Pro 
 
   
   
-![](http://wizards.com//mtg/images/daily/events/gpbar14/t8_turtenwald-jensen-duke.jpg)
+![](https://i.ormos.uk/f3/91/f3914179205d7a065890733a837215f44896686615de85e9d77a0e235b1c7d34.jpg)
 
 *Owen Turtenwald, William Jensen, Reid Duke (L–R)*
 
@@ -1201,7 +1201,7 @@ However, the way of Team Booster Draft is a tricky one, full of traps and pitfal
 
 Owen Turtenwald had drafted an aggressive red-green deck and was facing Wilson Lam and his blue-red.
 
-![](http://wizards.com//mtg/images/daily/events/gpbar14/sf_turtenwald.jpg)
+![](https://i.ormos.uk/c2/68/c2687579311136d4f8c5bbc3f4e2ed0cbc80f9381e0e8caec85009322baea668.jpg)
 
 *No. 3 Ranked Player Owen Turtenwald*
 
@@ -1209,7 +1209,7 @@ Owen Turtenwald had drafted an aggressive red-green deck and was facing Wilson L
 
 Turtenwald started quickly with [Deathbellow Raider](https://web.archive.org/web/20140302000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathbellow+Raider), [Fanatic of Xenagos](https://web.archive.org/web/20140302000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fanatic+of+Xenagos), and [Borderland Minotaur](https://web.archive.org/web/20140302000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Borderland+Minotaur). When Lam tried to stabilize with [Stoneshock Giant](https://web.archive.org/web/20140302000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stoneshock+Giant), Turtenwald had [Coordinated Assault](https://web.archive.org/web/20140302000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Coordinated+Assault), and that was already enough for game one. 
 
-![](http://wizards.com//mtg/images/daily/events/gpbar14/sf_lam.jpg)
+![](https://i.ormos.uk/d9/ac/d9accbe8425a1ac8c87613555404451d639cb07c4ee636da12a45a96984b9f46.jpg)
 
 *Wilson Lam*
 
@@ -1221,7 +1221,7 @@ In the second game Lam fared much better. First he had [Omenspeaker](https://web
 
 William Jensen had drafted green and black and was ready to battle with Louis Ballivet on green and white.
 
-![](http://wizards.com//mtg/images/daily/events/gpbar14/sf_jensen.jpg)
+![](https://i.ormos.uk/2b/87/2b87c02a73bca0f7ccf8e960dbb24142db8c3ab960736741f0d8980de30c8f5c.jpg)
 
 *William Jensen*
 
@@ -1229,7 +1229,7 @@ William Jensen had drafted green and black and was ready to battle with Louis Ba
 
 In the first game, Ballivet made good use of [Archetype of Courage](https://web.archive.org/web/20140302000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Archetype+of+Courage) which turned his [Sedge Scorpion](https://web.archive.org/web/20140302000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sedge+Scorpion) into quite the monster. Jensen needed to use his [Sip of Hemlock](https://web.archive.org/web/20140302000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sip+of+Hemlock) for Ballivet's [Nessian Asp](https://web.archive.org/web/20140302000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nessian+Asp), and couldn't deal with all that first strike. 
 
-![](http://wizards.com//mtg/images/daily/events/gpbar14/sf_ballivet.jpg)
+![](https://i.ormos.uk/bd/b3/bdb34896d1e4d0499eca51e3f9420dcedecfb951a2c2b590ca6629c53dd8345a.jpg)
 
 *Louis Ballivet*
 
@@ -1241,7 +1241,7 @@ The second game didn't go much better. In total, Jensen drew nine lands and four
 
 Finally, Reid Duke and his blue-black faced Louis Duport and his blue-white.
 
-![](http://wizards.com//mtg/images/daily/events/gpbar14/sf_duke.jpg)
+![](https://i.ormos.uk/e8/ab/e8abd06c1c7f8c75726dc7d4978cede0762b858eab3912b00e9e804132a068ee.jpg)
 
 *No. 4 Ranked Player Reid Duke*
 
@@ -1249,7 +1249,7 @@ Finally, Reid Duke and his blue-black faced Louis Duport and his blue-white.
 
 The first game was a comparatively quick affair. Here, Duport put [Nyxborn Shieldmate](https://web.archive.org/web/20140302000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nyxborn+Shieldmate)s on both [Akroan Skyguard](https://web.archive.org/web/20140302000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akroan+Skyguard) and [Heliod's Emissary](https://web.archive.org/web/20140302000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heliod%27s+Emissary) for some early offense, then later added [Vaporkin](https://web.archive.org/web/20140302000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vaporkin) and [Nimbus Naiad](https://web.archive.org/web/20140302000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nimbus+Naiad) to seal the deal. 
 
-![](http://wizards.com//mtg/images/daily/events/gpbar14/sf_duport.jpg)
+![](https://i.ormos.uk/01/e1/01e1600a1beb975a47ba5329c10a31e9f044909e6e07f36905ea7cc966e22342.jpg)
 
 *Louis Duport*
 
@@ -1286,7 +1286,7 @@ Team Seibold / Gräfensteiner was pretty satisfied with the way the draft went o
 
 Seibold wasted no time, kicking things off in spectacular fashion with a [Traveling Philosopher](https://web.archive.org/web/20140302000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Traveling+Philosopher), [Akroan Hoplite](https://web.archive.org/web/20140302000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akroan+Hoplite) and a [Nyxborn Shieldmate](https://web.archive.org/web/20140302000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nyxborn+Shieldmate). Lam tried to hang in there with [Wavecrash Triton](https://web.archive.org/web/20140302000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wavecrash+Triton), but Seibold had strong follow-ups, immediately turning this game into a one-sided affair and Lam simply never found a way to answer all the threats. 
 
-![](http://wizards.com//mtg/images/daily/events/gpbar14/seibold-game-1.jpg)
+![](https://i.ormos.uk/62/30/62302bb18509da6937ee5cf259a22418dc7653b8121a72b9e6ff3524fe009bd1.jpg)
 
  *Christian Seibold wasted no time claiming a convincing win in the first game!* 
 
@@ -1302,7 +1302,7 @@ Unfortunately, he never found them and just a few turns later, he went for his s
 
 **Tobias Gräfensteiner 1 - 0 Olivier Duport**
 
-![](http://wizards.com//mtg/images/daily/events/gpbar14/ballivet-game-1.jpg)
+![](https://i.ormos.uk/6f/ce/6fce62978506d2bc4c5b0f1f714d9586e9fe24820579e21ed5153cb41d4c644d.jpg)
 
  *The match between Ballivet and D. Gräfensteiner seemed most evenly matched.* 
 
@@ -1314,7 +1314,7 @@ A [Boon of Erebos](https://web.archive.org/web/20140302000000/https://gatherer.w
 
 **Daniel Gräfensteiner 1 - 0 Louis Ballivet**
 
-![](http://wizards.com//mtg/images/daily/events/gpbar14/in-between-games.JPG)
+![](https://i.ormos.uk/dc/d0/dcd00acb1a0a6d3e43bd5a29b681136b71db7a2040a0d0152aed2339f4f8bf20.jpg)
 
  *It didn't look good for the Swiss players and they showed some signs of exhaustion!* 
 
@@ -1326,7 +1326,7 @@ Duport purposely started the second game in a very aggressive manner, trying to 
 
 The following turns, he invited [Kragma Butcher](https://web.archive.org/web/20140302000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kragma+Butcher) and [Cyclops of One-Eyed Pass](https://web.archive.org/web/20140302000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cyclops+of+One-Eyed+Pass) to his side of the field while a [Magma Jet](https://web.archive.org/web/20140302000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magma+Jet) dealt with [Akroan Conscriptor](https://web.archive.org/web/20140302000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akroan+Conscriptor) that Ballivet had added to his party. 
 
-![](http://wizards.com//mtg/images/daily/events/gpbar14/wild-celebrants.jpg)
+![](https://i.ormos.uk/6e/d3/6ed38fee8456fdeff1728b5823891af3be9b0ca847f6c241978bbee0a4f6edb3.jpg)
 
  *The second copy of [Wild Celebrants](https://web.archive.org/web/20140302000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Celebrants) stuck and put D. Gräfensteiner far ahead!* 
 
@@ -1342,7 +1342,7 @@ The German team now needed to win only one more game to become champions!
 
 The second game between Christian Seibold and Wilson Lam seemed a lot more evenly matched. A [Griptide](https://web.archive.org/web/20140302000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Griptide) slowed Seibold down, allowing Lam to deal 4 damage with the ensuing attacks. Seibold kept his calm and he recruited [Kragma Butcher](https://web.archive.org/web/20140302000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kragma+Butcher) for the second time before he followed it up with [Leonin Snarecaster](https://web.archive.org/web/20140302000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leonin+Snarecaster) while [Akroan Skyguard](https://web.archive.org/web/20140302000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akroan+Skyguard) struck back, making it 18 on Lam. 
 
-![](http://wizards.com//mtg/images/daily/events/gpbar14/game-3-seibold.jpg)
+![](https://i.ormos.uk/a0/df/a0df2a971c25472a5c2268e3b0708e1e95ac8460d66d916e489cd7504aa1e404.jpg)
 
 *Seibold's patient aproach payed huge dividents!*
 

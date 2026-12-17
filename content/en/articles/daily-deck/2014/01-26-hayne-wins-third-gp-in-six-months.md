@@ -78,7 +78,7 @@ render_recovery:
   occurrences: 10
 ---
 amp;channel=magicamp;auto\_play=falseamp;start\_volume=25"/> '; orb = orb.replace('orbject','object'); $('videowrapper').replace(orb); });  
- -->![](http://wizards.com//mtg/images/daily/events/gpvan14/trophy.jpg)  
+ -->![](https://i.ormos.uk/c9/9f/c99f89130994643c473f021b9a335f4015007662f0072cf84fca2a188f285ea2.jpg)  
 
 Matt Sperling may have been unstoppable in the Swiss, but come the Top 8 it was Canadian folk hero Alexander Hayne who could do no wrong. *Theros* Standard had been evolving ever since the Pro Tour, and three decks had established themselves as the pillars of the format: Mono-Blue Devotion, Mono-Black Control, and Blue-White-based Control. They were never overwhelming; each tournament seemed to bring with it new designs and new innovations. Still, they were the Decks to Beat. That evolution seemed to reach its logical conclusion this weekend, when those three archetypes alone made up the entire Top 8. 
 
@@ -95,7 +95,7 @@ Sperling, MattRuprecht, AdamSundholm, PeterHwang, EugeneHayne, AlexanderVasovski
   
   
 
-[![](http://wizards.com//mtg/images/daily/events/arrowR.png)  
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)  
  Day 2 Coverage](https://magic.wizards.com/en/articles/archive/daily-deck/mtg/daily/eventcoverage/gpvan14/day2) 
 
 [![](http://wizards.com//mtg/images/daily/events/arrowRR.png)  
@@ -104,7 +104,7 @@ Sperling, MattRuprecht, AdamSundholm, PeterHwang, EugeneHayne, AlexanderVasovski
   
   
 
-<table><tbody><tr><td><img src="http://wizards.com//mtg/images/widgets/twitter/header_200.png"><img src="http://wizards.com//mtg/images/widgets/twitter/footer.png"></td></tr></tbody></table>
+<table><tbody><tr><td><img src="http://wizards.com//mtg/images/widgets/twitter/header_200.png"><img src="https://i.ormos.uk/3c/f2/3cf2cadb0a9b6400cca44acbba01f8f56535b9fdfb72681e1321ecfc281a51ae.png"></td></tr></tbody></table>
 
   
 
@@ -114,7 +114,7 @@ Sperling, MattRuprecht, AdamSundholm, PeterHwang, EugeneHayne, AlexanderVasovski
 
   
 
-<table><tbody><tr><td><img src="http://wizards.com//mtg/images/daily/events/twitch_logo.png"></td><td></td><td> Streaming video coverage of Grand Prix Vancouver provided by Marshall Sutcliffe, Pro Tour Hall of Famer Randy Buehler, Brian David-Marshall, Rashad Miller, and Garth Avery. For a complete playlist of all the matches, visit <a href="https://www.youtube.com/playlist?list=PLXvWVmmqyaqi3tJmo_IvhYTnhbPrz79_8">ggslive's YouTube page</a>.</td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/aa/a6/aaa6465a53aacfdb12a5a532d77bb58e3c38686cf931a0eeda79f58391396e8b.png"></td><td></td><td> Streaming video coverage of Grand Prix Vancouver provided by Marshall Sutcliffe, Pro Tour Hall of Famer Randy Buehler, Brian David-Marshall, Rashad Miller, and Garth Avery. For a complete playlist of all the matches, visit <a href="https://www.youtube.com/playlist?list=PLXvWVmmqyaqi3tJmo_IvhYTnhbPrz79_8">ggslive's YouTube page</a>.</td></tr></tbody></table>
 
   
   
@@ -996,7 +996,7 @@ Sperling, MattRuprecht, AdamSundholm, PeterHwang, EugeneHayne, AlexanderVasovski
   
 
   
-![](http://wizards.com//mtg/images/daily/events/gpvan14/GP%20Van%20Top%208%20Sperling.jpg)
+![](https://i.ormos.uk/91/ce/91ce7e614b00ed68e98e85c53918e82b47e67f4917704ac4d6f147d6645c4f6f.jpg)
 
 Matt Sperling
 
@@ -1030,7 +1030,7 @@ Matt Sperling
   
 
   
-![](http://wizards.com//mtg/images/daily/events/gpvan14/GP%20Van%20Top%208%20Stern.jpg)
+![](https://i.ormos.uk/9a/4c/9a4c73c6760872701f0afb979909968240a6b79a19dc85cf8c7b0b2d5bf0f197.jpg)
 
 Jon Stern
 
@@ -1064,7 +1064,7 @@ Jon Stern
   
 
   
-![](http://wizards.com//mtg/images/daily/events/gpvan14/GP%20Van%20Top%208%20Hwang.jpg)
+![](https://i.ormos.uk/7e/64/7e647c99f7d72c70a9f2baee7efb3a8ac7599483731d2dfab465943e50c9434f.jpg)
 
 Eugene Hwang
 
@@ -1098,7 +1098,7 @@ Eugene Hwang
   
 
   
-![](http://wizards.com//mtg/images/daily/events/gpvan14/GP%20Van%20Top%208%20Ruprecht.jpg)
+![](https://i.ormos.uk/eb/5c/eb5c09fb41e04b9aa0164c144d14647967b162387027a1336433dba97c7a21b8.jpg)
 
 Adam Ruprecht
 
@@ -1132,7 +1132,7 @@ Adam Ruprecht
   
 
   
-![](http://wizards.com//mtg/images/daily/events/gpvan14/GP%20Van%20Top%208%20Vasovski.jpg)
+![](https://i.ormos.uk/1f/42/1f42a707c3ffef0142b32928dcc1e21418c2088076f250041d06c8cbb3bccc7e.jpg)
 
 Mike Vasovski
 
@@ -1166,7 +1166,7 @@ Mike Vasovski
   
 
   
-![](http://wizards.com//mtg/images/daily/events/gpvan14/GP%20Van%20Top%208%20Gillespie.jpg)
+![](https://i.ormos.uk/41/2b/412bf22b44eb7593adbe1b74d809579de05b602a47c205646f1bb76d7363515d.jpg)
 
 Robert Gillespie
 
@@ -1200,7 +1200,7 @@ Robert Gillespie
   
 
   
-![](http://wizards.com//mtg/images/daily/events/gpvan14/GP%20Van%20Top%208%20Sundholm.jpg)
+![](https://i.ormos.uk/14/f4/14f42c64c73cb58f9077ee58182d1fbf56e215a155adeaf6e5b0be825f50aed0.jpg)
 
 Peter Sundholm
 
@@ -1234,7 +1234,7 @@ Peter Sundholm
   
 
   
-![](http://wizards.com//mtg/images/daily/events/gpvan14/GP%20Van%20Top%208%20Hayne.jpg)
+![](https://i.ormos.uk/73/d4/73d4cd735f5738639bd8d92014ed2d226deb3bbe6403f9e261c752b8645f9a07.jpg)
 
 Alexander Hayne
 
@@ -1289,7 +1289,7 @@ Matt Sperling opened with a [Thoughtseize](https://web.archive.org/web/201401260
 
 [Underworld Connections](https://web.archive.org/web/20140126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Underworld+Connections) turn three from Sperling could hopefully gain back the cards lost to the mulligan, but it would also have to combat Stern's turn–two [Pack Rat](https://web.archive.org/web/20140126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pack+Rat). It was the third turn and Sperling was already on the back foot. 
 
-![](http://wizards.com//mtg/images/daily/events/gpvan14/GP%20Van%20QF%20Sperling.jpg)  
+![](https://i.ormos.uk/fc/56/fc560955d6cc3688607caeeed99095b588bad648d5749770ffdf29c07c0ab641.jpg)  
  *Matt Sperling* 
 
   
@@ -1315,7 +1315,7 @@ Sperling had to mulligan again in the second game, and Stern quickly fired off a
 
 Stern followed his hand-based assault with a [Nightveil Specter](https://web.archive.org/web/20140126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nightveil+Specter). Sperling drew a [Pack Rat](https://web.archive.org/web/20140126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pack+Rat) off the top, so he could at least participate in the damage game, while simultaneously turning on all the lands in his hand. 
 
-![](http://wizards.com//mtg/images/daily/events/gpvan14/GP%20Van%20QF%20Stern.jpg)  
+![](https://i.ormos.uk/92/67/926736d48097fbce36429873458d94e1b3ff0c70365ee32b227a53e28cfc35ff.jpg)  
  *John Stern* 
 
   
@@ -1349,7 +1349,7 @@ By a strange twist of fate, three of the four quarterfinal matches are the same 
 
 Alexander Hayne vs. Eugene Hwang
 
-![](http://wizards.com//mtg/images/daily/events/gpvan14/GP%20Van%20QF%20Hwang.jpg)  
+![](https://i.ormos.uk/4c/98/4c98b137ee6121ac7b58f71c14dddd41acfa2b429409a49cab19d15d5fec4d17.jpg)  
  *Eugene Hwang* 
 
   
@@ -1358,7 +1358,7 @@ In the first game, Hwang had Hayne under early pressure, but Hayne managed to ke
 
 Hayne 1 - Hwang 0
 
-![](http://wizards.com//mtg/images/daily/events/gpvan14/GP%20Van%20QF%20Hayne.jpg)  
+![](https://i.ormos.uk/89/b4/89b43989ff7482a36360d0b0c90d26648fd03e42b3e7b614e694e94667650bea.jpg)  
  *Alexander Hayne* 
 
   
@@ -1372,7 +1372,7 @@ Alexander Hayne defeats Eugene Hwang 2-0
 
 Robert Gillespie vs. Adam Ruprecht
 
-![](http://wizards.com//mtg/images/daily/events/gpvan14/GP%20Van%20QF%20Gillespie.jpg)  
+![](https://i.ormos.uk/a9/70/a9708a07235402a0c25cb0413f53e2b0ebfdb9d9ea016bed8283d9f5e93b1463.jpg)  
  *Robert Gillespie* 
 
   
@@ -1381,7 +1381,7 @@ Ruprecht's draw in game one was long on land and short on threats. He could only
 
 Gillespie 1 - Ruprecht 0
 
-![](http://wizards.com//mtg/images/daily/events/gpvan14/GP%20Van%20QF%20Ruprecht.jpg)  
+![](https://i.ormos.uk/94/03/9403a4464b4ffeba65749fff2cd46a0add00ce19858cf87fcd65138036211d8f.jpg)  
  *Adam Ruprecht* 
 
   
@@ -1395,7 +1395,7 @@ Robert Gillespie defeats Adam Ruprecht 2-0
 
 Peter Sundholm vs. Mike Vasovski
 
-![](http://wizards.com//mtg/images/daily/events/gpvan14/GP%20Van%20QF%20Vasovski.jpg)  
+![](https://i.ormos.uk/f7/1d/f71d3fd5256d38e8f257301100a4074f3c0121796e22c45ffe32536983fb2bfd.jpg)  
  *Mike Vasovski* 
 
   
@@ -1406,7 +1406,7 @@ Sundholm 1 - Vasovski 0
 
 Sundholm mulliganed to six and started slowly with just a third-turn Thassa and then a [Frostburn Weird](https://web.archive.org/web/20140126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frostburn+Weird) without a fourth land. Vasovski went for [Jace, Architect of Thought](https://web.archive.org/web/20140126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+Architect+of+Thought) and plussed it, but Sundholm had [Tidebinder Mage](https://web.archive.org/web/20140126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tidebinder+Mage) in hand. Thassa and the Weird attacked, and with a pump Jace was in the graveyard. 
 
-![](http://wizards.com//mtg/images/daily/events/gpvan14/GP%20Van%20QF%20Sundholm.jpg)  
+![](https://i.ormos.uk/b7/f2/b7f2d8a3772572ee26ddd68adfe8024026c64cdadb13e3ee05c60644e87efe11.jpg)  
  *Peter Sundholm* 
 
   
@@ -1440,7 +1440,7 @@ Gillespie played another tapped land and removed the Weird with [Detention Spher
 
 Sundholm 1 - Gillespie 0
 
-![](http://wizards.com//mtg/images/daily/events/gpvan14/GP%20Van%20SF%20Sundholm.jpg)  
+![](https://i.ormos.uk/0e/fc/0efcad2fe9e893ac76446517476edac7398609e8c27e1ae5b41bc5164ea79434.jpg)  
  *Peter Sundholm* 
 
   
@@ -1459,7 +1459,7 @@ Now Sundholm's wealth of spells was coming into play. He fought off [Jace, Memor
 
 Sundholm 1 - Gillespie 1
 
-![](http://wizards.com//mtg/images/daily/events/gpvan14/GP%20Van%20QF%20Gillespie.jpg)  
+![](https://i.ormos.uk/a9/70/a9708a07235402a0c25cb0413f53e2b0ebfdb9d9ea016bed8283d9f5e93b1463.jpg)  
  *Robert Gillespie* 
 
   
@@ -1516,7 +1516,7 @@ Though Jon Stern's turn-two [Pack Rat](https://web.archive.org/web/2014012600000
 
 Potential fist-pump number two came when a [Thoughtseize](https://web.archive.org/web/20140126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize) bagged an [Elspeth, Sun's Champion](https://web.archive.org/web/20140126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elspeth%2C+Sun%27s+Champion). Though Hayne was eventually able to use [Detention Sphere](https://web.archive.org/web/20140126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Detention+Sphere) to take out two concurrent [Underworld Connections](https://web.archive.org/web/20140126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Underworld+Connections), it was not before Stern was out-drawing Hayne at least 2-to-1. This was an abysmal game-one match-up for Stern, but he was holding his own. 
 
-![](http://wizards.com//mtg/images/daily/events/gpvan14/sf_hayne_stern.jpg)  
+![](https://i.ormos.uk/36/01/3601a8c87f10494866b8cd2dafb061fd1b2fc0c5039a21c8a407f7e9883d44d5.jpg)  
  *Alexander Hayne and Jon Stern* 
 
   

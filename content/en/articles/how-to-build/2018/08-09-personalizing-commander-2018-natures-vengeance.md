@@ -244,7 +244,7 @@ Bolstering a theme gives us an opportunity to highlight a specific part of the d
 
 ## Graveyard
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Crucible+of+Worlds)](https://web.archive.org/web/20180809000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crucible+of+Worlds)
+[![](https://i.ormos.uk/f5/d1/f5d12a4f00fe866f4338ec51b17c40566bf1e26935625b0e4f122a2cbfdd89f3.jpg)](https://web.archive.org/web/20180809000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crucible+of+Worlds)
 
 We are looking here for cards that let us utilize our natural discard abilities to select, recur, and "cheat" out spells (through reanimation).
 

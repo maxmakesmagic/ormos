@@ -102,7 +102,7 @@ The tournament hall is open to the public starting Friday morning. Spectators ar
 
 Along with the scheduled events, the Pro Tour Merchandise Booth is open all weekend. Don't miss out on your chance to buy the exclusive, limited-edition Pro Tour *Journey into Nyx* playmat. The Merchandise Booth will be selling current **Magic** booster packs, single cards, accessories, Araca t-shirts, and more. Booth hours are 4 p.m. - 8 p.m. Thursday, 8:30 a.m. - 7 p.m. Friday and Saturday, and 10 a.m. - 5 p.m. Sunday.
 
-<table><tbody><tr><td>&#10;			<div><img src="http://archive.wizards.com/mtg/images/daily/events/ptjou14/ptjou_playmat.jpg"></div>&#10;&#10;			<div><i>This limited-edition exclusive playmat is only available at Pro Tour Journey into Nyx!</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/79/48/7948e5ef0d071b8390474d3c654ec6257ba9dc3acd8a7fd0bf54abfe361feb8f.jpg"></div>&#10;&#10;			<div><i>This limited-edition exclusive playmat is only available at Pro Tour Journey into Nyx!</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 Wizards of the Coast is excited to announce that noted **Magic** cosplayer Christine Sprankle will be on site all weekend as Elsepth, Chandra, Liliana, and one special mystery character. She will be available Friday, Saturday, and Sunday from 10 a.m. - 12 p.m. and 2 p.m. - 4 p.m.
 
@@ -112,7 +112,7 @@ Here's a rundown of the scheduled spectator events at the Pro Tour:
 *   **Saturday - VIP Drafting**: Sign up at the Event Host desk for your chance to draft with Pro Tour Hall of Famer Mike Turian, Ethan Fleischer, and Ian Duke. Drafts fire at 2 p.m. and 6 p.m., with space extremely limited!
 *   **Saturday and Sunday - Tokenize Yourself:** Get your face immortalized on a minotaur or snake token creature!
 
-<table><tbody><tr><td><img src="http://archive.wizards.com/mtg/images/daily/events/ptjou14/token_minotaur.jpg"></td>&#10;			<td><img src="http://archive.wizards.com/mtg/images/daily/events/ptjou14/token_snake.jpg"></td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/26/fc/26fcba8d4e852b5df9f5a0017558c6a2edfb5adbfabf3d62c5e8181e2ba59f1d.jpg"></td>&#10;			<td><img src="https://i.ormos.uk/19/ca/19ca0d5b3aabdb4843a401bb758f81a0d77472e461f22fc40ab332a02509a50c.jpg"></td>&#10;		</tr></tbody></table>
 
 *   **Sunday - Top 8 Viewing:** Watch the Top 8 on the big screen and root on your favorite pros. Be sure to watch for the announcement of **Magic**'s new fall set, coming after the quarterfinals.
 *   **Sunday - Spellslinging with Top Pros and R&D**: Battle against 2013 World Champion Shahar Shenhar, other top pros, and members of Wizards R&D (player availability depending on Top 8 participation).

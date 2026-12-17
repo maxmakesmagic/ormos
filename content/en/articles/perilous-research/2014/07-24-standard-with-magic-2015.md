@@ -227,7 +227,7 @@ Going forward, we can expect a lot of experimentation with Black Devotion lists.
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sign%20in%20Blood)](https://web.archive.org/web/20140724000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sign%20in%20Blood)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Urborg,%20Tomb%20of%20Yawgmoth)](https://web.archive.org/web/20140724000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urborg,%20Tomb%20of%20Yawgmoth)
+[![](https://i.ormos.uk/e2/c8/e2c8d392c84a19cc618b13bfdbbfdfb04857c1a592da7732e22154330cedcd59.jpg)](https://web.archive.org/web/20140724000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urborg,%20Tomb%20of%20Yawgmoth)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lifebane%20Zombie)](https://web.archive.org/web/20140724000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lifebane%20Zombie)
 

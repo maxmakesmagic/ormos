@@ -105,7 +105,7 @@ Red provides strong support using burn and [Soul-Scar Mage](https://web.archive.
 
 *   [![Soul-Scar Mage](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Soul-Scar+Mage)](https://web.archive.org/web/20170718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soul-Scar+Mage)
 *   [![Abrade](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Abrade)](https://web.archive.org/web/20170718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abrade)
-*   [![Shock](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shock)](https://web.archive.org/web/20170718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock)
+*   [![Shock](https://i.ormos.uk/8b/4b/8b4b55e94cefebf222a9147effdcb9b0af7a1df25db9271dd48063dd42c63701.jpg)](https://web.archive.org/web/20170718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock)
 *   [![Open Fire](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Open+Fire)](https://web.archive.org/web/20170718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Open+Fire)
 *   [![Hour of Devastation](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hour+of+Devastation)](https://web.archive.org/web/20170718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hour+of+Devastation)
 

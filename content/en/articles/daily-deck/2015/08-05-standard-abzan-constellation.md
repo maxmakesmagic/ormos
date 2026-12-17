@@ -81,7 +81,7 @@ In the year 2000, one of the most popular decks in Standard (we called it "Type 
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Replenish)](https://web.archive.org/web/20150805000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Replenish)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Opalescence)](https://web.archive.org/web/20150805000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Opalescence)
+[![](https://i.ormos.uk/ce/eb/ceeb439dc6fa98509d4a6fbe9b2746e5bafe47a045109c996e48a5c92e8896db.jpg)](https://web.archive.org/web/20150805000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Opalescence)
 
 [Starfield of Nyx](https://web.archive.org/web/20150805000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Starfield+of+Nyx) reminds me a lot of the old [Replenish](https://web.archive.org/web/20150805000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Replenish) deck, with [Opalescence](https://web.archive.org/web/20150805000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Opalescence) and [Replenish](https://web.archive.org/web/20150805000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Replenish) built right into the card. Of course, Starfield doesn't let you return everything to the battlefield at once, but it does allow you to gain a small advantage over time. One huge difference between this deck today and fifteen years ago is today many of our enchantments are also creatures. Creatures die to removal and trade in combat, which means that there's a good chance that you'll have something to return to play with Starfield.
 

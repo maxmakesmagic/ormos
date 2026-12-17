@@ -148,7 +148,7 @@ Then, in *Invasion*, I designed this cycle:
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Yavimaya+Barbarian)](https://web.archive.org/web/20200330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yavimaya+Barbarian)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Llanowar+Knight)](https://web.archive.org/web/20200330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar+Knight)
+[![](https://i.ormos.uk/c1/ce/c1cebbcc1b8e90b7213a0b9e43b389c9b6a2e50055a0559c05f6ef62197a9be9.jpg)](https://web.archive.org/web/20200330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar+Knight)
 
 They were flavored as the crossing of two different creature types of different colors. Clearly, they had to have both creature types. I mean, that was the whole point of their design. Okay, their flavor isn't exactly the best, but I had noble intentions.
 
@@ -166,9 +166,9 @@ A year later, Bill Rose (I believe had become the VP not too long before this) c
 
 I looked for every opportunity I could to put two or more creature types on creatures. First up, there were two new races, the aven and the nantuko, and I gave each a two-word creature type. The aven were Bird Soldiers and the nantuko were Insect Druids. We flavored the threshold mechanic in green as a type of lycanthropy, and then I put both the before and after creature types on the cards. We flavored the white threshold cards as Nomads who could tap into mystical energy, and I made all of them Nomad Mystics. I made a Zombie that was a Giant and then put both creature types on the cards. I found opportunities to add classes, like Wizard and Minion, to cards. I even made a creature that was both Dragon and Vampire.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ancestor%27s+Prophet)](https://web.archive.org/web/20200330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancestor%27s+Prophet)
+[![](https://i.ormos.uk/3f/59/3f599ed1e9a09e089388d3d70f370319e5b792d0410ee982794002308925ac73.jpg)](https://web.archive.org/web/20200330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancestor%27s+Prophet)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin+Pyromancer)](https://web.archive.org/web/20200330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Pyromancer)
+[![](https://i.ormos.uk/b7/f5/b7f50d66be8d41f3360ded41fefb310496ea71013e90291ee975561d9369afef.jpg)](https://web.archive.org/web/20200330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Pyromancer)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mistform+Mutant)](https://web.archive.org/web/20200330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mistform+Mutant)
 

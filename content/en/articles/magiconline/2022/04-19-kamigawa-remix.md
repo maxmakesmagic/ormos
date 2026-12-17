@@ -77,9 +77,9 @@ Welcome to *Kamigawa Remix*! This is a new Draft format coming only to *Magic On
 
 In *Kamigawa Remix*, the timelines of original *Kamigawa* block and *Kamigawa Neon Dynasty* are colliding! In this format, you'll see an equal representation of cards from *Kamigawa: Neon Dynasty* and the original Kamigawa block of sets *Champions of Kamigawa*, *Betrayers of Kamigawa*, and *Saviors of Kamigawa* collectively. You also won't see every single card in all four of these sets but rather just the cream of the crop from each set for drafting:
 
-*   [![Sakura-Tribe Elder](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sakura-Tribe+Elder)](https://web.archive.org/web/20220419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sakura-Tribe+Elder)
-*   [![Ninja of the Deep Hours](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ninja+of+the+Deep+Hours)](https://web.archive.org/web/20220419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ninja+of+the+Deep+Hours)
-*   [![Kiku, Night's Flower](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kiku%2C+Night%27s+Flower)](https://web.archive.org/web/20220419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kiku%2C+Night%27s+Flower)
+*   [![Sakura-Tribe Elder](https://i.ormos.uk/86/6e/866ed5c7b7a6e4df2160c93b49b6f2984a11b0878453785928c480e91fe89413.jpg)](https://web.archive.org/web/20220419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sakura-Tribe+Elder)
+*   [![Ninja of the Deep Hours](https://i.ormos.uk/fb/b3/fbb30a0319159e505ef72334a41b01c428bceb2e625f082485837d59ffa25ad7.jpg)](https://web.archive.org/web/20220419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ninja+of+the+Deep+Hours)
+*   [![Kiku, Night's Flower](https://i.ormos.uk/ba/d2/bad2f2cd7654b3169a7a888b0ac743353d98ab237ffb86eab0d09587a6b994ee.jpg)](https://web.archive.org/web/20220419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kiku%2C+Night%27s+Flower)
 *   [![Kaito Shizuki](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kaito+Shizuki)](https://web.archive.org/web/20220419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kaito+Shizuki)
 
 *Imagine seeing all these cards in the same pack!*
@@ -96,7 +96,7 @@ To accommodate all these timelines combining in one pack, packs are overcharged!
 
 That's seventeen cards in each booster pack! As usual, mythic rares will replace a rare in the *Kamigawa: Neon Dynasty* slot at the normal rate you're accustomed to. But if you were around during the time of the original *Kamigawa* block, mythic rarity hadn't quite been invented yet. However, for *Kamigawa Remix*, a certain Equipment from *Betrayers of Kamigawa* has been given the honorary "mythic rare" treatment and will appear as if it was a mythic rare in the original *Kamigawa* block rare slot.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Umezawa%27s+Jitte)](https://web.archive.org/web/20220419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Umezawa%27s+Jitte)
+[![](https://i.ormos.uk/44/13/44138b8142ff996d849e4dc9350413d06c933bd3ee6774b5db3a672afb3843c9.jpg)](https://web.archive.org/web/20220419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Umezawa%27s+Jitte)
 
 *Yep—still good.*
 

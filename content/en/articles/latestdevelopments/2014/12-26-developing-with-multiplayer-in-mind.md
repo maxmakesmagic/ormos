@@ -107,7 +107,7 @@ So, how do these kinds of issues crop up in our sets even if we have a reasonabl
 
 One of the things that development does a lot of when balancing cards is to play, not only with the cards, but against them. There are many cards that are very fun to play with, but are totally miserable to play against. Because winning games tends to be fun and losing games tends to be not as fun, we want to create an experience between both players that is as net fun as humanly possible. Cards like [Stasis](https://web.archive.org/web/20141226000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stasis) may be fun for the person winning (but probably not a ton of fun) but are utterly miserable for the person losing. It's one of the reasons we don't push the power on cards of that ilk anymore—because the end result of people being forced to play against these kinds of cards in tournaments would be to make fewer people want to attend tournaments.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Stasis)](https://web.archive.org/web/20141226000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stasis)
+[![](https://i.ormos.uk/2e/0c/2e0c0969e3016f54d41e9115852a052845d0ab685c283d2cd5d45b1a16b6b629.jpg)](https://web.archive.org/web/20141226000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stasis)
 
 # Making a Better Multiplayer
 

@@ -122,7 +122,7 @@ So that's a great way to play mind games. But there are two other equally devast
 
 # Starve Them of Cards with...
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Zur%27s%20Weirding)](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zur%27s%20Weirding)
+[![](https://i.ormos.uk/f4/a6/f4a6a73a86fb6a53bea14e65d098ff826d58deb736590817ed33c26305ccce8f.jpg)](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zur%27s%20Weirding)
 
 I don't know if this would be printed in blue today, but the deed is done, so you might as well take advantage. [Zur's Weirding](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zur%27s+Weirding) does several, well, weird things that turn the game sideways.
 
@@ -199,7 +199,7 @@ Three of the blue cards in the Hall happen to be three of my favorites—[Ixidro
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ixidron)](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ixidron)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Draining%20Whelk)](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Draining%20Whelk)
+[![](https://i.ormos.uk/47/e0/47e0a76857a3588590bfc438c2d963e555296c679172095e3d739a5dbf71377f.jpg)](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Draining%20Whelk)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dismiss%20into%20Dream)](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dismiss%20into%20Dream)
 

@@ -74,7 +74,7 @@ When I asked Bonnie, the graphic artist who helps with DailyMTG, what artist she
 
 First up, we have his depiction of an enchanted commander of the Akroan army. He stands in front of his army wearing a mantle of white fire and has a spear that burns with the same. I love how the art ties to the mechanics of the card.
 
-![](http://media.wizards.com/images/magic/tcg/products/bng/KDJ%29D%28jk2m2389/Z2zVHU0rFN_EN.jpg) 
+![](https://i.ormos.uk/aa/d0/aad07f583e0070c994077bbb68f18f382902bbbaeab86c8e6969cafd691b4aaf.jpg) 
 
   
 
@@ -84,7 +84,7 @@ Archetype of Courage | Art by [Willian Murai](https://web.archive.org/web/201401
 
 For Divination, he depicts Cymede (Queen of the Akros) in a temple dedicated to Keranos.
 
-![](http://media.wizards.com/images/magic/tcg/products/bng/KDJ%29D%28jk2m2389/FYoUPMUSKz_EN.jpg) 
+![](https://i.ormos.uk/c3/fe/c3fea9d1b86ad1c51504b89b44188beb7dc6c50023dc74a6f11f0196254e22c6.jpg) 
 
   
 
@@ -94,7 +94,7 @@ Divination | Art by [Willian Murai](https://web.archive.org/web/20140124000000/h
 
 Here is a male warrior priest of Iraos, who is the god of combat and victory.
 
-![](http://media.wizards.com/images/magic/tcg/products/bng/KDJ%29D%28jk2m2389/nV1WCd9gFZ_EN.jpg) 
+![](https://i.ormos.uk/ef/8c/ef8c82f4a8bed0bbdb43ff54faa73ac8fa75067b277f80849aa34e1e6d468a2b.jpg) 
 
   
 
@@ -104,7 +104,7 @@ Hero of Iroas | Art by [Willian Murai](https://web.archive.org/web/2014012400000
 
 And lastly, he did the art for the Heroes' Podium, which depicts Anax, Cymede, and Anthousa gathered together.
 
-![](http://media.wizards.com/images/magic/tcg/products/bng/KDJ%29D%28jk2m2389/rdVDFIGwgs_EN.jpg) 
+![](https://i.ormos.uk/bd/05/bd05f11e8f0e658afa7a09dc76aee842daf7f6705c6c9b274d330619ee7fcf7d.jpg) 
 
   
 

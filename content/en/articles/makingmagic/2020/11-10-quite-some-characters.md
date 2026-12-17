@@ -104,7 +104,7 @@ My first time getting to reference the flavor text on a *Magic* card came during
 
 Flash forward many years later when I was working on *Time Spiral*. We were trying to find "deep cut" legendary creatures we could make cards out of, and I came up with the idea of using some characters that had only been referenced in flavor text. This resulted in me creating [Norin the Wary](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Norin+the+Wary) and this card:
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Saffi+Eriksdotter)](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Saffi+Eriksdotter)
+[![](https://i.ormos.uk/54/be/54be7f3601f6893e4ef5d8d1294f535a7a61d1a43dbb177d33477596fa7d943d.jpg)](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Saffi+Eriksdotter)
 
 Not having a lot to go on, I made it so Saffi could sacrifice herself to save another, like her brother Hans, who, from [Revenant](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Revenant)'s flavor text, we knew had survived. A number of years later when designing *Unhinged*, I created a card called ["Ach! Hans, Run!"](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=%22Ach%21+Hans%2C+Run%21%22) which was a top-down design from that name.
 
@@ -131,7 +131,7 @@ Whenever you would flip a coin, instead flip two coins and choose which one not 
 
 In *Mirrodin* development, they made three changes.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Krark%27s+Thumb)](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krark%27s+Thumb)
+[![](https://i.ormos.uk/f0/c3/f0c3c6aa3d410cf4b6b81e3c644745e5142ad0712860cc72b485ac79070b5fec.jpg)](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krark%27s+Thumb)
 
 The cost changed from one to two, the template got cleaned up, and they made it legendary. The latter happened because the card got a little too good when you got multiples onto the battlefield at the same time, so the easy solution to prevent that was to make the card legendary. The lead developer of the set, Randy Buehler, came and asked me if I was okay with that change, and I said I was. When the card got flavored, they decided to reference a goblin that the goblin clan of the set was named after, a goblin named Krark. (The goblin clan was the Krark-clan.) They ended up making it [Krark's Thumb](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krark%27s+Thumb) because that was the silliest name they could come up with. The card was designed for a very casual crowd, so we felt the sillier the name, the better.
 

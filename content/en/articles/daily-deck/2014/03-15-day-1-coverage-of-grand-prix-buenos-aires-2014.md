@@ -71,7 +71,7 @@ Who will be crowned the champion at Argentina's largest ever Grand Prix? Find ou
   
   
 
-[![](http://wizards.com//mtg/images/daily/events/arrowLL.png)  
+[![](https://i.ormos.uk/9f/3a/9f3a52c0ee80fd2fd5f153a74d09e7b501e5d399c21dffe1b372ec4e1a216ddd.png)  
 Top 8 Coverage](https://magic.wizards.com/en/articles/archive/daily-deck/mtg/daily/eventcoverage/gpba14/welcome) 
 
 [![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)  

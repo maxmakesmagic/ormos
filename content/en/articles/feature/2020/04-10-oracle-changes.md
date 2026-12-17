@@ -105,7 +105,7 @@ With the release of *Unsanctioned*, we decided that while Chickens are funny, it
 
 ## Stand or Fall (Functional)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Stand+or+Fall)](https://web.archive.org/web/20200410000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stand+or+Fall)
+[![](https://i.ormos.uk/51/8f/518f8d6616e9f1b9347f9b551c0eed949d38684eabcc2826c5fd815c66ef79eb.jpg)](https://web.archive.org/web/20200410000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stand+or+Fall)
 
 As the rules around multiplayer evolved and settled over time, [Stand or Fall](https://web.archive.org/web/20200410000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stand+or+Fall) fell along the wayside somewhere along the line. The most correct interpretation of the previous Oracle text, ambiguity and debate aside, is that you'd choose some creatures for one opponent and no one else's creatures could block. Its new erratum brings its original and intended functionality back.
 
@@ -151,7 +151,7 @@ Nightsquad Commando in *Ikoria* led us to question the raid template, and we fou
 
 ## Activate the Shortening! (Non-Functional)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Heartstone)](https://web.archive.org/web/20200410000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heartstone)
+[![](https://i.ormos.uk/31/a7/31a7bd2b20285e72b056ddeee8aac526cd3cd087b197ce271641f9515e5e8ede.jpg)](https://web.archive.org/web/20200410000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heartstone)
 
 Here's another entirely stylistic change with zero functional difference—Zirda, the Dawnwaker shows off a new template for reducing costs where we don't let you hit zero. It reduces some redundant words to remove some redundancy. This change affects four cards: [Training Grounds](https://web.archive.org/web/20200410000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Training+Grounds), [Heartstone](https://web.archive.org/web/20200410000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heartstone), [Power Artifact](https://web.archive.org/web/20200410000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Power+Artifact), and [Biomancer's Familiar](https://web.archive.org/web/20200410000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Biomancer%27s+Familiar).
 

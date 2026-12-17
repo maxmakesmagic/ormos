@@ -188,9 +188,9 @@ That's 31, and with 22 lands (I think the original 21 was a bit light), that lef
 
 A few cards soon stood out to me:
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mana+Leak)](https://web.archive.org/web/20150710000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak)
+[![](https://i.ormos.uk/38/cb/38cb7428df35152b8518324f01225a5ae719f6696fb92b7810d4627ea5d64b76.jpg)](https://web.archive.org/web/20150710000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Remand)](https://web.archive.org/web/20150710000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Remand)
+[![](https://i.ormos.uk/fa/a8/faa841c7d214391a3ef7e8ff3967f714ebd4acf78d66a2aab1ccfdfd393d5b74.jpg)](https://web.archive.org/web/20150710000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Remand)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dispel)](https://web.archive.org/web/20150710000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dispel)
 
@@ -373,7 +373,7 @@ The sideboard is constructed to have small numbers of highly impactful cards for
 
 * * *
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Vampiric+Link)](https://web.archive.org/web/20150710000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vampiric+Link)
+[![](https://i.ormos.uk/56/58/5658a669b6b5def2a1b863feb846a0aec8d67bbd37c3f52eb75f700856cf1664.jpg)](https://web.archive.org/web/20150710000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vampiric+Link)
 
 Credit for this one goes to Caleb Durward, who sold me on it in [his article](http://www.channelfireball.com/articles/more-origins-spoilers-and-a-delver-update/). It's the anti-burn slot, and works in two ways. The first is to play it on Angler or Tasigur and attack, which is very effective. The second, and funniest, is to put it on the opponent's [Eidolon of the Great Revel](https://web.archive.org/web/20150710000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eidolon+of+the+Great+Revel). Because it isn't actual lifelink, every time the Eidolon triggers, *you* gain the life. All of a sudden, the opponent can't burn you out without you gaining two, and the Eidolon essentially doesn't affect your spells. They either have to waste a burn spell on the Eidolon, in which case you two-for-one'ed them and gained 2, or they just lose.
 
@@ -391,7 +391,7 @@ Against Tron and Amulet Bloom, I like these more than Fulminator. First, they us
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Grave+Titan)](https://web.archive.org/web/20150710000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grave+Titan)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mulldrifter)](https://web.archive.org/web/20150710000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mulldrifter)
+[![](https://i.ormos.uk/dd/f8/ddf8567dd1b0ab15bc8f6d14661e007a5da32454377c4f6d3da6a22a97bc0773.jpg)](https://web.archive.org/web/20150710000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mulldrifter)
 
 These are value cards for the grindy matchups. Going forward, I would actually cut the Titan for a second [Bitterblossom](https://web.archive.org/web/20150710000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bitterblossom). If you can open on [Bitterblossom](https://web.archive.org/web/20150710000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bitterblossom), it's just game, even if it is weaker in the late game.
 

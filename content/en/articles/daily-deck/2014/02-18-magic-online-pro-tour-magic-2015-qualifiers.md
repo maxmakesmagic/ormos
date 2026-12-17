@@ -71,7 +71,7 @@ There are two formats for PTQ events: Limited and Standard. Limited Preliminarie
 
 **Magic Online** will host sixteen Pro Tour Qualifier Finals following each set of Preliminaries that will have the same format as their Preliminaries. Players may participate in as many PTQ Preliminaries as they like, but can only earn a single invitation to the PTQ Finals. **Participation in Magic Online PTQ Preliminaries and Finals is open only to players who have not been invited to Pro Tour ***Magic** 2015***. 
 
-![](http://archive.wizards.com/mtg/images/digital/magiconline/excalamtionpoint.png)
+![](https://i.ormos.uk/ec/cd/eccd5455302c2289ad19027bd02bd92ec402626389b1961535b69fb342ac489a.png)
 
 We recommend that you join events at least five minutes prior to the start of any event. Once an event begins, we cannot help a player join it!
 

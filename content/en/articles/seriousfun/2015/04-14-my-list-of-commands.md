@@ -109,7 +109,7 @@ The problem is the cost and the speed. For five mana and sorcery speed, you just
 
 # 8\. Profane Command
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Profane+Command)](https://web.archive.org/web/20150414000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Profane+Command)
+[![](https://i.ormos.uk/27/40/2740b8dae0d2bb030af1aebe708dee5a51d425cfb45cf741ed45c31ca7eedd1b.jpg)](https://web.archive.org/web/20150414000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Profane+Command)
 
 This Command is tricky. You can cast it for only three mana, but it would be a complete waste of a card. Even with five mana, costing a player 3 life is rarely much. Once you have six or more to spend, [Profane Command](https://web.archive.org/web/20150414000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Profane+Command) starts getting better. It brings creatures back, it kills creatures off, and helps creatures evade blockers. Most decks will only really use a couple of these effectively, but the option is there. Eliminating a creature with 4 or 5 toughness shouldn't be understated, and giving four creatures fear until the end of the turn is often the killing blow in a game.
 

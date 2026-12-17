@@ -70,10 +70,10 @@ We introduced the [Battle the Horde](https://web.archive.org/web/20140228000000/
 
 Now be sure to battle the horde and collect the next hero card for your Hero's Path! And if you really enjoy beating down on the Minotaur horde, you can even talk to your store about purchasing your own copy of the deck.
 
-![](http://archive.wizards.com/mtg/images/widgets/storelocator/bng.png)
+![](https://i.ormos.uk/47/dd/47dd4b3cd130e502ea1bef172ccf0ae9e6fdaae51a650dab15328cbaf794645a.png)
 
 Find a Game Day Near You!
 
-![](http://archive.wizards.com/mtg/images/widgets/storelocator/EN_LargeStoreLocatorGOButton_Static.png)
+![](https://i.ormos.uk/99/2a/992a23607a652585b77e78194c845817398a9d553e5a0697b602f070dc562f84.png)
 
-![](http://archive.wizards.com/magic/images/promo/herospath/0A27292A66AD/EN_6kh5dvf4l8_07.png)
+![](https://i.ormos.uk/90/8e/908e20e16bb103f91c80448b4a7d6064112c6563e2ef4323c390b7ce868b318e.png)

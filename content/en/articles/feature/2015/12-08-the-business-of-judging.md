@@ -81,7 +81,7 @@ A non-programmable decision is one that isn't routine or takes special skills to
 
 Continuing the supply cabinet example, what if an employee asked to use a specific brand of pencil rather than the pens you normally stock? There's no simple answer to this. As a manager, you consider the cost of the pencils, how easy or hard it is to find them, how important they are to the employee, and how much you want to keep the employee happy. You balance all those factors and come up with a decision - but it's not one that can be programmed. Each time an employee makes such a request, you have to go through the whole process again.
 
-![](http://www.wizards.com/sideboard/images/EURO01/781.jpg)  
+![](https://i.ormos.uk/3e/ca/3eca6babfb588cbddf1bcb9febe7f9cfcdb7bd8fa1692f1a624aaadfb570e7bc.jpg)  
 *George Macoukji makes it a policy to closely supervise some matches*
 
 **How does this apply to Magic?**

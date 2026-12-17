@@ -81,7 +81,7 @@ This is what we used to call "Marked Cards-No Pattern." The nomenclature change 
 
 Obviously, this is what we used to call "Marked Cards-Pattern." If a significant advantage could be gained from the sleeve/card markings, then the penalty must match the potential advantage (Game at REL 1-2; Match at 3-5). Judges are no longer required to pick out a pattern, simply markings that could unfairly aid a player. All this assumes unintentional markings. If they're intentional, then the player is cheating; the penalty is different and more severe.
 
-![](http://archive.wizards.com/sideboard/images/GPDAL00/menary.jpg)  
+![](https://i.ormos.uk/cf/c3/cfc38fbb2589fa066ac8714b7ac015c40817b101d46f5d4e20dce1100cb457e1.jpg)  
 *Sheldon Menery explaining the rules.*
 
 **141\. Slow Play-Playing Slowly**

@@ -98,9 +98,9 @@ Onto the interview!
 
 **Adam:** The team starts by going through the file, and sorting the cards into categories. The first category was cards that we should definitely have. This basically includes all of the sweet, iconic cards from *Tempest*. [Sliver Queen](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sliver+Queen), [Capsize](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Capsize), [Recurring Nightmare](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Recurring+Nightmare), and many others went into this pile. The second pile contained cards that we wouldn't want to make again. The licids all went into this pile. The third pile contained everything else—cards that we had to work with. Then, we started building a file that looks like a normal large set.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sliver+Queen)](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sliver+Queen)
+[![](https://i.ormos.uk/c5/0d/c50db4d7c1f0cd72e398c475663f04fd241f25017a64738c7cc10e69208ba756.jpg)](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sliver+Queen)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Capsize)](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Capsize)
+[![](https://i.ormos.uk/8d/a5/8da51858c5bc0f29fd479eb07d078226aa07b28940f5af9357f3b922a3bb9466.jpg)](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Capsize)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=6103)](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=6103)
 

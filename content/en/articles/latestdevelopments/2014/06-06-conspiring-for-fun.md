@@ -97,7 +97,7 @@ In line with that, [dethrone](https://web.archive.org/web/20140606000000/http://
 
 Depending on what the thing is, we can give you a better cookie or a worse cookie. We wouldn't, for example, usually give someone a huge reward for drawing a card, since that is usually its own reward. The harder something is to do, the larger a cookie we are willing to offer someone to go for it. As an example from another set, let's look at this card:
 
-![Lightning Rift](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lightning+Rift)
+![Lightning Rift](https://i.ormos.uk/d9/8d/d98d84ff7379799ae65ef49f8bbad3bfcd5993146dff4c0b3c69f535d9014add.jpg)
 
   
 

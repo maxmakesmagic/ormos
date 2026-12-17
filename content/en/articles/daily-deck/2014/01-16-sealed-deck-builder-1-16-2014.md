@@ -63,12 +63,12 @@ render_recovery:
   reason: The preview omitted the image because it had no usable source address.
   occurrences: 1
 ---
-![](http://archive.wizards.com/mtg/images/daily/activity/sbd_logo.jpg)  
-[![](http://archive.wizards.com/magic/sealeddeckbuilder/assets/Frontloader-PreviewTHS.jpg)](#)
+![](https://i.ormos.uk/8f/57/8f57e4b08c8c1b3906874db03a9ee7479293d6a0548f61bfaa596063c7707abe.jpg)  
+[![](https://i.ormos.uk/95/77/957759261be5ab7b031c7d13f1c8d8a1f25e195fe3fe1df87b66ffcfba7131b2.jpg)](#)
 
 Welcome back to the **Magic: The Gathering** Sealed Deck Builder! This week, we feature a sealed pool with 6 *Theros* booster packs. 
 
-[![](http://archive.wizards.com/mtg/images/daily/activity/sealedDeckBuilderButton_Static.jpg)](#)
+[![](https://i.ormos.uk/2a/7a/2a7aeaff64c1d7acc7979f9abccf68735c2248a25e8558e02a20f16bc81a0408.jpg)](#)
 
   
   

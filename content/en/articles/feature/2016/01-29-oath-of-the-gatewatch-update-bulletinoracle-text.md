@@ -131,7 +131,7 @@ Creature—Troll Skeleton
 
 **Homarid** (probably not functional)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Homarid)](https://web.archive.org/web/20160129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Homarid)
+[![](https://i.ormos.uk/60/09/6009373b5388423d10e838137f518e5459dc9e5852061762989bd97a04a4f05c.jpg)](https://web.archive.org/web/20160129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Homarid)
 
 The last ability on this sine wave of a card wasn't explicit about whether it triggered if I somehow got to five or more tide counters but skipped four. It doesn't say "exactly" like the other abilities on the card, so we determined the tide would reset no matter how high it had gotten.
 

@@ -62,7 +62,7 @@ render_recovery:
   - Decklist
   occurrences: 8
 ---
-![](http://wizards.com//mtg/images/daily/events/gpkl14/gpkl14_trophy.jpg)  
+![](https://i.ormos.uk/f0/69/f0692f02a1114328a59c057d14b5a36df7d9e05bda5806d10a5d26e3fd5acc5d.jpg)  
 
 Fabien Li is your Grand Prix Kuala Lumpur champion! Taking a break from the UR archetype that served him well all weekend, Fabien battled through a top 8 swath of RB Minotaurs, WB mid-range and BG control piloting UW evasive tempo. 
 
@@ -80,7 +80,7 @@ Congratulations to Fabien Li, Champion of Grand Prix Kuala Lumpur!
   
   
 
-[![](http://wizards.com//mtg/images/daily/events/arrowR.png)  
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)  
 Day 2 Coverage](https://magic.wizards.com/en/articles/archive/daily-deck/mtg/daily/eventcoverage/gpkl14/day2) 
 
 [![](http://wizards.com//mtg/images/daily/events/arrowRR.png)  
@@ -89,7 +89,7 @@ Day 1 Coverage](https://magic.wizards.com/en/articles/archive/daily-deck/mtg/dai
   
   
 
-<table><tbody><tr><td><img src="http://wizards.com//mtg/images/widgets/twitter/header_200.png"><img src="http://wizards.com//mtg/images/widgets/twitter/footer.png"></td></tr></tbody></table>
+<table><tbody><tr><td><img src="http://wizards.com//mtg/images/widgets/twitter/header_200.png"><img src="https://i.ormos.uk/3c/f2/3cf2cadb0a9b6400cca44acbba01f8f56535b9fdfb72681e1321ecfc281a51ae.png"></td></tr></tbody></table>
 
   
   
@@ -221,7 +221,7 @@ Day 1 Coverage](https://magic.wizards.com/en/articles/archive/daily-deck/mtg/dai
   
 
   
-![](http://wizards.com//mtg/images/daily/events/gpkl14/top8_park.jpg)
+![](https://i.ormos.uk/d3/ea/d3eacbdfed7f2e8c520c00595ebfee757cc4102cd242dc0b53447e9e6a3aebcc.jpg)
 
 Park Jun Young
 
@@ -264,7 +264,7 @@ Heroic creatures
   
 
   
-![](http://wizards.com//mtg/images/daily/events/gpkl14/top8_young.jpg)
+![](https://i.ormos.uk/df/f6/dff6787515c586c254575e17765f3b6646ed129ad4d41bae49b50ecfb4bd2e2b.jpg)
 
 Ryan Young Hao-Wei
 
@@ -307,7 +307,7 @@ Bile Blight. Drown in Sorrow
   
 
   
-![](http://wizards.com//mtg/images/daily/events/gpkl14/top8_kuptimitr.jpg)
+![](https://i.ormos.uk/50/d8/50d8c178141b511b95ba8cbb14821bc939d0d83454190f94ffe31ec217827d2d.jpg)
 
 Krissapas Kuptimitr
 
@@ -350,7 +350,7 @@ Archetype of Courage. Nullify
   
 
   
-![](http://wizards.com//mtg/images/daily/events/gpkl14/top8_yasooka.jpg)
+![](https://i.ormos.uk/31/ad/31ad7373f5257d3d5ce6f1d18fa4b31242dd60593cf5e3801e38eebabf457810.jpg)
 
 Shouta Yasooka
 
@@ -393,7 +393,7 @@ Asphyxiate
   
 
   
-![](http://wizards.com//mtg/images/daily/events/gpkl14/top8_teo.jpg)
+![](https://i.ormos.uk/57/bb/57bb6e191f56236b81f0aa321e255995b6e8a70fe7104a01d64c0a457333c022.jpg)
 
 Jack Teo
 
@@ -436,7 +436,7 @@ Searing Blood and tribute cards
   
 
   
-![](http://wizards.com//mtg/images/daily/events/gpkl14/top8_zainuddin.jpg)
+![](https://i.ormos.uk/dd/52/dd52bc5117d47913cff76a39a941d7802f27d139f4709c553dd2c47e759e65ba.jpg)
 
 Shamsul Bahrin Zainuddin
 
@@ -479,7 +479,7 @@ Bile Blight. Divination.
   
 
   
-![](http://wizards.com//mtg/images/daily/events/gpkl14/top8_Li.jpg)
+![](https://i.ormos.uk/f9/b5/f9b526e0350e24e53064cb7439fd81ee5a6c4e95ff7957fbb75afbae8df1178e.jpg)
 
 Fabien Li
 
@@ -522,7 +522,7 @@ UR Commons. Aerie Worshippers.
   
 
   
-![](http://wizards.com//mtg/images/daily/events/gpkl14/top8_aziz.jpg)
+![](https://i.ormos.uk/52/f0/52f0cdbda274f28380f87bf6a1b7da0807dbbbbdd472391bef499f3a794de334.jpg)
 
 Mohd Khairul Anuar Abdul Aziz
 
@@ -1229,7 +1229,7 @@ Bile Blight. Divination
 
 Zainuddin powered out of the gate early with a Satyr Wanderer. Yasooka tried to off it with a [Magma Jet](https://web.archive.org/web/20140125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magma+Jet), but Zainuddin kept it around with a timely [Feral Invocation](https://web.archive.org/web/20140125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Feral+Invocation). 
 
-![](http://wizards.com//mtg/images/daily/events/gpkl14/sf_yasooka.jpg)
+![](https://i.ormos.uk/0f/02/0f02ed538a1dd5efea523ff9a2996a20c823125be81cda2310c3c21b33342966.jpg)
 
 *Yasooka contemplates his opponent's growing army*
 
@@ -1245,7 +1245,7 @@ Zainuddin led things off earl with a [Vaporkin](https://web.archive.org/web/2014
 
 Yasooka used a [Time to Feed](https://web.archive.org/web/20140125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time+to+Feed) on his [Staunch-Hearted Warrior](https://web.archive.org/web/20140125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Staunch-Hearted+Warrior) to take out Zainuddin's Hippocamp, gaining some precious life in the race. Yasooka's Courser kept nibbling away, while Zainuddin went all-out offensive with both his fliers. Zainuddin had a [Nylea's Disciple](https://web.archive.org/web/20140125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nylea%27s+Disciple) to gain a few precious life points, hoarding a [Sea God's Revenge](https://web.archive.org/web/20140125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sea+God%27s+Revenge) in his hand for another turn on the premise that Yasooka couldn't break through just yet. 
 
-![](http://wizards.com//mtg/images/daily/events/gpkl14/sf_zainuddin.jpg)
+![](https://i.ormos.uk/1d/9e/1d9ef0e427854a67c1352bdb5d2f354effa593b754f865c90345e7cc0acad236.jpg)
 
 *Zainuddin plots his path to victory*
 
@@ -1278,7 +1278,7 @@ Teo refused to feel the pressure, instead summoning an Erebos. Teo then used a [
 
 With his Erebos now firmly up and running, Teo summoned a [Gray Merchant of Asphodel](https://web.archive.org/web/20140125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gray+Merchant+of+Asphodel) for an impressive 7-point life swing, putting Young further on the back foot. Young bestowed a [Nylea's Emissary](https://web.archive.org/web/20140125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nylea%27s+Emissary) on his Warrior, making it both incredibly large and, more importantly, trampling. 
 
-![](http://wizards.com//mtg/images/daily/events/gpkl14/sf_teo.jpg)
+![](https://i.ormos.uk/7c/fa/7cfa17f79d9f96c4e22aaf4c342363cc25e2229da94daf28799d3d1e4c02a114.jpg)
 
 *Teo's a devoted fellow*
 
@@ -1290,7 +1290,7 @@ Young had a [Sip of Hemlock](https://web.archive.org/web/20140125000000/https://
 
 Young started the game off with a Leafcrown Elder, while Teo had a [Shipwreck Singer](https://web.archive.org/web/20140125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shipwreck+Singer) to slow down its' offensive. Young added to his board with an [Agent of Horizons](https://web.archive.org/web/20140125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Agent+of+Horizons), while Teo had a [Returned Centaur](https://web.archive.org/web/20140125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Returned+Centaur) to keep pace. Young had a [Dark Betrayal](https://web.archive.org/web/20140125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Betrayal) for the [Returned Centaur](https://web.archive.org/web/20140125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Returned+Centaur) before pummeling Teo once more. Teo summoned a second [Shipwreck Singer](https://web.archive.org/web/20140125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shipwreck+Singer), potentially reducing the value of Young's attacks at the cost of tying up a great deal of mana. Young was having none of this, though, and simply upgraded to a [Nessian Asp](https://web.archive.org/web/20140125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nessian+Asp), threatening future hugeness. 
 
-![](http://wizards.com//mtg/images/daily/events/gpkl14/sf_young.jpg)
+![](https://i.ormos.uk/7a/eb/7aebf6db4dd272013223a0c59671920e04e0cb9c50e9ca4a41d5240e08a0beb1.jpg)
 
 *Young seems decidedly unfazed facing down a God.*
 
@@ -1327,7 +1327,7 @@ Fabien, however, appeared unperturbed and simply played [Chosen by Heliod](https
 
 Sensing a window to seal the game, Kuptimitr stole the Snarecaster with [Portent of Betrayal](https://web.archive.org/web/20140125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Portent+of+Betrayal) and sent his team in for what he hoped to be the final alpha strike. Fabien, however, had the backbreaking [Triton Tactics](https://web.archive.org/web/20140125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Triton+Tactics) to gain sufficient tempo to take the game on the back of his lifelink flyer. 
 
-![](http://wizards.com//mtg/images/daily/events/gpkl14/q_kuptimitr.jpg)
+![](https://i.ormos.uk/fa/da/fadab61d4790dc0b9ab41f8a6b175989c076ee336a15218e97f8b74927ba3ba4.jpg)
 
 *Kuptimitr in an alpha strike*
 
@@ -1341,7 +1341,7 @@ Kuptimitr started on the backfoot with a pair of mulligans, but still managed [I
 
 [Ember Swallower](https://web.archive.org/web/20140125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ember+Swallower) was similarly tapped by [Fate Foretold](https://web.archive.org/web/20140125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fate+Foretold) on Triton and [Dauntless Onslaught](https://web.archive.org/web/20140125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dauntless+Onslaught) on the merfolk extended Fabien's lead. 
 
-![](http://wizards.com//mtg/images/daily/events/gpkl14/q_fabien.jpg)
+![](https://i.ormos.uk/1c/03/1c03ab56c04fb45030caae1dfa7ca0dcfef2ffb4a50da72079398ab4d9c14350.jpg)
 
 *Fabien beginning to take control*
 
@@ -1370,7 +1370,7 @@ Mohd Khairul opened on the offensive with [Arena Athlete](https://web.archive.or
 
 Park found [Sentry of the Underworld](https://web.archive.org/web/20140125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sentry+of+the+Underworld) and went for the kill with [Hopeful Eidolon](https://web.archive.org/web/20140125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hopeful+Eidolon) and [Ordeal of Erebos](https://web.archive.org/web/20140125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ordeal+of+Erebos). But Mohd Khairul had an out in [Voyage's End](https://web.archive.org/web/20140125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voyage%27s+End) and [Magma Jet](https://web.archive.org/web/20140125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magma+Jet) on Scholar after damage opened the door for Khairul's offence. 
 
-![](http://wizards.com//mtg/images/daily/events/gpkl14/q_aziz.jpg)
+![](https://i.ormos.uk/45/80/4580e78f7395bb3719467dbedacb4f1136fa1437c59bf90a16260093533b6954.jpg)
 
 *Mohd Khairul trying to find an opening*
 
@@ -1384,7 +1384,7 @@ Khairul once against started on the offence with [Ordeal of Thassa](https://web.
 
 When Kairul attacked into the Rider, [Gods Willing](https://web.archive.org/web/20140125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gods+Willing) threatened to trade and forced Khairul to expand [Titan's Strength](https://web.archive.org/web/20140125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Titan%27s+Strength) to save his Satyr. 
 
-![](http://wizards.com//mtg/images/daily/events/gpkl14/q_park.jpg)
+![](https://i.ormos.uk/30/06/3006722a9bf631a28f86b88b07ce07095ffcefb1a9ca37d079da2db7be0208e7.jpg)
 
 *Park building up Wingsteed Rider*
 
@@ -1419,7 +1419,7 @@ Unfortunately for Young, Zainuddin wasn't in the mood for reasonable, bestowing 
 
 After the intense first game, both players had no action for the first few turns. Young kicked things off with a [Read the Bones](https://web.archive.org/web/20140125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Read+the+Bones). Zainuddin smiled at his draw and played out a [Sedge Scorpion](https://web.archive.org/web/20140125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sedge+Scorpion), giving it a little scolding for not turning up earlier. Young pushed things along with a [Voyaging Satyr](https://web.archive.org/web/20140125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voyaging+Satyr). Zainuddin decided to get funky with his Scorpion, giving it a [Feral Invocation](https://web.archive.org/web/20140125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Feral+Invocation) and an [Aqueous Form](https://web.archive.org/web/20140125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aqueous+Form). Young smiled and tapped a bazillion\* mana for a [Hythonia the Cruel](https://web.archive.org/web/20140125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hythonia+the+Cruel) - but could he race the Scorpion? 
 
-![](http://wizards.com//mtg/images/daily/events/gpkl14/s_young.jpg)
+![](https://i.ormos.uk/a3/45/a345950631d5859fd585b2bd46e3ca1014e137cbac4b5cbeee75df6a2297bc62.jpg)
 
 *Young sits back and takes a moment to really appreciate how badass Hythonia is.*
 
@@ -1443,7 +1443,7 @@ Zainuddin launched into the final game with... A timorous, if not querolous, 'Ke
 
 The fates conspired to give Zainuddin another land on top of his library, but he had an [Aqueous Form](https://web.archive.org/web/20140125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aqueous+Form) to filter his land drops from here in. Young kept plugging away with his team, while Zainuddin had a [Griptide](https://web.archive.org/web/20140125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Griptide) on the Leafcrown Elder to slow things down briefly. 
 
-![](http://wizards.com//mtg/images/daily/events/gpkl14/s_zainuddin.jpg)
+![](https://i.ormos.uk/d5/49/d549a0481ffd56317a69fe2b57232f723c8d73c6864221c6ac65fd1e96f2fe46.jpg)
 
 *Long ago, Zainuddin was mean to a Bog Witch, who cursed him to be mana-flooded if he ever made the Top 4 of a GP. Let this be a lesson to us all.*
 
@@ -1474,7 +1474,7 @@ By turn four of game one, both players had [Wingsteed Rider](https://web.archive
 
 Park then stole the lead for a brief moment with [Blood-Toll Harpy](https://web.archive.org/web/20140125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood-Toll+Harpy) and [Cavern Lampad](https://web.archive.org/web/20140125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cavern+Lampad) on his Rider, but Fabien had [Voyage's End](https://web.archive.org/web/20140125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voyage%27s+End), [Wavecrash Triton](https://web.archive.org/web/20140125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wavecrash+Triton) and [Favored Hoplite](https://web.archive.org/web/20140125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Favored+Hoplite) to get back in the game. 
 
-![](http://wizards.com//mtg/images/daily/events/gpkl14/s_park.jpg)
+![](https://i.ormos.uk/87/3f/873f75707f8b6de3f4f625e9ffcf21728d32e0f1d683d8a8c81675551798c917.jpg)
 
 *Park Jun Young*
 
@@ -1490,7 +1490,7 @@ Park also had an answer for [Hundred-Handed One](https://web.archive.org/web/201
 
 In the end though, the Park's sheer board presence was sufficient to win out.
 
-![](http://wizards.com//mtg/images/daily/events/gpkl14/s_li.jpg)
+![](https://i.ormos.uk/3b/21/3b21ff3b1380f2bce75bbb43b6e7db003a0138ec9fd630731556e137ac69d0db.jpg)
 
 *Fabien Li*
 

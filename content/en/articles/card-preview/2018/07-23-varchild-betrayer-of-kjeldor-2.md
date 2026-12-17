@@ -84,7 +84,7 @@ Varchild's reward was a promotion to the top military position that Garrison had
 
 So how did Varchild become the Betrayer of Kjeldor after establishing herself as one of the nation's greatest heroes? Well, as the Ice Age ended and the Flood Age began, King Darien wanted a diplomatic solution to the Balduvian conflict. Varchild did not subscribe to this plan. Shortly after defeating Lim-Dûl, the general resigned her position and began fighting the Balduvians on her own. Even though Varchild was driven by righteous anger and grief, she became just as brutal as those she opposed.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Varchild%27s+War-Riders)](https://web.archive.org/web/20180723000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Varchild%27s+War-Riders)
+[![](https://i.ormos.uk/e2/a0/e2a029c72101e2108c2f8e859935440cca4c34a7203a78d4670149383ca189fa.jpg)](https://web.archive.org/web/20180723000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Varchild%27s+War-Riders)
 
 Mechanically, the first thing I noticed about Varchild, Betrayer of Kjeldor was that the card places Survivor creature tokens under your opponent's control. There's only one other card in the game that does this: [Varchild's War-Riders](https://web.archive.org/web/20180723000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Varchild%27s+War-Riders), from way back in *Alliances*.
 

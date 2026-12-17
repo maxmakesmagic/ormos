@@ -166,7 +166,7 @@ First, the decklist, because you'll need to be able to follow along.
 
 Now bear with me, because this is going to get a bit complex. As you mill your entire library, the four [Narcomoeba](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Narcomoeba)s should be put onto the battlefield. If you drew one it's no big deal, as the combo can work with as few as two. In addition, at some point you'll hit the deck's one [Blightsteel Colossus](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blightsteel+Colossus). Just shuffle it back in and check to see if there are any cards you need still in your library. If there are, keep going until you can avoid the Colossus long enough to get them. 
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Narcomoeba)](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Narcomoeba) 
+[![](https://i.ormos.uk/3a/e7/3ae7fc5fb7be1f509db982ba359694c8cd7d9a01f80a4e821f3b679927a16d56.jpg)](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Narcomoeba) 
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blightsteel%20Colossus)](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blightsteel%20Colossus) 
 
@@ -194,7 +194,7 @@ Or are you? Let's throw in one of the legendary Eldrazi, say, [Kozilek, Butcher 
 
 I already showed off one way of infinitely milling yourself in the previous deck, but there's more than one way to toss out a few books. In this case, the key card is [Mesmeric Orb](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mesmeric+Orb). The Orb is already a pretty powerful mill card by itself, often putting half a dozen cards into each player's graveyard every turn. However, if you combine it with a card that can tap and untap itself, such as [Basalt Monolith](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Basalt+Monolith), you can continue milling cards as long as you like. 
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mesmeric%20Orb)](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mesmeric%20Orb) 
+[![](https://i.ormos.uk/89/7a/897a9dffc8811ec322824ec962feb326c343a96fe5d389464858b456e32d7052.jpg)](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mesmeric%20Orb) 
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Basalt%20Monolith)](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Basalt%20Monolith) 
 

@@ -120,7 +120,7 @@ Starting fast never hurt anyone (okay, maybe your opponents), and these Cats are
 
 At the other end of the mana curve are large Cats. If our opponents haven't been overwhelmed by our catlike reflexes and speed, it is time for [Phantom Nishoba](https://web.archive.org/web/20170807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phantom+Nishoba), [Savage Firecat](https://web.archive.org/web/20170807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Savage+Firecat), or [Uktabi Wildcats](https://web.archive.org/web/20170807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Uktabi+Wildcats) to finish them off.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Phantom+Nishoba)](https://web.archive.org/web/20170807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phantom+Nishoba)
+[![](https://i.ormos.uk/78/b1/78b127d0629a5c3ad87ac0e5d3224b468e5dbefb368ad20897822dc63ddc69d8.jpg)](https://web.archive.org/web/20170807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phantom+Nishoba)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Savage+Firecat)](https://web.archive.org/web/20170807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Savage+Firecat)
 
@@ -140,7 +140,7 @@ Most flash creatures act as combat tricks, but [Seht's Tiger](https://web.archiv
 
 *   [![Pouncing Cheetah](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pouncing+Cheetah)](https://web.archive.org/web/20170807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pouncing+Cheetah)
 *   [![Fleetfoot Panther](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fleetfoot+Panther)](https://web.archive.org/web/20170807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fleetfoot+Panther)
-*   [![King Cheetah](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=King+Cheetah)](https://web.archive.org/web/20170807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=King+Cheetah)
+*   [![King Cheetah](https://i.ormos.uk/04/30/0430ca0a7fbf7eafbcafdf0c49bf6944fb1fe414ad9a903ae1b93ee273a2e33f.jpg)](https://web.archive.org/web/20170807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=King+Cheetah)
 *   [![Qasali Ambusher](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Qasali+Ambusher)](https://web.archive.org/web/20170807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Qasali+Ambusher)
 *   [![Whitemane Lion](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Whitemane+Lion)](https://web.archive.org/web/20170807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whitemane+Lion)
 

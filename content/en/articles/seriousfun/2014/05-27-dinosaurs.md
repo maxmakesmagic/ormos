@@ -111,7 +111,7 @@ Weeks of this produced a card pool that was starting to show some form. Once it 
 
 > Over the span of a few days, I managed to get most of my playables verified with a seal of approval. I even made sure to check, double check, and triple check some of the very questionable ones like the FNM [Mulldrifter](https://web.archive.org/web/20140527000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mulldrifter) (it was a pterosaur, and a [Quetzalcoatlus](http://en.wikipedia.org/wiki/Quetzalcoatlus), specifically, if I remember correctly), [Slipstream Serpent](https://web.archive.org/web/20140527000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slipstream+Serpent), [Deathcoil Wurm](https://web.archive.org/web/20140527000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathcoil+Wurm), and [Barkhide Mauler](https://web.archive.org/web/20140527000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Barkhide+Mauler), which simply got, "Oh yeah that's a dinosaur" each and every time I asked, sometimes with a specific classification and sometimes not.
 
-![](http://archive.wizards.com/mtg/images/daily/twtw/twtw41_fnmFoil.jpg)
+![](https://i.ormos.uk/44/fa/44fa9ee2d50cec924cab768dd11a5f3faf88502254a8635e0c488e83fb2e64c4.jpg)
 
 Jud brought it down to a decklist and the initial building was complete.
 

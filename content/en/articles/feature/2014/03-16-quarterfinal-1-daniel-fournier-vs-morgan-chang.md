@@ -71,7 +71,7 @@ Despite the stakes, both players were relaxed and in good spirits. Fournier had 
 
 Fournier added [Omenspeaker](https://web.archive.org/web/20140316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Omenspeaker), forcing [Kiora](https://web.archive.org/web/20140316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kiora%2C+the+Crashing+Wave) to go on the defensive. Chang hit six land and went big with [Shipbreaker Kraken](https://web.archive.org/web/20140316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shipbreaker+Kraken). Fournier was ready with [Hero's Downfall](https://web.archive.org/web/20140316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hero%27s+Downfall), getting a laugh from Chang.
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpmon14/qfchang.jpg)  
+![](https://i.ormos.uk/06/ff/06fffdb93bcce22f1ceaf4134bd8e8e3f76f44ab14b62935857a556cca95ca02.jpg)  
 *Morgan Chang* 
 
  
@@ -96,7 +96,7 @@ Fournier was tenacious. He brought out [Wavecrash Triton](https://web.archive.or
 
 Chang's deck gave him [Fated Infatuation](https://web.archive.org/web/20140316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fated+Infatuation) off the top to make a second Tromper. Still only the Scorpion and the big Tromper could get in, and the [Insight](https://web.archive.org/web/20140316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Insight) was letting Fournier churn through his deck and making his chump blocks less of an issue. He also had his splashed [Scholar of Athreos](https://web.archive.org/web/20140316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scholar+of+Athreos), meaning his excess mana could help buoy his life total. [Thassa's Bounty](https://web.archive.org/web/20140316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thassa%27s+Bounty) gave Chang a burst of cards and milled Fournier's [Gild](https://web.archive.org/web/20140316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gild), causing him to excitedly shout "Colossus is live!"
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpmon14/qffournier.jpg)  
+![](https://i.ormos.uk/56/8e/568e2258bbaa25744caa5e62a6569fc89d03212afda41602d57ba9cb7262f929.jpg)  
 *Daniel Fournier* 
 
  

@@ -66,7 +66,7 @@ render_recovery:
 ---
 Esther Moreno Morales is a 67-year-old **Magic: The Gathering** fan. She lives in Valencia and dropped by her hometown's Pro Tour on Saturday morning. Morales was looking for the cards that she needs for an entire set of *Born of the Gods*. While she had an impact on the players and visitors with her presence and story (she was a very energetic personality when she arrived), she still found some time to share with me her story of **Magic**. 
 
-![](http://wizards.com//mtg/images/daily/events/ptbng14/morales_feature.jpg)
+![](https://i.ormos.uk/fd/61/fd6195c7881a6cb5d0f4ba1e8eca05994f51ef4fa23547e826ad525ebdcb41a5.jpg)
 
  *Esther Moreno Morales has been an avid fan of **Magic**, and has been collecting the cards since 1995.* 
 
@@ -80,7 +80,7 @@ Wednesday, Friday, and Saturday mornings were times for going shopping. She used
 
 However, the thing that she likes the most about **Magic** is collecting the cards. She does not play that much now, so she enjoys collecting all of the cards from each set. Once she has them, she creates albums to categorize the cards into the different creature types, such as dragons and spirits. Morales thought for a while when she was asked what her favorite card was, but finally concluded that it was [Elspeth, Sun's Champion](https://web.archive.org/web/20140222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elspeth%2C+Sun%27s+Champion). As for the card that she was happiest to obtain for her collection? Well, that honor belonged to [Black Lotus](https://web.archive.org/web/20140222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Black+Lotus). 
 
-![](http://wizards.com//mtg/images/daily/events/ptbng14/morales_brimaz.jpg)
+![](https://i.ormos.uk/96/41/9641dd2055235e10d5b8c4324d92b5b195b1c9ba3cc44e17336b95c6e5cdcb43.jpg)
 
  *While Morales was unable to obtain a foil [Brimaz, King of Oreskos](https://web.archive.org/web/20140222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brimaz%2C+King+of+Oreskos) during her trip, one of the cards she was looking to add to her collection, she was able to obtain a print of the card art.* 
 

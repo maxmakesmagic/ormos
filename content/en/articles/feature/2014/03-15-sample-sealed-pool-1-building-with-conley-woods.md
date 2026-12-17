@@ -67,7 +67,7 @@ When you're ready, check out what [11th-ranked Alexander Hayne did](https://web.
 
 Woods, like Hayne, started starting a Sealed pool the same way: "I'd normally take out all the unplayables first," Woods said. "A lot of them here are white. Unplayable doesn't mean it's truly unplayable, just that 9 times out of 10 you don't want it in your deck."
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpmon14/conley.jpg)  
+![](https://i.ormos.uk/40/72/4072aa59664c38bf6616d22009d36c48665e0d43848e4a7e4e6ba4bea4e59ccf.jpg)  
 *Conley Woods* 
 
  

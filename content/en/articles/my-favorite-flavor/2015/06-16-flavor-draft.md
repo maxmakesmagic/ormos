@@ -128,7 +128,7 @@ Special thanks goes to Luis Scott-Vargas, godfather of Flavor Draft, as well as 
 
 **Accorder’s Shield**—Your creatures must realistically be able to wield whatever equipment you give them. A two-handed humanoid can have two smaller swords, a sword and a shield, or one large two-handed weapon. An Octopus can have up to eight swords. [Mire Boa](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mire+Boa) can’t have a sword at all.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Akroma%27s+Vengeance)](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akroma%27s+Vengeance)
+[![](https://i.ormos.uk/f8/d4/f8d4fa6c45455c9cd497152c1efd22b8f14e509f58bceb07e64ebeef410cae27.jpg)](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akroma%27s+Vengeance)
 
 **Akroma's Vengeance**—If Akroma is in play, she survives her own vengeance.
 
@@ -196,7 +196,7 @@ After the Germ dies, of course, [Batterskull](https://web.archive.org/web/201506
 
 **King Macar, the Gold-Cursed**—When you’re cursed to turn everything you touch to gold, there is no 'may' clause that will get you out of it. When you untap King Macar in a flavor draft, you MUST exile target non-Gold creature other than [King Macar, the Gold-Cursed](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=King+Macar%2C+the+Gold-Cursed).
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lightning+Greaves)](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Greaves)
+[![](https://i.ormos.uk/70/92/7092c5139b3afa706298d11f37203dbf350cd97926b60965d39ef7bab4f7f234.jpg)](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Greaves)
 
 **Lightning Greaves**—Creatures without feet cannot use [Lightning Greaves](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Greaves), [Swiftfoot Boots](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swiftfoot+Boots), [Trailblazer's Boots](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trailblazer%27s+Boots), or any other card that depicts a fancy pair of shoes.
 
@@ -204,13 +204,13 @@ After the Germ dies, of course, [Batterskull](https://web.archive.org/web/201506
 
 **Lu Xun, Scholar General**—Horsemanship needs to be evaluated on a case-by-case basis. I can see how it could help get past a couple of slow armored Soldiers, but it’s not going to stop a Dragon.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Moat)](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moat)
+[![](https://i.ormos.uk/d1/8b/d18bd298c94b1ccb85a5abe97a563e259e127a5a43392fc29dad29d3228dc71a.jpg)](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moat)
 
 **Moat**—How big a moat are we talking about here? Archers should be able to fire over it, sea creatures should be able to swim through it, and anything sufficiently large should be able to just ignore the thing. There isn’t a moat in the multiverse large enough to stop [Ulamog, the Infinite Gyre](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ulamog%2C+the+Infinite+Gyre).
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nameless+Inversion)](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nameless+Inversion)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nameless+One)](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nameless+One)
+[![](https://i.ormos.uk/03/08/0308984fd30d817d7259f934023f070977c0591c96c3a40b28795cbec8588f84.jpg)](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nameless+One)
 
 **Nameless Inversion and Nameless One**—Cannot be named by any card that reads 'name a card.'
 
@@ -220,7 +220,7 @@ After the Germ dies, of course, [Batterskull](https://web.archive.org/web/201506
 
 More importantly, whatever creature gets [Pin to the Earth](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pin+to+the+Earth)ed should lose flying and shouldn’t be allowed to attack. You’re pinned to the earth by Thassa’s bident—how are you sneaking behind enemy lines and punching people?
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Reach+of+Branches)](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reach+of+Branches)
+[![](https://i.ormos.uk/ed/4b/ed4b726e28f8dffcc8ff701cee520abf424bd3471ae07319c0b2588a2295d984.jpg)](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reach+of+Branches)
 
 **Reach of Branches**—Tokens generated by this card may block as if they had flying.
 

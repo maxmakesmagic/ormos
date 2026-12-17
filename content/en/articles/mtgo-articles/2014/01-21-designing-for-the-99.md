@@ -51,7 +51,7 @@ archive_source:
   sha256: beb17c1245dc567d5d83a6e6cf12c7620945a35c85ebf7ecbf1c0896106fcd86
 render_recovery: []
 ---
-Welcome to another article about ****Magic** Online** design! I tend to talk about specific ****Magic** Online** features, like last month’s [article about blue text](https://web.archive.org/web/20140121000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/278g). Today I want to take a more general look at digital design, with specific ****Magic** Online** examples thrown in.![](http://archive.wizards.com/mtg/images/digital/magiconline/logo-mtgo-trim.jpg)
+Welcome to another article about ****Magic** Online** design! I tend to talk about specific ****Magic** Online** features, like last month’s [article about blue text](https://web.archive.org/web/20140121000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/278g). Today I want to take a more general look at digital design, with specific ****Magic** Online** examples thrown in.![](https://i.ormos.uk/e7/ab/e7abba6e207784fb4a145bfc9eaa955869d723c8431d125b91866c6fe23286f1.jpg)
 
 I call it “designing for the 99%.”
 
@@ -67,13 +67,13 @@ For example, let’s say you’re buying a book online, and you want to use the 
 
 Now let’s look at **Magic**. **Magic** is a game of exceptions. Cards are constantly stretching and breaking the rules, and new mechanics put strain on the user interface. The **Magic Online** UI is always being asked to provide very situation-specific data. For example, take the infect mechanic that was a focus of the *Scars of Mirrodin* block.
 
-![](http://archive.wizards.com/mtg/images/digital/magiconline/img_contagiousnim.png)
+![](https://i.ormos.uk/3d/17/3d1738114ac8744bd99225942ed47634105f5ef9a5253d6e5595889d4f86e47d.png)
 
 This presented a unique UI problem: Poison counters are going to be very important to players, at least for a year or two. However, **Magic** won’t always be about poison counters. In the long run, 99% of players won't care about poison counters. The goal is to come up with a design for poison counters that doesn’t get in the way of the 99% who don't care, while still serving the 1% who do.
 
 As an example of a solution that would be in the way of 99% of users, take a look at the player info box:
 
-![](http://archive.wizards.com/mtg/images/digital/magiconline/img_playerinfo_2.png)
+![](https://i.ormos.uk/4b/a3/4ba3ba64d9627f247897e671f21e5ab142d1b1861174dbc25cd513afc68cf4c7.png)
 
 This is where players see their name, avatar, hand size, library size, and graveyard size. It’s somewhat natural to think that this is where you would also put a player’s poison count—right next to their life total. Imagine a little skull symbol with a number on it, which starts every game at 0.
 
@@ -81,7 +81,7 @@ That solution makes sense when most players care about their poison count. Howev
 
 Luckily, this isn’t an incredibly difficult problem to solve, much like the gift card example above. Take a look at how the Wide Beta Client shows poison counters:
 
-![](http://archive.wizards.com/mtg/images/digital/magiconline/img_manapoison.png)
+![](https://i.ormos.uk/8d/c2/8dc2a8d97a2f8ea1f218adbd10976a0a4309760a98b6bb56adcb95feb452231d.png)
 
 The Wide Beta Client shows a player’s current poison count in the same area as floating mana. It only appears once poison counters exist; otherwise, it’s gone. Great for the 99%, fine for the 1%.
 
@@ -95,7 +95,7 @@ All right, asides over.
 
 While we’re here, I want to point out that the entire floating mana zone is new in the Wide Beta Client. In the current client, the floating mana indicators are always shown:
 
-![](http://archive.wizards.com/mtg/images/digital/magiconline/img_playerinfo.png)
+![](https://i.ormos.uk/a9/6d/a96dbd141f2659964ab935c4b2bec789fdf7e00787eb6b452d1f7157411651d8.png)
 
 Sure it’s functional, but most (99%) of players don’t care about floating mana. The current client essentially doesn’t show these indicators until mana is actually floating. While I don’t think it’s as extreme as a lot of 99% issues, it’s a design solution in the same vein.
 
@@ -103,7 +103,7 @@ An Imperfect Storm
 
 The examples I’ve talked about so far have a fairly simple solution: show a number when it matters, and don’t show it when it doesn’t matter. Easy, right?
 
-![](http://archive.wizards.com/mtg/images/digital/magiconline/img_grapeshot.png)
+![](https://i.ormos.uk/ed/96/ed96a0768bf563bfd06042944ad3e1324d5f542e8b9cee36f2b8333d2edaed5f.png)
 
 Unfortunately, the storm mechanic isn’t quite as straightforward. Storm makes players care about something they’ve never really cared about before, and in a BIG way. Unlike poison, we can’t just add a storm counter in the UI any time at least one spell has been cast in a turn—that would still be in the way of 99% of players!
 
@@ -113,7 +113,7 @@ In the past there simply wasn’t a storm counter. Not only was it hidden from t
 
 Recently, a feature was implemented where the storm count would start being updated in the game log after the 4th spell was cast in a turn.
 
-![](http://archive.wizards.com/mtg/images/digital/magiconline/img_storm_log.png)
+![](https://i.ormos.uk/6a/66/6a66062b8895a96d35b3c1e629dae3ae179e3d7d1c3903d28d817565cb230cb1.png)
 
 This tries to only create the counter when it starts to be relevant (when four + spells are cast). It also hides the storm count in an area that most players don’t need to look (the game log).
 
@@ -129,7 +129,7 @@ You know an easy way to tell if a player cares about the storm count? That playe
 
 Last month, I talked about [blue text](https://web.archive.org/web/20140121000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/278g). In a nutshell, it’s how we add information to a card. For example, here’s how we communicate the value of "X" on a card on the stack:
 
-![](http://archive.wizards.com/mtg/images/digital/magiconline/img_mistcutter_text.jpg)
+![](https://i.ormos.uk/f9/94/f994dfb2d81a0686b1122b6af94360d344704b672de1dfa2535c8b4fc5d9a212.jpg)
 
 Imagine if every storm card had the blue text “storm count #” at the top of its text box, no matter which zone the card is in. This creates a storm counter when the player cares about one, puts it in an intuitive place, and doesn’t clutter up the overall UI! This puts the storm count directly in front of the 1% of the players who care, without them having to ask for it, while also hiding it from the 99% of players who don’t care.
 
@@ -141,7 +141,7 @@ Option Overload
 
 Let’s approach this philosophy from a different angle. Instead of looking in the duel scene at specific mechanics, let’s look at the account options in the Wide Beta Client.
 
-![](http://archive.wizards.com/mtg/images/digital/magiconline/img_accountoptions.png)
+![](https://i.ormos.uk/94/af/94af6cbb48367f37e716b18a43a6dd6d1f1ad64b4c9b1a2a4d1f5f86ea0aa49f.png)
 
 As a designer, I have a love-hate relationship with options. I love letting players make the game give them what they want. I also hate letting players make choices they don’t want to make, or don’t care to make, or might make incorrectly. I hate when it takes players too long to find the options they want because they have to slog through options they don’t want.
 
@@ -157,19 +157,19 @@ The first place I look is at the “Show Reminder Text” and “Show Flavor Tex
 
 Take a look at a Nimbus Naiad on the battlefield:
 
-![](http://archive.wizards.com/mtg/images/digital/magiconline/img_nimbus_reminder.png)
+![](https://i.ormos.uk/cd/0c/cd0cef3a12650858bd80d77c7987a680e331ea2dd0425269d2ba73d59d630911.png)
 
-Bestow is an involved mechanic with a lot of reminder text. It’s useful to be able to read the reminder text, but it’s also useful to be able to read the rest of a card's abilities! What if reminder text was only shown when the card was being zoomed? Then, when the card is small, you only see: “Bestow ![4 Mana](http://archive.wizards.com/images/Symbols/Symbol_4_mana.gif)![Blue Mana](http://archive.wizards.com/images/Symbols/blue_mana.gif)/Flying/Enchanted creature gets +2/+2 and has flying.” So much better! I think every player’s life is better when that’s what they see while Nimbus Naiad is on the battlefield, yet they can still find the reminder text by zooming in.
+Bestow is an involved mechanic with a lot of reminder text. It’s useful to be able to read the reminder text, but it’s also useful to be able to read the rest of a card's abilities! What if reminder text was only shown when the card was being zoomed? Then, when the card is small, you only see: “Bestow ![4 Mana](https://i.ormos.uk/36/29/3629288966daa042decf01d3752789ab6676fddd67c3679fa580cd3baecae158.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)/Flying/Enchanted creature gets +2/+2 and has flying.” So much better! I think every player’s life is better when that’s what they see while Nimbus Naiad is on the battlefield, yet they can still find the reminder text by zooming in.
 
 Similarly, take a look at Agent of the Fates on the battlefield:
 
-![](http://archive.wizards.com/mtg/images/digital/magiconline/img_agent_flavor.png)
+![](https://i.ormos.uk/c8/f9/c8f9a189297a9d9a21179910c8633f817cb84b871f26a87c3bbb984c6161b34c.png)
 
 That flavor text isn’t helping anybody! It’s irrelevant to game play and takes up very valuable space, crowding the abilities of the creature. This is another case where everybody’s life is better if the text is only shown on zoom, and never shown on the small card, regardless of the user’s setting. (Flavor text is even showing up on activated and triggered abilities, where it’s even more in the way.)
 
 So let’s say you agree with me, and we basically remove flavor text from small-card views. Could the settings still be useful for controlling whether or not that text shows up on a zoomed card? Let’s take a look at a zoomed Ill-Tempered Cyclops, which has both:
 
-![](http://archive.wizards.com/mtg/images/digital/magiconline/img_cyclops_zoom.jpg)
+![](https://i.ormos.uk/58/78/5878c229803fd052ddc32df4f04d4a63824eb516f3202356ed862272b305fc9f.jpg)
 
 It looks to me like there’s plenty of room for both reminder text and flavor text there. There should be; that’s the way it was printed! We should have faith in face-to-face **Magic**’s ability to only print reminder text and flavor text on a card when there’s room for them, and not try to override that with a setting in **Magic Online**.
 

@@ -66,7 +66,7 @@ In past seasons, the rookie title has been largely a function of bookkeeping. Th
 
 The Rookie of the Year has made it into the Pro Tour Hall of Fame three times, and eight holders of the title have won a Pro Tour in their careers. Of course, winning a Pro Tour during your rookie campaign is a pretty good way to lock up the title, going all the way back to the first Rookie of the Year, Randy Buehler, through the most recent rookie champion, Alexander Hayne. More often than not, though, the rookie title is a function of putting together an amazing season with multiple solid finishes, just like reigning Rookie of the Year Felipe Tapia Becerra or current season frontrunner Jared Boettcher.
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptjou14/r9_boettcher.jpg)
+![](https://i.ormos.uk/e0/f7/e0f75d4d07a611e85337be2895c5df8c61f1c198d7981e54ca588a2e8ef5779e.jpg)
 
 *Jared Boettcher at Pro Tour *Journey into Nyx**
 
@@ -82,7 +82,7 @@ In preparing for the Pro Tour his first two times out, Boettcher worked closely 
 
 It is possible that Boettcher won't win the Rookie of the Year title, but it would take a lot for him to not book a flight to Nice, France, for the World Championship. The two closest people to him in the standings—Neal Oliver and Rasmus Björklund—are not currently qualified for Portland and would need to get to Gold between now and Round 1 of the Pro Tour to compete. The next-closest player is 17 points back and Boettcher has been working his calculator.
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpcin14/Top%208%20Boettcher.JPG)
+![](https://i.ormos.uk/07/d7/07d754d43b05e3ae043a1a86f0bdbe67d7de6fd4a9adf6f47f76ed1fabf9d50e.jpg)
 
 *Jared Boettcher has had a rookie campaign for the ages.* 
 
@@ -110,7 +110,7 @@ Perez is still trying to finalize team details, but he plans to use every tool a
 
 "Gerry Thompson also told me to not worry about what needs to be or could have been and just focus on playing good games of **Magic**. He said that if you keep playing well, the rest falls into place. That is the mentality I now have going forward. I know there are a lot of points between me and the rookie spot, but if I can just play well and stay focused, no number of points will stop me from earning the spot."
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptths13/perez.jpg)
+![](https://i.ormos.uk/50/48/5048605c0d1941eb702a0cb74fa14e345a8fb729ec9838bcc9f18049325ac257.jpg)
 
 *Raymond Perez, Jr. might be the only one who can catch Boettcher before the season ends.* 
 

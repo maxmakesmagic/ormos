@@ -64,7 +64,7 @@ Potential fist-pump number two came when a [Thoughtseize](https://web.archive.or
 
  
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpvan14/sf_hayne_stern.jpg)
+![](https://i.ormos.uk/36/01/3601a8c87f10494866b8cd2dafb061fd1b2fc0c5039a21c8a407f7e9883d44d5.jpg)
 
   
 *Alexander Hayne and Jon Stern* 

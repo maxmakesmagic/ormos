@@ -81,7 +81,7 @@ My best friend back in 1997 was Jeh. He's still my best friend. He doesn't get t
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Liege+of+the+Hollows)](https://web.archive.org/web/20150603000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liege+of+the+Hollows)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ashnod%27s+Altar)](https://web.archive.org/web/20150603000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ashnod%27s+Altar)
+[![](https://i.ormos.uk/4a/a8/4aa838e232896fd8c6336622631c560735fed6c471af5ff87fbf6599b0f08019.jpg)](https://web.archive.org/web/20150603000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ashnod%27s+Altar)
 
 Ryan Spain is like a distant older brother to me. (Yes, the Ryan Spain that works in R&D now at Wizards) When Jeh and I met in seventh grade, Ryan was away at college in Minnesota. He would send Jeh mix tapes on cassette of cool music we'd never heard before. He had an air of mystery since it took me a few years to actually meet him in person. Ryan was our hero and we looked up to him.
 

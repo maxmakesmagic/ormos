@@ -251,7 +251,7 @@ The deck we played has some key differences from the blue-red version. Those dif
 
 These are the interactive slots, along with the four [Dismember](https://web.archive.org/web/20160215000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dismember)s. Both hit different decks, and both can range from "awesome" to "dead" depending on what you face. [Ratchet Bomb](https://web.archive.org/web/20160215000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ratchet+Bomb) in particular is at its best against decks like Affinity and Infect, and was a key part of our strategy against them. [Spellskite](https://web.archive.org/web/20160215000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spellskite) is mostly there to protect your Eldrazi, though it does extra work against Infect and all of its pump spells.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Chalice+of+the+Void)](https://web.archive.org/web/20160215000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chalice+of+the+Void)
+[![](https://i.ormos.uk/b8/7d/b87de93dff530158a2d6d4367188008292e78e45c61e783cdd8ff48addca636e.jpg)](https://web.archive.org/web/20160215000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chalice+of+the+Void)
 
 The blue-red version had Chalices in the sideboard, which is a much better place for them if you expect a lot of mirrors. We liked them against Burn, Infect, Affinity, and various combo decks, such as [Living End](https://web.archive.org/web/20160215000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Living+End) or [Goryo's Vengeance](https://web.archive.org/web/20160215000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goryo%27s+Vengeance). Chalices were great for us in the Pro Tour, but are the first slot I'd look at changing in a new post-PT world. This is a card to avoid if you expect to face a lot of Eldrazi, as you likely should.
 
@@ -259,7 +259,7 @@ The blue-red version had Chalices in the sideboard, which is a much better place
 
 [Simian Spirit Guide](https://web.archive.org/web/20160215000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Simian+Spirit+Guide) isn't only good for making monkey jokes (though it's *great* at that), it also lets you play Chalice on turn one or an Eldrazi a turn ahead of schedule. I do actually like this in the Eldrazi mirror, though without Chalice in the deck, it's a lot less powerful.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blinkmoth+Nexus)](https://web.archive.org/web/20160215000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blinkmoth+Nexus)
+[![](https://i.ormos.uk/a6/01/a6011d2000c44b2e2f792489988bebae16e0c4c3674bfc76f51e447d5c65adee.jpg)](https://web.archive.org/web/20160215000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blinkmoth+Nexus)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ghost+Quarter)](https://web.archive.org/web/20160215000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghost+Quarter)
 
@@ -358,7 +358,7 @@ If you do add Sowers, [Relic of Progenitus](https://web.archive.org/web/20160215
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Warping+Wail)](https://web.archive.org/web/20160215000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Warping+Wail)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Crucible+of+Worlds)](https://web.archive.org/web/20160215000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crucible+of+Worlds)
+[![](https://i.ormos.uk/f5/d1/f5d12a4f00fe866f4338ec51b17c40566bf1e26935625b0e4f122a2cbfdd89f3.jpg)](https://web.archive.org/web/20160215000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crucible+of+Worlds)
 
 These are all non-Eldrazi cards, but they could still be good. Crucible looks like more of a sideboard card, with the other two cards being potential ways to disrupt troublesome permanents or cards like [Living End](https://web.archive.org/web/20160215000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Living+End). As more people find ways to interact with Eldrazi, the Eldrazi decks are going to need more counters. At the Pro Tour, very few decks could meaningfully disrupt the Eldrazi decks, but that won't be true now.
 

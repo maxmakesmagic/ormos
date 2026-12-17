@@ -174,7 +174,7 @@ Contraptions from *Unstable* play in this area where a second deck is brought in
 
 # Minigames
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Side+to+Side)](https://web.archive.org/web/20200706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Side+to+Side)
+[![](https://i.ormos.uk/0d/f2/0df21cfe37289b2c3580a05607284c09c972a86b2b7aa68cc764285b5cbe0d4b.jpg)](https://web.archive.org/web/20200706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Side+to+Side)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Enter+the+Dungeon)](https://web.archive.org/web/20200706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Enter+the+Dungeon)
 

@@ -137,7 +137,7 @@ The purpose of [Nivmagus Elemental](https://web.archive.org/web/20190404000000/h
 
 It's 2019, and I'm still confused by [Petrahydrox](https://web.archive.org/web/20190404000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Petrahydrox).
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Petrahydrox)](https://web.archive.org/web/20190404000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Petrahydrox)
+[![](https://i.ormos.uk/2d/e8/2de834fbb623ad326ff134460bffd09f925b7bfe233ccfd0f53f430cac878204.jpg)](https://web.archive.org/web/20190404000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Petrahydrox)
 
 * * *
 

@@ -517,7 +517,7 @@ The Dimir Guild Kit is just the start of what's possible for crafting a new Dimi
 *   [![Mission Briefing](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mission+Briefing)](https://web.archive.org/web/20181102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mission+Briefing)
 *   [![Dimir Charm](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dimir+Charm)](https://web.archive.org/web/20181102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dimir+Charm)
 *   [![Nightveil Specter](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nightveil+Specter)](https://web.archive.org/web/20181102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nightveil+Specter)
-*   [![Dimir Signet](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dimir+Signet)](https://web.archive.org/web/20181102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dimir+Signet)
+*   [![Dimir Signet](https://i.ormos.uk/f7/ae/f7aeed61cf64568cab40dd78b5f7be5b388ee4070934a8ee8bfd99db03ea52c4.jpg)](https://web.archive.org/web/20181102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dimir+Signet)
 
 It's the same story for the Golgari Guild Kit:
 

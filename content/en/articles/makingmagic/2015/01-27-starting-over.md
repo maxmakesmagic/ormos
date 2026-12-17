@@ -167,7 +167,7 @@ Richard keeps staring.
 
 "And the color wheel?"
 
-![](http://archive.wizards.com/mtg/images/daily/mm/mm28_manaSymbols.jpg)
+![](https://i.ormos.uk/c4/f1/c4f1508aa79fc5261e724c642782d2fb6c97175e2b1491c858fc1ee972d4f22a.jpg)
 
 "The philosophies were very good. We basically haven't changed those—although we have refined them a bit. The biggest thing we did was get a little tighter on which colors can do what. We moved around a few things to help make the colors' shares of the pie a bit closer in size. To be fair, the refinement is an ongoing project. The color wheel existed in the first place to make sure that colors had weaknesses and decks would be forced to dip into other colors. You just need to tighten it up a little. Also, that thing where you allowed colors to use mechanics from their opponents' part of the color pie as weapons when fighting against them muddied things up a bit."
 

@@ -165,7 +165,7 @@ My favorite piece of flavor text is on [Lhurgoyf](https://web.archive.org/web/20
 
 It tickled me so much, it inspired me to design two different cards (and I believe it's the only flavor text to have inspired multiple card designs):
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Saffi+Eriksdotter)](https://web.archive.org/web/20190305000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Saffi+Eriksdotter)
+[![](https://i.ormos.uk/54/be/54be7f3601f6893e4ef5d8d1294f535a7a61d1a43dbb177d33477596fa7d943d.jpg)](https://web.archive.org/web/20190305000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Saffi+Eriksdotter)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=%22Ach%21+Hans%2C+Run%21%22)](https://web.archive.org/web/20190305000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=%22Ach%21+Hans%2C+Run%21%22)
 

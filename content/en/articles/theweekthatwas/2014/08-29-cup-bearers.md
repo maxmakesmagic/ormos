@@ -101,7 +101,7 @@ Despite all the feel-goods of being selected, the team came into last year with 
 
 While she is not competing, DeTora has an extra rooting interest in the 2014 Community Team, as her boyfriend Frank Lepore will be heading to Seattle to compete this year. With the ever-changing formats, it was hard to give him strategic advice, but she was confident that he will be well prepared and was able to offer some operational advice based on last year's experience.
 
-![](http://magic.wizards.com/sites/mtg/files/player_ccup_lepore.jpg)
+![](https://i.ormos.uk/ee/19/ee199d2467b40f3484b9e4029ce77ab298216302027289468c20fe54dba8984b.jpg)
 
 *Frank Lepore* 
 

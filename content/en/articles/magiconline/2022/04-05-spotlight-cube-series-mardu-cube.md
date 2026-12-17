@@ -72,7 +72,7 @@ render_recovery: []
 Welcome to *Mardu Cube*! This will be the *Magic Online* spotlight cube running for a week starting on April 6 and follows in the footsteps of Ryan Overturf's *Grixis Cube*, Ellie Rice's *Temur Cube*, and Autumn Burchett's *Bant Cube* in that it features only cards from three colors of *Magic*. This time, it's red, white, and black! So, if you're interested in attacking quickly, casting lots of removal spells, or otherwise not having to worry about green creatures or blue instants, then this is the cube for you!
 
 *   [![Usher of the Fallen](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Usher+of+the+Fallen)](https://web.archive.org/web/20220405000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Usher+of+the+Fallen)
-*   [![Dark Confidant](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dark+Confidant)](https://web.archive.org/web/20220405000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Confidant)
+*   [![Dark Confidant](https://i.ormos.uk/b6/b2/b6b2dcc1aa66aec99bf3b12788333c8baca5b582899aeb1114f576c2232a9b7b.jpg)](https://web.archive.org/web/20220405000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Confidant)
 *   [![Fiery Temper](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fiery+Temper)](https://web.archive.org/web/20220405000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fiery+Temper)
 *   [![Crackling Doom](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Crackling+Doom)](https://web.archive.org/web/20220405000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crackling+Doom)
 
@@ -100,7 +100,7 @@ And to continue to set expectations, while all the cards featured in these theme
 *   [![Carrion Feeder](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Carrion+Feeder)](https://web.archive.org/web/20220405000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Carrion+Feeder)
 *   [![Zealous Conscripts](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Zealous+Conscripts)](https://web.archive.org/web/20220405000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zealous+Conscripts)
 *   [![Anje Falkenrath](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Anje+Falkenrath)](https://web.archive.org/web/20220405000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anje+Falkenrath)
-*   [![Violent Eruption](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Violent+Eruption)](https://web.archive.org/web/20220405000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Violent+Eruption)
+*   [![Violent Eruption](https://i.ormos.uk/63/7c/637c398447f85d22a94efeffa3c0f2d738fdb5f71d2e2a9202cc23fbac442432.jpg)](https://web.archive.org/web/20220405000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Violent+Eruption)
 
 For the Rakdos in all of us, you can either take your opponents' creatures and sacrifice them for your nefarious deeds or you can discard your own cards for value by using the madness mechanic. Either way, you're making things go down, whether it's the cards in your hand, the number of creatures on the battlefield, or your opponent's life total!
 
@@ -116,7 +116,7 @@ For those who don't mind if their creatures die, there are a good number of card
 ## RED-WHITE: EQUIPMENT and PIÑATAS
 
 *   [![Puresteel Paladin](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Puresteel+Paladin)](https://web.archive.org/web/20220405000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Puresteel+Paladin)
-*   [![Godo, Bandit Warlord](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Godo%2C+Bandit+Warlord)](https://web.archive.org/web/20220405000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Godo%2C+Bandit+Warlord)
+*   [![Godo, Bandit Warlord](https://i.ormos.uk/ff/84/ff842e6ddf3abdd1e32765fefb62c24bbe8cdcf0c52f81b4fede1d7a00e83d03.jpg)](https://web.archive.org/web/20220405000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Godo%2C+Bandit+Warlord)
 *   [![Truefire Captain](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Truefire+Captain)](https://web.archive.org/web/20220405000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Truefire+Captain)
 *   [![Blasphemous Act](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blasphemous+Act)](https://web.archive.org/web/20220405000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blasphemous+Act)
 

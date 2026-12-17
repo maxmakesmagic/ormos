@@ -81,7 +81,7 @@ Perhaps the flagship of these powerful combo cards is [Aluren](https://web.archi
 
 However, it's been a long time since *Tempest* was printed, and there are tons of new creatures that can be used to break [Aluren](https://web.archive.org/web/20150427000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aluren). The one I decided to try was [Haakon, Stromgald Scourge](https://web.archive.org/web/20150427000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Haakon%2C+Stromgald+Scourge). [Aluren](https://web.archive.org/web/20150427000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aluren) doesn't specify that you must be casting creatures from your hand to use its alternate cost, so you can cast Haakon from your graveyard for free at instant speed.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Aluren)](https://web.archive.org/web/20150427000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aluren)
+[![](https://i.ormos.uk/be/17/be177d04151a2f4c419b4750f507eb5fabb131ea90aab7f2b1a5212761e29c82.jpg)](https://web.archive.org/web/20150427000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aluren)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Haakon%2C+Stromgald+Scourge)](https://web.archive.org/web/20150427000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Haakon%2C+Stromgald+Scourge)
 
@@ -167,9 +167,9 @@ Today, there are even more tools to take advantage of [Hermit Druid](https://web
 
 First off is the combination of [Narcomoeba](https://web.archive.org/web/20150427000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Narcomoeba) and [Dread Return](https://web.archive.org/web/20150427000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dread+Return). When [Hermit Druid](https://web.archive.org/web/20150427000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hermit+Druid) puts your entire library into your graveyard, all the [Narcomoeba](https://web.archive.org/web/20150427000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Narcomoeba)s in it will be put onto the battlefield. You can then sacrifice three of them to cast [Dread Return](https://web.archive.org/web/20150427000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dread+Return), putting any creature in your graveyard onto the battlefield.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hermit+Druid)](https://web.archive.org/web/20150427000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hermit+Druid)
+[![](https://i.ormos.uk/74/84/74843cc40b2b926fe85676d9b542aae18e6b0165b5a4cb5039a61ab60f81709e.jpg)](https://web.archive.org/web/20150427000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hermit+Druid)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Narcomoeba)](https://web.archive.org/web/20150427000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Narcomoeba)
+[![](https://i.ormos.uk/3a/e7/3ae7fc5fb7be1f509db982ba359694c8cd7d9a01f80a4e821f3b679927a16d56.jpg)](https://web.archive.org/web/20150427000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Narcomoeba)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dread+Return)](https://web.archive.org/web/20150427000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dread+Return)
 

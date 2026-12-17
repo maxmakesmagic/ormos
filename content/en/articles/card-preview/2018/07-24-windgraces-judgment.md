@@ -64,14 +64,14 @@ Destruction in Commander isn't easy. Not even if you're Jund—the combination o
 
 Removal tends to be singular:
 
-*   [![Terminate](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Terminate)](https://web.archive.org/web/20180724000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terminate)
+*   [![Terminate](https://i.ormos.uk/ec/42/ec426d453decb43ca5e386bc1b10c0d9ef0114ee7f4ce43bc9a2429306bffcb5.jpg)](https://web.archive.org/web/20180724000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terminate)
 *   [![Abrupt Decay](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Abrupt+Decay)](https://web.archive.org/web/20180724000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abrupt+Decay)
 *   [![Doom Blade](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Doom+Blade)](https://web.archive.org/web/20180724000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doom+Blade)
-*   [![Lightning Bolt](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lightning+Bolt)](https://web.archive.org/web/20180724000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt)
+*   [![Lightning Bolt](https://i.ormos.uk/8c/a8/8ca8d678d54ad0fa984afd93ad1ce4439d6a097f36050d57d38892e35add180d.jpg)](https://web.archive.org/web/20180724000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt)
 
 Or indiscriminate:
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Damnation)](https://web.archive.org/web/20180724000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Damnation)
+[![](https://i.ormos.uk/08/8d/088d5b345d9733384d8a905759a5ccb37ad5c482ac122eec38e7a1c010bac470.jpg)](https://web.archive.org/web/20180724000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Damnation)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Jokulhaups)](https://web.archive.org/web/20180724000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jokulhaups)
 

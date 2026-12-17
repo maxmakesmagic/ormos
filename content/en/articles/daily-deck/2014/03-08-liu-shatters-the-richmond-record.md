@@ -83,7 +83,7 @@ render_recovery:
   occurrences: 12
 ---
 amp;channel=scgliveamp;auto\_play=falseamp;start\_volume=25"/> '; orb = orb.replace('orbject','object'); $('videowrapper').replace(orb); });  
- -->![](http://wizards.com//mtg/images/daily/events/gprich14/trophy.jpg)  
+ -->![](https://i.ormos.uk/ac/de/acdef1465489c3a5a6ee85c88378c39cb8a19562daead96ca2f2864fd17283ad.jpg)  
 
 It was a daunting task on Saturday morning—to look at a field of 4,300 players and know that within 36 hours it would have to be whittled down to one Modern stalwart. This was the largest Constructed Grand Prix ever; we even spilled across into different event halls. How could it be done? But by using all the **Magic** in Richmond, and over 15 rounds of fierce competition, we've found our last player standing—Brian Liu, armed with his Kiki Pod. 
 
@@ -100,7 +100,7 @@ Michael SigristOscar JonesBen FriedmanVipin ChackonalJamie ParkeBrian LiuJosh Mc
   
   
 
-[![](http://wizards.com//mtg/images/daily/events/arrowR.png)  
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)  
  Day 2 Coverage](https://magic.wizards.com/en/articles/archive/daily-deck/mtg/daily/eventcoverage/gprich14/day2) 
 
 [![](http://wizards.com//mtg/images/daily/events/arrowRR.png)  
@@ -118,7 +118,7 @@ Michael SigristOscar JonesBen FriedmanVipin ChackonalJamie ParkeBrian LiuJosh Mc
 
   
 
-<table><tbody><tr><td><img src="http://wizards.com//mtg/images/daily/events/twitch_logo.png"></td><td></td><td> Streaming video coverage of Grand Prix Richmond provided by SCGLive's Cedric Phillips, Pro Tour Hall of Famer Patrick Chapin, and Matthias Hunt. </td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/aa/a6/aaa6465a53aacfdb12a5a532d77bb58e3c38686cf931a0eeda79f58391396e8b.png"></td><td></td><td> Streaming video coverage of Grand Prix Richmond provided by SCGLive's Cedric Phillips, Pro Tour Hall of Famer Patrick Chapin, and Matthias Hunt. </td></tr></tbody></table>
 
   
   

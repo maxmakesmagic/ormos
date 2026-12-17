@@ -133,11 +133,11 @@ How much would you pay for a 5/5 flying creature?
 
 Would you pay six mana total for a conjectural, straight-up 5/5 flier? Keiga was six with an advantage and a disadvantage both. This leads me to believe you would not pay six. In fact, for six, most players would be expecting some fairly game-breaking 5/5 fliers...
 
-<table><tbody><tr><td><div><div><img alt="Yosei, the Morning Star" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Yosei%2C+the+Morning+Star"></div></div></td><td><div><div><img alt="Kokusho, the Evening Star" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Kokusho%2C+the+Evening+Star"></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><img alt="Yosei, the Morning Star" src="https://i.ormos.uk/a5/f0/a5f0617b267ad2176883b73bc50fa43270aabffff6c5090f686c4967a84958e7.jpg"></div></div></td><td><div><div><img alt="Kokusho, the Evening Star" src="https://i.ormos.uk/70/d3/70d3428dd332ce2ac26fdc265d25ce43a074f70c021c9da1ca454e824a7c20b7.jpg"></div></div></td></tr></tbody></table>
 
 For that matter, "six" can mean different things at different levels of color-intensiveness. Compare...
 
-<table><tbody><tr><td><div><div><img alt="Ryusei, the Falling Star" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Ryusei%2C+the+Falling+Star"></div></div></td><td><img src="https://i.ormos.uk/41/eb/41eb2b8285f08bebdfbc0dbc19bc11e12d6abd05d1bf48aaf55f8835301cc008.jpg"></td><td><div><div><img alt="Jugan, the Rising Star" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Jugan%2C+the+Rising+Star"></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><img alt="Ryusei, the Falling Star" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Ryusei%2C+the+Falling+Star"></div></div></td><td><img src="https://i.ormos.uk/41/eb/41eb2b8285f08bebdfbc0dbc19bc11e12d6abd05d1bf48aaf55f8835301cc008.jpg"></td><td><div><div><img alt="Jugan, the Rising Star" src="https://i.ormos.uk/9f/33/9f33e0575a58319bd4ad0bd7e1b798f26fb7fa991287889e7803bb426c3c3b0f.jpg"></div></div></td></tr></tbody></table>
 
 *Ryusei's colored mana falls while Jugan's rises.*
 
@@ -223,7 +223,7 @@ In 2014, it is much more likely for us to get a good creature—with a powerful 
 
 ### Legendary
 
-![Kodama of the North Tree](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kodama+of+the+North+Tree)
+![Kodama of the North Tree](https://i.ormos.uk/48/e5/48e502e6725ccda1d674efe4120a88ac27fdafbeae5e0c4748bf7d43f315ef8c.jpg)
 
   
 
@@ -243,7 +243,7 @@ In 2014, it is much more likely for us to get a good creature—with a powerful 
 
 ### Giving Up Mana
 
-<table><tbody><tr><td><div><div><img alt="129599" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;multiverseid=129599"></div></div></td><td><div><div><img alt="Iwamori of the Open Fist" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Iwamori+of+the+Open+Fist"></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><img alt="129599" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;multiverseid=129599"></div></div></td><td><div><div><img alt="Iwamori of the Open Fist" src="https://i.ormos.uk/eb/9c/eb9cbb63c5c737059aa07da4b762d80970c5565e7afd79e47d83e25339c0bd8d.jpg"></div></div></td></tr></tbody></table>
 
 *These kinds of cards can have no drawback (if the opponent has no creature) or a substantial drawback (if the opponent has an expensive/legendary creature).*
 

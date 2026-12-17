@@ -59,7 +59,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gphou02/986.jpg)  
+![](https://i.ormos.uk/38/ce/38ceba3d28c48f9e371ce0426b018ffcd8da1905801825ad5108308b386d9041.jpg)  
 *Andrew Stokinger*
 
 Your Move Games's Rob Dougherty surprised no one by showing up this weekend with Wild Zombies in tow. His opponent, upscale website operator Andrew Stokinger made several references to "Rob's Zombies", but lamentably, Dougherty had no pictures of the legendary head of White Zombie to use as tokens. The nearest he could manage would have been to draw dreadlocks on his Unglued tokens. No jokes were made about Stokinger's Miracle-Gro.

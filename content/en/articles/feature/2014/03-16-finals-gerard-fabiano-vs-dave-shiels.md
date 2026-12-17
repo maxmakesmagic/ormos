@@ -77,7 +77,7 @@ But Shiels's [Gods Willing](https://web.archive.org/web/20140316000000/https://g
 
 Bestowing [Hopeful Eidolon](https://web.archive.org/web/20140316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hopeful+Eidolon) on [Akroan Skyguard](https://web.archive.org/web/20140316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akroan+Skyguard) let Shiels begin his own attack rising o 18 life and putting Fabiano on the defense. [Divine Verdict](https://web.archive.org/web/20140316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Divine+Verdict) was Fabiano's answer. Afterwards, the battlefield continued two crowd with ever more creatures and tokens.
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpmon14/crowded.jpg)  
+![](https://i.ormos.uk/e5/39/e539f042ac72461e2dc93ea6c72a2e958d8da9122bdca594d4ec723bb13b32a1.jpg)  
 *This was the first time in the Top 8 Fabiano's furious beat down was slowed to a crawl.* 
 
  
@@ -100,7 +100,7 @@ It took a few minutes to confirm that protection from red would do what Shiels w
 
 The third game returned to Fabiano's speedy delivery, using [Akroan Crusader](https://web.archive.org/web/20140316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akroan+Crusader) and [Fall of the Hammer](https://web.archive.org/web/20140316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fall+of+the+Hammer) to knock Shiels's [Deepwater Hypnotist](https://web.archive.org/web/20140316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deepwater+Hypnotist) away. Shiels fell to 15 and failed to find a third land as Fabiano played his first [Celestial Archon](https://web.archive.org/web/20140316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Celestial+Archon). The second Archon that came down from Fabiano after attacking made Shiels's sixth turn Island for three mana seem even smaller.
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpmon14/archons.jpg)  
+![](https://i.ormos.uk/0c/14/0c14054bedafe0671a0f1a0a90aaa48076c8869a266a23ecce7c04e329544c31.jpg)  
 *Fabiano's twin [Celestial Archon](https://web.archive.org/web/20140316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Celestial+Archon)s were tough in most positions. Two lands left Shields with hardly any options at all.* 
 
  

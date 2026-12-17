@@ -191,7 +191,7 @@ Another direction to go with mono-blue is the artifact route, and a couple new c
 
 The card driving this deck is [Thopter Spy Network](https://web.archive.org/web/20150717000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thopter+Spy+Network), which is an absurdly powerful card once it gets going. In an ideal world, you play the Spy Network, draw a card immediately, and then start cranking out Thopters. If it's giving you a card plus a Thopter every turn, it's fantastic—and all it takes to get going is a [Darksteel Citadel](https://web.archive.org/web/20150717000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darksteel+Citadel).
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Springleaf+Drum)](https://web.archive.org/web/20150717000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Springleaf+Drum)
+[![](https://i.ormos.uk/64/5b/645b440831ecd9af0be65431302af53a68ab9f80b1ceac55948c55f035fac102.jpg)](https://web.archive.org/web/20150717000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Springleaf+Drum)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ensoul+Artifact)](https://web.archive.org/web/20150717000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ensoul+Artifact)
 

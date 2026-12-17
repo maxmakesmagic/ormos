@@ -91,7 +91,7 @@ First, I'd like to roll out the red carpet for one of our design interns Aaron S
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Anafenza%2C+Kin-Tree+Spirit)](https://web.archive.org/web/20220927000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anafenza%2C+Kin-Tree+Spirit)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kitchen+Finks)](https://web.archive.org/web/20220927000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitchen+Finks)
+[![](https://i.ormos.uk/f8/d9/f8d97c206bbc1dff8fd00b38f9124733c460eb3c748ce29136578e280b9e65a0.jpg)](https://web.archive.org/web/20220927000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitchen+Finks)
 
 *The other major version of this deck is a more combo-centric deck in Abzan. This time, you're looking to put together various combo pieces like [Viscera Seer](https://web.archive.org/web/20220927000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Viscera+Seer); [Anafenza, Kin-Tree Spirit](https://web.archive.org/web/20220927000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anafenza%2C+Kin-Tree+Spirit); and [Kitchen Finks](https://web.archive.org/web/20220927000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitchen+Finks). This variation cares a lot about its shell of creatures and ways it has to find them. Aside from your combo pieces, be on the lookout for tutor effects like [Eladamri's Call](https://web.archive.org/web/20220927000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eladamri%27s+Call) and [Finale of Devastation](https://web.archive.org/web/20220927000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Finale+of+Devastation).* 
 

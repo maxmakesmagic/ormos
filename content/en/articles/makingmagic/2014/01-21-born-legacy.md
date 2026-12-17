@@ -104,7 +104,7 @@ Welcome to the second week of *Born of the Gods* previews. [Last week](/en/artic
 
 ### Tribute
 
-![](http://media.wizards.com/images/magic/tcg/products/bng/KDJ%29D%28jk2m2389/BXfs2Ih8NH_EN.jpg) 
+![](https://i.ormos.uk/0c/00/0c0099a048a1b7ba73b9d4f5fc312e3d2a20dc78965b8cc14d3f194a42b0cabb.jpg) 
 
   
 
@@ -146,7 +146,7 @@ Ken liked tribute and put it in right away. The mechanic ended up requiring a de
 
 ### Inspired
 
-![](http://media.wizards.com/images/magic/tcg/products/bng/KDJ%29D%28jk2m2389/ifIUxkpjsl_EN.jpg) 
+![](https://i.ormos.uk/8d/06/8d0664d7d2244d0f579e55d961fac56ba72b8bda6070afe871ed3a4e8a7100f8.jpg) 
 
   
 
@@ -200,7 +200,7 @@ We would later pull bestow into *Theros*, which meant that the global enchantmen
 
 Enough talk, let me show you an example of what we're doing. My preview card today is a global enchantment creature. Let me introduce you all to Spirit of the Labyrinth. 
 
-![](http://media.wizards.com/images/magic/tcg/products/bng/KDJ%29D%28jk2m2389/HTddbUnyqb_EN.jpg)  
+![](https://i.ormos.uk/18/c9/18c92d9bd4469fda7a9cff89e8b5b6c9f3f559f19f8c0c6b224ae25b032a22e7.jpg)  
  
 
 One of the big discussions we had about the global enchantment creatures was that normal creatures can basically have global enchantment effects. What makes these feel any different? My answer was that there will be ways to take advantage of their enchantment nature. Also, because the creature is vulnerable to both creature destruction and enchantment destruction, the development team felt able to push it a little.

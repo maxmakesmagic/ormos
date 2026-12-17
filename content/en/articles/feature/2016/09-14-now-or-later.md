@@ -110,7 +110,7 @@ The second reason is because you want to wait to try and get rid of specific cre
 
 For example, it's late in the game and your opponent has two 2/2s...but you also know they have [Simic Sky Swallower](https://web.archive.org/web/20160914000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Simic+Sky+Swallower) in their deck.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Simic+Sky+Swallower)](https://web.archive.org/web/20160914000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Simic+Sky+Swallower)
+[![](https://i.ormos.uk/1f/74/1f74023c57456893fed9cc0e6692871057c8dd903628dbfb76f725918a9d8f00.jpg)](https://web.archive.org/web/20160914000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Simic+Sky+Swallower)
 
 You may want to consider holding your sweeper to deal with a card like this that could cause you some major headaches. You can probably deal with those 2/2s in another way (or take a couple hits), and you'd rather save your Wrath to prevent you from losing later on.
 
@@ -132,7 +132,7 @@ The first thing I try to do when figuring out whether to sweep the board or not 
 
 Imagine you're at 7 life and you're staring down three of these guys:
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin+Piker)](https://web.archive.org/web/20160914000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Piker)
+[![](https://i.ormos.uk/73/44/734454047bc7efbd17637bed8a95b123b6043977efdc37361da962057025b34f.jpg)](https://web.archive.org/web/20160914000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Piker)
 
 Let's think about the world where you don't fire off your sweeper here. You'll take 6, and then be sitting at 1 life. You can Wrath next turn and catch their board, plus anything else they play...
 

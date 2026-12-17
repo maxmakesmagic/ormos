@@ -83,9 +83,9 @@ The downside here is that [Sandsteppe Mastodon](https://web.archive.org/web/2015
 
 [Temporal Spring](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Temporal+Spring) is an old card, but a good one. If there's a big creature attacking you, you can set it back two turns. If your opponent is struggling to hit his land drops, you can slow him down even further. You can temporarily get rid of any permanent that's causing you trouble, and make your opponent effectively skip his draw step as well. You can even keep a counterspell ready the next turn if you want to deal with it permanently.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mana+Leak)](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak)
+[![](https://i.ormos.uk/38/cb/38cb7428df35152b8518324f01225a5ae719f6696fb92b7810d4627ea5d64b76.jpg)](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Temporal+Spring)](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Temporal+Spring)
+[![](https://i.ormos.uk/1a/27/1a275d71ffce5133383406a163500c71a6df53749dcec1e566754693f1ea0f07.jpg)](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Temporal+Spring)
 
 [Brainstorm](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brainstorm) is the classic way to make sure the cards you have in hand are the ones you want. It gets massively more powerful if you have a way to shuffle away the cards you just put on top, and this deck will be playing [Misty Rainforest](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Misty+Rainforest) anyway. Stepping up to two mana gives you [Impulse](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Impulse), which can dig deep into your library and give you whichever card you need most. Finally, [Fact or Fiction](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fact+or+Fiction) is another classic control tool that can get you a nice bit of card advantage. Your opponent gets to have some say in what you get, but the final decision it yours.
 
@@ -226,7 +226,7 @@ Since Sekki is the only card without a substitute, I included [Worldly Tutor](ht
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Warstorm+Surge)](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Warstorm+Surge)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sakura-Tribe+Elder)](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sakura-Tribe+Elder)
+[![](https://i.ormos.uk/86/6e/866ed5c7b7a6e4df2160c93b49b6f2984a11b0878453785928c480e91fe89413.jpg)](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sakura-Tribe+Elder)
 
 <section class="archive-deck" data-deck id="sekki_the_invincible">
 <h2>Sekki the Invincible</h2>

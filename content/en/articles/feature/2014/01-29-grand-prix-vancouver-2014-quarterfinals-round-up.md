@@ -56,7 +56,7 @@ By a strange twist of fate, three of the four quarterfinal matches are the same 
 
 ### Alexander Hayne vs. Eugene Hwang
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpvan14/GP%20Van%20QF%20Hwang.jpg)
+![](https://i.ormos.uk/4c/98/4c98b137ee6121ac7b58f71c14dddd41acfa2b429409a49cab19d15d5fec4d17.jpg)
 
   
 *Eugene Hwang* 
@@ -67,7 +67,7 @@ In the first game, Hwang had Hayne under early pressure, but Hayne managed to ke
 
 ###  
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpvan14/GP%20Van%20QF%20Hayne.jpg)
+![](https://i.ormos.uk/89/b4/89b43989ff7482a36360d0b0c90d26648fd03e42b3e7b614e694e94667650bea.jpg)
 
   
 *Alexander Hayne* 
@@ -82,7 +82,7 @@ Hwang resolved a turn-three [Nightveil Specter](https://web.archive.org/web/2014
 
 ###  
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpvan14/GP%20Van%20QF%20Gillespie.jpg)
+![](https://i.ormos.uk/a9/70/a9708a07235402a0c25cb0413f53e2b0ebfdb9d9ea016bed8283d9f5e93b1463.jpg)
 
   
 *Robert Gillespie* 
@@ -93,7 +93,7 @@ Ruprecht's draw in game one was long on land and short on threats. He could only
 
 ###  
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpvan14/GP%20Van%20QF%20Ruprecht.jpg)
+![](https://i.ormos.uk/94/03/9403a4464b4ffeba65749fff2cd46a0add00ce19858cf87fcd65138036211d8f.jpg)
 
   
 *Adam Ruprecht* 
@@ -106,7 +106,7 @@ Robert Gillespie defeats Adam Ruprecht 2-0
 
 ###  
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpvan14/GP%20Van%20QF%20Vasovski.jpg)
+![](https://i.ormos.uk/f7/1d/f71d3fd5256d38e8f257301100a4074f3c0121796e22c45ffe32536983fb2bfd.jpg)
 
   
 *Mike Vasovski* 
@@ -119,7 +119,7 @@ Sundholm mulliganed to six and started slowly with just a third-turn Thassa and 
 
  
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpvan14/GP%20Van%20QF%20Sundholm.jpg)
+![](https://i.ormos.uk/b7/f2/b7f2d8a3772572ee26ddd68adfe8024026c64cdadb13e3ee05c60644e87efe11.jpg)
 
   
 *Peter Sundholm* 

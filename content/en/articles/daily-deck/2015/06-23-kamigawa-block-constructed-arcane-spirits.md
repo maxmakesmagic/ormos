@@ -77,7 +77,7 @@ Scott has been playing *Magic* since 1997, and has taken some breaks since then.
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Yuki-Onna)](https://web.archive.org/web/20150623000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yuki-Onna)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nikko-Onna)](https://web.archive.org/web/20150623000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nikko-Onna)
+[![](https://i.ormos.uk/8d/83/8d8348cfe621fafcb928db14313c1dfd135a18e7c4f9374198d41b70e4e1c8a8.jpg)](https://web.archive.org/web/20150623000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nikko-Onna)
 
 The deck aims to cast the Onna creatures and gain a ton of value from them. Every nonland card in the deck can return an Onna from the graveyard to hand. This deck can flood the board with Spirits and eventually win by grinding the opponent out with splice onto Arcane spells. In Scott's words, "The deck was incredibly slow and clunky, but if left unmolested for long enough, it could generate some exciting turns (not to mention a whole bunch of clicks on *Magic Online*)."
 

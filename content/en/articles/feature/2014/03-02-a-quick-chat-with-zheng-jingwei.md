@@ -63,7 +63,7 @@ render_recovery: []
 ---
 Zheng Jingwei has been having a stellar fortnight. After returning from Pro Tour *Born of the Gods* with a Top 16 finish, he continued racking up wins in Melbourne and was one of the first players to lock up a spot in the Top 8.
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpmel14/jingwei.jpg)  
+![](https://i.ormos.uk/74/10/74106f43f65883ca435b65ab8138ca49f1ecd5104c54cc2869beed0306dddedb.jpg)  
 *Zheng Jingwei* 
 
 Let's get to know Zheng a little more. An actuary by profession, Zheng is naturally gifted and precise when it comes to math and numbers. He has been playing **Magic** since *Shards of Alara* but got onto the professional scene a couple of years ago.

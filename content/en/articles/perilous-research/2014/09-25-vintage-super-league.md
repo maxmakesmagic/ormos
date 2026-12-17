@@ -69,13 +69,13 @@ Let's take a look at the players involved in Vintage Super League.
 
 Steve Menendian is the 2007 Vintage World Champion. His victory that year gave him the opportunity to play in the *Magic* Invitational, and he became the voice of Vintage for quite some time thereafter. Menendian remains active on Vintage forums. He's armed with a tremendous amount of Vintage knowledge, and he remains the final undefeated player in the Vintage Super League at the time this is being written.
 
-![](http://archive.wizards.com/magic/images/mtgcom/fcpics/latest/af185_menendian.jpg)
+![](https://i.ormos.uk/37/bc/37bcf27f010c93756c062c2f323a131f89ba5ac42cc7d7f4c12164b95cc520e3.jpg)
 
 *Steve Menendian*
 
 Chris Pikula has been involved in competitive *Magic* since the very beginning. He was a competitor at the very first Pro Tour, he made the Top 8 in back-to-back Pro Tours in the second Pro Tour season, and he finished in the Top 8 in the World Championship in the third Pro Tour season. Pikula was immortalized as [Meddling Mage](https://web.archive.org/web/20140925000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Meddling+Mage) after his Invitational victory. Still a spellslinger, Pikula went deep at [Pro Tour *Theros*](https://web.archive.org/web/20140925000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptths13/welcome) last year and just missed the Top 25 on tiebreakers. Pikula's greatest legacy in *Magic* is his outspoken stance on clean play. In the old days, cheating was much more common and judges were less versed in what they were looking for to identify those who were cheating. Pikula united *Magic* players and helped usher in a new era of fair play.
 
-![](http://www.wizards.com/sideboard/images/usnat02/852.jpg)
+![](https://i.ormos.uk/39/50/39502b8a0fc8f84e9e450f138e0284504645473e03177496ed5d76e3d9d23d5a.jpg)
 
 *Chris Pikula*
 
@@ -99,31 +99,31 @@ Randy Buehler created the Vintage Super League. Buehler is also the mastermind b
 
 Rich Shay is a Vintage artist and Control Slaver is his muse. Shay won two Waterbury opens, and is widely known in the Vintage community as the best Control Slaver player in the world. He enters the Vintage Super League as the player with the most recent high-level success in Vintage.
 
-![](http://archive.wizards.com/mtg/images/daily/events/pthon09/probasco_shay.jpg)
+![](https://i.ormos.uk/59/3e/593ecfe8875ccce40c6e0e7b8072cf3d2e92e21e6576045d7b1cbe8ea2f113d2.jpg)
 
 *Rich Shay (L)*
 
 David Williams is a familiar face who is recognizable in gaming circles across the world. Williams has a Pro Tour Top 8 and in nine Grand Prix. Williams brings celebrity and tremendous skill to the table in the Vintage Super League.
 
-![](http://www.wizards.com/sideboard/images/Worlds2001/693.jpg)
+![](https://i.ormos.uk/a4/a0/a4a0eb182c99ab62641fe2056ed77fb41462bec4725cb78337b857bd484c44e4.jpg)
 
 *David Williams*
 
 Josh Utter-Leyton has been a staple of the professional *Magic* scene since his Pro Tour debut in 2008 and is widely regarded as one of the very best players in the world. Utter-Leyton has made the Top 8 in five Pro Tours and seven Grand Prix. In 2013, Utter-Leyton reached the pinnacle of the game when he was crowned Player of the Year. Utter-Leyton truly enjoys Vintage and approaches Vintage Super League with what seem to be the most creative deck concepts in the league.
 
-![](http://archive.wizards.com/mtg/images/daily/events/poy_201213.jpg)
+![](https://i.ormos.uk/c5/0c/c50c108ff39769dbd30c8b2bccb49b1f79c2bb172b7dd9f8a38f41f2c4d5d53e.jpg)
 
 *Josh Utter-Leyton*
 
 Tom Martell has quickly transformed himself into one of the best *Magic* players in the world. The new Martell has amassed two Pro Tour and five Grand Prix Top 8 finishes. Martell established his mastery of the game with a win at [Pro Tour *Gatecrash*](https://web.archive.org/web/20140925000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptgtc13/welcome). Martell's honesty and skill level make him a great commentator. And he's not afraid to keep people honest, as shown by his choice to play Dredge.
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptgtc13/620x330.jpg)
+![](https://i.ormos.uk/e1/f7/e1f7437e7ee0a0c053dcc14e61c89c47d1d60260a7a28eab6956dca2ca1d46ec.jpg)
 
 *Tom Martell*
 
 Bob Maher, Jr. was once known as "The Great One" to those on the Pro Tour. A Hall of Famer, Maher made the Top 8 in four Pro Tours and ten Grand Prix. Maher was immortalized as [Dark Confidant](https://web.archive.org/web/20140925000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Confidant) after his Invitational victory and lives on in the art on the table at Modern, Legacy, and Vintage events. Maher is considered one of the greatest *Magic* players to ever play the game and his new [Kuldotha Forgemaster](https://web.archive.org/web/20140925000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kuldotha+Forgemaster) Workshop deck is a fan favorite on Vintage Super League.
 
-![](http://archive.wizards.com/magic/images/tournamentcenter/hof/maher_worlds02.jpg)
+![](https://i.ormos.uk/f2/23/f223fc9489957256f71418fb0430217ce7914126b8fe3781fed8b7d2e2006775.jpg)
 
 *Bob Maher, Jr.*
 

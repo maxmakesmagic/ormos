@@ -68,10 +68,10 @@ Sung-Wook Nam, Tung-Yi Cheng and Wang Chih Min are atop the list with undefeated
   
   
 
- [![](http://archive.wizards.com/mtg/images/daily/events/arrowL.png)  
+ [![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)  
  Top 8 Coverage](http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpbei14/welcome) 
 
- [![](http://archive.wizards.com/mtg/images/daily/events/arrowR.png)  
+ [![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)  
  Day 1 Coverage](http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpbei14/day1) 
 
   
@@ -137,7 +137,7 @@ This veteran superstar and four-time Grand Prix Top 8 competitor from Down Under
 
 Ever since his Top 8 appearance at Pro Tour *Return to Ravnica*, Kelvin Chew (16 Pro Points) has become a mainstay in the regional Grand Prix circuit and consistently cashes whenever he competes, even if he did have to endure a heartbreaking 76th place finish at Pro Tour *Theros*. Hoping for an upset are five-time Grand Prix Top 8 competitor Nicholas Wong (9 Pro Points), Grand Prix Beijing Semifinalist Wong Wei Quan (9 Pro Points), Grand Prix Kuala Lumpur Champion Fabien Li (8 Pro Points) and Grand Prix Singapore Finalist Chapman Sim (8 Pro Points).
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpbei14/jun_young.jpg)
+![](https://i.ormos.uk/82/3c/823c61e8b9a8739818d11c041ea94269034ea4737d94b473469045bff73ca9c2.jpg)
 
  
 

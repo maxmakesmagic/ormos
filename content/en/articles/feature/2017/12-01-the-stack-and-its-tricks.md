@@ -144,7 +144,7 @@ I have [Titanic Growth](https://web.archive.org/web/20171201000000/https://gathe
 
 I gain priority with [Titanic Growth](https://web.archive.org/web/20171201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Titanic+Growth). I pass priority. But my opponent, grinning, takes this chance to tap a Mountain and cast [Lightning Bolt](https://web.archive.org/web/20171201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt) on the poor Bear!
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lightning+Bolt)](https://web.archive.org/web/20171201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt)
+[![](https://i.ormos.uk/8c/a8/8ca8d678d54ad0fa984afd93ad1ce4439d6a097f36050d57d38892e35add180d.jpg)](https://web.archive.org/web/20171201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt)
 
 I gain priority again. I pass. My opponent also passes. Bolt resolves and . . . the Bear dies. [Titanic Growth](https://web.archive.org/web/20171201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Titanic+Growth) is still on the stack, but it won't resolve. The card "fizzles"—it's countered by the game rules because it no longer has a valid target. Sad times.
 
@@ -180,7 +180,7 @@ So, what doesn't use the stack?
 
 Well, for one, static abilities don't use the stack. [Platinum Angel](https://web.archive.org/web/20171201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Platinum+Angel) doesn't keep triggering over and over; its effect is just always true while it's on the battlefield. (Initially casting [Platinum Angel](https://web.archive.org/web/20171201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Platinum+Angel) will still use the stack, though.)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Platinum+Angel)](https://web.archive.org/web/20171201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Platinum+Angel)
+[![](https://i.ormos.uk/4a/1e/4a1efd6f21907eadf3489f18f913d178589f1a7107f8b5f0676546f36c546405.jpg)](https://web.archive.org/web/20171201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Platinum+Angel)
 
 Playing your land for the turn doesn't use the stack. You can just play it and nobody can respond.
 
@@ -188,15 +188,15 @@ Playing your land for the turn doesn't use the stack. You can just play it and n
 
 Mana abilities don't use the stack. A mana ability is an activated ability that adds mana to your mana pool. (There are rare exceptions to this, but let's ignore them for now.) So, for example, tapping lands or [Llanowar Elves](https://web.archive.org/web/20171201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar+Elves) for mana can't be responded to and doesn't use the stack.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Llanowar+Elves)](https://web.archive.org/web/20171201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar+Elves)
+[![](https://i.ormos.uk/f3/0f/f30f2ef8679008acaeaa1f2f00210b8d33693a30b1b2bc092dc0598fd756831d.jpg)](https://web.archive.org/web/20171201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar+Elves)
 
 Costs don't use the stack. If I cast [Fling](https://web.archive.org/web/20171201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fling), you can't destroy the creature I want to sacrifice before I sacrifice it—that just happens.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fling)](https://web.archive.org/web/20171201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fling)
+[![](https://i.ormos.uk/2f/83/2f8384260d530733aa5c72e07720bbcaeb05822505fdcb38074004428962d490.jpg)](https://web.archive.org/web/20171201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fling)
 
 "As" abilities generally do not use the stack. For example, with a [Clone](https://web.archive.org/web/20171201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Clone), once it resolves you can't see what creature it is copying and then decide to kill the creature.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Clone)](https://web.archive.org/web/20171201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Clone)
+[![](https://i.ormos.uk/4c/7b/4c7b34bb6b385824329a9eb68561c3a55be799766de1efa20d3dde2f9980ad40.jpg)](https://web.archive.org/web/20171201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Clone)
 
 Those are some of the big ones I commonly see. There are others (yes, person over there who has been mouthing "morph" to me for the past three minutes, I see you), but for most games that's everything you need to know about what does and doesn't use the stack.
 
@@ -246,7 +246,7 @@ Let's say you cast [Sacred Mesa](https://web.archive.org/web/20171201000000/http
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sacred+Mesa)](https://web.archive.org/web/20171201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sacred+Mesa)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Krosan+Grip)](https://web.archive.org/web/20171201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krosan+Grip)
+[![](https://i.ormos.uk/5d/be/5dbea6daeecc2d2efea07337f8fd21e2001f32d7b05ac0274869bb2f43020dbc.jpg)](https://web.archive.org/web/20171201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krosan+Grip)
 
 Well, you can activate the Mesa's ability in response to itself before your opponent ever gets the chance to respond! You're then guaranteed three Pegasus tokens even if they do have the Grip.
 
@@ -294,7 +294,7 @@ Targeting the right spell can be important, especially if your counterspell does
 
 One of my favorite example cards in this space is [Remand](https://web.archive.org/web/20171201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Remand).
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Remand)](https://web.archive.org/web/20171201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Remand)
+[![](https://i.ormos.uk/fa/a8/faa841c7d214391a3ef7e8ff3967f714ebd4acf78d66a2aab1ccfdfd393d5b74.jpg)](https://web.archive.org/web/20171201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Remand)
 
 There's so much you can do with this card. Let's say you cast a spell. Your opponent tries to counter it. Well, instead of Remanding their counterspell, you [Remand](https://web.archive.org/web/20171201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Remand) your own spell! Your spell comes back safely, and their counterspell does nothing.
 

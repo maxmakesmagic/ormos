@@ -261,7 +261,7 @@ As somebody who has started working on Dredge the moment I heard about [Narcomoe
 
 The way the traditional deck played out is that you'd use a way to discard and then start dredging right away, trying to dredge as fast as possible using big card-draw spells like [Breakthrough](https://web.archive.org/web/20150203000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Breakthrough). [Narcomoeba](https://web.archive.org/web/20150203000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Narcomoeba) made for a free creature, and then once you flipped three [Narcomoeba](https://web.archive.org/web/20150203000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Narcomoeba)s you could flashback [Dread Return](https://web.archive.org/web/20150203000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dread+Return), reanimating something huge—or just a [Flame-Kin Zealot](https://web.archive.org/web/20150203000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flame-Kin+Zealot) to give all of your Zombies from [Bridge from Below](https://web.archive.org/web/20150203000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bridge+from+Below) haste and kill your opponent!
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Narcomoeba)](https://web.archive.org/web/20150203000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Narcomoeba)
+[![](https://i.ormos.uk/3a/e7/3ae7fc5fb7be1f509db982ba359694c8cd7d9a01f80a4e821f3b679927a16d56.jpg)](https://web.archive.org/web/20150203000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Narcomoeba)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dread+Return)](https://web.archive.org/web/20150203000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dread+Return)
 
@@ -279,7 +279,7 @@ The first is the brand-new card from *Fate Reforged*, [Dark Deal](https://web.ar
 
 On the other side of the spectrum, another not-even-close-to-new but pretty wild card engine card for Dredge is this classic:
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Greater+Good)](https://web.archive.org/web/20150203000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Greater+Good)
+[![](https://i.ormos.uk/43/67/4367d9e8e90536ac8693da668d61ac21b2b358613caea5fceae90e2f6df8304a.jpg)](https://web.archive.org/web/20150203000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Greater+Good)
 
 In past versions of Dredge I worked on for tournaments, I looked into [Greater Good](https://web.archive.org/web/20150203000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Greater+Good) as an engine to get the deck rolling. After all, you basically can just flip your entire deck with a single [Greater Good](https://web.archive.org/web/20150203000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Greater+Good) pretty easily. Sacrifice a creature, get some number of Zombie tokens with Bridge From Below, dredge something back, then discard the dredgers in your hand. Although the Zombie tokens don't spawn more Zombie tokens, you should hit enough [Narcomoeba](https://web.archive.org/web/20150203000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Narcomoeba)s to continue this chain and end up with extra Zombies.
 

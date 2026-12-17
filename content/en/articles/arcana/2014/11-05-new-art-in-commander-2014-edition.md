@@ -88,7 +88,7 @@ Originally designed by Olle Råde as a prize for winning the old *Magic* Invitat
 
 # Desert Twister
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Desert%20Twister)](https://web.archive.org/web/20141105000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Desert%20Twister)
+[![](https://i.ormos.uk/02/53/025306af23bd93ba9e009b35ede924838172eca8153c20a4127d56eeb560686f.jpg)](https://web.archive.org/web/20141105000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Desert%20Twister)
 
 Let's stay in green for a moment to revisit an old, old favorite. [Desert Twister](https://web.archive.org/web/20141105000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Desert+Twister) has actually been reprinted a number of times. Originally from *Arabian Nights*, one of the few green cards ever able to destroy a nonflying creature then jumped into the core set with *Revised* and popped up occasionally over the years, yet it only received new art once, in *Mercadian Masques*. Now, [Noah Bradley](https://web.archive.org/web/20141105000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Noah+Bradley%22%5D) has provided a third take on the iconic card, one that certainly matches the flavor text: *Massive, mindless, and imbued with one terrible purpose.*
 
@@ -98,7 +98,7 @@ Let's stay in green for a moment to revisit an old, old favorite. [Desert Twiste
 
 # Exclude
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Exclude)](https://web.archive.org/web/20141105000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Exclude)
+[![](https://i.ormos.uk/ec/ab/ecabed9670bb29e13d032247496e68c3a361e722d8b7e8fa5f37e537d692111d.jpg)](https://web.archive.org/web/20141105000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Exclude)
 
 Finally, at least for today, we jump over to an old *Invasion* favorite that has never seen new art. There's so much value here, how could we not show it off? Oh, and [Greg Staples](https://web.archive.org/web/20141105000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Greg+Staples%22%5D)'s new take is pretty spiffy too.
 

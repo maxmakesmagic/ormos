@@ -77,7 +77,7 @@ So it's the time of year again to dust of things you don't use often. Be it Chri
 The extended card pool is as big as ever at the moment, 5 complete blocks, 3 basic sets, 1 standalone and 10 duals are a lot of cards. There are also a lot of viable decks (as was shown in New Orleans) so many of these cards will actually be played as well. There is one big problem though, many of the cards are written for a different set of rules.  
  So the first and foremost advice is to make sure that you have [the Oracle](https://web.archive.org/web/20151208000000/http://gatherer.wizards.com/Pages/Default.aspx) available to you in its most recent incarnation. Many cards have a new wording because of the comprehensive rules. So if you trust the cards too much you will make mistakes. The players will make mistakes too, because they play with cards they don't use often. This year at Worlds a pro-player actually went and fetched a Donate with a Merchant Scroll. The card was in German and it said it could fetch 2 things so he knew one was instant so the other had to be sorcery, right? Actually it is blue instant and interrupt.
 
-![](http://archive.wizards.com/sideboard/images/PTNOR01/a684.jpg)  
+![](https://i.ormos.uk/64/a4/64a4ffe3389445c6be4ac440cad3083ae8b26c0413ef8ef90a3946d6a163a2e2.jpg)  
 *The New Orleans Pro Tour showcased the Extended format*
 
 ### Have a List of Legal Cards

@@ -123,7 +123,7 @@ Remember that a spell which draws you one card offers no net change in card adva
 
 By definition, the term *advantage* has to do with your own position relative to your opponent. You can gain card advantage through favorable interactions with your opponent's cards.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mind+Rot)](https://web.archive.org/web/20150713000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind+Rot)
+[![](https://i.ormos.uk/15/a6/15a6b6097189a8ea85a92c3b3e66333b461f64bb8b3daca0005b3a1d3b396405.jpg)](https://web.archive.org/web/20150713000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind+Rot)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Languish)](https://web.archive.org/web/20150713000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Languish)
 
@@ -185,7 +185,7 @@ Technically speaking, [Dragon Fodder](https://web.archive.org/web/20150713000000
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bellows+Lizard)](https://web.archive.org/web/20150713000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bellows+Lizard)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shivan+Dragon)](https://web.archive.org/web/20150713000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shivan+Dragon)
+[![](https://i.ormos.uk/79/b4/79b4b2a0e690df9ff151d48ea8237d8c4d9b7d1b119eb4e6f8850d04165d87f6.jpg)](https://web.archive.org/web/20150713000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shivan+Dragon)
 
 Putting an emphasis on high-impact cards is one more way to earn virtual card advantage.
 

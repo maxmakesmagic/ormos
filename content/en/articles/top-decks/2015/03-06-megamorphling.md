@@ -69,7 +69,7 @@ render_recovery:
 ---
 *Dragons of Tarkir* is going to deliver plenty of its namesake, and while I look forward to seeing what winged beasts await us, it's another incredibly iconic creature from *Magic*'s history that has me really excited. I have the pleasure of previewing that card today, but first, let's look at its accomplished ancestors.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Morphling)](https://web.archive.org/web/20150306000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Morphling)
+[![](https://i.ormos.uk/40/b3/40b3cca43c57dd01cef837a9cc894192b2f689c19cc87f29db4bcd19292d570c.jpg)](https://web.archive.org/web/20150306000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Morphling)
 
 [Morphling](https://web.archive.org/web/20150306000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Morphling) was arguably the best creature in the game when it was printed, and it won tournaments in every Constructed format. Providing an unstoppable, unkillable threat that also happened to play defense incredibly well, this was *the* gold standard for finishers. When a five-mana creature sees honest Vintage play, it is likely that the creature is great, and [Morphling](https://web.archive.org/web/20150306000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Morphling) certainly was.
 

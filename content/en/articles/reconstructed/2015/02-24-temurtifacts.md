@@ -194,7 +194,7 @@ And in this deck, which wants to hit hard early, I'm going to give it a pass. Th
 
 **Ensoul Artifact and Shrapnel Blast**
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ensoul+Artifact)](https://web.archive.org/web/20150224000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ensoul+Artifact) [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shrapnel+Blast)](https://web.archive.org/web/20150224000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shrapnel+Blast)
+[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ensoul+Artifact)](https://web.archive.org/web/20150224000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ensoul+Artifact) [![](https://i.ormos.uk/32/05/32051022516968eadc2003c68c8e62788cd2ed8db32eede980ce3e814d39c4fc.jpg)](https://web.archive.org/web/20150224000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shrapnel+Blast)
 
 These cards are incredibly powerful—provided you have the artifacts to fuel them. It's all about ensuring you have the ways to start the engine. And I believe this deck can get there.
 

@@ -98,7 +98,7 @@ The reason I asked Chalice to commentate with me was three-fold. One, he was a v
 
 Mark Justice, for those who might not know, was the first real big name in professional *Magic*. Back in 1995, he came in 2nd in the Southwest Region (in 1995, each region had its own tournament and the highest finishers got invited to US Nationals. Justice would then go on to defeat Henry Stern to become the US National Champion. Then, at Worlds, Justice came in 3rd and was on the winning national team (the US team of Justice, Stern, Mike Long, and Peter Lieher were the first winners of the World Team Championship —I talked all about it in the article I linked to above).
 
-![](http://archive.wizards.com/mtg/images/daily/mm/mm65_pic2.jpg)
+![](https://i.ormos.uk/8c/0c/8c0c0e8ee150b068a9da90be0070344d0baf2dbdb9a852d3b01e0f4df79d5db9.jpg)
 
 *Mark Justice (Right) playing against Blumke (Left) at the 1995 World Championship*
 
@@ -128,7 +128,7 @@ Meanwhile, we were trying to give the Pro Tour a higher profile, so Wizards stru
 
 One person I chose to interview was a young player from the Czech Republic named Jakub Slemr. He had done well the previous Worlds in the team event but hadn't yet managed to make a top finish as an individual. I was asked why I put him on the schedule to interview and all I could say was I just had a hunch he was going to do well. And he did. Jakub would go on to become the 1997 World Champion and we had an interview with him before the event.
 
-![](http://www.wizards.com/Sideboard/images/PTCHI00/883.jpg)
+![](https://i.ormos.uk/b4/3b/b43b0e8d9832df6f9666a54e6603f6e335f62bd4084ab1a811f1ba24f2e4c491.jpg)
 
 *Jakub Slemr, 1997 World Champion*
 

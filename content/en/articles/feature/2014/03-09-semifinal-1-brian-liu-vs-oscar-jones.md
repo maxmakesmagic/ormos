@@ -65,7 +65,7 @@ Which Pod is the best Pod? Melira Pod was out in much greater numbers than Kiki 
 
 While it wasn't a Melira Pod mirror match as when he faced down Josh McClain, Oscar Jones was more than ready to do it all over again against Liu's Kiki Pod choice. Both players were anxious to keep things moving.
 
-![](http://archive.wizards.com/mtg/images/daily/events/gprich14/sf_jones.jpg)  
+![](https://i.ormos.uk/cd/23/cd23034d7fe527932e356f7b7b32eca4e36a95a12ce4f78ed2fb6d32b4cb3f79.jpg)  
 *Jones looked prepared against another type of Pod deck.* 
 
 With an early [Spellskite](https://web.archive.org/web/20140309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spellskite), Jones looked to lock away some of what Liu might do, but [Chord of Calling](https://web.archive.org/web/20140309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chord+of+Calling) for [Linvala, Keeper of Silence](https://web.archive.org/web/20140309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Linvala%2C+Keeper+of+Silence) broke the chains. Liu had plans of his own.
@@ -76,7 +76,7 @@ The second game started with Jones seeing Liu's hand off [Thoughtseize](https://
 
 It left [Restoration Angel](https://web.archive.org/web/20140309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Restoration+Angel) free to attack, pressuring Jones to 7 life.
 
-![](http://archive.wizards.com/mtg/images/daily/events/gprich14/sf_liu.jpg)  
+![](https://i.ormos.uk/66/6d/666dda59649db6a5710af9f423afe8934eafe185ca3a29e9039f07958d024264.jpg)  
 *At every turn, Liu seemed to have exactly what he needed against Jones.* 
 
 [Birthing Pod](https://web.archive.org/web/20140309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birthing+Pod) transformed Jones' [Spellskite](https://web.archive.org/web/20140309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spellskite) into [Eternal Witness](https://web.archive.org/web/20140309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eternal+Witness) and [Linvala, Keeper of Silence](https://web.archive.org/web/20140309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Linvala%2C+Keeper+of+Silence) all over again, but Liu's [Zealous Conscripts](https://web.archive.org/web/20140309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zealous+Conscripts) were there to steal the Angel and end Jones' Top 8 run.

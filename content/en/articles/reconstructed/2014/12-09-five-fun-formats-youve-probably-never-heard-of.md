@@ -289,9 +289,9 @@ It was one of the most broken decks of its day and has a lot of strong commons. 
 
 The big question to me is if you want to choose triple *Mirrodin* or choose *Mirrodin*, *Mirrodin*, *Darksteel*. Triple *Mirrodin* gives you a pretty solid deck, but *Darksteel* gives you [Skullclamp](https://web.archive.org/web/20141209000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skullclamp) and [Arcbound Ravager](https://web.archive.org/web/20141209000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Ravager)—at the cost of only having a few commons you want to play in your deck. (I don't think [Æther Vial](https://web.archive.org/web/20141209000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=%C3%86ther+Vial) is likely going to be good enough in the version we build.)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Skullclamp)](https://web.archive.org/web/20141209000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skullclamp)
+[![](https://i.ormos.uk/27/4b/274b1cfd715d39ffe4a8ed729300a76848c1737ceaf494a24ebea6bb59dfed7b.jpg)](https://web.archive.org/web/20141209000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skullclamp)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Arcbound+Ravager)](https://web.archive.org/web/20141209000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Ravager)
+[![](https://i.ormos.uk/6f/17/6f17a8af4fb4a5267995bce88a2f3f45ac085698761ffb664575e3b61545272d.jpg)](https://web.archive.org/web/20141209000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Ravager)
 
 While I think triple *Mirrodin* is probably stronger, in the interest of doing something more exciting (and playing with [Skullclamp](https://web.archive.org/web/20141209000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skullclamp)!) let's go with *Mirrodin*, *Mirrodin*, *Darksteel*. Here's what I came up with:
 

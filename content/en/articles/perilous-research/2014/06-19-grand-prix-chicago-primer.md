@@ -962,7 +962,7 @@ Burn!
 
 Burn made some big waves after *Born of the Gods*, but the deck seemed to wane in popularity as the control decks played more countermagic and [Elixir of Immortality](https://web.archive.org/web/20140619000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elixir+of+Immortality). The deck uses burn spells to control the game while [Chandra's Phoenix](https://web.archive.org/web/20140619000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra%27s+Phoenix) and [Eidolon of the Great Revel](https://web.archive.org/web/20140619000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eidolon+of+the+Great+Revel) strip away the opponent's life total. Control is on the decline and the burn deck is in a great spot for this weekend. I would recommend the above list as a great option for this weekend's Grand Prix.
 
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Magma%20Jet)
+![](https://i.ormos.uk/6d/13/6d13d968baad085fa70295d258e171f0e31d4238f2b80468d352cb6101a5625a.jpg)
 
 ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Eidolon%20of%20the%20Great%20Revel)
 

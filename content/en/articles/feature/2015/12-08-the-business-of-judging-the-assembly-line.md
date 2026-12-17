@@ -86,7 +86,7 @@ The key to making the assembly line concept work is to identify four elements: c
 ***Continuous Flow***  
  This one is obvious: keep the tournament going. Any delays that happen will only serve to annoy your players. Granted, you often need that time for important work, but you should still try to minimize it.
 
-![](http://archive.wizards.com/sideboard/images/GPLIS02/a993.jpg)  
+![](https://i.ormos.uk/4b/aa/4baa42f43c4a2f0ebc4ff7ec9429e0be6ba5f4e7cd683608fb3329b197403778.jpg)  
 *How many players are you prepared to handle? GP Lisbon had 670 players.*
 
 If you're head-judging an event (particularly if you've never done that before), sit down a day or two ahead of time and jot down on a piece of paper some notes for the event. Will you have a judge's meeting? What do you want to say to the judges? What announcements do you need to make at the start of the tourney? What's your policy on extra time - will you enforce 10 minutes for extra turns, or will you allow them to proceed to their natural conclusion? Try to plan ahead for every contingency and have a solution down on paper.
@@ -109,7 +109,7 @@ The common task divisions include two or three areas of the floor, deck checks, 
 
 A detailed discussion of TO activities is beyond the scope of this article, but since many judges are also TO's, I'll include a few brief tips.
 
-![](http://archive.wizards.com/sideboard/images/GPLIS02/a994.jpg)  
+![](https://i.ormos.uk/33/0c/330c886024b49a99191306843b6a79ba1b10235bcd9e9ac5bb149e6b6667c5ee.jpg)  
 *Organize your registration and results reporting to avoid making players wait*
 
 Simplify your process. Set up a small, limited number of desks where all the functions can be performed in a row. Let's say your process is to get the player's info, then their money, then plug them into DCI reporter, then give them a T-shirt. In this case, you should have one desk for each stage, all in a line. Players walk straight through from one end to the other. (See the assembly line concept?) For more information on this idea, I highly recommend you read *The Stenger Traffic Flow System*, an [article by Ray Powers](/en/articles/feature/1999/10-08-the-stenger-traffic-flow-system) on the Judge's Web site.

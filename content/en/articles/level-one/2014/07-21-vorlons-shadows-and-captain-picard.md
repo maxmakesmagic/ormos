@@ -69,7 +69,7 @@ render_recovery:
 ---
 For me, it was [Kird Ape](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kird+Ape).
 
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kird%20Ape)
+![](https://i.ormos.uk/a7/8c/a78c87a271e1495cc050e5d0c1b9dd3b16ae64d47ee79adbc5bc631d4336abdc.jpg)
 
 When I first set eyes on [Kird Ape](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kird+Ape), a process started in my mind that has kept me nonstop fascinated for the past twenty years.
 
@@ -93,7 +93,7 @@ Might you be as inspired by the thought of cross-color strategies contained in a
 
 ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sunblade%20Elf)
 
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Temple%20Garden)
+![](https://i.ormos.uk/b7/3e/b73e172e4466b28bfba6617d5c277a3e7e445395090016e1c411e417395492b1.jpg)
 
 What Do You Want?
 
@@ -151,7 +151,7 @@ Where Do You Fit In?
 
 What kind of ideas does this card inspire for you?
 
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=March%20of%20the%20Machines)
+![](https://i.ormos.uk/c0/2e/c02ea027cfa9d56e184f1d7062612c8ab1c25fab228059c53b8a6cf40812856e.jpg)
 
 A decade after the printing of the original, all I wanted to do with [March of the Machines](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=March+of+the+Machines) was to make all my Affinity opponents' artifact lands go to the graveyard as 0/0 creatures.
 
@@ -161,7 +161,7 @@ I imagine George Baxter—a Pro who championed the then-odd enchantment—imagin
 
 But getting a payoff from [Titania's Song](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Titania%27s+Song) offensively requires tons of setup. Those artifacts take time to get onto the battlefield. Time that opponents will be using to try to kill us. In order to help [Titania's Song](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Titania%27s+Song) grab a little purchase, Baxter needed to build a friendly battlefield. At the very least, he had to slow his opponents down so he had not already lost once the cards he wanted were close by.
 
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Winter%20Orb)
+![](https://i.ormos.uk/7f/cb/7fcb0c40bd4b336282986707bccc1eef812925d0cee1e37797e4f13c37ca3dc5.jpg)
 
 He stole their mana and restricted their ability to take advantage of their card advantage.
 
@@ -338,7 +338,7 @@ Originally, this was a deck that just wanted to port Masashiro Kuroda's PT Kobe�
 
 Whether damaging itself with [Boseiju, Who Shelters All](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boseiju%2C+Who+Shelters+All) to keep [Pulse of the Forge](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pulse+of+the+Forge) online one more turn or having enough offensive sorceries to side out each and every creature against [Bribery](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bribery) decks, there were so many concepts being juggled above and beyond the original notion of borrowing Kuroda's winning shell as the centerpiece moved from the red burn cards to the one-mana artifact that was originally supposed to just be a support spell.
 
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sensei%27s%20Divining%20Top)
+![](https://i.ormos.uk/c9/c0/c9c00111fe764de82f74d249700846e3ad45d072fa78ec5b6452b1be20f70452.jpg)
 
 By asking ourselves who we want our deck to be, what we want to accomplish with it, how quickly we want to do that (or how much time our opponents give us), and ultimately how we fit in (or not), *and educating ourselves so we might answer them in good faith*, we can create a structure for informed and more-likely-to-be-successful deck design.
 

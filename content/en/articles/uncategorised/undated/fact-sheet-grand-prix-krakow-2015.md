@@ -96,7 +96,7 @@ The nearest and most available airport is [Krakow (KRK)](http://www.krakowairpor
 
 [![](https://i.ormos.uk/d0/5a/d05aed85210f439f60ab05d768dcf0b26c88ce7424419ce62bfe60b28a5c7367.jpg)](https://i.ormos.uk/d0/5a/d05aed85210f439f60ab05d768dcf0b26c88ce7424419ce62bfe60b28a5c7367.jpg "") 
 
-[![](http://magic.wizards.com/sites/mtg/files/images/featured/EN_GrandPrixFAQ_Krakow_Gallery_Mat.png)](http://magic.wizards.com/sites/mtg/files/images/featured/EN_GrandPrixFAQ_Krakow_Gallery_Mat.png "") 
+[![](https://i.ormos.uk/f0/d7/f0d73fd55e2983478ca60307ce90e5d37b1da6e135c9e1fad9aee5d5b07e5c88.png)](https://i.ormos.uk/f0/d7/f0d73fd55e2983478ca60307ce90e5d37b1da6e135c9e1fad9aee5d5b07e5c88.png "") 
 
 [![](https://i.ormos.uk/3b/80/3b80f734f8faa25bf0b09b6729179921d99b39701dc0eaa2cb6c9d39d615ead1.jpg)](#) [![](https://i.ormos.uk/c2/9e/c29e1ac21e71d7618161e331bd538289942dda11f02ecf9bff7b5768a525c511.png)](#) 
 

@@ -49,7 +49,7 @@ render_recovery: []
 
 Rickard went first and got off to a slow start, with too many coming-into-play-tapped lands, and got hit four times by a second turn Kavu Titan, going down to twelve while he looked for something to do.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPWARSAW01/864.jpg)
+![](https://i.ormos.uk/01/12/0112dec2277367faca28789a310caff95d14ca6c02f0c8798039ec8e365ac968.jpg)
 
 Eventually he summoned a Spectral Lynx, and used Dromar's Charm to force it through. Even then it was Repulsed, and the Kavu Titan got through another two points of damage, putting the Swede on only ten life.
 

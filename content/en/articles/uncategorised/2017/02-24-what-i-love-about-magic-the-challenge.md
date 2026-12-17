@@ -167,7 +167,7 @@ If you are on the fence about competing locally, here's another place I would of
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Glimpse+of+Nature)](https://web.archive.org/web/20170224000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glimpse+of+Nature)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Arcanis+the+Omnipotent)](https://web.archive.org/web/20170224000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcanis+the+Omnipotent)
+[![](https://i.ormos.uk/b0/48/b048385549af936ba517da751c86680b6e9a6d27512c8f637b1846cc31ea3693.jpg)](https://web.archive.org/web/20170224000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcanis+the+Omnipotent)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tempered+Steel)](https://web.archive.org/web/20170224000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tempered+Steel)
 
@@ -252,7 +252,7 @@ The quest of getting to the Pro Tour was fun, the challenge of staying on the Pr
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Channel)](https://web.archive.org/web/20170224000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Channel)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fireball)](https://web.archive.org/web/20170224000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fireball)
+[![](https://i.ormos.uk/0e/3c/0e3c2e5a7cc1ad9809508e4e7c4445059c3e0f2f4d82882d97298ca3307b367b.jpg)](https://web.archive.org/web/20170224000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fireball)
 
 What better way to approach a challenge than with your friends? Forming a team was one of the best parts of *Magic* for me, and I count many of those teammates as lifelong friends, even as we now play on different teams, have stopped playing, or have drifted apart through any number of other life changes. Whenever somebody asks how to get better and how to succeed at tournaments, I always recommend forming a team. It doesn't need to be official, it doesn't need to be a huge deal, and all you need are a few like-minded friends who you enjoy being around. Team ChannelFireball started as just that—a collection of people who all liked to hang out with each other. By forming a team and supporting each other, we became much better at *Magic* and found more success. I'm not saying we didn't have some talented *Magic* players to begin with, but I truly believe the act of teaming up made all of us way better than we would have been individually. Paulo Vitor Damo da Rosa wrote more about the formation of the team [here](http://www.channelfireball.com/articles/pvs-playhouse-team-channelfireball/), if you are interested.
 

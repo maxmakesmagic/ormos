@@ -205,7 +205,7 @@ Next up we've got the cards that will disappear out of the pack quite rapidly, e
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Salvager+of+Secrets)](https://web.archive.org/web/20180710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Salvager+of+Secrets)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sift)](https://web.archive.org/web/20180710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sift)
+[![](https://i.ormos.uk/2a/c8/2ac810930665cf095ca143519de5ec5f206f85753a2044701081a26e048098d7.jpg)](https://web.archive.org/web/20180710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sift)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sleep)](https://web.archive.org/web/20180710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sleep)
 
@@ -227,7 +227,7 @@ Next up we've got the cards that will disappear out of the pack quite rapidly, e
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Electrify)](https://web.archive.org/web/20180710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Electrify)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shock)](https://web.archive.org/web/20180710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock)
+[![](https://i.ormos.uk/8b/4b/8b4b55e94cefebf222a9147effdcb9b0af7a1df25db9271dd48063dd42c63701.jpg)](https://web.archive.org/web/20180710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sparktongue+Dragon)](https://web.archive.org/web/20180710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sparktongue+Dragon)
 
@@ -293,11 +293,11 @@ This category is pretty large, and all of these cards are cards I'd be satisfied
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thud)](https://web.archive.org/web/20180710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thud)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Volcanic+Dragon)](https://web.archive.org/web/20180710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Volcanic+Dragon)
+[![](https://i.ormos.uk/9c/41/9c416964dc337fbb0b6d3ef865a4b2a3d63857aabc9e2aeb45a7ca5695f5fb56.jpg)](https://web.archive.org/web/20180710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Volcanic+Dragon)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Centaur+Courser)](https://web.archive.org/web/20180710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Centaur+Courser)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blanchwood+Armor)](https://web.archive.org/web/20180710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blanchwood+Armor)
+[![](https://i.ormos.uk/d5/5c/d55ccb419f05aa74f07bc875117890a3c0e5bcefeb40d452b1441f5a13f9922c.jpg)](https://web.archive.org/web/20180710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blanchwood+Armor)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Declare+Dominance)](https://web.archive.org/web/20180710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Declare+Dominance)
 

@@ -144,7 +144,7 @@ A classic example of a card in this category is a creature that gains you life.
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Arborback+Stomper)](https://web.archive.org/web/20170310000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arborback+Stomper)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kitchen+Finks)](https://web.archive.org/web/20170310000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitchen+Finks)
+[![](https://i.ormos.uk/f8/d9/f8d97c206bbc1dff8fd00b38f9124733c460eb3c748ce29136578e280b9e65a0.jpg)](https://web.archive.org/web/20170310000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitchen+Finks)
 
 These creatures are excellent for attacking and blocking with on their own, and the life gain is a nice bonus. While you wouldn't play a 3/2 for three mana most of the time, the extra life and the fact it comes back from the dead makes it well worthwhile.
 

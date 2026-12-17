@@ -54,7 +54,7 @@ archive_source:
   sha256: a5c9a310ce15a41382329d12ba623a14f24764e715ad030cf4d42e76937fcd7d
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPYOK01/958.jpg)*Fujieda Laboratory's Sasanuma Kiyoshi* Kiyoshi Sasanuma, whose best previous finish was at the 1998 APAC Championship, is known as the "Japanese Zvi" for his innovative deck designs.
+![](https://i.ormos.uk/a9/8f/a98fc1295ea7a9b34f01a742d66d97161f9d758858a34d404236269da8b62af7.jpg)*Fujieda Laboratory's Sasanuma Kiyoshi* Kiyoshi Sasanuma, whose best previous finish was at the 1998 APAC Championship, is known as the "Japanese Zvi" for his innovative deck designs.
 
 Sasanuma started Game 1 with a double mulligan, keeping a five-card hand that miraculously had three land.
 

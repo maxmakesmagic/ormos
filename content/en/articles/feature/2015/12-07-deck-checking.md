@@ -67,7 +67,7 @@ Ah, the always-interesting deckcheck. Deckchecks can be the judge's best friend 
 
 First and foremost, the deckcheck should not exceed ten minutes unless a game or match loss is going to be awarded. There are four things involved in performing an effective and speedy deckcheck: randomization, sleeves (very important), contents of deck, and finally, contents of sideboard.
 
-![](http://archive.wizards.com/sideboard/images/GPWARSAW01/937.jpg)  
+![](https://i.ormos.uk/e7/8c/e78cb0dc8a282da3df00a97a388de311c5f04f4ed925b09f61f398a6d206383f.jpg)  
 *Deckchecking is a recurring judge responsibility*
 
 However, before getting to the good stuff, a judge must learn to master "The Swoop." This is the process of collecting the decks from the players. As with all things, there is always a trick: being inconspicuous. This simple element is key. Standing a few tables away from the target is the first step (making other players worry that they are getting checked). Immediately when decks are presented, you need to get to the table before their opponents cut and shuffle their decks. Not crucial, but this definitely improves the effectiveness of the check. By this time, the judge collecting decks should already have the decklists pulled for the appropriate players. Decks should be checked away from the tournament area whenever possible.

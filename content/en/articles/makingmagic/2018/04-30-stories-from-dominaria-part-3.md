@@ -80,7 +80,7 @@ For the last two weeks, I've been telling you card-by-card design stories from *
 
 **Llanowar Elves**
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Llanowar+Elves)](https://web.archive.org/web/20180430000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar+Elves)
+[![](https://i.ormos.uk/f3/0f/f30f2ef8679008acaeaa1f2f00210b8d33693a30b1b2bc092dc0598fd756831d.jpg)](https://web.archive.org/web/20180430000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar+Elves)
 
 One of the goals of *Dominaria* from the very beginning was to have more high-profile reprints than normal. Our one restriction was they had to come from a set that originated on Dominaria. It was decided early that we'd like to try and bring back a one-drop mana-producing creature (something R&D has been shying away from for Standard). We didn't know whether this slot was going to be [Birds of Paradise](https://web.archive.org/web/20180430000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birds+of+Paradise) or [Llanowar Elves](https://web.archive.org/web/20180430000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar+Elves). Each had a different impact on the Standard environment, so both were playtested. In the end, I believe [Llanowar Elves](https://web.archive.org/web/20180430000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar+Elves) was thought to be more iconic and more Dominarian.
 

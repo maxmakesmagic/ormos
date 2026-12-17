@@ -77,7 +77,7 @@ render_recovery:
   - Decklist
   occurrences: 12
 ---
-![](http://wizards.com//mtg/images/daily/events/gppar14/trophy_shot.jpg)  
+![](https://i.ormos.uk/28/18/281840a8a95798c2e0f21345dddd81b18df245dcb5acc332be359c2adfd973f7.jpg)  
   
 
 It's been a splendid weekend here in Paris, France. It started out on Valentine's Day where 1,587 love hungry players went head to head for a spot in the second day of competition. Nine rounds later 186 of them could celebrate succeeding. Among the undefeated players Paulo Vitor Damo da Rosa stood out as the hottest contender for the title. The Brazilian made it to the Top 8, but once there it was a 26-year-old **Magic Online** grinder who took the title home to Spain. Javier "Thalai" Dominguez made an excellent deck choice with his Blue-Black-Green Delver deck, opting to go without [True-Name Nemesis](https://web.archive.org/web/20140216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=True-Name+Nemesis), instead gunning to beat it.  
@@ -95,7 +95,7 @@ Loïc Le BriandMaxime GillesJean-Mary AccartJóse Manuel Fernández CastellóJav
   
   
 
-[![](http://wizards.com//mtg/images/daily/events/arrowR.png)  
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)  
  Day 2 Coverage](https://magic.wizards.com/en/articles/archive/daily-deck/mtg/daily/eventcoverage/gppar14/day2) 
 
 [![](http://wizards.com//mtg/images/daily/events/arrowRR.png)  
@@ -104,7 +104,7 @@ Loïc Le BriandMaxime GillesJean-Mary AccartJóse Manuel Fernández CastellóJav
   
   
 
-<table><tbody><tr><td><img src="http://wizards.com//mtg/images/widgets/twitter/header_200.png"><img src="http://wizards.com//mtg/images/widgets/twitter/footer.png"></td></tr></tbody></table>
+<table><tbody><tr><td><img src="http://wizards.com//mtg/images/widgets/twitter/header_200.png"><img src="https://i.ormos.uk/3c/f2/3cf2cadb0a9b6400cca44acbba01f8f56535b9fdfb72681e1321ecfc281a51ae.png"></td></tr></tbody></table>
 
   
 
@@ -114,7 +114,7 @@ Loïc Le BriandMaxime GillesJean-Mary AccartJóse Manuel Fernández CastellóJav
 
   
 
-<table><tbody><tr><td><img src="http://wizards.com//mtg/images/daily/events/twitch_logo.png"></td><td></td><td> Streaming video coverage of Grand Prix Paris provided by Matej Zatlkaj, Pro Tour Hall of Famer Raphael Levy, Simon Görtzen, Rich Hagon, and Steven Leeming. </td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/aa/a6/aaa6465a53aacfdb12a5a532d77bb58e3c38686cf931a0eeda79f58391396e8b.png"></td><td></td><td> Streaming video coverage of Grand Prix Paris provided by Matej Zatlkaj, Pro Tour Hall of Famer Raphael Levy, Simon Görtzen, Rich Hagon, and Steven Leeming. </td></tr></tbody></table>
 
   
   

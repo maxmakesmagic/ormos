@@ -73,11 +73,11 @@ When I asked Adam for his favorite deck, he didn't hesitate to tell me about Blu
 
 Adam's deck did something a little different. He was still discarding cards for value, but instead of casting madness spells, he was trying to fill up his graveyard to reach a threshold of seven cards. [Nimble Mongoose](https://web.archive.org/web/20150626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nimble+Mongoose) and [Werebear](https://web.archive.org/web/20150626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Werebear) were the main rewards for doing this, and are the primary win conditions in the deck. The problem was that sometimes 3/3 and 4/4 creatures were not good enough to win. That's where [Upheaval](https://web.archive.org/web/20150626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Upheaval) came in.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nimble+Mongoose)](https://web.archive.org/web/20150626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nimble+Mongoose)
+[![](https://i.ormos.uk/54/5b/545b79c5638c4fde768793acc0457332584b2a318764fff1dde1857d51050d8e.jpg)](https://web.archive.org/web/20150626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nimble+Mongoose)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Werebear)](https://web.archive.org/web/20150626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Werebear)
+[![](https://i.ormos.uk/b1/dc/b1dc36b7cf63d98fe8217b38c232f30256529f9acb92bdff2ef36e7510a4a7b3.jpg)](https://web.archive.org/web/20150626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Werebear)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Upheaval)](https://web.archive.org/web/20150626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Upheaval)
+[![](https://i.ormos.uk/05/14/0514938b416bd98a5cb7450a0bf5d98d1ce3ba6529ebd74435424c90e4cc1d72.jpg)](https://web.archive.org/web/20150626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Upheaval)
 
 [Upheaval](https://web.archive.org/web/20150626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Upheaval) is a powerful *Magic* card. It allows you to play a control game by drawing cards, playing lands, and countering everything that is a threat to you. Then, when the time is right, tap all of your lands and cast [Upheaval](https://web.archive.org/web/20150626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Upheaval), preferably with some mana floating to recast those [Nimble Mongoose](https://web.archive.org/web/20150626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nimble+Mongoose)s and [Werebear](https://web.archive.org/web/20150626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Werebear)s. When you have large creatures and your opponent has no permanents, winning is a whole lot easier!
 

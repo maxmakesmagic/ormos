@@ -68,7 +68,7 @@ Sure, if you are a blue mage, you can rejoice in countering spells and controlli
 
 Thievery. Blue mages always take things that don't belong to them. They do this early and often. One moment an opponent summons a creature, and the next the blue mage is the creature's best friend. And blue mages aren't only pilfering creatures...
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Confiscate)](https://web.archive.org/web/20160318000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Confiscate)
+[![](https://i.ormos.uk/f0/44/f044dcd56c0ee66e86cb4f6e2fbbd8b435bc650dea50de0135b721b77c50a25b.jpg)](https://web.archive.org/web/20160318000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Confiscate)
 
 They'll take any card of yours that's not strapped down. If it *is* strapped down, blue mages bounce the straps back to your hand, *then* take it.
 

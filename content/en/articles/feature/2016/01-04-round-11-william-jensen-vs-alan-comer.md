@@ -59,7 +59,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gphou02/949.jpg)  
+![](https://i.ormos.uk/f5/55/f555308a39579d80bd5f7fad08125768ac96038438c13b93e0ef6f06ead810db.jpg)  
 *Alan Comer*
 
 William Jensen and Alan Comer both entered this round in strong contention for the Top 8. Jensen, at 8-1-1, is playing an Oath of Druids deck that is an excellent metagame call in a field saturated with Miracle Grow decks. Comer, at 8-2, is unsurprisingly playing his Miracle Grow creation that has turned the Extended world upside down.
@@ -84,7 +84,7 @@ Jensen brought in several Pyroblasts, a Disrupt, and a Seal of Cleansing, removi
 
 Jensen Wasted Comer's Tropical Island, trapping him at one land. Two turns later Comer found a second Land Grant (now showing Waterfront Bouncer and Curiosity in addition to Werebears and Gushes) and Jensen couldn't stop it from resolving. Comer then used his two lands to play Werebear. Jensen cast Oath of Druids on his turn but Comer exploded on his turn with Sleight of Hand, Gush, Emerald Charm on the Oath of Druids, Curiosity, and a Force of Will to counter Jensen's Swords to Plowshares.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gphou02/948.jpg)  
+![](https://i.ormos.uk/33/5b/335bd2a95dd67a730c14a890e6ba735dbb5b6b8cbcdfb7f07c61ab6334ae2fff.jpg)  
 *William Jensen*
 
 Jensen then Wastelanded the one Tropical Island that Comer had on the table and successfully Plowed the Curious Werebear. Jensen then cast Accumulated Knowledge for three and Gaea's Blessings that Accumulated Knowledge back into his library. Comer summoned another Werebear during his turn but Jensen had by now drawn another Oath of Druids. Comer destroyed the Oath with another Emerald Charm and Jensen surprisingly didn't have any countermagic. He did have another Swords to Plowshares, however, and used that to remove the Werebear from the game.

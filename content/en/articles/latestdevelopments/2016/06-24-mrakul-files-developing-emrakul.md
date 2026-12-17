@@ -87,9 +87,9 @@ If you'd like to have a face to put with each name, click below to review our ca
 
 ![](http://media.wizards.com/legacy/magic/images/mtgcom/authorpics/authorpic_eriklauer.jpg)**EVL**—Erik Lauer, head developer
 
-![](http://media.wizards.com/legacy/magic/images/mtgcom/authorpics/authorpic_dellaugel.jpg)**DEL**—Del Laugel, editor
+![](https://i.ormos.uk/a9/0c/a90c93246e1c543ad1616b44e6648d77c13eeeea6364f3d3e7fbe09ed759b875.jpg)**DEL**—Del Laugel, editor
 
-![](http://media.wizards.com/legacy/magic/images/mtgcom/authorpics/authorpic_monsjohnson.jpg)**MJJ**—Mons Johnson, *Duel Masters* developer
+![](https://i.ormos.uk/b4/9a/b49a97d847733a73985c5d85979f9c0df999dfc0380369be66282a7035d6c565.jpg)**MJJ**—Mons Johnson, *Duel Masters* developer
 
 ![](http://media.wizards.com/2015/images/daily/authorpic_shawnmain.jpg)**SM**—Shawn Main, designer
 

@@ -83,7 +83,7 @@ They won't all be that easy, though. So pull up a chair, fan out your Commander 
 
 **Mind Channel** 
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rush%20of%20Knowledge)](https://web.archive.org/web/20141223000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rush%20of%20Knowledge)
+[![](https://i.ormos.uk/f8/61/f861163fdb1b5f873fe2705ee819065dcb7e756d979f5d87a904e2843fded03e.jpg)](https://web.archive.org/web/20141223000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rush%20of%20Knowledge)
 
 **Synergy Elf** 
 
@@ -99,7 +99,7 @@ They won't all be that easy, though. So pull up a chair, fan out your Commander 
 
 **Hexavus** 
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pentavus)](https://web.archive.org/web/20141223000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pentavus)
+[![](https://i.ormos.uk/31/04/310478549e80a53abd33757febbb78ad31f7f4c60f3cef09a3da34b522ef4128.jpg)](https://web.archive.org/web/20141223000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pentavus)
 
 **Negator Strike** 
 
@@ -107,11 +107,11 @@ They won't all be that easy, though. So pull up a chair, fan out your Commander 
 
 **Karona's Army** 
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Decree%20of%20Justice)](https://web.archive.org/web/20141223000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Decree%20of%20Justice)
+[![](https://i.ormos.uk/52/83/528363df7d44b7ea747de28f0d381fa5afbfa41d26c014c38358595bfe440d96.jpg)](https://web.archive.org/web/20141223000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Decree%20of%20Justice)
 
 **Meddling Shroud** 
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Willbender)](https://web.archive.org/web/20141223000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Willbender)
+[![](https://i.ormos.uk/f8/6d/f86dea3e9da7ff5b29efe5138d47611fddf14b6991d9a4105643b28542adc1fe.jpg)](https://web.archive.org/web/20141223000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Willbender)
 
 **Feather Stab** 
 

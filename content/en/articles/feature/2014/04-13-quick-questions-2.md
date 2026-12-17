@@ -79,7 +79,7 @@ render_recovery: []
 
 ***Ken Yukuhiro**:[Fall of the Hammer](https://web.archive.org/web/20140413000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fall+of+the+Hammer) vs. [Asphyxiate](https://web.archive.org/web/20140413000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Asphyxiate). I used to think it was [Fall of the Hammer](https://web.archive.org/web/20140413000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fall+of+the+Hammer), but now I think [Asphyxiate](https://web.archive.org/web/20140413000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Asphyxiate) is right.* 
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpnag14/lee.jpg)
+![](https://i.ormos.uk/a5/c8/a5c832f32db9f08df377fdf1aceabf3d09578fd5b8733fa8907b2a1396c7bdb3.jpg)
 
 ***Shi-Tian Lee**: [Retraction Helix](https://web.archive.org/web/20140413000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Retraction+Helix) vs. [Glimpse the Sun God](https://web.archive.org/web/20140413000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glimpse+the+Sun+God).* 
 

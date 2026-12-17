@@ -56,7 +56,7 @@ render_recovery: []
 ---
 **Jon Finkel vs. Steven O'Mahoney Schwartz**
 
-<table><tbody><tr><td><img alt="" src="https://media.magic.wizards.com/image_legacy_migration/sideboard/PTCHICAGO99/images/R1FeatureFinkelsHand.jpg"><br>Jon Finkel's Hand</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/00/87/0087cc9064e1fccb85f447b7d932ea9ffaa794814d9607aaeb97bc5b6f886e9c.jpg"><br>Jon Finkel's Hand</td>&#10;		</tr></tbody></table>
 
 Round 1 of a Pro Tour isn't usually quite this exciting, but thanks to the joy of radom pairings there were four amazing feature matches featuring a total of 23 Pro Tour Top 8's and 26 additional Grand Prix Top 8's amongst the 8 competitors. (The total goes up from 49 to 57 if you count reporters!) Kastle v Price, Rade v Krakower and Levy v Slemr were all interesting, but how could I pass up Finkel, Jon versus O'Mahoney Schwartz, Steven?
 

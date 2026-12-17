@@ -77,7 +77,7 @@ Often things will change later, due to the needs of Limited or the Future Future
 
 As much as I would like to believe that I am infallible, and very very smart, I can't tell you how many times I have written "comes into play" or "until of turn" on a card for a playtest, or just ended up with a sentence that makes absolutely no sense. For example, "Search your library for an instant or sorcery, and put that card. If you do, shuffle your library." This is why we have an editing team, which takes the things that design and development write on cards and the text for various products and makes them make sense.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Frazzled+Editor)](https://web.archive.org/web/20160311000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frazzled+Editor)
+[![](https://i.ormos.uk/3c/89/3c89f3291165986ff1bfe02c16af29cc62bacd0426d050c5fc89cdcd8a70e547.jpg)](https://web.archive.org/web/20160311000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frazzled+Editor)
 
 Also within the realm of editing is the rules team, who are tasked with making sure that our cards can work within the existing rules, or at least that we can write rules to make them work. Bestow, for example, didn't technically work within the rules when we were making *Theros*, so we changed how Auras worked slightly to allow them to enter the battlefield if the creature they were targeting was removed in response. It was a very high desire for development, so they made sure that functionality worked. At the same time, the rules team is there to push back when we try to do things that are really dumb, or that would require massive reworks of our entire rules set to accomplish a single card.
 

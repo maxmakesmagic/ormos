@@ -123,7 +123,7 @@ This did indeed see some Constructed play, but no one really got tired of it. Th
 
 # Recurring Nightmare
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Recurring+Nightmare)](https://web.archive.org/web/20150331000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Recurring+Nightmare)
+[![](https://i.ormos.uk/c1/c1/c1c1fa2ca4896d1aa4dce8e18b6757fa701b53c4a501f0b0e031f5c3e4eb25cb.jpg)](https://web.archive.org/web/20150331000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Recurring+Nightmare)
 
 Too similar to [Strands of Night](https://web.archive.org/web/20150331000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Strands+of+Night)?
 

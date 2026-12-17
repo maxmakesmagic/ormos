@@ -173,7 +173,7 @@ Hmm...still kind of mysterious. I assume this was a similar issue, where the pro
 
 So, what exactly was the [Lotus Vale](https://web.archive.org/web/20160617000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lotus+Vale) problem? [The world may never know](/en/articles/arcana/2015/03-31-tempest-pre-mastered).
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cloudpost)](https://web.archive.org/web/20160617000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cloudpost)
+[![](https://i.ormos.uk/0d/3e/0d3eb09ed61a161d101153e932040eb4e0d1ad0fb700e9a5c3a7e5bf05af958d.jpg)](https://web.archive.org/web/20160617000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cloudpost)
 
 [Cloudpost](https://web.archive.org/web/20160617000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cloudpost)
 
@@ -211,7 +211,7 @@ Something tells me moving it from nine to ten wasn't the thing that has kept it 
 
 This article isn't just about the strong cards that we laughed at for years, only to see them show up as combo cards. It's also about the true weirdos that really made people do a double-take on them and give them way more attention than you would expect for cards of their power level.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Norin+the+Wary)](https://web.archive.org/web/20160617000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Norin+the+Wary)
+[![](https://i.ormos.uk/93/f0/93f0d7915a9a4a7c9525d2bc4624ea5df9725a6c2875eafb9d8fa0f444a7cad8.jpg)](https://web.archive.org/web/20160617000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Norin+the+Wary)
 
 [Norin the Wary](https://web.archive.org/web/20160617000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Norin+the+Wary)
 
@@ -245,7 +245,7 @@ D11: I prefer 2/1 because it's a much more famous P/T (especially with a cost of
 
 Speaking of famous red weirdos, [Steamflogger Boss](https://web.archive.org/web/20160617000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steamflogger+Boss) may be the most famous one of them all.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Steamflogger+Boss)](https://web.archive.org/web/20160617000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steamflogger+Boss)
+[![](https://i.ormos.uk/b2/11/b2111505e3cb889c1218031c6f2e7e19e991b6c68d02da9402e99c906d6f8942.jpg)](https://web.archive.org/web/20160617000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steamflogger+Boss)
 
 [Steamflogger Boss](https://web.archive.org/web/20160617000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steamflogger+Boss)
 
@@ -281,7 +281,7 @@ Let's just say [Steamflogger Boss](https://web.archive.org/web/20160617000000/ht
 
 Sometimes we make cards that are really good. Sometimes we make weird cards that are much harder to evaluate. And sometimes we make cards that are just plain bad. Here is one of those:
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=One+with+Nothing)](https://web.archive.org/web/20160617000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=One+with+Nothing)
+[![](https://i.ormos.uk/c2/9f/c29f50bbdea92556ebd5aee5b2e2cb9a6258400d2fa1e94447a3a424c9c26098.jpg)](https://web.archive.org/web/20160617000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=One+with+Nothing)
 
 [One with Nothing](https://web.archive.org/web/20160617000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=One+with+Nothing)
 
@@ -439,7 +439,7 @@ Making *Un*\- cards black-bordered is serious business.
 
 Finally, I'll leave you with a card that is definitely cool and weird, but has also seen a reasonable amount of tournament play. It certainly fits the definition of what we like for this category of cards.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mindslaver)](https://web.archive.org/web/20160617000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mindslaver)
+[![](https://i.ormos.uk/ff/e3/ffe3438d706314a39d3fcffb24667a69ab8495d43ff24c045e425f7a2232f894.jpg)](https://web.archive.org/web/20160617000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mindslaver)
 
 [Mindslaver](https://web.archive.org/web/20160617000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mindslaver)
 

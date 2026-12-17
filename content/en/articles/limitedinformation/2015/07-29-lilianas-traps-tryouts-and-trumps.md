@@ -97,7 +97,7 @@ Adding to this is that the payoff isn't that high. If you work your way up to a 
 
 Next is [Revenant](https://web.archive.org/web/20150729000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Revenant).
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Revenant)](https://web.archive.org/web/20150729000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Revenant)
+[![](https://i.ormos.uk/2e/16/2e1624c521ba51f7acc5d6470b07eb8e259449db06ebec650b11404c3881a8d6.jpg)](https://web.archive.org/web/20150729000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Revenant)
 
 [Revenant](https://web.archive.org/web/20150729000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Revenant) is kind of a big cousin of [Malakir Cullblade](https://web.archive.org/web/20150729000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Malakir+Cullblade) in that it also has quite a high setup cost.
 

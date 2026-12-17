@@ -73,7 +73,7 @@ Arrive on time. Even better, arrive a bit earlier and offer to help setting up c
 
 Also, being enthusiastic means that you won't shy away from any call on the floor. When a hand goes up, and a person shouts, "Judge!" assuming you aren't doing anything else, always offer to take it. It doesn't matter if it's table one or one hundred - you should be willing to give any problem at least a try. Ideally, the other judges should tell you that, "It's okay, I've got it," rather than, "Go get that call."
 
-![](http://www.wizards.com/sideboard/images/ptbos02/a974.jpg)  
+![](https://i.ormos.uk/4f/33/4f33744c4bd94f208ff0a92fe5ead98f828bf7d3ad13b150e39c69fe4a7f858a.jpg)  
 *Always be ready to respond to players' questions*
 
 At a local venue I work, one of our trainee judges is rather passive - he chats with the dealers, and, at one point, took out his Magic cards and started playing at a cleared table, figuring that if no one called for him, he wasn't needed and so he could do whatever. Don't let that be you. Always take the initiative. Even if another judge looks like he is going for the table, see if you can take it. Often, higher-level judges are more than willing to let a lower level judge get experience by giving them first crack at any call that comes up. And when you're a lower level judge, I've found that enthusiasm and hard work will easily overshadow what mistakes you might make when actually handling a call. Judges and organizers won't remember you flubbing a Standstill interaction (as I have), as no one is perfect, but they will remember the judge who is always willing to hop up and try to tackle a situation.

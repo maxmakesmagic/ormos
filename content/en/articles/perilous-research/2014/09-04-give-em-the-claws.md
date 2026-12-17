@@ -64,7 +64,7 @@ Welcome back to Perilous Research, DailyMTG.com's exclusive [Magic Online](https
 
 [Fireball](https://web.archive.org/web/20140904000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fireball) is one of the most iconic *Magic* cards ever printed. For over 20 years, *Magic* players have counted their Red opponents' lands, subtracted one, and chump blocked appropriately. Big sorceries that deal X damage have been successful tools in Constructed and absolutely ridiculous in Limited throughout the game's history.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fireball)](https://web.archive.org/web/20140904000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Possibility%20Storm)
+[![](https://i.ormos.uk/0e/3c/0e3c2e5a7cc1ad9809508e4e7c4445059c3e0f2f4d82882d97298ca3307b367b.jpg)](https://web.archive.org/web/20140904000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Possibility%20Storm)
 
 Unfortunately, X-damage spells have become less effective in a world where the creatures of Constructed have become larger. Now, killing our opponent's three-mana creature will often cost five mana with an X-damage burn spell. The possibility of killing an opponent out of nowhere is enticing, but it's hard to include a card in our Constructed decks that might sit idly in our hand until the final turn of a given game.
 

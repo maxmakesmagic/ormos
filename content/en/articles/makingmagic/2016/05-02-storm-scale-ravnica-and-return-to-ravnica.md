@@ -162,7 +162,7 @@ With that out of the way, let's start grading the mechanics.
 
 **Forecast (*Dissension*)**
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pride+of+the+Clouds)](https://web.archive.org/web/20160502000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pride+of+the+Clouds)
+[![](https://i.ormos.uk/0a/f5/0af5c377e1b8798679d2ef7995d64d9c1749194d8fef816bf092a233036fdd07.jpg)](https://web.archive.org/web/20160502000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pride+of+the+Clouds)
 
 **Popularity: Unpopular**
 
@@ -342,7 +342,7 @@ If this mechanic wasn't as unpopular as it was, it would probably be a 3. Unleas
 
 **Bloodthirst (*Guildpact*)**
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Skarrgan+Skybreaker)](https://web.archive.org/web/20160502000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skarrgan+Skybreaker)
+[![](https://i.ormos.uk/2f/67/2f67172834482ad96ff1fb93cffe1b9c60f40f0a4e06834208c121dcc752769d.jpg)](https://web.archive.org/web/20160502000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skarrgan+Skybreaker)
 
 **Popularity: Unpopular**
 
@@ -522,7 +522,7 @@ The mechanic was liked and played well enough, but the development and multiplay
 
 **Replicate (*Guildpact*)**
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mimeofacture)](https://web.archive.org/web/20160502000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mimeofacture)
+[![](https://i.ormos.uk/68/0f/680f5cf3f410a475d58ed63caff5bbde0b2a53de1961888d1f1fc311a1604961.jpg)](https://web.archive.org/web/20160502000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mimeofacture)
 
 **Popularity: Popular**
 
@@ -582,7 +582,7 @@ Overload played well and was well-liked, but it's very tricky to design and need
 
 **Dredge (*Ravnica: City of Guilds*)**
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Life+from+the+Loam)](https://web.archive.org/web/20160502000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Life+from+the+Loam)
+[![](https://i.ormos.uk/64/b2/64b264d8c6570e73ee043c06bcc274fd2f699bbd26373c6c842ea97ed62ee81e.jpg)](https://web.archive.org/web/20160502000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Life+from+the+Loam)
 
 **Popularity: Liked**
 
@@ -702,7 +702,7 @@ The mechanic played well and was easy to design and develop. It doesn't have the
 
 **Graft (*Dissension*)**
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cytoplast+Root-Kin)](https://web.archive.org/web/20160502000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cytoplast+Root-Kin)
+[![](https://i.ormos.uk/6b/0f/6b0f58d6cef572a35f8573088e9b1780e3bdaeb1477cf8cb4ca69a9ea90738e3.jpg)](https://web.archive.org/web/20160502000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cytoplast+Root-Kin)
 
 **Popularity: Unpopular**
 

@@ -76,7 +76,7 @@ While we couldn't cover everybody, we scouted across the matches on "the bubble"
 
 Not everyone's story turned out as well. 2nd-ranked Reid Duke fell in the last round, as did both Pro Tour *Born of the Gods* Top 8 competitors Patrick Dickmann and 22nd-ranked Chris Fennell. Lucas Siow too lost his win-and-in, narrowing the field of Canadian competitors by one more.
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpmon14/Parke.jpg)  
+![](https://i.ormos.uk/ff/9c/ff9cda0a5bee8c4422fca9d7299a29f4a59d4924f7b7e7243e7479c8cbd2ba4e.jpg)  
 *The story to make Day 2 can be complicated, as Jamie Parke was waiting to find out.*
 
  

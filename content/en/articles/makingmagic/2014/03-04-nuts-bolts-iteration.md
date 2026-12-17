@@ -91,7 +91,7 @@ Once a year, I write a Nuts & Bolts article. This series is aimed at players who
 
 **[Nuts & Bolts #2: Design Skeleton](https://web.archive.org/web/20140304000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/mm/78)** : The second article then explained how to use these card codes to create a device we call a design skeleton, a tool designers use to put their sets together.
 
-![](http://archive.wizards.com/mtg/images/daily/mm/mm78_blue.jpg)
+![](https://i.ormos.uk/4c/af/4cafd0d05a7b8a69f74d5a368c8e91cd31466b9d348a5e69f512e1ac3d3f84d7.jpg)
 
 **[Nuts & Bolts #3: Filling In the Design Skeleton](https://web.archive.org/web/20140304000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/mm/132)** : The third article explained how once you have your design skeleton what you need to do to start filling it in. This article only talks about how to fill in the commons.
 

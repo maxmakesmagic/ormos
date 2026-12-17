@@ -92,7 +92,7 @@ I mean, how could Wizards have even printed this?!
 
 That card, of course, is this:
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Darksteel+Colossus)](https://web.archive.org/web/20170921000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darksteel+Colossus)
+[![](https://i.ormos.uk/cc/35/cc3585d34d350e81ddd6aa0827080bc872927beb9b1e4fb7d7ffbde16ca34b1a.jpg)](https://web.archive.org/web/20170921000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darksteel+Colossus)
 
 In my defense, I was thirteen years old.
 
@@ -148,7 +148,7 @@ Indestructible turns any similarly-matched aggressive fight into a one-sided bou
 
  
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Air+Elemental)](https://web.archive.org/web/20170921000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Air+Elemental)
+[![](https://i.ormos.uk/cd/04/cd0449c6a7e81ed0b2e783bc9bbe8b80a180564fef88880d4e9d97fe4d02ef49.jpg)](https://web.archive.org/web/20170921000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Air+Elemental)
 
 Indestructible can also help you make attacks with a lot more options and safety nets. For example, let's say you have [Seraph of the Suns](https://web.archive.org/web/20170921000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seraph+of+the+Suns) and two 2/2s on the ground. Your opponent has a 5/5 flyer. If you attack with all of them, your opponent has to choose between blocking your 4/4 and not killing anything, or eating a 2/2 and soaking up 2 more damage.
 
@@ -192,7 +192,7 @@ For example, if you're playing a control deck featuring both [Kefnet the Mindful
 
 And that's just doing it lightly. You can set up some even more crazy situations. To take for example an even wilder level up, let's go back to something from closer to the *Darksteel* era: [Obliterate](https://web.archive.org/web/20170921000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Obliterate)!
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Obliterate)](https://web.archive.org/web/20170921000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Obliterate)
+[![](https://i.ormos.uk/0b/49/0b499b325dccd8df4e07a2cd16c4f2e914e02ecc6df2087f9ebd06097bbc7727.jpg)](https://web.archive.org/web/20170921000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Obliterate)
 
 If you [Obliterate](https://web.archive.org/web/20170921000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Obliterate) with an indestructible creature (or permanent!) on the battlefield, you are going to break the card that is *supposed* to reduce the entire board to nothing by keeping your creature around. You should be able to take things down from there!
 

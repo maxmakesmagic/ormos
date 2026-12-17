@@ -69,7 +69,7 @@ Jackway tried a [Fanatic of Mogis](https://web.archive.org/web/20140302000000/ht
 
 Jackway, knowing the bevy of cards in Robertson's hands, had few options but to load up on threats and overwhelm the control player. Robertson was having none of that. His [Azorius Charm](https://web.archive.org/web/20140302000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Azorius+Charm) took care of the Reckoner for a time, and Robertson swung into clean-up mode. Jackway was left with no gas versus an active Jace and a control opponent with a full grip. A few turns later, Jackway bowed to the inevitable and headed for his sideboard.
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpmel14/fm11_jackway.jpg)  
+![](https://i.ormos.uk/64/98/6498e0c112eb9b26ed3da79f26638a3e112422ebea56e767d7952c22bda390c3.jpg)  
 *Jackway looks for a way to light things up.* 
 
 **Patty Robertson 1 - Robert Jackway 0**
@@ -78,7 +78,7 @@ Jackway came roaring our of the gates in the second game with a Rackdos Cackler 
 
 Jackway decided to ignore it and attacked Robertson's life points directly, going all-in with a Burning Tree Emissary and a [Rakdos Cackler](https://web.archive.org/web/20140302000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakdos+Cackler) post-combat. Robertson untapped and considered his next move, staring down a bunch of damage on the board. At a perilous 4 life, he summoned a [Blood Baron of Vizkopa](https://web.archive.org/web/20140302000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Baron+of+Vizkopa), activated Jace's -1/-0 ability, and passed back to Jackway.
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpmel14/fm11_robertson.jpg)  
+![](https://i.ormos.uk/e1/05/e105aa3df0f274f67e329bcf61903033cb56523428baecaa0b5e865aa9b9e230.jpg)  
 *Does Robertson look like a guy who's gonna let your spell resolve?* 
 
 Jackway glared lasers at the [Blood Baron](https://web.archive.org/web/20140302000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Baron+of+Vizkopa). After it disobligingly failed to burst into flame, he was forced to simply summon a [Boros Reckoner](https://web.archive.org/web/20140302000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boros+Reckoner) and pass, his army stymied by the powerful lifelinker.

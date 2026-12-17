@@ -88,7 +88,7 @@ That's where [Smokestack](https://web.archive.org/web/20140818000000/https://gat
 
 There are other cards that can be used to similar effect. [Braids, Cabal Minion](https://web.archive.org/web/20140818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Braids%2C+Cabal+Minion) will annihilate permanents, although not quite as well as [Smokestack](https://web.archive.org/web/20140818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smokestack). [Sunken Hope](https://web.archive.org/web/20140818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sunken+Hope) only hits creatures, but it will usually keep your opponent from being able to attack while not affecting you at all.
 
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Braids,%20Cabal%20Minion)
+![](https://i.ormos.uk/04/d7/04d72164c3fe7ac43dc3b5a578612b446f34892be4c724744ab9a27d16fb796d.jpg)
 
 ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sunken%20Hope)
 
@@ -165,9 +165,9 @@ With upkeeps on the mind, it wasn't long before I turned to a quirky card I've b
 
 Your opponent could still get rid of [Eon Hub](https://web.archive.org/web/20140818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eon+Hub) with a card like [Banishing Light](https://web.archive.org/web/20140818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Banishing+Light). However, another cumulative upkeep card can take care of that problem. [Ritual of Subdual](https://web.archive.org/web/20140818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ritual+of+Subdual) makes all lands produce colorless mana, which means your opponent won't be able to cast most spells without help from other mana sources, which he or she may not have access to at all.
 
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Glacial%20Chasm)
+![](https://i.ormos.uk/08/45/0845bee430a811e17c8d929b891496c7662a66d364f1eb8c1d755036abe2d2f8.jpg)
 
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ritual%20of%20Subdual)
+![](https://i.ormos.uk/ce/46/ce46868fc08a42ede30a6a16437212bf0593137b3c72e56be63fdf3104acc1b2.jpg)
 
 Once you have [Ritual of Subdual](https://web.archive.org/web/20140818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ritual+of+Subdual) on the battlefield, you don't really need to cast any colored spells. [Eon Hub](https://web.archive.org/web/20140818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eon+Hub) is colorless, [Glacial Chasm](https://web.archive.org/web/20140818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glacial+Chasm) is a land, and I've included a pair of artifacts as win conditions. [Sands of Delirium](https://web.archive.org/web/20140818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sands+of+Delirium) can quickly get rid of all the cards in your opponent's deck, while [Rod of Ruin](https://web.archive.org/web/20140818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rod+of+Ruin) provides a slow and painful death at the hands of a card that's rarely playable in anything ever.
 
@@ -231,7 +231,7 @@ Let's Do That Again!
 
 I wanted to continue with the upkeep theme, so I decided to look for some potential combo cards involving upkeeps. One oddball card I particularly like but have never written about is [Timesifter](https://web.archive.org/web/20140818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Timesifter). The card could easily allow you to take an unlimited number of turns and make sure you always win the converted mana cost war. However, it's set up to make that difficult. By exiling both cards, [Timesifter](https://web.archive.org/web/20140818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Timesifter) makes it much more difficult to fix the outcome.
 
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Timesifter)
+![](https://i.ormos.uk/0c/ba/0cba2a685ed567261c10078ffda1770f0b31f2a12d04c2c6e8175c54139758c5.jpg)
 
 That isn't to say it's impossible. In *Magic*, few things are. My first thought was to use [Misthollow Griffin](https://web.archive.org/web/20140818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Misthollow+Griffin). Cast it from exile and, if you can put it back on top of your library you're good to go for next turn. However, that would most likely require the services of [Sunscape Apprentice](https://web.archive.org/web/20140818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sunscape+Apprentice), and I just used that card recently.
 

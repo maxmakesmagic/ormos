@@ -284,9 +284,9 @@ This deck is pretty wacky, but Uota seems to be crushing every Modern Daily Even
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Purphoros%2C+God+of+the+Forge)](https://web.archive.org/web/20150122000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Purphoros%2C+God+of+the+Forge)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Norin+the+Wary)](https://web.archive.org/web/20150122000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Norin+the+Wary)
+[![](https://i.ormos.uk/93/f0/93f0d7915a9a4a7c9525d2bc4624ea5df9725a6c2875eafb9d8fa0f444a7cad8.jpg)](https://web.archive.org/web/20150122000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Norin+the+Wary)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Genesis+Chamber)](https://web.archive.org/web/20150122000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Genesis+Chamber)
+[![](https://i.ormos.uk/7b/76/7b7628db68eee82f5c205e54c0a24717dd3632805d9d48bbc2e15849a8d65c76.jpg)](https://web.archive.org/web/20150122000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Genesis+Chamber)
 
 It may seem odd, but fair decks will usually have some major problems dealing with this strategy. Uota certainly wins a ton of matches with the deck and I wouldn't be surprised if it became more popular in the coming weeks. Take a moment to discover all of the exciting interactions going on here before moving on to the next deck.
 
@@ -602,7 +602,7 @@ With a lot of players looking to black-green-X strategies, it makes sense for us
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Urza%27s+Power+Plant)](https://web.archive.org/web/20150122000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urza%27s+Power+Plant)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Urza%27s+Tower)](https://web.archive.org/web/20150122000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urza%27s+Tower)
+[![](https://i.ormos.uk/99/ca/99cac9ee67609bb9e3450e1885f2c8683499a0eff8b94a47f1070a1bb363a2f5.jpg)](https://web.archive.org/web/20150122000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urza%27s+Tower)
 
 <section class="archive-deck" data-deck id="jacob_van_lunens_tron">
 <h2>Jacob Van Lunen's Tron</h2>

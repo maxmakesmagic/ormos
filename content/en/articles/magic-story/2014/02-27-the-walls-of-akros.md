@@ -132,7 +132,7 @@ render_recovery: []
 > 
 > *It's been great. Thanks for all the support and wonderful emails. Keep on sending them and stay tuned for more Uncharted Realms!*
 > 
-> *![](http://staging.wizards.com/magic/images/mtgcom/authorpics/authorpic_adamlee.jpg)*
+> *![](https://i.ormos.uk/24/06/2406e2ec701d1bd5594d048381f2906d3921a5ff21cc2a17f605b56c8828a458.jpg)*
 > 
 > *—Adam Lee*
 

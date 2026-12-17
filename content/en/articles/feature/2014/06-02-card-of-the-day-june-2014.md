@@ -71,7 +71,7 @@ render_recovery: []
   
 [Worst Fears](https://web.archive.org/web/20140602000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Worst+Fears) – *Journey into Nyx*. It is difficult to see at card size, but that tiny glowing figure in the center of the art is Elspeth surrounded, the art description helpfully informs, by "the forces of darkness and hatred bearing down on her. She stands alone among a throng of hellhounds, gorgons, and other monsters of the Underworld."
 
-![Pernicious Deed](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pernicious+Deed)
+![Pernicious Deed](https://i.ormos.uk/49/96/4996b657b30ecacff0c75dce95da832a1220d13fdd57272918be747c553f7fdd.jpg)
 
   
 [Pernicious Deed](https://web.archive.org/web/20140602000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pernicious+Deed) – *Conspiracy*. English picked up *pernicious* in the early fifteenth century from Middle French, which took it from Latin's *perniciosus* ("destructive"), which in turn developed from *pernicies* ("ruin"). Both parts of the word almost certainly came from [Proto-Indo-European](http://en.wikipedia.org/wiki/Proto-Indo-European_language). *Per-* just meant "forward" or "through," but *necis* and its originator *nex* probably look familiar to **Magic** players, as they gave us [nausea](https://web.archive.org/web/20140602000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=174915) and [necro-](https://web.archive.org/web/20140602000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=382317), [for example](https://web.archive.org/web/20140602000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=194977).

@@ -59,7 +59,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gphou02/956.jpg)  
+![](https://i.ormos.uk/e7/90/e7908d5ed78c572869da40d3cd2a6b89d94876ac8b1f386e56a4ad545edbae62.jpg)  
 *Ben Rubin vs. Josh Smith*
 
 The only undefeated player in the tournament, Ben Rubin has an impressive resume including numerous Pro Tour Top 8's and two Masters Series wins. Josh Smith, a player from Boston, is generally regarded as one of the best players in his area not to have qualified for a Pro Tour. Smith is 8-1 and playing a U/B/G control deck featuring Shadowmage Infiltrators, Pernicious Deeds, Fact or Fictions, and maindeck Diabolic Edicts. Rubin is with the Miracle Grow variant which includes White.
@@ -68,7 +68,7 @@ The only undefeated player in the tournament, Ben Rubin has an impressive resume
 
 Both players got off to a brisk start with a mulligan. Smith Duressed and took Winter Orb, seeing Meddling Mage and Merfolk Looter. The Mage came out next turn and named Pernicious Deed. A second Meddling Mage met a Force of Will (with a second Force pitched) from Smith. Rubin thought and decided to play a Force of his own, pitching Merfolk Looter. The Meddling Mage named Call of the Herd, which was not in Smith's deck. Smith cast Gaea's Blessing retrieving a Force of Will but did nothing else, under pressure from the two Mages. Smith then Fact or Fictioned into Pernicious Deed, Shadowmage Infiltrator, and three land. Smith took the pile with Finkel, Deed and one land. Subsequently he played out the Finkel. Rubin played Gush, but Smith responded with Forbid, pitching two Pernicious Deeds to pay the buyback cost. Smith used his Forbid again next turn to counter a topdecked Werebear. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gphou02/957.jpg)  
+![](https://i.ormos.uk/36/ed/36edfdc326b19dfce386764811134c9bf1216c84a803ed7b10b889a94c298c69.jpg)  
 *Ben Rubin*
 
 A Faerie Conclave stabilized the ground but Rubin continued to draw action in the form of Gush. He was forced to burn for two, however, as he had no play. Smith used Wasteland to take out a Tropical Island, leaving Rubin with a Flood Plain and a Savannah. Smith then Edicted Rubin, and Rubin sacrificed his Meddling Mage which had previously named Call of the Herd. Finally Smith's Finkel could start attacking and Rubin was in trouble. A second Finkel came into play meeting no resistance two turns later. Smith's hand contained 2 Force of Wills and a Counterspell. Rubin's creatures were either countered or Diabolic Edicted for the rest of the game. A lone Merfolk Looter got onto the table, but it was not enough to battle two Finkels, two Faerie Conclaves, and a full hand.
@@ -83,7 +83,7 @@ Rubin began again with a mulligan, and Smith punished him further by Wastelandin
 
 Rubin Gushed twice during his next turn, once paying the actual casting cost. Rubin played out a Quirion Dryad but Smith's attempt to swing with his Faerie Conclave was met with Swords to Plowshares. Smith then Edicted away Rubin's Dryad and followed up strong the next turn with a Shadowmage Infiltrator. Rubin cast Brainstorm, Submerged Smith's Infiltrator, and then counters it with Force of Will when Smith attempted to reintroduce it onto the table. \\
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gphou02/958.jpg)  
+![](https://i.ormos.uk/0c/37/0c37c2cdb5d91f9e6e4191d1e19587243a0f3e1ab3a940c86eb61f1f19dcc8d9.jpg)  
 *Josh Smith*
 
 Rubin played Winter Orb and had six lands on the board with an empty hand. Smith himself has a two-card hand but the Pernicious Deed on the table gave him a big edge at this point in the game. Two turns later, Rubin played Gush and then dropped a Merfolk Looter, which he resolved. During Rubin's end of turn step, Smith blew his Pernicious Deed to destroy the Looter and the Winter Orb. On his turn Smith played a Powder Keg to rebuild his defenses in anticipation of Rubin's future threats. 

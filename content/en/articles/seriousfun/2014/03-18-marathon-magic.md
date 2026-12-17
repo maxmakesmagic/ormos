@@ -289,7 +289,7 @@ At this point, I started to ramp things up, adding a few creatures and working o
 
 When he did this, I expected to see him drop one or two real threats on the board, but instead he followed it up with [Nevinyrral's Disk](https://web.archive.org/web/20140318000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nevinyrral%27s+Disk). This proved to be very effective. While he had no intention of blowing up the Disk right away, it was used to lock everyone else down while Jesse had a chance to build his hand and have the battlefield set exactly the way he wanted it. 
 
-<table><tbody><tr><td>&#10;						<div><div><img alt="Blasphemous Act" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Blasphemous+Act"></div></div>&#10;					</td>&#10;					<td>&#10;						<div><div><img alt="Nevinyrral's Disk" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Nevinyrral%27s+Disk"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
+<table><tbody><tr><td>&#10;						<div><div><img alt="Blasphemous Act" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Blasphemous+Act"></div></div>&#10;					</td>&#10;					<td>&#10;						<div><div><img alt="Nevinyrral's Disk" src="https://i.ormos.uk/91/99/9199a1fb5658a27fb3dc8880d771cebe5ede3932a0573a576c6df42b6594acf7.jpg"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
 
 The downside was this had little effect on Josh's board development. The Disk doesn't get rid of Josh's lands and he was happy to let someone else clear off the board. I suspect Jesse was aware of this limitation, but ran with it anyway in the hopes of making himself a less appealing target to Josh.
 
@@ -313,7 +313,7 @@ Jesse had several creatures in play, so John opted for the [Cyclonic Rift](https
 
 Instead, Jesse blew up his plans with [Fork](https://web.archive.org/web/20140318000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fork). 
 
-<table><tbody><tr><td>&#10;						<div><div><img alt="Cyclonic Rift" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Cyclonic+Rift"></div></div>&#10;					</td>&#10;					<td>&#10;						<div><div><img alt="Fork" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Fork"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
+<table><tbody><tr><td>&#10;						<div><div><img alt="Cyclonic Rift" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Cyclonic+Rift"></div></div>&#10;					</td>&#10;					<td>&#10;						<div><div><img alt="Fork" src="https://i.ormos.uk/c8/ec/c8ec7e8a7f4a76e8a4f35917f279f58e6c45165099f9c4255ce54c7053cecd08.jpg"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
 
 I love moments like this!
 

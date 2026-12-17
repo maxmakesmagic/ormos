@@ -80,7 +80,7 @@ Consider these two cards:
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lava%20Spike)](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lava%20Spike)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Spark%20Elemental)](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spark%20Elemental)
+[![](https://i.ormos.uk/93/7a/937a6e9263116a5848400561f9dc7db95977325d960042a156008e3341709bc8.jpg)](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spark%20Elemental)
 
 [Lava Spike](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lava+Spike) and [Spark Elemental](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spark+Elemental) are two different types of cards; one is a creature and one is a sorcery. But you can't evaluate [Spark Elemental](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spark+Elemental) as "a creature" in the usual sense; it doesn't behave like other creatures! [Spark Elemental](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spark+Elemental) attacks with haste (most creatures don't have haste), which is nice...but unlike the vast majority of creatures, [Spark Elemental](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spark+Elemental) cannot block except under very unusual circumstances. It pretty much does one thing.
 
@@ -106,7 +106,7 @@ Sometimes effects can be defined by context.
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thoughtseize)](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mind%20Rot)](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind%20Rot)
+[![](https://i.ormos.uk/15/a6/15a6b6097189a8ea85a92c3b3e66333b461f64bb8b3daca0005b3a1d3b396405.jpg)](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind%20Rot)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wit%27s%20End)](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wit%27s%20End)
 
@@ -120,7 +120,7 @@ The deck "market" provides *Magic* players with a context of how much some of th
 
 As we talked about in ["Philosophy of Fire"](https://web.archive.org/web/20140728000000/http://archive.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/lo/297), the bar for burn spells, generally speaking, is [Shock](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock).
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shock)](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock)
+[![](https://i.ormos.uk/8b/4b/8b4b55e94cefebf222a9147effdcb9b0af7a1df25db9271dd48063dd42c63701.jpg)](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock)
 
 [Shock](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock)...
 
@@ -132,7 +132,7 @@ As we talked about in ["Philosophy of Fire"](https://web.archive.org/web/2014072
 
 Anything that either gives you a better effect for the same cost or costs less for the same effect as [Shock](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock) could be considered undercosted.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lightning%20Bolt)](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning%20Bolt)
+[![](https://i.ormos.uk/8c/a8/8ca8d678d54ad0fa984afd93ad1ce4439d6a097f36050d57d38892e35add180d.jpg)](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning%20Bolt)
 
 *[Lightning Bolt](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt) gives you 50% more damage for the same casting cost as [Shock](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock).* 
 
@@ -150,11 +150,11 @@ Alternative Costs
 
 A common route to an undercosted card comes from giving players a route to paying for the card besides tapping lands to pay mana.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fireblast)](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fireblast)
+[![](https://i.ormos.uk/26/f5/26f5d045ae87182a1c16b69a80422abb33e07938f430804657dd2f78260aaba0.jpg)](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fireblast)
 
 [Fireblast](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fireblast) is the quintessence of a card with an aggressive alternative casting cost. When you are forced to "play fair" with [Fireblast](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fireblast), it is relatively inefficient (who pays six mana for a one-shot chunk of 4 damage?)...but when you have four Mountains on the battlefield on turn four, you can potentially use all four mana *and* cast two [Fireblast](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fireblast)s if that will win you the game that turn. Turn-four kills are a thing, often overwhelming opponents' ability to react.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tinker)](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tinker)
+[![](https://i.ormos.uk/6b/b7/6bb747014232d933faca5c9489c05e75692dd0a25ca3b4a2f344b334364ef613.jpg)](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tinker)
 
 [Tinker](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tinker) has a lot in common with [Fireblast](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fireblast). The effects that the two cards provide are like night and day, like fire and water—or in this case, at least fire and machinery. But both cards trade card advantage to enable undercosted effects. The market for 4 damage to a creature *or* player at instant speed is at least three mana (![Red mana](/assets/mana/red.svg)![Red mana](/assets/mana/red.svg)![Red mana](/assets/mana/red.svg) for [Flame Javelin](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flame+Javelin), or ![2 generic mana](/assets/mana/colorless2.svg)![Red mana](/assets/mana/red.svg) and 2 life for Char); so zero mana is quite a discount. But what about *any artifact in your deck?* Because that's what [Tinker](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tinker) does for ![2 generic mana](/assets/mana/colorless2.svg)![Blue mana](/assets/mana/blue.svg)!
 
@@ -162,7 +162,7 @@ A common route to an undercosted card comes from giving players a route to payin
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gilded%20Lotus)](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gilded%20Lotus)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Masticore)](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Masticore)
+[![](https://i.ormos.uk/7a/da/7adaf7347b8b76a659864fac30d3c4efce9a8fc50aca19c0f69b2fc20a2f3fd2.jpg)](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Masticore)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Phyrexian%20Colossus)](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian%20Colossus)
 
@@ -170,21 +170,21 @@ A common route to an undercosted card comes from giving players a route to payin
 
 And sometimes, [Tinker](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tinker) could just win the game on the spot.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin%20Charbelcher)](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin%20Charbelcher)
+[![](https://i.ormos.uk/04/40/0440a60b8646087f4221a26bb9cd46f1999e3569d34fa68dba728c9646b13db9.jpg)](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin%20Charbelcher)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mindslaver)](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mindslaver)
+[![](https://i.ormos.uk/ff/e3/ffe3438d706314a39d3fcffb24667a69ab8495d43ff24c045e425f7a2232f894.jpg)](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mindslaver)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Crumbling%20Sanctuary)](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crumbling%20Sanctuary)
+[![](https://i.ormos.uk/fb/93/fb93828139df49f809846914b07d5c6d5b9dc3251b83bce56002a580543de5b6.jpg)](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crumbling%20Sanctuary)
 
 *"Winning the game on the spot" is generally undercosted at ![2 generic mana](/assets/mana/colorless2.svg)![Blue mana](/assets/mana/blue.svg).* 
 
 Notice how the re-buy on [Tinker](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tinker), [Reshape](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reshape), does more or less the same thing, but is costed in such a way as to avoid being so blatantly undercosted.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tinker)](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tinker)
+[![](https://i.ormos.uk/6b/b7/6bb747014232d933faca5c9489c05e75692dd0a25ca3b4a2f344b334364ef613.jpg)](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tinker)
 
 ![](http://media.wizards.com/2014/images/symbols/vs.png)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Reshape)](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reshape)
+[![](https://i.ormos.uk/67/15/6715947d5071d0d2c03e81cd4d7b9cf8144f7f7705686f4c56d1e053a0981f35.jpg)](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reshape)
 
 Undercosted Creatures Via Specialized Contexts
 
@@ -214,7 +214,7 @@ Using cards like [Entomb](https://web.archive.org/web/20140728000000/http://gath
 
 The net effect of obtaining a very powerful creature is accomplished at a substantial mana discount via [Reanimate](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reanimate) and its like.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Frogmite)](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frogmite)
+[![](https://i.ormos.uk/a7/49/a749b9902b6f1d0b48c62a03799c10075791a78ee8052e2d86220b7f3910b639.jpg)](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frogmite)
 
 A 2/2 creature isn't opening a lot of doors in the abstract, and certainly not at a price tag of four mana. But in a deck of many, many artifacts, [Frogmite](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frogmite) was *zero* mana. A 2/2 creature for zero mana might not be splitting the table in half, but at least it was undercosted.
 

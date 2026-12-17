@@ -97,7 +97,7 @@ For this, I want to focus on just the cards we've printed in booster packs. The 
 
 [Lightning Angel](https://web.archive.org/web/20140829000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Angel)—This card is acceptable, but is somewhat boring. It is powerful, but not in a way that is interesting. It is analogous to a card like [Woolly Thoctar](https://web.archive.org/web/20140829000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Woolly+Thoctar)—a fine uncommon, but not what I would expect out of a rare.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Overgrown%20Estate)](https://web.archive.org/web/20140829000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Overgrown%20Estate)
+[![](https://i.ormos.uk/91/82/9182a7403444a617b0cd3e257846c39c4cefc456c421de8905947e3c591474e4.jpg)](https://web.archive.org/web/20140829000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Overgrown%20Estate)
 
 [Overgrown Estate](https://web.archive.org/web/20140829000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Overgrown+Estate)—Now, this is a somewhat better way to do a wedge card, but it does have some serious execution problems. It's not perfect, but it takes a card that makes sense in black-green ([Dark Heart of the Wood](https://web.archive.org/web/20140829000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Heart+of+the+Wood)), and expands it into being able to sac any land. Pay no attention to the fact that this is basically [Zuran Orb](https://web.archive.org/web/20140829000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zuran+Orb), though.
 
@@ -137,7 +137,7 @@ The *Planar Chaos* Dragons—part of the gimmick of *Planar Chaos* was that it w
 
 *Lorwyn*—*Lorwyn*'s tribes were unbalanced in terms of color, which was pretty interesting. Treefolk were in the interesting spot of being the only tribe in three colors—white-black-green—and therefore contained the only actual wedge card in the block.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Doran,%20the%20Siege%20Tower)](https://web.archive.org/web/20140829000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doran,%20the%20Siege%20Tower)
+[![](https://i.ormos.uk/e8/6f/e86f54cff775d422e02c72b195d24d7e51450a5db74fc771eb28c48025acb7bf.jpg)](https://web.archive.org/web/20140829000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doran,%20the%20Siege%20Tower)
 
 [Doran, the Siege Tower](https://web.archive.org/web/20140829000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doran%2C+the+Siege+Tower)—Doran may be the best wedge card we have designed, at least up until *Khans of Tarkir*. Instead of picking something obvious, Doran points out that white, black, and green creatures tend to have more toughness than average, and he gives those creatures the bonus of dealing damage equal to that number. He was popular because you could build decks around him (getting a huge advantage from having cheap creatures with high toughness), but he also worked great as a commander—or even by himself, as a 5/5.
 

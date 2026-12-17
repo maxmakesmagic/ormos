@@ -192,7 +192,7 @@ If Tariel is going to find creatures in graveyards, we'll need to put them there
 
 [Hero's Downfall](https://web.archive.org/web/20141223000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hero%27s+Downfall) and [Razia's Purification](https://web.archive.org/web/20141223000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Razia%27s+Purification) are the noncreature spells that also help things along. [Hero's Downfall](https://web.archive.org/web/20141223000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hero%27s+Downfall) was chosen as it also targets Planeswalkers. [Razia's Purification](https://web.archive.org/web/20141223000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Razia%27s+Purification) is essentially mass removal that you should be able to bounce back from much faster than anyone else, especially with Tariel pulling creatures out of opponents' graveyards.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Intrepid%20Hero)](https://web.archive.org/web/20141223000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Intrepid%20Hero)
+[![](https://i.ormos.uk/d9/79/d979893e201483552002ddb900df7f9336cbd9e68a11c4da6d2c034e6c5e3a90.jpg)](https://web.archive.org/web/20141223000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Intrepid%20Hero)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hero%27s%20Downfall)](https://web.archive.org/web/20141223000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hero%27s%20Downfall)
 
@@ -224,9 +224,9 @@ The [Diabolic Tutor](https://web.archive.org/web/20141223000000/http://gatherer.
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Capashen%20Unicorn)](https://web.archive.org/web/20141223000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Capashen%20Unicorn)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Diabolic%20Tutor)](https://web.archive.org/web/20141223000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Diabolic%20Tutor)
+[![](https://i.ormos.uk/87/10/87100fde905159cf7f9c9a05f41546784a44f34e99824a2e14f62530dea5ceae.jpg)](https://web.archive.org/web/20141223000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Diabolic%20Tutor)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thousand-Year%20Elixir)](https://web.archive.org/web/20141223000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thousand-Year%20Elixir)
+[![](https://i.ormos.uk/67/fc/67fcb9b1c4e8c2ee7ff03fb32f48fa4273d98fdf47372ec18ac94e5adae61e1f.jpg)](https://web.archive.org/web/20141223000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thousand-Year%20Elixir)
 
 In the end, we have a deck that plays well and is well positioned to benefit from the cards we are going to be seeing in the next few weeks. I hope the Mardu bring us even more goodies that leave us wondering what to cut. For now, this deck is something even Wedge Antilles could get behind.
 

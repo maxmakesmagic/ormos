@@ -244,7 +244,7 @@ One strategic note: You'll always want to pile your enchantments on the same lan
 
 * * *
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ghostly+Prison)](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghostly+Prison)
+[![](https://i.ormos.uk/2c/30/2c303175d2802d5c1e86023244e982e3f1f877b3365db92b5a3119a6cbde7969.jpg)](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghostly+Prison)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sphere+of+Safety)](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphere+of+Safety)
 
@@ -262,7 +262,7 @@ I actually want to move to a fourth Prison here, since it is your primary way to
 
 * * *
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Garruk+Wildspeaker)](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Garruk+Wildspeaker)
+[![](https://i.ormos.uk/c5/2b/c52bc9bbd5aefcaf7c67af6ac08f186b611e4d547837e2495b9cb702b8a6af45.jpg)](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Garruk+Wildspeaker)
 
 Garruk's primary function in this deck is his marvelous "untap two target lands" ability. While that might not sound impressive, the ability to suddenly switch a Nykthos and your land piled-high with enchantments into a spare eight extra mana is pretty nice en route to casting Emrakul.
 
@@ -278,7 +278,7 @@ I only want two copies because otherwise it starts fighting against enchantment 
 
 * * *
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Privileged+Position)](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Privileged+Position)
+[![](https://i.ormos.uk/f2/52/f252b2883f26229c92cfc79fe209fefe81595eb8ecf01c3c8e46377d8468465e.jpg)](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Privileged+Position)
 
 Historically, this is the kind of card I would reach and talk about cutting. I would normally talk about how it probably isn't going to accomplish enough on its own.
 
@@ -292,13 +292,13 @@ Now, I don't want to draw two copies so I wouldn't play more than two, but I'm g
 
 * * *
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Oblivion+Ring)](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oblivion+Ring)
+[![](https://i.ormos.uk/99/67/99674e5727bd5298767c16d7424d1c1250a25d18f657b7ae0e016612b27ede02.jpg)](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oblivion+Ring)
 
 [Oblivion Ring](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oblivion+Ring) is a good catch-all solution. While [Ghostly Prison](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghostly+Prison) and [Sphere of Safety](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphere+of+Safety) help to lock up creatures, [Oblivion Ring](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oblivion+Ring) is more of a card to take down problematic artifacts or enchantments or about-to-ultimate Planeswalkers. Two is just the number I would want here.
 
 * * *
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lightning+Greaves)](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Greaves)
+[![](https://i.ormos.uk/70/92/7092c5139b3afa706298d11f37203dbf350cd97926b60965d39ef7bab4f7f234.jpg)](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Greaves)
 
 Theoretically, this can be strong if you draw an [Arbor Elf](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arbor+Elf) late in the game and want to use it immediately as a "ritual" to produce mana. Additionally, it ensures Emrakul kills your opponent by providing it haste, allowing you two attacks. But in general, it doesn't do enough to make me want it here—especially with [Voyaging Satyr](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voyaging+Satyr) and [Magus of the Candelabra](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magus+of+the+Candelabra) gone.
 

@@ -95,7 +95,7 @@ When Robertson baited out [Dissolve](https://web.archive.org/web/20140302000000/
 
  
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpmel14/sf_wei.jpg)  
+![](https://i.ormos.uk/31/9f/319ff9e16077ba04a5c76c7f92c24590b2193369dc57ee7ac2e14d46584cab31.jpg)  
 *Down one game after stumbling on mana, Wei was now fighting an uphill battle.* 
 
  
@@ -160,7 +160,7 @@ With Wei holding two utterly useless [Supreme Verdict](https://web.archive.org/w
 
  
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpmel14/sf_robertson.jpg)  
+![](https://i.ormos.uk/18/85/1885377a3122bdc146921aa49107dd94cd3fe2dbd3b2066412a3b2ec5dbd39fc.jpg)  
 *Patty Robertson* 
 
  

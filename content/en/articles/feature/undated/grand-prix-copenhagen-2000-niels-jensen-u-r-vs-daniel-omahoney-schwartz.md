@@ -64,7 +64,7 @@ Before the game I had a chance to speak with the Dane about some curious choices
 
 Niels explained that he took the Merfolk because he had never really known how good the Monkey Cage was, the Franetic Effreet because he thought it was a Fault Rider (the cards look similar when upside-down on the far end of the table) and the Seal of Fire over the Titan because his deck was lacking Removal and he not played with a Titan before, and his deck was looking like it had a lot of fat already. Talking to a lot of the top players around, this is supposedly a bad choice, but not a terrible one. Amusingly, as you will see later, it won him the match.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/GPCOPENHAGEN00/images/finals.gif)
+![](https://i.ormos.uk/bd/bf/bdbfd12637718d666399ce905f8b7776811f01829d127f76d5b45c421decfe30.gif)
 
 **Game1 (N = Niles' turn) (D = Dan's turn) (cast spells in capitals)**
 
@@ -118,7 +118,7 @@ D7 Plains. Percher attacks.
 
 **Game 3. This was a long one! - The whole match lasted about 3 hours.**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/GPCOPENHAGEN00/images/finals2.jpg)
+![](https://i.ormos.uk/dd/53/dd5320a5b1489a31776e3c26229f2bae99921152d1798b72f74a3c5de38d48f0.jpg)
 
 N1 Island  
  D1 Plains  

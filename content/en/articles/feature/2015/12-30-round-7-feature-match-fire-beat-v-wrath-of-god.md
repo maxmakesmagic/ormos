@@ -54,7 +54,7 @@ render_recovery: []
 ---
 *Josh Bennett*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gptaipei01/945.jpg)
+![](https://i.ormos.uk/6c/d7/6cd727a97ee1f7b71960f08dcc41855e12dd067202e0550e2441aa78ca296c16.jpg)
 
 Wrath of God are a visiting team from Hong Kong, and closed out Day 1 in second place with a 5-0-1 record. They were paired up today against Fire Beat, one of the three Japanese all-star teams in attendance. The draft was tough on Wrath of God, with the experienced Fire Beat settling into powerful color combinations early. Seeing the strength of Tsuyoshi Ikeda's deck, Sun Kit Yeung sacrificed his own deck to strengthen those of his teammates. His success will be determined by this match.
 
@@ -62,7 +62,7 @@ Yeung erred as he began his first game against Ikeda. Choosing to go first, he a
 
 As this was resolved, Lam Yan Kung was beating down Jun Nobushita. Nobushita managed to stop the initial onslaught, but had no answer for Questing Phelddagrif. The hippo took to the air, and though it gave Nobushita a bunch of extra cards to work with he was unable to take the damage it sent his way. He succumbed.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gptaipei01/944.jpg)
+![](https://i.ormos.uk/84/31/84310861a2f37beaca47fff3253c9eecf87af14015ea5ae448dfffc4d26e638d.jpg)
 
 At the far end of the table, Toshiki Tsukamoto was being downright unfair to Ip Chi Wai. While Wai stalled at three lands, Tsukamoto helped his predicament by doubling-up on Hunting Drakes and then reusing one of them with Repulse. Then he removed Wai's hand with Hypnotic Cloud. His air force made short work of Wai.
 
@@ -72,7 +72,7 @@ But Wrath of God were not out of it yet. Kung rode his mana-curve over a forest-
 
 However, Wai was in trouble against Tsukamoto in their Game 2. Tsukamoto matched his early beats with Putrid Warrior and Phyrexian Rager. In a key moment, when Wai tried to salvage a trade with Fleetfoot Panther, Tsukamoto had the Exclude. This let him take to the air with Silver Drake and Aurora Griffin without fear of a counterstrike.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gptaipei01/943.jpg)
+![](https://i.ormos.uk/26/92/26926c9a96e7a173115c272f8c9799fd6065dfc7f6ffa7aad3d86645c9391c5a.jpg)
 
 Wai slowed things down with Dueling Grounds, but it looked like he was on the wrong end of the race, unable to stop the Drake. Tsukamoto further frustrated him with Benalish Trapper. Tsukamoto was then given a caution for slow play. His deliberate pace didn't suit the board position, which had him sailing through the air unopposed, holding a Dromar's Charm for any funny business.
 

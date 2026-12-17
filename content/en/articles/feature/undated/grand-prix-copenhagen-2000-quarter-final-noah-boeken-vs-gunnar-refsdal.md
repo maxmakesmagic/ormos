@@ -54,7 +54,7 @@ archive_source:
   sha256: 0e224926e35d7b1b92e011c19689b62ea4173be81fafd45971f3ec37d6f838c5
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/GPCOPENHAGEN00/images/qu.noah.gunnar.gif)Noah has drafted a reasonable White-Black deck. It's highlights include a pair of Defender en-Vecs, a Trouble Healer, a Jhovall Queen and a few white combat tricks like Cho-Manno's Blessing and Mageta's Boon.
+![](https://i.ormos.uk/e7/be/e7bec84d50dd7b5b3fd7a69b491a66a9234fd6db4d64d505b4501210bbce676e.gif)Noah has drafted a reasonable White-Black deck. It's highlights include a pair of Defender en-Vecs, a Trouble Healer, a Jhovall Queen and a few white combat tricks like Cho-Manno's Blessing and Mageta's Boon.
 
 Gunnar is playing Blue-Green. He has little in the way of fat as his biggest creatures are mostly 3/3s in the shape of Silt Crawlers and a Chimeric Idol. He has a couple of Rethinks and some evasion and an Ensnare as a great finisher. All in all a pretty balanced deck.
 

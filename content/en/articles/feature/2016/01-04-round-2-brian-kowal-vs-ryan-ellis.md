@@ -59,7 +59,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gphou02/990.jpg)  
+![](https://i.ormos.uk/57/86/578606afb6cebf260d7a4f7b312502daf154a4541f2cf258734e09d1791de099.jpg)  
 *Brian Kowal vs. Ryan Ellis*
 
 This second round matchup saw noted deckbuilder Brian Kowal step up against true bohemian Ryan Ellis. Ellis was running Miracle-Gro, a popular deck at this tournament. Kowal was playing something that seemed at first glance to be Junk, but with Oath of Druids to turn up his deck's only creature card: Mystic Enforcer.
@@ -70,7 +70,7 @@ With things turning in his favor, Kowal dropped an Oath of Druids. It also went 
 
 Ellis bit the bullet and added a Mongrel to his team. This let Kowal add the top card of his library, a second Mystic Enforcer, into play. The Mongrel ran in, trading with one of the Enforcers at the cost of four cards. Realizing his terrible position, Ellis added a Waterfront Bouncer and Winter Orb.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gphou02/991.jpg)  
+![](https://i.ormos.uk/2b/b0/2bb061dd81aff579e899f825dc86323f3fe9fae1f85dcc13a65e656be314495b.jpg)  
 *Ryan Ellis*
 
 Kowal Oathed up yet another Enforcer. He put the tap on with Gerrard's Verdict. Reflexively, Ellis Forced it. This drew a raised eyebrow from Kowal. Ellis grinned sheepishly as he saw his mistake. But Kowal soon had no cause for feeling superior. With Ellis two Enforcer hits from death, he chose to wait until Ellis's upkeep to Plow his Bouncer. Had he killed it on his turn, Ellis would have Oathed up something meaningless, and then died.
@@ -81,7 +81,7 @@ Ellis had a similar opening in Game 2, but with more sideboard cards. His Land G
 
 Ellis's massive card drawing hadn't turned up much. He forced the Oath issue with Werebear. Kowal naturally got an Enforcer. He tried to hard-cast a second, but met Force of Will. Still, he was swinging for six in the air, that was making for a short game. Ellis had an Interdict for Kowal's Pernicious Deed, but that only prolonged the game by one turn.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gphou02/992.jpg)  
+![](https://i.ormos.uk/e4/23/e423ccc0582859ae457a347c741693efcbc2489cd8603a15f79cd0ddf6da0a3f.jpg)  
 *Brian Kowal*
 
 Just ten minutes remained in the round heading into Game 3. Ellis Land Granted twice, before losing a Force to Kowal's Duress. However, he topdecked Legacy's Allure. Kowal had to read it. Kowal came back with Carpet of Flowers. Now it was Ellis's turn to read.

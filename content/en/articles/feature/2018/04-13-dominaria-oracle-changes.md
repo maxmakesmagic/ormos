@@ -7811,7 +7811,7 @@ As an additional cost to cast [Metamorphosis](https://web.archive.org/web/201804
 
 Add X mana of any one color, where X is 1 plus the sacrificed creature's converted mana cost. Spend this mana only to cast creature spells.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Food+Chain)](https://web.archive.org/web/20180413000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Food+Chain)
+[![](https://i.ormos.uk/86/9e/869ed5a4839e79e9c08ed1e1dd8135bbe1d3670fdca5d60e39e02dd15215c921.jpg)](https://web.archive.org/web/20180413000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Food+Chain)
 
 **Food Chain's old rules text**:
 
@@ -7827,7 +7827,7 @@ Exile a creature you control: Add X mana of any one color, where X is 1 plus the
 
 Del Laugel, *Magic*'s lead editor, has noted that some cards get changed once per rules manager. [Rally the Horde](https://web.archive.org/web/20180413000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rally+the+Horde) is one of those cards, and now I'll make one of the least weird changes to it: I'm adding the word "card" where it's gone missing after the word "land."
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rally+the+Horde)](https://web.archive.org/web/20180413000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rally+the+Horde)
+[![](https://i.ormos.uk/9b/1c/9b1c2419d65344b899058dbf13b30830c9b37bd3a1096536ef3d60a9aa96b8c5.jpg)](https://web.archive.org/web/20180413000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rally+the+Horde)
 
 **Rally the Horde's old rules text**:
 

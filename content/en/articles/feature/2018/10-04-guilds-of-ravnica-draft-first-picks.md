@@ -258,7 +258,7 @@ This tier is made up of cards that are above-average first picks. You don't get 
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rosemane+Centaur)](https://web.archive.org/web/20181004000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rosemane+Centaur)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Skyknight+Legionnaire)](https://web.archive.org/web/20181004000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skyknight+Legionnaire)
+[![](https://i.ormos.uk/17/c6/17c6546e93123d9bdd712b34e98bae97173394bcb24a3ea335d97dc5f2b7234a.jpg)](https://web.archive.org/web/20181004000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skyknight+Legionnaire)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swarm+Guildmage)](https://web.archive.org/web/20181004000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swarm+Guildmage)
 
@@ -300,7 +300,7 @@ These cards are exactly below the line where you're happy first-picking them. Th
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Muse+Drake)](https://web.archive.org/web/20181004000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Muse+Drake)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Narcomoeba)](https://web.archive.org/web/20181004000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Narcomoeba)
+[![](https://i.ormos.uk/3a/e7/3ae7fc5fb7be1f509db982ba359694c8cd7d9a01f80a4e821f3b679927a16d56.jpg)](https://web.archive.org/web/20181004000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Narcomoeba)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Omnispell+Adept)](https://web.archive.org/web/20181004000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Omnispell+Adept)
 

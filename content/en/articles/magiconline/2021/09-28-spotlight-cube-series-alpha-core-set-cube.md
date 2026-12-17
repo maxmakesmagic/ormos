@@ -96,7 +96,7 @@ The biggest change is now we have access to **all** core sets from *Magic*'s his
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ankh+of+Mishra)](https://web.archive.org/web/20210928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ankh+of+Mishra)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ball+Lightning)](https://web.archive.org/web/20210928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ball+Lightning)
+[![](https://i.ormos.uk/6f/36/6f368c542dab242a49ebb6f6cd35ab0a911284a9a51f901662c4eb82793038e8.jpg)](https://web.archive.org/web/20210928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ball+Lightning)
 
 A few things to know about the design:
 
@@ -122,8 +122,8 @@ I've also removed a great number of low-performing cards and archetypes we saw i
 
 # Alpha Archetypes
 
-*   [![Birds of Paradise](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Birds+of+Paradise)](https://web.archive.org/web/20210928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birds+of+Paradise)
-*   [![Disintegrate](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Disintegrate)](https://web.archive.org/web/20210928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disintegrate)
+*   [![Birds of Paradise](https://i.ormos.uk/5c/90/5c90d93173a2203519d1e580204bee7e1f35c36846100b6947f08f302b2004eb.jpg)](https://web.archive.org/web/20210928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birds+of+Paradise)
+*   [![Disintegrate](https://i.ormos.uk/d4/e6/d4e697879300d7e7916fecde4655070e49987e6e79003c31f40f89f783fb0f9c.jpg)](https://web.archive.org/web/20210928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disintegrate)
 *   [![Savannah Lions](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Savannah+Lions)](https://web.archive.org/web/20210928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Savannah+Lions)
 *   [![Demonic Tutor](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Demonic+Tutor)](https://web.archive.org/web/20210928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Demonic+Tutor)
 *   [![Control Magic](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Control+Magic)](https://web.archive.org/web/20210928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Control+Magic)
@@ -151,7 +151,7 @@ You'll find all the classics here! This cube leans a little less on strict two-c
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Copy+Artifact)](https://web.archive.org/web/20210928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Copy+Artifact)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mana+Flare)](https://web.archive.org/web/20210928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Flare)
+[![](https://i.ormos.uk/35/b0/35b045392cd7c719e86a5029ec0c3c9bcea9b2b3671c5caa72fdb2d535554aa1.jpg)](https://web.archive.org/web/20210928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Flare)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dark+Ritual)](https://web.archive.org/web/20210928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Ritual)
 

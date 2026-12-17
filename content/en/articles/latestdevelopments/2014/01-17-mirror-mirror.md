@@ -119,7 +119,7 @@ render_recovery:
 ---
 It's preview week on DailyMTG.com, and that means it's time for a new card from *Born of the Gods*! The card shouldn't need too much context to understand, so without further ado, I give you Fated Infatuation. 
 
-![](http://media.wizards.com/images/magic/tcg/products/bng/KDJ%29D%28jk2m2389/rTGdLiukac_EN.jpg) 
+![](https://i.ormos.uk/95/cd/95cd89904526688330a05a24c42ed0743069f5493ea182090cb889a9c0e2cf16.jpg) 
 
   
 
@@ -151,7 +151,7 @@ Cycles also have the important role of creating exciting and different cards whi
 
 The goal of this cycle was to give players an interesting choice for when to cast their card, but giving players options is only interesting when they are real options. For this cycle, that meant finding effects that had the opportunity to be worth more than just "scry 2" when cast at the exact right time. Part of the way we did that is give the cards effects that were generally stronger when cast on an opponent's turn, to help make the tension between finding the right moment to cast the card and getting the scry to the right level. Fated Intervention, as an example, is clearly at its best when creating two instant creatures to either pressure a Planeswalker the opponent didn't know was in danger, recovering from a Wrath effect, or just plain old throwing some blockers out there. When you cast it on your turn, you are valuing the power of scry 2 over the opportunity cost of what those creatures are worth at instant speed.
 
-![](http://media.wizards.com/images/magic/tcg/products/bng/KDJ%29D%28jk2m2389/0CnlV2GC9j_EN.jpg) 
+![](https://i.ormos.uk/21/83/21834b0b42df666f7a3209137b8b09f6345d1aaf2e309afdd67f2717273b1301.jpg) 
 
   
 

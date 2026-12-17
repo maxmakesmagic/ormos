@@ -84,7 +84,7 @@ That Jace offered up yet a third Jace, which Nelson was happy to snap up and sta
 
 The best Boettcher could do while Nelson was racing through his deck was a [Pack Rat](https://web.archive.org/web/20140323000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pack+Rat), far from the most frightening card against Esper. And even less frightening when Nelson can throw down Elspeth in front of the rats.
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpcin14/sf_boettcher.jpg)  
+![](https://i.ormos.uk/75/3a/753ade059418a10298bbcae3e8582222f9116c6e8422a3998fab0174ea49f652.jpg)  
 *Jared Boettcher* 
 
  
@@ -129,5 +129,5 @@ Just like that, Nelson, so far behind for so very, very long, was in full comman
 
 "I can't seem to catch a break," Boettcher said, surveying a game that had somehow found a way to slip away from him.
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpcin14/sf_nelson.jpg)  
+![](https://i.ormos.uk/f9/10/f910ccad77717dc93aa498462ca83879c42c3efa1306d6968fdadfe2e353d0c1.jpg)  
 *The intensity you see here is a big part of brought Brad Nelson success at the Grand Prix level. Brad pities zero fools.*

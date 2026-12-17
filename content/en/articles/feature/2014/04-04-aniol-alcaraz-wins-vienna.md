@@ -61,7 +61,7 @@ archive_source:
   sha256: b33c0815da0e5795927c72ca868f98d264be34fc9191a84bc0294c2dad7dcfaa
 render_recovery: []
 ---
-![](http://archive.wizards.com/mtg/images/daily/events/gpvie14/trophy.jpg)
+![](https://i.ormos.uk/e7/e9/e7e9edff25e82c86773dfe644b48e89943d72bd7bcf73660af720baa1f373788.jpg)
 
   
   
@@ -79,7 +79,7 @@ It was an amazing weekend here in Vienna, and not just for Alcaraz. Lots of exci
   
   
 
- [![](http://archive.wizards.com/mtg/images/daily/events/arrowR.png)  
+ [![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)  
  Day 2 Coverage](http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpvie14/day2) 
 
  [![](http://archive.wizards.com/mtg/images/daily/events/arrowRR.png)  
@@ -105,7 +105,7 @@ It was an amazing weekend here in Vienna, and not just for Alcaraz. Lots of exci
   
 *    
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpvie14/qf1.jpg)
+![](https://i.ormos.uk/bc/a4/bca481609b9a2f01e2eb8329e3d97b76fc0e6e2b61687d5535d67d7ea7afecee.jpg)
 
   
 *Mads Utzon (Green-Black) vs. Aleksa Telarov (Red-White)* 
@@ -120,7 +120,7 @@ Telarov went off to a slow start for the second game, but his late game of [Cycl
 
  
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpvie14/qf2.jpg)
+![](https://i.ormos.uk/f7/2d/f72d52bf80a9ce908aa83aa276b049aacef1f40c9513d9daf2cf228a3682f5c9.jpg)
 
   
 *Denniz Rachid (Red-Green) vs. (1) Jérémy Dezani (Green-Black)* 
@@ -137,7 +137,7 @@ Unfortunately, this was extremely anticlimactic. After a mulligan, Rachid was st
 
  
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpvie14/qf3.jpg)
+![](https://i.ormos.uk/8f/15/8f15b0c185c1b5ddc4207b5dfe25708d462460208a0d98d19d2d70fac0073469.jpg)
 
   
 *Robert Jurkovic (Blue-Green) vs. Alexey Antonenko (Blue-Black)* 
@@ -154,7 +154,7 @@ In the all-deciding third game, Antonenko had [Asphyxiate](https://web.archive.o
 
  
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpvie14/qf4.jpg)
+![](https://i.ormos.uk/f3/19/f319c1247e99d3e33bd3b60cdd93aa0eca3957bf339a5276b489df86ec59821c.jpg)
 
   
 *Aniol Alcaraz (White-Blue) vs. Andreas Lesch (Black-Red)* 
@@ -189,7 +189,7 @@ In his Top 8 profile, Robert Jurkovič claimed that he has "only" been the 2010 
 
 The first game had quickly turned into a race between Dezani's [Sylvan Caryatid](https://web.archive.org/web/20140404000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Caryatid) that helped him accelerate into big creatures against Robert Jurkovič's good curve of [Agent of Horizons](https://web.archive.org/web/20140404000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Agent+of+Horizons), [Horizon Chimera](https://web.archive.org/web/20140404000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Horizon+Chimera) and [Pheres-Band Tromper](https://web.archive.org/web/20140404000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pheres-Band+Tromper).
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpvie14/01-huge-field.jpg)
+![](https://i.ormos.uk/5e/fc/5efcb84f2c35fe33e5bb57e73531f7add8afed098f1cdf3a6608cb3daf70071e.jpg)
 
   
 *Despite being on the draw, Dezani was the first to recruit some huge creatures thanks to [Sylvan Caryatid](https://web.archive.org/web/20140404000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Caryatid)!* 
@@ -202,7 +202,7 @@ That changed when Jurkovič found his own accelerator: [Prophet of Kruphix](http
 
 [Pheres-Band Tromper](https://web.archive.org/web/20140404000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pheres-Band+Tromper) went in for the third time; it was now a 5/5 creature. Jurkovič cast [Meletis Charlatan](https://web.archive.org/web/20140404000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Meletis+Charlatan) when the attack was declared (which was possible thanks to [Prophet of Kruphix](https://web.archive.org/web/20140404000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prophet+of+Kruphix)). Together with [Pheres-Band Tromper](https://web.archive.org/web/20140404000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pheres-Band+Tromper), it double blocked the attacker.
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpvie14/02-double-block.jpg)
+![](https://i.ormos.uk/2d/88/2d88c727786ecd76965c00dc2f2d82e648c36050fc3612c4b279817ae3abab25.jpg)
 
   
 *Jurkovič didn't mind losing 2 creatures for the price of one!* 
@@ -217,7 +217,7 @@ The following turn, Dezani went in with [Marshmist Titan](https://web.archive.or
 
 [Pheres-Band Tromper](https://web.archive.org/web/20140404000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pheres-Band+Tromper) blocked the Titan, but a [Feral Invocation](https://web.archive.org/web/20140404000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Feral+Invocation) from Jurkovič's hand made sure that Dezani would not win this particular fight. When the French tried to start some shenanigans with [Keepsake Gorgon](https://web.archive.org/web/20140404000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Keepsake+Gorgon), Jurkovič had the perfect answer in [Retraction Helix](https://web.archive.org/web/20140404000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Retraction+Helix)!
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpvie14/03-hypnotist.jpg)
+![](https://i.ormos.uk/b5/7f/b57f65b3933a8abd3ecb1003992ee8e2f058496a80505219e16a7aba29fa27f1.jpg)
 
   
 *Jurkovič now had perfect control over this game.* 
@@ -234,7 +234,7 @@ This time it would be Jérémy Dezani going first and he had a much more aggress
 
 Dezani was clearly curious and he also seemed fearless, attacking with both of his creatures. [Feral Invocation](https://web.archive.org/web/20140404000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Feral+Invocation) was the Instant of Jurkovič's choice, but a [Pharika's Cure](https://web.archive.org/web/20140404000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pharika%27s+Cure) from Dezani's hand was a great answer!
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpvie14/05-cure.jpg)
+![](https://i.ormos.uk/1c/e3/1ce3d7c7a36baa9afdf1a12a87e46b67e94a3ca6a817f46e5a1e8bb40c940f28.jpg)
 
   
 *This chain would get even bigger in just a second!* 
@@ -249,7 +249,7 @@ Dezani enchanted his [Marshmist Titan](https://web.archive.org/web/2014040400000
 
 Jurkovič was now busy looking for answers; [Fate Foretold](https://web.archive.org/web/20140404000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fate+Foretold) helped him find it, he went in with [Nylea's Emissary](https://web.archive.org/web/20140404000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nylea%27s+Emissary) and he then played [Pheres-Band Tromper](https://web.archive.org/web/20140404000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pheres-Band+Tromper).
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpvie14/06-dezani-unloading.jpg)
+![](https://i.ormos.uk/61/bb/61bb4a5a7a88e1ab514b25b1824085394c36d2a33851eecccc5625f3f9a7ef95.jpg)
 
   
 *Dezani decided that it was now the perfect time to unload his hand!* 
@@ -272,7 +272,7 @@ In the last game, both players found creatures with matching stats; Jurkovič se
 
 Jurkovič attacked with [Pheres-Band Tromper](https://web.archive.org/web/20140404000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pheres-Band+Tromper) and Dezani blocked with the identically matched creature, causing both to bite the dust. He then added [Agent of Horizons](https://web.archive.org/web/20140404000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Agent+of+Horizons) so he finally had a more reliable way to deal damage no matter what Dezani would throw in his way.
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpvie14/07-agent-attack.jpg)
+![](https://i.ormos.uk/c3/43/c343342c171de7f6dab5aee4378add9cce3c75532979a5f1a0ec0bf3d32e9e48.jpg)
 
   
 *Jurkovičfinally found a key to pick the lock of Dezani's defenses!* 
@@ -285,7 +285,7 @@ Dezani added a [Marshmist Titan](https://web.archive.org/web/20140404000000/http
 
 Dezani knew that Jurkovič's multi colored creature would most likely turn the tide in Jurkovič's favor if it only had enough time to provide his opponent with lots of extra mana. A [Time to Feed](https://web.archive.org/web/20140404000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time+to+Feed) was supposed to take care of it, but [Crypsis](https://web.archive.org/web/20140404000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crypsis) was the perfect answer from Jurkovič!
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpvie14/08-crypsis.jpg)
+![](https://i.ormos.uk/71/97/7197f53d2fc58fde6964976fdf07212fbb566c1bd09eab585e588dc319f944b8.jpg)
 
   
 *A timely Crypsis from Jurkovič saved his all important [Prophet of Kruphix](https://web.archive.org/web/20140404000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prophet+of+Kruphix)!* 
@@ -296,7 +296,7 @@ At the start of Jurkovič's turn, a [Pharika's Cure](https://web.archive.org/web
 
 [Erebos's Emissary](https://web.archive.org/web/20140404000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Erebos%27s+Emissary) enchanted the Titan the following turn and it dealt 7 damage to Jurkovič. He didn't have anything to stop the attack and when he just drew another land and passed play right away again, it became somewhat apparent to Dezani that his opponent was only holding on to two more lands in his hand!
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpvie14/09-attack.jpg)
+![](https://i.ormos.uk/19/f9/19f90d8dfefdb84ca5acf7e09b190ffcc6597214c0072aedb4a88a80cc506537.jpg)
 
   
 *All the extra mana in the world wouldn't help Jurkovič who waited for his deck to provide him with a creature!* 
@@ -329,7 +329,7 @@ The first game was dominated by a very aggressive start from Alcaraz who found [
 
 Dezani on the other hand had a [Blood-Toll Harpy](https://web.archive.org/web/20140404000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood-Toll+Harpy), but it couldn't quite stem the bleeding thanks to a timely [Triton Tactics](https://web.archive.org/web/20140404000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Triton+Tactics) that made sure Alcaraz would not only get to keep his creatures, but also add counters to them. Dezani went down to 14.
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpvie14/01-triton-tactics.jpg)
+![](https://i.ormos.uk/7f/ea/7fea61a0d5e5b89e7238c616b71d9327a815e801ef1cc0c9945a92b16104cebe.jpg)
 
   
 *[Triton Tactics](https://web.archive.org/web/20140404000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Triton+Tactics) combined with [Phalanx Leader](https://web.archive.org/web/20140404000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phalanx+Leader) put Alcaraz far ahead in this game!* 
@@ -342,7 +342,7 @@ Dezani discarded a second copy to [Blood-Toll Harpy](https://web.archive.org/web
 
 [Commune with the Gods](https://web.archive.org/web/20140404000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Commune+with+the+Gods) didn't exactly get Dezani what he needed, but for the first time since the beginning of the match, Alcaraz took a breather. Apparently, he didn't have another targeting spell. He passed play and it was up to Dezani who had a [Marshmist Titan](https://web.archive.org/web/20140404000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Marshmist+Titan).
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpvie14/02-celestial-archon.jpg)
+![](https://i.ormos.uk/7d/6d/7d6d45a4a81467989dbb525a2d3e3a637279558a7fae8e0de36b846816760179.jpg)
 
   
 *A devastating [Celestial Archon](https://web.archive.org/web/20140404000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Celestial+Archon) spelled doom for Dezani's hopes to turn this game around!* 
@@ -359,7 +359,7 @@ In fact, after he attacked with his [Nyxborn Wolf](https://web.archive.org/web/2
 
 Alcaraz took the invitation to claim control of the game, adding Nyxborn Shieldmade and enchanting it with [Chosen by Heliod](https://web.archive.org/web/20140404000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chosen+by+Heliod).
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpvie14/03-alcaraz-claiming-control.jpg)
+![](https://i.ormos.uk/b0/aa/b0aae0bff3a3fbb0d4b056001d7dbde02df039f58ca7ee48d8248e286defec3d.jpg)
 
   
 *Alcaraz had now claimed control of the game!* 
@@ -386,7 +386,7 @@ He was now out of tricks, however, only holding on to two more lands. He didn't 
 
 Dezani was apparently also running out of gas, not making any plays on his next turn.
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpvie14/05-double-attacks.jpg)
+![](https://i.ormos.uk/90/e7/90e7e2e67a8835dc17c9fc725dd3912aefb94850a56170d0793083d6d39a0734.jpg)
 
   
 *Dezani was forced to block with his token.* 
@@ -401,7 +401,7 @@ He finally drew into [Phalanx Leader](https://web.archive.org/web/20140404000000
 
 While things seemed to be going downhill for Dezani, the tokens that got produced by [Pheres-Band Raiders](https://web.archive.org/web/20140404000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pheres-Band+Raiders) were still helping him to hang in there. This time it was Alcaraz who lost a creature when the Raiders attacked, but that was all that happened on Dezani's turn.
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpvie14/06-alcaraz-ending.jpg)
+![](https://i.ormos.uk/1c/a7/1ca71e7025ba2b5fb56318133459133e2bfa4112be396967f17c90ed2a3ecf17.jpg)
 
   
 *After [Retraction Helix](https://web.archive.org/web/20140404000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Retraction+Helix) and [Wavecrash Triton](https://web.archive.org/web/20140404000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wavecrash+Triton) cleared the path, Alcaraz attacked for game!* 

@@ -83,9 +83,9 @@ When I argue that the cube is a playground for Spikes, I absolutely do not mean 
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fire+Ambush)](https://web.archive.org/web/20200518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fire+Ambush)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Volcanic+Hammer)](https://web.archive.org/web/20200518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Volcanic+Hammer)
+[![](https://i.ormos.uk/58/20/5820e796130d4274abfd7a93b1384981b0f212997f8a91f28c31caeeae7ff39c.jpg)](https://web.archive.org/web/20200518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Volcanic+Hammer)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lightning+Bolt)](https://web.archive.org/web/20200518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt)
+[![](https://i.ormos.uk/8c/a8/8ca8d678d54ad0fa984afd93ad1ce4439d6a097f36050d57d38892e35add180d.jpg)](https://web.archive.org/web/20200518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt)
 
 Thus, this is a cube that should feel at once familiar and comfortable in that many of its cards and strategies will be familiar to *Magic* players broadly. Nevertheless, the format feels exciting and fresh, offering a novel play experience that minimizes narrow, corner-case strategies in favor of a reliable access to interchangeable pieces that can be recombined to powerful effect.
 
@@ -105,7 +105,7 @@ More broadly, this entails balancing the format in such a way that no strategy, 
 
 Cube is the perfect format for showcasing the agency, control, and creativity that *Magic* affords us. And such choice encourages exciting, dynamic gameplay. Rosewater observes that high choice means "more surprise" and more upsets, which results in "games that are more fun to watch."Decision points and real options reward careful thinking, innovative strategy, and playing the percentages. Games do not come down to which oppressive artifact your [Tinker](https://web.archive.org/web/20200518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tinker) finds on turns two.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tinker)](https://web.archive.org/web/20200518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tinker)
+[![](https://i.ormos.uk/6b/b7/6bb747014232d933faca5c9489c05e75692dd0a25ca3b4a2f344b334364ef613.jpg)](https://web.archive.org/web/20200518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tinker)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blightsteel+Colossus)](https://web.archive.org/web/20200518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blightsteel+Colossus)
 
@@ -141,7 +141,7 @@ Midrange is often a dirty word in Cube circles. It has the reputation for being 
 
 My approach to midrange here is informed by a strategy championed by Cube design colleagues Usman Jamil, SirFunchalot, buildingadeck, Ben Fleisher, and Zolthux. The key to this model of midrange, which I take the liberty of calling British Racing Green*,* is to leverage green's inexpensive ramp in order to accelerate out threats that are resilient, sticky, and value oriented. Here, the "beef" should not include mega-ramp and cheat targets such as [Terastodon](https://web.archive.org/web/20200518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terastodon) or [Woodfall Primus](https://web.archive.org/web/20200518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Woodfall+Primus).
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Troll+Ascetic)](https://web.archive.org/web/20200518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Troll+Ascetic)
+[![](https://i.ormos.uk/13/dd/13dd451afa5921347af2d3461a243b5c6ab3287bf7335db36348b7b0155eda58.jpg)](https://web.archive.org/web/20200518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Troll+Ascetic)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nightpack+Ambusher)](https://web.archive.org/web/20200518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nightpack+Ambusher)
 
@@ -165,11 +165,11 @@ Moreover, notice that control decks do not have access to any artifact-based man
 
 For many people, Cube is fundamentally about doing broken things, and *Cultic Cube* is delighted to help you scratch that itch. Lots of unfair cards exist, from [Sylvan Library](https://web.archive.org/web/20200518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Library) to [Through the Breach](https://web.archive.org/web/20200518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Through+the+Breach) to [Liliana of the Veil](https://web.archive.org/web/20200518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana+of+the+Veil). The fastest, least interactive game-enders are absent, however: [Balance](https://web.archive.org/web/20200518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Balance), [Show and Tell](https://web.archive.org/web/20200518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Show+and+Tell), Channel, and so on. Still, creature cheat is present in spades. Reanimator has access to a wealth of discard effects and reanimation spells, such that a careful drafter can almost certainly assemble the deck. Our guiding rules, however, are that reanimation spells cost four or more mana, or they are creature-based and thus slow and fragile.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Zombify)](https://web.archive.org/web/20200518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zombify)
+[![](https://i.ormos.uk/af/1a/af1adc02c8c7eda49680caac7da762d894bec95dc8492ad98302daf242f7b33e.jpg)](https://web.archive.org/web/20200518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zombify)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Coffin+Queen)](https://web.archive.org/web/20200518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Coffin+Queen)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hell%27s+Caretaker)](https://web.archive.org/web/20200518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hell%27s+Caretaker)
+[![](https://i.ormos.uk/ac/7a/ac7a803196939f7a5b8afcd1aca10bdb69e335c06877d2956ff97584ab9b3869.jpg)](https://web.archive.org/web/20200518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hell%27s+Caretaker)
 
 The four-CMC limitation still permits you to run out an [Emrakul, the Promised End](https://web.archive.org/web/20200518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Emrakul%2C+the+Promised+End) far earlier than you have any right to. However, it is just slow enough that opposing interaction has a chance to come online. And black does not have a monopoly on creature cheat. Every color has a means of sneaking game-enders into play, from [Resurrection](https://web.archive.org/web/20200518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Resurrection), [Arcane Artisan](https://web.archive.org/web/20200518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcane+Artisan), and [Sneak Attack](https://web.archive.org/web/20200518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sneak+Attack) to [Elvish Piper](https://web.archive.org/web/20200518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Piper) and [Quicksilver Amulet](https://web.archive.org/web/20200518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quicksilver+Amulet).
 

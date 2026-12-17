@@ -78,7 +78,7 @@ render_recovery:
   occurrences: 12
 ---
 amp;amp;auto\_play=falseamp;start\_volume=25"/> '; orb = orb.replace('orbject','object'); $('videowrapper').replace(orb); });  
- -->![](http://wizards.com//mtg/images/daily/events/gppra14/trophy_shot.jpg)  
+ -->![](https://i.ormos.uk/24/41/24415d8161ebd664e64f1da94a3da978fb7c8943e95cc2200ef552fa3119ecee.jpg)  
 
 We have been spoiled by great **Magic** the entire weekend here at Grand Prix Prague. 1,396 players came to enjoy the Modern format, with players ranging from local FNM'ers to seasoned pros practicing for the next Pro Tour. After 9 rounds on Day One the big story was a deck built around [Fist of Suns](https://web.archive.org/web/20140112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fist+of+Suns) and [Emrakul, the Aeons Torn](https://web.archive.org/web/20140112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Emrakul%2C+the+Aeons+Torn). Together with 184 others, it made it to the second day of competition. Among the eight who then fought valiantly enough to make it to the single elimination rounds, 9th ranked Jeremy Dezani was the biggest name. But he fell already at the first hurdle in the quarter-finals. Instead it was 27-year-old Croatian Vjeran Horvat who took his countries colors Red and White, added Blue and played well enough to claim the trophy. With a deck built around [Geist of Saint Traft](https://web.archive.org/web/20140112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Geist+of+Saint+Traft), removal and countermagic he defeated creature decks all weekend and his final opponent's Red/Blue [Splinter Twin](https://web.archive.org/web/20140112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Splinter+Twin) deck proved no different.  
 
@@ -93,7 +93,7 @@ Bernhard WurmitzerVjeran HorvatAndrej RutarCarlos MoralJeremy DezaniEmanuele Giu
   
   
 
-[![](http://wizards.com//mtg/images/daily/events/arrowR.png)  
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)  
  Day 2 Coverage](https://magic.wizards.com/en/articles/archive/daily-deck/mtg/daily/eventcoverage/gppra14/day2) 
 
 [![](http://wizards.com//mtg/images/daily/events/arrowRR.png)  
@@ -104,7 +104,7 @@ Bernhard WurmitzerVjeran HorvatAndrej RutarCarlos MoralJeremy DezaniEmanuele Giu
   
   
 
-<table><tbody><tr><td><img src="http://wizards.com//mtg/images/widgets/twitter/header_200.png"><img src="http://wizards.com//mtg/images/widgets/twitter/footer.png"></td></tr></tbody></table>
+<table><tbody><tr><td><img src="http://wizards.com//mtg/images/widgets/twitter/header_200.png"><img src="https://i.ormos.uk/3c/f2/3cf2cadb0a9b6400cca44acbba01f8f56535b9fdfb72681e1321ecfc281a51ae.png"></td></tr></tbody></table>
 
   
 
@@ -114,7 +114,7 @@ Bernhard WurmitzerVjeran HorvatAndrej RutarCarlos MoralJeremy DezaniEmanuele Giu
 
   
 
-<table><tbody><tr><td><img src="http://wizards.com//mtg/images/daily/events/twitch_logo.png"></td><td></td><td> Streaming video coverage of Grand Prix Prague provided by Marijn Lybaert, Pro Tour Hall of Famer Frank Karsten, Simon Görtzen, Rich Hagon, and Steven Leeming.</td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/aa/a6/aaa6465a53aacfdb12a5a532d77bb58e3c38686cf931a0eeda79f58391396e8b.png"></td><td></td><td> Streaming video coverage of Grand Prix Prague provided by Marijn Lybaert, Pro Tour Hall of Famer Frank Karsten, Simon Görtzen, Rich Hagon, and Steven Leeming.</td></tr></tbody></table>
 
   
   

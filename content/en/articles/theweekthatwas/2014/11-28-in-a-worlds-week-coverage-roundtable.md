@@ -145,7 +145,7 @@ I sat down with a small sampling of the vast army that will be bringing you the 
 
 **BDM: I have Patrick Chapin defeating Josh Utter-Leyton in the finals—and fulfilling the mission he described so calmly after winning the Pro Tour to get there—with them beating Tom Martell and Shahar Shenhar respectively in the semis. I want a bracket and a winner from you guys.**
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptjou14/ptjou_620.jpg)
+![](https://i.ormos.uk/d5/cd/d5cd48b600ac74032878f6d385b83ff41693dfdbf5cc74a18e7797a16468a7b4.jpg)
 
 *Patrick Chapin, BDM's favorite for 2014 World Champion* 
 
@@ -249,7 +249,7 @@ Of course, the headline duo on the United States team—top ranked Owen Turtenwa
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Birthing%20Pod)](https://web.archive.org/web/20141128000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birthing%20Pod)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Black%20Lotus)](https://web.archive.org/web/20141128000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Black%20Lotus)
+[![](https://i.ormos.uk/60/ac/60ac2d1616996ec5f1174f85d5040611e084b49ca3c1de4d1514bf329dd4b882.jpg)](https://web.archive.org/web/20141128000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Black%20Lotus)
 
 **Hagon:** As long as we're clear that "Bold predictions" doesn't mean "Rich really thinks this is bound to happen," I'll offer you "none of the USA nine players in the World Championship make it to the final four," and one that I think is more likely, but incredibly impressive if they can pull it off—"Europe claims seven of the eight spots on Sunday for the World *Magic* Cup."
 

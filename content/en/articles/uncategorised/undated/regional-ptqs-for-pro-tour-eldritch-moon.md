@@ -317,7 +317,7 @@ All participants in a Regional Pro Tour Qualifier receive an exclusive [Snapcast
 
 All participants in a Regional Pro Tour Qualifier receive an exclusive deck box.
 
-[![](http://magic.wizards.com/sites/mtg/files/images/featured/EN_PTQ_SnapcasterMage_Gallery.jpg)](http://magic.wizards.com/sites/mtg/files/images/featured/EN_PTQ_SnapcasterMage_Gallery.jpg "") 
+[![](https://i.ormos.uk/e2/db/e2db07ad6cc39fa6cf3cf7f0ac66025703893171075c413bb946d2f6d655b26f.jpg)](https://i.ormos.uk/e2/db/e2db07ad6cc39fa6cf3cf7f0ac66025703893171075c413bb946d2f6d655b26f.jpg "") 
 
 [![](https://i.ormos.uk/da/17/da17e74d8e8b4d86722274f754bbbe6d8599c70df7f3c124ad0adc35d06f1cbd.jpg)](#) 
 

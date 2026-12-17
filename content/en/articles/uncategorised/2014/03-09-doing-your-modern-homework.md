@@ -125,9 +125,9 @@ How much mana do you want to use to stop your opponent? It's not a trick questio
 
 While [Living End](https://web.archive.org/web/20140309000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Living+End) managed a strong start at Pro Tour *Born of the Gods*, another cadre of players showed off the power of storm – putting Chris Fennell into the Top 8 as well as the likes of Kai Budde and Gaudenis Vidugiris into the Top 16. Using cheap spells to suddenly "turn on" [Pyromancer Ascension](https://web.archive.org/web/20140309000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyromancer+Ascension), a flurry of [Manamorphose](https://web.archive.org/web/20140309000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Manamorphose)s, [Desperate Ritual](https://web.archive.org/web/20140309000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Desperate+Ritual)s, and [Pyretic Ritual](https://web.archive.org/web/20140309000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyretic+Ritual)s rack up the mana count for a lethal sequence of [Lightning Bolt](https://web.archive.org/web/20140309000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt)s and [Grapeshot](https://web.archive.org/web/20140309000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grapeshot)s, all backed up by [Past in Flames](https://web.archive.org/web/20140309000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Past+in+Flames). Two card combos might be the face of Modern, but storm is a highlight its potential.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cranial+Plating)](https://web.archive.org/web/20140309000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cranial+Plating)
+[![](https://i.ormos.uk/d5/42/d54258e9b2b7ad81222f901620a89e89c6c5349bcd4ea5e74b9bfcc311bf954a.jpg)](https://web.archive.org/web/20140309000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cranial+Plating)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Arcbound+Ravager)](https://web.archive.org/web/20140309000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Ravager)
+[![](https://i.ormos.uk/6f/17/6f17a8af4fb4a5267995bce88a2f3f45ac085698761ffb664575e3b61545272d.jpg)](https://web.archive.org/web/20140309000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Ravager)
 
   
   
@@ -136,7 +136,7 @@ While [Living End](https://web.archive.org/web/20140309000000/http://gatherer.wi
 
 Here's a question that came up in coverage from the Pro Tour: If a piece of equipment gave +4/+0, +5/+0, or more, how much mana should it cost? [Cranial Plating](https://web.archive.org/web/20140309000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cranial+Plating)'s cheap costs to play and equip helps fuel the speed and power of Affinity. With [Arcbound Ravager](https://web.archive.org/web/20140309000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Ravager) ready to turn every artifact in play into opponent-killing power, the premier aggressive deck in the format puts a clock on all but the best prepared decks.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tarmogoyf)](https://web.archive.org/web/20140309000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf)
+[![](https://i.ormos.uk/a1/af/a1af85e8f0e9d25243ab6fd828ee91fb371522ab3d3fa8664c59b35618978a93.jpg)](https://web.archive.org/web/20140309000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Scavenging+Ooze)](https://web.archive.org/web/20140309000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scavenging+Ooze)
 

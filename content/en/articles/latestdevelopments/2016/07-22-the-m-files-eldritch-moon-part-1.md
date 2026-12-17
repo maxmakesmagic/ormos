@@ -75,7 +75,7 @@ If you'd like to have a face to put with each name, click below to review our ca
 
 ![](http://media.wizards.com/images/magic/daily/authorpics/authorpic_kennagle.jpg)**KEN**—Ken Nagle, *EMN* design lead
 
-![](http://media.wizards.com/legacy/magic/images/mtgcom/authorpics/authorpic_kellydigges.jpg)**KD**—Kelly Digges, story
+![](https://i.ormos.uk/e0/0c/e00c2900e4532fed44efdbc0223f486ee1518c0cf594bb289867319eeda0f043.jpg)**KD**—Kelly Digges, story
 
 ![](http://media.wizards.com/2015/images/daily/authorpic_JackieLee.jpg)**JL**—Jackie Lee, designer
 
@@ -97,7 +97,7 @@ If you'd like to have a face to put with each name, click below to review our ca
 
 ![](http://media.wizards.com/2015/images/daily/authorpic_shawnmain.jpg)**SM**—Shawn Main, designer
 
-![](http://media.wizards.com/legacy/magic/images/mtgcom/authorpics/authorpic_adamprosak.jpg)**AP**—Adam Prosak, developer
+![](https://i.ormos.uk/c0/a9/c0a94240f34bb8dddfba6ac5e334cbf89cb606c22e021336d1e084422d82ffe9.jpg)**AP**—Adam Prosak, developer
 
 ![](http://media.wizards.com/images/magic/daily/authorpics/authorpic_ianduke.jpg)**ID**—Ian Duke, developer
 

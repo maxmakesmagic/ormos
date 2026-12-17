@@ -63,7 +63,7 @@ render_recovery:
   occurrences: 11
 ---
 amp;channel=scgliveamp;auto\_play=falseamp;start\_volume=25"/> '; orb = orb.replace('orbject','object'); $('videowrapper').replace(orb); });  
- -->![](http://wizards.com//mtg/images/daily/events/gprich14/closing.jpg)  
+ -->![](https://i.ormos.uk/97/83/9783a5991f6b31f5d176b9c148dd9eab7bd32aa180f47e2e66d172400fad20e4.jpg)  
 
 Wow. So these 4,300 players have been winnowed down greatly—to 443 to be exact. It was a long haul, broken into three separate flights, even into separate halls, but the first day of Grand Prix Richmond is in the books! Tomorrow the groups combine and the best of the best will converge for six more rounds of Modern goodness before cutting to the Top 8. 
 
@@ -80,7 +80,7 @@ See you tomorrow!
   
   
 
-[![](http://wizards.com//mtg/images/daily/events/arrowLL.png)  
+[![](https://i.ormos.uk/9f/3a/9f3a52c0ee80fd2fd5f153a74d09e7b501e5d399c21dffe1b372ec4e1a216ddd.png)  
  Top 8 Coverage](https://magic.wizards.com/en/articles/archive/daily-deck/mtg/daily/eventcoverage/gprich14/welcome) 
 
 [![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)  

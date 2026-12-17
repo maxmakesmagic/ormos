@@ -131,7 +131,7 @@ It was also decided that we could use our tokens as a place to have colorless cr
 
 It was clear though that we were still missing something. If Emrakul's presence was a big part of the set, we wanted to have a mechanic that reflected it. But rules two and three put a lot of restrictions on what that mechanic could be. The cards needed to have a veneer of Eldrazi to them without circumventing the color pie. We didn't want every color to use every card with this mechanic. The inspiration to solve this problem turned out to be Ninjas.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ink-Eyes%2C+Servant+of+Oni)](https://web.archive.org/web/20160704000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ink-Eyes%2C+Servant+of+Oni)
+[![](https://i.ormos.uk/5c/b6/5cb67d89452fa32a04554e78ea885c2f267125622745ca5e068ffb75b4c15f53.jpg)](https://web.archive.org/web/20160704000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ink-Eyes%2C+Servant+of+Oni)
 
 More technically, the ninjutsu mechanic from *Betrayers of Kamigawa*. I designed ninjutsu as a mechanic to reflect the sneakiness of Ninjas. They're tricky masters of disguise (using magic, not an elephant suit, which was a popular joke at the time) such that you don't often see them coming when they attack. Sam Stoddard, the lead developer for *Eldritch Moon*, is a big fan of ninjutsu and thought that maybe it might hold the key to a solution. The new mechanic was called "emerge."
 

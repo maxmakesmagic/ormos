@@ -63,7 +63,7 @@ render_recovery: []
 ---
 Gerard Fabiano most recently graced the Grand Prix Top 8 stage last year at Charlotte. The then-record breaking event demonstrated that skill is not something always lost to time, as Fabiano's history stretches over a decade into the past. What sets Fabiano apart from most high-caliber players is his "unorthodox" table manner. Talkative, friendly, and gregarious to the crowd and camera means you rarely forget his presence at an event.
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpmon14/fabiano_quarter.jpg)  
+![](https://i.ormos.uk/95/bf/95bf4fd10266e699b6d5ee2f7683c74f67e863e2fe184530a2111ba2d9eef5a6.jpg)  
 *Gerard Fabiano* 
 
  

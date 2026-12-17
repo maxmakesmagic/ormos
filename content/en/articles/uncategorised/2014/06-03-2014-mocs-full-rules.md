@@ -103,7 +103,7 @@ Current MOCS promo card:
 
 [Gaea's Cradle](https://web.archive.org/web/20140603000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gaea%27s+Cradle)
 
-![](http://archive.wizards.com/mtg/images/digital/magiconline/card_promo_gaeas_cradle_June_MOCS.png)
+![](https://i.ormos.uk/8c/86/8c86c7298598a70be7d8e0fac086f279fa576a287ecc53fb6999d3d8adf3fa69.png)
 
 [Looking for a past season's promo card? Check the **MOCS Schedule** below.](#schedule)
 

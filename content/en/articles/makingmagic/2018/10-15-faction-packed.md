@@ -230,16 +230,16 @@ Unlike *Mirage*, it was clear that there were two sides and they were fighting o
 *   Zombies (black)
 
 *   [![43331](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=43331)](https://web.archive.org/web/20181015000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=43331)
-*   [![Celestial Gatekeeper](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Celestial+Gatekeeper)](https://web.archive.org/web/20181015000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Celestial+Gatekeeper)
+*   [![Celestial Gatekeeper](https://i.ormos.uk/0c/9a/0c9a93ceb18cab3373662d1bb885857fde4e13aa77aa6fa6895d0e3f51622140.jpg)](https://web.archive.org/web/20181015000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Celestial+Gatekeeper)
 *   [![39549](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=39549)](https://web.archive.org/web/20181015000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=39549)
 *   [![43569](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=43569)](https://web.archive.org/web/20181015000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=43569)
 *   [![45121](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=45121)](https://web.archive.org/web/20181015000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=45121)
 
-*   [![Sparksmith](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sparksmith)](https://web.archive.org/web/20181015000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sparksmith)
+*   [![Sparksmith](https://i.ormos.uk/b7/14/b71403b9d189ab647e55dafdb8a9b0e601375cda3ca8b0376be4effaa78135a1.jpg)](https://web.archive.org/web/20181015000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sparksmith)
 *   [![Mistform Warchief](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mistform+Warchief)](https://web.archive.org/web/20181015000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mistform+Warchief)
-*   [![Aven Brigadier](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Aven+Brigadier)](https://web.archive.org/web/20181015000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aven+Brigadier)
+*   [![Aven Brigadier](https://i.ormos.uk/18/1c/181c5ca18d2efa66ec41239074a4c067f9c505d607985515e6f30978c6ef6112.jpg)](https://web.archive.org/web/20181015000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aven+Brigadier)
 *   [![42054](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=42054)](https://web.archive.org/web/20181015000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=42054)
-*   [![Graveborn Muse](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Graveborn+Muse)](https://web.archive.org/web/20181015000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Graveborn+Muse)
+*   [![Graveborn Muse](https://i.ormos.uk/95/9a/959aa4c574f9d1a08cfc06e029e2c68a2243744986e74d625972803faba0f9fe.jpg)](https://web.archive.org/web/20181015000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Graveborn+Muse)
 
 *Onslaught* block takes place on Dominaria on the continent of Otaria. It was the first tribal block, and its factions were based on creature types. Color association was all over the map with some tribes, like Elves and Zombies, restricted to one color and others, like Wizards and Beasts, showing up in all or most of the colors.
 
@@ -283,17 +283,17 @@ Each faction has a mechanical identity, but the mechanics don't do a great job o
 *   Boros (red-white)
 *   Simic (green-blue)
 
-*   [![Selesnya Guildmage](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Selesnya+Guildmage)](https://web.archive.org/web/20181015000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Selesnya+Guildmage)
+*   [![Selesnya Guildmage](https://i.ormos.uk/b6/ec/b6ec8c6c0e11c39f9913f74c3acd8332c9f64a46d5ea25d5bc70920d507056d2.jpg)](https://web.archive.org/web/20181015000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Selesnya+Guildmage)
 *   [![Gruul Guildmage](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gruul+Guildmage)](https://web.archive.org/web/20181015000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gruul+Guildmage)
 *   [![Azorius Guildmage](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Azorius+Guildmage)](https://web.archive.org/web/20181015000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Azorius+Guildmage)
-*   [![Rakdos Guildmage](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rakdos+Guildmage)](https://web.archive.org/web/20181015000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakdos+Guildmage)
-*   [![Dimir Guildmage](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dimir+Guildmage)](https://web.archive.org/web/20181015000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dimir+Guildmage)
+*   [![Rakdos Guildmage](https://i.ormos.uk/44/9f/449ff658a9cdebc36488579c4852459b15a1c67e8954d7edb381070070251bf1.jpg)](https://web.archive.org/web/20181015000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakdos+Guildmage)
+*   [![Dimir Guildmage](https://i.ormos.uk/15/d4/15d4cf81d28ecd04a744b6a60f7431704a23e6834ba9b87b9d9e76be87222c67.jpg)](https://web.archive.org/web/20181015000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dimir+Guildmage)
 
-*   [![Simic Guildmage](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Simic+Guildmage)](https://web.archive.org/web/20181015000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Simic+Guildmage)
-*   [![Boros Guildmage](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Boros+Guildmage)](https://web.archive.org/web/20181015000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boros+Guildmage)
-*   [![Orzhov Guildmage](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Orzhov+Guildmage)](https://web.archive.org/web/20181015000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Orzhov+Guildmage)
+*   [![Simic Guildmage](https://i.ormos.uk/4c/1d/4c1d4044cd047c5e5b1c009a0b4e9a4f47204950f206c1feebc4e905d4f4e8c8.jpg)](https://web.archive.org/web/20181015000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Simic+Guildmage)
+*   [![Boros Guildmage](https://i.ormos.uk/1d/83/1d834e023cdbe9fd81ad092f50441182ea968953393c5218f7c1a644fb2b60e2.jpg)](https://web.archive.org/web/20181015000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boros+Guildmage)
+*   [![Orzhov Guildmage](https://i.ormos.uk/a5/48/a548fd31da09479807d5f5f06388bd2955aed731b3495e1a5c84370cfebe34d0.jpg)](https://web.archive.org/web/20181015000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Orzhov+Guildmage)
 *   [![Golgari Guildmage](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Golgari+Guildmage)](https://web.archive.org/web/20181015000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Golgari+Guildmage)
-*   [![Izzet Guildmage](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Izzet+Guildmage)](https://web.archive.org/web/20181015000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Izzet+Guildmage)
+*   [![Izzet Guildmage](https://i.ormos.uk/b5/a7/b5a728596aa6c54712b47cf0e2ebcfb366e205f81b120d3a4a1372dcac152845.jpg)](https://web.archive.org/web/20181015000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Izzet+Guildmage)
 
 All the *Ravnica* sets take place on the city world of Ravnica, and the factions are the ten guilds which make up many of the inhabitants of the plane (there are some guildless creatures). They represent the ten two-color pairs and embody the flavor of each combination. *Ravnica* was the first set to make use of faction symbols as watermarks on cards.
 
@@ -321,16 +321,16 @@ Ravnica and the guilds are the gold standard for faction sets. They're designed 
 *   Merfolk (blue-white)
 *   Treefolk (white-black-green)
 
-*   [![Amoeboid Changeling](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Amoeboid+Changeling)](https://web.archive.org/web/20181015000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Amoeboid+Changeling)
-*   [![Hostility](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hostility)](https://web.archive.org/web/20181015000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hostility)
-*   [![Nath of the Gilt-Leaf](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nath+of+the+Gilt-Leaf)](https://web.archive.org/web/20181015000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nath+of+the+Gilt-Leaf)
-*   [![Spellstutter Sprite](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Spellstutter+Sprite)](https://web.archive.org/web/20181015000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spellstutter+Sprite)
+*   [![Amoeboid Changeling](https://i.ormos.uk/0a/2b/0a2b2b3f21f6e178bc78b85cdc4fe06d25925a30eed4632ae2851bd806305de6.jpg)](https://web.archive.org/web/20181015000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Amoeboid+Changeling)
+*   [![Hostility](https://i.ormos.uk/bc/c6/bcc6e70fc5ae5cba0ef22952072cf57a18c3c46b11314f7b82f09a8e200fb30d.jpg)](https://web.archive.org/web/20181015000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hostility)
+*   [![Nath of the Gilt-Leaf](https://i.ormos.uk/02/1e/021ecef06d56bd8a4b84b6c01e133ba4e76581ad5c991ae2f705d80f1969b943.jpg)](https://web.archive.org/web/20181015000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nath+of+the+Gilt-Leaf)
+*   [![Spellstutter Sprite](https://i.ormos.uk/a9/b5/a9b5b4a4d0fe3c629c3b044cb8278bf487a1301f86b9813b4f439b6a2a7cd079.jpg)](https://web.archive.org/web/20181015000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spellstutter+Sprite)
 
 *   [![Thundercloud Shaman](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thundercloud+Shaman)](https://web.archive.org/web/20181015000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thundercloud+Shaman)
-*   [![Wort, Boggart Auntie](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wort%2C+Boggart+Auntie)](https://web.archive.org/web/20181015000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wort%2C+Boggart+Auntie)
+*   [![Wort, Boggart Auntie](https://i.ormos.uk/79/77/7977ccf4d5aa8066ffa345d96c9a14bd6ad5e4aff237b579904a1a1508b127cb.jpg)](https://web.archive.org/web/20181015000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wort%2C+Boggart+Auntie)
 *   [![Wizened Cenn](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wizened+Cenn)](https://web.archive.org/web/20181015000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wizened+Cenn)
 *   [![139702](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=139702)](https://web.archive.org/web/20181015000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=139702)
-*   [![Timber Protector](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Timber+Protector)](https://web.archive.org/web/20181015000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Timber+Protector)
+*   [![Timber Protector](https://i.ormos.uk/cc/a9/cca9036f1b90dd2638c470c99afee415b9a16315f3ed49e118eca64dba91e2c4.jpg)](https://web.archive.org/web/20181015000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Timber+Protector)
 
 This block takes place on the plane of Lorwyn. It's another tribal-based faction set. Each tribe is in at least two colors. The Changelings are a weird new addition as it's a faction made to work with and tie together other factions.
 
@@ -356,8 +356,8 @@ In *Shadowmoor*:
 *   Goblins and Giants (red-green)
 *   Elves (green-white)
 
-*   [![Wilt-Leaf Liege](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wilt-Leaf+Liege)](https://web.archive.org/web/20181015000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wilt-Leaf+Liege)
-*   [![Boartusk Liege](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Boartusk+Liege)](https://web.archive.org/web/20181015000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boartusk+Liege)
+*   [![Wilt-Leaf Liege](https://i.ormos.uk/71/86/718634ab8f7f56d125876fba01366e09787e1c0187c19534b143633042120768.jpg)](https://web.archive.org/web/20181015000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wilt-Leaf+Liege)
+*   [![Boartusk Liege](https://i.ormos.uk/bf/96/bf9667bbe2664be2701ba0ef93053067f84f47aa129a980a312812190ab878fd.jpg)](https://web.archive.org/web/20181015000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boartusk+Liege)
 *   [![Thistledown Liege](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thistledown+Liege)](https://web.archive.org/web/20181015000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thistledown+Liege)
 *   [![Ashenmoor Liege](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ashenmoor+Liege)](https://web.archive.org/web/20181015000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ashenmoor+Liege)
 *   [![Glen Elendra Liege](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Glen+Elendra+Liege)](https://web.archive.org/web/20181015000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glen+Elendra+Liege)

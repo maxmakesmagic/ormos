@@ -68,7 +68,7 @@ Additionally, Azorius Control seems the clear winner over Esper Control. The dec
 
  
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpvan14/r13_huey.jpg)
+![](https://i.ormos.uk/fe/1d/fe1d1a5d3fa576b8eb93bc21a8c60754b0b2c100c50ded907b76db4b73235515.jpg)
 
   
 *William Jensen* 
@@ -90,7 +90,7 @@ So now, back to the obvious. Mono-Blue Devotion is everywhere. Does this mean it
 
  
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpvan14/top_tables.jpg)
+![](https://i.ormos.uk/ce/ba/ceba6deef3394fc75025a4e9e6c18fc9fe99f9ab2bc8b81bde73e317d4f2cc6a.jpg)
 
   
 *Top Tables* 

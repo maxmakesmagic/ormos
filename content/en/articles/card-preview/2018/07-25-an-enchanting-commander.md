@@ -72,8 +72,8 @@ Everyone who plays [Commander](https://web.archive.org/web/20180725000000/https:
 
 You can even play them all in one deck.
 
-*   [![Sol Ring](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sol+Ring)](https://web.archive.org/web/20180725000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sol+Ring)
-*   [![Counterspell](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Counterspell)](https://web.archive.org/web/20180725000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterspell)
+*   [![Sol Ring](https://i.ormos.uk/2c/a3/2ca3c596f792ffce9f75e8a7093aee227ca2370f7fb942bb42320427541a4439.jpg)](https://web.archive.org/web/20180725000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sol+Ring)
+*   [![Counterspell](https://i.ormos.uk/be/e2/bee221747817537867b2c0273a776d682d82a6f07225ffe9b67fb36bcd98107b.jpg)](https://web.archive.org/web/20180725000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterspell)
 *   [![Cryptic Command](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cryptic+Command)](https://web.archive.org/web/20180725000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cryptic+Command)
 *   [![Rampant Growth](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rampant+Growth)](https://web.archive.org/web/20180725000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rampant+Growth)
 *   [![Skyshroud Claim](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Skyshroud+Claim)](https://web.archive.org/web/20180725000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skyshroud+Claim)
@@ -108,7 +108,7 @@ Kestia presents a complete list of things to consider for her deck, and they all
 
 [Courser of Kruphix](https://web.archive.org/web/20180725000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Courser+of+Kruphix) and [Kruphix, God of Horizons](https://web.archive.org/web/20180725000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kruphix%2C+God+of+Horizons) are powerful and popular Commander cards on their own, but in a deck where Kestia is the commander, you get her benefit too. [Heliod, God of the Sun](https://web.archive.org/web/20180725000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heliod%2C+God+of+the+Sun) can make as many enchantment creatures as you can pay for, giving you an endless army with which to draw cards.
 
-*   [![Rancor](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rancor)](https://web.archive.org/web/20180725000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rancor)
+*   [![Rancor](https://i.ormos.uk/27/2f/272f8d2eb526299086c65cb312c5711a87298ccf5ac3a2af92bad1e573401445.jpg)](https://web.archive.org/web/20180725000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rancor)
 *   [![Armadillo Cloak](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Armadillo+Cloak)](https://web.archive.org/web/20180725000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Armadillo+Cloak)
 *   [![Control Magic](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Control+Magic)](https://web.archive.org/web/20180725000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Control+Magic)
 *   [![In Bolas's Clutches](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=In+Bolas%27s+Clutches)](https://web.archive.org/web/20180725000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=In+Bolas%27s+Clutches)
@@ -132,11 +132,11 @@ Early or late, Kestia brings power to the game. And there's one more reason Kest
 
 *   [![Land Tax](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Land+Tax)](https://web.archive.org/web/20180725000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Land+Tax)
 *   [![Rhystic Study](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rhystic+Study)](https://web.archive.org/web/20180725000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rhystic+Study)
-*   [![Greater Good](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Greater+Good)](https://web.archive.org/web/20180725000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Greater+Good)
+*   [![Greater Good](https://i.ormos.uk/43/67/4367d9e8e90536ac8693da668d61ac21b2b358613caea5fceae90e2f6df8304a.jpg)](https://web.archive.org/web/20180725000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Greater+Good)
 *   [![Leyline of Anticipation](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Leyline+of+Anticipation)](https://web.archive.org/web/20180725000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leyline+of+Anticipation)
 *   [![Thassa, God of the Sea](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thassa%2C+God+of+the+Sea)](https://web.archive.org/web/20180725000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thassa%2C+God+of+the+Sea)
-*   [![Mirari's Wake](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mirari%27s+Wake)](https://web.archive.org/web/20180725000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirari%27s+Wake)
-*   [![Ghostly Prison](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ghostly+Prison)](https://web.archive.org/web/20180725000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghostly+Prison)
+*   [![Mirari's Wake](https://i.ormos.uk/cd/2b/cd2b62e428fd33f69481f640d7c9b9d3b3ca2e9b0127dd35238a4ca0e38f60c5.jpg)](https://web.archive.org/web/20180725000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirari%27s+Wake)
+*   [![Ghostly Prison](https://i.ormos.uk/2c/30/2c303175d2802d5c1e86023244e982e3f1f877b3365db92b5a3119a6cbde7969.jpg)](https://web.archive.org/web/20180725000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghostly+Prison)
 
 While [Rhystic Study](https://web.archive.org/web/20180725000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rhystic+Study) and [Ghostly Prison](https://web.archive.org/web/20180725000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghostly+Prison) aren't creatures or Auras, their effect on games is dramatic. Taxing opponents into giving you what you want—more cards, fewer attacks, etc.—gives Kestia the time to set up her attacks. Enchantments like [Leyline of Anticipation](https://web.archive.org/web/20180725000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leyline+of+Anticipation) or [Mirari's Wake](https://web.archive.org/web/20180725000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirari%27s+Wake) break fundamental symmetry in the game. Casting all of your spells like instants and getting twice as much mana out of your lands are advantages plenty of Commander decks want.
 
@@ -147,7 +147,7 @@ But alongside what will be one of the most powerful cards to pair with Kestia, [
 *   [![Crystal Chimes](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Crystal+Chimes)](https://web.archive.org/web/20180725000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crystal+Chimes)
 *   [![Open the Vaults](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Open+the+Vaults)](https://web.archive.org/web/20180725000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Open+the+Vaults)
 *   [![Reviving Melody](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Reviving+Melody)](https://web.archive.org/web/20180725000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reviving+Melody)
-*   [![Auramancer](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Auramancer)](https://web.archive.org/web/20180725000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Auramancer)
+*   [![Auramancer](https://i.ormos.uk/da/81/da8146e315ff04550d923b904e908af4d6ab35652c6005f72d46184c8140a659.jpg)](https://web.archive.org/web/20180725000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Auramancer)
 *   [![Plea for Guidance](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plea+for+Guidance)](https://web.archive.org/web/20180725000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plea+for+Guidance)
 
 Of course, we'll have to wait to see Kestia's complete deck before we know which ways to support her we'll start with—but *Magic* isn't lacking in ways to help enchantments play for the long game.

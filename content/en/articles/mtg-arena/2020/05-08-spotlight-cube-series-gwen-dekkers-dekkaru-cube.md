@@ -103,7 +103,7 @@ In this cube, you can almost always default into a control, aggro, or midrange d
 
 *   [![Spider Spawning](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Spider+Spawning)](https://web.archive.org/web/20200508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spider+Spawning)
 *   [![Meren of Clan Nel Toth](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Meren+of+Clan+Nel+Toth)](https://web.archive.org/web/20200508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Meren+of+Clan+Nel+Toth)
-*   [![Genesis](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Genesis)](https://web.archive.org/web/20200508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Genesis)
+*   [![Genesis](https://i.ormos.uk/1a/6b/1a6b91c1e1eb90bafc5b08dad103379e9909f2c9dc2bb76492b21af637a70074.jpg)](https://web.archive.org/web/20200508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Genesis)
 *   [![Phyrexian Reclamation](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Phyrexian+Reclamation)](https://web.archive.org/web/20200508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Reclamation)
 
 This deck attempts to obtain value out of reusing creatures after they've died. [Meren of Clan Nel Toth](https://web.archive.org/web/20200508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Meren+of+Clan+Nel+Toth) and [Phyrexian Reclamation](https://web.archive.org/web/20200508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Reclamation) are powerful engines that can easily grind out a victory if left unanswered. [Spider Spawning](https://web.archive.org/web/20200508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spider+Spawning) offers a unique build-around where the player is heavily incentivized for trading off creatures during the early to mid-game and then closing the game out with a massive [Spider Spawning](https://web.archive.org/web/20200508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spider+Spawning). Critical to the success of this deck is a density of relevant creatures to recur such as [Acidic Slime](https://web.archive.org/web/20200508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Acidic+Slime) or [Murderous Rider](https://web.archive.org/web/20200508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Murderous+Rider).
@@ -111,7 +111,7 @@ This deck attempts to obtain value out of reusing creatures after they've died. 
 ## Wildfires
 
 *   [![Burning of Xinye](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Burning+of+Xinye)](https://web.archive.org/web/20200508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Burning+of+Xinye)
-*   [![Wildfire](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wildfire)](https://web.archive.org/web/20200508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wildfire)
+*   [![Wildfire](https://i.ormos.uk/3b/66/3b66b0ace65f13b799af6b277178ffbbe3a4035cb53f5466e742313c5208b3a7.jpg)](https://web.archive.org/web/20200508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wildfire)
 *   [![Coalition Relic](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Coalition+Relic)](https://web.archive.org/web/20200508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Coalition+Relic)
 *   [![Storm's Wrath](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Storm%27s+Wrath)](https://web.archive.org/web/20200508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Storm%27s+Wrath)
 
@@ -122,7 +122,7 @@ A Cube classic, this control deck uses [Wildfire](https://web.archive.org/web/20
 *   [![Mystic Snake](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mystic+Snake)](https://web.archive.org/web/20200508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystic+Snake)
 *   [![Brineborn Cutthroat](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Brineborn+Cutthroat)](https://web.archive.org/web/20200508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brineborn+Cutthroat)
 *   [![Nightpack Ambusher](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nightpack+Ambusher)](https://web.archive.org/web/20200508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nightpack+Ambusher)
-*   [![Draining Whelk](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Draining+Whelk)](https://web.archive.org/web/20200508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Draining+Whelk)
+*   [![Draining Whelk](https://i.ormos.uk/47/e0/47e0a76857a3588590bfc438c2d963e555296c679172095e3d739a5dbf71377f.jpg)](https://web.archive.org/web/20200508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Draining+Whelk)
 
 This deck aims to abuse the power of the flash mechanic to play the game on its own terms. [Brineborn Cutthroat](https://web.archive.org/web/20200508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brineborn+Cutthroat) and [Nightpack Ambusher](https://web.archive.org/web/20200508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nightpack+Ambusher) are both powerful cards that reward the player for drafting a high density of instant-speed spells.
 
@@ -158,7 +158,7 @@ Aristocrats decks pair sacrifice outlets with death triggers to build a powerful
 *   [![Golos, Tireless Pilgrim](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Golos%2C+Tireless+Pilgrim)](https://web.archive.org/web/20200508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Golos%2C+Tireless+Pilgrim)
 *   [![Chromatic Lantern](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Chromatic+Lantern)](https://web.archive.org/web/20200508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chromatic+Lantern)
 *   [![Nicol Bolas, Planeswalker](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nicol+Bolas%2C+Planeswalker)](https://web.archive.org/web/20200508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nicol+Bolas%2C+Planeswalker)
-*   [![Birds of Paradise](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Birds+of+Paradise)](https://web.archive.org/web/20200508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birds+of+Paradise)
+*   [![Birds of Paradise](https://i.ormos.uk/5c/90/5c90d93173a2203519d1e580204bee7e1f35c36846100b6947f08f302b2004eb.jpg)](https://web.archive.org/web/20200508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birds+of+Paradise)
 
 Five-color isn't so much an archetype as it is the benefit that inherently comes from playing five colors. Golos, [Chromatic Lantern](https://web.archive.org/web/20200508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chromatic+Lantern) and [Birds of Paradise](https://web.archive.org/web/20200508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birds+of+Paradise) both enable playing many colors, but you will still need to pick up as many mana-fixing lands as you can. The payoff for this archetype isn't an interaction between cards but the ability to play any card you draft. Golos doubles as an enabler and a powerful payoff as well.
 
@@ -236,7 +236,7 @@ Monocolor aggro decks are only specifically supported in red, white, and black. 
 
 ## Blink
 
-*   [![Parallax Wave](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Parallax+Wave)](https://web.archive.org/web/20200508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Parallax+Wave)
+*   [![Parallax Wave](https://i.ormos.uk/bf/bd/bfbd368f6179dc56936bc7f39950af313795d9a363e13d25d2e4133aa91aaf83.jpg)](https://web.archive.org/web/20200508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Parallax+Wave)
 *   [![Ephemerate](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ephemerate)](https://web.archive.org/web/20200508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ephemerate)
 *   [![Familiar's Ruse](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Familiar%27s+Ruse)](https://web.archive.org/web/20200508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Familiar%27s+Ruse)
 *   [![Soulherder](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Soulherder)](https://web.archive.org/web/20200508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soulherder)

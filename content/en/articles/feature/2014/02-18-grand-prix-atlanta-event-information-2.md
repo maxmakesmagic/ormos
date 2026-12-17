@@ -106,7 +106,7 @@ There will be no Saturday registration for this event.
 Many Grand Prix offer additional services to participants, such as Sleep-In Specials and VIP packages. Sleep-In Specials allow players with byes to skip the player meeting on Saturday and arrive shortly before their first round begins. VIP packages provide various perks such as complimentary bottled water, special seating, and exclusive artist signings. Details of these services vary from event to event; please check the organizer's site for specifics.
 
   
-![](http://wizards.com//mtg/images/daily/events/promo/batterskull.jpg)
+![](https://i.ormos.uk/fc/56/fc56e675557ef92063e8a461daf557e6f3a3d37fbcfde13eb0f38c6849cd8ccb.jpg)
 
 Truly a **Magic** Weekend, the fun begins on Friday with amazing events and great opportunities for exclusive promotional items. In addition, there will be non-tournament events starting on Friday with our new **Magic** Stage featuring seminars, **Magic** Artist and Pro Player meet and greets, cosplay, **Magic** Deck Doctor and more. Make sure to join us Friday night for the first MegaTrial, and win foils and Grand Prix byes while having fun with your friends! Want a playmat as a souvenir from this fantastic weekend? (obviously....) Check the event schedule as only certain events offer the exclusive playmat from Grand Prix Atlanta! 
 
@@ -114,7 +114,7 @@ Of course there is the main tournament—GP Atlanta will be one of the only comp
 
 The weekend concludes with one of the hottest events in **Magic**dom - the Super Sunday Series. Grab a spot at the most exclusive, high-stakes **Magic** event around—and an all-expenses paid trip to Seattle and Wizards of the Coast to play for a prize pool of $20,000 (under 50 players will be invited!) 
 
-<table><tbody><tr><td><img src="http://wizards.com//mtg/images/daily/events/gp_logo.jpg"></td><td></td><td> Follow live streaming video coverage of Grand Prix Atlanta at <a href="https://web.archive.org/web/20140218000000/http://archive.wizards.com/Magic/Magazine/Default.aspx">DailyMTG.com</a> and <a href="http://www.twitch.tv/magic">Twitch.tv</a>. The live video stream will start at approximately 1 p.m. local time / 6 p.m. GMT Saturday. More details will be announced at a later time. </td><td><a href="http://www.twitch.tv/magic"><img src="http://wizards.com//mtg/images/daily/events/twitch_logo.png"></a></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/01/39/01390cbc0a895cb35d74157deadb47fc6a020897ee828ddf9466c1b146c90722.jpg"></td><td></td><td> Follow live streaming video coverage of Grand Prix Atlanta at <a href="https://web.archive.org/web/20140218000000/http://archive.wizards.com/Magic/Magazine/Default.aspx">DailyMTG.com</a> and <a href="http://www.twitch.tv/magic">Twitch.tv</a>. The live video stream will start at approximately 1 p.m. local time / 6 p.m. GMT Saturday. More details will be announced at a later time. </td><td><a href="http://www.twitch.tv/magic"><img src="https://i.ormos.uk/aa/a6/aaa6465a53aacfdb12a5a532d77bb58e3c38686cf931a0eeda79f58391396e8b.png"></a></td></tr></tbody></table>
 
   
 
@@ -202,7 +202,7 @@ Other Grand Prix Atlanta Trials will be run at WPN locations in the weeks leadin
 
 Find a Trial Near You!
 
-![](http://archive.wizards.com/mtg/images/widgets/storelocator/EN_LargeStoreLocatorGOButton_Static.png)
+![](https://i.ormos.uk/99/2a/992a23607a652585b77e78194c845817398a9d553e5a0697b602f070dc562f84.png)
 
 Byes earned through Planeswalker Points are calculated using the Planeswalker Point totals from all reported events as of the Wednesday immediately before the Grand Prix. (For Grand Prix Atlanta, the cutoff date will be May 21st.) Points earned in tournaments held at the Grand Prix event site do not count toward earned byes at that Grand Prix. Byes will be given to players in the Grand Prix based on the following criteria: 
 

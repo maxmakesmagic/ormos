@@ -170,7 +170,7 @@ This shows progression of an object, although it has three stages rather than tw
 
 **Contraptions**
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Steamflogger+Boss)](https://web.archive.org/web/20210712000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steamflogger+Boss)
+[![](https://i.ormos.uk/b2/11/b2111505e3cb889c1218031c6f2e7e19e991b6c68d02da9402e99c906d6f8942.jpg)](https://web.archive.org/web/20210712000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steamflogger+Boss)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Inflation+Station)](https://web.archive.org/web/20210712000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inflation+Station)
 

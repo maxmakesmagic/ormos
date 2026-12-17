@@ -222,7 +222,7 @@ Nursery is a little slower than the two-mana Sentinel or Spellfist, but what it 
 
 Because of the slowness of Nursery (it sits at three mana, where [Nettle Drone](https://web.archive.org/web/20151019000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nettle+Drone) and [Battered Golem](https://web.archive.org/web/20151019000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Battered+Golem) live), I want to cut down to two copies. It's still nice to have around, but you don't need the full four.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shrapnel+Blast)](https://web.archive.org/web/20151019000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shrapnel+Blast)
+[![](https://i.ormos.uk/32/05/32051022516968eadc2003c68c8e62788cd2ed8db32eede980ce3e814d39c4fc.jpg)](https://web.archive.org/web/20151019000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shrapnel+Blast)
 
 This is a holdover from before the deck was as combo-centric, and as such it can safely go. The kind of spells I'd like to be playing instead are consistency and protection spells.
 

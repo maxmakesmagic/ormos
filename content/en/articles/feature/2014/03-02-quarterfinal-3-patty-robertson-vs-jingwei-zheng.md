@@ -67,7 +67,7 @@ The first clash of the game came over [Jace, Architect of Thought](https://web.a
 
 Zheng went for an [Elspeth, Sun's Champion](https://web.archive.org/web/20140302000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elspeth%2C+Sun%27s+Champion), and generated some tokens with her after it resolved. Robertson dropped a [Detention Sphere](https://web.archive.org/web/20140302000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Detention+Sphere) to stop Elspeth from getting too out of hand, but Zheng had another to keep the pressure on. Zheng started generating more tokens, but the unblockable Ætherling was enough for Robertson to take the first game.
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpmel14/qf_zheng.jpg)  
+![](https://i.ormos.uk/dc/e9/dce946136e709ec35ccd7a40b1145fbaedb4c8a3635f865a5c06655685428256.jpg)  
 *Zheng: You want to kill which dude?* 
 
 **Patty Robertson 1 - Jingwei Zheng**
@@ -82,7 +82,7 @@ The same thing kept happening. And then the unusual, if not unthinkable, happene
 
 A pair of early [Thoughtseize](https://web.archive.org/web/20140302000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize)s from Robertson cleared out Zheng's Jace's. Zheng tried for a freshly topdecked third, but Robertson had a [Syncopate](https://web.archive.org/web/20140302000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Syncopate) to keep it out of contention. Zheng chuckled when Robertson activated his [Mutavault](https://web.archive.org/web/20140302000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutavault) and swung. "Ah, the bitter taste of my own medicine', Zheng grinned as he adjusted his life total.
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpmel14/qf_robertson.jpg)  
+![](https://i.ormos.uk/31/90/31907b21e785a64e56ecbd18db05613f600b2a83a1431cb28960aed5c6cf4bff.jpg)  
 *Robertson: THIS ONE. I KILL THIS ONE.* 
 
 Zheng summoned an [Elspeth, Sun's Champion](https://web.archive.org/web/20140302000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elspeth%2C+Sun%27s+Champion) to slow down the [Mutavault](https://web.archive.org/web/20140302000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutavault), but Robertson had a [Detention Sphere](https://web.archive.org/web/20140302000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Detention+Sphere) to keep it out of play. Robertson cast a [Supreme Verdict](https://web.archive.org/web/20140302000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Supreme+Verdict) to clear out the Elspeth tokens, holding a copy of the Planeswalker in hand but needing an extra mana to cast it and keep [Negate](https://web.archive.org/web/20140302000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Negate) as a backup.

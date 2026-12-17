@@ -191,7 +191,7 @@ Your deck is going to be full of good cards, but you only get one copy of each. 
 
 It was not even close. [Lightning Bolt](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt) was mentioned two to three times as often the next closest cards. It has been a staple of Constructed formats since it was printed in Alpha. And it leaves you open to be Burn, Zoo, Splinter Twin, Storm, or just about any deck that has access to red mana. You take Bolt first, sit back and watch the other seven players settle into decks and then move into the one that is open when the picks come back to you fourteen cards later.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lightning+Bolt)](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt)
+[![](https://i.ormos.uk/8c/a8/8ca8d678d54ad0fa984afd93ad1ce4439d6a097f36050d57d38892e35add180d.jpg)](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt)
 
 Of course, your mileage may vary. I am eager to hear what you think the first pick should be in this format. We are going to be playing this out in mid-April and I need all the help I can get. Decks will be 40 cards, and players will get to draft 45 cards to build their deck with. I am waiting on Twitter as [@Top8Games](http://www.twitter.com/Top8Games/) for your thoughts.
 

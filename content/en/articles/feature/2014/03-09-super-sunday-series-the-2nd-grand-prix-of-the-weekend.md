@@ -69,12 +69,12 @@ So how do you qualify? The Super Sunday Series is run as two concurrent tourname
 
 But what if you don't win? I'm glad I asked myself that question. Though the individual prize support is left to the Grand Prix tournament organizer, Wizards provides each organizer with a bevy of prizes for side events, and here, Star City Games has funneled some great goodies here while adding some cool prizes of their own.
 
-![](http://archive.wizards.com/mtg/images/daily/events/gprich14/uncut.jpg)  
+![](https://i.ormos.uk/37/fc/37fc2ca6f413409bc9f89415bbe78caeef3164543b065e6ac69aa800722c8f01.jpg)  
 *Uncut Foil Sheets modeled by Bruce Mills* 
 
 Players who finish in the top four of either the Sealed or Standard tournament can win prizes like uncut foil sheets of various contemporary expansion sets, the Planeswalker gift box sold exclusively at the San Diego Comic Con, original art for both [Spectral Lynx](https://web.archive.org/web/20140309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spectral+Lynx) and [Phantom Centaur](https://web.archive.org/web/20140309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phantom+Centaur), and complete sets of *Born of the Gods*.
 
-![](http://archive.wizards.com/mtg/images/daily/events/gprich14/comiccon.jpg)  
+![](https://i.ormos.uk/6d/07/6d07048c20537b9c2a7f1ecb4f20e32d6b17e46bf4d8dc6ff44aceb0579b92f7.jpg)  
 *Planeswalker gift box, again modeled by the wonderful Bruce Mills* 
 
 These Super Sunday Series tournaments have been huge draws and I can understand why. Who wouldn't want these fabulous prizes and a chance to take a trip to the **Magic** motherland? The tournament will be going late into tonight (and likely later than the 4,300-player Grand Prix) and will crown one competitor victory, and seven others happy campers.

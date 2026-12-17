@@ -122,7 +122,7 @@ After each pack is opened, try to clean up the empty pack wrappers that players 
 
 Make sure that you give the players time in-between packs to look at what they have drafted so far. Some players either don't need to look because they have great memories or are more interested in opening the next pack so they don't wait. Don't let these players rush the draft, especially less experienced players.
 
-![](http://archive.wizards.com/sideboard/images/gptam02/a185finaldraft.jpg)  
+![](https://i.ormos.uk/98/a6/98a612aeeae793a69d49d3f7101c552c5e9dbb966e6db23cde8c982343b83677.jpg)  
 *Be careful not to let the more experienced drafters rush the draft*
 
 Have then count the cards they do have to make sure that everyone has drafted either fifteen or thirty cards before opening the next pack. See the section on correcting problems (below) if there is a card missing.

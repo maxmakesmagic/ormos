@@ -77,7 +77,7 @@ archive_source:
   sha256: 92bbeb705fd6e1d5c21cd4aea11a11c99afe187287a62cd0f7d579e6af650a45
 render_recovery: []
 ---
-![](http://archive.wizards.com/mtg/images/digital/magiconline/logo_jou.jpg)
+![](https://i.ormos.uk/a5/2d/a52dc76d3b9ef3dbca633292dcce6f245b9037a7876de2d2361f6e556e4ac160.jpg)
 
 [Download ********Magic**** Online****](https://web.archive.org/web/20140512000000/https://accounts.onlinegaming.wizards.com/) 
 
@@ -97,12 +97,12 @@ For the lifetime of the Wide Beta Client, creatures in Modern frames have had bl
 
 **Magic** players memorize cards fairly quickly through play, so being able to tell at a glance that something is different is really helpful. We do the same thing with blue text in the rules box to indicate change. These kinds of features help a lot when trying to digest the board state, and will lead to faster play with fewer mistakes.
 
-![](http://archive.wizards.com/mtg/images/digital/magiconline/bluepowertoughness.png)  
+![](https://i.ormos.uk/9c/9f/9c9fcb946fc1bffcd1d47f4fb7c8f77c339631574a76e6b62882375479fa34d1.png)  
 [Pheres-Band Thunderhoof](https://web.archive.org/web/20140512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pheres-Band+Thunderhoof)
 
 Along with this change came another important and related upgrade: noncreatures with power and toughness now show that power and toughness in gray text. This was particularly timely with the God cards of *Theros* block. It’s now easier to tell at-a-glance if the gods are in creature mode or noncreature mode, instead of having to do mental calculations based on position and context.
 
-![](http://archive.wizards.com/mtg/images/digital/magiconline/graypowertoughness.png)  
+![](https://i.ormos.uk/1b/6e/1b6eafc1bb6739d624fcb12dcd487daff6fec0fd70177757aa3eb7cc1aa6f1b6.png)  
 [Athreos, God of Passage](https://web.archive.org/web/20140512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Athreos%2C+God+of+Passage)
 
 The Suspends is Killing Me
@@ -111,7 +111,7 @@ Being able to temporarily cast cards from exile has shown up a lot recently. We 
 
 We wanted to bring castable cards in exile to the forefront, making them easily accessible to the player. These cards are often as important as a card in your hand, and we want to treat them that way. Now, if a card in exile can be cast, it will be promoted to top-level importance in the UI through the use of a temporary window.
 
-![](http://archive.wizards.com/mtg/images/digital/magiconline/canbecastwindow.png)
+![](https://i.ormos.uk/88/7a/887ab93e82168c364ad5d94da62860a54cb9c472060f7da20d15dddaaf6d6c37.png)
 
 One of my goals with features and improvements is to design solutions that a variety of cards and mechanics can use, and this is no exception. Two notoriously clunky mechanics on **Magic Online** are Cascade and Suspend. When it was time to “cast the spell if able,” the spell was usually hidden in the exile zone, and it was unclear to a lot of players what they had to do to cast the spell. Since these mechanics make the spells castable from exile—even if momentarily—we can bring them to the forefront using this temporary window.
 
@@ -125,7 +125,7 @@ For as long as I’ve played ****Magic** Online**, it has largely stuck to a sma
 
 Adding new buttons was not a trivial task. (Why? It has to do with server-to-client communication that I just have to trust our programmers on.) *Journey Into Nyx* only introduces a few new buttons, but it has laid the groundwork necessary for making new buttons easier to create.
 
-![](http://archive.wizards.com/mtg/images/digital/magiconline/coinflip.png)
+![](https://i.ormos.uk/d5/2a/d52a3ab8c15ddf8c40ba6796051a9d40455a9b67f4494f149dc8d2f0d9c6d332.png)
 
 Journey introduces an important set of new buttons: Heads and Tails. While largely a cosmetic change, it was a bit silly that the game asked “Would you like to choose heads?” Now when the player flips a coin they simply click the button for the side they want to choose.
 
@@ -141,7 +141,7 @@ All spells with Strive can target any number of targets. Previously, cards that 
 
   
 
-![](http://archive.wizards.com/mtg/images/digital/magiconline/ajanis-presence.png)
+![](https://i.ormos.uk/b2/7d/b27dbc1fd9a70e3b2c8f747f65321603ef701a145fec27c69883b6e63ef2676a.png)
 
 The prompt box text for these types of spells should now make more sense. The player will only see “no targets to choose” text when there are literally no targets to choose. Also, once the player has selected all legal targets, the spell will automatically move to the cost payment step. This is similar to how our other targeting spells work, like [Lightning Bolt](https://web.archive.org/web/20140512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt). This speeds up gameplay by removing unnecessary confirmation clicks, something the design team has been on the hunt for.
 
@@ -153,7 +153,7 @@ When people play ****Magic** Online**, I want them to spend as much time making 
 
 Devotion is a mechanic that involves a lot of counting, and it returns with *Journey Into Nyx*!
 
-![](http://archive.wizards.com/mtg/images/digital/magiconline/keranosgodofstorms.png)
+![](https://i.ormos.uk/54/c2/54c29b45562764626d2eb0db320e397d5ce5144d60bea26755a3df414d8442a2.png)
 
 Players often care about their devotion to a color, yet they have to repeatedly count it up for themselves. We wanted to mitigate this for *Theros*, but it proved to be a more complicated problem than we thought, and we chose to wait until we could implement the right answer. Doing nothing at least mirrored the face-to-face experience, whereas implementing a halfway solution could end up being worse.
 
@@ -161,13 +161,13 @@ How do you communicate the state of a card without being confusing, or misleadin
 
 The next pitch for devotion looked a lot like how we communicate the value of X in an X spell on the stack. Take my [Mistcutter Hydra](https://web.archive.org/web/20140512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mistcutter+Hydra)[(please!)](https://web.archive.org/web/20140512000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=9776):
 
-![](http://archive.wizards.com/mtg/images/digital/magiconline/mistcutteronstack.png)
+![](https://i.ormos.uk/51/1f/511f8005ee913f46da5080e00cf9714a7ccd89acc392a2d10f4e4716ea1821f9.png)
 
 Using this same type of approach, we could write something like “devotion to black is 3” on a [Gray Merchant of Asphodel](https://web.archive.org/web/20140512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gray+Merchant+of+Asphodel). Unfortunately, we found the approach took up too much space. It placed too much importance on the devotion number. The tools we had at the time weren’t able to contextually and subtly deliver devotion information. We also wanted a solution that we could use with other mechanics; we knew that devotion wouldn’t be the only time we wanted to communicate information like this. This issue was important enough that I brought it in front of greater R&D during one of the weekly “cardcrafting” meetings, a time R&D uses to discuss thorny and often nitty-gritty issues.
 
 Ultimately, we went with a design pitched by Joe Huber, a digital designer that has since left Wizards. His design places the current devotion number in the actual rules text of the card so that it can be read in context and take up a minimal amount of space. Here’s how a [Gray Merchant of Asphodel](https://web.archive.org/web/20140512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gray+Merchant+of+Asphodel) will look in your hand:
 
-![](http://archive.wizards.com/mtg/images/digital/magiconline/graymerchantinhand.png)  
+![](https://i.ormos.uk/98/80/98801de3c96199d7d2a10a3f27aa386655532ff51a1e96e5700c2c13f0034b94.png)  
 *The number is showing up a second time in the reminder text, but we’re hoping to remove that redundancy.*
 
 One of the big topics of discussion was whether or not this number was lying to players. If my [Gray Merchant of Asphodel](https://web.archive.org/web/20140512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gray+Merchant+of+Asphodel) says “…devotion to black (3)…” in my hand, my devotion to black is actually going to be 5 once it’s on the table. This is a common rules question with devotion on permanents anyway. We decided that this number actually helps teach the player about the change, since it will say “…devotion to black (3)…” in the player’s hand, update to “…devotion to black (5)…” once it’s on the table, and update again if any black mana symbols leave the battlefield before the effect resolves. I believe that rules interaction is communicated more clearly with the feature than without.
@@ -178,7 +178,7 @@ Delayed Trigger Happy
 
 You may have noticed in the Wide Beta Client that the “Shields” area on the right has recently been renamed to “Effects”. This change makes that area a lot more flexible, and we intend to use the space for more than just damage shields. With *Journey Into Nyx*, we started using this as a space to store delayed triggers.
 
-![](http://archive.wizards.com/mtg/images/digital/magiconline/DelayedTrigger.png)  
+![](https://i.ormos.uk/4a/39/4a39db5658b9375f05187356724ee700241af4782d24ea28df3300b818b3ff58.png)  
 [Bearer of the Heavens](https://web.archive.org/web/20140512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bearer+of+the+Heavens)
 
 In addition to the delayed triggers from *Journey Into Nyx*, you’ll also see effects for delayed triggers in the rest of *Theros* block, like [Gift of Immortality](https://web.archive.org/web/20140512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gift+of+Immortality) and [Rescue from the Underworld](https://web.archive.org/web/20140512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rescue+from+the+Underworld). As I mentioned with Strive, we try to fix older cards when we can. Unfortunately, in this case each delayed trigger is somewhat hand crafted. Since we can’t easily fix all delayed triggers through **Magic’s** history, we started by focusing on *Theros* block. Over time we’ll continue to implement new delayed triggers in this way, and we’ll try to pick up older delayed triggers when we can. (For example, if a card with a delayed trigger is in the **Magic Online** Cube it’s a good candidate for improvement.)
@@ -189,7 +189,7 @@ Sins of the Past
 
 Sometimes a card is implemented at a lower quality than we’d like. This is inevitable. Sometimes design misses an interaction, or a card like [Whims of the Fates](https://web.archive.org/web/20140512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whims+of+the+Fates) requires [a lot of extra attention](https://web.archive.org/web/20140512000000/https://magic.wizards.com/en/articles/archive/born-digital-gods-2014-06-04-0) from the programmers, or a new mechanic introduces problems, or a new tool presents a better solution. One of the changes I made in our cardset process was to recognize this inevitability, and focus on improving our newest cards as if they were in the most recent set. For example, check out [Heroes' Podium](https://web.archive.org/web/20140512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heroes%27+Podium):
 
-![](http://archive.wizards.com/mtg/images/digital/magiconline/heroespodium.png)
+![](https://i.ormos.uk/8f/b7/8fb7e9c38e65913092dc9e90258475f176377abd55597225871a363550a6463e.png)
 
 One of the use cases we didn’t have time to address with *Born of the Gods* was activating [Heroes' Podium](https://web.archive.org/web/20140512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heroes%27+Podium) for 0, or activating it with no cards in your deck. It would ask the player to look at 0 cards and required an unnecessary confirmation click to continue the game.
 
@@ -240,7 +240,7 @@ Thanks for reading,
 
   
 
-![Jon Loucks](http://archive.wizards.com/Magic/images/mtgcom/authorpics/authorpic_jonloucks.jpg)
+![Jon Loucks](https://i.ormos.uk/da/17/da179b5f953285a0f2f37278c48e7e822dbfb180a957c96700eb287c41d36110.jpg)
 
 <table><tbody><tr><td><b>Jon Loucks</b><br><a href="https://twitter.com/jonloucks">@JonLoucks</a></td>&#10;			<td>Email Jon</td>&#10;			<td><br><a href="https://web.archive.org/web/20140512000000/https://magic.wizards.com/Magic/Magazine/Archive.aspx?author=Jon%20Loucks">Author Archive</a></td>&#10;		</tr></tbody></table>
 

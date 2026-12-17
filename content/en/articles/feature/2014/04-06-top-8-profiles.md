@@ -78,7 +78,7 @@ render_recovery:
   occurrences: 11
 ---
   
-![](http://archive.wizards.com/mtg/images/daily/events/gpphx14/berni_top8.jpg)
+![](https://i.ormos.uk/5f/22/5f22eeee1d51625062dd6ad80c7075133e69c44363de6f6d2e690dbeeb55112b.jpg)
 
  
 
@@ -114,7 +114,7 @@ Gray Merchant of Asphodel
   
 
   
-![](http://archive.wizards.com/mtg/images/daily/events/gpphx14/holiday_top8.jpg)
+![](https://i.ormos.uk/e3/b9/e3b92850e7c10f682c041ce5ae8d3e3c191c52bd2ef85d927c6b2a937f4626a9.jpg)
 
  
 
@@ -148,7 +148,7 @@ Gray Merchant of Asphodel
   
 
   
-![](http://archive.wizards.com/mtg/images/daily/events/gpphx14/wong_top8.jpg)
+![](https://i.ormos.uk/bc/d6/bcd693d540c79c2b59f5bfcb08d53dbbcd19efe0fb79f2df8fca659337d9a28a.jpg)
 
  
 
@@ -182,7 +182,7 @@ Detention Sphere
   
 
   
-![](http://archive.wizards.com/mtg/images/daily/events/gpphx14/macurda_top8.jpg)
+![](https://i.ormos.uk/92/9f/929f0a987f538f5bf9800777f597e4e7c3e1808dca8ccb4e2fd0a628aa5f3f08.jpg)
 
  
 
@@ -216,7 +216,7 @@ Stormbreath Dragon!
   
 
   
-![](http://archive.wizards.com/mtg/images/daily/events/gpphx14/levin_top8.jpg)
+![](https://i.ormos.uk/20/b9/20b97fa63b28ff12ca235d253d10af8132f23e96bdafeedfc4c5846c216be1d1.jpg)
 
  
 
@@ -250,7 +250,7 @@ Sire of Insanity has been an ALL STAR against Esper. Stormbreath Dragon was the 
   
 
   
-![](http://archive.wizards.com/mtg/images/daily/events/gpphx14/froehlich_top8.jpg)
+![](https://i.ormos.uk/2c/9b/2c9ba489f9691e3e040a021fe798617b88c70a3aed1fbbd70727188db2d6b594.jpg)
 
  
 
@@ -284,7 +284,7 @@ Whip of Erebos won 5 matches. Erebos himself was fantastic, and Rakdos’s Retur
   
 
   
-![](http://archive.wizards.com/mtg/images/daily/events/gpphx14/bercovich_top8.jpg)
+![](https://i.ormos.uk/d6/63/d663ab6274a48bc4441b0683e090eeb6dda4bfa92da4056e363119b6609ba8a7.jpg)
 
  
 
@@ -318,7 +318,7 @@ Gray Merchant of Asphodel
   
 
   
-![](http://archive.wizards.com/mtg/images/daily/events/gpphx14/ward_top8.jpg)
+![](https://i.ormos.uk/f7/e2/f7e233e03ad1eac4bbb4084e22fec98c1b13560529fb0f4023a42094066fe85e.jpg)
 
  
 

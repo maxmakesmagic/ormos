@@ -80,11 +80,11 @@ All we need to build a game-winning value engine is a way to sacrifice our creat
 
 If we sacrifice [Kitchen Finks](https://web.archive.org/web/20161004000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitchen+Finks) to [Ashnod's Altar](https://web.archive.org/web/20161004000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ashnod%27s+Altar), we can gain infinite life and generate infinite colorless mana. If we sacrifice [Murderous Redcap](https://web.archive.org/web/20161004000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Murderous+Redcap), we can deal infinite damage to our opponents.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ashnod%27s+Altar)](https://web.archive.org/web/20161004000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ashnod%27s+Altar)
+[![](https://i.ormos.uk/4a/a8/4aa838e232896fd8c6336622631c560735fed6c471af5ff87fbf6599b0f08019.jpg)](https://web.archive.org/web/20161004000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ashnod%27s+Altar)
 
  
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kitchen+Finks)](https://web.archive.org/web/20161004000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitchen+Finks)
+[![](https://i.ormos.uk/f8/d9/f8d97c206bbc1dff8fd00b38f9124733c460eb3c748ce29136578e280b9e65a0.jpg)](https://web.archive.org/web/20161004000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitchen+Finks)
 
  
 

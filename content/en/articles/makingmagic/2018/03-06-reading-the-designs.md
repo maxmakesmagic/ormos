@@ -242,7 +242,7 @@ The next step is to do a little research and see what's been done in this space 
 
 Let's look at common white-blue instants. (Yeah, I know I said above I had a cool white-blue card, but I don't, as I have zero cards walking into this test. The contestants should have some cards pre-designed that they can use. Note that we required that those designs were solo designs made only by them.)
 
-*   [![Aethertow](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Aethertow)](https://web.archive.org/web/20180306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aethertow)
+*   [![Aethertow](https://i.ormos.uk/32/a0/32a005ada510bed88abc3478a38a3c85905cfd3353e0c0ea0b5f84056127b140.jpg)](https://web.archive.org/web/20180306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aethertow)
 *   [![Daring Leap](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Daring+Leap)](https://web.archive.org/web/20180306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Daring+Leap)
 *   [![Dramatic Rescue](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dramatic+Rescue)](https://web.archive.org/web/20180306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dramatic+Rescue)
 *   [![Hindering Light](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hindering+Light)](https://web.archive.org/web/20180306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hindering+Light)

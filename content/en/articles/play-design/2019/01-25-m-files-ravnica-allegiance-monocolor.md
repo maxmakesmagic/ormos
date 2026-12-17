@@ -74,7 +74,7 @@ Click below to meet our wild and lovable cast of commenters this time around:
 **![Paul Cheon](http://media.wizards.com/2019/images/daily/Authorpic_Paul-Cheon.jpg) PC** – Paul Cheon, play designer  
 **![Glenn Jones](http://media.wizards.com/2016/images/daily/mfiles_glenn-jones.jpg) GJ** – Glenn Jones, editor  
 **![Tom Ross](https://media.wizards.com/2019/images/daily/authorpic_No-photo.jpg) TOMR** – Tom Ross, former play designer  
-**![Kelly Diggs](http://media.wizards.com/legacy/magic/images/mtgcom/authorpics/authorpic_kellydigges.jpg) KD** – Kelly Diggs, former lead creative text coordinator  
+**![Kelly Diggs](https://i.ormos.uk/e0/0c/e00c2900e4532fed44efdbc0223f486ee1518c0cf594bb289867319eeda0f043.jpg) KD** – Kelly Diggs, former lead creative text coordinator  
 **![Eli Shiffrin](http://media.wizards.com/2016/images/daily/authorpic_Eli-Shiffrin.jpg) ELI** – Eli Shiffrin, rules manager  
 **![Yoni Skolnik](http://media.wizards.com/2015/images/daily/authorpic_YoniSkolnik.jpg) YS** – Yoni Skolnik, designer  
 **![Andrew Brown](https://media.wizards.com/2017/images/daily/authorpic_andrewbrown.jpg) ABRO** – Andrew Brown, play designer  
@@ -84,7 +84,7 @@ Click below to meet our wild and lovable cast of commenters this time around:
 **![Donald Smith, Jr.](http://media.wizards.com/2018/images/daily/authorpic_donaldsmithjr.jpg) DSJ** – Donald Smith, Jr., play designer  
 **![Aaron Forsythe](http://media.wizards.com/images/magic/daily/authorpics/authorpic_aaronforsythe.jpg) AF** – Aaron Forsythe, senior director of R&D  
 **![Ethan Fleischer](http://media.wizards.com/2015/images/daily/authorpic_ethanfleisher.jpg) EEF** – Ethan Fleischer, designer  
-**![Adam Prosak](https://media.wizards.com/legacy/magic/images/mtgcom/authorpics/authorpic_adamprosak.jpg) AP** – Adam Prosak, play designer  
+**![Adam Prosak](https://i.ormos.uk/c0/a9/c0a94240f34bb8dddfba6ac5e334cbf89cb606c22e021336d1e084422d82ffe9.jpg) AP** – Adam Prosak, play designer  
 **![Bryan Hawley](http://media.wizards.com/2015/images/daily/Bryan_Hawley.jpg) BRH** – Bryan Hawley, play design manager  
 **![Allen Wu](http://media.wizards.com/2019/images/daily/Authorpic_Allen-Wu.jpg) AW** – Allen Wu, former play designer  
 **![Mark Globus](http://media.wizards.com/images/magic/daily/authorpics/authorpic_markglobus.jpg) MJG** – Mark Globus, director of product design  

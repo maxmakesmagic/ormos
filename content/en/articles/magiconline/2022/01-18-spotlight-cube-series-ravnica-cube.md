@@ -90,10 +90,10 @@ And while it isn't comprised solely of cards from *Ravnica*, *most* of the cards
 ## Lands!
 
 *   [![Stomping Ground](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Stomping+Ground)](https://web.archive.org/web/20220118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stomping+Ground)
-*   [![Gruul Turf](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gruul+Turf)](https://web.archive.org/web/20220118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gruul+Turf)
+*   [![Gruul Turf](https://i.ormos.uk/5a/25/5a253ae8efe6cf523f3eb8baaf15a1d6e19fda537fab44255af676ec31755abc.jpg)](https://web.archive.org/web/20220118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gruul+Turf)
 *   [![Skarrg, the Rage Pits](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Skarrg%2C+the+Rage+Pits)](https://web.archive.org/web/20220118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skarrg%2C+the+Rage+Pits)
 *   [![Raging Ravine](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Raging+Ravine)](https://web.archive.org/web/20220118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Raging+Ravine)
-*   [![Karplusan Forest](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Karplusan+Forest)](https://web.archive.org/web/20220118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Karplusan+Forest)
+*   [![Karplusan Forest](https://i.ormos.uk/bd/01/bd018a8c38037379b0cbf8a5e58a3e8d12fb34cd9f7f024a77f3b99c930b9eb7.jpg)](https://web.archive.org/web/20220118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Karplusan+Forest)
 
 The Plane of Ravnica is lush with mana! In many non-restricted cubes, the fetch-dual mana base is generally a given, because they help to unlock mana costs so easily.
 
@@ -127,7 +127,7 @@ While there aren't direct Hellbent payoffs aside from the Rakdos-flavored [Wheel
 
 ## Gruul
 
-*   [![Savage Twister](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Savage+Twister)](https://web.archive.org/web/20220118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Savage+Twister)
+*   [![Savage Twister](https://i.ormos.uk/23/dd/23dd7f7791ea6263238fbebaa54af35dec2df13c08b974fdd66fbe8bdcc77f48.jpg)](https://web.archive.org/web/20220118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Savage+Twister)
 *   [![Ruric Thar, the Unbowed](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ruric+Thar%2C+the+Unbowed)](https://web.archive.org/web/20220118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ruric+Thar%2C+the+Unbowed)
 *   [![[Thrash] [//] [Threat]](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thrash+%2F%2F+Threat)](https://web.archive.org/web/20220118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=%5BThrash%5D+%5B%2F%2F%5D+%5BThreat%5D)
 *   [![Domri's Ambush](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Domri%27s+Ambush)](https://web.archive.org/web/20220118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Domri%27s+Ambush)
@@ -149,7 +149,7 @@ The weird Izzet guild also plays similarly to how it generally plays in *Ravnica
 
 *   [![Dimir Infiltrator](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dimir+Infiltrator)](https://web.archive.org/web/20220118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dimir+Infiltrator)
 *   [![Dinrova Horror](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dinrova+Horror)](https://web.archive.org/web/20220118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dinrova+Horror)
-*   [![Shadowmage Infiltrator](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shadowmage+Infiltrator)](https://web.archive.org/web/20220118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shadowmage+Infiltrator)
+*   [![Shadowmage Infiltrator](https://i.ormos.uk/8c/79/8c790dcd10c74051fa2f0acabe8ab5ec8f131ad0fb459c58df3042fa8a656f1a.jpg)](https://web.archive.org/web/20220118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shadowmage+Infiltrator)
 *   [![Notion Thief](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Notion+Thief)](https://web.archive.org/web/20220118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Notion+Thief)
 
 Dimir's role in this cube is similar to how it plays from most Planes, as a controlling color pair that utilizes black's strong removal package and blue's instant-speed card draw. It can play a Draw-Go style game that plays whatever it can as removal, or as a roadblock with upside, like [Dimir Infiltrator](https://web.archive.org/web/20220118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dimir+Infiltrator).
@@ -157,7 +157,7 @@ Dimir's role in this cube is similar to how it plays from most Planes, as a cont
 ## Azorius
 
 *   [![Sky Hussar](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sky+Hussar)](https://web.archive.org/web/20220118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sky+Hussar)
-*   [![Azorius Herald](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Azorius+Herald)](https://web.archive.org/web/20220118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Azorius+Herald)
+*   [![Azorius Herald](https://i.ormos.uk/d1/09/d109717313e6200bcbce6144a464cef19c18d5c5efbaa06dabdab6e3917cdb94.jpg)](https://web.archive.org/web/20220118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Azorius+Herald)
 *   [![Grand Arbiter Augustin](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Grand+Arbiter+Augustin)](https://web.archive.org/web/20220118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grand+Arbiter+Augustin)
 *   [![Time Wipe](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Time+Wipe)](https://web.archive.org/web/20220118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time+Wipe)
 
@@ -184,7 +184,7 @@ Initially, Golgari was a graveyard deck since it's synonymous with the archetype
 ## Simic
 
 *   [![Combine Chrysalis](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Combine+Chrysalis)](https://web.archive.org/web/20220118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Combine+Chrysalis)
-*   [![Plaxmanta](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plaxmanta)](https://web.archive.org/web/20220118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plaxmanta)
+*   [![Plaxmanta](https://i.ormos.uk/94/3a/943a39ed6d61aa7abe98854df3c2127035c6f3f5d253576c22475bf6b8dbbfcf.jpg)](https://web.archive.org/web/20220118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plaxmanta)
 *   [![Frilled Mystic](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Frilled+Mystic)](https://web.archive.org/web/20220118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frilled+Mystic)
 *   [![Mystic Genesis](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mystic+Genesis)](https://web.archive.org/web/20220118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystic+Genesis)
 
@@ -208,7 +208,7 @@ On the Plane of Ravnica, green represents growth in various forms, and in this c
 *   [![Figure of Destiny](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Figure+of+Destiny)](https://web.archive.org/web/20220118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Figure+of+Destiny)
 *   [![Boggart Ram-Gang](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Boggart+Ram-Gang)](https://web.archive.org/web/20220118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boggart+Ram-Gang)
 *   [![Sygg, River Cutthroat](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sygg%2C+River+Cutthroat)](https://web.archive.org/web/20220118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sygg%2C+River+Cutthroat)
-*   [![Mirrorweave](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mirrorweave)](https://web.archive.org/web/20220118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirrorweave)
+*   [![Mirrorweave](https://i.ormos.uk/ff/14/ff1438fb5356e7e7d3aee215144fd283515fb9d4fc5360b5eff2e617a6a2ac9a.jpg)](https://web.archive.org/web/20220118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirrorweave)
 
 Although the Plane of Ravnica is light on artifacts, I've utilized hybrids from the *Ravnica* blocks and various other Planes, like Shadowmoor, to bring in a lot of hybrid cards to act as the archetypal "glue" for multiple decks to use, as well as bolstering monocolor or mostly monocolor decks.
 

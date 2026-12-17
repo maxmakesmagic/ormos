@@ -133,7 +133,7 @@ One name from this list that we tried is "Raised by Wolves." The card name was c
 
 The card survived to print with a better manacost. Here is what's inside *Born of the Gods* booster packs: 
 
-![](http://media.wizards.com/images/magic/tcg/products/bng/KDJ%29D%28jk2m2389/mFlpSAwbBT_EN.jpg) 
+![](https://i.ormos.uk/8f/7e/8f7e7048e6f7dc33febe574d53426a982aa62e838a0abf5d8181569988caaad9.jpg) 
 
   
 
@@ -149,7 +149,7 @@ There are two kinds of history: history as it was, and history as it is told. Gr
 
 This card, although epic in game play, is too pop culture-referencing. **Magic** wants to depict its own spin on Greek mythology, not depict others' spins on it. The final card became:
 
-![](http://media.wizards.com/images/magic/tcg/products/bng/KDJ%29D%28jk2m2389/i4NkDCksvL_EN.jpg) 
+![](https://i.ormos.uk/0e/6e/0e6e828e85e5abf3578fe48a7cd977671381312f5696c57616089c788bc8b4c4.jpg) 
 
   
 
@@ -195,7 +195,7 @@ The card changed to reward Auras in a different way:
 
 The final card:
 
-![](http://media.wizards.com/images/magic/tcg/products/bng/KDJ%29D%28jk2m2389/nV1WCd9gFZ_EN.jpg) 
+![](https://i.ormos.uk/ef/8c/ef8c82f4a8bed0bbdb43ff54faa73ac8fa75067b277f80849aa34e1e6d468a2b.jpg) 
 
   
 
@@ -243,7 +243,7 @@ The final card in booster packs will be revealed on January 24 at the [Card Imag
 
 *Born of the Gods* introduces a new mechanic: inspired! 
 
-![](http://media.wizards.com/images/magic/tcg/products/bng/KDJ%29D%28jk2m2389/KWeUHrqwJh_EN.jpg) 
+![](https://i.ormos.uk/4b/1b/4b1b64347648d027671ed209adb3356d8cb7605e1169722486a2ebfebbdaadd5.jpg) 
 
   
 
@@ -399,7 +399,7 @@ This card is trying to be as loud as possible for the Minotaur tribe:
 
 In general, it's good to put some power points into lords like this because it brings the entire tribe up. After both *Theros* and *Born of the Gods* did some rejiggering of their Minotaurs to improve the tribe overall, here is what you open in booster packs: 
 
-![](http://media.wizards.com/images/magic/tcg/products/bng/KDJ%29D%28jk2m2389/SymKWGCPCE_EN.jpg) 
+![](https://i.ormos.uk/6b/70/6b701a156d30ce9991e645aa62292b550953bf3eaed929252e31bd59465acecc.jpg) 
 
   
 
@@ -427,7 +427,7 @@ This is an example how sometimes a card ends up in a different product from wher
 
 Early on, the creative team knew that Kiora would be the set's sole Planeswalker. Fans have been clamoring for her physical card since playing her popular [GU Eldrazi deck](https://web.archive.org/web/20140218114212/http://www.wizards.com/magic/digital/duelsoftheplaneswalkers.aspx?x=mtg/digital/d12/decks#kiora) in *Duels of the Planeswalkers* 2012. 
 
-![](http://media.wizards.com/images/magic/tcg/products/bng/KDJ%29D%28jk2m2389/mp4Hig7bV3_EN.jpg) 
+![](https://i.ormos.uk/bd/f7/bdf7ed89c280e81c06c980950dbd456a4462cfbbe565a7f7ef6446c25addc216.jpg) 
 
   
 
@@ -439,7 +439,7 @@ To give Kiora more "screen time," design wanted to give her a vertical cycle of 
 
 In an attempt to give each Planeswalker an identity, we wanted Kiora to be the green-blue "monster summoner" Planeswalker. Eventually, we settled on Kiora being a four-mana Planeswalker and her Merfolk a powerful two-mana accelerator that can help cast her on turn three:
 
-![](http://media.wizards.com/images/magic/tcg/products/bng/KDJ%29D%28jk2m2389/ivAO0BtOMY_EN.jpg) 
+![](https://i.ormos.uk/15/dd/15dde5404172516b73a61284c1f1bdf3c6448a79e53c14cc715082fab6871816.jpg) 
 
   
 
@@ -486,7 +486,7 @@ This card passes the "could it be an enchantment?" test, but there's a bigger is
 
 Therefore, we wanted something more novel here. We eventually settled on doing the Elite mechanic from back in *New Phyrexia* that also hoses the opponent. Because Nylea, God of the Hunt already grants trample to your attacking creatures, we changed trample to hexproof, yielding: 
 
-![](http://media.wizards.com/images/magic/tcg/products/bng/KDJ%29D%28jk2m2389/GSEKAVM7jL_EN.jpg) 
+![](https://i.ormos.uk/cc/c6/ccc696baeb497520bfd0b20b5f394df87b676049fe6d15e325d57c54696debae.jpg) 
 
   
 
@@ -502,7 +502,7 @@ This card kept its structure of a ![White Mana](https://i.ormos.uk/55/78/5578592
 
 At one point it had the keywords of all the Archetypes, like these:
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="http://media.wizards.com/images/magic/tcg/products/bng/KDJ%29D%28jk2m2389/lrH1kO2K5a_EN.jpg">&#10;    </td>&#10;    <td>&#10;      <img src="http://media.wizards.com/images/magic/tcg/products/bng/KDJ%29D%28jk2m2389/Z2zVHU0rFN_EN.jpg">&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/7b/b4/7bb48dddef5eaa291259301e12bbe612874e8f950cc807ec813dc0698fbd5776.jpg">&#10;    </td>&#10;    <td>&#10;      <img src="https://i.ormos.uk/aa/d0/aad07f583e0070c994077bbb68f18f382902bbbaeab86c8e6969cafd691b4aaf.jpg">&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
   
 
@@ -510,7 +510,7 @@ This doesn't work because of the strangeness of the enchantment having and grant
 
 When the editors started attacking this lengthy card, they noted deathtouch and a few other possible combinations make the text not fit on the card by about five characters. After significant rejiggering and [FFL](/en/articles/latestdevelopments/2013/08-16-days-of-future-future-part-2) playtesting, Chromanticore was ready for booster packs: 
 
-![](http://media.wizards.com/images/magic/tcg/products/bng/KDJ%29D%28jk2m2389/LkEH61s2PF_EN.jpg) 
+![](https://i.ormos.uk/e4/f9/e4f9211874e63d2fa90e6f788776ea5277980652a1f7b8fe77b6eee6acefa712.jpg) 
 
   
 

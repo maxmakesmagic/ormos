@@ -62,7 +62,7 @@ archive_source:
 render_recovery: []
 ---
   
-![](http://archive.wizards.com/mtg/images/daily/events/gpmon14/Robertson.jpg)
+![](https://i.ormos.uk/d4/87/d487007a9df229a956f1680c88d03d1f060faf345d1c19c572f992a1931d67fc.jpg)
 
 **Ian Robertson** **Age:** 24  
 **Hometown:** Calgary, Alberta  
@@ -98,7 +98,7 @@ render_recovery: []
  
 
   
-![](http://archive.wizards.com/mtg/images/daily/events/gpmon14/Parker.jpg)
+![](https://i.ormos.uk/3b/07/3b074e622cf72b9512326995893484570764ef58e041cd5702e6dc9ece04562d.jpg)
 
 **Brock Parker** **Age:** 32  
 **Hometown:** Silver Springs, MD  
@@ -133,7 +133,7 @@ render_recovery: []
  
 
   
-![](http://archive.wizards.com/mtg/images/daily/events/gpmon14/Gomes.jpg)
+![](https://i.ormos.uk/4f/ca/4fca76b8ebc0fd6839ce8619524121244fc70016cc05634dea3c7a751d69caa0.jpg)
 
 **Ben Gomes** **Age:** 23  
 **Hometown:** Livermore, CA  
@@ -168,7 +168,7 @@ render_recovery: []
  
 
   
-![](http://archive.wizards.com/mtg/images/daily/events/gpmon14/Alt.jpg)
+![](https://i.ormos.uk/db/e0/dbe00e3aaddf759f4a233d2c8c424c2c037944a3f65b9520f612d753f91d7105.jpg)
 
 **Judah Alt** **Age:** 36  
 **Hometown:** Watertown, NY  
@@ -203,7 +203,7 @@ render_recovery: []
  
 
   
-![](http://archive.wizards.com/mtg/images/daily/events/gpmon14/t8fournier.jpg)
+![](https://i.ormos.uk/2c/63/2c63f0fad8ba0125d91e2e2fd097e0ce2bb3f1c452167e22d5f8f36165ae5fc1.jpg)
 
 **Daniel Fournier** **Age:** 21  
 **Hometown:** Toronto, Ontario  
@@ -238,7 +238,7 @@ render_recovery: []
  
 
   
-![](http://archive.wizards.com/mtg/images/daily/events/gpmon14/t8chang.jpg)
+![](https://i.ormos.uk/00/33/003397d3ab96cc6afd72bf1992aff315cdb0cf1b465db65b5a9ef8e2761b938b.jpg)
 
 **Morgan Chang** **Age:** 32  
 **Hometown:** New York City, New York  
@@ -273,7 +273,7 @@ render_recovery: []
  
 
   
-![](http://archive.wizards.com/mtg/images/daily/events/gpmon14/Fabiano.jpg)
+![](https://i.ormos.uk/a1/81/a18195f1b6e8bf678219a458cfeedda267d1e11074c4b1ffdd36acd22544fbf1.jpg)
 
 **Gerard Fabiano** **Age:** 30  
 **Hometown:** New Jersey  
@@ -308,7 +308,7 @@ render_recovery: []
  
 
   
-![](http://archive.wizards.com/mtg/images/daily/events/gpmon14/t8shiels.jpg)
+![](https://i.ormos.uk/0e/c6/0ec6c20ac1506f988d476df28b895696272b420a7910735b25ccd17cf1a092d7.jpg)
 
 **Dave Shiels** **Age:** 25  
 **Hometown:** The Sanctuary, Boston, Massachusetts  

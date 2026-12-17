@@ -214,9 +214,9 @@ The process of development is an iterative one. As time goes on, we learn new th
 Until next time,  
  Sam ([@samstod](https://twitter.com/@samstod)) 
 
-![](http://archive.wizards.com/mtg/images/widgets/storelocator/SmallStoreLocator_Background_Left.png)
+![](https://i.ormos.uk/0d/4d/0d4df1c86071a2369ed32d2ce0f183a1e651fa13b450a88aabd3ff47a77244e5.png)
 
-![](http://archive.wizards.com/mtg/images/widgets/storelocator/EN_SmallStoreLocatorGOText.png)
+![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png)
 
 [![](http://media.wizards.com/images/magic/daily/footers/BNG/EN_BNG_ArticleFooter_Prerelease_Details_Static.png)](https://web.archive.org/web/20140131000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtgcom/events/prerelease-facts)[![](http://media.wizards.com/images/magic/daily/footers/BNG/EN_BNG_ArticleFooter_Prerelease_Minisite_Static.png)](https://web.archive.org/web/20140131000000/http://archive.wizards.com/Magic/TCG/Products.aspx?x=mtg/tcg/products/bornofthegods)
 
@@ -225,7 +225,7 @@ Until next time,
   
 ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg)![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
 
-![Sam Stoddard](http://archive.wizards.com/magic/images/mtgcom/authorpics/authorpic_samstoddard.jpg)**Sam Stoddard**  
+![Sam Stoddard](https://i.ormos.uk/10/d0/10d0efafaed92172c7bb146c04b6e71f82b6edbef0b7f8b7586ffbb4adaca9c1.jpg)**Sam Stoddard**  
 [@SamStod](https://twitter.com/SamStod)  
 [Email Sam](https://web.archive.org/web/20140131000000/https://magic.wizards.com/company/emailtoauthor.asp?author=Sam%20Stoddardamp;headline=%5BColor%20Pairs%20in%20Limited%E2%80%94Born%20of%20the%20Gods%20Edition%5D "Click to send email to the author.")  
 [Author Archive](https://web.archive.org/web/20140131000000/https://magic.wizards.com/Magic/Magazine/Archive.aspx?author=Sam%20Stoddard)  

@@ -232,7 +232,7 @@ It's pretty close, so overall I'm going to split them three and three.
 
 > * * *
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Enduring+Renewal)](https://web.archive.org/web/20150609000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Enduring+Renewal)
+[![](https://i.ormos.uk/87/45/8745dd626769ccd3e98d64bdeace43d0a1d0930622a0273df088df0ec3888fda.jpg)](https://web.archive.org/web/20150609000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Enduring+Renewal)
 
 This is the card you really can't find any replacements for. You have to have it to combo off, and there isn't another card with an effect like it. You need to draw one every game, and so you definitely need to play all four copies.
 
@@ -244,7 +244,7 @@ Similar to [Enduring Renewal](https://web.archive.org/web/20150609000000/http://
 
 However, unlike [Enduring Renewal](https://web.archive.org/web/20150609000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Enduring+Renewal), it isn't irreplaceable. There's actually a card that costs one mana less and will do a lot of the same work. It's even of the same kin! That card is [Grinding Station](https://web.archive.org/web/20150609000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grinding+Station).
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Grinding+Station)](https://web.archive.org/web/20150609000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grinding+Station)
+[![](https://i.ormos.uk/79/6c/796c049add1273fb0062bc17dc4c8f7f011b23cefb0bd49cb852171bcb8cd26e.jpg)](https://web.archive.org/web/20150609000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grinding+Station)
 
 [Blasting Station](https://web.archive.org/web/20150609000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blasting+Station)'s easily forgotten brother, [Grinding Station](https://web.archive.org/web/20150609000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grinding+Station) is a pretty good substitute in this deck. Since all of the creatures you're looping with are artifacts, you can mill all of their cards.
 
@@ -254,7 +254,7 @@ I'm going to go with four copies of [Grinding Station](https://web.archive.org/w
 
 > * * *
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Serum+Visions)](https://web.archive.org/web/20150609000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serum+Visions)
+[![](https://i.ormos.uk/78/6c/786c06da3c3d00994d5917e7f9ea1bbe9ba7267687e95222c6e7e0c6dce663a2.jpg)](https://web.archive.org/web/20150609000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serum+Visions)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sleight+of+Hand)](https://web.archive.org/web/20150609000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sleight+of+Hand)
 
@@ -266,7 +266,7 @@ I definitely want four copies of each these pieces.
 
 > * * *
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Remand)](https://web.archive.org/web/20150609000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Remand)
+[![](https://i.ormos.uk/fa/a8/faa841c7d214391a3ef7e8ff3967f714ebd4acf78d66a2aab1ccfdfd393d5b74.jpg)](https://web.archive.org/web/20150609000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Remand)
 
 A powerful card in blue decks, and especially blue combo decks, [Remand](https://web.archive.org/web/20150609000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Remand) serves to buy you some time while digging you deeper into your deck. If you can set it up right, [Remand](https://web.archive.org/web/20150609000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Remand) can cover some serious ground early in the game.
 

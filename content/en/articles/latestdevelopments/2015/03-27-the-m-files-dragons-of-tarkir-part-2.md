@@ -69,13 +69,13 @@ But first, our cast of characters.
 
 **![](http://media.wizards.com/images/magic/daily/authorpics/authorpic_aaronforsythe.jpg)AF:** Aaron Forsythe—senior director of *Magic* R&D
 
-**![](http://media.wizards.com/legacy/magic/images/mtgcom/authorpics/authorpic_adamprosak.jpg)AP:** Adam Prosak—*Magic* developer
+**![](https://i.ormos.uk/c0/a9/c0a94240f34bb8dddfba6ac5e334cbf89cb606c22e021336d1e084422d82ffe9.jpg)AP:** Adam Prosak—*Magic* developer
 
 **![](http://media.wizards.com/2015/images/daily/Bryan_Hawley.jpg)BrH:** Bryan Hawley—*Magic* developer
 
 **![](http://media.wizards.com/images/magic/daily/authorpics/authorpic_danemmons.jpg)DE:** Dan Emmons—former *Magic* designer and member of the *Dragons of Tarkir* design team
 
-**![](http://media.wizards.com/legacy/magic/images/mtgcom/authorpics/authorpic_dellaugel.jpg)DEL:** Del Laugel—*Magic* editor manager
+**![](https://i.ormos.uk/a9/0c/a90c93246e1c543ad1616b44e6648d77c13eeeea6364f3d3e7fbe09ed759b875.jpg)DEL:** Del Laugel—*Magic* editor manager
 
 **![](http://media.wizards.com/images/magic/daily/authorpics/authorpic_davehumphreys.jpg)DH:** David Humpherys—*Magic* development manager, lead developer of *Fate Reforged*, and co-lead of *Dragons of Tarkir*
 
@@ -85,15 +85,15 @@ But first, our cast of characters.
 
 **![](http://media.wizards.com/images/magic/daily/authorpics/authorpic_ianduke.jpg)ID:** Ian Duke—*Magic* developer
 
-**![](http://media.wizards.com/legacy/magic/images/mtgcom/authorpics/authorpic_kellydigges.jpg)KD:** Kelly Digges—*Magic* creative designer
+**![](https://i.ormos.uk/e0/0c/e00c2900e4532fed44efdbc0223f486ee1518c0cf594bb289867319eeda0f043.jpg)KD:** Kelly Digges—*Magic* creative designer
 
 **![](http://media.wizards.com/images/magic/daily/authorpics/authorpic_kennagle.jpg)Ken:** Ken Nagle—designer, lead designer of *Fate Reforged*, and lover of fatties
 
 **![](http://media.wizards.com/legacy/magic/images/mtgcom/authorpics/authorpic_mago.jpg)MAGO:** Mark Gottlieb—design manager and lead designer of *Dragons of Tarkir*
 
-**![](http://media.wizards.com/legacy/magic/images/mtgcom/authorpics/authorpic_markglobus.jpg)MJG:** Mark Globus—principle designer for *Magic*
+**![](https://i.ormos.uk/92/ce/92ceeab73eb3a7f33920535b070768559eb14c5b512cccee052bbb624575be15.jpg)MJG:** Mark Globus—principle designer for *Magic*
 
-**![](http://media.wizards.com/legacy/magic/images/mtgcom/authorpics/authorpic_monsjohnson.jpg)MJJ:** Mons Johnson—*Duel Masters* developer and *Magic* playtester
+**![](https://i.ormos.uk/b4/9a/b49a97d847733a73985c5d85979f9c0df999dfc0380369be66282a7035d6c565.jpg)MJJ:** Mons Johnson—*Duel Masters* developer and *Magic* playtester
 
 **![](http://media.wizards.com/images/magic/daily/authorpics/authorpic_samstoddard.jpg)SPS:** Sam Stoddard—that's a-me! (developer)
 

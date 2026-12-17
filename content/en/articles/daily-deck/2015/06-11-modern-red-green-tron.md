@@ -71,7 +71,7 @@ Tron, short for Urzatron, is the nickname of the three Urza lands being in play 
 
 So what can we do with all this mana? The main win condition for this deck is [Wurmcoil Engine](https://web.archive.org/web/20150611000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wurmcoil+Engine). It's easy to cast, requiring only colorless mana. It's also very hard to deal with. Your opponent can use a removal spell, but unless it exiles the creature you will still be left with a couple of Wurm tokens. If the Wurms can't close out a game, [Emrakul, the Aeons Torn](https://web.archive.org/web/20150611000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Emrakul%2C+the+Aeons+Torn) is another great way to defeat your opponent. It's pretty expensive, but with cards like [Eye of Ugin](https://web.archive.org/web/20150611000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eye+of+Ugin) it's relatively easy to get into play.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Urza%27s+Tower)](https://web.archive.org/web/20150611000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urza%27s+Tower)
+[![](https://i.ormos.uk/99/ca/99cac9ee67609bb9e3450e1885f2c8683499a0eff8b94a47f1070a1bb363a2f5.jpg)](https://web.archive.org/web/20150611000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urza%27s+Tower)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Urza%27s+Power+Plant)](https://web.archive.org/web/20150611000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urza%27s+Power+Plant)
 

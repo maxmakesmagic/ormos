@@ -77,7 +77,7 @@ render_recovery:
 ---
 With each core set, exciting reprints are unleashed onto the Standard environment. *Magic 2015* continues this tradition, with many cards that have tournament pedigree. This week, Daily Decks will look at these cards, and the successful tournament decks that allowed these cards to shine in the spotlight.
 
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Urborg,%20Tomb%20of%20Yawgmoth)
+![](https://i.ormos.uk/e2/c8/e2c8d392c84a19cc618b13bfdbbfdfb04857c1a592da7732e22154330cedcd59.jpg)
 
 Today's deck is built on [Urborg, Tomb of Yawgmoth](https://web.archive.org/web/20140709000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urborg%2C+Tomb+of+Yawgmoth). While playing four copies of a legendary land can be dangerous—multiples will not help you make land drops—this deck is so potent at leveraging the fact that all of your lands become Swamps. In 2007, Guillaume Wafo-Tapa won Pro Tour Yokohama with a Blue-Black Control deck that takes advantage of the many aspects that [Urborg, Tomb of Yawgmoth](https://web.archive.org/web/20140709000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urborg%2C+Tomb+of+Yawgmoth) provides.
 

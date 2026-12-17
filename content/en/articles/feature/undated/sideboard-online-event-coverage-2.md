@@ -60,7 +60,7 @@ render_recovery: []
 
 Chase Altemara vs Nick Hartman
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/JSS99/images/R3Feature.jpg)
+![](https://i.ormos.uk/ea/09/ea098921541dc849b56bca52afa0ceb377eb707a9f64f9242680cee76858467b.jpg)
 
 Two very different monored decks meet in the 14 and under bracket. Nick Hartman is playing an aggressive Sligh deck. Chase Altemara brings controllish "Big Red" to the table. His deck features a ton of mass removal - Jokulhaups, Wildfire, Disk, as well as some land destruction in form of Avalanche Riders and Raze.
 

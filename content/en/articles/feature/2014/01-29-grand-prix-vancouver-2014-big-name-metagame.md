@@ -58,7 +58,7 @@ Unsurprisingly, a majority of the big guns are packing Mono-Blue Devotion or Mon
 
  
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpvan14/Rietzl.jpg)
+![](https://i.ormos.uk/5b/95/5b95cf85dea468da37f1597dd7044f2c9457c99f74f6974ae3eb927967eccdd2.jpg)
 
   
 *Paul Rietzl* 
@@ -71,7 +71,7 @@ William Jensen, who has two Top 8s to his name in the Standard format (of his 12
 
  
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpvan14/Maynard.jpg)
+![](https://i.ormos.uk/16/54/1654505c94fc4aa5ad8fa2f71ed1a904e41c928ef6eba83fad01212869dbbbd3.jpg)
 
   
 *Pascal Maynard* 

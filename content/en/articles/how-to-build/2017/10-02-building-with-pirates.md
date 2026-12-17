@@ -307,7 +307,7 @@ Setting sail to find treasure in formats beyond Standard is an obvious course to
 
 [Admiral Beckett Brass](https://web.archive.org/web/20171002000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Admiral+Beckett+Brass) may not be suitable for Standard's demands, but she's perfect for leading Pirates in a 100-card deck given all the cards she lets you play with.
 
-*   [![Conspiracy](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Conspiracy)](https://web.archive.org/web/20171002000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Conspiracy)
+*   [![Conspiracy](https://i.ormos.uk/5f/83/5f83faa40f41afbbfc34810c269942d6ecce01df2fb9fe854680413a9341d831.jpg)](https://web.archive.org/web/20171002000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Conspiracy)
 *   [![Arcane Adaptation](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Arcane+Adaptation)](https://web.archive.org/web/20171002000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcane+Adaptation)
 *   [![Smuggler's Copter](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Smuggler%27s+Copter)](https://web.archive.org/web/20171002000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smuggler%27s+Copter)
 *   [![Adaptive Automaton](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Adaptive+Automaton)](https://web.archive.org/web/20171002000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Adaptive+Automaton)
@@ -318,7 +318,7 @@ Turning more of your deck into Pirates and making those Pirate's even better is 
 *   [![Deadeye Navigator](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Deadeye+Navigator)](https://web.archive.org/web/20171002000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deadeye+Navigator)
 *   [![Rishadan Brigand](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rishadan+Brigand)](https://web.archive.org/web/20171002000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rishadan+Brigand)
 *   [![Deadeye Quartermaster](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Deadeye+Quartermaster)](https://web.archive.org/web/20171002000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deadeye+Quartermaster)
-*   [![Whispersilk Cloak](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Whispersilk+Cloak)](https://web.archive.org/web/20171002000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whispersilk+Cloak)
+*   [![Whispersilk Cloak](https://i.ormos.uk/29/f0/29f020717d27cb5100feee9c2576da66f4218efd3b200b6846adf869eaebd887.jpg)](https://web.archive.org/web/20171002000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whispersilk+Cloak)
 *   [![Kukemssa Pirates](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kukemssa+Pirates)](https://web.archive.org/web/20171002000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kukemssa+Pirates)
 *   [![Ruthless Knave](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ruthless+Knave)](https://web.archive.org/web/20171002000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ruthless+Knave)
 *   [![Captivating Crew](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Captivating+Crew)](https://web.archive.org/web/20171002000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Captivating+Crew)

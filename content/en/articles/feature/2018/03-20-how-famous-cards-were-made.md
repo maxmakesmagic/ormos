@@ -192,7 +192,7 @@ While the card probably ended up a bit too strong, showing up all over Pro Tour 
 
 **Akroma, Angel of Wrath**
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Akroma%2C+Angel+of+Wrath)](https://web.archive.org/web/20180320000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akroma%2C+Angel+of+Wrath)
+[![](https://i.ormos.uk/36/aa/36aa028be364dfd24f908fb71982ec654c255f720a1db6a3cd5ef69eb0ee4021.jpg)](https://web.archive.org/web/20180320000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akroma%2C+Angel+of+Wrath)
 
 MR: I think iconic cards should seem cool in addition to powerful. While this is powerful, it isn't cool.
 
@@ -238,7 +238,7 @@ If you want to dive deeper into this, there's a [Mark Rosewater article from twe
 
 **Blood Moon**
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blood+Moon)](https://web.archive.org/web/20180320000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Moon)
+[![](https://i.ormos.uk/66/4a/664a341ab4fb1c6b5a1df1820c0a74d4fd27e04ddc22d5a8333bf1c36ad4edf4.jpg)](https://web.archive.org/web/20180320000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Moon)
 
 KRG: Changed from [Dwarven Miner](https://web.archive.org/web/20180320000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dwarven+Miner) because [Blood Moon](https://web.archive.org/web/20180320000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Moon) is just cooler.
 
@@ -250,7 +250,7 @@ For *Eighth Edition*, we ran a poll online where players got to vote cards into 
 
 **Brion Stoutarm**
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Brion+Stoutarm)](https://web.archive.org/web/20180320000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brion+Stoutarm)
+[![](https://i.ormos.uk/21/90/21904926fc1116ab0bc20bcabd274d64f54467f30c5697660eb2ac3524f34de4.jpg)](https://web.archive.org/web/20180320000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brion+Stoutarm)
 
 DAMAGE-ON-THE-STACK
 
@@ -542,7 +542,7 @@ One of the wilder cycles we've ever made: the Pacts! I talked with Mike Turian a
 
 **Protean Hulk**
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Protean+Hulk)](https://web.archive.org/web/20180320000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Protean+Hulk)
+[![](https://i.ormos.uk/71/de/71de820d3a8dc28aac4b05e72ac4421c317473ed2883e81f8c46ef17b0ccea12.jpg)](https://web.archive.org/web/20180320000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Protean+Hulk)
 
 NH: Come forth, my [Ornithopter](https://web.archive.org/web/20180320000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ornithopter) army!
 
@@ -576,7 +576,7 @@ This is quite the rollercoaster ride . . . especially in historical context.
 
 **Relentless Rats**
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Relentless+Rats)](https://web.archive.org/web/20180320000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Relentless+Rats)
+[![](https://i.ormos.uk/ea/45/ea45d0202efaa784715a86d87d9559779e7f3f346be407aab070459737eaa737.jpg)](https://web.archive.org/web/20180320000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Relentless+Rats)
 
 BT: I speak for several people in saying "Common, please!" This card is unique in that you might be excited to open your fifth one.
 

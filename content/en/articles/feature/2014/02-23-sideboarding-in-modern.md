@@ -97,7 +97,7 @@ There are a few select cards that combine versatility and power. Grafdigger's Ca
 
 One of the most popular sideboard cards at Pro Tour *Born of the Gods* is [Blood Moon](https://web.archive.org/web/20140223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Moon). Its versatility is rooted in the fact that most decks play relatively few basics. As a result, [Blood Moon](https://web.archive.org/web/20140223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Moon) is a sideboard card that works more or less independently of the opponent's strategy. Still, we rarely see players playing four [Blood Moon](https://web.archive.org/web/20140223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Moon)s in their sideboard, because each extra copy you draw is a dead card.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blood+Moon)](https://web.archive.org/web/20140223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Moon)
+[![](https://i.ormos.uk/66/4a/664a341ab4fb1c6b5a1df1820c0a74d4fd27e04ddc22d5a8333bf1c36ad4edf4.jpg)](https://web.archive.org/web/20140223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Moon)
 
  
 

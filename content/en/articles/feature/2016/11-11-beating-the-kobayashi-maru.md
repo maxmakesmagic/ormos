@@ -85,7 +85,7 @@ Unfortunately, your opponent just top-decked a [Wind Drake](https://web.archive.
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Veteran+Motorist)](https://web.archive.org/web/20161111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Veteran+Motorist)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wind+Drake)](https://web.archive.org/web/20161111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wind+Drake)
+[![](https://i.ormos.uk/9c/97/9c979765e19c3fdd753b672435a63e90609b24efc78b7840070dfc20a635b84c.jpg)](https://web.archive.org/web/20161111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wind+Drake)
 
 You untap.
 
@@ -157,7 +157,7 @@ Let's go back to how we're dealing with that [Wind Drake](https://web.archive.or
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Veteran+Motorist)](https://web.archive.org/web/20161111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Veteran+Motorist)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wind+Drake)](https://web.archive.org/web/20161111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wind+Drake)
+[![](https://i.ormos.uk/9c/97/9c979765e19c3fdd753b672435a63e90609b24efc78b7840070dfc20a635b84c.jpg)](https://web.archive.org/web/20161111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wind+Drake)
 
 What is the most likely way you could get them to block?
 
@@ -207,7 +207,7 @@ Let me pose you a different scenario. You're at 2 life. Your opponent is at 6. Y
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cyclops+Tyrant)](https://web.archive.org/web/20161111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cyclops+Tyrant)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin+Piker)](https://web.archive.org/web/20161111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Piker)
+[![](https://i.ormos.uk/73/44/734454047bc7efbd17637bed8a95b123b6043977efdc37361da962057025b34f.jpg)](https://web.archive.org/web/20161111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Piker)
 
 If you attack, you're certainly going to lose: the swing back from the Piker will kill you. They could block, though it's unlikely. However, if you don't attack, the Cyclops can't block, so you'll lose. So attack, right, and hope they block?
 

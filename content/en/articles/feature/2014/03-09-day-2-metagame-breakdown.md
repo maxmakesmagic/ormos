@@ -95,9 +95,9 @@ The two flavors of GB Rock – the one with and the one without [Phyrexian Oblit
 
 <table><tbody><tr><td><b>Top 10 Archytpes</b></td>&#10;			<td><b></b></td>&#10;		</tr><tr><td>Affinity</td>&#10;			<td>13.54%</td>&#10;		</tr><tr><td>Pod</td>&#10;			<td>12.64%</td>&#10;		</tr><tr><td>Twin</td>&#10;			<td>10.38%</td>&#10;		</tr><tr><td>WUR</td>&#10;			<td>7.90%</td>&#10;		</tr><tr><td>GB Rock</td>&#10;			<td>7.22%</td>&#10;		</tr><tr><td>Storm</td>&#10;			<td>5.64%</td>&#10;		</tr><tr><td>Jund</td>&#10;			<td>5.19%</td>&#10;		</tr><tr><td>Zoo</td>&#10;			<td>5.19%</td>&#10;		</tr><tr><td>Merfolk</td>&#10;			<td>4.74%</td>&#10;		</tr><tr><td>Hexproof Auras</td>&#10;			<td>3.39%</td>&#10;		</tr></tbody></table>
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gifts+Ungiven)](https://web.archive.org/web/20140309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gifts+Ungiven)
+[![](https://i.ormos.uk/70/80/7080bee3b203975a75a14095b091e6a565262d949d818c8c44e2c6396d0c4f01.jpg)](https://web.archive.org/web/20140309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gifts+Ungiven)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Scapeshift)](https://web.archive.org/web/20140309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scapeshift)
+[![](https://i.ormos.uk/3c/36/3c3680a7c74c6b84ad97376259db4055eb52aeaf5522e33d9e297fe6aafb609d.jpg)](https://web.archive.org/web/20140309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scapeshift)
 
   
   

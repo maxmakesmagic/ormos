@@ -214,7 +214,7 @@ What Weatherlight crew member's legendary card was designed to match the effect 
 
 [Blind Seer](https://web.archive.org/web/20201124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blind+Seer), a legendary creature from *Invasion,* was who in disguise?
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blind+Seer)](https://web.archive.org/web/20201124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blind+Seer)
+[![](https://i.ormos.uk/d7/f6/d7f61e18c26b7711bc0f77b409d5ae2821f9e560ccbe6fca3959543be10f44f1.jpg)](https://web.archive.org/web/20201124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blind+Seer)
 
 1.  Barrin
 2.  Ertai
@@ -241,7 +241,7 @@ Which card from the *Onslaught* block had cycling in design?
 
 *   [![42049](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=42049)](https://web.archive.org/web/20201124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=42049)
 *   [![42024](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=42024)](https://web.archive.org/web/20201124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=42024)
-*   [![Ixidor, Reality Sculptor](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ixidor%2C+Reality+Sculptor)](https://web.archive.org/web/20201124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ixidor%2C+Reality+Sculptor)
+*   [![Ixidor, Reality Sculptor](https://i.ormos.uk/c7/83/c7836c635258c5ab71df91eaa261930e15998cadf9569833727f0eb705965345.jpg)](https://web.archive.org/web/20201124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ixidor%2C+Reality+Sculptor)
 *   [![45166](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=45166)](https://web.archive.org/web/20201124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=45166)
 
 1.  [Akroma, Angel of Wrath](https://web.archive.org/web/20201124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akroma%2C+Angel+of+Wrath)
@@ -254,7 +254,7 @@ Which card from the *Onslaught* block had cycling in design?
 Which legendary creature was the main character in the book *The Moons of Mirrodin*?
 
 *   [![48581](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=48581)](https://web.archive.org/web/20201124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=48581)
-*   [![Glissa Sunseeker](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Glissa+Sunseeker)](https://web.archive.org/web/20201124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glissa+Sunseeker)
+*   [![Glissa Sunseeker](https://i.ormos.uk/bb/ff/bbff2b0d3a9baa7418fe618555569a0115d5362dfdea50467f805aeaef7489f8.jpg)](https://web.archive.org/web/20201124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glissa+Sunseeker)
 *   [![51054](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=51054)](https://web.archive.org/web/20201124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=51054)
 *   [![51055](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=51055)](https://web.archive.org/web/20201124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=51055)
 
@@ -268,8 +268,8 @@ Which legendary creature was the main character in the book *The Moons of Mirrod
 Which legendary creature's design from *Champions of Kamigawa* was made in a meeting to prove a point?
 
 *   [![78697](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=78697)](https://web.archive.org/web/20201124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=78697)
-*   [![Brothers Yamazaki](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Brothers+Yamazaki)](https://web.archive.org/web/20201124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brothers+Yamazaki)
-*   [![Iname, Death Aspect](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Iname%2C+Death+Aspect)](https://web.archive.org/web/20201124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Iname%2C+Death+Aspect)
+*   [![Brothers Yamazaki](https://i.ormos.uk/d5/bb/d5bbc1fabbc1690ae9b4ee70ccb5372de864531796efc428014558b71d64d905.jpg)](https://web.archive.org/web/20201124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brothers+Yamazaki)
+*   [![Iname, Death Aspect](https://i.ormos.uk/2d/7e/2d7ef5c30c310b51ef9097be1a3956a3819747c6452484d07cb0cb6a368017f1.jpg)](https://web.archive.org/web/20201124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Iname%2C+Death+Aspect)
 *   [![79217](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=79217)](https://web.archive.org/web/20201124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=79217)
 
 1.  [Azami, Lady of Scrolls](https://web.archive.org/web/20201124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Azami%2C+Lady+of+Scrolls)
@@ -298,7 +298,7 @@ Which of these legendary creatures from *Time Spiral* appeared first chronologic
 *   [![113527](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=113527)](https://web.archive.org/web/20201124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=113527)
 *   [![109752](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=109752)](https://web.archive.org/web/20201124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=109752)
 *   [![113512](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=113512)](https://web.archive.org/web/20201124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=113512)
-*   [![Saffi Eriksdotter](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Saffi+Eriksdotter)](https://web.archive.org/web/20201124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Saffi+Eriksdotter)
+*   [![Saffi Eriksdotter](https://i.ormos.uk/54/be/54be7f3601f6893e4ef5d8d1294f535a7a61d1a43dbb177d33477596fa7d943d.jpg)](https://web.archive.org/web/20201124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Saffi+Eriksdotter)
 
 1.  [Endrek Sahr, Master Breeder](https://web.archive.org/web/20201124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Endrek+Sahr%2C+Master+Breeder)
 2.  [Jaya Ballard, Task Mage](https://web.archive.org/web/20201124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jaya+Ballard%2C+Task+Mage)
@@ -307,7 +307,7 @@ Which of these legendary creatures from *Time Spiral* appeared first chronologic
 
 **Question #18**
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Doran%2C+the+Siege+Tower)](https://web.archive.org/web/20201124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doran%2C+the+Siege+Tower)
+[![](https://i.ormos.uk/e8/6f/e86f54cff775d422e02c72b195d24d7e51450a5db74fc771eb28c48025acb7bf.jpg)](https://web.archive.org/web/20201124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doran%2C+the+Siege+Tower)
 
 [Doran, the Siege Tower](https://web.archive.org/web/20201124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doran%2C+the+Siege+Tower) is part of a cycle in *Lorwyn*. How many cards are in this cycle?
 
@@ -538,7 +538,7 @@ We've made legendary creatures that have referenced Dakkon Blackblade, Rohgahh o
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=1646)](https://web.archive.org/web/20201124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=1646)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Soraya+the+Falconer)](https://web.archive.org/web/20201124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soraya+the+Falconer)
+[![](https://i.ormos.uk/3c/b4/3cb424265a325cfceb68bb0336ed5cb702cbdc30aef3ea16bff20d7213934083.jpg)](https://web.archive.org/web/20201124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soraya+the+Falconer)
 
 [Ayesha Tanaka](https://web.archive.org/web/20201124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ayesha+Tanaka) from *Legends* has banding, and [Soraya the Falconer](https://web.archive.org/web/20201124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soraya+the+Falconer) from *Homelands* can grant it to Birds (originally just to Falcons, but we consolidated all the bird creature types into just Bird during the Grand Creature Update).
 
@@ -588,7 +588,7 @@ One of the running jokes during *Legions* design and development was to keep add
 
 **Answer to Question #14 – b. [Glissa Sunseeker](https://web.archive.org/web/20201124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glissa+Sunseeker)**
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Glissa+Sunseeker)](https://web.archive.org/web/20201124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glissa+Sunseeker)
+[![](https://i.ormos.uk/bb/ff/bbff2b0d3a9baa7418fe618555569a0115d5362dfdea50467f805aeaef7489f8.jpg)](https://web.archive.org/web/20201124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glissa+Sunseeker)
 
 ![The Moons of Mirrodin](https://media.wizards.com/2020/images/daily/u8nV8Zw86d.jpg)
 

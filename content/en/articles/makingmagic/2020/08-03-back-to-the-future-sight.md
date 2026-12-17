@@ -114,7 +114,7 @@ Some of our futureshifted cards were a little cheaty. [Aven Mindcensor](https://
 
 ## Bitter Ordeal
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bitter+Ordeal)](https://web.archive.org/web/20200803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bitter+Ordeal)
+[![](https://i.ormos.uk/c5/f1/c5f1cbfa470766bc2180bfbfb98f9081e1c09642b074eaa69bd7bd0dd74bd762.jpg)](https://web.archive.org/web/20200803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bitter+Ordeal)
 
 When hinting at new mechanics, we tended to stick mostly with tweaks of existing mechanics. Why? First, making original mechanics is difficult. We work hard to make one to three each set. Making twenty is a significantly larger task. Second, we didn't have the resources to playtest all these new mechanics like we would a normal set, so sticking toward known things makes it easier for play design (technically then development) to wrap their mind around it. (Even then, this set was an impossible task. There were just too many unknown elements in it.)
 
@@ -127,10 +127,10 @@ When hinting at new mechanics, we tended to stick mostly with tweaks of existing
 ## Textless Vanilla Cycle
 
 *   [![136138](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=136138)](https://web.archive.org/web/20200803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=136138)
-*   [![Fomori Nomad](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fomori+Nomad)](https://web.archive.org/web/20200803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fomori+Nomad)
-*   [![Blade of the Sixth Pride](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blade+of+the+Sixth+Pride)](https://web.archive.org/web/20200803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blade+of+the+Sixth+Pride)
+*   [![Fomori Nomad](https://i.ormos.uk/fe/9e/fe9ed3f1a24660049401b412748b46508dbcf93ef4852ef44eb1161f1dea02c4.jpg)](https://web.archive.org/web/20200803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fomori+Nomad)
+*   [![Blade of the Sixth Pride](https://i.ormos.uk/47/be/47beffa4dbb4331249a8b854ec21f55559859ddcdeac9a7bb9c1d97853c7663c.jpg)](https://web.archive.org/web/20200803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blade+of+the+Sixth+Pride)
 *   [![126158](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=126158)](https://web.archive.org/web/20200803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=126158)
-*   [![Blind Phantasm](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blind+Phantasm)](https://web.archive.org/web/20200803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blind+Phantasm)
+*   [![Blind Phantasm](https://i.ormos.uk/ed/61/ed6131898fda8a281454e201d135a1d8a2156e3e393de9aa9e2ee7440864538a.jpg)](https://web.archive.org/web/20200803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blind+Phantasm)
 
 One of the challenging things about designing *Future Sight* was trying to keep it from being too complex. The statistic I like to give is that the number of mechanics in *Future Sight* was just a tiny bit lower than the number of mechanics that existed in all of *Magic* before *Future Sight*. Because of this, I was always looking for ways to make simple cards in the set. This cycle was one such example. What if I could use the futureshifted sheet to show the future of something very simple, in this case, full-art vanilla creatures (a "vanilla" creature is what R&D calls a creature that has no rules text)? The one thing we did do mechanically to make a nod to the future was create mana cost and power/toughness combinations we'd never done before.
 
@@ -168,7 +168,7 @@ I'll let you in on a secret. When we made the futureshifted cards, we made sure 
 
 ## Bonded Fetch
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bonded+Fetch)](https://web.archive.org/web/20200803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bonded+Fetch)
+[![](https://i.ormos.uk/8e/01/8e01540886b883509e437bcecfc7cf017c3ae580157846aae73ad357642ab2ea.jpg)](https://web.archive.org/web/20200803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bonded+Fetch)
 
 This card was us experimenting with giving blue haste on cards that either couldn't attack or had zero power but had an activated ability. This was something we were seriously exploring—making blue the color with haste for tap abilities. It didn't pan out, though. As such, this card has never been reprinted because we didn't end up going down that path. I guess we should stop trying to make [Bonded Fetch](https://web.archive.org/web/20200803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bonded+Fetch) happen.
 
@@ -196,7 +196,7 @@ The card ended up being pretty powerful, so it's not something we want to add to
 
 ## Centaur Omenreader
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Centaur+Omenreader)](https://web.archive.org/web/20200803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Centaur+Omenreader)
+[![](https://i.ormos.uk/d7/e1/d7e1b9974d0dba7427b2fbddb92c2375ee4fc7b6bfa33f763021e789d995f5bb.jpg)](https://web.archive.org/web/20200803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Centaur+Omenreader)
 
 This card explores two things: returning to the snow supertype and having effects that only happen when the creature is tapped. The former happened in *Modern Horizons*, to some fanfare, so I expect it to happen again. The latter is the kind of effect that could show up as a one-of or could be part of a larger theme. A reprint needs to have both line up in the same set.
 
@@ -248,7 +248,7 @@ If we can do non-mana echo costs, why not non-mana cycling costs? The design of 
 
 ## Emblem of the Warmind
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Emblem+of+the+Warmind)](https://web.archive.org/web/20200803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Emblem+of+the+Warmind)
+[![](https://i.ormos.uk/ec/41/ec417ec76a5582d70003efc0498fd9648f5143f1edf79ad064687ac00fa7838e.jpg)](https://web.archive.org/web/20200803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Emblem+of+the+Warmind)
 
 This was us messing with a local enchantment that had a global effect. I'm not sure why this hasn't been reprinted. My best guess is that this ability at two mana might be too strong, even on an Aura. If that is true, it's best chances of a reprint are in a supplemental set.
 
@@ -264,7 +264,7 @@ Transfigure is a creature version of the transmute ability from the original *Ra
 
 ## Tap Enchantments
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Flowstone+Embrace)](https://web.archive.org/web/20200803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flowstone+Embrace)
+[![](https://i.ormos.uk/e8/1a/e81a4bbe78da792f9808b730c7174fc6f5ae21e974c731fd6134a8ed9ce137cb.jpg)](https://web.archive.org/web/20200803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flowstone+Embrace)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Second+Wind)](https://web.archive.org/web/20200803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Second+Wind)
 

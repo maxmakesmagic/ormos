@@ -115,7 +115,7 @@ Finally, you could talk about waiting even longer to see what happens and if the
 
 Before banning [Atog](https://web.archive.org/web/20220307000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Atog), there was a lot of discussion on the PFP around whether we should ban Atog and [Disciple of the Vault](https://web.archive.org/web/20220307000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disciple+of+the+Vault), or just Atog. Eventually, just Atog won out, with the understanding that we could wait and see what happened and then see if we needed to act on Disciple of the Vault. It was hard to predict what shape and results Affinity would put up.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Disciple+of+the+Vault)](https://web.archive.org/web/20220307000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disciple+of+the+Vault)
+[![](https://i.ormos.uk/67/ab/67ab66e332d265eb9cbd11644914bae0d358752d2fafeb292e93fcd3ce9ecb7f.jpg)](https://web.archive.org/web/20220307000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disciple+of+the+Vault)
 
 After watching the metagame evolve, it was clear immediately that Affinity was far from gone without Atog. It was still the most played deck and one of the best performing in Leagues and Challenges. In fact, even right now, Affinity remains the most popular deck in Leagues by close to *twice* the next most popular deck of Black-Red Storm—although Black-Red Storm's win rate is substantially higher.
 

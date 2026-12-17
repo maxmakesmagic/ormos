@@ -99,7 +99,7 @@ Now, the benchmark for a bomb rare isn't something that is unbeatable—far from
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Jace%2C+Memory+Adept)](https://web.archive.org/web/20160610000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+Memory+Adept)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Umezawa%27s+Jitte)](https://web.archive.org/web/20160610000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Umezawa%27s+Jitte)
+[![](https://i.ormos.uk/44/13/44138b8142ff996d849e4dc9350413d06c933bd3ee6774b5db3a672afb3843c9.jpg)](https://web.archive.org/web/20160610000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Umezawa%27s+Jitte)
 
  
 

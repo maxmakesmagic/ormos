@@ -1072,9 +1072,9 @@ Gavin
 
   
 
-![](http://archive.wizards.com/mtg/images/widgets/storelocator/SmallStoreLocator_Background_Left.png)
+![](https://i.ormos.uk/0d/4d/0d4df1c86071a2369ed32d2ce0f183a1e651fa13b450a88aabd3ff47a77244e5.png)
 
-![](http://archive.wizards.com/mtg/images/widgets/storelocator/EN_SmallStoreLocatorGOText.png)
+![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png)
 
 [![](http://media.wizards.com/images/magic/daily/footers/BNG/EN_BNG_ArticleFooter_FNM_Details_Static.png)](https://web.archive.org/web/20140318000000/http://archive.wizards.com/magic/tcg/events.aspx?x=events/magic/fnm)[![](http://media.wizards.com/images/magic/daily/footers/BNG/EN_BNG_ArticleFooter_FNM_Info_Static.png)](https://web.archive.org/web/20140318000000/http://archive.wizards.com/Magic/TCG/Products.aspx?x=mtg/tcg/products/bornofthegods)[![](http://media.wizards.com/images/magic/daily/footers/BNG/EN_BNG_ArticleFooter_FNM_CIG_Static.png)](https://web.archive.org/web/20140318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?set=%5B%22Born%20of%20the%20Gods%22%5D)
 
@@ -1083,7 +1083,7 @@ Gavin
   
 ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg)![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
 
-![Gavin Verhey](http://archive.wizards.com/magic/images/mtgcom/authorpics/authorpic_gavinverhey.jpg)**Gavin Verhey**  
+![Gavin Verhey](https://i.ormos.uk/89/be/89be87cd13e85cdfa6301f157dc41afff82903d838483860ee14e4361d9d5e30.jpg)**Gavin Verhey**  
 [@GavinVerhey](https://twitter.com/gavinverhey)  
 [Email Gavin](https://web.archive.org/web/20140318000000/https://magic.wizards.com/company/emailtoauthor.asp?author=Gavin%20Verheyamp;amp;headline=%5BThe%20Power%20of%20Three%5D "Click to send email to the author.")[Author Archive](https://web.archive.org/web/20140318000000/http://archive.wizards.com/Magic/Magazine/Archive.aspx?author=Gavin%20Verhey)  
 [ReConstructed Archive](https://web.archive.org/web/20140318000000/https://magic.wizards.com/Magic/Magazine/Archive.aspx?tag=ReConstructedamp;description=ReConstructed)  

@@ -86,7 +86,7 @@ render_recovery:
  (13) Makihito Mihara  
  (Kiki-Pod)  
 
-[![](http://wizards.com//mtg/images/daily/events/arrowR.png)](https://web.archive.org/web/20140221000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptbng14/fm8)  
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)](https://web.archive.org/web/20140221000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptbng14/fm8)  
 [Patrick Dickmann  
  vs.  
  Michael Hetrick](https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptbng14/fm8) 
@@ -135,7 +135,7 @@ For the second game, Duke once again led with a discard spell on the first turn,
 
 Duke followed up with [Dark Confidant](https://web.archive.org/web/20140221000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Confidant), but without another discard spell or removal, Mihara was able to start up [Birthing Pod](https://web.archive.org/web/20140221000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birthing+Pod), changing a [Birds of Paradise](https://web.archive.org/web/20140221000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birds+of+Paradise) into [Phantasmal Image](https://web.archive.org/web/20140221000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phantasmal+Image) to get his own [Dark Confidant](https://web.archive.org/web/20140221000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Confidant). The Image of Confidant wasn't long for the world, however, as [Maelstrom Pulse](https://web.archive.org/web/20140221000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Maelstrom+Pulse) forced it to trigger its suicide clause, letting Duke pull further ahead. 
 
-![](http://wizards.com//mtg/images/daily/events/ptbng14/r7_duke.jpg)
+![](https://i.ormos.uk/09/b1/09b1dacb2a2ff5d531737fed68aadece6c5d7d620a991eff4690206f7a6205cb.jpg)
 
  *Reid Duke sleeved up colors he is comfortable with in Modern this weekend: black and green.* 
 

@@ -97,7 +97,7 @@ Copying something like [Prophet of Kruphix](https://web.archive.org/web/20140828
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Prophet%20of%20Kruphix)](https://web.archive.org/web/20140828000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prophet%20of%20Kruphix)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Eternal%20Witness)](https://web.archive.org/web/20140828000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eternal%20Witness)
+[![](https://i.ormos.uk/5e/28/5e288c7e1c36642158fa8cf3829a70afc300be64482df08ab6820f82bdc545fa.jpg)](https://web.archive.org/web/20140828000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eternal%20Witness)
 
 The more I play Commander the more I see why this year's monocolored approach is something long overdue: mana *consistency* can be the deciding factor between keeping up in a game and falling irrevocably behind. While I'd gladly have something like [Vitu-Ghazi Guildmage](https://web.archive.org/web/20140828000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vitu-Ghazi+Guildmage) to work with, including Jade Made in my [Rhys the Redeemed](https://web.archive.org/web/20140828000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rhys+the+Redeemed) deck has paid off more times than I can count: Requiring one color of mana really matters.
 

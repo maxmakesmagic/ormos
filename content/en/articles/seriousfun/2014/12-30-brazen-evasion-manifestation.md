@@ -202,7 +202,7 @@ The deck is mostly ramping and a way to get a land that has been manifested back
 
 Normally, I wrap things up with one deck, but as I was putting the finishing touches on the first deck, I realized that Jeskai Infiltrator lets you get around "enters the battlefield" effects. This is normally a downside, since most cards that have an "enters the battlefield" effect are something good that you'd rather not miss. Then there are cards like [Phyrexian Dreadnought](https://web.archive.org/web/20141230000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Dreadnought).
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Phyrexian+Dreadnought)](https://web.archive.org/web/20141230000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Dreadnought)
+[![](https://i.ormos.uk/70/9d/709ddd69808c34a9e8b7c866f9f560c1504c92505c2c9c8f0b1b17b174129533.jpg)](https://web.archive.org/web/20141230000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Dreadnought)
 
 <section class="archive-deck" data-deck id="ships_manifest">
 <h2>Ship's Manifest</h2>

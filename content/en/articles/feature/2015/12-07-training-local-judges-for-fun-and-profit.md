@@ -94,7 +94,7 @@ Q: "My opponent casts reckless abandon, and sacrifices grizzly bears. Can I shoc
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mystic+Snake)](https://web.archive.org/web/20151207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystic+Snake)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Orim%27s+Chant)](https://web.archive.org/web/20151207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Orim%27s+Chant)
+[![](https://i.ormos.uk/39/df/39df0b1948489c7bf790d2bce95c6278317e33fc8bc907756c27874ee9852bd5.jpg)](https://web.archive.org/web/20151207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Orim%27s+Chant)
 
 Now, how does this relate to the questions? Let us analyze:  
  Orim's Chant simply says "hey, nobody gets to play spells anymore this turn". Let's say my opponent casts Mystic Snake. According to the steps above he does the following:
@@ -126,7 +126,7 @@ Q:" I attack my opponent, and he blocks two of my creatures with a Phyrexian Gho
   
  Now that we've reviewed the steps, let's go back to the original question.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Grizzly+Bears)](https://web.archive.org/web/20151207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grizzly+Bears)
+[![](https://i.ormos.uk/41/c0/41c056cd9e3ef1f9f3f865e73520468c9546df0e1eab5fe8aae65a856a7b4d1b.jpg)](https://web.archive.org/web/20151207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grizzly+Bears)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Phyrexian+Ghoul)](https://web.archive.org/web/20151207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Ghoul)
 
@@ -180,7 +180,7 @@ Let's look at the first question. Here, you have two effects: "Take a counter of
 
 So much for the first question. In the second one, there are two effects, each controlled by another player. In such a case, the rule is **APNAP - Active Player, Non-Active Player**. That means, first of all the Active Player puts all of his effects on the stack, in any order he chooses, then the non-active player does the same.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ivory+Tower)](https://web.archive.org/web/20151207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ivory+Tower)
+[![](https://i.ormos.uk/1d/f9/1df96dbbe3665666189d0ef4e467d81aec114766c80afd8560d64918ec3e3c44.jpg)](https://web.archive.org/web/20151207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ivory+Tower)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Parasitic+Bond)](https://web.archive.org/web/20151207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Parasitic+Bond)
 
@@ -223,7 +223,7 @@ Q: "How does that trick with Sylvan Library and Abundance work?"
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Memory+Lapse)](https://web.archive.org/web/20151207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Memory+Lapse)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Urza%27s+Rage)](https://web.archive.org/web/20151207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urza%27s+Rage)
+[![](https://i.ormos.uk/a6/01/a601e7a97324d83a9ec465b24b3bfd294f147b14347d68691eb80d21ade0046b.jpg)](https://web.archive.org/web/20151207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urza%27s+Rage)
 
 For example: *Memory Lapse, 1U Instant. Counter target spell. If you do, put it on top of its owner's library instead of into that player's graveyard.*
 

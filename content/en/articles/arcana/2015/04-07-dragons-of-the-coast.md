@@ -69,7 +69,7 @@ First up is the one everyone already knows: Mitzy, the Lobby Dragon.
 
 Mitzy is well known by now, but did you know Mitzy loves its mother?
 
-![](http://archive.wizards.com/mtg/images/daily/arcana/167_mom.jpg)
+![](https://i.ormos.uk/cc/09/cc09ee92928d7f4879a9976ab0ce5c71214266198f522971eaee91539dd4c087.jpg)
 
 We also like to go highbrow with our Dragon imagery, with numerous pieces of Dragon art hanging around the office. Here are two.
 

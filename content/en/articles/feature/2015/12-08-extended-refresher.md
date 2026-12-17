@@ -91,7 +91,7 @@ Monty: would you put here, side by side Oath of Druids and Gaea's Blessing
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Entomb)](https://web.archive.org/web/20151208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Entomb)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Crosis%2C+the+Purger)](https://web.archive.org/web/20151208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crosis%2C+the+Purger)
+[![](https://i.ormos.uk/98/0c/980c69df7b201f340246dfbdfe293d6c9c9d2ea64c545520f5e64f3f3d854103.jpg)](https://web.archive.org/web/20151208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crosis%2C+the+Purger)
 
 *The last part of resolving a spell is putting  
  the card into play or into the graveyard.*
@@ -113,7 +113,7 @@ Kai plays an **Intuition**, reveals three **Accumulated Knowledges**, and puts o
 
 **Other Cards to Remember:**
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Impulse)](https://web.archive.org/web/20151208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Impulse)
+[![](https://i.ormos.uk/5d/69/5d6968aa043ffac3bf3ade494de6095671183eeee0c9c800ee6c7ce579e1c341.jpg)](https://web.archive.org/web/20151208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Impulse)
 
 **Impulse** has had errata for a long time. Players do not shuffle from Impulse.
 
@@ -125,20 +125,20 @@ Kai plays an **Intuition**, reveals three **Accumulated Knowledges**, and puts o
 
 **Tithe** and **Land Grant** allow a player to search for Plains or Forests respectively as well as the dual lands that count as either of those land types respectively. For example, they could each search for a **Savannah**.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Phyrexian+Negator)](https://web.archive.org/web/20151208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Negator)
+[![](https://i.ormos.uk/cf/ac/cfacd63a626da4b47b958dc616a15d7ab28175164d3268957cbd0afd137f18fd.jpg)](https://web.archive.org/web/20151208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Negator)
 
 If a **Phyrexian Negator** takes lethal damage, it will be destroyed as a state-based effect just before its triggered ability goes on the stack- it cannot be sacrificed to itself in this case.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Yavimaya+Elder)](https://web.archive.org/web/20151208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yavimaya+Elder)
+[![](https://i.ormos.uk/99/67/99677c5cfe6ec3dc163e04961f7b90d6852c586f5b55eaf788e8dcc3f8c31406.jpg)](https://web.archive.org/web/20151208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yavimaya+Elder)
 
 If a player activates a **Yavimaya Elder**, the lands are searched for before the draw effect resolves. Other spells or abilities may be added to the stack after the search resolves but before the draw (such as **Enlightened Tutor**).
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Firestorm)](https://web.archive.org/web/20151208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Firestorm)
+[![](https://i.ormos.uk/ba/97/ba975cffdc24ed6537e727e969ef2ad559c540874c01588d8cac80a0d2428e03.jpg)](https://web.archive.org/web/20151208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Firestorm)
 
 The life for **Hatred** and discards for **Firestorm** are costs on announcement.  
  (these two are reminders)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Recall)](https://web.archive.org/web/20151208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Recall)
+[![](https://i.ormos.uk/d5/b5/d5b52164665f7ee6ae868531349d40ef8c12da62659525ef7354119e099f88cb.jpg)](https://web.archive.org/web/20151208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Recall)
 
 The discards for **Recall** and life loss for **Vampiric Tutor** is done on resolution. (these two are functional changes from the original versions though the changes are not particularly new.)
 

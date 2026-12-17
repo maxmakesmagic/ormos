@@ -165,7 +165,7 @@ This is the Pod list I recommended [last week](/en/articles/top-decks/2014/07-11
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Birthing%20Pod)](https://web.archive.org/web/20140718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birthing%20Pod)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kitchen%20Finks)](https://web.archive.org/web/20140718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitchen%20Finks)
+[![](https://i.ormos.uk/f8/d9/f8d97c206bbc1dff8fd00b38f9124733c460eb3c748ce29136578e280b9e65a0.jpg)](https://web.archive.org/web/20140718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitchen%20Finks)
 
 Even if you set my personal preferences aside, Pod is a great choice for the field at large. It does suffer some from having a big target on its head, but in my experience people don't play the right hate cards and even the good ones don't completely nuke the deck. This isn't an Affinity vs. [Stony Silence](https://web.archive.org/web/20140718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stony+Silence) situation, this is a situation where the opponent sides in cards that are a 7 on a 1–10 scale. That's very beatable, and the raw power level of Pod is insanely high. I don't believe you can go wrong picking this.
 
@@ -355,9 +355,9 @@ This package of about 28 cards (sometimes there are a few three-ofs among Lilian
 
 BG, on the other hand, just wants to draw any combination of one- and two-drops, with three-drops being nice to have but not crucial. Turn-one hand disruption into Confidant or [Tarmogoyf](https://web.archive.org/web/20140718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf) is just a solid play no matter which of the one-drops and which of the two-drops you play, and all the cards in your deck tend to trade for opponents' cards at a mana advantage.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dark%20Confidant)](https://web.archive.org/web/20140718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark%20Confidant)
+[![](https://i.ormos.uk/b6/b2/b6b2dcc1aa66aec99bf3b12788333c8baca5b582899aeb1114f576c2232a9b7b.jpg)](https://web.archive.org/web/20140718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark%20Confidant)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tarmogoyf)](https://web.archive.org/web/20140718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf)
+[![](https://i.ormos.uk/a1/af/a1af85e8f0e9d25243ab6fd828ee91fb371522ab3d3fa8664c59b35618978a93.jpg)](https://web.archive.org/web/20140718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf)
 
 This is a deck that heavily rewards metagaming, and I can't say for sure which build is correct on any given weekend. The main differences are:
 
@@ -465,7 +465,7 @@ I wrote about Delver [a few months ago](https://web.archive.org/web/201407180000
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Delver%20of%20Secrets)](https://web.archive.org/web/20140718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Delver%20of%20Secrets)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blood%20Moon)](https://web.archive.org/web/20140718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood%20Moon)
+[![](https://i.ormos.uk/66/4a/664a341ab4fb1c6b5a1df1820c0a74d4fd27e04ddc22d5a8333bf1c36ad4edf4.jpg)](https://web.archive.org/web/20140718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood%20Moon)
 
 <section class="archive-deck" data-deck id="merfolk">
 <h2>Merfolk</h2>
@@ -538,7 +538,7 @@ Merfolk is a deck that's gotten a surprising amount of traction recently. I supp
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=%C3%86ther%20Vial)](https://web.archive.org/web/20140718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=%C3%86ther%20Vial)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cursecatcher)](https://web.archive.org/web/20140718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cursecatcher)
+[![](https://i.ormos.uk/c4/39/c4397d0450d89315c06b8d5330b6c0a6d9a2acf1c0fd4bd1d3fc8976743ed32b.jpg)](https://web.archive.org/web/20140718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cursecatcher)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Spreading%20Seas)](https://web.archive.org/web/20140718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spreading%20Seas)
 
@@ -612,7 +612,7 @@ Merfolk is a deck that's gotten a surprising amount of traction recently. I supp
 
 Even though this deck won [GP Minneapolis](https://web.archive.org/web/20140718000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpmin14/welcome), it's still played at a lower rate than it was a year ago. [Scapeshift](https://web.archive.org/web/20140718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scapeshift) suffers mainly because of the same reason a lot of these decks do: [Splinter Twin](https://web.archive.org/web/20140718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Splinter+Twin) is an annoying matchup. Twin sounds pretty good, doesn't it?
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Scapeshift)](https://web.archive.org/web/20140718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scapeshift)
+[![](https://i.ormos.uk/3c/36/3c3680a7c74c6b84ad97376259db4055eb52aeaf5522e33d9e297fe6aafb609d.jpg)](https://web.archive.org/web/20140718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scapeshift)
 
 [Scapeshift](https://web.archive.org/web/20140718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scapeshift) is very consistent, even if you will lose games where you never find [Scapeshift](https://web.archive.org/web/20140718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scapeshift), and it's not really getting hated on a ton right now. [Blood Moon](https://web.archive.org/web/20140718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Moon) is annoying, and land destruction is annoying, but those aren't getting played at that insane a rate. If you think there is going to be more Pod than Twin, and the BG players are going to skimp on [Fulminator Mage](https://web.archive.org/web/20140718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fulminator+Mage)s, [Scapeshift](https://web.archive.org/web/20140718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scapeshift) is a great choice. It punishes slow decks and dodges most of the hate cards seeing play right now, as it doesn't really care about the graveyard, [Spellskite](https://web.archive.org/web/20140718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spellskite), artifact destruction, or cards like [Torpor Orb](https://web.archive.org/web/20140718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Torpor+Orb).
 
@@ -691,7 +691,7 @@ Because I realized that I was talking about all blue decks, I decided to mention
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wild%20Nacatl)](https://web.archive.org/web/20140718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild%20Nacatl)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tarmogoyf)](https://web.archive.org/web/20140718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf)
+[![](https://i.ormos.uk/a1/af/a1af85e8f0e9d25243ab6fd828ee91fb371522ab3d3fa8664c59b35618978a93.jpg)](https://web.archive.org/web/20140718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf)
 
 BG is the best deck to compare this to, despite Affinity being more of a beatdown deck, just because this plays in a much more fair way than Affinity (like BG does). Zoo is much better than BG against Merfolk, Tron, and Delver, due to a faster clock and cheaper removal, although it can be worse against Pod, depending on the configuration.
 

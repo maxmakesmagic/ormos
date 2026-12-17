@@ -125,9 +125,9 @@ They're all excellent in their own right, so if you fancied a four-color deck, y
 
 "The tuck rule" was the way commanders used to work with cards like [Spell Crumple](https://web.archive.org/web/20170815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spell+Crumple) and [Oblation](https://web.archive.org/web/20170815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oblation). The TL;DR is that if a commander would go to any non-battlefield zone from any other zone, its owner may instead return it to the command zone. Locking away someone's commander in their library isn't a reasonable plan anymore.
 
-*   [![Oblation](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Oblation)](https://web.archive.org/web/20170815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oblation)
+*   [![Oblation](https://i.ormos.uk/e4/a0/e4a02df0361b3d030ed0b729ea7b31a9194c9e3bf1a84fb12cfcd86d6b9b5764.jpg)](https://web.archive.org/web/20170815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oblation)
 *   [![Spell Crumple](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Spell+Crumple)](https://web.archive.org/web/20170815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spell+Crumple)
-*   [![Warp World](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Warp+World)](https://web.archive.org/web/20170815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Warp+World)
+*   [![Warp World](https://i.ormos.uk/cc/6d/cc6d59fc02dd6d36f24a086fc11af7be62c8713fe35a4825af6c216592c565ab.jpg)](https://web.archive.org/web/20170815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Warp+World)
 *   [![Unravel the Aether](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Unravel+the+Aether)](https://web.archive.org/web/20170815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unravel+the+Aether)
 *   [![Bant Charm](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bant+Charm)](https://web.archive.org/web/20170815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bant+Charm)
 

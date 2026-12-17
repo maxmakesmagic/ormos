@@ -65,7 +65,7 @@ GP Houston introduces a new evolution in the deck, Super-Gro. Ben Rubin and Bria
 
 How does this affect the deck? Swords to Plowshares gives Super-Gro access to the most powerful removal spell in the environment. As extended evolves this season, creatures are continuously proving to be one of the most powerful factors. Miracle-Gro's worst matchups are decks like PTJunk that can both match the deck's large creatures with its own as well as cheaply and effectively remove Gro's threats. Previous versions of Gro have contained very little in the way of creature control. All the original could hope to do before sideboarding was counter an opposing creature or grow a creature that was bigger. Long added a pair of Bouncers to aid the deck against other creatures, but they are no STP.
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/cards/7e/merfolk_looter.jpg)
+![](https://i.ormos.uk/21/f1/21f13577e08dfabe36fd570de5c856a0b3774e0041f5772454e5377bcc26861c.jpg)
 
 The big advantage of Super-Gro is clearly the Mystic Enforcers. Enforcer is quickly gaining its recognition as one of the strongest creatures in extended. It's a four casting coast 6/6 pro black "dragon" with the minor technicality of requiring threshold. This has hardly been a problem for the average extended deck containing Enforcer. Most Junk decks are getting wise to the power of Enforcer in their decks. It has replaced Spiritmongers in many current versions of the deck. In the Rubin/ Kibler version of Gro, it provides a creature that can only be stopped by Swords to Plowshares or another Enforcer.
 

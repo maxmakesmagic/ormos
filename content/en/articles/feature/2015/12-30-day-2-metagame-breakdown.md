@@ -82,7 +82,7 @@ Zvi's brainchild will not go away. Oaths give it a chance, but combo decks are n
 
 Probably the second most played deck on Day 1, after Miracle-Gro, the champion deck from Vegas is still a popular choice. However, it seems out of place in this metagame.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/cards/ud/donate.jpg)
+![](https://i.ormos.uk/12/64/12646ac80c4d0b102703a1287247c6abbf3e5cf15512759d8cad05f9f767aa2f.jpg)
 
 **Donate - 3**
 
@@ -106,7 +106,7 @@ Eric Taylor's highly rogue combo deck is valued for its ability to kill in respo
 
 **Finkel-Go - 2**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/cards/odyssey/shadowmage_infiltrator.jpg)
+![](https://i.ormos.uk/8c/79/8c790dcd10c74051fa2f0acabe8ab5ec8f131ad0fb459c58df3042fa8a656f1a.jpg)
 
 Both pure blue-black and blue-black-green control with Deeds. These decks combine point removal with card drawing and counters that rival those of Gro. It's sometimes tough for them to stop a fast draw, but anything short of that and they have plenty of game.
 

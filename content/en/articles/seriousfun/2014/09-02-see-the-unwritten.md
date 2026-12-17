@@ -85,7 +85,7 @@ render_recovery:
 
 [Animal Magnetism](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Animal+Magnetism) also lets you look at the top five cards of your library. This time, though, you're paying five mana and the creature enters the battlefield. That's more like it! Pay five mana to get an awesome creature from among the next five cards, and the rest go to the graveyard?! I'd be very excited about this card if it wasn't an opponent choosing which creature you get! That really takes the wind out of the sails for this card. Admittedly, if you choose your opponent wisely, you may get the best creature, but you're really taking your chances. If you think your opponent will give you a [Primordial](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&name=+[Primordial]&set=+[%22Gatecrash%22]) or [Eldrazi](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&subtype=+[%22Eldrazi%22]&color=+@%28+[C]%29&type=+[%22Creature%22]), you're only kidding yourself (or you handed the opponent five cards with only one creature).
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Animal%20Magnetism)](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Animal%20Magnetism)
+[![](https://i.ormos.uk/43/4d/434d578b4d5927cfc13613a4e0778e328e1a539c5ac1048eedce95b3b5e66f1f.jpg)](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Animal%20Magnetism)
 
 The big daddy of "reveal off the top" cards has to be [Genesis Wave](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Genesis+Wave). No "picking a single card" here. No "opponent picks the card" there. None of this "put it in your hand" garbage. Pay plenty of mana, get a pile of permanents directly on the battlefield. You get every permanent you see, assuming you paid enough. [Genesis Wave](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Genesis+Wave) is a game-changing bomb of a card. If you've played with it or against it, you know that it can shift a game in a single turn.
 
@@ -324,7 +324,7 @@ Finally, what if See the Unwritten could be twice as good? See the Unwritten is 
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Griselbrand)](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Griselbrand)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shriekmaw)](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shriekmaw)
+[![](https://i.ormos.uk/5f/38/5f38fa50ea4b5be0e49cb5d7de77a33887262f0e21041236ec6cb8abebc44704.jpg)](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shriekmaw)
 
 But if See the Unwritten could be twice as good, it probably comes with a pretty steep cost? It would likely involve some massive restriction, so it really wasn't twice as good? Right?
 

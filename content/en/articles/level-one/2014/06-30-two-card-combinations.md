@@ -101,7 +101,7 @@ Let's think for a moment about the range of experiences Dauntless River Marshal 
 *   Lots of Islands
 *   Just one Island
 
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hallowed%20Fountain)
+![](https://i.ormos.uk/7a/ee/7aeedb5cd24f40beae9a36a07a006f9bbb907b0b342d123bc48c6378ba69821b.jpg)
 
 ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
 
@@ -225,7 +225,7 @@ The Standard version looked to compact the size of the deck with cards like [Pre
 
 ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Splinter%20Twin)
 
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kiki-Jiki,%20Mirror%20Breaker)
+![](https://i.ormos.uk/de/92/de92e9a71dc10ab3f574e1adfd0497060ff8ecec57469c5c87478fd8fb66b892.jpg)
 
 <section class="archive-deck" data-deck id="pro_tour_born_of_the_gods_top___anssi_alkio">
 <h2>Pro Tour Born Of The Gods Top 8 – Anssi Alkio</h2>
@@ -605,13 +605,13 @@ But what really matters is that two-card combination.
 
 Sure, you need to know how the deck as a whole works, but it's really just the [Shuko](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shuko) targeting the [Cephalid Illusionist](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cephalid+Illusionist). *That* is what is going on. This is a *two-card* combination enabling action from all the rest of those cards.
 
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Draco)
+![](https://i.ormos.uk/73/61/7361173fb2e8a6dad9468e3e5650d5021e3deb8221f6e112d7d6b351cb965ad7.jpg)
 
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Erratic%20Explosion)
+![](https://i.ormos.uk/4d/ff/4dfff9314fbfa7e17d94548528b6be59587f3745b6250a2df1254e888e219075.jpg)
 
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Illusions%20of%20Grandeur)
+![](https://i.ormos.uk/a2/12/a212585827a4d56da26fdff17e803728625cb2d468dd2a842a52e6d2c68f94ff.jpg)
 
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Donate)
+![](https://i.ormos.uk/12/64/12646ac80c4d0b102703a1287247c6abbf3e5cf15512759d8cad05f9f767aa2f.jpg)
 
 Some of the most successful ones kill in a single stroke. [Illusions of Grandeur](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Illusions+of+Grandeur) + [Donate](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Donate) will cost the opponent 20 life while gaining 20 life for you. [Draco](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Draco) + [Erratic Explosion](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Erratic+Explosion) "only" does 16, but the last 4 aren't usually too hard to come by.
 
@@ -623,7 +623,7 @@ For fun in the interim, to whet your appetite, some three-card combinations:
 
 ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kismet)
 
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Stasis)
+![](https://i.ormos.uk/2e/0c/2e0c0969e3016f54d41e9115852a052845d0ab685c283d2cd5d45b1a16b6b629.jpg)
 
 ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Time%20Elemental)
 
@@ -631,13 +631,13 @@ For fun in the interim, to whet your appetite, some three-card combinations:
 
 ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin%20Bombardment)
 
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Enduring%20Renewal)
+![](https://i.ormos.uk/87/45/8745dd626769ccd3e98d64bdeace43d0a1d0930622a0273df088df0ec3888fda.jpg)
 
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Azusa,%20Lost%20but%20Seeking)
+![](https://i.ormos.uk/72/d3/72d3c1c966b22b77cdde09c8c95e2ee994d6a05e3df22ed078db3e9d071239f1.jpg)
 
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Crucible%20of%20Worlds)
+![](https://i.ormos.uk/f5/d1/f5d12a4f00fe866f4338ec51b17c40566bf1e26935625b0e4f122a2cbfdd89f3.jpg)
 
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Walk%20the%20Aeons)
+![](https://i.ormos.uk/99/3e/993eb2845a42f3115dd7570c64ef47f7c578373f56bae6658b9ac08701250f5c.jpg)
 
 Love,  
  Mike

@@ -66,14 +66,14 @@ Which is why recurring creatures from the graveyard is so popular.
 
 *   [![Unburial Rites](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Unburial+Rites)](https://web.archive.org/web/20190808000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unburial+Rites)
 *   [![Animate Dead](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Animate+Dead)](https://web.archive.org/web/20190808000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Animate+Dead)
-*   [![Victimize](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Victimize)](https://web.archive.org/web/20190808000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Victimize)
+*   [![Victimize](https://i.ormos.uk/71/d9/71d92ebdcabb4ffe95f46fcb86a57dee6357af2e6ce254c6f6bb3f377409dcbc.jpg)](https://web.archive.org/web/20190808000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Victimize)
 *   [![Reanimate](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Reanimate)](https://web.archive.org/web/20190808000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reanimate)
-*   [![Karmic Guide](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Karmic+Guide)](https://web.archive.org/web/20190808000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Karmic+Guide)
+*   [![Karmic Guide](https://i.ormos.uk/4c/40/4c40ffbc78456cb8d3fbba1e68777750416126bb4afd232b32d9d9e8fb9ba21e.jpg)](https://web.archive.org/web/20190808000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Karmic+Guide)
 
 When your "best" creature is just waiting for you in your graveyard, it makes sense to play with ways to get it back into the action. There are even commanders whose best use is getting your strongest creatures back to work.
 
 *   [![Alesha, Who Smiles at Death](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Alesha%2C+Who+Smiles+at+Death)](https://web.archive.org/web/20190808000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Alesha%2C+Who+Smiles+at+Death)
-*   [![Balthor the Defiled](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Balthor+the+Defiled)](https://web.archive.org/web/20190808000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Balthor+the+Defiled)
+*   [![Balthor the Defiled](https://i.ormos.uk/d5/69/d5699b874ace21289f8baf486fb024d68aa5bca00cc24e2f02ec986740a0e4a2.jpg)](https://web.archive.org/web/20190808000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Balthor+the+Defiled)
 *   [![Karador, Ghost Chieftain](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Karador%2C+Ghost+Chieftain)](https://web.archive.org/web/20190808000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Karador%2C+Ghost+Chieftain)
 *   [![Meren of Clan Nel Toth](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Meren+of+Clan+Nel+Toth)](https://web.archive.org/web/20190808000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Meren+of+Clan+Nel+Toth)
 *   [![Reya Dawnbringer](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Reya+Dawnbringer)](https://web.archive.org/web/20190808000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reya+Dawnbringer)
@@ -82,7 +82,7 @@ When your "best" creature is just waiting for you in your graveyard, it makes se
 
 Of course, some ways to get back creatures come with more risk. Generally speaking, the more efficient and repeatable it is to return a creature to the battlefield, the bigger the downside. Some effects last only for your turn. Others until the effect that put them into play goes away. Then there's [Chainer, Dementia Master](https://web.archive.org/web/20190808000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chainer%2C+Dementia+Master).
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Chainer%2C+Dementia+Master)](https://web.archive.org/web/20190808000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chainer%2C+Dementia+Master)
+[![](https://i.ormos.uk/ad/bc/adbce6d393dc52149c42dbc6f2325e181eb8a6f7241dd4760d591ee21195c996.jpg)](https://web.archive.org/web/20190808000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chainer%2C+Dementia+Master)
 
 Chainer is from *Torment*, and torment is exactly what he unleashes. Three black mana isn't tough at all for mono-black Commander decks, 3 life is a fraction of what you start with, and grabbing a creature from *anyone's* graveyard lets you make the most of both your choices and the best everyone else brought.
 

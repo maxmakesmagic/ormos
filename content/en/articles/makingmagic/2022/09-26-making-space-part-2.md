@@ -162,7 +162,7 @@ The *Un-* sets like to play around with different types of variances. We've had 
 
 Another area that stickers interacted with, but that normal Eternal *Magic* can't mechanically care about, is names (except for caring if a particular card has a certain name). This a ripe design space that many *Un-* sets have plumbed.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wordmail)](https://web.archive.org/web/20220926000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wordmail)
+[![](https://i.ormos.uk/7c/46/7c462f9f5a1a0b4688870de10472765279132a24c5debe4e0987f4cdea534e64.jpg)](https://web.archive.org/web/20220926000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wordmail)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Monkey+Monkey+Monkey)](https://web.archive.org/web/20220926000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Monkey+Monkey+Monkey)
 

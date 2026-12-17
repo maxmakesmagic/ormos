@@ -158,7 +158,7 @@ Well, I suppose it's time to march on toward working on the deck. Let's go!
 
 Which cards are worth bringing into the platoon and which are going to get cut from the squad? Let's run through each card, one by one, and determine what's worth keeping around.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Preeminent%20Captain)](https://web.archive.org/web/20141111000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Preeminent%20Captain)
+[![](https://i.ormos.uk/32/0b/320b98dca7023eeea99ffef00ad8f6ae4fe7befdbb4946b3c74c0e1a21b68fd2.jpg)](https://web.archive.org/web/20141111000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Preeminent%20Captain)
 
 **Preeminent Captain**
 

@@ -227,7 +227,7 @@ Thank you so much for reading,
   
 ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg)![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
 
-![Jon Loucks](http://archive.wizards.com/magic/images/mtgcom/authorpics/authorpic_jonloucks.jpg)**Jon Loucks**  
+![Jon Loucks](https://i.ormos.uk/da/17/da179b5f953285a0f2f37278c48e7e822dbfb180a957c96700eb287c41d36110.jpg)**Jon Loucks**  
 [@JonLoucks](https://twitter.com/jonloucks)  
 [Email Jon](https://web.archive.org/web/20140224000000/https://magic.wizards.com/company/emailtoauthor.asp?author=Jon%20Loucksamp;amp;headline=Context%20Clues "Click to send email to the author.")  
 [Author Archive](https://web.archive.org/web/20140224000000/https://magic.wizards.com/Magic/Magazine/Archive.aspx?author=Jon%20Loucks)  

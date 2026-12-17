@@ -349,7 +349,7 @@ I love this archetype whenever it's printed and cannot wait to try it out.
 
 Payoffs for this type of thing are aplenty, and they come in both the traditional "enters the battlefield" variety as well as the "leaves the battlefield" type.
 
-*   [![Man-o'-War](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Man-o%27-War)](https://web.archive.org/web/20190611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Man-o%27-War)
+*   [![Man-o'-War](https://i.ormos.uk/5a/d4/5ad406ffcd9553cf9ecff507ef76366375e401a59cb5e21316c51a24159da4af.jpg)](https://web.archive.org/web/20190611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Man-o%27-War)
 *   [![Irregular Cohort](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Irregular+Cohort)](https://web.archive.org/web/20190611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Irregular+Cohort)
 *   [![Pondering Mage](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pondering+Mage)](https://web.archive.org/web/20190611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pondering+Mage)
 *   [![Vesperlark](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Vesperlark)](https://web.archive.org/web/20190611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vesperlark)
@@ -369,7 +369,7 @@ Luckily, there are some enablers as well:
 
 Also, just in case you missed it before:
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Man-o%27-War)](https://web.archive.org/web/20190611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Man-o%27-War)
+[![](https://i.ormos.uk/5a/d4/5ad406ffcd9553cf9ecff507ef76366375e401a59cb5e21316c51a24159da4af.jpg)](https://web.archive.org/web/20190611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Man-o%27-War)
 
 !!!
 
@@ -387,7 +387,7 @@ Well, it's important to note that drawing a card isn't always just drawing a car
 
 But the places where you can really churn through your library are with cycling, and similar effects like cantrips (cards that do something small but also draw you a card). Even though it costs you a card to draw that card, it's still a drawn card and will trigger any of this archetype's payoffs.
 
-*   [![Lonely Sandbar](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lonely+Sandbar)](https://web.archive.org/web/20190611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lonely+Sandbar)
+*   [![Lonely Sandbar](https://i.ormos.uk/cf/4f/cf4f05988c388d763ab72616c68f1c78f15b28c5975b698ef4c096b3b2a0be8b.jpg)](https://web.archive.org/web/20190611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lonely+Sandbar)
 *   [![Forgotten Cave](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forgotten+Cave)](https://web.archive.org/web/20190611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forgotten+Cave)
 *   [![Everdream](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Everdream)](https://web.archive.org/web/20190611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Everdream)
 *   [![Fists of Flame](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fists+of+Flame)](https://web.archive.org/web/20190611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fists+of+Flame)
@@ -397,7 +397,7 @@ But the places where you can really churn through your library are with cycling,
 *   [![Pondering Mage](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pondering+Mage)](https://web.archive.org/web/20190611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pondering+Mage)
 *   [![Rain of Revelation](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rain+of+Revelation)](https://web.archive.org/web/20190611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rain+of+Revelation)
 *   [![Scour All Possibilities](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Scour+All+Possibilities)](https://web.archive.org/web/20190611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scour+All+Possibilities)
-*   [![Choking Tethers](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Choking+Tethers)](https://web.archive.org/web/20190611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Choking+Tethers)
+*   [![Choking Tethers](https://i.ormos.uk/c9/dc/c9dca3a771471d7bdd3f41fdf4bfc969fefadda25606bae499cc27cc310fe752.jpg)](https://web.archive.org/web/20190611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Choking+Tethers)
 *   [![Quakefoot Cyclops](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Quakefoot+Cyclops)](https://web.archive.org/web/20190611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quakefoot+Cyclops)
 *   [![Windcaller Aven](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Windcaller+Aven)](https://web.archive.org/web/20190611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Windcaller+Aven)
 
@@ -421,7 +421,7 @@ I can't wait to get my hands on this set.
 
 And on this.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Man-o%27-War)](https://web.archive.org/web/20190611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Man-o%27-War)
+[![](https://i.ormos.uk/5a/d4/5ad406ffcd9553cf9ecff507ef76366375e401a59cb5e21316c51a24159da4af.jpg)](https://web.archive.org/web/20190611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Man-o%27-War)
 
 *Eeeeee!!!*
 

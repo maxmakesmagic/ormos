@@ -59,7 +59,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gphou02/936.jpg)  
+![](https://i.ormos.uk/b0/30/b03037d698077f1bff587adfb1007f075b481571643d626ebad59f2198060e63.jpg)  
 *Ken Krouner vs. Alex Shvartsman*
 
 In the final round, two New York locals squared off to determine who would be in the Top 8 and who would be watching it from the sidelines. Alex Shvartsman is very familiar with this situation having made more Grand Prix Top 8's than any other player, while this is Ken Krouner's first time to ever be in the running. 
@@ -68,7 +68,7 @@ Ken won the die roll and chose to play first, while Alex was forced to mulligan.
 
 Although Ken had a Diabolic Edict for the Skyfolk, Alex had more gas in the form of a Werebear. Ken wasn't too worried about the Werebear, though, as he had a Spiritmonger, but tapping out to play it made him very susceptible to the Winter Orb that Alex dropped. The Spiritmonger traded hits with a Werebear and Quirion Dryad for a few turns, but Ken was very far ahead on life due to the Gerrard's Verdict. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gphou02/937.jpg)  
+![](https://i.ormos.uk/05/62/0562573829a829adc31b5104799c769c8aa3b6ccd6a8289047dbff999eafef79.jpg)  
 *Ken Krouner*
 
 Alex's Quirion Dryad began to grow a lot after Alex cast a Gush and a Sleight of Hand, to which Ken responded "Alright, now this is just getting out of control." Alex also cast a Werebear, and then Dazed Ken's attempt at a second Spiritmonger, which forced Ken to leave his Spiritmonger back. Once the Spiritmonger starts to chump block, it's time to scoop your cards, and that's exactly what Ken did.
@@ -79,7 +79,7 @@ Ken chose to play first for the second game, and played a turn two Wild Mongrel,
 
 Ken cast a Call of the Herd, but was unable to attack with his Wild Mongrel due to the 4/4 Werebear. Alex played out a 2nd Legacy's Allure and a Winter Orb, while Force of Willing Ken's Pernicious Deed. Ken had a 2nd Deed, however, and this time Alex didn't have a way to stop it, and the Deed cleared the board on Alex's next end step. Free to untap his lands, Ken played out a few of the cards that the Winter Orb wouldn't allow him to, but that didn't last for long, as Alex had a second Winter Orb.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gphou02/938.jpg)  
+![](https://i.ormos.uk/06/55/0655972896d66d9e8da8cc61a7fd6f944af51a9c28e81631eb3139b0141126f1.jpg)  
 *Alex Shvartsman*
 
 Ken beat down with an Elephant token for a few turns, but got a bit greedy and played a Call of the Herd from the graveyard, and Alex had the Daze. Although Ken was able to pay the 1, that was exactly what Alex wanted, as Ken had no mana left untapped, so Alex sent both tokens to the graveyard with a Withdraw. The game continued to go back and forth, with Alex playing out a Werebear, then Ken summoning a Mystic Enforcer, but the game turned in huge favor of Alex when he Misdirected a Diabolic Edict, saving his own Werebear and killing Ken's troublesome Mystic Enforcer. It was only a matter of turns after that until Ken succumbed to the Werebear.

@@ -143,7 +143,7 @@ But none of this is why it's in the tryouts section this week. The reason it's i
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fleshbag+Marauder)](https://web.archive.org/web/20150805000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fleshbag+Marauder)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nantuko+Husk)](https://web.archive.org/web/20150805000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nantuko+Husk)
+[![](https://i.ormos.uk/cf/97/cf97032bffe8ee8317474d8fec2509157774d4fbf3ac6b7c42933751a64d9b9e.jpg)](https://web.archive.org/web/20150805000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nantuko+Husk)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blazing+Hellhound)](https://web.archive.org/web/20150805000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blazing+Hellhound)
 

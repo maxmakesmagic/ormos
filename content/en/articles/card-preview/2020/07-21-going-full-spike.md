@@ -100,7 +100,7 @@ My primary win condition. It's easy to assemble with things like [Goblin Enginee
 And, of course, Urza himself goes infinite if you have infinite mana, which this deck has a few ways to produce.
 
 *   [![Basalt Monolith](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Basalt+Monolith)](https://web.archive.org/web/20200721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Basalt+Monolith)
-*   [![Grim Monolith](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Grim+Monolith)](https://web.archive.org/web/20200721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grim+Monolith)
+*   [![Grim Monolith](https://i.ormos.uk/ac/24/ac24bfaa1dd8165a7917f7b12186f566c484fbad54bf1142456be3f60e728d28.jpg)](https://web.archive.org/web/20200721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grim+Monolith)
 *   [![Rings of Brighthearth](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rings+of+Brighthearth)](https://web.archive.org/web/20200721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rings+of+Brighthearth)
 *   [![Sharuum the Hegemon](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sharuum+the+Hegemon)](https://web.archive.org/web/20200721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sharuum+the+Hegemon)
 *   [![Phyrexian Metamorph](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Phyrexian+Metamorph)](https://web.archive.org/web/20200721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Metamorph)

@@ -116,7 +116,7 @@ On the play, it was Ayal's turn to set the pace. [Æther Vial](https://web.archi
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=%C3%86ther+Vial)](https://web.archive.org/web/20140309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=%C3%86ther+Vial)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lord+of+Atlantis)](https://web.archive.org/web/20140309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lord+of+Atlantis)
+[![](https://i.ormos.uk/7d/2f/7d2f52a185898e1ccf20f0163fc795fef2d5330ac6137856f0c89ffc0c49110f.jpg)](https://web.archive.org/web/20140309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lord+of+Atlantis)
 
   
   
@@ -152,7 +152,7 @@ With the Electromancer on the battlefield, he had some play left. [Manamorphose]
 
 Now with three red mana and a [Desperate Ritual](https://web.archive.org/web/20140309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Desperate+Ritual) alone in his graveyard, Jesse audibled again. It looked like an [Empty the Warrens](https://web.archive.org/web/20140309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Empty+the+Warrens) would really do the trick, but he had found [Anger of the Gods](https://web.archive.org/web/20140309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anger+of+the+Gods) and wiped the board clean. He replaced his Electromancer that he'd just subjected to God's anger, then passed.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Serum+Visions)](https://web.archive.org/web/20140309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serum+Visions)
+[![](https://i.ormos.uk/78/6c/786c06da3c3d00994d5917e7f9ea1bbe9ba7267687e95222c6e7e0c6dce663a2.jpg)](https://web.archive.org/web/20140309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serum+Visions)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Anger+of+the+Gods)](https://web.archive.org/web/20140309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anger+of+the+Gods)
 

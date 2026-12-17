@@ -66,7 +66,7 @@ The second is of little concern to you since it mostly regards laundry, dry clea
 
 Half of last year's sixteen-person field is returning to try and take down the most illustrious title in all of *Magic*—World Champion. Among them is Shahar Shenhar, [the person who currently holds that title](https://web.archive.org/web/20141107000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wc13/welcome). Shenhar is coming off of a 2nd-place finish at [Grand Prix Nashville](/en/articles/event-coverage/undated/grand-prix-nashville-2014-coverage-events) with two players also heading to the World Championship: Tom Martell and Paulo Vitor Damo da Rosa. Shenhar was relieved by his finish at the GP after admittedly taking his foot off the accelerator this past season.
 
-![](http://archive.wizards.com/mtg/images/daily/events/wc13/trophy.jpg)
+![](https://i.ormos.uk/0d/e8/0de8e154898dc8ee8a741d38e19fc91749f9964f74b67964f383daac5570d6c6.jpg)
 
 *2013 World Champion Shahar Shenhar* 
 
@@ -82,7 +82,7 @@ Shenhar describes winning the event last year as a dream come true. And he is no
 
 One of the players who will be looking to best him is Reid Duke, who will be playing in this event for the third year in a row. He finished in last place during [the Player's Championship](https://web.archive.org/web/20141107000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/tpc12/welcome) and rebounded last year to finish 2nd to Shenhar in [the World Championship](https://web.archive.org/web/20141107000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wc13/welcome) last season. The only room for improvement that Duke has left is to be crowned the World Champion.
 
-![](http://archive.wizards.com/mtg/images/daily/events/wc13/finals3.jpg)
+![](https://i.ormos.uk/ed/71/ed71a02798f8765d909ed4d9daefc9253f684300cdba8fb47fdc59a835c324b2.jpg)
 
 *Reid Duke, playing in the 2013 World Championship Finals* 
 
@@ -110,7 +110,7 @@ Martell admitted that he was not properly prepared for the event last year in mu
 
 "I viewed just making it as a pretty great reward and I think that took the edge off of it for me," said Martell. "This year, I want to win and I'm going to put a lot more time in. I love playing against the best players, so this tournament is really exciting for me."
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptgtc13/tom_martell.jpg)
+![](https://i.ormos.uk/49/3a/493a83f38af04408c6527cefb2f4045907b8c6c102955816dcadfada8627291c.jpg)
 
 *Tom Martell* 
 

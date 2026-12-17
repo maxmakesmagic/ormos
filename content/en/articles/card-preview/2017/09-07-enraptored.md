@@ -148,7 +148,7 @@ But where the card really shines is when you're the one who starts to enrage it!
 
 *Ixalan* has plenty of cards that are good for pinging your own Dinosaurs and setting all of your enrage effects off. And even without knowing what those cards do specifically, this turns all your existing [Shock](https://web.archive.org/web/20170907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock)s into mana acceleration!
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shock)](https://web.archive.org/web/20170907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock)
+[![](https://i.ormos.uk/8b/4b/8b4b55e94cefebf222a9147effdcb9b0af7a1df25db9271dd48063dd42c63701.jpg)](https://web.archive.org/web/20170907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock)
 
 If you play this on turn three, it would be pretty easy to set up to get two lands on the following turn (or more—keep in mind that you can try to trigger enrage on your opponent's turns also because the damage will have reset!). And as you're trying to set up to play some truly titanic Dinosaurs, that's a big boon.
 

@@ -88,7 +88,7 @@ The first thing that leaps out at me about Life's Legacy is the casting cost—j
 
 When [Deadeye Navigator](https://web.archive.org/web/20140626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deadeye+Navigator) was first printed it quickly became one of my favorite *Magic* cards and I put it right into my Commander deck. It wasn't long before I was cutting cards from the deck because they were way too broken in concert with the Navigator. Even before [Primeval Titan](https://web.archive.org/web/20140626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primeval+Titan) and [Sylvan Primordial](https://web.archive.org/web/20140626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Primordial) were banned in Commander, I had cut them from my Simic construct. I also ended up cutting a staple card in the Commander world that has not been banned—[Woodfall Primus](https://web.archive.org/web/20140626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Woodfall+Primus).
 
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Greater%20Good)
+![](https://i.ormos.uk/43/67/4367d9e8e90536ac8693da668d61ac21b2b358613caea5fceae90e2f6df8304a.jpg)
 
 ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Deadeye%20Navigator)
 
@@ -98,9 +98,9 @@ You will notice that I did not mention [Woodfall Primus](https://web.archive.org
 
 [Kitchen Finks](https://web.archive.org/web/20140626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitchen+Finks) is a more reasonable Constructed card to consider Life's Legacy being paired with in smaller decks. You get to draw three cards, gain a little life, and not lose your creature. In recent Modern practice, I was playing around with the green devotion deck that used [Nykthos, Shrine to Nyx](https://web.archive.org/web/20140626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nykthos%2C+Shrine+to+Nyx) to power out gaudy [Genesis Wave](https://web.archive.org/web/20140626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Genesis+Wave)s that ultimately yield a [Craterhoof Behemoth](https://web.archive.org/web/20140626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Craterhoof+Behemoth)-led stampede. I am intrigued by the idea of adding Life's Legacy into that build to dig a little deeper off of my [Kitchen Finks](https://web.archive.org/web/20140626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitchen+Finks) while not lowering my devotion count.
 
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Woodfall%20Primus)
+![](https://i.ormos.uk/b2/e7/b2e7f61c72c2e5eb67c4a53c8a20c04480568168f1e80a2ac76e88760cfe9139.jpg)
 
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kitchen%20Finks)
+![](https://i.ormos.uk/f8/d9/f8d97c206bbc1dff8fd00b38f9124733c460eb3c748ce29136578e280b9e65a0.jpg)
 
 The key piece of that engine—[Nykthos, Shrine to Nyx](https://web.archive.org/web/20140626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nykthos%2C+Shrine+to+Nyx)—is Standard legal, and I wonder if the printing of Genesis Hydra will allow it to become a contender for the Standard leg of Pro Tour *Magic 2015*. If it does, I would not be surprised if Life's Legacy became part of the starting 60 cards. I am also kind of excited to cash in lands with Nissa, Worldwaker for four fresh cards—you can even tap the land you are about to sacrifice to Life's Legacy to pay the casting cost.
 

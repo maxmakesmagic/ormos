@@ -71,7 +71,7 @@ render_recovery:
 
 Unlike most Naya Zoo decks that are looking to win as quickly as possible, this deck wants to play a much longer game. The only burn spells in the deck are [Lightning Bolt](https://web.archive.org/web/20151106000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt)s, and most of the creatures cost more mana than those in typical Zoo decks.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lightning+Bolt)](https://web.archive.org/web/20151106000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt)
+[![](https://i.ormos.uk/8c/a8/8ca8d678d54ad0fa984afd93ad1ce4439d6a097f36050d57d38892e35add180d.jpg)](https://web.archive.org/web/20151106000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Collected+Company)](https://web.archive.org/web/20151106000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Collected+Company)
 

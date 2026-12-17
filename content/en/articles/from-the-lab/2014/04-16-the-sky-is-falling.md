@@ -81,7 +81,7 @@ So, what's the combo? It's surprisingly simple, actually. All you need is Bearer
 
 Although this combo is fun in Limited, starting things off with an eight-mana spell is pretty slow for Constructed, even in casual. I wanted to speed things up a little, and the first card that came to mind was [Footsteps of the Goryo](https://web.archive.org/web/20140416000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Footsteps+of+the+Goryo). The potential of this card isn't obvious at first, since it returns a creature for only one turn and doesn't give haste, but with Bearer of the Heavens, it's exactly what we need.
 
-![Footsteps of the Goryo](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Footsteps+of+the+Goryo)
+![Footsteps of the Goryo](https://i.ormos.uk/64/12/6412f0b19709cbe2cd82aa6b14e7f859e377aae2bfcc803ce9f0bb7435cae66b.jpg)
 
 ![](https://i.ormos.uk/43/54/4354b2f45aaae32d602a96d4c79bbbbeb7702b16f124a7c0b36d2fce89fdf030.jpg)
 
@@ -95,7 +95,7 @@ Note that with any of these options, Bearer of the Heavens will die after the be
 
 [Buried Alive](https://web.archive.org/web/20140416000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Buried+Alive) and [Entomb](https://web.archive.org/web/20140416000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Entomb) are the classic ways of shoving creatures into your graveyard to reanimate later, and although you only need to get one creature in this deck, [Buried Alive](https://web.archive.org/web/20140416000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Buried+Alive) is still worth it as an [Entomb](https://web.archive.org/web/20140416000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Entomb) for three mana.
 
-![Buried Alive](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Buried+Alive)
+![Buried Alive](https://i.ormos.uk/a3/0e/a30e872f7c6522e339f35b2b73986b01f9bd65e81fa72ba68b99266572f1dcbb.jpg)
 
 ![Entomb](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Entomb)
 
@@ -226,13 +226,13 @@ Although these decks are both black-based, the strategies they employ couldn't b
 
 Each side started with a land, and Butterfingers cast [Apprentice Necromancer](https://web.archive.org/web/20140416000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Apprentice+Necromancer) on turn two. Deification played a land and passed the turn, and Butterfingers passed back with no play. Deification cast Athreos, God of Passage and ended the turn.
 
-![Apprentice Necromancer](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Apprentice+Necromancer)
+![Apprentice Necromancer](https://i.ormos.uk/58/73/58734459cb1cbdc854385ee36484149779230779acabfdbf53c03e5dc0cf2457.jpg)
 
 Butterfingers cast [Geralf's Messenger](https://web.archive.org/web/20140416000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Geralf%27s+Messenger) and passed the turn. Deification cast [Erebos, God of the Dead](https://web.archive.org/web/20140416000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Erebos%2C+God+of+the+Dead) and passed back. Butterfingers cast [Entomb](https://web.archive.org/web/20140416000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Entomb) to find Bearer of the Heavens, then brought it back by sacrificing [Apprentice Necromancer](https://web.archive.org/web/20140416000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Apprentice+Necromancer). Both creatures attacked, dropping Deification to 5, and Bearer of the Heavens was sacrificed at end of turn.
 
 Deification cast [Terminate](https://web.archive.org/web/20140416000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terminate) on [Geralf's Messenger](https://web.archive.org/web/20140416000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Geralf%27s+Messenger), losing 2 life when it entered the battlefield again. At the beginning of the end step, Bearer of the Heavens destroyed all permanents.
 
-![Terminate](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Terminate)
+![Terminate](https://i.ormos.uk/ec/42/ec426d453decb43ca5e386bc1b10c0d9ef0114ee7f4ce43bc9a2429306bffcb5.jpg)
 
 ![](https://i.ormos.uk/43/54/4354b2f45aaae32d602a96d4c79bbbbeb7702b16f124a7c0b36d2fce89fdf030.jpg)
 
@@ -250,7 +250,7 @@ Deification cast [Gray Merchant of Asphodel](https://web.archive.org/web/2014041
 
 ![](https://i.ormos.uk/98/86/98863467f228f84f42f4995ac232492170524884d2faadfb5dcb6e64daa5db9e.jpg)
 
-![Necromancy](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Necromancy)
+![Necromancy](https://i.ormos.uk/fa/1e/fa1e74e8bfa38b14bba0cd0e4c4e5bf35434d3aabff3de2fce849efc03a2ac7f.jpg)
 
 ### Reach for the Stars
 

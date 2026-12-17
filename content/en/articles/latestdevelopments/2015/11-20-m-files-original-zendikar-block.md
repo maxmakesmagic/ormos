@@ -73,7 +73,7 @@ But first, our cast of characters:
 
 ![](http://media.wizards.com/legacy/magic/images/mtgcom/authorpics/authorpic_tomlapille.jpg) TML—Tom LaPille
 
-![](http://media.wizards.com/legacy/magic/images/mtgcom/authorpics/authorpic_dellaugel.jpg) DEL—Del Laugel
+![](https://i.ormos.uk/a9/0c/a90c93246e1c543ad1616b44e6648d77c13eeeea6364f3d3e7fbe09ed759b875.jpg) DEL—Del Laugel
 
 ![](http://media.wizards.com/images/magic/daily/authorpics/authorpic_aaronforsythe.jpg) AF—Aaron Forsythe
 
@@ -97,7 +97,7 @@ But first, our cast of characters:
 
 ![](http://media.wizards.com/2015/images/daily/RND_Steve-Warner.jpg) SW—Steve Warner
 
-![](http://media.wizards.com/legacy/magic/images/mtgcom/authorpics/authorpic_kellydigges.jpg) KD—Kelly Digges
+![](https://i.ormos.uk/e0/0c/e00c2900e4532fed44efdbc0223f486ee1518c0cf594bb289867319eeda0f043.jpg) KD—Kelly Digges
 
 ![](http://media.wizards.com/2015/images/daily/RND_Brian-Tinsman.jpg) BT—Brian Tinsman
 
@@ -107,7 +107,7 @@ But first, our cast of characters:
 
 ![](http://media.wizards.com/2015/images/daily/RND_Brady-Dommermuth.jpg) CBD—Brady Dommermuth
 
-![](http://media.wizards.com/legacy/magic/images/mtgcom/authorpics/authorpic_monsjohnson.jpg) MJ—Mons Johnson
+![](https://i.ormos.uk/b4/9a/b49a97d847733a73985c5d85979f9c0df999dfc0380369be66282a7035d6c565.jpg) MJ—Mons Johnson
 
 * * *
 

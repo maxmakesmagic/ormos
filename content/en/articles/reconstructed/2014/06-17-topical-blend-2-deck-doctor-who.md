@@ -703,9 +703,9 @@ Enter: Blue-Green Madness.
 
 A friend of mine told me about this mystical "Blue-Green Madness" deck, handing down the story in the same way that kids might pass gossip about a teacher around school. With his cupped hand cloaking his whispers into my ear, I heard the tales of [Wild Mongrel](https://web.archive.org/web/20140617000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Mongrel) and his good pal Wurmy, and about how they, along with a cast of half-human rapscallions, rode through the night delivering wondrous presents to good little children and justice to atogs.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wild+Mongrel)](https://web.archive.org/web/20140617000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Mongrel)
+[![](https://i.ormos.uk/a4/66/a4662692f3afa80eeff7f490ee71b304fa3ed34e3ba37073f1d18a90fdcef4f8.jpg)](https://web.archive.org/web/20140617000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Mongrel)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Arrogant+Wurm)](https://web.archive.org/web/20140617000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arrogant+Wurm)
+[![](https://i.ormos.uk/e6/63/e6632160b19524e012f85bdedfa2e88a5cdaf93852c1aec52d72bcf04b4210b2.jpg)](https://web.archive.org/web/20140617000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arrogant+Wurm)
 
 In an instant, I was sold.
 

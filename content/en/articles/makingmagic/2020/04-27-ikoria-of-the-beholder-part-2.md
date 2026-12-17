@@ -142,7 +142,7 @@ Back in 1998, I made this card:
 
 I'd originally designed it for a Standard-legal set, but I was informed that turning counters from one type into another wasn't something that black-border rules handled well. Years later in original *Mirrodin*, I made this card:
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Power+Conduit)](https://web.archive.org/web/20200427000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Power+Conduit)
+[![](https://i.ormos.uk/43/49/434960b82be68e3bec0e7c7bc41184bf275f1206d3e0349160d8ba1a124bbf0f.jpg)](https://web.archive.org/web/20200427000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Power+Conduit)
 
 It solved the rules issues by turning the counter into one of two types of counters based on what you targeted. I bring this all up because The Ozolith started with Aaron Forsythe telling Dave Humpherys that the set should have a [Giant Fan](https://web.archive.org/web/20200427000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Giant+Fan). Aaron recognized that one of *Ikoria*'s unique qualities was how many different types of counters it had. It would be fun to have a card that allowed you to move those counters.
 

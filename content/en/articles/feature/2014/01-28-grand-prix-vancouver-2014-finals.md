@@ -64,7 +64,7 @@ Sundholm had a higher seed going into the Top 8, so he elected to go first. "Is 
 
  
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpvan14/f_hayne_sundholm.jpg)
+![](https://i.ormos.uk/fb/98/fb9889c9d53e19ae52490e43eb3033ae7ffbbde827aed8a1a129175689b63292.jpg)
 
   
 *Alexander Hayne vs. Peter Sundholm* 
@@ -93,7 +93,7 @@ The second was a game of questions and answers. Sundholm kept posing questions, 
 
  
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpvan14/f_sundholm.jpg)
+![](https://i.ormos.uk/00/ba/00ba8cda3dc52b1a0d4739c371e2dc27d8397a0d5610f7e15c8c1d5cd7c2646b.jpg)
 
   
 *Peter Sundholm* 
@@ -124,7 +124,7 @@ Then, a small rules hiccup ensued. Though you might intuitively think that when 
 
  
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpvan14/f_hayne.jpg)
+![](https://i.ormos.uk/0b/e4/0be4f58e7d45b3b2f926fab0e6c8c74099b58acd26e490f84c9e25af21d75a5a.jpg)
 
   
 *Alexander Hayne* 

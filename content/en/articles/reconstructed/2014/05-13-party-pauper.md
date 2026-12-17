@@ -94,7 +94,7 @@ What would you say if I told you there's an exciting, very accessible format tha
 
 Well, such a format actually exists and is definitely a lot of fun! Welcome to Pauper.
 
-![](http://archive.wizards.com/mtg/images/daily/mm/mm56_ponderSlice.jpg)
+![](https://i.ormos.uk/1b/42/1b42ba54b850ee67a34c6846ad9a067515a842a5bfeb98cf9385511d27a0e19c.jpg)
 
 If you've never played **Magic Online** Pauper before, the rules are simple: any card is legal... as long as it was released on **Magic Online** somewhere as a common. (And isn't on [the short banned list](https://web.archive.org/web/20140513000000/http://archive.wizards.com/magic/tcg/resources.aspx?x=magic/rules/Pauper).) Let's look at a few example cards:
 
@@ -135,7 +135,7 @@ Mentally insert some kind of Sparta-related joke here, because it's time for som
 
 In a format full of fair(ish) common creatures, there aren't too many huge threats running around. (Which, by the way, is part of what makes [Serrated Arrows](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serrated+Arrows) a potent weapon against some decks.) But in a land of [Ravenous Rats](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ravenous+Rats) and [Spire Golem](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spire+Golem)s, a 4/4 is king.
 
-And a 4/4 you only have to pay ![2 Mana](http://archive.wizards.com/images/Symbols/Symbol_2_mana.gif)![Green Mana](http://archive.wizards.com/images/Symbols/green_mana.gif) for? Even more frightening.
+And a 4/4 you only have to pay ![2 Mana](https://i.ormos.uk/f9/cc/f9cc8a15b009997919d58ad79964384351495d1b6c9231f938316577453038a8.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif) for? Even more frightening.
 
 But let me back up. If you've never played or really interacted with a madness deck before—and it's such a niche ability that I can't really expect you to—I want to run you through the basic idea. Madness has traditionally been a pretty tempo-based deck, centered in blue and green. Because madness both lets you pay less mana for your spells *and* play them at instant speed (provided you can discard them at instant speed) you can operate your aggressive strategy at times other than what your opponent might be used to.
 
@@ -143,7 +143,7 @@ What are the key madness supporters to make madness work? Oh, just some cards li
 
 In fact, with this addition, nearly all of the cards to play the old Standard and Block Constructed GU Madness cards are now legal in Pauper. GU Madness was a Pro Tour–winning deck!
 
-An important thing to understand about madness in Pauper is that [Basking Rootwalla](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Basking+Rootwalla) *is already a playable card*. Some aggressive decks just play it, ye olde 1/1 pumper for ![Green Mana](http://archive.wizards.com/images/Symbols/green_mana.gif). But in a deck like this, where you can consistently cast it for free, it's going to be even stronger.
+An important thing to understand about madness in Pauper is that [Basking Rootwalla](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Basking+Rootwalla) *is already a playable card*. Some aggressive decks just play it, ye olde 1/1 pumper for ![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif). But in a deck like this, where you can consistently cast it for free, it's going to be even stronger.
 
 If I was building Pauper Green-Blue Madness, I'd start with something like this:
 

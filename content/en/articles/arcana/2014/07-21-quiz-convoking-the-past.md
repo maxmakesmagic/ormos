@@ -76,7 +76,7 @@ DAL 8/26: Quite powerful with other crittercast 8 drops.
 
 *Click to reveal the answer.* 
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Scatter%20the%20Seeds)](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scatter%20the%20Seeds)
+[![](https://i.ormos.uk/8b/51/8b51adb7ec334081755de69967bba75776d3a18ccf6aae008e138b5bc1215649.jpg)](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scatter%20the%20Seeds)
 
 [Scatter the Seeds](https://web.archive.org/web/20140721000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scatter+the+Seeds) ended up being a key part of Selesnya draft decks, and it looks like you can thank Aaron Forsythe (AF) for pushing it along from a sorcery to the mono-green instant we all knew and loved.
 
@@ -102,7 +102,7 @@ RB 8/3: Seems cleaner as "each nontoken creature you control gains "whenever I t
 
 *Click to reveal the answer.* 
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Autochthon%20Wurm)](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Autochthon%20Wurm)
+[![](https://i.ormos.uk/88/dc/88dc8a1c3ced4f6c995da35305b2335a7841c9b99781946205989e57436d0402.jpg)](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Autochthon%20Wurm)
 
 The biggest of the big, henceforth known as Andre the Giant.
 

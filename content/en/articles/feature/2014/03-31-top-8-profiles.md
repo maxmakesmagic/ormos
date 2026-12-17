@@ -62,7 +62,7 @@ archive_source:
 render_recovery: []
 ---
   
-![](http://archive.wizards.com/mtg/images/daily/events/gpbei14/T8%20Nakamura.jpg)
+![](https://i.ormos.uk/e7/55/e755029661aaff5ced35fa53fd2448bbddfad68c6b324da51779af247899d82a.jpg)
 
  
 
@@ -103,7 +103,7 @@ render_recovery: []
   
 
   
-![](http://archive.wizards.com/mtg/images/daily/events/gpbei14/T8%20Jian%20Zhong.jpg)
+![](https://i.ormos.uk/cf/f4/cff49db5b1cef49d17069201072c8db383a38f26fa924eaed90c943af306636f.jpg)
 
  
 
@@ -143,7 +143,7 @@ render_recovery: []
   
 
   
-![](http://archive.wizards.com/mtg/images/daily/events/gpbei14/T8%20Nam.jpg)
+![](https://i.ormos.uk/24/d4/24d47dd6b886107c9fc7055bcda3eaa3bbc70908dfb975445071f628ac9e0f27.jpg)
 
  
 
@@ -183,7 +183,7 @@ render_recovery: []
   
 
   
-![](http://archive.wizards.com/mtg/images/daily/events/gpbei14/T8%20Simizu.jpg)
+![](https://i.ormos.uk/cd/78/cd78db0c2a7f2c1074f86bbbdc18cf3cdb2c6c2a9fb309b1567f607c1b40f094.jpg)
 
  
 
@@ -223,7 +223,7 @@ render_recovery: []
   
 
   
-![](http://archive.wizards.com/mtg/images/daily/events/gpbei14/T8%20Pu.jpg)
+![](https://i.ormos.uk/2e/93/2e930447aa918832a8cbd957d97353aaa7740263f1f3f572a821361b6fea40f8.jpg)
 
  
 
@@ -263,7 +263,7 @@ render_recovery: []
   
 
   
-![](http://archive.wizards.com/mtg/images/daily/events/gpbei14/T8%20Watanabe.jpg)
+![](https://i.ormos.uk/e4/68/e46825b1c87eb3b1618ebb439da0a0da45a0055bc9550d1d9a58a982d13ceb01.jpg)
 
  
 
@@ -303,7 +303,7 @@ render_recovery: []
   
 
   
-![](http://archive.wizards.com/mtg/images/daily/events/gpbei14/T8%20Ge.jpg)
+![](https://i.ormos.uk/db/dc/dbdc6e64b28ec74f45e7120e4cbf2b375bbdb288a44ad9151b53bbe4a92699b3.jpg)
 
  
 
@@ -343,7 +343,7 @@ render_recovery: []
   
 
   
-![](http://archive.wizards.com/mtg/images/daily/events/gpbei14/T8%20Sawada.jpg)
+![](https://i.ormos.uk/12/7f/127fcdc8503530bb98f2649ebad44cffa627004b72ee2cea778845e0abe7bde8.jpg)
 
  
 

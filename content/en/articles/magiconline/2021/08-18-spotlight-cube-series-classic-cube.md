@@ -99,7 +99,7 @@ While there are many sweet things to do in this cube, you cannot ignore the spee
 
 ## Green Creature Combo
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kitchen+Finks)](https://web.archive.org/web/20210818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitchen+Finks)
+[![](https://i.ormos.uk/f8/d9/f8d97c206bbc1dff8fd00b38f9124733c460eb3c748ce29136578e280b9e65a0.jpg)](https://web.archive.org/web/20210818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitchen+Finks)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Vizier+of+Remedies)](https://web.archive.org/web/20210818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vizier+of+Remedies)
 
@@ -127,9 +127,9 @@ There are a lot of combos in the cube, and throwing basically any of them in a d
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Reanimate)](https://web.archive.org/web/20210818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reanimate)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sneak+Attack)](https://web.archive.org/web/20210818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sneak+Attack)
+[![](https://i.ormos.uk/6e/eb/6eeb503d3a34b4947174e9b93c0c01df5d95222dd5963295a098edbf172d0770.jpg)](https://web.archive.org/web/20210818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sneak+Attack)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Oath+of+Druids)](https://web.archive.org/web/20210818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oath+of+Druids)
+[![](https://i.ormos.uk/8d/96/8d96b3bfdf6b0eb6f3ecdf3d7da73b059182c0663c82595a8bb82668ff3af9ef.jpg)](https://web.archive.org/web/20210818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oath+of+Druids)
 
 Out of all the combos in the cube, some have more support than others. The examples I gave above with [Splinter Twin](https://web.archive.org/web/20210818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Splinter+Twin), [Thassa's Oracle](https://web.archive.org/web/20210818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thassa%27s+Oracle), and [Hullbreacher](https://web.archive.org/web/20210818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hullbreacher) are cool, but the combo pieces don't have enough redundancy to yield a hyper-linearized version of that strategy. Cheating things into play, however, has a pretty high density. There are a lot of large creatures to put into play, and lots of tutoring, card draw, and discard outlets in blue, red, and black. This deck should be viable and strong at every table.
 
@@ -137,9 +137,9 @@ Out of all the combos in the cube, some have more support than others. The examp
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin+Welder)](https://web.archive.org/web/20210818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Welder)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tinker)](https://web.archive.org/web/20210818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tinker)
+[![](https://i.ormos.uk/6b/b7/6bb747014232d933faca5c9489c05e75692dd0a25ca3b4a2f344b334364ef613.jpg)](https://web.archive.org/web/20210818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tinker)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sundering+Titan)](https://web.archive.org/web/20210818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sundering+Titan)
+[![](https://i.ormos.uk/96/4f/964feed616df46d370510f91f9334becfed5e458792ea1a5767a615552ff52ac.jpg)](https://web.archive.org/web/20210818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sundering+Titan)
 
 Most commonly Izzet, but occasionally Rakdos, this deck is all about artifacts. Play as many mana rocks as you can and get a big artifact into play; or just cast [Upheaval](https://web.archive.org/web/20210818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Upheaval). One of the other benefits of this deck is that the strategy doesn't fall on its face without access to the expensive artifacts. [Goblin Welder](https://web.archive.org/web/20210818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Welder) can gain good value off cards like [Retrofitter Foundry](https://web.archive.org/web/20210818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Retrofitter+Foundry) and [Chromatic Star](https://web.archive.org/web/20210818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chromatic+Star). And as far as value goes, there is redundancy in [Emry, Lurker of the Loch](https://web.archive.org/web/20210818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Emry%2C+Lurker+of+the+Loch), [Goblin Engineer](https://web.archive.org/web/20210818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Engineer), and [Daretti, Scrap Savant](https://web.archive.org/web/20210818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Daretti%2C+Scrap+Savant). My main word of advice is not to forget about discard outlets, as getting the artifacts into the graveyard is the hardest part.
 
@@ -155,11 +155,11 @@ Thanks to the increased density of cheap red interaction and cheap blue cantrips
 
 ## The Rock
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tarmogoyf)](https://web.archive.org/web/20210818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf)
+[![](https://i.ormos.uk/a1/af/a1af85e8f0e9d25243ab6fd828ee91fb371522ab3d3fa8664c59b35618978a93.jpg)](https://web.archive.org/web/20210818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Grim+Flayer)](https://web.archive.org/web/20210818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grim+Flayer)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dark+Confidant)](https://web.archive.org/web/20210818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Confidant)
+[![](https://i.ormos.uk/b6/b2/b6b2dcc1aa66aec99bf3b12788333c8baca5b582899aeb1114f576c2232a9b7b.jpg)](https://web.archive.org/web/20210818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Confidant)
 
 This is a Golgari midrange deck that often has ways to leverage the graveyard. Whether that is through [Delirium](https://web.archive.org/web/20210818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Delirium), reanimation, or recursion is dependent on the cards you have access to. This deck very often splashes for gold cards like [Bloodbraid Elf](https://web.archive.org/web/20210818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodbraid+Elf), [Oko, Thief of Crowns](https://web.archive.org/web/20210818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oko%2C+Thief+of+Crowns), or [Lingering Souls](https://web.archive.org/web/20210818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lingering+Souls). [Emrakul, the Promised End](https://web.archive.org/web/20210818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Emrakul%2C+the+Promised+End) is often the best top-end if the deck is properly constructed to use it, and black comes with the tools to tutor for it. Additionally, there is a variant of this deck that is more heavily red to play [Dragon's Rage Channeler](https://web.archive.org/web/20210818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragon%27s+Rage+Channeler) and [Ragavan, Nimble Pilferer](https://web.archive.org/web/20210818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ragavan%2C+Nimble+Pilferer) on turn one.
 
@@ -185,7 +185,7 @@ This cube supports aggressive decks in three colors: white, black, and red. Give
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Benalish+Marshal)](https://web.archive.org/web/20210818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Benalish+Marshal)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Armageddon)](https://web.archive.org/web/20210818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Armageddon)
+[![](https://i.ormos.uk/99/48/9948575d3a03b391e675bc1395aec70777e19c5d00f4bcbaf09ef69959901db8.jpg)](https://web.archive.org/web/20210818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Armageddon)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Elspeth%2C+Knight-Errant)](https://web.archive.org/web/20210818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elspeth%2C+Knight-Errant)
 
@@ -195,9 +195,9 @@ The white aggressive deck has classic tax-style cards like [Thalia, Guardian of 
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gravecrawler)](https://web.archive.org/web/20210818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gravecrawler)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hymn+to+Tourach)](https://web.archive.org/web/20210818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hymn+to+Tourach)
+[![](https://i.ormos.uk/98/15/981550afb15b8fe3af4121676c4ed91026374e3503c4e5c742600ada6df88dc1.jpg)](https://web.archive.org/web/20210818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hymn+to+Tourach)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Contamination)](https://web.archive.org/web/20210818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Contamination)
+[![](https://i.ormos.uk/80/21/802116df9a46a459910b3126e8912c7ec580d42f39b2767ef17d17fc60d0c76b.jpg)](https://web.archive.org/web/20210818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Contamination)
 
 Black aggro has been in my cube since its inception and has put up high-performing results forever. What black provides that red and white don't are hand disruption and recursion. Picking apart opponents' hands is one of the best forms of disruption in cubes of this power level. Pair that form of disruption with threats that are resilient to removal, and you have a recipe for success.
 

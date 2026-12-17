@@ -105,7 +105,7 @@ In addition, there's also the option of drafting artifact-based decks in this ar
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Emry%2C+Lurker+of+the+Loch)](https://web.archive.org/web/20210803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Emry%2C+Lurker+of+the+Loch)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tinker)](https://web.archive.org/web/20210803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tinker)
+[![](https://i.ormos.uk/6b/b7/6bb747014232d933faca5c9489c05e75692dd0a25ca3b4a2f344b334364ef613.jpg)](https://web.archive.org/web/20210803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tinker)
 
 Blue Artifacts varies much more widely than White Aggro. You can complement white's aggressive artifact strategies by splashing for cards like [Ensoul Artifact](https://web.archive.org/web/20210803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ensoul+Artifact), though it's much more likely that you'll end up in a midrange blue artifact approach featuring cards like [Emry, Lurker of the Loch](https://web.archive.org/web/20210803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Emry%2C+Lurker+of+the+Loch) and [Urza, Lord High Artificer](https://web.archive.org/web/20210803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urza%2C+Lord+High+Artificer).
 
@@ -133,7 +133,7 @@ It's very easy to make a classic Azorius Control deck in this cube with all the 
 
 ## Selesnya Sacrifice Combo
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kitchen+Finks)](https://web.archive.org/web/20210803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitchen+Finks)
+[![](https://i.ormos.uk/f8/d9/f8d97c206bbc1dff8fd00b38f9124733c460eb3c748ce29136578e280b9e65a0.jpg)](https://web.archive.org/web/20210803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitchen+Finks)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Good-Fortune+Unicorn)](https://web.archive.org/web/20210803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Good-Fortune+Unicorn)
 
@@ -159,7 +159,7 @@ A Selesnya archetype with an aggressive lean. You're looking to use [Conclave Me
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nightpack+Ambusher)](https://web.archive.org/web/20210803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nightpack+Ambusher)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Remand)](https://web.archive.org/web/20210803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Remand)
+[![](https://i.ormos.uk/fa/a8/faa841c7d214391a3ef7e8ff3967f714ebd4acf78d66a2aab1ccfdfd393d5b74.jpg)](https://web.archive.org/web/20210803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Remand)
 
 Counter your opponent's spells, use card draw to keep digging through your deck, and look to stick in a flash threat like [Nightpack Ambusher](https://web.archive.org/web/20210803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nightpack+Ambusher) that can take over the game or just make your opponent dead. If you can get a hold of [Wilderness Reclamation](https://web.archive.org/web/20210803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wilderness+Reclamation), you can really push this archetype over the top.
 
@@ -167,7 +167,7 @@ Counter your opponent's spells, use card draw to keep digging through your deck,
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Exploration)](https://web.archive.org/web/20210803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Exploration)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Crucible+of+Worlds)](https://web.archive.org/web/20210803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crucible+of+Worlds)
+[![](https://i.ormos.uk/f5/d1/f5d12a4f00fe866f4338ec51b17c40566bf1e26935625b0e4f122a2cbfdd89f3.jpg)](https://web.archive.org/web/20210803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crucible+of+Worlds)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dark+Depths)](https://web.archive.org/web/20210803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Depths)
 

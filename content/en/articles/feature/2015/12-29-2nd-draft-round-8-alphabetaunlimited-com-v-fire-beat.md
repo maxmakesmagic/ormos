@@ -61,7 +61,7 @@ render_recovery:
 ---
 *Josh Bennett*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gptaipei01/942.jpg)
+![](https://i.ormos.uk/57/05/5705c1cfe15ddda760949922a4e4fb97a881117749f8248ea722caca03ca8f31.jpg)
 
 The color lines were drawn early in this draft, with a first-pack Stalking Assassin setting Toshiki Tsukamoto into blue-black, and Ikeda and Williams clearly heading into the red-black mirror. The first few packs were gold for Benafel, netting him two Excludes, Fact or Fiction, and Armored Guardian. Clegg's green base accepted a Darigaaz easily.
 

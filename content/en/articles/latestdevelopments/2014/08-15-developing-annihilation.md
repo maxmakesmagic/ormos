@@ -101,9 +101,9 @@ The way we have been changing removal also lets us create creatures that can be 
 
 This isn't to say we couldn't ever print a card like [Lightning Bolt](https://web.archive.org/web/20140815000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt) or even [Path to Exile](https://web.archive.org/web/20140815000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Path+to+Exile) again in Standard, but we are going to be careful about when we do it. This change in removal is an experiment, much like strong and cheap hexproof creatures. It may have the intended effect or it may not—although, I have personally enjoyed how it has shaped our FFL. I could see us printing [Terminate](https://web.archive.org/web/20140815000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terminate) in a gold set, for example, to give one color pair a strong and efficient removal spell and to shake Standard up a bit. It's just more of something we will do from time to time, as a way of pushing one strategy or color pair, rather than a ubiquitous part of all Standard environments.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lightning%20Bolt)](https://web.archive.org/web/20140815000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning%20Bolt)
+[![](https://i.ormos.uk/8c/a8/8ca8d678d54ad0fa984afd93ad1ce4439d6a097f36050d57d38892e35add180d.jpg)](https://web.archive.org/web/20140815000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning%20Bolt)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Terminate)](https://web.archive.org/web/20140815000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terminate)
+[![](https://i.ormos.uk/ec/42/ec426d453decb43ca5e386bc1b10c0d9ef0114ee7f4ce43bc9a2429306bffcb5.jpg)](https://web.archive.org/web/20140815000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terminate)
 
 The Changing Face of Wraths
 

@@ -64,7 +64,7 @@ The first time I faced down Eric's [Lord of the Pit](https://web.archive.org/web
 
 I thumbed the top card of my library, held my breath, and drew . . . a [Wind Drake](https://web.archive.org/web/20150908000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wind+Drake). I lost that game in short order, but it was okay. I knew what deck I wanted to build next.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lord+of+the+Pit)](https://web.archive.org/web/20150908000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lord+of+the+Pit)
+[![](https://i.ormos.uk/93/f6/93f673ebc842f55304c7e5b063f33419c3db174b70e929e869c7f21bb9b80e76.jpg)](https://web.archive.org/web/20150908000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lord+of+the+Pit)
 
 A few weeks later, I had my very own copy of [Lord of the Pit](https://web.archive.org/web/20150908000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lord+of+the+Pit). I dropped it onto the table during a four-player game, cackling like a maniac. It wasn't long before I learned how rotten it feels to take 7 damage each turn from your own Demon while your friends laugh at you for not having any creatures to feed it.
 

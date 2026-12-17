@@ -167,7 +167,7 @@ For another, it helps give power to decks of fewer colors: we expected the three
 
 So, we started looking into the well of what these lands could do. We liked the idea of a land that had counters so it could play well with proliferate. And that's when we started thinking about two classic artifacts in a similar space, which *definitely* fit that war feeling:
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Powder+Keg)](https://web.archive.org/web/20190416000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Powder+Keg)
+[![](https://i.ormos.uk/52/78/52788e972e094734ec4fac3fd29713395106d8ddc868f559169c0779c16e78cc.jpg)](https://web.archive.org/web/20190416000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Powder+Keg)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ratchet+Bomb)](https://web.archive.org/web/20190416000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ratchet+Bomb)
 

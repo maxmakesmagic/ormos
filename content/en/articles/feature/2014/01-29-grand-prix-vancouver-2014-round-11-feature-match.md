@@ -70,7 +70,7 @@ Froehlich led with island and [Cloudfin Raptor](https://web.archive.org/web/2014
 
  
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpvan14/r11_rietzl.jpg)
+![](https://i.ormos.uk/dc/e0/dce05e9e9257ac8d82a67ddc9c922e70a702711fdf699ad270a71ebab067cf31.jpg)
 
   
 *Paul Rietzl* 
@@ -108,7 +108,7 @@ Rietzl untapped and drew, then immediately put down [Nightveil Specter](https://
 
  
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpvan14/r11_froehlich.jpg)
+![](https://i.ormos.uk/3b/ae/3bae74672d1aaedd6aaa830923a5f6a14a6badf476ce6d29ee68cea135555d05.jpg)
 
   
 *Eric Froehlich* 

@@ -62,7 +62,7 @@ archive_source:
 render_recovery: []
 ---
   
-![](http://archive.wizards.com/mtg/images/daily/events/gpmel14/Wei%20Yifan.jpg)
+![](https://i.ormos.uk/f3/4e/f34eefba20526ce4c1326e00edc9a35f4ff8a8aa624fc03c5138f4b45a16959e.jpg)
 
 **Wei Yifan**  
 **Age:** 25 **Hometown:** Wollongong, Australia **Occupation:** Student 
@@ -98,7 +98,7 @@ render_recovery: []
 * * *
 
   
-![](http://archive.wizards.com/mtg/images/daily/events/gpmel14/Ash%20Webster.jpg)
+![](https://i.ormos.uk/e2/60/e260f7bfa990fd1417e91103fed7bca50c4e36adaa03eb052a002e30f19d730d.jpg)
 
 **Ash Webster** **Age:** 20 **Hometown:** Perth, Australia **Occupation:** Pool Boy 
 
@@ -131,7 +131,7 @@ render_recovery: []
 * * *
 
   
-![](http://archive.wizards.com/mtg/images/daily/events/gpmel14/Sung-Wook%20Nam.jpg)
+![](https://i.ormos.uk/9c/2e/9c2e1d02b53fec08690ad81d96a6593e0db5a803628e425f3e0ebdbe43336fd4.jpg)
 
 **Nam Sung-Wook** **Age:** 32 **Hometown:** South Korea **Occupation:** Student 
 
@@ -164,7 +164,7 @@ render_recovery: []
 * * *
 
   
-![](http://archive.wizards.com/mtg/images/daily/events/gpmel14/Zheng%20Jingwei.jpg)
+![](https://i.ormos.uk/8b/c1/8bc1f0e2f24b67f950993af16c0024bdfde3120e56dbcc1470985d1b455aa3f7.jpg)
 
 **Joe Zheng Jingwei** **Age:** 23 **Hometown:** Wellington, New Zealand **Occupation:** Store Owner 
 
@@ -197,7 +197,7 @@ render_recovery: []
 * * *
 
   
-![](http://archive.wizards.com/mtg/images/daily/events/gpmel14/Patty%20Robertson.jpg)
+![](https://i.ormos.uk/00/68/0068bd2b2605391dd64e03441795f29d8450fd02a9a24d5ab9557cef2d2595e9.jpg)
 
 **Patrick Robertson** **Age:** 28 **Hometown:** Melbourne, Australia **Occupation:** PhD Student 
 
@@ -230,7 +230,7 @@ render_recovery: []
 * * *
 
   
-![](http://archive.wizards.com/mtg/images/daily/events/gpmel14/Luke%20McGlaughlin.jpg)
+![](https://i.ormos.uk/a3/79/a3796510ab1a3b7946ca52101ddc8848670a40a17b13930220b2cf6f9da90aaf.jpg)
 
 **Luke McGlaughlin** **Age:** 21 **Hometown:** Adelaide, Australia **Occupation:** Cook 
 
@@ -263,7 +263,7 @@ render_recovery: []
 * * *
 
   
-![](http://archive.wizards.com/mtg/images/daily/events/gpmel14/Craig%20Chapman.jpg)
+![](https://i.ormos.uk/f6/59/f65940ed89c613c1ff4182b932e4665aa6d95a92990a64b036a63e2e27a33e39.jpg)
 
 **Craig Chapman** **Age:** 29 **Hometown:** Perth, Australia **Occupation:** Father of two 
 
@@ -300,7 +300,7 @@ render_recovery: []
 * * *
 
   
-![](http://archive.wizards.com/mtg/images/daily/events/gpmel14/Hao-Shan%20Huang.jpg)
+![](https://i.ormos.uk/a8/ac/a8ac328bdcbbf5d5bc8d021a6a51461d162d4db384a9a33a3fbc69d5463e523e.jpg)
 
 **Huang Hao-Shan** **Age:** 31 **Hometown:** Taichung, Taiwan **Occupation:** Semi Pro Player, Part-Time Student 
 

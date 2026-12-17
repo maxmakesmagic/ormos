@@ -146,7 +146,7 @@ There is a full breakout of how these galaxy foils are found in Collector Booste
 
 Previously, all *Un-* set *Magic* cards appeared with a silver border instead of the typical black border. [As Mark Rosewater explained when introducing *Unfinity*](/en/articles/makingmagic/2021/11-29-to-unfinity-and-beyond), many cards found in previous *Un-* sets were perfectly suitable (and even later became) black-border cards as part of a typical *Magic* release.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=The+Cheese+Stands+Alone)](https://web.archive.org/web/20220920000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=The+Cheese+Stands+Alone)
+[![](https://i.ormos.uk/e2/25/e225ca5a6efa1e39bb3ba22b61b4f977fd32931e9e8532c1b2cdfac8151d746e.jpg)](https://web.archive.org/web/20220920000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=The+Cheese+Stands+Alone)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Barren+Glory)](https://web.archive.org/web/20220920000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Barren+Glory)
 

@@ -84,11 +84,11 @@ Diaochan, Artful Beauty
 
 Dragonlair Spider
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Decree+of+Pain)](https://web.archive.org/web/20160719043921/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Decree+of+Pain) 
+[![](https://i.ormos.uk/6f/73/6f7383083431ce816b770f39ac781f7be34c9fa43f2f1a7701bca79177c6c277.jpg)](https://web.archive.org/web/20160719043921/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Decree+of+Pain) 
 
 Decree of Pain
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Duplicant)](https://web.archive.org/web/20160719043921/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duplicant) 
+[![](https://i.ormos.uk/a2/2b/a22b8dc55662f72fcb93f8e8a67392cb42485f19dec660f3f9d84b9750ccbbdc.jpg)](https://web.archive.org/web/20160719043921/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duplicant) 
 
 Duplicant
 
@@ -112,7 +112,7 @@ Maelstrom Wanderer
 
 Mind's Eye
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mirari%27s+Wake)](https://web.archive.org/web/20160719043921/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirari%27s+Wake) 
+[![](https://i.ormos.uk/cd/2b/cd2b62e428fd33f69481f640d7c9b9d3b3ca2e9b0127dd35238a4ca0e38f60c5.jpg)](https://web.archive.org/web/20160719043921/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirari%27s+Wake) 
 
 Mirari's Wake
 
@@ -124,11 +124,11 @@ The Mimeoplasm
 
 Rhystic Study
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Scroll+Rack)](https://web.archive.org/web/20160719043921/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scroll+Rack) 
+[![](https://i.ormos.uk/b4/5f/b45fdf2ff8d47181b4b08340e1534ad6f39d737220b9bc649267f5b7937c3ba4.jpg)](https://web.archive.org/web/20160719043921/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scroll+Rack) 
 
 Scroll Rack
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sylvan+Library)](https://web.archive.org/web/20160719043921/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Library) 
+[![](https://i.ormos.uk/c5/81/c5810955ab414c83f5eee56a2c472ee06227d97e00a85119dcd24cbaa80db6f8.jpg)](https://web.archive.org/web/20160719043921/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Library) 
 
 Sylvan Library
 
@@ -136,11 +136,11 @@ Sylvan Library
 
 Vela the Night-Clad
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Azusa%2C+Lost+but+Seeking)](https://web.archive.org/web/20160719043921/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Azusa%2C+Lost+but+Seeking) 
+[![](https://i.ormos.uk/72/d3/72d3c1c966b22b77cdde09c8c95e2ee994d6a05e3df22ed078db3e9d071239f1.jpg)](https://web.archive.org/web/20160719043921/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Azusa%2C+Lost+but+Seeking) 
 
 Azusa, Lost but Seeking
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Brion+Stoutarm)](https://web.archive.org/web/20160719043921/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brion+Stoutarm) 
+[![](https://i.ormos.uk/21/90/21904926fc1116ab0bc20bcabd274d64f54467f30c5697660eb2ac3524f34de4.jpg)](https://web.archive.org/web/20160719043921/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brion+Stoutarm) 
 
 Brion Stoutarm
 
@@ -148,7 +148,7 @@ Brion Stoutarm
 
 Glissa, the Traitor
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Godo%2C+Bandit+Warlord)](https://web.archive.org/web/20160719043921/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Godo%2C+Bandit+Warlord) 
+[![](https://i.ormos.uk/ff/84/ff842e6ddf3abdd1e32765fefb62c24bbe8cdcf0c52f81b4fede1d7a00e83d03.jpg)](https://web.archive.org/web/20160719043921/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Godo%2C+Bandit+Warlord) 
 
 Godo, Bandit Warlord
 
@@ -156,7 +156,7 @@ Godo, Bandit Warlord
 
 Grimgrin, Corpse-Born
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Karn%2C+Silver+Golem)](https://web.archive.org/web/20160719043921/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Karn%2C+Silver+Golem) 
+[![](https://i.ormos.uk/1f/36/1f3665e8f66e5a230b9105b0d253d9f8e6180a43dafbf74115646693274bcb32.jpg)](https://web.archive.org/web/20160719043921/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Karn%2C+Silver+Golem) 
 
 Karn, Silver Golem
 
@@ -168,7 +168,7 @@ Karrthus, Tyrant of Jund
 
 Mayael the Anima
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sliver+Queen)](https://web.archive.org/web/20160719043921/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sliver+Queen) 
+[![](https://i.ormos.uk/c5/0d/c50db4d7c1f0cd72e398c475663f04fd241f25017a64738c7cc10e69208ba756.jpg)](https://web.archive.org/web/20160719043921/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sliver+Queen) 
 
 Sliver Queen
 

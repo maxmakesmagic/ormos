@@ -76,7 +76,7 @@ Consider for example my last trip to Pro-Tour Nice. One evening where we closed 
 
 Those are the moments that make for lasting memories....
 
-![](http://www.wizards.com/sideboard/images/PTNice02/a998.jpg)  
+![](https://i.ormos.uk/21/50/2150ae98992d4b20215b7a39b8faca2a36499a839268dfa713cd7446ab3dfdc3.jpg)  
 *The judges team from Pro-Tour Nice*
 
 And it's kind of fun to think about, that I have more people of a foreign nationality, that I call my friends, than my ten closest friends have between them.

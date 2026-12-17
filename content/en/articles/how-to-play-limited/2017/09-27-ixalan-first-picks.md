@@ -120,7 +120,7 @@ These are the cards you are thrilled to first-pick. The order does matter some h
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Imperial+Aerosaur)](https://web.archive.org/web/20170927000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Imperial+Aerosaur)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Air+Elemental)](https://web.archive.org/web/20170927000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Air+Elemental)
+[![](https://i.ormos.uk/cd/04/cd0449c6a7e81ed0b2e783bc9bbe8b80a180564fef88880d4e9d97fe4d02ef49.jpg)](https://web.archive.org/web/20170927000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Air+Elemental)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Deadeye+Tracker)](https://web.archive.org/web/20170927000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deadeye+Tracker)
 

@@ -118,7 +118,7 @@ In the end I chose [Goblin Bombardment](https://web.archive.org/web/201502240000
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin+Bombardment)](https://web.archive.org/web/20150224000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Bombardment)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ashnod%27s+Altar)](https://web.archive.org/web/20150224000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ashnod%27s+Altar)
+[![](https://i.ormos.uk/4a/a8/4aa838e232896fd8c6336622631c560735fed6c471af5ff87fbf6599b0f08019.jpg)](https://web.archive.org/web/20150224000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ashnod%27s+Altar)
 
 # Mana issues
 
@@ -128,7 +128,7 @@ While I looked at [Yavimaya Elder](https://web.archive.org/web/20150224000000/ht
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rattleclaw+Mystic)](https://web.archive.org/web/20150224000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rattleclaw+Mystic)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sakura-Tribe+Elder)](https://web.archive.org/web/20150224000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sakura-Tribe+Elder)
+[![](https://i.ormos.uk/86/6e/866ed5c7b7a6e4df2160c93b49b6f2984a11b0878453785928c480e91fe89413.jpg)](https://web.archive.org/web/20150224000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sakura-Tribe+Elder)
 
 # Artifacts and Enchantments
 

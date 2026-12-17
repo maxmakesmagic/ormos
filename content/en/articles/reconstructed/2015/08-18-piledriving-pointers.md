@@ -182,7 +182,7 @@ However, I don't see that happening very often. This deck only has 20 lands, and
 
 So, I'd like to move down to a single copy. If you draw the singleton in your opening hand it's still plenty passable, and you can craft a plan around it. If you draw it later on, it can help set up a big turn. And in a pinch it can be a twelfth one-drop to help you have a first turn play.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin+Piledriver)](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Piledriver)
+[![](https://i.ormos.uk/3d/d7/3dd7daa8697cceef7ad8cd53314e19817cc1c8a7c447665ab0f4d423740c45ff.jpg)](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Piledriver)
 
 This is the reprint that made me want to pick up this deck again. Piledriver has always been one of the, well . . . *driving* forces behind the deck, ever since the card showed up in *Onslaught* block. The damage output off an unblocked Piledriver is huge! And in conjunction with cards such as [Legion Loyalist](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Legion+Loyalist), it's more battle-ready than ever. I'm keeping all four.
 
@@ -212,15 +212,15 @@ This is likely to provide around +2/+0 or more to your entire team—and since i
 
 Now, Animosity does have its drawbacks: It isn't a creature and is only good if you already have a board presence, so you don't want to draw a ton of them. Moreover, back to the original point, there is only so much room for three-drops in this deck. But I'll happily take two copies of this one.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin+King)](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+King)
+[![](https://i.ormos.uk/bc/a0/bca0a95cbe7dd4a0d3d4e28203e877d3489b091f2a10ed33963eef2e711a138b.jpg)](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+King)
 
 If every other deck was guaranteed to have Mountains, I'd consider it—but that doesn't happen to be the case. This could certainly be a fine sideboard card, but the +1/+1 on its own isn't enough to justify this three-drop.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lightning+Bolt)](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt)
+[![](https://i.ormos.uk/8c/a8/8ca8d678d54ad0fa984afd93ad1ce4439d6a097f36050d57d38892e35add180d.jpg)](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt)
 
 No, it's not a Goblin. Yes, it is the most efficient burn spell ever printed. A format staple, you would have to give me a really good reason for a red aggressive deck to not feature [Lightning Bolt](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt). It both goes to the face and clears out the way—and both are excellent here.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin+Grenade)](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Grenade)
+[![](https://i.ormos.uk/c4/8e/c48eddb797c5cfa699025ffd978eeb060fa5de0ec19a3f08c29910a429215c8b.jpg)](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Grenade)
 
 Normally, this is the kind of card I would want to trim down to three copies, because it's card disadvantage and you don't want to have too many in your hand early. However, none of that really matters *if* *your* *opponent is dead.* Game advantage, after all, is more important than card advantage.
 

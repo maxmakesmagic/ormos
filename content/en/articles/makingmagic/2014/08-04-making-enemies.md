@@ -72,7 +72,7 @@ Welcome to Predator Week. In honor of Garruk's dark transformation highlighted i
 
 Greven il-Vec (*Tempest*)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Commander%20Greven%20il-Vec)](https://web.archive.org/web/20140804000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Commander%20Greven%20il-Vec)
+[![](https://i.ormos.uk/57/3b/573b5344c18989c008420e968ea5c36d0beb5a8976b4e30341d12d484b50b19f.jpg)](https://web.archive.org/web/20140804000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Commander%20Greven%20il-Vec)
 
 One of the rules of villains is what I call the Brains/Brawn Henchman Rule. The main villain needs to have a lesser villain to serve as a sidekick. The reason for this person is you need to give your heroes a chance to work their way up to defeating the main villain, and this sidekick serves as a prelude to the "final boss battle." Now, it is important when creating your villain to have one villain with brains and one villain with brawn. If the main villain is a brainy villain, then the sidekick needs to be brawny. If the main villain is brawny, then the sidekick needs to be brainy.
 
@@ -84,7 +84,7 @@ We decided to give him decent-sized stats with power greater than toughness. 7/5
 
 Vhati *il*-Dal
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Vhati%20il-Dal)](https://web.archive.org/web/20140804000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vhati%20il-Dal)
+[![](https://i.ormos.uk/d8/80/d8801781c743214330d6d9297fc6923373af09af27b63120013a62e07e39fa80.jpg)](https://web.archive.org/web/20140804000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vhati%20il-Dal)
 
 This is [Vhati *il*-Dal](https://web.archive.org/web/20140804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vhati+il-Dal), second-in-command of the *Predator* I talked about above. In the story, when Vhati sees Greven and Gerrard fighting, he gets a great idea. He could fire on the *Weatherlight*, blowing it out of the sky, which would then cause it to plummet, killing everyone aboard—including the one man between him and becoming captain of the ship. It was a great idea in theory, but the *Weatherlight* was able to take a little more damage than Vhati thought it could. So all he really does was apparently kill Gerrard, which made Greven quite angry (in retrospect, a poor decision).
 
@@ -128,7 +128,7 @@ And that is how the [Cabal Patriarch](https://web.archive.org/web/20140804000000
 
 Phage (*Legions*)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Phage%20the%20Untouchable)](https://web.archive.org/web/20140804000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phage%20the%20Untouchable)
+[![](https://i.ormos.uk/b3/cf/b3cfc1d79c6ebd9a0d68138969948c75be534810d7341cf9fe1a4f792d4ab05f.jpg)](https://web.archive.org/web/20140804000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phage%20the%20Untouchable)
 
 In the *Odyssey*/*Onslaught* story, Kamahl had a sister named Jeska. Through some dark means, Jeska got transformed into an evil character named Phage, whose touch killed. When I sat down to design the character, that trait seemed like the most important quality.
 

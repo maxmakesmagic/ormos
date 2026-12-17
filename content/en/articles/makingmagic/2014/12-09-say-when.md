@@ -304,7 +304,7 @@ My favorite thing is the very first playtest with a new mechanic that I'm excite
 
 2005.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Clone)](https://web.archive.org/web/20141209000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Clone)
+[![](https://i.ormos.uk/4c/7b/4c7b34bb6b385824329a9eb68561c3a55be799766de1efa20d3dde2f9980ad40.jpg)](https://web.archive.org/web/20141209000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Clone)
 
 [Jules Robins (‏‪‏‪@JulesRobins**)**](https://twitter.com/JulesRobins)**: When do you move from spitballing new ideas to tweaking a stable framework?**
 

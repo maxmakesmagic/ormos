@@ -103,7 +103,7 @@ That was expected. What was less expected was the discovery of the following phe
 
 I dubbed these cards—ones where they were simple to the beginner but more advanced to the experienced player—lenticular cards. The term comes from a technique, sometimes used on trading cards, where multiple images are stuck on a card with a system that allows you to see different pictures as you tilt the card.
 
-![](http://archive.wizards.com/mtg/images/daily/mm/mm188_lenticularKitty.gif)
+![](https://i.ormos.uk/3f/5d/3f5d6d2270634a28fd54fdf0bffe47b3142ceb952cbce67ad159a55fdc5a5cde.gif)
 
 The example I first used when [I introduced the concept of lenticular cards](https://web.archive.org/web/20141216000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/mm/188) to all of you was [Black Cat](https://web.archive.org/web/20141216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Black+Cat). To a beginner, [Black Cat](https://web.archive.org/web/20141216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Black+Cat) is a two-mana 1/1 creature that has a nice surprise when it dies (the opponent discards a card). To the experienced player, though, the card is all about the death trigger. The threat of the death trigger influences how the card is played, something the beginner is oblivious to as he or she doesn't yet think about causality of play decisions. (I'll get to this in a minute.)
 

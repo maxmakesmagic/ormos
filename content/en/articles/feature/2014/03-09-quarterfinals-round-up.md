@@ -95,7 +95,7 @@ Apparently, on the West Coast, "Thpth" is actually shorthand for "I declare my s
 
 **Michael Sigrist 1 – 0 Luis Scott-Vargas**
 
-![](http://archive.wizards.com/mtg/images/daily/events/gprich14/qf_sigrist.jpg)  
+![](https://i.ormos.uk/74/c0/74c0c0d6a31ddd1adeb718941823528e0b9ab4d5c90126b1b5063731b350680a.jpg)  
 *Michael Sigrist* 
 
 **Game Two**
@@ -110,7 +110,7 @@ Scott-Vargas's second-turn accelerator, [Noble Hierarch](https://web.archive.org
 
 Sigrist kept the [Arcbound Ravager](https://web.archive.org/web/20140309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Ravager), [Vault Skirge](https://web.archive.org/web/20140309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vault+Skirge), [Blinkmoth Nexus](https://web.archive.org/web/20140309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blinkmoth+Nexus), and an Island. Before attackers he laid down a [Darksteel Citadel](https://web.archive.org/web/20140309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darksteel+Citadel) and cast a [Master of Etherium](https://web.archive.org/web/20140309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Master+of+Etherium). This drew a wince from Luis. The Ravager had become a 4/4, and Luis, ever-conscious of his life total chump-blocked with his Kataki.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Arcbound+Ravager)](https://web.archive.org/web/20140309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Ravager)
+[![](https://i.ormos.uk/6f/17/6f17a8af4fb4a5267995bce88a2f3f45ac085698761ffb664575e3b61545272d.jpg)](https://web.archive.org/web/20140309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Ravager)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Master+of+Etherium)](https://web.archive.org/web/20140309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Master+of+Etherium)
 
@@ -139,7 +139,7 @@ His Tempo Twin deck can be a beast to handle, because it can always threaten to 
 
 [Memnite](https://web.archive.org/web/20140309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Memnite), [Springleaf Drum](https://web.archive.org/web/20140309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Springleaf+Drum), [Signal Pest](https://web.archive.org/web/20140309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Signal+Pest), and [Inkmoth Nexus](https://web.archive.org/web/20140309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inkmoth+Nexus) hit the field for Vipin Chackonal on the first turn. Luis Scott-Vargas heard the slaps of cardboard onto the table from the other side of the Top 8 tables and said, "I don't know exactly what's in play, but it probably includes a [Mox Opal](https://web.archive.org/web/20140309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mox+Opal), maybe two."
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Springleaf+Drum)](https://web.archive.org/web/20140309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Springleaf+Drum)
+[![](https://i.ormos.uk/64/5b/645b440831ecd9af0be65431302af53a68ab9f80b1ceac55948c55f035fac102.jpg)](https://web.archive.org/web/20140309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Springleaf+Drum)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Memnite)](https://web.archive.org/web/20140309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Memnite)
 
@@ -160,7 +160,7 @@ Whether Parke was at 6 life or 7, Parked couldn't find an answer in time to stop
 
 **Vipin Chackonal 1 – 0 Jamie Parke**
 
-![](http://archive.wizards.com/mtg/images/daily/events/gprich14/qf_chackonal.jpg)  
+![](https://i.ormos.uk/b2/a3/b2a32f7b04d3bca1e11ebbd8261bde6f4215add13732713692c598bdfcd4c486.jpg)  
 *Vipin Chackonal* 
 
 **Game Two**
@@ -175,7 +175,7 @@ Chackonal tried to beat as fast as he could, but killing on turn three, on the d
 
 **Vipin Chackonal 1 – 1 Jamie Parke**
 
-![](http://archive.wizards.com/mtg/images/daily/events/gprich14/qf_parke.jpg)  
+![](https://i.ormos.uk/02/56/025608ed12c0c9d089530c6685f732540bcde21580edbd2edd07df5299379471.jpg)  
 *Jamie Parke* 
 
 **Game Three**

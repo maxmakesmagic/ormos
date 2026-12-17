@@ -1307,7 +1307,7 @@ Trample *(This creature can deal excess combat damage to defending player or pla
 
 * * *
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nantuko+Husk)](https://web.archive.org/web/20150708000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nantuko+Husk)
+[![](https://i.ormos.uk/cf/97/cf97032bffe8ee8317474d8fec2509157774d4fbf3ac6b7c42933751a64d9b9e.jpg)](https://web.archive.org/web/20150708000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nantuko+Husk)
 
 > *Nantuko Husk  
 >  2B  
@@ -1494,7 +1494,7 @@ Trample *(This creature can deal excess combat damage to defending player or pla
 
 * * *
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Revenant)](https://web.archive.org/web/20150708000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Revenant)
+[![](https://i.ormos.uk/2e/16/2e1624c521ba51f7acc5d6470b07eb8e259449db06ebec650b11404c3881a8d6.jpg)](https://web.archive.org/web/20150708000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Revenant)
 
 > *Revenant  
 >  4B  

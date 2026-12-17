@@ -59,7 +59,7 @@ render_recovery:
   - press@wizards.com
   occurrences: 1
 ---
-![](http://wizards.com//mtg/images/daily/events/ptjou14/JOU_PTHeader.jpg)
+![](https://i.ormos.uk/3a/47/3a479711bb834d59d196a7b48c981cbaf45449b91622fe54c3534d1e54b48831.jpg)
 
   
 

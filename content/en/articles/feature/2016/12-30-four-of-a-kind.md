@@ -144,7 +144,7 @@ However, the power of this card late game came from being exactly what you wante
 
 Or how about this creature:
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tarmogoyf)](https://web.archive.org/web/20161230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf)
+[![](https://i.ormos.uk/a1/af/a1af85e8f0e9d25243ab6fd828ee91fb371522ab3d3fa8664c59b35618978a93.jpg)](https://web.archive.org/web/20161230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf)
 
 A turn-two [Tarmogoyf](https://web.archive.org/web/20161230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf) doesn't tend to be too impressive immediately, but it quickly scales up. Like [Sylvan Advocate](https://web.archive.org/web/20161230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Advocate), it's a huge creature late in the game and something you can plop down early and be fine with. You could have an opening hand with four [Tarmogoyf](https://web.archive.org/web/20161230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf)s and have it be a reasonable keep sometimes!
 
@@ -190,7 +190,7 @@ Imagine you're playing a burn deck that wants to send a lot of direct damage to 
 
 This is just inherently true for many creatures, because even better than one strong creature is *two* strong creatures! For some it's even more true, though. Take a tribal lord, for instance:
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Imperious+Perfect)](https://web.archive.org/web/20161230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Imperious+Perfect)
+[![](https://i.ormos.uk/90/91/909140b4304066f2edb9e37502b260621d7e677eaf0ff996079446ce50c76587.jpg)](https://web.archive.org/web/20161230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Imperious+Perfect)
 
 Pumping up all of your Elves in an Elf deck once is great; doing so twice is bonkers! They each affect each other, in addition to making all of your other creatures even larger.
 

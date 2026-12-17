@@ -127,7 +127,7 @@ White goes the widest of all the colors in the cube, with some token themes and 
 
 ## Blue Blink
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Man-o%27-War)](https://web.archive.org/web/20210504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Man-o%27-War)
+[![](https://i.ormos.uk/5a/d4/5ad406ffcd9553cf9ecff507ef76366375e401a59cb5e21316c51a24159da4af.jpg)](https://web.archive.org/web/20210504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Man-o%27-War)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Watcher+for+Tomorrow)](https://web.archive.org/web/20210504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Watcher+for+Tomorrow)
 

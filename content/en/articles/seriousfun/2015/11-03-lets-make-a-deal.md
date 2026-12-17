@@ -145,7 +145,7 @@ Dawnbreak Reclaimer needs to stay on the battlefield, or at the very least, it n
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Spellskite)](https://web.archive.org/web/20151103000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spellskite)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lightning+Greaves)](https://web.archive.org/web/20151103000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Greaves)
+[![](https://i.ormos.uk/70/92/7092c5139b3afa706298d11f37203dbf350cd97926b60965d39ef7bab4f7f234.jpg)](https://web.archive.org/web/20151103000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Greaves)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swiftfoot+Boots)](https://web.archive.org/web/20151103000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swiftfoot+Boots)
 
@@ -153,7 +153,7 @@ You'll also want creature cards in your graveyard. Ideally you won't want anythi
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sun+Titan)](https://web.archive.org/web/20151103000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sun+Titan)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fact+or+Fiction)](https://web.archive.org/web/20151103000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fact+or+Fiction)
+[![](https://i.ormos.uk/1b/f3/1bf34a2b7d00ef76295cba66a44d68b2b58583f6ddaeb3c603d6a67fe38fee66.jpg)](https://web.archive.org/web/20151103000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fact+or+Fiction)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Angel+of+Serenity)](https://web.archive.org/web/20151103000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Angel+of+Serenity)
 

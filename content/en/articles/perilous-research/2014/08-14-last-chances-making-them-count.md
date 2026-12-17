@@ -257,8 +257,8 @@ Sort by:
 [Deal Another Hand](https://web.archive.org/web/20140814000000/http://magic.wizards.com/en)
 
 *   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Misty+Rainforest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Remand)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lightning+Bolt)
+*   ![](https://i.ormos.uk/fa/a8/faa841c7d214391a3ef7e8ff3967f714ebd4acf78d66a2aab1ccfdfd393d5b74.jpg)
+*   ![](https://i.ormos.uk/8c/a8/8ca8d678d54ad0fa984afd93ad1ce4439d6a097f36050d57d38892e35add180d.jpg)
 *   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Stomping+Ground)
 *   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pestermite)
 *   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sulfur+Falls)
@@ -266,7 +266,7 @@ Sort by:
 
 Todd Anderson's Tarmo-Twin deck is the perfect middle ground between aggression and combo. Anderson has been piloting this archetype for months and his win percentage with the deck in the few tournaments I'm aware of is staggering (well above 80%). Todd Anderson—Pro Tour regular, multiple-time Grand Prix Top 8 competitor, [StarCityGames](http://www.starcitygames.com/) event assassin—applies pressure on the opponent with efficient removal, countermagic, and threats like [Tarmogoyf](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf), but it's able to punish opponents for tapping out by winning the game out of nowhere with [Splinter Twin](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Splinter+Twin) combos. [Splinter Twin](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Splinter+Twin) decks have become less popular and much less powerful over the last few weeks as many decks are now including four copies of [Abrupt Decay](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abrupt+Decay). This deck overloads the opponents' removal and [Huntmaster of the Fells](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Huntmaster+of+the+Fells) punishes opponents for playing the removal spells that can't target it until it's done a huge amount of work. This is likely the best kind of [Splinter Twin](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Splinter+Twin) strategy for the format's final PTQs.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tarmogoyf)](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf)
+[![](https://i.ormos.uk/a1/af/a1af85e8f0e9d25243ab6fd828ee91fb371522ab3d3fa8664c59b35618978a93.jpg)](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Splinter%20Twin)](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Splinter%20Twin)
 
@@ -397,8 +397,8 @@ Sort by:
 *   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wurmcoil+Engine)
 *   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Spellskite)
 *   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Karn+Liberated)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Chromatic+Sphere)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Urza%27s+Tower)
+*   ![](https://i.ormos.uk/23/b4/23b44e7e2cd6c147b30cf0d053b0aa57eb74ad5523dc248167d7bbba61eb10f0.jpg)
+*   ![](https://i.ormos.uk/99/ca/99cac9ee67609bb9e3450e1885f2c8683499a0eff8b94a47f1070a1bb363a2f5.jpg)
 
 Jeremy Gagne is a New Jersey player who's about to get his first taste of the Pro Tour thanks to his Tron deck. Tron is very well positioned in the current format. The deck performs incredibly well against the format's "fair" decks, but it tends to be weak to combo strategies, especially the most streamlined ones. [Wurmcoil Engine](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wurmcoil+Engine) is the best possible threat against black-green-based decks like Jund, Junk, and straight black-green. [Karn Liberated](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Karn+Liberated) and [Emrakul, the Aeons Torn](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Emrakul%2C+the+Aeons+Torn) ensure that the deck will be able to overcome any late-game situation against control strategies. The deck seems to have the best footing for the upcoming weeks PTQs and I wouldn't be surprised to see it emerge victorious in some of the remaining events.
 
@@ -513,8 +513,8 @@ Sort by:
 [Deal Another Hand](https://web.archive.org/web/20140814000000/http://magic.wizards.com/en)
 
 *   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Abrupt+Decay)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dark+Confidant)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dark+Confidant)
+*   ![](https://i.ormos.uk/b6/b2/b6b2dcc1aa66aec99bf3b12788333c8baca5b582899aeb1114f576c2232a9b7b.jpg)
+*   ![](https://i.ormos.uk/b6/b2/b6b2dcc1aa66aec99bf3b12788333c8baca5b582899aeb1114f576c2232a9b7b.jpg)
 *   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Marsh+Flats)
 *   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Verdant+Catacombs)
 *   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Inquisition+of+Kozilek)
@@ -524,7 +524,7 @@ Dan Musser won his PTQ last weekend with Junk, one of the format's up-and-coming
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lingering%20Souls)](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lingering%20Souls)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Garruk%20Wildspeaker)](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Garruk%20Wildspeaker)
+[![](https://i.ormos.uk/c5/2b/c52bc9bbd5aefcaf7c67af6ac08f186b611e4d547837e2495b9cb702b8a6af45.jpg)](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Garruk%20Wildspeaker)
 
 #### Nicholas Heal's Red Deck Wins
 
@@ -620,15 +620,15 @@ Sort by:
 *   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
 *   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
 *   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rift+Bolt)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lightning+Bolt)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lightning+Bolt)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Grim+Lavamancer)
+*   ![](https://i.ormos.uk/8c/a8/8ca8d678d54ad0fa984afd93ad1ce4439d6a097f36050d57d38892e35add180d.jpg)
+*   ![](https://i.ormos.uk/8c/a8/8ca8d678d54ad0fa984afd93ad1ce4439d6a097f36050d57d38892e35add180d.jpg)
+*   ![](https://i.ormos.uk/95/ad/95adf2b8e8ce61ec8853986b91befd0cbdeac4e363ba4ff16ac8bca3c020c4dc.jpg)
 
 Nicholas Heal crushed last weekend with Red Deck Wins, winning a PTQ and at least Top 4ing another large event. My friend, Larry Swasey, lost to Heal in both Top 8s and regaled me with stories of Heal's mastery of red spells. The deck aims to reduce the opponent's life total from 20 to 0 as quickly as possible, but there's a lot more play to it than one might imagine. Heal went for the long con last weekend, explaining to Swasey why he wouldn't board in [Blood Moon](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Moon) against him on Saturday and then blew him out of the water with [Blood Moon](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Moon) to take home victory on Sunday. Red Deck Wins seems like it's in a strong spot now with most players not playing white or combo and I expect it to be one of the biggest decks this coming weekend.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blood%20Moon)](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood%20Moon)
+[![](https://i.ormos.uk/66/4a/664a341ab4fb1c6b5a1df1820c0a74d4fd27e04ddc22d5a8333bf1c36ad4edf4.jpg)](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood%20Moon)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lightning%20Bolt)](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning%20Bolt)
+[![](https://i.ormos.uk/8c/a8/8ca8d678d54ad0fa984afd93ad1ce4439d6a097f36050d57d38892e35add180d.jpg)](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning%20Bolt)
 
 #### Spencer Garnier's Faeries
 
@@ -857,11 +857,11 @@ Sort by:
 [Deal Another Hand](https://web.archive.org/web/20140814000000/http://magic.wizards.com/en)
 
 *   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Reclamation+Sage)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Temple+Garden)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Birds+of+Paradise)
+*   ![](https://i.ormos.uk/b7/3e/b73e172e4466b28bfba6617d5c277a3e7e445395090016e1c411e417395492b1.jpg)
+*   ![](https://i.ormos.uk/5c/90/5c90d93173a2203519d1e580204bee7e1f35c36846100b6947f08f302b2004eb.jpg)
 *   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Grove+of+the+Burnwillows)
 *   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Grove+of+the+Burnwillows)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kiki-Jiki%2C+Mirror+Breaker)
+*   ![](https://i.ormos.uk/de/92/de92e9a71dc10ab3f574e1adfd0497060ff8ecec57469c5c87478fd8fb66b892.jpg)
 *   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Noble+Hierarch)
 
 Ralph Betesh took down a PTQ last weekend with Kiki-Pod. He's had a lot of success with the deck in the past, but Conner Rice finally convinced him to include [Stonehorn Dignitary](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stonehorn+Dignitary) somewhere in the 75 and Betesh recognizes it as the card that allowed him to win the PTQ, repeatedly blanking the attack steps of Affinity players using [Stonehorn Dignitary](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stonehorn+Dignitary) with [Restoration Angel](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Restoration+Angel) and [Kiki-Jiki, Mirror Breaker](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kiki-Jiki%2C+Mirror+Breaker). [Venser, Shaper Savant](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Venser%2C+Shaper+Savant) was also an all-star, bouncing lands to stop opponents paying for Pacts and countering [Chord of Calling](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chord+of+Calling)s repeatedly thanks to [Restoration Angel](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Restoration+Angel). This is some of the best tech we've seen, and I'm expecting Pod decks to adapt and include this new tech in the final weeks of the PTQ season.
@@ -982,8 +982,8 @@ Sort by:
 
 *   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fauna+Shaman)
 *   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Chord+of+Calling)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hallowed+Fountain)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Birds+of+Paradise)
+*   ![](https://i.ormos.uk/7a/ee/7aeedb5cd24f40beae9a36a07a006f9bbb907b0b342d123bc48c6378ba69821b.jpg)
+*   ![](https://i.ormos.uk/5c/90/5c90d93173a2203519d1e580204bee7e1f35c36846100b6947f08f302b2004eb.jpg)
 *   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Voice+of+Resurgence)
 *   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Noble+Hierarch)
 *   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Harmonic+Sliver)
@@ -1106,7 +1106,7 @@ Sort by:
 
 Pro Tour regular Chapman Sim won a PTQ with Black-Green Rock in Singapore. According to Sim, the straight black-green version of the deck takes a lot less damage from its lands than Jund or Junk versions of the strategy. These few points of life were key in many of his games at the PTQ. Sim contacted me and described the deck's greatest strengths and weaknesses. [Treetop Village](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treetop+Village) usually ends up doing more damage than [Raging Ravine](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Raging+Ravine) because of trample and reduced mana requirements, and it doesn't take up a full turn. Losing [Lightning Bolt](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt) is a big deal, but replacing it with additional discard and [Slaughter Pact](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slaughter+Pact) makes it not hurt too badly. [Slaughter Pact](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slaughter+Pact) allowed Sim to tap out repeatedly without having to worry about being comboed by [Splinter Twin](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Splinter+Twin) on key turns. Sim quoted Martin Jůza saying, "No one plays around [Slaughter Pact](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slaughter+Pact)."
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Treetop%20Village)](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treetop%20Village)
+[![](https://i.ormos.uk/da/9a/da9afaaa00beb5a9a51b710660bc6b7259170d236599582ee2ccc5579bd51b18.jpg)](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treetop%20Village)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Slaughter%20Pact)](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slaughter%20Pact)
 

@@ -164,7 +164,7 @@ Haunted Altar
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nether%20Traitor)](https://web.archive.org/web/20140716000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nether%20Traitor)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Phyrexian%20Altar)](https://web.archive.org/web/20140716000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian%20Altar)
+[![](https://i.ormos.uk/38/b1/38b16cb15d4636a8f7258301a82877ae49c3da9b5c6d941f9375385f1439d736.jpg)](https://web.archive.org/web/20140716000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian%20Altar)
 
 Now, this combo isn't exactly new. It can also be done with two copies of [Nether Traitor](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nether+Traitor), but [Spirit Bonds](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spirit+Bonds) makes it so you don't have to rely on getting two out of your four copies. I'll also include [Genesis Chamber](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Genesis+Chamber) as an additional backup that doesn't require any mana to work.
 
@@ -250,9 +250,9 @@ Now comes the choice of what creatures to abuse, now that their detrimental ente
 
 [Eater of Days](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eater+of+Days) is absolutely massive, and flying and trample make it very hard for your opponent to stop. Its drawback is normally prohibitively costly, requiring you to give up your next two turns in exchange for your oversized creature. With [Hushwing Gryff](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hushwing+Gryff), you suddenly have a 9/8 for four mana, with no other costs.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Phyrexian%20Dreadnought)](https://web.archive.org/web/20140716000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian%20Dreadnought)
+[![](https://i.ormos.uk/70/9d/709ddd69808c34a9e8b7c866f9f560c1504c92505c2c9c8f0b1b17b174129533.jpg)](https://web.archive.org/web/20140716000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian%20Dreadnought)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Eater%20of%20Days)](https://web.archive.org/web/20140716000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eater%20of%20Days)
+[![](https://i.ormos.uk/e1/71/e1711eaa7c435206c809fe2655e14d25653b581f949d72c1d22731d59b4a65b1.jpg)](https://web.archive.org/web/20140716000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eater%20of%20Days)
 
 [Dust Elemental](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dust+Elemental) isn't as big, but flash can help you play around counterspells and catch your opponent off guard. Finally, [Demonlord of Ashmouth](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Demonlord+of+Ashmouth) is the weakest of the bunch as far as power for cost goes, but it does have undying to allow it to dodge removal spells. Unlike most of the other creatures, it can also be cast normally in a pinch if you don't have a way to get rid of its drawback. I've also added [Path to Exile](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Path+to+Exile) to defend you from any particularly problematic creatures.
 

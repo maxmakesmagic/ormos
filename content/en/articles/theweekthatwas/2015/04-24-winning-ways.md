@@ -148,7 +148,7 @@ If you follow anybody on social media who plays, talks about, or makes *Magic* c
 
 * * *
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Verdant+Force)](https://web.archive.org/web/20150424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Verdant+Force)
+[![](https://i.ormos.uk/45/e6/45e692ab90fb47132781cf3e176b4fbbab2f29cd1e99d845932d70a5a5b29a6f.jpg)](https://web.archive.org/web/20150424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Verdant+Force)
 
 This card is special because it reminds me of my friend and neighbor Pat Donovan, who died several years ago and whom I miss terribly. I will always remember him qualifying for the Pro Tour at an Extended PTQ with [Natural Order](https://web.archive.org/web/20150424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Natural+Order) and [Verdant Force](https://web.archive.org/web/20150424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Verdant+Force), while everyone around him was [Donating](https://web.archive.org/web/20150424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Donate) [Illusions of Grandeur](https://web.archive.org/web/20150424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Illusions+of+Grandeur) and protecting it with [Force of Will](https://web.archive.org/web/20150424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+of+Will).
 
@@ -160,13 +160,13 @@ I wrote about [my love for this card](/en/articles/feature/2003/06-04-name-that-
 
 * * *
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gaea%27s+Blessing)](https://web.archive.org/web/20150424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gaea%27s+Blessing)
+[![](https://i.ormos.uk/4d/0c/4d0c5adbe143460a65f0994682b4bc1376305832b547b1a8988949c5520c6ad4.jpg)](https://web.archive.org/web/20150424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gaea%27s+Blessing)
 
 There are going to be a lot of blue and/or green cards on this list. One of the first Standard decks I ever built was How to Keep an Idiot Busy, which relied on multiple [Feldon's Cane](https://web.archive.org/web/20150424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Feldon%27s+Cane)s to cycle through cantrips as quickly as possible. Eventually that was replaced by Blessing. [I wrote about my history with these decks](/en/articles/theweekthatwas/2013/01-11-how-to-keep-me-busy) (although [Serene Remembrance](https://web.archive.org/web/20150424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serene+Remembrance) was *not* one of the close calls for the Top 8 card).
 
 * * *
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Natural+Affinity)](https://web.archive.org/web/20150424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Natural+Affinity)
+[![](https://i.ormos.uk/8c/94/8c948a80161fd87b9fea5147a3abdc64711631ac7d36271f3c471c8c19bb996a.jpg)](https://web.archive.org/web/20150424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Natural+Affinity)
 
 I am definitely a quixotic deck builder, and one of my tiltiest efforts (multiple ways to read that word here) was [Natural Affinity](https://web.archive.org/web/20150424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Natural+Affinity). During *Masques* Block Constructed, I had a deck that would ramp out as many lands as possible and attack your opponent to death with all your lands. Ideally you would tap [Vine Trellis](https://web.archive.org/web/20150424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vine+Trellis) and two Islands to play [Natural Affinity](https://web.archive.org/web/20150424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Natural+Affinity), and then return those two Islands before blockers were declared…to tap all your opponent's creatures and lands (which were now also creatures).
 
@@ -178,7 +178,7 @@ I only play him in one of my Commander decks, but I have so much love for this c
 
 * * *
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Power+Sink)](https://web.archive.org/web/20150424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Power+Sink)
+[![](https://i.ormos.uk/21/49/2149eadf6fa0b668628956095e437b5a2b6208886a1b1bacc0a88c862b215f87.jpg)](https://web.archive.org/web/20150424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Power+Sink)
 
 But, specifically, this one:
 
@@ -192,7 +192,7 @@ I loved this *Innistrad* Draft deck so much I jammed pretty much every single re
 
 * * *
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Upheaval)](https://web.archive.org/web/20150424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Upheaval)
+[![](https://i.ormos.uk/05/14/0514938b416bd98a5cb7450a0bf5d98d1ce3ba6529ebd74435424c90e4cc1d72.jpg)](https://web.archive.org/web/20150424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Upheaval)
 
 I started playing this card almost immediately after it and [Zombie Infestation](https://web.archive.org/web/20150424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zombie+Infestation) were passed to me in a Prerelease draft. I played those two cards in Constructed in what would have been a pretty prescient deck, had my [Shadowmage Infiltrator](https://web.archive.org/web/20150424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shadowmage+Infiltrator)s just been [Psychatog](https://web.archive.org/web/20150424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychatog)s.
 

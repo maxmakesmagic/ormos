@@ -92,7 +92,7 @@ render_recovery:
 
 There's a lot of quarterfinals action to get to, so why are you even bothering with this introduction? Read the recaps already!
 
-<table><tbody><tr><td>&#10;			<div><img src="http://archive.wizards.com/mtg/images/daily/events/gpphi14/Jensen%20QF.JPG"></div>&#10;			</td>&#10;			<td>&#10;			<div><img src="http://archive.wizards.com/mtg/images/daily/events/gpphi14/Skarren%20QF.JPG"></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/98/65/98652587e014e5dfa5f590404eb772adf02fe4cebeabb4b955161e10b5fc6961.jpg"></div>&#10;			</td>&#10;			<td>&#10;			<div><img src="https://i.ormos.uk/16/a3/16a384a1f67958db5beaf12acba96c54e8eea2780d9205b902dce87f2bbc5146.jpg"></div>&#10;			</td>&#10;		</tr></tbody></table>
 
   
   
@@ -109,7 +109,7 @@ Depends on who you ask. Jensen had trouble getting anything going in the first g
 
 The second game wasn't much better, as Jensen kept a land-light hand and missed his third land drop for a while. Forced to play Chosen by Heliod on one of Skarren's creatures, Jensen had to scramble just to stay in the match at all. Setessan Oathsworn received an Aspect of Hydra and, just like that, Jensen was the first to fall in the quarterfinals.
 
-<table><tbody><tr><td>&#10;			<div><img src="http://archive.wizards.com/mtg/images/daily/events/gpphi14/Mancuso%20QF.JPG"></div>&#10;			</td>&#10;			<td>&#10;			<div><img src="http://archive.wizards.com/mtg/images/daily/events/gpphi14/Goldsein%20QF.JPG"></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/a8/ea/a8ea1820dccde2f3e0264952a79dff674325f1858dde8deb2a32efb8566c9497.jpg"></div>&#10;			</td>&#10;			<td>&#10;			<div><img src="https://i.ormos.uk/d5/1b/d51b2592fdcd8dee393a0de45f091212eb4ce7bad1f3658d72a644aa4019e860.jpg"></div>&#10;			</td>&#10;		</tr></tbody></table>
 
   
   
@@ -130,7 +130,7 @@ That left Mancuso and Goldstein facing the all-important third game. Both had al
 
 But Mancuso quickly one-upped him with a parade of larger creatures, pump spells, and even the occasional removal in the form of Time to Feed and Shredding Winds. Eventually Mancuso went really big with a Nemesis of Mortals. Reap What is Sown provided another significant push. When that Shredding Winds felled a Wingsteed Rider after an attempt to give it lifelink, that was more than enough for Mancuso's monsters to take over.
 
-<table><tbody><tr><td>&#10;			<div><img src="http://archive.wizards.com/mtg/images/daily/events/gpphi14/Duke%20QF.JPG"></div>&#10;			</td>&#10;			<td>&#10;			<div><img src="http://archive.wizards.com/mtg/images/daily/events/gpphi14/Mondon%20QF.JPG"></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/8e/b5/8eb54a68582f244f5a57c789393ac895b7778c6c8ffb579830baa9774b5592ed.jpg"></div>&#10;			</td>&#10;			<td>&#10;			<div><img src="https://i.ormos.uk/0d/55/0d5576614f635767501ad8d7c94269e28ef497b97700d939dbb585803a44f40c.jpg"></div>&#10;			</td>&#10;		</tr></tbody></table>
 
   
   

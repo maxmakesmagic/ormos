@@ -54,7 +54,7 @@ archive_source:
   sha256: 11236ee70b66331b7fbdbd23265d953d20afe1b4d364f47458437b7ad843630b
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPTUR01/turn8alphabetaunl.jpg)*Team [www.alphabetaunlimited.com](http://www.alphabetaunlimited.com/)*
+![](https://i.ormos.uk/4b/e1/4be102ba902650541efff1a6f19ccf07914e186888112e00dd4ba03fdb78e6e0.jpg)*Team [www.alphabetaunlimited.com](http://www.alphabetaunlimited.com/)*
 
 ### [www.alphabetaunlimited.com:](http://www.alphabetaunlimited.com/)
 
@@ -129,7 +129,7 @@ Still with twenty minutes in the round they stopped shuffling and trash-talking 
 
 The next creature was a lot tougher to deal it: Charging Troll. Davis thought for a long time while Noah Boeken guaranteed he would win his match. Brian finally made up his mind and used a Tribal Flames on the Troll. Ryan regenerated, tapping out, but that couldn't solve a Darigaaz's Charm.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPTUR01/Turn8Twomenandababy.jpg)*Two men and a baby*
+![](https://i.ormos.uk/38/82/3882e63e544098212c2e16762706523a299c8d1847eaf83b891b5a6faf7205c2.jpg)*Two men and a baby*
 
 > Ryan: "Was it that hard?! What took you so long?!"  
 >  Brian (pointing at the Darigaaz's Charm): "There was a lot of tricks out here!"

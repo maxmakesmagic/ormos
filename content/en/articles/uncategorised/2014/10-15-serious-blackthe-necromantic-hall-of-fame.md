@@ -126,7 +126,7 @@ Let's take a look at a few other hall-worthy cards in depth.
 
 This breaks my heart. Sheoldred, aka The Other Woman in My Life, has a way of just taking over games, and I really want her to be #1 with a bullet. Maybe she's #11 with two bullets? Alas, she has raw power, but she is missing two things that you need to dominate the animal rankings: she doesn't gain in power as you gain more opponents, and she doesn't force your opponents to make the kind of hard choices that benefit you. She makes everyone else sacrifice their creatures no matter what, so nobody has an incentive to attack anyone but you, and while her reanimation effect is wonderfully abusable, she doesn't care about any graveyard but yours, so no pigeon score there. But she'll always be #1 in my heart.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Living%20Death)](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Living%20Death)
+[![](https://i.ormos.uk/6f/20/6f20b606d92fc6d1d5dd72ec33c6f9e65f142407de9a170eb1bacd8369379591.jpg)](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Living%20Death)
 
 **Living Death** 
 

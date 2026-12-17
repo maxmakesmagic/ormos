@@ -88,11 +88,11 @@ See if you can guess what those two years are before scrolling down.
 **[1998 World Championship](https://web.archive.org/web/20140812000000/http://archive.wizards.com/sideboard/article.asp?x=WORLDS98/welcome)—Brian Selden**  
 [Living Death](https://web.archive.org/web/20140812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Living+Death)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Living%20Death)](https://web.archive.org/web/20140812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Living%20Death)
+[![](https://i.ormos.uk/6f/20/6f20b606d92fc6d1d5dd72ec33c6f9e65f142407de9a170eb1bacd8369379591.jpg)](https://web.archive.org/web/20140812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Living%20Death)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Balance)](https://web.archive.org/web/20140812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Balance)
+[![](https://i.ormos.uk/cd/e6/cde68f21f19dd707b0c9132a54a964f67481f3d62ca2d38be249b1cbe081e49f.jpg)](https://web.archive.org/web/20140812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Balance)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Armageddon)](https://web.archive.org/web/20140812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Armageddon)
+[![](https://i.ormos.uk/99/48/9948575d3a03b391e675bc1395aec70777e19c5d00f4bcbaf09ef69959901db8.jpg)](https://web.archive.org/web/20140812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Armageddon)
 
 **[1999 World Championship](https://web.archive.org/web/20140812000000/http://archive.wizards.com/sideboard/article.asp?x=WORLDS99/welcome)—Kai Budde**  
 [Earthquake](https://web.archive.org/web/20140812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Earthquake)  
@@ -111,9 +111,9 @@ See if you can guess what those two years are before scrolling down.
 **[2003 World Championship](https://web.archive.org/web/20140812000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/events/worlds03)—Daniel Zink**  
 [Wrath of God](https://web.archive.org/web/20140812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wrath+of+God)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wildfire)](https://web.archive.org/web/20140812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wildfire)
+[![](https://i.ormos.uk/3b/66/3b66b0ace65f13b799af6b277178ffbbe3a4035cb53f5466e742313c5208b3a7.jpg)](https://web.archive.org/web/20140812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wildfire)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Upheaval)](https://web.archive.org/web/20140812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Upheaval)
+[![](https://i.ormos.uk/05/14/0514938b416bd98a5cb7450a0bf5d98d1ce3ba6529ebd74435424c90e4cc1d72.jpg)](https://web.archive.org/web/20140812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Upheaval)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wrath%20of%20God)](https://web.archive.org/web/20140812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wrath%20of%20God)
 
@@ -133,11 +133,11 @@ See if you can guess what those two years are before scrolling down.
 **[2008 World Championship](https://web.archive.org/web/20140812000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds08/welcome)—Antti Malin**  
 [Infest](https://web.archive.org/web/20140812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Infest)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Akroma%27s%20Vengeance)](https://web.archive.org/web/20140812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akroma%27s%20Vengeance)
+[![](https://i.ormos.uk/f8/d4/f8d4fa6c45455c9cd497152c1efd22b8f14e509f58bceb07e64ebeef410cae27.jpg)](https://web.archive.org/web/20140812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akroma%27s%20Vengeance)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pyroclasm)](https://web.archive.org/web/20140812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyroclasm)
+[![](https://i.ormos.uk/9b/cb/9bcb04b532d753aafc1d5b00f41a573928525a1d61815b1d85944a78452ac273.jpg)](https://web.archive.org/web/20140812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyroclasm)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cloudthresher)](https://web.archive.org/web/20140812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cloudthresher)
+[![](https://i.ormos.uk/2b/49/2b49144edd973c72d83c1e6376a730d24f7638802b11fb4a45e625fef709817b.jpg)](https://web.archive.org/web/20140812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cloudthresher)
 
 **[2009 World Championship](https://web.archive.org/web/20140812000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds09/welcome)—André Coimbra**  
 [Ajani Vengeant](https://web.archive.org/web/20140812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ajani+Vengeant)

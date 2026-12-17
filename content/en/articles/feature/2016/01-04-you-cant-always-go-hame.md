@@ -67,7 +67,7 @@ Once upon a time, uncommon mana fixing simply looked like this:
 
 It was clean, elegant, and even occasionally Constructed playable. [Coastal Tower](https://web.archive.org/web/20160104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Coastal+Tower) and its brethren would be the perfect cards to reprint in expansions that needed uncommon fixing, except for just one thing: their names.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Elfhame+Palace)](https://web.archive.org/web/20160104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elfhame+Palace)
+[![](https://i.ormos.uk/a7/cf/a7cf477c73201f7371884c18a4d4f22c7c857c80330495637808cf82eac9f6a5.jpg)](https://web.archive.org/web/20160104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elfhame+Palace)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shivan+Oasis)](https://web.archive.org/web/20160104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shivan+Oasis)
 

@@ -69,7 +69,7 @@ render_recovery:
 ---
 If you're on the lookout for interesting and slightly offbeat decks, here's one that should tickle your fancy.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tarmogoyf)](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf)
+[![](https://i.ormos.uk/a1/af/a1af85e8f0e9d25243ab6fd828ee91fb371522ab3d3fa8664c59b35618978a93.jpg)](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf)
 
 [Dark Confidant](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Confidant)...[Tarmogoyf](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf)...[Stoneforge Mystic](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stoneforge+Mystic)...These are all cards everyone is familiar with, and it's not unusual to see any of them in a Legacy decklist, it's not every day that one sees them in the *same* decklist.
 

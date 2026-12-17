@@ -195,7 +195,7 @@ Redundancy is everything in a deck like this, so I added a few more damage-deali
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fireslinger)](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fireslinger)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sparksmith)](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sparksmith)
+[![](https://i.ormos.uk/b7/14/b71403b9d189ab647e55dafdb8a9b0e601375cda3ca8b0376be4effaa78135a1.jpg)](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sparksmith)
 
 Although dealing damage 1 or 2 at a time is one way to win the game, I wanted something a bit faster. Since the deck is built around gaining a bunch of life, [Chalice of Life](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chalice+of+Life) seemed like a perfect fit. It doesn't take much to transform it, and as soon as you do your opponent will only have four turns to live. I also added in a few copies of [Test of Endurance](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Test+of+Endurance). While much harder to activate than the Chalice, it causes you to win the game outright at the beginning of your upkeep, giving your opponent only one turn to find an answer.
 

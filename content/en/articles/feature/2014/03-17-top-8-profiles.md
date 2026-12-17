@@ -81,7 +81,7 @@ render_recovery:
   occurrences: 13
 ---
   
-![](http://archive.wizards.com/mtg/images/daily/events/gpba14/martinez_top8.jpg)
+![](https://i.ormos.uk/bf/4d/bf4df9271b5204ab3e5b2299185a88dee5b2ad6a24ae35693406d703206ecf6e.jpg)
 
  
 
@@ -116,7 +116,7 @@ Erebos, God of the Dead
   
 
   
-![](http://archive.wizards.com/mtg/images/daily/events/gpba14/pietragallo_top8.jpg)
+![](https://i.ormos.uk/48/3b/483bc04f51d709ef1d58496453828425f443fcb3c873ae8cecbbf630191fb19b.jpg)
 
  
 
@@ -149,7 +149,7 @@ Lifebane Zombie; was a change in my deck replacing Nightveil Specter after being
   
 
   
-![](http://archive.wizards.com/mtg/images/daily/events/gpba14/tejo_top8.jpg)
+![](https://i.ormos.uk/13/95/13958b94b41061846f4bf1d5714833a07e76f714fa452a47f86696b9ad1717db.jpg)
 
  
 
@@ -182,7 +182,7 @@ Thassa, God of the Sea
   
 
   
-![](http://archive.wizards.com/mtg/images/daily/events/gpba14/echeverria_top8.jpg)
+![](https://i.ormos.uk/ca/f7/caf7e3a14d5cb54222ede00e7dd9f5e0c5758b32d77ee2f8ecb2ea52c29cf702.jpg)
 
  
 
@@ -215,7 +215,7 @@ Thassa, God of the Sea
   
 
   
-![](http://archive.wizards.com/mtg/images/daily/events/gpba14/damodarosa_top8.jpg)
+![](https://i.ormos.uk/4f/41/4f41790e2db7a931a97babf92ed5b6f396fef7bb4dd7c802801b0c6e6ae02c93.jpg)
 
  
 
@@ -248,7 +248,7 @@ Thassa, God of the Sea
   
 
   
-![](http://archive.wizards.com/mtg/images/daily/events/gpba14/monlevade_top8.jpg)
+![](https://i.ormos.uk/18/fe/18fe1c196c4e3488412b1aeb1af1eaed988fc1ff6cb2420be78edcfde538eedb.jpg)
 
  
 
@@ -281,7 +281,7 @@ Xenagos, God of Revels
   
 
   
-![](http://archive.wizards.com/mtg/images/daily/events/gpba14/castro_top8.jpg)
+![](https://i.ormos.uk/4c/5c/4c5c76ae9c9a59cd29a4f4c90622de19cb7d13a95dc34ccb24aa7954f8698e5d.jpg)
 
  
 
@@ -314,7 +314,7 @@ Deathrite Shaman in round 13. Wasn’t it banned? Hahhaha!
   
 
   
-![](http://archive.wizards.com/mtg/images/daily/events/gpba14/dosanjos_top8.jpg)
+![](https://i.ormos.uk/d6/f1/d6f1ae0952bc99f6f815c98d545ca0adf2c3670393fc835cfba8a52a3d41fc80.jpg)
 
  
 

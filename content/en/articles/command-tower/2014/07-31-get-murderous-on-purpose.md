@@ -245,7 +245,7 @@ While combos can do the work, sometimes it's just a pile of cards and value that
 
 The one commander that will always be scarred into my brain as the first priority to kill is [Prime Speaker Zegana](https://web.archive.org/web/20140731000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prime+Speaker+Zegana). It isn't that she is overpowered or broken, although she is a great commander choice, it was the deck she was in made by one of my friends. He would always win if he played this deck around turns 10–13 no matter what happened; the deck seemed foolproof. I recall a funny incident in which I had [Pithing Needle](https://web.archive.org/web/20140731000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pithing+Needle)d a core piece to his deck. I thought we could finally win against Zegana. However, he proceeded to loop turns until he could [Cyclonic Rift](https://web.archive.org/web/20140731000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cyclonic+Rift) the needle off the field and proceed to win.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pithing%20Needle)](https://web.archive.org/web/20140731000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pithing%20Needle)
+[![](https://i.ormos.uk/5e/35/5e35e36db40339976ef591f4974e031ea6f803133ac88888d3fcf0428ec546cb.jpg)](https://web.archive.org/web/20140731000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pithing%20Needle)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cyclonic%20Rift)](https://web.archive.org/web/20140731000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cyclonic%20Rift)
 

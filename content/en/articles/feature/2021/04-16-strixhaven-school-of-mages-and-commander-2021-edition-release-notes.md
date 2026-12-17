@@ -1005,7 +1005,7 @@ Draw a card for each different power among creatures you control.
 
 * * *
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Grinning+Ignus)](https://web.archive.org/web/20210416000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grinning+Ignus)
+[![](https://i.ormos.uk/f3/6a/f36ab737a1f7559a86c7cd4dfd79e5514b1056ab29e20cd25a494265c9201eb5.jpg)](https://web.archive.org/web/20210416000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grinning+Ignus)
 
 Grinning Ignus  
 {2}{R}  
@@ -2194,7 +2194,7 @@ Target player draws X cards. Shuffle Blue Sun's Zenith into its owner's library.
 
 * * *
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Brainstorm)](https://web.archive.org/web/20210416000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brainstorm)
+[![](https://i.ormos.uk/6e/a0/6ea0b1168c672419020b99c05a50737a000427c31abcd38600816add24adfb71.jpg)](https://web.archive.org/web/20210416000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brainstorm)
 
 Brainstorm  
 {U}  
@@ -2439,7 +2439,7 @@ Flashback {3}{R}{R} *(You may cast this card from your graveyard for its flashba
 
 * * *
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Krosan+Grip)](https://web.archive.org/web/20210416000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krosan+Grip)
+[![](https://i.ormos.uk/5d/be/5dbea6daeecc2d2efea07337f8fd21e2001f32d7b05ac0274869bb2f43020dbc.jpg)](https://web.archive.org/web/20210416000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krosan+Grip)
 
 Krosan Grip  
 {2}{G}  
@@ -2457,7 +2457,7 @@ Destroy target artifact or enchantment.
 
 * * *
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lightning+Helix)](https://web.archive.org/web/20210416000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Helix)
+[![](https://i.ormos.uk/20/ab/20ab7da1db732f1b2fb9e6bf80ce81b8c380e60781cf76c9643d156e8f2118d7.jpg)](https://web.archive.org/web/20210416000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Helix)
 
 Lightning Helix  
 {R}{W}  
@@ -2468,7 +2468,7 @@ Lightning Helix deals 3 damage to any target and you gain 3 life.
 
 * * *
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mind%27s+Desire)](https://web.archive.org/web/20210416000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind%27s+Desire)
+[![](https://i.ormos.uk/f0/fd/f0fd23eddee6bc4d278684a12318d83a029317a68b9948b4e7c2e8ec533d412d.jpg)](https://web.archive.org/web/20210416000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind%27s+Desire)
 
 Mind's Desire  
 {4}{U}{U}  
@@ -2659,7 +2659,7 @@ Target player takes an extra turn after this one.
 
 * * *
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Urza%27s+Rage)](https://web.archive.org/web/20210416000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urza%27s+Rage)
+[![](https://i.ormos.uk/a6/01/a601e7a97324d83a9ec465b24b3bfd294f147b14347d68691eb80d21ade0046b.jpg)](https://web.archive.org/web/20210416000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urza%27s+Rage)
 
 Urza's Rage  
 {2}{R}  

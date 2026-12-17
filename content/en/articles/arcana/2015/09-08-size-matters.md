@@ -107,7 +107,7 @@ There wasn't much in the file on [Krosan Cloudscraper](https://web.archive.org/w
 
 **Darksteel Colossus**
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Darksteel+Colossus)](https://web.archive.org/web/20150908000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darksteel+Colossus)
+[![](https://i.ormos.uk/cc/35/cc3585d34d350e81ddd6aa0827080bc872927beb9b1e4fb7d7ffbde16ca34b1a.jpg)](https://web.archive.org/web/20150908000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darksteel+Colossus)
 
 RB 5/2/2003: Might be nice if this was the biggest creature in the block—11/11 would accomplish that. (We had 10/10 for cheap on [Leveler](https://web.archive.org/web/20150908000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leveler))  
  HS 5/2/2003: 11/11? How daring! How bold! Let's doo eeet.  

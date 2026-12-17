@@ -79,7 +79,7 @@ And each Monday we’ll add in a whole new set of packs to practice with. When y
 
  
 
-[![](http://archive.wizards.com/mtg/images/tcg/resources/draft_now.jpg)](https://web.archive.org/web/20140324000000/http://archive.wizards.com/mtg/flash/draftsimulator/magicdrafter.html)
+[![](https://i.ormos.uk/36/c2/36c2053d284f9a2ee567f036745cd6a96b678965d4399f3b1b45444c7c0e0570.jpg)](https://web.archive.org/web/20140324000000/http://archive.wizards.com/mtg/flash/draftsimulator/magicdrafter.html)
 
  
 

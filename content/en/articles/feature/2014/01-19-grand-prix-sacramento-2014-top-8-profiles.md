@@ -53,7 +53,7 @@ archive_source:
 render_recovery: []
 ---
   
-![](http://archive.wizards.com/mtg/images/daily/events/gpsac14/mancuso_top8.jpg)
+![](https://i.ormos.uk/0e/5d/0e5dd4a33d5ff72b97031a20f80d0c49504f1e891cf83e0ad849228745707064.jpg)
 
 Adam Mancuso**Age:** 24**Hometown:** Santa Monica 
 
@@ -76,7 +76,7 @@ Adam Mancuso**Age:** 24**Hometown:** Santa Monica
   
 
   
-![](http://archive.wizards.com/mtg/images/daily/events/gpsac14/maliszewski_top8.jpg)
+![](https://i.ormos.uk/5b/8f/5b8f8b5c9666403632c76f10c00b63a51b466313e34ed7864234e86d168c6697.jpg)
 
 Nathan Maliszewski **Age:** 33**Hometown:** Denver
 
@@ -99,7 +99,7 @@ Nathan Maliszewski **Age:** 33**Hometown:** Denver
  
 
   
-![](http://archive.wizards.com/mtg/images/daily/events/gpsac14/yam_top8.jpg)
+![](https://i.ormos.uk/9b/2f/9b2f575edd30762679773504c7ce7567dd12e624d51cda2fa6d1393e0169f9ae.jpg)
 
 Philip Yam**Age:** 30**Hometown:** San Francisco, CA 
 
@@ -124,7 +124,7 @@ Philip Yam**Age:** 30**Hometown:** San Francisco, CA
   
 
   
-![](http://archive.wizards.com/mtg/images/daily/events/gpsac14/pei_top8.jpg)
+![](https://i.ormos.uk/d7/01/d701a5014ef9ac8f183004a440d04412576e6e741ec0bcd7141ca108049cecb1.jpg)
 
 Eric Pei**Age:** 27**Hometown:** San Francisco, CA 
 
@@ -149,7 +149,7 @@ Eric Pei**Age:** 27**Hometown:** San Francisco, CA
   
 
   
-![](http://archive.wizards.com/mtg/images/daily/events/gpsac14/miller_top8.jpg)
+![](https://i.ormos.uk/c6/92/c692ab1656d68563f43278c8bca11cd78786674501603d57f562be7cd32c8338.jpg)
 
 Ryan Miller **Age:** 24**Hometown:** Pleasant Hill, CA
 
@@ -174,7 +174,7 @@ Ryan Miller **Age:** 24**Hometown:** Pleasant Hill, CA
   
 
   
-![](http://archive.wizards.com/mtg/images/daily/events/gpsac14/martell_top8.jpg)
+![](https://i.ormos.uk/ee/37/ee3777923b43a9f5fa9278267f08b72d4594fa96a9675c38060e918461f8637c.jpg)
 
 Tom Martell **Age:** 31**Hometown:** Mountain View, CA 
 
@@ -199,7 +199,7 @@ Tom Martell **Age:** 31**Hometown:** Mountain View, CA
   
 
   
-![](http://archive.wizards.com/mtg/images/daily/events/gpsac14/lewis_top8.jpg)
+![](https://i.ormos.uk/7e/01/7e0187f306babcc1a4cf8ef7da88b2086e2c979f0f851af5220391687bff20d4.jpg)
 
 Aaron Lewis **Age:** 34**Hometown:** Madison, WI
 
@@ -222,7 +222,7 @@ Aaron Lewis **Age:** 34**Hometown:** Madison, WI
  
 
   
-![](http://archive.wizards.com/mtg/images/daily/events/gpsac14/voellmer_top8.jpg)
+![](https://i.ormos.uk/f5/02/f502a4285619734321ebfd8c40c20edcadf37ee3361071f056137cee5504e017.jpg)
 
 Andy Voellmer **Age:** 25**Hometown:** Berkeley, CA 
 

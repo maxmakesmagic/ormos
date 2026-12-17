@@ -127,7 +127,7 @@ Answer:
 
 This:
 
-![](http://archive.wizards.com/global/images/mtgcom_arcana_91_pic2_en.jpg)
+![](https://i.ormos.uk/be/fe/befe9f4f8520a0067d05d1eb9afa2a4ca735d1c0c77edc2169458d8f83089567.jpg)
 
 One of the rarest cards in existence, this card was only given out to Chanpheng, while all other copies of it—and the printing plates—were ceremonially destroyed.
 

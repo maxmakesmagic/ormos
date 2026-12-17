@@ -159,7 +159,7 @@ And now in *Dragons of Tarkir* we have this:
 
 The color pie is what connects and defines the entire game, and some colors just aren't supposed to get access to certain types of effects. Now, any deck has access to this card:
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shock)](https://web.archive.org/web/20150401000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock)
+[![](https://i.ormos.uk/8b/4b/8b4b55e94cefebf222a9147effdcb9b0af7a1df25db9271dd48063dd42c63701.jpg)](https://web.archive.org/web/20150401000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock)
 
 Sort of. It's much more expensive, but after years of waiting, green finally has access to direct damage again. It's no wonder [Vial of Dragonfire](https://web.archive.org/web/20150401000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vial+of+Dragonfire)'s playtest name was "Bottle Shock".
 

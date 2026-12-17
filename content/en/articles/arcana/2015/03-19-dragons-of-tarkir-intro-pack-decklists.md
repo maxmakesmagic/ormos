@@ -392,7 +392,7 @@ Sort by:
 
 [Deal Another Hand](https://web.archive.org/web/20150319000000/http://magic.wizards.com/en)
 
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Negate)
+*   ![](https://i.ormos.uk/08/b1/08b11db9938589388de5a798b7700cf85f5dbfc8e6f5055be5e01c336b6207da.jpg)
 *   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Youthful+Scholar)
 *   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sidisi%27s+Faithful)
 *   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)

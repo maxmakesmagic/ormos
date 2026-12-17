@@ -72,7 +72,7 @@ Comer's now-Curious Dryad swung for five. Even though Comer forgot to draw for i
 
 Comer mulliganed in Game 2, and Taylor kept an island, Brainstorm, Brainstorm draw. He soon found himself locked into two unproductive draw steps. Comer saw his plight, and remarked "So, it's going to be one of those games is it?", missing his second land drop as well. Taylor thanked him for his sympathy. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gphou02/978.jpg)  
+![](https://i.ormos.uk/2d/f5/2df5cf164415810829babcf0f7067de8e47b435b7485415f4bf40ccfa0c7fd02.jpg)  
 *Eric Taylor*
 
 Unfortunately for him, Comer's deck is better equipped to operate off the one-land draw. He pulled a Sleight of Hand, which Taylor had to Force. Comer Dazed. Taylor paid. Comer did a double-take. Chagrinned, he Forced back. He found a second land.

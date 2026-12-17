@@ -275,7 +275,7 @@ I knew I wasn't alone in the love of lists! [Chief Engineer](https://web.archive
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Chief%20Engineer)](https://web.archive.org/web/20140710000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chief%20Engineer)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mycosynth%20Golem)](https://web.archive.org/web/20140710000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mycosynth%20Golem)
+[![](https://i.ormos.uk/83/d2/83d277e57f85842531f238f04c8a62efc32022e8e0dcf9636bcb06b5e5557234.jpg)](https://web.archive.org/web/20140710000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mycosynth%20Golem)
 
 Michael had a list too, but instead listed two decks he was excited to update:
 

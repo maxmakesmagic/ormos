@@ -392,7 +392,7 @@ At the time Crovax was printed, Legendary was a creature type, Legend, and creat
 
 **Answer to Question #3 – a. [Repentant Vampire](https://web.archive.org/web/20211025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Repentant+Vampire) (*Odyssey*)**
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Repentant+Vampire)](https://web.archive.org/web/20211025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Repentant+Vampire)
+[![](https://i.ormos.uk/28/f3/28f3fa6a3e2366f8cd33823aa7bdaa283d4d5b3a7bfc3207a8f445e9dfadd64f.jpg)](https://web.archive.org/web/20211025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Repentant+Vampire)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=28755)](https://web.archive.org/web/20211025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=28755)
 
@@ -560,7 +560,7 @@ Interestingly, the decision to make Vampires into a characteristic creature type
 
 **Answer to Question #27 – a. *Fifth Dawn***
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mephidross+Vampire)](https://web.archive.org/web/20211025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mephidross+Vampire)
+[![](https://i.ormos.uk/cf/1b/cf1b29366c66463043068289ea1c7b951eb06209dec9386b82159eec09ec378e.jpg)](https://web.archive.org/web/20211025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mephidross+Vampire)
 
 [Mephidross Vampire](https://web.archive.org/web/20211025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mephidross+Vampire) from *Fifth Dawn* has this rules text.
 

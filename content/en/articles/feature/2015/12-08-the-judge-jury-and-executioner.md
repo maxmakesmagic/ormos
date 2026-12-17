@@ -72,7 +72,7 @@ render_recovery:
 
 When you are a judge in Magic, you also are the jury, executioner and a lawyer. A lot of judges are able to hand the hardest cases to someone else, the head judge. Before this last half year, I was always able to hand over those cases in premiere events. I had been the head judge of nationals twice, but that's very different from international events in my opinion. In 2001 I Head judged day 2 of GP Amsterdam because Jaap Brouwer got sick on Sunday, after which I head judged both GP Prague and Turin and then was asked about 2 weeks in advance if I wanted to head judge the European Championships. Being a head judge at those kind of events is a different job altogether, you get a lot less simple questions but when they DO need you, it's not a simple problem most of the time.
 
-![](http://archive.wizards.com/sideboard/images/EURO01/972.jpg)  
+![](https://i.ormos.uk/05/6b/056b4e4bf9c10230df173043adebd4e2d058e223da2786c78f76120a986a1739.jpg)  
 *Gijsbert learning by head judging the European Championships*
 
 So what have I learned this last half year? There is but one answer to that: "A lot!" But the most important thing must be that I learned to be a better investigator. Yes, that's what I meant with lawyer. Let me give an example.
@@ -87,7 +87,7 @@ As the head judge in these kind of scenarios you have to play a lot of different
 
 The most important things in these cases are your people skills and your ability to feel people's incentives. These will hopefully enable you to ask the right questions and interpret the answer correctly. In the end making the right decision.
 
-![](http://archive.wizards.com/sideboard/images/GPAMS01/890.jpg)  
+![](https://i.ormos.uk/34/af/34af5492bd2eeb4b746d1801927d358fce79f26853a168241040bd81d01c858f.jpg)  
 *Gijsbert Hoogendijk (left) and Jaap Brouwer (right) conferring at GP Amsterdam*
 
 Other then making the decision, it should also be done in a timely fashion. So on one hand you are pressed for time - on the other hand you are trying to get all the details. Only through experience will you be able to be faster in the process.

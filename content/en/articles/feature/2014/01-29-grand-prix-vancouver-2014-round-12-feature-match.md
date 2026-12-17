@@ -60,7 +60,7 @@ Hayne says Mono-Black usually just "isn't quite fast enough."He continued that i
 
  
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpvan14/r12_hayne.jpg)
+![](https://i.ormos.uk/3f/3c/3f3cdfa52777d195e81a968f7e7f632e6f0c2907d5391ad7f418e7d8fac363d8.jpg)
 
   
 *Alexander Hayne* 
@@ -91,7 +91,7 @@ Oliver cleared the way for his Rat by nabbing a [Last Breath](https://web.archiv
 
  
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpvan14/r12_oliver.jpg)
+![](https://i.ormos.uk/23/cd/23cd55f5eb78b045e9811ecaf11d2cce44893447b961459e4cee54116d672fee.jpg)
 
   
 *Neal Oliver* 

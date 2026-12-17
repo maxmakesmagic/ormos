@@ -59,7 +59,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gphou02/950.jpg)  
+![](https://i.ormos.uk/bb/2d/bb2d636c7d24179e296983a033a92090054a51bdd55bdaa6061325263cc399d8.jpg)  
 *Brian Hegstad vs. Eric Taylor*
 
 In this Round 11 feature match, two heartthrobs faced off against each other. Both of these men seem to attract the ladies no matter where they go. It was a match of the new versus the old, or, in this case, the prehistoric. Hegstad was playing a TurboLand deck that he has had a lot of success with recently, making Top 16 in PT: New Orleans with it and Top 32 in GP: Sendai. Eric Taylor was also playing the same deck that he played at New Orleans, a combo deck called Raisin Bran that is based around Aluren. Both players are out of contention for Top 8, but a win here will put them much closer to making Top 32.
@@ -68,7 +68,7 @@ Hegstad won the roll and elected to play first, starting off with an Exploration
 
 Eric, fearing that Hegstad would begin to gain too much card advantage the next turn, played an Aluren, the central card for his combo deck. He then used Raven Familiar and Man-O-Wars to look through his deck, but unfortunately he found no more Raven Familiars or Cavern Harpies, and thus he had to pass the turn to Hegstad.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gphou02/951.jpg)  
+![](https://i.ormos.uk/65/15/65154be35833f298c3f03f3f03fe8ca7f3958a074253dbbc763abc58d27cadf1.jpg)  
 *Eric Taylor*
 
 Hegstad was now able to use his Oath, and that let him get a Morphling, but, more importantly, he was now able to begin to "go off" by using multiple Horns of Greed and Explorations to draw through his deck. However, like Eric, he, too, fizzled, and was forced to pass the turn back to Eric. Between his draw for the turn and the 2 cards he drew from playing a land, Eric was able to find a Cavern Harpy, which would basically allow him to draw his entire deck between the Raven Familiar and Aluren, so Hegstad attempted to Counter it. Eric had a Force of Will for that, so Hegstad Thwarted by returning 3 lands to his hand, but Eric had yet another Force of Will and so the Cavern Harpy resolved, and the rest was clockwork: Eric gained a billion life with Cavern Harpy, Man-O-War, Spike Feeder, and Aluren, returned Hegstad's Morphling with Man-o-War, and attacked with a very large and angry Raven Familiar.

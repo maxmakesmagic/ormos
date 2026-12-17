@@ -62,7 +62,7 @@ render_recovery:
   - Decklist
   occurrences: 8
 ---
-![](http://wizards.com//mtg/images/daily/events/gpmex14/winner_shot.jpg)  
+![](https://i.ormos.uk/98/b5/98b575c8990e4ed2b5fd5bae350de5e5689070b584a56095ea5870e9d6a2331b.jpg)  
   
 
 It's going to be one more week before we get to see how the best players in the world adapt to *Born of the Gods* at the Pro Tour, but we got a nice taste of what's to come here this weekend in Mexico City. All weekend long, Marc Lalague had been putting on a clinic of how to approach the format now that *Born of the Gods* is in the mix, and he continued his free lessons all the way to the Top 8. Once there, he managed to navigate an incredibly difficult draft and ended up with a deck that he was quite pleased with. It was easy to see why he was so pleased as he steamrolled his way to the title, only dropping one game on his way to capturing his second Grand Prix title. 
@@ -81,7 +81,7 @@ Congratualtions once again to Marc Lalague, Grand Prix Mexico City champion!
   
   
 
-[![](http://wizards.com//mtg/images/daily/events/arrowR.png)  
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)  
 Day 2 Coverage](https://magic.wizards.com/en/articles/archive/daily-deck/mtg/daily/eventcoverage/gpmex14/day2) 
 
 [![](http://wizards.com//mtg/images/daily/events/arrowRR.png)  
@@ -90,7 +90,7 @@ Day 1 Coverage](https://magic.wizards.com/en/articles/archive/daily-deck/mtg/dai
   
   
 
-<table><tbody><tr><td><img src="http://wizards.com//mtg/images/widgets/twitter/header_200.png"><img src="http://wizards.com//mtg/images/widgets/twitter/footer.png"></td></tr></tbody></table>
+<table><tbody><tr><td><img src="http://wizards.com//mtg/images/widgets/twitter/header_200.png"><img src="https://i.ormos.uk/3c/f2/3cf2cadb0a9b6400cca44acbba01f8f56535b9fdfb72681e1321ecfc281a51ae.png"></td></tr></tbody></table>
 
   
   
@@ -207,7 +207,7 @@ Day 1 Coverage](https://magic.wizards.com/en/articles/archive/daily-deck/mtg/dai
   
 
   
-![](http://wizards.com//mtg/images/daily/events/gpmex14/flores_top8.jpg)
+![](https://i.ormos.uk/5a/dd/5add178f4cb5ebbccc9ce5e39462246c4675201bdf74b52e8c69068c8f959e9f.jpg)
 
 Mario Flores
 
@@ -238,7 +238,7 @@ Mario Flores
   
 
   
-![](http://wizards.com//mtg/images/daily/events/gpmex14/araisa_top8.jpg)
+![](https://i.ormos.uk/8e/6d/8e6d7750cc069541d1b8df3b9ffdfc613eb24febfde3b229671bf3d6cc39f2df.jpg)
 
 Hugo Daniel Araiza Castro
 
@@ -269,7 +269,7 @@ I don’t know if I have a favorite, but if I had to pick one, I’d say the red
   
 
   
-![](http://wizards.com//mtg/images/daily/events/gpmex14/sanchez_top8.jpg)
+![](https://i.ormos.uk/04/e0/04e071eedaa05ec2c20b6ab35ea44296666a2e69d77526768d7ae836e4cf8575.jpg)
 
 Emiliano Sánchez González
 
@@ -300,7 +300,7 @@ I don’t know. But I really want to thank my teammates Miguel Gatica, Cesar “
   
 
   
-![](http://wizards.com//mtg/images/daily/events/gpmex14/freeman_top8.jpg)
+![](https://i.ormos.uk/06/7d/067d6e67e97c4941e149e4d9692103fa188b6de5e34d38615199bde0f26525f4.jpg)
 
 Marcelino Freeman
 
@@ -331,7 +331,7 @@ Marcelino Freeman
   
 
   
-![](http://wizards.com//mtg/images/daily/events/gpmex14/ibarra_top8.jpg)
+![](https://i.ormos.uk/e9/ab/e9abe552fbaf12414816b24b2d922a6f84c7a6e7cde94be3e29c0394bd9685ba.jpg)
 
 Ignacio Ibarra del Rio
 
@@ -362,7 +362,7 @@ I don’t know.
   
 
   
-![](http://wizards.com//mtg/images/daily/events/gpmex14/lalague_top8.jpg)
+![](https://i.ormos.uk/56/b1/56b17bf4867981ae8e3a3cd6f449f782c7978991f932c1bc180b888abc5a58ef.jpg)
 
 Marc Lalague
 
@@ -393,7 +393,7 @@ GP Anaheim 2012 Champion, GP Houston 2013 Semifinals
   
 
   
-![](http://wizards.com//mtg/images/daily/events/gpmex14/rodriguez_top8.jpg)
+![](https://i.ormos.uk/5e/1f/5e1fc54626feffdfb49fc5846c134369ae4e0a8c13f67dd7fd6ed5cf6cd7d101.jpg)
 
 Miguel Angel Rodriguez
 
@@ -424,7 +424,7 @@ PTQGP Albequerque Top 32GP Mexico City 2013 Top 32
   
 
   
-![](http://wizards.com//mtg/images/daily/events/gpmex14/woloshyn_top8.jpg)
+![](https://i.ormos.uk/13/c8/13c84f3eb62ae83fe9fc942dd39e0c5b7462bc891eb35cb822da1343feaac39c.jpg)
 
 Derek Woloshyn
 
@@ -986,7 +986,7 @@ With his spot in the Top 8 secured, you'd think a lot of the pressure would be o
 
 Well, about that...
 
-![](http://wizards.com//mtg/images/daily/events/gpmex14/lalague_top81.jpg)
+![](https://i.ormos.uk/36/17/36178eda0da11581343ac2b51d19fa46bd2399f9f71f430add6409050ab8d0c2.jpg)
 
 *Marc Lalague*
 
@@ -1004,7 +1004,7 @@ The draft started off well, with Lalague picking up the powerful [Fall of the Ha
 
 That is, at least, until things started drying up. While Lalague was able to pick up an on-color scry land thanks to [Temple of Enlightenment](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Temple+of+Enlightenment), the pickings for red and blue were slim. Unbeknownst to him, his right neighbor, Hugo Araiza, was dabbling in both colors as a potential splash to go with his base green deck. 
 
-![](http://wizards.com//mtg/images/daily/events/gpmex14/lalague_top82.jpg)
+![](https://i.ormos.uk/dc/c3/dcc32b2e51679b753b0ca7d97c574dbe2ac3e9b2ad58962c762866ec3f66279c.jpg)
 
 *Marc Lalague*
 
@@ -1063,7 +1063,7 @@ Woloshyn curved out nicely in the first game, stringing a [Bronze Sable](https:/
 
 This game of constantly rising stakes continued for a few turns, with each player adding yet another impressive body to their respective squads. The first truly game-changing moment came soon after Lalague played a [Horizon Scholar](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Horizon+Scholar). With his array of creatures protection his life total, he decided it was time to finally attack, sending the Scholar over to deal the first attack damage of the game. In retaliation, Woloshyn added a [Purphoros's Emissary](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Purphoros%27s+Emissary) to his already 6/6 Tromper, though he decided not to attack. 
 
-![](http://wizards.com//mtg/images/daily/events/gpmex14/qf_woloshyn.jpg)
+![](https://i.ormos.uk/39/84/398454a7e3ddcea80bc56b9d85fa97e4008b8e3f5a957b716e6ee08808ec59df.jpg)
 
 *Derek Woloshyn*
 
@@ -1077,7 +1077,7 @@ Lalague laughed, "Yeah, I'm pretty sure that not attacking was definitely the ri
 
 The second game started much faster for Woloshyn, turning [Hero of Leina Tower](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hero+of+Leina+Tower) and a [Titan's Strength](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Titan%27s+Strength) into a five-point swing on the second turn of the game. Lalague was able to stem the bleeding with [Stymied Hopes](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stymied+Hopes) and [Dissolve](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dissolve), stopping consecutive casts from Woloshyn, but it wasn't until he played [Sealock Monster](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sealock+Monster) that he was truly able to feel a bit safe about his position. Woloshyn had cut his life total in half, but his offense was stopped cold by the 5/5 Octopus. It was stopped even colder when Lalague added a [Pillar of War](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pillar+of+War) to his side. 
 
-![](http://wizards.com//mtg/images/daily/events/gpmex14/qf_lalague.jpg)
+![](https://i.ormos.uk/e3/e7/e3e71fd5e7edad1c31833a1db5d68b6c9adbe0fbb5402e75dd33e1398a5d38a8.jpg)
 
 *Marc Lalague*
 
@@ -1097,7 +1097,7 @@ Rodriguez had a fair amount of control against Araiza's deck as the turns climbe
 
 Undeterred, Rodriguez took control of the board once more, this time using [Kraken of the Straits](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kraken+of+the+Straits) to get large and keep Araiza's team under lock and key. To make matters worse, an [Artisan of Forms](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Artisan+of+Forms) became a second Kraken, making one gigantic, lethal attack, dropping Araiza from twelve to well below zero. 
 
-![](http://wizards.com//mtg/images/daily/events/gpmex14/qf_rodriguez.jpg)
+![](https://i.ormos.uk/26/a2/26a29d7ae951a6db8b4e7741b1aa47be3cd0e5802940fb9a6901012273902ce9.jpg)
 
 *Miguel Rodriguez*
 
@@ -1107,7 +1107,7 @@ In the second game, Araiza was in complete control of the game from the fourth t
 
 The final game was played on two fronts. The more obvious road was taken by Araiza, sending his troops across the ground at Rodriguez, who decided on the sneakier route. [Artisan of Forms](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Artisan+of+Forms), back from his first-game performance, combined with [Aqueous Form](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aqueous+Form) and [Ordeal of Nylea](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ordeal+of+Nylea), went for the rapidly increasing unblockable damage. To add to that, his [Ashiok, Nightmare Weaver](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ashiok%2C+Nightmare+Weaver), hit the table when Araiza was less well-equipped to deal with it, and it began to take care of the top of Araiza's deck. 
 
-![](http://wizards.com//mtg/images/daily/events/gpmex14/qf_araiza.jpg)
+![](https://i.ormos.uk/6d/21/6d21763f4bf9c5b43c6071630059a035d97d9e99f2211ee2297dd109a93e23e1.jpg)
 
 *Hugo Daniel Araiza*
 
@@ -1138,7 +1138,7 @@ The Games
 
 Admittedly, it's pretty hard to call the first game, by all rights, "a game." This is primarily due to Ibarra Del Rio getting more than enough creatures on board to finish off Lalague before he could draw a second land, a result of a rough keep on a mulligan to six. 
 
-![](http://wizards.com//mtg/images/daily/events/gpmex14/sf_iberra.jpg)
+![](https://i.ormos.uk/ff/11/ff117d25703c7448f61d3826096f6f308d5ae7ffd308694af6da9b339c61c8bc.jpg)
 
 *Ignacio Ibarra Del Rio*
 
@@ -1148,7 +1148,7 @@ The second game didn't start out any better as both players shipped their seven 
 
 The third game got off to an even start from both players, with Ibarra Del Rio leading with Calvary Pegasus into [Spearpoint Oread](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spearpoint+Oread), and Lalague sifting through cards with scry lands and [Omenspeaker](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Omenspeaker). [Lightning Strike](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Strike) kept Lalague from falling behind to an [Ill-Tempered Cyclops](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ill-Tempered+Cyclops), and [Fanatic of Mogis](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fanatic+of+Mogis) gave Ibarra Del Rio a reason to keep his [Spearpoint Oread](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spearpoint+Oread) back on defense. 
 
-![](http://wizards.com//mtg/images/daily/events/gpmex14/sf_lalague.jpg)
+![](https://i.ormos.uk/8a/76/8a76108f262619ef1318111db022959cdd15f33d1d7b8430f432a3fee41f8217.jpg)
 
 *Marc Lalague*
 
@@ -1183,7 +1183,7 @@ And when Araiza finally had access to lots of green, plays like [Setessan Starbr
 
 [Portent of Betrayal](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Portent+of+Betrayal) on [Nylea's Disciple](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nylea%27s+Disciple) kept the pressure up, and a [Titan's Strength](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Titan%27s+Strength) on one of Freeman's unblocked creatures left Araiza at 1, but with more creatures than Freeman at the end of his turn. And with that, Araiza was hanging on by a thread. 
 
-![](http://wizards.com//mtg/images/daily/events/gpmex14/sf_freeman.jpg)
+![](https://i.ormos.uk/3b/88/3b88a869cbf8e98a51a2c391250bb46e369bee903f6deb96ca9870b5ea718be1.jpg)
 
 *Marcelino Freeman*
 
@@ -1199,7 +1199,7 @@ Freeman had no follow-up on the next turn, passing with four mana open. When Ara
 
 However, when no blocks came from Araiza, Freeman elected not to make his creature monstrous. He instead added [Arena Athlete](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arena+Athlete) to his board and passed back to Araiza, who promptly played a land and passed back with all seven lands untapped. Smelling something big looming, Freeman attacked with just his [Ember Swallower](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ember+Swallower) before playing another [Arena Athlete](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arena+Athlete). Araiza again had another land and passed back. 
 
-![](http://wizards.com//mtg/images/daily/events/gpmex14/sf_araiza.jpg)
+![](https://i.ormos.uk/98/00/9800bdf057862b007efede9a9fe7f25359777aeef09cee55ee45936148d8a3b6.jpg)
 
 *Hugo Araiza*
 

@@ -91,7 +91,7 @@ render_recovery:
 ---
 The first time I remember hearing about Alexander Hayne was after he made the finals of [Grand Prix Montreal](https://web.archive.org/web/20140131000000/https://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpmon11/welcome) before falling to Richard Hoaen. Hayne apparently made enough of an impression on the Limited master and GP Champion that Hoaen took Hayne under his wing to help him navigate the choppy waters of forty-card decks. Hayne would go on early the next year to win [Pro Tour *Avacyn Restored*](https://web.archive.org/web/20140131000000/https://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptavr12/welcome) and has been a fixture on the Pro Tour ever since. During the last two years, he has been the Canadian National Champion, played in the [Players Championship](https://web.archive.org/web/20140131000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/tpc12/welcome), and added four more Grand Prix Top 8s to his resume—including his victory in [Vancouver this past weekend](https://web.archive.org/web/20140131000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpvan14/welcome). 
 
-![](http://wizards.com//mtg/images/daily/events/ptavr12/620.jpg)
+![](https://i.ormos.uk/77/0c/770c4f2e2cadc7b3e302f5794e8130fd32f445b090f2c9178b5be73465d065c7.jpg)
 
 *Hayne, PT* Avacyn Restored *Champion, 2012*
 
@@ -109,7 +109,7 @@ When I speak with players who are attending their first tournament at the next l
 
 Richard Hoaen and Alexander Hayne became friends after facing each other in the finals of Grand Prix Montreal 2011. Earlier this year, they made up two-thirds of the team—along with [Pro Tour Geneva](https://web.archive.org/web/20140131000000/http://archive.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptgen07/welcome) Champion Mike Hron—that won [Grand Prix Kyoto](https://web.archive.org/web/20140131000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpkyo13/welcome). Hayne explained that team events have a completely different vibe than an individual tournament. Wins are more exciting when you pull through for your friends and losses have an extra sting for that same reason. That was very much a motivating factor for him in Kyoto, despite not meeting Mike Hron until just prior to Round 1 of the event. 
 
-![](http://wizards.com//mtg/images/daily/events/gpmon11/F-HayneHoaen.jpg)
+![](https://i.ormos.uk/df/d1/dfd17781defcc2edcbc166e90cc0429ad7b393f184fe49d6f876af59c398463c.jpg)
 
 *Hayne vs. Hoaen, GP Montreal 2011*
 
@@ -131,7 +131,7 @@ Much like Hayne himself, the team he is playing on has evolved over the last two
 
 Hayne had to face off against one of those teammates in the semifinals of this weekend's Grand Prix in a match that could ultimately have National Champion implications. He and Jon Stern have alternated the title for the last two years and despite their friendly rivalry, Hayne still finds he can learn from the veteran Canadian Pro.
 
-![](http://wizards.com//mtg/images/daily/events/gpvan14/f_hayne_sundholm.jpg)
+![](https://i.ormos.uk/fb/98/fb9889c9d53e19ae52490e43eb3033ae7ffbbde827aed8a1a129175689b63292.jpg)
 
 *Hayne vs. Sundholm, Grand Prix Vancouver, 2014*
 
@@ -141,7 +141,7 @@ Hayne had to face off against one of those teammates in the semifinals of this w
 
 "The only thing different, for me, in playing a teammate at that level is that I know what level to make my plays at. I know how he will interpret the information that I give him, and generally how he will play the cards that he has," said Hayne about playing Stern instead of a non-teammate. "Other than that, when I play good **Magic**, I ignore the rest of the world. Nothing exists except for this game. Outside of the match, however, I know that whatever the result, I will be happy, and that if I lose it won't sting quite as much, but when I'm playing my game I don't let those things affect me." 
 
-![](http://wizards.com//mtg/images/daily/events/gpvan14/sf_hayne_stern.jpg)
+![](https://i.ormos.uk/36/01/3601a8c87f10494866b8cd2dafb061fd1b2fc0c5039a21c8a407f7e9883d44d5.jpg)
 
 *Hayne vs. teammate Jon Stern, Grand Prix Vancouver 2014*
 
@@ -159,9 +159,9 @@ With *Born of the Gods* on the horizon, there is one card Hayne will be looking 
 
 Rumors that Hayne and his team will be playtesting in a shipping container on a slow boat bound for Spain may or may not be true (and may or may not have been started by me) but one thing that is true is that Hayne has more than lived up to the hype that followed in the wake of his win in Barcelona and all eyes will be on him in Valencia as he tackles the Modern format with Team FacetoFaceGames.
 
-![](http://archive.wizards.com/mtg/images/widgets/storelocator/SmallStoreLocator_Background_Left.png)
+![](https://i.ormos.uk/0d/4d/0d4df1c86071a2369ed32d2ce0f183a1e651fa13b450a88aabd3ff47a77244e5.png)
 
-![](http://archive.wizards.com/mtg/images/widgets/storelocator/EN_SmallStoreLocatorGOText.png)
+![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png)
 
 [![](http://media.wizards.com/images/magic/daily/footers/BNG/EN_BNG_ArticleFooter_Prerelease_Details_Static.png)](https://web.archive.org/web/20140131000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtgcom/events/prerelease-facts)[![](http://media.wizards.com/images/magic/daily/footers/BNG/EN_BNG_ArticleFooter_Prerelease_Minisite_Static.png)](https://web.archive.org/web/20140131000000/http://archive.wizards.com/Magic/TCG/Products.aspx?x=mtg/tcg/products/bornofthegods)
 

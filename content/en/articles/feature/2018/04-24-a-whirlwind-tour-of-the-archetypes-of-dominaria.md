@@ -151,7 +151,7 @@ There are lots of good ways to get your creatures in the yard (for value, of cou
 *   [![Vicious Offering](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Vicious+Offering)](https://web.archive.org/web/20180424000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vicious+Offering)
 *   [![Thallid Omnivore](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thallid+Omnivore)](https://web.archive.org/web/20180424000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thallid+Omnivore)
 *   [![Thallid Soothsayer](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thallid+Soothsayer)](https://web.archive.org/web/20180424000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thallid+Soothsayer)
-*   [![Skizzik](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Skizzik)](https://web.archive.org/web/20180424000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skizzik)
+*   [![Skizzik](https://i.ormos.uk/85/5f/855fa5756e6f4e229549a22b2d93c76c524200f7eac5283a052d7113ab811105.jpg)](https://web.archive.org/web/20180424000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skizzik)
 *   [![Goblin Barrage](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin+Barrage)](https://web.archive.org/web/20180424000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Barrage)
 
 And once they're there, you can get them back.
@@ -175,7 +175,7 @@ As you can see from Hallar, red-green is about beefy attacking creatures and the
 
 Red and green have the most cards with kicker, and while they are generally quite good on their own, they get better when you can ramp into them and get paid off for doing so.
 
-*   [![Llanowar Elves](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Llanowar+Elves)](https://web.archive.org/web/20180424000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar+Elves)
+*   [![Llanowar Elves](https://i.ormos.uk/f3/0f/f30f2ef8679008acaeaa1f2f00210b8d33693a30b1b2bc092dc0598fd756831d.jpg)](https://web.archive.org/web/20180424000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar+Elves)
 *   [![Elfhame Druid](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Elfhame+Druid)](https://web.archive.org/web/20180424000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elfhame+Druid)
 *   [![Grow from the Ashes](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Grow+from+the+Ashes)](https://web.archive.org/web/20180424000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grow+from+the+Ashes)
 *   [![Song of Freyalise](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Song+of+Freyalise)](https://web.archive.org/web/20180424000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Song+of+Freyalise)
@@ -324,7 +324,7 @@ You do get some solid stuff with some nice kicker payoffs if you can combine the
 
 I also like the idea of combining the great ramp spells in green with the great card draw from blue.
 
-*   [![Llanowar Elves](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Llanowar+Elves)](https://web.archive.org/web/20180424000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar+Elves)
+*   [![Llanowar Elves](https://i.ormos.uk/f3/0f/f30f2ef8679008acaeaa1f2f00210b8d33693a30b1b2bc092dc0598fd756831d.jpg)](https://web.archive.org/web/20180424000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar+Elves)
 *   [![Elfhame Druid](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Elfhame+Druid)](https://web.archive.org/web/20180424000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elfhame+Druid)
 *   [![Grow from the Ashes](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Grow+from+the+Ashes)](https://web.archive.org/web/20180424000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grow+from+the+Ashes)
 *   [![Divination](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Divination)](https://web.archive.org/web/20180424000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Divination)

@@ -248,7 +248,7 @@ A colorless card seemed most sensible as they can be run in any deck no matter t
 
 It finally occurred to me that I shouldn't try to pick something that's critical to a lot of my decks, but rather a card that's an all-star in a particular build. I finally settled on [Teferi's Puzzle Box](https://web.archive.org/web/20141009000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Teferi%27s+Puzzle+Box).
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Teferi%27s%20Puzzle%20Box)](https://web.archive.org/web/20141009000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Teferi%27s%20Puzzle%20Box)
+[![](https://i.ormos.uk/3b/c2/3bc274deab12cb3040ebf5edfa6a10da5f8627806c6bd1e0677e054558097ed2.jpg)](https://web.archive.org/web/20141009000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Teferi%27s%20Puzzle%20Box)
 
 I put together this [Grenzo, Dungeon Warden](https://web.archive.org/web/20141009000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grenzo%2C+Dungeon+Warden) deck the week after *Conspiracy* hit shelves, and while fun, it felt pretty hit-or-miss at first. I finally found a copy of [Teferi's Puzzle Box](https://web.archive.org/web/20141009000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Teferi%27s+Puzzle+Box) for it just a few weeks ago and immediately felt like it supercharged the deck! I'm never unhappy to draw it, and I'll rarely pitch it in a mulligan. It'll have a spot in this deck as long as I continue to shuffle it up.
 
@@ -379,7 +379,7 @@ This [Mesmeric Orb](https://web.archive.org/web/20141009000000/http://gatherer.w
 
 My main deck-building rule was that milling cards had to mill everyone (e.g. [Mind Grind](https://web.archive.org/web/20141009000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind+Grind)), be repeatable and efficient (e.g. [Keening Stone](https://web.archive.org/web/20141009000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Keening+Stone)), or both (e.g. [Mesmeric Orb](https://web.archive.org/web/20141009000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mesmeric+Orb)). Not coincidentally, the [Mesmeric Orb](https://web.archive.org/web/20141009000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mesmeric+Orb) is my one, never-cut all-star card. It captures the essence of this deck—heck, I'd make it the commander if I could.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mesmeric%20Orb)](https://web.archive.org/web/20141009000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mesmeric%20Orb)
+[![](https://i.ormos.uk/89/7a/897a9dffc8811ec322824ec962feb326c343a96fe5d389464858b456e32d7052.jpg)](https://web.archive.org/web/20141009000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mesmeric%20Orb)
 
 The Orb starts subtly and spreads its "damage" around, preventing any single player from panicking and attacking you ("Mill five? Whatever."). The Orb lays low, diminishing libraries until that fateful moment when your opponents realize that untapping for a couple more rounds will end them ("Mill twelve? Uhhh..."). It's not dangerous until it's dangerous, and then it's VERY dangerous.
 

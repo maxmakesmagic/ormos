@@ -318,7 +318,7 @@ White-Blue Control
 
 Last weekend, Ivan Floch won Pro Tour *Magic 2015* with a White-Blue [Quicken](https://web.archive.org/web/20140807000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quicken) Control deck. The deck is virtually impossible to beat once all of its cogs get moving. It plays more countermagic than any other deck in the format and all of its removal produces tangible card advantage if the opponent tries to apply any sort of real pressure. Other [Sphinx's Revelation](https://web.archive.org/web/20140807000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphinx%27s+Revelation) decks might struggle with creatures like [Obzedat, Ghost Council](https://web.archive.org/web/20140807000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Obzedat%2C+Ghost+Council), but this deck is unfazed, simply combining [Quicken](https://web.archive.org/web/20140807000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quicken) with [Supreme Verdict](https://web.archive.org/web/20140807000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Supreme+Verdict) or [Planar Cleansing](https://web.archive.org/web/20140807000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Planar+Cleansing) to great effect. The deck is even better on *Magic Online* than it is in face-to-face because time constraints are less of an issue.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Quicken)](https://web.archive.org/web/20140807000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quicken)
+[![](https://i.ormos.uk/5d/b0/5db074cf2a850a52b0dcdd2a507193c83e9cd9a41a65cd9dcb378c03cedbbca7.jpg)](https://web.archive.org/web/20140807000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quicken)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Supreme%20Verdict)](https://web.archive.org/web/20140807000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Supreme%20Verdict)
 
@@ -595,7 +595,7 @@ COMMANDER:  
 
 Matt Sperling was finally able to penetrate the Top 8 at the Pro Tour level last weekend thanks to the power of Red-White Burn. The deck is tremendously strong with *Magic 2015*. [Battlefield Forge](https://web.archive.org/web/20140807000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Battlefield+Forge) and [Stoke the Flames](https://web.archive.org/web/20140807000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stoke+the+Flames) provide very nice upgrades. The deck is weak to the new versions of White-Blue Control, but it's certainly capable of beating any opponent and I expect this to be a major player in the Standard field for the foreseeable future.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Battlefield%20Forge)](https://web.archive.org/web/20140807000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Battlefield%20Forge)
+[![](https://i.ormos.uk/09/ca/09ca46d92ff368c402518eb9b560bfa2f040647ce9c502307842ae52d27ab40e.jpg)](https://web.archive.org/web/20140807000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Battlefield%20Forge)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Stoke%20the%20Flames)](https://web.archive.org/web/20140807000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stoke%20the%20Flames)
 

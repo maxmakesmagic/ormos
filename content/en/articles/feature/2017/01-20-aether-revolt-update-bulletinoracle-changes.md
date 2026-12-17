@@ -111,7 +111,7 @@ When [Liege of the Hollows](https://web.archive.org/web/20170120000000/https://g
 
 **Wheel and Deal (Non-Functional)**
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wheel+and+Deal)](https://web.archive.org/web/20170120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wheel+and+Deal)
+[![](https://i.ormos.uk/3c/d2/3cd212c4a137ab07c38d15e6bf3f00739d5110625cb0cc2a3a4df7e2df68debd.jpg)](https://web.archive.org/web/20170120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wheel+and+Deal)
 
 The pluralization on [Wheel and Deal](https://web.archive.org/web/20170120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wheel+and+Deal) didn't quite match other cards that had "any number of target players each" do something. We discarded all the text after "Any number of target players each" and drew seven new words.
 

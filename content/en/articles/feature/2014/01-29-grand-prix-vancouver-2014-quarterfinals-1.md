@@ -66,7 +66,7 @@ Matt Sperling opened with a [Thoughtseize](https://web.archive.org/web/201401290
 
  
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpvan14/GP%20Van%20QF%20Sperling.jpg)
+![](https://i.ormos.uk/fc/56/fc560955d6cc3688607caeeed99095b588bad648d5749770ffdf29c07c0ab641.jpg)
 
   
 *Matt Sperling* 
@@ -96,7 +96,7 @@ Stern followed his hand-based assault with a [Nightveil Specter](https://web.arc
 
  
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpvan14/GP%20Van%20QF%20Stern.jpg)
+![](https://i.ormos.uk/92/67/926736d48097fbce36429873458d94e1b3ff0c70365ee32b227a53e28cfc35ff.jpg)
 
   
 *John Stern* 

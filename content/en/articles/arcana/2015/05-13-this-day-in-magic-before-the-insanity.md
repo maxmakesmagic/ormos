@@ -70,7 +70,7 @@ render_recovery:
 ---
 Just this past weekend, Canadian superstar Alexander Hayne made his [8th Grand Prix Top 8 in Atlantic City](/en/articles/event-coverage/undated/grand-prix-atlantic-city-2015), half of which he ended up winning. The 24th-ranked pro (sure to move up this week after his GP performance) is a mainstay on the pro circuit these days, and widely considered one of the best players in the world. But that hasn't been the case for a terribly long time. In fact, until three years ago today, not many in the wider *Magic* world had ever heard of Alexander Hayne.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptavr12/finals_hayne_1.jpg)
+![](https://i.ormos.uk/7a/08/7a08ce3f98ee24449ee07bef5114e549348583add796bff6748a11b2272ea42e.jpg)
 
 *Alexander Hayne needed a miracle, or 16, to make his name at* *Pro Tour* Avacyn Restored
 
@@ -140,7 +140,7 @@ But make the Top 8 he did, on the back of a 6-0 Limited performance and just eno
 
 But even with Miracles at his side, Hayne was a clear underdog in the Top 8. Not only had his Standard deck "only" managed to go 6-3-1, the Top 8 was stacked with names better known than his. Jon Finkel was the headliner, but Hayne dispatched him in the quarterfinals. Ken Yukuhiro, Thomas Holzinger, and Denniz Rachid were all known quantities at the time, but they all fell on the way to the finals as well, giving way to longtime pro Gaudenis Vidugiris (who, as it would happen, also made the Top 8 of Grand Prix Atlantic City).
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptavr12/finals_vidugiris1.jpg)
+![](https://i.ormos.uk/78/f8/78f872712eb91311e8358e0403bd57744be4e215575e71b8564340926dc949c1.jpg)
 
 *Gaudenis Vidugiris*
 
@@ -150,7 +150,7 @@ But even with Miracles at his side, Hayne was a clear underdog in the Top 8. Not
 
 But, to go with the obvious, miracles happen.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptavr12/winnershot.jpg)
+![](https://i.ormos.uk/32/c5/32c5207394ccef6c419a1e6ee707b56cc922d15a2f7e15f1a4dfaacb2a36758b.jpg)
 
 * * *
 

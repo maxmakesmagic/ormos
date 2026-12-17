@@ -128,7 +128,7 @@ I want to go big or go home (or to my nearest Plane).
 *   [![Blatant Thievery](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blatant+Thievery)](https://web.archive.org/web/20190806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blatant+Thievery)
 *   [![Coastal Breach](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Coastal+Breach)](https://web.archive.org/web/20190806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Coastal+Breach)
 *   [![Emergency Powers](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Emergency+Powers)](https://web.archive.org/web/20190806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Emergency+Powers)
-*   [![Obliterate](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Obliterate)](https://web.archive.org/web/20190806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Obliterate)
+*   [![Obliterate](https://i.ormos.uk/0b/49/0b499b325dccd8df4e07a2cd16c4f2e914e02ecc6df2087f9ebd06097bbc7727.jpg)](https://web.archive.org/web/20190806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Obliterate)
 *   [![Nexus of Fate](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nexus+of+Fate)](https://web.archive.org/web/20190806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nexus+of+Fate)
 
 The more I looked at Ignite the Future, the more I realized I would be perfectly fine with not casting the card out of my hand *ever*, expecting to cast it out of my graveyard to get three potentially big spells from my deck and making a huge play.

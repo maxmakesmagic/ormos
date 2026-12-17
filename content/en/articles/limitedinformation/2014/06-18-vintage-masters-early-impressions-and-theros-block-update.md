@@ -81,7 +81,7 @@ Rough life.
 
 Let's take a quick look at some of the key cards for the deck.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wild+Mongrel)](https://web.archive.org/web/20140618000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Mongrel)
+[![](https://i.ormos.uk/a4/66/a4662692f3afa80eeff7f490ee71b304fa3ed34e3ba37073f1d18a90fdcef4f8.jpg)](https://web.archive.org/web/20140618000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Mongrel)
 
 This is the best discard outlet in the set. Heck, it's one of the best Limited discard outlets ever. It's classically one of those cards that just doesn't look like much on the surface, but once you actually play with it, it becomes readily clear how powerful it really is. If you want your madness deck to be the maddest possible, this is your dog.
 
@@ -91,7 +91,7 @@ A personal favorite of mine, [Waterfront Bouncer](https://web.archive.org/web/20
 
 The one downside is that it adds a blue mana to your madness costs.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Arrogant+Wurm)](https://web.archive.org/web/20140618000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arrogant+Wurm)
+[![](https://i.ormos.uk/e6/63/e6632160b19524e012f85bdedfa2e88a5cdaf93852c1aec52d72bcf04b4210b2.jpg)](https://web.archive.org/web/20140618000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arrogant+Wurm)
 
 Probably the most efficient spell to discard is [Arrogant Wurm](https://web.archive.org/web/20140618000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arrogant+Wurm). The huge, 4/4, semi-evasive (I consider trample a form of evasion) Wurm is a complete beating at three mana. Once you factor in getting rid of your opponent's blockers with your [Waterfront Bouncer](https://web.archive.org/web/20140618000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Waterfront+Bouncer), well, you can see how this story ends.
 
@@ -105,7 +105,7 @@ The good news for me is that this deck is alive and well in *Vintage Masters*. M
 
 Key cards:
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Man-o%27-War)](https://web.archive.org/web/20140618000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Man-o%27-War)
+[![](https://i.ormos.uk/5a/d4/5ad406ffcd9553cf9ecff507ef76366375e401a59cb5e21316c51a24159da4af.jpg)](https://web.archive.org/web/20140618000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Man-o%27-War)
 
 [Man-o'-War](https://web.archive.org/web/20140618000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Man-o%27-War) is my favorite *Magic* card of all time. There are more than 13,000 *Magic* cards in this world, and this jellyfish is my all-time, No. 1 favorite. I literally haven't passed one yet in this format. As a [Nuts & Bolts Spike](/en/articles/makingmagic/2006/03-20-timmy-johnny-and-spike-revisited-4), it's not just about the flavor or artwork, it's also a powerful spell that is one of the best tempo plays available. I would play as many of these as I could get my hands on, as it's often the best card in the deck and only gets better in multiples.
 
@@ -113,7 +113,7 @@ Key cards:
 
 There is nothing quite like playing an [Ophidian](https://web.archive.org/web/20140618000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ophidian) on turn three, only to follow it up with a [Man-o'-War](https://web.archive.org/web/20140618000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Man-o%27-War). I'm sure there are better feelings in this life; I just couldn't tell you what they are. Once that card draw starts flowing, the chance that your opponent recovers starts sliding backwards steeply.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Carnophage)](https://web.archive.org/web/20140618000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Carnophage)
+[![](https://i.ormos.uk/68/b1/68b1b9b5275f2fb6bb0a77f370ce64811c9798ae54f3d97ae7375e602db6c917.jpg)](https://web.archive.org/web/20140618000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Carnophage)
 
 [Carnophage](https://web.archive.org/web/20140618000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Carnophage) doesn't look like much, but this is the card that secretly runs this archetype. You can pick these up late and jam as many of them in the deck as you get. They get in for early damage and help capitalize on all of these sweet tempo plays you are making. Even if your opponent gets an early blocker down, you make your opponent decide between taking 2 damage or getting whacked with an [Ophidian](https://web.archive.org/web/20140618000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ophidian) and giving up a card. The dream is to play a turn-one [Carnophage](https://web.archive.org/web/20140618000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Carnophage), two turn-two [Carnophage](https://web.archive.org/web/20140618000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Carnophage)s, and then a [Man-o'-War](https://web.archive.org/web/20140618000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Man-o%27-War) on turn three to bounce your opponent's first creature. Any approximation of this start is usually enough to get the job done.
 

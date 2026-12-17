@@ -134,7 +134,7 @@ But, of course, there's a reason why not all decks are tri-color:
 
 *   **A tri-color mana base becomes problematic.** Playing three colors usually means one of two things: a lot of your lands are going to enter the battlefield tapped or your lands are going to deal a lot of damage to you…or, sometimes, both. Play three-colors only when your deck doesn't mind one of these two things. Having a stable mana base is important, because if your deck is full of powerful spells that it can't cast 25% of the time then you should have just started with spells you can cast in the first place.
 
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Godless%20Shrine)
+![](https://i.ormos.uk/86/6c/866c76ce5e6da4044ee0a49d385a3c2163d5bdcdeba414cff7d40b769258706e.jpg)
 
 ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Llanowar%20Wastes)
 

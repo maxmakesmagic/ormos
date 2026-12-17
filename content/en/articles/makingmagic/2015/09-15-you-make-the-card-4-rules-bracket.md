@@ -71,7 +71,7 @@ One of the problems with previous You Make the Cards was that the initial cullin
 
 Jay had ten days to plow through nearly eight thousand card designs. He sorted the designs into "Yes," "No," and "Maybe" categories, in an attempt to find the best two hundred entries to hand back to me. I checked in on his progress occasionally and was amused to note that he had created an additional "[Necropotence](https://web.archive.org/web/20150915000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Necropotence)" category; apparently a lot of people had submitted variations of that iconic card. He finished the job a day early. What a champ!
 
-![Necropotence](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Necropotence)
+![Necropotence](https://i.ormos.uk/dc/39/dc394342f634f29ef6ee4e92f6afb6df4b43af6e67f10aedef28c6d51f7eaa77.jpg)
 
 I was on a family trip to New York and New Jersey the day Jay handed in the Top 200 entries, so I asked **Magic** developer [Billy Moreno](https://web.archive.org/web/20140509102157/http://www.wizards.com/magic/magazine/archive.aspx?author=Billy%20Moreno) to take the next pass. He eliminated cards he thought would be impossible to develop, would have to cost too much to be appealing, or were too similar to cards we were already planning to print in an upcoming set. Billy narrowed it down to the Top 56 cards.
 

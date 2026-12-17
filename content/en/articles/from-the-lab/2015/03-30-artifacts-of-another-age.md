@@ -81,7 +81,7 @@ While looking through the cards in *Dragons of Tarkir*, I was immediately drawn 
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kor+Skyfisher)](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kor+Skyfisher)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dream+Stalker)](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dream+Stalker)
+[![](https://i.ormos.uk/f7/8c/f78c7a0ca54d81820bc41567b1a5c185056ef5dda70bd6b6ebc6cd8887c8e21f.jpg)](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dream+Stalker)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Emancipation+Angel)](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Emancipation+Angel)
 
@@ -93,9 +93,9 @@ I wanted one more win condition in the deck, so I turned to [Arcbound Crusher](h
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Impact+Tremors)](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Impact+Tremors)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Genesis+Chamber)](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Genesis+Chamber)
+[![](https://i.ormos.uk/7b/76/7b7628db68eee82f5c205e54c0a24717dd3632805d9d48bbc2e15849a8d65c76.jpg)](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Genesis+Chamber)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Arcbound+Crusher)](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Crusher)
+[![](https://i.ormos.uk/d7/17/d7172aac9dc3cd26dc4c8960e14312ad066d7685bdb51db9c34c2743931c063d.jpg)](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Crusher)
 
 Now, I've skipped over a rather important part here. You'll still need a way to reduce the cost of [Ancestral Statue](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancestral+Statue) to zero. I've enlisted a number of cards to help out with that. The best of the bunch is [Urza's Incubator](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urza%27s+Incubator), which will do half the job by itself. The downside is that it won't reduce the cost of anything else in the deck. I considered using [Heartless Summoning](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heartless+Summoning) as well, but the -1/-1 part ruins [Genesis Chamber](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Genesis+Chamber) and [Arcbound Crusher](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Crusher), which proved more difficult to replace than [Heartless Summoning](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heartless+Summoning) itself.
 
@@ -187,7 +187,7 @@ I started out with one of Paul's suggestions: [Desecration Elemental](https://we
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Desecration+Elemental)](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Desecration+Elemental)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cosmic+Larva)](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cosmic+Larva)
+[![](https://i.ormos.uk/f3/ba/f3ba14ca6939e204a442db891495dbbde769916c0c2af1c63338a2c0126c9108.jpg)](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cosmic+Larva)
 
 [Phyrexian Soulgorger](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Soulgorger) is another beefy creature with a big drawback. It also has 10 power when equipped with [Assault Suit](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Assault+Suit), and only costs three mana to cast. Unfortunately it can't get through blockers like the other two can, but with your opponent throwing a creature under the bus every turn, it shouldn't take long to win the game.
 
@@ -195,7 +195,7 @@ I started out with one of Paul's suggestions: [Desecration Elemental](https://we
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Phyrexian+Soulgorger)](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Soulgorger)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Volcano+Hellion)](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Volcano+Hellion)
+[![](https://i.ormos.uk/35/f7/35f741e7363660b68d207760382572b8925c7dd2a83b50c0bac8f64a6f973025.jpg)](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Volcano+Hellion)
 
 To make sure you have access to one or more copies of [Assault Suit](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Assault+Suit) every game, I added in [Stoneforge Mystic](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stoneforge+Mystic) and [Steelshaper's Gift](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steelshaper%27s+Gift). [Stoneforge Mystic](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stoneforge+Mystic) also helps with the Suit's hefty mana cost. [Worn Powerstone](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Worn+Powerstone) and [Boros Signet](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boros+Signet) help make sure you have enough mana to cast a big creature and equip it with [Assault Suit](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Assault+Suit) immediately, avoiding any drawback. Finally, [Banishing Light](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Banishing+Light) can get rid of any problematic permanents you might run into. It's a nice catch-all that can deal with almost anything that comes your way.
 

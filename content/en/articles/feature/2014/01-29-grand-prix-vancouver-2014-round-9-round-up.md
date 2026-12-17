@@ -58,7 +58,7 @@ Josh Utter-Leyton was out in two short games (short considering he's playing a b
 
  
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpvan14/r9_efro.jpg)
+![](https://i.ormos.uk/1a/e0/1ae036580275259481c3aed40966f44c2a54672516f509205e7b0f3b2aaf7c00.jpg)
 
   
 *Eric Froehlich and Josh Utter-Leyton* 
@@ -69,7 +69,7 @@ Maclean cast nothing pre-combat and attacked with the [Mistcutter Hydra](https:/
 
  
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpvan14/r9_ochoa.jpg)
+![](https://i.ormos.uk/a5/bf/a5bfad0ae23b3d0de481af39dfdc82813ac292da7c4fc4ff55f47a69930c3084.jpg)
 
   
 *Ben Rasmussen vs. David Ochoa* 
@@ -78,7 +78,7 @@ David Ochoa was the second out. Ben Rasmussen beat him in two quick games. Rasmu
 
  
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpvan14/r9_maynard.jpg)
+![](https://i.ormos.uk/a6/92/a692b9d19eecc26efb81638e043128e7f07b9825e44f816f69733df744843ad0.jpg)
 
   
 *Pascal Maynard* 
@@ -87,7 +87,7 @@ Next up was Pascal Maynard's extremely aggressive red deck. I knew things were b
 
  
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpvan14/r9_blurry.jpg)
+![](https://i.ormos.uk/2a/01/2a01a298d9d2f9ef3fb03e73ecb407e0d332477b1cba839587929679913da50f.jpg)
 
   
 *Thea Steel* 
@@ -96,7 +96,7 @@ Thea Steel won her match-up in three games against Patrick Kimball's Esper Contr
 
  
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpvan14/r9_jensen.jpg)
+![](https://i.ormos.uk/d8/56/d85695181827883424529d1ab4c394ae1135c9dbc9fd36be838941b8dc23e0f0.jpg)
 
   
 *Huey Jensen* 
@@ -107,7 +107,7 @@ Rounding out the rest of the matches, Jeff "ffej" Cunningham won 2-0 against Rya
 
  
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpvan14/r9_kibler.jpg)
+![](https://i.ormos.uk/e9/82/e98286f0249fc16a0a125cf415cc1853e8584cbf13c1d0df2d2ba8c3d77b504f.jpg)
 
   
 *Eric Froehlich and compnay* 

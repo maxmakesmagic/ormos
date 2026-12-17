@@ -92,7 +92,7 @@ render_recovery:
   occurrences: 26
 ---
   
-![](http://staging.wizards.com/mtg/images/daily/events/gpvie14/t8_jurkovic.jpg)
+![](https://i.ormos.uk/07/68/07689d4c6c0c23c0af7cf8e31ee651e2501453bdfd554b8fc9c62ba87f63b180.jpg)
 
  
 
@@ -123,7 +123,7 @@ Fabled Hero; I went 8 - 1 with a red-white deck.
   
 
   
-![](http://staging.wizards.com/mtg/images/daily/events/gpvie14/t8_rachid.jpg)
+![](https://i.ormos.uk/2a/da/2ada8af207a28d7c8994c8bb3fe73aa20356521681aa79659f0c8a632e1f8199.jpg)
 
  
 
@@ -154,7 +154,7 @@ Portent of Betrayal helped me to finish 3 - 0 with a red-green deck.
   
 
   
-![](http://staging.wizards.com/mtg/images/daily/events/gpvie14/t8_dezani.jpg)
+![](https://i.ormos.uk/f1/10/f110c90e53ea1f328ffb2be4707deda9d3e15fe3b4ec7f8e74c205f929bac39f.jpg)
 
  
 
@@ -185,7 +185,7 @@ Bident of Thassa carried me to a 2 - 0 - 1 with my blue-black deck.
   
 
   
-![](http://staging.wizards.com/mtg/images/daily/events/gpvie14/t8_telarov.jpg)
+![](https://i.ormos.uk/14/b7/14b7006fc2fa51f5ad58a564fabda098e3685c338cd0bab858ff03724e508970.jpg)
 
  
 
@@ -216,7 +216,7 @@ Minotaur Skullcleaver helped me to tear through the first draft 3 - 0.
   
 
   
-![](http://staging.wizards.com/mtg/images/daily/events/gpvie14/t8_antonenko.jpg)
+![](https://i.ormos.uk/11/5a/115a9f1cca34654fd6e78aaa0f3bd000b1b788aa19a4dab1d49e828a9587747a.jpg)
 
  
 
@@ -247,7 +247,7 @@ Whip of Erebos put in some serious work and I won my respective draft pod with a
   
 
   
-![](http://staging.wizards.com/mtg/images/daily/events/gpvie14/t8_utzon.jpg)
+![](https://i.ormos.uk/69/46/6946164c01728f24180ada5a7b740fd6f570f8eec1e3458a6baecbc209b42983.jpg)
 
  
 
@@ -278,7 +278,7 @@ Prognostic Sphinx (he called it Procrastinating Sphinx) carried me to yet anothe
   
 
   
-![](http://staging.wizards.com/mtg/images/daily/events/gpvie14/t8_alcaraz.jpg)
+![](https://i.ormos.uk/83/95/83950abb871e4ed1ea61ad402267c49fddb2c535f52068ce4c5bd61ff89cf649.jpg)
 
  
 
@@ -309,7 +309,7 @@ Prognostic Sphinx (he called it Procrastinating Sphinx) carried me to yet anothe
   
 
   
-![](http://staging.wizards.com/mtg/images/daily/events/gpvie14/t8_lesch.jpg)
+![](https://i.ormos.uk/40/5e/405e1efdca1db5af09be7e8eed4df5904cfafbd12a51e723228b8f9710d971c0.jpg)
 
  
 

@@ -140,7 +140,7 @@ If you leave your Forest untapped, that signals to the opponent that you could h
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blossoming+Defense)](https://web.archive.org/web/20170420000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blossoming+Defense)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shock)](https://web.archive.org/web/20170420000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock)
+[![](https://i.ormos.uk/8b/4b/8b4b55e94cefebf222a9147effdcb9b0af7a1df25db9271dd48063dd42c63701.jpg)](https://web.archive.org/web/20170420000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock)
 
 And, because we are naturally more likely to think about leaving mana up for what we have in our hands than what we don't, whichever card you choose to represent also gives off the signal that it's slightly less likely you have the other card.
 

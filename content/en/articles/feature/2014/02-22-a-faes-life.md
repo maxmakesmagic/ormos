@@ -79,7 +79,7 @@ Early reports said Faeries just wasn't good. [Mistbind Clique](https://web.archi
 
  
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Spellstutter+Sprite)](https://web.archive.org/web/20140222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spellstutter+Sprite)
+[![](https://i.ormos.uk/a9/b5/a9b5b4a4d0fe3c629c3b044cb8278bf487a1301f86b9813b4f439b6a2a7cd079.jpg)](https://web.archive.org/web/20140222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spellstutter+Sprite)
 
  *Not pictured: [Mistbind Clique](https://web.archive.org/web/20140222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mistbind+Clique), and then a bunch of old staple Faeries cards that don't make the cut in Modern.* 
 

@@ -59,7 +59,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gphou02/955.jpg)  
+![](https://i.ormos.uk/0f/0a/0f0a1e2ac16bcc60ae6e27e834ef1a93b88f9deabe3f18ded4f75d852c8e6806.jpg)  
 *Bill Macey*
 
 Old-schooler Bill Macey is back, with a vengeance. The longtime rogue player has been running the tables with a new Aggro-Oath deck designed by Dan Flood and Brian Kowal. He chose the deck on advisement that it would wreck Miracle-Gro. That's bad news for Fletcher Peatross, self-proclaimed Biggest Ass in Texas, who has chosen to run Bryan Hubble's version of Gro.
@@ -68,7 +68,7 @@ Game 1 wasn't pretty. Peatross kept a one-land hand with Daze and Manta Riders. 
 
 Peatross had plenty of good tools in Game 2. Waterfront Bouncer, Curiosity, and Foil to protect it. Macey answered his Bouncer with Oath, and Fletcher was forced to Foil it. He had Gushed to do so, however, and so had to hold back on the Curiosity, saving his mana for Annul.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gphou02/954.jpg)  
+![](https://i.ormos.uk/12/b9/12b9ce6f268643a129339007390a0d6a5ff8fff5aad9c934e537fd630ff93760.jpg)  
 *Fletcher Peatross*
 
 Macey Duressed, and Peatross hid with Brainstorm. Macey took a Gush, but couldn't stop the Curiosity on the following turn. Peatross again had Annul in hand. Macey Duressed again, and got a Deed into play. Peatross had to press with Gaea's Skyfolk to force the Deed, since Macey could have waited behind his Treetop Village.

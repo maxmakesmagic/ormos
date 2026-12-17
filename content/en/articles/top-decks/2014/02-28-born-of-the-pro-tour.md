@@ -256,7 +256,7 @@ The rest of the deck is cantrips, mana accelerants, and a [Mystical Teachings](h
 
 I remember liking 2–3 [Mystical Teachings](https://web.archive.org/web/20140228000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystical+Teachings) when we tested the deck, because it gets both halves of the combo as well as many of the disruption cards, but the last time I seriously played the deck was long enough ago that I'm willing to believe the format is too fast for multiple Teachings. I've always been a big fan of [Mystical Teachings](https://web.archive.org/web/20140228000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystical+Teachings), and even sideboarded it in when I played a similar combo deck at [Worlds 2008](/ja/articles/event-coverage/2008/12-11-japanese-coverage-of-the-2008-magic-world-championships) ([Swans of Bryn Argoll](https://web.archive.org/web/20140228000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swans+of+Bryn+Argoll) + [Chain of Plasma](https://web.archive.org/web/20140228000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chain+of+Plasma)). 
 
-![Mystical Teachings](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mystical+Teachings)
+![Mystical Teachings](https://i.ormos.uk/63/ce/63cede77ff7ede3c4f7828280b434860b3383a52a225473cbfbd561a5b9ccef8.jpg)
 
   
 
@@ -268,7 +268,7 @@ Even with somewhat upped combo hate, [Ad Nauseam](https://web.archive.org/web/20
 
 ### Blue Moon
 
-<table><tbody><tr><td>&#10;						<div><div><img alt="Blood Moon" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Blood+Moon"></div></div>&#10;					</td>&#10;					<td>&#10;						<div><div><img alt="Spreading Seas" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Spreading+Seas"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
+<table><tbody><tr><td>&#10;						<div><div><img alt="Blood Moon" src="https://i.ormos.uk/66/4a/664a341ab4fb1c6b5a1df1820c0a74d4fd27e04ddc22d5a8333bf1c36ad4edf4.jpg"></div></div>&#10;					</td>&#10;					<td>&#10;						<div><div><img alt="Spreading Seas" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Spreading+Seas"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
 
 <section class="archive-deck" data-deck id="blue_moon">
 <h2>Blue Moon</h2>
@@ -354,7 +354,7 @@ The deck is Blue-Red Control at its core, and relies heavily on the power of [Bl
 
 Part of the reason this deck caused so much excitement is that it's completely new (after flying under the radar at PT RTR) and plays a ton of sweet cards. [Master of Waves](https://web.archive.org/web/20140228000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Master+of+Waves), [Spreading Seas](https://web.archive.org/web/20140228000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spreading+Seas), Teferi, [Vedalken Shackles](https://web.archive.org/web/20140228000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vedalken+Shackles), and even [Vapor Snag](https://web.archive.org/web/20140228000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vapor+Snag) are all rare sights in Modern, and people like when new cards see play. There's a big edge to being a completely unknown deck, and I'm sure that Lee and his teammates all took full advantage of their opponents' unfamiliarity with their deck. From not fetching a basic land on turn one to walking opponents into a critical [Vapor Snag](https://web.archive.org/web/20140228000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vapor+Snag), the Blue Moon deck is exactly the kind of deck that works best while unknown. 
 
-<table><tbody><tr><td>&#10;						<div><div><img alt="Vedalken Shackles" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Vedalken+Shackles"></div></div>&#10;					</td>&#10;					<td>&#10;						<div><div><img alt="Master of Waves" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Master+of+Waves"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
+<table><tbody><tr><td>&#10;						<div><div><img alt="Vedalken Shackles" src="https://i.ormos.uk/15/2d/152d7deb831e8f898ca77ff4b48fb580eef3fab838df692f6b63f2d3302bbcf0.jpg"></div></div>&#10;					</td>&#10;					<td>&#10;						<div><div><img alt="Master of Waves" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Master+of+Waves"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
 
 **Is Blue Moon a good choice going forward?** 
 
@@ -364,7 +364,7 @@ That reason is that Pro Tour *Born of the Gods* was a breakout tournament for [B
 
 ### Black-Green Jund
 
-<table><tbody><tr><td>&#10;						<div><div><img alt="Tarmogoyf" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Tarmogoyf"></div></div>&#10;					</td>&#10;					<td>&#10;						<div><div><img alt="Dark Confidant" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Dark+Confidant"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
+<table><tbody><tr><td>&#10;						<div><div><img alt="Tarmogoyf" src="https://i.ormos.uk/a1/af/a1af85e8f0e9d25243ab6fd828ee91fb371522ab3d3fa8664c59b35618978a93.jpg"></div></div>&#10;					</td>&#10;					<td>&#10;						<div><div><img alt="Dark Confidant" src="https://i.ormos.uk/b6/b2/b6b2dcc1aa66aec99bf3b12788333c8baca5b582899aeb1114f576c2232a9b7b.jpg"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
 
 <section class="archive-deck" data-deck id="black-green_jund">
 <h2>Black-Green Jund</h2>

@@ -223,9 +223,9 @@ Abzan-flavored decks first started showing up again in Modern because of [Linger
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thoughtseize)](https://web.archive.org/web/20141023000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dark%20Confidant)](https://web.archive.org/web/20141023000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark%20Confidant)
+[![](https://i.ormos.uk/b6/b2/b6b2dcc1aa66aec99bf3b12788333c8baca5b582899aeb1114f576c2232a9b7b.jpg)](https://web.archive.org/web/20141023000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark%20Confidant)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tarmogoyf)](https://web.archive.org/web/20141023000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf)
+[![](https://i.ormos.uk/a1/af/a1af85e8f0e9d25243ab6fd828ee91fb371522ab3d3fa8664c59b35618978a93.jpg)](https://web.archive.org/web/20141023000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf)
 
 <section class="archive-deck" data-deck id="fengshais_hate_bears">
 <h2>fengshai's Hate Bears</h2>

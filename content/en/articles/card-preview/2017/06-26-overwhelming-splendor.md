@@ -91,7 +91,7 @@ up and put it into your hand. Cards like [Enlightened Tutor](https://web.archive
 
 *   [![Academy Rector](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Academy+Rector)](https://web.archive.org/web/20170626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Academy+Rector)
 *   [![Idyllic Tutor](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Idyllic+Tutor)](https://web.archive.org/web/20170626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Idyllic+Tutor)
-*   [![Enlightened Tutor](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Enlightened+Tutor)](https://web.archive.org/web/20170626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Enlightened+Tutor)
+*   [![Enlightened Tutor](https://i.ormos.uk/0a/77/0a7796bda8004b028d5a81b89994927fa784ddbed3c7e187277ce7f739821416.jpg)](https://web.archive.org/web/20170626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Enlightened+Tutor)
 *   [![Plea for Guidance](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plea+for+Guidance)](https://web.archive.org/web/20170626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plea+for+Guidance)
 *   [![Replenish](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Replenish)](https://web.archive.org/web/20170626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Replenish)
 *   [![Starfield of Nyx](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Starfield+of+Nyx)](https://web.archive.org/web/20170626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Starfield+of+Nyx)
@@ -193,7 +193,7 @@ If you're interested in trying out this sweet new mythic rare in an existing she
 
 The savvier among you may have already realized that this card is pretty similar to a card that already exists: [Humility](https://web.archive.org/web/20170626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Humility).
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Humility)](https://web.archive.org/web/20170626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Humility)
+[![](https://i.ormos.uk/f9/0b/f90b3176775eb96a6b008c900e6ef2c2baef1441dd921be59d32b3b1f65ec32b.jpg)](https://web.archive.org/web/20170626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Humility)
 
 The good news is that with Overwhelming Splendor's increased mana cost, we also get access to shutting down our opponent's activated abilities. The bad news is that if we add this to our Commander builds, we are definitely going to be "that guy." (Look, shrinking all your opponent's creatures is not a *nice* thing to do!) But if your playgroup is competitive, adding this to your enchantment-based deck could be an excellent way to take home a win.
 

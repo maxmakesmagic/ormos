@@ -59,7 +59,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gphou02/971.jpg)  
+![](https://i.ormos.uk/a8/70/a8706b0d4b1b795060591cf054229f13cfed71029853b721b791e0311cae07c9.jpg)  
 *Bob Maher, Jr. vs. Bryan Hubble*
 
 Well, you all know former Pro Tour Champion, Bob Maher, Jr. He's been doing pretty good today, and playing Sligh, no less. He's cut a swath through some tough matches (including one against The Rock that saw him beat Verdant Force), and now is one win away from the top of the standings. In his path is Bryan Hubble, who has enjoyed multiple Pro Tour Top 16's in his career. He's running a modified version of Miracle-Gro to include a stronger Merfolk line, as well as main-deck Sigil of Sleep. It's exactly the sort of thing Maher's Sligh should eat for breakfast.
@@ -68,7 +68,7 @@ Hubble chose to keep a one-land hand. He failed to find land, and discarded Wint
 
 Finally, Hubble Sleighted into Land Grant, and showed Maher Gush, Quirion Dryad, Gaea's Skyfolk and Foil. Maher held four cards. He untapped and made a Jackal Pup and another Fanatic. Down came the Dryad. Hubble tried to charge up with another Sleight, and that got Maher to thinking about the Gush waiting in the wings.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gphou02/972.jpg)  
+![](https://i.ormos.uk/89/a2/89a2479d95696323bd126921d4f93a1de49abd84123208bd47f53ec6fbebf8c7.jpg)  
 *Bob Maher, Jr.*
 
 Maher decided to go for it, sacrificing a Fanatic. Hubble responded with Gush. Maher flung the other in response. Hubble trumped by Foiling his own Sleight. Now Maher was facing a 4/4 Dryad. He untapped and pondered. He chose to Fireblast. Hubble had no response.
@@ -77,7 +77,7 @@ Hubble's window was small. He made another Dryad and Manta Riders. Maher went on
 
 Hubble had to mulligan a no-action hand for Game 2, and made no secret of how bad his hand was. His six cards were acceptable. They let him Brainstorm into Land Grant, revealing Winter Orb, card drawers, Foil and Daze.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gphou02/973.jpg)  
+![](https://i.ormos.uk/ab/98/ab9834464a4034cf767b2c53738c837639fe443a50d1a3f17c2da94aff52605b.jpg)  
 *Bryan Hubble*
 
 Maher answered his Tropical Island with Wasteland. Hubble failed to Brainstorm into a third land. He practically jumped out of his chair when Sleight of Hand got him an island on the next turn. Meanwhile Maher had hit four lands, and played Ball Lightning. Hubble ate it. His island had gotten him a Quirion Dryad. It went to 2/2 with Brainstorm.

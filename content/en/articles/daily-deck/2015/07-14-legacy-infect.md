@@ -73,7 +73,7 @@ The first improvement to the deck is the addition of [Force of Will](https://web
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Vines+of+Vastwood)](https://web.archive.org/web/20150714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vines+of+Vastwood)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Force+of+Will)](https://web.archive.org/web/20150714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+of+Will)
+[![](https://i.ormos.uk/02/af/02af3898eaf3df8950fe7d34bee36b0488330045a33c1f2c7bccffbd394acb4d.jpg)](https://web.archive.org/web/20150714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+of+Will)
 
 The other and probably most important upgrade to this Infect deck is [Invigorate](https://web.archive.org/web/20150714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Invigorate). I remember casting this card in Limited, and it was incredible. The ability to save your creature in combat for zero mana at the mere cost of 3 life for your opponent is a huge swing in tempo. In this deck, [Invigorate](https://web.archive.org/web/20150714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Invigorate) is used to actually kill the opponent. And since you're dealing with poison counters and not damage, the 3 life is completely irrelevant.
 

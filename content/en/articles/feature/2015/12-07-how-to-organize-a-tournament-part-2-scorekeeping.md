@@ -100,7 +100,7 @@ The tournament organizer brings a third laptop to create and print announcements
 
 At one of the venues we have Internet access, which allows us to look up a few forms and upload events same day, but all in all Internet access is still in the luxury, not necessity category. In the meantime find yourself a comfortable chair and clear off space for sorting result entry slips.
 
-![](http://www.wizards.com/sideboard/images/GPATL01/963.jpg)  
+![](https://i.ormos.uk/e7/2c/e72c475734f66b202307dcc9db029ce6bd2fd14384b068d2102936f9bcfd533f.jpg)  
 *Thomas Pannell (left) and Deke Young (right) verify all match results twice*
 
 If your preparations are done correctly you should be able to run a tournament with 20 minutes of "admin time" between rounds. As we will discuss in a later article, managing extra turns is a major hurdle, but the bulk of the job is in accurate scorekeeping. I have the table next to my computer laid out with index cards taped to the table. These index cards are labeled "1-10," 11-20," "21-30" and so far as high as I have table numbers for those days' events (which was table 215 at Southeast Regionals.) After I key in the result, I place the slip into one of the piles. As time permits I sort the slips into numerical order so that we can perform "THE AUDIT" at the end of the round.

@@ -114,7 +114,7 @@ Kazuul typically plays out similarly to [Edric, Spymaster of Trest](https://web.
 
 Of course, if someone kills Kazuul after or during combat you'll have to hope your other defenses can hold instead. It's high risk but the reward is often worth it.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kiki-Jiki,%20Mirror%20Breaker)](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kiki-Jiki,%20Mirror%20Breaker)
+[![](https://i.ormos.uk/de/92/de92e9a71dc10ab3f574e1adfd0497060ff8ecec57469c5c87478fd8fb66b892.jpg)](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kiki-Jiki,%20Mirror%20Breaker)
 
 **Kiki-Jiki, Mirror Breaker** 
 
@@ -136,7 +136,7 @@ Entire Commander decks have been created around [Purphoros, God of the Forge](ht
 
 **Shunt and Wild Ricochet** 
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shunt)](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shunt)
+[![](https://i.ormos.uk/ea/11/ea113d9de9ea913523fea6d4f42fb80d515d1806fc98f4e2f377f037dc7a3618.jpg)](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shunt)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wild%20Ricochet)](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild%20Ricochet)
 

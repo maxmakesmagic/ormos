@@ -273,7 +273,7 @@ If you like playing combo, you have your fill of options in Modern. Some other o
 
  
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Arcbound+Ravager)](https://web.archive.org/web/20160129000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Ravager)
+[![](https://i.ormos.uk/6f/17/6f17a8af4fb4a5267995bce88a2f3f45ac085698761ffb664575e3b61545272d.jpg)](https://web.archive.org/web/20160129000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Ravager)
 
 For an aggro deck to flourish in Modern, it has to be *fast*. These decks are all very similar to combo decks in that they ignore much of what the opponent does, but they do play like traditional aggro enough to be classified as such.
 

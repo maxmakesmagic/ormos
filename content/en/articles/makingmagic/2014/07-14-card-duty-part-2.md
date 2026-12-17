@@ -197,7 +197,7 @@ One of the games we designers play is to take classic old cards and figure out i
 
 [Click here once you have your guess](https://web.archive.org/web/20140714000000/https://magic.wizards.com/en/news/making-magic/no-matter).
 
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lhurgoyf)
+![](https://i.ormos.uk/38/85/3885b0688378f741ff8e3926844a0a44fd629fa824683bd703e183d594a26720.jpg)
 
 Yes, it's [Lhurgoyf](https://web.archive.org/web/20140714000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lhurgoyf). Calm down, Hans. It's okay. This is a kinder, gentler [Lhurgoyf](https://web.archive.org/web/20140714000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lhurgoyf). Undergrowth Scavenger makes two changes.
 

@@ -73,7 +73,7 @@ Keech advanced his board with [Ghor-Clan Rampager](https://web.archive.org/web/2
 
 This annihilated the opposing board while keeping his own intact and it was a simple matter of turning his entire army sideways to prompt Mulcahy's concession.
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpmel14/fm13_keech.jpg)  
+![](https://i.ormos.uk/f0/dd/f0dd7ba9b41492774db851cbe0dca252fa30e154f7477218d32e41f76f811852.jpg)  
 *Keech overloads [Mizzium Mortars](https://web.archive.org/web/20140302000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mizzium+Mortars) and charges in to take Game One.* 
 
 **Game Two**
@@ -86,7 +86,7 @@ Mulcahy summoned a second [Judge's Familiar](https://web.archive.org/web/2014030
 
 With his life total already slashed in half, Keech did his math and figured that he would be too slow to stop the quintet of flyers, much less "switch off" the angsty Sea God.
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpmel14/fm13_mulcahy.jpg)  
+![](https://i.ormos.uk/60/00/600024f6ebb35587e80b39636bd1b610b758a052d86f04182c2ec10d57c007c5.jpg)  
 *Mulcahy forces the rubber game by harnessing the power of the skies and the seas.* 
 
 **Game Three**

@@ -73,9 +73,9 @@ It's been some time since I've checked in on Modern and, given that a new set ju
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tasigur%2C+the+Golden+Fang)](https://web.archive.org/web/20150403000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tasigur%2C+the+Golden+Fang)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Vedalken+Shackles)](https://web.archive.org/web/20150403000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vedalken+Shackles)
+[![](https://i.ormos.uk/15/2d/152d7deb831e8f898ca77ff4b48fb580eef3fab838df692f6b63f2d3302bbcf0.jpg)](https://web.archive.org/web/20150403000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vedalken+Shackles)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blood+Moon)](https://web.archive.org/web/20150403000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Moon)
+[![](https://i.ormos.uk/66/4a/664a341ab4fb1c6b5a1df1820c0a74d4fd27e04ddc22d5a8333bf1c36ad4edf4.jpg)](https://web.archive.org/web/20150403000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Moon)
 
 The first list uses the three unlikely allies pictured above. It isn't often that you see [Blood Moon](https://web.archive.org/web/20150403000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Moon), Shackles, and black cards fighting side-by-side, but that's exactly what Dave Shiels used to make Top 4.
 
@@ -181,7 +181,7 @@ It does require a good knowledge of Modern to effectively play a control deck, a
 
 * * *
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blood+Moon)](https://web.archive.org/web/20150403000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Moon)
+[![](https://i.ormos.uk/66/4a/664a341ab4fb1c6b5a1df1820c0a74d4fd27e04ddc22d5a8333bf1c36ad4edf4.jpg)](https://web.archive.org/web/20150403000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Moon)
 
 **Strong:**
 
@@ -203,7 +203,7 @@ Against decks in the second category, [Blood Moon](https://web.archive.org/web/2
 
 * * *
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Vedalken+Shackles)](https://web.archive.org/web/20150403000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vedalken+Shackles)
+[![](https://i.ormos.uk/15/2d/152d7deb831e8f898ca77ff4b48fb580eef3fab838df692f6b63f2d3302bbcf0.jpg)](https://web.archive.org/web/20150403000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vedalken+Shackles)
 
 **Strong:**
 
@@ -254,11 +254,11 @@ I'd look to do the following:
 
 * * *
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Urza%27s+Tower)](https://web.archive.org/web/20150403000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urza%27s+Tower)
+[![](https://i.ormos.uk/99/ca/99cac9ee67609bb9e3450e1885f2c8683499a0eff8b94a47f1070a1bb363a2f5.jpg)](https://web.archive.org/web/20150403000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urza%27s+Tower)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Azorius+Signet)](https://web.archive.org/web/20150403000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Azorius+Signet)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gifts+Ungiven)](https://web.archive.org/web/20150403000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gifts+Ungiven)
+[![](https://i.ormos.uk/70/80/7080bee3b203975a75a14095b091e6a565262d949d818c8c44e2c6396d0c4f01.jpg)](https://web.archive.org/web/20150403000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gifts+Ungiven)
 
 The other deck I want to talk about is near and dear to my heart. White-Blue Tron is just one of my favorite decks of all time, and I'm very glad I was able to make Top 4 of a Grand Prix with it (GP Lincoln, one of the first Modern GPs). It felt like a pet deck, but did have enough good matchups that I was able to experience the joy of succeeding with a deck that I loved more than I should have.
 
@@ -355,7 +355,7 @@ Before I get into what this deck is trying to do, here is the list that Mike Ken
 
 * * *
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Urza%27s+Tower)](https://web.archive.org/web/20150403000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urza%27s+Tower)
+[![](https://i.ormos.uk/99/ca/99cac9ee67609bb9e3450e1885f2c8683499a0eff8b94a47f1070a1bb363a2f5.jpg)](https://web.archive.org/web/20150403000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urza%27s+Tower)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Urza%27s+Power+Plant)](https://web.archive.org/web/20150403000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urza%27s+Power+Plant)
 
@@ -365,7 +365,7 @@ The loudest thing to notice about the deck is the combination of [Urza's Tower](
 
 * * *
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gifts+Ungiven)](https://web.archive.org/web/20150403000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gifts+Ungiven)
+[![](https://i.ormos.uk/70/80/7080bee3b203975a75a14095b091e6a565262d949d818c8c44e2c6396d0c4f01.jpg)](https://web.archive.org/web/20150403000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gifts+Ungiven)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Unburial+Rites)](https://web.archive.org/web/20150403000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unburial+Rites)
 

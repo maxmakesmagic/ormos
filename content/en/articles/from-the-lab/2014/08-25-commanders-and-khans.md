@@ -216,9 +216,9 @@ When I first saw Animar, one card in particular stood out to me. [Grinning Ignus
 
 If you're looking to go infinite, [Palinchron](https://web.archive.org/web/20140825000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Palinchron) is the card of choice. Take away the five colorless in its cost and it only takes six mana to cast and return it. Each time, it will untap seven lands, giving you as much free mana as you can use and an unlimited number of counters on Animar.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Grinning%20Ignus)](https://web.archive.org/web/20140825000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grinning%20Ignus)
+[![](https://i.ormos.uk/f3/6a/f36ab737a1f7559a86c7cd4dfd79e5514b1056ab29e20cd25a494265c9201eb5.jpg)](https://web.archive.org/web/20140825000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grinning%20Ignus)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Palinchron)](https://web.archive.org/web/20140825000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Palinchron)
+[![](https://i.ormos.uk/f9/28/f928996e7ed6cdb2cf1db49fa8ce591397e4a98065076b08e14d366df950b783.jpg)](https://web.archive.org/web/20140825000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Palinchron)
 
 If a giant Animar won't do the job, [Lightning Serpent](https://web.archive.org/web/20140825000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Serpent) should be able to finish things off, thanks to trample. With the [Palinchron](https://web.archive.org/web/20140825000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Palinchron) combo it can be as large as you want, but even using [Grinning Ignus](https://web.archive.org/web/20140825000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grinning+Ignus) the combination of colorless mana and counters on Animar will allow you to cast [Lightning Serpent](https://web.archive.org/web/20140825000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Serpent) with a lethal number of +1/+0 counters.
 

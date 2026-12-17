@@ -534,9 +534,9 @@ I'm sure that most people who saw this question though, "How can I cast as many 
 
 Once I had my list, I had to figure out what the game plan was. The first thing that leaped out to me is that [Crucible of Worlds](https://web.archive.org/web/20140129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crucible+of+Worlds) allows me to recur [Grove of the Guardian](https://web.archive.org/web/20140129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grove+of+the+Guardian) for a legion of 8/8 tokens. Second, [Seedcradle Witch](https://web.archive.org/web/20140129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seedcradle+Witch) functions as a mana-sink to pump up the oodles of little tokens I am capable of creating, as I will have PLENTY of mana available. Finally, [Plow Through Reito](https://web.archive.org/web/20140129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plow+Through+Reito) lets me pump up a single unblocked creature while letting me replay my lands for extra benefits (such as [Seed the Land](https://web.archive.org/web/20140129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seed+the+Land) Snake tokens).
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Crucible+of+Worlds)](https://web.archive.org/web/20140129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crucible+of+Worlds)
+[![](https://i.ormos.uk/f5/d1/f5d12a4f00fe866f4338ec51b17c40566bf1e26935625b0e4f122a2cbfdd89f3.jpg)](https://web.archive.org/web/20140129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crucible+of+Worlds)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Seedcradle+Witch)](https://web.archive.org/web/20140129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seedcradle+Witch)
+[![](https://i.ormos.uk/af/bf/afbf29634ac3b6413c304fb6b61398b90ecfeeb6903adb87c13a110d5eee893c.jpg)](https://web.archive.org/web/20140129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seedcradle+Witch)
 
 Overall, this was an eye-opening experience, as I had no idea if there were even enough farming-related cards for a whole deck.
 

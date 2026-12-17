@@ -106,7 +106,7 @@ This is the most interesting comparison card for me. The difference is really go
 
 **All Suns' Dawn**
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=All+Suns%27+Dawn)](https://web.archive.org/web/20161027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=All+Suns%27+Dawn)
+[![](https://i.ormos.uk/53/3b/533ba6f996b909a4374d05ff22935da3edf58a252b77678cd98ace5f9b739c13.jpg)](https://web.archive.org/web/20161027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=All+Suns%27+Dawn)
 
 This is a deck-construction question. [All Suns' Dawn](https://web.archive.org/web/20161027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=All+Suns%27+Dawn) is going to be slightly better overall in three-color decks and much more powerful in five-color where it can often herald the coming of the end of turns. Even in a three-colored deck, if my play group was large enough I would lean toward the chance to pay three mana for two cards. I can't see myself playing Seeds of Renewal over [All Suns' Dawn](https://web.archive.org/web/20161027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=All+Suns%27+Dawn) in a five-color deck, even in six- or seven-player game circles. The payoff is just too high. Although, if I was able to pay one for Seeds, I might just play both.
 

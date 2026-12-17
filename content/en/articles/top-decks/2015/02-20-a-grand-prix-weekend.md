@@ -175,7 +175,7 @@ Having a pair of hasty powerful fliers is a nice plan against almost every deck,
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Disdainful+Stroke)](https://web.archive.org/web/20150220000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disdainful+Stroke)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Negate)](https://web.archive.org/web/20150220000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Negate)
+[![](https://i.ormos.uk/08/b1/08b11db9938589388de5a798b7700cf85f5dbfc8e6f5055be5e01c336b6207da.jpg)](https://web.archive.org/web/20150220000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Negate)
 
 This pair of sideboard cards is another big reason I want to play this deck. I really like boarding in counters against slower decks, as they work so well with the delve card-draw spells, and aggro with counters has always been great against decks trying to resolve four- and five-mana spells (not to mention ones that cost seven or more like [Hornet Queen](https://web.archive.org/web/20150220000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hornet+Queen) and [Ugin, the Spirit Dragon](https://web.archive.org/web/20150220000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ugin%2C+the+Spirit+Dragon)).
 
@@ -259,7 +259,7 @@ This card shows up in both lists, but it's much better in this one. The main rea
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Temple+of+Triumph)](https://web.archive.org/web/20150220000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Temple+of+Triumph)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Battlefield+Forge)](https://web.archive.org/web/20150220000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Battlefield+Forge)
+[![](https://i.ormos.uk/09/ca/09ca46d92ff368c402518eb9b560bfa2f040647ce9c502307842ae52d27ab40e.jpg)](https://web.archive.org/web/20150220000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Battlefield+Forge)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Evolving+Wilds)](https://web.archive.org/web/20150220000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Evolving+Wilds)
 

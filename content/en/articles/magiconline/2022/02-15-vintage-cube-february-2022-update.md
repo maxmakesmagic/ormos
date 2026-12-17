@@ -81,8 +81,8 @@ It's no secret that the strongest things to do in *Vintage Cube* are generally b
 
 *   [![Ancestral Recall](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ancestral+Recall)](https://web.archive.org/web/20220215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancestral+Recall)
 *   [![Time Walk](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Time+Walk)](https://web.archive.org/web/20220215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time+Walk)
-*   [![Sol Ring](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sol+Ring)](https://web.archive.org/web/20220215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sol+Ring)
-*   [![Black Lotus](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Black+Lotus)](https://web.archive.org/web/20220215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Black+Lotus)
+*   [![Sol Ring](https://i.ormos.uk/2c/a3/2ca3c596f792ffce9f75e8a7093aee227ca2370f7fb942bb42320427541a4439.jpg)](https://web.archive.org/web/20220215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sol+Ring)
+*   [![Black Lotus](https://i.ormos.uk/60/ac/60ac2d1616996ec5f1174f85d5040611e084b49ca3c1de4d1514bf329dd4b882.jpg)](https://web.archive.org/web/20220215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Black+Lotus)
 
 To put it bluntly: the strongest cards in the history of the game are largely blue or artifacts. There isn't much that can be done to address this on the side of cube design. Cubes are largely built out of cards that already exist, and there simply aren't ever going to be green or white cards that compete with [Sol Ring](https://web.archive.org/web/20220215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sol+Ring) and [Ancestral Recall](https://web.archive.org/web/20220215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancestral+Recall).
 
@@ -92,7 +92,7 @@ On top of being strong, a lot of these cards are also "generically" strong. This
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Channel)](https://web.archive.org/web/20220215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Channel)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fastbond)](https://web.archive.org/web/20220215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fastbond)
+[![](https://i.ormos.uk/4e/0d/4e0d4c759c69dd61d45ffccecfee0b4db94ee9471ef43c5efd96b0364be242ce.jpg)](https://web.archive.org/web/20220215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fastbond)
 
 This is because to compete with some of the stronger things in the cube, other colors lean more into synergy rather than leaning on raw rate. That's okay, but it means that some slots are going to have to be committed to more synergy-based cards for the sake of making a color combination more likely to hang against the stronger stuff that shows up in Vintage.
 

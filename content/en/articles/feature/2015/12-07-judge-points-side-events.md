@@ -69,7 +69,7 @@ There seems to be a Judge misconception that working Side Events is a punishment
 
 **RULES KNOWLEDGE:** On the Main Event, most of the players know what they're doing. There may be a few rules questions, but the work is far more administrative (deck checks, posting pairings, collecting results entry slips) than technical. The skill level and rules knowledge of players in Side Events is far lower. Here is the real opportunity to stretch out both your Comprehensive Rules and DCI Policy Knowledge. What's better is that you're reinforcing what you already know by repeating it multiple times over the weekend. You get to help players as well as yourself. And trust me; there will be situations that come up in these events that you've never seen before.
 
-![](http://www.wizards.com/sideboard/images/usnat02/a814.jpg)  
+![](https://i.ormos.uk/4c/e0/4ce0d9fac1170286dd08159c9467a35aba1a082dea1f11e5b2bacea279c853f1.jpg)  
 *Side events at Nationals presented many judging opportunities* 
 
 **EVENT FORMATS:** Side Events consists of more than just 8-player booster drafts. There are also scheduled events, both Limited and constructed, and there is almost always a Pro Tour Qualifier. You can get experience running events that you may not have back at home.

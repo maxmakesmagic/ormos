@@ -91,7 +91,7 @@ But annihilator doesn't work that way. You have to take your chances, or use up 
 
 # Don't Do It
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swans+of+Bryn+Argoll)](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swans+of+Bryn+Argoll)
+[![](https://i.ormos.uk/3a/06/3a06f01ef8ef1c08ad617d97bf7acc5f2758a1e94004ac918dfc1898a53d4bb2.jpg)](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swans+of+Bryn+Argoll)
 
 While the rest of this article is going to tell you about a bunch of great cards, I want to perform a public service and warn you against using a couple of cards. The first is [Swans of Bryn Argoll](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swans+of+Bryn+Argoll). Swans appears to be a way to hit for 4 damage with a creature that is very difficult to kill off, but don't be fooled. In fact, it is a way for your opponents to draw plenty of cards. That 4 damage you are doing isn't close to enough damage to make up for the massive card disadvantage you are going to suffer from the Swans. Unless you are running the Swans as part of a combo package that lets you draw several cards, do not bother. There is always someone with a direct damage spell that is happy to do 5 or 25 points of damage to the Swans.
 
@@ -129,7 +129,7 @@ Just a note: [Painter's Servant](https://web.archive.org/web/20150519000000/http
 
 * * *
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Midnight+Banshee)](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Midnight+Banshee)
+[![](https://i.ormos.uk/bc/f6/bcf64947b1272b9161fd8904becf4faa2ae8ba3b751dd080f4f968dcf2031be6.jpg)](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Midnight+Banshee)
 
 This Spirit offers nothing but upside with multiple opponents, taking out three opponents' creatures just as effectively as one. The card works slowly, but does put a countdown on your opponents' creatures, forcing a response. Unfortunately for them, attacking you isn't generally a great plan with a 5/5 creature with wither waiting to welcome them.
 

@@ -58,7 +58,7 @@ render_recovery: []
  Feature match  
  Tony Dobson and Marcin Cieslikowski
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/GPCOPENHAGEN00/images/r13.featurematch.gif)This was a tight one - yet another match to come down to the last five turns. Martin was playing red/white against Tony's Black/Red.
+![](https://i.ormos.uk/4f/da/4fda323d35da06b6e02ff9159ff6bfc81cc60b440c07c02bec96512b60165d22.gif)This was a tight one - yet another match to come down to the last five turns. Martin was playing red/white against Tony's Black/Red.
 
 **Game 1**
 

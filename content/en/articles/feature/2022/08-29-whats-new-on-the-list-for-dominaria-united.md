@@ -89,7 +89,7 @@ Catch up on the story of *Dominaria United*, as well as the products and what yo
 
 With the release of each new *Magic* set, a portion of these cards are replaced with newly selected cards that fit the set's mechanics, themes, and characters—such as with Ertai, the brash and cocky wizard who was once a member of the original *Weatherlight* crew. He returns in *Dominaria United* serving the Phyrexian legions, and with his resurrection, *The List* reaches back to include cards from his past!
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ertai%27s+Meddling)](https://web.archive.org/web/20220829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ertai%27s+Meddling)
+[![](https://i.ormos.uk/a0/f1/a0f1d39958a64522810f450dfcedf040f939ee7a224e10834d0b09b69a527d42.jpg)](https://web.archive.org/web/20220829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ertai%27s+Meddling)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ertai%2C+the+Corrupted)](https://web.archive.org/web/20220829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ertai%2C+the+Corrupted)
 

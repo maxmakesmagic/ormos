@@ -236,7 +236,7 @@ Green Devotion plays like a combo deck in a lot of situations and the newest ver
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Arbor%20Colossus)](https://web.archive.org/web/20141106000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arbor%20Colossus)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Magma%20Jet)](https://web.archive.org/web/20141106000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magma%20Jet)
+[![](https://i.ormos.uk/6d/13/6d13d968baad085fa70295d258e171f0e31d4238f2b80468d352cb6101a5625a.jpg)](https://web.archive.org/web/20141106000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magma%20Jet)
 
 #### L1X0's Graveyard/Constellation Abzan Format: Standard Commander: 2 Caves of Koilos 4 Forest 4 Llanowar Wastes 1 Plains 4 Sandsteppe Citadel 2 Temple of Malady 1 Temple of Plenty 1 Urborg, Tomb of Yawgmoth 4 Windswept Heath 4 Courser of Kruphix 2 Doomwake Giant 1 Eidolon of Blossoms 3 Elvish Mystic 3 Hornet Queen 4 Satyr Wayfinder 4 Siege Rhino 2 Soul of Theros 4 Sylvan Caryatid 2 Banishing Light 2 Commune with the Gods 3 Murderous Cut 3 Whip of Erebos \*3 Drown in Sorrow \*4 Fleecemane Lion \*1 Glare of Heresy \*1 Hero's Downfall \*1 Pharika, God of Affliction \*1 Reclamation Sage \*1 Suspension Field \*3 Thoughtseize
 

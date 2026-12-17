@@ -59,7 +59,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gphou02/959.jpg)  
+![](https://i.ormos.uk/dc/24/dc24e30f659bc2390b25b2fd93a42fff1b50d2f9b6fe383ad58636a740c4b4a0.jpg)  
 *Brian Kibler vs. Robert Maher*
 
 Both players barely need introductions.
@@ -72,7 +72,7 @@ Top-notch tech this time is a Rubin/Kibler modified version of Comer's now immen
 
 Maher has chucked his Oath deck out the window. Even he won't beat a dead horse this long. Instead he decided to follow in his father's footsteps from GP Vegas by playing that classic hit, the Sligh deck.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gphou02/960.jpg)  
+![](https://i.ormos.uk/4d/c6/4dc69d22accbe8bd3a45d1134637c8dd9f94720b9c8773fdf82b7c5a449fff4d.jpg)  
 *Brian Kibler*
 
 Maher had just finished getting thrashed by Rubin the round before. I watched the whole thing. It wasn't pretty. He actually tested the matchup with Kibler and admitted to getting destroyed. Kibler actually called out this pairing between rounds.
@@ -85,7 +85,7 @@ It seemed Maher was out of the game, but he went for the win anyway. He got a Ba
 
 Maher 1, Kibler 0
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gphou02/961.jpg)  
+![](https://i.ormos.uk/3f/4a/3f4a815c81f4a2f24a9ec55d6849449c76731fe952fc0353dfa7f1ecfe2a826d.jpg)  
 *Robert Maher*
 
 The next game seemed out of Maher's reach too. He spent the entire game dealing with Kibler's gigantic creatures. He stopped the Quirion Dryad easily enough with a Mogg Fanatic. Kibler's fourth turn Werebear with threshold on the other hand seemed to be more of a problem. Maher traded his Incinerate and Seal of Fire for it.

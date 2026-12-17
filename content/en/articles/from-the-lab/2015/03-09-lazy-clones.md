@@ -193,7 +193,7 @@ I wanted a way to remove creatures as well as create them, so I turned to [Phyre
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Phyrexian+Ingester)](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Ingester)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Reaper+King)](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reaper+King)
+[![](https://i.ormos.uk/44/c0/44c027632c4cc1ef9981a79a17a3e027070f2d44f6e96f681522453ffc0e7801.jpg)](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reaper+King)
 
 These creatures work pretty well with normal clone effects too, so I decided to add a few more into the mix. [Progenitor Mimic](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Progenitor+Mimic) can make a copy of your creature every upkeep, and unlike those made by Mirror Mockery, these ones don't disappear in the blink of an eye. Since this deck is already leaning toward the top end as far as mana costs go, I also included [Rite of Replication](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rite+of+Replication). While relatively unimpressive in its four-mana form, it can truly wreak havoc when cast with kicker.
 

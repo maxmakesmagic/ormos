@@ -103,7 +103,7 @@ There will be no Saturday registration for this event.
 Many Grand Prix offer additional services to participants, such as Sleep-In Specials and VIP packages. Sleep-In Specials allow players with byes to skip the player meeting on Saturday and arrive shortly before their first round begins. VIP packages provide various perks such as complimentary bottled water, special seating, and exclusive artist signings. Details of these services vary from event to event; please check the organizer's site for specifics.
 
   
-![](http://wizards.com//mtg/images/daily/events/promo/batterskull.jpg)
+![](https://i.ormos.uk/fc/56/fc56e675557ef92063e8a461daf557e6f3a3d37fbcfde13eb0f38c6849cd8ccb.jpg)
 
 Welcome back to Minneapolis! #GPMINN will feature a custom playmat designed by Tom Baxa given to the first 750 players on site on Friday afternoon (first come, first served). We'll have a free Mini Master event Friday afternoon as further incentive to show up and get your weekend of **Magic** started on Friday! Artists Tom Baxa and rk post will both be onsite, and we expect to add 1 or 2 more artists as we draw closer to the event. 
 
@@ -117,7 +117,7 @@ The group hotel rate is at the [Westin Minneapolis](https://www.starwoodmeeting.
 
 * * *
 
-![](http://wizards.com//mtg/images/daily/events/gpmin14/gpmin14_playmat.jpeg)  
+![](https://i.ormos.uk/8e/65/8e659265ff775eddc486f3d3667534f1bbb272c7fb5cbf777184563bc2ea9f05.jpg)  
 
 * * *
 
@@ -199,7 +199,7 @@ Other Grand Prix Minneapolis Trials will be run at WPN locations in the weeks le
 
 Find a Trial Near You!
 
-![](http://archive.wizards.com/mtg/images/widgets/storelocator/EN_LargeStoreLocatorGOButton_Static.png)
+![](https://i.ormos.uk/99/2a/992a23607a652585b77e78194c845817398a9d553e5a0697b602f070dc562f84.png)
 
 Byes earned through Planeswalker Points are calculated using the Planeswalker Point totals from all reported events as of the Wednesday immediately before the Grand Prix. (For Grand Prix Minneapolis, the cutoff date will be May 7th.) Points earned in tournaments held at the Grand Prix event site do not count toward earned byes at that Grand Prix. Byes will be given to players in the Grand Prix based on the following criteria: 
 

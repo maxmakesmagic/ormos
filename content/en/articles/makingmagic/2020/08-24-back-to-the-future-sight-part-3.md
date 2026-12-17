@@ -114,8 +114,8 @@ Today should be the third and final article on the futureshifted cards.
 
 *   [![Baru, Fist of Krosa](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Baru%2C+Fist+of+Krosa)](https://web.archive.org/web/20200824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Baru%2C+Fist+of+Krosa)
 *   [![Tarox Bladewing](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tarox+Bladewing)](https://web.archive.org/web/20200824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarox+Bladewing)
-*   [![Oriss, Samite Guardian](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Oriss%2C+Samite+Guardian)](https://web.archive.org/web/20200824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oriss%2C+Samite+Guardian)
-*   [![Korlash, Heir to Blackblade](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Korlash%2C+Heir+to+Blackblade)](https://web.archive.org/web/20200824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Korlash%2C+Heir+to+Blackblade)
+*   [![Oriss, Samite Guardian](https://i.ormos.uk/bb/9a/bb9af1d8127a127fdb4b58375bb43b7e5967fbb3641bece87133a9958181554d.jpg)](https://web.archive.org/web/20200824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oriss%2C+Samite+Guardian)
+*   [![Korlash, Heir to Blackblade](https://i.ormos.uk/16/e0/16e02013f021ac79bed292f387d301a46dc5b67ad4bff707c7bade03b7f7ffea.jpg)](https://web.archive.org/web/20200824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Korlash%2C+Heir+to+Blackblade)
 *   [![Linessa, Zephyr Mage](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Linessa%2C+Zephyr+Mage)](https://web.archive.org/web/20200824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Linessa%2C+Zephyr+Mage)
 
 One of the common things that happens in design is that you get an idea but don't know where exactly to use it, so you let it sit around until it finds a home. That's exactly what happened with this cycle. Bill Rose, vice president of tabletop *Magic*, had come up with a mechanic that helped offset the drawback that comes with the legendary supertype. I think he'd drawn a second copy of a legendary creature he had on the battlefield one too many times, so he did what *Magic* designers do and designed something you could use in that situation.
@@ -193,7 +193,7 @@ The mechanic came out to kind of a thud. I was very disappointed because I had h
 
 ## Quagnoth
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Quagnoth)](https://web.archive.org/web/20200824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quagnoth)
+[![](https://i.ormos.uk/b9/1a/b91ae4a8cad123f4f2a6d3579b8e6647f38ffeb82d255c7c33e3c4633f337f90.jpg)](https://web.archive.org/web/20200824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quagnoth)
 
 One of the things I was concerned about at the time of *Future Sight* was that there weren't enough evergreen keywords. Evergreen keywords are important because we often have to build cycles with them, and if there aren't enough, every cycle starts looking the same. Also, as long as there aren't too many keywords (you can create vocabulary overload for new players), they help add flavor and cohesion to the mechanics we use a lot. I thought it would be fun to introduce the new keywords on futureshifted cards and then start using them shortly after. I say all this because the main point of this card's design was to introduce the shroud mechanic.
 
@@ -237,7 +237,7 @@ Both of these cards are messing around with non-mana echo costs. I think the fir
 
 ## Shapeshifter's Marrow
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shapeshifter%27s+Marrow)](https://web.archive.org/web/20200824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shapeshifter%27s+Marrow)
+[![](https://i.ormos.uk/c8/9b/c89baef97c6bd0d88f5df700da73d6d09ca6f8f29298fff1ed659d8cc084db69.jpg)](https://web.archive.org/web/20200824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shapeshifter%27s+Marrow)
 
 This is another design that could have just as easily been non-futureshifted, and no one would have batted an eye. I'm not sure what's kept this card from getting reprinted. I think in the right set, this could be an easy include.
 
@@ -245,7 +245,7 @@ This is another design that could have just as easily been non-futureshifted, an
 
 ## Snake Cult Initiation
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Snake+Cult+Initiation)](https://web.archive.org/web/20200824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snake+Cult+Initiation)
+[![](https://i.ormos.uk/41/b5/41b5c4d9c66b5500ffd1d39142d678c4136c24272b76f310cbbaade1a845e63a.jpg)](https://web.archive.org/web/20200824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snake+Cult+Initiation)
 
 This card and [Virulent Sliver](https://web.archive.org/web/20200824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Virulent+Sliver) were the two cards to have poisonous. As I said when I talked about [Virulent Sliver](https://web.archive.org/web/20200824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Virulent+Sliver), I had every intention of using poisonous when poison returned but ended up liking infect better when I got into *Scars of Mirrodin* design. I don't think it's out of the realm of possibility that poisonous could return, but I wouldn't call it likely.
 
@@ -253,7 +253,7 @@ This card and [Virulent Sliver](https://web.archive.org/web/20200824000000/https
 
 ## Spellweaver Volute
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Spellweaver+Volute)](https://web.archive.org/web/20200824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spellweaver+Volute)
+[![](https://i.ormos.uk/f6/89/f68911b616a364428141b9fe6824125c39397d3a0f84defa7935e1fb41e3901b.jpg)](https://web.archive.org/web/20200824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spellweaver+Volute)
 
 I would now like to present a short play entitled *Volute of the Spellweaver*.
 
@@ -275,7 +275,7 @@ I would now like to present a short play entitled *Volute of the Spellweaver*.
 
 ## Spellwild Ouphe
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Spellwild+Ouphe)](https://web.archive.org/web/20200824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spellwild+Ouphe)
+[![](https://i.ormos.uk/6d/07/6d0788e38b5ce1a4c497c8b056daa861c61f8138a6cbea83c2d76144b8f16c2b.jpg)](https://web.archive.org/web/20200824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spellwild+Ouphe)
 
 This is another random one-of design, making a tweak on cost reduction. This is another card that I'm kind of surprised hasn't been reprinted. I guess there aren't a lot of worlds with Ouphes.
 
@@ -291,7 +291,7 @@ Reverse scry seemed like the kind of thing we would probably do one day, so we m
 
 ## Sporoloth Ancient
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sporoloth+Ancient)](https://web.archive.org/web/20200824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sporoloth+Ancient)
+[![](https://i.ormos.uk/dc/da/dcdaa8d01e1eab41af62af43320f9e39a42844acdc2b73e52a385dacd52fbb52.jpg)](https://web.archive.org/web/20200824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sporoloth+Ancient)
 
 This card was hinting at a return to *Fallen Empires*. The unique part of this design is that the ability to remove counters from this creature sits not on the creature but is granted to every other creature. Other than not being able to work if it's your only creature on the battlefield, I'm not sure I even understand the practical application of this. (I'm sure I knew it at the time we designed it.) The flavor and quirkiness of the mechanic make this an odd fit for most sets.
 
@@ -337,7 +337,7 @@ We experimented with non-mana echo costs, why not do the same with cycling costs
 
 ## Storm Entity
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Storm+Entity)](https://web.archive.org/web/20200824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Storm+Entity)
+[![](https://i.ormos.uk/d9/c8/d9c80dac03584e4f1c4e524f8a491cca140eb3c0b56899ed6867039c205cf530.jpg)](https://web.archive.org/web/20200824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Storm+Entity)
 
 This card started as a creature with storm. It was then explained to us that the rules don't allow that, so we did the best we could to make a creature that feels like it has storm. How successful were we? Assuming there aren't play design issues, I think this card might one day get reprinted.
 

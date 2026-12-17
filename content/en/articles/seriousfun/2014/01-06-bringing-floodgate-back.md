@@ -223,9 +223,9 @@ I hope you discovered a few cards from the list you hadn't considered before. I'
 
 3:[Hunted Dragon](https://web.archive.org/web/20140106000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hunted+Dragon), [Hunted Horror](https://web.archive.org/web/20140106000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hunted+Horror), [Hunted Lammasu](https://web.archive.org/web/20140106000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hunted+Lammasu), [Hunted Phantasm](https://web.archive.org/web/20140106000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hunted+Phantasm), and [Hunted Troll](https://web.archive.org/web/20140106000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hunted+Troll)[all give one of your opponents some creatures](https://web.archive.org/web/20140106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;name=+%5BHunted%5D) as a reward for you getting a larger creature for less. [(return)](#c) 
 
-![](http://archive.wizards.com/mtg/images/widgets/storelocator/SmallStoreLocator_Background_Left.png)
+![](https://i.ormos.uk/0d/4d/0d4df1c86071a2369ed32d2ce0f183a1e651fa13b450a88aabd3ff47a77244e5.png)
 
-![](http://archive.wizards.com/mtg/images/widgets/storelocator/EN_SmallStoreLocatorGOText.png)
+![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png)
 
 [![](http://media.wizards.com/images/magic/daily/footers/THS/EN_THS_ArticleFooter_FNM_Details_Static.png)](https://web.archive.org/web/20140106000000/https://archive.wizards.com/Magic/Magazine/Article.aspx?x=events/magic/fnm)[![](http://media.wizards.com/images/magic/daily/footers/THS/EN_THS_ArticleFooter_FNM_Info_Static.png)](https://web.archive.org/web/20140106000000/http://archive.wizards.com/Magic/tcg/products.aspx?x=mtg/tcg/products/theros)[![](http://media.wizards.com/images/magic/daily/footers/THS/EN_THS_ArticleFooter_FNM_CIG_Static.png)](https://web.archive.org/web/20140106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?set=%5B%20Theros%20%5D)
 
@@ -233,7 +233,7 @@ I hope you discovered a few cards from the list you hadn't considered before. I'
   
 ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg)![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
 
-![Bruce Richard](http://archive.wizards.com/magic/images/mtgcom/authorpics/authorpic_brucerichard.jpg)**Bruce Richard**  
+![Bruce Richard](https://i.ormos.uk/9f/9f/9f9f6858855f1fbb0efb9a2c9c3bda9a464e12f67b5a79627c1903901ced8cea.jpg)**Bruce Richard**  
 [@manaburned](https://twitter.com/manaburned)  
 [Email Bruce](https://web.archive.org/web/20140106000000/http://magic.wizards.com/company/emailtoauthor.asp?author=Bruce%20Richardamp;amp;headline=%5BBringing%20Floodgate%20Back!%5D "Click to send email to the author.")[Author Archive](https://web.archive.org/web/20140106000000/http://magic.wizards.com/Magic/Magazine/Archive.aspx?author=Bruce%20Richard)  
   

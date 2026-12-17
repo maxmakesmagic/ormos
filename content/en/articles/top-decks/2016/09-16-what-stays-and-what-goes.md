@@ -119,7 +119,7 @@ Here are the big losses:
 
  
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Battlefield+Forge)](https://web.archive.org/web/20160916000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Battlefield+Forge)
+[![](https://i.ormos.uk/09/ca/09ca46d92ff368c402518eb9b560bfa2f040647ce9c502307842ae52d27ab40e.jpg)](https://web.archive.org/web/20160916000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Battlefield+Forge)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Languish)](https://web.archive.org/web/20160916000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Languish)
 

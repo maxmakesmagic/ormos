@@ -54,7 +54,7 @@ render_recovery: []
 ---
 *Josh Bennett*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gptaipei01/954.jpg)
+![](https://i.ormos.uk/90/32/9032ee05eba9267347817597bb028f4bdef0a90578b642a5b04b397dc9fee90b.jpg)
 
 This round saw visiting would-be conquerors Antarctica square off against Team T.T.T., Taiwan's best limited team. The winner would be at a comfortable 5-0, looking good for the dreaded Day 2.
 
@@ -64,7 +64,7 @@ Things were looking better for the Antarcticans in Dan OMS's match. Dell Sun had
 
 Steve OMS and Tsu-Ching Kuo were stuck in the Red-Black mirror. Though it seemed Kuo had the upper hand, with Duskwalker and Pouncing Kavu, both kicked, OMS kept the pressure off with a Nightscape Familiar. It soon found Sinister Strength, further frustrating Kuo's attacks.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gptaipei01/953.jpg)
+![](https://i.ormos.uk/d4/10/d41020d2438403b296a329e5d886054849d52ba096b637118fe0bfd71cf37b38.jpg)
 
 Finkel tried to bait Wong into his Exclude, Repulsing his Squadron, but Wong was too busy destroying Finkel's creatures. First the Heralds fell to an Agonizing Demise, then Exotic Curse took out his Tower Drake. Wong then had the gall to Probe with kicker. Finkel finally tapped out for Faerie Squadron. Wong recast his.
 
@@ -74,7 +74,7 @@ Both Dan and Dell were slow to start their second game. This suited Dell just fi
 
 Meanwhile, Finkel folded like the Sunday paper after Wong brought back a pair of dudes with Urborg Uprising and then continued his mad card-advantage rumble with Benalish Heralds.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gptaipei01/952.jpg)
+![](https://i.ormos.uk/5e/8e/5e8e89ac207f8929cfb708a7b504b29a85a241d1121054773629d5fa86c341f6.jpg)
 
 Dan OMS held his head in his hands, realizing that his best option was to drop Alpha Kavu and Phyrexian Rager, and hope that Dell was out of gas. When Dell passed the turn back, his mood brightened.
 

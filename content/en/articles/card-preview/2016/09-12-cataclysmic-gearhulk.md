@@ -62,7 +62,7 @@ render_recovery: []
 ---
 # A Brief History of Catastrophes
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Balance)](https://web.archive.org/web/20160912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Balance)
+[![](https://i.ormos.uk/cd/e6/cde68f21f19dd707b0c9132a54a964f67481f3d62ca2d38be249b1cbe081e49f.jpg)](https://web.archive.org/web/20160912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Balance)
 
 [Balance](https://web.archive.org/web/20160912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Balance) is one of the first noticeable cards in *Magic* to attempt to create parity on multiple levels. The notion of a card that lets you catch up to an opponent who's gotten far ahead of you in resources, putting you on even ground...what could go wrong, right?
 

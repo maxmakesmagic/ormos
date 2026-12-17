@@ -92,7 +92,7 @@ We are in the middle of a war. Stay with me, do not stray. The way forward is fr
 
 ![](https://media.wizards.com/2017/images/daily/authorpic_andrewbrown.jpg)**ABRO** – Andrew Brown, play designer
 
-![](https://media.wizards.com/legacy/magic/images/mtgcom/authorpics/authorpic_adamprosak.jpg)**AP** – Adam Prosak, play designer
+![](https://i.ormos.uk/c0/a9/c0a94240f34bb8dddfba6ac5e334cbf89cb606c22e021336d1e084422d82ffe9.jpg)**AP** – Adam Prosak, play designer
 
 ![](http://media.wizards.com/2019/images/daily/Authorpic_Paul-Cheon.jpg)**PC** – Paul Cheon, play designer
 

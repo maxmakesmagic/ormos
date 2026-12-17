@@ -69,7 +69,7 @@ render_recovery:
 ---
 The [Urza's lands](https://web.archive.org/web/20140731000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&name=+%5BUrza%5D&type=+%5B%22Land%22%5D&set=+%5B%22Ninth+Edition%22%5D)—Mine, Tower, and Power Plant—are explosive mana-producing lands that are often referred to as the UrzaTron. Typically, these are seen in red-green decks that are focused on assembling the three lands as quickly as possible. Today's deck is a little different, although this deck still makes great use of the Urza's lands.
 
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gifts%20Ungiven)
+![](https://i.ormos.uk/70/80/7080bee3b203975a75a14095b091e6a565262d949d818c8c44e2c6396d0c4f01.jpg)
 
 This deck wants to prolong the game, allowing the deck to gradually build toward assembling the three Urza's lands. While [Expedition Map](https://web.archive.org/web/20140731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Expedition+Map) is still present to help search up the correct land, this deck is lacking the explosiveness of its red-green cousin. In exchange, this deck gets some resiliency and is not as reliant on assembling the UrzaTron. This deck is perfectly capable of functioning as a normal control deck.
 

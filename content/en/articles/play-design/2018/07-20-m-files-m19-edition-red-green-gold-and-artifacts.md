@@ -96,7 +96,7 @@ Click below to see who will be commenting today.
 
 ![](http://media.wizards.com/2016/images/daily/mfiles_glenn-jones.jpg)**GJ** – Glenn Jones, designer
 
-![](https://media.wizards.com/legacy/magic/images/mtgcom/authorpics/authorpic_adamprosak.jpg)**AP** – Adam Prosak, play designer
+![](https://i.ormos.uk/c0/a9/c0a94240f34bb8dddfba6ac5e334cbf89cb606c22e021336d1e084422d82ffe9.jpg)**AP** – Adam Prosak, play designer
 
 ![](http://media.wizards.com/images/magic/daily/authorpics/authorpic_aaronforsythe.jpg)**AF** – Aaron Forsythe, senior director of R&D
 
@@ -106,7 +106,7 @@ Click below to see who will be commenting today.
 
 ![](https://media.wizards.com/2018/images/daily/authorpic_JamesWyatt.png)**JWW** – James Wyatt, lead conceptor, lead writer
 
-![](http://media.wizards.com/legacy/magic/images/mtgcom/authorpics/authorpic_monsjohnson.jpg)**MJJ** – Mons Johnson, Duel Masters lead developer
+![](https://i.ormos.uk/b4/9a/b49a97d847733a73985c5d85979f9c0df999dfc0380369be66282a7035d6c565.jpg)**MJJ** – Mons Johnson, Duel Masters lead developer
 
 ![](http://media.wizards.com/images/magic/daily/authorpics/authorpic_dougbeyer.jpg)**DOUGB** – Doug Beyer, principal game designer
 

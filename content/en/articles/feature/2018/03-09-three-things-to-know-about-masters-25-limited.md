@@ -104,7 +104,7 @@ This set is a combination of history, of disparate cards across pretty much ever
 
 Yes, occasionally you'll open [Ratcatcher](https://web.archive.org/web/20180309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ratcatcher) and go to town with [Nezumi Cutthroat](https://web.archive.org/web/20180309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nezumi+Cutthroat) and [Relentless Rats](https://web.archive.org/web/20180309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Relentless+Rats), but that's a pretty infrequent occurrence. There are "collect me" cards at common, like [Relentless Rats](https://web.archive.org/web/20180309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Relentless+Rats) and [Squadron Hawk](https://web.archive.org/web/20180309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Squadron+Hawk), but those are hardly going to be all your deck is doing. (Though if you manage to draft so many of those cards that it becomes your primary strategy, well done!)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Relentless+Rats)](https://web.archive.org/web/20180309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Relentless+Rats)
+[![](https://i.ormos.uk/ea/45/ea45d0202efaa784715a86d87d9559779e7f3f346be407aab070459737eaa737.jpg)](https://web.archive.org/web/20180309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Relentless+Rats)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Squadron+Hawk)](https://web.archive.org/web/20180309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Squadron+Hawk)
 
@@ -122,7 +122,7 @@ In previous *Masters* sets, you might have built up a soulshift Spirits deck. He
 
 Many classic *Magic* archetypes can be built here. Whether it's making tokens and sacrificing them or simply red-white beatdown, you'll find a bunch of core *Magic* archetypes you've seen across many years here.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Counterspell)](https://web.archive.org/web/20180309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterspell)
+[![](https://i.ormos.uk/be/e2/bee221747817537867b2c0273a776d682d82a6f07225ffe9b67fb36bcd98107b.jpg)](https://web.archive.org/web/20180309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterspell)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Savannah+Lions)](https://web.archive.org/web/20180309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Savannah+Lions)
 
@@ -130,7 +130,7 @@ And there's a very important difference between previous, more linear archetypes
 
 Here you can draft a slow blue control deck full of [Accumulated Knowledge](https://web.archive.org/web/20180309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Accumulated+Knowledge)s, [Counterspell](https://web.archive.org/web/20180309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterspell)s, and [Exclude](https://web.archive.org/web/20180309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Exclude)s one draft, then gum up the ground with high-toughness creatures and win with fliers the next. (And sometimes, your deck will do both!)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Exclude)](https://web.archive.org/web/20180309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Exclude)
+[![](https://i.ormos.uk/ec/ab/ecabed9670bb29e13d032247496e68c3a361e722d8b7e8fa5f37e537d692111d.jpg)](https://web.archive.org/web/20180309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Exclude)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dragon%27s+Eye+Savants)](https://web.archive.org/web/20180309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragon%27s+Eye+Savants)
 
@@ -158,9 +158,9 @@ I still want to leave plenty to discover in the set, but here are ten of my favo
 
 This "build your own [Cyclonic Rift](https://web.archive.org/web/20180309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cyclonic+Rift)" can sweep your opponent's board out of nowhere. No [Retraction Helix](https://web.archive.org/web/20180309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Retraction+Helix)? Don't worry—[Heavy Arbalest](https://web.archive.org/web/20180309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heavy+Arbalest) is another great option to pick up in mono-blue!
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Zombify)](https://web.archive.org/web/20180309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zombify)
+[![](https://i.ormos.uk/af/1a/af1adc02c8c7eda49680caac7da762d894bec95dc8492ad98302daf242f7b33e.jpg)](https://web.archive.org/web/20180309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zombify)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Twisted+Abomination)](https://web.archive.org/web/20180309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Twisted+Abomination)
+[![](https://i.ormos.uk/09/b5/09b5ea807574b0914648faa740253d77623582f42ad93927edad7016dfa40879.jpg)](https://web.archive.org/web/20180309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Twisted+Abomination)
 
 It's nothing fancy, but a turn-four 5/3 regenerator is an easy way to steal games. In a deck with some Abominations, the odds I'll play [Zombify](https://web.archive.org/web/20180309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zombify) go way up.
 
@@ -172,11 +172,11 @@ Okay, so Zada and a pump spell isn't the most original thing in the world. But w
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Invigorate)](https://web.archive.org/web/20180309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Invigorate)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kavu+Predator)](https://web.archive.org/web/20180309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kavu+Predator)
+[![](https://i.ormos.uk/6f/bc/6fbc43958b8863034fe07c84c016e8ec209aa73fbd8489139bd0a065fb7ae2ca.jpg)](https://web.archive.org/web/20180309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kavu+Predator)
 
 Turn two, [Kavu Predator](https://web.archive.org/web/20180309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kavu+Predator). Turn three, attack and alternate-cost [Invigorate](https://web.archive.org/web/20180309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Invigorate). Your Predator is now permanently a 6/6, your opponent takes 10 and is at 14, and if they don't have a removal spell . . . that's probably game over.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Brainstorm)](https://web.archive.org/web/20180309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brainstorm)
+[![](https://i.ormos.uk/6e/a0/6ea0b1168c672419020b99c05a50737a000427c31abcd38600816add24adfb71.jpg)](https://web.archive.org/web/20180309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brainstorm)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Squadron+Hawk)](https://web.archive.org/web/20180309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Squadron+Hawk)
 
@@ -184,7 +184,7 @@ Find your Hawks. [Brainstorm](https://web.archive.org/web/20180309000000/https:/
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cloudshift)](https://web.archive.org/web/20180309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cloudshift)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Krosan+Colossus)](https://web.archive.org/web/20180309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krosan+Colossus)
+[![](https://i.ormos.uk/ff/d3/ffd3475177e67e8ee7c001ab0a20e6ceaa9a38fe7e38dfb50cab8efa3eff1f3a.jpg)](https://web.archive.org/web/20180309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krosan+Colossus)
 
 Really, the combo here is just [Cloudshift](https://web.archive.org/web/20180309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cloudshift) with any morph. But while we're going all the way, why not [Krosan Colossus](https://web.archive.org/web/20180309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krosan+Colossus)? A turn-four 9/9 sounds great to me! If you want to shift to black, you can also use [Supernatural Stamina](https://web.archive.org/web/20180309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Supernatural+Stamina) the same way.
 
@@ -196,7 +196,7 @@ This is maybe my favorite combo to try and put together, and it's a great endgam
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Curiosity)](https://web.archive.org/web/20180309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Curiosity)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Spikeshot+Goblin)](https://web.archive.org/web/20180309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spikeshot+Goblin)
+[![](https://i.ormos.uk/d2/7d/d27dd0087d067cf12fc45f12e567cf291203da0b40e571d00261ce6eeb290d83.jpg)](https://web.archive.org/web/20180309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spikeshot+Goblin)
 
 As if [Spikeshot Goblin](https://web.archive.org/web/20180309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spikeshot+Goblin) weren't strong enough, build your own [Archivist](https://web.archive.org/web/20180309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Archivist) this way and crush your opponent under the weight of your card advantage. (Plus, you probably have ways to pump your Goblin in those cards you drew, right?)
 

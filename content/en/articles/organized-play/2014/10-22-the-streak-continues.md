@@ -82,7 +82,7 @@ The Standard format continues to be the central focus this weekend, as players g
 
 The first 800 players to register for the main event (either preregistering online or registering on-site Friday) will receive this event-exclusive playmat!
 
-![](http://magic.wizards.com/sites/mtg/files/images/featured/gp-stockholm_playmat.png)
+![](https://i.ormos.uk/85/65/85653ba6ad6f819189853338374f0a3c1f699b49eaa983c10e0b5f286c3aad44.png)
 
 Of course, if the main event doesn't go well for you, there are plenty of things to do beyond that. The Super Sunday Series is a regular standout, but Sunday offers plenty more options highlighting large schedule events in every competitive Constructed format (including Legacy and Vintage) so there's something for everyone!
 

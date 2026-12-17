@@ -94,7 +94,7 @@ Updating lets you try new things in new combinations to discover new ways you en
 Updating a deck for Standard or Modern is different than tweaking your Draft deck between games, which is different from fiddling with your Commander deck. Every format has its quirks, and with Commander, you'll find you make changes to your deck for a few broad reasons.
 
 *   [![Swords to Plowshares](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swords+to+Plowshares)](https://web.archive.org/web/20180806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swords+to+Plowshares)
-*   [![Lightning Bolt](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lightning+Bolt)](https://web.archive.org/web/20180806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt)
+*   [![Lightning Bolt](https://i.ormos.uk/8c/a8/8ca8d678d54ad0fa984afd93ad1ce4439d6a097f36050d57d38892e35add180d.jpg)](https://web.archive.org/web/20180806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt)
 *   [![Boomerang](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Boomerang)](https://web.archive.org/web/20180806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boomerang)
 *   [![Hero's Downfall](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hero%27s+Downfall)](https://web.archive.org/web/20180806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hero%27s+Downfall)
 *   [![Fade into Antiquity](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fade+into+Antiquity)](https://web.archive.org/web/20180806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fade+into+Antiquity)
@@ -272,7 +272,7 @@ For our purposes, we'll look at synergy to support the artifacts with which we'r
 
 *   [![Trophy Mage](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Trophy+Mage)](https://web.archive.org/web/20180806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trophy+Mage)
 *   [![Sword of Vengeance](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sword+of+Vengeance)](https://web.archive.org/web/20180806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sword+of+Vengeance)
-*   [![Nevinyrral's Disk](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nevinyrral%27s+Disk)](https://web.archive.org/web/20180806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nevinyrral%27s+Disk)
+*   [![Nevinyrral's Disk](https://i.ormos.uk/91/99/9199a1fb5658a27fb3dc8880d771cebe5ede3932a0573a576c6df42b6594acf7.jpg)](https://web.archive.org/web/20180806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nevinyrral%27s+Disk)
 *   [![The Antiquities War](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=The+Antiquities+War)](https://web.archive.org/web/20180806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=The+Antiquities+War)
 *   [![Sai, Master Thopterist](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sai%2C+Master+Thopterist)](https://web.archive.org/web/20180806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sai%2C+Master+Thopterist)
 *   [![Myr Retriever](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Myr+Retriever)](https://web.archive.org/web/20180806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Myr+Retriever)

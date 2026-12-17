@@ -157,7 +157,7 @@ Let's start by taking a look at the blue-red version of the deck.
 
 Blue-Red [Delver](https://web.archive.org/web/20140828000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Delver) is capable of fast starts and huge plays if the game goes long. The deck plays enough countermagic to punish combo decks without sacrificing its ability to win the game. Young Pyromancer is particularly strong in this version of the deck, where it has access to [Skullclamp](https://web.archive.org/web/20140828000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skullclamp). The ability to trade 1/1 Elemental tokens for two cards repeatedly can often lead to some extremely unfair draws. Early creature-based aggression also increases the value of [Time Walk](https://web.archive.org/web/20140828000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time+Walk) significantly, making one of the very best cards in the game into a game-winning proposition most of the time. We can expect this deck to show up in big numbers on Saturday. Its power and general resilience in the form of all the best countermagic means that it will remain a contender unless players drastically change the makeup of their decks.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Skullclamp)](https://web.archive.org/web/20140828000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skullclamp)
+[![](https://i.ormos.uk/27/4b/274b1cfd715d39ffe4a8ed729300a76848c1737ceaf494a24ebea6bb59dfed7b.jpg)](https://web.archive.org/web/20140828000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skullclamp)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Time%20Walk)](https://web.archive.org/web/20140828000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time%20Walk)
 
@@ -253,7 +253,7 @@ In a world where [Ponder](https://web.archive.org/web/20140828000000/http://gath
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Preordain)](https://web.archive.org/web/20140828000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Preordain)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Trygon%20Predator)](https://web.archive.org/web/20140828000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trygon%20Predator)
+[![](https://i.ormos.uk/6f/5a/6f5a6036a4ed25bd235eb553a6bb0f00e19b4a33ab62000631a0dfd1ac4f1edf.jpg)](https://web.archive.org/web/20140828000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trygon%20Predator)
 
 <section class="archive-deck" data-deck id="terrordactyls_dredge">
 <h2>TERRORDACTYL's Dredge</h2>
@@ -443,7 +443,7 @@ This version of Dredge beats the sideboard hate by bringing in a different combo
 
 This is the only featured decklist that didn't win its event, but I felt like it illustrated the Oath archetype better than the other winning lists. [Oath of Druids](https://web.archive.org/web/20140828000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oath+of+Druids) is an unfair *Magic* card. For two mana, we get to search our library for a game-winning [Griselbrand](https://web.archive.org/web/20140828000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Griselbrand). Once we have [Griselbrand](https://web.archive.org/web/20140828000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Griselbrand) in play, we can aggressively pay life to find copies of [Force of Will](https://web.archive.org/web/20140828000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+of+Will), [Mental Misstep](https://web.archive.org/web/20140828000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mental+Misstep), and other inexpensive countermagic to protect him. Drawing fourteen cards is especially strong in a format where most cards cost one or zero mana to cast.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Oath%20of%20Druids)](https://web.archive.org/web/20140828000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oath%20of%20Druids)
+[![](https://i.ormos.uk/8d/96/8d96b3bfdf6b0eb6f3ecdf3d7da73b059182c0663c82595a8bb82668ff3af9ef.jpg)](https://web.archive.org/web/20140828000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oath%20of%20Druids)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Griselbrand)](https://web.archive.org/web/20140828000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Griselbrand)
 

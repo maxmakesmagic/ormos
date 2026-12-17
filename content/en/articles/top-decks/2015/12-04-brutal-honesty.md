@@ -269,7 +269,7 @@ Part of the reason to play this deck is that it's extremely resilient against re
 
 Moving on to Modern, I've got an Abzan deck that can be quite frank when needed.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tarmogoyf)](https://web.archive.org/web/20151204000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf)
+[![](https://i.ormos.uk/a1/af/a1af85e8f0e9d25243ab6fd828ee91fb371522ab3d3fa8664c59b35618978a93.jpg)](https://web.archive.org/web/20151204000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lingering+Souls)](https://web.archive.org/web/20151204000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lingering+Souls)
 
@@ -367,7 +367,7 @@ The last format I want to talk about is Legacy; [Painful Truths](https://web.arc
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Monastery+Mentor)](https://web.archive.org/web/20151204000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Monastery+Mentor)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Force+of+Will)](https://web.archive.org/web/20151204000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+of+Will)
+[![](https://i.ormos.uk/02/af/02af3898eaf3df8950fe7d34bee36b0488330045a33c1f2c7bccffbd394acb4d.jpg)](https://web.archive.org/web/20151204000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+of+Will)
 
 <section class="archive-deck" data-deck id="esper_mentor">
 <h2>Esper Mentor</h2>

@@ -66,7 +66,7 @@ Josh Utter-Leyton laughed. "For some defintions of famous, yeah."
 
  
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpvan14/gpvan14thompson.jpg)
+![](https://i.ormos.uk/da/11/da113b55457d5d2e176c54c4c7d2a9a0f5bfb91306d5fb18aff2c0887fae8d8d.jpg)
 
   
 *Brett Thompson* 
@@ -88,7 +88,7 @@ An inauspicious start for Thompson, who had to mulligan his first hand. It got w
 
  
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpvan14/gpvan14leyton.jpg)
+![](https://i.ormos.uk/1c/6e/1c6e18462b808d9b86b09ddb1e88d28bf4b94005ee25827a8624f6ba7718b53a.jpg)
 
   
 *Josh Utter-Leyton* 

@@ -97,10 +97,10 @@ Okay, well, I mean besides those cards deemed too powerful to recreate.
 
 You can get lands that provide two or more colors, but then you will be asked to pay a cost or account for another constraint.
 
-*   [![City of Brass](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=City+of+Brass)](https://web.archive.org/web/20190917000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=City+of+Brass)
+*   [![City of Brass](https://i.ormos.uk/e0/41/e04145395d14e40886b4ac807644daddad25a8f2fdf3ca4aa389c87b4f5ed5a3.jpg)](https://web.archive.org/web/20190917000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=City+of+Brass)
 *   [![Gateway Plaza](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gateway+Plaza)](https://web.archive.org/web/20190917000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gateway+Plaza)
 *   [![Shivan Reef](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shivan+Reef)](https://web.archive.org/web/20190917000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shivan+Reef)
-*   [![Godless Shrine](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Godless+Shrine)](https://web.archive.org/web/20190917000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Godless+Shrine)
+*   [![Godless Shrine](https://i.ormos.uk/86/6c/866c76ce5e6da4044ee0a49d385a3c2163d5bdcdeba414cff7d40b769258706e.jpg)](https://web.archive.org/web/20190917000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Godless+Shrine)
 *   [![Shivan Oasis](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shivan+Oasis)](https://web.archive.org/web/20190917000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shivan+Oasis)
 *   [![Spirebluff Canal](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Spirebluff+Canal)](https://web.archive.org/web/20190917000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spirebluff+Canal)
 *   [![Concealed Courtyard](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Concealed+Courtyard)](https://web.archive.org/web/20190917000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Concealed+Courtyard)
@@ -115,7 +115,7 @@ The one-land-per-turn rule sets the normal "beat" for a game of *Magic*. On turn
 
 Or we would, if it wasn't the time-honored tradition to break out of that pace. We spend a lot of time trying to warp this pacing.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Llanowar+Elves)](https://web.archive.org/web/20190917000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar+Elves)
+[![](https://i.ormos.uk/f3/0f/f30f2ef8679008acaeaa1f2f00210b8d33693a30b1b2bc092dc0598fd756831d.jpg)](https://web.archive.org/web/20190917000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar+Elves)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gilded+Lotus)](https://web.archive.org/web/20190917000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gilded+Lotus)
 

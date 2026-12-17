@@ -81,7 +81,7 @@ render_recovery:
   reason: The preview omitted the image because it had no usable source address.
   occurrences: 1
 ---
-![](http://archive.wizards.com/mtg/images/digital/magiconline/logo-mtgo-trim.jpg)  
+![](https://i.ormos.uk/e7/ab/e7abba6e207784fb4a145bfc9eaa955869d723c8431d125b91866c6fe23286f1.jpg)  
 
 [Download ******Magic** Online****](https://web.archive.org/web/20140310000000/https://accounts.onlinegaming.wizards.com/) 
 
@@ -106,7 +106,7 @@ Quick Links:
 *   [Software Developer, Cardset](#developer)
 *   [Software Developer, Game Rules Engine](#developer)
 
-![](http://archive.wizards.com/mtg/images/digital/magiconline/div_prizedunicorn.jpg)
+![](https://i.ormos.uk/e8/d4/e8d41bd49e9cd65a9215751ce74f48cd4372a3e5347486edcb953640fa7a2484.jpg)
 
 Magic Online Game Support Team
 
@@ -230,7 +230,7 @@ What are some examples? "Open source projects, GitHub, even StackOverflow reputa
   
 ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg)![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
 
-![Clayton Kroh](http://staging.wizards.com/magic/images/mtgcom/authorpics/authorpic_claytonkroh.jpg)**Clayton Kroh**  
+![Clayton Kroh](https://i.ormos.uk/96/1a/961aa3ab7ab2c0edc6dfb42c10ab8802df7dca54efeaa5d207bc47fa27cd0465.jpg)**Clayton Kroh**  
 [@claytonkroh](https://twitter.com/claytonkroh)  
 [Email Clayton](https://web.archive.org/web/20140310000000/https://magic.wizards.com/company/emailtoauthor.asp?author=Clayton%20Krohamp;amp;headline=Magic%20Online%20Is%20Hiring "Click to send email to the author.")  
 [Author Archive](https://web.archive.org/web/20140310000000/https://magic.wizards.com/Magic/Magazine/Archive.aspx?author=Clayton%20Kroh)  

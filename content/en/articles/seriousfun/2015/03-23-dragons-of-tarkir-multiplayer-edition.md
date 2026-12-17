@@ -185,9 +185,9 @@ As far as the +1/+1 counters, I've watched [Forgotten Ancient](https://web.archi
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Soul+Warden)](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soul+Warden)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forgotten+Ancient)](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forgotten+Ancient)
+[![](https://i.ormos.uk/93/12/9312962e30c92e7fe16736e4e81ee4e4f309e4857ec0ab983ee01fb3e4907cc1.jpg)](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forgotten+Ancient)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Taurean+Mauler)](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Taurean+Mauler)
+[![](https://i.ormos.uk/a5/20/a520ca5bbbc42a02687a42770f1de6704be21ee52807d8ef6248dca47813a703.jpg)](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Taurean+Mauler)
 
 The big downside to the Regent is that it dies to practically everything. Even bounce spells can limit how dangerous the Dragon will be. If you are relying on the Regent to give you the win, you'll need to pack ways to protect it because, trust me, once people realize just how good this creature is, it will not be long for the battlefield.
 

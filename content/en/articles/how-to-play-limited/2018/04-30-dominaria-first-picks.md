@@ -70,7 +70,7 @@ Want to draft *Dominaria*? That's easy. Want to draft *Dominaria* well? That'
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lyra+Dawnbringer)](https://web.archive.org/web/20180430000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lyra+Dawnbringer)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Siege-Gang+Commander)](https://web.archive.org/web/20180430000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege-Gang+Commander)
+[![](https://i.ormos.uk/59/81/598138026e78552accaff6dba9b1dc49ded1cc713a2c0b18d4755e1e52750f52.jpg)](https://web.archive.org/web/20180430000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege-Gang+Commander)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=In+Bolas%27s+Clutches)](https://web.archive.org/web/20180430000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=In+Bolas%27s+Clutches)
 
@@ -162,7 +162,7 @@ These are great cards that you are happy starting with, and they all rank above 
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Elfhame+Druid)](https://web.archive.org/web/20180430000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elfhame+Druid)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Llanowar+Elves)](https://web.archive.org/web/20180430000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar+Elves)
+[![](https://i.ormos.uk/f3/0f/f30f2ef8679008acaeaa1f2f00210b8d33693a30b1b2bc092dc0598fd756831d.jpg)](https://web.archive.org/web/20180430000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar+Elves)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=The+Eldest+Reborn)](https://web.archive.org/web/20180430000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=The+Eldest+Reborn)
 
@@ -190,7 +190,7 @@ These are great cards that you are happy starting with, and they all rank above 
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Squee%2C+the+Immortal)](https://web.archive.org/web/20180430000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Squee%2C+the+Immortal)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Verdant+Force)](https://web.archive.org/web/20180430000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Verdant+Force)
+[![](https://i.ormos.uk/45/e6/45e692ab90fb47132781cf3e176b4fbbab2f29cd1e99d845932d70a5a5b29a6f.jpg)](https://web.archive.org/web/20180430000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Verdant+Force)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Arvad+the+Cursed)](https://web.archive.org/web/20180430000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arvad+the+Cursed)
 

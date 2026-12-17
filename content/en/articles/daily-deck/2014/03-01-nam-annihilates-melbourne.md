@@ -63,7 +63,7 @@ render_recovery:
   occurrences: 8
 ---
 amp;channel=magicamp;auto\_play=falseamp;start\_volume=25"/> '; orb = orb.replace('orbject','object'); $('videowrapper').replace(orb); });  
--->![](http://wizards.com//mtg/images/daily/events/gpmel14/trophy.jpg)  
+-->![](https://i.ormos.uk/72/b1/72b1baf4162412b734188eb729836ca2c4db85df8cf21ce1f7f0e58aac7eae77.jpg)  
 
 The Gods have spoken and Nam Sung-Wook is your Grand Prix Melbourne 2014 Champion!Defeating local hero Patty Robertson in the finals, Nam also makes history by becoming the first South Korean player to win a Grand Prix. To make this moment even more special, his victory comes from ousting over 900 other players in Australia's largest ever tournament. 
 
@@ -78,7 +78,7 @@ Yifan WeiAsh WebsterNam Sung-WookJoe Zheng JingweiPatty RobertsonLuke McGlaughli
   
   
 
-[![](http://wizards.com//mtg/images/daily/events/arrowR.png)  
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)  
 Day 2 Coverage](https://magic.wizards.com/en/articles/archive/daily-deck/mtg/daily/eventcoverage/gpmel14/day2) 
 
 [![](http://wizards.com//mtg/images/daily/events/arrowRR.png)  
@@ -89,7 +89,7 @@ Day 1 Coverage](https://magic.wizards.com/en/articles/archive/daily-deck/mtg/dai
   
   
 
-<table><tbody><tr><td><img src="http://wizards.com//mtg/images/widgets/twitter/header_200.png"><img src="http://wizards.com//mtg/images/widgets/twitter/footer.png"></td></tr></tbody></table>
+<table><tbody><tr><td><img src="http://wizards.com//mtg/images/widgets/twitter/header_200.png"><img src="https://i.ormos.uk/3c/f2/3cf2cadb0a9b6400cca44acbba01f8f56535b9fdfb72681e1321ecfc281a51ae.png"></td></tr></tbody></table>
 
   
   
@@ -818,7 +818,7 @@ Day 1 Coverage](https://magic.wizards.com/en/articles/archive/daily-deck/mtg/dai
   
 
   
-![](http://wizards.com//mtg/images/daily/events/gpmel14/Wei%20Yifan.jpg)
+![](https://i.ormos.uk/f3/4e/f34eefba20526ce4c1326e00edc9a35f4ff8a8aa624fc03c5138f4b45a16959e.jpg)
 
 Wei Yifan
 
@@ -852,7 +852,7 @@ Esper Control. There aren't many bad matchups.
   
 
   
-![](http://wizards.com//mtg/images/daily/events/gpmel14/Ash%20Webster.jpg)
+![](https://i.ormos.uk/e2/60/e260f7bfa990fd1417e91103fed7bca50c4e36adaa03eb052a002e30f19d730d.jpg)
 
 Ash Webster 
 
@@ -886,7 +886,7 @@ Green Red splash Black, because it makes an already good existing archetype much
   
 
   
-![](http://wizards.com//mtg/images/daily/events/gpmel14/Sung-Wook%20Nam.jpg)
+![](https://i.ormos.uk/9c/2e/9c2e1d02b53fec08690ad81d96a6593e0db5a803628e425f3e0ebdbe43336fd4.jpg)
 
 Nam Sung-Wook
 
@@ -920,7 +920,7 @@ Mono-Black Devotion. I believe it's the most competitive deck in the current Sta
   
 
   
-![](http://wizards.com//mtg/images/daily/events/gpmel14/Zheng%20Jingwei.jpg)
+![](https://i.ormos.uk/8b/c1/8bc1f0e2f24b67f950993af16c0024bdfde3120e56dbcc1470985d1b455aa3f7.jpg)
 
 Joe Zheng Jingwei
 
@@ -954,7 +954,7 @@ Unwin U/W Control
   
 
   
-![](http://wizards.com//mtg/images/daily/events/gpmel14/Patty%20Robertson.jpg)
+![](https://i.ormos.uk/00/68/0068bd2b2605391dd64e03441795f29d8450fd02a9a24d5ab9557cef2d2595e9.jpg)
 
 Patrick Robertson
 
@@ -988,7 +988,7 @@ Patrick Robertson
   
 
   
-![](http://wizards.com//mtg/images/daily/events/gpmel14/Luke%20McGlaughlin.jpg)
+![](https://i.ormos.uk/a3/79/a3796510ab1a3b7946ca52101ddc8848670a40a17b13930220b2cf6f9da90aaf.jpg)
 
 Luke McGlaughlin
 
@@ -1022,7 +1022,7 @@ Luke McGlaughlin
   
 
   
-![](http://wizards.com//mtg/images/daily/events/gpmel14/Craig%20Chapman.jpg)
+![](https://i.ormos.uk/f6/59/f65940ed89c613c1ff4182b932e4665aa6d95a92990a64b036a63e2e27a33e39.jpg)
 
 Craig Chapman
 
@@ -1056,7 +1056,7 @@ Craig Chapman
   
 
   
-![](http://wizards.com//mtg/images/daily/events/gpmel14/Hao-Shan%20Huang.jpg)
+![](https://i.ormos.uk/a8/ac/a8ac328bdcbbf5d5bc8d021a6a51461d162d4db384a9a33a3fbc69d5463e523e.jpg)
 
 Huang Hao-Shan
 
@@ -1108,7 +1108,7 @@ In this classic matchup between Mono-Blue Devotion and Mono-Black Devotion, Nam 
 
 After duplicating some rodents, McGlaughlin reached for his sideboard and Nam was up one Game just like that.
 
-![](http://wizards.com//mtg/images/daily/events/gpmel14/qf_mcglaughlin.jpg)  
+![](https://i.ormos.uk/95/18/951845ec3426caa4789397d71ac785938cb77f5cd09a0f283c7e27158e41f88c.jpg)  
  *McGlaughlin tried to fight back after a double mulligan to no avail.* 
 
   
@@ -1119,7 +1119,7 @@ McGlaughlin retaliated in Game two, opening aggressively with triple [Cloudfin R
 
 With two [Mutavault](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutavault)s on his side, there was a good chance Nam could outrace McGlaughlin's flyers. Nam made a copy of [Pack Rat](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pack+Rat), and then another. Suddenly, McGlaughlin was facing a horde of 5/5s when turn 5 rolled around, and offered the handshake soon after. 
 
-![](http://wizards.com//mtg/images/daily/events/gpmel14/qf_nam.jpg)  
+![](https://i.ormos.uk/24/dd/24dd1b2a161afa8a81063224e5c63e0f9ca9e51dda4c43b42ea080a3821d7500.jpg)  
  *Nam Sung-Wook* 
 
   
@@ -1145,7 +1145,7 @@ The first clash of the game came over [Jace, Architect of Thought](https://web.a
 
 Zheng went for an [Elspeth, Sun's Champion](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elspeth%2C+Sun%27s+Champion), and generated some tokens with her after it resolved. Robertson dropped a [Detention Sphere](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Detention+Sphere) to stop Elspeth from getting too out of hand, but Zheng had another to keep the pressure on. Zheng started generating more tokens, but the unblockable Ætherling was enough for Robertson to take the first game. 
 
-![](http://wizards.com//mtg/images/daily/events/gpmel14/qf_zheng.jpg)  
+![](https://i.ormos.uk/dc/e9/dce946136e709ec35ccd7a40b1145fbaedb4c8a3635f865a5c06655685428256.jpg)  
  *Zheng: You want to kill which dude?* 
 
   
@@ -1162,7 +1162,7 @@ Jingwei Zheng 1 - Patty Robertson 1
 
 A pair of early [Thoughtseize](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize)s from Robertson cleared out Zheng's Jace's. Zheng tried for a freshly topdecked third, but Robertson had a [Syncopate](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Syncopate) to keep it out of contention. Zheng chuckled when Robertson activated his [Mutavault](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutavault) and swung. "Ah, the bitter taste of my own medicine', Zheng grinned as he adjusted his life total. 
 
-![](http://wizards.com//mtg/images/daily/events/gpmel14/qf_robertson.jpg)  
+![](https://i.ormos.uk/31/90/31907b21e785a64e56ecbd18db05613f600b2a83a1431cb28960aed5c6cf4bff.jpg)  
  *Robertson: THIS ONE. I KILL THIS ONE.* 
 
   
@@ -1192,7 +1192,7 @@ Webster started things off by dropping a trio of Planeswalkers, who were demolis
 
 Ash Webster 1 - Craig Chapman 0 
 
-![](http://wizards.com//mtg/images/daily/events/gpmel14/qf_webster.jpg)  
+![](https://i.ormos.uk/b2/64/b2648de671c78bb0f28560f71e4ec5e2ee05694835f7ed7e3c208ae5d2d98f61.jpg)  
  *Webster, R/G mage and nominee for 2014's 'Most Egregious Product Placement' award.* 
 
   
@@ -1201,7 +1201,7 @@ The second game was Chapman's turn to apply insurmountable pressure. His first [
 
 Craig Chapman 1 - Ash Webster 1 
 
-![](http://wizards.com//mtg/images/daily/events/gpmel14/qf_chapman.jpg)  
+![](https://i.ormos.uk/e9/47/e9471ebccd2a278487dbcc436afe5040532f61a0aab52d72cbd1630da906ec85.jpg)  
  *Chapman won the second game so blisteringly fast, we had to go for an 'Action Sideboarding' shot. Note the still-exhilarated judge to one side.* 
 
   
@@ -1233,7 +1233,7 @@ Soon after, each of Huang's threats were deftly maneuvered, one after another. [
 
 When [Jace, Architect of Thought](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+Architect+of+Thought) flipped over another [Sphinx's Revelation](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphinx%27s+Revelation), it was enough to convince Huang to pack up his cards. There was no way he was beating another seven cards. 
 
-![](http://wizards.com//mtg/images/daily/events/gpmel14/qf_wei.jpg)  
+![](https://i.ormos.uk/a9/92/a9922f628433f07c1d5890f1af110922ea0152b77a64d3db93bb8c1b6e861179.jpg)  
  *Wei buries Huang with card advantage, gifted by [Sphinx's Revelation](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphinx%27s+Revelation).* 
 
   
@@ -1244,7 +1244,7 @@ Huang mulliganed again but managed to put up a strong start comprising [Sylvan C
 
 When Huang summoned a potentially lethal [Ghor-Clan Rampager](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghor-Clan+Rampager), Wei countered it with [Syncopate](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Syncopate), before untapping to drop [Elspeth, Sun's Champion](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elspeth%2C+Sun%27s+Champion). However, Huang was ready with another copy of the bloodrush creature, allowing his trio of Satyrs to trample past Wei's soldiers for the win. 
 
-![](http://wizards.com//mtg/images/daily/events/gpmel14/qf_huang.jpg)  
+![](https://i.ormos.uk/99/2e/992e8b8c99464c78da0dc46be2a79a36b820bebffea776057f468ed3b1c2b9c9.jpg)  
 *Huang equalizes the score, with the aid of Xenagos in both his incarnations.*
 
   
@@ -1257,7 +1257,7 @@ The attrition tango started once again, and Wei proceeded to nullify each of Hua
 
 With Wei sitting at ten lands, either of the [Sphinx's Revelation](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphinx%27s+Revelation)s in his hand would seal the deal for him. Refusing to concede, Huang lay in wait as he gradually got overwhelmed by [Jace, Architect of Thought](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+Architect+of+Thought) and [Elspeth, Sun's Champion](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elspeth%2C+Sun%27s+Champion). 
 
-![](http://wizards.com//mtg/images/daily/events/gpmel14/qf_board.jpg)
+![](https://i.ormos.uk/4d/13/4d1395db11d0c0fb378c0e3fa9eb6b71e6a284504baab30c3dace519f6804977.jpg)
 
   
 
@@ -1280,7 +1280,7 @@ Sung-Wook gave Webster his only loss in the Swiss, adding a hint of dramatic for
 
 Sung-Wook had a trio of early [Pack Rat](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pack+Rat)s, gaining valuable tempo by summoning the eponymous vermin from his hand rather than needing to discard cards to make copies. Webster got off to a relatively speedy start also, with a [Sylvan Caryatid](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Caryatid), Xenagos, [Courser of Kruphix](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Courser+of+Kruphix) and a [Stormbreath Dragon](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stormbreath+Dragon). 
 
-![](http://wizards.com//mtg/images/daily/events/gpmel14/sf_wook.jpg)  
+![](https://i.ormos.uk/65/9c/659c9cea7d201e982b271783715758ca69c172125a8edd39f2e948d56f17dee4.jpg)  
  *Sung-Wook deliberates whether to play his Nth [Pack Rat](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pack+Rat).* 
 
   
@@ -1291,7 +1291,7 @@ Nam Sung-Wook 1 - Ash Webster 0
 
 Sung-Wook tried an early [Pack Rat](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pack+Rat)s, but this one got shot down by [Dreadbore](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dreadbore). He followed up with a [Lifebane Zombie](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lifebane+Zombie), stripping Webster of a vital [Courser of Kruphix](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Courser+of+Kruphix) and leaving him with a [Domri Rade](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Domri+Rade) and a [Garruk, Caller of Beasts](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Garruk%2C+Caller+of+Beasts) in hand. 
 
-![](http://wizards.com//mtg/images/daily/events/gpmel14/sf_webster.jpg)  
+![](https://i.ormos.uk/3c/12/3c129f503d8cce8d5185fcbfc3605d7416dffca7ca69f60dbb1df308cf68cbe8.jpg)  
  *Webster looks to the top of his deck for answers.* 
 
   
@@ -1321,7 +1321,7 @@ After throwing back his initial seven, Wei found himself stuck on two Islands bu
 
 When Robertson baited out [Dissolve](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dissolve) using [Sphinx's Revelation](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphinx%27s+Revelation), that gave him free reign to slam [Ætherling](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=%C3%86therling) onto the battlefield, prompting an instant concession from Wei. Even in a deck stacked with solutions, it was not possible to come back from this dire situation. 
 
-![](http://wizards.com//mtg/images/daily/events/gpmel14/sf_wei.jpg)  
+![](https://i.ormos.uk/31/9f/319ff9e16077ba04a5c76c7f92c24590b2193369dc57ee7ac2e14d46584cab31.jpg)  
  *Down one game after stumbling on mana, Wei was now fighting an uphill battle.* 
 
   
@@ -1338,7 +1338,7 @@ Nothing else resolved for a few turns thereafter, with [Gainsay](https://web.arc
 
 With Wei holding two utterly useless [Supreme Verdict](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Supreme+Verdict)s, he watched as Robertson's horde of Soldier tokens and [Ætherling](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=%C3%86therling) flood the board. Despite gaining a bunch of life from the [Blood Baron of Vizkopa](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Baron+of+Vizkopa), that did not stop him from extending his hand as Robertson eventually ravaged through his life total. 
 
-![](http://wizards.com//mtg/images/daily/events/gpmel14/sf_robertson.jpg)  
+![](https://i.ormos.uk/18/85/1885377a3122bdc146921aa49107dd94cd3fe2dbd3b2066412a3b2ec5dbd39fc.jpg)  
  *Patty Robertson* 
 
   
@@ -1364,7 +1364,7 @@ Sung-Wook followed up with a [Nightveil Specter](https://web.archive.org/web/201
 
 Robertson played an untapped [Hallowed Fountain](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hallowed+Fountain) to get to Jace mana, then immediately used his draw ability to nab a [Doom Blade](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doom+Blade) and a land, edging him out of the danger zone. Sung-Wook finished off Jace with his [Mutavault](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutavault) and summoned another [Nightveil Specter](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nightveil+Specter). 
 
-![](http://wizards.com//mtg/images/daily/events/gpmel14/f_robertson.jpg)  
+![](https://i.ormos.uk/e9/3f/e93fd9559cbf835207f0443f3bf16fe47f3efe8f46733d47ad62ea056c8c827d.jpg)  
  *Patty Robertson* 
 
   
@@ -1379,7 +1379,7 @@ Robertson cast his [Thoughtseize](https://web.archive.org/web/20140301000000/htt
 
 Sung-Wook kicked it up a notch with a [Desecration Demon](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Desecration+Demon). A [Supreme Verdict](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Supreme+Verdict) took care of the troublesome little spice weasel and [Thoughtseize](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize) cleared out Sung-Wook's second [Hero's Downfall](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hero%27s+Downfall) before summoning an Elspeth. Sung-Wook cast a [Gray Merchant of Asphodel](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gray+Merchant+of+Asphodel), sapping Robertson back down to 10 life, and had another [Underworld Connections](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Underworld+Connections) to try and find some answers to the dangerous Planeswalker. 
 
-![](http://wizards.com//mtg/images/daily/events/gpmel14/f_nam.jpg)  
+![](https://i.ormos.uk/2a/f8/2af80dde041c4823cb66f83932213f2644bfbc55c3aa9e939de21bc13dfd46f6.jpg)  
  *Nam Sung-Wook* 
 
   

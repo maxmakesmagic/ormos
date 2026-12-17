@@ -62,13 +62,13 @@ render_recovery: []
 ---
 A while ago, we printed a cheap artifact. You might have heard of it.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Black+Lotus)](https://web.archive.org/web/20190620000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Black+Lotus)
+[![](https://i.ormos.uk/60/ac/60ac2d1616996ec5f1174f85d5040611e084b49ca3c1de4d1514bf329dd4b882.jpg)](https://web.archive.org/web/20190620000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Black+Lotus)
 
 Powerful, iconic, and desirable, [Black Lotus](https://web.archive.org/web/20190620000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Black+Lotus) never saw print again after *Unlimited Edition*. But the *feeling* that Lotus invoked, the specialness of it, became something we have revisited from time to time.
 
 The first such attempt was also, arguably, the most unintentionally powerful:
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lion%27s+Eye+Diamond)](https://web.archive.org/web/20190620000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lion%27s+Eye+Diamond)
+[![](https://i.ormos.uk/a2/aa/a2aa156a03266f35b9e9b54808404fc92bded786e1f145192154937fbaa854e1.jpg)](https://web.archive.org/web/20190620000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lion%27s+Eye+Diamond)
 
 Here, we tried to evoke the *ability* of [Black Lotus](https://web.archive.org/web/20190620000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Black+Lotus), but not the flavor. It wasn't a huge hit at the time, as the card needed a deeper card pool to become the powerhouse it is today.
 
@@ -80,9 +80,9 @@ Due to the wording on the card and the rules at various points in the game's his
 
 The card was a hit, and more Lotuses followed. Although some were better than others, they all met with just a bit of that *feeling* the name evokes.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lotus+Petal)](https://web.archive.org/web/20190620000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lotus+Petal)
+[![](https://i.ormos.uk/c0/8b/c08ba8b77e572a4de0608de4aab191f44694ecb855ab2ed2e9cac07c95941129.jpg)](https://web.archive.org/web/20190620000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lotus+Petal)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lotus+Bloom)](https://web.archive.org/web/20190620000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lotus+Bloom)
+[![](https://i.ormos.uk/52/20/5220e336f37f0e177c9a2b42bcdc1129eec8d6b4ef53e44ece23e0e8e9582515.jpg)](https://web.archive.org/web/20190620000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lotus+Bloom)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gilded+Lotus)](https://web.archive.org/web/20190620000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gilded+Lotus)
 

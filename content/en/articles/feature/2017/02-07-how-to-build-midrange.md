@@ -246,7 +246,7 @@ If aggro is constantly at the top of the standings, you'll want to skew your dec
 
 If control is on the upswing, you'll want to focus your efforts more on efficient, powerful creatures that can swing in for big chunks of damage or that can help your team survive wrath effects. You'll also be more likely to lean on discard spells, if they're available, or on your own smaller suite of pinpoint counterspells, since depriving a control deck of the right answer at the right time is crucial.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Negate)](https://web.archive.org/web/20170207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Negate)
+[![](https://i.ormos.uk/08/b1/08b11db9938589388de5a798b7700cf85f5dbfc8e6f5055be5e01c336b6207da.jpg)](https://web.archive.org/web/20170207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Negate)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dispel)](https://web.archive.org/web/20170207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dispel)
 

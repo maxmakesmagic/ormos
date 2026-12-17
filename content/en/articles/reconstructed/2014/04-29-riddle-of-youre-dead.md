@@ -178,7 +178,7 @@ Everything this deck is doing seems so innocuous until it kills you out of absol
 
 Scry a bit. Maybe kill a creature. And then, suddenly, you flash in a [Dictate of the Twin Gods](https://web.archive.org/web/20140429000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dictate+of+the+Twin+Gods) at the end of your opponent's turn. Untap and cast [Riddle of Lightning](https://web.archive.org/web/20140429000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Riddle+of+Lightning) in your upkeep, revealing the [Enter the Infinite](https://web.archive.org/web/20140429000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Enter+the+Infinite) you already knew was there. 
 
-<table><tbody><tr><td>&#10;						<div><div><img alt="Riddle of Lightning" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Riddle+of+Lightning"></div></div>&#10;					</td>&#10;					<td>&#10;						<div><div><img alt="Enter the Infinite" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Enter+the+Infinite"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
+<table><tbody><tr><td>&#10;						<div><div><img alt="Riddle of Lightning" src="https://i.ormos.uk/6d/5e/6d5ed20000945ddd76832616aaf66d6e5536ba75e7cd3b1b43c2ed72ddcf6fe6.jpg"></div></div>&#10;					</td>&#10;					<td>&#10;						<div><div><img alt="Enter the Infinite" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Enter+the+Infinite"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
 
 That's 12 damage from [Enter the Infinite](https://web.archive.org/web/20140429000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Enter+the+Infinite), doubled is 24—and that's game! 
 
@@ -206,7 +206,7 @@ There is one key difference, however. One gives you the effect immediately, whil
 
 While I am a fan of ways to up consistency in combo decks, it needs to be worthwhile—and while [Omenspeaker](https://web.archive.org/web/20140429000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Omenspeaker) works for me, the Starfish isn't quite there. Additionally, I want to add [Anger of the Gods](https://web.archive.org/web/20140429000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anger+of+the+Gods) into this deck, which makes the outlook for our new favorite starfish very poor. I'm going to move to four [Omenspeaker](https://web.archive.org/web/20140429000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Omenspeaker)s and zero Starfish. 
 
-![Riddle of Lightning](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Riddle+of+Lightning)
+![Riddle of Lightning](https://i.ormos.uk/6d/5e/6d5ed20000945ddd76832616aaf66d6e5536ba75e7cd3b1b43c2ed72ddcf6fe6.jpg)
 
 ![Blast of Genius](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blast+of+Genius)
 
@@ -252,7 +252,7 @@ The Keyrune serves two roles in this deck. First, it accelerates you toward five
 
 While I'm all for acceleration in my combo decks and in my control decks, this is a rare situation where I'm actually not that interested in this one. Three mana is a bit more expensive than I'd like for an accelerant; there's a lot this deck could be doing at three mana. While the Keyrune is a nice card to draw on time, every card you play comes at the cost of another card—and I would rather be able to play more removal spells than this. They will both help me with the time issue—one by slowing down my opponent and one by speeding me up—but I'd rather have the removal if I draw it later in the game. I'm going to cut these.
 
-![Magma Jet](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Magma+Jet)
+![Magma Jet](https://i.ormos.uk/6d/13/6d13d968baad085fa70295d258e171f0e31d4238f2b80468d352cb6101a5625a.jpg)
 
 ![Cyclonic Rift](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cyclonic+Rift)
 

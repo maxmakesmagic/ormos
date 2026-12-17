@@ -62,7 +62,7 @@ render_recovery:
   - Decklist
   occurrences: 15
 ---
-![](http://wizards.com//mtg/images/daily/events/gpba14/winner_photo.jpg)  
+![](https://i.ormos.uk/db/b5/dbb5ee158a53c68e8ba7bc31a037d3f8ab34c6d128108e8c4fc49d4ac1b6f41b.jpg)  
 
 This isn't the first time that Brazil and Argentina have gone head-to-head in the finals of a Grand Prix. This rivalry has been alive in sports for decades, and it is no surprise to see the same fervor and excitement over a match-up between a Brazilian and an Argentinian culminate in the Finals of Grand Prix Buenos Aires 2014. However, despite Buenos Aires resident Demian Tejo's best efforts to keep the trophy at home, it was ultimately Philippe Monlevade, from Rio de Janeiro, who took home the trophy. 
 
@@ -77,7 +77,7 @@ Fernando PietragalloMateus Dos AnjosPaulo Vitor Damo da RosaEduardo CastroJosé 
   
   
 
-[![](http://wizards.com//mtg/images/daily/events/arrowR.png)  
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)  
 Day 2 Coverage](https://magic.wizards.com/en/articles/archive/daily-deck/mtg/daily/eventcoverage/gpba14/day2) 
 
 [![](http://wizards.com//mtg/images/daily/events/arrowRR.png)  
@@ -86,7 +86,7 @@ Day 1 Coverage](https://magic.wizards.com/en/articles/archive/daily-deck/mtg/dai
   
   
 
-<table><tbody><tr><td><img src="http://wizards.com//mtg/images/widgets/twitter/header_200.png"><img src="http://wizards.com//mtg/images/widgets/twitter/footer.png"></td></tr></tbody></table>
+<table><tbody><tr><td><img src="http://wizards.com//mtg/images/widgets/twitter/header_200.png"><img src="https://i.ormos.uk/3c/f2/3cf2cadb0a9b6400cca44acbba01f8f56535b9fdfb72681e1321ecfc281a51ae.png"></td></tr></tbody></table>
 
   
   

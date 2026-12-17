@@ -83,9 +83,9 @@ The other card that [Collected Company](https://web.archive.org/web/201503190000
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Collected+Company)](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Collected+Company)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Eternal+Witness)](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eternal+Witness)
+[![](https://i.ormos.uk/5e/28/5e288c7e1c36642158fa8cf3829a70afc300be64482df08ab6820f82bdc545fa.jpg)](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eternal+Witness)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mirror+Entity)](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirror+Entity)
+[![](https://i.ormos.uk/59/70/5970f25ed3404870150f1d99bc0ab427a779d53b94ac12f31a917e12b21acf8a.jpg)](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirror+Entity)
 
 So, we know we want to be playing [Mirror Entity](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirror+Entity), [Eternal Witness](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eternal+Witness), and [Collected Company](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Collected+Company), but where do they go?
 

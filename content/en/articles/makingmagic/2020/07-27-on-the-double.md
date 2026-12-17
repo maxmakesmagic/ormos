@@ -86,7 +86,7 @@ Welcome to my second *Double Masters* preview week. Last week, I talked about th
 
 This story starts back in *Future Sight*. Each of the sets in the *Time Spiral* block had what we called a timeshifted sheet which was a group of cards that had a different frame than the main set and hit the theme of the set in an interesting way. *Time Spiral*'s timeshifted sheet had cards from the past in the original card frame. *Planar Chaos* had cards from an alternate present where each card was a color-shifted version of an existing *Magic* card on an alternate frame. *Future Sight* had the wildest timeshifted sheet. It was going to have futureshifted cards which were *Magic* cards from potential futures of the game on a future frame.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Psionic+Blast)](https://web.archive.org/web/20200727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psionic+Blast)
+[![](https://i.ormos.uk/86/c6/86c6387d191e11620a5674cb246754bad10532f4209db23e45b539f537537497.jpg)](https://web.archive.org/web/20200727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psionic+Blast)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=122423)](https://web.archive.org/web/20200727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=122423)
 

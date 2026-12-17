@@ -75,7 +75,7 @@ The crew of the *Weatherlight* ran the ship—and the plot for *Magic* sets, sta
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kamahl%2C+Pit+Fighter)](https://web.archive.org/web/20151130000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kamahl%2C+Pit+Fighter)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Chainer%2C+Dementia+Master)](https://web.archive.org/web/20151130000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chainer%2C+Dementia+Master)
+[![](https://i.ormos.uk/ad/bc/adbce6d393dc52149c42dbc6f2325e181eb8a6f7241dd4760d591ee21195c996.jpg)](https://web.archive.org/web/20151130000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chainer%2C+Dementia+Master)
 
 Kamahl and Chainer were friends in the Cabal pit fights on the plane of Dominaria, forming a successful partnership that resulted in them breaking the record for the most consecutive wins. However, through a series of events, Chainer became corrupted and warped by the power of the [Mirari](https://web.archive.org/web/20151130000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirari). Despite his best efforts, Kamahl was unable to stop or save his friend. When Chainer died, he gave the [Mirari](https://web.archive.org/web/20151130000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirari) to Kamahl, who took it and attached it to the pommel of his sword, intending to keep the powerful artifact out of dangerous hands.
 

@@ -62,7 +62,7 @@ render_recovery:
   - Decklist
   occurrences: 5
 ---
-![](http://wizards.com//mtg/images/daily/events/gpmex14/sunday_opening.jpg)  
+![](https://i.ormos.uk/2e/1d/2e1dbf8b43150f36e0fc276ded68f98172daa5f652ba5bfb47fee2748339acb2.jpg)  
   
 
 The sun has risen, the players are seated, and it's time to get started with Day Two of Grand Prix Mexico City. While 704 players entered, only 111 of those players have returned to today's six remaining rounds before the Top 8 cut. 
@@ -79,7 +79,7 @@ Who will end up taking home the trophy today? Check back regularly as we bring y
 [![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)  
 Top 8 Coverage](https://magic.wizards.com/en/articles/archive/daily-deck/mtg/daily/eventcoverage/gpmex14/welcome) 
 
-[![](http://wizards.com//mtg/images/daily/events/arrowR.png)  
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)  
 Day 1 Coverage](https://magic.wizards.com/en/articles/archive/daily-deck/mtg/daily/eventcoverage/gpmex14/day1) 
 
   
@@ -437,7 +437,7 @@ The Games
 
 Docsett led off aggressively with [Swordwise Centaur](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swordwise+Centaur) on the second turn and then [Agent of Horizons](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Agent+of+Horizons) the turn after. The start required Freeman to cast [Nimbus Naiad](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nimbus+Naiad) as a blocker, but [Savage Surge](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Savage+Surge) saved Docsett's creature and allowed him to keep up aggression. [Satyr Hedonist](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Satyr+Hedonist) followed and Docsett passed with a commanding lead.
 
-![](http://wizards.com//mtg/images/daily/events/gpmex14/r9_docsett.jpg)
+![](https://i.ormos.uk/d4/63/d463958878a30f02b89c700da152eb7bbda615ac39e64d906a76cc0e6e38f391.jpg)
 
 *Zacharia Docsett*
 
@@ -453,7 +453,7 @@ Docsett sent in his unblockable [Agent of Horizons](https://web.archive.org/web/
 
 Left without any answers to the [Agent of Horizons](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Agent+of+Horizons) at this point, and without any real pressure on his part, Freeman moved to a third game. 
 
-![](http://wizards.com//mtg/images/daily/events/gpmex14/r9_freeman.jpg)
+![](https://i.ormos.uk/51/44/514494e14aa0665c8e96260e4c2feda683dc0b6407b2ff6b5f1aaa28d8430ed5.jpg)
 
 *Marcelino Freeman*
 
@@ -488,7 +488,7 @@ Still, if the pack were a little stronger, [Gild](https://web.archive.org/web/20
 
 "Black probably got the shortest end of the stick in *Born of the Gods*," Lalague explained. "It's a color that really requires you to get a critical mass of black cards to really make it playable. That said, it's a color that makes a great support color. If you're able to get seventeen or more of your main color, black works well to support that. Those are really the two ways that you want to draft it. [Gild](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gild) is a card that works well as a splash or as a support card. I wasn't really intending to play black, in fact it was a color that I was actively looking to avoid, but [Gild](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gild) is too good of a card to pass up."
 
-![](http://wizards.com//mtg/images/daily/events/gpmex14/lalaguedraft.jpg)  
+![](https://i.ormos.uk/14/2d/142de2613f1f9608e57f7b2330325a779e9f0ec6b35c7cd3e247d1de5fe6e927.jpg)  
 
 With his versatile first pick in his pile, he picked up his second pack for what would be the defining pick of his draft. [Fall of the Hammer](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fall+of+the+Hammer) is one of the strongest commons in *Born of the Gods*, providing incredibly reliable removal, as well as a good way to trigger heroic. It would have been an easy pick to make, but Lalague opted instead for the equally impressive [Graverobber Spider](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Graverobber+Spider). After a first-pick [Gild](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gild), the Spider may seem like an easy choice due to the black activation. But locking yourself into two colors this early in the draft can be an easy way to railroad yourself into a deck that it can be hard to get out of if things turn south.
 
@@ -536,7 +536,7 @@ In his nearly monogreen deck, Nykthos would have been monstrous, especially give
 
 It was also clear to him that black was going to be an afterthought at best. He would easily be able to splash for the [Gild](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gild) and the Spider's activation, but it was unlikely that the Gray Merchant or the [Sip of Hemlock](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sip+of+Hemlock) that he'd picked up in the second pack were going to make the cut. As such, he shifted away from black entirely, taking a [Leafcrown Dryad](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leafcrown+Dryad) over an [Insatiable Harpy](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Insatiable+Harpy) that could have been incredibly powerful in his deck.
 
-![](http://wizards.com//mtg/images/daily/events/gpmex14/lalaguedraft2.jpg)  
+![](https://i.ormos.uk/6d/9c/6d9cacc63857cf38f501ef30a392b8640f1db485234ee0b0dedb126568c31387.jpg)  
 
 "With all of these bestow guys, I would have been really happy if I could have found room for a card like the Harpy, but the mana requirements and the fact that the Dryad was in the pack...it just didn't work out. I was basically monogreen at this point, and the Dryad is just a better card for me there."
 
@@ -581,7 +581,7 @@ Earlier, I had a chance to sit down and [watch my first draft](#3) of the season
 
 This match would prove to be an age-old battle of ground pounders against fliers. Leon's deck was completely full of evasive threats, while Lalague's deck had a number of monstrous, earthbound attackers. In matches like this, the roll of the die often has a large impact on the outcome of the game, as the first to gain an advantage usually keeps it. Leon was fortunate enough to win the die roll, and he found himself even more fortunate when Lalague threw back an unimpressive first hand for a better six.
 
-![](http://wizards.com//mtg/images/daily/events/gpmex14/r11_lalague.jpg)
+![](https://i.ormos.uk/eb/27/eb27e8329d1d53a828facd858da606bad9a1e630459a033bcd1f0e42de81112a.jpg)
 
 *Marc Lalague*
 
@@ -593,7 +593,7 @@ Lalague felt that his deck had the appropriate tools to deal with fliers, he jus
 
 Leon did manage to get a [Nimbus Naiad](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nimbus+Naiad) into play, but the 5/5 trampling Emissary, and the 5/5 [Nemesis of Mortals](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nemesis+of+Mortals) that soon joined it, proved far too strong for Leon to handle. 
 
-![](http://wizards.com//mtg/images/daily/events/gpmex14/r11_leon.jpg)
+![](https://i.ormos.uk/3e/7d/3e7d9469a73e0141d47a8cf56ec34f90b95a908943bf3549ef87b62f6f228a95.jpg)
 
 *Gilbert Leon*
 
@@ -688,7 +688,7 @@ More to the point, each one of these staff members has been involved with **Magi
 I sat down to talk to each of these four people to learn a little bit more about their **Magic** backgrounds. In addition to that, as residents of Mexico City, they also offered up some recommendations for places that visitors should check out. 
 
   
-![](http://wizards.com//mtg/images/daily/events/gpmex14/trnka_feature.jpg)
+![](https://i.ormos.uk/42/56/4256da6de6962b940dab504fdf0b3b052dae54eea1765ff06fa589bff84d8cc1.jpg)
 
 Dalibor Trnka
 
@@ -713,7 +713,7 @@ Probably the downtown area and Coyocan.
   
 
   
-![](http://wizards.com//mtg/images/daily/events/gpmex14/ibanez_feature.jpg)
+![](https://i.ormos.uk/db/d9/dbd97e6a15c3578cc4de46633e13b8e66824376fc5ad887ea664f2d7d1e1d32f.jpg)
 
 Alvaro Ibañez
 
@@ -738,7 +738,7 @@ Xochimilco, but Coyocan is also high on my list. If they like museums, then the 
   
 
   
-![](http://wizards.com//mtg/images/daily/events/gpmex14/fuentes_feature.jpg)
+![](https://i.ormos.uk/e9/6c/e96ce97cf410b8839fb96cc9231b7a62310e449942a41baeb980483f069b282f.jpg)
 
 Hector Fuentes
 
@@ -763,7 +763,7 @@ They should really go to Coyocan. It's a nice area to have food and drink, and i
   
 
   
-![](http://wizards.com//mtg/images/daily/events/gpmex14/arreola_feature.jpg)
+![](https://i.ormos.uk/50/d3/50d33c59728a4b524eb2e4e48a74ccc99769246bfc0f635b9a45aa9541fa9f79.jpg)
 
 Saul Arreola
 
@@ -801,7 +801,7 @@ I'd recommend Chapultapec Castle, the National Museum of Anthropology, the Teoti
 
 Watching Marcelino Freeman draft was very intriguing, as his early picks were completely contrary to many of the things I had been learning about this format. It seemed like he was actively taking worse cards to adhere to his strategy, snagging cards like [Nyxborn Rollicker](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nyxborn+Rollicker) and [Impetuous Sunchaser](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Impetuous+Sunchaser) over other, far more powerful cards. Yet by the end of the first pack, I couldn't argue with what he had begun to put together. It all started with his first pick of the draft, where he selected a [Bolt of Keranos](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bolt+of+Keranos) over [Fall of the Hammer](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fall+of+the+Hammer).
 
-![](http://wizards.com//mtg/images/daily/events/gpmex14/Freeman_draft.jpg)  
+![](https://i.ormos.uk/87/35/8735a49ce13971e2893cd916d7c92352f1653b9da778e5c1d42a6a866af6e2ff.jpg)  
 
 "One of the things I noticed that made me pick the Bolt over [Fall of the Hammer](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fall+of+the+Hammer) was the green cards in the pack" he explained. "[Fall of the Hammer](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fall+of+the+Hammer) is very good, but if I'm drafting it, I want to be green to take advantage of the larger power on the creatures. In a deck like red/white, for example, many of my creatures are 1/1s or 2/1s, so it is much less powerful. If I take it, I'm likely going to be fighting for green with the people I am passing to, so I would rather take the Bolt, where I can go red/blue or red/white. [Fall of the Hammer](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fall+of+the+Hammer) is still good in those colors, but not as good as in red/green. It was a risk I was willing to take."
 
@@ -819,7 +819,7 @@ And small creatures is where it is at for Freeman. While many people would be re
 
 "The only thing that I would have liked is to have a few more inexpensive creatures so that I could keep my curve below four mana," he said, pointing to the trio of creatures in his four-drop slot. "With three four-drops, I am probably going to have to play sixteen lands when I really want to be playing fifteen. [Loyal Pegasus](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loyal+Pegasus) is a very important card to this deck, and [Impetuous Sunchaser](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Impetuous+Sunchaser) is, too. And he's a bad card; no one else wants him. If you manage to get a couple of each of them, you can play the Pegasus and follow it up with the Sunchaser and deal an incredible amount of damage before they can even get started. It's almost as good as Monored in Standard, where you're dealing four or five damage on turn two. If you can do that in Limited, it's very hard to lose, especially if it's with fliers." 
 
-![](http://wizards.com//mtg/images/daily/events/gpmex14/Freeman_draft2.jpg)  
+![](https://i.ormos.uk/d4/c1/d4c1251a8c19f5b5e188d7422cf27ff5fa19c884d18b85e19d14549c157fad27.jpg)  
 
 Occasionally, though, the fact that your creatures are so small can come back to bite you. Once the 3/3s start coming out, your 2/1s begin to look a lot less appealing. Fortunately, Freeman has another card that his deck is positioned far better to use than most of the field.
 
@@ -844,7 +844,7 @@ Hugo Araiza is a name you may not be familiar with, but if you were playing back
 
 Araiza followed his Grand Prix victory with a 13th place finish at Grand Prix Santiago later in 2001. Unfortunately, during these years, Pro Tours were not really an option for him, despite putting up some solid finishes in the Grand Prix circuit. "I didn't play in Pro Tours because Pro Tours were mostly in the United States, and I didn't have a visa," he explained. 
 
-![](http://wizards.com//mtg/images/daily/events/gpmex14/r12_araiza.jpg)
+![](https://i.ormos.uk/28/bf/28bff10c2aeb0946f156ff6e6c266a1a0b8a926c83fc4fcc615e8b4fed61abae.jpg)
 
 *Hugo Araiza*
 
@@ -870,7 +870,7 @@ Reinhart spent his early turns on color fixing, such as [Traveler's Amulet](http
 
 However, Reinhart came over the top of the three mana red creature with [Mistcutter Hydra](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mistcutter+Hydra) for three, which knocked down Araiza to 16. Araiza's follow-up, [Anvilwrought Raptor](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anvilwrought+Raptor), was not what he was looking for. The Hydra attacked in again, knocking Araiza to 13. Reinhart popped his [Traveler's Amulet](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Traveler%27s+Amulet), fetching out a Swamp, then followed it up with [Cavern Lampad](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cavern+Lampad). 
 
-![](http://wizards.com//mtg/images/daily/events/gpmex14/r12_reinhart.jpg)
+![](https://i.ormos.uk/49/b4/49b40611102e7dec6cce68800cb889cb37b867cda0a7767d372286b3df7b350e.jpg)
 
 *Charlie Reinhart*
 

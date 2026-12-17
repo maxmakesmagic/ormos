@@ -153,7 +153,7 @@ But let's get to the real meat and potatoes: Isshin's rules text. The type of sw
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Akiri%2C+Fearless+Voyager)](https://web.archive.org/web/20220202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akiri%2C+Fearless+Voyager)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Godo%2C+Bandit+Warlord)](https://web.archive.org/web/20220202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Godo%2C+Bandit+Warlord)
+[![](https://i.ormos.uk/ff/84/ff842e6ddf3abdd1e32765fefb62c24bbe8cdcf0c52f81b4fede1d7a00e83d03.jpg)](https://web.archive.org/web/20220202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Godo%2C+Bandit+Warlord)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sword+of+the+Animist)](https://web.archive.org/web/20220202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sword+of+the+Animist)
 
@@ -187,7 +187,7 @@ But let's get to the real meat and potatoes: Isshin's rules text. The type of sw
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Grand+Melee)](https://web.archive.org/web/20220202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grand+Melee)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=War%27s+Toll)](https://web.archive.org/web/20220202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=War%27s+Toll)
+[![](https://i.ormos.uk/ec/6d/ec6dd0c1cd225e191de03053e643e9b59542697252337d59393874d8175facfa.jpg)](https://web.archive.org/web/20220202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=War%27s+Toll)
 
 As you can see, there are a *ton* of directions in which you can take our favorite dual-wielding ronin. Many "spell-like effects" need to be on creatures, so you actually have ways to assemble the A+B combo of your commander and something that likes to attack. Here's a good place to start out, and you can modify this in numerous ways to make an Isshin of your very own!
 

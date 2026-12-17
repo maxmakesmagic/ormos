@@ -75,7 +75,7 @@ Like any good NecromCom there is a long montage sequence of creatures being brou
 
 So what does the most recent iteration of the card look like?
 
-![](http://media.wizards.com/images/magic/tcg/products/bng/KDJ%29D%28jk2m2389/Ysk1TPQpA6_EN.jpg)
+![](https://i.ormos.uk/6f/a2/6fa2899c229365cdd1cb9d378808b4520456289e48dfe1c6123b667109466a46.jpg)
 
 When I see a converted mana cost of seven I immediately look to the Commander format, and that is where I expect this card to truly shine. First of all, there are plenty of juicy targets in a multiplayer game, with powerful creatures being sent to the graveyard with any number of removal spells and board sweepers. I know it is a little pricey at seven mana, but look at all the upside built into it for that extra mana. First of all, you can play it at instant speed (although you get a sweet little bonus for playing it on your turn), which lets you set up to be able to untap and get in an attack with your indestructible monster.
 

@@ -151,7 +151,7 @@ In *Magic 2015*, we have two very good bounce spells and two less-good versions.
 
 Let's get the junky ones out of the way first. [Chronostutter](https://web.archive.org/web/20140716000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chronostutter) is expensive. It's basically a glorified [Griptide](https://web.archive.org/web/20140716000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Griptide) for two more mana. Heck, in some cases, [Griptide](https://web.archive.org/web/20140716000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Griptide) for the same mana would be even better than this card! [Void Snare](https://web.archive.org/web/20140716000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Void+Snare) is okay, but being a sorcery is a huge knock against it, as we'll find out shortly.
 
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Peel%20from%20Reality)
+![](https://i.ormos.uk/e9/d8/e9d8c6a2d2c05235c65ad9f16b3845f7fc20d6d3e18d9be604684f2420959dee.jpg)
 
 ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Into%20the%20Void)
 

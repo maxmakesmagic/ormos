@@ -96,7 +96,7 @@ This mana base takes a lot less damage and gets to play more basic Forests and P
 
 The net result of all this is that two members of the fun police might have to turn in their badges, or at least get demoted:
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blood%20Moon)](https://web.archive.org/web/20141226000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood%20Moon)
+[![](https://i.ormos.uk/66/4a/664a341ab4fb1c6b5a1df1820c0a74d4fd27e04ddc22d5a8333bf1c36ad4edf4.jpg)](https://web.archive.org/web/20141226000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood%20Moon)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lava%20Spike)](https://web.archive.org/web/20141226000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lava%20Spike)
 

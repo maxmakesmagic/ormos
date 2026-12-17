@@ -73,7 +73,7 @@ As in the quarterfinal games before [Arena Athlete](https://web.archive.org/web/
 
 The second game was similar to the first: Fabiano playing out his hand of creatures – [Cavalry Pegasus](https://web.archive.org/web/20140316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cavalry+Pegasus), [Elite Skirmisher](https://web.archive.org/web/20140316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elite+Skirmisher), Heliod's Emissary, and Areno Athlete – aggressively, Robertson missing crucial blockers. And again, Fabiano drove home to victory with removal when Robertson's creatures appeared too late.
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpmon14/beatdown.jpg)  
+![](https://i.ormos.uk/f2/c0/f2c07f4c146b633db429b0b52d3d7da6b70b7cd6e4bc69f55440218f21961394.jpg)  
 **Born of the Gods* Draft is much faster than its Sealed counterpart.* 
 
  

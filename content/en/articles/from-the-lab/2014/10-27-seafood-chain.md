@@ -246,13 +246,13 @@ This is essentially a control deck, so I've also included a few counterspells to
 
 My next idea came from one of my favorite *Magic* cards of all time: [Kiki-Jiki, Mirror Breaker](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kiki-Jiki%2C+Mirror+Breaker). As it turns out, making a copy of Reef Worm every turn is kind of powerful. If you want to go right to the big stuff, you can even copy the token next turn to make a Whale when it dies, then copy the Whale after that to make a 9/9 every time you pass the turn.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kiki-Jiki,%20Mirror%20Breaker)](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kiki-Jiki,%20Mirror%20Breaker)
+[![](https://i.ormos.uk/de/92/de92e9a71dc10ab3f574e1adfd0497060ff8ecec57469c5c87478fd8fb66b892.jpg)](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kiki-Jiki,%20Mirror%20Breaker)
 
 For backup, I'll be adding in the best card in my own Kiki-Jiki Commander deck: [Rukh Egg](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rukh+Egg). Although not quite the super-combo Reef Worm is, making a 4/4 with flying every turn isn't half bad. I'll also add in [Roc Egg](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Roc+Egg) and [Blade Splicer](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blade+Splicer). While not as powerful as the others, they do hit the battlefield a turn earlier.
 
 Kiki-Jiki could use some backup himself. Unfortunately, more recent versions of the effect exile the creature at the beginning of the end step instead of sacrificing it. Cards like [Splinter Twin](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Splinter+Twin) and [Mimic Vat](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mimic+Vat) can make copies of your creatures, but you'll miss out on those sweet death triggers...unless, of course, you sacrifice the token before it gets exiled.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rukh%20Egg)](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rukh%20Egg)
+[![](https://i.ormos.uk/a2/3a/a23a3a6488a31c3e4ecee9eb3522003e73c1c19eb1120201219095ccb30b68d3.jpg)](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rukh%20Egg)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Splinter%20Twin)](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Splinter%20Twin)
 

@@ -80,7 +80,7 @@ Here are a few short descriptions of personality types with dialogue that can be
 For example:  
 **Name** is your son (daughter, as appropriate, of course), right? Today is a Junior Super Series event, and if **name** does well, he'll get prizes in cards and possibly a scholarship for first place. In the meantime, my staff and myself will watch over him. If you want, you could even compare the $15 plus maybe $5 for lunch for six or so hours of supervised intellectual play with likeminded kids versus whatever the going rate is for a two-hour movie and snacks. On a dollar per hour basis, the comparison is simple, and you and your spouse have longer to shop or take an afternoon off when he's here with us.
 
-![](http://archive.wizards.com/sideboard/images/JSS01/272.jpg)  
+![](https://i.ormos.uk/f7/a7/f7a7eec28b4145d09c7ff461769bf05274fbb42617d3976e8f9aeb73372cd184.jpg)  
 *Parents at the JSS Championship want to be kept informed*
 
 ![](http://archive.wizards.com/magic/images/exp_sym_invasion.gif)**The Concerned Parent:**  
@@ -89,19 +89,19 @@ For example:
 For example:  
  I can understand your concern because I've thought about the very same things. But looking closer I saw black cards such as Unholy Strength had a white counterpart in the form of Holy Strength. There are also Swords to Plowshares, all sorts of angels, and even Wrath of God. Nonetheless, the game designers realized that some people mistook what is essentially a math game with fantasy art for something sinister and while cards like the Wrath and Serra Angel are still being played often, the older unfortunately named cards are not. In any story of one side versus another, it is the presence of the dark that helps emphasize the light.
 
-![](http://archive.wizards.com/magic/images/exp_sym_uz.gif)**The Engineer:**  
+![](https://i.ormos.uk/4f/86/4f865357f0ae446311b9898ddc4e570a808598fbad2bfb4c1d1f2335862152ad.gif)**The Engineer:**  
  A "Person -- Engineer" is usually concerned with game mechanics and large-scale numbers. The best approach to communicating Magic to an engineer is by emphasizing the structure of the game on a personal and worldwide scale.
 
 For example:  
 *Magic: the Gathering* is a turn-based strategy game of resource management. Opposing players use a system of priority to act upon and react towards his or her opponent. Social play occurs frequently among the more than 6 million players in 52 countries, and a system of Pro Tour and Qualifying events let players compete at more than 85,000 events a year for prizes and ranking in a global environment administered by the DCI.
 
-![](http://archive.wizards.com/magic/images/exp_sym_arabian.gif)**The Competitor:**  
+![](https://i.ormos.uk/3e/c4/3ec49e0909fe18e55ea1c94dd9c0d879ebafc12cc450abf3991d9a61b21a9e32.gif)**The Competitor:**  
  "Person -- Competitor" strives to excel against an array of opponents. Special attention should be paid to the consistency and opportunities the DCI provides for a serious *Magic* player. To a competitor, little is more attractive than dollar signs based on success.
 
 For example:  
  In 2001, Wizards of the Coast gave out millions of dollars in prize money at six Pro Tour events and nearly three dozen Grand Prix. Pro Tours are open to player who qualify for the event and give away approximately $30,000 for first place and more than $200,000 total. Grand Prix are open to all players and offer approximately $2,400 for first place and total about $25,000 for top finishers and amateur prizes.
 
-![](http://archive.wizards.com/magic/images/exp_sym_wl.gif)**The Teacher:**  
+![](https://i.ormos.uk/e2/04/e2046da92254b255ea15c7ba65d5baf3a2adcd13b5e5a26cece7f9772126086c.gif)**The Teacher:**  
  The typical "Person -- Teacher" wants to know how *Magic* can help children learn mental and social skills. A short review of basic Magic information and how the game works goes a long way in opening doors for a teacher.
 
 For example:  
@@ -113,7 +113,7 @@ For example:
 For example:  
  Since it's debut in the Fall of 1993, Magic has created a new idea in gaming. Wizards of the Coast holds a patent for the mechanics of trading card games, and both the game designer and CEO that piloted *Magic* have been recognized repeatedly for their contributions to games and gaming. The game itself has won major annual "Game of the Year" type awards in the US, France, Germany, and Italy. Within it's first year of release Magic was named "Top Five Mind Games" by Mensa, the International High IQ Society. And in 1998 the Chinese government officially recognized *Magic* on their list of "Exhibition Mindsports" (a list with fewer than two dozen entries).
 
-![](http://archive.wizards.com/magic/images/exp_sym_atq.gif)**The Accountant:**  
+![](https://i.ormos.uk/d7/14/d714fcda640db9467815fe8b381e02bc3e26fa1f1024aa104ab2d1e6e6ce7c20.gif)**The Accountant:**  
  "Person -- Accountant" is a number-cruncher at heart. Similar to the Engineer, Teacher, and parents that enjoy the intellectual development *Magic* stimulates, the Accountant is most impressed by the detailed flow of a good game. Winning isn't so important as watching the pieces fit together logically.
 
 For example:  

@@ -141,11 +141,11 @@ Mischief and Mayhem
 
 Deicide
 
-[![](http://magic.wizards.com/sites/mtg/files/images/card/qWzLAM04HA_EN.jpg)](https://web.archive.org/web/20160707012317/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=380426) 
+[![](https://i.ormos.uk/56/16/5616d43dbe231b9297b747e47ebca4f7467ef4456fcaecc1bed5bfd0971bbe1c.jpg)](https://web.archive.org/web/20160707012317/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=380426) 
 
 Godsend
 
-[![](http://magic.wizards.com/sites/mtg/files/images/card/weB6agHkSx_EN.jpg)](https://web.archive.org/web/20160707012317/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=380528) 
+[![](https://i.ormos.uk/02/dd/02dd2c343f16c1a010356902d0d314c809c6ae2be846117dee614c79c7fd6239.jpg)](https://web.archive.org/web/20160707012317/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=380528) 
 
 Worst Fears
 

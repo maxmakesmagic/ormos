@@ -291,7 +291,7 @@ This card is my love letter to Black fatherhood and family, and I think honoring
 
 to a young man. . .
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Teferi%2C+Mage+of+Zhalfir)](https://web.archive.org/web/20210216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Teferi%2C+Mage+of+Zhalfir)
+[![](https://i.ormos.uk/52/db/52dbc0083681609b1055797d2385b668984fc0fd060497641699a23feda88295.jpg)](https://web.archive.org/web/20210216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Teferi%2C+Mage+of+Zhalfir)
 
 and finally, to a father.
 

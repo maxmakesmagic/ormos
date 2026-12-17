@@ -79,7 +79,7 @@ In a Burn deck, this enchantment starts by pinging your opponents for extra poin
 
 Luckily there's already a perfect set of spells in Modern Burn that lets us take advantage of Imminent Doom. At one mana there's [Lightning Bolt](https://web.archive.org/web/20170627000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt), then [Boros Charm](https://web.archive.org/web/20170627000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boros+Charm), [Atarka's Command](https://web.archive.org/web/20170627000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Atarka%27s+Command), and [Eidolon of the Great Revel](https://web.archive.org/web/20170627000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eidolon+of+the+Great+Revel) at two. And while there aren't many spells that cost three mana in Modern Burn decks, [Rift Bolt](https://web.archive.org/web/20170627000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rift+Bolt) will get an extra 3 points of damage out of the enchantment even when it's cast after being suspended.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lightning+Bolt)](https://web.archive.org/web/20170627000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt)
+[![](https://i.ormos.uk/8c/a8/8ca8d678d54ad0fa984afd93ad1ce4439d6a097f36050d57d38892e35add180d.jpg)](https://web.archive.org/web/20170627000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Eidolon+of+the+Great+Revel)](https://web.archive.org/web/20170627000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eidolon+of+the+Great+Revel)
 
@@ -91,8 +91,8 @@ The utility of this new *Hour of Devastation* enchantment, however, goes beyond 
 
 Speaking of turns, Blue-Red Taking Turns is a deck that fits the bill of spells at every converted mana cost, and if it sounds a little off the beaten path . . . well, it is. But it's also a favorite of mine, so humor me; it plays a lot of Modern staples too.
 
-*   [![Serum Visions](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Serum+Visions)](https://web.archive.org/web/20170627000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serum+Visions)
-*   [![Remand](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Remand)](https://web.archive.org/web/20170627000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Remand)
+*   [![Serum Visions](https://i.ormos.uk/78/6c/786c06da3c3d00994d5917e7f9ea1bbe9ba7267687e95222c6e7e0c6dce663a2.jpg)](https://web.archive.org/web/20170627000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serum+Visions)
+*   [![Remand](https://i.ormos.uk/fa/a8/faa841c7d214391a3ef7e8ff3967f714ebd4acf78d66a2aab1ccfdfd393d5b74.jpg)](https://web.archive.org/web/20170627000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Remand)
 *   [![Exhaustion](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Exhaustion)](https://web.archive.org/web/20170627000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Exhaustion)
 *   [![Cryptic Command](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cryptic+Command)](https://web.archive.org/web/20170627000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cryptic+Command)
 *   [![Time Warp](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Time+Warp)](https://web.archive.org/web/20170627000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time+Warp)

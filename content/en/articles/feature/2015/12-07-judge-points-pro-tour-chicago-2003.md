@@ -63,7 +63,7 @@ render_recovery: []
 ---
 *Sheldon Menery*
 
-![](http://www.wizards.com/sideboard/images/ptchi03/a814.jpg)  
+![](https://i.ormos.uk/08/18/0818283432e6381f3048e3f475429371c9b0424e049986bccaba3fda511bf939.jpg)  
 *Head judge Mike Guptil settles a player dispute*
 
 I had the pleasure to be a member of the outstanding judge team at this year's Pro Tour Chicago. It was only the second time that I had worked with Head Judge Mike Guptil (the first being at the same venue three years earlier), and it reinforced his reputation as an outstanding judge.

@@ -79,7 +79,7 @@ render_recovery: []
 
 ***Alexander Hayne**: [Nessian Asp](https://web.archive.org/web/20140315000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nessian+Asp). I know it's already great in draft, but it really is that much better in sealed. It completely dominates the board.* 
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpmon14/Duke.jpg)
+![](https://i.ormos.uk/ae/d6/aed66b9485224043b24113583ff685a47000c8eb3d47a3b16446140e70f0e4dd.jpg)
 
 ***(2) Reid Duke** : [Rage of Purphoros](https://web.archive.org/web/20140315000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rage+of+Purphoros). Or any of the inefficient removal spells, like [Lash of the Whip](https://web.archive.org/web/20140315000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lash+of+the+Whip). Because the format is slower, you can afford to play your more expensive removal spells, and you'll need them.* 
 

@@ -140,7 +140,7 @@ Haste removes that whole part of "your creature not doing anything this turn" by
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin+Guide)](https://web.archive.org/web/20160818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Guide)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Giant+Solifuge)](https://web.archive.org/web/20160818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Giant+Solifuge)
+[![](https://i.ormos.uk/44/f6/44f6692f06d3fb6eb3fca463b627d6ec578c3ed113b8ba2443c35d6a4ca785bb.jpg)](https://web.archive.org/web/20160818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Giant+Solifuge)
 
 With haste, your opponent doesn't know this attack is coming, and it can amount to a burst of damage out of nowhere. Maybe they tap all of their creatures to attack you and hold nothing back, leaving themselves wide open for a haste attack!
 
@@ -160,7 +160,7 @@ Often these come in the form of card advantage, but not always. They're a little
 
 These can vary widely in effect, as an enters-the-battlefield effect can do basically anything! A good way to check how strong the card might be is to compare it to existing spells that have similar effects, combined with how much the base creature usually costs. For example, compare [Lay of the Land](https://web.archive.org/web/20160818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lay+of+the+Land) and [Borderland Ranger](https://web.archive.org/web/20160818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Borderland+Ranger).
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lay+of+the+Land)](https://web.archive.org/web/20160818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lay+of+the+Land)
+[![](https://i.ormos.uk/36/20/362064e0a53cdc30c480894d0803b728861866805f3b933da13a014288be2ec8.jpg)](https://web.archive.org/web/20160818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lay+of+the+Land)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Borderland+Ranger)](https://web.archive.org/web/20160818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Borderland+Ranger)
 
@@ -168,7 +168,7 @@ Lay of the land costs one green. A base 2/2 costs about two mana. Combined you g
 
 Let's try another comparison.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mulldrifter)](https://web.archive.org/web/20160818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mulldrifter)
+[![](https://i.ormos.uk/dd/f8/ddf8567dd1b0ab15bc8f6d14661e007a5da32454377c4f6d3da6a22a97bc0773.jpg)](https://web.archive.org/web/20160818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mulldrifter)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Divination)](https://web.archive.org/web/20160818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Divination)
 

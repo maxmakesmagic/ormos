@@ -142,7 +142,7 @@ The request came during development. We were making some video game in conjuncti
 
 And these things already had names, so we needed to match the names. Now, remember that *Tempest* was set on the plane of Rath. It was a very stylized world, and it wasn't necessarily the kind of place where just anything would fit, but we were team players. I don't even remember what all the cards were—I think there were like six to eight—but one remains in my memory. This card:
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bayou+Dragonfly)](https://web.archive.org/web/20160223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bayou+Dragonfly)
+[![](https://i.ormos.uk/e5/2b/e52b0f5745fe3ad135ea83a8ca74396a35f25c9fa8b63eba9364a54f37c3ce24.jpg)](https://web.archive.org/web/20160223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bayou+Dragonfly)
 
 We had worked hard to fit all the cards in to make them feel as natural to Rath as we could, but [Bayou Dragonfly](https://web.archive.org/web/20160223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bayou+Dragonfly) stood out. There weren't really any bayous on Rath, but that was the name, so we had to work it in. We had freedom to design the card, but [Bayou Dragonfly](https://web.archive.org/web/20160223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bayou+Dragonfly) didn't give us much to go on. It kind of had to fly, as it was a dragonfly. I mean, "fly" was in its name. Now, green wasn't supposed to have fliers, but okay, we made an exception. I think we added swampwalk to try and make some sense of the word "Bayou."
 

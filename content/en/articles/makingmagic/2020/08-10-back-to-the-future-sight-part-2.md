@@ -118,7 +118,7 @@ This card was part of a cycle.
 
 *   [![Llanowar Mentor](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Llanowar+Mentor)](https://web.archive.org/web/20200810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar+Mentor)
 *   [![130341](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=130341)](https://web.archive.org/web/20200810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=130341)
-*   [![Goldmeadow Lookout](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goldmeadow+Lookout)](https://web.archive.org/web/20200810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goldmeadow+Lookout)
+*   [![Goldmeadow Lookout](https://i.ormos.uk/6b/8a/6b8affc94de1c63b673e8b2d1a7feafde00964e4c05d6bb1174b5e5aba1bf12e.jpg)](https://web.archive.org/web/20200810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goldmeadow+Lookout)
 *   [![Skirk Ridge Exhumer](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Skirk+Ridge+Exhumer)](https://web.archive.org/web/20200810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skirk+Ridge+Exhumer)
 *   [![Cloudseeder](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cloudseeder)](https://web.archive.org/web/20200810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cloudseeder)
 
@@ -164,7 +164,7 @@ Michael Elliott first suggested echo during *Tempest* design. I think it might h
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=130634)](https://web.archive.org/web/20200810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=130634)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Muraganda+Petroglyphs)](https://web.archive.org/web/20200810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Muraganda+Petroglyphs)
+[![](https://i.ormos.uk/bf/0c/bf0cdfbf761f32f7e910412d4c961ccbfce4e054296177563defeb1073bcb80e.jpg)](https://web.archive.org/web/20200810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Muraganda+Petroglyphs)
 
 As much as the Design team was trying to hint at future mechanics, the Creative team was trying to hint at future worlds. One of the worlds that's forever been on the short list of possibilities is a prehistoric world. At the time, we hadn't done a world where Dinosaurs played a large role, and a prehistoric world felt like the best fit, so the creative world didn't just make a prehistoric world, they named it—Muraganda. The Creative team then tied two cards we made that played into simpler aspects of the game (using mana from basic lands and rewarding vanilla creatures) to Muraganda.
 
@@ -190,7 +190,7 @@ The problem the three cards all have is delve ended up being a bit overpowered a
 
 ## Lucent Liminid
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lucent+Liminid)](https://web.archive.org/web/20200810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lucent+Liminid)
+[![](https://i.ormos.uk/41/ad/41ad98e9d9438086ac0d46e68ca7acc3f89f852f5208f171ee88b0137bac71f3.jpg)](https://web.archive.org/web/20200810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lucent+Liminid)
 
 I knew I wanted to eventually use enchantment creatures in a design. I just didn't know where, so the creative treatment on this card was just a random guess. That world ended up being Theros. We talked about including [Lucent Liminid](https://web.archive.org/web/20200810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lucent+Liminid), but the block had a rule that all enchantment creatures had to also feel like an enchantment, and a French vanilla enchantment creature didn't live up to that restriction. In *Theros Beyond Death*, we relaxed those restrictions significantly, but [Lucent Liminid](https://web.archive.org/web/20200810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lucent+Liminid) still didn't end up making the cut. It was, however, in the vision design file handed off to Set Design. We tried.
 
@@ -248,7 +248,7 @@ This card introduced protection from particular converted mana costs. It would g
 
 ## Nacatl War-Pride
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nacatl+War-Pride)](https://web.archive.org/web/20200810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nacatl+War-Pride)
+[![](https://i.ormos.uk/83/f9/83f949d467a0194cdae92f6e3c4b2067bacb535befa74770bf4c970725f22f89.jpg)](https://web.archive.org/web/20200810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nacatl+War-Pride)
 
 This card was experimenting with making token copies of itself when attacking. I believe it was trying to be a different take on [Overrun](https://web.archive.org/web/20200810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Overrun), another green uncommon. While the idea is novel, this card ended up being significantly overpowered for Limited and ruined a lot of Limited games. While I don't think we'd use this exact mechanic, it does open up some interesting design space I could see us tapping into one day.
 
@@ -286,7 +286,7 @@ This is the cycle of dual lands that [I talked about two weeks ago](/en/articles
 
 ## Nix
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nix)](https://web.archive.org/web/20200810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nix)
+[![](https://i.ormos.uk/1a/4c/1a4c2a6755c003e13a63b79234f8e2753da7551c40f88876cafbdc9e93942509.jpg)](https://web.archive.org/web/20200810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nix)
 
 One of the ways you can tell the futureshifted designs were hard to do is that we included a few spells like [Nix](https://web.archive.org/web/20200810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nix). I'm not quite sure what exactly this hinted at about the future. Had this just been a non-futureshifted card in the set, I don't think anyone would have noticed. I believe this is the kind of futureshifted card that will get reprinted one day when the right set comes along. Its only real problem is that it's narrow, but in the right world, it might not be.
 

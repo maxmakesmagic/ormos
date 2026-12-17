@@ -245,7 +245,7 @@ Explaining the decks indirectly like this was something I experimented with in s
 
 My first [article](/en/articles/from-the-lab/2013/11-04-theres-the-door) in November 2013 was basically handed to me on a silver platter. I received an email from a player about a deck he and his friend created. It was one of those Johnny decks that exists more to explore an idea than to win a game, and to this day it's my favorite deck of those I've featured in this column. The entire deck was built around the idea of creating a situation where your opponent's only option is to activate Door of Nothingness targeting him- or herself. I won't go into the details here, but I highly recommend you check out the article to see all the thought that went into this deck.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Door+to+Nothingness)](https://web.archive.org/web/20150126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Door+to+Nothingness)
+[![](https://i.ormos.uk/8c/e4/8ce442f53ea1faebf6ff4ed9406853943aeb2c857c43180eb386b55b85862ed1.jpg)](https://web.archive.org/web/20150126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Door+to+Nothingness)
 
 * * *
 

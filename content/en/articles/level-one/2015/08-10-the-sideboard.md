@@ -107,7 +107,7 @@ Similarly, if your opponent has lots of enchantments, you might want to sideboar
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Languish)](https://web.archive.org/web/20150810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Languish)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Negate)](https://web.archive.org/web/20150810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Negate)
+[![](https://i.ormos.uk/08/b1/08b11db9938589388de5a798b7700cf85f5dbfc8e6f5055be5e01c336b6207da.jpg)](https://web.archive.org/web/20150810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Negate)
 
 Your sideboard lets you find the perfect tool for any job. Playing Game 1 ought to show you exactly what "the job" is in the case at hand.
 

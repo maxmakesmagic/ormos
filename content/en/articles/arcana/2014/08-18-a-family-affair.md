@@ -68,9 +68,9 @@ So that got us thinking about other brothers and family members in *Magic*. Not 
 
 There are, for example, just three brothers in all of *Magic*.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Brothers%20of%20Fire)](https://web.archive.org/web/20140818000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brothers%20of%20Fire)
+[![](https://i.ormos.uk/27/d5/27d5722f44f8459cab2a54773e34a8849974e22bed555b2fc44f81af5d1a4013.jpg)](https://web.archive.org/web/20140818000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brothers%20of%20Fire)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Brothers%20Yamazaki)](https://web.archive.org/web/20140818000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brothers%20Yamazaki)
+[![](https://i.ormos.uk/d5/bb/d5bbc1fabbc1690ae9b4ee70ccb5372de864531796efc428014558b71d64d905.jpg)](https://web.archive.org/web/20140818000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brothers%20Yamazaki)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shattergang%20Brothers)](https://web.archive.org/web/20140818000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shattergang%20Brothers)
 
@@ -96,7 +96,7 @@ Now, I'm not entirely sure how there are so few brothers and sisters but so very
 
 There are no "fathers," "dads," or the like in the game, although there are plenty of father-figures who aren't named as such. For example, this *Homelands* stalwart:
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Baron%20Sengir)](https://web.archive.org/web/20140818000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Baron%20Sengir)
+[![](https://i.ormos.uk/f3/2b/f32b852933045928145e18f4241f1b821b8626173f655b41461bb9b04d3ef99a.jpg)](https://web.archive.org/web/20140818000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Baron%20Sengir)
 
 [Baron Sengir](https://web.archive.org/web/20140818000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Baron+Sengir) was a Vampire who created a sort of twisted "family" that included "daughter" (not really his daughter) [Irini Sengir](https://web.archive.org/web/20140818000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Irini+Sengir), and the one and only grandmother in *Magic* (also not actually his grandmother).
 

@@ -63,7 +63,7 @@ These twenty premium foil cards include seven with new art as well as an exclusi
 
 ## FROM THE VAULT: TWENTY SET LIST
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Akroma%27s+Vengeance)](https://web.archive.org/web/20160715103339/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akroma%27s+Vengeance) 
+[![](https://i.ormos.uk/f8/d4/f8d4fa6c45455c9cd497152c1efd22b8f14e509f58bceb07e64ebeef410cae27.jpg)](https://web.archive.org/web/20160715103339/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akroma%27s+Vengeance) 
 
 Akroma's Vengeance
 
@@ -71,7 +71,7 @@ Akroma's Vengeance
 
 Chainer's Edict
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Chameleon+Colossus)](https://web.archive.org/web/20160715103339/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chameleon+Colossus) 
+[![](https://i.ormos.uk/bf/16/bf1637adaf7db7923936c4a498364d744df3021d518f2187283c3409de43ba6a.jpg)](https://web.archive.org/web/20160715103339/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chameleon+Colossus) 
 
 Chameleon Colossus
 
@@ -83,7 +83,7 @@ Cruel Ultimatum
 
 Dark Ritual
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fact+or+Fiction)](https://web.archive.org/web/20160715103339/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fact+or+Fiction) 
+[![](https://i.ormos.uk/1b/f3/1bf34a2b7d00ef76295cba66a44d68b2b58583f6ddaeb3c603d6a67fe38fee66.jpg)](https://web.archive.org/web/20160715103339/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fact+or+Fiction) 
 
 Fact or Fiction
 
@@ -99,15 +99,15 @@ Gilded Lotus
 
 Green Sun's Zenith
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hymn+to+Tourach)](https://web.archive.org/web/20160715103339/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hymn+to+Tourach) 
+[![](https://i.ormos.uk/98/15/981550afb15b8fe3af4121676c4ed91026374e3503c4e5c742600ada6df88dc1.jpg)](https://web.archive.org/web/20160715103339/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hymn+to+Tourach) 
 
 Hymn to Tourach
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Impulse)](https://web.archive.org/web/20160715103339/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Impulse) 
+[![](https://i.ormos.uk/5d/69/5d6968aa043ffac3bf3ade494de6095671183eeee0c9c800ee6c7ce579e1c341.jpg)](https://web.archive.org/web/20160715103339/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Impulse) 
 
 Impulse
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ink-Eyes%2C+Servant+of+Oni)](https://web.archive.org/web/20160715103339/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ink-Eyes%2C+Servant+of+Oni) 
+[![](https://i.ormos.uk/5c/b6/5cb67d89452fa32a04554e78ea885c2f267125622745ca5e068ffb75b4c15f53.jpg)](https://web.archive.org/web/20160715103339/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ink-Eyes%2C+Servant+of+Oni) 
 
 Ink-Eyes, Servant of Oni
 
@@ -123,7 +123,7 @@ Kessig Wolf Run
 
 Swords to Plowshares
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tangle+Wire)](https://web.archive.org/web/20160715103339/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tangle+Wire) 
+[![](https://i.ormos.uk/83/d6/83d653ade8f7fe33b7324eb4b48998a4fc9ac3e582bbc0fe1c11460dd8a44203.jpg)](https://web.archive.org/web/20160715103339/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tangle+Wire) 
 
 Tangle Wire
 
@@ -135,6 +135,6 @@ Thran Dynamo
 
 Venser, Shaper Savant
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wall+of+Blossoms)](https://web.archive.org/web/20160715103339/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wall+of+Blossoms) 
+[![](https://i.ormos.uk/41/76/4176734f6dc82de9ab770c3f08ea63828a5e477012cfdfa6e328ee62e6dfa834.jpg)](https://web.archive.org/web/20160715103339/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wall+of+Blossoms) 
 
 Wall of Blossoms

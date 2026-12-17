@@ -144,7 +144,7 @@ Hello laboratorians! Today, I get to help preview *Born of the Gods*, and I've g
 
 Exchanging a creature on the battlefield for one in the graveyard is something we haven't seen very much of lately. Deathpact Angel's token does this to some extent, but can only bring back the Angel itself, and Rescue from the Underworld brings back the sacrificed creature as well. In **Magic**'s earlier days this effect was more common, appearing on cards like Victimize, Soul Exchange, Loyal Retainers, and Hell's Caretaker. Even Doomed Necromancer, one of the more recent additions, last saw print five years ago. If you haven't guessed it already, my preview card for today is bringing this effect back. Meet Champion of Stray Souls. 
 
-![](http://media.wizards.com/images/magic/tcg/products/bng/KDJ%29D%28jk2m2389/8nRIb8xmVD_EN.jpg) 
+![](https://i.ormos.uk/67/16/6716912f7f393cb5de3d0c48b27fc927de2f0afc632df10ec5aaf4c651c97029.jpg) 
 
   
  

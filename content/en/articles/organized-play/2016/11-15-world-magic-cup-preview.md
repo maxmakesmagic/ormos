@@ -100,9 +100,9 @@ To be fair, it's not only the teams that will be trying to work out the Unified 
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Vault+Skirge)](https://web.archive.org/web/20161115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vault+Skirge)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Arcbound+Ravager)](https://web.archive.org/web/20161115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Ravager)
+[![](https://i.ormos.uk/6f/17/6f17a8af4fb4a5267995bce88a2f3f45ac085698761ffb664575e3b61545272d.jpg)](https://web.archive.org/web/20161115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Ravager)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cranial+Plating)](https://web.archive.org/web/20161115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cranial+Plating)
+[![](https://i.ormos.uk/d5/42/d54258e9b2b7ad81222f901620a89e89c6c5349bcd4ea5e74b9bfcc311bf954a.jpg)](https://web.archive.org/web/20161115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cranial+Plating)
 
 Named after a mechanic that is largely not actually used in the deck any more (!), Affinity (or Robots) uses a ton of artifact synergies to speedily dispatch opponents, most notably with a gargantuan amount of unfairness in the form of a certain [Cranial Plating](https://web.archive.org/web/20161115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cranial+Plating). Brutally efficient, brutally mathematical, this is a creature-heavy strategy for players who think in numbers.
 
@@ -144,11 +144,11 @@ That'll be a Burn deck, then.
 
 **Jund**
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tarmogoyf)](https://web.archive.org/web/20161115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf)
+[![](https://i.ormos.uk/a1/af/a1af85e8f0e9d25243ab6fd828ee91fb371522ab3d3fa8664c59b35618978a93.jpg)](https://web.archive.org/web/20161115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dark+Confidant)](https://web.archive.org/web/20161115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Confidant)
+[![](https://i.ormos.uk/b6/b2/b6b2dcc1aa66aec99bf3b12788333c8baca5b582899aeb1114f576c2232a9b7b.jpg)](https://web.archive.org/web/20161115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Confidant)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Terminate)](https://web.archive.org/web/20161115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terminate)
+[![](https://i.ormos.uk/ec/42/ec426d453decb43ca5e386bc1b10c0d9ef0114ee7f4ce43bc9a2429306bffcb5.jpg)](https://web.archive.org/web/20161115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terminate)
 
 It may be a so-called "fair" deck, because it rarely breaks all the rules, but Jund is a beast of a deck that turns efficiency into an art form. It boasts incredible creatures ([Tarmogoyf](https://web.archive.org/web/20161115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf) and [Dark Confidant](https://web.archive.org/web/20161115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Confidant)), great planeswalkers ([Liliana of the Veil](https://web.archive.org/web/20161115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana+of+the+Veil)), and a slew of lean and mean disruptive spells ([Inquisition of Kozilek](https://web.archive.org/web/20161115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inquisition+of+Kozilek), [Thoughtseize](https://web.archive.org/web/20161115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize), [Lightning Bolt](https://web.archive.org/web/20161115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt), and [Terminate](https://web.archive.org/web/20161115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terminate)). Make no mistake, Willy Edel and Reid Duke love Jund for a reason—it's fantastic.
 
@@ -174,7 +174,7 @@ This has some similarities to Jund, but because it has access to white it has ac
 
 **Tron**
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Urza%27s+Tower)](https://web.archive.org/web/20161115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urza%27s+Tower)
+[![](https://i.ormos.uk/99/ca/99cac9ee67609bb9e3450e1885f2c8683499a0eff8b94a47f1070a1bb363a2f5.jpg)](https://web.archive.org/web/20161115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urza%27s+Tower)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Urza%27s+Power+Plant)](https://web.archive.org/web/20161115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urza%27s+Power+Plant)
 
@@ -184,9 +184,9 @@ This archetype makes a mockery of the one land per turn rule by converting the t
 
 **Merfolk**
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Aether+Vial)](https://web.archive.org/web/20161115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aether+Vial)
+[![](https://i.ormos.uk/3d/17/3d170e9dbfc09d2f74c3120cb1126b125657ca320c0526b0cb7a2f0c116f0a87.jpg)](https://web.archive.org/web/20161115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aether+Vial)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cursecatcher)](https://web.archive.org/web/20161115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cursecatcher)
+[![](https://i.ormos.uk/c4/39/c4397d0450d89315c06b8d5330b6c0a6d9a2acf1c0fd4bd1d3fc8976743ed32b.jpg)](https://web.archive.org/web/20161115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cursecatcher)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Merrow+Reejerey)](https://web.archive.org/web/20161115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Merrow+Reejerey)
 
@@ -218,7 +218,7 @@ This delicious combo deck (no, I'm not at all biased about my favorite deck in M
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Path+to+Exile)](https://web.archive.org/web/20161115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Path+to+Exile)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lightning+Helix)](https://web.archive.org/web/20161115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Helix)
+[![](https://i.ormos.uk/20/ab/20ab7da1db732f1b2fb9e6bf80ce81b8c380e60781cf76c9643d156e8f2118d7.jpg)](https://web.archive.org/web/20161115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Helix)
 
 You might not know that Jeskai means red, white, and blue cards. You probably do know that control means dealing with whatever threats the opposing deck creates. Jeskai Control is very, very good at making things dead, whether that's through a world-class suite of spot removal ([Lightning Bolt](https://web.archive.org/web/20161115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt), [Lightning Helix](https://web.archive.org/web/20161115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Helix), and [Path to Exile](https://web.archive.org/web/20161115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Path+to+Exile)), countermagic ([Spell Snare](https://web.archive.org/web/20161115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spell+Snare), [Remand](https://web.archive.org/web/20161115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Remand), and [Mana Leak](https://web.archive.org/web/20161115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak)) or full-on board sweepers ([Supreme Verdict](https://web.archive.org/web/20161115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Supreme+Verdict)). [Snapcaster Mage](https://web.archive.org/web/20161115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapcaster+Mage) is the non-flashy way to win after threats are nullified. [Nahiri, the Harbinger](https://web.archive.org/web/20161115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nahiri%2C+the+Harbinger)'s ultimate plus [Emrakul, the Aeons Torn](https://web.archive.org/web/20161115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Emrakul%2C+the+Aeons+Torn)—that's the fun way.
 

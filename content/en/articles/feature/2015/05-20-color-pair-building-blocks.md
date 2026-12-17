@@ -169,9 +169,9 @@ White-black is probably the color pair that is toughest to nail down as an arche
 
 Often, it comes down to the mechanics specific to the set, and if they offer much synergy between the colors. In *Modern Masters 2015 Edition*, we see a great example of when the answer to this question is "yes!" We see Spirits.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thief+of+Hope)](https://web.archive.org/web/20150520000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thief+of+Hope)
+[![](https://i.ormos.uk/50/dd/50dda047fe6bca9b3604006efec1d1c20aef88090c3d8f5e44c1ac9f2b79bf99.jpg)](https://web.archive.org/web/20150520000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thief+of+Hope)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Waxmane+Baku)](https://web.archive.org/web/20150520000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Waxmane+Baku)
+[![](https://i.ormos.uk/b3/e7/b3e796ef27c838dfaa4421b9bfdef2469f92e9469037adb29f43bb16ca25248a.jpg)](https://web.archive.org/web/20150520000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Waxmane+Baku)
 
 We previewed these guys a few weeks ago in this column, and they still stand as one of the best reasons to go white-black in this set. You get the Spirits and Arcane action going and it's a powerful strategy that offers great late-game inevitability while keeping you alive long enough to get there.
 
@@ -193,7 +193,7 @@ The really cool part of this combo is the ability to make tokens. Both colors ha
 
 In *Modern Masters 2015 Edition*, we see less of a token theme and more of a creature augmentation theme.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bloodshot+Trainee)](https://web.archive.org/web/20150520000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodshot+Trainee)
+[![](https://i.ormos.uk/52/62/5262e78de09b092b63d7038d89d3830962f964a39e328198cc3e06729d319f6e.jpg)](https://web.archive.org/web/20150520000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodshot+Trainee)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hearthfire+Hobgoblin)](https://web.archive.org/web/20150520000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hearthfire+Hobgoblin)
 

@@ -132,7 +132,7 @@ Some cards are extremely powerful—but aren't cards you always want to see. The
 
 A good example is [Loxodon Warhammer](https://web.archive.org/web/20161103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loxodon+Warhammer) in Faeries decks.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Loxodon+Warhammer)](https://web.archive.org/web/20161103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loxodon+Warhammer)
+[![](https://i.ormos.uk/04/d4/04d4d316ef40c33bb78d68fcee4ed503fb6425282b3e13ea242cf58cd868c9af.jpg)](https://web.archive.org/web/20161103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loxodon+Warhammer)
 
 Now, these Faeries decks ran on [Bitterblossom](https://web.archive.org/web/20161103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bitterblossom) and instant-speed plays like [Mistbind Clique](https://web.archive.org/web/20161103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mistbind+Clique) or [Cryptic Command](https://web.archive.org/web/20161103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cryptic+Command). So what was a three-mana sorcery-speed artifact that cost an additional three mana to get rolling doing in your deck? Well, if the game ran long, it was a powerhouse!
 

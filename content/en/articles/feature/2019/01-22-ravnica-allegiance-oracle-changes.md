@@ -101,7 +101,7 @@ While an opponent is choosing targets as part of casting a spell they control or
 
 ## Transguild Courier's WUBRG Indicator (Functional? Barely?)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Transguild+Courier)](https://web.archive.org/web/20190122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Transguild+Courier)
+[![](https://i.ormos.uk/8d/c3/8dc3a33b733236fa01e88f6cbf3aa9ea34fa820f58821ae32c491203b19d4c0d.jpg)](https://web.archive.org/web/20190122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Transguild+Courier)
 
 [Sphinx of the Guildpact](https://web.archive.org/web/20190122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphinx+of+the+Guildpact) is an artifact that costs generic mana but gets to be all colors, calling back to [Transguild Courier](https://web.archive.org/web/20190122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Transguild+Courier). [Transguild Courier](https://web.archive.org/web/20190122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Transguild+Courier) received an update in *Innistrad* to use the then-brand-new color indicator technology rather than text to grant its colors, so this meant it was time to design a five-color color indicator to put on [Sphinx of the Guildpact](https://web.archive.org/web/20190122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphinx+of+the+Guildpact).  
   
@@ -117,7 +117,7 @@ While an opponent is choosing targets as part of casting a spell they control or
 
 ## Lord of Atlantis Gets into Commerce (Functional… Kinda)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lord+of+Atlantis)](https://web.archive.org/web/20190122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lord+of+Atlantis)
+[![](https://i.ormos.uk/7d/2f/7d2f52a185898e1ccf20f0163fc795fef2d5330ac6137856f0c89ffc0c49110f.jpg)](https://web.archive.org/web/20190122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lord+of+Atlantis)
 
 When tribal was introduced, everything that affected the power/toughness of a set of creatures referenced by subtype (like [Lord of Atlantis](https://web.archive.org/web/20190122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lord+of+Atlantis) affecting Merfolk) received errata to affect subtype creatures instead (like [Lord of Atlantis](https://web.archive.org/web/20190122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lord+of+Atlantis) affecting Merfolk creatures). [Merrow Commerce](https://web.archive.org/web/20190122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Merrow+Commerce) wouldn't get +1/+1 anyway, since it's not a creature.
 

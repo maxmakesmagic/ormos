@@ -370,9 +370,9 @@ Sneaking into the list as a one-of is none other than a *land*...[Westvale Abbey
 
 There's something lurking in the swamp. If you try to kiss it, it definitely won't become a prince. But it may just become a deck that's Modern playable.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Seismic+Assault)](https://web.archive.org/web/20160414000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seismic+Assault)
+[![](https://i.ormos.uk/14/3b/143b138d84505cf123364870df9bd45abe50d4adb12a9167c0febc3c3e5a91fc.jpg)](https://web.archive.org/web/20160414000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seismic+Assault)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Life+from+the+Loam)](https://web.archive.org/web/20160414000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Life+from+the+Loam)
+[![](https://i.ormos.uk/64/b2/64b264d8c6570e73ee043c06bcc274fd2f699bbd26373c6c842ea97ed62ee81e.jpg)](https://web.archive.org/web/20160414000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Life+from+the+Loam)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=The+Gitrog+Monster)](https://web.archive.org/web/20160414000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=The+Gitrog+Monster)
 

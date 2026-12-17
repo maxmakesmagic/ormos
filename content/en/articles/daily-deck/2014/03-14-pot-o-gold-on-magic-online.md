@@ -64,7 +64,7 @@ render_recovery:
   reason: The preview omitted the image because it had no usable source address.
   occurrences: 1
 ---
-![](http://archive.wizards.com/mtg/images/digital/magiconline/logo-mtgo-trim.jpg)  
+![](https://i.ormos.uk/e7/ab/e7abba6e207784fb4a145bfc9eaa955869d723c8431d125b91866c6fe23286f1.jpg)  
 
 [Download ******Magic** Online****](https://web.archive.org/web/20140314000000/https://accounts.onlinegaming.wizards.com/) 
 

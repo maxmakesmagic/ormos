@@ -87,7 +87,7 @@ I've always been intrigued by the idea of low-power cubes that are designed to p
 
 When I was designing *Nega-Cube*, there were only 899 cards that I couldn't use. Because those 899 included the majority of the most powerful cards ever printed, the power level was inherently limited but the card selection was wide open. This let me create an environment that had the depth of drafting and deck building that I wanted from a cube while also featuring interactive creature-based gameplay that's closer to a booster draft.
 
-*   [![Sylvan Library](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sylvan+Library)](https://web.archive.org/web/20210330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Library)
+*   [![Sylvan Library](https://i.ormos.uk/c5/81/c5810955ab414c83f5eee56a2c472ee06227d97e00a85119dcd24cbaa80db6f8.jpg)](https://web.archive.org/web/20210330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Library)
 *   [![Goblin Guide](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin+Guide)](https://web.archive.org/web/20210330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Guide)
 *   [![Swords to Plowshares](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swords+to+Plowshares)](https://web.archive.org/web/20210330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swords+to+Plowshares)
 *   [![489754](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=489754)](https://web.archive.org/web/20210330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=489754)
@@ -149,7 +149,7 @@ This archetype cluster, which is built around enters-the-battlefield (ETB) abili
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nest+Invader)](https://web.archive.org/web/20210330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nest+Invader)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Momentary+Blink)](https://web.archive.org/web/20210330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Momentary+Blink)
+[![](https://i.ormos.uk/6f/1f/6f1f2a530ebf5e8d0c97702d4471d34f50eed93abfdea58720bceef521745e75.jpg)](https://web.archive.org/web/20210330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Momentary+Blink)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cloudkin+Seer)](https://web.archive.org/web/20210330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cloudkin+Seer)
 
@@ -180,7 +180,7 @@ This archetype cluster will probably feel the most familiar to drafters of the o
 
 There aren't many colorless cards specifically devoted to this archetype, but there are high-cost, high-power creatures scattered throughout the colors that are great reanimation targets, such as [Vorinclex, Voice of Hunger](https://web.archive.org/web/20210330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vorinclex%2C+Voice+of+Hunger) and [Zetalpa, Primal Dawn](https://web.archive.org/web/20210330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zetalpa%2C+Primal+Dawn).
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Doomed+Necromancer)](https://web.archive.org/web/20210330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doomed+Necromancer)
+[![](https://i.ormos.uk/69/20/6920a0d8e38a98d1c4b61d304c94fd4c9ec0374cd619d49c13985425296ffb3f.jpg)](https://web.archive.org/web/20210330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doomed+Necromancer)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Command+the+Dreadhorde)](https://web.archive.org/web/20210330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Command+the+Dreadhorde)
 

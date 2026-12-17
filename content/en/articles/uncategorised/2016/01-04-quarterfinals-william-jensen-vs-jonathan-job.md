@@ -58,7 +58,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gphou02/922.jpg)  
+![](https://i.ormos.uk/d9/c1/d9c1f3f5c4b156454a40dd0468395708cd84e5c795cb2c87f3040cd45e4a1302.jpg)  
 *William Jensen vs. Jonathan Job*
 
 William Jensen needs no introduction. With a Masters Series win, a Pro Tour Top 8, and other great results in Grand Prix and Pro Tour events he has established a name for himself as one of the most solid pros in the game. His opponent, Jonathan Job, is on the other hand an amateur who will win at least $1800 for his efforts this weekend. 
@@ -67,7 +67,7 @@ In addition to the experience factor, Jensen also has a matchup advantage. His m
 
 ### Game 1
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gphou02/923.jpg)  
+![](https://i.ormos.uk/e5/f3/e5f38bc7e0d7de593662c2b2516cfd6023ccdbacadfc2527f713e7328eae77da.jpg)  
 *Jonathan Job*
 
 Unfortunately for Job, this game was not very competitive because he drew only one land. He cast three Sleight of Hand and a Brainstorm during the course of the game but there was still not land to be found. Once Jensen placed a kill mechanism on the board Job promptly scooped.

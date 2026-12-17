@@ -59,7 +59,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gphou02/987.jpg)  
+![](https://i.ormos.uk/b7/ca/b7ca2a3e2169197b9915c23a349ac1c33b462476dbf47525405bfd7d4469397b.jpg)  
 *Lan D. Ho vs. Shawn Kiernan*
 
 Can it be true? Is the irrepressible Lan D. Ho finally being repressed? After skipping New Orleans thanks to an acute case of the "I don't want to's", Ho shelved his Magic collection, and hadn't touched it until Friday. So, in the antithesis of a comeback, he has declared this his last sanctioned tournament. First in line to have their dreams crushed is local favorite Shawn Kiernan. Kiernan is with Junk today, and Ho is running a modified Miracle-Gro with white for Swords to Plowshares.
@@ -68,7 +68,7 @@ An early Boa from Kiernan meant Ho needed one of those Plows in a hurry. Ho used
 
 Kiernan found a third land, Treetop Village, and tried a second Boa. It walked right into Ho's Daze. From there, Ho added Winter Orb and Werebear to the mix, sealing the deal. Kiernan's lack of black mana had him short on options. Treetop Village bought him a turn, so he was well rested for scooping.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gphou02/988.jpg)  
+![](https://i.ormos.uk/e6/34/e634184cf78a3747eae74551e6c18c548671b37356e5f774e2ec3f9eadc0c4c4.jpg)  
 *Shawn Kiernan*
 
 Boa resolved early in game 2. Ho matched it with Legacy's Allure. He had to protect his investment with Gush into Foil when Kiernan tried Vindicate. A second Vindicate earned a similar fate. Six for two is rather "okay".
@@ -77,7 +77,7 @@ However, Kiernan was suffering from a bittersweet excess of lands, leaving him w
 
 But then things started to turn around. Gerrard's Verdict paved the way for Pernicious Deed. Then two Boas to match Ho's singleton. Werebear from Ho forced a stalemate. Turns passed. Kiernan found a Powder Keg and set the board back to Boas. He attacked once, and Duressed. Ho Plowed one Boa and Submerged the other, showing a Dryad and land in hand.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gphou02/989.jpg)  
+![](https://i.ormos.uk/a5/b4/a5b4442a852524db124d9893ceb0ef80fcd5fdcc50623c14af33e66d9232a719.jpg)  
 *Lan D. Ho*
 
 Slay took out Ho's Boa. Ho came back with a Dryad. Kiernan dropped a Deed, and Ho forced him to use it by making his Dryad a 4/4. Then he went crazy, playing Legacy's Allure, Winter Orb, and Werebear. Kiernan tried to stabilize behind two Lynxes, but the Allure snagged one. Ho made a second Werebear and started swinging.

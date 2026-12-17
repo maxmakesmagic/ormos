@@ -101,7 +101,7 @@ Some would argue that [Bitterblossom](https://web.archive.org/web/20150427000000
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wurmcoil+Engine)](https://web.archive.org/web/20150427000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wurmcoil+Engine)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sword+of+Light+and+Shadow)](https://web.archive.org/web/20150427000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sword+of+Light+and+Shadow)
+[![](https://i.ormos.uk/18/02/18022ea44d71d268a21858e8e6dd0f3f34512207c41660c6d1c7ab7e3f913ad1.jpg)](https://web.archive.org/web/20150427000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sword+of+Light+and+Shadow)
 
  
 

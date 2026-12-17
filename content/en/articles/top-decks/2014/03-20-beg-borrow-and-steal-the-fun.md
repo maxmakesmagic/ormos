@@ -372,7 +372,7 @@ Creature-based strategies were a consistent theme across submissions as well. "N
 > 
 > Second, it's powerful! Despite its lack of complexity compared to two-, three- or more-colored Commander decks, this deck is capable of killing an entire table out of nowhere very rapidly, and often doesn't require a lot of deep thought or decision-making to do so; this makes it a great deck for a beginner to snag some fun wins with.
 
-<table><tbody><tr><td>&#10;						<div><div><img alt="Llanowar Elves" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Llanowar+Elves"></div></div>&#10;					</td>&#10;					<td>&#10;						<div><div><img alt="Arbor Elf" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Arbor+Elf"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
+<table><tbody><tr><td>&#10;						<div><div><img alt="Llanowar Elves" src="https://i.ormos.uk/f3/0f/f30f2ef8679008acaeaa1f2f00210b8d33693a30b1b2bc092dc0598fd756831d.jpg"></div></div>&#10;					</td>&#10;					<td>&#10;						<div><div><img alt="Arbor Elf" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Arbor+Elf"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
 
 > "Ears" (my name for the deck) has become Matthew's go-to deck choice for most of our Commander games; so much so that some of us (mainly his older brother) have gotten a little weary of seeing it at our table!
 > 

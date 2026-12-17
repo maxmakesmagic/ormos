@@ -64,7 +64,7 @@ Janosch played a [Collective Restraint](https://web.archive.org/web/202112030018
 
 Kühn's [Destructive Flow](https://web.archive.org/web/20211203001838/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Destructive+Flow) was [Prohibit](https://web.archive.org/web/20211203001838/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prohibit)ed - he could have cast a [Legacy Weapon](https://web.archive.org/web/20211203001838/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Legacy+Weapon) instead, but he was hoping to draw out an [Absorb](https://web.archive.org/web/20211203001838/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Absorb) if Boris had drawn one in the last two turns.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPWARSAW01/961.jpg)
+![](https://i.ormos.uk/0e/ba/0ebaefca7f422d2392febc53d4ded4a46937fb3b45d7ca54b5285f5e7c4ccb36.jpg)
 
 With only a [Goblin Trenches](https://web.archive.org/web/20211203001838/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Trenches), which couldn't seriously hurt Janosch due to the [Collective Restraint](https://web.archive.org/web/20211203001838/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Collective+Restraint), and Kühn with two complete Domains in play, Boris scooped as soon as Janosch did decide to cast the Weapon.
 
@@ -74,7 +74,7 @@ Boris took out cards that were useless in the match-up; [Rout](https://web.archi
 
 ### Game Two
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPWARSAW01/960.jpg)
+![](https://i.ormos.uk/28/60/2860153ae240265b74940ce5fa942ba4078f94d3a094985ee13ac3d9f51aa461.jpg)
 
 Boris was mana-screwed at the start of this game, and had to discard while Janosch used [Worldly Counsel](https://web.archive.org/web/20211203001838/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Worldly+Counsel) to find threats for the match. Boris did have enough mana to [Absorb](https://web.archive.org/web/20211203001838/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Absorb) a [Global Ruin](https://web.archive.org/web/20211203001838/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Global+Ruin) after Kühn played the Domain without even having to search.
 

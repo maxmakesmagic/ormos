@@ -59,7 +59,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gphou02/965.jpg)  
+![](https://i.ormos.uk/9e/46/9e46ac7b509caceb82bdc0c766fe6152c5b21d69a27b5bbcc6a5bcf5c4dd6b5e.jpg)  
 *Chris Benafel vs. Alex Borteh*
 
 Masters Finalist and Invitationalist Chris Benafel can be seen at the top tables of most Grand Prix, identifiable by his trademark smugness. He entered Day two comfortably high in the standings, as did his opponent, Worlds Finalist Alex Borteh. Both work their game with a quiet intensity and a great deal of focus.
@@ -68,7 +68,7 @@ Borteh started off with a Tropical Island and Land Grant. Benafel followed suit,
 
 Benafel stopped a Manta Riders with Daze, but a second one resolved. A turn later, Borteh added a Quirion Dryad. Benafel searched desperately for something to deal with the Bouncer. He found nothing. Borteh then resolved a Quirion Dryad. Gush and Brainstorm gave Benafel no answers. He scooped in short order.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gphou02/966.jpg)  
+![](https://i.ormos.uk/21/16/21162ccd14abe7ceb94ba2027dab13a7927a2dbe0932f61200e71253295c51f3.jpg)  
 *Alex Borteh*
 
 Benafel got a leg up early in Game 2, with Legacy's Allure. Borteh's Land Grant revealed Submerge, Disrupt and some creatures. Nothing that helped him stop a second Allure from Benafel. With two Allures, Benafel was free to wait. Eventually, he played out a Dryad and Werebear.
@@ -77,7 +77,7 @@ Borteh was against the wall. He Submerged the Dryad. He played a Gaea's Skyfolk,
 
 With just six minutes left for Game 3, Benafel had to mulligan a hand of green cards but no green sources. Borteh, on the other hand, was ready to brawl. Land Grant got him a Tropical, and showed the Dryad that was to follow. Benafel Plowed it, missing his second land drop.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gphou02/967.jpg)  
+![](https://i.ormos.uk/cf/6e/cf6ee1e213b77857b435fdc541a0540ce5c016f912945a3d9ecf799f2e88d303.jpg)  
 *Chris Benafel*
 
 However, fate was kind, and Benafel ripped a Tropical of his own. This enabled a pair of Legacy's Allures. Again, Benafel was in a ridiculous position. Time was called, and on the fifth turn, Benafel had four creatures to Borteh's none, but was unable to deal enough damage.

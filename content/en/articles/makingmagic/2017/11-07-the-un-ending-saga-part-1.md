@@ -156,7 +156,7 @@ Obviously, *Kaladesh* would pop into existence a few years later. *Magic Origins
 
 Once we embraced a steampunk world of mad scientists, there was a pink elephant in the room. This card:
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Steamflogger+Boss)](https://web.archive.org/web/20171107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steamflogger+Boss)
+[![](https://i.ormos.uk/b2/11/b2111505e3cb889c1218031c6f2e7e19e991b6c68d02da9402e99c906d6f8942.jpg)](https://web.archive.org/web/20171107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steamflogger+Boss)
 
 Back in 2007, we'd made a set called *Future Sight* that had timeshifted cards in a weird futuristic frame from possible *Magic* futures. The plan was for us to occasionally print these cards to show that certain potential futures had to come to pass. One of these cards was called [Steamflogger Boss](https://web.archive.org/web/20171107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steamflogger+Boss), and it was created by the design team as a joke. It referenced things not currently in the game with made-up terminology. We just thought it was humorous and had no plans of following through, but then Aaron Forsythe made a huge tactical error. In a column (Aaron wrote the development column at the time), Aaron admitted it was just a joke and "assembling contraptions" wasn't something we ever planned to do. (Trivia: an earlier version of the card "erected monuments.")
 

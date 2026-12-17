@@ -86,7 +86,7 @@ These four Elementals hail from the earliest days of *Magic* design, so there is
 
 Elementals didn't show up that much in the pre-Modern days. And even though *Alpha*'s four Elementals were red and blue, most of the Elementals that showed up over the next few years were green. This probably had something to do with *Tempest*'s [Verdant Force](https://web.archive.org/web/20150929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Verdant+Force), the most beloved and powerful Elemental from *Magic*'s first decade.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Verdant%20Force)](https://web.archive.org/web/20150929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Verdant%20Force)
+[![](https://i.ormos.uk/45/e6/45e692ab90fb47132781cf3e176b4fbbab2f29cd1e99d845932d70a5a5b29a6f.jpg)](https://web.archive.org/web/20150929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Verdant%20Force)
 
 [Verdant Force](https://web.archive.org/web/20150929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Verdant+Force) is humanoid, but barely. It mostly looks like a tree (likely a swamp cypress) that has come to life and grown monstrous features. The idea of green having tree- and plant-related Elementals is seen in almost every set over the next several blocks, from [Fungus Elemental](https://web.archive.org/web/20150929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fungus+Elemental) to [Ivy Elemental](https://web.archive.org/web/20150929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ivy+Elemental) to [Silvos, Rogue Elemental](https://web.archive.org/web/20150929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silvos%2C+Rogue+Elemental). There isn't much mechanical or artistic synergy linking these cards, but they all do their best to evoke the idea of a plant or tree taking on an animate form.
 
@@ -114,15 +114,15 @@ Mirrodin also has a few conceptual Elementals. [Desecration Elemental](https://w
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Desecration%20Elemental)](https://web.archive.org/web/20150929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Desecration%20Elemental)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=War%20Elemental)](https://web.archive.org/web/20150929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=War%20Elemental)
+[![](https://i.ormos.uk/14/6b/146b18d0f9124dad72ea5366205a481a8ac2d6a443c635ed359c0ef4cfaf87ec.jpg)](https://web.archive.org/web/20150929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=War%20Elemental)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ageless%20Entity)](https://web.archive.org/web/20150929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ageless%20Entity)
+[![](https://i.ormos.uk/8b/c3/8bc3ee410b9a0c16a7a3753bb0b0ca6101b7acb1720241e6a0ec886c71d04295.jpg)](https://web.archive.org/web/20150929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ageless%20Entity)
 
 # The Elementals of Ravnica
 
 *Kamigawa* block didn't have any Elementals, so we're on to the City of Guilds. Both Ravnica blocks have quite a few Elementals, including the first humanoid Elementals we've seen in quite a while. Brought to life by Boros's Angels, Ravnica's Flame-Kin are capable of donning armor and jumping into the fight before burning out. The Root-Kin and Wood-Kin are smaller, more humanoid descendants of Dominaria's "the trees can fight, too!" Elementals. From this point forward, there isn't a block that doesn't have some version of these guys.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Flame-Kin%20Zealot)](https://web.archive.org/web/20150929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flame-Kin%20Zealot)
+[![](https://i.ormos.uk/47/0a/470a00cb39f229da42871ccd3ab6a62f0f945150d48a9599c0e5a3eec3bee96e.jpg)](https://web.archive.org/web/20150929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flame-Kin%20Zealot)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Root-Kin%20Ally)](https://web.archive.org/web/20150929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Root-Kin%20Ally)
 
@@ -148,7 +148,7 @@ If you're a fan of Elementals, Lorwyn is the plane for you. There are more than 
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Flamekin%20Harbinger)](https://web.archive.org/web/20150929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flamekin%20Harbinger)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cinderbones)](https://web.archive.org/web/20150929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cinderbones)
+[![](https://i.ormos.uk/f3/ff/f3ffa6e4878b2000887a6a7572a9449db502806288c5ff64b60937836380acb0.jpg)](https://web.archive.org/web/20150929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cinderbones)
 
  
 

@@ -173,7 +173,7 @@ A few examples of cards that went from common to uncommon:
 
 * * *
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rolling+Thunder)](https://web.archive.org/web/20150429000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rolling+Thunder)
+[![](https://i.ormos.uk/ce/6f/ce6fc62475d45608067a324444ba78713b4fff24d87d2c5548c446db3804bdff.jpg)](https://web.archive.org/web/20150429000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rolling+Thunder)
 
 I'm not kidding. This card was a *common* in the original *Tempest* printing! A COMMON.
 
@@ -183,7 +183,7 @@ Now that you've let that sink in, you can see why it was shifted to uncommon. Ev
 
 * * *
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pacifism)](https://web.archive.org/web/20150429000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pacifism)
+[![](https://i.ormos.uk/f6/11/f6118a92ed4a78f30036310b685ae52ce386088139b4ffd1d4ebf1e1dbf96c1b.jpg)](https://web.archive.org/web/20150429000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pacifism)
 
 Another powerful removal spell, [Pacifism](https://web.archive.org/web/20150429000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pacifism) is now an uncommon as opposed to a common, where it originally sat.
 
@@ -255,7 +255,7 @@ If you love Slivers, you can draft them. I'll warn you that after browsing the s
 
 Still, any time you have these running around, it really just depends on how many you can get your hands on:
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Muscle+Sliver)](https://web.archive.org/web/20150429000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Muscle+Sliver)
+[![](https://i.ormos.uk/7a/f1/7af1347da6301a78cb2def58a5c5c133cc1e243ae43f3993477fd39589efb9d1.jpg)](https://web.archive.org/web/20150429000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Muscle+Sliver)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Winged+Sliver)](https://web.archive.org/web/20150429000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Winged+Sliver)
 
@@ -263,7 +263,7 @@ There are other Slivers in the set, but these two are the marquee players for th
 
 Or you could just enable this:
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sliver+Queen)](https://web.archive.org/web/20150429000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sliver+Queen)
+[![](https://i.ormos.uk/c5/0d/c50db4d7c1f0cd72e398c475663f04fd241f25017a64738c7cc10e69208ba756.jpg)](https://web.archive.org/web/20150429000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sliver+Queen)
 
 Yep. Pretty good late-game plan right there.
 

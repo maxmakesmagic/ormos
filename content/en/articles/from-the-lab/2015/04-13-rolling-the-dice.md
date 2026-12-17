@@ -90,13 +90,13 @@ Alright, time to make that random number generator generate a random number. And
 
 Huh. Not exactly what I was hoping for. A nine-mana sorcery that in no way kills your opponent is not exactly an auspicious start to a Johnny deck. Well, I'm sure I'll figure out something. Maybe the other card will help. Time to roll the dice again.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Searing+Meditation)](https://web.archive.org/web/20150413000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Searing+Meditation)
+[![](https://i.ormos.uk/69/1c/691cb982fa19c743a466a7d05e2c011dc3183643d2e5b435321fbd316f33f7c7.jpg)](https://web.archive.org/web/20150413000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Searing+Meditation)
 
 This card is certainly a far better Johnny tool that the previous one. The only problem is that I have to use both of them together. The most obvious route is finding a way to turn destroying creatures into mana and life. Fortunately the latter isn't very difficult. [Blood Artist](https://web.archive.org/web/20150413000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Artist) was the first solution I thought of, and a quick Gatherer search led me to [Deathgreeter](https://web.archive.org/web/20150413000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathgreeter). With one of them on the battlefield, every creature that dies to [In Garruk's Wake](https://web.archive.org/web/20150413000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=In+Garruk%27s+Wake) will trigger [Searing Meditation](https://web.archive.org/web/20150413000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Searing+Meditation). If your opponent has ten creatures at the time, you could potentially win the game with those triggers alone. [Blood Artist](https://web.archive.org/web/20150413000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Artist) can make it work with just seven.
 
 The only problem is getting enough mana to pay for that damage. Each trigger requires two colorless mana, which adds up to a grand total of twenty if you want to kill your opponent outright. So, you'll need something that produces two mana each time a creature dies. That card doesn't exist of course, but you can assemble an equivalent yourself. The first piece is [Thornbite Staff](https://web.archive.org/web/20150413000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thornbite+Staff), which will untap the creature it's attached to every time a creature bites the dust. Then you just need any creature that can tap for two mana. Since the deck isn't playing green, [Palladium Myr](https://web.archive.org/web/20150413000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Palladium+Myr) seems like a good choice.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thornbite+Staff)](https://web.archive.org/web/20150413000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thornbite+Staff)
+[![](https://i.ormos.uk/b4/4b/b44bb945df65dbbe34033edee2ae07effae253c77ed1d9945f4076254ea0318b.jpg)](https://web.archive.org/web/20150413000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thornbite+Staff)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Palladium+Myr)](https://web.archive.org/web/20150413000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Palladium+Myr)
 
@@ -166,9 +166,9 @@ Since you can't always rely on your opponent to fill the battlefield with creatu
 
 Whew. There's one deck out of the way, but this article's not done yet. It's time to dive back in a second time and see what the random button digs up.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thought+Courier)](https://web.archive.org/web/20150413000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thought+Courier)
+[![](https://i.ormos.uk/73/f4/73f453ee8cf6aeaa1ef05901de51f5a6eb6bd53fbfceec875cf34e11d023ce7c.jpg)](https://web.archive.org/web/20150413000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thought+Courier)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Drain+Life)](https://web.archive.org/web/20150413000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drain+Life)
+[![](https://i.ormos.uk/47/8a/478a1be5866db098b3f47b96fae06a4dbc4876c341009197759ab04d9c6c1a20.jpg)](https://web.archive.org/web/20150413000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drain+Life)
 
 * * *
 
@@ -190,9 +190,9 @@ This combo is incredibly difficult to put together, requiring several different 
 
 When it comes to producing mana, it doesn't get much better than [Tolarian Academy](https://web.archive.org/web/20150413000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tolarian+Academy). All you need is a decent-sized pile of artifacts to work with, and you can have enough mana to do almost anything. It gets even better with [Mind Over Matter](https://web.archive.org/web/20150413000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind+Over+Matter), which allows you to turn any card in your hand into a fresh boost of mana from the Academy.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cadaverous+Bloom)](https://web.archive.org/web/20150413000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cadaverous+Bloom)
+[![](https://i.ormos.uk/75/4b/754b66e5dc194039b02d9416ad1004b46535a8b364f3be1fd00dcc94921644ed.jpg)](https://web.archive.org/web/20150413000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cadaverous+Bloom)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tolarian+Academy)](https://web.archive.org/web/20150413000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tolarian+Academy)
+[![](https://i.ormos.uk/13/61/1361ba4eb1011f6790b227560f8a78ccd090d23a440170f425f6c0834a253395.jpg)](https://web.archive.org/web/20150413000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tolarian+Academy)
 
 For the artifacts, I started with an array of Signets to further the deck's mana production. I wanted most of the lands in the deck to be blue, so the artifacts get the job of casting [Cadaverous Bloom](https://web.archive.org/web/20150413000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cadaverous+Bloom) when the time comes. Full play sets of [Dimir Signet](https://web.archive.org/web/20150413000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dimir+Signet), [Golgari Signet](https://web.archive.org/web/20150413000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Golgari+Signet), and [Simic Signet](https://web.archive.org/web/20150413000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Simic+Signet) make sure you'll have the colors you need, while also providing a quick and easy way to get [Tolarian Academy](https://web.archive.org/web/20150413000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tolarian+Academy) running. I also added [Seat of the Synod](https://web.archive.org/web/20150413000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seat+of+the+Synod) and [Darksteel Citadel](https://web.archive.org/web/20150413000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darksteel+Citadel) to up the artifact count.
 

@@ -137,7 +137,7 @@ Inevitably, some things are going to get through the wall of counterspells. When
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bone+Shredder)](https://web.archive.org/web/20150511000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bone+Shredder)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shriekmaw)](https://web.archive.org/web/20150511000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shriekmaw)
+[![](https://i.ormos.uk/5f/38/5f38fa50ea4b5be0e49cb5d7de77a33887262f0e21041236ec6cb8abebc44704.jpg)](https://web.archive.org/web/20150511000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shriekmaw)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nekrataal)](https://web.archive.org/web/20150511000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nekrataal)
 

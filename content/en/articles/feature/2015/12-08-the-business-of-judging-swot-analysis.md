@@ -113,7 +113,7 @@ SWOT analysis is a perfect method to sit back and take stock of your abilities a
 
 For the results to be meaningful in a judging context, you need to translate the elements of SWOT to Magic terms. The specifics will vary from judge to judge, but here is a short sampling of items that could fit under each SWOT category. This is just a brief listing to get you started; there are many more items that can fit in each category.
 
-![](http://archive.wizards.com/sideboard/images/gptam02/a107judges.jpg)  
+![](https://i.ormos.uk/b4/09/b409c9323282695d93b0361fde1bb7322c129aecc2118c9efc45131589c72155.jpg)  
 *Grand Prix Tampa featured a pleasant, hard working staff - definitely a strength*
 
 ***Strengths***
@@ -168,7 +168,7 @@ Next, do the same thing with your opportunities and your threats. Remember, be h
 
 Then, take a break. Set the list aside and go do something else for a while. This is important since it allows you to stop fretting over the lists. Give your mind a chance to relax before diving back in for the analysis.
 
-![](http://archive.wizards.com/sideboard/images/gptam02/a112sy.jpg)  
+![](https://i.ormos.uk/0a/bb/0abbd48f1ad2444895b386a229a1b21b49d6c65d0a2c31c728403c33e1a09869.jpg)  
 *Identify your strengths and weaknesses as a judge.*
 
 Once you're back, try to find natural pairings. Look at your strengths, and see if there are any opportunities there that match up. Which of your weaknesses can you work on in the near future? Is there any threat to your judging skills that can be neutralized by applying one of your strengths?

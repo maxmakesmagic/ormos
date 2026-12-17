@@ -89,7 +89,7 @@ render_recovery: []
 > 
 > The early game seems fairly balanced. Rutger plays several creature and artifact threats, and Virginia destroys them. Both players' hands gradually shrink in size as they increase their mana bases and play out their spells. Then, suddenly, Rutger casts his key spell, [Necropotence](https://web.archive.org/web/20140210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Necropotence). In one turn, the Necro player draws six extra cards, the equivalent of six extra turns, and quickly overruns Virginia's depleted defenses with the three creatures he has drawn.
 > 
-> <table><tbody><tr><td><div><div><img alt="Necropotence" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Necropotence"></div></div></td><td><div><div><img alt="1624" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;multiverseid=1624"></div></div></td></tr></tbody></table>
+> <table><tbody><tr><td><div><div><img alt="Necropotence" src="https://i.ormos.uk/dc/39/dc394342f634f29ef6ee4e92f6afb6df4b43af6e67f10aedef28c6d51f7eaa77.jpg"></div></div></td><td><div><div><img alt="1624" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;multiverseid=1624"></div></div></td></tr></tbody></table>
 > 
 > Unless Virginia is aided by a similarly powerful card like [Jayemdae Tome](https://web.archive.org/web/20140210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jayemdae+Tome) or [Land Tax](https://web.archive.org/web/20140210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Land+Tax), she has virtually no way to combat the advantage that Rutger has gained and will almost surely lose. Time and time again, card drawing has proven to be a solid, almost risk-free path to victory, so much so that many players live by the statement "If you draw more cards than your opponent, you will just win."
 > 
@@ -167,7 +167,7 @@ Imagine your cards are your crew. All things held equal two vs. two is a fair fi
 
 Card advantage is *any* process that a player can use to effectively obtain more cards than the opponent. It is not limited to just trading a card in hand for more cards in hand. So what if you *do* have a fighter like Leonidas on your crew? Or a card like [Intrepid Hero](https://web.archive.org/web/20140210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Intrepid+Hero)?
 
-![Intrepid Hero](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Intrepid+Hero)
+![Intrepid Hero](https://i.ormos.uk/d9/79/d979893e201483552002ddb900df7f9336cbd9e68a11c4da6d2c034e6c5e3a90.jpg)
 
  
 

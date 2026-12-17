@@ -142,7 +142,7 @@ This list is also full of cards you'd be very happy opening. Late-game bombs lik
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Yarok%2C+the+Desecrated)](https://web.archive.org/web/20190710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yarok%2C+the+Desecrated)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Air+Elemental)](https://web.archive.org/web/20190710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Air+Elemental)
+[![](https://i.ormos.uk/cd/04/cd0449c6a7e81ed0b2e783bc9bbe8b80a180564fef88880d4e9d97fe4d02ef49.jpg)](https://web.archive.org/web/20190710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Air+Elemental)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Scholar+of+the+Ages)](https://web.archive.org/web/20190710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scholar+of+the+Ages)
 
@@ -156,7 +156,7 @@ This list is also full of cards you'd be very happy opening. Late-game bombs lik
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Creeping+Trailblazer)](https://web.archive.org/web/20190710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Creeping+Trailblazer)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pacifism)](https://web.archive.org/web/20190710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pacifism)
+[![](https://i.ormos.uk/f6/11/f6118a92ed4a78f30036310b685ae52ce386088139b4ffd1d4ebf1e1dbf96c1b.jpg)](https://web.archive.org/web/20190710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pacifism)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Chandra%27s+Outrage)](https://web.archive.org/web/20190710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra%27s+Outrage)
 
@@ -208,7 +208,7 @@ Here is where some of the better commons and solid uncommons live, and I'd feel 
 
 # A Decent Start
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shock)](https://web.archive.org/web/20190710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock)
+[![](https://i.ormos.uk/8b/4b/8b4b55e94cefebf222a9147effdcb9b0af7a1df25db9271dd48063dd42c63701.jpg)](https://web.archive.org/web/20190710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Scuttlemutt)](https://web.archive.org/web/20190710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scuttlemutt)
 

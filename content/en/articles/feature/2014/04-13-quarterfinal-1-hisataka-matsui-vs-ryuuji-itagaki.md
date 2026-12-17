@@ -67,7 +67,7 @@ His first challenge was Hisataka Matsui and his Green-White heroic deck. He had 
 
 Itagaki kept his opening seven almost immediately, but Matsui paused over his with a deepening frown. He took a moment with his head in his hands, and decided he would keep.
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpnag14/QF_itagaki.jpg)  
+![](https://i.ormos.uk/36/eb/36eb17601af8f21447c6f83feedb78fa88d3c5152ec4eb6942db2facd5e9a9e0.jpg)  
 *Ryuuji Itagaki* 
 
 Itagaki hassled Matsui early with [Deepwater Hypnotist](https://web.archive.org/web/20140413000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deepwater+Hypnotist) while Matsui returned fire in the skies with an unaugmented [Akroan Skyguard](https://web.archive.org/web/20140413000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akroan+Skyguard). When Matsui tapped out for Stout-Hearted Warrior, Itagaki seized his chance to rid himself of the flier. [Time to Feed](https://web.archive.org/web/20140413000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time+to+Feed) on his [Triton Fortune Hunter](https://web.archive.org/web/20140413000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Triton+Fortune+Hunter) got him a card and three life.
@@ -78,7 +78,7 @@ Matsui used Reap What is Sown to grow his Warrior to a 5/5 when it went unblocke
 
 Itagaki had [Annul](https://web.archive.org/web/20140413000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Annul) for Matsui's first play of [Leafcrown Dryad](https://web.archive.org/web/20140413000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leafcrown+Dryad), and tried to stop a [Nyxborn Wolf](https://web.archive.org/web/20140413000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nyxborn+Wolf) with [Noble Quarry](https://web.archive.org/web/20140413000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Noble+Quarry). Matsui was ready with [Feral Invocation](https://web.archive.org/web/20140413000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Feral+Invocation). However, he was stuck on three forests. Itagaki played out [Courser of Kruphix](https://web.archive.org/web/20140413000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Courser+of+Kruphix), no help for the immediate problem of the 5/3 across the board.
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpnag14/QF_matsui.jpg)  
+![](https://i.ormos.uk/07/b0/07b06bc14b5d8d4e85be787ca81e7e67ee0a17fb3dc058022de7dc9143a0ea9e.jpg)  
 *Hisataka Matsui* 
 
 Matsui slowly peeled his top card and dropped land number four into play. He tapped all his lands and bestowed a second [Leafcrown Dryad](https://web.archive.org/web/20140413000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leafcrown+Dryad). Itagaki confirmed that the Wolf was now a 7/5 and made a face. He hit for two and played [Nessian Asp](https://web.archive.org/web/20140413000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nessian+Asp), accepting that he would have to take seven more on the chin. [Excoriate](https://web.archive.org/web/20140413000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Excoriate) got the Courser off the board. Finally, a bestowed [Nyxborn Triton](https://web.archive.org/web/20140413000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nyxborn+Triton) meant that his Asp could blockade against the titanic Wolf.

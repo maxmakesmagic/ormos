@@ -142,7 +142,7 @@ A quick rules aside: If your inspired creature is tapped and untaps during your 
 
 Okay, let's go card by card and take a quick glance at this exciting cycle of uncommons!
 
-![](http://media.wizards.com/images/magic/tcg/products/bng/KDJ%29D%28jk2m2389/dYYaz1GoSS_EN.jpg) 
+![](https://i.ormos.uk/1e/3e/1e3e4438be8a2d30d15ddf78de5d6590d5e7a5e06ba7c47985aa1cc8e4165d8d.jpg) 
 
   
 
@@ -150,7 +150,7 @@ I'll just put this out there now: this is my favorite of the bunch. I love the d
 
 A 2/4 for four mana in blue, you say? Honestly, not that exciting. The best you could normally hope for is it being a ground-clogging blocker while your fliers took care of business in the air. But a 2/4 is actually an okay attacker, especially when you don't care if it actually hits your opponent or not. Easy to block, but not easy to kill. Additionally, Aerie Worshippers does a good job of blocking once we get our army of 2/2 fliers in the sky. 
 
-![](http://media.wizards.com/images/magic/tcg/products/bng/KDJ%29D%28jk2m2389/x5VhsUFaIx_EN.jpg) 
+![](https://i.ormos.uk/29/de/29de4947f0b41f0471adf6e3f5ca4ec823d53ac1dee0e753f78fae584db1c327.jpg) 
 
   
 
@@ -164,7 +164,7 @@ Second, while getting a creature every turn is awesome, a 2/2 Zombie isn't amazi
 
 Still, just the ability to attack without help in most match ups, and churning out hoards of crusty Zombie tokens, is great.
 
-![](http://media.wizards.com/images/magic/tcg/products/bng/KDJ%29D%28jk2m2389/KWeUHrqwJh_EN.jpg) 
+![](https://i.ormos.uk/4b/1b/4b1b64347648d027671ed209adb3356d8cb7605e1169722486a2ebfebbdaadd5.jpg) 
 
   
 
@@ -178,7 +178,7 @@ The key with this card is how quickly it will become outclassed on the battlefie
 
 God-Favored General looks to be one of the weaker inspired creatures, but that could easily change as we see more cards from the new set.
 
-![](http://media.wizards.com/images/magic/tcg/products/bng/KDJ%29D%28jk2m2389/ooOdwI0blO_EN.jpg) 
+![](https://i.ormos.uk/35/27/35275fc5391f7c828580d4f35c04cd434c12d25fd498f154c8ee4418bbadcad1.jpg) 
 
   
 
@@ -188,7 +188,7 @@ This slab of beef is on the buy-one-get-one-free rack, as it produces 3/3 green 
 
 This is your cleanup batter. You can play the attrition game, trading creatures and resources during the course of the game, then set up the win off the back of a huge 5/5 and his 3/3 friends.
 
-![](http://media.wizards.com/images/magic/tcg/products/bng/KDJ%29D%28jk2m2389/aMfmgRUAVM_EN.jpg) 
+![](https://i.ormos.uk/45/bc/45bc5ca6383342ff454d926e29ea9ad13bc95d1b5407726214d9df38c5bb1669.jpg) 
 
   
 

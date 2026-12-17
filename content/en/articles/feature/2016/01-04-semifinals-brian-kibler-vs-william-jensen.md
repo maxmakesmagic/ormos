@@ -59,7 +59,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gphou02/912.jpg)  
+![](https://i.ormos.uk/d5/18/d518396ebf8c24952b65bb569e85dd00b27934e9961ae6ca3122f375503aaf3f.jpg)  
 *Brian Kibler vs. William Jensen*
 
 Jensen, playing an Oath deck, had just defeated a Miracle-Gro deck in the Top 8 to advance to the Semis, while Kibler, playing Super-Gro, just beat Maher's Sligh deck. These two squared off in round four of the swiss, with Jensen coming out the victor. It was to be expected, since he designed his version of Oath specifically to beat Gro decks. Four maindeck Disrupts go a long way to help that cause.
@@ -68,7 +68,7 @@ Huey won the coin flip and elected to play first, and both players led with a Fl
 
 He did, however, use Huey's Oath on his upkeep to get a Werebear, but that didn't scare Huey away from attacking with his Ancient Hydra, which Kibler chose not to block, instead choosing to use his Werebear on his own turn in order to cast a Mystic Enforcer. Huey attempted to Counter it, but Kibler used a Force of Will, removing Foil from the game. The Enforcer allowed Huey to Oath on his upkeep getting his Morphling. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gphou02/913.jpg)  
+![](https://i.ormos.uk/dc/2b/dc2b6748ef48e7160896ef165ac5e02c29bb20f1f21961aaf129f36b9b1183ac.jpg)  
 *William Jensen*
 
 Huey attacked yet again with his Hydra, content to let Morphling hold the fort, but was not able to block Kibler's Werebear the next turn due to only having Tropical Island untapped, nor was he able to stop Kibler from Plowing his Ancient Hydra. He responded by having the Hydra kill itself so that it wouldn't be removed from the game, but since those are the only 2 creatures in his deck, the next Oath activation did nothing but shuffle back the Hydra among other cards.

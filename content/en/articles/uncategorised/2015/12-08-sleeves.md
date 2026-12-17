@@ -93,7 +93,7 @@ In one of the later rounds during day 1, one of the judges sees a player shuffli
 
 In the end they were able to sort the deck a lot better then I did. During the investigation process Jaap got the impression the player was not cheating so he got a match loss.
 
-![](http://archive.wizards.com/sideboard/images/GPAMS01/891.jpg)  
+![](https://i.ormos.uk/85/96/8596f718ae27f8d3402d6b23fc0ec9dac3d6e9781ca0b1b95f1b5a25e91227f0.jpg)  
 *Gijsbert Hoogendijk (left) and Jaap Brouwer (right) discussing a judging call at GP Amsterdam.*
 
 **European Chamionship June/July 2001**

@@ -112,7 +112,7 @@ Speaking of comments, click below to check out who you'll be hearing from today.
 
 **Skyknight Legionnaire**
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Skyknight+Legionnaire)](https://web.archive.org/web/20181012000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skyknight+Legionnaire)
+[![](https://i.ormos.uk/17/c6/17c6546e93123d9bdd712b34e98bae97173394bcb24a3ea335d97dc5f2b7234a.jpg)](https://web.archive.org/web/20181012000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skyknight+Legionnaire)
 
 EVL: New
 

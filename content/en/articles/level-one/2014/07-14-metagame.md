@@ -250,9 +250,9 @@ But even more important than the forward motion of the Turbo-[Stasis](https://we
 
 At the time, a midrange [Necropotence](https://web.archive.org/web/20140714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Necropotence) deck with [Nevinyrral's Disk](https://web.archive.org/web/20140714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nevinyrral%27s+Disk) was the dominant deck in Standard. [Howling Mine](https://web.archive.org/web/20140714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Howling+Mine) usually allows both players to draw extra cards, but [Necropotence](https://web.archive.org/web/20140714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Necropotence) forces its controller to skip his or her draw step. The extra cards went only to the [Stasis](https://web.archive.org/web/20140714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stasis) mage! The only way the [Necropotence](https://web.archive.org/web/20140714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Necropotence) deck could undo the machinery on the battlefield—[Howling Mine](https://web.archive.org/web/20140714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Howling+Mine), [Stasis](https://web.archive.org/web/20140714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stasis), and so on—was [Nevinyrral's Disk](https://web.archive.org/web/20140714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nevinyrral%27s+Disk).
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Necropotence)](https://web.archive.org/web/20140714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Necropotence)
+[![](https://i.ormos.uk/dc/39/dc394342f634f29ef6ee4e92f6afb6df4b43af6e67f10aedef28c6d51f7eaa77.jpg)](https://web.archive.org/web/20140714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Necropotence)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nevinyrral%27s%20Disk)](https://web.archive.org/web/20140714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nevinyrral%27s%20Disk)
+[![](https://i.ormos.uk/91/99/9199a1fb5658a27fb3dc8880d771cebe5ede3932a0573a576c6df42b6594acf7.jpg)](https://web.archive.org/web/20140714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nevinyrral%27s%20Disk)
 
 Unlike *Magic 2015*'s [Perilous Vault](https://web.archive.org/web/20140714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Perilous+Vault), [Nevinyrral's Disk](https://web.archive.org/web/20140714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nevinyrral%27s+Disk) entered the battlefield tapped, so it could never do its mischief while [Stasis](https://web.archive.org/web/20140714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stasis) was operating.
 
@@ -310,7 +310,7 @@ If you've never seen the (sort-of) three-card combination in a Prison deck, it's
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Icy%20Manipulator)](https://web.archive.org/web/20140714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Icy%20Manipulator)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Winter%20Orb)](https://web.archive.org/web/20140714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Winter%20Orb)
+[![](https://i.ormos.uk/7f/cb/7fcb0c40bd4b336282986707bccc1eef812925d0cee1e37797e4f13c37ca3dc5.jpg)](https://web.archive.org/web/20140714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Winter%20Orb)
 
 One [Icy Manipulator](https://web.archive.org/web/20140714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Icy+Manipulator) could tap down the one land the opponent untapped on his or her turn; while the other tapped the [Winter Orb](https://web.archive.org/web/20140714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Winter+Orb) (at the time, a tapped [Winter Orb](https://web.archive.org/web/20140714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Winter+Orb) would allow you a full untap).
 

@@ -240,7 +240,7 @@ Max agreed that the tools in red were a blast:
 
 My favorite of the five decks would be Built from Scratch. Mono-red is tricky to work with in a format where you may need to deal more than a hundred damage to win, and that deck allows the color to do some really fun and interesting things that I wasn't expecting. Plus, by including Bosh, it does a great job of subtly teaching players new to the format about color identity.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bosh%2C+Iron+Golem)](https://web.archive.org/web/20141204000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bosh%2C+Iron+Golem)
+[![](https://i.ormos.uk/1a/21/1a21d9cdb37132bd3dc851c481e8eac0d4f0c485c671243960ffa2fc75672de1.jpg)](https://web.archive.org/web/20141204000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bosh%2C+Iron+Golem)
 
 Also, Deretti just makes me smile from a flavor standpoint. [Goblin Welder](https://web.archive.org/web/20141204000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Welder)'s so good, he became a Planeswalker!
 

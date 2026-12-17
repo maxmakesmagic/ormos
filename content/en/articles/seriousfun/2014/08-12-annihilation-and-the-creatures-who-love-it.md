@@ -326,7 +326,7 @@ The problems are similar to those we saw with [Hythonia the Cruel](https://web.a
 
 #2. Magus of the Disk
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Magus%20of%20the%20Disk)](https://web.archive.org/web/20140812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magus%20of%20the%20Disk)
+[![](https://i.ormos.uk/59/47/59476c3f730e4284cc6d707289aa54454fbb68a2d0553f10d30b129a86612d2d.jpg)](https://web.archive.org/web/20140812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magus%20of%20the%20Disk)
 
 The Magus is [Nevinyrral's Disk](https://web.archive.org/web/20140812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nevinyrral%27s+Disk) on a 2/4 body. It doesn't offer a big body like other creatures on the list, but it costs far less. [Magus of the Disk](https://web.archive.org/web/20140812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magus+of+the+Disk) isn't in your deck to do anything other than destroy creatures, artifacts, and enchantments.
 

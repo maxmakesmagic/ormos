@@ -139,7 +139,7 @@ Ah, a white [Beast Within](https://web.archive.org/web/20190528000000/https://ga
 
 Another category of card were new, alternate universe versions of famous cards. And so, the *Planar Chaos* team looked for famous old cards to model new cards after. And they found this card:
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Morphling)](https://web.archive.org/web/20190528000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Morphling)
+[![](https://i.ormos.uk/40/b3/40b3cca43c57dd01cef837a9cc894192b2f689c19cc87f29db4bcd19292d570c.jpg)](https://web.archive.org/web/20190528000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Morphling)
 
 This card from *Urza's Saga* in 1998, nicknamed superman by players because of its ability to do anything, may not look like quite as much now by today's creature standards, but it was a powerhouse in its era.
 
@@ -201,7 +201,7 @@ Why this time around? I loved the endless possibilities!
 
 You had glimpses of worlds:
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Muraganda+Petroglyphs)](https://web.archive.org/web/20190528000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Muraganda+Petroglyphs)
+[![](https://i.ormos.uk/bf/0c/bf0cdfbf761f32f7e910412d4c961ccbfce4e054296177563defeb1073bcb80e.jpg)](https://web.archive.org/web/20190528000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Muraganda+Petroglyphs)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=130574)](https://web.archive.org/web/20190528000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=130574)
 
@@ -213,7 +213,7 @@ You had new, unusual, one-of keywords and cards that make you go "huh":
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Darksteel+Garrison)](https://web.archive.org/web/20190528000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darksteel+Garrison)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Spellweaver+Volute)](https://web.archive.org/web/20190528000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spellweaver+Volute)
+[![](https://i.ormos.uk/f6/89/f68911b616a364428141b9fe6824125c39397d3a0f84defa7935e1fb41e3901b.jpg)](https://web.archive.org/web/20190528000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spellweaver+Volute)
 
 Fortifications? Enchant instant card in a graveyard? Huh? What in the world? What's going on here? Can you even write those words on a *Magic* card!?
 

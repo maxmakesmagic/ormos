@@ -91,7 +91,7 @@ render_recovery:
 ---
 I am flat-out excited about playing with this week's preview card and the mechanic featured on the card. The mechanic is perfectly named to capture the eagerness with which I dove into Gatherer upon seeing this card and knowing that there would be more cards that play in this same sandbox. Let's not waste any more time preambling about the subject at hand and take a look at the newest tool in the deck builder's toolbox.
 
-![](http://media.wizards.com/images/magic/tcg/products/bng/KDJ%29D%28jk2m2389/YE2fRYjttn_EN.jpg)  
+![](https://i.ormos.uk/90/78/9078dee0980c696fbcddbecbcf121068b0a5d9c1b74cdd1af5797d27f5405e79.jpg)  
 
 I love playing around with untapping creatures. *Shadowmoor* was one of my favorite sets for just that reason and [Triton Tactics](https://web.archive.org/web/20140117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Triton+Tactics) is just about my number-one combat trick of all time. I can already tell that inspired is going to be shortlisted for my favorite mechanics of the new year. Let's take a quick refresher of how this works [courtesy of Kelly Digges](https://web.archive.org/web/20140117000000/http://archive.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/feature/bornofthegodsmechanics). 
 
@@ -163,9 +163,9 @@ Pro Tour Hall of Famer William "Huey" Jensen is the December Player of the Month
 
 With his win in December, each member of the so-called [Peach Garden Oath](https://web.archive.org/web/20140117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Peach+Garden+Oath) Brothers—Reid Duke in September and Owen Turtenwald in November—has won the title and all three seem certain to be included in more of these discussions in the coming months. 
 
-![](http://archive.wizards.com/mtg/images/widgets/storelocator/SmallStoreLocator_Background_Left.png)
+![](https://i.ormos.uk/0d/4d/0d4df1c86071a2369ed32d2ce0f183a1e651fa13b450a88aabd3ff47a77244e5.png)
 
-![](http://archive.wizards.com/mtg/images/widgets/storelocator/EN_SmallStoreLocatorGOText.png)
+![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png)
 
 [![](http://media.wizards.com/images/magic/daily/footers/BNG/EN_BNG_ArticleFooter_Prerelease_Details_Static.png)](https://web.archive.org/web/20140117000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtgcom/events/prerelease-facts)[![](http://media.wizards.com/images/magic/daily/footers/BNG/EN_BNG_ArticleFooter_Prerelease_Minisite_Static.png)](https://web.archive.org/web/20140117000000/http://archive.wizards.com/Magic/TCG/Products.aspx?x=mtg/tcg/products/bornofthegods)
 

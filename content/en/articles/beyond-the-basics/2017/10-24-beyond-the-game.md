@@ -90,7 +90,7 @@ Karsten makes an attack. Terry blocks, not using all of his creatures and purpos
 
 Except for [Kabuto Moth](https://web.archive.org/web/20171024000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kabuto+Moth).
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kabuto+Moth)](https://web.archive.org/web/20171024000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kabuto+Moth)
+[![](https://i.ormos.uk/ac/65/ac65930cd9098d83ecf087afeffc310593dce33406d305a605263946a79ddf9c.jpg)](https://web.archive.org/web/20171024000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kabuto+Moth)
 
 This is the one *Kamigawa* block common you need to know here. (If you draft *Champions of Kamigawa*, I highly recommend picking it.) And Frank has one in play.
 

@@ -133,7 +133,7 @@ If I told you that the final spell cast in a game of *Magic* was [Disdainful Str
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Disdainful+Stroke)](https://web.archive.org/web/20150817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disdainful+Stroke)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Negate)](https://web.archive.org/web/20150817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Negate)
+[![](https://i.ormos.uk/08/b1/08b11db9938589388de5a798b7700cf85f5dbfc8e6f5055be5e01c336b6207da.jpg)](https://web.archive.org/web/20150817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Negate)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Stubborn+Denial)](https://web.archive.org/web/20150817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stubborn+Denial)
 
@@ -149,7 +149,7 @@ Traditionally, blue-based aggressive decks are cold-blooded killers of slow, con
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dissolve)](https://web.archive.org/web/20150817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dissolve)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dissipate)](https://web.archive.org/web/20150817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dissipate)
+[![](https://i.ormos.uk/24/19/24193a272ff6adb9dbe73a3286df65b0cf32c292aa36b261cf0e1a823b1550c0.jpg)](https://web.archive.org/web/20150817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dissipate)
 
 Another great thing about permission is that it maintains its value throughout the game. While you can often use it as early defense, or to push a tempo advantage, it can also help you lock up the late game. Permission can be important to the concept of [inevitability](/en/articles/level-one/2014/12-08-inevitability).
 
@@ -163,7 +163,7 @@ This nightmare scenario can be avoided with the presence of a modest amount of p
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gainsay)](https://web.archive.org/web/20150817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gainsay)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Annul)](https://web.archive.org/web/20150817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Annul)
+[![](https://i.ormos.uk/33/1c/331ced570641ccd06fb034f2e746382cf66c94e1fa6ce6da4644a49b4fe96835.jpg)](https://web.archive.org/web/20150817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Annul)
 
 Counterspells can make great sideboard options for aggro decks, control decks, and combo decks alike; virtually anyone with access to blue mana can consider some permission for their sideboard!
 

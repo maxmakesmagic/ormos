@@ -130,7 +130,7 @@ This was my second design of a set within a block, and again the third set. *Fif
 
 This set started with the goal "be like *Unglued*, but with a little broader humor." The Brand team had asked me to be a little less cerebral and a little more sophomoric. (Thus, the ass theme.) My other major goal was to try and capture what I thought had worked well in *Unglued* (a lot of the rules-bending cards) and less of what didn't (things like ripping up cards—players hated that). Finally, I wanted to try and see if I could find a theme or two that was a bit simpler so that not all the cards could be so wordy. (This goal led to the adoption of fractions, which ironically made the cards less wordy but more mentally taxing.)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Little+Girl)](https://web.archive.org/web/20181211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Little+Girl)
+[![](https://i.ormos.uk/3e/79/3e7909027e6c53b7b29e0b6eeccd21ec2be2ac65c8b9ec86819198b3e7e4415a.jpg)](https://web.archive.org/web/20181211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Little+Girl)
 
 # Ravnica
 

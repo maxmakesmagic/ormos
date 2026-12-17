@@ -151,7 +151,7 @@ Let's take a look at some of the decks that went undefeated in the most recent M
 
 [Scapeshift](https://web.archive.org/web/20141211000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scapeshift) has been a dominant force on *Magic Online* since the release of *Khans of Tarkir*. The deck didn't show up in Nice, but we can expect the deck to remain one of the most impressive strategies in Modern going forward. The deck aims to control the game with spot removal and countermagic until it's able to get seven lands into play, once the deck has access to seven lands, [Scapeshift](https://web.archive.org/web/20141211000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scapeshift) becomes a game-winning, four-casting-cost card. [Dig Through Time](https://web.archive.org/web/20141211000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dig+Through+Time) gives the deck tremendous longevity and makes it nearly impossible to battle through the seemingly-constant wave of [Scapeshift](https://web.archive.org/web/20141211000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scapeshift)s. I expect the deck to adopt more countermagic in the coming weeks to better combat the bigger combo strategies that have started performing well. The tremendous amount of spot removal being played in the current Modern format makes this deck even better. By playing no creatures that get trumped by spells, the deck weakens a huge portion of its opponent's deck.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Scapeshift)](https://web.archive.org/web/20141211000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scapeshift)
+[![](https://i.ormos.uk/3c/36/3c3680a7c74c6b84ad97376259db4055eb52aeaf5522e33d9e297fe6aafb609d.jpg)](https://web.archive.org/web/20141211000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scapeshift)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dig+Through+Time)](https://web.archive.org/web/20141211000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dig+Through+Time)
 
@@ -234,7 +234,7 @@ Josh Utter-Leyton may have broken Modern. The new Ascendancy combo sacrifices sp
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fatestitcher)](https://web.archive.org/web/20141211000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fatestitcher)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Faerie+Conclave)](https://web.archive.org/web/20141211000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Faerie+Conclave)
+[![](https://i.ormos.uk/18/6d/186db8b8c5af624f0d528fc1a639d98dd1e995f63dc8ba166c4cb723890eef05.jpg)](https://web.archive.org/web/20141211000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Faerie+Conclave)
 
 <section class="archive-deck" data-deck id="dr_steins_hate_bears">
 <h2>Dr_Stein's Hate Bears</h2>
@@ -381,7 +381,7 @@ Hate Bears may seem like it's weak when compared to the other decks that tend to
 
 [Skred](https://web.archive.org/web/20141211000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skred) Red is an old strategy that's started to make a resurgence in a world of Delver and [Scapeshift](https://web.archive.org/web/20141211000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scapeshift). The deck's main deck [Blood Moon](https://web.archive.org/web/20141211000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Moon) plan is especially strong against the format's combo decks while the tremendous amount of spot removal and [Boros Reckoner](https://web.archive.org/web/20141211000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boros+Reckoner) make it great against the Delver decks too. [Chalice of the Void](https://web.archive.org/web/20141211000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chalice+of+the+Void) comes in for games two and three against the delver decks, making that matchup even better. [Relic of Progenitus](https://web.archive.org/web/20141211000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Relic+of+Progenitus) makes a main deck appearance to deal with [Tarmogoyf](https://web.archive.org/web/20141211000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf), one of the best cards against a red control deck, various graveyard-based combos, and [Kitchen Finks](https://web.archive.org/web/20141211000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitchen+Finks). This deck may seem odd and inconsistent, but it's been putting up a lot of undefeated records in *Magic Online* Dailies and, given the current metagame, it seems like it's only going to do better. The high-impact nature of the deck's sideboard makes a lot of decks cringe and it's hard to overtake the deck with true aggression.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blood+Moon)](https://web.archive.org/web/20141211000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Moon)
+[![](https://i.ormos.uk/66/4a/664a341ab4fb1c6b5a1df1820c0a74d4fd27e04ddc22d5a8333bf1c36ad4edf4.jpg)](https://web.archive.org/web/20141211000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Moon)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Boros+Reckoner)](https://web.archive.org/web/20141211000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boros+Reckoner)
 
@@ -622,7 +622,7 @@ Merfolk tends to be a great metagame strategy when the field is dominated by blu
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gut+Shot)](https://web.archive.org/web/20141211000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gut+Shot)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Chalice+of+the+Void)](https://web.archive.org/web/20141211000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chalice+of+the+Void)
+[![](https://i.ormos.uk/b8/7d/b87de93dff530158a2d6d4367188008292e78e45c61e783cdd8ff48addca636e.jpg)](https://web.archive.org/web/20141211000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chalice+of+the+Void)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Master+of+Waves)](https://web.archive.org/web/20141211000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Master+of+Waves)
 
@@ -783,9 +783,9 @@ Last, we have Affinity. Affinity has some of the best draws in the format, and i
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ensoul+Artifact)](https://web.archive.org/web/20141211000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ensoul+Artifact)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Arcbound+Ravager)](https://web.archive.org/web/20141211000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Ravager)
+[![](https://i.ormos.uk/6f/17/6f17a8af4fb4a5267995bce88a2f3f45ac085698761ffb664575e3b61545272d.jpg)](https://web.archive.org/web/20141211000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Ravager)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cranial+Plating)](https://web.archive.org/web/20141211000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cranial+Plating)
+[![](https://i.ormos.uk/d5/42/d54258e9b2b7ad81222f901620a89e89c6c5349bcd4ea5e74b9bfcc311bf954a.jpg)](https://web.archive.org/web/20141211000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cranial+Plating)
 
 Modern continues to be one of the most exciting Constructed formats. [Treasure Cruise](https://web.archive.org/web/20141211000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treasure+Cruise), [Dig Through Time](https://web.archive.org/web/20141211000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dig+Through+Time), [Jeskai Ascendancy](https://web.archive.org/web/20141211000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jeskai+Ascendancy), and [Monastery Swiftspear](https://web.archive.org/web/20141211000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Monastery+Swiftspear) have all changed the way we play the format. There's an interesting push away from [Abrupt Decay](https://web.archive.org/web/20141211000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abrupt+Decay) decks in a world of [Treasure Cruise](https://web.archive.org/web/20141211000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treasure+Cruise), but then there's a pull to them because of [Jeskai Ascendancy](https://web.archive.org/web/20141211000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jeskai+Ascendancy) and [Pyromancer Ascension](https://web.archive.org/web/20141211000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyromancer+Ascension) combos. In the coming weeks, we'll have an opportunity to see how the format continues to develop in the wake of Worlds.
 

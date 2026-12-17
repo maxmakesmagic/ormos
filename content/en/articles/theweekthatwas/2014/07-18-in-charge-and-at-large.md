@@ -70,7 +70,7 @@ render_recovery: []
 ---
 There is no event more delicious than the last Pro Tour of the season. There is so much at stake just with Player's Club levels and invitations for the next season and [World *Magic* Cup](https://web.archive.org/web/20140718000000/http://magic.wizards.com/en/content/event-information-2014-world-magic-cup) captaincies—[which I talked about last week](https://web.archive.org/web/20140718000000/https://magic.wizards.com/articles/archive/world-magic-cup-mania-2014-07-11). For a scrum of the game's [elite players](https://web.archive.org/web/20140718000000/https://magic.wizards.com/top-players), there is a dwindling supply of seats at the [World Championship](https://web.archive.org/web/20140718000000/http://magic.wizards.com/en/content/fact-sheet-2014-magic-world-championship) taking place in the Nice Acropolis, and just two more weekends to impact whether they are sitting or standing when the last results are played out.
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpslc12/wmc.jpg)
+![](https://i.ormos.uk/08/aa/08aa043f8535594a6588b28c12357f5feebe1e6f278641c00b3bade19e655847.jpg)
 
 It is quite the tournament to be invited to, with a whopping $150,000 prize pool being fought for by just 24 players. The winner walks away with $50,000 and everyone who plays will be certain to win at least $2,000. The action is going to kick off with *Vintage Masters* being drafted with physically made packs that mirror the collation of the online-only release.
 

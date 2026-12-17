@@ -77,7 +77,7 @@ My first deck today was inspired by a conversation I had with a friend. We were 
 
 I decided to scour through the list of timeshifted cards, and see what Modern-legal gems were hiding under the guise of the old card frame. It wasn't long before I found a card I knew I had to build a deck around.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Enduring+Renewal)](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Enduring+Renewal)
+[![](https://i.ormos.uk/87/45/8745dd626769ccd3e98d64bdeace43d0a1d0930622a0273df088df0ec3888fda.jpg)](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Enduring+Renewal)
 
 [Enduring Renewal](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Enduring+Renewal) is not new to the world of combo decks. It has seen tournament success a number of times, including a Pro Tour Top 8 in 1999. However, the card has been off the map for quite some time, left by the wayside in favor of faster combo decks or those requiring fewer pieces. Today, I'm bringing it back into the spotlight.
 
@@ -87,7 +87,7 @@ I want to give the deck some redundant pieces to work with, so I've included Mem
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ornithopter)](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ornithopter)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Enduring+Ideal)](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Enduring+Ideal)
+[![](https://i.ormos.uk/c9/43/c943eaab66c88be220436aff3ecab87e7b4bde97ec806e163dea1f7a5077351d.jpg)](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Enduring+Ideal)
 
  
 
@@ -97,9 +97,9 @@ Now the only question is what to do with the rest of the deck. At first I tried 
 
 [Serum Visions](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serum+Visions) is the gold standard for card selection in Modern, and given the number of artifacts in the deck, [Thirst for Knowledge](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thirst+for+Knowledge)  seemed quite good as well. As an instant, [Thirst for Knowledge](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thirst+for+Knowledge)  also plays quite nicely with the other part of the deck: counterspells. [Remand](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Remand) was my first choice. It slows down the opponent while helping you draw into your combo pieces. After that came [Mana Leak](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak), which can provide a more permanent solution to any threat you might face.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Remand)](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Remand)
+[![](https://i.ormos.uk/fa/a8/faa841c7d214391a3ef7e8ff3967f714ebd4acf78d66a2aab1ccfdfd393d5b74.jpg)](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Remand)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mana+Leak)](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak)
+[![](https://i.ormos.uk/38/cb/38cb7428df35152b8518324f01225a5ae719f6696fb92b7810d4627ea5d64b76.jpg)](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak)
 
 I didn't want to rely on the counterspells for everything, so I also included a full four copies of [Path to Exile](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Path+to+Exile). That should help you protect your life total from large creatures, and can even disrupt many other combo decks.
 
@@ -170,7 +170,7 @@ This next deck is the latest take on a concept I've been toying with for a long 
 
 Although I've played with a number of different versions of this deck, the core has remained the same. Kiki-Jiki, [Restoration Angel](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Restoration+Angel), and [Blade Splicer](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blade+Splicer) are all fairly powerful cards in their own right, and any one of them will become more powerful with the aid of either of the others. Kiki-Jiki and [Restoration Angel](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Restoration+Angel) allows you to win the game instantly. However, use the Goblin with [Blade Splicer](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blade+Splicer) and you still get a 3/3 every turn. Combined with [Restoration Angel](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Restoration+Angel), [Blade Splicer](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blade+Splicer) lets you surprise your opponent with 6 power at instant speed.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kiki-Jiki%2C+Mirror+Breaker)](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kiki-Jiki%2C+Mirror+Breaker)
+[![](https://i.ormos.uk/de/92/de92e9a71dc10ab3f574e1adfd0497060ff8ecec57469c5c87478fd8fb66b892.jpg)](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kiki-Jiki%2C+Mirror+Breaker)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Restoration+Angel)](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Restoration+Angel)
 
@@ -190,7 +190,7 @@ With all these flicker effects, it should be fairly easy to turn Akroma face-up 
 
 The deck could also use a few more ways to take advantage of the power of[Restoration Angel](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=+Restoration+Angel). [Kitchen Finks](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitchen+Finks) seemed like an easy one to include. Although the 2 life isn't very impressive, flickering the Finks will also remove the -1/-1 counter if it has one, and this creature is already more than good enough on its own.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kitchen+Finks)](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitchen+Finks)
+[![](https://i.ormos.uk/f8/d9/f8d97c206bbc1dff8fd00b38f9124733c460eb3c748ce29136578e280b9e65a0.jpg)](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitchen+Finks)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Zealous+Conscripts)](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zealous+Conscripts)
 

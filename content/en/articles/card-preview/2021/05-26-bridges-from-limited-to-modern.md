@@ -138,7 +138,7 @@ Similarly, you can turn the Boom half of [Boom // Bust](https://web.archive.org/
 
 You can build your own basic fetch land by targeting a Bridge you control with your [Ghost Quarter](https://web.archive.org/web/20210526000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghost+Quarter).
 
-![Celestial Kirin](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Celestial+Kirin)![Ugin's Conjurant](https://media.wizards.com/2019/war/en_ZSm1TAcuit.png)
+![Celestial Kirin](https://i.ormos.uk/81/7a/817a5a27d6a3d886847396846faf3a1c5859874fde56278c0e3dcb9ba18ca58f.jpg)![Ugin's Conjurant](https://media.wizards.com/2019/war/en_ZSm1TAcuit.png)
 
 [Celestial Kirin](https://web.archive.org/web/20210526000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Celestial+Kirin)'s trigger after casting an [Ugin's Conjurant](https://web.archive.org/web/20210526000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ugin%27s+Conjurant) for zero with a bunch of Bridges in play will destroy all your opponent's non-Bridge lands while keeping your own.
 

@@ -81,7 +81,7 @@ Still, though he is certainly looking forward to the Pro Tour, he felt that this
 
 "I feel like this was a higher-level tournament, if that's the right thing to say, because there are fewer players and the expected prizes are higher. It's more concentrated. I think this is a more important tournament to me than a Pro Tour, but nothing compares to the World Championship. That is clearly the pinnacle for the *Magic* world. It is the most premiere event I could play in."
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/mocs13/winner_photo.jpg)
+![](https://i.ormos.uk/9f/36/9f3632ef1a59938f9fbb9df4139356ee480e3fae1bb009e884076d4587d4f981.jpg)
 
   
 *Lars Dam* 

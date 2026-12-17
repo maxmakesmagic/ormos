@@ -130,7 +130,7 @@ Like any good NecromCom there is a long montage sequence of creatures being brou
 
  So what does the most recent iteration of the card look like? 
 
-![](http://media.wizards.com/images/magic/tcg/products/bng/KDJ%29D%28jk2m2389/Ysk1TPQpA6_EN.jpg) 
+![](https://i.ormos.uk/6f/a2/6fa2899c229365cdd1cb9d378808b4520456289e48dfe1c6123b667109466a46.jpg) 
 
   
 

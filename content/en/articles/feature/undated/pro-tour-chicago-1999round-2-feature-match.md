@@ -56,7 +56,7 @@ render_recovery: []
 ---
 **Nicolas Labarre vs. Masayuki Higashino**
 
-<table><tbody><tr><td><img alt="" src="https://media.magic.wizards.com/image_legacy_migration/sideboard/PTCHICAGO99/images/Labarre.JPG"><br>Nicolas Labarre</td>&#10;		</tr><tr><td><img alt="" src="https://media.magic.wizards.com/image_legacy_migration/sideboard/PTCHICAGO99/images/Higashino.JPG"><br>Masayuki Higashino</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/88/24/882449edf79cef0e9055f09869c3f3425e5ce46ff40d6a962ea3ffe07cc8f501.jpg"><br>Nicolas Labarre</td>&#10;		</tr><tr><td><img alt="" src="https://i.ormos.uk/0b/4b/0b4bc982c8e1b28e677b85ffd1ccd1036a753084618a618781cffb3932690375.jpg"><br>Masayuki Higashino</td>&#10;		</tr></tbody></table>
 
 **Game 1**
 

@@ -69,7 +69,7 @@ By now, their decks are pretty familiar. Boettcher is on the Black Devotion deck
 
 Maynard, on the other hand, was one of just two holdouts in the Top 8 not playing black, instead opting for the blazing speed of Naya Hexproof. His creatures were naturally resistant to the removal at the core of Bottcher's deck, and a card like [Witchstalker](https://web.archive.org/web/20140323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Witchstalker) could be devastating.
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpcin14/qf_maynard.jpg)  
+![](https://i.ormos.uk/2e/ec/2eec1b6755d88e383adcda56bce1419e24a41c9eacda032f198270c2ce6d40b7.jpg)  
 *Jacob Maynard* 
 
  
@@ -92,7 +92,7 @@ Maynard kept up the impressive play to start game 2, immediately chaining a [Pac
 
 But this was a sideboard game, so Boettcher wasn't without options. [Revoke Existence](https://web.archive.org/web/20140323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Revoke+Existence) freed the Rat and allowed him to start making more rats. A few discard spells even made [Witchstalker](https://web.archive.org/web/20140323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Witchstalker) less imposing, especially when [Unflinching Courage](https://web.archive.org/web/20140323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unflinching+Courage) went straight to the graveyard.
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpcin14/qf_boettcher.jpg)  
+![](https://i.ormos.uk/aa/63/aa631f34c3e212e79d8f5c9e251eb1d43458008b2a14c177411148415cc48bb3.jpg)  
 *Jared Boettcher* 
 
  

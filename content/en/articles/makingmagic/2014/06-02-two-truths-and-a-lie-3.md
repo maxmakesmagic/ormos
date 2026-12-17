@@ -107,7 +107,7 @@ While looking for the mechanic for the gods' side of the conflict in *Journey in
 
 **TRUTH—Fact #3: The design team tried to find a way to get [Lucent Liminid](https://web.archive.org/web/20140602000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lucent+Liminid) (the first enchantment creature from a futureshifted card in *Future Sight*) into the set on a token.**
 
-![Lucent Liminid](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lucent+Liminid)
+![Lucent Liminid](https://i.ormos.uk/41/ad/41ad98e9d9438086ac0d46e68ca7acc3f89f852f5208f171ee88b0137bac71f3.jpg)
 
   
 

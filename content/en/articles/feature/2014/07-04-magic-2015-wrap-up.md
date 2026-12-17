@@ -139,7 +139,7 @@ The reaction to the change of the look and feel of Slivers in *Magic 2014* was h
 
 ![](http://media.wizards.com/images/magic/tcg/products/m15/sf0JdVsk2/EN_0a9csysita.png%0A%0A)
 
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sliver%20Overlord)
+![](https://i.ormos.uk/2b/b4/2bb4cf0286fcfc3b6e9726707a3dd7c7c277e81cd37e008f76cf127412dcde60.jpg)
 
 One of the goals of *Magic 2015* was to give Slivers the opportunity to really shine in Constructed, and we chose the abilities of these Slivers in an attempt to do this. Diffusion Sliver was meant to give the deck more resilience against decks with a ton of spot removal, like Mono-Black Devotion; Belligerent and Venom Slivers give the decks a better matchup against green decks with [Courser of Kruphix](https://web.archive.org/web/20140704000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Courser+of+Kruphix) and [Sylvan Caryatid](https://web.archive.org/web/20140704000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Caryatid) to block; and Leeching Sliver gives the deck another powerful two-drop to help it race other decks.
 

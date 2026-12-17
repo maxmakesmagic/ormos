@@ -82,7 +82,7 @@ Finally, due to current limitations in our data accumulation, judges who are not
  change in 2002 and we may soon have additional requirements as well as  
  rewards for our most active judges.
 
-![](http://archive.wizards.com/sideboard/images/PTNY01/a971.jpg)  
+![](https://i.ormos.uk/6b/97/6b97076478aed608eecd6082fa7d3a08c38e0e99410bc1e2c35b88c33eb7e3ca.jpg)  
 *James Lee keeps a close eye on game play at Pro Tour New York*
 
 **Question: How do I renew my judge certification?**  

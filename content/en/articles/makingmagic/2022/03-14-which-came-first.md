@@ -99,7 +99,7 @@ Which came first?
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=14660)](https://web.archive.org/web/20220314000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=14660)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Konda%2C+Lord+of+Eiganjo)](https://web.archive.org/web/20220314000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Konda%2C+Lord+of+Eiganjo)
+[![](https://i.ormos.uk/21/88/218820e8e6f17e54f1dea14c41d3ace0f0901bcb13f1e44458f51a3da446d872.jpg)](https://web.archive.org/web/20220314000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Konda%2C+Lord+of+Eiganjo)
 
 Both abilities appeared on a card in *Alpha* (on [Nether Shadow](https://web.archive.org/web/20220314000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nether+Shadow) and [Serra Angel](https://web.archive.org/web/20220314000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serra+Angel), respectively), but neither started as a named keyword. Haste would show up first in *Sixth Edition* as part of the *Sixth Edition* rules change in April of 1999. Up until that point, R&D had nicknamed it "celerity," named after a similar ability, flavor-wise, in the *Vampire: The Eternal Struggle Trading Card Game*. Vigilance wouldn't show up as a named keyword until *Champions of Kamigawa* in October of 2004. We talked about keywording both effects for many years before we finally did it.
 
@@ -316,7 +316,7 @@ Which came first?
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=48582)](https://web.archive.org/web/20220314000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=48582)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Evermind)](https://web.archive.org/web/20220314000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Evermind)
+[![](https://i.ormos.uk/19/6b/196b82168d3e40b2cec8fe487461e787940bf976aa589c98ed50fb35f97c9750.jpg)](https://web.archive.org/web/20220314000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Evermind)
 
 The first card to reference the name of a card not yet printed was [Shield of Kaldra](https://web.archive.org/web/20220314000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shield+of+Kaldra) from *Darksteel* in February of 2004. It was part of three artifacts connected to Kaldra that had an effect if you got all three onto the battlefield together. We had done broader hints about future products before, but this was the first time we gave an actual name of an upcoming card. The first card without a mana cost was the card [Evermind](https://web.archive.org/web/20220314000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Evermind) from *Saviors of Kamigawa* in June of 2005. The card had splice onto arcane, which allowed you to play it even though you could never cast it.
 
@@ -365,7 +365,7 @@ Which came first?
 
 **Defender as a keyword came first (a year and a half earlier).**
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Opal-Eye%2C+Konda%27s+Yojimbo)](https://web.archive.org/web/20220314000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Opal-Eye%2C+Konda%27s+Yojimbo)
+[![](https://i.ormos.uk/2d/e2/2de2eaff6c5d93263e9eab29d12c863498dce71c5788ff68a8fb984b08f89202.jpg)](https://web.archive.org/web/20220314000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Opal-Eye%2C+Konda%27s+Yojimbo)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=121271)](https://web.archive.org/web/20220314000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=121271)
 

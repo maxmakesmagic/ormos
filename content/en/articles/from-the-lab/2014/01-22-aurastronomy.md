@@ -203,7 +203,7 @@ My basis for this combo is getting the same Aura over and over again with Meleti
 
 Getting things on the bottom of the library is much easier than getting things on the top, so why not make them the same thing? By using a card like [Paradigm Shift](https://web.archive.org/web/20140122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Paradigm+Shift) or [Leveler](https://web.archive.org/web/20140122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leveler), you can eliminate your library entirely. Then you can cast [Wheel of Sun and Moon](https://web.archive.org/web/20140122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wheel+of+Sun+and+Moon), and suddenly every card that goes to your graveyard is put right back into your library instead.
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20140122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leveler"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Leveler"></a></div></div></td>&#10;			<td><div><div><a href="https://web.archive.org/web/20140122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wheel+of+Sun+and+Moon"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Wheel+of+Sun+and+Moon"></a></div></div></td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20140122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leveler"><img alt="" src="https://i.ormos.uk/e7/c8/e7c89c55aaaf2615e33cda2266c47ed6cad04ba06747d7a7c695ea6f42343c06.jpg"></a></div></div></td>&#10;			<td><div><div><a href="https://web.archive.org/web/20140122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wheel+of+Sun+and+Moon"><img alt="" src="https://i.ormos.uk/31/86/3186ed48447efda41323055971deb692fa6765d0ebb16049b8fd8af1472662be.jpg"></a></div></div></td>&#10;		</tr></tbody></table>
 
  
 
@@ -213,7 +213,7 @@ Now the hitch is getting the mana to cast [Briar Shield](https://web.archive.org
 
 Finally, [Aqueous Form](https://web.archive.org/web/20140122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aqueous+Form) appears here as well, as a way to allow your arbitrarily large Meletis Astronomer to punch through enemy lines. After all, what use is a creature with 10,000 power if your opponent can stop it with a 1/1?
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20140122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Briar+Shield"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Briar+Shield"></a></div></div></td>&#10;			<td><div><div><a href="https://web.archive.org/web/20140122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Devoted+Druid"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Devoted+Druid"></a></div></div></td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20140122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Briar+Shield"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Briar+Shield"></a></div></div></td>&#10;			<td><div><div><a href="https://web.archive.org/web/20140122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Devoted+Druid"><img alt="" src="https://i.ormos.uk/51/50/51504193dfd85615743abda88d8e719e8711757b984f310f43e52fc249572d2c.jpg"></a></div></div></td>&#10;		</tr></tbody></table>
 
  
 
@@ -284,9 +284,9 @@ Until next time, may you stop to get lost in the endless possibilities of our un
 
 {C}
 
-![](http://archive.wizards.com/mtg/images/widgets/storelocator/SmallStoreLocator_Background_Left.png)
+![](https://i.ormos.uk/0d/4d/0d4df1c86071a2369ed32d2ce0f183a1e651fa13b450a88aabd3ff47a77244e5.png)
 
-![](http://archive.wizards.com/mtg/images/widgets/storelocator/EN_SmallStoreLocatorGOText.png)
+![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png)
 
 [![](http://media.wizards.com/images/magic/daily/footers/BNG/EN_BNG_ArticleFooter_Prerelease_Details_Static.png)](https://web.archive.org/web/20140122000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtgcom/events/prerelease-facts)[![](http://media.wizards.com/images/magic/daily/footers/BNG/EN_BNG_ArticleFooter_Prerelease_Minisite_Static.png)](https://web.archive.org/web/20140122000000/http://archive.wizards.com/Magic/TCG/Products.aspx?x=mtg/tcg/products/bornofthegods)
 
@@ -295,7 +295,7 @@ Until next time, may you stop to get lost in the endless possibilities of our un
   
 ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg)![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
 
-![Mike Cannon](http://archive.wizards.com/magic/images/mtgcom/authorpics/authorpic_mikecannon.jpg)**Mike Cannon**  
+![Mike Cannon](https://i.ormos.uk/ce/8a/ce8a700add8da987aef1b9803600770bb042b7f1e074e7444159aea1108732c1.jpg)**Mike Cannon**  
 [@MTGCannon](https://twitter.com/MTGCannon)  
 [Email Mike](https://web.archive.org/web/20140122000000/https://magic.wizards.com/company/emailtoauthor.asp?author=Mike%20Cannonamp;amp;headline=%5BAurastronomy%5D "Click to send email to the author.")[Author Archive](https://web.archive.org/web/20140122000000/https://magic.wizards.com/Magic/Magazine/Archive.aspx?author=Mike%20Cannon)  
 [From the Lab Archive](https://web.archive.org/web/20140122000000/https://magic.wizards.com/Magic/Magazine/Archive.aspx?tag=FromtheLabamp;description=House%20of%20Cards)

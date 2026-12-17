@@ -109,7 +109,7 @@ In this section you will find notes about the mechanics that appear most frequen
 
 Suspend is a mechanic that lets you set aside a card to be cast some number of turns later—you'll spend less mana to get it, but you'll have to spend time waiting for its arrival.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Errant+Ephemeron)](https://web.archive.org/web/20210323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Errant+Ephemeron)
+[![](https://i.ormos.uk/2c/d8/2cd80c001c3b311f67f296664f8c13ff249dd1b752d43ef5767e2430fc7deabf.jpg)](https://web.archive.org/web/20210323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Errant+Ephemeron)
 
 Errant Ephemeron  
 {6}{U}  
@@ -118,7 +118,7 @@ Creature — Illusion
 Flying  
 Suspend 4—{1}{U} *(Rather than cast this card from your hand, you may pay {1}{U} and exile it with four time counters on it. At the beginning of your upkeep, remove a time counter. When the last is removed, cast it without paying its mana cost. It has haste.)*
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lotus+Bloom)](https://web.archive.org/web/20210323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lotus+Bloom)
+[![](https://i.ormos.uk/52/20/5220e336f37f0e177c9a2b42bcdc1129eec8d6b4ef53e44ece23e0e8e9582515.jpg)](https://web.archive.org/web/20210323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lotus+Bloom)
 
 Lotus Bloom  
 Artifact  
@@ -177,7 +177,7 @@ Morph {U} *(You may cast this card face down as a 2/2 creature for {3}. Turn it 
 
 Flashback is a returning mechanic that gives cards a second chance to have an impact.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Strangling+Soot)](https://web.archive.org/web/20210323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Strangling+Soot)
+[![](https://i.ormos.uk/da/95/da95dd59b94f6c4827bd85da0994eca773e98d37d4336a1884aa24cd07b42ebd.jpg)](https://web.archive.org/web/20210323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Strangling+Soot)
 
 Strangling Soot  
 {2}{B}  
@@ -217,7 +217,7 @@ Whenever Looter *il*-Kor deals damage to an opponent, draw a card, then discard 
 
 *Magic* is usually a game of actions and reactions, but with the split second keyword, your opponents won't have time to react to your spells.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sudden+Shock)](https://web.archive.org/web/20210323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sudden+Shock)
+[![](https://i.ormos.uk/8b/73/8b73c45d32dfc7e425dc5e5746a080d18aab8fb879d55eed903bdf1eed94e5e2.jpg)](https://web.archive.org/web/20210323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sudden+Shock)
 
 Sudden Shock  
 {1}{R}  
@@ -263,7 +263,7 @@ Madness {2}{R} *(If you discard this card, discard it into exile. When you do, c
 
 Echo is an ability that lets you pay for a permanent in two installments.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Uktabi+Drake)](https://web.archive.org/web/20210323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Uktabi+Drake)
+[![](https://i.ormos.uk/b6/35/b6351b11e50cf25b080c7eafd982422deb599300d9aa20100482b8fe79a0acde.jpg)](https://web.archive.org/web/20210323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Uktabi+Drake)
 
 Uktabi Drake  
 {G}  
@@ -317,7 +317,7 @@ Draw three cards.
 
 Vanishing is a keyword that limits how long a permanent stays on the battlefield before. . . well, vanishing.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Calciderm)](https://web.archive.org/web/20210323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Calciderm)
+[![](https://i.ormos.uk/45/31/4531366acbcfde0f6b271de8d897c0269dcf7864dbef5366540cf714a34c77d2.jpg)](https://web.archive.org/web/20210323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Calciderm)
 
 Calciderm  
 {2}{W}{W}  
@@ -572,7 +572,7 @@ Ascend *(If you control ten or more permanents, you get the city's blessing for 
 
 * * *
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Aven+Mindcensor)](https://web.archive.org/web/20210323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aven+Mindcensor)
+[![](https://i.ormos.uk/a7/f5/a7f5530b533afb367ef8eacaec39c7c6b794a0dc7c5c6fd97e216c83545430f2.jpg)](https://web.archive.org/web/20210323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aven+Mindcensor)
 
 Aven Mindcensor  
 {2}{W}  
@@ -707,7 +707,7 @@ Cascade *(When you cast this spell, exile cards from the top of your library unt
 
 * * *
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bonded+Fetch)](https://web.archive.org/web/20210323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bonded+Fetch)
+[![](https://i.ormos.uk/8e/01/8e01540886b883509e437bcecfc7cf017c3ae580157846aae73ad357642ab2ea.jpg)](https://web.archive.org/web/20210323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bonded+Fetch)
 
 Bonded Fetch  
 {2}{U}  
@@ -771,7 +771,7 @@ When Brine Elemental is turned face up, each opponent skips their next untap ste
 
 * * *
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Careful+Consideration)](https://web.archive.org/web/20210323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Careful+Consideration)
+[![](https://i.ormos.uk/61/db/61dbacf17896d08de423f3dfcd9eec632eda25af311a78de125d4bc0e3f57660.jpg)](https://web.archive.org/web/20210323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Careful+Consideration)
 
 Careful Consideration  
 {2}{U}{U}  
@@ -782,7 +782,7 @@ Target player draws four cards, then discards three cards. If you cast this spel
 
 * * *
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Celestial+Crusader)](https://web.archive.org/web/20210323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Celestial+Crusader)
+[![](https://i.ormos.uk/87/56/8756fb8aba3a7dc56e2ab81681ba06abfcdefd2b2812b7641272c78cfb9a02b0.jpg)](https://web.archive.org/web/20210323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Celestial+Crusader)
 
 Celestial Crusader  
 {2}{W}{W}  
@@ -797,7 +797,7 @@ Other white creatures get +1/+1.
 
 * * *
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Chalice+of+the+Void)](https://web.archive.org/web/20210323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chalice+of+the+Void)
+[![](https://i.ormos.uk/b8/7d/b87de93dff530158a2d6d4367188008292e78e45c61e783cdd8ff48addca636e.jpg)](https://web.archive.org/web/20210323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chalice+of+the+Void)
 
 Chalice of the Void  
 {X}{X}  
@@ -971,7 +971,7 @@ Whenever a land enters the battlefield under your control, you gain 1 life.
 
 * * *
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cranial+Plating)](https://web.archive.org/web/20210323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cranial+Plating)
+[![](https://i.ormos.uk/d5/42/d54258e9b2b7ad81222f901620a89e89c6c5349bcd4ea5e74b9bfcc311bf954a.jpg)](https://web.archive.org/web/20210323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cranial+Plating)
 
 Cranial Plating  
 {2}  
@@ -985,7 +985,7 @@ Equip {1}
 
 * * *
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Crookclaw+Transmuter)](https://web.archive.org/web/20210323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crookclaw+Transmuter)
+[![](https://i.ormos.uk/98/97/989758501ef3159127d894025b5641aa6023cb48d82536c7650f0cff62e72407.jpg)](https://web.archive.org/web/20210323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crookclaw+Transmuter)
 
 Crookclaw Transmuter  
 {3}{U}  
@@ -1088,7 +1088,7 @@ Counter target noncreature spell.
 
 * * *
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Draining+Whelk)](https://web.archive.org/web/20210323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Draining+Whelk)
+[![](https://i.ormos.uk/47/e0/47e0a76857a3588590bfc438c2d963e555296c679172095e3d739a5dbf71377f.jpg)](https://web.archive.org/web/20210323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Draining+Whelk)
 
 Draining Whelk  
 {4}{U}{U}  
@@ -1104,7 +1104,7 @@ When Draining Whelk enters the battlefield, counter target spell. Put X +1/+1 co
 
 * * *
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dralnu%2C+Lich+Lord)](https://web.archive.org/web/20210323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dralnu%2C+Lich+Lord)
+[![](https://i.ormos.uk/9f/d2/9fd246b23fdd89710b999ba3f84344a0c879ba79a205f14477feb04727d76282.jpg)](https://web.archive.org/web/20210323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dralnu%2C+Lich+Lord)
 
 Dralnu, Lich Lord  
 {3}{U}{B}  
@@ -1152,7 +1152,7 @@ Whenever Dreadhorde Arcanist attacks, you may cast target instant or sorcery car
 
 * * *
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dream+Stalker)](https://web.archive.org/web/20210323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dream+Stalker)
+[![](https://i.ormos.uk/f7/8c/f78c7a0ca54d81820bc41567b1a5c185056ef5dda70bd6b6ebc6cd8887c8e21f.jpg)](https://web.archive.org/web/20210323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dream+Stalker)
 
 Dream Stalker  
 {1}{U}  
@@ -1264,7 +1264,7 @@ Whenever Etali, Primal Storm attacks, exile the top card of each player's librar
 
 * * *
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Eternal+Witness)](https://web.archive.org/web/20210323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eternal+Witness)
+[![](https://i.ormos.uk/5e/28/5e288c7e1c36642158fa8cf3829a70afc300be64482df08ab6820f82bdc545fa.jpg)](https://web.archive.org/web/20210323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eternal+Witness)
 
 Eternal Witness  
 {1}{G}{G}  
@@ -1325,7 +1325,7 @@ Exquisite Firecraft deals 4 damage to any target.
 
 * * *
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Extirpate)](https://web.archive.org/web/20210323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Extirpate)
+[![](https://i.ormos.uk/e0/13/e0133b55a5d3d2db46c123cafaea3713fbf70707ee0bd8a28bcc465d02a7d946.jpg)](https://web.archive.org/web/20210323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Extirpate)
 
 Extirpate  
 {B}  
@@ -1468,7 +1468,7 @@ All Sliver creatures have double strike.
 
 * * *
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gathan+Raiders)](https://web.archive.org/web/20210323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gathan+Raiders)
+[![](https://i.ormos.uk/e7/d3/e7d3e46ba045c9a952177dd175643bdd68e9e98a5e9eb2c1505ca6bd3afce839.jpg)](https://web.archive.org/web/20210323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gathan+Raiders)
 
 Gathan Raiders  
 {3}{R}{R}  
@@ -1495,7 +1495,7 @@ Whenever a basic land is tapped for mana of the chosen color, its controller add
 
 * * *
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gemstone+Caverns)](https://web.archive.org/web/20210323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gemstone+Caverns)
+[![](https://i.ormos.uk/00/ff/00ff878d87b5e606873ceee85821be43e7caf623c997de30c4b4e9cfe707349e.jpg)](https://web.archive.org/web/20210323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gemstone+Caverns)
 
 Gemstone Caverns  
 Legendary Land  
@@ -1604,7 +1604,7 @@ Grenzo, Dungeon Warden enters the battlefield with X +1/+1 counters on it.
 
 * * *
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Grinning+Ignus)](https://web.archive.org/web/20210323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grinning+Ignus)
+[![](https://i.ormos.uk/f3/6a/f36ab737a1f7559a86c7cd4dfd79e5514b1056ab29e20cd25a494265c9201eb5.jpg)](https://web.archive.org/web/20210323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grinning+Ignus)
 
 Grinning Ignus  
 {2}{R}  
@@ -1698,7 +1698,7 @@ Cycling {2} *({2}, Discard this card: Draw a card.)*
 
 * * *
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Homing+Sliver)](https://web.archive.org/web/20210323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Homing+Sliver)
+[![](https://i.ormos.uk/d2/e1/d2e1ab7e1735fc7e2f8f98135050b00a6bf8203ea2e583dc227b931b267768e8.jpg)](https://web.archive.org/web/20210323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Homing+Sliver)
 
 Homing Sliver  
 {2}{R}  
@@ -1753,7 +1753,7 @@ Spend only mana produced by basic lands to cast this spell.
 
 * * *
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ith%2C+High+Arcanist)](https://web.archive.org/web/20210323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ith%2C+High+Arcanist)
+[![](https://i.ormos.uk/69/cd/69cd71f1ec9aceebd2e3ac78ad688c4acabc95b7b95bc253e113d56243fd6923.jpg)](https://web.archive.org/web/20210323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ith%2C+High+Arcanist)
 
 Ith, High Arcanist  
 {5}{W}{U}  
@@ -1769,7 +1769,7 @@ Suspend 4—{W}{U}
 
 * * *
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Judge+Unworthy)](https://web.archive.org/web/20210323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Judge+Unworthy)
+[![](https://i.ormos.uk/c0/7b/c07b3f9ff9cc15385d98912b81dfdcb027f29d21b7b5768a666303d0b42c812e.jpg)](https://web.archive.org/web/20210323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Judge+Unworthy)
 
 Judge Unworthy  
 {1}{W}  
@@ -1781,7 +1781,7 @@ Choose target attacking or blocking creature. Scry 3, then reveal the top card o
 
 * * *
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kaervek+the+Merciless)](https://web.archive.org/web/20210323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kaervek+the+Merciless)
+[![](https://i.ormos.uk/89/45/8945d16cdea0fc22f1b9e4517967ec5f73e3895c062599e977974aaf8ece0989.jpg)](https://web.archive.org/web/20210323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kaervek+the+Merciless)
 
 Kaervek the Merciless  
 {5}{B}{R}  
@@ -1824,7 +1824,7 @@ Whenever enchanted creature deals damage to an opponent, you may draw a card.
 
 * * *
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kiki-Jiki%2C+Mirror+Breaker)](https://web.archive.org/web/20210323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kiki-Jiki%2C+Mirror+Breaker)
+[![](https://i.ormos.uk/de/92/de92e9a71dc10ab3f574e1adfd0497060ff8ecec57469c5c87478fd8fb66b892.jpg)](https://web.archive.org/web/20210323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kiki-Jiki%2C+Mirror+Breaker)
 
 Kiki-Jiki, Mirror Breaker  
 {2}{R}{R}{R}  
@@ -1923,7 +1923,7 @@ Whenever an opponent casts a spell, if no mana was spent to cast it, counter tha
 
 * * *
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Leveler)](https://web.archive.org/web/20210323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leveler)
+[![](https://i.ormos.uk/e7/c8/e7c89c55aaaf2615e33cda2266c47ed6cad04ba06747d7a7c695ea6f42343c06.jpg)](https://web.archive.org/web/20210323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leveler)
 
 Leveler  
 {5}  
@@ -1935,7 +1935,7 @@ When Leveler enters the battlefield, exile all cards from your library.
 
 * * *
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Leyline+of+the+Void)](https://web.archive.org/web/20210323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leyline+of+the+Void)
+[![](https://i.ormos.uk/a0/ae/a0ae2c5c21b6b20f69cec89df0308eb25105630f2a058d4b5a58a8ea1eaeb664.jpg)](https://web.archive.org/web/20210323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leyline+of+the+Void)
 
 Leyline of the Void  
 {2}{B}{B}  
@@ -2099,7 +2099,7 @@ Nonbasic lands are Mountains.
 
 * * *
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mangara+of+Corondor)](https://web.archive.org/web/20210323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mangara+of+Corondor)
+[![](https://i.ormos.uk/cb/e2/cbe200973623acb3b105ee57944fa88dbe4de41fa752cff33f29362da8061e1e.jpg)](https://web.archive.org/web/20210323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mangara+of+Corondor)
 
 Mangara of Corondor  
 {1}{W}{W}  
@@ -2159,7 +2159,7 @@ All Sliver creatures get +2/+2.
 
 * * *
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mirri+the+Cursed)](https://web.archive.org/web/20210323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirri+the+Cursed)
+[![](https://i.ormos.uk/5a/a0/5aa06c1fcecd59ff728bd73114d2ef82082240411dd96f74a8656a688e36b327.jpg)](https://web.archive.org/web/20210323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirri+the+Cursed)
 
 Mirri the Cursed  
 {2}{B}{B}  
@@ -2172,7 +2172,7 @@ Whenever Mirri the Cursed deals combat damage to a creature, put a +1/+1 counter
 
 * * *
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mirror+Entity)](https://web.archive.org/web/20210323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirror+Entity)
+[![](https://i.ormos.uk/59/70/5970f25ed3404870150f1d99bc0ab427a779d53b94ac12f31a917e12b21acf8a.jpg)](https://web.archive.org/web/20210323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirror+Entity)
 
 Mirror Entity  
 {2}{W}  
@@ -2197,7 +2197,7 @@ Destroy target land. If that land was nonbasic, Molten Rain deals 2 damage to th
 
 * * *
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Momentary+Blink)](https://web.archive.org/web/20210323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Momentary+Blink)
+[![](https://i.ormos.uk/6f/1f/6f1f2a530ebf5e8d0c97702d4471d34f50eed93abfdea58720bceef521745e75.jpg)](https://web.archive.org/web/20210323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Momentary+Blink)
 
 Momentary Blink  
 {1}{W}  
@@ -2239,7 +2239,7 @@ Madness {2}{B} *(If you discard this card, discard it into exile. When you do, c
 
 * * *
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mulldrifter)](https://web.archive.org/web/20210323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mulldrifter)
+[![](https://i.ormos.uk/dd/f8/ddf8567dd1b0ab15bc8f6d14661e007a5da32454377c4f6d3da6a22a97bc0773.jpg)](https://web.archive.org/web/20210323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mulldrifter)
 
 Mulldrifter  
 {4}{U}  
@@ -2254,7 +2254,7 @@ Evoke {2}{U} *(You may cast this spell for its evoke cost. If you do, it's sacri
 
 * * *
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Muraganda+Petroglyphs)](https://web.archive.org/web/20210323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Muraganda+Petroglyphs)
+[![](https://i.ormos.uk/bf/0c/bf0cdfbf761f32f7e910412d4c961ccbfce4e054296177563defeb1073bcb80e.jpg)](https://web.archive.org/web/20210323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Muraganda+Petroglyphs)
 
 Muraganda Petroglyphs  
 {3}{G}  
@@ -2298,7 +2298,7 @@ When Mystic Sanctuary enters the battlefield untapped, you may put target instan
 
 * * *
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nantuko+Shaman)](https://web.archive.org/web/20210323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nantuko+Shaman)
+[![](https://i.ormos.uk/10/b4/10b4a4c03511cfc32e923c40d10d5650e09679c24be7a8ef5303afb547701d24.jpg)](https://web.archive.org/web/20210323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nantuko+Shaman)
 
 Nantuko Shaman  
 {2}{G}  
@@ -2353,7 +2353,7 @@ Madness {1}{B} *(If you discard this card, discard it into exile. When you do, c
 
 * * *
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ninja+of+the+Deep+Hours)](https://web.archive.org/web/20210323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ninja+of+the+Deep+Hours)
+[![](https://i.ormos.uk/fb/b3/fbb30a0319159e505ef72334a41b01c428bceb2e625f082485837d59ffa25ad7.jpg)](https://web.archive.org/web/20210323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ninja+of+the+Deep+Hours)
 
 Ninja of the Deep Hours  
 {3}{U}  
@@ -2411,7 +2411,7 @@ At the beginning of your next upkeep, pay {3}{U}{U}. If you don't, you lose the 
 
 * * *
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pact+of+the+Titan)](https://web.archive.org/web/20210323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pact+of+the+Titan)
+[![](https://i.ormos.uk/90/15/901534411ed8a0a75af0bc4e36bfe1a2c4f7b87e8ff1e04053f017bf4058ae9f.jpg)](https://web.archive.org/web/20210323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pact+of+the+Titan)
 
 Pact of the Titan  
 {0}  
@@ -2559,7 +2559,7 @@ If damage would be dealt to Phantom Wurm, prevent that damage. Remove a +1/+1 co
 
 * * *
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Phthisis)](https://web.archive.org/web/20210323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phthisis)
+[![](https://i.ormos.uk/cb/f5/cbf5679309974c7f28b024e5a4c5ac35b1ba33542e88d12689315428ed1a7e5d.jpg)](https://web.archive.org/web/20210323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phthisis)
 
 Phthisis  
 {3}{B}{B}{B}{B}  
@@ -2572,7 +2572,7 @@ Suspend 5—{1}{B} *(Rather than cast this card from your hand, you may pay {1}{
 
 * * *
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ponder)](https://web.archive.org/web/20210323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ponder)
+[![](https://i.ormos.uk/f2/a0/f2a0089be175ffba3456b055c13a55b88812cc4ad796e470c9596e46d9977dd7.jpg)](https://web.archive.org/web/20210323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ponder)
 
 Ponder  
 {U}  
@@ -2678,7 +2678,7 @@ Exalted *(Whenever a creature you control attacks alone, that creature gets +1/+
 
 * * *
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Radha%2C+Heir+to+Keld)](https://web.archive.org/web/20210323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Radha%2C+Heir+to+Keld)
+[![](https://i.ormos.uk/e5/8a/e58a68d9ea2707c4729d8b2d135ab7734f0624ceb7f00aa9f834b6bfda9b4dd6.jpg)](https://web.archive.org/web/20210323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Radha%2C+Heir+to+Keld)
 
 Radha, Heir to Keld  
 {R}{G}  
@@ -2705,7 +2705,7 @@ Land — Desert
 
 * * *
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rebuff+the+Wicked)](https://web.archive.org/web/20210323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rebuff+the+Wicked)
+[![](https://i.ormos.uk/1b/81/1b81b0e0762903fe1d6ff9ed16d37dcd58b295f17c263f63ccdc85d9b09bf170.jpg)](https://web.archive.org/web/20210323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rebuff+the+Wicked)
 
 Rebuff the Wicked  
 {W}  
@@ -2735,7 +2735,7 @@ Copy target instant or sorcery spell. You may choose new targets for the copy.
 
 * * *
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Relentless+Rats)](https://web.archive.org/web/20210323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Relentless+Rats)
+[![](https://i.ormos.uk/ea/45/ea45d0202efaa784715a86d87d9559779e7f3f346be407aab070459737eaa737.jpg)](https://web.archive.org/web/20210323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Relentless+Rats)
 
 Relentless Rats  
 {1}{B}{B}  
@@ -2749,7 +2749,7 @@ A deck can have any number of cards named Relentless Rats.
 
 * * *
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Remand)](https://web.archive.org/web/20210323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Remand)
+[![](https://i.ormos.uk/fa/a8/faa841c7d214391a3ef7e8ff3967f714ebd4acf78d66a2aab1ccfdfd393d5b74.jpg)](https://web.archive.org/web/20210323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Remand)
 
 Remand  
 {1}{U}  
@@ -2761,7 +2761,7 @@ Draw a card.
 
 * * *
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Repeal)](https://web.archive.org/web/20210323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Repeal)
+[![](https://i.ormos.uk/4a/10/4a10baffe31e5313a6549c3dbdd89765947bb6f01362e0722fa7dc452c391e65.jpg)](https://web.archive.org/web/20210323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Repeal)
 
 Repeal  
 {X}{U}  
@@ -2816,7 +2816,7 @@ Exile target artifact or enchantment. If you cast this spell during your main ph
 
 * * *
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Riddle+of+Lightning)](https://web.archive.org/web/20210323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Riddle+of+Lightning)
+[![](https://i.ormos.uk/6d/5e/6d5ed20000945ddd76832616aaf66d6e5536ba75e7cd3b1b43c2ed72ddcf6fe6.jpg)](https://web.archive.org/web/20210323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Riddle+of+Lightning)
 
 Riddle of Lightning  
 {3}{R}{R}  
@@ -2828,7 +2828,7 @@ Choose any target. Scry 3, then reveal the top card of your library. Riddle of L
 
 * * *
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ridged+Kusite)](https://web.archive.org/web/20210323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ridged+Kusite)
+[![](https://i.ormos.uk/23/ea/23eaad278a34cf320615caee76a215cbc75559e1e75d2d1c90c983de73e35607.jpg)](https://web.archive.org/web/20210323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ridged+Kusite)
 
 Ridged Kusite  
 {B}  
@@ -2862,7 +2862,7 @@ Tumble deals 6 damage to each creature with flying.
 
 * * *
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Saffi+Eriksdotter)](https://web.archive.org/web/20210323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Saffi+Eriksdotter)
+[![](https://i.ormos.uk/54/be/54be7f3601f6893e4ef5d8d1294f535a7a61d1a43dbb177d33477596fa7d943d.jpg)](https://web.archive.org/web/20210323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Saffi+Eriksdotter)
 
 Saffi Eriksdotter  
 {G}{W}  
@@ -2913,7 +2913,7 @@ All Slivers have "{B}: Regenerate this permanent." *(The next time it would be d
 
 * * *
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shriekmaw)](https://web.archive.org/web/20210323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shriekmaw)
+[![](https://i.ormos.uk/5f/38/5f38fa50ea4b5be0e49cb5d7de77a33887262f0e21041236ec6cb8abebc44704.jpg)](https://web.archive.org/web/20210323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shriekmaw)
 
 Shriekmaw  
 {4}{B}  
@@ -3027,7 +3027,7 @@ Whenever a Saproling you control dies, Slimefoot, the Stowaway deals 1 damage to
 
 * * *
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Slipstream+Serpent)](https://web.archive.org/web/20210323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slipstream+Serpent)
+[![](https://i.ormos.uk/7f/b6/7fb6e9d017b0ffd884797c21f97c7dced45ff74d021b33496e371d28eb21a915.jpg)](https://web.archive.org/web/20210323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slipstream+Serpent)
 
 Slipstream Serpent  
 {7}{U}  
@@ -3055,7 +3055,7 @@ All Sliver creatures get +1/+1 for each other Sliver on the battlefield.
 
 * * *
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sliversmith)](https://web.archive.org/web/20210323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sliversmith)
+[![](https://i.ormos.uk/c9/c7/c9c74a3da5191e894a2db489fe620a28ded4e44e08f4c602c7437d4dbc32300d.jpg)](https://web.archive.org/web/20210323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sliversmith)
 
 Sliversmith  
 {2}  
@@ -3180,7 +3180,7 @@ When Stonehorn Dignitary enters the battlefield, target opponent skips their nex
 
 * * *
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Storm+Entity)](https://web.archive.org/web/20210323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Storm+Entity)
+[![](https://i.ormos.uk/d9/c8/d9c80dac03584e4f1c4e524f8a491cca140eb3c0b56899ed6867039c205cf530.jpg)](https://web.archive.org/web/20210323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Storm+Entity)
 
 Storm Entity  
 {1}{R}  
@@ -3279,7 +3279,7 @@ White creatures get +1/-1.
 
 * * *
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Summoner%27s+Pact)](https://web.archive.org/web/20210323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Summoner%27s+Pact)
+[![](https://i.ormos.uk/c9/8c/c98c67e6fb42d0706a93aebd0ecbbd4cacb87d35244f904bea6cbc9ad45c2e12.jpg)](https://web.archive.org/web/20210323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Summoner%27s+Pact)
 
 Summoner's Pact  
 {0}  
@@ -3303,7 +3303,7 @@ Whenever you cast an instant or sorcery spell, create a 2/2 blue Drake creature 
 
 * * *
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tarmogoyf)](https://web.archive.org/web/20210323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf)
+[![](https://i.ormos.uk/a1/af/a1af85e8f0e9d25243ab6fd828ee91fb371522ab3d3fa8664c59b35618978a93.jpg)](https://web.archive.org/web/20210323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf)
 
 Tarmogoyf  
 {1}{G}  
@@ -3332,7 +3332,7 @@ Delve *(Each card you exile from your graveyard while casting this spell pays fo
 
 * * *
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Teferi%2C+Mage+of+Zhalfir)](https://web.archive.org/web/20210323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Teferi%2C+Mage+of+Zhalfir)
+[![](https://i.ormos.uk/52/db/52dbc0083681609b1055797d2385b668984fc0fd060497641699a23feda88295.jpg)](https://web.archive.org/web/20210323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Teferi%2C+Mage+of+Zhalfir)
 
 Teferi, Mage of Zhalfir  
 {2}{U}{U}{U}  
@@ -3388,7 +3388,7 @@ Tendrils of Corruption deals X damage to target creature and you gain X life, wh
 
 * * *
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thelon+of+Havenwood)](https://web.archive.org/web/20210323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thelon+of+Havenwood)
+[![](https://i.ormos.uk/29/f3/29f35f43f3677da9d0a5341948a1a19f3d9f9005ad8e1008990b51a5880ad1fd.jpg)](https://web.archive.org/web/20210323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thelon+of+Havenwood)
 
 Thelon of Havenwood  
 {G}{G}  
@@ -3401,7 +3401,7 @@ Each Fungus creature gets +1/+1 for each spore counter on it.
 
 * * *
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thelonite+Hermit)](https://web.archive.org/web/20210323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thelonite+Hermit)
+[![](https://i.ormos.uk/34/58/3458bd196466ba53719dc4ad567f04f601826f9d86e200a49bd7afd3d6b95205.jpg)](https://web.archive.org/web/20210323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thelonite+Hermit)
 
 Thelonite Hermit  
 {3}{G}  
@@ -3466,7 +3466,7 @@ Discard a card: Trespasser *il*-Vec gains shadow until end of turn. *(It can blo
 
 * * *
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Trinket+Mage)](https://web.archive.org/web/20210323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trinket+Mage)
+[![](https://i.ormos.uk/f8/f4/f8f49a2e62b218f2a8d051b8f97ceb329c67266fc719fe8b3b002d8adddec601.jpg)](https://web.archive.org/web/20210323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trinket+Mage)
 
 Trinket Mage  
 {2}{U}  
@@ -3517,7 +3517,7 @@ All Sliver creatures have menace. *(They can't be blocked except by two or more 
 
 * * *
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Urborg%2C+Tomb+of+Yawgmoth)](https://web.archive.org/web/20210323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urborg%2C+Tomb+of+Yawgmoth)
+[![](https://i.ormos.uk/e2/c8/e2c8d392c84a19cc618b13bfdbbfdfb04857c1a592da7732e22154330cedcd59.jpg)](https://web.archive.org/web/20210323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urborg%2C+Tomb+of+Yawgmoth)
 
 Urborg, Tomb of Yawgmoth  
 Legendary Land  
@@ -3612,7 +3612,7 @@ When Venser, Shaper Savant enters the battlefield, return target spell or perman
 
 * * *
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Vesuva)](https://web.archive.org/web/20210323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vesuva)
+[![](https://i.ormos.uk/49/58/49584e79ce58360d7f7f66418c518da408c427bb9b64c740cdedcdeda76f5d3c.jpg)](https://web.archive.org/web/20210323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vesuva)
 
 Vesuva  
 Land  
@@ -3624,7 +3624,7 @@ You may have Vesuva enter the battlefield tapped as a copy of any land on the ba
 
 * * *
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Vesuvan+Shapeshifter)](https://web.archive.org/web/20210323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vesuvan+Shapeshifter)
+[![](https://i.ormos.uk/b0/d2/b0d295d0c2e0d831cb46080ee4b270c68c7bbaecd6fcc846262de2a338a2a8fe.jpg)](https://web.archive.org/web/20210323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vesuvan+Shapeshifter)
 
 Vesuvan Shapeshifter  
 {3}{U}{U}  
@@ -3642,7 +3642,7 @@ Morph {1}{U}
 
 * * *
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Virulent+Sliver)](https://web.archive.org/web/20210323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Virulent+Sliver)
+[![](https://i.ormos.uk/90/35/9035eddc32c9ec5e1bb379c24c029f91b65668eb9bb72c1c83ae36a38dc08d23.jpg)](https://web.archive.org/web/20210323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Virulent+Sliver)
 
 Virulent Sliver  
 {G}  

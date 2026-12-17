@@ -72,7 +72,7 @@ This near-miss was a devastating, yet helpful, learning experience, but it was a
 
 This was a lesson he would carry forward to this season, where his hard work and respect for the game helped earn him a place at the top, as well as a home.
 
-![](http://magic.wizards.com/sites/mtg/files/2014worlds_wilson.png)  
+![](https://i.ormos.uk/54/0f/540f06671d4f2021b918f32b4e67a2279baff2f519f1d559adf4b2820ddad7e9.png)  
 *2014 World Championship Competitor Jacob Wilson*
 
 "At Grand Prix Calgary last year, I made Top 8 and Matt Nass barely missed on tiebreakers," he explained. "We worked together for the event and built a deck entirely of our own design, W/U Control. It was definitely a confidence boost. In the Top 8, I met Alex Hayne for the second time in a Grand Prix Top 8, and it was a humbling match. After that, I started testing with Team Face to Face, which Hayne is a part of. Team Face to Face is like my family. After every Pro Tour, I count down the days until the next time I get to meet with my favorite degenerate lunatics."

@@ -142,11 +142,11 @@ But there's one path to victory that doesn't look at racing ahead or overtop opp
 </div>
 </section>
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cadaverous+Bloom)](https://web.archive.org/web/20200728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cadaverous+Bloom)
+[![](https://i.ormos.uk/75/4b/754b66e5dc194039b02d9416ad1004b46535a8b364f3be1fd00dcc94921644ed.jpg)](https://web.archive.org/web/20200728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cadaverous+Bloom)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Squandered+Resources)](https://web.archive.org/web/20200728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Squandered+Resources)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Drain+Life)](https://web.archive.org/web/20200728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drain+Life)
+[![](https://i.ormos.uk/47/8a/478a1be5866db098b3f47b96fae06a4dbc4876c341009197759ab04d9c6c1a20.jpg)](https://web.archive.org/web/20200728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drain+Life)
 
 One of early Standard's breakout decks, it revolved around exiling cards in your hand to [Cadaverous Bloom](https://web.archive.org/web/20200728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cadaverous+Bloom) and sacrificing lands to [Squandered Resources](https://web.archive.org/web/20200728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Squandered+Resources) to build up either [Prosperity](https://web.archive.org/web/20200728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prosperity) (which gets you more lands to make more mana) or [Drain Life](https://web.archive.org/web/20200728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drain+Life) (which actually wins the game). But exiling cards from your hand isn't the kind of sacrifice most of us think of today.
 
@@ -237,11 +237,11 @@ One of early Standard's breakout decks, it revolved around exiling cards in your
 </div>
 </section>
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cabal+Therapy)](https://web.archive.org/web/20200728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cabal+Therapy)
+[![](https://i.ormos.uk/87/f0/87f067a89986c9431f4634e95cf1ce3154eade117ae2ebec0b63730c53fd7066.jpg)](https://web.archive.org/web/20200728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cabal+Therapy)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pernicious+Deed)](https://web.archive.org/web/20200728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pernicious+Deed)
+[![](https://i.ormos.uk/49/96/4996b657b30ecacff0c75dce95da832a1220d13fdd57272918be747c553f7fdd.jpg)](https://web.archive.org/web/20200728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pernicious+Deed)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ravenous+Baloth)](https://web.archive.org/web/20200728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ravenous+Baloth)
+[![](https://i.ormos.uk/15/24/15244dae93ddaf6eeebb19e7de5bbac8e146d8c2d34983ceb195a52643dd48f6.jpg)](https://web.archive.org/web/20200728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ravenous+Baloth)
 
 *Magic* Pro League player Javier Dominguez made a breakthrough at Worlds 2005 with a white-black-green deck called "The Rock" and is a forerunner of the modern sacrifice strategies. Unlike ProsBloom, this deck trades on-board resources for a variety of benefits:
 
@@ -418,7 +418,7 @@ Melira Pod was one of Modern's most dominant decks during its heyday leading up 
 
 *   [![Birthing Pod](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Birthing+Pod)](https://web.archive.org/web/20200728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birthing+Pod)
 *   [![Melira, Sylvok Outcast](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Melira%2C+Sylvok+Outcast)](https://web.archive.org/web/20200728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Melira%2C+Sylvok+Outcast)
-*   [![Reveillark](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Reveillark)](https://web.archive.org/web/20200728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reveillark)
+*   [![Reveillark](https://i.ormos.uk/73/30/733079dca37f27790b16983450ae2ee03d387725b29c71ec33c5f7745d07d988.jpg)](https://web.archive.org/web/20200728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reveillark)
 *   [![Phyrexian Metamorph](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Phyrexian+Metamorph)](https://web.archive.org/web/20200728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Metamorph)
 *   [![Archangel of Thune](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Archangel+of+Thune)](https://web.archive.org/web/20200728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Archangel+of+Thune)
 *   [![Spike Feeder](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Spike+Feeder)](https://web.archive.org/web/20200728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spike+Feeder)

@@ -112,9 +112,9 @@ I will admit, many Vintage decks play some or all of that list (with [Tinker](ht
 
 I have to admit, some games do end on turn one, and broken things do happen (I had a nice match in one of my videos where I turn-one [Time Vault](https://web.archive.org/web/20140711000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time+Vault)/[Voltaic Key](https://web.archive.org/web/20140711000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voltaic+Key)ed my opponent in Game 1, followed by a turn-one [Oath of Druids](https://web.archive.org/web/20140711000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oath+of+Druids) with [Forbidden Orchard](https://web.archive.org/web/20140711000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forbidden+Orchard) in Game 2). Still, that isn't all the games, or even a majority, and you are allowed to play cards that stop your opponent from winning on turn one. In the example I just talked about, I was playing against Stax, and one of the downsides of Stax is that it doesn't play [Force of Will](https://web.archive.org/web/20140711000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+of+Will) or [Mental Misstep](https://web.archive.org/web/20140711000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mental+Misstep), both of which are cards that can put the brakes on many of the busted openings. The games where neither player has a broken draw or both players have broken draws that are capable of cancelling out are awesome, and Vintage generally packs more gameplay into the first three turns of the game than most formats do the whole game. Just because there aren't very many actual turns does not mean there aren't a lot of interesting decisions, and many matchups routinely go to the long game.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Time%20Vault)](https://web.archive.org/web/20140711000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time%20Vault)
+[![](https://i.ormos.uk/f3/54/f354f4d5df286d9ca8ac47772ba870c971f89bcf318daefe54443c830a50fb51.jpg)](https://web.archive.org/web/20140711000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time%20Vault)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Voltaic%20Key)](https://web.archive.org/web/20140711000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voltaic%20Key)
+[![](https://i.ormos.uk/e5/ea/e5eaca9a08e32023e5d507b348b9d6838fd1eceeac56c285bc768769f40a2b91.jpg)](https://web.archive.org/web/20140711000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voltaic%20Key)
 
 **2) All the decks are the same, especially the blue ones**
 
@@ -124,7 +124,7 @@ As I said before, many of the blue decks do share a common base, with a big pile
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tendrils%20of%20Agony)](https://web.archive.org/web/20140711000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tendrils%20of%20Agony)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dark%20Confidant)](https://web.archive.org/web/20140711000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark%20Confidant)
+[![](https://i.ormos.uk/b6/b2/b6b2dcc1aa66aec99bf3b12788333c8baca5b582899aeb1114f576c2232a9b7b.jpg)](https://web.archive.org/web/20140711000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark%20Confidant)
 
 **3) The format is dead/nobody plays it**
 
@@ -138,7 +138,7 @@ Now that I've irrefutably demonstrated why Vintage is great and you must play it
 
 Swearing an Oath
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Oath%20of%20Druids)](https://web.archive.org/web/20140711000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oath%20of%20Druids)
+[![](https://i.ormos.uk/8d/96/8d96b3bfdf6b0eb6f3ecdf3d7da73b059182c0663c82595a8bb82668ff3af9ef.jpg)](https://web.archive.org/web/20140711000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oath%20of%20Druids)
 
 The first deck I started with I already mentioned a few weeks ago, and that was Tezzeret Oath:
 
@@ -358,7 +358,7 @@ I kept the Vault-Key combo, but because there is no Colossus I removed the [Tink
 
 The deck is very focused, with resolving Oath + Orchard the main path to victory. You don't even always need the Orchard, although it is a feature of all your truly busted hands. Once you Oath up [Griselbrand](https://web.archive.org/web/20140711000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Griselbrand), you almost always immediately win, because drawing seven or fourteen cards should find some combination of [Time Walk](https://web.archive.org/web/20140711000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time+Walk) + [Yawgmoth's Will](https://web.archive.org/web/20140711000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yawgmoth%27s+Will), after which you attack and draw more cards, ultimately finishing with [Time Vault](https://web.archive.org/web/20140711000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time+Vault) + [Voltaic Key](https://web.archive.org/web/20140711000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voltaic+Key). Even if you don't Vault-Key your opponent, you should find enough disruption that he or she is unable to win even with the extra turns your opponent gets.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Oath%20of%20Druids)](https://web.archive.org/web/20140711000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oath%20of%20Druids)
+[![](https://i.ormos.uk/8d/96/8d96b3bfdf6b0eb6f3ecdf3d7da73b059182c0663c82595a8bb82668ff3af9ef.jpg)](https://web.archive.org/web/20140711000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oath%20of%20Druids)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forbidden%20Orchard)](https://web.archive.org/web/20140711000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forbidden%20Orchard)
 
@@ -476,9 +476,9 @@ I can't help but gush over the next deck I tried—a deck that gets to play both
 
 This deck is utterly and completely built around a different kind of combo, as it's trying to assemble [Fastbond](https://web.archive.org/web/20140711000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fastbond) + [Gush](https://web.archive.org/web/20140711000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gush), after which it usually just goes off. Once you have [Fastbond](https://web.archive.org/web/20140711000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fastbond) out, [Gush](https://web.archive.org/web/20140711000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gush) reads: "0 mana, pay 2 life: Draw two cards and add two mana to your mana pool." It isn't hard to figure out what that leads to, as any Vintage deck worth its salt can win the game once it draws a bunch of cards and gets a bunch of free mana. The lands you draw off [Gush](https://web.archive.org/web/20140711000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gush)es also contribute, and you usually end the game on the spot with a [Yawgmoth's Will](https://web.archive.org/web/20140711000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yawgmoth%27s+Will)–fueled Tendrils. Even games where you don't win right away you can often play Talrand, make a bunch of Drakes, and pass with multiple counterspells in your hand.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fastbond)](https://web.archive.org/web/20140711000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fastbond)
+[![](https://i.ormos.uk/4e/0d/4e0d4c759c69dd61d45ffccecfee0b4db94ee9471ef43c5efd96b0364be242ce.jpg)](https://web.archive.org/web/20140711000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fastbond)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gush)](https://web.archive.org/web/20140711000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gush)
+[![](https://i.ormos.uk/67/36/67363fe16c04dd4f523859287404efb0ad5b980d615016666d6a0bf0423cbdee.jpg)](https://web.archive.org/web/20140711000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gush)
 
 I love playing this deck, and I like that it is relatively hard to disrupt. [Fastbond](https://web.archive.org/web/20140711000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fastbond) is the most vulnerable point, and [Abrupt Decay](https://web.archive.org/web/20140711000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abrupt+Decay) can be annoying, but [Repeal](https://web.archive.org/web/20140711000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Repeal) helps mitigate that (while being awesome to cast on your own Moxes for storm count and Drake summoning). This deck also goes off out of nowhere while still getting to play the full suite of blue disruption cards. Most Tendrils decks have to dedicate more deck space to the combo kill, while this deck just plays a bunch of [Gush](https://web.archive.org/web/20140711000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gush)es, which means that unsuspecting opponents will see your Missteps, Forces, and Drains and think you are a much-less-explosive deck than you really are. I also like the backup plan of Talrand, as there are plenty of matchups where Talrand + two or three Drakes is enough to win the game.
 
@@ -594,7 +594,7 @@ Oath of Storms
 
 This deck has it all. It's full-on Storm combo, complete with all rainbow lands, [Dark Ritual](https://web.archive.org/web/20140711000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Ritual)s, and draw-sevens, plus both [Necropotence](https://web.archive.org/web/20140711000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Necropotence) and [Yawgmoth's Bargain](https://web.archive.org/web/20140711000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yawgmoth%27s+Bargain), but it also has the Oath-into-[Griselbrand](https://web.archive.org/web/20140711000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Griselbrand) plan as a backup. That's a whole lot of brokenness in one deck, and when people think about busted Vintage games, this is the deck they are thinking of. It is very capable of winning turn one, even through [Force of Will](https://web.archive.org/web/20140711000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+of+Will), and winning on turn two or three is trivial. Undisrupted, this will rarely let the opponent live until turn three, and it's surprisingly resilient against blue-based disruption (Stax disruption like [Sphere of Resistance](https://web.archive.org/web/20140711000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphere+of+Resistance) is another story).
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Necropotence)](https://web.archive.org/web/20140711000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Necropotence)
+[![](https://i.ormos.uk/dc/39/dc394342f634f29ef6ee4e92f6afb6df4b43af6e67f10aedef28c6d51f7eaa77.jpg)](https://web.archive.org/web/20140711000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Necropotence)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sphere%20of%20Resistance)](https://web.archive.org/web/20140711000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphere%20of%20Resistance)
 
@@ -612,7 +612,7 @@ Another big reason this deck has a good game against blue decks is [Mind's Desir
 
 This is a more all-in deck than the others, and it's definitely possible to get hands where you just scoop to a single counterspell or cast a draw-seven and fizzle. It's also completely vulnerable on the draw, as [Force of Will](https://web.archive.org/web/20140711000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+of+Will) is nowhere to be found. I don't like the deck against Stax, but there is so much more blue than Stax online that I've been happy playing it.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tinker)](https://web.archive.org/web/20140711000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tinker)
+[![](https://i.ormos.uk/6b/b7/6bb747014232d933faca5c9489c05e75692dd0a25ca3b4a2f344b334364ef613.jpg)](https://web.archive.org/web/20140711000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tinker)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Defense%20Grid)](https://web.archive.org/web/20140711000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Defense%20Grid)
 

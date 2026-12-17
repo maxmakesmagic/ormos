@@ -77,7 +77,7 @@ Of course, Liu missed that using Pod on Linvala for [Kiki-Jiki, Mirror Breaker](
 
 Five turns. Affinity doesn't turn down a gift like that.
 
-![](http://archive.wizards.com/mtg/images/daily/events/gprich14/f_chackonal.jpg)  
+![](https://i.ormos.uk/b3/47/b347a32bb2f0b2ea8ceff8a89bb9a42b06156deaf3101b89d4f686d1e47f66f5.jpg)  
 *Chackonal was joyous to make it as far as the finals.* 
 
 The second game started similarly, with [Inkmoth Nexus](https://web.archive.org/web/20140309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inkmoth+Nexus), [Blinkmoth Nexus](https://web.archive.org/web/20140309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blinkmoth+Nexus), [Arcbound Ravager](https://web.archive.org/web/20140309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Ravager), [Springleaf Drum](https://web.archive.org/web/20140309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Springleaf+Drum), and [Vault Skirge](https://web.archive.org/web/20140309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vault+Skirge) all in play on Chackonal's second turn. This time, Liu had [Spellskite](https://web.archive.org/web/20140309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spellskite) to curb any modular options, and hitting four mana on turn four meant he also had the threat of [Restoration Angel](https://web.archive.org/web/20140309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Restoration+Angel) active. Chackonal found himself without a clear attack and only another [Vault Skirge](https://web.archive.org/web/20140309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vault+Skirge) to add.
@@ -94,7 +94,7 @@ At the end of Chackonal's turn, Liu went for [Restoration Angel](https://web.arc
 
 "But mine are pretty powerful." Liu was unwittingly prescient with his boast.
 
-![](http://archive.wizards.com/mtg/images/daily/events/gprich14/f_liu.jpg)  
+![](https://i.ormos.uk/d7/12/d712d57fa0d33437bb4f4da0d0579c14562d4f48dfff7d13fa43e568fb9f82e5.jpg)  
 *Liu laid our the future before anyone knew what happened.* 
 
 The third, final game put Chackonal on the play again but with a mulligan. [Vault Skirge](https://web.archive.org/web/20140309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vault+Skirge) off an Island, then another [Vault Skirge](https://web.archive.org/web/20140309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vault+Skirge), [Mox Opal](https://web.archive.org/web/20140309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mox+Opal), and [Signal Pest](https://web.archive.org/web/20140309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Signal+Pest) was a step slower than his blistering first game. This time Liu played the "fill the battlefield" style of Affinity, chaining [Wall of Roots](https://web.archive.org/web/20140309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wall+of+Roots) into another [Wall of Roots](https://web.archive.org/web/20140309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wall+of+Roots) and [Birds of Paradise](https://web.archive.org/web/20140309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birds+of+Paradise) all from a starting three mana.

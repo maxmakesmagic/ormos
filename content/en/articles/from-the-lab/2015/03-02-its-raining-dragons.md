@@ -93,7 +93,7 @@ The key to creating an infinite loop is converting resources. Dragon Tempest con
 
 I've used cards like [Broodhatch Nantuko](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Broodhatch+Nantuko) and [Saber Ants](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Saber+Ants) before, but those require a way to make them indestructible so they don't die to the first trigger. Therefore, I turned to [Sprouting Phytohydra](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sprouting+Phytohydra). This Plant Hydra has one key difference from the other options: Its tokens can make tokens. Instead of aiming all the damage at one creature, you can damage each token instead.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Conspiracy)](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Conspiracy)
+[![](https://i.ormos.uk/5f/83/5f83faa40f41afbbfc34810c269942d6ecce01df2fb9fe854680413a9341d831.jpg)](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Conspiracy)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sprouting+Phytohydra)](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sprouting+Phytohydra)
 
@@ -174,13 +174,13 @@ This time I turned to blue to make the type-changing happen. [Xenograft](https:/
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Xenograft)](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Xenograft)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Artificial+Evolution)](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Artificial+Evolution)
+[![](https://i.ormos.uk/5c/ad/5cadfd5de7dd88e589a1f42202eebf5b337b3fcc020293f66b809b42feabdb22.jpg)](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Artificial+Evolution)
 
 Making five tokens isn't too hard, but I wanted to be sure to have an efficient way of doing it. The obvious choice would be an X spell, but that would cost seven mana total. Instead. I turned to [Saproling Burst](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Saproling+Burst). For five mana, it can make up to six 1/1 tokens, albeit rather briefly. Now, these don't enter the battlefield at the same time, but with a bit of stack wrangling you can get the same effect. Simply activate [Saproling Burst](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Saproling+Burst) again in response to each Dragon Tempest trigger, and all the tokens will be on the battlefield by the time the ability resolves and checks how many Dragons you control.
 
 I always like having backup systems in place, and this deck has plenty of them. [Xenograft](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Xenograft) and [Artificial Evolution](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Artificial+Evolution) already provide one piece of redundancy, and [Scourge of Valkas](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scourge+of+Valkas) can make another appearance to back up Dragon Tempest. [Saproling Burst](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Saproling+Burst)'s understudy will be [One Dozen Eyes](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=One+Dozen+Eyes), which just so happens to produce exactly five tokens, and still comes in one mana cheaper than most token-making X spells.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Saproling+Burst)](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Saproling+Burst)
+[![](https://i.ormos.uk/7f/30/7f30d6107504f8542ca201f5e1915efd437af41c3e9a4e943e702c5c1300677e.jpg)](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Saproling+Burst)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=One+Dozen+Eyes)](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=One+Dozen+Eyes)
 

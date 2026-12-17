@@ -85,7 +85,7 @@ Modern is a [wide open format](https://web.archive.org/web/20140607000000/http:/
 
 You need look no further than [Pro Tour *Born of the Gods*](https://web.archive.org/web/20140607000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptbng14/welcome) Champion Shaun McLaren to find a high-profile player who sticks with the deck he knows but is not beyond sneaking in a new wrinkle to catch opponents off guard. *En route* to making the [Top 4 of Grand Prix Minneapolis](https://web.archive.org/web/20140607000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpmin14/welcome#1), McClaren added [Kiki-Jiki, Mirror Breaker](https://web.archive.org/web/20140607000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kiki-Jiki%2C+Mirror+Breaker) to his Pro Tour–winning Red-White-Blue Control list.
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptbng14/winningshot_620.jpg)
+![](https://i.ormos.uk/66/75/6675563c2e08dea9a2ef17e5b7be9cd1f37e37c964ba7ea104ffc7f0211886f5.jpg)
 
 *Pro Tour *Born of the Gods* Champion Shaun McLaren* 
 
@@ -181,7 +181,7 @@ And for those who want to walk the same path McLaren has, he has some advice on 
 
 [Pro Tour *Born of the Gods*](https://web.archive.org/web/20140607000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptbng14/welcome) runner-up Jacob Wilson played what has been one of the most successful archetypes over the most recent Modern events in Melira Pod. The deck has been seen in the hands of Pro Tour Hall of Famer Luis Scott-Vargas and favored by fellow Grand Prix Champions [Sam Pardee](https://web.archive.org/web/20140607000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gppor13/welcome) and [Josh McClain](https://web.archive.org/web/20140607000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpdet13/welcome). Prior to the bannings leading into Pro Tour *Born of the Gods*, Wilson favored Jund—a deck he used to win [GP Chicago](https://web.archive.org/web/20140607000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpchi12/welcome)—but he was looking for something new after the banning of [Deathrite Shaman](https://web.archive.org/web/20140607000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathrite+Shaman). By virtue of playtesting with McClain and Pardee, he had plenty of experience sitting across the table from it and knew what the deck was capable of.
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptbng14/f_wilson1.jpg)
+![](https://i.ormos.uk/86/9e/869ebf0f670efe07a763add62dd7965dd1a12a0f764a76027c6acc3a6b4f9684.jpg)
 
 *Pro Tour *Born of the Gods* Runner-Up Jacob Wilson* 
 
@@ -275,7 +275,7 @@ Wilson has not had the opportunity to play the deck in the recent Grand Prix, bu
 
 While Melira Pod put multiple people into the Top 8 of Grand Prix Richmond, it was not a version of a [Birthing Pod](https://web.archive.org/web/20140607000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birthing+Pod) deck that won that Grand Prix. Instead, Brian Liu opted for a tighter [Birthing Pod](https://web.archive.org/web/20140607000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birthing+Pod) combo that used the same two-card combo as McLaren's most recent deck.
 
-![](http://archive.wizards.com/mtg/images/daily/events/gprich14/trophy.jpg)
+![](https://i.ormos.uk/ac/de/acdef1465489c3a5a6ee85c88378c39cb8a19562daead96ca2f2864fd17283ad.jpg)
 
 *Grand Prix Richmand 2014 Champion Brian Liu (center)*
 
@@ -375,7 +375,7 @@ Liu identified [Scapeshift](https://web.archive.org/web/20140607000000/https://g
 
 "The sideboard is ever-changing depending on what I expect," said the Richmond champion. "[Shatterstorm](https://web.archive.org/web/20140607000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shatterstorm), for example, was a card I added last minute at GP Richmond due to how much Affinity I saw. The sideboard is always in flux and I might add an extra [Fiery Justice](https://web.archive.org/web/20140607000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fiery+Justice) over the [Shatterstorm](https://web.archive.org/web/20140607000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shatterstorm), as it is more flexible. People have been advocating for [Eidolon of Rhetoric](https://web.archive.org/web/20140607000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eidolon+of+Rhetoric) over [Ethersworn Canonist](https://web.archive.org/web/20140607000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ethersworn+Canonist) due to its advantage against [Lightning Bolt](https://web.archive.org/web/20140607000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt), but I disagree for various reasons. Playing the deck is like a puzzle; there's always a path to victory, you just have to figure out how to get to the end."
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpchi12/SF-Alex-Majlaton.jpg)
+![](https://i.ormos.uk/7f/f6/7ff65204f66e6aa5a6f4e9462316abecd033dfc855ae2f596d99761dabbc38a1.jpg)
 
 *Grand Prix Chicago 2012 Semi-Finalist Alex Majlaton* 
 
@@ -452,7 +452,7 @@ Affinity does not often get new main-deck tools, but Majlaton is always on the l
 
 While Jacob Wilson moved off Jund after the banning of [Deathrite Shaman](https://web.archive.org/web/20140607000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathrite+Shaman), another longtime advocate of the deck has stayed with it and posted a Top 16 finish at [Grand Prix Minneapolis](https://web.archive.org/web/20140607000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpmin14/welcome#10) with his latest take on the deck. Brazil's Willy Edel posted a Top 8 finish at [Pro Tour *Return to Ravnica*](https://web.archive.org/web/20140607000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptrtr12/top8decks) with the pre-banning version and explained a little about the history of the deck.
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptrtr12/qf_edel1.jpg)
+![](https://i.ormos.uk/46/ee/46eef4dfd7b8800b72ddf6db956aae90c3f5e9f7ba896d9e2567b01b93ac6543.jpg)
 
 *Willy Edel* 
 

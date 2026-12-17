@@ -144,7 +144,7 @@ At the beginning of your upkeep, you may add CC to your mana pool. You can't spe
 
 [Arcane Adaptation](https://web.archive.org/web/20170928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcane+Adaptation) in *Ixalan* pioneers a lovely new template to express "all your stuff," so we've applied it retroactively to [Conspiracy](https://web.archive.org/web/20170928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Conspiracy) and [Celestial Dawn](https://web.archive.org/web/20170928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Celestial+Dawn). This isn't a functional change, just nifty new words.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Conspiracy)](https://web.archive.org/web/20170928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Conspiracy)
+[![](https://i.ormos.uk/5f/83/5f83faa40f41afbbfc34810c269942d6ecce01df2fb9fe854680413a9341d831.jpg)](https://web.archive.org/web/20170928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Conspiracy)
 
 **Conspiracy's old rules text**:
 

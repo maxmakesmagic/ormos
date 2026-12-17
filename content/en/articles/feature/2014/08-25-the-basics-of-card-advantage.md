@@ -127,7 +127,7 @@ Remember the example of the [Reach Through Mists](https://web.archive.org/web/20
 
 By definition, the term *advantage* has to do with your own position relative to your opponent. You can gain card advantage through favorable interactions with your opponent's cards.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mind%20Rot)](https://web.archive.org/web/20140825000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind%20Rot)
+[![](https://i.ormos.uk/15/a6/15a6b6097189a8ea85a92c3b3e66333b461f64bb8b3daca0005b3a1d3b396405.jpg)](https://web.archive.org/web/20140825000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind%20Rot)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Spiteful%20Blow)](https://web.archive.org/web/20140825000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spiteful%20Blow)
 

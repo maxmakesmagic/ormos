@@ -65,7 +65,7 @@ When both decks have tricks in *Born of the Gods* Draft, who wins? It's a questi
 
 In the first game, Shiels moved to be the speedy attack deck again, but [Vortex Elemental](https://web.archive.org/web/20140316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vortex+Elemental) from Fournier slowed him to a halt. Two copies of [Ordeal of Heliod](https://web.archive.org/web/20140316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ordeal+of+Heliod) with a [Battlewise Hoplite](https://web.archive.org/web/20140316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Battlewise+Hoplite) is challenging for all but exactly the right cards, and Fournier looked to be keeping the aggressive deck in check. Eventually, the battlefield was dominated by Shiels's oversized [Coastline Chimera](https://web.archive.org/web/20140316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Coastline+Chimera) that punched through with [Gods Willing](https://web.archive.org/web/20140316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gods+Willing).
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpmon14/chimera.jpg)  
+![](https://i.ormos.uk/51/a1/51a1d92bd9170729d5f4e92475e2582b6990fa63fc8295647c8febbf1caa1154.jpg)  
 *Building the biggest creature is a way many *Born of the Gods* Limited games end.* 
 
  
@@ -84,7 +84,7 @@ With his second [Gods Willing](https://web.archive.org/web/20140316000000/https:
 
 Fournier had run out of removal for the Elder, but pulled two extra life with Pharika's Cure. [Hopeful Eidolon](https://web.archive.org/web/20140316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hopeful+Eidolon) before combat meant the lifetotals shifted to Shiels, 22, and Fournier, 1. Afterwards, Fournier's battlefield was full of blockers and attackers thanks to [Aerie Worshippers](https://web.archive.org/web/20140316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aerie+Worshippers) and inspired trigers.
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpmon14/battlefield.jpg)  
+![](https://i.ormos.uk/57/31/573157c71e09061b3762d9b489dbd66640e998e6c571e1d5e74e7e612455c93a.jpg)  
 *Even Prognostic Sphinx and an army of fliers wasn’t enough to save Daniel Fournier.*
 
  

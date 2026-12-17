@@ -60,7 +60,7 @@ Judah Alt wound up in the powerful Red-White combination, but his deck splits it
 
 Game one was an arduous affair. After some early trades, including a two-for-one off [Lightning Volley](https://web.archive.org/web/20140316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Volley), Alt was moving ahead with a [Hopeful Eidolon](https://web.archive.org/web/20140316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hopeful+Eidolon) enchanted with [Observant Alseid](https://web.archive.org/web/20140316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Observant+Alseid) and [Dragon Mantle](https://web.archive.org/web/20140316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragon+Mantle). Robertson was stuck on four land with just [Forlorn Pseudamma](https://web.archive.org/web/20140316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forlorn+Pseudamma) and [Baleful Eidolon](https://web.archive.org/web/20140316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Baleful+Eidolon). He took another hit from the big [Hopeful Eidolon](https://web.archive.org/web/20140316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hopeful+Eidolon), trying to peel his fifth land. Alt summoned [Evangel of Heliod](https://web.archive.org/web/20140316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Evangel+of+Heliod) and got four tokens. Robertson missed on land and tapped out for [Pheres-Band Tromper](https://web.archive.org/web/20140316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pheres-Band+Tromper).
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpmon14/qfAlt.jpg)  
+![](https://i.ormos.uk/f8/3e/f83e7857a18aba0581584f7b0bb6bd85a090a643647f9f0ab4d80da5c863977e.jpg)  
 *Judah Alt* 
 
  
@@ -81,7 +81,7 @@ However, Alt had played it cagey. As soon as the board was juicy enough he turne
 
 Fans at the rail who took a break after the marathon first game (during which fully two of the other quarterfinals finished) wound up missing the second entirely. Alt wound up playing a one-land hand and didn't find a second before Robertson had out [Nyxborn Wolf](https://web.archive.org/web/20140316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nyxborn+Wolf) and [Pheres-Band Tromper](https://web.archive.org/web/20140316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pheres-Band+Tromper).
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpmon14/qfRobertson.jpg)  
+![](https://i.ormos.uk/3b/75/3b75b371c33e89822ab468b084c0ecc37081d3aff29d6ed3eaeb3c99324bda07.jpg)  
 *Ian Robertson* 
 
  

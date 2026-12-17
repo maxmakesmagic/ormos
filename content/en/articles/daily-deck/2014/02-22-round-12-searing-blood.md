@@ -85,7 +85,7 @@ Shaun McLaren
  Lee Shi Tian  
  (Blue Moon)  
 
-[![](http://wizards.com//mtg/images/daily/events/arrowR.png)](https://web.archive.org/web/20140222000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptbng14/fm13)  
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)](https://web.archive.org/web/20140222000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptbng14/fm13)  
 [Raymond Tan  
  vs.  
  Jacob Wilson](https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptbng14/fm13) 

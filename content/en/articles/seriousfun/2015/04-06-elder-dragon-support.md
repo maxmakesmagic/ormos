@@ -151,7 +151,7 @@ I suspect this may be a "win more" card, but I'm running it anyway. The ability 
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Zirilan+of+the+Claw)](https://web.archive.org/web/20150406000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zirilan+of+the+Claw)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sneak+Attack)](https://web.archive.org/web/20150406000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sneak+Attack)
+[![](https://i.ormos.uk/6e/eb/6eeb503d3a34b4947174e9b93c0c01df5d95222dd5963295a098edbf172d0770.jpg)](https://web.archive.org/web/20150406000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sneak+Attack)
 
 [Zirilan of the Claw](https://web.archive.org/web/20150406000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zirilan+of+the+Claw) finds a Dragon, drops it onto the battlefield for you, and gives it haste. Admittedly, it does exile the Dragon at the end of the turn, but on your next turn, just get another Dragon! When you have the ability to get any Dragon in your deck, you can become something of a target, but you shouldn't need more than a couple of turns to find the Dragons you need to bring games to a quick end.
 
@@ -177,7 +177,7 @@ The benefit for them? They will die quickly.
 
 * * *
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Day+of+the+Dragons)](https://web.archive.org/web/20150406000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Day+of+the+Dragons)
+[![](https://i.ormos.uk/81/b3/81b308b34fa32edd49834c437915f873682fcc3019dc910a45e62d41867f705b.jpg)](https://web.archive.org/web/20150406000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Day+of+the+Dragons)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dragonshift)](https://web.archive.org/web/20150406000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonshift)
 

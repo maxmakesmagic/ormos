@@ -91,7 +91,7 @@ In this case, "The Sandbox" refers to the entire environment and what tools are 
 
 So, as you may have guessed, those are back in. To that end, this update to the cube has a handful of other cards being added for the sake of allowing other kinds of archetypes. These enablers are generally going to be effects that are harder to replace in their respective archetypes or have more unique effects.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Karmic+Guide)](https://web.archive.org/web/20211019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Karmic+Guide)
+[![](https://i.ormos.uk/4c/40/4c40ffbc78456cb8d3fbba1e68777750416126bb4afd232b32d9d9e8fb9ba21e.jpg)](https://web.archive.org/web/20211019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Karmic+Guide)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Old+Stickfingers)](https://web.archive.org/web/20211019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Old+Stickfingers)
 

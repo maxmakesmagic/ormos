@@ -61,7 +61,7 @@ render_recovery:
 ---
 *Alan Comer*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gphou02/928.jpg)  
+![](https://i.ormos.uk/e6/d9/e6d9b4da77850d18169f22cda161894994ea2e0879efb0a0ccd9844151b47973.jpg)  
 *Alex Shvartsman vs. Josh Smith*
 
 This Grand Prix qualified Josh Smith for his first PT. In the quarterfinals, he faced off against Pro Tour regular Alex Shvartsman.
@@ -75,7 +75,7 @@ In game 1, Alex came out very fast, casting 5 spells by turn 3. By the time the 
 
 **Game 2, Miracle Gro's Hardest Design Question**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gphou02/929.jpg)  
+![](https://i.ormos.uk/31/8b/318bd80fb56507d7e627fe0dd516ac64cc28c132c0fed850c94b2f021b7f3e50.jpg)  
 *Alex Shvartsman*
 
 When most people look at Miracle Gro, the first thing they ask, is how can the deck run only 10 lands and 4 Land Grants? The question of how much mana to put into a deck has been a common one throughout Magic's history, as the objective is to minimize the total number of losses to not enough land AND the number of losses to too much land. The lower the land total in the deck, the harder it is balance this issue.
@@ -84,7 +84,7 @@ In this game, Alex took a double mulligan. Josh then swept away Alex's first few
 
 **Game 3, The Sideboards Speak.**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gphou02/930.jpg)  
+![](https://i.ormos.uk/46/31/46318535d3e2045a4023d3184d51eb4e42a55094062955cf68964faec012127d.jpg)  
 *Josh Smith*
 
 In playtesting Miracle Gro, one combination of spells was always frustrating: Pernicious Deed/ Powder Keg and Counters. Throw in Shadowmage Infiltrator to help draw these and you have a tough, but fair match up. Josh has gone one better, he has BOTH Pernicious Deed and Powder Keg.

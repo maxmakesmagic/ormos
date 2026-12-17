@@ -61,10 +61,10 @@ archive_source:
   sha256: 5586d1248d3afe6a83639b36934cd1e903e53fd7cf58ab03a4fea65f886781dc
 render_recovery: []
 ---
-![](http://archive.wizards.com/mtg/images/daily/events/gpnag14/TOP8.jpg)
+![](https://i.ormos.uk/62/3d/623dbefc239de696a643ddc56c29ac0bacd41ac60832d564e17ff0f8ea8c698e.jpg)
 
   
-![](http://archive.wizards.com/mtg/images/daily/events/gpnag14/TOP8_kasuga.jpg)
+![](https://i.ormos.uk/46/11/461112548180b747dd96a63d709acd7aac58ea1af09f96c6409722a4bb9c17a0.jpg)
 
 Kasuga, Ryousuke**Age:** 25  
 **Hometown:** Chiba  
@@ -107,7 +107,7 @@ Kasuga, Ryousuke**Age:** 25
  
 
   
-![](http://archive.wizards.com/mtg/images/daily/events/gpnag14/TOP8_sim.jpg)
+![](https://i.ormos.uk/44/72/447228daacdd92803ba217af3c5ee23bbda739887efcd4dab8f9f239a4acd4d9.jpg)
 
 Chapman Sim**Age:** 28  
 **Hometown:** Singapore  
@@ -150,7 +150,7 @@ Chapman Sim**Age:** 28
  
 
   
-![](http://archive.wizards.com/mtg/images/daily/events/gpnag14/TOP8_sugiyama.jpg)
+![](https://i.ormos.uk/36/a4/36a4cbcbbaad1a4d76811925ffd6e99269cd0754921abf49949fb29fd6b744a9.jpg)
 
 Yuuya Sugiyama**Age:** 24  
 **Hometown:** Hiroshima  
@@ -196,7 +196,7 @@ Yuuya Sugiyama**Age:** 24
  
 
   
-![](http://archive.wizards.com/mtg/images/daily/events/gpnag14/TOP8_date.jpg)
+![](https://i.ormos.uk/bd/d2/bdd28082edcd5452477f8b93b2204d93baf670d680cdf3ad0e3129413211d1be.jpg)
 
 Hiroshi Date**Age:** 30  
 **Hometown:** Tokyo  
@@ -239,7 +239,7 @@ Hiroshi Date**Age:** 30
  
 
   
-![](http://archive.wizards.com/mtg/images/daily/events/gpnag14/TOP8_boku.jpg)
+![](https://i.ormos.uk/ce/da/ceda14fd3566931271c1c53bfa4b5305c73c1f24d0606400651600444ff69376.jpg)
 
 Takashi Boku**Age:** 25  
 **Hometown:** Okazaki  
@@ -285,7 +285,7 @@ Takashi Boku**Age:** 25
  
 
   
-![](http://archive.wizards.com/mtg/images/daily/events/gpnag14/TOP8_itagaki.jpg)
+![](https://i.ormos.uk/c4/ee/c4ee2ae14d3049f7d93bf28b59e87328a5cc6415ac04ae679c32583aef3dd582.jpg)
 
 Ryuuji Itagaki**Age:** 24  
 **Hometown:** Saitama  
@@ -328,7 +328,7 @@ Ryuuji Itagaki**Age:** 24
  
 
   
-![](http://archive.wizards.com/mtg/images/daily/events/gpnag14/TOP8_sato.jpg)
+![](https://i.ormos.uk/c0/87/c087ae4d442d9134691b550b52179b6fc90f6c31b412e6fb53d408a906ff47fb.jpg)
 
 Takatoshi Satou**Age:** 29  
 **Hometown:** Tokyo, Tachikawa  
@@ -379,7 +379,7 @@ Takatoshi Satou**Age:** 29
  
 
   
-![](http://archive.wizards.com/mtg/images/daily/events/gpnag14/TOP8_matsui.jpg)
+![](https://i.ormos.uk/23/b0/23b05c99b4b9a5df1e7a0d1d78e3619257561dfaec8cea59bb2cb6ccd8019ba6.jpg)
 
 Hisataka Matsui**Age:** 32  
 **Hometown:** Chiba  

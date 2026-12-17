@@ -106,7 +106,7 @@ One of the quirks of the Commander rules is that if a mana symbol appears in the
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Alesha%2C+Who+Smiles+at+Death)](https://web.archive.org/web/20161024000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Alesha%2C+Who+Smiles+at+Death)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Memnarch)](https://web.archive.org/web/20161024000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Memnarch)
+[![](https://i.ormos.uk/3a/18/3a182ff85bb4ce2bce6879638dff8c982effeebc67457038b00af7fb48b075ba.jpg)](https://web.archive.org/web/20161024000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Memnarch)
 
 We designed a bunch of "wild card" commanders along these lines. Hybrid mana legendary creatures with completely different hybrid mana activated abilities. Monocolored legendary creatures with three differently colored activation costs. Legendary artifact creatures with four-color activated abilities. And so on. I won't keep you in suspense on these: none of them worked out. The cards that were easiest to design were the hardest to concept, and vice versa. It's very important that *Magic* cards have a satisfying unity of mechanics and creative treatment, so we decided not to proceed with the "wild card" commanders.
 

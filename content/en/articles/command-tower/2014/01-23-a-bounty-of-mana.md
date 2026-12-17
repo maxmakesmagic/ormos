@@ -126,7 +126,7 @@ The other mana maker I've come to adore is Everflowing Chalice. Whether it's on 
 
 Unfortunately, neither alone solves a challenging problem: What if you want a lot of *colored* mana? Gilded Lotus is awesome, but fixed at three mana. Everything else gives you less. What if there was a way to make colored mana, both early and late in the game, for nearly any deck that wanted it, and it could scale anywhere from one to more mana that you'd ever need? 
 
-![](http://media.wizards.com/images/magic/tcg/products/bng/KDJ%29D%28jk2m2389/HHE9ZZ8ypL_EN.jpg) 
+![](https://i.ormos.uk/18/73/18730e19739e16c8f246f6fed16baa659e53721c9b8ac2aa78510790ec255a9c.jpg) 
 
   
 

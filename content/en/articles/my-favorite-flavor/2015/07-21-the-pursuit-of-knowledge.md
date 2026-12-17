@@ -120,7 +120,7 @@ These are some pretty useful tomes. Through the power of the printed word, Jace 
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thought+Reflection)](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thought+Reflection)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Think+Twice)](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Think+Twice)
+[![](https://i.ormos.uk/8a/6e/8a6e8b5ee28cc03c1f2fd5f64b360b2c2eba90ebc625d506ad1d76901a1ac262.jpg)](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Think+Twice)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Careful+Study)](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Careful+Study)
 
@@ -128,9 +128,9 @@ These are some pretty useful tomes. Through the power of the printed word, Jace 
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Minds+Aglow)](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Minds+Aglow)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Brainstorm)](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brainstorm)
+[![](https://i.ormos.uk/6e/a0/6ea0b1168c672419020b99c05a50737a000427c31abcd38600816add24adfb71.jpg)](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brainstorm)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ponder)](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ponder)
+[![](https://i.ormos.uk/f2/a0/f2a0089be175ffba3456b055c13a55b88812cc4ad796e470c9596e46d9977dd7.jpg)](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ponder)
 
 Studying pays off, eh? With these cards in your deck, you're never going to be staring at an empty hand.
 
@@ -140,9 +140,9 @@ Studying pays off, eh? With these cards in your deck, you're never going to be s
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=3112)](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=3112)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Scroll+Rack)](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scroll+Rack)
+[![](https://i.ormos.uk/b4/5f/b45fdf2ff8d47181b4b08340e1534ad6f39d737220b9bc649267f5b7937c3ba4.jpg)](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scroll+Rack)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mystical+Tutor)](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystical+Tutor)
+[![](https://i.ormos.uk/8d/74/8d7491fc2b2774b10422c0af22092f1699a00f4b32d1f33838d8ba7f266e5b3a.jpg)](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystical+Tutor)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Personal+Tutor)](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Personal+Tutor)
 
@@ -176,7 +176,7 @@ In the official lore, most of Jace's studies either happened alone or with Alham
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mind+Games)](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind+Games)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Meishin%2C+the+Mind+Cage)](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Meishin%2C+the+Mind+Cage)
+[![](https://i.ormos.uk/4e/0f/4e0f4a9a78b7a2dab1a26f8f5bb2b30bd970e0a2250df9dd520f0987559e5272.jpg)](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Meishin%2C+the+Mind+Cage)
 
 Magical academia is a cutthroat world. I'm sure Jace wants to play by the rules, but that isn't always possible. Sometimes, even the most civilized of scholars is pressured into loaning a bloody tome to that pompous jerk in the first row instead of the copy of [Tarmogoyf](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf) Geometry he asked for. No sense in letting him throw off the grading curve for no reason, right?
 
@@ -197,7 +197,7 @@ The correct way to play this card:
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mind+Sculpt)](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind+Sculpt)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mesmeric+Orb)](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mesmeric+Orb)
+[![](https://i.ormos.uk/89/7a/897a9dffc8811ec322824ec962feb326c343a96fe5d389464858b456e32d7052.jpg)](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mesmeric+Orb)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dreamborn+Muse)](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dreamborn+Muse)
 
@@ -209,9 +209,9 @@ Milling people out in Commander is hard. I have a [Phenax, God of Deception](htt
 
 * * *
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Counterspell)](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterspell)
+[![](https://i.ormos.uk/be/e2/bee221747817537867b2c0273a776d682d82a6f07225ffe9b67fb36bcd98107b.jpg)](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterspell)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Negate)](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Negate)
+[![](https://i.ormos.uk/08/b1/08b11db9938589388de5a798b7700cf85f5dbfc8e6f5055be5e01c336b6207da.jpg)](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Negate)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Control+Magic)](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Control+Magic)
 
@@ -231,7 +231,7 @@ Some might say that the pursuit of knowledge is its own reward, but I'd still li
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rings+of+Brighthearth)](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rings+of+Brighthearth)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Voltaic+Key)](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voltaic+Key)
+[![](https://i.ormos.uk/e5/ea/e5eaca9a08e32023e5d507b348b9d6838fd1eceeac56c285bc768769f40a2b91.jpg)](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voltaic+Key)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Everflowing+Chalice)](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Everflowing+Chalice)
 
@@ -243,7 +243,7 @@ These first four cards combine in various ways to generate infinite mana. I'm no
 
 * * *
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mind+Over+Matter)](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind+Over+Matter)
+[![](https://i.ormos.uk/e4/c8/e4c80fc8ba8e240d0cc3908295049e37859a76c41287659d65f7b3a58b215520.jpg)](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind+Over+Matter)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Azami%2C+Lady+of+Scrolls)](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Azami%2C+Lady+of+Scrolls)
 
@@ -255,7 +255,7 @@ Who needs to draw cards one at a time when you can simply pick up your whole dec
 
 * * *
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mind%27s+Desire)](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind%27s+Desire)
+[![](https://i.ormos.uk/f0/fd/f0fd23eddee6bc4d278684a12318d83a029317a68b9948b4e7c2e8ec533d412d.jpg)](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind%27s+Desire)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Brain+Freeze)](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brain+Freeze)
 

@@ -135,11 +135,11 @@ In many ways, "Guided by Nature" is the quintessential green deck. Between small
 
 When black and green join forces, the graveyard is never the final resting place for a creature. If your opponents want to rid the board of your threats, exile is the only place that will truly keep them safe. [Meren of Clan Nel Toth](https://web.archive.org/web/20170529000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Meren+of+Clan+Nel+Toth) is a commander that specializes in ensuring that the more creatures that go to your graveyard, the fewer remain there. And with many potent sacrifice outlets, self-milling cards, and death triggers, you should have no worries about filling your graveyard with plenty of intimidating threats to recur. When you finally recur those threats and don't want to sacrifice them, you should have plenty of tokens to sacrifice in their stead thanks to ample token generation.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Verdant+Force)](https://web.archive.org/web/20170529000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Verdant+Force)
+[![](https://i.ormos.uk/45/e6/45e692ab90fb47132781cf3e176b4fbbab2f29cd1e99d845932d70a5a5b29a6f.jpg)](https://web.archive.org/web/20170529000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Verdant+Force)
 
 Meren is a commander strongly focused on synergy, and her accompanying deck packs plenty of it. Meren flies under the radar with a steady series of creatures that often seem unassuming at first. However, as the game progresses and your minions grow in strength and refuse to stay dead, you'll see your opponents scrambling to keep up with creatures entering the battlefield from both your hand and your graveyard. In fact, death will often only bolster your offense.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Phyrexian+Plaguelord)](https://web.archive.org/web/20170529000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Plaguelord)
+[![](https://i.ormos.uk/e9/85/e9851ff93c95fbff76aea1603a9aec868d121b17ed1b09a666f5eb56a796d8af.jpg)](https://web.archive.org/web/20170529000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Plaguelord)
 
 With "Plunder the Graves," death becomes your most valuable resource. It is a resource that can empower your forces, sap away your opponents' life, or create more creatures under your command. And when you set up your board correctly, your opponents will often suffer from the deaths of your creatures even more than you're benefitting.
 

@@ -75,7 +75,7 @@ I like checking back on Modern every few months, especially when there have been
 
 And by that I mean that the two main combo decks right now are land-based. Combo in Modern is a many-headed beast, but it just so happens that two of the biggest non-interactive decks rely on playing sweet lands and tapping them for lots of mana. The finals of the [Starcitygames.com Invitational in Columbus](http://sales.starcitygames.com/deckdatabase/deckshow.php?event_ID=21&t%5BT3%5D=28&start_date=2015-06-05&end_date=2015-06-07&order_1=finish&limit=8&action=Show+Decks) was a battle between these two decks, so that's a good place to start as any.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Urza%27s+Tower)](https://web.archive.org/web/20150612000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urza%27s+Tower)
+[![](https://i.ormos.uk/99/ca/99cac9ee67609bb9e3450e1885f2c8683499a0eff8b94a47f1070a1bb363a2f5.jpg)](https://web.archive.org/web/20150612000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urza%27s+Tower)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Grove+of+the+Burnwillows)](https://web.archive.org/web/20150612000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grove+of+the+Burnwillows)
 
@@ -295,7 +295,7 @@ The most exciting [Blood Moon](https://web.archive.org/web/20150612000000/http:/
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tasigur%2C+the+Golden+Fang)](https://web.archive.org/web/20150612000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tasigur%2C+the+Golden+Fang)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blood+Moon)](https://web.archive.org/web/20150612000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Moon)
+[![](https://i.ormos.uk/66/4a/664a341ab4fb1c6b5a1df1820c0a74d4fd27e04ddc22d5a8333bf1c36ad4edf4.jpg)](https://web.archive.org/web/20150612000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Moon)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cryptic+Command)](https://web.archive.org/web/20150612000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cryptic+Command)
 

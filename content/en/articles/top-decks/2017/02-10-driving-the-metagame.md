@@ -285,7 +285,7 @@ Another way to combat Vehicles is to go a more controlling route. [Torrential Ge
 
 This is an underplayed option, but one I like a lot more now given the prevalence of [Scrapheap Scrounger](https://web.archive.org/web/20170210000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scrapheap+Scrounger). There were 31 Scroungers in the Top 8 of the Pro Tour, and Expulsion deals with them while also bouncing another attacker.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shock)](https://web.archive.org/web/20170210000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock)
+[![](https://i.ormos.uk/8b/4b/8b4b55e94cefebf222a9147effdcb9b0af7a1df25db9271dd48063dd42c63701.jpg)](https://web.archive.org/web/20170210000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock)
 
 This is an unassuming card, but one that lets you start playing defense on turn one. That's critical in a world of one-drops, and [Shock](https://web.archive.org/web/20170210000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock) is the kind of answer you need to survive long enough to get your powerful cards online.
 

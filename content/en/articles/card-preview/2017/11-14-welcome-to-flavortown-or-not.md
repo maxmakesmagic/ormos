@@ -91,7 +91,7 @@ One trick *Unhinged* had was a "words matter" theme. [Carnivorous Death-Parrot](
 
 But one of the many ways words could matter was the artist of the card. Suddenly, the basic lands you played should match—or not—for more reasons than personal aesthetics. Minimizing the power of an opponent's [Circle of Protection: Art](https://web.archive.org/web/20171114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Circle+of+Protection%3A+Art) or [Framed!](https://web.archive.org/web/20171114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Framed%21) was a sideboard and deck construction consideration.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=My+First+Tome)](https://web.archive.org/web/20171114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=My+First+Tome)
+[![](https://i.ormos.uk/ab/8e/ab8efd54fa9cb9a0cd4e7012dd13bf934a75ca1f59641e0bd9ff02326108d9ad.jpg)](https://web.archive.org/web/20171114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=My+First+Tome)
 
 Another words-mattering consideration was flavor text. [Frazzled Editor](https://web.archive.org/web/20171114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frazzled+Editor) looks overpowered at a glance, but [flavor text doesn't make a card "wordy."](http://markrosewater.tumblr.com/post/112272557693/un-rules-question-does-protection-from-wordy) [My First Tome](https://web.archive.org/web/20171114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=My+First+Tome) put memories—and Vorthos know-how—to the test. And we already covered [Carnivorous Death-Parrot](https://web.archive.org/web/20171114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Carnivorous+Death-Parrot).
 

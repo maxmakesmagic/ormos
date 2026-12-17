@@ -59,7 +59,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gphou02/945.jpg)  
+![](https://i.ormos.uk/87/d9/87d949d05c0c096fa9bffbf1b8697493df68f3373ba368efdf6782079e4e70b1.jpg)  
 *Dan O'Mahoney-Schwartz vs. Jonathan Pechon*
 
 ### Game 1
@@ -70,7 +70,7 @@ The seemingly never-ending supply of threats continued as Spiritmonger resolved,
 
 1-0 Pechon
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gphou02/946.jpg)  
+![](https://i.ormos.uk/2b/44/2b4442ddc8035d82746001c393b07d9e46d4759faf646a1330bd9d068447b08d.jpg)  
 *Jonathan Pechon*
 
 DanOMS sideboarded in Legacy's Allure, Swords to Plowshares, and Meddling Mage. Surprisingly, he took out Winter Orbs which often provide a path to victory in a difficult matchup. Pechon, on the other hand, had some sideboard technology in the form of Sphere of Resistance. He also brought in Seal of Cleansing and Reprisal. To make these changes he reduced his creature count and may have sideboarded too many cards.
@@ -83,7 +83,7 @@ Fortunately for Pechon, a second Spectral Lynx resolved and held the fort. After
 
 1-1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gphou02/947.jpg)  
+![](https://i.ormos.uk/33/a3/33a3278ff9cbec14580ac33c4ce6116feeb281ade96a33950270d885018cc35b.jpg)  
 *Dan O'Mahoney-Schwartz*
 
 Seeing that DanOMS was wise to his Sphere of Resistance plan, Pechon took them back out and added some creatures and Slay before Game 3.

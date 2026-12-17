@@ -176,8 +176,8 @@ Here's a far-from-comprehensive list of staples I might want to include in "Feli
 
 **Green**
 
-*   [![Tooth and Nail](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tooth+and+Nail)](https://web.archive.org/web/20170825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tooth+and+Nail)
-*   [![Sylvan Library](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sylvan+Library)](https://web.archive.org/web/20170825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Library)
+*   [![Tooth and Nail](https://i.ormos.uk/35/00/3500d372a667565b86d9cca1215bf0493eb404a7334f7a21a97f2e78c97890ea.jpg)](https://web.archive.org/web/20170825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tooth+and+Nail)
+*   [![Sylvan Library](https://i.ormos.uk/c5/81/c5810955ab414c83f5eee56a2c472ee06227d97e00a85119dcd24cbaa80db6f8.jpg)](https://web.archive.org/web/20170825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Library)
 *   [![Praetor's Counsel](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Praetor%27s+Counsel)](https://web.archive.org/web/20170825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Praetor%27s+Counsel)
 *   [![Genesis Wave](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Genesis+Wave)](https://web.archive.org/web/20170825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Genesis+Wave)
 *   [![Craterhoof Behemoth](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Craterhoof+Behemoth)](https://web.archive.org/web/20170825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Craterhoof+Behemoth)
@@ -185,7 +185,7 @@ Here's a far-from-comprehensive list of staples I might want to include in "Feli
 **White**
 
 *   [![Land Tax](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Land+Tax)](https://web.archive.org/web/20170825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Land+Tax)
-*   [![Oblivion Ring](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Oblivion+Ring)](https://web.archive.org/web/20170825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oblivion+Ring)
+*   [![Oblivion Ring](https://i.ormos.uk/99/67/99674e5727bd5298767c16d7424d1c1250a25d18f657b7ae0e016612b27ede02.jpg)](https://web.archive.org/web/20170825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oblivion+Ring)
 *   [![Faith's Fetters](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Faith%27s+Fetters)](https://web.archive.org/web/20170825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Faith%27s+Fetters)
 *   [![Dawn Charm](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dawn+Charm)](https://web.archive.org/web/20170825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dawn+Charm)
 *   [![247297](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=247297)](https://web.archive.org/web/20170825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=247297)

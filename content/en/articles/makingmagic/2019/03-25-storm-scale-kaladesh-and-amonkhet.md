@@ -192,7 +192,7 @@ With all that covered, it's time to start grading mechanics.
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Whip+of+Erebos)](https://web.archive.org/web/20190325000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whip+of+Erebos)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Reaper+King)](https://web.archive.org/web/20190325000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reaper+King)
+[![](https://i.ormos.uk/44/c0/44c027632c4cc1ef9981a79a17a3e027070f2d44f6e96f681522453ffc0e7801.jpg)](https://web.archive.org/web/20190325000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reaper+King)
 
 **Popularity: Popular**
 

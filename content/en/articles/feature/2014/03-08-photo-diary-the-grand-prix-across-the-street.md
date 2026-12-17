@@ -65,11 +65,11 @@ Think you've been to a big Grand Prix?
 
 Grand Prix Richmond is vast. This is the main hall before the players arrived:
 
-![](http://archive.wizards.com/mtg/images/daily/events/gprich14/Empty.jpg)
+![](https://i.ormos.uk/92/80/9280f9ce4ea92424c8cc7c2a909d5d3346b52197d4d9b0020c0cf7af4639796e.jpg)
 
 Then, the flood arrived.
 
-![](http://archive.wizards.com/mtg/images/daily/events/gprich14/Full.jpg)
+![](https://i.ormos.uk/0c/98/0c9822e3573bb8f9a6e5d8ab67acb8535e0a2a9ac7c2dce0d466ca176e32caae.jpg)
 
 But if you could count everyone in the room with feature match tabls you'd come up nearly 1,600 players short. Why? Grand Prix Richmond is too large for the main hall, so one of the flights was set up across the street.
 
@@ -77,7 +77,7 @@ No, really. It's that vast.
 
 First, you leave the main hall:
 
-![](http://archive.wizards.com/mtg/images/daily/events/gprich14/Out.jpg)
+![](https://i.ormos.uk/2a/b5/2ab5d783e6d9398f5c4d3546ed267bbcd8c19226ec13e650f0e0b934302a6600.jpg)
 
 Then, head down the hallway until you ascend the escalator:
 
@@ -85,7 +85,7 @@ Then, head down the hallway until you ascend the escalator:
 
 You're then greeted by another, longer hallway to traverse:
 
-![](http://archive.wizards.com/mtg/images/daily/events/gprich14/Hallway.jpg)
+![](https://i.ormos.uk/ce/3a/ce3ad316a55d7cedafc2cf8cec941ea07c231524478faaa1939ae4f145410051.jpg)
 
 The sunny skywalk across the street is next:
 

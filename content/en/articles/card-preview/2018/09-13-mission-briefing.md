@@ -125,7 +125,7 @@ Moreover, it's the right thing when you need it to be. Let's say your control de
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Essence+Scatter)](https://web.archive.org/web/20180913000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Essence+Scatter)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Negate)](https://web.archive.org/web/20180913000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Negate)
+[![](https://i.ormos.uk/08/b1/08b11db9938589388de5a798b7700cf85f5dbfc8e6f5055be5e01c336b6207da.jpg)](https://web.archive.org/web/20180913000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Negate)
 
 [Essence Scatter](https://web.archive.org/web/20180913000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Essence+Scatter) is great against creature-heavy decks like quick, aggressive decks and midrange. On the flip side, it's pretty weak against control decks; control decks generally have very few creatures to counter.
 

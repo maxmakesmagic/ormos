@@ -229,7 +229,7 @@ This build of the deck uses a bunch of smaller, individually less-important crea
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Zulaport+Cutthroat)](https://web.archive.org/web/20160428000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zulaport+Cutthroat)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nantuko+Husk)](https://web.archive.org/web/20160428000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nantuko+Husk)
+[![](https://i.ormos.uk/cf/97/cf97032bffe8ee8317474d8fec2509157774d4fbf3ac6b7c42933751a64d9b9e.jpg)](https://web.archive.org/web/20160428000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nantuko+Husk)
 
 Whenever one of your creatures dies, [Zulaport Cutthroat](https://web.archive.org/web/20160428000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zulaport+Cutthroat) drains your opponent for 1. [Nantuko Husk](https://web.archive.org/web/20160428000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nantuko+Husk) lets you sacrifice creatures at will. On the surface, this doesn't sound too crazy...until you begin to realize that this deck is full of token creation, like [Blisterpod](https://web.archive.org/web/20160428000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blisterpod) and [Catacomb Sifter](https://web.archive.org/web/20160428000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Catacomb+Sifter), as well as a [Collected Company](https://web.archive.org/web/20160428000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Collected+Company) engine that can find multiple pieces of your combo.
 

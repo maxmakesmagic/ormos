@@ -121,7 +121,7 @@ Since [Gisela](https://web.archive.org/web/20140212000000/http://gatherer.wizard
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plea+for+Guidance)](https://web.archive.org/web/20140212000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plea+for+Guidance)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Incinerate)](https://web.archive.org/web/20140212000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Incinerate)
+[![](https://i.ormos.uk/3e/6e/3e6e2f9ddaaa67aaff0a734bd9deb5af426c3a1502268ae32d6d68dcd4991c88.jpg)](https://web.archive.org/web/20140212000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Incinerate)
 
 I've also added in two copies of [Blasphemous Act](https://web.archive.org/web/20140212000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blasphemous+Act). They can help you control early onslaughts from creature decks, and can be used to deal an absurd amount of damage with [Repercussion](https://web.archive.org/web/20140212000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Repercussion), provided your opponent has a few creatures. Speaking of which, [Forbidden Orchard](https://web.archive.org/web/20140212000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forbidden+Orchard) will give you something to deal damage to in case your opponent is playing a creatureless deck.
 

@@ -150,7 +150,7 @@ Sort by:
 
 60 Cards 
 
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Remand)
+![](https://i.ormos.uk/fa/a8/faa841c7d214391a3ef7e8ff3967f714ebd4acf78d66a2aab1ccfdfd393d5b74.jpg)
 
 [Deal Another Hand](https://web.archive.org/web/20140611000000/https://magic.wizards.com/en)
 
@@ -158,7 +158,7 @@ Sort by:
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cancel)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Opportunity)
+*   ![](https://i.ormos.uk/bd/b2/bdb280250ca034cd7745e98e51370b47ba0472dd310d0fca107791e8a031f7d6.jpg)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
 
@@ -250,7 +250,7 @@ Sort by:
 
 60 Cards 
 
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Foul+Imp)
+![](https://i.ormos.uk/74/83/748306c052e30fcab8f9fbd79bf8d0c6f27674457be6d9fd3b64fa11c31f74e0.jpg)
 
 [Deal Another Hand](https://web.archive.org/web/20140611000000/https://magic.wizards.com/en)
 
@@ -546,7 +546,7 @@ Sort by:
 
 [Deal Another Hand](https://web.archive.org/web/20140611000000/https://magic.wizards.com/en)
 
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kitsune+Blademaster)
+*   ![](https://i.ormos.uk/fd/16/fd1611fdada7de8ad832199e17232b63005f1e6bc07c81ac09168bd6780526e3.jpg)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Devoted+Retainer)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ronin+Warclub)
@@ -696,11 +696,11 @@ Sort by:
 
 [Deal Another Hand](https://web.archive.org/web/20140611000000/https://magic.wizards.com/en)
 
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Volcanic+Dragon)
+*   ![](https://i.ormos.uk/9c/41/9c416964dc337fbb0b6d3ef865a4b2a3d63857aabc9e2aeb45a7ca5695f5fb56.jpg)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sacred+Wolf)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Farhaven+Elf)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Last+Gasp)
+*   ![](https://i.ormos.uk/bd/2b/bd2b724dedff3d2bb57936211710376fd58cf82cfdd6c37d7f68da6d3a995f50.jpg)
+*   ![](https://i.ormos.uk/5f/f9/5ff941f0e8d153a90b0c72e2c3546ad53e9a3aa478e51cc1601de1be1d041392.jpg)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Valley+Rannet)
 
