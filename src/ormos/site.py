@@ -620,26 +620,28 @@ class Site:
         )
         if minisites:
             choices.append((MINISITES_ROUTE, "Minisites", len(minisites)))
-        self.home_page(choices, [a.path for a in articles if a.path in listed_paths])
+        self.groups_page("/", SITE_NAME, choices)
+        self.random_article_page(
+            [article.id for article in articles if article.path in listed_paths]
+        )
         self.search_navigation(records, media_records)
 
-    def home_page(self, groups: list[CountedLink], article_paths: list[str]) -> None:
-        """Let the browser fetch just one batch of paths per random article."""
+    def random_article_page(self, article_ids: list[str]) -> None:
+        """Let the browser fetch just one batch of permanent IDs per random article."""
         size = RANDOM_ARTICLE_BATCH_SIZE
-        for start in range(0, len(article_paths), size):
+        for start in range(0, len(article_ids), size):
             write_new(
                 self.output / "assets" / "random-articles" / f"{start // size}.json",
-                json.dumps(article_paths[start : start + size]),
+                json.dumps(article_ids[start : start + size]),
             )
         self.page(
-            "/",
+            "/random",
             render_page(
-                "directory.html",
-                SITE_NAME,
-                "/",
-                groups=groups,
-                script="/assets/random-article.js" if article_paths else "",
-                article_count=len(article_paths),
+                "random-article.html",
+                "Random article",
+                "/random",
+                script="/assets/random-article.js" if article_ids else "",
+                article_count=len(article_ids),
                 batch_size=size,
             ),
         )

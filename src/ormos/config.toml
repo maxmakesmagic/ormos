@@ -55,3 +55,7 @@ label = "Minisites"
 [[navigation]]
 path = "/search"
 label = "Search"
+
+[[navigation]]
+path = "/random"
+label = "Random"

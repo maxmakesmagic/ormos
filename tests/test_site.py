@@ -68,19 +68,25 @@ def test_random_article_batches(
     _write_navigation(tmp_path, [branch, first, intro, event, deck, last])
 
     home = site_file(tmp_path, "/").read_text(encoding="utf-8")
-    assert 'src="/assets/random-article.js"' in home
-    assert 'data-count="3" data-batch-size="2"' in home
+    assert 'href="/random"' not in home
+    for path in (first.path, "/articles", "/search"):
+        page = site_file(tmp_path, path).read_text(encoding="utf-8")
+        assert '<a href="/random">Random</a>' in page
+        assert "random-article.js" not in page
+    random_page = site_file(tmp_path, "/random").read_text(encoding="utf-8")
+    assert 'src="/assets/random-article.js"' in random_page
+    assert 'data-count="3" data-batch-size="2"' in random_page
     batches = tmp_path / "assets" / "random-articles"
-    assert json.loads((batches / "0.json").read_text()) == [first.path, intro.path]
-    assert json.loads((batches / "1.json").read_text()) == [last.path]
+    assert json.loads((batches / "0.json").read_text()) == [first.id, intro.id]
+    assert json.loads((batches / "1.json").read_text()) == [last.id]
 
 
 def test_no_random_article_without_articles(tmp_path: Path) -> None:
-    """Omit the button and script if the archive only contains events."""
+    """Keep the Random link usable when the archive only contains events."""
     _write_navigation(tmp_path, [_document("event", "2004-02-07", "event")])
-    home = site_file(tmp_path, "/").read_text(encoding="utf-8")
-    assert "Random article" not in home
-    assert "random-article.js" not in home
+    page = site_file(tmp_path, "/random").read_text(encoding="utf-8")
+    assert "There are no articles" in page
+    assert "random-article.js" not in page
 
 
 def test_author_table_groups_associated_article_pages(tmp_path: Path) -> None:
