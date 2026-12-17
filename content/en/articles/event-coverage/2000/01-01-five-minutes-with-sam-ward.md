@@ -44,7 +44,7 @@ archive_source:
   sha256: 5972ccc303e7d8cfa46f34b02043308ba2723841ad741d1f609a8b6952fb1021
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ausnat01/988.jpg)*Sam Ward*
+![](https://i.ormos.uk/49/3b/493b3fe74301fde2ace7788326110638a589eea01226a8aa7fdc488f3009e117.jpg)*Sam Ward*
 
 Flying in from Perth on Monday to go clubbing and play test with Dane Coltman, Sam Ward could be the most prepared player for this years Nationals. At the age of 24 Sam is a student, who began playing Magic 6 years ago in 95. His best finish was top 4 at APAC which qualified him for worlds, however shortly before his flight he was very ill and the flight made it worse, marring what could have been one of Australia's best ever finishes at the event.
 

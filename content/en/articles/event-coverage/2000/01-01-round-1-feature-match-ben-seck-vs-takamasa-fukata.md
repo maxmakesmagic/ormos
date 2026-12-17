@@ -44,7 +44,7 @@ archive_source:
   sha256: c2183ceb0a99e19e0fd7bde1ef86f7b1e6359aee8bdfc0250f143c6fdf0627c8
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/APAC01/970.jpg)*Ben Seck vs. Takamasa Fukata*
+![](https://i.ormos.uk/b5/9e/b59ec3cbd38ae5752674126fb1a6f47785222e12a89304f4eeb3ae1601e805bf.jpg)*Ben Seck vs. Takamasa Fukata*
 
 Practicing male model "The" Ben Seck was quick to strip off his sweatshirt to reveal a shirt from the new "Seck" line of clothing. Sporting his name on the front and "Ben Seck - That's all you need to know" on the back, it personified Seck's outgoing and confident nature. Fukata, who received an invitation from finishing in the Top 8 of Japanese Nationals, was a bit more subdued but seemed quietly confident and was obviously comfortable in the feature match area. Fukata is best known for being a Buddhist priest, while Ben is known on the Internet for this outgoing and friendly nature.
 
@@ -60,7 +60,7 @@ Despite this setback, Fukata tapped out to play a Minotaur Illusionist to take c
 
 Another Lay of the Land stalled Seck's semi-aggressive start, as the Stormscape Apprentice was able to hold back the Airship leaving only the Thrush attacking. But Fukata didn't seem to have many threats of his own as he continued to play lots of land and few spells. Despite Seck predicting Jilt as he flexed his muscles for WotC photographers and fans alike, Fukata passed his turn and took another point of damage from the Thrush.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/APAC01/971.jpg)*Ben Seck*
+![](https://i.ormos.uk/d7/fa/d7fa87cf249bb9eb0d36e55e2037386f250f9d4f1bf42f46e345ac80045af7d6.jpg)*Ben Seck*
 
 Seck then introduced his friend "Bob" - a Penumbra Bobcat, and Fukata just had to say hello and let it hit play as he played his eighth land on turn eight! With the ground locked and everyone just drawing land, the game was not the nail-biting spectacle one hopes for from a Feature Match.
 
@@ -78,7 +78,7 @@ The Exclude led to a Slingshot Goblin that would appear to be able to solve the 
 
 Things changed, but not significantly, as Seck drew Serpentine Kavu and played it as a blocker. But he was quickly running out of time as Fukata revealed his "killer combo" by using the Sisay's Ingenuity from many turns ago to turn the normally green Familiar blue and shot it with the Goblin. He followed this up the next turn by removing the undead Bobcat the same way.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/APAC01/969.jpg)*Takamasa Fukata*
+![](https://i.ormos.uk/21/ff/21ffa463f8374792394381a82e07a27cac4978a056275347bf7c88ce27245888.jpg)*Takamasa Fukata*
 
 Even the Serpentine Kavu fell to the might of the Slingshot Goblin as Fukata used it's ability in conjunction with the Ingenuity and Tribal Flames to leave Seck with only a Horned Kavu able to block (the Apprentice continued to tap the Airship). Fukata decided it was time to begin attacked and served with the Illusionist and a formerly useless Spirit Weaver.
 

@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/masterssd02/a911.jpg)*Brock Parker vs. Brian Hegstad*
+![](https://i.ormos.uk/65/d9/65d98e558ecd86d2a8e9f35f293794acd1c4f8e3ed815f5c7cb2bec487829fe4.jpg)*Brock Parker vs. Brian Hegstad*
 
 In a sea of blue-black decks, Brian Hegstad and Brock Parker stick out as rogues. Hegstad is running a Brian Kibler special: MysticEnforcer.deck. Kibler's love affair with 6/6 fliers is well known and the Enforcer is his latest favorite "dragon." The deck that was built around those four Enforcers is full of cantrips and counters (Memory Lapse - Predict is always fun.). There aren't any other creatures in the main, but the sideboard is full of men and Hegstad can transform into a green-whiter beatdown deck with Mongrels and Armadillo Cloaks if he wants to. Brock Parker is running a 244-card Battle of Wits decks.
 

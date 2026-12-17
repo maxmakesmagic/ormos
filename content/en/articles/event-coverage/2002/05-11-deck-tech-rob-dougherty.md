@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpmil02/979.jpg)
+![](https://i.ormos.uk/6a/70/6a70c16747a9d76e059851d94af6cabe60d4619ea8941677b32cc00473165624.jpg)
 
 Rob Dougherty: the owner of Your Move Games, a pro tour champion, and all around great guy. Rob had three byes today, so it gave him time to sit down with me and discuss his deck choice for the day. 
 

@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptbos02/a983.jpg)
+![](https://i.ormos.uk/71/37/7137d745f528f7a14bbe6bf8025c2fcd89be9915850cb7b70bb3a3311f1fe8f8.jpg)
 
 This weekend marks the fourth Team Pro Tour in history. The first one was held in Washington D.C., and was won by Your Move Games. A few years have passed since then, and many groups that once defined the team format such as Potato Nation have broken up. Politics have become a huge part of deciding how teams are formed, with players maneuvering themselves into getting on the best team possible, or in some cases, getting qualified for the tournament in the first place. Yet, through all of this, Your Move Games has remained a constant. Aside from all their individual accomplishments, their achievements as a team cannot be ignored. They have won a Pro Tour in this format, as well as a Grand Prix. Additionally, the fact that all three members have known each other for a long time and live in the same area gives them an advantage over mercenary teams that are made up of players from different locations. 
 

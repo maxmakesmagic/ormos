@@ -44,7 +44,7 @@ archive_source:
   sha256: d9dc4a750587fba037e88a7b4954307c9f038905e5ec4e6fe6c4d926659dd65f
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpmil02/916.jpg)
+![](https://i.ormos.uk/ed/45/ed451ec7b6c390e04d566e1d09aeb2b64f279609b6c4dd0e035143432c7642a8.jpg)
 
 It was a wild one here in the Dairy and Beer Belt. The masses were clamoring for more Standard events, so when Magic Organized Play offered a Grand Prix in the format, people turned out in droves. Over 650 competitors filed in to the Four Points Sheraton in Milwaukee, Wisconsin to do battle with atogs, elephants, and goblin soldiers.
 

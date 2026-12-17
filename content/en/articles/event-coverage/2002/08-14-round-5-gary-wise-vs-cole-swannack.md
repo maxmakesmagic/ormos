@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds02/a912.jpg)
+![](https://i.ormos.uk/ab/c5/abc587c06cdcf027c8a43897acfb12def4929969ca94d668d3a001986ebde6bb.jpg)
 
 For years, Gary Wise has yearned to square off against an equal. Someone whose maturity, wisdom, and raw talent matched his own. Today, in thirteen year-old Cole Swannack, he has found that equal.
 
@@ -77,7 +77,7 @@ Swannack 1 - Wise 0
 
 Down a game, Wise's mood turned serious. Just because Swannack is thirteen doesn't give him a free ride to 4-1. Besides, sportsmanship demands you play your best, out of respect for your opponent's abilities. After the drubbing he got Game 1, Wise had respect in abundance.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds02/a913.jpg)
+![](https://i.ormos.uk/88/ac/88ac70a0fb9953fcf83934831e6324707da8e6baad0fa661142747e3ed17ac03.jpg)
 
 He kicked off, and again opened with [Careful Study](https://web.archive.org/web/20020814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Careful+Study), this time discarding [Basking Rootwalla](https://web.archive.org/web/20020814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Basking+Rootwalla) and [Deep Analysis](https://web.archive.org/web/20020814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deep+Analysis). Swannack did the same, but his Rootwalla was joined by [Roar of the Wurm](https://web.archive.org/web/20020814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Roar+of+the+Wurm). They compared [Merfolk Looter](https://web.archive.org/web/20020814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Merfolk+Looter)s.
 
@@ -97,7 +97,7 @@ The worst part of it was that Swannack was holding the second Burst, meaning tha
 
 Swannack 1 - Wise 1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds02/a914.jpg)
+![](https://i.ormos.uk/03/b1/03b12d80755c4fd46f8aedd81b2c3aa38609af39d5fbd476262b826421b30357.jpg)
 
 Wise was really worried about [Aether Burst](https://web.archive.org/web/20020814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aether+Burst), putting in [Sylvan Safekeeper](https://web.archive.org/web/20020814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Safekeeper) to combat it. He had to mulligan his first hand. Swannack, going first, had already found his acceptable.
 

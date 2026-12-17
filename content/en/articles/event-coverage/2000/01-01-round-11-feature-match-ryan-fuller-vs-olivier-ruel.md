@@ -44,7 +44,7 @@ archive_source:
   sha256: cfbe6af773478ad4047f745692b200f0382bd3a45448e773b17658909c46693b
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPVAL01/904.jpg) They are back in the feature match area producing the same amount of noise and trading jokes left and right. They might be great pros but they surely can't speak Spanish. Between the two of them, and with the valuable help of Raphael Levy, they must have stabbed Cervantes' language a million times while they sleeved their decks. 
+![](https://i.ormos.uk/92/8d/928da09487695ecadbe85e19e9757704668707973680f2e7d8ccbe35b81e2c56.jpg) They are back in the feature match area producing the same amount of noise and trading jokes left and right. They might be great pros but they surely can't speak Spanish. Between the two of them, and with the valuable help of Raphael Levy, they must have stabbed Cervantes' language a million times while they sleeved their decks. 
 
 "Yo te amo mio amigo" - Was Olivier's kindest remark to Ryan Fuller. I can't print the rest without being arrested for violent profanity. That, and because I was asked to withhold the gory details. Not really asked, more "threatened" . . . 
 
@@ -64,7 +64,7 @@ Ryan 1 - 0 Olivier
 
 Olivier first plays was an Skyscape Familiar while Ryan used a Vodalian Merchant to draw a card discarding an island. He joked about being mana-screwed and that he shouldn't have discarded the island and for a second the Frenchman took it seriously. Ruel played a Prison Barricade and Fuller did the Crocodile thing again discarding a swamp while Olivier grudgingly threw away a swamp. The Crocodile got bounced by a Repulse pushing Fuller back to square one. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPVAL01/920.jpg)
+![](https://i.ormos.uk/3e/2e/3e2e15f721a127dc88ba483031301fc9b5a1b7e6b17a8c60f6348de48df0e011.jpg)
 
 After replaying the Merchant and doing his trademark Ghitu Fire discard, Ryan played Dranul's Pet (no kicker). That was no match for Ruel's Vodalian Serpent (with kicker) that joined the fray a turn later. Suddenly the Pet donned a Sleeper's Robe and got a Ryan a free card and the Serpent was bounced by a Repulse. 
 

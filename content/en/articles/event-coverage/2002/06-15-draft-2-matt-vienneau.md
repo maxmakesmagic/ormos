@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/canat02/a927.jpg)
+![](https://i.ormos.uk/ea/10/ea1085e071f529bfbcf6af27f3e83b2b23c2ad1469fd04ce23b2e16c1e9946e3.jpg)
 
 Six of the eight players at table three are still mathematically in contention for the Top 8 at Canadian Nationals. Each of them needs to win out and pray.
 

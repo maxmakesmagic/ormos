@@ -44,7 +44,7 @@ archive_source:
   sha256: 963a2419f34140dfeba25396f5cb6e93522c63ef0c2b7bc1e5463a1c1af8419d
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPVAL01/851.jpg) Two of Europe's finest met in this semi-final. Despite the late hour and visible tiredness they still took the time to crack a few jokes, involving the Head Judge Cyril "Barry White" Grillon and whoever happened to be nearby. 
+![](https://i.ormos.uk/66/2d/662d8220157e897694bb4c20163bbb312f1784d17d81bff0dfd7d0241db390e2.jpg) Two of Europe's finest met in this semi-final. Despite the late hour and visible tiredness they still took the time to crack a few jokes, involving the Head Judge Cyril "Barry White" Grillon and whoever happened to be nearby. 
 
 A random sample of the Monty Python-like comments:  
  Noah, holding a coin: "Head or tails?"  

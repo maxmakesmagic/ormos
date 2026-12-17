@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcle02/a926.jpg)
+![](https://i.ormos.uk/a5/b8/a5b89d69e9861181c0b06dbb8ac0834ac298dbba6d1bfa6881e1c49300bb61d8.jpg)
 
 Matt Rubin is one of the rising players on the Pro Tour. Just a couple months ago he hit his first top 8 at US nationals. He was still undefeated in the GP at 6-0-3 with his mono black control deck. His deck was fairly standard. Bob was playing the same deck he played the week before at GP London. His own version of Zombie/[Upheaval](https://web.archive.org/web/20020908000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Upheaval) that sent at least two people to Day 2.
 
@@ -65,7 +65,7 @@ Matt came in with the must-counter threats turn after turn. First a [Mirari](htt
 
 Rubin 1, Maher 0
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcle02/a930.jpg)
+![](https://i.ormos.uk/5b/8b/5b8bdf2f590493e66ba4a034aed0493bf2bdf9e8c2113f2f0c8f9f1f5559a2ee.jpg)
 
 The next game Maher got his Infestation right away on turn 2. Rubin got his own Infestation, but Maher had more card drawing thanks to his [Deep Analysis](https://web.archive.org/web/20020908000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deep+Analysis). Matt played a Braids, but Maher had the Logic. His tokens stalled Matt long enough for Bob to get to 8 mana. Bob unleashed the vicious [Upheaval](https://web.archive.org/web/20020908000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Upheaval)/Infestation combo turn 8. Rubin was unable to stop the Zombie Horde.
 

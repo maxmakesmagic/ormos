@@ -44,7 +44,7 @@ archive_source:
   sha256: fe2138013b9671df392d07e64621e91617b2c2803540f6595a79aa56884a5725
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/808.jpg)*Masayuki Higashino vs. Olivier Ruel*
+![](https://i.ormos.uk/7c/d0/7cd01a67c6ab80e6b24683fa77bd810e4a04725ad6647431b9b6b3618f2029eb.jpg)*Masayuki Higashino vs. Olivier Ruel*
 
 This match was another installment in what Mark Rosewater calls "the unspoken rivalry between Japan and France". Higashino is one of Japan's best players. He was the Japanese National champion in 1999, and recently won Grand Prix-Hiroshima. Ruel is one of France's best players, placing second at Grand Prix-Valencia, in addition to another second place finish at Grand Prix-Porto
 
@@ -54,7 +54,7 @@ Higashino went first, and mulliganed his opening hand. Ruel summoned Reef Shaman
 
 Pernicious Deed was then cast by Higashino, which gave him a tremendous advantage. Ruel already had four creatures on the table, while Higashino had only one- but the Skeleton could survive the Deed. Ruel attacked for a few points, and played nothing else. At this point, Higashino needed to decide when to blow up the world. He could wait, which would cause Ruel to stop playing cards in fear of overextending. However, the longer he waited, the more damage he took. Plus, Higashino probably wasn't eager to play more creatures with a Skeleton on the board.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/809.jpg)*Olivier Ruel* After a few attacks from the Griffin, he used the Deed on end step to wipe away the board, and regenerated his Skeleton. He then summoned Kavu Monarch, which fell to Tribal Flames. The Skeleton attacked a few times, until Ruel dropped Treva, the Renewer. Higashino tried to Terminate it on end step, but Ruel had Confound. A somewhat unimpressive Bloodfire Dwarf was summoned by Higashino, while Ruel played Minotaur Illusionist. Treva continued to attack overhead, and Higashino had no answer to it.
+![](https://i.ormos.uk/90/a3/90a3c3f2fd289a0a2b2e7b762eac9882aa8c2005e7be6b5cf1c8e409198e2f78.jpg)*Olivier Ruel* After a few attacks from the Griffin, he used the Deed on end step to wipe away the board, and regenerated his Skeleton. He then summoned Kavu Monarch, which fell to Tribal Flames. The Skeleton attacked a few times, until Ruel dropped Treva, the Renewer. Higashino tried to Terminate it on end step, but Ruel had Confound. A somewhat unimpressive Bloodfire Dwarf was summoned by Higashino, while Ruel played Minotaur Illusionist. Treva continued to attack overhead, and Higashino had no answer to it.
 
 Higashino- 0 Ruel- 1
 
@@ -64,7 +64,7 @@ Ruel cast Samite Pilgrim on turn two, while Higashino once again played three st
 
 Silver Drake was cast by Ruel, bouncing back Samite Pilgrim. He chose not to recast it, and instead left mana untapped to play either Confound or Ertai's Trickery. Sure enough, Higashino played Hypnotic Cloud with kicker, and Ruel countered it. Silver Drake then went to the air for three damage, while Samite Pilgrim was replayed. Higashino now summoned Callous Giant, causing a slight cringe to appear on Ruel's face.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/810.jpg)*Masayuki Higashino* Ruel continued to lock down the ground with Lashknife Barrier, while Silver Drake entered the Red Zone once again. Higashino tried to kill it with Terminate, but Ruel had Confound. Deed hit the table on Higashino's turn, but Ruel had been expecting it, holding back creatures in hand. It still wasn't the best thing that could have happened, because the Deed was used immediately to wipe out everything on the table but Higashino's Giant and Gargantua. Both 4/4 monsters attacked through the vacant battlefield, dealing eight damage.
+![](https://i.ormos.uk/68/d9/68d9463ad76e552553503586de6eaa51c792f6c4afaaa97b59c4a0380fd52f00.jpg)*Masayuki Higashino* Ruel continued to lock down the ground with Lashknife Barrier, while Silver Drake entered the Red Zone once again. Higashino tried to kill it with Terminate, but Ruel had Confound. Deed hit the table on Higashino's turn, but Ruel had been expecting it, holding back creatures in hand. It still wasn't the best thing that could have happened, because the Deed was used immediately to wipe out everything on the table but Higashino's Giant and Gargantua. Both 4/4 monsters attacked through the vacant battlefield, dealing eight damage.
 
 Even though he was on the ropes, Higashino bounced back well. He played Manacles of Decay on the Giant, and then summoned Goblin Legionnaires and Razorfin Hunter. The Gargantua attacked, and traded with the Legionnaires thanks to damage on the stack tricks. Higashino then played Ancient Kavu and Stone Kavu, while Ruel played Aurora Griffin and Firebrand Ranger.
 

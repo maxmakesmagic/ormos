@@ -44,7 +44,7 @@ archive_source:
   sha256: 4bb7e343dc2157bb5ea775704cc10d59216dd1373608385537f90bca17287fc5
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ausnat01/971.jpg)
+![](https://i.ormos.uk/c4/12/c412ad1efde1e1560947a7ffcef9b9d7881170ced44b646ed2b7c5b863546a23.jpg)
 
 **Game 1**
 
@@ -54,7 +54,7 @@ After assessing the board for a few minutes Connolly had to make a tough decisio
 
 A Hobble on Doecke's turn helped as the Angel could only be held back on defence and when he cast Zanam Djinn the turn after things looked bleak for Connolly. A Stormscape Apprentice joined the fray on Doecke's side and helped tap down the over enchanted Angel so the Zanam Djinn could put a dent in Connolly's life total. Over the next few turns Connolly managed to draw a Silver Drake and played a Cloak on it to stop Doecke from tapping all his creatures but Doecke tapped the Drake in the end step. He then untapped, attempted to play Defiling Tears on the Angel and when it was Confounded by Connolly's only blue source he tapped it in his mainphase and attacked for the win.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ausnat01/970.jpg)
+![](https://i.ormos.uk/f2/27/f227c8c1474e8dd5ca104573ee1ac3a40dc386fc537e1d4db97014c1960d7800.jpg)
 
 **Game 2**
 

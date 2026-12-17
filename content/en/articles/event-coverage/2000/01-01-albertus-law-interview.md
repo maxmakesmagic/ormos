@@ -48,7 +48,7 @@ After all the debate, after all the theorizing, only one person was able to clai
 
 The lineup of opponents Law had to face on his way to the top was impressive. First he took out APAC Top 8 finisher Royce Chai in the quarterfinals before facing off against top seed finisher Leong Ding Yuan in the semifinals in what many envisioned to be a bad matchup. Luck was on Law's side however, and he easily dispatched Leong 2-0. Relief came only to Law upon the discovery that his friend and teammate, Kelvin Hoon had made the finals.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPSING01/884.jpg)
+![](https://i.ormos.uk/c8/97/c8978aa5ae7856870955f25bd632f95d8f3a8bd44c373a6db7e969a3e58a6c78.jpg)
 
 Going into the finals playing against your own teammate has surely got to be a great feeling, and it certainly was relief when Law and his W-U-R control deck faced off against his friend and teammate Kelvin Hoon and his W-U-R aggro deck. In the end, Law emerged victorious, taking down Hoon two games to one.
 

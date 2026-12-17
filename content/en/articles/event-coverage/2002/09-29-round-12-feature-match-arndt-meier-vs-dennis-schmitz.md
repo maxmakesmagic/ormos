@@ -44,7 +44,7 @@ archive_source:
   sha256: 3e1f4c6da0deeb7c8964130c1ea26fd7853cd855398afa7954bd32c7d82f7f79
 render_recovery: []
 ---
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpham02/907.jpg)
+![](https://i.ormos.uk/ac/68/ac680874cc1b0b02230888d2398a6867db0f1f659d506c0d7d7824e8bb942d25.jpg)
 
 With three rounds to go both of these German players are in very strong positions. Arndt Meier stands at 10-1 while his opponent Dennis Schmitz is on 9-1-1. Meier is running G/W while Schmitz is running a U/G deck focused around threshold.
 
@@ -66,7 +66,7 @@ Schmitz got off to a flier game two with Rootwalla, and two successive [Wild Mon
 
 “What is that?” Schmitz said turning the card to read it.
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpham02/906.jpg)
+![](https://i.ormos.uk/87/fe/87fede3b33d40840f626209f4ea0251993e47d1a5a5d792c0f966693315f8ddc.jpg)
 
 He attacked anyway, happy to trade an excess Island in his hand to keep the damage going. His deck was running out of steam as he could only summon a [Wonder](https://web.archive.org/web/20020929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wonder). Meanwhile Meier had found the fat flier portion of his deck as his own incarnation, [Glory](https://web.archive.org/web/20020929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glory), entered play.
 

@@ -44,7 +44,7 @@ archive_source:
   sha256: 494546d750586398b43c601190df91d2f72711a1cc2d71b6279306ae42a3f6d7
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gplis02/a923.jpg)*Patrick Mello* Olivier Ruel might be the most eccentric player on the Pro Tour. Renowned for his furry mascots and occasional bizarre dress sense, Olivier really does bring the French flair to the European Grand Prix Circuit.
+![](https://i.ormos.uk/67/99/679975169b2274bbe01b4c196bfc52f5e05eb6bb3fa606f999a494ac3e279031.jpg)*Patrick Mello* Olivier Ruel might be the most eccentric player on the Pro Tour. Renowned for his furry mascots and occasional bizarre dress sense, Olivier really does bring the French flair to the European Grand Prix Circuit.
 
 Patrick Mello, by stark comparison, is one of the most German people you will ever meet, efficient, analytical and very talented player, this matchup was all about artistic flair versus cold efficiency.
 
@@ -93,7 +93,7 @@ Patrick 1 - 0 Olivier
 
 Olivier was going first once again, and opened in customary style with a Flood Plains. Patrick did nothing, but play a Land. Ollie went for a Tundra in upkeep, and tried for a Meddling Mage, Patrick Pyroblasted, and Ollie Forced back. Ollie named Powder Keg, and Patrick bitterly whined "I need a holiday after this... Oath is just ugh"
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gplis02/a936.jpg)*Olivier Ruel*Patrick played a land, said 'go', and successfully countered Olivier's Winter Orb. Ollie revealed his Interdict technology in order to cast a Land Grant, and cast Gush on his next turn, followed by Sleight of Hand. He attacked Mello to eighteen before Brainstorming claiming "I want threshold". Patrick responded with an Impulse, and took Oath of druids over the Counterspell. Olivier's Brainstorm resolved, and he ended the turn, looking a little upset about his draw.
+![](https://i.ormos.uk/9e/c8/9ec8015a6c66e5c82b8384cdd566707b23f51379faccf79b4c451fcd55921612.jpg)*Olivier Ruel*Patrick played a land, said 'go', and successfully countered Olivier's Winter Orb. Ollie revealed his Interdict technology in order to cast a Land Grant, and cast Gush on his next turn, followed by Sleight of Hand. He attacked Mello to eighteen before Brainstorming claiming "I want threshold". Patrick responded with an Impulse, and took Oath of druids over the Counterspell. Olivier's Brainstorm resolved, and he ended the turn, looking a little upset about his draw.
 
 Patrick tried for his Oath of Druids, with no counter backup, and it resolved. Olivier took his turn and attacked before making a 4/4 Werebear. Patrick Oathed up a Morphling in upkeep, and shuffled from a Gaea's Blessing.
 

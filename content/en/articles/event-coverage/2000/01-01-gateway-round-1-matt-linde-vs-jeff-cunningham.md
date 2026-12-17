@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/masterssd02/a997.jpg)*Matt Linde vs. Jeff Cunningham*
+![](https://i.ormos.uk/dd/ac/ddaca65d59878da87f2eef95b24daf7ef775b2066804b30ba1ecb99df722ae73.jpg)*Matt Linde vs. Jeff Cunningham*
 
 For today's Gateway tournament, Matt Linde and William "Baby Huey" Jensen have decided to run a Battle of Wits deck. The concept of the decktype has received plenty of publicity recently, but most players considered the concept to be unworthy of serious tournament play. The buzz is that these two Pro Tour veterans have been playtesting this deck quite a bit, and it has been doing very well.
 
@@ -63,7 +63,7 @@ Linde won the roll, and got to play first. His gigantic deck yielded a fine hand
 
 Linde- 1 Cunningham- 0
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/masterssd02/a998.jpg)*Jeff Cunningham*
+![](https://i.ormos.uk/c8/09/c8096da0137e0a00010748a020e486620b365c5151b31aa697d4e2774d5b10e3.jpg)*Jeff Cunningham*
 
 ### Game 2
 

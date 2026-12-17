@@ -44,7 +44,7 @@ archive_source:
   sha256: e222e2b60792d5cde9e88e63bec2ad8bbbbb9d36c3c8aa2c98d4a6dac1d78d4c
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/530.jpg)*Alan Comer*
+![](https://i.ormos.uk/f3/23/f323ae0eeeb21721b626c2041c7b0ea4cb76771cad7a44f335f496f78224c913.jpg)*Alan Comer*
 
 In a Top 8 with a lot of fresh faces looking to hit it big, it is always nice to find an older player making a comeback. Comer, a thirty-two year old San Diego Software Engineer, is famous for his good constant humor. This is Alan's fifth major Top 8 (Pro Tour Los Angeles 97 - third, World 98 - eighth, Team Pro Tour 99 - second with Games Empire and fifth in Pro Tour Chicago 99). After a long period away from the spotlight, and almost falling off the gravy train, Alan finally returned to the fabled third day.
 

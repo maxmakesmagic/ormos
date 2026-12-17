@@ -44,7 +44,7 @@ archive_source:
   sha256: 52f0ea9097119df530e74663c3b114e759375d45915497ccc2a4c64f7f7789fb
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gptai02/a955.jpg)
+![](https://i.ormos.uk/4c/15/4c151db6f630ddc98e5b757f7b2120e32b016adecd49e4ca4c508970981b9ad3.jpg)
 
 After a days worth of clubbering, just one match stands between these two hopefuls and Top 8 greatness. Both are local talents running unorthodox creations. Ming-Chih Wang is playing a green-white deck that features the tutoring power of Eladamri's Call. Sheng Hsun Hsia has gone all-out, modifying traditional blue-white control to add the power of Nantuko Monastery, adding in Genesis, Mystic Snake and Hunting Grounds along the way.
 
@@ -58,7 +58,7 @@ Things were more Hsia's speed in the second game. He had two blue up on the thir
 
 Next turn, Wang used Eladamri's Call to get a Glory in his hand, then tried a Pernicious Deed, hoping to end the game in a hurry. Hsia had a second Counterspell. The rush of control hit Hsia full in the face. When Wang dropped Glory, it seemed Hsia Wrathed only because he could. He had Mystic Snake in hand, but only seven lands on the table. Of course, Wang had a second Pernicious Deed at the ready.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gptai02/a956.jpg)
+![](https://i.ormos.uk/d8/94/d894e70a29b6250391d206b8081712da32b32b5fa0b399703759dec67df1a5b2.jpg)
 
 Then things really started to go downhill. Wang Called up a Genesis that got in the yard and started recursing threats in a hurry. Hsia had an abundance of countermagic, and soon had two Mystic Snakes beating down, but he had nothing to stop Genesis in the long term. He needed Fact or Fiction in the worst way. Two turns later he got it.
 
@@ -72,7 +72,7 @@ That forced Wang to jump to the Glory plan. Hsia Memory Lapsed, then Excluded th
 
 Hsia drew his next card and practically exploded with joy. With his full arm he tapped seven and slammed down Phantom Nishoba, even allowing himself some fist-pumps for good measure.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gptai02/a957.jpg)
+![](https://i.ormos.uk/e1/44/e1446e3789d1e8630fb098ad6b19f2f05fe3ad318d4e09976060a0a24a1621db.jpg)
 
 Wang was far from defeated. A Bird made it four toughness worth of men on the board, and with Glory in the 'yard he was only taking three. He tried a doubly-kicked Necravolver, a move that would take the game. Repulse sent it home, and now Wang didn't have the mana to protect his monsters with Glory. The Cloudchaser went to the graveyard.
 

@@ -53,7 +53,7 @@ render_recovery:
 ---
 *by Alex Shvartsman*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPNOR01/FDmikeyandWebguys.jpg)
+![](https://i.ormos.uk/16/2a/162ad483a6d9d90ca30d5d5e760e549bf2f5e3c131e3aecc1fdaf725727b71b8.jpg)
 
 Mastering the booster draft format involves a variety of skills. The most obvious is your ability to rate the cards. Some choices are relatively simple - just about everyone realizes that Nomadic Elf is better than Quirion Sentinel, or that Benalish Heralds are far better in a U/W deck than Prison Barricade. Other choices aren't as simple. Is Repulse better than a Wash Out? Do you first-pick Plague Spores or Probe? These are difficult questions that you will find many of the better players disagree upon.
 
@@ -75,7 +75,7 @@ In pack 7, Maher can either pick a Metathran Zombie as the only card in his colo
 
 Pustilnik snatches up the Restraint, as expected. The rest of pack one are mostly poor cards or counterdrafts. Maher picks up a Coastal Tower, Hunting Kavu and Urborg Volcano. Pustilnik ends up with a Prison Barricade and several cards of no consequence such as Savage Offensive.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPNOR01/FDPustilnik.jpg)
+![](https://i.ormos.uk/fa/08/fa086949043d62ca3a8358bcbb8d1b4a430315ae21ff35b5dfb36ad463a7cf39.jpg)
 
 Now we go into the second pack. This is Pustilnik's big chance to pick up some high quality black and blue cards without being filtered by Maher. The pack Pustilnik opens is not that great. He gets Exotic Curse, and Maher takes Shoreline Raider out of this pack. Maher's own first pick is another Faerie Squadron. The second pack is far more amazing. Pustilnik has a choice between Soul Burn, Repulse and Sleeper's Robe. After some consideration, Pustilnik chooses Repulse. Maher is quite happy with Sleeper's Robe. In a black-red deck, Soul Burn is great, but neither of these two players can utilize it quite as well as the cards they took over it.
 
@@ -87,7 +87,7 @@ Bob Maher ends up picking the Apprentice, but never follows through with splashi
 
 To recap the second pack, Pustilnik picks up a number of goodies as expected. Unlike the first pack, black and blue are not as deep, and so Maher is devastated in this pack. He gets two strong cards in his colors, and then it slides into mediocrity for him.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPNOR01/FDPustilnikBuilds.jpg)Enter pack three.
+![](https://i.ormos.uk/0f/5c/0f5c0c35183a6275cc38b77c28fe08decb06db1c2be46595616a7de5d49613f1.jpg)Enter pack three.
 
 Pustilnik picks a Faerie Squadron, passing an Urborg Shambler. Bob Maher is happy to see an Annihilate. He passes Mike a choice of Tower Drake and Phyrexian Slayer. Drake is generally a bit stronger in my opinion, though its pretty close. Pustilnik seems to agree with me, and drafts it. Next pack is weak for both players. Maher drafts a Slinking Serpent - a playable card, but one you might expect to take as an 8th pick or so. Left with no good pick, Pustilnik counterdrafts an Obsidian Acolyte - a card that creates all sorts of trouble for any black mage.
 

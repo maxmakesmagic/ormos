@@ -44,7 +44,7 @@ archive_source:
   sha256: cba86f20269f48d0f6610424c08d41bcaf300973fabd3db6e4ad597d19c8c1be
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/LAC01/929.jpg)
+![](https://i.ormos.uk/f9/2c/f92ce9b3d9c6dd5a2346354e88358e14f0aa1ba4ffd0b2b88cbf903bada67174.jpg)
 
 Marcos Tanaka was pointed out by many as a man to watch, and after going 3-0 in his first pod, it seemed they were right. He sat down in seat six, under the influence of Gerardo Godinez.
 

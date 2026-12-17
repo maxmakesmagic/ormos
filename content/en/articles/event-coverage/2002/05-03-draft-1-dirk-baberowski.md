@@ -44,7 +44,7 @@ archive_source:
   sha256: 084e1ece29af015a22a51df79951af4f6b2ebaba62ae96705c682cf7cd4cc9d4
 render_recovery: []
 ---
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/ptnice02/a982.jpg)
+![](https://i.ormos.uk/49/c8/49c87d594c57479688154fe503599fc89593200c5ddd78de4c1428243effe7f0.jpg)
 
 In the opening draft of Pro Tour Nice, I decided to cover Dirk Baberowki. He finished well at Pro Tour San Diego earlier this year, as one of the only players in the field actively drafting Blue/Red. He won the Pro Tour Osaka Masters series with his teammates Kai Budde and Marco Blume as part of team Phoenix Foundation by drafting Blue/Green with multiple [Nantuko Disciple](https://web.archive.org/web/20020503000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nantuko+Disciple)s. Dirk is known for placing different valuations on many cards when compared to most other players. 
 

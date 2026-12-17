@@ -44,7 +44,7 @@ archive_source:
   sha256: e40ef2a7362c90813646b6297c7b549a75ac786628ffbcbf477ba7162915cb67
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/557.jpg)*Franck Canu vs. Yuri Kolomeyko*
+![](https://i.ormos.uk/e9/1b/e91bc367c6613fad38eadfb017f685a891b6afdaa0042cd3924ad99090f2b2ea.jpg)*Franck Canu vs. Yuri Kolomeyko*
 
 Battling for the Top 8 is a real pressure cooker. It was no surprise that Frank Canu and Yuri Kolomeyko came to the table with stoic expressions. If ever there was a time to focus on one's game, this was it.
 
@@ -64,7 +64,7 @@ Kolomeyko swung with the Shade and Mire Kavu. Canu blocked the Shade with his Kn
 
 On his turn, Canu attacked with his birds and kicked up a Pincer Spider. Kolomeyko's Ravenous Rat blowed up real good, taking down the Galina's Knight. When he attacked with the Mire Kavu, Canu traded it for his Spider. He untapped and flew in again, adding Verduran Emissary to his team.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/559.jpg)*Franck Canu*
+![](https://i.ormos.uk/57/c7/57c7dab9252ccd5acc6baac4aa8c1f918dde8670c710ee1214f1a7f2930cf94b.jpg)*Franck Canu*
 
 Kolomeyko attacked with his Calder Kavu and Canu blocked with Verduran Emissary. Kolomeyko pumped up his creature, but Canu went one better and played Gerrard's Command, sending the Kavu to the graveyard. Kolomeyko summoned a Mire Kavu, but looked in rough shape. Canu had three chump blockers, and a three-turn clock.
 
@@ -88,7 +88,7 @@ Canu untapped and made a Verduran Emissary. Kolomeyko kicked up a Duskwalker. Ca
 
 Canu attacked with both the Emissary and Spider. Kolomeyko's Ancient Kavu and Ravenous Rats joined in an unholy alliance to bring about the Spider's downfall. The Spider had its revenge in death, killing the Kavu with help from the Apprentice.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/558.jpg)*Yuri Kolomeyko*
+![](https://i.ormos.uk/cd/c7/cdc73bebdd480d5c7651686a571527ab0c59fa6c535cb8453c5f861d62ff2dfd.jpg)*Yuri Kolomeyko*
 
 Kolomeyko answered in kind, sending in his Duskwalker and Shade. Canu put his Cavalry in front of the Shade, since Kolomeyko didn't have enough black mana to pump it to 4/4. He made it 3/3, and finished the job with Scorching Lava. An Urborg Phantom touched down on his side. 
 

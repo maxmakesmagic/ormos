@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpmil02/980.jpg)
+![](https://i.ormos.uk/e3/3f/e33f8b08bf7908af05e781bce7ec169216835843349cf73328d395f6259d98b5.jpg)
 
 Gary Krakower, two time Canadian National Champion and one-time GP winner, came into Milwaukee with only a single bye. By the end of the third round, he had a perfect 3-0 record. Gary has a reputation as being an innovative deckbuilder, and he did not disappoint with his newest creation.
 

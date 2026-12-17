@@ -44,7 +44,7 @@ archive_source:
   sha256: 1d1502833c22e047cfa4cd70381201c85a59d8eb736fac0f929ee39443ecf8d9
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a599.jpg)
+![](https://i.ormos.uk/af/20/af205d6fccf63a03ba3d1f26579990e884bf2fb26ae0c39a7368737d935a692f.jpg)
 
 1 Noah Weil  
  2 Jeff Fung  

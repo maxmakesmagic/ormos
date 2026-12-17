@@ -44,7 +44,7 @@ archive_source:
   sha256: 616f8eb75c5f5d585d5b3ba5bfd9f30f4f2fbc4c00a1af30f757edcb23e87879
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPKAO01/a912.jpg) It is the third Taiwanese Grand Prix. For the first time ever, the title is going to go to a Taiwanese player. Well, sort of. 
+![](https://i.ormos.uk/6e/2d/6e2dc15b3135c6f6c2f16e539393f0e42b3045a3c103569715358157a48f8e00.jpg) It is the third Taiwanese Grand Prix. For the first time ever, the title is going to go to a Taiwanese player. Well, sort of. 
 
 Tobey Tamber moved from United States to Taiwan about a year ago. He now lives in Kaohsiung and makes a living by teaching English to school kids. Although both players are registered as Taiwanese, there is at least a rivalry since Tamber is from Kaohsiung and his opponent Kuo is from the capitol of Taipei. 
 
@@ -54,7 +54,7 @@ Kuo posed a serious problem to his opponent when he cast Planeswalker's Scorn a 
 
 Tamber lost a couple of smaller creatures he already had in play while waiting to draw his fifth mana. When he finally did that, he was able to begin playing creatures that would not automatically die to Scorn. Phyrexian Bloodstock and a Vodalian Zombie made their way into play, but Scorn was not the only removal spell in Kuo's arsenal. He sacrificed two of his lands to remove both creatures with Magma Burst. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPKAO01/a909.jpg)
+![](https://i.ormos.uk/23/33/2333ce0d68e696943657a8a60397f2f6ef2662e0957314d4380e0415d3c97914.jpg)
 
 Although Kuo enjoyed total control of the table for many turns, he was unable to take advantage of it at all. His turns were spent trying to use Planeswalker's Scorn, rather than getting some attackers into play. 
 
@@ -70,7 +70,7 @@ Things were looking up for Tamber as he cast several more creatures - but quickl
 
 The situation looked grim for Tamber. He was at five life with only a Volcanic Imp in play. Kuo was at 20 life with a Verduran Emissary in play, and the card Tamber just drew was a Plague Spitter. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPKAO01/a908.jpg)
+![](https://i.ormos.uk/ea/0e/ea0e5d5b0b8c43265007d96cb1204d6bf7bb4e4c09d99ab87fa18aada6c919dc.jpg)
 
 Tamber took some time to think about his play. Eventually he decided that taking one per turn was better than taking two on the following turn, then simply hoping to top-deck. He cast the Plague Spitter, and attacked his opponent down to 18. 
 

@@ -44,7 +44,7 @@ archive_source:
   sha256: ad0046f6617c7caa156394dee634dbd96d1a0bd1313b8e1178bb0a4d844c18e5
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pttok01/935.jpg)*Dave Williams vs. Mike Long*
+![](https://i.ormos.uk/60/f6/60f69ae9fe1f08f4b609f3bc104023b0593eb7590ae727fffbb875a61b04cb14.jpg)*Dave Williams vs. Mike Long*
 
 Williams and Long are two of the most colorful characters on the Pro-Tour. Mike Long's history of antics have made him a kind of anti-hero to players and spectators alike, and his charisma has won him more than a fair share of fans. Texas player Dave Williams is among the top players in the game, and his flair during competition tends to draw a crowd.
 
@@ -52,7 +52,7 @@ They played similar decks, both with Black/Red using Darigaaz's Caldera to splas
 
 The early game was fairly slow, with Long dropping the first non-land: Pyre Zombie. "And foil too!" grimaced Williams in disgust. Pyre Zombie is notoriously powerful in the mirror match. While not *exactly* a mirror, generally, both players in Black/Red would end up wearing down the other's hand and trading often, and being able to draw more threats off of the deck would often choose a victor. Pyre Zombie skirted the issue by being able to always be "drawn," given enough mana.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pttok01/933.jpg)*Dave Williams*
+![](https://i.ormos.uk/d3/f1/d3f1083017ea89722fe0567da0216af112afba198157147af46e3ec72e82f8b6.jpg)*Dave Williams*
 
 Williams Flametongue Kavu brought out a temporary answer, and a Terminate killed Long's next threat, Phyrexian Scuta. Dave's hand attack soon came out. A Thunderscape Battlemage and Ravenous Rat dropped out a land, Terminate, and Thunderscape Battlemage from Long's hand, though Long made up the difference by trading his recurring Zombie for a few of Dave's creatures.
 
@@ -64,7 +64,7 @@ Long's plan seemed to start well, on the 4th turn, he had dropped 3 Skittish Kav
 
 "All that work, and I only got you to 16," said Long, visibly frustrated.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pttok01/934.jpg)*Mike Long*
+![](https://i.ormos.uk/3f/e0/3fe0072b620dfcaeae11a3693d60e3079403b68a8704e41cc6873062f09d2948.jpg)*Mike Long*
 
 Soon, the tide turned. Williams dropped a Blazing Specter and used Crypt Angel to return Flametongue Kavu from the grave. Long tried to race with a Skizzik, but soon a Skizzik of Dave's own joined the Blazing Specter in the air. The Flametongue Kavu made the race mostly for show, but the initial damage that Dave had taken from Skizzik and Skittish Kavu opened up a one turn window for Long to draw another Skizzik for the kill. Failing to draw it, he conceded the game and the match to William's vastly superior board.
 

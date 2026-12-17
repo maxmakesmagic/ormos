@@ -53,7 +53,7 @@ render_recovery:
 ---
 *by Adrian Sullivan*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTLA01/887.jpg)
+![](https://i.ormos.uk/98/28/98282234860c31e0d5648e2a8fe3f03a277423c2d143dd9d22430a7c8504d02c.jpg)
 
 Satoshi Nakamura is perhaps the most recognized player from Asia. Satsoshi first gained widespread notice at the 1998 Magic Invitational where his unconventional deckbuilding and a flair for unusual hats made him hard to miss. With a handful of Grand Prix Top Eight finishes, the Grand Prix Sapporo Champion is hoping to make a big splash.
 
@@ -133,7 +133,7 @@ Many of the players, Satoshi included, felt that Scott had the best deck at thei
 
 Satoshi stabilized the ground with Lancer and other cards, but was taking a few points of damage in the air from Scott's Razorfoot Griffin. After fully locking up the ground, Satoshi used Exotic Curse to clear the air, and killed Scott with a few fliers. In the next game, Scott had a slow start, and was stopped completely by Satoshi's Teferi's Moat. A timely Wax/Wane combined with a large draw of creatures brought Satoshi low enough that Meteor Swarm finished the job.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTLA01/889.jpg)
+![](https://i.ormos.uk/21/48/214812795fa4c96d1b9d34adc0f1585f8a86f50cf45cace650f5d7d671eb9e45.jpg)
 
 Game three was perhaps the most interesting. Satoshi started the offensive first, with a Galina's Knight and Tower Drake. Scott brought out a Sunscape Apprentice and Verduran Emissary to return fire, and followed it up with a Razorfoot Griffin.
 

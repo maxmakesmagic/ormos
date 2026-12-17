@@ -48,7 +48,7 @@ Cheers from the audience could be heard as two local favorites were paired in th
 
 ### Game 1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPMINN01/983.jpg)
+![](https://i.ormos.uk/0b/af/0baf07297483ff74c8f60c440342787d4f178dbd87550ba5cb066c08d90eff8e.jpg)
 
 Cory kept his opening hand and proceeded to drop two consecutive taplands and [Dromar's Cavern](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dromar%27s+Cavern) to open the game. Cory's third turn [Spectral Lynx](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spectral+Lynx) was [Repulse](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Repulse)d during Noah's next main phase, slowing him down ever further. Noah was in a precarious position by the fifth turn. Cory had managed to get out a [Meddling Mage](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Meddling+Mage) and two [Spectral Lynx](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spectral+Lynx)'s to Noah's [Blurred Mongoose](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blurred+Mongoose); furthermore, Noah had all four of his [Shivan Reef](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shivan+Reef)s on the table dealing him damage. Noah, with his back against the wall, dropped an uncontested [Prophetic Bolt](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prophetic+Bolt) on one of the Lynx's and began to try to stabilize his position. When Cory decided to start ramming through the creature stalemate, he had the upper hand in combat tricks by Repulsing his [Meddling Mage](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Meddling+Mage). The next turn, Cory managed to lay another pair of creatures and continue the tempo he had established from his early game 3:1 creature advantage. Even though Noah was actually gaining board advantage with his untargetable Mongoose and his kicked Titan, Cory had the pro-green bear to finish him off before the tide turned.
 
@@ -58,7 +58,7 @@ Ferguson 1 - Weil 0
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPMINN01/981.jpg)
+![](https://i.ormos.uk/78/3c/783c812745582a8e709d3a8a7456fa1799fa77b49248e58eee34ed38937e27c9.jpg)
 
 To show that losing the first game hadn't dampened his spirits, Noah pointed out that he had won the GP door prize, effectively getting something for doing nothing. Oh the marvels of the Grand Prix!
 

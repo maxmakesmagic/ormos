@@ -44,7 +44,7 @@ archive_source:
   sha256: 7633757cb322acd269f316d673a8a8c1ad81846d554f3ba3049d0a8c788ed831
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsap02/a989.jpg)
+![](https://i.ormos.uk/7c/9a/7c9a8a6212748e7b9900ff8d952a39eeba43571ef0cf7c2e43cb02b7b3895920.jpg)
 
 Japan's Big Man of Magic, Ken'ichi Fujita has fallen on some hard times. Once a familiar, if imposing, figure on the Pro Tour, now he finds himself with only one bye at this Grand Prix. Woe to his opponent, Takashi Narishima, who didn't expect to face competition this fierce this early.
 
@@ -68,7 +68,7 @@ Narashima held on as best he could, throwing all his resources into staying aliv
 
 Narashima 1 - Fujita 1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsap02/a988.jpg)
+![](https://i.ormos.uk/0e/b7/0eb771527bc6c0fb843f0c79bd1d920f7d404ad1f05cb8d59c022e92a9f23c8b.jpg)
 
 Game 3 was all Fujita early, when Narashima played back-to-back islands and then stopped playing lands altogether. [Mesmeric Fiend](https://web.archive.org/web/20020823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mesmeric+Fiend) revealed a terrible hand of [Envelop](https://web.archive.org/web/20020823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Envelop), [Aether Burst](https://web.archive.org/web/20020823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aether+Burst), [Arrogant Wurm](https://web.archive.org/web/20020823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arrogant+Wurm), two [Squirrel Nest](https://web.archive.org/web/20020823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Squirrel+Nest)s and two [Persuasion](https://web.archive.org/web/20020823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Persuasion)s. It snagged the [Envelop](https://web.archive.org/web/20020823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Envelop).
 

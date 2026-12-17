@@ -50,7 +50,7 @@ Wise mulliganed in the first game. He started the early beats with Nimble Mongoo
 
 Wise misclicked.
 
-[![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/mi02/a947.jpg)](http://www.wizards.com/sideboard/images/mi02/947.jpg) *(click to open full-size in a new window)*He presented the mythical 5-0 split. Ishida was quick to make the right decision. Burning Wish for Pyroclasm left Wise with five cards in hand, to Ishida's seven and twelve life. Another Mongoose brought Ishida to nine, and then the Grizzly Fate he Wished for got ready to dominate the game. Wise spilled a hand of Wonder and Werebear on the table. Ishida Duressed him and saw he had nothing.
+[![](https://i.ormos.uk/68/da/68da77a26a0b14eb86ac0d5e628f5d1409fd84893964e06b430f427c3749444c.jpg)](https://i.ormos.uk/26/16/2616c5a94b56553395965d43ce315af79e653b019f63c5b4a99ff51cf043ae77.jpg) *(click to open full-size in a new window)*He presented the mythical 5-0 split. Ishida was quick to make the right decision. Burning Wish for Pyroclasm left Wise with five cards in hand, to Ishida's seven and twelve life. Another Mongoose brought Ishida to nine, and then the Grizzly Fate he Wished for got ready to dominate the game. Wise spilled a hand of Wonder and Werebear on the table. Ishida Duressed him and saw he had nothing.
 
 How lucky then of Gary Wise, to topdeck Centaur Garden the second and come overtop for the win. Ishida couldn't believe it, but rather than explode, he permitted himself only his trademark pout.
 
@@ -62,7 +62,7 @@ The extra time let Ishida fight through an incredible land-glut, and eventually 
 
 Wise 1 - Ishida 1
 
-[![](https://i.ormos.uk/a9/77/a977c35f59e7bcb13e716ed1320bab3ccac1b9c540c63c320338699dbe7780e6.jpg)](http://www.wizards.com/sideboard/images/mi02/946.jpg) *(click to open full-size in a new window)*
+[![](https://i.ormos.uk/a9/77/a977c35f59e7bcb13e716ed1320bab3ccac1b9c540c63c320338699dbe7780e6.jpg)](https://i.ormos.uk/36/4f/364f0ad720380e4a04ccdba070ba0b17d3bd980099d940566df3adf220c7a52d.jpg) *(click to open full-size in a new window)*
 
 Wise started off the deciding game with an unexciting Careful Study, and then watched as his Mongrel was [Smother](https://web.archive.org/web/20021018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smother)ed. His only rejoinder was Nimble Mongoose. Ishida hit him with Duress, forcing out Disrupt, and Wise ripped like a pro, serving himself a Careful Study that got him Basking Rootwalla and Nimble Mongoose. Combined with the Mongrel he'd just drawn, that made some serious beatdown.
 

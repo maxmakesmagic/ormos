@@ -44,13 +44,13 @@ archive_source:
   sha256: 2af4eb9f7033016456fb4007a84b12be7753cf57574df585e8a7df33b03999b6
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/canat02/a920.jpg)
+![](https://i.ormos.uk/4e/ab/4eab7659d1aae4e1ed2354fdfbd1f6b7b62f3ff2a7e44f3df1ed646b9e495dd1.jpg)
 
 You're not going to see any Mark Zajdner Fan Clubs. He's frenetic, arrogant, and has trouble controlling the volume of his voice. However, he also has no small ability playing the magical cards. His opponent is Jason Simard of Manitoba, who found the spotlight at last year's Nationals, finishing sixth. The only intersection of their personalities is an excitement at being so close to a Top 8.
 
 Zajdner's bravado almost got the better of him during the draft. Lagging behind the rest of the players at his pod, when the call to pass the booster was made, he had not chosen a card. As a result, he was forced to take a random card. Upset at the turn of events, he lost his cool and almost did something he'd regret. Luckily, he found himself before earning an ejection. His only comment on the issue was "Could you be sure to say something negative about \[penalty-issuing Judge\] Duncan \[McGregor\]?"
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/canat02/a921.jpg)
+![](https://i.ormos.uk/52/7b/527ba0005fa6879cfe50820bcb1be5e6d003ab22d8a2f37b410a16749f5212ee.jpg)
 
 Zajdner led with [Cabal Trainee](https://web.archive.org/web/20020615000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cabal+Trainee) that was soon put on ice by [Dreamwinder](https://web.archive.org/web/20020615000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dreamwinder). However, Simard had no follow up. That led Zajdner to wonder aloud if Simard was waiting on [Syncopate](https://web.archive.org/web/20020615000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Syncopate). He threw caution to the wind and slammed down [Genesis](https://web.archive.org/web/20020615000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Genesis). Simard had nothing.
 
@@ -64,7 +64,7 @@ Zajdner 1 - Simard 0
 
 While Simard went to his board, Zajdner chatted about Simard's native Manitoba, confusing it with Saskatchewan. This ignorance prompted an anecdote from Simard.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/canat02/a922.jpg)
+![](https://i.ormos.uk/84/cb/84cb978e1fb3ec0eb22ff0e6f8491efad919d282083588dbe592837c0afceee2.jpg)
 
 "One time we were down in Minneapolis for a GP. In the McDonald's I ask the woman if they take Canadian money. She said 'What's that?'" - Jason Simard
 

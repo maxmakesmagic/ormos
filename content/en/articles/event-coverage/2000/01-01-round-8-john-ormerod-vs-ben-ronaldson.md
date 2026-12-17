@@ -44,14 +44,14 @@ archive_source:
   sha256: e59bca966d885fe9d899bea88c8a8798d90096e6856f3d92b4e823c4cc708102
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/821.jpg)*John Ormerod vs. Ben Ronaldson*
+![](https://i.ormos.uk/37/f5/37f5b79708d8c2973ee6092176cf5670c37e69edd98bbb1dd629b1386d9c7791.jpg)*John Ormerod vs. Ben Ronaldson*
 
 Ormerod and Ronaldson are teammates and friends from England. Ronaldson practically gave up on his draft at points, passing goodies to Ormerod, who was on his right. The most notable example of this was Ronaldson taking Allied Strategies, and passing Ormerod Flametongue Kavu.  
  The only problem to this teamwork plan was that, well . . . Ronaldson actually won. There was some speculation in the media room that he might concede to Ormerod, since he had already "conceded the draft" to him.
 
 ### Game 1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/815.jpg)*John Ormerod* Ormerod played a second turn Dream Thrush, and once it became active, there was a question of whether to attack or change one of Ronaldson's lands. Ormerod decided to attack, and summoned Obsidian Acolyte. Meanwhile, Ronaldson simply played Lay of the Land to get an island. Ormerod attacked for two damage, and added to his army with an Aurora Griffin. Consume Strength was used to kill off the Griffin, and Ronaldson turned to me and said "That doesn't seem too good . . . John teaches me to play Limited, you see."
+![](https://i.ormos.uk/e3/fd/e3fd1441c09fbfd8ecf60dd018f5525f750943856d8722e6396ce7aca58966a1.jpg)*John Ormerod* Ormerod played a second turn Dream Thrush, and once it became active, there was a question of whether to attack or change one of Ronaldson's lands. Ormerod decided to attack, and summoned Obsidian Acolyte. Meanwhile, Ronaldson simply played Lay of the Land to get an island. Ormerod attacked for two damage, and added to his army with an Aurora Griffin. Consume Strength was used to kill off the Griffin, and Ronaldson turned to me and said "That doesn't seem too good . . . John teaches me to play Limited, you see."
 
 Faerie Squadron joined Ormerod's side, while Ronaldson played Kavu Climber. Dega Disciple was summoned by Ormerod, who attacked through the air for five damage. Kavu Mauler joined Ronaldson's side, but the clock in the air was very hard to outrace. Coastal Drake didn't help make Ronaldson's side look any better, and the game soon ended.
 
@@ -61,7 +61,7 @@ During sideboarding, Ronaldson showed me Savage Offensive, Tundra Kavu, Kavu Rec
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/816.jpg)*Ben Ronaldson*Ormerod played a first turn Tidal Visionary, while Ronaldson summoned Thornscape Familiar. Ormerod continued his curve with Dream Thrush. Disciple of Kangee showed up on Ronaldson's side, while Ormerod played Slingshot Goblin. He had out two plains and an island, but pointed to his three creatures and declared "This is a three card combo!" The Disciple and Familiar attacked for four, and once Ormerod's Goblin became active, it got to go to work. Tidal Visionary made the Disciple blue, Dream Thrush made a mountain, and Slingshot Goblin shot the Disciple for two. In response, Consume Strength kept the Disciple alive, and killed off the Goblin. Ormerod then summoned Coastal Drake, and ended his turn.
+![](https://i.ormos.uk/09/e1/09e1c93c2c7b220de4b007da9aa4f180e0489c67f1723ff5b41f1a7bf4a2dc0a.jpg)*Ben Ronaldson*Ormerod played a first turn Tidal Visionary, while Ronaldson summoned Thornscape Familiar. Ormerod continued his curve with Dream Thrush. Disciple of Kangee showed up on Ronaldson's side, while Ormerod played Slingshot Goblin. He had out two plains and an island, but pointed to his three creatures and declared "This is a three card combo!" The Disciple and Familiar attacked for four, and once Ormerod's Goblin became active, it got to go to work. Tidal Visionary made the Disciple blue, Dream Thrush made a mountain, and Slingshot Goblin shot the Disciple for two. In response, Consume Strength kept the Disciple alive, and killed off the Goblin. Ormerod then summoned Coastal Drake, and ended his turn.
 
 This gave Ronaldson another attack step, as he dealt four damage with his creatures. Ormerod attacked through the air with Coastal Drake and played Voice of All, naming protection from blue. He also cast Ceta Disciple, leaving him with one card in hand. Ronaldson played Sparkcaster, which gated itself. Because Ronaldson had an active Disciple and could block fliers with Thornscape Familiar, Ormerod attacked with only Dream Thrush, which dealt three damage with the help of Ceta Disciple. Ronaldson played Kavu Climber, which was bounced on end step by Ormerod, who joked, "Whispers, buyback?"
 

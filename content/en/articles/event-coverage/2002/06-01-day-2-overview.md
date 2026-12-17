@@ -44,7 +44,7 @@ archive_source:
   sha256: 22f31f4379ef2e641d75a80bf574f44c0ab194495fae5ae38a0373f96391e89d
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/jpnat02/920.jpg)
+![](https://i.ormos.uk/71/6c/716cae46cac283297d834086261bbb650b1239bf1f55de24cd67180f59f8321e.jpg)
 
 After 12 rounds and two drafts, the Top 8 have been decided. Several of Japan's top players who looked like they would make it stumbled at the end, leaving the field open for relative unknowns. Still, the final round was not without excitement--with Katsuhiro Mori and Michihisa Onoda having identical Opponent Match Win Percentages, 8th place was decided on Player Game Win Percentage, with the nod going to Onoda by a mere 2%. When the Top 8 was announced, a crestfallen Mori walked over to Onoda and congratulated him with a handshake.
 

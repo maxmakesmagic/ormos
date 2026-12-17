@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a476.jpg)*David Humpherys vs. Ryan Fuller*
+![](https://i.ormos.uk/33/0e/330e6fd80bdd48f154c0bb3b8ef45b0b1f5aaa8e41c98a4c09f47530e0e49a52.jpg)*David Humpherys vs. Ryan Fuller*
 
 Essentially, the San Diego Masters was defined by one card: Psychatog. Unlikely as it may seem, it is the key component of the Masters' most popular deck. Fully sixteen players ran blue-black control decks of some description, and all of those were with the 'Tog. The fact that Fuller and Humpherys now stare across the final table at each other says a great deal. The strong metagame call of Steve OMS and Tsuyoshi Fujita to run green-red beats had many thinking that they'd be sitting at the big table, but the strength of blue-black was not to be denied.
 
@@ -69,7 +69,7 @@ For three straight turns he Memory Lapsed Dave Humpherys's Psychatog. Another Fa
 
 Humpherys had had enough. He tried Upheaval with a blue and a black floating. Fuller Counterspelled. Humpherys played Familiar and his third sac-land and gave it over to Fuller. He let him have his Psychatog. Lobotomy drew out Undermine, and Humpherys went for the gusto, blowing three lands and tapping out for Upheaval with five mana leftover. He played Upheaval. Fuller Countered. He played ANOTHER Upheaval. Fuller Memory Lapsed.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a475.jpg)*Ryan Fuller*
+![](https://i.ormos.uk/9c/36/9c363ee5736af4e24af37a50668c53556d91562dbfe15b6c9c5f62c1493e53ce.jpg)*Ryan Fuller*
 
 Now all Fuller needed to do to take the first game was find a bounce spell. He used a Coliseum, keeping Peek and Coliseum in hand. He Coliseumed again. Again he had just Peek and Coliseum, dropping Counterspell into the graveyard. He Peeked, seeing Familiar and Psychatog, but drawing land. He played his last Coliseum and used it.
 
@@ -85,7 +85,7 @@ Game 2 was just as grueling. A turn-two Nightscape Familiar from Humpherys was C
 
 Fuller got back at him with Peek, seeing Upheaval, two Repulse, Fact or Fiction, Counterspell and Lobotomy. He missed with Predict again. He chose to let Humpherys have a Fact or Fiction, giving him Repulse, Lobotomy and land over Gainsay and land.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a474.jpg)*David Humpherys*
+![](https://i.ormos.uk/31/a1/31a10a6c2b4dd5399764397f8d338389b01b51ca7dd9b9a6002dca35cec07ce3.jpg)*David Humpherys*
 
 Humpherys drew out Gainsay and Counterspell with a pair of Lobotomies. Fuller tried to refuel with Fact or Fiction, but his Counterspell was overtrumped by two from Humpherys. With Fuller tapped low, Humpherys went for a Fact or Fiction of his own. He got another Fact or Fiction, putting four land into the graveyard.
 

@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds02/a781.jpg)
+![](https://i.ormos.uk/f7/21/f7210a9ba0f66735ea2d5172d778f995fcfa216d2f89dfeac2c320bb0e73da8d.jpg)
 
 Pro rivalries happen for a number of reasons, whether a clash of personalities or a sincere respect for a worthy opponent. At this Worlds competition, a friendly rivalry has sprung up entirely by chance. Malaysian National Champ Sim Han How and Raphael Levy of France have been hanging out at the top of the standings since the close of Day 1. They faced each other in Standard, and How won. Then they wound up in the same draft pod twice, and split a match apiece. Now they have to do battle in OBC, and Levy's eager to even the score at 2-2.
 
@@ -65,7 +65,7 @@ Levy's only play was [Werebear](https://web.archive.org/web/20020815000000/https
 
 How 1 - Levy 0
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds02/a783.jpg)
+![](https://i.ormos.uk/19/f3/19f34c4377bee652fa2d09ef62119896b45982052d54e6d19d2978bf73dbe4e4.jpg)
 
 Levy was unexcited about a hand of [Wonder](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wonder), [Werebear](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Werebear) and five lands, but kept all the same. His [Werebear](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Werebear) met an [Innocent Blood](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Innocent+Blood). [Mental Note](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mental+Note) powered up his graveyard, and he lost a forest to How's [Rancid Earth](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rancid+Earth). [Seton's Scout](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seton%27s+Scout) survived only long enough to be Edicted away.
 

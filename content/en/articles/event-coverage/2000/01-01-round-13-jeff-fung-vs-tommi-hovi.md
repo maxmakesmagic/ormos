@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a584.jpg)*Jeff Fung vs. Tommi Hovi*
+![](https://i.ormos.uk/7d/5c/7d5c8e20aae00eec43c407a086a1d08b4798e5ae94e391e831e44e1b23739a89.jpg)*Jeff Fung vs. Tommi Hovi*
 
 Raucous Canadian Jeff Fung and stern Finn Tommi Hovi tend to run hot and cold, but to differing degrees. When Hovi's hot, he's HOT - the Finn was the first player ever to win two Pro Tours. When he's cold, he just hangs around the middle of the standings, not making much noise. When Fung is hot, he's capable of Top 8'ing, as he did at Chicago a few years back. Fung also managed to win Grand Prix Hong Kong, which is why he's here today. When he's cold, however, he drops off the face of the earth. 
 
@@ -61,7 +61,7 @@ The stench of nervousness and cigarettes hung in the air as the two competitors 
 
 Fung played first, but Hovi had the first plays with turn one and two [Chatter of the Squirrel](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chatter+of+the+Squirrel). Fung had quick plays of his own, including [Mystic Visionary](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystic+Visionary) and [Pilgrim of Virtue](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pilgrim+of+Virtue) - quite adept at holding off squirrels. Fung continued to develop his defensive army by playing out a [Mystic Zealot](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystic+Zealot) and an [Aven Flock](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aven+Flock). He emptied his hand on the next turn, playing [Puppeteer](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Puppeteer) and [Hallowed Healer](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hallowed+Healer).
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a585.jpg)*Jeff Fung*
+![](https://i.ormos.uk/d4/19/d419632f984f91c8be15421431789400a10c5be3331e284433ccaed14b0ff59c.jpg)*Jeff Fung*
 
 H-to-the-Izzo, meanwhile, was slow-rolling it. He had six cards in hand, and was swinging with a [Krosan Avenger](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krosan+Avenger) backed up by a [Nantuko Disciple](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nantuko+Disciple). [Flame Burst](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flame+Burst) took out Fung's Healer, but the Canadian topdecked a second [Aven Flock](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aven+Flock) and attacked Hovi down to 11.
 
@@ -77,7 +77,7 @@ H-to-the-Izzo 1 - Fung 0
 
 "LAME!" exclaimed the outspoken Canadian as he offered to switch Hovi's number on the scoreboard. "It won't happen again."
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a583.jpg)*Tommi Hovi*
+![](https://i.ormos.uk/05/c0/05c0e3082d2a4a535f0239b8c8ea433a0b51fb5fd1535990ea2ad66aed2f9ce5.jpg)*Tommi Hovi*
 
 Game 2 started poorly for Fung as he had to mulligan going first. Hovi started right in with the Chatter beats, but Fung had [Angelic Wall](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Angelic+Wall) ready, backed with [Divine Sacrament](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Divine+Sacrament). However that's where Fung stumbled. He had no blue sources in play by turn five, and Hovi started turning up the heat with [Nantuko Disciple](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nantuko+Disciple), [Ember Beast](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ember+Beast), and [Reckless Charge](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reckless+Charge).
 

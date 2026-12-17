@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *by Alex Shvartsman*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPBOS01/172.jpg)
+![](https://i.ormos.uk/b7/bf/b7bf498ee92ef66f10385c368b7e2508781717a1c18fd73fc865fe72dab02603.jpg)
 
 Tom Swan is among the oldest Magic players to ever compete on the Pro Tour. He has qualified a number of times but has not achieved a title finish until now. 
 
@@ -94,7 +94,7 @@ Swan drew a card and cast Armadillo Cloak. Knight attacked Comer bringing him do
 
 Swan cast a Razorfoot Griffin and attacked, bringing Comer down to 8 life. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPBOS01/173.jpg)
+![](https://i.ormos.uk/40/92/40920d06809c0a9269e13aa2db71e1dd04ac152577e407dfa20342ac1e072a7c.jpg)
 
 Comer drew his card and triumphantly cast Magma Burst with kicker, targeting Griffin and Swan. Swan tapped a land, sacrificed another land and cast Pollen Remedy! He prevented three points to his flyer and three to himself, therefore not allowing Blazing Specter to attack him, and only losing three life to Phyrexian Reaper. 
 
@@ -114,7 +114,7 @@ Swan's hand consisted of five lands, a Razorfoot Griffin and Rith the Awakener. 
 
 Comer cast a Nightscape Apprentice and a Phyrexian Battleflies. He failed to draw a third land for several turns, although he did draw it in time to Magma Burst a Razorfoot Griffin. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPBOS01/174.jpg)
+![](https://i.ormos.uk/0c/eb/0ceb42ea337b7c42d7c8189dba23c4aba55b2ae31f2c0e6f3ffee94909350a2a.jpg)
 
 Unfortunately for Comer, Rith came out on turn 5, as Swan sacrificed Tinder Farm to summon it. Comer had no answer, other than to enchant Battleflies with Keldon Mantle, thus able to block Rith with a regenerator. Problem with this strategy was that it was only going to work for a single turn. Swan had a Crimson Acolyte in play, and was going to off the Mantle shortly. 
 

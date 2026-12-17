@@ -44,7 +44,7 @@ archive_source:
   sha256: 7dc76d63eba2bb213fe20c2823a424594f55a05a7d64b2e60920084ddaf98aab
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/APAC01/740.jpg)*Katsuhiro Mori vs. Sam Lau*
+![](https://i.ormos.uk/88/ee/88ee685307ef87b413a210b08749b3db3b61de9431da9ebc5b4fc1627ee06f95.jpg)*Katsuhiro Mori vs. Sam Lau*
 
 Both players played blue decks to claw their way into the Top 8 playoffs. However, while Lau employed one of four blue-white control deck designs that made it, Mori is using a rather unorthodox Nether-Go design, which he called "Morikatsu-Go".
 
@@ -70,7 +70,7 @@ Mori 1 - Lau 0
 
 Having lost the game where he had the advantage, it would be harder for him to break through. However, Mori had an interesting situation. He had full knowledge of the four Mahamoti Djinns that lay waiting in Lau's sideboard. Hence, apart from the lone Teferi's Response in his deck, he would be hard-pressed to find other cards to side out, in the event Lau decided to bring in his Djinns.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/APAC01/742.jpg)*Sam Lau*
+![](https://i.ormos.uk/49/9a/499a42f34d7c011a50a21b9ae41319c82921e6ca859949fbea7bb3ba3b5a5a0b.jpg)*Sam Lau*
 
 As it turned out, Mori decided to gamble that the Djinns weren't in Lau's deck, sideboarding out his Vendettas, Tsabo's Decrees and two Accumulated Knowledges in favor for his second Mahamoti Djinn, an Air Elemental, a pair of Crypt Angels, a pair of Gainsays and the third Duress. The gamble just about paid off, as Lau decided to bring in just one Mahamoti Djinn, as a precautionary measure, and perhaps to give Mori a scare. Should the one Djinn appear early, it would put forward the impression that the other three followed it in from the sideboard.  
   
@@ -90,7 +90,7 @@ However, if there was any bright side to the situation, Mori still did not know 
 
 The tension was building up on Mori, who was still very flustered by the turn of events. Sensing this, Lau tried to ease the situation, saying "You're winning, don't be so stressed." With that, the two players embarked on their third game. Lau again decided to play first, eventually choosing to keep a hand that held two land and two Mahamoti Djinns. Mori kept his hand without hesitation. Lau played out his first two lands, but missed the third land drop, instead drawing a Millstone, which he played into a Counterspell from Mori. Mori continued to play out his land, but he, too eventually stalled at five lands - a lone swamp accompanied by four islands. At least his discard was easy: a Nether Spirit. Drawing a second swamp, Mori now had the capacity to cast Undermine twice, so he must have felt confident at protecting the Spirit. In the meantime, Lau also managed to increase his resources to six land, and was ready to Last Breath the Spirit, which Counterspell backup. Mori played one Undermine, but was reluctant to play his second Undermine, which would leave him tapped out, and Lau free to cast a Mahamoti Djinn.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/APAC01/741.jpg)*Katsuhiro Mori*
+![](https://i.ormos.uk/2f/92/2f92e4359dd3b0870c0b97f5af4db36eebb7e25b93ba02d02c433373cc6d60e2.jpg)*Katsuhiro Mori*
 
 Instead, Mori played a second Nether Spirit, and this time Lau did not have the Last Breath, instead holding a pair of Wraths and a Rout to defend himself with. He did try to play a Mahamoti as testing material, which naturally met a Counterspell, and then tried to play a Millstone, which entered play. The fact that Mori did not counter the Millstone gave Lau some insight into Mori's intentions as either Mori was in the unlikely scenario of not holding any countermagic, or Mori simply felt that he could race Lau. Over time, the Nether Spirit managed to chip Lau's life total down to 6 life, before he managed to hold off the assault by milling away a Crypt Angel and then casting a Wrath of God, which Mori allowed. A Story Circle for blue stabilized the situation further and Lau looked to be regaining control of the game.
 

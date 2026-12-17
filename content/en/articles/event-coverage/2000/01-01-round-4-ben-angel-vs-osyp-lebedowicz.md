@@ -44,7 +44,7 @@ archive_source:
   sha256: d9fbff2b248d71e04f537db82ccc0a4e4d29a05b134a084f5197bb9de819febd
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/STC01/973.jpg)*Ben Angel vs. Osyp Lebedowicz*
+![](https://i.ormos.uk/02/23/0223f92680bbdc6c7a51f67124263fe9de1d8b5d56286730879c87884b995b1d.jpg)*Ben Angel vs. Osyp Lebedowicz*
 
 ### Game 1
 
@@ -56,7 +56,7 @@ Angel- 1 Lebedowicz- 0
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/STC01/976.jpg)*Osyp Lebedowicz*
+![](https://i.ormos.uk/2f/3e/2f3e87023dad26ee57eb1d4b6ca98a48bf52f1e374e46fedf8a256dbe9451f81.jpg)*Osyp Lebedowicz*
 
 Osyp played first, and Ben opened with Lay of the Land, getting a mountain. The second turn saw Osyp play Addle, naming green. This forced Ben to lose a Thornscape Battlemage. A second Lay of the Land was then cast, and Ben searched for a swamp. Osyp untapped and cast Phyrexian Arena, while Ben started to apply pressure with a Raging Kavu. The beatdown finally stopped with the help of Spectral Lynx, which would hold off the Kavu. However, Ben continued to go on offense, as he played Flametongue Kavu. It didn't kill the Lynx, but it forced it to regenerate and tap down, which allowed Raging Kavu to come through for another three points of damage. With the Arena running, every point of damage was important.
 

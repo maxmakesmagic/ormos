@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *by Mark Wraith*
 
-Those of you with long memories will remember Lucien Bui who made top 8 in PT LA 1999, the Urza's Saga draft Pro tour; He hasn't done much recently though, and his opponent is not known internationally. Both players were on 18 points probably needing three more wins for Top 8.![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/FRENAT01/904.jpg)
+Those of you with long memories will remember Lucien Bui who made top 8 in PT LA 1999, the Urza's Saga draft Pro tour; He hasn't done much recently though, and his opponent is not known internationally. Both players were on 18 points probably needing three more wins for Top 8.![](https://i.ormos.uk/8a/f8/8af8a8161f9caeaba5d4941047a3972c7c43455edb5858ec8f601a7c5903f916.jpg)
 
 Game One 
 

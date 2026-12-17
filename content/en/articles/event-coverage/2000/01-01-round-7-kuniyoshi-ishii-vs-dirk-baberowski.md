@@ -44,7 +44,7 @@ archive_source:
   sha256: 178b5206e455b09426d1fc7fd53ffa644a1a25f182f876e85e2ea53c89cab593
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gplis02/a954.jpg)*Kuniyoshi Ishii*
+![](https://i.ormos.uk/b9/4c/b94ca8ed198eb2ec97f6ec508b1b00212ff86d58d0dfdcf62a0399069d0ca4ea.jpg)*Kuniyoshi Ishii*
 
 Dirk Baberowski, former Rookie of the Year, entered this match by far the more experienced player. With two Pro Tour wins under his belt, despite a year long sabbatical from the tour, Dirk's arrival at Grand Prix Lisbon was a signal to the Pro Tour. He's back.
 
@@ -62,7 +62,7 @@ Both players kept their hands, and the early game, as predicted involved playing
 
 It was the mid-game when disaster struck for Ishii... in Ishii's upkeep Dirk tried to resolve a Fact or Fiction. The first one was countered, but Dirk's second Fact or Fiction, cast in his main phase resolved, and that was the beginning of the end. Over the next seven of Ishii's upkeeps Dirk resolved a Fact or Fiction, and simply out drew his opponent, occasionally shuffling up when a Gaea's Blessing was revealed. Interestingly Ishii never offered a 5 - 0 split when a Blessing was revealed and the other cards were useless, so Dirk always had gas.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gplis02/a955.jpg)*Dirk Baberowski* Towards the end of the Game, Ishii had both his Blessings in hand, but Dirk had seven cards in his hand, including a Forbid, which was very powerful in the mirror matchup.
+![](https://i.ormos.uk/45/3c/453c37c9ab2b6b4705d3c31d27dcf0c52c82709745f53545d9c874ff7a68da7c.jpg)*Dirk Baberowski* Towards the end of the Game, Ishii had both his Blessings in hand, but Dirk had seven cards in his hand, including a Forbid, which was very powerful in the mirror matchup.
 
 Dirk allowed Ishii to accumulated Knowledge for four, leaving him only three cards in library, well aware that only two counters were left in his deck, while Dirk had been Impulsing and Brainstorming constantly to keep his hand chock full o'goodies.
 

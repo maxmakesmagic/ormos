@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPBRI01/a905.jpg)
+![](https://i.ormos.uk/04/5b/045bd1b5604709705ff91ace403c59a5b4522a6af18dec1719263e045190572e.jpg)
 
 This quarterfinal match featured the New Zealand champion, Roger Miller vs Dante Rosati, a player from Melbourne who has had a string of strong performances on his local scene.
 

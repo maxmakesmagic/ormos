@@ -44,7 +44,7 @@ archive_source:
   sha256: 31cd987644139e325662d0232f55f8aad5d7b101b087ae961ccd8b0b4a104eb6
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/STC01/955.jpg)*Team TOGIT*
+![](https://i.ormos.uk/91/55/9155bd41befb386bf33f987440c0a7811fa689627661578cf7a6174840a955e1.jpg)*Team TOGIT*
 
 With their matching shirts and impressive record, an observer might come to the conclusion that Team TOGIT is a serious team that came to take no prisoners and walk away with the $1000 prize. While they may be doing well, their attitude is anything but serious. I talked to the team after their convincing win in the Top 4, as they waited to see which team they would face in the finals.
 

@@ -44,7 +44,7 @@ archive_source:
   sha256: 02cdb60dcca850623243fdafde36c9b27c007a71a8aadf71cf5011b2c27a1746
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTLA01/718.jpg)People call him "Mikey P."
+![](https://i.ormos.uk/ce/fb/cefb5a575bc158ec919abba37958513e11ac65c791a76c5d75dc7d0077d138e7.jpg)People call him "Mikey P."
 
 The thirty-five year old New York player is having a stellar year. He comes straight from a stand-up Top 8 performance in Chicago with his Fires of Yavimaya deck, but he's had more than a few other run-ins with success. Pustilnik dominated Grand Prix Memphis with the format-defining Squirrel-Prison deck and he soared to his first Top 8 Pro Tour performance back in 1997 booster drafting 5th/Visions at Pro Tour New York.
 
@@ -54,7 +54,7 @@ He hopes to change that this weekend. His success in the Swiss rounds was nothin
 
 "I attribute it all to drafting broken rares. I had Phyrexian Infiltrator, and Undermine. In two drafts I had Armored Guardian and two drafts I had Rout. Mostly, it seemed like they were passed to me. People would already have their colors, and they would open something perfect for my deck, and it would come right to me."
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTLA01/693.jpg)
+![](https://i.ormos.uk/69/b2/69b2d213168eca7a40f7467169429ecef2d0c70a5e52f997a400bc655072d557.jpg)
 
 This kind of humble self-evaluation is typical of Mikey P. Innocently charming, it's not just the New York players that are excited about his chances. Many of the pros were very happy to hear that he was doing well, and it seemed only his opponents weren't smiling when he won. He seemed surprised to hear that people were so excited for his success.
 
@@ -64,7 +64,7 @@ He went into the draft with a fairly specific plan. With powerful cards like Exc
 
 "I often fought for Blue, but it is so good that it is absolutely worth it. The rest of the draft table will let you decide whether to go more Black or White, but with everything else being equal, I tend to prefer Black/Blue, but it is close. I think there is nothing wrong with three colors in this format - you can make things like Exotic Curse more powerful, and that alone can be worth it."
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTLA01/706.jpg)
+![](https://i.ormos.uk/2c/ce/2ccea6e14f132b930718e0307336bd417d255f185ab5e809a52af17e66c1aa80.jpg)
 
 He stuck his guns in the Top 8 draft, making a solid Blue/White/Black control deck, complete with some of the cards that attract Mikey P. to those colors in the first place, like Exclude and Probe, it was not without it's share of bombs. Stormscape Master and Sleeper's Robe could both finish games on their own, and he was looking in good shape for the Top 8.
 

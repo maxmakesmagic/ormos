@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsen01/936.JPG)
+![](https://i.ormos.uk/76/fc/76fc841cccc2a63cd5c7aabf8caaed4df04dcf4b8d76f0d773d4b4026a0d0d9b.jpg)
 
 In a battle of the Pro Tour Graybeards, veteran Mike Long squared off against Japan's ancient Kenichi Fujita. Both of these players have been playing competitively since the dawn of time, so experience will not be an issue. Long is playing a tweaked version of Alan Comer's Miracle-Gro deck, while Fujita is with Junk.
 
@@ -59,7 +59,7 @@ Fujita kicked off with a Treetop Village. Long used Sleight of Hand to find Land
 
 Fujita's next play of Wasteland looked incredible when he followed up by tapping a white mana, but it wasn't Swords to Plowshares, just Phyrexian Furnace. Still, that would keep Long's Werebears in check.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsen01/935.JPG)
+![](https://i.ormos.uk/75/e4/75e414022af10809ff9fc3c3b78b4e9f5e7e42359a2c95c51df403f181980822.jpg)
 
 Long was delighted to keep his green mana. He Sleighted into another island and busted a Dryad. Next turn he had another. Fujita decided to blow his Furnace and search for an answer. He tapped out for Enforcer. Long attacked with both Dryads, but Fujita refused to bite. Long powered up with an Opt, knocking Fujita to thirteen, and added a second Werebear to his team.
 
@@ -67,7 +67,7 @@ Fujita was in trouble. He swung for five, and played out another boa without the
 
 In Game 2, Long answered Fujita's second-turn River Boa with some sideboard wreck-nology: Legacy's Allure. He was even nice enough to apologize for it, and told Fujita he was free to play giant creatures if he wanted. Long lost a Brainstorm and Dryad to Fujita's Stupor, but came back with a brutal Winter Orb.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsen01/934.JPG)
+![](https://i.ormos.uk/43/25/4325ec34c7670f40769e651fe93e1d892eb68b25b3855e788a5895de7fff0df7.jpg)
 
 Fujita had no answer. Long took his Boa. Long thought about attacking, but noticed that Fujita had a Treetop Village and the mana to activate it, and so held back. Then he noticed he'd forgotten to put a counter on his Legacy's Allure.
 

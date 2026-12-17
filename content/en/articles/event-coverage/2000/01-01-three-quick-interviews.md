@@ -55,7 +55,7 @@ Even at an event as star-studded as this there are a few names that stick out. T
 
 And what interviews they are! No less than defending GP - Singapore Champion Sam Lau, rising star Albertus Law, and the japanese mastermind fresh off his mammoth win at Kobe, Itaru Ishida! Their brains are yours for the picking!
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPSING01/978.jpg)
+![](https://i.ormos.uk/37/86/3786d5e60058e93d99114520fb5a24b345d1c6aa174a40be9a0aded0a08aa104.jpg)
 
 Sam Lau is seen locally to be one of the more consistent players. Jumping into the limelight with a Top 8 finish at the 1998 APAC Championships in Tokyo, Japan, he soon followed up with a victory at the 1999 Singapore National Championships, and another win at Grand Prix - Singapore 2000. This year, he probably would've continued this streak by winning the Singapore National Championships for the second time, alas for a little mistake, which eventually cost him the title.
 
@@ -65,7 +65,7 @@ Such background may help in explaining why he chose to use David Price's 'Monkey
 
 Like many of the participants in this tournament, he expected lots and lots of 'bears' to show up, although he has specific designs in mind, such as NoMar, Solution and a smattering of red-green. However, unlike some of his teammates, who have decided to fight the bear resurgence, he adopted the "if you can't beat 'em, join 'em" philosophy, as he hopes to ride his own 2/2s to try and win again.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPSING01/976.jpg)
+![](https://i.ormos.uk/79/16/7916032c4b23cbc22972285c5e1ed5d71ec6e1e90ca0b598eda7f29d96e561c6.jpg)
 
 Albertus Law is one of the more recent rising stars on the Pro Tour scene. Riding a hot streak that began with a Top 16 finish at Pro Tour- Tokyo and continued with a Top 8 finish at Pro Tour-Barcelona, Law joined the ranks of one of three APAC players to break the Top 8 at a Pro Tour. He chose to sit out this past World Championships at Toronto, Canada due to other commitments, and is now back on the professional scene at this Grand Prix.
 
@@ -73,7 +73,7 @@ Today, he has chosen to bring along his "Counter-Trench" deck, a white-blue-red 
 
 Playing the metagame is always a risky gambit, but if done properly, the rewards are absolutely amazing, as evidenced by Zvi Mowshowitz's victory at Pro Tour-Tokyo in a sea of red decks. Law certainly has the skills required to make a safe prediction, and can now hope to reap the rewards of his research.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPSING01/977.jpg)
+![](https://i.ormos.uk/fe/a7/fea7495a51651ee9b96f096998e115b61815bb4a95eda09f1eab1b3e3cde4bc0.jpg)
 
 By now, Itaru Ishida should need no introduction. Call him what you want, Team Draft Mastermind, Grand Prix Kobe Champion, or simply a great player, the compliments roll right off his back. Modest almost to a fault, Ishida definitely doesn't take anything for granted. You've got to believe that he was the man everyone was watching after he took the crown at Kobe, and he couldn't simply show up with the same deck and hope to win a second time.
 

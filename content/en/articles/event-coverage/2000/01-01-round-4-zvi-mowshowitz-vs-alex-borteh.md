@@ -44,7 +44,7 @@ archive_source:
   sha256: db93698208a26822991a40b7b08a214ed5849519642d72decf51d194b624cf93
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPDEN01/118fm4zvi.jpg)
+![](https://i.ormos.uk/6b/bd/6bbdb518fc230f9605ac831df451be44f0095bfba36eff301daaf2736dd45cdf.jpg)
 
 Zvi Mowshowitz is well known as one of the premier deck builders on the pro tour. He won the IBC Pro Tour last March in Tokyo. The deck he played there, The Solution has proved to be one of the defining decks in the IBC qualifier season. 
 
@@ -56,7 +56,7 @@ Borteh chose to play a blue, black and red control deck. Borteh's deck was based
 
 Historically this was a good matchup for The Solution, but luck was not with Zvi. He mulliganed game one into a hand that was low on threats. Borteh was easily able to counteract Zvi's beatdown with two [Exclude](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Exclude)s. A lone [Nightscape Familiar](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nightscape+Familiar) went a good amount of the distance for Borteh.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPDEN01/119fm4borteh.jpg)
+![](https://i.ormos.uk/68/4e/684e3e9c1891f512e1e83e7aba32d5896f2dc575b4b565496638a0fd60a2256c.jpg)
 
 Game two found Zvi mulliganing yet again. This time into a one land hand. Zvi stalled on one land for a turn and then was only able to play one creature per turn. Borteh saw a lot of help from the sideboard early. He drew two [Gainsay](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gainsay)s which kept Zvi from getting a strong early offense. Borteh managed to deal with all of Zvi's creatures one at a time and then burned him out for the victory.
 

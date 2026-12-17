@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptbos02/a745.jpg)
+![](https://i.ormos.uk/25/6c/256caaf02e80a0249e69e9e9dd05197647b6d2841ca016ef530e84f66ba07201.jpg)
 
 A victory here will give Baberowski his third Pro Tour Championship, which would put him above Tommi Hovi and Jon Finkel, who each won two. The only man ahead of him in that scenario would be Kai Budde, with an unreal six Pro Tour Championships. As a team Phoenix Foundation has been unstoppable, winning every major tournament they have played in. They have also yet to lose a single draft. 
 
@@ -67,7 +67,7 @@ Baberowski- 0 Wolfman- 1
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptbos02/a744.jpg)
+![](https://i.ormos.uk/41/39/413914e50e865b545f71fee1aa1369cb53d009bff5939d4384c790816bac7408.jpg)
 
 Game 2 saw Baberowski summon [Barbarian Outcast](https://web.archive.org/web/20020929000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Barbarian+Outcast), and Wolfman once again had a turn three [Phantom Tiger](https://web.archive.org/web/20020929000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phantom+Tiger). Baberowski played [Barbarian Bully](https://web.archive.org/web/20020929000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Barbarian+Bully), and Wolfman sacrificed his Wreckage to [Earth Rift](https://web.archive.org/web/20020929000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Earth+Rift) Baberowski's only swamp. This killed the Outcast and provided some surprising tempo advantage. [Unhinge](https://web.archive.org/web/20020929000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unhinge) caused Wolfman to discard [Krosan Constrictor](https://web.archive.org/web/20020929000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krosan+Constrictor). The Tiger and Bully exchanged attacks across the field, and Wolfman made his board more impressive with [Dirty Wererat](https://web.archive.org/web/20020929000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dirty+Wererat). Both attacked for five on the following turn, and were joined by [Nullmage Advocate](https://web.archive.org/web/20020929000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nullmage+Advocate). After some thought, Baberowski summoned [Wormfang Crab](https://web.archive.org/web/20020929000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wormfang+Crab), and Wolfman made the German lose the Bully. He then attacked with everyone, and the Crab blocked the Advocate. It died, and Baberowski took five on the chin to go to four life points. Wolfman was stuck at four lands due in part to his earlier [Earth Rift](https://web.archive.org/web/20020929000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Earth+Rift) play, and had nothing else.
 

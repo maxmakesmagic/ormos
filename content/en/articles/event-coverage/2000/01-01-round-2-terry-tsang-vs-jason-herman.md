@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/CANNAT01/976.jpg)*Terry Tsang vs. Jason Herman*
+![](https://i.ormos.uk/37/9f/379ffb5fb076fc736f4058dd29c8a36f1527dc38218b044505dcb7b3edbe4873.jpg)*Terry Tsang vs. Jason Herman*
 
 Jason Herman is a new player on the tournament circuit, only having played for a year on the qualifying circuit. He qualified for Nationals by placing fifth place at his British Columbia Regionals running a Green/White Armageddon deck reminiscent of Erhnam-Geddon. Tsang is best known for his strong finish at Pro-Tour New York 1999, where he placed Top 8. Tsang's deck is a solid Red/Black/Blue control deck featuring several Cavern Harpies and controlling cards.
 
@@ -64,7 +64,7 @@ Tsang mulligans, but dropped the first major creature, Coastal Drake, only to ha
 
 Herman was not without some threats, however, dropping a trio of quick beats: Yavimaya Barbarian, Thornscape Familiar, and Goblin Legionnaire. Tsang's side of the table is a bit less exciting, with a Dromar's Attendant and the Harpy as his only fliers, but he quickly changed the tune. Dropping a second Harpy and the Coastal Drake once again, he swooped in the air, while continuously relaying a new Harpy to replace the old Harpy on the defense.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/CANNAT01/978.jpg)*Jason Herman*
+![](https://i.ormos.uk/cf/3f/cf3f930e0297a331f29c556c59f4b3ef68d9894b155a7a0343324a40e12addfa.jpg)*Jason Herman*
 
 The race continued with them both dropping quickly on life, but Tsang's Harpy whittled away at Herman's army, and soon Herman was unable to attack. With a handful of land, Herman conceded to Tsang's fliers.
 
@@ -74,7 +74,7 @@ Herman started the game with early pressure from a Thornscape Familiar and a Qui
 
 Tsang drops new threats with Planeswalker's Scorn, Volcano Imp, and Ravenous Rats, while Herman continues to sit back on his Desolation Giant, waiting for the proper moment to blow up the world. Dropping a Legionnaire, he sacrifices it to kill the Volcano Imp in response to Tsang's attempt to hit it with a Planeswalker's Scorn. Tsang drops a Ceta Disciple to join his Rat, and Herman finally drops the Giant to blow up the world.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/CANNAT01/977.jpg)*Terry Tsang*
+![](https://i.ormos.uk/92/68/9268d8e6c22aad1b4999430fc937b2c75e0b0ebc22e5b416190c01829fe8ec76.jpg)*Terry Tsang*
 
 Tsang doesn't let the Giant go unanswered, using Rushing River to return both of his creatures in response. Herman drops a Ceta Disciple to join the Giant, and on Tsang's turn, he redropped the Rat, and then used a Cavern Harpy to return the Rat.
 

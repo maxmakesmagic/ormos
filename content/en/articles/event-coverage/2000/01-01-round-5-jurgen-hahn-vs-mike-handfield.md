@@ -44,7 +44,7 @@ archive_source:
   sha256: 64165497a64183d9ff06543dbdc2f9857d82fe9e71b8b655d4766af5deb3fdfb
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/CANNAT01/948.jpg)*Mike Handfield*
+![](https://i.ormos.uk/6b/6e/6b6e257d441cc4c8972882b7a0b02f09130ba6d3ad22c204fa57c223368b5cb4.jpg)*Mike Handfield*
 
 Both players come to Canadian Nationals on the strength of ratings invites, but neither player has ever really had a stand out performance on Pro-Tour, though they've both attended numerous events. Handfield is one of the top Vancouver players and played at the most recent Chicago. Hahn was a member of the 1999 Canadian National team, and went 6-0 in the Extended portion of Worlds with his Living Death deck.
 
@@ -60,7 +60,7 @@ Handfield started out with a Thornscape Apprentice to hold off Hahn's Tower Drak
 
 Handfield tried to mount some kind of offensive before the Dagger got too out of control, with a Squee's Embraced Kavu Climber starting the race against an ever growing army from Hahn. A Rushing River from Hahn soon destroyed the offense, and while Handfield tried to reclaim some kind of card advantage with Canopy Surge (to knock out a Tower Drake and Silver Drake), his life total was fading fast.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/CANNAT01/943.jpg)*Jürgen Hahn*
+![](https://i.ormos.uk/eb/9e/eb9e92a73cfe68d52166b0002bc17f135676a33a4f24413937349a684ac2474d.jpg)*Jürgen Hahn*
 
 Hahn was also at low life. With both players low at six life, Hahn's board was clearly the stronger of the two, with a Disciple of Kangee, a Samite Pilgrim, a Shoreline Raider with Quicksilver Dagger enchanting it, and a Kangee. Handfield's wasn't too bad, in comparison, including a Thornscape Apprentice, a Thornscape Familiar and a Goblin Legionnaire. Things quickly disintegrated for Handfield, and though he tried to make something happen with an all out attack, he couldn't get through to finish off Hahn, and died to an Illuminate on the next turn.
 

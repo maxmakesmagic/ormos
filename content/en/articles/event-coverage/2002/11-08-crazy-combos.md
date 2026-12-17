@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 5
 ---
-![Force of Will](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Force+of+Will)
+![Force of Will](https://i.ormos.uk/02/af/02af3898eaf3df8950fe7d34bee36b0488330045a33c1f2c7bccffbd394acb4d.jpg)
 
 The loss of Force of Will from this format has had quite a significant impact on the metagame. I'm sure many frustrated players believed that it was Force of Will that allowed combination decks like Trix to dominate for the past few seasons, but a quick glance at this weekend's field shows that, no, no, Force of Will didn't *allow* combo decks to win, it actually kept them at bay.
 

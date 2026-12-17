@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a896.jpg)*Robert Dougherty vs. Tomi Walamies*
+![](https://i.ormos.uk/2c/f6/2cf6c944a92a8a45d2e0fd9b17fb4be40ee7f7d32f6f1cb7eae3c6036d0468ef.jpg)*Robert Dougherty vs. Tomi Walamies*
 
 Rob Dougherty is playing "Balancing Tings", a deck designed by a New York area Junior Super Series player. For the past month it has been cleaning up JSS tournaments in the Northeast area, but still hasn't been given much respect. Dougherty contemplated the deck for about ten seconds after seeing it, and decided it wasn't worth considering for the Masters. On the way to San Diego he was on the same flight as Andrew Stokinger, who planned to play the deck in the Gateway. After testing the deck for most of the flight, Dougherty decided it was the right metagame call. This is an interesting story, because many players at Neutral Ground also did not think Tings was a solid, viable deck. Now that it has reached the Top 8 of the Masters, it's certainly going to gain a lot more regard.
 
@@ -61,7 +61,7 @@ The only thing between a Junior Super Series deck and a Pro Tour player running 
 
 Dougherty won the roll after a stubborn die produced many ties between himself and Walamies. Suspicion rose, as Dougherty sarcastically demanded a DCI investigation of the die. The first few turns saw Dougherty set up with his come-into-play-tapped lands, while Walamies brought out Nightscape Familiar. Dougherty used Fire to kill it off, and deal one point of damage to Walamies. The turn was then sent over to Walamies, who had to spend a significant amount of time thinking. Unlike other matchups, Dougherty's deck could annihilate the board if Walamies took the risk of tapping out. Eventually, Walamies brought out Merfolk Looter, leaving him with one untapped land. The risk paid off, as Dougherty could not capitalize on the situation.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a894.jpg)*Tomi Walamies*
+![](https://i.ormos.uk/71/c6/71c65366c1d28403685b102504dcf90767dba45104351968ba26d347cfe9753f.jpg)*Tomi Walamies*
 
 Walamies now untapped and activated his Looter. Regardless of seeing two cards during his turn, he missed his fourth land drop. Dougherty untapped, played a land and said go, and Walamies Recoiled Tinder Farm on end step. Fact or Fiction was added to the stack, which tapped out Dougherty. The piles Walamies presented were Orim's Chant/Nimble Mongoose and Ancient Spring/Archeological Dig/Geothermal Crevice. Dougherty took the two-card pile with the spells. With Dougherty tapped out, Psychatog was summoned, giving Walamies a solid clock. This left Walamies with only one land untapped, and gave Dougherty the best opportunity possible to get his combo off.
 
@@ -89,7 +89,7 @@ Dougherty- 1 Walamies- 1
 
 A turn two Walamies Duress revealed Dougherty's hand of Archeological Dig, Obliterate, two Balancing Act, Nimble Mongoose and Syncopate. Dougherty lost the Syncopate. After a few turns passed, Walamies played Fact or Fiction. The piles presented were Fact or Fiction, Merfolk Looter and Nightscape Familiar, island, Salt Marsh. Walamies took the three card pile. He then untapped and summoned Shadowmage Infiltrator. Dougherty opted to wait to get more setup time, and did not Obliterate. Johnny Magic did what he does best and gave Walamies an extra card, and he was joined by a Nightscape Familiar.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a895.jpg)*Robert Dougherty*
+![](https://i.ormos.uk/45/de/45de1f6ff4c9c702fe723ee193a0476c284d96582890fd71460f54993d49088a.jpg)*Robert Dougherty*
 
 After a few minutes, Dougherty played Mana Short on end step. Walamies Memory Lapsed it. Dougherty took his turn and decided it was time to go for it. He sacrificed some lands and played Mana Short on main phase. Walamies responded by tapping out, and Repulsing his Nightscape Familiar. Dougherty then sacrificed all his lands, and played Balancing Act, leaving two green in his pool. He then brought out Nimble Mongoose, and took a point of burn. This was obviously not the worst case scenario for Walamies, since a Terravore would have likely been the end of the game. Even though the current position was not a good one to be in, he did have Nightscape Familiar to block.
 

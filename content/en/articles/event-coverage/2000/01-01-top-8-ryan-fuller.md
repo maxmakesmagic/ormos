@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pttok01/716.jpg)*Ryan Fuller*
+![](https://i.ormos.uk/12/65/12655f5f38949aa1cdf86d982552f9bb2106d006ca07f0863702cc87f5bf0484.jpg)*Ryan Fuller*
 
 Even before coming to Tokyo, Ryan Fuller had an amazing streak. He came straight from winning Grand Prix Prague, losing only one single match throughout that tournament. In addition, he had won a five-round tournament before that. After going undefeated to make it into the Top 8 of Pro Tour Tokyo as the first seed as well as grinding into the Masters Series and then making it to the finals there, too, his streak is simply unbelievable. Says Ryan: "I've lost once in the last 39 matches. That's a lot of wins in a row. It feels unbelievable, unreal, It doesn't feel like it has happened yet. It's hard to step back and look at the whole thing."
 

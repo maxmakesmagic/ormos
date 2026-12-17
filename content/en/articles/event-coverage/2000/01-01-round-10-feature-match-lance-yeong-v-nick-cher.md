@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPSING01/946.jpg)
+![](https://i.ormos.uk/08/f1/08f1f33b33c1fb53a060c112b2629fc065f27836e2c630515998ba8c5aa1748f.jpg)
 
 This match was held in place while its participants waited to pass their deck checks. They started sweating as the ten-minute mark came and went, but nothing was amiss. They shuffled up and were awarded fifteen extra minutes. Their late start also meant they had their fair share of spectators, and vocal ones at that.
 
@@ -67,7 +67,7 @@ Yeong played the island and Iced the Titan to buy some time. He untapped and dro
 
 Unfortunately, Cher's Titan wasn't idle. It smashed again, knocking Yeong to three. Prophetic Bolted Cher, and played out a Galina's Knight. The three bears gang-blocked to take out the Titan, but both Mages were lost in the process. Cher replaced the Titan, which knocked the wind right out of Yeong's sails.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPSING01/945.jpg)
+![](https://i.ormos.uk/e2/f6/e2f6f45cf957b773b5b5a312a815fec5f67153156217f6b44668fa164ddb144a.jpg)
 
 He wasn't out of it, yet, however. He aimed a second Bolt at Cher's head, and Absorbed his Mystic Snake. Now he was holding Urza's Rage at four life, just enough to chump with his Knight and soak the Titan's trample damage. If Cher was out of gas the game was his.
 
@@ -85,7 +85,7 @@ Cher kicked off, and made a second-turn Titan. Yeong's Shivan Reef hurt him as h
 
 Cher had no play on his turn, but kept Yeong off white mana with Ice. Yeong returned the favor, and then so did Cher. They were too busy messing with the other's mana to make dudes to smash face. Again Cher had no play, and Yeong Iced to keep him off Mystic Snake.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPSING01/944.jpg)
+![](https://i.ormos.uk/87/ec/87ec4f51374fbbb497806a6f3495d13c976e2ecb91b2d54696c8e80e32f76b3c.jpg)
 
 Finally, Yeong made a play: Goblin Legionnaire. Cher Repulsed and untapped, but continued his dispassionate stance, passing the turn back. Yeong recast the Legionnare, and added Galina's Knight to his team. Cher turned the tables with a kicked Jilt, putting the Knight in the graveyard.
 

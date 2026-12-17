@@ -44,7 +44,7 @@ archive_source:
   sha256: 8d808d313f45e246c84dfb2393981ec69a947fc606a2d47b75bf861e7aa0ca09
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/596.jpg)*Jon Finkel and Alan Comer draft*
+![](https://i.ormos.uk/97/a3/97a3952aa017bd552446be0f18e7ed6a57ffd922de75fb916b855af63827ca86.jpg)*Jon Finkel and Alan Comer draft*
 
 Jon Finkel already has two Top 8's this season and he'd love a third. With his 8-2-1 record going into the final draft, he was in position to do just that if he could win the table. He was feeding Alan Comer, who has been quiet in recent months but has four Pro Tour Top 8's in his career. At 9-2, Comer needs just a 2-1 record at the table 2 draft to put up Top 8 #5 and re-solidify himself on the gravy train.
 

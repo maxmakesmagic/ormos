@@ -44,7 +44,7 @@ archive_source:
   sha256: 1be90c78abc8c3717bb1bc91dd0e6c3aabd508884375c5dab62e2d37378f7f93
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/536.jpg)*Antoine Ruel*
+![](https://i.ormos.uk/16/cc/16cc89dcf977706cce28046706c96541675a923149ae0141366ac77e2542c0c1.jpg)*Antoine Ruel*
 
 Newer players may not associate Tommi Hovi's name along with Pro Tour superstars such as Budde and Finkel. Those who have been following the Pro Tour since it started would tell you otherwise. Hovi was the first person to ever win two Pro Tours, and although he hasn't been a visible presence on the Pro Tour at times, his track record shows that he has what it takes to win a high profile event. Making Top 8 here also gives Hovi a chance to win his third Pro-level event, which is an achievement that only Kai Budde can hold claim to. If Hovi has his way today, Budde will no longer be the only player to accomplish this. Even though Hovi is accomplished and perhaps intimidating, Antoine Ruel shouldn't be underestimated. He has had a great year on the Grand Prix circuit. He won Cannes and Porto, and placed second at Cologne as well as sixth in Prague and fourth at Moscow.
 

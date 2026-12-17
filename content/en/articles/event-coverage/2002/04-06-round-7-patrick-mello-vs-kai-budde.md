@@ -44,7 +44,7 @@ archive_source:
   sha256: e6d5a44d323422706eb2e8a7e4da954fe5727b3f0374c6991b23732ce2e4eb56
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpnap02/a942.jpg)
+![](https://i.ormos.uk/b9/6c/b96cf9e2d88b7597e6bb1af9d90134ca60fbb6ede83439124dbc8493b070378c.jpg)
 
 The final round of the day and who should be playing on the top table but German powerhouse Kai Budde and fellow Godzilla team-mate Patrick Mello. They've played each other many times before including a marathon final at Grand Prix Lisbon earlier this year.
 
@@ -66,7 +66,7 @@ Budde 1-0 Mello
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpnap02/a941.jpg)
+![](https://i.ormos.uk/18/b8/18b8d78835a89af44b4818fd24e55de5ab0df50ffc8fc5fcd4a7a944a0f290f4.jpg)
 
 Mello made Budde go first and he started quickly with Chatter giving him Squirrels on turns 1 and 2. Budde had taken a risk with an opening hand of just two Forests and although he missed a land on turn 3 he could still play a Rootwalla.
 

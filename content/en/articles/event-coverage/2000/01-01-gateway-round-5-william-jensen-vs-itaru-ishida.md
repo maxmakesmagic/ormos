@@ -44,7 +44,7 @@ archive_source:
   sha256: 36f22f505059fc547fcb25416afda3b20410ea4daf9c4c136341c0ef499b83cb
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/mastersnor01/a978.jpg)*William Jensen*
+![](https://i.ormos.uk/4b/25/4b259a92f5485cbf817d2939553f7538c1a46ea5c1ad46e21f3134a246a55897.jpg)*William Jensen*
 
 With just two rounds left in the Masters Gateway, Billy Jensen and Itaru Ishida had to be thinking about the pot of gold at the end of the Masters rainbow. Jensen drafted a black-white deck with amazing card quality, but 15 spells that cost 4 mana or more. Ishida drafted a red-green beatdown deck that seemed like it could really punish Huey if his draw had any flaws.
 
@@ -54,7 +54,7 @@ Jensen seemed a bit depressed when he had to mulligan before game 2, but this ti
 
 It was clear to everyone watching that Ishida's deck was better in the early game, but Huey's deck was better in the late game. This classic battle has played itself out many times with any thousands of dollars on the line and game 3 was yet another skirmish in the ongoing war between beatdown and control.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/mastersnor01/a977.jpg)*Itaru Ishida*
+![](https://i.ormos.uk/44/19/441957a0320462571929e7a4a3f75b1111e506f67ecaffdd5da5046be98fad80.jpg)*Itaru Ishida*
 
 Ishida played turn 2 Wild Mongrel and turn 3 Spark Mage. He didn't have a turn 4 play and Huey's Resilient Wanderer looked like it might take control of the board, but Ishida played out Savage Firecat. 7/7 tramplers are pretty good in limited, I hear - good enough that Ishida didn't really need to tap his lands for anything else. Huey pitched cards to his Wanderer and Wererat just to soak up some trample damage while he played creatures out as quickly as possible. Ishida's third attack with the Firecat was met by a quadruple block where Ishida got to kill off a Mystic Zealot and a Wererat. Ishida felt 5-for-1 (if you count the cards that were discarded to soak up trample damage) was good enough and now it was time to play out the rest of his hand.
 

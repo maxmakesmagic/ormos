@@ -44,7 +44,7 @@ archive_source:
   sha256: 58a76f5424745fdb8a88637363f420f75f88cfaef9999ca6c85f97eab5b736ad
 render_recovery: []
 ---
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gplon02/942.jpg)
+![](https://i.ormos.uk/a3/bd/a3bd93ab6581873fa3155bd7b6769bf69d150770b9188b94fdf9518f1f1b9cbf.jpg)
 
 Just one more round for these players before they can go and have a rest before Sunday's play. Both have had a rather nice day, and the winner will retain a 100% record for the day.
 
@@ -60,7 +60,7 @@ Both brought in the [Braids](https://web.archive.org/web/20020831000000/http://g
 
 ### Game 2
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gplon02/941.jpg)
+![](https://i.ormos.uk/3a/b4/3ab440b85dd30a8aa841e93a39825582ddc50435b473086b9002603b45d9274d.jpg)
 
 Nicholas chose to play first, and took a mulligan. His next hand had [Mesmeric Fiend](https://web.archive.org/web/20020831000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mesmeric+Fiend), [Rancid Earth](https://web.archive.org/web/20020831000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rancid+Earth) and [Braids](https://web.archive.org/web/20020831000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Braids), but only one Swamp. After a little think, he got rid of that as well and kept his five cards. He was less than gruntled to discover that Jelger was happy with his seven cards, and his turn two [Mesmeric Fiend](https://web.archive.org/web/20020831000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mesmeric+Fiend) revealed that Jelger had three Swamps, a [Cabal Coffers](https://web.archive.org/web/20020831000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cabal+Coffers) and two [Nantuko Shade](https://web.archive.org/web/20020831000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nantuko+Shade)s in his hand. Jelger topdecked an [Innocent Blood](https://web.archive.org/web/20020831000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Innocent+Blood) to kill the Fiend on the next turn, releasing his [Nantuko Shade](https://web.archive.org/web/20020831000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nantuko+Shade). On turn three Nicholas had to cast [Tainted Pact](https://web.archive.org/web/20020831000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tainted+Pact) in his main phase to find a Swamp, which Jelger got rid of with a [Rancid Earth](https://web.archive.org/web/20020831000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rancid+Earth). Nicholas missed his next land drop and made another Fiend, taking one of Jelger's Shades. Jelger cast the other one and started to attack. Nicholas still couldn't draw another land, and Jelger's [Tainted Pact](https://web.archive.org/web/20020831000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tainted+Pact) revealed a [Zombie Infestation](https://web.archive.org/web/20020831000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zombie+Infestation), which would make the Shade near impossible to remove as all Nicholas' [Mutilate](https://web.archive.org/web/20020831000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutilate)s were sitting in his sideboard. He compounded the Frenchman's misery with a second [Nantuko Shade](https://web.archive.org/web/20020831000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nantuko+Shade).
 

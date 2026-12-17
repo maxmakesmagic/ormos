@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a640.jpg)*Kamiel Cornelissen vs. Dirk Baberowski*
+![](https://i.ormos.uk/7e/8f/7e8f5a28553ed435f6fbbb97886021a396144e144e924e06394a8bcd5c1f80e1.jpg)*Kamiel Cornelissen vs. Dirk Baberowski*
 
 Both of these players have played in two Pro Tour finals, but Dirk has won both of his. As this PT drags on, both are making a run at the top again.
 
@@ -65,7 +65,7 @@ Kamiel went on the offensive, Seton's Desiring the Avenger and attacking with it
 
 Dirk's [Chainflinger](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chainflinger) finally dispatched of the hard-working [Werebear](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Werebear), wiping out Kamiel's only source of green mana, and cast a [Barbarian Lunatic](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Barbarian+Lunatic) and the a [Thought Eater](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thought+Eater).
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a642.jpg)*Kamiel Cornelissen*
+![](https://i.ormos.uk/bd/44/bd4476d9bb9febb32a6acb230f278431ca862e2acdf4032916e4c4449a733e86.jpg)*Kamiel Cornelissen*
 
 Kamiel finally drew a Forest, and brought out a second [Werebear](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Werebear). Liberal discarding to his attacking Mongrel gave him threshold so that the Werebear could hold off most of Dirk's attackers...
 
@@ -81,7 +81,7 @@ Kamiel played a [Ravaged Highland](https://web.archive.org/web/20000101000000/ht
 
 Dirk drew the two lands he needed, and played [Ember Beast](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ember+Beast) and [Pardic Firecat](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pardic+Firecat) back-to-back and beat for five. A second Beast came down, and the Mongrel was reduced to guard dog.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a639.jpg)*Dirk Baberowski*
+![](https://i.ormos.uk/b2/f7/b2f70116bee1fdf5935b78cf9b43111fcaf4e0e35e5d91ab320bf40adc3e5c0b.jpg)*Dirk Baberowski*
 
 Kamiel finally drew green mana and [Seton's Desired](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seton%27s+Desired) the Mongrel, making it quite a formidable blocker and a long-term threat. With the board stalemated, more creatures were summoned but no one dared to attack.
 

@@ -60,7 +60,7 @@ archive_source:
   sha256: 67884f270b3b83f0c4456ede5ac17236e0beaedc9882b6448b4d2c8712822c22
 render_recovery: []
 ---
-![](http://www.wizards.com/grandprix/images/NEW_GP.jpg)
+![](https://i.ormos.uk/41/ec/41eca202de4e516b06754ce34fd4d4dcf551260fd3dedaf603f6585fafc3bbf2.jpg)
 
 Alex Mack has won Grand Prix Reims!
 

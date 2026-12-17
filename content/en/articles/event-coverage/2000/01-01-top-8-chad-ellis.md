@@ -44,7 +44,7 @@ archive_source:
   sha256: 01c085ad2b306940602f08e3861eaab5013845908976105c2782a6980a45f83d
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/538.jpg)*Chad Ellis*
+![](https://i.ormos.uk/c6/a4/c6a47a33f9dca3350cc55265d10f62167da7ca9087e3be00dafa624f416379d6.jpg)*Chad Ellis*
 
 Chad is a very well-known name in Magic circles, both as a player and a regular writer on the internet. It is therefore a shock to learn that this is only his fourth Pro Tour. He has had some success in Grand Prix in the past, but this result is by far his best on the Tour, his previous best being a Top 64 in New York-1999. He was unsure he had made the Top 8 until the last minute, as he scraped into eighth place with 32 points. "People kept coming up to me and telling me I'd done it, but I didn't believe it until I'd heard the standings read out."
 

@@ -44,7 +44,7 @@ archive_source:
   sha256: 931be8989c8fcd6f9a444087e924f22ba336c734ff424be00f4460b49ebcfc5a
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a612.jpg)*Jeff Cunningham*
+![](https://i.ormos.uk/59/7e/597e367ce1ddb40434a91e1daf56211b2978128d83e7dd288d92af5a9ca9c15d.jpg)*Jeff Cunningham*
 
 Have you seen those pop-up advertisements for the Junior Super Series on Starcitygames.com and Brainburst.com? They show you a former Junior Pro Tour or JSS competitor who has gone on to Pro Tour success, like Jon Finkel or Chris Benafel. Well, after today, you can add Jeff Cunningham to that list.
 

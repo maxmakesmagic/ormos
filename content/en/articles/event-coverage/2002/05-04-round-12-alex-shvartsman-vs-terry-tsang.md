@@ -77,7 +77,7 @@ Terry: "Psychatog?!"
 
 He took the Shade again and braced himself for trouble. Shvartsman played Zombie Trailblazer but couldn't stop Tsang from dropping Cephalid Looter. He attacked dropping his opponent to nine and played the big muncher himself: Psychatog.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptnice02/a766.jpg)
+![](https://i.ormos.uk/19/19/1919fe9bb2f35b7d13a7ca6261ddf09567f509f8c45629f093287cc9a05fadf9.jpg)
 
 Terry Tsang considered his options for a few moments and dropped Otarian Juggernaut. Still the Zombie Trailblazer was more than enough to let the Psychatog through. 
 
@@ -93,7 +93,7 @@ Shvartsman took a mulligan but was ready to Syncopate Tsang's second turn Mesmer
 
 The American hit his deck but still didn't get another land. Tsang tried to help him out with Words of Wisdom before dropping Dirty Wererat. Shvartsman did indeed find his fourth land and dropped a Patriarch's Desire to take out the annoying Looter.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptnice02/a760.jpg)
+![](https://i.ormos.uk/d6/1f/d61fa0c6cc9ae97f6ca2f6c6d3fbba104828d9d3d14d7b99df52da2261564f12.jpg)
 
 The Wererat started doing damage and Gloomdrifter showed up. But Alex had a bigger creature to drop when he found his fifth land: Aven Windreader. The Whelp and Gloomdrifter traded and Terry Tsang played Childhood Horror two cards away from Threshold.
 

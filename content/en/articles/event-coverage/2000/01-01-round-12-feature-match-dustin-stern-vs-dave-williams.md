@@ -44,7 +44,7 @@ archive_source:
   sha256: a51204f892010c2258cf2ce45054888277ecc9120642aa81a1de08a2e9af5494
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPDET01/180.jpg)*Dave Williams*
+![](https://i.ormos.uk/cb/e7/cbe7ff944d17f1824cc6fdb04bd75ddabb084b03cc88653a50a19b8c08e07891.jpg)*Dave Williams*
 
 This crucial round was a showdown between one of Magic's greatest personalities and one of its rapidly rising stars. This battle between Dave Williams and Dustin Stern had great stakes involved. The winner would get to improve his standings toward a Top 8 finish, while the loser would be all but eliminated from contention.
 
@@ -60,7 +60,7 @@ Dustin won the roll and opted to play first. For several turns it seemed as if b
 
 After losing the first game, Dave decided to play. While he was satisfied with his hand, Dustin was not and quickly took a mulligan. After looking at his hand of six, Dustin kept and Game 2 was on.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPDET01/181.jpg)*Dustin Stern*
+![](https://i.ormos.uk/1b/f0/1bf0a7359303589f025b95ef02da3fad8c9caf4de046475be05912fa2339f372.jpg)*Dustin Stern*
 
 Dave came out like a champion in this game. Playing threat after threat, Dustin was unable to keep up with him. Soon, Dustin was into a desperate state. Mana hosed, he was unable to take advantage of his Thunderscape Battlemage's kicker, and after Dave summoned forth a Duskwalker, Dustin scooped.
 

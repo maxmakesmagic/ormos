@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *By Randy Buehler*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/APAC00/Images/NgCover.JPG)
+![](https://i.ormos.uk/e4/1b/e41b72f442df54701d6ab84a36f3acb24c122576a0d2b30eb9ee56e6fd990550.jpg)
 
 Day 1 featured 6 rounds of Masques/Nemesis/Prophecy booster draft. At the end of the day 1 local Hong Kong player Chi Fai Teddy Ng was in first place with a perfect 6-0 record. Japanese player and 1999 Invitational competitor Satoshi Nakamura was just tiebreaker points behind him. Reigning APAC champion Masaya Mori made a great run today with a brutal schedule and wound up 5-1. Also in prime position for tomorrow is Japanese PT regular Itaru Ishida. Two-time Japanese national champion Toshiki Tsukamoto started slowly, but came all the way back to finish 4-1-1 and claim 15th place going into Saturday.
 

@@ -55,7 +55,7 @@ Rob Dougherty v. Dan O'Brien
 
 This matchup pitting Dougherty against O'Brien was as identical as their t-shirts. Both men wore the black and the red of YMG, and both men played plains and islands. Rob started out with the good stuff: [Mental Note](https://web.archive.org/web/20020629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mental+Note), a [Cephalid Looter](https://web.archive.org/web/20020629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cephalid+Looter), and a [Mystic Zealot](https://web.archive.org/web/20020629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystic+Zealot). All O'Brien could play by turn four was [Wonder](https://web.archive.org/web/20020629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wonder), and Rob followed up with [Ambassador Laquatus](https://web.archive.org/web/20020629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ambassador+Laquatus)\- a power card in the match up.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpnj02/915.jpg)
+![](https://i.ormos.uk/02/6f/026f4ba94bf20eea2927d515ee119659598088bb3eb0c073a04830091903fd76.jpg)
 
 O'Brien kept up the spell count by enchanting Rob's [Mystic Zealot](https://web.archive.org/web/20020629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystic+Zealot) with [Kirtar's Desire](https://web.archive.org/web/20020629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kirtar%27s+Desire), and summoned a Zealot of his own. Dougherty continued to pull ahead of his opponent by using his Looter, and summoned some more monsters to do his bidding. 
 
@@ -75,7 +75,7 @@ Meanwhile, the blue/white matchup was still going on. Dan cast [Persuasion](http
 
 Rob broke the game open, or at least tried to. He played [Aura Graft](https://web.archive.org/web/20020629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aura+Graft), trying to move [Persuasion](https://web.archive.org/web/20020629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Persuasion) to a creature that Dan already controlled, but Dan simply madnessed out [Circular Logic](https://web.archive.org/web/20020629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Circular+Logic), drawing a card with his [Cephalid Looter](https://web.archive.org/web/20020629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cephalid+Looter).
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpnj02/913.jpg)
+![](https://i.ormos.uk/ac/6a/ac6a2375f89f2dd0ae64645b38ef351f00f5efde0505039402b1e51d87d23ec3.jpg)
 
 Dan tightened his defenses with another dork, [Aquamoeba](https://web.archive.org/web/20020629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aquamoeba), and a [Kirtar's Desire](https://web.archive.org/web/20020629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kirtar%27s+Desire) on [Lieutenant Kirtar](https://web.archive.org/web/20020629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lieutenant+Kirtar). Oh, the irony. That is, until Rob slipped the Ambassador back into play, and was promptly trumped by O'Brien's [Amugaba](https://web.archive.org/web/20020629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Amugaba). Who would win in the battle of blue rares? Both players had Looters, but without an answer to the unanswerable [Amugaba](https://web.archive.org/web/20020629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Amugaba), the game could be over very soon.
 
@@ -91,7 +91,7 @@ Of course, Rob chose turn four as a good time to play everyone's favorite Merfol
 
 Rob had a newly acquired [Phantom Nomad](https://web.archive.org/web/20020629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phantom+Nomad), and the game was off to absolutely nowhere. However, the Ambassador loomed larger and larger as Dougherty played more and more land. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpnj02/914.jpg)
+![](https://i.ormos.uk/f4/62/f462fcec92ff7627e5962622a9d792ba59def815d3fdbfe17d89c91098b87059.jpg)
 
 Rob tried to get threshold by using Laquatus on himself. Dan was game, targeting Laquatus with [Repel](https://web.archive.org/web/20020629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Repel), putting the Legend in harm's way on top of Rob's library with the mill effect on the stack. Rob avoided disaster by saving his Laquatus with [Cephalid Looter](https://web.archive.org/web/20020629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cephalid+Looter), and the Legend lived to fight another day. 
 

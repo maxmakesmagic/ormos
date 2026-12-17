@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPLON01/a921.jpg)*Stewart Shinkins vs. Jelger Wiegersma*
+![](https://i.ormos.uk/1b/33/1b33a808a89b70bcd6bfbda8c9d156f66e7bb1c0b61099b4b17e24856526b1fb.jpg)*Stewart Shinkins vs. Jelger Wiegersma*
 
 Stewart is playing a land destruction deck of his own design that many have seen as a wise metagame call and the 7-1-1 record has he achieved seems to back this up. His opponent is Jelger Wiegersma who is a GP veteran and was part of a team featuring current World Champion Tom Van de Logt and PT player of the year runner up Kamiel Cornelissen that made top four at a team GP.
 

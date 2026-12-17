@@ -53,7 +53,7 @@ render_recovery:
 ---
 ### Game 1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcle02/a931.jpg)
+![](https://i.ormos.uk/23/7c/237c47daf5e9ac5d62167aa73c498ff6c571c498ce719d116492e8742083e216.jpg)
 
 Matthew Schempp played green/white against Gerard's blue/black upheaval deck, traditional enemies in Magic: the Gathering's story line. Green/white has creatures, "magic bullets" (like the [Phantom Centaur](https://web.archive.org/web/20020908000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phantom+Centaur) with protection from black), while blue/black has blue's power cards (like [Upheaval](https://web.archive.org/web/20020908000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Upheaval)) and black's creature elimination.
 
@@ -69,7 +69,7 @@ Matt shook his head and started playing quicker. 2 points to 20 with a Brushhopp
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcle02/a927.jpg)
+![](https://i.ormos.uk/e7/18/e718efb52f7771c310b080543d4799022e143f98b7ee02e0848f63be6400c11b.jpg)
 
 The two players bantered. Fabiano pushed his thumb and finger together "It was this close, that circular logic." Schempp replied, "No. I was just waiting to see if it was a Circular logic or a [Syncopate](https://web.archive.org/web/20020908000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Syncopate)."
 
@@ -81,7 +81,7 @@ With the board clean, Gerard played [Standstill](https://web.archive.org/web/200
 
 Gerard ever the gentleman, wished Matt, "Good luck," to start game 3. Matt had a slow start dropping lands on turns one and two and finally dropping his first creature, a [Basking Rootwalla](https://web.archive.org/web/20020908000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Basking+Rootwalla) on turn three. Matt then started dropping a bit more meat on the table over the next few turns with [Squirrel Nest](https://web.archive.org/web/20020908000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Squirrel+Nest), [Squirrel Nest](https://web.archive.org/web/20020908000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Squirrel+Nest), and a turn six [Wild Mongrel](https://web.archive.org/web/20020908000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Mongrel). Again Gerard pawed the table, this time excitedly impatient and hopeful for the game and match win. With the life score 20 to 6 in Matt's favor Gerard had a long think. Then he dropped [Upheaval](https://web.archive.org/web/20020908000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Upheaval). Matt, "No floating?" Gerard said, "No," and then dropped land before passing the turn.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcle02/a928.jpg)
+![](https://i.ormos.uk/a6/b9/a6b90f142064968e5ce149b5044104cdeb2611205a9ab7fa85e6084ee647d0f5.jpg)
 
 Matt dropped a [Tireless Tribe](https://web.archive.org/web/20020908000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tireless+Tribe) and a few turns later Gerard dropped [Standstill](https://web.archive.org/web/20020908000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Standstill). Gerard immediately broke the standstill, which is the general rule, but in this case it might have been a bit better to just keep attacking with the dinky 1/1 guy. Gerard had [Glory](https://web.archive.org/web/20020908000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glory) in the graveyard so his man would be unblockable and it was a five-turn clock, so it seems that Gerard would have had to break the [Standstill](https://web.archive.org/web/20020908000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Standstill) before he was ready to [Upheaval](https://web.archive.org/web/20020908000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Upheaval) again, in which case, Matt would draw the three cards. Probably the hardest judgement calls to make in Magic are the ones where you go against the general rule in order to play for the exception to the rule. 
 

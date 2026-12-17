@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *by Randy Buehler* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/MI00/831.jpg)
+![](https://i.ormos.uk/b2/fa/b2faf59422888e7d3ced72358466058ae41b84dacc5bae5f7c46f71cd951c228.jpg)
 
 Not much was expected of either of these players coming into the event, but when Dave Price and Kazuhiro Ishii sat down for a round 5 feature match they both had 3-1 records and were tied for third with Noah Boeken. Ishii was running a very cool Fires of Yavimaya deck using Invasion, Nemesis, and Destiny. He basically took the current Standard Fires deck and added Masticore and Powder Keg. Price is running the most popular deck in the field - Ancient Tombs, Jackal Pups, Stone Rains, Pillages, Avalanche Riders, Balduvian Hordes, and assorted direct damage spells from Tempest, Legacy, and Alliances. 
 

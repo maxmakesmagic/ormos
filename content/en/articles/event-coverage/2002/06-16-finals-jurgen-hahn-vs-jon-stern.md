@@ -44,7 +44,7 @@ archive_source:
   sha256: 87dec9b92916c578d6345eb78c038b5a835aacbb2248155641a3cb1052535221
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/canat02/a878.jpg)
+![](https://i.ormos.uk/d4/5c/d45c22d74558fd6675726031ab53f554d65e468ad7085e4f3e39d25b8062f9b7.jpg)
 
 As soon as the Top 8 pairings went up and the decklists were passed out to the competitors, Jurgen Hahn predicted he'd be here in the finals. His deck – blue/green/red madness – has favorable matchups against everything else in the Top 8 except Sam Lau's Psychatog, and Lau was doomed to fall to Squirrel/Opposition in the quarterfinals. So far it's all worked according to plan; Hahn dispatched Jeff Cunningham and Ray Weiss, both in four games, and he's now ready to take down Jon Stern for the title.
 
@@ -72,7 +72,7 @@ Stern had a chance to kill the Looter with his Lavamancer in response to Hahn tr
 
 Stern 1 – Hahn 1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/canat02/a885.jpg)
+![](https://i.ormos.uk/7b/52/7b52f5995afe5a33b5ea3be8ddd38389eca891bd310a4e689e1f769639ff57e1.jpg)
 
 Both players started with turn-2 Mongrels in the third game and attacked back and forth. Stern added a Meteor Storm to the table.
 

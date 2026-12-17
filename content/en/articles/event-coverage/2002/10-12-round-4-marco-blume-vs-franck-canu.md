@@ -44,7 +44,7 @@ archive_source:
   sha256: 465134b5dee8188b8e0d281117718d9fe42aee401be3939b1822cdd1c09b7770
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcop02/a980.jpg)
+![](https://i.ormos.uk/6f/0b/6f0b87c4a31a5001b9f1d49f724713c7dce44f9460a28a0b66e0082658c5a353.jpg)
 
 Marco Blume is a former German Champion and part of the Phoenix Foundation team that won [Boston](https://web.archive.org/web/20021012000000/http://archive.wizards.com/default.asp?x=sideboard/events/ptbos02) a couple of weeks ago. Unfortunately his sealed deck for this tournament is not very powerful. He had to play blue, easily the weakest colour in the set. His opponent Franck Canu is a French player with a number of high finishes.
 
@@ -66,7 +66,7 @@ Canu elected to go first. Yes, it should have been Marco's choice but as he was 
 
 A Sparksmith showed up for Canu but without more Goblins in support it wasn't going to bother Blume much as he had no 1 toughness monsters in play and a [Daru Healer](https://web.archive.org/web/20021012000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Daru+Healer).
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcop02/a969.jpg)
+![](https://i.ormos.uk/23/b1/23b106949b383b37d22ac3942f6caf17afd58c8ebf13003c96e6dea276151aad.jpg)
 
 An [Erratic Explosion](https://web.archive.org/web/20021012000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Erratic+Explosion) took care of the [Dive Bomber](https://web.archive.org/web/20021012000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dive+Bomber) but only after it had caused Canu three mana burn as he'd mistakenly tried to cast it as an instant. Blume replaced it with a Soulgazer then boosted it with [Improvised Armor](https://web.archive.org/web/20021012000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Improvised+Armor). [Choking Tethers](https://web.archive.org/web/20021012000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Choking+Tethers) ended the game a turn early.
 

@@ -255,7 +255,7 @@ The differences are very interesting, and only a few of them have anything to do
 
 **+1 Impulse:** With fewer silver bullets needed at the moment, there is enough room in the deck for the fourth Impulse, and likewise enough room in the deck to play an additional Land in the deck.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/663.jpg)*Bob Maher, Jr.*
+![](https://i.ormos.uk/98/94/9894c33c64575cca13d47fa6f494a7a8e3533d77dbc957d5aaceb50c4e697916.jpg)*Bob Maher, Jr.*
 
 **-1 Reflecting Pool, -1 Faerie Conclave, +2 Underground Sea:** Needed to cast the Overgrown Estate and Pernicious Deed (after sideboarding), and for the most part neither of those two will be missed, while two copies of Underground Sea feels more like six on demand.
 

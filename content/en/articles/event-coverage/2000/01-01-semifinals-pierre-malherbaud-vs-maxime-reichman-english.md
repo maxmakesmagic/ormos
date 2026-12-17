@@ -68,7 +68,7 @@ Pierre Malherbaud 1 - Maxime Reichman 0
 
 Game Two 
 
-Pierre sideboarded in Kavu Chameleon, Blood Oath, Scorching Lava, and another Obliterate while Maxime brought in his Teferi's Response, and Slay (although for some reason he only brought in two of them and left the other two in his sideboard.![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/FRENAT01/869.jpg)
+Pierre sideboarded in Kavu Chameleon, Blood Oath, Scorching Lava, and another Obliterate while Maxime brought in his Teferi's Response, and Slay (although for some reason he only brought in two of them and left the other two in his sideboard.![](https://i.ormos.uk/ea/68/ea680598f816e5d33e32034424fa9fe3c0f43d55c8406ef83db97673526f5758.jpg)
 
 Maxime thought for a while before keeping his hand.Pierre's hand was pretty good and he started to beatdown with a Llanowar Elf, then played a Fires of Yavimaya on his third turn. 
 

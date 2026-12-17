@@ -56,7 +56,7 @@ A [Rancid Earth](https://web.archive.org/web/20020928000000/http://gatherer.wiza
 
 Kühn 1-0 Boberg
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpham02/951.jpg)
+![](https://i.ormos.uk/7c/7d/7c7dcea9b47399660016abf5b9a9ecccb919f31cc0d45f51331aad15e338feb9.jpg)
 
 Boberg started game two with two [Krosan Verge](https://web.archive.org/web/20020928000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krosan+Verge) while Kühn came roaring out of the gates with a [Nantuko Shade](https://web.archive.org/web/20020928000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nantuko+Shade) and [Rancid Earth](https://web.archive.org/web/20020928000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rancid+Earth), although a Verge soon wiped out that deficit. The next turn Kühn attacked for three with the Shade and then sat on his remaining land to [Syncopate](https://web.archive.org/web/20020928000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Syncopate) any possible Wake.
 
@@ -68,7 +68,7 @@ The Swede finally found a threat as [Living Wish](https://web.archive.org/web/20
 
 [Crush of Wurms](https://web.archive.org/web/20020928000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crush+of+Wurms) looked really fancy but didn’t really achieve much. All three together took down the Shade at the cost of one Wurm and an Edict reduced their number again while Kühn simply replaced the Shade with another from his hand.
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpham02/952.jpg)
+![](https://i.ormos.uk/1e/70/1e700252ce69c0d2e1765587494272134733e65fa987559c1118a8a58dc4a461.jpg)
 
 [Quiet Speculation](https://web.archive.org/web/20020928000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quiet+Speculation) for [Moment's Peace](https://web.archive.org/web/20020928000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moment%27s+Peace) and then [Bearscape](https://web.archive.org/web/20020928000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bearscape) looked like they might possibly provide an out for the Swede. Kühn was holding another [Syncopate](https://web.archive.org/web/20020928000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Syncopate) but Boberg managed to avoid losing to that as he used [Bearscape](https://web.archive.org/web/20020928000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bearscape) to make two bears instead. One kept the Shade busy while the other mauled a Fiend to get his [Aether Burst](https://web.archive.org/web/20020928000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aether+Burst) back. Only temporarily as Kühn fetched it straight back with a [Gravedigger](https://web.archive.org/web/20020928000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gravedigger).
 

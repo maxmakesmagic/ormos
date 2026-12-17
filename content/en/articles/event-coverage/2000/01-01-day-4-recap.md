@@ -44,7 +44,7 @@ archive_source:
   sha256: 5a5223551e09c4cd51ed24572b18756b460366a92dd85bf2239c49dfd375b62a
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/642.jpg)
+![](https://i.ormos.uk/5d/6b/5d6b9e2ef8893095202a332857b88cc77a1f1c59d7e4ae6f127834b9c7a35479.jpg)
 
 As always, Saturday was Team Day at Worlds. This year worked a little differently than previous years, though. The National teams are now composed of only three players (not four) and the team competition uses the Team Rochester Draft format, not Team Sealed Deck. The new format worked out much better and everyone involved seemed to agree that team Rochester is simply a better format, more fun *and* more skill testing. There were a few complaints about the precise number of points attached to each match, but all in all the day was a great success.
 

@@ -46,7 +46,7 @@ render_recovery: []
 ---
 ### Game 1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpnap02/a912.jpg)
+![](https://i.ormos.uk/ab/e7/abe7755a1676219ebe681ca6ef5976a3a52156240ca548c91eaa87bc9906f605.jpg)
 
 Mello won the die roll and, despite being the control player in this matchup, he was the first one to play a creature, summoning a [Cephalid Looter](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cephalid+Looter) on turn 3. Corbino killed it with [Firebolt](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Firebolt), which stalled him from playing a creature of his own for a turn. On the following turn the Italian player cast [Leaf Dancer](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leaf+Dancer) and attempted to make up the speed by casting [Reckless Charge](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reckless+Charge), but Mello was ready with [Liquify](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liquify). 
 

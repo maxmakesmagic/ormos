@@ -44,7 +44,7 @@ archive_source:
   sha256: 83dc6c1e6e9167924ef167568ecd4795ad9867d6b8d66553df950e9c5bea03b9
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsap02/a950.jpg)
+![](https://i.ormos.uk/d9/72/d972ca361539ceb52d3dae83b33f55fa71eb49d394399a1f733cf516706f4e38.jpg)
 
 Hiroki Hayashi is a known commodity in Japan. He won the first High School Championships, a testament to his constructed prowess. His opponent is Kiyotomo Kageyama of Osaka, delighted to find himself within striking distance of the Top 8. Both sit at 9-3, needing to win out to have a shot.
 
@@ -56,7 +56,7 @@ Kageyama brought him to ten, but knew things were dicey. Diabolic Tutor got Haya
 
 Hayashi 1 - Kageyama 0
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsap02/a948.jpg)
+![](https://i.ormos.uk/11/4a/114a345b99f0fed76b9796dcf75be6811605365b19c51391b19ed0b304bf014e.jpg)
 
 Both players kept two-land draws for Game 2, but Kageyama had the benefit of a pitched Deep Analysis. It turned up nothing, while Hayashi Blooded away his Tireless Tribe and played Nantuko Shade.
 

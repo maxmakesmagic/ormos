@@ -44,7 +44,7 @@ archive_source:
   sha256: 913330c2f6bdb20c03e9333ac4c2fcd130a5bf1337ef29faab43183509494983
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gprio01/944.jpg)*Rafael Le Saux*
+![](https://i.ormos.uk/04/ee/04ee96074c2ce9eabd6ba7b39919d541c8743bfd237625a1c6c1432c1d85ee3b.jpg)*Rafael Le Saux*
 
 One of Latin America's finest faced off against the young American in this ninth round of Grand Prix Rio. Despite his claims to the contrary, Justin has a solid B/R/U while Rafael was one of the two Green drafters at the table building a very strong G/R/b deck. He drew in the eighth round versus his good friend Damian Brown-Santirso while Justin tied his match when he ran out of time and couldn't win it in the extra turns.
 
@@ -78,7 +78,7 @@ Justin 1 - 1 Rafael
 
 After a lightning fast second game both players took a deep breath and prepared for the decisive match with 30 minutes still on the clock. After extensive shuffling Rafael was forced to mulligan.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gprio01/943.jpg)*Justin Scheider*
+![](https://i.ormos.uk/fa/2f/fa2fc16b3aea2cadef211b84daa787be2058a41998fd34fe08d25470e7032844.jpg)*Justin Scheider*
 
 This time Justin came to play, dropping a Kavu Agressor followed by a Viashino Grappler. Rafael also had a Kavu Agressor and he used an Harrow to get a Swamp, the precious third color. He played a Horned Kavu. That Kavu got very small under an Exotic Curse and quickly jumped in the way of an incoming creature to minimize the life loss.
 

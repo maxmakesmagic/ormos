@@ -51,19 +51,19 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPSING01/988.jpg)
+![](https://i.ormos.uk/cd/a8/cda8ff7ccb2c7b6503b7f6772bd58b7c54b9467be4e15507904b91c612148c7b.jpg)
 
 Japan's Reiji Ando is best known as one-third of Tokyo Masters Finalists Panzer Hunters. He comes to Singapore this weekend in search of recognition as a singles player. With only one bye, he squared off second round against relative unknown Cheng Hua. Though he may not have a reputation, Hua's mannerisms speak of the quiet focus possessed by the game's best.
 
 Both players kept their opening hands, but Ando was soon on the wrong end of two of Hua's [Spectral Lynx](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spectral+Lynx)es. Ando's [Blurred Mongoose](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blurred+Mongoose) had to play the role of bystander. He added a [Kavu Titan](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kavu+Titan) to his team and steadied himself for the waiting game.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPSING01/989.jpg)
+![](https://i.ormos.uk/da/da/dada356b6ae09d8e0d5fb050f0936a71c489426ea16b90548da181f9a34ad9d0.jpg)
 
 Hua hadn't been able to add to his board, lacking the critical blue mana to bust out the many creatures in his hand. This forced him to send with only one of Lynxes, dropping Ando to twelve. However, that was all the window Ando needed. He kicked up a [Skizzik](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skizzik), dropping Hua to thirteen in a heartbeat. When Hua again failed to show blue, Ando went for the throat.
 
 He dropped [Flametongue Kavu](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flametongue+Kavu), tapping one of the Lynxes and forcing Hua to take a point of pain. He then swung with his team, losing the Mongoose, but dropping Hua to a critical five life, well within reach of Ando's [Keldon Necropolis](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Keldon+Necropolis) and [Urza's Rage](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urza%27s+Rage). A [Vindicate](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vindicate) from Hua took down the [Skizzik](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skizzik), but it was far too late. [Prophetic Bolt](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prophetic+Bolt) sealed the deal.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPSING01/990.jpg)
+![](https://i.ormos.uk/90/79/9079bc26242e1b5642115160c86d9c9701231651ba4fb4d242c2f5f2f99d58b4.jpg)
 
 In game two, Hua kept a two-land hand without blue mana and paid the price. He had [Gerrard's Verdict](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gerrard%27s+Verdict) on turn two, but his plight became clear when he failed to draw a land on turn three. On turn four he found a [Salt Marsh](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Salt+Marsh). Ando's deck was not forgiving, playing out [Thornscape Familiar](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thornscape+Familiar), [Raging Kavu](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Raging+Kavu), [Thornscape Familiar](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thornscape+Familiar) and [Kavu Titan](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kavu+Titan).
 

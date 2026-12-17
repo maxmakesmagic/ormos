@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *by Mark Wraith* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/PTNY0001/Images/926.jpg)
+![](https://i.ormos.uk/bc/c6/bcc676d264ae40856bfd88951d59954dedf22f6bbe470455f79ec0d5bc5fc812.jpg)
 
 Both of these teams have well known players on them, with Just for Men including Chris Pikula, the current **Magic** Invitational Champion. His teammates are less well known; Alex Balandin and Ben Murray. Chris says that they are talented players who just don't get the time to test and play so much. Team Juggernaut consists of three top German players; Kai Budde, Dirk Barberowski, and Andre Konstanczer. All of these players have had success at the highest level with Dirk and Kai previous pro-tour winners, and Andre has played in previous Pro Tour top eights. 
 

@@ -44,7 +44,7 @@ archive_source:
   sha256: 4812833bd7ac4e280ce8f40b6c53046ecdb8d50ae8f01be18fa7f930b6d764cb
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/835.jpg)*Alan Comer vs. Trey Van Cleave*
+![](https://i.ormos.uk/aa/4c/aa4cdbebc911e27ce770c1f003c999c1813c4d71305f2c5625febfe79d4377e4.jpg)*Alan Comer vs. Trey Van Cleave*
 
 Alan Comer was none too excited at his chances in this round. His five-color green deck had been sabotaged by the player to his right. He missed out on a lot of Elves, and as a result had to run noncreature mana fixers. Trey Van Cleave thought that things weren't as bad as Comer suspected, but it's harder to judge when you've got your own draft to worry about.
 
@@ -56,7 +56,7 @@ Van Cleave found a second island and played it, passing the turn back. Comer swu
 
 Seeing that he was behind in the race, Comer replayed his Rakavolver with just the white kicker, making a mere 4/4. He attacked with his Climber and turned it over to Van Cleave. He in turn sent for four, but still frustrated by three lands, had no further play.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/834.jpg)*Trey Van Cleave*
+![](https://i.ormos.uk/ef/18/ef1804870318b13bbddf1a275dd9e87078b2d305ade5aaf86ea36d7ed4dcc610.jpg)*Trey Van Cleave*
 
 Comer sent both his giants into combat, and Van Cleave winced at the beating he was taking. He considered chumping with one of his Dega Disciples, or activating one of them via his Reef Shaman, but took it like a man. He was rewarded when Comer played Wayfaring Giant, and he was able to stop it with a Shaman-powered Dromar's Charm.
 
@@ -70,7 +70,7 @@ However, he had no further play, holding only land and an uncastable Ebony Treef
 
 Two Gerrard's Verdicts emptied Comer's hand, but he'd added a Stone Kavu to his board, and drawn into a second Pincer Spider. Van Cleave sent both Drakes, the Snidd, and a Metathran Zombie. He did extra damage with his Dega Disciple, and rescued his team with Pollen Remedy. The assault left Comer at one, and he scooped after seeing his next draw.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/833.jpg)*Alan Comer*
+![](https://i.ormos.uk/2c/9c/2c9c308b1603068b2febb5a503d58486f9b14e6fef33cd06ce228e7474ec085a.jpg)*Alan Comer*
 
 Van Cleave mulliganed to open Game 3. Comer came off the starting blocks with a Quirion Sentinel, and then a Pincer Spider. Van Cleave's six-card hand was good to him, as he had a Metathran Zombie with all three colors of mana, perfect for stopping the beatdown.
 

@@ -44,7 +44,7 @@ archive_source:
   sha256: 25188076a3ba8000661467ee2c6a11b7c321f76b7f8ccc6819df1a4f3226a6f2
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/EURO01/969.jpg)*Bram Snepvangers vs. Cyrille De Foucaud*
+![](https://i.ormos.uk/a6/db/a6dbef59a821cf5c78e65d096a0c0cbc76d141091dc3a56b079463ba64ba45f9.jpg)*Bram Snepvangers vs. Cyrille De Foucaud*
 
 Bram Snepvangers is well known for his unorthodox decks. He piloted his unusual Oath deck to a second place finish in Florence this year, came 10th at Pro Tour Los Angeles and piloted his Obliterate deck to a 21st place finish in Japan. Cyrille De Foucaud is an old school player who finished 3rd at the first World Championships. Now he's back, competing here in the second round, where his match with Snepvangers should prove to be an interesting one.
 

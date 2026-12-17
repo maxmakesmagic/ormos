@@ -44,7 +44,7 @@ archive_source:
   sha256: 56bf56fd573cb466a591ce0608c64036577c34fe4c13f74c83992029d928a42e
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPDET01/185.jpg)*Aaron Breider*
+![](https://i.ormos.uk/1f/dc/1fdccf00c20de2268c168ac0b7a3c123946c68ecc3650b5b025b518e6414d563.jpg)*Aaron Breider*
 
 Unlike most of the matches The Sideboard covers during these events, most of our readers probably do not know these guys. Yet their feature match is well deserved: The winner is going to make Top 8, while the loser could still make it if he wins the last round.
 
@@ -64,7 +64,7 @@ This game mostly came down to Breider failing to draw a Swamp earlier, as his ca
 
 Breider sideboarded in two Islands and a Stalking Assassin for this game. He also opted to play first. Breider started off with Quirion Elves, while Linskey summoned a Benalish Trapper. On the third turn, Breider was able to use Elf mana to summon Horned Kavu and re-cast the Elves. Linskey tapped out for an Amphibious Kavu.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPDET01/189.jpg)*Ed Linskey vs. Aaron Breider*
+![](https://i.ormos.uk/a1/04/a10456a97f20be793465a884de25330f11cd6b7267341213a2816b512d117fd2.jpg)*Ed Linskey vs. Aaron Breider*
 
 Linskey summoned a Kavu Runner, but Breider was at the ready with his Agonizing Demise. Breider then played a Pincer Spider with kicker. There was a creature stall for a few turns, but then Linskey tapped out to cast Glimmering Angel. Breider took that opportunity to summon his Serpentine Kavu, give it haste, and attack with a pair of creatures.
 
@@ -78,7 +78,7 @@ Breider top-decked Lava Zombie, which allowed him to re-cast a Flametongue Kavu,
 
 Linskey once again opened with an Amphibious Kavu, while Breider summoned a Pincer Spider. Aggressive Urge allowed Linskey to take out the Spider, and Breider replaced it with Ancient Kavu. During that turn, Linskey threw his Amphibious Kavu into the graveyard, even though it was 3/3 and a Spider would not have killed it. They did not notice until a turn later, and head judge Mike Donais ruled that it was too late to go back, the creature staying in the graveyard.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPDET01/188.jpg)*Ed Linskey*
+![](https://i.ormos.uk/93/a9/93a913fec1dd4e3f240b3fd2d59006f0215777d8cd35fdccc9aee63e28b99262.jpg)*Ed Linskey*
 
 Linskey tried to play Strength of Unity on a Glimmering Angel, only to have it Demised. Several creatures and tricks later, Breider was in control of the board with an Ancient Kavu and Shivan Zombie. Linskey matched with Ardent Soldier and Kavu Runner. Runner attacked, as Linskey was hoping to catch his opponent with Gerrard's Command. Unfortunately for him, Breider had a Repulse ready.
 

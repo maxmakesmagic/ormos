@@ -44,7 +44,7 @@ archive_source:
   sha256: b3256a6a26c9dafe5fea9f4c4d8226fbb1bbabd581c443a1fd2fbcafda2130ce
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpnap02/a883.jpg)
+![](https://i.ormos.uk/11/bc/11bcb5a279649c822da17851069428271eb91627b474969a7c73c3164b7a571e.jpg)
 
 Olivier Ruel needs no introduction, coming out fresh from his second place in Osaka recently. He brought his Winnie the Pooh as usual, and that definitely brought him luck so far.
 
@@ -68,7 +68,7 @@ Tan made the first play by a turn two [Patrol Hound](https://web.archive.org/web
 
 Tan kept his pressure up playing [Hydromorph Gull](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hydromorph+Gull), backed up by [Balshan Collaborator](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Balshan+Collaborator). Olivier had a [Barbarian Lunatic](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Barbarian+Lunatic) on his side, which dealt the first two damage to Tan. He made then another Lunatic. Ruel then killed the Balshan by saccrifying his tapped Lunatic. Faded not Tan played out [Aquamoeba](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aquamoeba) and Teroh Faithful. Ruel played a [Crackling Club](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crackling+Club) and passed the turn. Tan slowed down after drawing, for the first time in this match, to re-exam the situation. Tan then sended his Gull into combat, which was killed by the Club and the Lunatic direct damage power. Tan then played a decisive [Chamber of Manipulation](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chamber+of+Manipulation).
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpnap02/a882.jpg)
+![](https://i.ormos.uk/86/6a/866a2f95234994a185500a724e16c517e9f97296a3633f1b39c3f702808a418a.jpg)
 
 Ruel just laughed and replied with his tiny [Mystic Visionary](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystic+Visionary). Tan sent in his creatures like nothing had happened. Ruel blocked the [Aquamoeba](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aquamoeba) with the Visionary, played the [Gallantry](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gallantry) on it. Tan replied by Chambering it. 
 
@@ -90,7 +90,7 @@ The Chamber came out and joined the party. With four cards in hand Tan had thing
 
 Zealot came out to help Ruel on his quest. He then used his sideboard tech, [Earth Rift](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Earth+Rift) on the Chambered land. The match was turned again. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpnap02/a881.jpg)
+![](https://i.ormos.uk/60/99/609961e3d53f96e785ed65efe5bf1588ea075d4c82d9712431d265f0f8797479.jpg)
 
 Not many seconds went by before Tan played his good card, [Cultural Exchange](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cultural+Exchange), giving away the [Phantom Whelp](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phantom+Whelp) and [Patrol Hound](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Patrol+Hound) for [Pardic Arsonist](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pardic+Arsonist) and [Mystic Zealot](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystic+Zealot), with threshold. The table was turned once again. 
 

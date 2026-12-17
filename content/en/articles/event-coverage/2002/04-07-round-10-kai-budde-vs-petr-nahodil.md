@@ -44,7 +44,7 @@ archive_source:
   sha256: 7728350fc387bcab4859090f2c83340822beca8ef0ba45e86a9a9f7a3351b321
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpnap02/a918.jpg)
+![](https://i.ormos.uk/49/9e/499ec7232681b0613467bb8d2a9fafb27f28465a482166ac353e40157bc01b0e.jpg)
 
 German player Kai Budde has opened up a three-point lead at the top of the rankings and seems on course for yet another Grand Prix title to tuck into a well-stocked trophy cabinet. His opponent, the Czech player Petr Nahodil, is no stranger to this situation as he's played on the Pro Tour and at the World Championships.
 
@@ -76,7 +76,7 @@ That single [Plains](https://web.archive.org/web/20020407000000/https://gatherer
 
 Nahodil summoned a [Petravark](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Petravark) and had a tricky choice. He could take his own [Plains](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plains) out but at this point Budde had only drawn one island and this proved too inviting a target for it. He had an Enforcer and a Mongrel and was doing a lot of damage.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpnap02/a917.jpg)
+![](https://i.ormos.uk/65/58/655853df93f3728017640197e42e49f5d2d30ec480738c91656c8bec9ec8833d.jpg)
 
 But when Budde summoned a [Hallowed Healer](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hallowed+Healer) the Czech player had to take drastic action. He cast [Rites of Spring](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rites+of+Spring) then pitched three land to the Mongrel in order to gain threshold. Budde chumped the Mongrel with the Pilgrim and sacrificed it to prevent the damage from the [Petravark](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Petravark). This left Budde on five life.
 

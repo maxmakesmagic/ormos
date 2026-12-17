@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPLON01/a939.jpg)*Antoine Ruel vs. David Williams*
+![](https://i.ormos.uk/00/bb/00bb8d944ddaed1657bf4b90023d713608f884e87f6d56b7a527d42839a09301.jpg)*Antoine Ruel vs. David Williams*
 
 These two players are at the top of their games at the moment with both appearing in the Top 8 at the World Championships recently, before Williams was disqualified without prize. Ruel was playing a Red/Black deck featuring fast creatures, burn spells and disruption in the form of discard. Williams was playing a Black/Blue/White deck featuring a host of powerful spells including Vindicate, Yawgmoth's Agenda and Probe, amongst others.
 
@@ -65,7 +65,7 @@ Ruel 1 - Williams 0
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPLON01/a944.jpg)*Antoine Ruel*
+![](https://i.ormos.uk/88/b8/88b8942226ac9ff00158db5a67006b9e6cc67d8d247fb2e08e5be2b616d80220.jpg)*Antoine Ruel*
 
 After a very quick and brutal first game that took all of ten minutes, this game stared at a more sedate pace. Williams going first was the first to act, Vindicating a swamp. Ruel replied with an Addle naming white, taking a Dromar's Charm over a Spectral Lynx or one of two Routs. The other card in Williams's hand was a Probe. Williams cast the Lynx next turn and Ruel replied with a Pyre Zombie, again the players started to trade attacks for a few turns until Williams tapped out to cast a kicked Probe and Ruel took the chance to kill the Lynx. Ruel discarded a Skizzik and Terminate to the Probe. Williams then continued to attack Ruel's mana base with a Recoil on a Swamp which netted a Void on the discard.
 
@@ -75,7 +75,7 @@ Ruel 1 - Williams 1
 
 ### Game 3
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPLON01/a943.jpg)*David Williams*
+![](https://i.ormos.uk/ef/be/efbe3eea0eaef19d9412284dd5cdbf5dd495588e85ca2ca2366cffaaa5e402d1.jpg)*David Williams*
 
 After mulliganing down to six, Ruel started the game and Addled Williams on turn two, which and took Gerrard's Verdict over Dromar's Charm. The rest of William's hand was a bit of a beating with Desolation Angel and Yawgmoth's Agenda and some land. Ruel was still lacking any red mana by his forth turn and thus when Williams cast Lobotomy he was rewarded with two Blazing Spectres, leaving Ruel with a Swamp and a Shivan Zombie in hand. Unlike his opponent, Williams had no mana problems and proceed to have answers for everything tried to do and another Lobotomy removed the Skizziks from Ruel's deck. All this and Agenda and Angel still to come. Oh Lordy.
 

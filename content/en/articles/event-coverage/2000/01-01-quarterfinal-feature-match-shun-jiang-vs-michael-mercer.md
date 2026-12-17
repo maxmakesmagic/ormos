@@ -52,7 +52,7 @@ The first game was a very one-sided affair: Michael Mercer's Fires deck did what
 
 This heavy-hitting control power was backed up by a Dust Bowl, but it was of little use as Shun dropped only three lands in the whole match, and the few creatures he had that he could cast were only speed humps to the onslaught. A River Boa looked to be trouble, but was quickly the target of a Ghitu Fires; the tapping effect of the Regeneration shield removing it as a blocker, and Mercer's creatures came in for the final 12.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ausnat01/925.jpg)
+![](https://i.ormos.uk/21/1b/211b1d5a12706774c9f49a7761fb286e9f88a0ae9104ee6dd0f41a0aafa4cf1d.jpg)
 
 **Game 2**
 

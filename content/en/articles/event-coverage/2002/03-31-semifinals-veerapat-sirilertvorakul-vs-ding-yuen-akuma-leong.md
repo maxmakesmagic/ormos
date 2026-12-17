@@ -44,7 +44,7 @@ archive_source:
   sha256: 3bbd11d8b3f70d87bd0417be42510127b24b07240f566e2baeb44c3b723a2f44
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkl02/a927.jpg)
+![](https://i.ormos.uk/a8/06/a806467f3a965580755f65f785285b84f708b46db9955d7ee60de43b7b093985.jpg)
 
 Street Fighter savvy readers may wish to partake of a comparison spectators made during this match. Akuma is, of course, Akuma, but Thailand's Veerapat Sirilertvorakul was quickly christened "Sagat". Unfortunately for him, it looked like he'd earn that giant scar in his match against Leong. Leong's red-black beatdown seemed tailor-made to beat Sirilertvorakul's black-blue-white control.
 

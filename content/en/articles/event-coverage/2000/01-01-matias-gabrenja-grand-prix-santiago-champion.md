@@ -44,7 +44,7 @@ archive_source:
   sha256: 5aa9b01946d27b7d741a4e38b39b380c941fa1869fb693190e6dd731af61c2e6
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpstg01/858a.jpg)*Matias Gabrenja*
+![](https://i.ormos.uk/ee/89/ee89fdcdda493dcc7a018e7fc404febb9e6462af7c3b9aa23bfe107c699773f7.jpg)*Matias Gabrenja*
 
 *What's the name of your deck, and why did u choose it to play it?*  
  The deck's name is Mr. Wilson. It's because we put an Obliterate in the sideboard as a joke. In the Argentinian Nationals, some players put a Coalition Victory in their sideboards, just to give some help to their opponents.

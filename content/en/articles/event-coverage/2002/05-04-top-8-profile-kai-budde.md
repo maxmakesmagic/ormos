@@ -44,7 +44,7 @@ archive_source:
   sha256: 56f5c60361ff187dcaa0192b239366d69284d12a7993b18b63592d80003f462a
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptnice02/a730.jpg)
+![](https://i.ormos.uk/7b/89/7b894be7d93d41f5d8857d6672468dbabdbf6cbde6acaf64de7051392a24fb7a.jpg)
 
 "I'm not as excited as earlier, but I am happy. This top 8 will put me in the Masters for another year, and that makes me very, very happy," Kai Budde says after doing it again. Thirteen rounds into the 2002 Pro Tour Nice, Budde drew his way straight into the playoff, adding another astonishing result to his already impressive resume.
 

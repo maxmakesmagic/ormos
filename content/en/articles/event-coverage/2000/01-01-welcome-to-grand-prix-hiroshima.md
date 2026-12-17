@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *by James White* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPHIR01/p1270039.jpg)
+![](https://i.ormos.uk/39/21/39218f1c5bc3ee4795fd6030e097ceef806e1a9348992419271aa2687e3b31c2.jpg)
 
 The day is seen in under the shroud of a slight spattering of rain. On the way to venue we hear on the radio that a blizzard has hit Tokyo and lightning warnings have been issued. I hope that the only type of storm we are going to see here today is the Meteor storm type being played on the table. 
 

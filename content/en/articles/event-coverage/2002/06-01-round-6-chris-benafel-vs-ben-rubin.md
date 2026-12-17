@@ -44,7 +44,7 @@ archive_source:
   sha256: d0d4f4cdccc24747dbd60dfd3223401ec8a910e6d15f1731a667f9d376dde410
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat02/a904.jpg)
+![](https://i.ormos.uk/8c/5c/8c5c246538cb96dcb905b401823d037392c4319a041f3a6172a531844665f5cd.jpg)
 
 There is no doubt in the minds of Magic historians that Kai Budde and Jon Finkel are the two greatest players in the history of the game. Numbers don't like, and Finkeltron and the German Juggernaut are the two leaders on the lifetime winnings list. Ben Rubin is third. With two Masters titles under his belt, a Pro Tour final appearance and a Worlds finals finish, Rubin has done it all. However, he has never been on the United States National team. This weekend is his chance. In his way this round is Chris Benafel, who has made quite a bit of money himself since arriving on the Pro Tour scene a few years ago. He's looking for a second opportunity to represent his country at Worlds.
 
@@ -52,7 +52,7 @@ There is no doubt in the minds of Magic historians that Kai Budde and Jon Finkel
 
 Benafel started off with Birds of Paradise, while Rubin had a first turn Careful Study. He discarded Deep Analysis, and a Basking Rootwalla hit play thanks to madness. Benafel brought out a pair of Llanowar Elves, but missed his second land drop. Rubin summoned Wild Mongrel, while Benafel cast Squirrel Nest. The Mongrel attacked and was pumped with a discarded Arrogant Wurm, which hit play. Benafel then got the second part of the combo out when he cast Opposition. Rubin untapped and cast Deep Analysis, and got through for three points of damage. Benafel was quickly building an army of squirrels to lock down Rubin, and summoned Merfolk Looter to help out a little bit more. Flametongue Kavu shot down Arrogant Wurm, which only really added insult to injury, as Rubin was already locked. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat02/a905.jpg)Benafel- (casts Call of the Herd) "Why are we still playing?"  
+![](https://i.ormos.uk/db/30/db30d78c253b7060dfc801003d4826aa4ae2276b601c2adf3639215f46ec46ae.jpg)Benafel- (casts Call of the Herd) "Why are we still playing?"  
  Rubin- "So that I can know you have Call of the Herd in your deck. If you show me the rest of your deck I'll concede."  
  Benafel- "If I do that, will I get to look through your deck?"
 

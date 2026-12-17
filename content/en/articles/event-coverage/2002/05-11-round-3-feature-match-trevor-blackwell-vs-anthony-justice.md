@@ -59,7 +59,7 @@ Anthony Justice of Kentucky need not worry about his creatures... he's not playi
 
 "You're playing already?" questioned Brian Kibler to Blackwell wondering why he had only two byes instead of three. "Yeah," Blackwell responded with a smile. Kibler took a quick glimpse at Blackwell's sideboard. "Haha. I see why you only have two byes."
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpmil02/987.jpg)
+![](https://i.ormos.uk/a5/54/a554e63905ab655da949937b4c4170573573acbef734cf00e3aaafea4eb08189.jpg)
 
 Blackwell played first, and mulliganed into Mountain, 2x Rootwalla, and some burn. Anthony Justice is playing a counter-burn deck that longs for [Hammer of Bogardan](https://web.archive.org/web/20020511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hammer+of+Bogardan). His no non-land permanent maindeck makes opposing Flametongues and other removal useless.
 
@@ -72,7 +72,7 @@ Blackwell got his first two Rootwallas killed after not hitting a green-producin
 Blackwell In: [Kavu Chameleon](https://web.archive.org/web/20020511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kavu+Chameleon), [Kavu Titan](https://web.archive.org/web/20020511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kavu+Titan), 3x [Spellbane Centaur](https://web.archive.org/web/20020511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spellbane+Centaur).  
  Blackwell Out: 2x FTK, 2x [Volcanic Hammer](https://web.archive.org/web/20020511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Volcanic+Hammer), [Violent Eruption](https://web.archive.org/web/20020511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Violent+Eruption)
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpmil02/988.jpg)
+![](https://i.ormos.uk/45/65/4565b393b7affb92f9b9a852f2c7abcfedf9d040657462b2d05fafcf3bc622c0.jpg)
 
 I really thought Blackwell would sideboard in the [Obliterate](https://web.archive.org/web/20020511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Obliterate). Against a slow, controlling deck, Blackwell should be able to recover faster and push through the final few points of damage. 
 

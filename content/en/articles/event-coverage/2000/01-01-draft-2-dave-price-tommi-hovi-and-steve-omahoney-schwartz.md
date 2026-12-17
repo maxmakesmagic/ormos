@@ -44,7 +44,7 @@ archive_source:
   sha256: 4a71b9d27beb4313b1c36156c8d94465d23ca9d8e92600c1ee5ec2670fce8609
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/837.jpg)*Dave Price, Tommi Hovi, and Steve O'Mahoney-Schwartz*
+![](https://i.ormos.uk/4e/17/4e172177feb126872af75fc77e34c0f047af86c24641c9b33462a97fd3a4722c.jpg)*Dave Price, Tommi Hovi, and Steve O'Mahoney-Schwartz*
 
 Three years worth of Pro Tour-Los Angeles winners formed a wall on one side of table 12 for the second draft. 1997 winner Tommi Hovi was flanked on his right by 1998 winner David Price and on his left by 1999 winner Steve O'Mahoney-Schwartz.
 

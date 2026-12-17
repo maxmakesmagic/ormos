@@ -44,7 +44,7 @@ archive_source:
   sha256: 5e053f20a40e7066dd4f515a2af30f854c37c6bf470725b46277528697bdda5d
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ausnat01/926.jpg)
+![](https://i.ormos.uk/9a/1d/9a1d2fa2e6b356f705b55ccfd84426b3ae89e1474075f2770c12a12106d1198f.jpg)
 
 In the final round of the swiss, Pang Ming Wee with his Nether-Go deck paired up against Michael Mercer and his Fires deck.
 
@@ -56,7 +56,7 @@ Michael managed to get a second Blastoderm into play, but it didn't last long th
 
 **Game 2**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ausnat01/927.jpg)
+![](https://i.ormos.uk/65/c6/65c6a6ae2ade4e559a6c2e44ca699b8689b5ad31a55a8245eaf57e1355781530.jpg)
 
 Game 2 was all about sideboard cards. Michael mercer started with an early Birds of Paradise and Rishadan Port. He then managed to do 9 points of damage with a Blood Oath naming instants.
 

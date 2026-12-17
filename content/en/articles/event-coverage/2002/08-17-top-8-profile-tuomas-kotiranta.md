@@ -44,7 +44,7 @@ archive_source:
   sha256: f4cbf6f199cfa136efd941b473f4d7ff824c8c4f5f2f265f35ca166f9587b8b9
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds02/a593.jpg)
+![](https://i.ormos.uk/49/06/4906ad537b02c7811a74bc1bf0095d8f16eab993eb6799d1946b6d36f8c1723f.jpg)
 
 Ever had one of those weeks? The sun's always shining, the girl waits on your beck and call, you get a promotion with extended vacation time and everything is good with the world. Right now, that's what its like to be Tuomas Kontiranta.
 

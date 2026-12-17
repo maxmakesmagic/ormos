@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a691.jpg)*Jens Thoren*
+![](https://i.ormos.uk/5a/c0/5ac0744a563d1ffad25a6837a543ca510b482e902c8d804315d6416065979006.jpg)*Jens Thoren*
 
 Dirk Baberowski is one of only 4 players with multiple Pro Tour wins on their resumes. The 1998-99 Rookie of the Year had retired from professional and started his own business - a travel agency - but his friend Kai convinced him it would be fun to play at the Team Pro Tour. Since they won that, Baberowski is going to go to PT Osaka to play in the Team Masters event there. He has enjoyed previous visits to San Diego and Nice is only a couple hours from home, and he wants to go to Sydney, so all of a sudden the immensely talented German is back on the Tour.
 
@@ -59,7 +59,7 @@ Oh, by the way, he hadn't lost all day. Neither had his opponent Jens Thoren. Th
 
 Game 1 was all about Baberowksi's Braids. It would have completely locked the game if Dirk had gone first, but he had chosen to go second and Thoren was able to play out Mystic Zealot and Aven Windreader before he started sacrificing his lands. Baberowski used Think Tank to go digging for his Repels and Aether Bursts, but his library let him down. He eventually traded Braids for a Mystic Visionary in combat, used Zombie Assassin on Mystic Zealot, kept digging, but never did manage to deal with Aven Winreader.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a693.jpg)*Dirk Baberowski*
+![](https://i.ormos.uk/4d/23/4d237bf6f198487c24680b1361f8ce106a60b65e4394fa6673a3932db85faa55.jpg)*Dirk Baberowski*
 
 Baberowski once again chose to draw first in game 2, knowing that only that one card in his deck (Braids) was better going first. Baberowski Executed a pair of Cloudchasers, thanks to Scrivener, and used Innocent Blood to kill a Windreader (and his own Infected Vermin). Repel and Ghastly Demise prevented Thoren from getting any defenders into play while Scrivener, Escape Artist, and soon Rotting Giant followed by Aven Smokeweaver served up the beats.
 

@@ -44,7 +44,7 @@ archive_source:
   sha256: 3322e68ae260d40be1edab898559536cdfd358a8ac606c0b6f0eebfea6063412
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/675.jpg)*The third draft of Pro Tour Barcelona*
+![](https://i.ormos.uk/87/96/8796cb7c01af2e0dca4ec2f8ae9d792e31a4a6503fc8002dac51950c0e0c4045.jpg)*The third draft of Pro Tour Barcelona*
 
 Back in the early days of Magic, Hammer was truly a name to be feared. He finished in the Top 8 at the first two Pro Tours, winning in LA. Since then his performances have been rather less notable, with his only money finish since then at LA in 1998. He had been absent from most of the recent Pro Tours, but the first day of Barcelona seemed to mark a resurgence in form for him.
 
@@ -60,7 +60,7 @@ This meant that he had to value creatures slightly higher in the second set of p
 
 Then he had to choose between Phyrexian Reaper and Callous Giant. Perhaps unwilling to commit heavily to Red, he took the Reaper but this was probably a mistake as there were no Blue cards coming through. Hammer could have gone Red-Black (he did have four Plague Spores and a Void) and forgotten about the Vodalian Zombie.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/667.jpg)*Shawn "Hammer" Regnier*
+![](https://i.ormos.uk/ed/02/ed0216288071163e632432299347d5111e19199e4afc04e5d557a8aabf9bf539.jpg)*Shawn "Hammer" Regnier*
 
 If he had done so he would have been rewarded later in this booster by better creatures than he took. He could have had Viashino Grappler instead of a second Nightscape Apprentice, and a Kavu Aggressor instead of a Metathran Zombie.
 

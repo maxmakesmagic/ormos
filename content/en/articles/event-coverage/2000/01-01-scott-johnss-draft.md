@@ -53,7 +53,7 @@ render_recovery:
 ---
 *by Warren Marsh*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPBOS01/135.jpg) Going clockwise the table featured Kurtis Hahn, Matthew Vienneau, Kyle Rose, Bob Maher, Andrew Stokinger, Tom Swan, Scott Johns, and Chris Benafel. Kurtis was sporting a cap with a Charging Troll attached to the front, indicating he was happy to go green/white for the draft, and he did so.
+![](https://i.ormos.uk/3b/c8/3bc801db8145341b0dfcc6ca21c1b48b3206b0a32fc9d39b575583d43916776d.jpg) Going clockwise the table featured Kurtis Hahn, Matthew Vienneau, Kyle Rose, Bob Maher, Andrew Stokinger, Tom Swan, Scott Johns, and Chris Benafel. Kurtis was sporting a cap with a Charging Troll attached to the front, indicating he was happy to go green/white for the draft, and he did so.
 
 Booster Set 1
 

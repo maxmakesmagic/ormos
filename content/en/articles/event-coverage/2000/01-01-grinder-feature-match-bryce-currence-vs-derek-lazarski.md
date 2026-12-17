@@ -44,7 +44,7 @@ archive_source:
   sha256: bc4e1d055c5f436f0b7c92308305bcfefb46641f7a0e91893bb925f00f4cd655
 render_recovery: []
 ---
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/USNAT01/971a.jpg)*Bryce Currence*
+![](https://i.ormos.uk/31/da/31da1fa4abee7f7063919e0506a57886089d7543329ac318d787e4517b93285b.jpg)*Bryce Currence*
 
 In a match pitting veteran vs. rookie, Bryce Currence, who is currently on an 18 match, 2 grinder winning streak in US Opens faced Naperville, Illinois native Derek Lazarski in a match to decide which player would compete in the 2001 US Championships.
 
@@ -54,7 +54,7 @@ After Currence won the die roll, Derek elected to mulligan, finding his opening 
 
 On Bryce's turn, he crippled Derek with Probe, which forced the discarding of the Specters. With the Nether Spirit holding down the fort, the two began trading turns as Bryce built up his hand. Derek, now with 2 Volcanoes, 2 Ports and a Sulfurous Spring in play, Terminated the Spirit, allowing his creatures to get through for a turn, dealing seven damage, taking Bryce to 10. 
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/USNAT01/972a.jpg)*Bryce Currence vs. Derek Lazarski*
+![](https://i.ormos.uk/e0/6d/e06d90d114e5a26e2506fd8fae02bf908577e018bf78cf0192ad55651e8973cb.jpg)*Bryce Currence vs. Derek Lazarski*
 
 Bryce cast Fact or Fiction at the end of the turn, netting him two Counterspells and now holding a 6-1 card in hand advantage he tried to gain control, casting Duress only to miss again. Derek drew and cast Urza's Rage, killing the Spirit and attacking for seven again, taking Currence to three. Bryce drew, perused the table and said 'go ahead', and Derek drew and attacked, with the Idol getting through for the final three points of damage, netting the 18 year old the win despite starting down three cards.
 
@@ -62,7 +62,7 @@ Bryce cast Fact or Fiction at the end of the turn, netting him two Counterspells
 
 With Currence playing first again, both players elected to keep their opening hands. After a first turn Urborg Volcano, Bryce cast Duress on turn two, this time hitting a Chimeric Idol. Derek played a Port on his turn, using it during Bryce's upkeep before casting Duress of his own on the following turn, choosing a Counterspell before again activating the Port on Bryce's upkeep.
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/USNAT01/970a.jpg)*Derek Lazarski*
+![](https://i.ormos.uk/a0/43/a043b01ad71e6bd3738ede989257d5f99783e53b768b583fd862446e05a11a3b.jpg)*Derek Lazarski*
 
 Finally, on Derek's next turn, the first creature of the games, a Nightscape Familiar was cast, leaving open the Port for yet another use. Bryce asked for the second time in the match how many cards Derek was holding in hand, and stopped and thought his options over for 30 seconds before relinquishing the turn. Derek attacked and added another Familiar to the fray as Bryce continued his inactive approach.
 

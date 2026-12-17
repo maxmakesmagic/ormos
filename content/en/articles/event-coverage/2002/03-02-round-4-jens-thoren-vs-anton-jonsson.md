@@ -56,7 +56,7 @@ A hasty Centaur Chieftain charged into the red zone from Jonsson's side but a Pe
 
 Both decks traded blows as Syncopate prevented a Dreamwinder from arriving and came back for more with a Scrivener. Thoren was able to nab the Gorilla Titan Jonsson had just drawn with a Mesmeric Fiend though.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpant02/a965.jpg)*Jens Thoren* Then Jonsson peeled a bomb in the form of Major Teroh. This wiped the black Creatures off the board and when Thoren tried to save the Butcher with an Aether Burst Jonsson used the Syncopate again.
+![](https://i.ormos.uk/58/3f/583f6fe34a6aab2817f0a7ee5f20f58226feaa5f62348ceaf9b6775c75113b2d.jpg)*Jens Thoren* Then Jonsson peeled a bomb in the form of Major Teroh. This wiped the black Creatures off the board and when Thoren tried to save the Butcher with an Aether Burst Jonsson used the Syncopate again.
 
 Thoren was left with just a Looter and commenced beats. Jonsson dropped a couple of fliers that didn't stay around for long as he had to trade one for a Looter and another fell victim to Morbid Hunger. The Gorilla Titan finally entered the stage and exited just as quickly to Chainer's Edict.
 
@@ -72,7 +72,7 @@ A Peek revealed Jonsson had a strong hand of Syncopate, Liquefy, Turbulent Dream
 
 Thoren was still getting good card quality by pitching excess lands to the Looter. A Faceless Butcher drew the Sycopate but Thoren had a Zombie Assassin to follow it with. A Whispering Shade with five swamps in play looked particularly menacing on Thoren's side.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpant02/a964.jpg)*Anton Jonsson*Jonsson tried to reverse the tempo by pitching his hand to a Turbulent Dreams, simultaneously giving himself threshold for his Mystic Zealot. This was only temporary as the Zealot was assassinated and the Aven and Shade soon returned to play.
+![](https://i.ormos.uk/50/9b/509b6bb1ac165f897e181619253f22834ec63df0824acac3974b7646754831ff.jpg)*Anton Jonsson*Jonsson tried to reverse the tempo by pitching his hand to a Turbulent Dreams, simultaneously giving himself threshold for his Mystic Zealot. This was only temporary as the Zealot was assassinated and the Aven and Shade soon returned to play.
 
 Jonsson tried to race, pumping his Collaborator with a Nantuko Disciple, but a Crippling Fatigue quickly ended that plan and put Thoren back in the driving seat. Jonsson's deck was out of steam now and when Thoren removed his last creature with a Chainer's Edict he had nothing left to stop a rampaging Whispering Shade.
 

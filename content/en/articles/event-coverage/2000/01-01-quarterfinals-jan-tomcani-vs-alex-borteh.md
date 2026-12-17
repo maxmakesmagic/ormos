@@ -44,7 +44,7 @@ archive_source:
   sha256: 901b71dcd8149e54f8b0799c579f5464934dbba9f344fe927454c49da2dc76e2
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/538.jpg)*Jan Tomcani*
+![](https://i.ormos.uk/6c/ac/6cac18bf87a51b825bccd5af80b8b71a2301dfe61bf01b631c424a628ad399d6.jpg)*Jan Tomcani*
 
 In this best of five match, Jan Tomcani of the Slovak Republic is playing his 6-0, day-leading Fires deck from the Swiss portion versus Alex Borteh from the United States with Merfolk-Opposition. Both players put on a strong run in all three portions of the event, which is what it takes to get to the Top 8 at Worlds, but Jan probably feels pretty well about this matchup due to his peculiar main deck configuration, which is great against blue decks like this thanks to the Kavu Chameleons and Thornscape Battlemages he uses here. Alex is playing one of the more obscure Opposition decks, Merfolk-Opposition, which plays a quick and aggressive creature set than your average monoblue Opposition deck, though "Blue Lightning" (Coral Merfolk) has been left out in favor of more card-cycling Merfolk. This would likely be a better matchup for the Team Godzilla monoblue Opposition deck, but Alex made his call a long while ago and has to reap the results now.
 

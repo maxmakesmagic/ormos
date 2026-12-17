@@ -44,7 +44,7 @@ archive_source:
   sha256: 874a4d8a4833891707f09d8ce40a22bcf96c4e32a1aac411022be8c19d4bd91e
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/859.jpg)*Chris Benafel*
+![](https://i.ormos.uk/e2/81/e2818906cabaa32888eaa12584058bb1f4a3a391edec112be8f0fe6704cb5d0b.jpg)*Chris Benafel*
 
 Before the round started Chris was good-naturedly joking about how Casey's drafting had screwed him over during the draft, but they both had good records so far. Chris was on 2-1 and Casey was 3-0. Casey had drafted a Rout that was coming to Chris but Casey ended up putting it in his deck anyway.
 
@@ -68,7 +68,7 @@ Benafel had missed a land drop, but found one immediately. Even with two Forests
 
 Chris summoned a Treva's Attendant and started trash talking as he enchanted it with Traveler's Cloak. Casey tried to Tribal Flames it, but Chris had a Confound. McCarrel was reduced to playing Sparkcaster and gating itself just to get some damage in.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/860.jpg)*Casey McCarrel*
+![](https://i.ormos.uk/ce/b6/ceb67173049994f275d179419f14620453f19d0eef48f39f1f7cb6c64a72a401.jpg)*Casey McCarrel*
 
 Benafel played a Dream Thrush as well and held back with some other creatures, as he realized that Rout was the only way Casey had of dealing with his board. The Thrush and Attendant reduced Casey to ten, and this forced Casey to cast the Rout.
 

@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-![Upheaval](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Upheaval)
+![Upheaval](https://i.ormos.uk/05/14/0514938b416bd98a5cb7450a0bf5d98d1ce3ba6529ebd74435424c90e4cc1d72.jpg)
 
 Japan has long been recognized as a hotbed of rogue deck design. It's no surprise, then, that it should represent an unexpected decktype during the OBC portion of World Championships: [Upheaval](https://web.archive.org/web/20020824000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Upheaval)-Infestation. The group was factioned, with some Japanese players running blue-green, some mono-black, and a handful of others running this blue-black monstrosity. They succeeded, but their results stayed under the radar thanks to mediocre performances on Days 1 and 2. Japanese National Champion Kazuhiko Mitsuya took it to 5-1. Katsuhiro Mori made 4-1-1. Yuuki Murakami scored 4-2. Numbers like that start to give it a little credibility.
 
@@ -59,7 +59,7 @@ Comparisons can be made to Kazuaki Arahori's winning Grand Prix - Sendai deck. N
 
 All three players agreed on a twenty-nine card core of the deck. Maximum copies of [Aether Burst](https://web.archive.org/web/20020824000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aether+Burst), [Chainer's Edict](https://web.archive.org/web/20020824000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chainer%27s+Edict) and [Innocent Blood](https://web.archive.org/web/20020824000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Innocent+Blood) made sure that the opponent couldn't get too much of a creature presence on board. Add to that four [Circular Logic](https://web.archive.org/web/20020824000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Circular+Logic)s run interference, as well as a little Zevatog [Standstill](https://web.archive.org/web/20020824000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Standstill) technology, furthering the stall. Three Deep Analyses round out the card drawing, leaving six slots for [Upheaval](https://web.archive.org/web/20020824000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Upheaval)s and Infestations, three of each. Twenty-four lands left just seven cards to tweak.
 
-![Zombie Infestation](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Zombie+Infestation)
+![Zombie Infestation](https://i.ormos.uk/3b/d7/3bd7604569e47eb48fb87171cfa52b8662bf2f0b3d87b63082817676c20766cd.jpg)
 
 Mitsuya went dedicated combo. His three [Envelop](https://web.archive.org/web/20020824000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Envelop)s and two [Cabal Therapy](https://web.archive.org/web/20020824000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cabal+Therapy) help stop problems before they get started. A pair of [Flash of Insight](https://web.archive.org/web/20020824000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flash+of+Insight) give his deck the ability to tutor for what it needs. Mori opted for a more reactive build, bringing in four [Ghastly Demise](https://web.archive.org/web/20020824000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghastly+Demise) to help stave off creature rushes, as well as [Skeletal Scrying](https://web.archive.org/web/20020824000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skeletal+Scrying) and an extra land.
 

@@ -44,7 +44,7 @@ archive_source:
   sha256: 3928e3871fd33bd657a3ecdeb1f9777105801ff6c4a2abd585e3332ebccbc580
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/USNAT01/824.jpg)*William Jensen vs. David Price*
+![](https://i.ormos.uk/c0/8e/c08e68d6c8d1c965f8edeb190f9a4aec34efb678e6d51df8dc8208d10f442c09.jpg)*William Jensen vs. David Price*
 
 Two of the current giants of the game met in round seven to play one of the several hundred Fires mirror matches that were happening this weekend. "The King of Beatdown" David Price was matched up against William "Baby Huey" Jensen, with the winner moving on with a 7-2 record in good position for Top 8. The loser would have to win out and hope for his tiebreakers hold up.
 
@@ -72,7 +72,7 @@ Jensen just looked up and laughed, "Who says, 'Don't play a land?'" Price then e
 
 Price, whose ill wishes were not slowing Jensen down, tried more traditional methods and killed Jensen's other Elf with a kicked Thornscape Battlemage. The 'Derm and the Mage traded hits, and then Price added a Fires to the table.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/USNAT01/819.jpg)*David Price*
+![](https://i.ormos.uk/ad/f6/adf6dd07f62b472e1709e4f83be1df3c412a17d15922d47150df9354ecfadac1.jpg)*David Price*
 
 On his next turn, Price went for the throat, casting Burst. If Jensen had an Aura Mutation, Price certainly would have lost. But it was not to be, so three large tokens joined the Battlemage and knocked Jensen down to single digits.
 
@@ -88,7 +88,7 @@ As expected, Jensen killed the Bird with a Flametongue Kavu he'd been holding, a
 
 Price called his bluff and cast Rith. Rith plus the 'Derm plus the Fires would have done the thirteen points necessary to reduce Huey to exactly 0, but Jensen wasn't bluffing. He Mutated Price's Fires in response to his attack phase, and Price fizzled the instant by using the Fires on Rith. He then swung with the 'Derm, reducing Huey to 8.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/USNAT01/822.jpg)*William Jensen*
+![](https://i.ormos.uk/37/be/37be843e73d6776385ab65ff036cbfc79f9277a82def9a73d347b042bfbb344a.jpg)*William Jensen*
 
 Jensen had no way in his hand to deal with Rith, and he let Price know it. "I'd like to draw a good one here," said the big man, and then he proceeded to pluck. . .
 

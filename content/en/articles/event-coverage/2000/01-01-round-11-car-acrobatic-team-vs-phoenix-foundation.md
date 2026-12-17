@@ -44,7 +44,7 @@ archive_source:
   sha256: 8c39b6b0b333054e4d4b579a3c60d8e101079cfd2c4502f79b9dc3717fbb95d5
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptny01/a818.jpg)*Car Acrobatic Team vs. Phoenix Foundation*
+![](https://i.ormos.uk/4e/a1/4ea18aaeafee4f6acf8c7d4be4b6abebe48489dcfcefd71e23f5d1c9768473ab.jpg)*Car Acrobatic Team vs. Phoenix Foundation*
 
 Kai Budde is broken beyond all repair. Last weekend he won his fourth Grand Prix and this weekend he wants his fourth Pro Tour. He dragged two buddies out of retirement (1999 German national champion Marco Blume and 1998 Pro Tour Chicago champion Dirk Baberowski) and now they're 10-1, sitting in a first place tie with just one other team. Keep in mind that Budde has never lost a Pro Tour match on Sunday - he's 9-0 lifetime.
 
@@ -52,7 +52,7 @@ While Budde's Phoenix Foundation (a reference to the old TV show MacGyver, which
 
 C.A.T. kicked off and stuck to their basic plan: green in the middle, red-black in the red-black seat and blue-black on the left. Andrew Johnson wound up with an early Stormscape Apprentice and never had a compelling reason to splash any color other than white. Forsythe had Stormscape Battlemage forced into is pile by a Planeshift pack and wound up black-red-blue. He wasn't complaining when Crosis's Charm came along a few packs later. Cuneo once again accumulated mana fixers, all the Battlemages he could get his hands on, and has a fairly typical 5-color green deck.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptny01/a819.jpg)*Car Acrobatic Team*
+![](https://i.ormos.uk/ac/30/ac30c2d8088f9da0591cc41f88146a6e4ca971e25618d0ce69e1eeb147ec4f1d.jpg)*Car Acrobatic Team*
 
 Phoenix Foundation, like the team C.A.T. beat last round, prefers green on the left and blue in the middle. Kai has the green deck. Baberowski has blue-black-white in the middle, and their A-seat plan was a little more interesting than most. Marco Blume was directed (by Budde) to draft a red-white deck and they waited as long as possible to figure out his splash color. They seemed to want him to be blue-white-red, but he wound up with a bunch of black cards so red-white-black it was. The payoff came in Apocalypse where he picked up two Dega Disciples and two Angelfire Crusaders, all with reasonably late picks.
 

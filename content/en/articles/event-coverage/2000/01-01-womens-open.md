@@ -48,7 +48,7 @@ It's midnight on Friday. The GP you've been practicing for the last two months i
 
 That's what happened at the Women's Open Friday at GP Denver -- doubt you'll see that too often. The top 4 finalists are as follows (all local Denverites):
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPDEN01/100WOpen.jpg)*Left to right: Caroline Kert, Laura Mills, Mary Van Tyne and Megan Hoess*
+![](https://i.ormos.uk/9b/77/9b77f5aa1d969eb37b3bc8723e560c6b8058af167cb37c928bd4e3667839f251.jpg)*Left to right: Caroline Kert, Laura Mills, Mary Van Tyne and Megan Hoess*
 
 1.  Laura Mills with mono-blue Rising Waters
 2.  Caroline Kert with mono-red burn

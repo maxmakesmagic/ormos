@@ -60,7 +60,7 @@ De Rosa opened with Crypt Creeper yet again, but Fear drew creatures this time a
 
 De Rosa attempted to force some damage through. He used Crippling Fatigue to force Fear to bounce his Aven and attacked. On the next turn he did it again, casting yet another Fatigue out of his hand. Fear answered with Shelter, taking no damage that turn. De Rosa recast one of his two Fatigues out of the graveyard and enchanted Crypt Creeper with Strength of Isolation, able to attack for six that turn. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpnap02/a929.jpg)
+![](https://i.ormos.uk/0e/81/0e81623d2ac434f30f2d21de2badc70f09a12df7ef559f2f7447d13b4402c39b.jpg)
 
 De Rosa used up his Fatigues to bring Fear down to ten life points (Fear was able to stay at a reasonable life total thanks to an Embolden), but if Fear could keep his Skywind Aven on the table he would stabilize the game. De Rosa was not about to let him do that – he cast Faceless Butcher, forcing Skywind Aven back to hand yet again. 
 

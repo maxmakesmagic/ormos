@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPDET01/118.jpg)*Gary Wise builds his deck*
+![](https://i.ormos.uk/dc/c8/dcc86c8d6b11e143d2766e124e9df2b558de77abf9ddb49ad2437abbe9af3dd3.jpg)*Gary Wise builds his deck*
 
 When I approached Gary Wise to ask him about his deck, it was he who asked me the first question, querying "Do you need another writer for tomorrow?" Gary felt his deck was pretty weak and didn't seem very optimistic about advancing to Day 2. His deck is still pretty interesting, though. Because he knew he had a below average card pool to work from, Wise decided to try to be aggressive and beat his opponents before they had time to draw their good cards.
 
@@ -125,7 +125,7 @@ Wise also considered a red/black/blue build, but that deck was extremely creatur
 </div>
 </section>
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPDET01/119.jpg)*Gary Wise builds his deck*
+![](https://i.ormos.uk/ea/e4/eae4c02c9cf2115825b18f068a0256a3ac4101558397c09ee28f1799165c0030.jpg)*Gary Wise builds his deck*
 
 Wise explained that he doesn't usually play Geothermal Crevice, but this deck needs the potential burst of speed that it offers. Turn 4 Frenzied Tilling, for example, might buy him the time he needs to beat down. Wise also pointed to his "metagame creature" - Pygmy Kavu. This Kavu is only 1/2 for 4, but you get to draw a card for each black creature that your opponent controls. Gary expects 80% of his opponents to have black creatures so the Kavu and his two gating creatures to return it with could give him some nice card advantage.
 

@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 8
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a682.jpg)
+![](https://i.ormos.uk/23/c6/23c67d53ac2c071d9db275d3383ea9ec1c424ffc5749fe4e71ec77ff9abcc8b0.jpg)
 
 **Table 8:**  
  1 Raphael Levy  

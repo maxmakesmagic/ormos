@@ -68,7 +68,7 @@ Game 2 Rosholm went on the offense early with a [Goblin Sledder](https://web.arc
 
 Leander added a [Gigapede](https://web.archive.org/web/20021012000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gigapede) while Rosholm made a Herald and then a second morph creature as the game developed into a ground stall. Rosholm was the one who had to make a move quickly though as a [Wellwisher](https://web.archive.org/web/20021012000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wellwisher) from Leander appeared on Leander's side of the table.
 
-![Dragon Roost](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dragon+Roost)
+![Dragon Roost](https://i.ormos.uk/7d/ad/7dada845b94eceb3b307c74334e97399f02caef6219031f44e37a01ed8be8d7d.jpg)
 
 The elf stayed around and Rosholm looked in a bad way. Leander still needed a way to finish him off and his deck obligingly coughed up a [Gluttonous Zombie](https://web.archive.org/web/20021012000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gluttonous+Zombie).
 

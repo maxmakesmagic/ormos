@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *by Kim Eikefet* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/MASTERSCHI00/900.jpg)
+![](https://i.ormos.uk/9c/91/9c9135f7c30bf11498f70cdede867b3a369ae8458b01fc97ea6e836d452cedc4.jpg)
 
 In the first Masters draft, Sigurd Eskeland and Mike Bregoli drafted at the same table. Bregoli was sitting to Eskeland's right, feeding him during the first and third pack. Stephan Valkyser was sitting to Bregoli's right, while Eskeland had Joe Weber to his left. 
 

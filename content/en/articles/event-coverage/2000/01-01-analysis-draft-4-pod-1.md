@@ -89,7 +89,7 @@ When this author was growing up as the fourth of four children in an Italian-Ame
 
 The colors that the table ended up with:
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTLA01/draft4.jpg)
+![](https://i.ormos.uk/85/ec/85ec824d4bd30b623536ab8b760390cc1147b38240f4d3d0595b355418567cd8.jpg)
 
 *   Erno Ekebom, B-U-r
 *   Benedikt Klauser, B-R

@@ -44,7 +44,7 @@ archive_source:
   sha256: 3ecceb432450ddc591ca5eafd34d0af608fc8a12266ffd902f54288e02bfeeb3
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPMOS01/907.jpg)*Dave Williams*
+![](https://i.ormos.uk/55/5a/555aee2540a1fe29940833e00c8e06f38ab8a6ccfcd0e1aa05255aca0684d091.jpg)*Dave Williams*
 
 The trip has certainly been worth it for these top players as they both made top 8. Ryan needed to go five wins and a draw on the second day, and this is exactly what he has done. Dave Williams made it in slightly more comfortably since he won his first four matches on the second day to streak to a 10-1 record, and then intentionally drew in the last round.
 
@@ -68,7 +68,7 @@ Fuller 1 - Williams 0
 
 The players - especially Ryan - take a long time to decide what to sideboard as a lot depends on what creatures the Canadian is playing, how many Dromars in particular. Dave's draw was certainly better this time than in the first game, and Fuller did not mulligan although I couldn't see his hand.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPMOS01/909.jpg)*Ryan Fuller*
+![](https://i.ormos.uk/68/2e/682e134290edaf5adb43197a0c53933b58b5779d9c1aa3684da9743c1dd4b99c.jpg)*Ryan Fuller*
 
 Williams started out on the second turn with a Ravenous Rats, forcing Ryan to discard Crusading Knight, but Fuller had a pair of Galina's Knights to play, and cast Lobotomy as well. Once again it took Crypt Angel out of Dave's hand but his remaining cards in hand were rather better than in the first game, and he was able to play a Thunderscape Battlemage to put Ryan down to one card in hand.
 

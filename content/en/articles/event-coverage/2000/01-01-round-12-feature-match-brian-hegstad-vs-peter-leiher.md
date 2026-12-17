@@ -44,7 +44,7 @@ archive_source:
   sha256: 8ad8a226bc35cadab873c72059a1f5758a6436091eae4817b2aba0acaa934daa
 render_recovery: []
 ---
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/USNAT01/774.jpg)*Brian Hegstad vs. Peter Leiher*
+![](https://i.ormos.uk/f0/d0/f0d0f1eee9d6e10c3bb15b106e735ce97e7a52a3bac175e7e85f7372e227e957.jpg)*Brian Hegstad vs. Peter Leiher*
 
 ### Game 1
 
@@ -76,7 +76,7 @@ Still trying to grab control of the game, Hegstad, played Mageta, the Lion. Blas
 
 When it attacked on the following turn, Hegstad did not activate Mageta, and went down to five life. On end step, Hegstad cast Fact or Fiction. The piles presented were Disenchant, Coastal Tower, and two Plains, with Gerrard's Wisdom in the other pile. Hegstad took the pile of four. With time running down, Leiher pointed out that the pace of the game had thrown him off, as he forgot to play a land and also neglected to Port down Hegstad on upkeep.
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/USNAT01/775.jpg)*Peter Leiher*
+![](https://i.ormos.uk/05/b6/05b6fd14337046d03b73f269bc7324274d4e5dba96283a4d132b600d1e966b79.jpg)*Peter Leiher*
 
 The Mageta soon activated, and Leiher played the fourth Blastoderm of the game. It was killed off with Mageta, and Hegstad played Tsabo's Web, which would nullify Uncle Pete's two Ports once they became tapped. On Hegstad's end step, Leiher tapped two lands and played Hull Breach of the Web, but did not realize that it was a sorcery. This resulted in a warning from the judge for misrepresentation. With two mana floating, he Ported down Hegstad once and took a point of mana burn. The Hull Breach was played and resolved on Leiher's turn, and was followed up by Chimeric Idol. At this point, time was called.
 

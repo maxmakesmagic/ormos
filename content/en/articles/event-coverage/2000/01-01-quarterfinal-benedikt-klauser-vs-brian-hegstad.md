@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a898.jpg)*Benedikt Klauser vs. Brian Hegstad*
+![](https://i.ormos.uk/aa/9c/aa9caca19b656179e0f86049bbad099bbfc319477641da303fe43066e3974fcc.jpg)*Benedikt Klauser vs. Brian Hegstad*
 
 Play resumed at the end of the day for the round of 8 in the Masters tournament. Brian sat down with his W/U/G control deck featuring Mystic Enforcer as his kill card. Benedikt played a Psychatog deck, similar to the ones featured in the other three matches.
 
@@ -63,7 +63,7 @@ The Austrian tried to turn the game around from a single-sided pro-black slaught
 
 Brian 1, Benedikt 0.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a901.jpg)*Benedikt Klauser*
+![](https://i.ormos.uk/0b/8f/0b8f3e21a60e6038b3d333591e9337b83e543bc555786e53ba4e25786faaa159.jpg)*Benedikt Klauser*
 
 ### Game 2
 
@@ -77,7 +77,7 @@ Brian 1 Benedikt 1.
 
 Hegstad chose to draw first, and had the first play of the game with a Peek. This revealed a mediocre hand from Benedikt, consisting of three lands, an Innocent Blood, and 2 Opts. Klauser Opted into an Undermine, which he kept. Hegstad seized the opportunity to lay down a Meddling Mage naming the Blood seen before.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a903.jpg)*Brian Hegstad*
+![](https://i.ormos.uk/28/40/2840924131d6d5ed61672865f15af94ccb6bfddf1f833850d889b3916e698bf2.jpg)*Brian Hegstad*
 
 Try as he may, Benedict could not dig for an answer to Chris Pikula. Turn after turn he drew countermagic and cantrips, but could not seem to find the card advantage cards that had won him Game 2. The Mage kept on swinging turn after turn, making a negative reduction to be applied to the life total of Mr. Klauser.
 

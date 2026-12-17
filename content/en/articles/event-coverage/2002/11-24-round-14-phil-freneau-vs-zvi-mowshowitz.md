@@ -57,7 +57,7 @@ Zvi won the die roll and chose to play. Neither player took a mulligan as the ma
 
 ### Game One:
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpla02/907.jpg)
+![](https://i.ormos.uk/9c/2c/9c2cc0e9447d275d082276ea10e260623720559d518327b065339f8564a09f59.jpg)
 
 Zvi opened strong with [Foothill Guide](https://web.archive.org/web/20021124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Foothill+Guide), a morph creature and [Wellwisher](https://web.archive.org/web/20021124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wellwisher). Phil answered with [Battlefield Medic](https://web.archive.org/web/20021124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Battlefield+Medic) and two morph creatures. Mowshowitz came across the red zone with his morph guy (backed by five untapped lands, most of them Forests), and then cast [Barkhide Mauler](https://web.archive.org/web/20021124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Barkhide+Mauler). Freneau would have none of those beatings, as he enchanted the beast with [Pacifism](https://web.archive.org/web/20021124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pacifism), relegating it to the bench.
 
@@ -81,7 +81,7 @@ Game one took twenty five minutes. “I hope this next game doesn’t take as lo
 
 ### Game Two:
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpla02/908.jpg)
+![](https://i.ormos.uk/f5/5a/f55adc7e090763df2b0a2b48d3c8c541d1f90ecc1a176affa3b2d57a4c633678.jpg)
 
 Zvi chose to play first, making the first move with a second turn [Wellwisher](https://web.archive.org/web/20021124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wellwisher). Phil cast [Wretched Anurid](https://web.archive.org/web/20021124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wretched+Anurid), while Zvi could only play a third land and say go. Morph creature #1 on Phil’s board joined the zombie beast, and a [Pacifism](https://web.archive.org/web/20021124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pacifism) on Zvi’s newly recruited [Gustcloak Skirmisher](https://web.archive.org/web/20021124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gustcloak+Skirmisher) allowed him to swing for five. 
 
@@ -98,7 +98,7 @@ Phil: “This is the game for all the bananas”
 
 ### Game Three:
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpla02/909.jpg)
+![](https://i.ormos.uk/c8/4a/c84a6509a54e3a935bee7180d54fc5d69161c04a1e09222116c375f8a057c841.jpg)
 
 Phil’s game three plan consisted of cycling [Secluded Steppe](https://web.archive.org/web/20021124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Secluded+Steppe) on turn one, [Renewed Faith](https://web.archive.org/web/20021124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Renewed+Faith) on turn two, and laying nothing but lands on turns three and four. Meanwhile, Zvi played a turn three morph creature followed by [Gustcloak Skirmisher](https://web.archive.org/web/20021124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gustcloak+Skirmisher). Turn five brought [Prowling Pangolin](https://web.archive.org/web/20021124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prowling+Pangolin) onto the board, with Mowshowitz declining to sacrifice his creatures. He retaliated with [Symbiotic Elf](https://web.archive.org/web/20021124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Symbiotic+Elf), which in turn stood face to face with [Daunting Defender](https://web.archive.org/web/20021124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Daunting+Defender). 
 

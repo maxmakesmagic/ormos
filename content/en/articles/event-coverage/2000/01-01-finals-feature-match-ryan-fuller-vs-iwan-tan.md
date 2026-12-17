@@ -44,7 +44,7 @@ archive_source:
   sha256: 2cc03ca63d7697095a321ebfa0e145256c12605363de254a706593a63ab009f6
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPMOS01/909.jpg)*Ryan Fuller*
+![](https://i.ormos.uk/68/2e/682e134290edaf5adb43197a0c53933b58b5779d9c1aa3684da9743c1dd4b99c.jpg)*Ryan Fuller*
 
 Ryan had to take a mulligan, going first. "This is seriously the eightieth time this weekend, but I don't mind", he said less than seriously.
 
@@ -64,7 +64,7 @@ Even though he was unable to attack - he did a good job of reducing Ryan's life 
 
 Iwan chose to play first but had to take three mulligans which made Ryan a pretty hot favorite before a card had been played in anger, as Ryan's draw was fine.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPMOS01/912.jpg)*Iwan Tan*
+![](https://i.ormos.uk/f9/49/f94999199466c035e60f3c6a49cbce406fc7541f7b8bf0e7c4eec8c732e07773.jpg)*Iwan Tan*
 
 Bizarrely, Iwan play on the first turn was a Mogg Sentry, and he followed it up with a second one on turn two. That's some crazy sideboard technology, but it didn't help him as Ryan had a Rout to clear the board.
 

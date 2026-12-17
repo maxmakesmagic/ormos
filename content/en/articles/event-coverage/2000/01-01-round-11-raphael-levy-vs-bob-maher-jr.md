@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a622.jpg)*Raphael Levy vs. Bob Maher, Jr.*
+![](https://i.ormos.uk/06/f4/06f49798e28906291ffd32bd61fe3c3ac10835e72c7b80886ba950a09bd677da.jpg)*Raphael Levy vs. Bob Maher, Jr.*
 
 France's Raphael Levy was all smiles as he sat down to do battle with Bob Maher, Jr., though his forty-seventh place standing gave him little reason to be sunny. By contrast, Maher was near the top of things and came to the table looking grim. Maher's deck was a medium-range red-white special that boasted two Liquid Fires, Shower of Coals, and an Anarchist. Levy was with black-green fatties and removal.
 
@@ -59,7 +59,7 @@ Levy had to paris, and started off with Zombie Infestation. Not great. Lucky for
 
 Maher Emboldened early rather than risk another discard. Levy pitched Rabid Elephant and Crypt Creeper to make a token, recovering the Elephant with Gravedigger. Patrol Hound showed up just in time for Maher, but after he blocked the 'Digger in an all-out attack and pitched, Levy cast Afflict.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a627.jpg)*Raphael Levy*
+![](https://i.ormos.uk/aa/87/aa873d065911590a9e203dc88f0dcccc9994ca288c15b9c5f8d34b95c659af72.jpg)*Raphael Levy*
 
 Finally Maher got his fourth land and cast Mystic Zealot. Levy pitched two for a token, getting enough cards in the graveyard to Demise it. Seton's Desire was just icing on cake. His army marched to victory.
 

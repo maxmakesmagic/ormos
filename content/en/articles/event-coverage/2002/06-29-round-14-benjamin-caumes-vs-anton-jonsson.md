@@ -48,7 +48,7 @@ In the final round of the Swiss, Benjamin Caumes from France faced Anton Jonsson
 
 ### Game 1
 
-![Violent Eruption](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Violent+Eruption)
+![Violent Eruption](https://i.ormos.uk/63/7c/637c398447f85d22a94efeffa3c0f2d738fdb5f71d2e2a9202cc23fbac442432.jpg)
 
 Caumes chose to play first. He drew his opening hand, but had to mulligan once. Jonsson kept his hand, and Caumes played a turn two Merfolk Looter. The Frenchman started to loot as soon as he could, and used the madness cost of a Violent Eruption to deal four damage to Jonsson. He then played a Call of the Herd. Jonsson tried to Repulse it, but Caumes had a Circular Logic, and the Elephant token stayed in play.
 
@@ -68,7 +68,7 @@ Caumes 1 – 0 Jonsson
 
 ### Game 2
 
-![Call of the Herd](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Call+of+the+Herd)
+![Call of the Herd](https://i.ormos.uk/e5/7a/e57afb2e089a41e99b656eb1f17cea8ce6ad66831d626e53aea2f6fc0d42eb09.jpg)
 
 Jonsson played first in the second game. Both players kept their hands, and Caumes played a turn one Careful Study. He didn't find a Rootwalla though. Instead, he had to wait for a creature until turn three, when he played a Call of the Herd.
 
@@ -90,7 +90,7 @@ Caumes 1 – 1 Jonsson
 
 ### Game 3
 
-![Wild Mongrel](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wild+Mongrel)
+![Wild Mongrel](https://i.ormos.uk/a4/66/a4662692f3afa80eeff7f490ee71b304fa3ed34e3ba37073f1d18a90fdcef4f8.jpg)
 
 Caumes played first in the deciding game. He played a turn two Wild Mongrel and it started attacking. He then discarded an Arrogant Wurm to the Mongrel during Jonsson's end of turn step, paying the madness cost. Jonsson let it resolve, then he Repulsed the Wurm.
 

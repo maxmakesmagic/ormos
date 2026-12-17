@@ -73,7 +73,7 @@ Eskeland 1–0 Ruel
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/euro02/a945.jpg)
+![](https://i.ormos.uk/7f/a8/7fa86bb5362507474ddbf21df0a9e4117ca2ec98da6f1de342e838929a34ff2b.jpg)
 
 Ruel chose to play first in the second game as well. He got a pretty good start, playing a turn two Werebear and then a turn three Basking Rootwalla, Unhinge, forcing Sigurd to discard an island. Eskeland got rid of the Rootwalla by a turn three Crippling Fatigue, but Ruel didn't really care—he summoned a turn four Carrion Wurm.
 

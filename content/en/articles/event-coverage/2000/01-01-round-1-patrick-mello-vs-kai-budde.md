@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/masterssd02/a931.jpg)*Patrick Mello vs. Kai Budde*
+![](https://i.ormos.uk/73/33/7333c17a090a7611629c690c31a655791a2b0e467d10cc077b2a64e35b0a5392.jpg)*Patrick Mello vs. Kai Budde*
 
 Hello from the first round of the big money competition in San Diego! The Gateway for the Masters had ended, leading straight into the first two rounds of play in the Masters itself for San Diego. The format: Type 2. The grand prize: $25,000. I'm Ben Bleiweiss, Magic history guru for Magicthegathering.com, and I'm here to tell you about the amazing match that took place just moments ago between two of the greatest German players in the game.
 

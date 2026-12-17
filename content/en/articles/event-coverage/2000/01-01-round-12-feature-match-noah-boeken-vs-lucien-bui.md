@@ -44,7 +44,7 @@ archive_source:
   sha256: 5de1ed585bd3b214f0c193f0d19bb8575f93efc1af36c36da4253fbdd2d8131d
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPVAL01/897.jpg) Lucien decided to go first in game one with both players needing to win to stay in the running for the top eight. Bui played the first creature with a Morgue Toad, which attacked past Noah's Caldera Kavu. Boeken's hand was broken - two Assault/Battery, a Terminate, a Zap, and a Strafe. 
+![](https://i.ormos.uk/47/0a/470af47a0ae6950798bfd7dda7a26a886e1f9e34688fd2655b881894e7ed9127.jpg) Lucien decided to go first in game one with both players needing to win to stay in the running for the top eight. Bui played the first creature with a Morgue Toad, which attacked past Noah's Caldera Kavu. Boeken's hand was broken - two Assault/Battery, a Terminate, a Zap, and a Strafe. 
 
 **Game One** 
 
@@ -56,7 +56,7 @@ Lucien was now out of creatures, so he just played a Power Armour, and Scorching
 
 He only had a Zap left now as a removal spell, so he couldn't kill Lucien's Firescreamer straight away, but it did allow him to trade it for a Quirion Elves. A Lava Zombie was played by Noah, returning the Shivan Emissary to his hand, yet Lucien had yet another Breath of Darigaaz. However, this put him down to 2, and he had no way of removing the Nomadic Elf which Boeken summoned on his next turn. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPVAL01/898.jpg)**Game Two** 
+![](https://i.ormos.uk/ee/4e/ee4e2c370b133c1fc36d80524bcb7eb464b1bdc6d201f6ada43aa8b6fdabb57a.jpg)**Game Two** 
 
 Lucien was starting in the second game, although he was forced to take a mulligan, and was happier with his second draw. Nothing but land was played for the first four turns by either player, and Noah was goaded into Zapping his opponent in order to try and draw a Forest. 
 
@@ -66,7 +66,7 @@ He did play a Thunderscape Apprentice and a Thornscape Master, though, but they 
 
 Bui played a Caldera Kavu, which Noah removed with a Terminate. His attack then reduced to 12, as Bui killed the Thunderscape Apprentice with a Lightning Dart. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPVAL01/899.jpg)
+![](https://i.ormos.uk/c0/48/c048bea6df457147fc5c1d8d8814c9ad3b95f6404da4b9a6ce82c342408ef56c.jpg)
 
 A Callous Giant proved to be a liability for Bui when Noah cast Agonizing Demise on it, and his attack brought Bui to 5. Noah meanwhile was on 11, from three hits with a Duskwalker, but it looked like the Minion would be staying back to block for a while. 
 

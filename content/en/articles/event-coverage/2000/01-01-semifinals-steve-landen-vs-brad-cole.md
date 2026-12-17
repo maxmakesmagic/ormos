@@ -44,7 +44,7 @@ archive_source:
   sha256: 4ac9d26326dbf84b3b8a0838a08efa274a81619127f6718ad1a5552df3d7b3cf
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/AMCHAMP01/920.jpg)*Steve Landen and his Legacy Weapon*
+![](https://i.ormos.uk/11/64/11645a3788a094f4985140fd504f0bdf8a993f9800dc38d873587dcfab1b234b.jpg)*Steve Landen and his Legacy Weapon*
 
 The semi finals of the 2001 Amateur Championships saw Idaho Falls, Idaho resident Brad Cole take on Seven Hills Ohio player, Steve Landen. Brad, owner of "A Street Games", is a twenty one year old gentleman who is used to these type of playing conditions. He took third place in the 1998 Mountain Regionals, and then played at Nationals the same year. Brad Cole, a fifteen year old has been delivering beatings on the Junior Super Series circuit for some time now. His highest finish during this season was second place at a qualifier in Columbus, Ohio.
 
@@ -58,7 +58,7 @@ After it recovered from summoning sickness, Brad took the chance to jump on the 
 
 Game one and the lead in the match goes to Brad Cole, who is leading 1-0.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/AMCHAMP01/923.jpg)*Brad Cole*
+![](https://i.ormos.uk/65/0f/650f3b62ae7a857520067ffbe52e1438dd094f0b72e78594d5e3e18cc545ec95.jpg)*Brad Cole*
 
 Game two was a lesson in how to use a Millstone wisely. Steve again led off with a second turn stone, and the library wrecking rock took it's toll on the mana deprived Brad. Steve kept using this advantage, and soon had a second Millstone active. Although Brad tried to mount an offense with Dromar. the Banisher, that plan was quashed as Steve played a Story Circle: Black the turn after. Brad decided that it was time to get a new start.
 

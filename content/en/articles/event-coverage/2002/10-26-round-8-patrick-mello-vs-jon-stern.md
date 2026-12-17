@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpphi02/a928.jpg)
+![](https://i.ormos.uk/7f/67/7f6748aa85a157a6e2c267df537fb4057d7f468e97d82502dfb1708eaac40fa1.jpg)
 
 Both players are 5-1-1 at this point and need a win here to make day 2. Mello, making the trip in from Germany, is no stranger to day 2, having made multiple Grand Prix T8's as well as holding a record for most consecutive Pro Tour money finishes. He is also a member of the CMU soccer team. Jon Stern is a member of the Quebec team Carta Magica, and made the Canadian National Team this year.
 
@@ -61,7 +61,7 @@ Game 2: Stern came out fast with a [Festering Goblin](https://web.archive.org/we
 
 Stern was unable to commit more creatures to the board, as [Sparksmith](https://web.archive.org/web/20021026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sparksmith) could do 3 damage to any creature. Without being on a fast clock, Mello was able to develop his board, and continue to drop creatures. Unfortunately, most of the creatures in Mello's hand were white and he had yet to draw a plains.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpphi02/a930.jpg)
+![](https://i.ormos.uk/3e/59/3e5981b14a70b1e55a47883f5e781e79a6bfe88d3c05afff82e272c2a6c9b82e.jpg)
 
 Once he got Mello down to 15 with the [Festering Goblin](https://web.archive.org/web/20021026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Festering+Goblin), Stern decided to drop a [Severed Legion](https://web.archive.org/web/20021026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Severed+Legion). This immediately died to Mello's [Sparksmith](https://web.archive.org/web/20021026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sparksmith), but brought Mello down to 12 in the process. Mello still had nothing else to commit to the board, and the next turn, Stern dropped a [Crowd Favorites](https://web.archive.org/web/20021026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crowd+Favorites). It's 4 points of toughness was just out of [Sparksmith](https://web.archive.org/web/20021026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sparksmith)'s range. On the next turn, Mello was able to top-deck a [Lavamancer's Skill](https://web.archive.org/web/20021026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lavamancer%27s+Skill), which combined with the [Sparksmith](https://web.archive.org/web/20021026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sparksmith), was enough to finish off the Crowd. 
 

@@ -44,7 +44,7 @@ archive_source:
   sha256: a3b8374e0db3c698df4aee5c32422d958503dc7388362c67f85b917cce764681
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpstg01/891a.jpg)*Jorge Rodriguez vs. Gerardo Godinez*
+![](https://i.ormos.uk/78/3a/783a0d65dca97fa44b9858a0acff0dc8fd1e5e1e000e51504066324d8a6185cb.jpg)*Jorge Rodriguez vs. Gerardo Godinez*
 
 In the Semifinals, local favorite Jorge Rodriguez of Chile, a member of Team Xoptimo, playing a UWB GoMar Deck, met the Super Mexican (TM) Gerardo Godinez, playing the Mexican Lobotomy, a UBR Control deck with 3 main deck Lobotomies. Sit back, relax, because it's going to be a long one.
 
@@ -54,7 +54,7 @@ In the meantime, however, Jorge has been experiencing a bit of mana problems of 
 
 On his next turn, Jorge attempts to Vindicate an Urborg Volcano, but in response Godinez Prophetic Bolts Jorge, and untaps and plays a Pyre Zombie. Jorge has finally drawn his 4th land, but it may be too late, as he has taken 9 damage from Undermines and quite a few pings the Familiars. In response to a Fact or Fiction from Jorge, Godinez Urza's Rages him, and it was game.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpstg01/892a.jpg)*Gerardo Godinez*
+![](https://i.ormos.uk/b6/87/b687ba93b5842b9ae8727724e91917cdd608e6f37ccaa4be0c1601683f8c7e2d.jpg)*Gerardo Godinez*
 
 For the second game, Jorge takes out 2 Routs, a Dromar's Charm, an Absorb, a Spectral Lynx, and a Gerrard's Verdict for 3 Lobotomies and 3 Gainsays. Godinez sides out an Urza's Rage, a Recoil, a Fact or Fiction, 3 Lobotomies, and an Undermine for 4 Gainsays and 3 Addles.
 
@@ -64,7 +64,7 @@ Jorge continued to serve with the 2 creatures during his next turn, and during J
 
 For the final game, Godinez decided to board back out his Addles and a Gainsay in favor of Ravenous Rats. Godinez got to play first for the first time this match, and we'll see if it makes any difference. Godinez gave Jorge an impish grin, banged on the top of his deck, and said that he was going to keep. Godinez lead with an Urborg Volcano, and Jorge a Coastal Tower. Godinez played a Nightscape Familiar on Turn 2, clearly happy about finally drawing the little guy early, while Jorge played a Salt Marsh, which screwed up his mana curve greatly. Godinez cast a Pyre Zombie on his 3rd Turn, looking to apply a bit of pressure, but unfortunately for Gerardo, Jorge had a Gerrard's Verdict in his hand, and was forced to discard an Exclude and an Island. Sometimes people forget how insane Gerrard's Verdict is if your opponent doesn't have Dodecapods in their deck.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpstg01/895a.jpg)*Jorge Rodriguez*
+![](https://i.ormos.uk/23/1d/231d4c9e7a65bd66321fae6810ab3d2816d43ddfbde3da9b5f12b7b167f2a4bd.jpg)*Jorge Rodriguez*
 
 Godinez was stalled on 3 lands, but the Nightscape Familiar was helping him to stay in business. Godinez continued to attack with his 2 creatures, but Jorge looked to put a stop to that during Godinez's end step with a Dromar's Charm on the Familiar, which Godinez let die. Jorge cast a Spectral Lynx on his following turn, which Godinez attempted to Exclude, and Jorge decided to let that Exclude resolve despite having 2 Absorbs in his hand in order to play a Galina's Knight to permanently stop those Pyre Zombie beats.
 

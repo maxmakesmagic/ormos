@@ -56,7 +56,7 @@ Olivier won the dice roll and decided to play. He made a second turn Fertile Gro
 
 Olivier untapped and drew a whopping 5 cards off an Allied Strategies, before passing the turn. The Chameleon stayed home on defense, and when Huey made a Fires of Yavimaya on his turn, Olivier traded his creature for the enchantment. Olivier then Hobbled Jensen's Treefolk, looking to draw more cards and then Prohibited a Trailblazer, denying Huey the white mana he was looking for.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/822.jpg)*William Jensen*
+![](https://i.ormos.uk/d1/30/d13082bc1c8fa8c733cbd9ec5a0ef683b49122eed494b4a1faa580b22e466b70.jpg)*William Jensen*
 
 Next turn he cast a second Allied Strategies for 5, this raising a smirk from Huey, before making a Samite Elder, a bomb in this matchup. Huey again served with the Goblin taking Olivier's life total down to 14 and developed his side of the board with an Amphibious Kavu and a Pincer Spider. Olivier untapped with his hand of seven cards and cast a Llanowar Knight and a Steel Leaf Paladin to hold off any rush strategies Jensen may be able to manage. Jensen killed the Elder with an Exotic Curse and passed the turn after Olivier used its ability in response. On his next turn, Olivier attacked Jensen down to 12 with the Paladin, and played a Stone Kavu. Jensen just drew and said go.
 
@@ -68,7 +68,7 @@ Olivier's next turn yielded yet a third Allied Strategies, and after it resolved
 
 Huey looked very circumspect shuffling his deck for game 2, while Olivier calmly played with his sideboard before shuffling up to begin. Jensen elected to start, and played lands for four turns, one of which a Terminal Moraine, before making his Ancient Kavu. Olivier, again made his turn 2 Fertile Ground, this time though he had to cast a third turn Primal Growth having no lands to play, which he followed up with a Quirion Trailblazer. Jensen's follow up was much more impressive, however, with a Tahngarth in play on his very next turn.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/833.jpg)*Olivier Ruel*
+![](https://i.ormos.uk/a6/bb/a6bb7ba5857cd3322833159a43ddcc62949aca8c587512266baffd16a44d803b.jpg)*Olivier Ruel*
 
 Olivier attacked with the Trailblazer, and after some consideration Jensen blocked. Olivier Giant Growthed his creature using Darigaaz's charm, and Tahngarth went in the bin. Jensen wasn't worried though, as he calmly untapped, made a Serpentine Kavu, gave it haste and attacked for 7, leaving Olivier on 10. Olivier raised his defenses with a Steel Leaf Paladin, gating his Trailblazer, but refused to block with it when Jensen attacked with only the Serpentine Kavu next turn. Oliver made some more creatures, 2 Llanowar Knights and the Trailblazer to hold off Jensen's creatures. This plan worked as all Jensen did was cast a Kavu Climber and a Thunderscape Familiar before passing the turn.
 

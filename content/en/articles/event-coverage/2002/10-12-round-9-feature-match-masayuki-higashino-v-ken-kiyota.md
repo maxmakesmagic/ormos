@@ -44,7 +44,7 @@ archive_source:
   sha256: d158d5b2fd4e3016f34249335cea797d67de0b6b6e0f7fc766140925efe86539
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gputs02/963.jpg)
+![](https://i.ormos.uk/d2/1a/d21a749ab53affbf7a7362de3e27205232232198072935b6b0856b26d767e095.jpg)
 
 His jet-black moustache coordinated with a black suitjacket that melted into a black shirt over black pants. His traditional black-mana t-shirt was nowhere to be found, but that hardly mattered. Higashino was here and ready to crush some dreams. Those of amateur Ken Kiyota would do nicely. Kiyota was nervous, and who could blame him? He had a solid deck, though, with plenty of fat and ways to get to it. It was no surprise to see Higashino working with swamps, this time peppered with plains for some flying power and [Harsh Mercy](https://web.archive.org/web/20021012000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Harsh+Mercy). 
 

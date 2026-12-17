@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a685.jpg)
+![](https://i.ormos.uk/13/5e/135e0f3ddfa90d4dc020b69eaa58f96ed7008c6df842b4a723ea17b94c81f71f.jpg)
 
 Two things can go wrong in a Rochester draft - the packs can be unfriendly, not providing you with the key cards you expect in your colors, or the people around you can cripple you by switching colors and hate drafting. Unfortunately for Dan Clegg, both of those happened to him in the third draft of Pro Tour - San Diego.
 

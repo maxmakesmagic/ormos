@@ -44,7 +44,7 @@ archive_source:
   sha256: fd8201c9a7e2090f7d306b2880d03246ca520c5300311027d43971e258fcee19
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gppra01/881.jpg)
+![](https://i.ormos.uk/6f/93/6f9301bceeb9790f96a0a17d5563941ad58dc65b4dcb7f9f3964cf32a0b65917.jpg)
 
 ### Players per country in day two:
 

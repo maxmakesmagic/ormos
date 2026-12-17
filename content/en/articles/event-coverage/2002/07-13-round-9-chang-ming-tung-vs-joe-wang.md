@@ -44,7 +44,7 @@ archive_source:
   sha256: dd2cde748fe7c38e26332407713bed868e244a2a47931d185aab4694ac63a7bc
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gptai02/a967.jpg)
+![](https://i.ormos.uk/27/9d/279d1107cdba2491fd4a9ae4615ccc6226e5f451411544ce94fabca9ffbf015f.jpg)
 
 Two of Taiwan's unsung heroes found each other in the Feature Match area this round, after having ripped up the tournament with 7-1 records in the first eight rounds. Chang Ming Tung is playing the tournament's second-most popular deck: Psychatog with red. His opponent, Joe Wang, is running Blue-Green Madness, very similar to English "Deep Dog" designs.
 
@@ -54,7 +54,7 @@ It hit, and pitched Deep Analysis for damage. Wang flashed it back. Tung respond
 
 Tung held his ground. The troops ran in, and Psychatog blocked Mongrel. Wang pitched Rootwalla. Tung tried Terminate, but was stopped by Circular Logic. He fell to eight. He untapped and dropped Flametongue Kavu on the Wurm. Wang had no response. Now he was in a tricky situation. All his blue mana stung him, and his life total stood at just ten.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gptai02/a968.jpg)
+![](https://i.ormos.uk/2b/31/2b3193c061dbda24d2d0fd467252cab5e34499fa98f5433cde68b096631e9623.jpg)
 
 Again he held back. Wang attacked and and was unblocked, reducing Tung to three. Tung untapped. He drew Flametongue, but had only five mana. Instead, he Repulsed the Mongrel. Wang agonized over the decision, eventually choosing to go to eight for Counterspell. Tung turned over one of his own, and the card drawn from Repulse meant that his Psychatog could deal exactly eight.
 
@@ -66,7 +66,7 @@ Wang was short on land, which meant he was long on threats. Another Mongrel conv
 
 The first Plague hit, and wiped out Merfolk. Wang's troops hit four four more. Tung tried to Repulse the Mongrel at end of turn, but fell into Disrupt. He shrugged it off. His fourteen life had him feeling comfortable. He played out the other Plauge, and Wang used Aether Burst to save his Rootwallas. The Plauge made sure they wouldn't re-enter play.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gptai02/a966.jpg)
+![](https://i.ormos.uk/3c/7b/3c7b42807064f79a15f344de7d27b250f6829792d1770c58a689fecc7b04e644.jpg)
 
 Tung took the opportunity to play a main phase Fact or Fiction. It turned over two Flametongue, Fire/Ice, Shivan Reef and Terminate. Quite Tasty. He took Flametongue and Terminate. Wang swung and pitched the Rootwallas and a Deep Analysis for damage. Tung questioned his play aloud. The Deep Analysis was flashed back, but when the Flametongue hit next turn, three damage didn't seem so hot any more. Circular Logic stopped Circular Logic, and the Mongrel was destroyed.
 

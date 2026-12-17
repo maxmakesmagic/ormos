@@ -52,7 +52,7 @@ The seating:
 
 Budde opened the first pack and went right into green with a [Muscle Burst](https://web.archive.org/web/20020928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Muscle+Burst) and Blume took [Chainflinger](https://web.archive.org/web/20020928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chainflinger).
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptbos02/a854.jpg)
+![](https://i.ormos.uk/96/e8/96e8b3b7ba428cee899f4811a2a239f48cce4054a575aefaf0e43d8bc02416d9.jpg)
 
 Sperling had some interesting tech when it came to signaling colors: he had the mana symbols (or at least crude attempts at them) drawn on his palm in ballpoint pen. He and his teammates would point at the symbols to convey what colors to draft.
 
@@ -64,7 +64,7 @@ Blume had the option to take a second [Chainflinger](https://web.archive.org/web
 
 Baberowski, meanwhile, was drafting his normal black/white deck with lots of removal and tricks. But things went sour for him when Draxler took two [Strength of Lunacy](https://web.archive.org/web/20020928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Strength+of+Lunacy) for his red/black deck. Besides several white creatures, Baberowski took a [Second Thoughts](https://web.archive.org/web/20020928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Second+Thoughts) in *Odyssey* which can be rendered useless by a timely Strength. Draxler also got a [Grotesque Hybrid](https://web.archive.org/web/20020928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grotesque+Hybrid) in the second set of packs.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptbos02/a858.jpg)
+![](https://i.ormos.uk/78/a2/78a222513e848994c9793992befba171b0b2c7c4cb6973c2bcc38fa5c6a963f6.jpg)
 
 Sperling made what looked to be a bad *Judgment* call in the third *Judgment* pack. He had only an [Angelic Wall](https://web.archive.org/web/20020928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Angelic+Wall) and a [Skywing Aven](https://web.archive.org/web/20020928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skywing+Aven) so far for flyers, and when he opened [Angel of Retribution](https://web.archive.org/web/20020928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Angel+of+Retribution) he took [Deep Analysis](https://web.archive.org/web/20020928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deep+Analysis) instead and told Draxler to counterdraft the 5/5. That decision would haunt him, as he never picked up another flier for the rest of the draft!
 

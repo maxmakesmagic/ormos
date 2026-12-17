@@ -44,7 +44,7 @@ archive_source:
   sha256: 7cf8a4af9d6fb007370d4c351b18f49f37abc04ce90b1dfd50b4112e48323ef3
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/667.jpg)*Katsuhiro Mori vs. Frank Karsten*
+![](https://i.ormos.uk/dd/a6/dda6f2c5f9134a3a703b3e8de781e6a52c4a07c7db42adfeead08490c890a659.jpg)*Katsuhiro Mori vs. Frank Karsten*
 
 ### The Matchup
 
@@ -62,7 +62,7 @@ But Mori slapped down an Empyrial Armor on one Priest, and Karsten did not have 
 
 The next few turns were a disaster for Karsten. After swinging with his Meddling Mage, he decided after some deliberation to Swords it . . . so he could play his own Ramosian Sergeant! At least he was also able to play a Seal of Cleansing, with an eye to that Priest's Armor.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/669.jpg)*Katsuhiro Mori*
+![](https://i.ormos.uk/42/71/4271caff0dc4f816dae34700f9a66170d79486f832dda10fdc4458d9abaebcbd.jpg)*Katsuhiro Mori*
 
 On Mori's turn, he swung, saw his Priest lose the Armor, still did four, and then laid down a Paladin en-Vec. The turn after that, he swung with the Priests and Paladin, lost a Priest to the Scroll, and then put down another Armor, this time on the Paladin. The Armor, however, was light: Mori had no cards in his hand.
 
@@ -70,7 +70,7 @@ This is where Karsten's may have missed a small opportunity: rather than Scroll 
 
 Both players kept their game two opening hands, as well. This time, Karsten came out more strongly from the start, pushing out two Scrolls by turn two and a Soltari Priest on turn three. Mori answered with a Warrior en-Kor and Meddling Mage (calling Meddling Mage) by the end of his third turn, but Karsten had emptied out most of his hand, and each creature fell on successive turns to a Scroll.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/668.jpg)*Frank Karsten*
+![](https://i.ormos.uk/c0/7d/c07dea0975403997f317e26347bac97d8c4aa87cd1f18bdac27955734f2ddb23.jpg)*Frank Karsten*
 
 Mori watched the Priest nibble at his life total over three or four turns, and did look for chances to slide out his Seals of Cleansing. When he got out his second, he sacked both to destroy the Scrolls, and on turn eight he demonstrated his anti-weenie tech: Samite Archer.
 

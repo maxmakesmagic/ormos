@@ -44,7 +44,7 @@ archive_source:
   sha256: 9a3e24349579851382830b160f9b280ed6118560dd142f1d38546155dfee042e
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ausnat01/980.jpg)
+![](https://i.ormos.uk/68/0a/680a2b98a613f391b64b9d236b963651c60d4a2616cad661feb4076c983ad64a.jpg)
 
 After walking away from the table of death, a draft table which included last years standard champion Michael Doecke, last years National Champion-Stephen Cambell, last years Draft Winner Dane Coltman and Top 10 ranked player Early Nguyen, both players sat down and discussed the draft. Nguyen was playing a B/U/W deck while Campbell was playing a R/U/B deck and after winning the flip Nguyen decided that he would play.
 
@@ -56,7 +56,7 @@ Seeing his opening hand Campbell exclaims, "Way to start off nationals with a ba
 
 Both players are forced to mulligan in game two and again it is Campbell that comes out faster as he casts first turn Nightscape Apprentice and then backs it up with a turn 2 Cavern Harpy. Nguyen then plays a Tower Drake and the two trade blows for a turn while Campbell recasts the Apprentice and brings down a Tower Drake of his own. Nguyen casts a Mourning on the Tower Drake and then Hunting Drakes a freshly cast Hooded Kavu a turn later, building his airforce. Since Nguyen had to tap out for the Hunting Drake Campbell seizes his opportunity and bounces the Harpy and gates out the Mourned Drake but it costs him the tempo. Nguyen casts a Samite Pilgrim to keep combat in his favor, and later casts a Silver Drake, overwhelming Campbell with his vast army of fliers.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ausnat01/979.jpg)
+![](https://i.ormos.uk/54/16/5416df713eda72e4b99a828e2662256181b4ddeaa2c6f7a81fb2d35ef8d564da.jpg)
 
 Game 3
 

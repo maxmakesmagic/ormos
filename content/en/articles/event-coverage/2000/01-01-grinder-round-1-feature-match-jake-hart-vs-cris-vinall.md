@@ -48,7 +48,7 @@ Having made the trip up from Adelaide to play in the grinders to try and win a b
 
 **Game 1**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ausnat01/991.jpg)
+![](https://i.ormos.uk/e7/eb/e7ebe8b842ad5dff0230b8098bb0607f969e2f4836077d2151331ae3b21bccb1.jpg)
 
 Vinall wins the die roll and plays a Shivan Zombie on turn 2. By turn 3 he has all the different types of colored land of his deck in play. Hart also completes his set and plays a turn 3 Vodalian Hypnotist, which is Sleepers Robed on turn 4 to allow it to sneak past a freshly summoned Mire Kavu from Vinall. Hart jokes that the Robe is an excellent card in this match up as r/b/u only has about 4 million different spells that can remove his small 1/1 creature. This proves true as Vinall Soul Burns the poor Zombie and sends in his troops for 6 damage. With his life rapidly being pecked away Hart is forced to chump block the Kavu with his Auroa Griffon, as he hopes to swing back the balance with the Dromar, the Banisher that he's just drawn. Unfortunately for him Vinall has his Ghitu Fire and sends a 6 point torch to his head to end the match. 
 
@@ -60,7 +60,7 @@ Vinall starts off game two with a mulligan, and after casting a second turn opt 
 
 While shuffling up for the last game Vinall jokes that he's horrible at the game but he's going to beat Hart anyways, explaining that he could have cast his legend killer when Hart was tapped out but chose to wait an extra turn.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ausnat01/990.jpg)
+![](https://i.ormos.uk/6c/4d/6c4d3d6f29de154d3eee284e6e83c821509a9af17627e4df476c23f40abc0337.jpg)
 
 This time it's Harts turn to start of the game with a mulligan and Vinall pumps his fist and flashes his hand to spectators as its almost identical to the hand that won him game 1. Vinall starts with a second turn Shivan Zombie, which is met by a second turn Galina's Knight from Hart. Vinall then attacks and gates in a Harpy. Hart chooses not to attack during his turn as he'd rather not trade 1 life and a dead Knight for tempo advantage, instead he summons a Vodalian Hypnotist. 
 

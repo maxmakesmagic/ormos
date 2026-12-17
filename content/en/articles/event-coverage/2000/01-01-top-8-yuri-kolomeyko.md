@@ -44,7 +44,7 @@ archive_source:
   sha256: d2ac53280fa00664abc7a9510909017e17b835e496e43080e5012d1fa9998934
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/532.jpg)*Yuri Kolomeyko*
+![](https://i.ormos.uk/14/49/1449edc1bea9e1aeaba924d5784da5f4141f361c0c694bd07ee5c3049d71a090.jpg)*Yuri Kolomeyko*
 
 Yuri is the first player from the Ukraine ever to make a Pro Tour Top 8. He could never have expected it to happen to him since it was his first Tour event, especially after he managed to get a match loss in his first round against Brock Parker for registering a 39 card deck.
 

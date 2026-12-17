@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *by Kim Eikefet* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/PTNY0001/Images/801.jpg)
+![](https://i.ormos.uk/5c/03/5c0378cdc5d6159a817eba7f758c09ce4906808bbe8b737403645664218543ec.jpg)
 
 Many people consider Team Black Ops to be the best team in the world. The French trio, consisting of Florent Jeudon (20) and the two brothers Olivier (19) and Antoine (20) Ruel won the Team Challenge held during 2000 Pro Tour New York, and they also won Grand Prix Cannes. Still, the Black-Ops don't consider themselvfes favourites for the 2000 Team Pro Tour New York. "We are outsiders," Olivier thinks. "Team Antarctica are the favourites." 
 

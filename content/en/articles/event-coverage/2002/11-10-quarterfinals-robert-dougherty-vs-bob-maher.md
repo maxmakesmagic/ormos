@@ -44,7 +44,7 @@ archive_source:
   sha256: 07df3eec65d62d9ff8a1ff8e960a0573eddc55cbba199b514047e5be687d2759
 render_recovery: []
 ---
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/pthou02/a380.jpg)
+![](https://i.ormos.uk/28/d1/28d1329a8939aa432e5f49d2a0ffe84988eb0206eb13bd2636fe53b6771acf47.jpg)
 
 There is certainly no lack of experience and skill at this table. 
 
@@ -65,7 +65,7 @@ Maher paid three life points with Tainted Citadel to set off [Duress](https://we
 The game was looking grim for Dougherty. Maher would be able to mill his entire deck on the following turn and then [Exhume](https://web.archive.org/web/20021110000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Exhume)[Sutured Ghoul](https://web.archive.org/web/20021110000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sutured+Ghoul) and attack for the kill with [Anger](https://web.archive.org/web/20021110000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anger) in graveyard. Fortunately for Dougherty he top-decked an answer in form of [Reanimate](https://web.archive.org/web/20021110000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reanimate).  
  His options included getting either [Visara](https://web.archive.org/web/20021110000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Visara) or [Petradon](https://web.archive.org/web/20021110000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Petradon) into play. [Petradon](https://web.archive.org/web/20021110000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Petradon) would take out Maher's two lands and, more importantly, get rid of the only [Mountain](https://web.archive.org/web/20021110000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain).
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/pthou02/a379.jpg)
+![](https://i.ormos.uk/fe/a5/fea534f86eabaef4e05d2cb961208dae3565fc1e8ca698f57b57a011f047ac73.jpg)
 
 It might take Maher several turns to draw into enough mana to set off his combo and he was already at thirteen with all the damage he's been taking from his lands. The other path would be to animate [Visara](https://web.archive.org/web/20021110000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Visara). That way, if Maher did not have [Exhume](https://web.archive.org/web/20021110000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Exhume) in hand, he would no longer be able to win as [Visara](https://web.archive.org/web/20021110000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Visara) could just assassinate [Sutured Ghoul](https://web.archive.org/web/20021110000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sutured+Ghoul) once it shook off summoning sickness.
 
@@ -83,7 +83,7 @@ Maher had no play, passing the turn back to Dougherty who wasted no time buildin
 
 ### Game 3
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/pthou02/a387.jpg)
+![](https://i.ormos.uk/bf/e5/bfe5893c48556b0ae2d2a43b577ccce885016de3f2cefeae53198bc029479039.jpg)
 
 Maher's misfortunes were continuing as he was forced to mulligan into a five card hand. Dougherty's hand was just fine. Maher cast [Duress](https://web.archive.org/web/20021110000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duress) to take out [Planar Void](https://web.archive.org/web/20021110000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Planar+Void). Dougherty reciprocated by using [Cabal Therapy](https://web.archive.org/web/20021110000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cabal+Therapy) to discard [Hermit Druid](https://web.archive.org/web/20021110000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hermit+Druid), but Maher did not have one. Instead, he revealed a hand of land, [Entomb](https://web.archive.org/web/20021110000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Entomb), [Exhume](https://web.archive.org/web/20021110000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Exhume). This was not quite as scary because Dougherty would still have an opportunity to [Duress](https://web.archive.org/web/20021110000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duress) before Maher could set off the combo.
 

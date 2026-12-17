@@ -44,7 +44,7 @@ archive_source:
   sha256: 34e8e1eebfcec12c1edae3428fe4f91accac36e05ee602d0da5eebcbea461be7
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gppra01/938.jpg)*Joost Winter*
+![](https://i.ormos.uk/f2/a4/f2a4512e9ee16f62107986d2faff99afee755b459ca1db046a293b4bf611039f.jpg)*Joost Winter*
 
 Joost, who made top eight in Paris last year at the European Championship, won the die roll and wanted to go first. Jim's Llanowar Knight was immediately removed by a Scorching Lava, but then Joost stopped playing land with only two in play.
 
@@ -54,7 +54,7 @@ Joost also had Crosis' Charm to kill Hooded Kavu, but Jim gave his Nomadic Elf a
 
 Even if Joost had gotten a better mana draw, he could still have lost since Jim had a great draw with lots of removal and quick creatures.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gppra01/937.jpg)*Joost Winter vs. Jim Herold*
+![](https://i.ormos.uk/b8/fd/b8fd531a94274e14a13a3278f13eb7ad0fbd920157fa6978074f37b7d441c024.jpg)*Joost Winter vs. Jim Herold*
 
 In the second game it was Jim's turn to be mana-screwed. His opening draw had only one land, but going second, with a Nomadic Elf and a Quirion Sentinel to play with his second, he kept it.
 
@@ -68,7 +68,7 @@ Both players agreed that they would like to have a real game as they moved on to
 
 This time there were no mana screws - Winter played Mountain, Swamp, Island, Tower Drake on his first three turns, while Jim had Mountain, Forest, Plains, Fertile Ground, Charging Troll, giving each player about as good a mana draw as they could hope for.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gppra01/939.jpg)*Jim Herold*
+![](https://i.ormos.uk/72/b3/72b3513b2e7e7d6c334591d05dcdf111bc145d0fcf5c21f1a76ca3772a96f7f2.jpg)*Jim Herold*
 
 Discontented with someone not having to discard, Joost Recoiled the land enchanted with Fertile Ground, and then Zapped Jim's Quirion Explorer. None of this stopped Jim attacking with Charging Troll, but this was changed when on his sixth turn Joost cast Hunting Drake, returning the Charging Troll to the top of Jim's library.
 

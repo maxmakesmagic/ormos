@@ -44,7 +44,7 @@ archive_source:
   sha256: 171be9275da506be70dd641270c0334b065fbfb9637f46ed5a93c9dade7324ef
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/CANNAT01/832.jpg)*Terry Tsang*
+![](https://i.ormos.uk/96/9b/969b63513edb8f54bea332b824d50a0af134621bce89648687e129c3e68368cc.jpg)*Terry Tsang*
 
 This match saw former Canadian National Team member Terry Tsang face off against Sam Lount. Tsang is running Skies, which proved to be a great choice in a metagame filled with control decks. However, Lount is playing Fires- a deck that has traditionally done exceptionally well against Skies. The difference maker may turn out to be the Static Orbs in Terry's sideboard, as they allow him to slow down the game and counteract the mana hungry strategy of Fires.
 
@@ -66,7 +66,7 @@ For the second game in a row, Sam mulliganed his opening hand. The game started 
 
 The next turn saw more of the same, as the Spirit and Blastoderm traded attacks across the table. The interesting situation here was that the Blastoderm would eventually fade away, which meant the current board position was in favor of Terry. However, the Spirit and Orb created somewhat of a lock on Tsang, who would not be able to tap mana to play spells as long as the Spirit was attacking. On the other hand, Sam was untapping a land and his Blastoderm every turn, giving him more mana to work with.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/CANNAT01/830.jpg)*Sam Lount vs. Terry Tsang*
+![](https://i.ormos.uk/0b/63/0b63586343dbca325089de10fc5aa76a4ba60b4ff8d8e27fc4b40a9e824f0dbb.jpg)*Sam Lount vs. Terry Tsang*
 
 A Kavu Chameleon was summoned by Sam following the final Blastoderm attack, and Terry handled the situation by untapping two lands (instead of a land and the Spirit), playing a third and Repulsing the Chameleon. The Blastoderm faded away on Sam's next upkeep, and he played a land to give him five available mana sources, but chose not to tap out to replay the Chameleon. Meanwhile, the Spirit continued its attack, bringing Sam down to eight life points. Kavu Chameleon hit play on the following turn, leaving Sam with two mana untapped. Once again, Terry had the answer. He did not untap the Spirit, and instead untapped two lands and played another to Repulse the Chameleon.
 
@@ -92,7 +92,7 @@ Once again, Sam started off with a first turn Elf. This was followed by Rishadan
 
 Sam still did not have a solid threat on the table. The Elf continued to attack, and the Port was used. Terry drew into a fourth island, and summoned Rishadan Airship, which died on end step to Fire. At this point play slowed down, as Terry had a hand filled with reactive cards, but no threats. A Fires of Yavimaya was played, and the Elf continued its attack. On end step, Terry used Hibernation to bounce back the Elf, Bird and Fires. The Fires was replayed on Sam's next turn, but countered with Thwart. The Elf came back into play, and resolved.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/CANNAT01/831.jpg)*Sam Lount*
+![](https://i.ormos.uk/90/75/907586ed758cc539d5c40a971a43f3ed514ed6df7c46851475ececbb48162662.jpg)*Sam Lount*
 
 Kavu Chameleon came down on the next turn, and Terry's hand was filled with plenty of reactive cards- none of which could handle the 4/4 Kavu. It could not be countered, and the two Wash Outs he was holding would only slow it down. All was not lost, as Terry summoned an Airship, which at least gave him a way to outrace the Chameleon. A Thornscape Battlemage with red kicker was countered with Foil, following Sam's attack for five damage. The Airship swung back for three, and Terry used Wash Out to bounce back the Chameleon. Since the color is named on resolution, Sam was unable to prevent his Kavu from bouncing back. However, he did make his Chameleon blue, which at least forced Terry to replay the Airship.
 

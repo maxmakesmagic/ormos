@@ -46,7 +46,7 @@ render_recovery: []
 ---
 ### THE MATCHUP
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPMINN01/960.jpg)
+![](https://i.ormos.uk/7c/2f/7c2f3f9865a0c3e7c81d5ec89797d0822d6db37983f155907051c20795d169ec.jpg)
 
 Phil, a card-carrying member of Team ABU, was sporting a U-W-b deck...wait, come back!...don't stop reading!...it has Dromar, not [Desolation Angel](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Desolation+Angel). See? It's different.
 
@@ -58,7 +58,7 @@ In game one, Phil (going first) set the tempo early by Vindicating Danny's blue 
 
 ...and then watched Phil slam down Dromar on his next turn.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPMINN01/959.jpg)
+![](https://i.ormos.uk/4c/00/4c001641531d4492c6cd731f3ba9b648bacfb7514b7ec29ea6787ed7112dc231.jpg)
 
 While Danny had a Phelddagrif as an answer, he was forced to [Absorb](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Absorb) Phil's maindecked [Gainsay](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gainsay) (Danny: "I thought this was a bad matchup before I saw maindeck [Gainsay](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gainsay)") and had no blue mana left to stop Dromar from washing out green. On his twelfth turn, he tried the hippo again, Phil showed an [Absorb](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Absorb), and Danny scooped.
 

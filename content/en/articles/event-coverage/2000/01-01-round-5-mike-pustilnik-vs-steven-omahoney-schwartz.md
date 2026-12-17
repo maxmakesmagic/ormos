@@ -44,7 +44,7 @@ archive_source:
   sha256: 38b0dae306e6e557a6900d97c00258ac26f450a54f270490b9ecc7a47252f9ed
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPDEN01/123fm5mikey.jpg)
+![](https://i.ormos.uk/32/b7/32b73ea4532f2c97785a29abf63e6e8568208547a4234b1832cb4e49e024dff7.jpg)
 
 Mike Pustilnik and Steven O'Mahoney-Schwartz played each other in the fifth round of the GP. Both players had undefeated records after starting the day with three byes.
 
@@ -56,7 +56,7 @@ Pustilnik played a deck of his own design. It was a blue-red-white deck with [Ga
 
 O'Mahoney-Schwartz played a new version of Domain created by Brian Kibler. Dubbed "Dark Domain" by some, it plays several cards foreign to domain decks in the past such as [Spiritmonger](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spiritmonger), [Pernicious Deed](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pernicious+Deed), and [Planar Despair](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Planar+Despair). It also played several of the old classics like [Collective Restraint](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Collective+Restraint) and [Global Ruin](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Global+Ruin).
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPDEN01/122fm5steveo.jpg)
+![](https://i.ormos.uk/e5/5d/e55d93a5cce2cd904274d0df8ca8039251297390bceca540ba60871616ac419b.jpg)
 
 Game one passed quickly. O'Mahoney-Schwartz led off by playing three [Chromatic Sphere](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chromatic+Sphere)s. On about the eighth turn, O'Mahoney-Schwartz attempted to [Fact or Fiction](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fact+or+Fiction) and Pustilnik responded with his own [Fact or Fiction](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fact+or+Fiction). This tapped out Pustilnik for O'Mahoney-Schwartz to play [Global Ruin](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Global+Ruin) on his turn. He followed up with a [Spiritmonger](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spiritmonger) and Pustilnik could put up no resistance. 
 

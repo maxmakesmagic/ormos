@@ -50,7 +50,7 @@ The roller coaster we call the Extended Qualifying season took a week off, for P
 
 We started the season out with Donate still looming large over every other deck. With time things took a few turns and Alan Comer came along showing us that Quirion Dryads can be quite huge. With Grow now being the undisputed "best" deck Lisbon might place a huge problem in its path.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gplis02/a997.jpg)
+![](https://i.ormos.uk/44/a0/44a0e33d3eb5172e1c0e0711814fd2312b40b5f245b54f6c5b0af37732db247c.jpg)
 
 Lisbon isn't only a very old city full of typical streets and impressive monuments. Oh no. Lisbon is the capital of Slighland. So Grow's supposed nemesis is one of the easiest and cheapest decks to build - especially if you have no access to Duals - and has historically ruled, at least in numbers, any Extended tournament held in Portugal. Will it also flood this Grand Prix? If so, can it rob Grow of its crowning moment? A small stroll around the tables already showed some of the big names playing red.
 

@@ -44,7 +44,7 @@ archive_source:
   sha256: f3e8f88a0e95b9c1ca242309dcb37565e238e737c7cc9238f03bb7aae670b972
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcle02/a942.jpg)
+![](https://i.ormos.uk/08/76/0876af4367960f7901ce83520975cacda749cecc683b38987bc961e7ea15e822.jpg)
 
 This match was heavy in tension. A "Win it, or watch on Sunday" match pitted local favorite Mark Globus versus "The Great One" (TGO) Bob Maher Jr. Everyone knows Bob, former Pro Tour Champion, former Player of the Year, Finalist at Worlds. Mark Globus however, is a name that may not be as familiar in the Magic household. Having been on the Tour several times before, this unorthodox player can be seen ripping up the Ohio Pro Tour qualifier scene with many eyecatching decks. Mark has made a top eight with [Battle of Wits](https://web.archive.org/web/20020907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Battle+of+Wits) in the extended format, and both players wanted this win. 
 
@@ -58,7 +58,7 @@ Maher would have no part of that. Casting [Innocent Blood](https://web.archive.o
 
 When the Brushhopper was sent into the red zone, [Aether Burst](https://web.archive.org/web/20020907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aether+Burst) checked his name, and returned him to whence he came. The hopper was recast. Maher started some fireworks with his next turn play, putting eight mana in his pool, he cast [Upheaval](https://web.archive.org/web/20020907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Upheaval) and floated a black and a blue mana. Globus phased out his hopper, and madnessed a rootwalla into play as well. Now, the two zombie tokens TGO made seemed awfully out classed. An attack with the Hopper left Maher with one token, and the Madnessed Rootwalla and a forest saved the beastie from lethal damage. [Spurnmage Advocate](https://web.archive.org/web/20020907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spurnmage+Advocate) joined the team, and witty mastermind Mark was in total control of the match. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcle02/a943.jpg)
+![](https://i.ormos.uk/e4/3a/e43add67d0e88cd14e099a056a8d7f94395f4a2db1bbf4c2361e18f7618282c3.jpg)
 
 Maher made a land, and cast [Compulsion](https://web.archive.org/web/20020907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Compulsion). Which was answered by a swinging team from Globus. Maher made two tokens, which left him with one card in hand. Two tokens blocked the Walla, while the third blocked the Advocate. The rootwalla took out one, but Bob was now at three life. After a few futile Edict attempts and blocking with tokens, Maher fell to the awesome Green White creatures. 
 
@@ -82,7 +82,7 @@ Both players kept their current decks the same with no boarding between the two 
 
 Mark kicked off the game after both players kept their opening hands with a [Forest](https://web.archive.org/web/20020907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest) and a Rootwalla. Bob was knocked to fourteen by the lazy lizard before your friend and mine hit the board. [Shadowmage Infiltrator](https://web.archive.org/web/20020907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shadowmage+Infiltrator) was able to mill through the dead parts of Maher's deck and on fourth turn, Globus's lone Rootwalla was sent packing via [Chainer's Edict](https://web.archive.org/web/20020907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chainer%27s+Edict), and when it was returned unanswered Bob made a hybrid. Mark returned with an [Arrogant Wurm](https://web.archive.org/web/20020907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arrogant+Wurm), and Rootwalla. A butcher took away the Rootwalla , and Maher struggled to find an answer to the Centaur that was ready to beat down on him. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcle02/a945.jpg)
+![](https://i.ormos.uk/01/a9/01a92db74bdfaec220e9150f4ee2bdfb04282a3d54580491b8cb5ede4a7eef85.jpg)
 
 Time stopped at this point. Well not really, the nine minute extension the match got was up, and Mark took the first of five turns, beat with the centaur made a glory and passed. Butcher took away the [Glory](https://web.archive.org/web/20020907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glory), and after the attack, [Standstill](https://web.archive.org/web/20020907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Standstill) came down. On the third extra turn, with both players at eight life, the [Standstill](https://web.archive.org/web/20020907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Standstill) was broken by Mark, and a Brushhopper came down. A Demise tried to seal the win for Maher, but the hopper was phased out and replaced by an arrogant wurm. 
 

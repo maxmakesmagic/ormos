@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *by Randy Buehler* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/MI00/664.jpg)
+![](https://i.ormos.uk/14/72/1472e321dac5aac36321db0d1e497eef0b61e3366fbc9e193a38ab075fe3ec8c.jpg)
 
 With just two matches to go, Jon Finkel and Ben Rubin were in a flat-footed tie for first place. Alex Shvartsman was just one game behind in a third-place tie with Dave Price and Noah Boeken. The round 14 match between Alex Shvartsman and Jon Finkel was obviously big. 
 

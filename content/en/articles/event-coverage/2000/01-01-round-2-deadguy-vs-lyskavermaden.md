@@ -44,7 +44,7 @@ archive_source:
   sha256: 35b8bcfe168d392423fb4abe48dee812735629fe57621480148bb15a0da5cc1f
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptny01/a954.jpg)*Deadguy vs. Lyskavermaden*
+![](https://i.ormos.uk/3f/7c/3f7c55b453d0260ac436f2c431f0a223b88d5dce7a3b36138870430ec6dda47e.jpg)*Deadguy vs. Lyskavermaden*
 
 The members of Team Deadguy remain among the most popular in the game despite not really putting up good results since Reagan was president. Dave Price and Chris Pikula were each voted in the Invitational and everyone agrees they'll make it a fun event. Pikula has been on top of his game all weekend - telling stories and making everyone around him laugh. (Pikula's game has very little to do with actual Magic play.) He entertained the crowd before this feature match by telling the story of the first round of the team PTQ where Deadguy earned its invitational to the Pro Tour. Price's opponent sat down across from him and said "I've got to play the guy who won the Pro Tour!" Pikula's opponent said "My guy won the Invitational!" Tony Tsai's opponent complained that "yeah, well this guy kicked my butt at a pre-release once." Tsai may be the least known member of the team, but Price and Pikula didn't hesitate to team up with their old friend from their days at Cornell and "the shark" can play.
 
@@ -54,7 +54,7 @@ Deadguy went with the specialist plan when they divided up their sealed decks, h
 
 Things went according to plan for the Germans in the Mello-Pikula match, with Mello claiming a quick game 1. However, Price managed to even things up despite his bad matchup. Even with a splash of white cluttering up his deck for anti-red/black cards, Price's Magma Burst plus Flametongue Kavu was more than Kroger could handle. Tsai's Collective Restraint slowed his own game 1 against Valkyser down to a crawl. Valkyser did his best to slog through on the ground, and it took Tsai quite a while to find a good flier to attack with, but Tsai did eventually find a Voice of All and Valkyser never could break through on the ground.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptny01/a958.jpg)*Dave Price*
+![](https://i.ormos.uk/89/88/8988e0b0eb3e90c3240660c1f4e01f4507a864c0da52128053c50007075ef0d9.jpg)*Dave Price*
 
 Mello's early fliers applied a lot of pressure to Pikula, but with just four life left he top-decked a Faerie Squadron, followed by a Tower Drake, and things got really interesting. Kroger, meanwhile, had a Crimson Acolyte out in game 2 that was giving Price fits. Kroger then played Collective Restraint followed by Global Ruin and they were soon tied at 1. Pikula's deck delivered up yet another flier and when, with an empty hand, Mello accidentally stacked up Marsh Crocodile in the wrong order and lost his Croc it looked like Pikula might make the impossible comeback. However, Mello peeled Fact or Fiction off the top of his deck, apologized profusely because he knew he didn't "deserve" to draw such a good card, took the pile with Repulse and Sea Snidd, and suddenly Pikula was on the ropes again. Pikula played it where he would go down to one but stabilize the board. However, Mello had drawn a Tidal Visionary off the Repulse and that changed the math completely. Mello claimed his match 2-0.
 

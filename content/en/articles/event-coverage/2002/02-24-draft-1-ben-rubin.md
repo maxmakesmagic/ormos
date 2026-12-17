@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gptam02/a144d1rubin.jpg)*Ben Rubin*I sat down with perennial favorite Ben Rubin after the first booster draft on day two of Grand Prix Tampa. During the 30 minute deck construction period, I got to ask him a few questions about his draft.
+![](https://i.ormos.uk/a1/cc/a1cc1f7928daf6dbfe1ad4519e87633c117605e230da1a550373c5c0df7cce11.jpg)*Ben Rubin*I sat down with perennial favorite Ben Rubin after the first booster draft on day two of Grand Prix Tampa. During the 30 minute deck construction period, I got to ask him a few questions about his draft.
 
 **Ben Bleiweiss:** So how do you feel your draft went?  
 **Ben Rubin:** Not great, not horribly. I wish I had picked that Psionic Gift (First pack, 2nd Pick) over the Ghastly Demise, but that's in retrospect. Obviously, Black is better than Blue in this format right now. Plus, Ken (Ho) sitting two to my right always plays blue, so I wanted to avoid it.
@@ -125,7 +125,7 @@ Pick 15: **CONFESSOR**
 
 ### SECOND PACK (*ODYSSEY*, PASSING RIGHT)
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gptam02/a145d1rubin.jpg)*Ben Rubin*Pick 1: **AVEN SMOKEWEAVER**, Frightcrawler, Aether Burst, Dreamwinder, Nantuko Disciple, Leaf Dancer
+![](https://i.ormos.uk/03/f9/03f99740b916a180f8e99e10cd4e538cf87e18fce8d80b649df2f27e6790ac30.jpg)*Ben Rubin*Pick 1: **AVEN SMOKEWEAVER**, Frightcrawler, Aether Burst, Dreamwinder, Nantuko Disciple, Leaf Dancer
 
 Pick 2: **PUPPETEER**, Resilient Wanderer, Aven Flock, Angelic Wall, Ashen Firebeast, Rites of Initiation
 

@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *by Collin Jackson*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/LAC00/images/sat89.JPG)
+![](https://i.ormos.uk/99/a5/99a57f56501236e906d1b30eb38c4ed906b21c9a98d1b8361af5e4673ebda34a.jpg)
 
 This round's feature match set Douglas Maioli (5-2) of Buenos Aires against Thomas Felsberg of Saõ Paulo, Brazil (5-1-1). The players shivered in the freezing air of the tournament venue as they sat down at their table. A space heater was brought out so that the two competitors would be able to play comfortably. "This heat is amazing!" Thomas exclaimed. "This is way better than money. I'm going to have to keep winning so I can sit at this table again."
 

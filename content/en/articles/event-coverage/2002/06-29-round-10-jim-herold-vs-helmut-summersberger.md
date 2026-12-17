@@ -46,7 +46,7 @@ render_recovery: []
 ---
 ### Game 1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/euro02/a871.jpg)
+![](https://i.ormos.uk/b2/b6/b2b6a83bad7f02d8f308a5fa574234cc0bbdd2897b0160b1639d005cf3b8dc91.jpg)
 
 They wished each other luck and went on their way. Helmut bravely kept a hand of two Mountains holding two Wild Mongrels and a Flametongue Kavu. Jim on the other hand didn't want to take any chances and mulliganed once.
 
@@ -63,7 +63,7 @@ Summersberger 1 – 0 Herold
 
 Helmut got a Forest out on turn one. A stunt he hadn't pulled the entire day and cast his Rootwalla. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/euro02/a873.jpg)
+![](https://i.ormos.uk/79/0f/790fccd520e9dc3837e2032a69a2e92f4c780c574682f23797cee9ec9928954e.jpg)
 
 The Austrian attacked with a Rootwalla and the Aquamoeba switched power to stop it. Helmut had a Roar of the wurm in his Graveyard and cast it the next turn. The 6/6 is the biggest problem for the Austrian who had just a Mongrel and a Lavamancer on the table.
 

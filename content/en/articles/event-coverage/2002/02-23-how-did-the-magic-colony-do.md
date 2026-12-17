@@ -44,7 +44,7 @@ archive_source:
   sha256: a54e1713d81b5532718665a318366673e67af520641cab81be465edbbb1c482d
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gptam02/a104benafel.jpg)*Chris Benafel* All 8 members of the Magic Colony were let out of the madhouse to play today at GP Tampa. I got to sit down and ask a few questions to each of them throughout the course of the day, to find out how well they were doing today, and how their playtesting was going for PT Osaka next month. Here's what they had to say after round 6.
+![](https://i.ormos.uk/55/c3/55c3fa5781a74acbe02a504703381ff59f78678928c9a379fef4226d584f9392.jpg)*Chris Benafel* All 8 members of the Magic Colony were let out of the madhouse to play today at GP Tampa. I got to sit down and ask a few questions to each of them throughout the course of the day, to find out how well they were doing today, and how their playtesting was going for PT Osaka next month. Here's what they had to say after round 6.
 
 **Chris Benafel (17th Place, 5-0-1)**  
  Q: How was your deck today?  

@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *by Sideboard Staff* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/PTNY0001/Images/897.jpg) This round a lot of attention was focused on The Parker Brothers. This team who qualified at a PTQ in Florida is a team of three brothers. They are by far the youngest team at the Pro-Tour. In round 1, the youngest brother, Zach Parker who is just twelve years old, had the honor of playing and beating Pro-Tour veteran Alex Shvartsman. This round a good number of people were watching the Brothers to see if they could continue their winning ways. 
+![](https://i.ormos.uk/06/02/0602d91bc1dc756a11af91b5755ba45eded5178f3e44a63fa42c8c8ce98a6906.jpg) This round a lot of attention was focused on The Parker Brothers. This team who qualified at a PTQ in Florida is a team of three brothers. They are by far the youngest team at the Pro-Tour. In round 1, the youngest brother, Zach Parker who is just twelve years old, had the honor of playing and beating Pro-Tour veteran Alex Shvartsman. This round a good number of people were watching the Brothers to see if they could continue their winning ways. 
 
 They were faced off against the Bavarian Nabobs team that consisted of Micha Schulte-Middelich, Jens Petersen and Patrick Minton. 
 
@@ -54,7 +54,7 @@ Alex Parker who is the oldest on the team at seventeen faced his Red/Blue deck o
 
 The second game was an absolutely brutal display. Alex played out Laccolith Grunt, Keldon Berserker and Spur Grappler, all the time using his removal to clear out Micha's blockers. In addition to this, clearly fazed by his defeat in the last round, Micha made a couple of costly blocking errors which lost him even more precious blockers. Although Micha had his Haunted Crossroads again, he was unable to get out enough blockers to prevent Alex from taking game two in less than five minutes. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/PTNY0001/Images/898.jpg)
+![](https://i.ormos.uk/27/65/276535475f538c9bf9b2c0cf041ad86d31109d2a6524f7db7d87341eb2d4de27.jpg)
 
 Ben Parker, aged fifteen, played against Jens Petersen's deck. Jens' deck was U/W and was a great deck. It had the Cowardice/Defender en-Vec combo as well as a lot of fliers and a Coastal Piracy, which is very powerful in this type of deck. Game one went to Micha who used his evasion monsters to good effect as he was able to stall the ground against Ben preventing Ben from being able to race him in any way. In game two Jens managed to get out his Cowardice and his Defender but Alex had an answer in the form of Tranquility. This took out not only the Cowadice but a Soothsaying and a Seal of Removal as well. Ben recasts his monsters but it is still looking shaky for him, as Jens is able to erect a sold defense. However when Jens tapped out during Alex's upkeep to Dominate one of Alex's creatures Alex was able to punish him harshly. Alex cast Intimidation making all of his creatures effectively unblockable and so stole game two. Game three was much the same as game two. Alex tried to race Jen's fliers but Jens' used his Coastal Piracy to give him just enough creatures to throw in the way of Alex's huge green fatties. 
 

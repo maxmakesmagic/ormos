@@ -48,7 +48,7 @@ Christophe has won every match he has played so far, and if he wins this he’ll
 
 ### Game One
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gplon02/872.jpg)
+![](https://i.ormos.uk/3c/0c/3c0c65b49fab7f631fd95051d5803b4edeb6c6bff3650b50adba1427c48d8c7e.jpg)
 
 Jakub went first but he didn’t have a good draw by any means, and his first play was a [Careful Study](https://web.archive.org/web/20020901000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Careful+Study), although he just discarded a couple of lands. He then made a [Werebear](https://web.archive.org/web/20020901000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Werebear) which was Edicted. Jakub played a [Basking Rootwalla](https://web.archive.org/web/20020901000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Basking+Rootwalla) and a [Wild Mongrel](https://web.archive.org/web/20020901000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Mongrel), but they both died to a [Mutilate](https://web.archive.org/web/20020901000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutilate).
 
@@ -58,7 +58,7 @@ Christoph Tutored for a [Nantuko Shade](https://web.archive.org/web/200209010000
 
 ### Game Two
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gplon02/871.jpg)
+![](https://i.ormos.uk/d4/7f/d47f1caf410381e38f986f4b803250cba5fe14d9e96fe7fd10916a2628d10482.jpg)
 
 Jakub summoned a turn two [Wild Mongrel](https://web.archive.org/web/20020901000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Mongrel) which was Edicted, and then a third turn [Werebear](https://web.archive.org/web/20020901000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Werebear), which met the same fate. After [Envelop](https://web.archive.org/web/20020901000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Envelop)ing an attempted [Rancid Earth](https://web.archive.org/web/20020901000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rancid+Earth) by Christoph, he played a [Squirrel Nest](https://web.archive.org/web/20020901000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Squirrel+Nest) and followed it up with a [Standstill](https://web.archive.org/web/20020901000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Standstill).
 
@@ -68,7 +68,7 @@ Hölzl had another [Rancid Earth](https://web.archive.org/web/20020901000000/htt
 
 The Czech player had a poor hand in game three. When he cast [Careful Study](https://web.archive.org/web/20020901000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Careful+Study) on the first turn he discarded two Careful Studies. He then waited an extra turn before casting his [Wild Mongrel](https://web.archive.org/web/20020901000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Mongrel), presumably so he had [Envelop](https://web.archive.org/web/20020901000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Envelop) back up, although he didn’t use it when Christoph cast [Innocent Blood](https://web.archive.org/web/20020901000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Innocent+Blood). This was so that he could play [Squirrel Nest](https://web.archive.org/web/20020901000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Squirrel+Nest) with [Envelop](https://web.archive.org/web/20020901000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Envelop) back up on his fourth turn.
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gplon02/873.jpg)
+![](https://i.ormos.uk/0b/cc/0bcc1de177d73954279836605c230516c9fdf941417e934c436953ee1ddfa7c0.jpg)
 
 Hölzl played [Diabolic Tutor](https://web.archive.org/web/20020901000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Diabolic+Tutor) and passed the turn. It looked as though he was in serious trouble when Jakub made a [Werebear](https://web.archive.org/web/20020901000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Werebear) and a [Standstill](https://web.archive.org/web/20020901000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Standstill). Hölzl cast [Mutilate](https://web.archive.org/web/20020901000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutilate), but it wasn’t important enough to bother [Envelop](https://web.archive.org/web/20020901000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Envelop)ing. Slemr made a second [Standstill](https://web.archive.org/web/20020901000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Standstill) and when Christoph attempted [Rancid Earth](https://web.archive.org/web/20020901000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rancid+Earth), that was [Envelop](https://web.archive.org/web/20020901000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Envelop)ed.
 

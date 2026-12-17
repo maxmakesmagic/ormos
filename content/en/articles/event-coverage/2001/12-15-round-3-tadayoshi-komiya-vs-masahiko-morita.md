@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsen01/980.JPG)
+![](https://i.ormos.uk/23/d9/23d9486a23a15ffda115f2ca060fb99c64298df980a508a291f0a4518f39a33b.jpg)
 
 A Duress from Morita forced Komiya to think hard. He eventually chose to protect his hand with Force of Will, removing Brainstorm from the game. Two turns later he had Intuitioned for three Accumulated Knowledges.
 
@@ -59,7 +59,7 @@ Morita had pulled Birds of Paradise to put an end to any mana worries, and now s
 
 Morita wasn't content to wait. He had a second Treetop Village and another Bird to accept the twin Rancors. Facing a quick clock, Komiya dropped the bomb: Holistic Wisdom. Now his Wasteland could be recycled to wipe out both villages, and then he would just ride Knowledges to victory.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsen01/981.JPG)
+![](https://i.ormos.uk/e6/a4/e6a441ff3b56bfa7796c3487b2e320c213ab0232453c9eae8a6cf8b6aa1cf94f.jpg)
 
 Morita tapped out to swing for the fences. Wasteland axed a village. Komiya brought it back. The Bird attacked alone, leaving Komiya at two. He went to one to Force of Will the Pernicious Deed that would stop his fun. Morita tried to keep the pressure up for a couple of turns, but the Wisdom had Komiya in full control. Morita scooped to have time for two more.
 
@@ -67,7 +67,7 @@ He had better luck in Game 2. Starting with Llanowar Elf and Spike Feeder, he dr
 
 Lucky for him he had Wasteland in hand. He destroyed the Bowl, and tried to mana-screw Morita with a Plow on his Elf, but Morita had more lands in hand. Komiya got out of his predicament with a second Knowledge that found him lands. However, by the time he had three in play, he was at ten and facing an attack for seven. He played his third Knowledge, but it turned up no Plows. He untapped and Brainstormed, then packed up his cards.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsen01/982.JPG)
+![](https://i.ormos.uk/73/a3/73a3bdb309fe6455c445646752539520dba853dbbac1d86187c7af52b3490deb.jpg)
 
 It came down to Game 3. Morita Duressed early, only to see Komiya hide the goods with Brainstorm. He took a second Brainstorm from Komiya, hoping to keep him off search that could stop his Dust Bowl. The Bowl ate a land, but Komiya Intuitioned in response, getting the fourth Knowledge. That, in turn, got him Wasteland.
 

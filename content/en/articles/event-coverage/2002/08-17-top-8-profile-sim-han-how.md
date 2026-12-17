@@ -44,7 +44,7 @@ archive_source:
   sha256: e67eb97cd552bb9fe88ccde2db1258d9b8bbc0b869e902272691bf542c8ae08a
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds02/a590.jpg)
+![](https://i.ormos.uk/03/4a/034a2656e97c462471e051bedb9dca3c64d31c6c60c3cb8a7da3ceab7bb1b73b.jpg)
 
 There are always "firsts" at every Magic World Championship, and Sim Han How adds one to the list: first Malaysian to make a PT Top 8. And, oh, this is his first Pro Tour.
 

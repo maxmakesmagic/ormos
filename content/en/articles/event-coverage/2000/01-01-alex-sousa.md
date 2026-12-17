@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *by Luis Neiman*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/LAC00/images/sat123.jpg)
+![](https://i.ormos.uk/13/14/131460870d32aefa47d896408bf35c1542e2eed8d30029ed8552a1c47ea4eda9.jpg)
 
 Alex Sousa is yet another member of the horde of Brazilians who have taken this year's Magic: the Gathering Latin America Championship by storm, placing 4 members in the Top 8. While not qualified for the World Championship entering the competition, but by placing in the Top 8 he has assured himself at least a $2000 purse and an invitation to the World Championship in Brussels this August.
 

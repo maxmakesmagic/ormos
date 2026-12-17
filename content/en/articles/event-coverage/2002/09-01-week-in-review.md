@@ -191,7 +191,7 @@ I must begin this week’s column by apologizing to my regular readers. You may 
 
 ### World Championship
 
-![](http://www.wizards.com/tournaments/images/W_SM_1.jpg)
+![](https://i.ormos.uk/1d/ce/1dce2f0f325e04fc0ce2aa54d4f1907ba1055dbb61e998d4ffdf3504f04efe5c.jpg)
 
 It may be old news to most of you now, but World Championships was a very exciting event for those attending, so I would like to recap it briefly in the column. The tournament gathered several hundred participants – the attendance was lower than that of Worlds in Toronto because fewer people were willing to travel to Australia – which is far away from everywhere; it’s even a 12 hour flight from Japan. Somewhat lower tournament attendance was made up for by the enthusiastic locals, who flocked to the event. John Grant, who was manning the DCI booth, commented that far more people stopped by to update their information than have in Toronto.
 
@@ -201,7 +201,7 @@ Worlds kicked off with six rounds of Standard play. As expected, Psychatog was t
 
 In the middle of Day 1, players and staff took an hour or so to watch the presentation. It included a speech from VP in charge of the **Magic** Brand Joe Hauck, who commented on the state of the game and committed to develop an even better relationship between game designers and players, especially through programs on *Sideboard* and MagicTheGathering.com. His speech was followed by a presentation by an aboriginal art troupe that was actually quite well done – far better than what we saw last year. 
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/worlds02/728.jpg"><br><i>The next Budde?</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/d2/fe/d2feea38b765d016315b50e8b0ecae3f9a4e8c7ff548a748676e40dfedbb465a.jpg"><br><i>The next Budde?</i></td></tr></tbody></table>
 
 Draft day had some exciting matchups. At the end of the day, a rookie player from Malaysia Sim Han How was leading the standings with an 11-1 record. Everyone’s favorite for the tournament was Cole Swannack, a thirteen year old National Champion from New Zealand. A few players were fooled by his small size early on, but quickly learned that he was a serious competitor. Swannack placed in the Top 24 of the tournament overall and appeared to have a good time socializing with the pros. On Sunday, Mike Pustilnik and Zev Gurwitz picked him up to be their third in the team competition, and their team finished in the money. It remains to be seen whether Swannack’s parents will allow him to make the long trip to Pro Tour-Houston. It would be very nice if they did – if Swannack is able to play this well at his young age, could he become the next Finkel or Budde by the time he goes to high school?
 
@@ -215,7 +215,7 @@ There was a number of interesting side events, too. Most notable of them was a $
 
 ### Player of the Year Results
 
-![](http://www.wizards.com/sideboard/images/worlds02/863.jpg)
+![](https://i.ormos.uk/7b/0c/7b0c6ddc554c0b547aaab15d0ec8c950c13a5cce06b96029f4de0894949e0fd1.jpg)
 
 Surprising no one, Kai Budde received his third Player of the Year title. Farid Meraghni became Rookie of the Year despite the fact that he skipped both PT-Osaka and Worlds. Amiel Tenenbaum had a chance to catch up to his countryman, but lost out on tiebreakers to finish ninth at Worlds.
 
@@ -223,7 +223,7 @@ Surprising no one, Kai Budde received his third Player of the Year title. Farid 
 
 An OBC Grand Prix on the northern island of Japan kicked off the 2002-2003 tournament season. Just under 470 players attended. Although most Japanese pro players showed up, there was no international competition for them. Most players were too exhausted after a trip to Australia for another long-distance trip so soon afterward.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpsap02/931.jpg"><br><i> Shinichi Kumagai (right) shaking with Masahiko Morita </i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/b3/28/b328735b055e805b0a85e9d3dfcac71ce3edd3f54c0c30438446b7a354f81b57.jpg"><br><i> Shinichi Kumagai (right) shaking with Masahiko Morita </i></td></tr></tbody></table>
 
 U-g and monoblack were naturally the two most commonly played decks, yet monoblack was not represented in the Top 8. Instead, two blue-white team Punisher decks made it in. U-g carried the day though, allowing rookie player Shinichi Kumagai to walk away with the trophy. Overall, it was a solid Top 8 featuring Japanese GP staples Masahiko Morita, Satoshi Nakamura and Itaru Ishida. Last year’s Rookie of the Year Katsuhiro Mori finished tenth.
 

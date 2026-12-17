@@ -44,7 +44,7 @@ archive_source:
   sha256: e270c605556720acc708e522a494cc46127e6ac4b1aaf4f4fbb9de4173327239
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPDET01/193.jpg)*Bob Maher vs. Ben Stark is going on somewhere in there*
+![](https://i.ormos.uk/2f/ea/2fea8e9b1b541d7d680ee2b02f9ff83ee5713ff8551929d338a0a61b4e8da17d.jpg)*Bob Maher vs. Ben Stark is going on somewhere in there*
 
 Player of the Year Bob Maher's deck was the talk of the final rounds. William Jensen had fed him what many considered a monster of a red/black deck. However, he refused to show confidence, having dropped his first match to double-mana-flood. 
 
@@ -54,7 +54,7 @@ Maher was slow out of the gates despite playing first. He was staring down a Sun
 
 Stark's Apprentice made sure that his Kavu could break through the Shambler. He added an unkicked Lancer to his army. Maher untapped and played a Swamp, then tapped out for Soul Burn on the Kavu, gaining four life in the process. The tide seemed to be turning. He swung with the Shambler. Stark replayed his Nomadic Elf to keep the pressure on, attacking for three with his other creautres. Maher returned with the Shambler, but had no play on his eight mana sources. Stark's counterattack dropped him to eight.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPDET01/192.jpg)*Bob Maher*
+![](https://i.ormos.uk/54/b4/54b4c3344762c1cc43284cfc369883bc16635bdb2c614320303647ad76e6c6c9.jpg)*Bob Maher*
 
 Maher attacked with the Shambler again. Stark had Gerrard's Command to take care of it. However, Maher seemed delighted at this turn of events, letting out an emphatic "Thank God!". The way was now clear for his Pyre Zombie. He played out a Mire Kavu to help hold the fort, but Stark was prepared. His Flametongue Kavu eliminated the Mire Kavu, which let him swing with his whole team. The Zombie traded with the Elf. Maher brought it back to hand on his next upkeep and Soul Burned the Flametongue for 2, the lifegain putting him at seven. Unfortunately for him, Stark's Serpentine Kavu came down with haste and finished him off.
 
@@ -68,7 +68,7 @@ Stark dropped his seventh land and played Halam Djinn with a Plains open. Maher 
 
 Stark cycled his Aggressive Urge and played out Thornscape Familiar. Maher answered with Mire Kavu, and used it to block the Familiar's next attack. Stark had a kicked Explosive Growth to take it down. Maher didn't have a play and took two more from its next attack. He untapped and kicked up a Magma Burst to take out Stark's whole board. Stark had a Serpentine Kavu, but Maher was ready with Slay. Out of steam, he succumbed to Maher's forces in short order.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPDET01/191.jpg)*Ben Stark*
+![](https://i.ormos.uk/2f/57/2f57b6046e7c3de2a2e6e857c74a94702a82a4e9a1eea87ffd868ea927e17ff6.jpg)*Ben Stark*
 
 The third game unfolded at lightning speed. Maher had a Scorching Lava for Stark's Nomadic Elf. He answered a Benalish Lancer with Urborg Emissary. He lost it in combat to Stark's Gerrard's Command, and replaced it with a Slayer.Stark made a Sunscape Apprentice and passed the turn. Maher made a Rogue Kavu. They traded pairs of damage, but Stark couldn't develop his army. He played Aggressive Urge at end of turn to look for answers, but made the mistake of targetting one of his own creatures. Maher made him pay with Reckless Spite.
 

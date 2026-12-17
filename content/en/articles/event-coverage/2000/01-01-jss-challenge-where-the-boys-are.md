@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 8
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTLA01/822.jpg)
+![](https://i.ormos.uk/4b/7f/4b7ff1d9524267f1f7886895651d1b645ded37caa875f96e0e8ec64a4f6c5da1.jpg)
 
 Seventy-four young competitors gathered at the Queen Mary for the Junior Super Series Challenge, hoping to qualify to play in Disney World for $100,000 in scholarships. With $1,000 on the line today, this may have been a fun tournament, but it certainly was still a serious one.
 
@@ -67,7 +67,7 @@ The field was a diverse cross-section of the current standard metagame. Blue Ski
 *   Nether-Go - 4 - 2 - 2
 *   Other decks - 5 - 4 - 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTLA01/824.jpg)
+![](https://i.ormos.uk/8f/c9/8fc95cde720ff310f6d27641547b890058020111710020f8296920e24aed8179.jpg)
 
 The other successful decks included Black Control and Ponza (both making Top 8), as well as White/Green Beatdown and Cowardice. There were several other very interesting decks like Coalition Victory, AnkhTide, and a deck cleverly titled "Brian Kibler is My Hero" (Kibler came around to watch this deck play a few times when he learned of it).
 

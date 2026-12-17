@@ -44,7 +44,7 @@ archive_source:
   sha256: d2eb05ba3db018a2ca95d2bf7b70dfb0d8ea5048e711d0d91531bd4839cd0fcf
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gputs02/920.jpg)
+![](https://i.ormos.uk/e9/d4/e9d487ab3f1dbd1ab42c41fc07cdb66f1a8b079150b96b28a20e0ba2ba0e052b.jpg)
 
 Shuuhei Nakamura has been quietly building his reputation as one of Japan's top pros. He made the finals of Japan's largest Grand Prix, Kobe, and then directed his team S.S.D. to the finals of Grand Prix - Nagoya earlier this year. Now he finds himself just one match win away from a title of his own. Rei Hashimoto is also hungry for some recognition. He's a pro player from way back, but cut back on his Magic to pursue school. He came back for another run, and he's finally on the verge of greatness.
 
@@ -60,7 +60,7 @@ Hashimoto decided to press. He tapped out but one for [Grassland Crusader](https
 
 Nakamura 1 - Hashimoto 0
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gputs02/921.jpg)
+![](https://i.ormos.uk/de/b1/deb1ccc051e9d8200b4d4992d7d95c5769b90c722717c97ceeb9d5b796f8512b.jpg)
 
 Hashimoto's quick beats from [Glory Seeker](https://web.archive.org/web/20021013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glory+Seeker) and a morphed creature were soon shut down by [Mistform Wall](https://web.archive.org/web/20021013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mistform+Wall). Not right away, Nakamura wasn't about to risk it in combat. No, he waited a turn and enchanted it with [Lavamancer's Skill](https://web.archive.org/web/20021013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lavamancer%27s+Skill), turning it to a Wizard to start picking off Hashimoto's creatures. Still, he was reduced to ten before getting to a stable situation. His Wall stared at [Daunting Defender](https://web.archive.org/web/20021013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Daunting+Defender) and a tapped [Daru Lancer](https://web.archive.org/web/20021013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Daru+Lancer).
 
@@ -70,7 +70,7 @@ Hashimoto, unsurprisingly, sat on his seven mana. Nakamura swung in again. A Dra
 
 Nakamura 1 - Hashimoto 1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gputs02/922.jpg)
+![](https://i.ormos.uk/1b/26/1b26e8c7e9c4c9836851bb8f5ecffd5c1533d9c6ae4cd62041dbd27934716c3a.jpg)
 
 Nakamura kept a hand short on blue mana for the final game. He answered Hashimoto's Medic with a morph, but didn't find an island to make things ridiculous. He dropped [Lavamancer's Skill](https://web.archive.org/web/20021013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lavamancer%27s+Skill) on his Ogre and hoped. Hashimoto untapped and [Shock](https://web.archive.org/web/20021013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock)ed it. A small silver lining was that he swung with his Medic, letting Nakamura cycle [Solar Blast](https://web.archive.org/web/20021013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Solar+Blast) to kill it. It gave him another mountain.
 

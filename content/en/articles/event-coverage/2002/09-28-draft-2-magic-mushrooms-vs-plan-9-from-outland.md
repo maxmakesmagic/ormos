@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 6
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptbos02/a871.jpg)
+![](https://i.ormos.uk/4b/f8/4bf876fe5fbda0d4928a69d85318e1ce5958df9e6cc381eeec08f82a5b72af80.jpg)
 
 Norway and France are two of the top Magic-playing countries in Europe, and many of the teams from those countries are having success here in Boston. Two of those teams – Plan 9 from Outland and Magic Mushrooms – are facing off here in Round 8.
 
@@ -81,7 +81,7 @@ Levy continued to take red cards like [Temporary Insanity](https://web.archive.o
 
 *Judgment* began with Levy opening a pack containing [Phantom Centaur](https://web.archive.org/web/20020928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phantom+Centaur) and [Anurid Brushhopper](https://web.archive.org/web/20020928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anurid+Brushhopper). Haim took the Centaur, and Outland wasn't sure what to do with the 'Hopper. Eventually Odegaard settled on it, and planned to play at least 3 colors.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptbos02/a872.jpg)
+![](https://i.ormos.uk/e5/c8/e5c8f29cd23c0fb49ef87c811a42b2704c258bde8704b04509c7ca79e3109510.jpg)
 
 Eskeland's deck came together well in *Judgment* with two [Wormfang Crab](https://web.archive.org/web/20020928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wormfang+Crab)s, two Vigilant Sentries, a [Chastise](https://web.archive.org/web/20020928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chastise), and a [Battlewise Aven](https://web.archive.org/web/20020928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Battlewise+Aven). He must have forgotten about the [Overrun](https://web.archive.org/web/20020928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Overrun) in Haim's deck, however, as he never took an [Envelop](https://web.archive.org/web/20020928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Envelop). He never opened a [Prismatic Strands](https://web.archive.org/web/20020928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prismatic+Strands), either, which would have helped greatly. Also, he took the [Battlewise Aven](https://web.archive.org/web/20020928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Battlewise+Aven) over a [Shieldmage Advocate](https://web.archive.org/web/20020928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shieldmage+Advocate), which he later said was a mistake.
 

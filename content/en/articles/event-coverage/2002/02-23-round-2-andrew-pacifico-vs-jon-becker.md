@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gptam02/a115FM2pacifico.jpg)*Andrew Pacifico*Jon Becker, former council for Tongo Nation faced off against Floridian Andrew Pacifico, who, way back in 1998 won the JSS Championships and made Top 8 at the U.S. Nationals.
+![](https://i.ormos.uk/a3/e5/a3e5b62e7c52a003bf1bd348e4ad83348d8851e2eb3861676e764f2e6b0418bb.jpg)*Andrew Pacifico*Jon Becker, former council for Tongo Nation faced off against Floridian Andrew Pacifico, who, way back in 1998 won the JSS Championships and made Top 8 at the U.S. Nationals.
 
 Both of these players were having some fun while playing, and the banter was crisp and friendly between them. "This is going to be on the Sideboard?" Pacifico queried, "Oh man!"  
  "This isn't going to be very long, Kurtis...my deck is very bad" commented Becker when sitting down. "My deck is like 96 colors."
@@ -61,7 +61,7 @@ Regardless of how many colors Becker was playing, he certainly drew all the land
 The game was Becker's Aven; never leaving the table for more than a single turn, the Aven pounded relentlessly at Pacifico, and with the help of a Strength of Isolation (+1/+2 and pro: black) the Aven soared over Pacifico's ground force. While trying valiantly to keep up, Pacifico, the local, summoned Gravedigger, Carrion Wurm, Teroh's Faithful, and a Zealot.  
  Becker played patiently, letting the now three-power Aven do most of his work, as he sat accumulating cards for his Sickening Dreams.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gptam02/a116fm2becker.jpg)*Jon Becker* After casting the Dreams for four, the game was over quickly with Becker showing his bomb, Wayward Angel on his final turn.
+![](https://i.ormos.uk/14/55/145592a34a33eceec5d48e8617cb1681bf3a586e743566417fe1663eaae9fe8c.jpg)*Jon Becker* After casting the Dreams for four, the game was over quickly with Becker showing his bomb, Wayward Angel on his final turn.
 
 Becker 1-Pacifico 0
 

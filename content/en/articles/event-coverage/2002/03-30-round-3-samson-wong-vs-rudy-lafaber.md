@@ -44,7 +44,7 @@ archive_source:
   sha256: 10445b7a970c7fc121e57c084f1e25993774c63a1ce29f65b09dad43f4cb63d6
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkl02/a992.jpg)
+![](https://i.ormos.uk/c3/3e/c33e5f66f513b3625096735bef9cc8f8ea80c026f6f781e193b57292dee7d993.jpg)
 
 Samson is a former Singaporean National Champion and Rudy made Top 8 at Malaysian Nationals last year, though for all their glory they each enjoyed only two byes.
 
@@ -70,7 +70,7 @@ LaFaber 1 Wong 0
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkl02/a991.jpg)
+![](https://i.ormos.uk/42/dc/42dcd99e3051d3e6625e3453edc03ca963cd20b5b692f44b2bc71957d617bde0.jpg)
 
 Samson chose to draw first. Rudy kept a hand yet again with [Rites of Spring](https://web.archive.org/web/20020330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rites+of+Spring) and [Werebear](https://web.archive.org/web/20020330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Werebear), ensuring he could get a fast start. The hand Samson chose to keep was really very slow - he had a [Krosan Archer](https://web.archive.org/web/20020330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krosan+Archer), and a Hybrid of his own as his earliest plays. 
 
@@ -95,7 +95,7 @@ LaFaber 1 Wong 1
 
 ### Game 3
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkl02/a990.jpg)
+![](https://i.ormos.uk/b7/f1/b7f1b47090b150539e861c6d9cea20017e6ac95be88a9c3033305745252788bd.jpg)
 
 Game 3 LaFaber elected to play first and once again had [Rites of Spring](https://web.archive.org/web/20020330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rites+of+Spring) in his opening hand but no Green mana. He also held [Beast Attack](https://web.archive.org/web/20020330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Beast+Attack) and [Fledgling Imp](https://web.archive.org/web/20020330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fledgling+Imp). Samson's hand for once was looking punchy - it had [Call of the Herd](https://web.archive.org/web/20020330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Call+of+the+Herd) and [Basking Rootwalla](https://web.archive.org/web/20020330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Basking+Rootwalla). Go *Odyssey* block! To cut the story short Samson made Rootwall and swung for three, then on turn 3 cast [Call of the Herd](https://web.archive.org/web/20020330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Call+of+the+Herd). LaFaber was up against the wall as his Imp was irrelevant and not having sufficient [Forest](https://web.archive.org/web/20020330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest)s had to [Diabolic Tutor](https://web.archive.org/web/20020330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Diabolic+Tutor) for one. He managed to draw another one but was still one Green source away of playing his business card of [Beast Attack](https://web.archive.org/web/20020330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Beast+Attack) to get back into the game. 
 

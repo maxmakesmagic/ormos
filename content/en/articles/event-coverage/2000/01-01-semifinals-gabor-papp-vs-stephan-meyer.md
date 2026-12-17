@@ -44,7 +44,7 @@ archive_source:
   sha256: 97c7db2e603afb5f6c9c712e407d957d01cc85487587fb4795be4ce6a5bb3f71
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPVIE01/864.jpg)*Gabor Papp*
+![](https://i.ormos.uk/52/38/5238773f91c556a39f2562a5ace34e653800c4ac6c0c2dfeccc644879743ec38.jpg)*Gabor Papp*
 
 ### Game 1
 
@@ -80,7 +80,7 @@ Gabor Papp 1 - Stephan Meyer 1
 
 ### Game 3
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPVIE01/857.jpg)*Stephan Meyer*
+![](https://i.ormos.uk/a4/12/a4123379f6b7859610f053f3e8bfeb475ded7e64365ae2d39772103f155685f0.jpg)*Stephan Meyer*
 
 Of course Meyer wants to play first in game three, and he decides to keep a hand without Forests. He draws one before any real damage is done and puts Krosan Avenger into play on turn three.
 

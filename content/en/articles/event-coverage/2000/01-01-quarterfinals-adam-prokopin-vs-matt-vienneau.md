@@ -44,7 +44,7 @@ archive_source:
   sha256: 69f6e19744f8a42a23872b8c589dd31a3e9c4d2914c8bccdfd5ed33ee30326c1
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPDET01/QF10.jpg)*Adam Prokopin vs. Matt Vienneau*
+![](https://i.ormos.uk/69/3b/693b05e391fcdb96cbf518a856fe90408059e10dc528c7bde28ac532a3873a6f.jpg)*Adam Prokopin vs. Matt Vienneau*
 
 Once described as one of the Game's rising stars, Matt Vienneau has done his darnedest to prove that statement inaccurate. His career as a professional Magic player is littered with costly play errors, even in the finals of Grand Prix Dallas, which he eventually won. Despite all that infamy, he has posted a series of impressive finishes.
 
@@ -66,7 +66,7 @@ With only five mana, Prokopin was hard pressed to deal with Vienneau's monsters.
 
 Prokopin's draw in Game 2 was much more aggressive. While Vienneau played out Nightscape Apprentice and Shivan Zombie, he was making a Rogue Kavu and enchanting it with Maniacal Rage. The beast swung, and Vienneau decided to accept the two-for-two, double-blocking to kill it.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPDET01/QF2.jpg)*Adam Prokopin vs. Matt Vienneau*
+![](https://i.ormos.uk/13/81/13814441a35977e17a83e294e695ee34ff2451f9e6347aa634e334e2bc846897.jpg)*Adam Prokopin vs. Matt Vienneau*
 
 Prokopin followed up with a Viashino Grappler, but Vienneau was ready. He Recoiled it at the end of Prokopin's turn, then removed it with Shivan Emissary when it was replayed. He added a kicked Duskwalker to his team. Prokopin Annihilated the Emissary at end of turn, digging for threats.
 
@@ -78,7 +78,7 @@ Vienneau's hits kept coming. He had Plague Spores for a Grappler and another Sou
 
 Prokopin added a Rogue Kavu to his side. Vienneau matched it with Firescreamer. Prokopin wiped his board with a kicked Magma Burst, untapped, and sent for four. He also cast Nightscape Familiar.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPDET01/QF9.jpg)*Matt Vienneau*
+![](https://i.ormos.uk/6a/85/6a852af2b8052d683ac2864bc8de7f2e15664f75b3495dc7876be4da319ba488.jpg)*Matt Vienneau*
 
 Now Vienneau was behind. He made a Phyrexian Bloodstock, but couldn't block the Caldera Kavu because Prokopin had gobs of mana. He gated in a Lava Zombie, and started taking hits from Rogue Kavu instead. He recast his Bloodstock and took another three, falling to eight.
 

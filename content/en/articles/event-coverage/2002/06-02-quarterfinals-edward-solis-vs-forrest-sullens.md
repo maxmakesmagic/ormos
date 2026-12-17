@@ -44,7 +44,7 @@ archive_source:
   sha256: 1769d681097a3020b8b7beb325a8fbb0e41b0c1ff31e3e0c67b374d50fd97dff
 render_recovery: []
 ---
-![Basking Rootwalla](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Basking+Rootwalla)
+![Basking Rootwalla](https://i.ormos.uk/c9/07/c907675a7eb027009b9b82c14778b1313f325e25d765cb479da1b293b37c2e79.jpg)
 
 This JSS quarterfinal match pits two 15-year-olds against one another. Edward Solis from San Antonio, Texas, has had a long weekend of Magic. Because he finished second in Southern Regionals this year, he was qualified for US Nationals as well as the JSS. So he played the first day of Nats as a "warm-up" for what he considered the main event, the JSS. His record in Nationals? 1-5. He seemed to figure out what ailed him, as he is now in the Top 8 of the JSS playing essentially the same deck – a very aggressive red/green beatdown and burn machine.
 

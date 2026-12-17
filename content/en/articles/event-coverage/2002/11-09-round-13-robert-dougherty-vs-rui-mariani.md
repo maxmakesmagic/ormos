@@ -44,7 +44,7 @@ archive_source:
   sha256: 21f5336ee1799355901a8cc62ebdd4d07f7d03d7ee4d13893dcc9b7a9b266457
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pthou02/a494.jpg)
+![](https://i.ormos.uk/19/84/198456e7939f29fc0f49bb7f2f84ec0c161b02efc5493fecd0aac376a86de340.jpg)
 
 Rui Mariani has been long known as one of the best players in Portugal. He has numerous Grand Prix top 8 finishes and has played on the Tour a number of times, but this is the closest he's come to a Pro Tour top 8 so far. Much better known is his opponent, owner of Your Move Games stores Rob Dougherty. Dougherty pretty much invented Benzo (mono-black Reanimator) and very few people in the world have as much experience with the deck, so it is no surprise that his plan is to animate large men and attack with them this weekend. Mariani brought The Rock variant to the table.
 
@@ -64,7 +64,7 @@ Doughery also made Mariani flash back [Coffin Purge](https://web.archive.org/web
 
 He did not have to wait very long. The very next card was an [Exhume](https://web.archive.org/web/20021109000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Exhume) – an excellent draw for the American, who was running low on the life points. Dougherty animated a [Visara](https://web.archive.org/web/20021109000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Visara). Mariani had an option of sacrificing Baloth for four life and putting it back into play. Instead, he chose to put [Birds of Paradise](https://web.archive.org/web/20021109000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birds+of+Paradise) back into play, perhaps in order to ensure that he could Deed for enough if he ever drew one. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPLIS02/a957.jpg)
+![](https://i.ormos.uk/bc/2b/bc2bd6d5cb3cb32f757ce076f62ec16fa1a129322c4a007f8563f374a2fc43d4.jpg)
 
 Dougherty was quickly establishing control of the board. He cast [Engineered Plague](https://web.archive.org/web/20021109000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Engineered+Plague) on [Birds](https://web.archive.org/web/20021109000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birds) to take out a pair of them and used [Visara](https://web.archive.org/web/20021109000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Visara) to murder [Ravenous Baloth](https://web.archive.org/web/20021109000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ravenous+Baloth). With [Nether Spirit](https://web.archive.org/web/20021109000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nether+Spirit) on defense, he was now able to race attacking for five points of damage against a single point of trample damage that [Treetop Village](https://web.archive.org/web/20021109000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treetop+Village) could force through.
 

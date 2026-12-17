@@ -48,7 +48,7 @@ In the semifinals, David Brucker from Germany faced Victor van den Broek from th
 
 ### Game 1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/euro02/a790.jpg)
+![](https://i.ormos.uk/65/a4/65a4c7c57338b02abeada897ffeb41f94e8c488f0eae76eb8e2b8474e2c54aeb.jpg)
 
 Van den Broek won the coin flip and chose to play first. He drew his seven cards, looked at them, and decided to take a mulligan. After drawing six, he chose to keep, and then it was Brucker's turn to mulligan—he had drawn a rather weak hand with five lands. Brucker then drew a one-land hand, but he decided to keep it anyway.
 
@@ -104,7 +104,7 @@ Van den Broek then attempted to cast Call of the Herd, but Brucker had a Counter
 
 With three Psychatogs in his hand, Brucker decided to play one. Van den Broek answered by playing another Basking Rootwalla. Brucker played Psychatog number two. A Fiery Temper knocked him down to twelve. Then, he Memory Lapsed a Meteor Storm, got hit by a second Fiery Temper, played the third Psychatog, Counterspelled the same Meteor Storm and Chainer's Edicted away a Rootwalla. Victor played a Wild Mongrel.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/euro02/a789.jpg)
+![](https://i.ormos.uk/d3/98/d398d2b998db0164eb9cba4074c2b9fd9456b64f5a49c5a47917973d3829fb33.jpg)
 
 Brucker started attacking with his Psychatogs, and van den Broek was down to 17 life. The Dutchman chose to attack with his three creatures. The Elephant token and the Wild Mongrel were blocked, and Brucker pumped his two Psychatogs. Van den Broek chose to pump the Rootwalla that got through the defence. In addition, he discarded two cards to the Wild Mongrel after damage was on the stack, one of them a Violent Eruption that he played the madness cost of, targeting Brucker for four damage. The Eruption was Counterspelled. Brucker went down to six life.
 

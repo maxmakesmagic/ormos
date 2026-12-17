@@ -44,7 +44,7 @@ archive_source:
   sha256: 60423c098b4c7945797b78d043ef87469b1c15fd0b56fe0d68c1356aca3d910b
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpbar02/a916.jpg)**Name:** Stan van der Velden
+![](https://i.ormos.uk/d5/1e/d51e475bea99deecab299bc055c4d3534bb221095456b712c120011a77cb30e0.jpg)**Name:** Stan van der Velden
 
 **Age:** 18
 

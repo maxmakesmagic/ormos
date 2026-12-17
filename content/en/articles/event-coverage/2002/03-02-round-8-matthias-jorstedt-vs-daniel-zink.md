@@ -44,7 +44,7 @@ archive_source:
   sha256: 5037ed1fc8dac87c0f62ea440dc033aae726881aad05b21b8104daefc071865e
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpant02/a936.jpg)*Daniel Zink vs. Matthis Jorstedt*Round 8 saw Pro Tour regular Matthias Jorstedt from Sweden matched up with the German National Champion Daniel Zink to see who could go unbeaten into day two. After some friendly banter and thorough shuffling a roll of the dice saw Zink choosing to play first with both players keeping their opening hands.
+![](https://i.ormos.uk/99/cf/99cf74fb5201ee11b0c67cd2a3e1b11095fe9f1a6faac9593108887e58143ae7.jpg)*Daniel Zink vs. Matthis Jorstedt*Round 8 saw Pro Tour regular Matthias Jorstedt from Sweden matched up with the German National Champion Daniel Zink to see who could go unbeaten into day two. After some friendly banter and thorough shuffling a roll of the dice saw Zink choosing to play first with both players keeping their opening hands.
 
 ### Game 1
 

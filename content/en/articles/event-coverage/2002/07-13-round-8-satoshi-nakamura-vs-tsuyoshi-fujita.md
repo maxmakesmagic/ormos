@@ -44,7 +44,7 @@ archive_source:
   sha256: 27fb272d09fba6d39a128d552e26656cc8f8e7ec555df7c67bfa71ef4ec210c1
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gptai02/a969.jpg)
+![](https://i.ormos.uk/27/ef/27efadeab194f2ace1ce6a06408dc536b5fcee29284d5715f61808e0ff613595.jpg)
 
 These two represent different parts of Japan's Magic history. Nakamura is the Old School, the first Japanese player to garner widespread recognition, thanks equally to his talent for the game and flamboyant style of dress. Fujita is the New School. The first Japanese player to break into a Pro Tour Top 8, drawing more attention to the strong Japanese pro community. Both breezed into Day 2 at 6-0-1 on the backs of Quiet Speculation. Their builds differ slightly, particularly in the sideboard.
 
@@ -56,7 +56,7 @@ Fujita started making 6/6's. Nakamura plucked Quiet Speculation and got three Ro
 
 Fujita 1 - Nakamura 0
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gptai02/a970.jpg)
+![](https://i.ormos.uk/d6/10/d61019ec43ff7e4f3f39cc7c381755d8651690c78dbbf69993607a90c8543d9c.jpg)
 
 Nakamura had a potent opening in Game 2. He started with werebear, and when Fujita answered with Looter, he played Wild Mongrel and Quiet Speculation. This time he got Krosan Reclamation, Roar of the Wurm and Deep Analysis, showing the strength of his sideboard.
 
@@ -70,7 +70,7 @@ Meanwhile, Fujita drew another Speculation, getting the last Roar and some Calls
 
 Fujita 1 - Nakamura 1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gptai02/a971.jpg)
+![](https://i.ormos.uk/21/19/2119563732701127644ee615c58803c629426dfd4aed834b42b7e646efe26c9f.jpg)
 
 In the deciding game, Fujita mulliganed away an unexciting draw of four land, Ray of Revelation and two Arrogant Wurms. Fujita came off the blocks like gangbusters. First Elf, then Call, then Mongrel and Elf. Nakamura played defensive, using Careful Study to get rid of Wonder and Roar of the Wurm, then setting up a turn-three Roar with Werebear.
 

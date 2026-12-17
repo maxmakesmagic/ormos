@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a752.jpg)*Kamiel Cornelissen vs. Andrew Johnson*
+![](https://i.ormos.uk/63/e5/63e586113a7ac8bb35750a8760cf7bd8b2d7f6a25db914131de46b5ee941e846.jpg)*Kamiel Cornelissen vs. Andrew Johnson*
 
 Kamiel Cornelissen, the Dutch Conqueror with the patience of ages, continues to put up monster finishes. At New Orleans he broke his streak when he "only" finished in the Top 32. Today he faces his greatest challenge, the seventeenth president of the United States. Andrew Johnson boasts a resume that includes a recent finals appearance at Grand Prix - Atlanta, the restructuring of the former confederate states in 1865 and being acquitted of eleven articles of impeachment in 1868. According to whitehouse.gov, "He was an adept stump speaker, championing the common man and vilifying the plantation aristocracy." Though his performance suffered after his death in 1875, Johnson has worked at his game and is back in fighting shape.
 
@@ -61,7 +61,7 @@ Johnson was having none of it. He immediately used Innocent Blood to take it dow
 
 Then Johnson displayed some sickness, taking down Cornelissen's second Call token with a Burst that also returned Scrivener to his hand. He was unapologetic as he made Rotting Giant and smashed face. In a nearby Feature Match, his teammate Mike Turian celebrated with him.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a751.jpg)*Kamiel Cornelissen*
+![](https://i.ormos.uk/9a/32/9a3297cfefbe6e2711173285fc3717f666c22da7833d0808d8c0fb92485eb68c.jpg)*Kamiel Cornelissen*
 
 Cornelissen's opening hand suggested that he go for a turn-five Gorilla Titan. He made a Cartographer, answered by Johnson's Rotting Giant, then Nantuko Disciple. Johnson's next play was a very timely Braids, Cabal Minion. Johnson swung with the Giant, and Cornelissen double-blocked, losing his Disciple.
 
@@ -69,7 +69,7 @@ He untapped and pitched the Cartographer, to Johnson's delight. His demeanor sou
 
 The Titan came back down. Johnson frowned. He had a Patriarch's Desire for Werebear, then Aether Burst for Elephant Ambush and Titan, but the Titan wouldn't disappear for long. Johnson worked his Scrivener, trying to keep the tempo in his favor. Cornelissen chose to let him resolve Repentant Vampire rather than use Fervent Denial, fearing a land in hand to go with his one untapped island and Aether Burst.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/746.gif)*Andrew Johnson. Get it? Huh?*
+![](https://i.ormos.uk/2b/04/2b04c4ae031d24ae6f1bca5125a50920d3878f617a16662411a5c56e1e0da3c1.gif)*Andrew Johnson. Get it? Huh?*
 
 He drew Peek too late, but saw Scrivener, Aether Burst, Syncopate and Aven Fisher. He traded his Titan for the Vampire in a double-block, holding his Scout for fear of losing it. Fortunately he had plenty of small guys to keep the pressure up. Diligent Farmhand and Aven Fisher came into play. 
 

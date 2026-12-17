@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *by Sideboard Staff* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/MI00/734.jpg)**Birthdate:** May 16, 1975  
+![](https://i.ormos.uk/12/6a/126ade6651c58d87035a2634aea4bdfe9fa036dd5510af48c3d7e80f4fc55bca.jpg)**Birthdate:** May 16, 1975  
 **Birthplace:** Saitama, Japan  
 **Residence:** Saitama, Japan  
 **Languages:** Japanese, English (some)  
@@ -87,7 +87,7 @@ render_recovery: []
 **Favorite Moment in Magic History (that doesn't involve you)**  
  "One of the moments I remember most clearly was the 1996 World Championships. The Japanese players brought Stormdrain decks and had a huge impact on the environment. The decks relied on Fastbond, Storm Cauldron and Drain Life to win." 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/MI00/985.jpg)**Favorite Moment in Magic History (that involves you)**  
+![](https://i.ormos.uk/d7/cb/d7cbe2804a11bb3cbd051c7f839490965eba4577e51210d23477fc9182676ccb.jpg)**Favorite Moment in Magic History (that involves you)**  
  "Winning Grand Prix Kyoto was my favorite moment. I felt so confident in the last match that I knew I could not lose. The format was Urza's Saga draft." 
 
 **Favorite Place in Magic Travels**  

@@ -44,7 +44,7 @@ archive_source:
   sha256: f1785de05ee846e150db19f88bd77b6672fd618b0f9da9f1c37d0769daa8b09b
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/CANNAT01/977.jpg)*Terry Tsang*
+![](https://i.ormos.uk/92/68/9268d8e6c22aad1b4999430fc937b2c75e0b0ebc22e5b416190c01829fe8ec76.jpg)*Terry Tsang*
 
 At the end of Day 1, two players stood at the top of the standings at 6-0 - Vancouver's Terry Tsang and Quebec's Louis Boileau. Hot on their heels were a handful of players such as Gary Wise, Gabriel Tsang, Jeff Cunningham and Elijah Pollock. Tomorrow's Standard portion will give some of the constructed specialists a chance to excel.
 
@@ -54,7 +54,7 @@ Terry's preference towards Blue only partly contributed to his success.
 
 "I felt that I mostly had a lot to do with drafting a lot, and making the most of the quality commons from Apocalypse. I think I went undefeated, though, because some of my opponents had some substantially bad draws, and some of my opponents made some substantially bad play errors."
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/CANNAT01/919.jpg)*Louis Boileau*
+![](https://i.ormos.uk/c4/ca/c4ca637a0b06ad64a8faebbce86d4216b59b2de742cb02b1f66f5e2d8f3ada75.jpg)*Louis Boileau*
 
 Neither of the undefeated players feels like they have a handle on what to play in Type Two. Terry Tsang hopes to get help from his friends Gab Tsang and visiting Norwegian Sigurd Eskeland. Louis, on the other hand, plans on staying up late tonight to practice for tomorrow.
 

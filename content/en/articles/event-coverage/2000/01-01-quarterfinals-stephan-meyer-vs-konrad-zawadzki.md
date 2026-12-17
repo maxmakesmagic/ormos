@@ -44,7 +44,7 @@ archive_source:
   sha256: 5be2285154a302bd30ecabe4f4f0cf151158d508a53bfb5295ff005bce226bfe
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPVIE01/857.jpg)*Stephan Meyer*
+![](https://i.ormos.uk/a4/12/a4123379f6b7859610f053f3e8bfeb475ded7e64365ae2d39772103f155685f0.jpg)*Stephan Meyer*
 
 Stephan played an aggressive RG deck with fast and effective creatures in the format, while his opponent, Konrad, tried a more controll oriented BUr.
 
@@ -56,7 +56,7 @@ Stephan kicked off the game playing out the Skyshooter on turn two, and could st
 
 Konrad powered up his force with the Minotaur Explorer and one of his three Nantuko Disciples. The protection from green Treetop Sentinel from Konrad's side does not help him much in this situation as he got beaten up by the Explorer. The Minotaur powered by the Disciple is a nightmare for any slow deck. During the first attack of the Minotaur, Konrad decided not to block it. That decision got him down to eleven lives as Stephan decided to use both the Disciple and a Muscle Burst in his hand to speed up the damage race.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPVIE01/858.jpg)*Konrad Zawadzki*
+![](https://i.ormos.uk/8d/40/8d4068ef45475673d4ff664ae9a44bfbede1cea98dae7a10f141d62d2d67590f.jpg)*Konrad Zawadzki*
 
 The Patriarch's Desire from Konrad was played during his turn to take away the annoying Disciple, and he managed to produce an Escape Artist to slow down the damage. However, Stephan drew the Springing Tiger and his next two of his Muscle Burst, which proved to be too much for the Polish. Zawadzki managed to stay in the game for two more turns, but eventually could no longer hold off the savage attack from the German's side.
 

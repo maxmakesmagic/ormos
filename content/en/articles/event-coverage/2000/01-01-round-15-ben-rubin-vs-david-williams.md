@@ -44,7 +44,7 @@ archive_source:
   sha256: cd8873a31fcba60976a816400b9401247ec2f92bf17eeaf1b28fd064a1c7277b
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/691.jpg)*Ben Rubin vs. David Williams*
+![](https://i.ormos.uk/44/7d/447d48b8b14e38959009fd00f32fcf3f28e0347ed39baffecf10333205e53569.jpg)*Ben Rubin vs. David Williams*
 
 ### The Matchup
 
@@ -58,7 +58,7 @@ Both players kept their opening hands for the first game; Dave elected to go fir
 
 Another Wall of Roots and a Quirion Ranger came down for Dave on his third turn, and there was a short, quiet, but intense argument as Dave put a counter on his Wall to pay for the Ranger, reconsidered before taking his hand off the counter, and then set the counter aside and paid for it instead with the Bird. Ben took issue with that; a judge ruled that as long as the hand had stayed on the counter, the "take-back" was legal. (This spat had no impact on the outcome of the game; but those participating in local tournaments may want to take note of the line the Level 3 judge drew.)
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/693.jpg)*David Williams*
+![](https://i.ormos.uk/a4/a0/a4a0eb182c99ab62641fe2056ed77fb41462bec4725cb78337b857bd484c44e4.jpg)*David Williams*
 
 At the end of his own third turn, Ben sported two River Boas, a Wild Dogs, and a Quirion Ranger compared to Dave's own Ranger, two Walls of Roots, and a Bird of Paradise. This stand-off played into Dave's hands, and on his fourth turn he played Opposition. He was extremely careful to lay down and return his Tropical Island (via the Ranger), so that the River Boas could not come swinging; but with this game-breaking enchantment down, things looked bleak anyway for the two-time Masters' champion.
 
@@ -72,7 +72,7 @@ To start game two, there was a whole lotta shuffling going on: Ben, going first,
 
 Ben, with his trademark understated style, simply started his turn, played the alternate casting cost for Land Grant, and revealed two Cursed Totems (along with Wild Dogs). Even Texans call that tech, and Dave was suitably impressed. Of course, he still had enough wind left to Force of Will the first one, bouncing the enchanted Dryad and keeping himself in the game a little longer.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/692.jpg)*Ben Rubin*
+![](https://i.ormos.uk/af/08/af08881d9b02db33bf4d85db4749eb0ead16143eb98d00f563b72308577f0dde.jpg)*Ben Rubin*
 
 But when the second Totem came down on turn eight, Dave realized that every one of his creatures was a vanilla dude. He swung away at Ben for eight damage over two turns with a Rider and Weaver, but Ben showed him a more efficient attack: a Dryad with a Rancor and Briar Shield on it. On his tenth turn, facing lethal damage the following combat phase, Dave scooped in hopes of having enough time to take control of game three.
 

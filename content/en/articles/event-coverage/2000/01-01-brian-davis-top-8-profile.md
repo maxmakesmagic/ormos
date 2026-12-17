@@ -46,7 +46,7 @@ render_recovery: []
 ---
 **by Sideboard Staff** 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPAMS01/864.jpg)**Name:** Brian Davis  
+![](https://i.ormos.uk/ad/11/ad11f3defc108cd6af39a312b53d5589e7f2eef235195449625ae5c430e1cd33.jpg)**Name:** Brian Davis  
 **Age:** 16  
 **Location:** Memphis, TN, USA  
 **Occupation:** HS Student  

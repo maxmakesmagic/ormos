@@ -48,7 +48,7 @@ Two natives from Tennessee faced off in this feature match. Craig Wescoe is play
 
 ### Game 1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPMINN01/958.jpg)
+![](https://i.ormos.uk/c4/f0/c4f01b341288b91bffb5cff7294c15a73dff7259f7231849544e25b770bd6c1b.jpg)
 
 Craig won the die roll and led off with a second turn [Galina's Knight](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Galina%27s+Knight). Doug responded with a third turn [Gaea's Skyfolk](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gaea%27s+Skyfolk) but declined to block, signaling his intentional to play the damage race instead of playing into one of Craig's [Repulse](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Repulse)s. At the end of Doug's next turn, Craig cast Ice on Doug's [Shivan Oasis](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shivan+Oasis), reducing him to three mana and making him unable to cast [Mystic Snake](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystic+Snake). Craig then took the opportunity to cast [Goblin Trenches](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Trenches), one of his primary bombs. 
 
@@ -58,7 +58,7 @@ Doug Hanson 1 - Craig Wescoe 0
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPMINN01/957.jpg)
+![](https://i.ormos.uk/08/8d/088d895c91ad713b6bbf3b6cb52dcd1dbe1ad3e0311df627eb029502c32d6da6.jpg)
 
 Nine lands were on the table before a single spell was cast in this game. Doug, sitting on three Islands and a [Keldon Necropolis](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Keldon+Necropolis), cast an Ice to tap down a land and, most importantly, draw a card. Doug found a [Yavimaya Coast](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yavimaya+Coast) off of his Ice, but at three mana, he was open to a [Fact or Fiction](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fact+or+Fiction) from Craig which yielded a [Goblin Trenches](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Trenches). The Trenches hit play and immediately began its work to create tokens. 
 
@@ -70,7 +70,7 @@ Doug Hanson 1 - Craig Wescoe 1
 
 ### Game 3
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPMINN01/954.jpg)
+![](https://i.ormos.uk/92/1d/921dbaa4c5f42b93df1098df5e3ab4aa2aea8c12a4b12dd3a3ac0f4702f0f4e4.jpg)
 
 Although there was definitely nothing fast about this game, it was nonetheless completely one-sided in Craig's favor. The fact that Doug drew about four more land than Craig combined with a pair of Craig's [Fact or Fiction](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fact+or+Fiction)s created a large card deficit. Doug was aptly able to handle a multitude of Craig's threats including several bears and a [Goblin Trenches](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Trenches), but it was Doug's last response which crushed him. On what became the last turn of his game, Doug chose to use [Breath of Darigaaz](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Breath+of+Darigaaz) for one to kill eight of Craig's Goblin/Soldier tokens -before- destroying the Trenches first with his [Tranquility](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tranquility). This mistiming allowed Craig to make enough tokens in response to the [Tranquility](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tranquility) to kill Doug on the next turn with a touch of burn.
 

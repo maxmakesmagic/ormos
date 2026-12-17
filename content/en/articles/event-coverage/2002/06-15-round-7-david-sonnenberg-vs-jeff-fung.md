@@ -44,7 +44,7 @@ archive_source:
   sha256: 30f88a723858c954620dc388f871d3e84b743241fd3bfb6b43a9b310a82056eb
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/canat02/a944.jpg)Read about Fung's draft [here](/en/articles/event-coverage/2002/06-15-draft-1-jeff-fung-and-louis-boileau).
+![](https://i.ormos.uk/b6/1e/b61e33ee7a6ac8554dba9d12e4b7ead38b1fe029483ff272717f29e4d4864f1b.jpg)Read about Fung's draft [here](/en/articles/event-coverage/2002/06-15-draft-1-jeff-fung-and-louis-boileau).
 
 Jeff Fung "called the audible" for yesterday's constructed portion, switching to the Miss America deck at the last minute. He was handsomely rewarded for his decision with a 5-1 record.
 
@@ -56,7 +56,7 @@ Sonnenberg put out the 2/3 Advocate on three and a freshly-drawn [Hydromorph Gua
 
 Sonnenberg put the "little Embrace" – [Ghostly Wings](https://web.archive.org/web/20020615000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghostly+Wings) – on his Advocate, making it a flying 3/4 and attacked past the Archer. Fung played an [Earsplitting Rats](https://web.archive.org/web/20020615000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Earsplitting+Rats) and discarded one of his two [Refresh](https://web.archive.org/web/20020615000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Refresh)es, and Sonnenberg discarded an Island, leaving him with no cards. His Cephalid Scout upgraded a land at the end of the turn, however, and he put out the 3/2 [Balshan Griffin](https://web.archive.org/web/20020615000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Balshan+Griffin) on his next turn.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/canat02/a947.jpg)
+![](https://i.ormos.uk/7b/cd/7bcdb067bd1f9094f17f2e66be6258d253fbefb8460f32fb0cb39610c269a292.jpg)
 
 Fung put out a Nullmage Advocate of his own and was sneaking in points where he could, but he was on the wrong end of the race. Sonnenberg made life difficult for Fung by putting a [Stupefying Touch](https://web.archive.org/web/20020615000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stupefying+Touch) on the Krosan Archer, preventing it from pumping on defense. Fung chose no to activate it in response with his last card, and with Fung's Advocate still sick, Sonnenberg figured it was safe to attack with his Griffin. Fung wouldn't block, would he?
 
@@ -86,7 +86,7 @@ Sonnenberg didn't put his Aven back out, and instead took the Centaur beats and 
 
 Fung 1 – Sonnenberg 1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/canat02/a946.jpg)
+![](https://i.ormos.uk/ba/27/ba27249f646621a3547c15f31505ae410ac6996fa2d773e4f000c3c31c64cedb.jpg)
 
 Fung got to play first in Game 3, and started the beats with a turn-2 Tracer and a turn-3 Gravegouger. Sonnenberg put out a Hydromorph Guardian, but Fung had Refresh at the ready when Sonnenberg blocked, then added a [Treacherous Werewolf](https://web.archive.org/web/20020615000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treacherous+Werewolf) to his side.
 

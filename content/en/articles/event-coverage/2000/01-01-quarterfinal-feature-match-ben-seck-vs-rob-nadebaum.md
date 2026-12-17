@@ -46,7 +46,7 @@ render_recovery: []
 ---
 When he went into this game Nadebaum thought that it wasn't really a favorable matchup for him, as he had tested it himself many times. However, when it comes to National top 8's playtesting can go out the window and lady luck can carry someone to victory.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ausnat01/923.jpg)
+![](https://i.ormos.uk/e4/93/e49374bd56c45796788f31a3f0c45bb338a4b5a92f07fe6fb46e749ec0ce7f86.jpg)
 
 **Game 1**
 
@@ -58,7 +58,7 @@ Luckily for Seck, Nadebaum had no real creatures to capitalize on the situation,
 
 Again choosing to go first Seck was forced to Counterspell a second turn River Boa, and then accumulated his knowledge in response to a third turn Fires from Nadebaum. On his fourth turn Nadebaum summoned a Blastoderm and Seck was forced to Fact or Fiction in response, looking for something that could deal with this untargetable monster. After taking a long time to think Nadebaum split the piles and Seck chose the smaller pile of Accumulated Knowledge and Island. Seck then cast.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ausnat01/922.jpg)
+![](https://i.ormos.uk/02/34/0234e02ac7eb3d7cf0bdab503c154978bfe5fd4bf78c231542c8e2d39ae18a5e.jpg)
 
 Accumulated Knowledge in his main phase and then again in Nadebaum's end phase, only to see 3 of his Islands Boiled away leaving him with a Salt Marsh and a Swamp. Seck played an Island an was forced to discard, but he had drawn into a Nether Spirit which would stop the damage from the Blastoderm but it wouldn't be available as a blocker until he was on a dangerously low 5 life. Sensing victory Nadebaum cast a Kavu Chameleon and went in for the kill, but Seck had the recoil, in fact Seck was forced to Recoil for the next two times the Chameleon hit the table. When Nadebaum tapped out to play the Chameleon for the forth time Seck had no choice but to Vendetta it leaving him on a single point of life.
 

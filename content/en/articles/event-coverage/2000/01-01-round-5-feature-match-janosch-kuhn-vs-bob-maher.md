@@ -44,7 +44,7 @@ archive_source:
   sha256: cc0736d8940f114874390ca88b5272618dac03293daf41e84610281291420729
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/828.jpg)*Janosch Kühn vs. Bob Maher*
+![](https://i.ormos.uk/94/43/944369f35f7d5de76910e0c8ae54f57155eb6b21dcbe299d74e33b59eb129612.jpg)*Janosch Kühn vs. Bob Maher*
 
 Both of these players were on a very nice 4-0 record going into the second draft, where they drafted along with Kai Budde. Janosch had a Green-Red deck - he was virtually forced into those colors by Kai drafting Blue-White-Black to his right, and he was splashing Black for a few powerful spells. Bob was playing Blue-Black as well.
 
@@ -66,7 +66,7 @@ Janosch had a nice looking hand of Plague Spores, Explosive Growth, Zap, and Sco
 
 With Bob on three lands, Janosch didn't wait long before playing his Spores once he drew a seventh land. Bob responded by Recoiling the Kavu Aggressor and was reduced to two lands in play - he must have been regretting his decision to use the Magma Burst with kicker. Even so, Kühn could not attack past Bob's blockers.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/830.jpg)*Janosch Kühn*
+![](https://i.ormos.uk/0f/a9/0fa991f5405cf6cf87ca64a5b1f62800cdd91645993e9fd65d17ce8af6c9626b.jpg)*Janosch Kühn*
 
 Maher had no Islands, however, and he had to sacrifice his Morgue Toad in order to tap out and play a Sea Snidd. This turned out to be rather a bad thing to do. His Snidd was Lightning Darted, and his Familiar was Zapped. 
 
@@ -80,7 +80,7 @@ This time it was Bob's turn to start. Janosch played a Rage Weaver, and without 
 
 He didn't draw anything though, and the Kavu Aggressor reduced him to fifteen. Janosch added a Slingshot Goblin to his growing horde, and Bob had to Magma Burst it since he still didn't have the Swamp he needed to play any creatures.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/829.jpg)*Bob Maher*
+![](https://i.ormos.uk/ca/5d/ca5d25fd04cb7863aa656257e1478d3c2c90552edc15a71294bfafcf6b97ea75.jpg)*Bob Maher*
 
 The Aggressor took him to twelve, and he finally drew a Swamp. His decision to cast Probe with Kicker meant that Kühn could put him dangerously low on life, and Janosch had a Breath of Darigaaz in hand. Swinging in with all his monsters forced the American to block Rage Weaver. The attack put Bob on six, and Kühn summoned an Amphibious Kavu as well.
 

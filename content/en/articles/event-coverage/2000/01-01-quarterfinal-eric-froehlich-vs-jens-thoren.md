@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a522.jpg)*Eric Froehlich vs. Jens Thoren*
+![](https://i.ormos.uk/95/20/9520fa74cbe238a811c4e120f757268cd1838910f6935b02be9f25cc96aa5c00.jpg)*Eric Froehlich vs. Jens Thoren*
 
 #Wisedraft is an IRC channel where a number of the Pro Tour's finest gather in order to prepare themselves for PT play. Kai Budde, Zvi Mowshowitz, Patrick Mello, Tomi Walamies, Tommi Hovi, Scott Johns, Ben Seck and a host of others often congregate in order to draft with players who they respect in the hopes of improving their individual games collectively, discussing everything from theory to sports to movies in the process. #Wisedraft seems to constantly be putting players into limited top 8s and PT San Diego is no exception: while having only two players in the top 8 is lower than expected for this group, they couldn't have picked finer representatives than Eric Froehlich and Jens Thoren. The quiet Thoren and talkative Froehlich exchanged a little banter while waiting for the go ahead, shook hands and began.
 
@@ -67,7 +67,7 @@ On Jens' next turn, he cast Thaumatog, and when the newly cast Aven Fisher attac
 
 Froehlich's Auramancer attempted to get things going again, retrieving the Psionic Gift from his graveyard, but Ray of Distortion was flashed back and Eric's path to victory was once again blockaded. Creatures like Limestone Golem and Angelic Wall continued to enter play on both sides of the table. Jens asked for a count of decks that determined that Eric only had nine cards in his library to Jens' fourteen, and Eric immediately started using his Looter to try to even things up, targeting Thoren with it. Jens finally recast Beast attack, then played Nomad Decoy. Eric found his second Auramancer, recast Psionic Gift and Kirtar's Desired Thaumatog. Jens then cast Cartographer, bringing the total to twenty-three creatures in play. Then Rabid Elephant came into play, as did Patrol Hound, prompting the animated Froehlich to ask 'what's the record?'
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a519.jpg)*Eric Froehlich*
+![](https://i.ormos.uk/66/27/66276781118fdd2cf941d2587f82d90f521b25f85965323bbc79ef7d53cd2c53.jpg)*Eric Froehlich*
 
 Eric's long-term plan finally started coming to fruition, with Animal Boneyard entering play, waiting for Chamber of Manipulation to join it. The Chamber didn't come down, but the decking gambit seemed to be working, with only three cards left in either player's library.
 
@@ -83,7 +83,7 @@ Eric had a somewhat preventative measure in from the sideboard in the form of Sp
 
 8..7..6..Jens' life total continued to whittle, and then the Chamber and Boneyard entered play. Each turn, while dealing another point of damage, Eric stole one of Jens' creatures and sacrificed it to gain life.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a518.jpg)*Jens Thoren*
+![](https://i.ormos.uk/5e/c4/5ec40712b55001821092023ec10534a141dc3925f5eb3954f27a49d27a263f4f.jpg)*Jens Thoren*
 
 4..3..2..Jens continued to cast creatures, but to no avail. The Chaplain and the Gifted Wall, with the Healer now dead, were all Eric needed to reduce Jens to zero.
 

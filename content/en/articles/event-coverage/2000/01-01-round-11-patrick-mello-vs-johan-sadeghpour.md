@@ -44,7 +44,7 @@ archive_source:
   sha256: 871f3149826bee3e687d4edddebbd639ab6713214b97ebc9cb8f087501e45e17
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gplis02/a924.jpg)*Johan Sadeghpour*
+![](https://i.ormos.uk/50/78/5078e208b54038a7c28535d9e495dc894756394847383e8a9a252b1939e45efe.jpg)*Johan Sadeghpour*
 
 These two established Pros get less of a spotlight than they deserve. Patrick hasn't had a feature match since World Championships in Toronto last year, while Johan hasn't had a feature match since his Masters Top 8 in New Orleans. Both players are Pro Tour Regulars, but because Masters doesn't give any Pro Tour Points, at the time they entered this match, Johan wasn't qualified for Pro Tour Osaka.
 
@@ -80,7 +80,7 @@ Both players kept their hands this game, which promised to be much more aggressi
 
 Eventually Patrick tried for a Fact or Fiction in Johan's end step, but Johan had Pyroblast at the ready. He should have probably responded to him sacrificing the Flood Plains that fetched the Volcanic Island.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gplis02/a923.jpg)*Patrick Mello*
+![](https://i.ormos.uk/67/99/679975169b2274bbe01b4c196bfc52f5e05eb6bb3fa606f999a494ac3e279031.jpg)*Patrick Mello*
 
 Johan used Blessing to shuffle back Pyro Impulse and Wasteland.
 

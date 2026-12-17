@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *by Sideboard Staff* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPNOR01/FM9bushMcC.jpg)
+![](https://i.ormos.uk/81/3a/813acd9cf53c126ce885cd74c49afec31f0b1f1a2d6d9afc0f3016203a950325.jpg)
 
 In the first draft of the day, the mighty mighty Michelle Bush had opened Blazing Specter and drafted a very potent Black/Red deck. Casey McCarrel, being passed to by Bush, opened an Annihilate, and was then immediately cut off by Michelle. He did end up playing some black in his deck though, but the four swamps he did play weren't enough for him to consider running the powerful black removal. Casey and Michelle have never played each other before, so both are careful and polite as the match begins, not quite knowing what to expect, but showing the very professionalism that defines them as Pro Tour veterans. 
 
@@ -54,7 +54,7 @@ In the first draft of the day, the mighty mighty Michelle Bush had opened Blazin
 
 Michelle lost the coin flip, but Casey opted to draw first, giving Michelle's aggressive deck the chance to go first. Casey's choice is one that is heavily debated amongst Magic players, as the card vs. turn battle is one that is not an easy choice to make. Michelle came out of the gates pretty quick, laying a turn two Shivan Zombie. Casey plays a Trapper that could only watch helplessly as the Zombie came into to deliver the beats. Michelle next played an Ancient Kavu that was tapped by the Trapper and then Shackled. Her next play was a Phyrexian Slayer that was also tapped by the Trapper and Shackled! The New Orleans Police Department would have been proud of this display of confinement. Michelle, undaunted by the prison like tactics of Casey, continues to punish McCarrel with the Zombie, and laid out a Firescreamer. Casey wasn't going down easily, though, and he matched the Kavu Firescreamer with the Protection from Kavu Shoreline Raider. It would appear to anyone not looking at Michelle's hand that he had stabilized the board, but anyone that was watching her hand knew that this game was just a matter of time for Michelle to wrap up. On her next turn she Reckless Spited the Benalish Trapper and the Raider. Casey's next play of a Vodalian Serpent (no kicker) was punked by Michelle's Shivan Emissary (with kicker). Casey tries to staunch the bleeding by Probing, but he draws only into a Tidal Visionary and a Ardent Soldier. The Visionary finds itself Zapped into oblivion and the Ardent Soldier manages to take out the Shivan Emissary. Casey plays a Crypt Angel, but he needs to block both of Michelle's creatures. When Michelle plays Blazing Specter, one of her creatures will get through, and Casey enters his scoop phase. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPNOR01/FM9bushzaps.jpg)Game 1 to Michelle 
+![](https://i.ormos.uk/db/de/dbde9eae0956d00147cf3dba74d7cdb8480a79fc6d3b4c700abde639f3726369.jpg)Game 1 to Michelle 
 
 Casey is a methodical, careful player, so even though the game was furious and with lots of exchanges of control, it had taken a while. Game 2 starts with about 30 minutes left on the clock. 
 

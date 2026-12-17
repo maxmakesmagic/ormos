@@ -48,7 +48,7 @@ render_recovery: []
 
 This year's "PT Boat" opened with Boston's Mike Bregoli feeding Toronto's Gab Tsang at an impressive draft pod that also included Zvi Mowshowitz, Waiken Soo, and Joe Weber. Bregoli is looking for his 3rd Top 8 at this show, having previously made it to the big stage at PT London and PT NY 5. Gab "The Juggernaut" Tsang is legendary for his Limited skills on the money drafting circuit, and is the only person to finish first in the swiss at two consecutive Tours - PT NY 2 and Worlds 1997. Although the players don't know it yet, Bregoli and Tsang will be paired in round one, making it particularly crucial that they best one another in this draft. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTLA01/draft1.jpg)
+![](https://i.ormos.uk/55/a7/55a78d8b87c4dfdaa18ef59301b1492c8dbbbd3005c86d2cb4776886224ec686.jpg)
 
 Starting at 12 o'clock, going clockwise, the table was: 
 

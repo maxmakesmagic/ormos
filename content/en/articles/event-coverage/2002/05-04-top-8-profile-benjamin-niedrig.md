@@ -44,7 +44,7 @@ archive_source:
   sha256: 6711256488cd5c47498b8c7057c19146e37d438bda34a1418d910c4aff145d12
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptnice02/a732.jpg)
+![](https://i.ormos.uk/92/17/9217cd96fd7d514c147fbf237a2a941d35efa3c90465b81cb0c1dca5708617ae.jpg)
 
 For Benjamin Niedrig, this past weekend in Nice has been a very pleasant surprise. This is the first Pro Tour for the 21 year old from a small town in Switzerland that is home to about four thousand people. So how does he manage to play Magic? "I play mostly with my two brothers, and Mario Steger, who is a good friend of mine. He also played this weekend." Niedrig has been playing since Fourth Edition, but he only started playing in tournaments three or four years ago. He now plays in big tournaments in Switzerland, and a few European Grand Prix. His previous top finishes were tenth at Grand Prix Cannes (which was a team event), 23rd at Grand Prix Cologne, and Top 8 at Nationals last year.
 

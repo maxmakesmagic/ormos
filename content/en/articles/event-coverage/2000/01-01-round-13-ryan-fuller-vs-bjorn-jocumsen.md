@@ -44,7 +44,7 @@ archive_source:
   sha256: b03b65efae1bf347694b32602c269e270ec9882f9ce8891aad0472f7c5c80b2b
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/EURO01/792.jpg)*Bjorn Jocumsen*
+![](https://i.ormos.uk/d7/00/d700945a32f8302608a6f146e27ee260cc045922b4271dd49655cfab1fe2ecf1.jpg)*Bjorn Jocumsen*
 
 Boy, was this an interesting match to watch and an inspired decision to make it a feature match. In just the previous hour Ryan had had a judge called on him twice by the same person, and had received a warning for one of the instances. Who was the person who called the judge? Why, Bjorn, of course.
 
@@ -66,7 +66,7 @@ Before passing back to Ryan Bjorn also made a Kavu Scout and the match was won t
 
 This time Ryan asked Bjorn to play first. The first play of this match (after a Lay of the Land on his first turn) was Jocumsen's 3/2 Kavu Scout on turn three. Once again Ryan replied with his Mournful Zombie (I checked his deck after the match and it really was better than it looked), but when it tried to block the Scout, Gaea's Might protected it and Bjorn followed up with a Pincer Spider.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/EURO01/793.jpg)*Ryan Fuller*
+![](https://i.ormos.uk/09/80/09802abb899d0907f3c0b18c09e82dcd58d7a13b095062da83372fcb5c851058.jpg)*Ryan Fuller*
 
 Ryan then made an Amphibious Kavu leaving one red mana open to bluff the singe. If he had a singe he could singe either the Spider or the Scout when they attacked, then block with the Amphibious and survive as the opposing creature would be black. Fearing the Singe - which Ryan did not even draft, by the way - the Amphibious Kavu was Slayed and the two creatures rolled in reducing the Dutchman to 14. Ryan rallied back by Terminating the Spider and casting Exotic Curse on the Kavu Scout, but a new threat in the form of a Stone Kavu hit the table and things started looking really bad again for Fuller.
 

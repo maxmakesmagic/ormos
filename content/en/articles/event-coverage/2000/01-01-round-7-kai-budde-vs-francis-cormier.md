@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a699.jpg)*Kai Budde vs. Francis Cormier*
+![](https://i.ormos.uk/f5/56/f5562c0c0f5001a15ad5fd194eaf8b4469cd681db45f414f4bd682e6ae8bc0a9.jpg)*Kai Budde vs. Francis Cormier*
 
 Combined, these two competitors have won five Pro Tours.
 
@@ -67,7 +67,7 @@ That lucky person happened to be Francis Cormier of Montreal, Quebec. Cormier ha
 
 I'm sure Kai could have played the intimidator role, grilling the less experienced Cormier, and preying on his nervousness and hesitancy. I'm sure that many lesser men in this tournament would have done just that. But Kai, a champion in all facets of the game, treated Cormier with the same gentle respect that he would any opponent.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a698.jpg)*Kai Budde*
+![](https://i.ormos.uk/40/87/40878fa6261cb14085f3b195d1f1322835bfae934832abd576fe75654dab9595.jpg)*Kai Budde*
 
 Both players had red/green decks - Kai's with Overrun, and Cormier's with Shower of Coals. Kai has a distinct advantage, however, since his spells are much cheaper that Cormier's on average.
 
@@ -85,7 +85,7 @@ Cormier kept a two-Forest fat creature draw in game 2, but had a Chatter of the 
 
 Stuck on three land, the Canadian cast a Minotaur Explorer, ditching a Rabid Elephant. Kai answered with a Springing Tiger. Cormier souped up his 3/3 with Seton's Desire and attacked Kai down to 10. Kai then brought forth his Gorilla Titan with the potential to "go large" if he flashed back his Firebolt.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a697.jpg)*Francis Cormier*
+![](https://i.ormos.uk/3f/8a/3f8a5e4fd6cc2b03b3c09c2feede741c0cd69ff6f90522d6e4179c3688fb87a7.jpg)*Francis Cormier*
 
 Cormier swung with the Minotaur again, and Kai's life was too low to afford him any chances; he double blocked, losing the Gorilla Titan. Kai played a Krosan Avenger and a Halberdier, which Cormier answered with a 3/3 Metamorphic Wurm.
 

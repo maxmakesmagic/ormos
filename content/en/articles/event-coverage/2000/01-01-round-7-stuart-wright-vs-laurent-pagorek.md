@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/GPLON01/a941.jpg)*Laurent Pagorek*
+![](https://i.ormos.uk/e7/72/e772ed817b32860c00f8ff2ba798bc9c8f87467dfccd20b0e879c08aa77c7224.jpg)*Laurent Pagorek*
 
 Stuart Wright is an up and coming player from the UK who has just qualified for his first Pro Tour. He is part of Team SecretTech who have recently taken a large proportion of this season's Invasion Block Constructed Pro Tour Qualifiers. Laurent has been to multiple Pro Tours and managed to place 6th at GP Lisbon 1999.
 
@@ -75,7 +75,7 @@ The Golem finally got killed with a Malice and the Pyre Zombie just kept on comi
 
 Stuart 1 - Laurent 1
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/GPLON01/a942.jpg)*Stuart "Harry Potter" Wright*
+![](https://i.ormos.uk/cf/83/cf836e31511036ebf767b2018072bc97c2d8383803f4f0bae1b1045a42bb8547.jpg)*Stuart "Harry Potter" Wright*
 
 Stuart went first this game and tried to get an early footing with second turn Nightscape Familiar and third turn Phyrexian Rager. The Familiar met with Fire, but next turn Laurent was shaking his head while looking at his hand and decided that the best course of action was to Terminate the Rager.
 

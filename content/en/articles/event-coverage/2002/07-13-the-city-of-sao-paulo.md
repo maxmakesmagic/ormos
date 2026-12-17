@@ -44,7 +44,7 @@ archive_source:
   sha256: 066da92b413b004ffe3869ac6c159999580a4e2e3b3e0bf794ea0cdfdaeed931
 render_recovery: []
 ---
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpsp02/991.jpg)*Avenida Paulista in all its glory.*If you are expecting anything **Magic**-related on this article you better skip all the way down to the last paragraph. We normally skip from town to town trying to give you the most in depth information about the Pro Tour circuit. But very rarely do we take the time to tell you a bit more about the cities.
+![](https://i.ormos.uk/8c/78/8c78f4feaef1ca2dfa62d55b61b3339f517fad6b29892706924363cf63c2b310.jpg)*Avenida Paulista in all its glory.*If you are expecting anything **Magic**-related on this article you better skip all the way down to the last paragraph. We normally skip from town to town trying to give you the most in depth information about the Pro Tour circuit. But very rarely do we take the time to tell you a bit more about the cities.
 
 São Paulo is a very old city, by Latin-American standards. It started of as a mission center in a plateau some seventy kms (forty-five miles for the non-metric amongst you) from the sea, founded by Jesuits priests in 1554. It was a key starting point for a movement called Bandeirantes (Flagbearers). Unlike the kamikaze white creatures, the Bandeirantes where explorers who dwelved deep in the South America's center to set up colonies. And - sadly - hunt down escaped slaves and natives.
 
@@ -54,7 +54,7 @@ Still, for three centuries, São Paulo seemed destined to the simple life of a s
 
 But then the industrial revolution stormed in. In fact, it dragged São Paulo all the way to the forefront of Brazilian progress. Exploding in wealth, mainly due to its surrounding coffee plantations, the city used the initial economical boost to create a very solid industrial basis.
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpsp02/998.jpg)*The streets of the cultural melting pot they call São Paulo.*To this day São Paulo is the heart of Brazil's economy - just as Amazonia is the World's lungs - providing more then thirty percent of the country's GNP (Gross National Product). Which is a lot if you consider that Brazil is the ninth largest economy in the world. The central avenue, called Avenida Paulista (Paulist Avenue) is the Latin-America's top business and industrial center.
+![](https://i.ormos.uk/fe/ca/fecacc02767ee73d3a775d7ec5b032e19ebf67534a13ebeeb40791a2bf46578d.jpg)*The streets of the cultural melting pot they call São Paulo.*To this day São Paulo is the heart of Brazil's economy - just as Amazonia is the World's lungs - providing more then thirty percent of the country's GNP (Gross National Product). Which is a lot if you consider that Brazil is the ninth largest economy in the world. The central avenue, called Avenida Paulista (Paulist Avenue) is the Latin-America's top business and industrial center.
 
 This boom brought people from all over the world and amongst the more than eighteen million inhabitants there are large Italian, Japanese and Lebanese communities. Already a country marked by mingling of several cultures Brazilians have little, or no, trouble accepting new ideas and ways of life. This openness is very clear in São Paulo: not only does it have the largest Japanese community outside Japan, but its pizza is called the best in the world by very knowledgeable experts (the Italian community). Even the site we are in right now is named after a Syrian city.
 

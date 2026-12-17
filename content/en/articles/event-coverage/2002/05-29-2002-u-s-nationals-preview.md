@@ -204,7 +204,7 @@ As we all know, however, **Magic** doesn't go strictly by the numbers; complaint
 
 ### 9th/10th
 
-![](http://wizards.com/sideboard/images/Worlds2001/759.jpg)
+![](https://i.ormos.uk/d1/84/d1841e3146e2c7d3b637738eb8fe3fca8317ca45b69094bc9449c863f36adc19.jpg)
 
 **Ken Ho** - "The Champ" took Japan by storm, piloting his Squirrel Nest/Upheaval deck to the top spot and solidifying himself as one of the best. Ho has struggled when it comes to Limited tournaments, failing to make Day 2 at both San Diego and Nice. He now has another chance to show his doubters that he knows what to do when he has to open the packs.
 
@@ -212,25 +212,25 @@ As we all know, however, **Magic** doesn't go strictly by the numbers; complaint
 
 ### Top 8
 
-![](http://wizards.com/sideboard/images/Worlds2001/714.jpg)
+![](https://i.ormos.uk/e0/2d/e02de2d135fabbc732990457d36eda9655836475ab2fe860d10424f8dd8cfa88.jpg)
 
 **Chris Benafel** - This man has simply owned U.S. Nationals. Back-to-back Top 8s here in Orlando are just the beginning of what Benafel has done since his second-place finish in Los Angeles back in 1999. A few Grand Prix wins and a victory with AlphaBetaUnlimited in the Team Masters competition have left Benafel with little to prove, with many already considering him among the top 5 players in the game. He has another chance this year to capture the U.S. National crown he has been so close to in the past.
 
 **Rob Dougherty** - One of the best deck builders in the world, even if he does have a thing for 61 card decks. As Dougherty stated in his recent interview on the Sideboard, he is especially skilled in breaking new Constructed formats. With all of Europe having played their Nationals tournaments, as well as a 600+ man Grand Prix in the books, this format is far from new. Still, Dougherty has been red hot and looks to bounce back strong from a mediocre finish in Nice.
 
-![](http://wizards.com/sideboard/images/MI00/838.jpg)
+![](https://i.ormos.uk/22/b4/22b48d50d155a3fb2cbf4d08fdcb8cd32baf5e5bf7ae0a2b6152b69267ea7df6.jpg)
 
 **Jon Finkel** - What can be said about the Shadowmage Infiltrator that hasn't been said 100 times? He has earned more money playing this game than any other man, and he earned the vast majority of it before the advent of the Masters series. While some are of the opinion that he is no longer the best player in the world, he still has the best résumé of all time. Finkel has amassed more Pro Tour Top 8s than anyone, as well as earning the U.S. National crown, Player of the Year title, and even the Invitational two years ago. Needing a Top 4 finish just to qualify for Worlds, don't expect Jon to fade into the darkness without a fight. The last time Nationals featured an undeveloped draft format, Finkel stood atop of the Day 1 standings going 6-0 in the draft portion and eventually taking the title. One can only imagine that another undefined draft format favors Jon immensely - look for him to rise to the top, yet again.
 
 **Eric Froehlich** - (too humble to write about myself, this profile is courtesy of my good friend, Brian Kibler) When I got a message on IRC a year ago from someone named EFro, asking me to team with him and Kyle Rose for the Team PT, I had no idea who he was. How a year can change things. When I couldn't commit to their team, the two Virginians picked up Kamiel Cornelissen as their third and made a run at the title, just barely missing the Top 4 in New York. Since then, poker has caused Kyle Rose to fall off the Pro Tour radar, but Froehlich has stepped up to fill his shoes, posting a Top 8 finish at PT-San Diego, followed by back-to-back Top 32's in Osaka and Nice. With a work ethic that has him playtesting on **Magic** Online an average of several hours a day, EFro is definitely a player to watch in the battle for the National title in Orlando. 
 
-![](http://wizards.com/sideboard/images/PTCHI00/942.jpg)
+![](https://i.ormos.uk/d7/79/d7795a11aa00cb96838f203c6e217c0325a024f1f3b4bb78a4d63a2e90c4f015.jpg)
 
 **William "Baby Huey" Jensen** - This mammoth man carries a massive résumé. With his Top 8 at Pro Tour-London, more than half a dozen Grand Prix Top 8s, a Masters win, and a Top 8 finish here last year, Huey is one of the game's elite. Quite possibly the best drafter in the country, his moving in with Dan Clegg and Brock Parker, next door to long time friend Matt Linde, has allowed him to emerge as one of the very best when it comes to Poker, Spades, and **Magic**.
 
 **Brian Kibler** - Another player known for his deck building talents, Brian Kibler has been redefining metagames for quite a while. With his column on the Sideboard, Brian has been sharing his "Top Notch Tech" with the world, proving he clearly has the ability as a deck designer. With Top 8 in each of the last three American Grand Prixs, Kibler has proved he can play with the best of them as well. He should be armed and ready with something excellent for the Constructed portion of Nationals and is already working towards breaking the draft portion.
 
-![](http://wizards.com/sideboard/images/PTNY01/871.jpg)
+![](https://i.ormos.uk/a2/84/a2846f1f449e69eccc1d2ccf056bae06b8f12cd8f7123166aa485f7086671128.jpg)
 
 **Ben Rubin** - The man who has made the finals of virtually everything, including Pro Tours, Worlds, Masters, Grand Prixs, and even the Invitational, will be fighting for one of few finals appearances he has yet to earn. Ben, who had announced he would be unable to make the trip due to a professor forcing him to be in class during Day 1 of Nationals, had a quick change of plans when his professor realized that there was no class - just one week prior to the event. While Rubin has been unable to get in as much testing and practice as he may be used to, he still remains among the very best in the world and is one of the favorites to take it all.
 
@@ -238,19 +238,19 @@ As we all know, however, **Magic** doesn't go strictly by the numbers; complaint
 
 ### Those to Look For Who Didn't Quite Make the Top 10
 
-![](http://wizards.com/sideboard/images/gpkob01/922.jpg)
+![](https://i.ormos.uk/63/da/63da7fdc2471ef42abbbe9bb153334336e2bce55975963e6029b3b4f9d5d75f6.jpg)
 
 **Alex Shvartsman** - The man with the most pro points among U.S. players and more Grand Prix Top 8s the any other, despite his Day 3 appearance with Team Illuminati earlier this season, still failed to record a single vote. Without any impressive results in individual Pro Tours, Alex will look to show that he can get it done with the best in the country, proving he deserves to be on the top of the Pro Tour points standings.
 
 **Zvi Mowshowitz** - The Pro Tour-Tokyo champion and superb deck builder seems to have lost a bit of passion for the game. Using Nice as an experimental Pro Tour featured Zvi sporting his Teroh's Faithful shirt and the quote "And all the drafters say I'm pretty fly for a white guy" on the back - the white gambit didn't quite pay off. While forcing white may not be as risky this time around, with the inclusion of the white-green set in *Judgment*, it will be interesting to see if Zvi "wears his draft on his shirt" again. Either way, he tells me he really likes his Constructed deck, so look for him near the top.
 
-![](http://wizards.com/sideboard/images/USNAT01/890.jpg)
+![](https://i.ormos.uk/d1/8d/d18d48d331e9451f442796d412331af7f6ecef1b46c9eb298cbf79431bfed7c8.jpg)
 
 **Brian Davis** - 1.5X +.5Y + 1, gaining life off his Drains, and blocking attacks that deal lethal damage may not be Brian Davis's strong points, but this man remains red hot. With consistent high finishes on the Tour, including Top 8s in both draft and Constructed, and more high finishes on the Grand Prix circuit, he won't necessarily play a perfect game, but he will play well enough to hover near the top of the standings. 
 
 **Dave Humpherys** - Rob Dougherty claimed in his recent *Sideboard* interview that Dave Humpherys is likely the best technical player on Your Move Games, and The Hump has recently been racking up an impressive string of results to back up that high praise. With his recent semifinals appearance in New Orleans and Masters Finals showing in San Diego, it seems that despite Dave's rigorous school schedule (he's currently working on his Masters thesis), he can still compete with the best of the best. If Dave could only speed up his game - his record at PT-Nice in the first draft was 1-1-2 - he'd easily be one of the top competitors for the U.S. title. 
 
-![](http://wizards.com/sideboard/images/PTCHI00/967.jpg)
+![](https://i.ormos.uk/2f/54/2f54e1f75bcffdef3d34ff103246528af9dae3466b43fd21652daec6aa67329e.jpg)
 
 **Steve OMS** - Formerly considered the number one drafter in the world, SteveO, as well as his Antarctica teammates (Jon Finkel and Dan OMS) have been suffering from a lack of finishes of late. With his brother having already fallen off the gravy train and considering giving up the game, Steve remains in the same situation as Jon, needing a Top 4 finish at Nationals to gain his invite to Worlds. 
 

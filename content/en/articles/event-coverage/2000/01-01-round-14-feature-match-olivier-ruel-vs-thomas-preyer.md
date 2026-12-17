@@ -44,7 +44,7 @@ archive_source:
   sha256: 8edaf75e32ebd420803a58b2d2efef81668b1848c52f353aa6a7f0f310cdd6f1
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gppra01/876.jpg)*Olivier Ruel*
+![](https://i.ormos.uk/ec/76/ec76ce9a34687d9e03fbff8b03e889782f066ba2c7171d2233cb2eb350e8344b.jpg)*Olivier Ruel*
 
 Olivier needed to win, and that would definitely put him in the Top 8, whereas Thomas only had to draw, but if he lost he would almost certainly finish just outside the Top 8.
 
@@ -80,7 +80,7 @@ It was tapped in his end step - Preyer attacked - Olivier was on eight - and Tho
 
 Olivier Hobbled one of the attacking Dream Thrushes, cast Allied Strategies and even Tribal Flamed the Stormscape Apprentice, but he was on such low life that it didn't appear possible he could survive, Preyer's next attack bringing him to one at the cost of a Samite Pilgrim.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gppra01/875.jpg)*Thomas Preyer*
+![](https://i.ormos.uk/eb/29/eb2984213d12affeeb83c8b13570c39c6abcc06e7e53e125a2b9474332b29ff6.jpg)*Thomas Preyer*
 
 But just perhaps there was the hope of Olivier surviving. A Protection from White Voice of All and a Stormscape Apprentice gave him exactly enough blockers but if Thomas drew one more creature it would be over.
 

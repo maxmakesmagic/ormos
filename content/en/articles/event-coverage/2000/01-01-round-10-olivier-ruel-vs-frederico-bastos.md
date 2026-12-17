@@ -44,7 +44,7 @@ archive_source:
   sha256: ba7e0e25354b1e02a735d68bf7a1d1f428b4cb248fd676df2ae72733c355b84b
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gplis02/a935.jpg)*Frederico Bastos*
+![](https://i.ormos.uk/76/52/7652d0cbc1019158da93e0572893908874f5de39a9f6c874e0b3a6dc0e5650d9.jpg)*Frederico Bastos*
 
 They have known each other from the Pro Tour for a while so the start of the round was filled with stories about the last Pro Tour, the Masters and travel. A coin toss and a handshake later they were on their way in the dreaded SuperGrow mirror match.
 
@@ -81,7 +81,7 @@ Olivier 1-0 Frederico
 
 This time it was Bastos showed of his hand to play a first turn Land Grant: Werebear, Swords To Plowshares, Land Grant, Mystic Enforcer. He followed that with a second turn Legacy's Allure.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gplis02/a936.jpg)*Olivier Ruel*
+![](https://i.ormos.uk/9e/c8/9ec8015a6c66e5c82b8384cdd566707b23f51379faccf79b4c451fcd55921612.jpg)*Olivier Ruel*
 
 Olivier played his own Allure further thickening the plot. Whoever played an important creature first would now trigger long "let me think for a bit" periods.
 

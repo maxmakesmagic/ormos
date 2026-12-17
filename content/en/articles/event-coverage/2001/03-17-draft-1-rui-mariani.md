@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gppra01/911.jpg)*Rui Mariani drafts*
+![](https://i.ormos.uk/88/27/8827a076394f23249b339a69f725041aff0eebae2e73b89ed8222b405d1e4a98.jpg)*Rui Mariani drafts*
 
 At the beginning of Day 2, there were only seven players at table one since Joost Winter, who finished day one without having lost a single round, did not show up to draft. The story behind that is available [here](https://web.archive.org/web/20010317000000/http://archive.wizards.com/article.asp?x=GPPRA01%5C891sadfeature)
 

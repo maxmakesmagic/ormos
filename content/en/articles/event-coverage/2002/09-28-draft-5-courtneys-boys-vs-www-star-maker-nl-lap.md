@@ -44,7 +44,7 @@ archive_source:
   sha256: d4ab769a186edb4abef2c19c32b0bf15752c850a283440b80448cf8c4661c79e
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptbos02/a821.jpg)
+![](https://i.ormos.uk/08/a8/08a870deb18805acdb712dadbb7ded3dfec9f62563f1df22ec1dace35c849376.jpg)
 
 <table><tbody><tr><td>Courtney's Boys</td><td><a href="http://www.star-maker.nl/lap">www.star-maker.nl/lap</a></td></tr><tr><td>Gary Wise</td><td>Frank Karsten</td></tr><tr><td>Neil Reeves</td><td>Victor van den Broek</td></tr><tr><td>Bob Maher, Jr.</td><td>Jelger Wiegersma</td></tr></tbody></table>
 
@@ -74,7 +74,7 @@ Reeves opened *Judgment* and took [Wormfang Crab](https://web.archive.org/web/20
 **Reeves:** I have no idea what they were thinking.  
 **Wise:** Those two Shades should be nuts though.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptbos02/a822.jpg)**Sideboard:** You had a choice between either taking the Butcher or giving them Llanwan, and you took the Butcher. Were you not concerned about...  
+![](https://i.ormos.uk/7b/f3/7bf325c22040373d50f77a94b215fffa1a38ced4f6dfa83ec81ec75e5711b438.jpg)**Sideboard:** You had a choice between either taking the Butcher or giving them Llanwan, and you took the Butcher. Were you not concerned about...  
 **Maher:** There's no point in giving them a Butcher and a Hybrid. They had two black players, so we couldn't give them the two black cards.  
 **Reeves:** If they only had one black player we may have taken Llawan, but it would have just been a bad Grizzly Bear in his deck. The Butcher wins that matchup a lot of the time.
 

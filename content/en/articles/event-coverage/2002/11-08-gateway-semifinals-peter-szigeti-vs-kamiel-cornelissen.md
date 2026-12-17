@@ -44,7 +44,7 @@ archive_source:
   sha256: 625555b55e346f32c5183ab09e30280eb6647050c8d35c722e3a707499c2a963
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pthou02/a969.jpg)
+![](https://i.ormos.uk/96/85/968506ceccba1a41c2525ad83d47672cbf2fd14535b8133a9edacc7b83f4b113.jpg)
 
 The penultimate round of the Masters Gateway tournament pit Peter Szigeti against Kamiel Cornelissen, two players notorious for their distinctive playstyles. Kamiel is quiet and reserved, and his "cautious" play style inspired the institution of time limits at this year's invitational. PTR is anything but reserved, having drawn more attention for his antics than for his tournament results. Both players are certainly drawing notice for their play today, however, as the winner of this match stands only one round away from a Masters berth. 
 
@@ -56,7 +56,7 @@ Kamiel sends in his Morph creature, and PTR declines to block, dropping to 16. [
 
 "This is the prerelease for Kamiel" – PTR
 
-![Harsh Mercy](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Harsh+Mercy)
+![Harsh Mercy](https://i.ormos.uk/38/8d/388d02d57388673ed6179fbbca6d37db91fde5d4ea404be5be2e003a621dfe1a.jpg)
 
 When the [Harsh Mercy](https://web.archive.org/web/20021108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Harsh+Mercy) finally resolves, Peter chooses Clerics and Kamiel soldiers, sending the [Quicksilver Dragon](https://web.archive.org/web/20021108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quicksilver+Dragon) and Kamiel's morph creature – which turns out to be [Gravel Slinger](https://web.archive.org/web/20021108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gravel+Slinger) – to the graveyard. Peter passes the turn, and Kamiel attacks with his Savior, bringing Szigeti to 13, and plays out a pair of Morph creatures, inspiring Peter to lament his perhaps premature use of [Harsh Mercy](https://web.archive.org/web/20021108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Harsh+Mercy). Peter draws and attacks with his [Fallen Cleric](https://web.archive.org/web/20021108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fallen+Cleric), trading for a face-down [Disruptive Pitmage](https://web.archive.org/web/20021108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disruptive+Pitmage), but the Zombie-Cleric is quickly returned to Szigeti's hand when he takes out the Sentinel with [Cruel Revival](https://web.archive.org/web/20021108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cruel+Revival).
 
@@ -78,7 +78,7 @@ Peter answers with [Grassland Crusader](https://web.archive.org/web/200211080000
 
 Cornelissen 1 – Szigeti 1 
 
-![Doomed Necromancer](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Doomed+Necromancer)
+![Doomed Necromancer](https://i.ormos.uk/69/20/6920a0d8e38a98d1c4b61d304c94fd4c9ec0374cd619d49c13985425296ffb3f.jpg)
 
 Game 3 saw much less interaction than either of the previous two, with neither player having a spell to cast before turn four – Peter because he had only plains and a hand full of black cards, and Kamiel because he failed to play a land on turn three. When Kamiel cycled [Lay Waste](https://web.archive.org/web/20021108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lay+Waste) on his fourth turn and still failed to come up with a third land, it was clear the end was near. That is – it would've been if Peter had anything more impressive than a [Gustcloak Skirmisher](https://web.archive.org/web/20021108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gustcloak+Skirmisher) and a [Doomed Necromancer](https://web.archive.org/web/20021108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doomed+Necromancer) to attack with. When Kamiel found a third land – and then a fourth – and took out the Necromancer with [Shock](https://web.archive.org/web/20021108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock) and started playing his own morph creatures, it looked like he might be able to get back into the game.
 

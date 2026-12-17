@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a782.jpg)*Brian Kibler vs. Matt Vienneau*
+![](https://i.ormos.uk/8d/1f/8d1f93de3a6ec148e7fe6affe0b3d72c264c7c9419859047b7a186bf1cd1f73e.jpg)*Brian Kibler vs. Matt Vienneau*
 
 Brian Kibler, champion of Dragons everywhere, arrived first at the feature match area. He commented that in his opinion, the worst three-color combinations in this format were R/B, R/U, and G/W; and that his first opponent Matt Vienneau had drafted Green/White. Just about then, Matt sat down for the match, and I inquired about the power level of the draft at their table. Both players agreed the card pool was above average, with the most fearsome deck at the table containing 2 [Beast Attack](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Beast+Attack)s, 2 [Shower of Coals](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shower+of+Coals), [Overrun](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Overrun), and [Squirrel Nest](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Squirrel+Nest). Kibler further added, "there were some weak decks at the table", with Vienneau responding, "I'm not unhappy to be playing Mr. Kibler round 1."
 
@@ -61,7 +61,7 @@ Matt presented a set of four dice, two of which were positive numbers and the ot
 
 Matt kidded Brian ("so what is it now, 6/7? 9/10?"), and accelerated his own mana on turn three with a freshly cast Deep Reconnaissance. This play revealed a third color in Matt's deck, with a Mountain joining the Forests and Plains (with [Rith, the Awakener](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rith%2C+the+Awakener) being almost synonymous with Kibler's name at this point, one must always reflect when his opponent plays the colors of Red, Green, and White). Brian attacked, and added a [Famished Ghoul](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Famished+Ghoul) to his side of the board. On his next turn, Matt simply flashed his mana searcher back, and played a Forest, bringing his land count to six against Kibler's four.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a773.jpg)*Brian Kibler*
+![](https://i.ormos.uk/56/56/5656883e862409fe5900150853925ae1015d76b535842a0c31ced620324013a2.jpg)*Brian Kibler*
 
 The game's atmosphere changed the very next turn when Brian cast [Peek](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Peek), revealing [Kirtar's Wrath](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kirtar%27s+Wrath) in Matt's hand. Suddenly it became clear why Vienneau built up his lands instead of casting one of the creatures in his hand; he was hoping to gain card advantage by clearing the board of his opponent's creatures. In fact, his play the very next turn was to cast the Wrath. Kibler cast a 2nd Peek, and knocked on his deck for good luck. Fortunes smiled on him, as he drew a [Syncopate](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Syncopate), allowing him to preserve his board position. A [Frightcrawler](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frightcrawler) and [Childhood Horror](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Childhood+Horror) later, the game was sealed.
 
@@ -81,7 +81,7 @@ Matt attacked with both of his 1/1 creatures, and Brian threw the massive serpen
 
 Brian pressed his offense with a [Childhood Horror](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Childhood+Horror), and used a [Predict](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Predict) to bring his graveyard total up to six cards. Matt recruited [Rabid Elephant](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rabid+Elephant) onto his team, and brought down a [Sandstone Deadfall](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sandstone+Deadfall) to stop some of the flying damage. He easily could afford to lose lands due to the earlier land search, and killed the Horror on the next attack phase.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a781.jpg)*Matt Vienneau*
+![](https://i.ormos.uk/4f/f3/4ff3a2bfbee1af9e617e7cb19f862d3f8fdc0fc98c7f030f3db4ad42fe7b7708.jpg)*Matt Vienneau*
 
 The game shifted into the Canadian's favor over the next few turns, as he added a [Krosan Archer](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krosan+Archer) to his side, and the game ended shortly with Brian revealing a hand full of lands.
 

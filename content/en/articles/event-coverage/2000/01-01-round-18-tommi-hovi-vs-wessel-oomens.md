@@ -44,7 +44,7 @@ archive_source:
   sha256: e35408c88c0585cebb870de503b2a5e5cd0855e36be29b937245ab61d2025d3c
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/658.jpg)*Tommi Hovi vs. Wessel Oomens*
+![](https://i.ormos.uk/fd/5f/fd5f0edf7b09778df8e45a2fb808e9f72b0ade0a19c07265b46ab9041d32f91b.jpg)*Tommi Hovi vs. Wessel Oomens*
 
 The winner of this match had a shot at Top 8, depending on tiebreakers. Ryan Fuller walked over to the spectator area and joked, "Wessel Oomens, playing Tommi Hovi for Top 8! Tommi, do you know this guy?" Hovi made sure to check his sideboard, explaining that he received a game loss last year at Worlds for forgetting to desideboard.
 
@@ -70,7 +70,7 @@ Hovi- 1 Oomens- 1
 
 ### Game 3
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/660.jpg)*Wessel Oomens*
+![](https://i.ormos.uk/e3/97/e3972c4042c7fdf5350443df7b263fcebd83c1eaed711ebaf94a8fa27d920f91.jpg)*Wessel Oomens*
 
 Oomens went first, and mulliganed his opening hand for the third time this match. While he shuffled, he said to Hovi, "I can see your smile. I know you have a Wasteland in your hand." He played Mother of Runes on turn one, and cast Tithe on second turn main phase to get a Tundra, which he played right away and used to cast Cursed Scroll. Hovi played Oath of Druids on turn two, and Oomens attempted to Erase it, but Hovi had Force of Will. Oomens played another Cursed Scroll, and was stuck at two lands. Oath of Druids activated on Hovi's turn, and got Crater Hellion, which killed off the Mother that had been attacking.
 

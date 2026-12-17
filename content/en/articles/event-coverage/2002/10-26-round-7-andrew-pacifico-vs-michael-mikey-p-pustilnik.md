@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpphi02/a935.jpg)
+![](https://i.ormos.uk/6e/3b/6e3b8fd911c922aa97cba1f2bea08b46450ace6a65e170733fa24ee29621313f.jpg)
 
 New York City's Mikey P is a long time professional player. In fact, he is the only player with a Pro Tour win, a Grand Prix win, and a Masters Series win. Andrew Pacifico is a name that hasn't surfaced recently, but some may remember the Florida resident as JSS National Champion in 1998. Coming to Philadelphia with one bye and a dream, both he and Mikey P are in the one more loss and you're out bracket at 5-1.
 
@@ -67,7 +67,7 @@ Pacifico - 1, Mikey P - 0
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpphi02/a936.jpg)
+![](https://i.ormos.uk/9c/17/9c17ab0756cddc3497568ea2865a726d06d163088ebea0dc89b0a906266f14f9.jpg)
 
 Mikey P chose to play, hoping to get enough damage in before the bombs in Andrew's deck show. Again he led with a turn 2 [Lightning Rift](https://web.archive.org/web/20021026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Rift), but Andrew had a play before turn 5 in the form of [Wellwisher](https://web.archive.org/web/20021026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wellwisher). The elf was promptly killed by Mikey through cycling [Swat](https://web.archive.org/web/20021026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swat) and activating [Lightning Rift](https://web.archive.org/web/20021026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Rift). The [Lightning Rift](https://web.archive.org/web/20021026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Rift) was activated using an [Island](https://web.archive.org/web/20021026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island), as Mike had switched from white to blue. Andrew cycled [Krosan Tusker](https://web.archive.org/web/20021026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krosan+Tusker) and took 2 to the head for his efforts thanks to the [Lightning Rift](https://web.archive.org/web/20021026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Rift).
 

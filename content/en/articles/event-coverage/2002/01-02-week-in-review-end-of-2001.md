@@ -163,7 +163,7 @@ One of the most anticipated North American Grand Prix tournaments (among the han
 
 Over 450 players attended this Extended Grand Prix - a very reasonable showing for a West Coast tournament (those tend to draw somewhat less of a crowd than East Coast Grand Prix). The metagame was heavily influenced by Pro Tour-New Orleans, with plenty of players running the winning Donate deck, and many others using Tomi Walamies's Call of the Herd control deck, which had been labeled "Operation Dumbo Drop" by some witty player. There were also plenty of Junk decks, several of which made it into the Top 8, taking advantage of a very control-oriented field. But it was Sol Malka's rogue creation - a green-black deck called "The Rock and its Millions" that took the gold.
 
-![](http://www.wizards.com/sideboard/images/gplv01/184CoverShot.jpg)
+![](https://i.ormos.uk/50/83/5083a7d6c605142520713e686378cd6587d025c4529e67531903665c75667c72.jpg)
 
 Malka is well known for designing and playing rogue decks. He tends to play creature utility, such as Living Death-based decks. 'The Rock' has been around for a couple of years now, with Malka navigating it across various Standard and Extended metagames. Mike Flores chose to play this deck in a Grand Prix trial a week before Las Vegas. He surprised his opponents, and probably himself, by not losing a game as he earned a three round bye. The byes did not help Flores make Day 2 of GP-Las Vegas, but he did use the deck to win a Pro Tour Qualifier on Sunday. Another New Yorker known for playing rogue decks - Mike Pustilnik - picked up The Rock and used it in Las Vegas, adding a Choke main deck. Although plenty of blue decks were played, none made the Top 8, and there were no Donate anywhere in the Top 16 - a surprise to be sure, since it was generally considered the best deck in the format.
 
@@ -175,7 +175,7 @@ Among other notable Top 32 finishers were Mexico's Gerardo Godinez (foreign play
 
 Held during the same weekend as Grand Prix-Vegas, Curitiba still managed to attract several pros from outside of South America. Ryan Fuller, Antoine Ruel, Olivier Ruel, and I were the four visitors in the field of 300+ players from Brazil, Argentina, Uruguay and Chile. 
 
-![](http://www.wizards.com/sideboard/images/GPCUR01/a894.jpg)
+![](https://i.ormos.uk/70/07/70072a026e19bacec93b5acca1945568132cf683bbd0e21de9af5b9705d33db4.jpg)
 
 Much like in Vegas, Donate was among the most popular decks. Like in Vegas, it failed to earn any Top 8 finishes and, I am reasonably certain, there were no more than one Donate deck in Top 16. It was not a rout for the pros though - Fuller finished 23rd and Olivier Ruel dropped out during Day 2, once he no longer had a chance at finishing in the money. Antoine Ruel however, piloted his Walamies deck to a third place finish. He remained near the top of the standings for much of the tournament, falling to the eventual champion Guilherme Dei Svaldi. 
 
@@ -213,7 +213,7 @@ On December 1, Fact or Fiction has been added to the list of cards restricted in
 
 ### 2002 Grand Prix Locations Announced
 
-![](http://www.wizards.com/grandprix/images/NEW_GP.jpg)
+![](https://i.ormos.uk/41/ec/41eca202de4e516b06754ce34fd4d4dcf551260fd3dedaf603f6585fafc3bbf2.jpg)
 
 Grand Prix locations for 2002 were posted on the Wizards of the Coast web site last week. North American players can look forward to playing in Houston, Tampa, Milwaukee, New Jersey, Cleveland, Philadelphia and Los Angeles. European players will enjoy such Grand Prix locations as Lisbon, Heidelberg, Antwerp, Barcelona, Naples, London, Hamburg, Copenhagen, and Reims. Asian Grand Prix will include Fukuoka, Kuala Lumpur, and Nagoya. 
 

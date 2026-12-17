@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 6
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/649.jpg)*The Dutch Team drafts*
+![](https://i.ormos.uk/dc/14/dc14b4c39ab597fd3075637e1750cc797de4bbe5fd74dc9282280c077c46da01.jpg)*The Dutch Team drafts*
 
 The Netherlands came into Saturday with a 12-point lead in the team competition, but with the points increased for the Team Rochester Draft, that amounts to just a single individual match. They took on Team U.S.A. in the first of Saturday's four rounds. Wednesday, Thursday, and Friday were really just for positioning. It's the twelve matches on Saturday at twelve points each that will really determine which two teams get to play for the title on Sunday.
 
@@ -106,7 +106,7 @@ This seemed like a great pack for team USA. They got five great cards for their 
 
 <table><thead><tr><th colspan="3"></th></tr></thead><tbody><tr><td>Van de Logt</td>&#10;			<td>Pouncing Kavu</td>&#10;			<td> </td>&#10;		</tr><tr><td>Remie</td>&#10;			<td>Annihilate</td>&#10;			<td>Rogue Kavu</td>&#10;		</tr><tr><td>Karsten</td>&#10;			<td>Probe</td>&#10;			<td>Dismantling Blow</td>&#10;		</tr><tr><td>Blackwell</td>&#10;			<td>Viashino Grappler</td>&#10;			<td>Yavimaya Barbarian</td>&#10;		</tr><tr><td>Hegstad</td>&#10;			<td>Vodalian Serpent</td>&#10;			<td>Tidal Visionary</td>&#10;		</tr><tr><td>Harvey</td>&#10;			<td>Harrow</td>&#10;			<td>Fertile Ground</td>&#10;		</tr></tbody></table>
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/650.jpg)*The US Team drafts* I was a little surprised when the Dutch gave the double-black removal spell to their five-color green player. Five-color decks seem good at getting one of each color and a lot of green, but getting a second black mana might be challenging. I think they feared that the Annihilate would be wasted in van de Logt's deck since Blackwell is running black and the Annihilate only hits non-black creatures. However, Blackwell's creature-base was mostly red at this point so I thought they would have been better off with Annihilate in van de Logt's deck, Harrow in Remie's, and Pouncing Kavu heading over to the other team instead of Harrow. Harvey's wheel of Harrow-Fertile Ground helped his deck out tremendously as it was his first and he wound up with only one Quirion Explorer for mana fixing during all of Planeshift and Apocalypse.
+![](https://i.ormos.uk/ac/e9/ace97b0059b9957e90499a437fa5e076cce6b24bb019cbc0354085af102d713e.jpg)*The US Team drafts* I was a little surprised when the Dutch gave the double-black removal spell to their five-color green player. Five-color decks seem good at getting one of each color and a lot of green, but getting a second black mana might be challenging. I think they feared that the Annihilate would be wasted in van de Logt's deck since Blackwell is running black and the Annihilate only hits non-black creatures. However, Blackwell's creature-base was mostly red at this point so I thought they would have been better off with Annihilate in van de Logt's deck, Harrow in Remie's, and Pouncing Kavu heading over to the other team instead of Harrow. Harvey's wheel of Harrow-Fertile Ground helped his deck out tremendously as it was his first and he wound up with only one Quirion Explorer for mana fixing during all of Planeshift and Apocalypse.
 
  
 

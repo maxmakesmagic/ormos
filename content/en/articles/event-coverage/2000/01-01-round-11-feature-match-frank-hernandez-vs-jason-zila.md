@@ -44,7 +44,7 @@ archive_source:
   sha256: 1ffef3a3b92168df3f59af32aca2c26b793916ec5b0609e9321dc28c8b3164f9
 render_recovery: []
 ---
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/USNAT01/787.jpg)*Frank Hernandez vs. Jason Zila*
+![](https://i.ormos.uk/62/47/6247f440222eb892729d458ca24d1bc8383d042c5d43bd860f0368c6258535da.jpg)*Frank Hernandez vs. Jason Zila*
 
 Frank Hernandez disappeared off the Pro Scene after helping Team USA win the World Championships last year, but he came back to defend his spot and is, by most accounts, proving he is no one-hit wonder with a 7-3 record to this point. His opponent, Jason "Super Z" Zila is also not a fixture on the professional circuit, but he was a top player back in the day, and is attempting another comeback, not unlike Michael Jordan.
 
@@ -54,7 +54,7 @@ Zila won the roll and went first, leading off with the classic Fires opening of 
 
 A third Assault from Hernandez offed Z's 2/2 Kavu Titan, and then a Tangle Wire hit the table and threatened to lock down Z's mana for the next several turns. Through all this, the Sentinel kept banging away for 2 per turn.
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/USNAT01/788.jpg)*Jason Zila*
+![](https://i.ormos.uk/82/f3/82f38d6b6b725da6c0cc8cb0f52f429f192c84253cf3b45d010f6f3c05f37aaf.jpg)*Jason Zila*
 
 Frank added a Kris Mage and an Elvish Lyrist to the table while Z was trapped under the Wire. Zila eventually got three mana free and cast a Thunderscape Battlemage with no kicker just to get a body into play. "I feel like I'm playing sealed deck," he lamented.
 

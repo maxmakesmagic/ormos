@@ -217,7 +217,7 @@ TJ Collectibles over at Milford, MA hosted a very fun event last weekend. New En
 
 Last week's question:
 
-![](http://www.wizards.com/sideboard/images/gpmil02/948.jpg)*What ex-Magic R&D member competed at Grand Prix: Milwaukee?*
+![](https://i.ormos.uk/1e/d6/1ed6ac22c142132b86cf1258862a7d51430801df5641870d48a515f5bbd1e8aa.jpg)*What ex-Magic R&D member competed at Grand Prix: Milwaukee?*
 
 Mons Johnson (of Mons's Goblin Raiders fame) played at the Grand Prix and did very well, fighting for Day 2 in the last round. Like other WotC employees, Johnson could not play in sanctioned tournaments for a while after leaving his job at R&D. Now that the grace period has ended, he can feel free to go pro.
 

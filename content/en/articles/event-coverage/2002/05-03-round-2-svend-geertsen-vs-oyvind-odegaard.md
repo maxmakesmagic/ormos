@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptnice02/a956.jpg)
+![](https://i.ormos.uk/65/0c/650c122edeebce9232a367a9c56aacdba19a7995175503f0fdd9b6047763e817.jpg)
 
 Svend Geertsen of Denmark used to be one of the very best, but his studies at university have limited the time he can devote to Magic, so now he only attends limited PT's. His opponent, Norway's Oyvind Odegaard, was a member of last years Worlds Team runner-up, and has been enjoying a decent level of success since.
 
@@ -67,7 +67,7 @@ The Norwegian had been drawing a steady stream of creatures, though, and added a
 
 Svend had his own ideas, sending in a [Krosan Archer](https://web.archive.org/web/20020503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krosan+Archer) and a [Cephalid Aristocrat](https://web.archive.org/web/20020503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cephalid+Aristocrat) with [Twigwalker](https://web.archive.org/web/20020503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Twigwalker) backup. Oyvind blocked the Archer with his Zealot, trading it for the [Twigwalker](https://web.archive.org/web/20020503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Twigwalker).
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptnice02/a955.jpg)
+![](https://i.ormos.uk/2d/65/2d6509f249830b3447c71e11b583fcaaacdb1b1894e1e73b82e1117f5bac52fd.jpg)
 
 Svend attacked again with the Aristocrat; Oyvind tried to [Second Thoughts](https://web.archive.org/web/20020503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Second+Thoughts) it, but Svend had [Rites of Refusal](https://web.archive.org/web/20020503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rites+of+Refusal), so Oyvind was reduced to using his Torturer to prevent one point of damage. The "milling" effect of the Aristocrat, however, had given Svend threshold, so he discarded a card to [Ghostly Wings](https://web.archive.org/web/20020503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghostly+Wings), returning his Tiger and recasting it as a 5/5.
 
@@ -86,7 +86,7 @@ Oyvind played a turn two [Frightcrawler](https://web.archive.org/web/20020503000
 
 "I have it all," replied the Norwegian.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptnice02/a952.jpg)
+![](https://i.ormos.uk/6d/89/6d8942822104e496a713d371ff1f0909e7d27b2e9dc2f608c7096654b9456849.jpg)
 
 Svend made the smart play of casting [Churning Eddy](https://web.archive.org/web/20020503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Churning+Eddy) before attacking, setting Oyvind's [Gallantry](https://web.archive.org/web/20020503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gallantry) plan back two turns. On his next turn he played an Aristocrat, and then [Centaur Chieftain](https://web.archive.org/web/20020503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Centaur+Chieftain) the turn after. [Sylvan Might](https://web.archive.org/web/20020503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Might) saw to it that the Aristocrat busted through Oyvind's [Blessed Orator](https://web.archive.org/web/20020503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blessed+Orator). A continuous supply of large creatures from Svend prevented Oyvind from ever regaining his footing.
 

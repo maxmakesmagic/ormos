@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/masterssd02/a910.jpg)*Steve O'Mahoney-Schwartz vs. Patrick Mello*
+![](https://i.ormos.uk/73/8d/738d08582bcfba56738de91ca8a1237b45ce5139f4df34d54e570222c1014e0b.jpg)*Steve O'Mahoney-Schwartz vs. Patrick Mello*
 
 Steve O wasn't originally slated to be in this event, but after sweeping through the six rounds of the Gateway tournament, he had secured himself a seat and $2000. A first-round thrashing of reigning World Champion Tom van de Logt earned Steve a few more thousand dollars and a shot at Patrick Mello.
 

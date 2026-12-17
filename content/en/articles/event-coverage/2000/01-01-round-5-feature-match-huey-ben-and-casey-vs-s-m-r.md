@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *by Randy Buehler* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/PTNY0001/Images/781.jpg)
+![](https://i.ormos.uk/d8/e7/d8e73728659bd39270959da45d23a263e405798078bf34c114c5dc9794b17093.jpg)
 
 Svend Geertsen and his teammates were celebrating when Billy "Baby Huey" Jensen played a forest and a mountain on his first two turns. They thought Geertsen's red/green deck was ideal for the mirror match. However, in game 1 it was Huey's Kyren Negotiations that looked special. 
 

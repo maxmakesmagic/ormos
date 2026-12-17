@@ -48,7 +48,7 @@ With the tournament sneaking closer and closer to the cut to the top 8, every ma
 
 **Game 1**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ausnat01/941.jpg)
+![](https://i.ormos.uk/d1/fa/d1fa28b2df171e10fe3d328590935faa83ed14f8ffbd3c0d8b92f7c739d55679.jpg)
 
 In typical fires fashion Nadebaum opened game one with Forest, Bird of Paradise. Collins played nothing but lands and counters for the first 4 turns in Nether-Go fashion while Nadebaum kept his quick start going with a River Boa that snuck through the Counters. After the River Boa Nadebaum's Blastoderm, Fires and two Saproling Bursts were all countered by Power Sink, CounterSpell, PowerSink and Foil.
 

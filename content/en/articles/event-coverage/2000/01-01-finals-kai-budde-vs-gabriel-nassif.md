@@ -44,7 +44,7 @@ archive_source:
   sha256: b9d1c04e22a915c65740e8b282df566f8825160e3a9236e13325360f098fa4e4
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPLON01/a868.jpg)*Kai Budde vs. Gabriel Nassif*
+![](https://i.ormos.uk/6b/cf/6bcf453b093693f0e66e241d62e6f75be7857a85b3b7e28cb175a17ae9d78660.jpg)*Kai Budde vs. Gabriel Nassif*
 
 ### Game 1
 
@@ -58,7 +58,7 @@ Gabriel needed to look for answers of his own and used Prophetic Bolt. He took a
 
 Kai began to run out of land, though, dropping to six in play as Gab kept forcing him lower each time he attacked. He spent his turns looking for a solution with Worldly Counsel and appeared frustrated not to have drawn into a Void.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPLON01/a866.jpg)*Kai Budde*
+![](https://i.ormos.uk/cf/8b/cf8bfc72a71b813797b4e339f0b31d4a8a8d4f077c36eac414611f89ef206fa5.jpg)*Kai Budde*
 
 Gabriel tried for another Lightning Angel but Kai used the Evasive Action in his graveyard to stop it and looked nervous while counting his land in play. He then tried to cast a Harrow but the judge pointed out that he had already played his spell for the turn due to Agenda, and used some of the three mana in his pool to activate his Trenches.
 
@@ -80,7 +80,7 @@ Kai 1 - Gabriel 0
 
 Gabriel started to put on the pressure early with a second-turn Galina's Knight which started to attack while Kai fixed his mana with Lay of the Land and Chromatic Sphere. After much thinking he made a second Galina's Knight and thought for a long time about what land to play, settling on a Battlefield Forge, obviously worried about Destructive Flow. Kai's answer to the Knights was a Pernicious Deed which gave Gabriel pause for thought although it didn't get activated during his next attack. An Ice forced Kai to use his mana to play Worldly Counsel and Gab used his chance to play a Skizzik with kicker. Kai activated the "disk" to kill the Knights and next turn played a Collective Restraint. Gab had the Aura Blast for it though and gleefully removed it and summoned a Lightning Angel to which Kai scooped up his cards.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPLON01/a865.jpg)*Gabriel Nassif*
+![](https://i.ormos.uk/3b/1a/3b1ad3f00ba3423a20d0bcf048c356838f30717e07f3ebdbfcb3d5fac6805452.jpg)*Gabriel Nassif*
 
 ### Game 3
 

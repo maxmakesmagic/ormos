@@ -44,7 +44,7 @@ archive_source:
   sha256: a3d69521cc4dc8ead2e0e7a385b6f7ea70fc726f3ecaa2b9689d5992663e8dcf
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/630.jpg)*The Canadian Team drafts*
+![](https://i.ormos.uk/77/5f/775fe365cbdd9ae69e8116c4faaca13758d420256abb29615245f41cd05c2207.jpg)*The Canadian Team drafts*
 
 Many people had their eye on Team Canada coming into the Worlds team competition. The hometown team had as good a one-two punch as any other country with Terry Tsang and Elijah Pollock, they made the finals last year, and they're the only team other than the US to ever win this competition. However, with just three Rochester Draft rounds to go, the Canadians were a disappointing 10th place. Since each match on Saturday is worth 12 points, they could still mount a charge, but they needed to start immediately. Their opponents were from Finland - one of the traditional powers of European Magic, national champion Tomi Walamies is fresh off a 3rd place finish at Euro's.
 
@@ -104,7 +104,7 @@ Here come "Black-a-lyte" #3 for Walamies and Perala should enjoy that Serpent in
 
 <table><thead><tr><th colspan="3"></th></tr></thead><tbody><tr><td>Lount</td>&#10;			<td>Hunting Drake</td>&#10;			<td>Thornscape Familiar</td>&#10;		</tr><tr><td>Pollock</td>&#10;			<td>Questing Phelddagrif</td>&#10;			<td>Stormscape Familiar</td>&#10;		</tr><tr><td>Tsang</td>&#10;			<td>Magma Burst</td>&#10;			<td>Aura Blast</td>&#10;		</tr><tr><td>Wall</td>&#10;			<td>Nightscape Battlemage</td>&#10;			<td>Darigaaz's Charm</td>&#10;		</tr><tr><td>Perala</td>&#10;			<td>Silver Drake</td>&#10;			<td>Samite Pilgrin</td>&#10;		</tr><tr><td>Walamies</td>&#10;			<td>Volcano Imp</td>&#10;			<td>Singe</td>&#10;		</tr></tbody></table>
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/629.jpg)*The Finnish Team drafts* The Canadians considered several options for this pack. All of them involved Tsang drafting Magma Burst, but they debated whether perhaps Lount should take the big hippo while Pollock took Silver Drake. Up until this point, Pollock had no green cards for his blue-white deck, but he did have a Tribal Flames and a Lightning Dart. With Apocalypse coming up soon, I thought they would have been better off leaving Pollock's deck as a "wedge deck" (a friendly pair plus their shared enemy) instead of turning it into an allied triple.
+![](https://i.ormos.uk/33/bb/33bbd1d9e11d507afc69b81edce126ca1011d5c2084b1c4896bec56e63898a72.jpg)*The Finnish Team drafts* The Canadians considered several options for this pack. All of them involved Tsang drafting Magma Burst, but they debated whether perhaps Lount should take the big hippo while Pollock took Silver Drake. Up until this point, Pollock had no green cards for his blue-white deck, but he did have a Tribal Flames and a Lightning Dart. With Apocalypse coming up soon, I thought they would have been better off leaving Pollock's deck as a "wedge deck" (a friendly pair plus their shared enemy) instead of turning it into an allied triple.
 
  
 

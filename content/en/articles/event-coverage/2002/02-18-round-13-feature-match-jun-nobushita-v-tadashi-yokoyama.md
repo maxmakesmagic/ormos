@@ -46,7 +46,7 @@ render_recovery: []
 ---
 It's a tough situation in the final round. The top eight players have all intentionally drawn, leaving thirty-one points as the cutoff. Even then, a victory from a twenty-eight pointer might not be enough to secure a berth. Jun "The Japanese Mike Long" Nobushita is hoping it will be. Across from him sits Tadashi Yokoyama of Osaka. Yokoyama's been sharpening his game, apprenticing under some of the best mages in Osaka. He very nearly struck gold at Grand Prix - Hiroshima, but was knocked out in the final round by eventual finalist Masaya Mori. Though his twenty-seven points mean he can't make Top 8, the invitations are likely to pass down, giving him a ticket to the Tour.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpfuku02/914.jpg)
+![](https://i.ormos.uk/6a/61/6a61fe31d8bd64b50748085246f76415a998afaa7943be0b0702b6c76927930c.jpg)
 
 Nobushita started the beats with [Aquamoeba](https://web.archive.org/web/20020218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aquamoeba) and [Skywing Aven](https://web.archive.org/web/20020218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skywing+Aven). Yokoyama blunted the force with [Pilgrim of Justice](https://web.archive.org/web/20020218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pilgrim+of+Justice) and [Hallowed Healer](https://web.archive.org/web/20020218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hallowed+Healer).
 
@@ -60,7 +60,7 @@ Nobushita boarded in some black removal for the second game, knowing that trick 
 
 Unfortunately, Nobushita's transformative splash had left him without plains, and worse, he didn't have a fourth land to bring his Broker online. Yokoyama kept up the pressure with [Aven Flock](https://web.archive.org/web/20020218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aven+Flock) and [Cephalid Scout](https://web.archive.org/web/20020218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cephalid+Scout). Finally, Nobushita found a plains, and hoped his [Hallowed Healer](https://web.archive.org/web/20020218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hallowed+Healer) would give him the time he needed.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpfuku02/910.jpg)
+![](https://i.ormos.uk/df/c0/dfc09c14f32672e20653f6c49e9ac2614ff95a19c29cbf76ffa06c44af3ee2da.jpg)
 
 Yokoyama piled it on. Pitching [Teroh's Faithful](https://web.archive.org/web/20020218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Teroh%27s+Faithful) to give his Wanderer pro-blue, he swung in with everything. [Cephalid Retainer](https://web.archive.org/web/20020218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cephalid+Retainer) made sure he could keep Nobushita short on blockers. Though Nobushita had lands a-plenty, he could only stop most of the damage. When Yokoyama hit four islands, it was over.
 

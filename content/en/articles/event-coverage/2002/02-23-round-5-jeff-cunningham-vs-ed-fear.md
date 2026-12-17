@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gptam02/a127fm5cunnngham.jpg)*Jeff Cunningham* Jeff Cunningham is fresh off his Top 8 at Pro Tour-San Diego, but perhaps is more known for his current participation is "Magic Colony." Ed Fear is recently off of a one-year suspension from the DCI but has already qualified for PT-Nice with a PTQ win just a couple of weeks ago.
+![](https://i.ormos.uk/54/7a/547aa37e1a7a795b594e3a04ee865aed615e7af949b6b2b092bdccc6a1d9aff5.jpg)*Jeff Cunningham* Jeff Cunningham is fresh off his Top 8 at Pro Tour-San Diego, but perhaps is more known for his current participation is "Magic Colony." Ed Fear is recently off of a one-year suspension from the DCI but has already qualified for PT-Nice with a PTQ win just a couple of weeks ago.
 
 Fear doesn't like his deck. "With Llawan \[Cephalid Empress\] I have to play against all the blue mages I can." Cunningham said...well, Jeff is pretty quiet.
 
@@ -67,7 +67,7 @@ Fear once again chose to play first, and was under early pressure from an Escape
 
 On Fear's 5th turn he went for an Aven Windreader, looking to fly over Cunningham's team, but the Canadian had Syncopate. Cunningham was forced to discard a Springing Tiger and a Seton's Desire the following turn when Fear cast Last Rites, slyly discarding an Obsessive Search, negating the card loss.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gptam02/a126fm5fear.jpg)*Ed Fear*Fear tapped out to cast Organ Grinder and Escape Artist on his next turn, however Cunningham had the answer with Engulfing Flames; first on the OG at the EOT (remind you of the PTR-EDT match?) and then, on his turn for the Escape Artist.
+![](https://i.ormos.uk/4f/2b/4f2b7c2832fc89b52eabae29241ca191e07ebf44f597e94ec1bb9897c090d328.jpg)*Ed Fear*Fear tapped out to cast Organ Grinder and Escape Artist on his next turn, however Cunningham had the answer with Engulfing Flames; first on the OG at the EOT (remind you of the PTR-EDT match?) and then, on his turn for the Escape Artist.
 
 The game was at a near standstill, save for Cunningham's Escape Artist until Cunningham drew Llawan again, and bounced Fear's Sentinel and the green creatures could attack again.  
  Fear had no answer for the Empress and packed up his cards.

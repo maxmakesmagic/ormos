@@ -44,7 +44,7 @@ archive_source:
   sha256: 06523b024a3ddce4f520a8087278f821693de6906dce845fc0e5637201314087
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/636.jpg)*Michael Pustilnik vs. Janosch Kühn*
+![](https://i.ormos.uk/a6/e4/a6e4510b692f7c77d7b5168902172e103ff25d6624bef13228f839f114f1b20f.jpg)*Michael Pustilnik vs. Janosch Kühn*
 
 Straight from the first draft table to your screen the man who use Rats to crush a Dragon versus one of Germany's top players. They were both with eighteen points (6-2) heading into this round and the winner would have a much easier road to the fabled Intentional Draw zone.
 
@@ -60,7 +60,7 @@ Mikey 1-0 Janosch
 
 **Game 2**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/635.jpg)*Michael Pustilnik*
+![](https://i.ormos.uk/19/18/1918cbb1c492044ced15380ccf1812aba5e051f8cb443fd928265bbc807080ce.jpg)*Michael Pustilnik*
 
 Kühn played a second turn Quirion Elves naming Black followed by a Kavu Runner that went straight into the Red Zone. Pustilnik was in further trouble when he couldn't draw his third land and was forced to discard a Kavu Recluse. Janosch played an Amphibious Kavu to capitalize on that fact. Mikey then got his third land, also is third Swamp, and played a Do or Die splitting the creatures into the following piles: 
 
@@ -81,7 +81,7 @@ Still with forty-five minutes in the clock, they shuffled in silence with no add
 
 A second turn Rats nabbed a Mountain and attacked twice before getting Zapped out of the table. Janosch then played his first creature, an Amphibious Kavu but Pustilnik had a bigger Kavu: a 4/3 Mire Kavu. The American liked the 4/3 so much that he played another one, this time an Urborg Shambler. Janosch found a blocker for both of them in a kicked, first striking, Pouncing Kavu. With the first striker holding him back, Mikey had to redo his game plan.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/634.jpg)*Janosch Kühn*
+![](https://i.ormos.uk/4a/46/4a46e8518e4789cb5fd3cf08f7dca89b0db537365a1c653108a2f0508da9125c.jpg)*Janosch Kühn*
 
 That looked easy when he tried to kill the Pouncing with a Flametongue Kavu, but Janosch showed his stuff. He was ready with an Explosive Growth to save his vital blocker. After much hesitation the German played a tick-tacking Smoldering Tar tightening the lock that kept Mikey's huge monsters back. The American could only answer by adding a Rogue Kavu to his side that Kühn quickly matched with an Hunting Kavu.
 

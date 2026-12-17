@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gprio01/952.jpg)*Damian Brown-Santirso*
+![](https://i.ormos.uk/2c/e4/2ce4b8c81533f132648a3f3d9bb56415cf80fceed57ab56760af8a06f35b0d27.jpg)*Damian Brown-Santirso*
 
 Damian's draft began with a mediocre booster. The only cards that caught his eye were Power Armor and the pack's lone blue card, Stormscape Apprentice. He flipped between the two, almost drafting the Armor. He reversed his decision as the judge gave the instruction to pick. Afterward he told me that not only did he want to play blue, but passing a pack without blue cards would send strong signals to the players on his left, giving him strong blue picks later in the draft.
 

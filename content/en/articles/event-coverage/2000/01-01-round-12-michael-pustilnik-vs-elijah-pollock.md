@@ -44,7 +44,7 @@ archive_source:
   sha256: 15ce4e7d019719466fed7bfb3ef9425590f2f2016863fd051ae21f4ebd689cd2
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/747.jpg)*Michael Pustilnik vs. Elijah Pollock*
+![](https://i.ormos.uk/e9/b8/e9b81aee0c675e6eff303fcd8fcb51842e18803656fc2153300a86e6a956b2c1.jpg)*Michael Pustilnik vs. Elijah Pollock*
 
 "Mikey P" went pro this year, and it definitely paid off. He made Top 8 at Pro Tour-Chicago, and won Pro Tour-Los Angeles. Since then, he hasn't done as well on the Tour, but he is coming off a 4th place finish at Grand Prix Columbus last week. Elijah Pollock is a member of the Canadian National team, and more importantly, is just happy to finally have a Feature Match. He came in second at Canadian Nationals, but didn't have one match covered for the Sideboard all weekend.
 
@@ -79,7 +79,7 @@ As the players shuffled, Pustilnik discussed with Pollock whether or not he shou
 
 ### Game 3
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/745.jpg)*Michael Pustilnik*
+![](https://i.ormos.uk/04/51/0451fd2b9bde13baff8965a9596e881be26d03a5b54efedd70bbdcb520666245.jpg)*Michael Pustilnik*
 
 Pollock had to mulligan his opening hand, and while he shuffled, Pustilnik showed me a slow draw that contained Shivan Emissary, Thunderscape Battlemage, and no other creatures. Pollock played Razorfin Hunted on turn two, and Pustilnik cycled Aggressive Urge on end step. Coastal Drake showed up on turn three, while Pustilnik's turn four resulted in nothing being played. The Hunted and Drake now went to work, dealing some damage to Pustilnik. Things didn't look too bad, as Mikey P untapped, and played Pernicious Deed.
 

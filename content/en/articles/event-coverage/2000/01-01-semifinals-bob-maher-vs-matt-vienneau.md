@@ -44,7 +44,7 @@ archive_source:
   sha256: ea565fc34123165cee3c18da8e8e4948ee3a8dc5c4c71ed7f9522d0baa7f00d4
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPDET01/sf2c.jpg)*Bob Maher vs. Matt Vienneau*
+![](https://i.ormos.uk/84/8f/848f6ea03389f150c8165814030a3689a36c5ca3c14246a939dae4c13e27d656.jpg)*Bob Maher vs. Matt Vienneau*
 
 Matt Vienneau and Bob Maher immediately agreed on one thing as soon as he sat down at the table: the sweet spot at the draft table is to Huey's left! Billy Jensen hooked up Maher with a sick black/red deck at the last draft table during the Swiss, and Jensen hooked up Vienneau with red/black/blue at the Top 8 draft. Vienneau and Maher talked trash for most of the match - Maher insisted that Vienneau should concentrate on his cards or else his play might get "even worse." Matt retorted that that's "not possible." Maher acknowledged that Vienneau does have his number in tournament matches - Vienneau even beat Maher in Tokyo after Vienneau switched his red/black on red/black mirror match sideboarding strategy to the one Maher had used to beat him in game 2!
 
@@ -52,7 +52,7 @@ It was déjà vu for Maher when Vienneau played turn 5 Thunderscape Battlemage w
 
 Vienneau made another "trademark mistake" when he played Soul Burn for 1 on Thunderscape Apprentice and Maher just used its green ability to pump itself up to 2/2. Both players commented that Maher was surely screwed now because Vienneau's reputation is for playing badly but winning anyway. Vienneau finally got rid of Apprentice by Recoiling it then putting the Battlemage on top of his library again and finally knocking it out of Maher's hand. he had to tap an additional mana to set up a regeneration shield on his familiar since he tapped too much mana for his Battlemage, but the 1/1 was finally dead. Huzzah! With Vienneau tapped out for no good reason, Maher swarmed him, killed three creatures each, and got Vienneau down to 10. When Vienneau cast Probe (no kicker, since Maher had no cards) and discarded Rushing River and Soul Burn because those were his *bad* cards, Maher was quite dejected. Magma Burst is so good that even Matt Vienneau can't screw it up. (The other card he kept was Shivan Emissary.)
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPDET01/sf2d.jpg)*Bob Maher*
+![](https://i.ormos.uk/82/e5/82e5381456c5f5666d3bf517a291437f3b3f8e3f329b50c4250dcefa4f869f20.jpg)*Bob Maher*
 
 These are trained professionals, ladies and gentlemen, don't try this at home.
 

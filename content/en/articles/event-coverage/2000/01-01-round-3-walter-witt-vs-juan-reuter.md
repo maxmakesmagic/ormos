@@ -44,7 +44,7 @@ archive_source:
   sha256: ed86bc15794e45c477a516ad9b1833fbe7d50ecdc775c691df9db9d1d2ce5d1f
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpstg01/980.jpg)*Walter Witt vs. Juan Reuter*
+![](https://i.ormos.uk/6f/b2/6fb2c51a84296323299747df36eaa482d1f7ab712bb7cd9ee6e29ac66bfedb09.jpg)*Walter Witt vs. Juan Reuter*
 
 These two Chilean players are well known in South America, gathering quite a large crowd to watch the local talent. Witt is one of Chile's finest, attending Worlds this year and finishing 2nd place at Grand Prix Buenos Aires. Reuter is less well known outside of his own country, but he's been considered one of the people to watch at this event. Witt is playing a minimal creature Black/Red/Blue control deck, similar to the deck played by Alex Borteh. Reuter is playing Trenches Control, made famous by Ben Seck.
 
@@ -54,7 +54,7 @@ In matches like this one, that can often spell the end. Reuter cautiously put ou
 
 This didn't stop the Trenches though. A Rage backed up the token-beatdown before Witt could make use of his own burn to finish Reuter off. Witt and Reuter spend a huge amount of their sideboards for each other, with Reuter bringing in multiple copies of Gainsay, Disrupt, Galina's Knight and Lightning Angel. Witt brought in Lobotomy, Disrupt, Gainsay and Emblazoned Golem.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpstg01/982.jpg)*Juan Reuter*
+![](https://i.ormos.uk/4b/49/4b49955cb4df98114664545cf86ab02a11c9a607861e9c02734bdb217ae5b0f7.jpg)*Juan Reuter*
 
 In game two, both players kept reasonable hands again, with Witt making the first move of the game on turn 5 with an Emblazoned Golem. The Golem hits the table and soon finds itself facing off against a Galina's Knight. Taking turn after turn of beats, Reuter finally pushed through a Fact or Fiction, netting himself a Lightning Angel and land.
 

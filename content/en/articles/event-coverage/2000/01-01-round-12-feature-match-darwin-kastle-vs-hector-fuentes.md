@@ -44,7 +44,7 @@ archive_source:
   sha256: a3557edeb14bdb251c1592ce801ecbcbae980f8369fe6320a0b277ad58488a38
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPVAL01/900.jpg) With the Top 8 still in sight, one of the top Spanish players and a Pro Tour Champion cross paths in this decisive feature match. Whoever wins is still in contention for the Top 8. The loser will have to battle it out in the last round... just to make the top 32. 
+![](https://i.ormos.uk/41/55/4155cfc6a3449a9ab4d1e6d9d1c616971916926da405fcb6e34bb24c0ea39b4e.jpg) With the Top 8 still in sight, one of the top Spanish players and a Pro Tour Champion cross paths in this decisive feature match. Whoever wins is still in contention for the Top 8. The loser will have to battle it out in the last round... just to make the top 32. 
 
 **Game One** 
 
@@ -56,7 +56,7 @@ Darwin thought long and hard about this huge, literally, problem and used a Prim
 
 Hector 1 - 0 Darwin. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPVAL01/902.jpg)**Game Two** 
+![](https://i.ormos.uk/7b/1b/7b1b4d6a866fff52782f1798044669f5fe460d470348b837dc5467cb6ddb530a.jpg)**Game Two** 
 
 The first creature to enter play was Darwin's Quirion Explorer and he quickly followed that with a Volcano Imp. Hector kept dropping swamps and seemed to be mana screwed but Kastle didn't want give him any breathing room. He played a Hate Weaver, a Thornscape Familiar and used a Terminal Moraine to improve his mana base and thin his deck. Hector 1 - 1 Darwin. 
 
@@ -68,7 +68,7 @@ The Spanish took to the skies with a Volcano Imp but Kastle dropped his third di
 
 A Defiling Tears by the American killed the Apprentice but it was too little, too late. An euphoric Hector cast a THIRD Strength and the 11/5 flyer was, not surprisingly, enough to finish the match. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPVAL01/901.jpg)
+![](https://i.ormos.uk/74/33/7433bce2f53cd46a217f5d264d01ba19d84ab9a4a9f9e83281d1a33e33d44a6b.jpg)
 
 Another amazingly fast game. Darwin Kastle was a true professional, gracious even after this defeat that pushed him out of contention for Top 8. 
 

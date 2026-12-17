@@ -55,7 +55,7 @@ A pair of rising stars clashed first thing Saturday morning as 6-1 Eric Froehlic
 
 Froehlich greeted his opponent with "Wanna swap decks?" Forehlich bounced around through several colors during the draft and no three of them gave him 23 spells he was happy with. However, Nassif's draft can't have gone much better since he drafted a blue-black deck when the guy feeding him two-thirds of the time (Froehlich) was also drafting blue-black.
 
-![Sadistic Hypnotist](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sadistic+Hypnotist)
+![Sadistic Hypnotist](https://i.ormos.uk/82/8d/828d14a55cabc6370e755f05b9a706c050ff92e6d755ce1c1888bea2098e0256.jpg)
 
 Nassif had Stupefying Touch ready to stop Froehlich's first Looter, but the second one stuck. Nassif's Sadistic Hypnotist was painful since Froehlich's hand was so good, but all that did was postpone the inevitable. Froehlich's deck had better cards than Nassif's and the Looter allowed him to access more of them. When Nassif played out the last card in his hand, Froehlich's Looter even got to team up with a Repel to send Rotting Giant to the graveyard, clearing a path for Froehlich's army.
 

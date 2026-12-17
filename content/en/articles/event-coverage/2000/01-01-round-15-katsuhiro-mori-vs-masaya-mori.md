@@ -44,7 +44,7 @@ archive_source:
   sha256: ca496a95443c0e15e954337d9931b08b878629e30982e4af019874ef48fa5c2a
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/696.jpg)*Katsuhiro Mori vs. Masaya Mori*
+![](https://i.ormos.uk/f1/92/f192c96ca40211bda231ca58079788583d2850526ac2abb845a495e097a9ee4e.jpg)*Katsuhiro Mori vs. Masaya Mori*
 
 After scoring three Pro Points at Grand Prix-Taipei, Katsuhiro Mori is making a run at the Rookie of the Year title. Going into this round he is in sixteenth place, and if he can keep it up he will steal the title from struggling hopefuls Ken Ho and Lawrence "The Creecher" Creech. Standing in his way is two-time APAC Champion Masaya Mori, no relation. Both are piloting the same white weenie deck designed by Tokyo finalist Tsuyoshi Fujita. It's just trouble all around.
 

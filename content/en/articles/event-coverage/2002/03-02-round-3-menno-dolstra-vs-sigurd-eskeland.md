@@ -80,7 +80,7 @@ Eskeland 1-1 Dolstra
 
 ### Game 3
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpant02/a976.jpg)*Sigurd Eskeland*Eskeland -- "Think I have to make you go first as your mana's so bad."
+![](https://i.ormos.uk/08/35/083507a8eef9d18c475c297d7056bf8e2b49edca066ddaf5b91fa7d932900846.jpg)*Sigurd Eskeland*Eskeland -- "Think I have to make you go first as your mana's so bad."
 
 A first turn Careful Study gave Dolstra a difficult choice before he discarded a Cephalid Sage and Gravedigger. He came out with a turn 3 Krosan Avenger but a Torturer from Eskeland combined with an Aether Burst on Dolstra's turn 4 Dreamwinder switched back the tempo.
 

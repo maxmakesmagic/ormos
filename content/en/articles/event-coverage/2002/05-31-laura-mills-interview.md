@@ -44,7 +44,7 @@ archive_source:
   sha256: ed131e07456dfea3b6f68274f90ad0f5e6a96bbffd73e31edcaf665b17fad924
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat02/a978.jpg)
+![](https://i.ormos.uk/2f/5b/2f5b662816761124898e53bdc03184313506b12682b2f5885f49a182d6006c6f.jpg)
 
 Laura Mills is a 29-year old engineer from Denver, Colorado whose passion for Magic has helped propel her towards elite status within the gaming community, helping her become the only woman playing in this year's US Nationals. We sat down with her to get her thoughts on gaming, women, US Nats and how they all relate to one another.
 

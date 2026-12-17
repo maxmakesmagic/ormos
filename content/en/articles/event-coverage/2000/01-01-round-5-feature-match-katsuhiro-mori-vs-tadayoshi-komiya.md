@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *by James White* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPHIR01/P1270113.jpg)
+![](https://i.ormos.uk/e8/dd/e8ddcb70b57016625cca59176d9dc45edb3885350426b37ca68d854d0253ebb9.jpg)
 
 This feature match saw two big guns facing off against each other. We have Katsuhiro Mori, the top 18 year old player in Japan and the 2000 Magic Invitational invitee who could not attend the Invitational in Sydney due to school commitments, and the 'Blue Master' Tadayoshi Komiya, named as such for his many wins with blue decks of the day. Komiya is famous for playing such decks as Academy, Draw-Go, Accelerated Blue and Mind Over Matter. Both of these players had three rounds of byes so this was only their second round of play today. 
 
@@ -58,7 +58,7 @@ Komiya had been given time to recruit an impressive army during this period of m
 
 Komiya was not done with big fat black creatures though, summoning Goham Djinn and halting Mori's air offense with a mourning in an interesting play. Mori had one island untapped which Komiya turned into a swamp with his Slimy Kavu. Mori chose not to add blue mana to his pool which allowed Komiya to play Mourning on the Glimmering Angel. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPHIR01/P1270112.jpg)
+![](https://i.ormos.uk/e0/30/e0309f6afd4c089153e061a9b529bf9e94b37d05cdd4fc3247bb5f33386f37f5.jpg)
 
 The game stalemated for several turns until Mori drew the game breaker; Wash Out, returning Tsabo, Goham, Duskwalker, Urborg Skeleton and Mourning. This opened Komiya up for Mori's army to come marching over, forcing Komiya to chump block to avoid death and the game was all Mori from here. Mori finished him off with a Canopy Surge he had held from his opening hand. 
 

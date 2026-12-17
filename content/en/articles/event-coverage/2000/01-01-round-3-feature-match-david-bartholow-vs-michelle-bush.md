@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *by Jon Becker* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPNOR01/FM3BushBarth.jpg)
+![](https://i.ormos.uk/09/47/09472b4c315242a480490eb72e542362e724e449e1675cfe0881e0b080888b49.jpg)
 
 Round 3 was designated the "old-timers feature match round" by Scott Larabee. While the other featured match was long time pro player Tony Tsai against East Texan Fletcher Peatross, this match involved David Bartholow, an original member of Team Deadguy, founded at Cornell University, and Michelle Bush, a long time member of Your Move Games, Boston's powerhouse magic team. Both have a half dozen Pro Tours under their belts. 
 
@@ -62,7 +62,7 @@ After considering whether or not to Flesh/Zap the Vicious Kavu or play a blocker
 
 Bush drew into and cast a Faerie Squadron, played a second mountain and passed the turn. Bartholow removed the Squadron with a Tribal Flames and pressed the attack, bringing Bush to 4. Bush was in serious trouble. After momentarily holding her hand above her deck, perhaps in an effort to appease the topdeck gods, Bush drew Crosis the Purger. Bush played Crosis, and passed the turn. Bartholow, sitting pretty a few moments before, looked less than pleased. Bartholow had the option to attack, bringing Bush to 2 and losing the Griffin, or to hold back on defense to protect his hand from Crosis' discard ability. Looking at the Rout in his hand, and the single plain on the board, Bartholow decided that the Griffon should play defense. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPNOR01/FM3Bartholow.jpg)
+![](https://i.ormos.uk/a7/b9/a7b95f1039b50b58d9cb47415aeb140688a0826fcfd8039d06a9e4226e2c345d.jpg)
 
 Bush drew and passed the turn, holding Crosis back. Bartholow drew, looking for his second plains, but found only a non-white Cameo, and passed the turn. Bush responded by removing the Griffon with a kicked Agonizing Demise (Bartholow: 18). Bush continued to draw the platinum hits, dropping a Keldon Necropolis, and seemingly taking control of the game. To follow it up, Bush cast a Recover to get back the Firescreamer she had earlier discarded to the Probe, and cast the Firescreamer, again opting to keep Crosis on D. 
 
@@ -72,7 +72,7 @@ Things looked momentarily favorable for Bartholow, but Bush was holding creature
 
 Bush 1, Bartholow 0 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPNOR01/FM3Bush.jpg)**Game 2** 
+![](https://i.ormos.uk/4d/b1/4db12fd34fde7d8d1d34325a081789b2b8617416e059bca60345037e1765710b.jpg)**Game 2** 
 
 Bartholow sideboarded out his white, adding Blue for a Repulse, a Vodalian Hypnotist and some other manipulation, while Bush added a Hypnotic Cloud (likely to try to knock the not sideboarded out Rout from Bartholow's hand). 
 

@@ -44,7 +44,7 @@ archive_source:
   sha256: d8548669cf2ab11203bb6cab06cb0cb26e8acc6b67b95a3ee32dda09f498ed11
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTLA01/716.jpg)
+![](https://i.ormos.uk/78/4c/784c3aee272be82eb852d77ac4a77e5d216d21dc59a7ac176c857e676686450a.jpg)
 
 The Top 8 draft had three defining characteristics. First, there was a relatively high incidence of red removal, ranging from several Tribal Flames and a few Scorching Lavas to an Urza's Rage. Black removal, by comparison, was present but not overwhelming.
 
@@ -56,7 +56,7 @@ Here are some fun highlights for you; refer to the full draft detail [here](http
 
 **Highlight One: Lawrence forgoes the fight for black**. Opening both Soul Burn and Cinder Shade, and sitting with a familiar face to his left (Kyle) whom he knew favored aggressive decks, Lawrence quickly chose a Razoorfoot Griffin, correctly calculating that he would have a marvelous buffer against his colors to both left and right. Michael Gurney and Erno Ekebom gladly heeded the call to black, and settled easily enough into black-red and black-blue, respectively.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTLA01/726.jpg)
+![](https://i.ormos.uk/56/05/56057488a63809889585c4ae028a9ab047e28495246715b490c2d167996a7e2a.jpg)
 
 **Highlight Two: The Pyre eludes Gurney**. By the third pack, Michael Gurney had settled in very solidly into red-black, but when Erno opened a Pyre Zombie to Michael's left, the disappointment on the second chair's face was clear. The Zombie fell to Jon Finkel, Michael's first round opponent and that matchup's victor.
 
@@ -66,7 +66,7 @@ Then Kyle Rose to his right busted open a Rith, the Awakener. Away the big fella
 
 Then amazingly, in the next pack (which Kyle also opened as the draft changed direction, putting Benedikt in the #2 seat), Rith made an encore appearance, to the heavy applause of one Benedikt Klauser.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTLA01/733.jpg)
+![](https://i.ormos.uk/1b/95/1b953740346cd8687ec8b5830f06130e779b50b3595a35d3ff922b2314c7f0cb.jpg)
 
 **Highlight Four: Bounce happens**. Three fabulous eighth- and ninth-pick "bounces" defined different players' decks. With the third pack, take a look at the excellent compensation Michael received for not getting that Zombie. In the 22nd pack, Mikey P.'s deck got even more solid when two of the premiere Invasion limited spells fell into his lap; this was because of some very solid early green-white picks that were too tempting for much of his competition. Finally, in the last pack, Benedikt Klauser found some real creature gravy in white.
 

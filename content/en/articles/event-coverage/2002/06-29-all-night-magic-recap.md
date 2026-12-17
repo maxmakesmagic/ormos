@@ -44,7 +44,7 @@ archive_source:
   sha256: a5c96fd1b6a9cb9f8d2fc24629911a2aa02bca4be467b8483a3eaba697899392
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/euro02/a896.jpg)
+![](https://i.ormos.uk/75/2b/752bca519ec2b4c29f457cb2458114646c8f9afcc752a3c49f7d31caf3d44936.jpg)
 
 With the Beurs van Berlage almost deserted, **Magic** players from all over Europe went to the ABCTreehouse, an art-gallery where the nightly action would soon start. While there weren't that many players at midnight, it soon became quite a happy bunch. The presence of drinks and some of the other treats a city like Amsterdam has to offer created a really laid-back atmosphere, the keyword was definitely 'fun'. This was also reflected in the formats they came up with. Ever played a *Revised* draft in 2002 or participated in a *Saga/Mirage/Alliances* Sealed Deck tournament?
 

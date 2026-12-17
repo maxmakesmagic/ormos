@@ -55,7 +55,7 @@ Tobey Tamber is a Taiwanese citizen by way of Indiana, and a frequent Top Eighte
 
 Tobey's draft pod here at the second draft of the day is a mix of known and unknown players, with the seating as follows:
 
-1.  ![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/786.jpg)*Tobey Tamber, second from left* Steve Gerson
+1.  ![](https://i.ormos.uk/9c/27/9c27b2e4587d4f1b99366f1489a440f1050924aad828f81eeca2691723d15bc3.jpg)*Tobey Tamber, second from left* Steve Gerson
 2.  Antti Puurula
 3.  David Bachmann
 4.  Siong Soh

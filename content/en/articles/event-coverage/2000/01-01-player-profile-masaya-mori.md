@@ -83,7 +83,7 @@ render_recovery: []
 
 "I enjoy playing with Chikara Hayashi. I've learned a lot from him."
 
-### ![](https://media.magic.wizards.com/image_legacy_migration/sideboard/APAC00/Images/PortMori.jpg)Best Player in the World
+### ![](https://i.ormos.uk/1c/cf/1ccfcd9afbda5c8de001d857cd89d4092abc9ff3e1400669acccd2c44c1898a6.jpg)Best Player in the World
 
 "Jon Finkel is the best player. Isn't it obvious?"
 
@@ -129,7 +129,7 @@ render_recovery: []
 
 ### Reputation
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/APAC00/Images/FinalsF.jpg)
+![](https://i.ormos.uk/7e/43/7e43f253f19989a82a186c2b7cb8e7bfab5d9e1f82b33f0882b3a5ac12b53df8.jpg)
 
 "I am famous for being late to tournaments and I've been late to several PTQ's. I'm not a morning person, so I have trouble getting up. Luckily, I've never been late to a major tournament. That's because all my friends come to wake me up.
 

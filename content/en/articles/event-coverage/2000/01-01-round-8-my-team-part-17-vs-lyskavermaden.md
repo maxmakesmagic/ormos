@@ -44,7 +44,7 @@ archive_source:
   sha256: 1ae0401a9dfcdc513702901c074e73e916828d4ea27683a72be93bcf14dffa1c
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptny01/a868.jpg)*My Team Part 17*
+![](https://i.ormos.uk/b1/3b/b13bcc1760b4f7ad134c1a9905e6267d850de98c983eec9f9385853431c53c00.jpg)*My Team Part 17*
 
 Lyskavermaden is a German team headed by Patrick Mello in the "b" seat. Stephen Valkyser and Mello have played together before - they finished fourth at last year's PT-NY. However, after a PTQ win from their third with friends, Mello and Valkyser picked up Pierre Kroger. My Team, Part 17 features PT-Tokyo Champion Zvi Mowshowitz sitting in the middle, and is flanked on the left by Alex Shvartsman and on the right by YMG's Justin Gary.
 
@@ -65,7 +65,7 @@ Alex Shvartsman (My Team) versus Stephen Valkyser (Some weird German name meanin
 
 Stephen starts with a mulligan as Alex chooses to keep a hand with 2 lands, a couple of fliers and gets the jump early with a Lynx on turn two. Pilgrim comes down on Stephen's side and should stall up the ground, but look for Shvartsman to go to the air for the win, and on turn three, he starts, casting Coastal Drake.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptny01/a867.jpg)*Lyskavermaden*
+![](https://i.ormos.uk/a0/75/a075296a00b0044dab5b555e703f95b906637d7ba223db17e321769124736a9a.jpg)*Lyskavermaden*
 
 The German is stuck with some high casting-cost spells in his hand, as Savage Gorilla, Dead Ringers, and Plague Spores sit and watch Alex drop a couple more little guys, including a Thrush. Coastal Drake goes into the red zone again, and Marsh Crocodile makes a tough discard for Valkyser. It ends up being Plague Spores, and Thrush goes to work "porting" the forests of the German. Zombie Boa looked to put some pressure on Valkyser as it could kill the Knight, if blocked. Alex attempted a manacles of the German's Samite Pilgrim, but he thought it would not be a good idea, and proceeded to Jilt with kicker, killing Alex's Coastal Drake.
 

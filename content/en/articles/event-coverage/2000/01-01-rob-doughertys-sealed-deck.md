@@ -44,7 +44,7 @@ archive_source:
   sha256: 241527f0453353d89782be3ed575b6d505bb52027de47db00f111459fee390cf
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPVAL01/993.jpg)
+![](https://i.ormos.uk/57/24/57244222d085c07ebd1118396e238ad38d7b8327ce92bad492acbb8af47b1cbf.jpg)
 
 One of the best ways to learn anything about Magic is to watch the Pros. So while the 417 players where racking their minds to build a good sealed deck I sat down to watch Rob Dougherty at work. 
 
@@ -74,7 +74,7 @@ Rob picks black and adds Soul Burn, Defiling Tears, Nightscape Battlemage and Bo
  4cc:Canopy Surge, Breath of Darigaaz, Jade Leech, Stormscape Battlemage  
  5cc+:Pouncing Kavu, Serpentine Kavu, Soul Burn, Nightscape Battlemage 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTCHI00/702.jpg)
+![](https://i.ormos.uk/cb/e9/cbe9ac94b8158941cf7e5cf918e1a7da1abf9ccf895c8c439e817bdbae114fd2.jpg)
 
 A total of 19 cards. Rob goes back to the piles looking for those elusive last spells. At the time I thought Rob was going to use 18 lands and 22 spells but it turns out he felt his two Quirion Explorers allowed him to cut one land. So Rob was missing four cards. 
 

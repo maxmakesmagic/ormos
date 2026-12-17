@@ -64,7 +64,7 @@ Benafel was in a tight spot as Huey continued to lay threats; Aven Fisher made a
 
 Jensen 1-Benafel 0
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gptam02/124fm4jensen.jpg)*William "Baby Huey" Jensen*Benafel, looking to exploit Huey's presumed mana weakness in four colors, decided to draw in the second game. Huey dropped a Squirrel's Nest and then got his Looter Butchered.  
+![](https://i.ormos.uk/5c/d1/5cd1234fa6a5957bceb0244ced0f9b6b66b49294b0f6e0498659af4dc65a67e3.jpg)*William "Baby Huey" Jensen*Benafel, looking to exploit Huey's presumed mana weakness in four colors, decided to draw in the second game. Huey dropped a Squirrel's Nest and then got his Looter Butchered.  
  Benafel went on the offensive quickly this game playing a Whispering Shade, but Huey stopped the Swampwalker dead in its tracks with a Thermal Blast on his own turn.  
  Huey continued his assault on Benafel's creatures with a Morbid Hunger Butcher, getting his Looter back.  
  At the end of Benafel's following turn, Huey Looted and put Arrogant Wurm into play.  

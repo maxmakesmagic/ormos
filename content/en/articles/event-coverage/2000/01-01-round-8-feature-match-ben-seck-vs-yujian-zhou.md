@@ -62,7 +62,7 @@ A third Battlemage, this time green, seemed less than threatening, but Seck "Tim
 
 With a Glacial Wall in play, Seck had no problem with Zhou playing a Blastoderm, and all were delighted as Zhou's Illuminati card tokens came into play. Sporting "Al Gore", "Prince Charles" and "Saddam Hussein", the Blastoderm appeared much more threatening than it actually was. One can only imagine that a "George Bush" token might have been more effective, if not as popular!
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/APAC01/827.jpg)*Ben Seck*
+![](https://i.ormos.uk/a4/b0/a4b0b38c85b423f6ea47ca69d9b1215fbcf97de946e863c1fa1ab0e6c0ef9bbc.jpg)*Ben Seck*
 
 Zhou's attempt to finish off the Wall with a Thornscape Battlemage after attacking with the Blastoderm was Foiled as Seck continued to attack with two Magpies. He attempted the same trick next turn with Flametongue and was again unsuccessful. To make the situation even more difficult, Seck played a second Wall.
 
@@ -86,7 +86,7 @@ Seck berated himself after the game for Foiling the Blood Oath when he could hav
 
 ### Game 3
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/APAC01/828.jpg)*Yujian Zhou*
+![](https://i.ormos.uk/8a/46/8a46a98d022c2ee48e6ff0bdfc68ea06e0238d179ad22d0998b7ecce21e5e3c8.jpg)*Yujian Zhou*
 
 On Adrian's recommendation, Seck kept his opening hand of one island, Opt and Sleight of Hand. Adrian appeared correct as Seck drew an island in his draw phase but he didn't have the counter for Fires of Yavimaya that he wanted. He was able to Opt and he kept a Memory Lapse over trying to dig deeper for a third island. The Memory Lapse bought him a turn countering a Blastoderm but he still didn't find the elusive third island and Zhou took advantage with a Saproling Burst that was also Lapsed.
 

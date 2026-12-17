@@ -44,7 +44,7 @@ archive_source:
   sha256: 858964bebf5458a5872fbd802a4254ff1e16a66dcc5d6642c853eeefa22f3b80
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsap02/a978.jpg)
+![](https://i.ormos.uk/87/f1/87f140d6dd69cbbdcb9d50684d9b60766a40253563f184f04e7badaba0b3d09e.jpg)
 
 Usually, Kazuyuki Momose only comes out of hibernation to play in the Team Masters. He and teammates Reiji Andou and Itaru Ishida are the famed Panzer Hunters, who have made the finals of that prestigious event twice. Today, however, his long hiatus from singles competition seems to have come to an end. He is playing green-blue threshold. His opponent, Nobuaki Shikata, is less lettered, but still has a Top 8 at Grand Prix - Hiroshima to his credit. Shikata is running blue-green [Quiet Speculation](https://web.archive.org/web/20020824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quiet+Speculation), similar in design to Kai Budde's Worlds deck.
 
@@ -56,7 +56,7 @@ Shikata stole whatever hope Momose had of outracing when he dropped a fourth lan
 
 Shikata 1 - Momose 0
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsap02/a977.jpg)
+![](https://i.ormos.uk/1d/61/1d61e3966470ad8e0fa64bba67dd3a761d6d417990ca06ae6da63eb11753dad0.jpg)
 
 Momose stared at a one-island hand for Game 2. It held [Careful Study](https://web.archive.org/web/20020824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Careful+Study) and [Basking Rootwalla](https://web.archive.org/web/20020824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Basking+Rootwalla), however, so he chose to keep. The Study hit no lands, and neither did his following draw. Meanwhile Shikata busted out [Mental Note](https://web.archive.org/web/20020824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mental+Note), again putting [Wonder](https://web.archive.org/web/20020824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wonder) where it belongs, and [Wild Mongrel](https://web.archive.org/web/20020824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Mongrel). Momose found [Centaur Garden](https://web.archive.org/web/20020824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Centaur+Garden), and used it to make a [Werebear](https://web.archive.org/web/20020824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Werebear).
 

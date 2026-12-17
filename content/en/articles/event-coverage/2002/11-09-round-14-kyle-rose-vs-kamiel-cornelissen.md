@@ -44,7 +44,7 @@ archive_source:
   sha256: 9ed2c03bfa9c581c1fba0c8711a940f4733e51e4f24c8b8d5b98a02511856261
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pthou02/a457.jpg)
+![](https://i.ormos.uk/b7/39/b739d3b93364a9ccfc24ded65bb2a2483351490a27fc45bd505ccd30f248e12c.jpg)
 
 These two teammates of old have to play each other in the final round of the Pro Tour. "A little too sick" was heard a couple of times during the match. For these two, the winner will be top 16 for sure, and has a chance for top 8 though a slim one. The loser will still be around top 24 but that's a big difference.
 
@@ -62,7 +62,7 @@ Kyle Knowledges at the end of Kamiel's turn, plays a [Swamp](https://web.archive
 
 ### Game 3
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pthou02/a468.jpg)
+![](https://i.ormos.uk/17/79/1779c8c0a95736227d32b5811376ca715f826e5119c6d6bdccd941c45277a751.jpg)
 
 This time Kyle has to mulligan his opening hand and also gets a start of [Underground River](https://web.archive.org/web/20021109000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Underground+River), [Duress](https://web.archive.org/web/20021109000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duress). He takes an [Exhume](https://web.archive.org/web/20021109000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Exhume) leaving a [Hermit Druid](https://web.archive.org/web/20021109000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hermit+Druid), [Vampiric Tutor](https://web.archive.org/web/20021109000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vampiric+Tutor) and 4 lands in Kamiel's hand. Kamiel plays his [Hermit Druid](https://web.archive.org/web/20021109000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hermit+Druid) on his second turn, walking straight into the array of two casting cost spells that Kyle has to his disposal to dispatch the Hermit with. Kyle responds with an [Accumulated Knowledge](https://web.archive.org/web/20021109000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Accumulated+Knowledge), and kills the Hermit with a [Diabolic Edict](https://web.archive.org/web/20021109000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Diabolic+Edict) on his own turn. Kamiel also gets his hand [Duress](https://web.archive.org/web/20021109000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duress)ed and loses a [Vampiric Tutor](https://web.archive.org/web/20021109000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vampiric+Tutor). Kamiel had another one, and used that during his upkeep to fetch a second [Hermit Druid](https://web.archive.org/web/20021109000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hermit+Druid).
 

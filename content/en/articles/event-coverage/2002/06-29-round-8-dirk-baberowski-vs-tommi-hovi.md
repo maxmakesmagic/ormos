@@ -57,7 +57,7 @@ Tommi Hovi known to have been the first player ever to win two Pro Tours and six
 
 The fist two turns where exactly the same on each side. Land, Land, Merfolk Looter to guarantee a filter for dead cards.
 
-![Merfolk Looter](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Merfolk+Looter)
+![Merfolk Looter](https://i.ormos.uk/36/c9/36c92bca6d3cb3d2a8a42540a8538ba6eebc849741f9b62fb3b3ddb73a8ff3f8.jpg)
 
 During the German's third turn he tapped out to cast a Psychatog, which got countered. The counter was followed by a 6/6 putting the pressure on Baberowski.The German tapped out once again and cast Flametongue Kavu to shoot his opponent's Merfolk Looter out of the game. The Finn would summon another Merfolk Looter though. The German opponent tried once again to cast Psychatog and was successful in doing so after a little counter war.
 
@@ -72,7 +72,7 @@ Baberowski 1–0 Hovi
 
 ### Game 2
 
-![Wild Mongrel](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wild+Mongrel)
+![Wild Mongrel](https://i.ormos.uk/a4/66/a4662692f3afa80eeff7f490ee71b304fa3ed34e3ba37073f1d18a90fdcef4f8.jpg)
 
 Tommi realized he had to stomp as soon and as hard as possible and so he did with Basking Rootwalla and Wild Mongrel during the first two turns. The German tried to sneak in a Psychatog but Gainsay beat him to the punch. He then managed to summon a Looter but went down to nine life. Baberowski was forced to chump-block with his merfolk and was unable to find any solution consequently being finished by a 7/7 mongrel with counter backup.
 

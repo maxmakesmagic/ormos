@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *by Ben Ronaldson*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPAMS01/848.jpg)
+![](https://i.ormos.uk/8f/43/8f432b7c2e8e9f1b9d8af5277fb8163191263ba7b45e2f4c3c330a290a820cf9.jpg)
 
 ## Top 8 Draft Pod:
 
@@ -101,7 +101,7 @@ From here on in, I will use CAPITALS to denote which card Dan picked of the rema
 **Booster 7:** Simoon, Metathran Zombie, Hypnotic Cloud, Shoreline Raider.  
 **Booster 8:** Metathran Zombie, Firebrand Ranger, Thornscape Apprentice.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPAMS01/852.jpg)
+![](https://i.ormos.uk/62/66/6266acff3027511f121d601b8065d3c69a05ab4fb685f61331209ca73e2a822c.jpg)
 
 Then he managed to pick up Recover, Salt Marsh and a Traveler's Cloak.
 

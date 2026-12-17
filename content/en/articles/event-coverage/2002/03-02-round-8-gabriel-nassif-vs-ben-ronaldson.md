@@ -60,7 +60,7 @@ Nassif meanwhile was prepared to race with a Hydromorph Gull and Aven Windreader
 
 Nassif then got rid of the Bloodsucker with Waste Away only for Ronaldson to show him why his 'crap' deck had done so well by bringing it straight back into play with Zombify.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpant02/a937.jpg)*Ben Ronaldson*Missing the land for a turn had been costly for Ronaldson though as Nassif Repelled the Bloodsucker and then loaded up his graveyard with Breakthrough so that his Organ Grinder could finish Ronaldson off over two turns.
+![](https://i.ormos.uk/ab/cf/abcf0f2acb10ead7dc19985c7fa85dd903007d9ac09b2f8b2325b14984480f6c.jpg)*Ben Ronaldson*Missing the land for a turn had been costly for Ronaldson though as Nassif Repelled the Bloodsucker and then loaded up his graveyard with Breakthrough so that his Organ Grinder could finish Ronaldson off over two turns.
 
 Nassif 1-0 Ronaldson 
 
@@ -74,7 +74,7 @@ A Mesmeric Fiend was pronounced "savage" as Ronaldson was forced to drop his Str
 
 The enchanted Imp and Hybrid brought the game into a creature standoff but with a Looter in play and after drawing four cards off Deep Analysis the Frenchman looked favorite to draw a breaker first.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpant02/a938.jpg)*Gabriel Nassif* Ronaldson's Cabal Torturer started to pick through Nassif's smaller guys, starting with the Looter.
+![](https://i.ormos.uk/69/75/697525a022111b4c3091e1dbb1da7b7b97217ee5523d8acbee6d77d07c359312.jpg)*Gabriel Nassif* Ronaldson's Cabal Torturer started to pick through Nassif's smaller guys, starting with the Looter.
 
 Nassif had breakers though – a Caustic Tar and Whispering Shade to cause headaches for the Englishman. Ronaldson had to get aggressive and started attacking with the Hybrid.
 

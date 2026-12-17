@@ -44,7 +44,7 @@ archive_source:
   sha256: 215e03a50a9e963c75ec4c6131b89625236a58329eaf09c1d6f5dc4ae379efc1
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/486.jpg)*Brian Hegstad vs. Øyvind Ødegaard*
+![](https://i.ormos.uk/80/49/804960e2213d9ccb93137949dab28b0a3140ba06722ca44a406c1c6a1268b729.jpg)*Brian Hegstad vs. Øyvind Ødegaard*
 
 Norway's Øyvind Ødegaard was excited to be in the team finals, but his weathered face didn't show it. He slouched in his chair and passed the time of day with his opponent, the fresh-faced Brian Hegstad of the United States. They were playing a best-of-three with their Day 1 decks, Ødegaard with Fires and Hegstad with Saproling Burt. The matchup was in the American's favor, but not by too much.
 
@@ -64,7 +64,7 @@ Hegstad untapped and was finally able to play Spontaneous Generation, but only f
 
 Hegstad took the pain, falling to one. He locked Ødegaard's creatures and chumped the Blastoderm. Ødegaard passed the turn with one card remaining in hand. Hegstad sent one of his Saprolings into the Red Zone, and Ødegaard sighed, realizing what this signaled. He took off his sunglasses, saying "It's not so bright anymore." Hegstad had to laugh.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/487.jpg)*Brian Hegstad*
+![](https://i.ormos.uk/54/f2/54f274c7d669b7120d55d6c615a9dddd874aaec19d9067be42a0addd1c63f248.jpg)*Brian Hegstad*
 
 Sure enough, the Static Orb hit the table. Ødegaard untapped Spiritmonger and Blastoderm, but new it was no use. Hegstad tapped the Spiritmonger, then chumped with his last token and tapped his Orb. He also made a replacement. The Blastoderm faded away, and Hegstad tapped both of Ødegaard's Birds. Ødegaard, in turn, made two more tokens. It hardly mattered. Hegstad had three cards to his one, and the ability to untap his Icy Manipulators.
 
@@ -88,7 +88,7 @@ Hegstad opened with Sleight of Hand, and smiled when Ødegaard played only a for
 
 Ødegaard tried to be cagey, busting out a kicked Thornscape Battlemage and targeting the wall, but Hegstad just let it waltz on by. He drew and tapped three for Static Orb. With his offense shut down, Ødegaard untapped two lands and played a third, giving it back to Hegstad.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/488.jpg)*Øyvind Ødegaard*
+![](https://i.ormos.uk/ca/ed/caeda21f887a4470e4d19ef1e62253fa32515866b17a11c3b78069bdff88a7a8.jpg)*Øyvind Ødegaard*
 
 Hegstad, in turn, ran the calculus. He eventually chose to tap out for Opposition, giving his opponent one turn. Ødegaard made it a good one, tapping six and saying "Since I have nothing better to do..." doubly-kicking his Thunderscape Battlemage in an attempt to blow the game wide open.
 

@@ -74,7 +74,7 @@ Oiso -white-black
 
 Okamoto still hadn't chosen his second color, but it clearly couldn't be green, red or blue. That left only white, and with Oiso and Hashimoto getting first dibs on it, things were not looking good for the Last APAC Champion. He tried to go green for [Silklash Spider](https://web.archive.org/web/20021013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silklash+Spider), but the cards stopped coming.
 
-![Dragon Roost](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dragon+Roost)
+![Dragon Roost](https://i.ormos.uk/7d/ad/7dada845b94eceb3b307c74334e97399f02caef6219031f44e37a01ed8be8d7d.jpg)
 
 Kinoshita and Nomura never gave up their struggle, taking each others cards at every opportunity. Of course, Nomura ended up with the worse deck, getting second pick on two-thirds of the packs. The rest of the table calmed down considerably. Even Nakamura didn't cut off Hashimoto's white, despite being stabbed in the back for the [Dragon Roost](https://web.archive.org/web/20021013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragon+Roost). Hashimoto only scored two more red cards, but he didn't really need them.
 

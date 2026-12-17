@@ -44,7 +44,7 @@ archive_source:
   sha256: 9fcb580e97e2b4c95df18bce558aa40b2f0d4c4a37278c71a04fbbe93d39575f
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/644.jpg)*Masaya Mori vs. Peter Gysemans*
+![](https://i.ormos.uk/89/c9/89c93d9db42bfd04e232be97fa2861cf5c6e50e2fe6cbafd9e9f3a943faf9272.jpg)*Masaya Mori vs. Peter Gysemans*
 
 ### Japan
 
@@ -70,7 +70,7 @@ In the C matchup, Peter listed a red splash that included not only the Raka Sanc
 
 ### The Match
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/645.jpg)*Gert Coeckelbergh vs. Masahiko Morita*
+![](https://i.ormos.uk/57/bb/57bb4885d479f46e90d724ea6bf0d678378e0fe8f9738ee0f39accab1f61dad9.jpg)*Gert Coeckelbergh vs. Masahiko Morita*
 
 In the end, Belgium had more cause to be confident than Japan. While the C matchup went exactly as Masaya hoped - the Jaded Responses and Magma Burst were key - the decks drafted by the Belgian A and B players proved overwhelming for their counterparts. Here's how the matches broke down:
 
@@ -82,7 +82,7 @@ In the end, Belgium had more cause to be confident than Japan. While the C match
 
 In game one, creatures came out early and furiously on both sides, with Peter calling out two Galina's Knights and Masaya taking to the sky with Tower Drake and Aurora Griffin. Since swinging away for equal damage was not enough for this two, they then traded discard spells: Peter's Bog Down and Masaya's Probe, both with kicker. Masaya may have gotten the better end of that deal, as he flushed Illuminate out of his opponent's hand.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/646.jpg)*Sinan Bolca vs. Goro Matsuo*
+![](https://i.ormos.uk/aa/4b/aa4b6d3e623bd9d0e2349e0082139d2c21451b57e2047e54ad6e1e13cb9e3ec9.jpg)*Sinan Bolca vs. Goro Matsuo*
 
 One of the surprising things in this match was how little regard Masaya held for his own Coalition Honor Guard. After taking clear control of the board by turn 13 with three flyers and a Guard, he elected to swing with the Guard, right into a pro-white Voice of All and Galina's Knight. He was bearing down hard on Peter's life total, and may have felt the sacrifice worth it to get the Tower Drake through for another two damage.
 

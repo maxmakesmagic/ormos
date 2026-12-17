@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsen01/901.JPG)
+![](https://i.ormos.uk/a2/c9/a2c9c6077829dd80d1f024a75f2a9a02efd0a8bb0d4ed5fe45f5be31f81eaa09.jpg)
 
 It was an exciting all-Japan finals for Grand Prix - Sendai. On one side of the table sat Kazuaki Arahori, the amateur. However, Having just smashed both Rookie of the Year Katsuhiro Mori and longtime pro Mike Long, Arahori was brimming with confidence. Opposite him was noted deckbuilder Kazuya Hirabayashi, who was responsible for the deck most Japanese players (excepting Tsuyoshi Fujita) ran at Pro Tour - Tokyo. Today he was with Donate, and was in for a rough ride against Arahori's Zombie-Go.
 
@@ -63,7 +63,7 @@ Arahori was getting desperate. He blew another Accumulated Knowledge. He had jus
 
 Morphling to the rescue! Hirabayashi ripped the shapeshifter and dropped it into play. Arahori answered with a Knowledge for three. It resolved. Emboldened, Arahori went for Intuition. That was verboten. Morphling entered play.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsen01/900.JPG)
+![](https://i.ormos.uk/80/db/80db4514bf2cb8d493ed45216093544dfe28c5c7b61b9d01ac3437440e734f1d.jpg)
 
 Arahori untapped and tried Opposition. It was Forced. Winter Orb? Force again. Still, Hirabayashi had expended most of his hand to stave off disaster.
 
@@ -87,7 +87,7 @@ Arahori's hard road continued as he mulliganed again. And again. He stopped at f
 
 However, his troubles were nowhere near as dire. He pulled an island, and was firmly in control behind a hand of two Counterspells, two Pyroblasts, two Force of Will and a Capsize. He stopped a Duress with ease. He Brainstormed into still found no lands. He tapped out for Sapphire Medallion.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsen01/903.JPG)
+![](https://i.ormos.uk/98/58/98585e62396d6cc8368ee6974344d6830fbf3bc739ed2471094c45593aa7828e.jpg)
 
 Arahori made him pay for being greedy. He Gushed into Phyrexian Negator. Hirabayashi Forced. Arahori Forced back. Hirabayashi had to Force again. Still, two Pyroblasts made Hirabayashi feel safe.
 

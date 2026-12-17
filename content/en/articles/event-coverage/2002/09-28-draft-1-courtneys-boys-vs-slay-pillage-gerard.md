@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 6
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptbos02/a898.jpg)
+![](https://i.ormos.uk/cf/4e/cf4e2ffeed3dadfa7ff1eb9d4a5c20328bf90060c1246b1febb10cac13bf15b7.jpg)
 
 As reported yesterday, Courtney's Boys spent the last ten days preparing for this event at Bob's house in Wisconsin. When pushed for details about their testing methods, Gary revealed that it largely consisted of Neil and Bob watching over Gary's shoulder while he played Magic Online. Gary felt that his famed limited skillz had atrophied during his time in England and needed to have Bob and Neil mocking his misplays in order to sharpen his game.
 
@@ -117,7 +117,7 @@ Jon took a [Chainer's Edict](https://web.archive.org/web/20020928000000/https://
 
 Courtney's Boys go three solid picks here with Bob taking [Hypochondria](https://web.archive.org/web/20020928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hypochondria), Neil landing a [Fiery Temper](https://web.archive.org/web/20020928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fiery+Temper) and Gary grabbing a [Cabal Torturer](https://web.archive.org/web/20020928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cabal+Torturer). Scott reeled in his second [Petravark](https://web.archive.org/web/20020928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Petravark) and Gerard and Jon picked up [Hydromorph Guardian](https://web.archive.org/web/20020928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hydromorph+Guardian) and [Gravegouger](https://web.archive.org/web/20020928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gravegouger).
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptbos02/a897.jpg)***Torment* pack six: Neil Reeves**
+![](https://i.ormos.uk/23/02/2302ac50a1d097ff887e862bee0001aa5075f2d988f37fd2d9a60871096783b5.jpg)***Torment* pack six: Neil Reeves**
 
 Neil opened a [Centaur Chieftain](https://web.archive.org/web/20020928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Centaur+Chieftain) and seemed happy to pick it first. Gary took a [Soul Scourge](https://web.archive.org/web/20020928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soul+Scourge) and when the cards swung around to his side, Scott picked up a [Fiery Temper](https://web.archive.org/web/20020928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fiery+Temper).
 

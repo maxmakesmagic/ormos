@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *by Mark Wraith*
 
-By now these two players should need no introduction. They both have probably the best draft decks in Pod One, and are playing to see who goes 6-0 going into the second day. With the cut-off for Top 8 something like 9-3, the winner of this match would already be in a great position. If anything, Yann's deck is the better one.![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/FRENAT01/943.jpg)
+By now these two players should need no introduction. They both have probably the best draft decks in Pod One, and are playing to see who goes 6-0 going into the second day. With the cut-off for Top 8 something like 9-3, the winner of this match would already be in a great position. If anything, Yann's deck is the better one.![](https://i.ormos.uk/c6/4e/c64e46ba19f0cf1ab629ed6ac85973a326071b26c96fbdd5b9617f3b8263569a.jpg)
 
 Game One 
 

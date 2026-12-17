@@ -44,7 +44,7 @@ archive_source:
   sha256: fc9a17fe49b7ea09c929188e55296793b123cd1e76e814173651264664a2efb9
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptbos02/a987.jpg)
+![](https://i.ormos.uk/fd/d9/fdd9a22f5434f0edb554cd9a6fd80d1c534707a3f960ef56fe1137d54eb6b841.jpg)
 
 With just two rounds left in Pro Tour Boston, nobody had yet clinched an invitation to Day 3. The first team through would be the winner of this feature match, between Courtney's Boys and 2020.
 

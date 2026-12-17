@@ -44,7 +44,7 @@ archive_source:
   sha256: 2e3e670388dc23883a3c0f5d97b6edae90432483a718d66ce500cce1fbeceef6
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/STC01/991.jpg)*Team Egghead Games vs. Team Mister Sorry*
+![](https://i.ormos.uk/8c/db/8cdb5cf2e671c12fc4c82560e4c9d28f1c1dcd3ad4f73a1c9e5b5368e7fe2f65.jpg)*Team Egghead Games vs. Team Mister Sorry*
 
 These two combatants showed just how profound an effect Apocalypse had on the Block Constructed environment. Jeremy Darling played a blue-red-black control deck that looked very little like its precursors. Kenny Hsiung was playing a version of the much-discussed black-white Arena deck.
 
@@ -68,7 +68,7 @@ Jeremy played Fact or Fiction, receiving two Undermines over a second Fact or Fi
 
 Jeremy showed another Fact or Fiction in response, getting Void over four land, and chose to take the damage from the Grasp. He untapped and Lobotomized Hsiung for his Desolation Angels. The Voice knocked him to five.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/STC01/995.jpg)*A blurry Jeremy Darling*
+![](https://i.ormos.uk/6c/55/6c551fb8c2709157cc659292a0ffc3afb13f3663203e59db1b0ef0d2977df104.jpg)*A blurry Jeremy Darling*
 
 Hsiung played another Death Grasp, and this time Jeremy Undermined. He played Void, removing the Voice and seeing a Vindicate. Hsiung topdecked another Voice. Jeremy went looking with a Prophetic Bolt, but found only Crosis.
 

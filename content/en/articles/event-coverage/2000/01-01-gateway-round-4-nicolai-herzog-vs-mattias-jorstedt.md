@@ -44,7 +44,7 @@ archive_source:
   sha256: 9dfb67d2a5354cae73b09a92f102e77a785993792d69922fd1f2a05b9f027a63
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/mastersnor01/a983.jpg)*Nicolai Herzog vs. Mattias Jorstedt*
+![](https://i.ormos.uk/cf/e8/cfe8c4185bdbd878614c0f6eceb0462c5fe7bc3aabe2a79cd66c4f97c5b1bf30.jpg)*Nicolai Herzog vs. Mattias Jorstedt*
 
 Both these players had drafted powerhouses in an effort to win the table and claim their minimum two thousand dollar check. Herzog had pulled together a deck heavy in green with three Werebears for acceleration. Jorstedt had a traditional blue-white deck that touched black for Ghastly Demise.
 
@@ -62,7 +62,7 @@ Jorstedt continued to summon monsters, and for a moment Herzog seemed in danger.
 
 Finally, Jorstedt couldn't bluff the Second Thoughts any longer, and tapped low for Treetop Sentinel. Herzog came back with Ghastly Demise. His attack knocked Jorstedt to twelve. Jorstedt threw everything he had at the problem, always one step behind. Krosan Avenger was surprisingly key, regenerating to survive multiple combats and straining Jorstedt resources. When Jorstedt was completely spent, it walked in for the win.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/mastersnor01/a985.jpg)*Nicolai Herzog*
+![](https://i.ormos.uk/e7/05/e70566b4844bb82b4764212eae18c105408013809ab1bbcd2e16e1033266e970.jpg)*Nicolai Herzog*
 
 Herzog opened with Druid Lyrist and Werebear again in the second game. However, this time Jorstedt didn't have his boys minding the ground. Diabolic Tutor fetched Beast Attack for Herzog, who quickly had 4/4's in the house. Ghastly Demise on the Lyrist paved the way for two Kirtar's Desires to keep things manageable. 
 

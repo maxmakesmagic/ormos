@@ -44,7 +44,7 @@ archive_source:
   sha256: 9c135ae5bec471b9d69307fb97aa75092e70774e1025baf28303f85cc7e11b55
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gplis02/a929.jpg)*Tom van de Logt*
+![](https://i.ormos.uk/e5/f5/e5f53d5bef8a7787fbfccfeefb4f7592b331704b343b7130fc7c3e9eff4263f6.jpg)*Tom van de Logt*
 
 Finally we cover the World Champion. He was already due for a feature match by now and since he his playing good old Sligh he could do with a quick round. As we saw early Tiago was one of the players who won it all yesterday and is playing SuperGrow.
 
@@ -110,7 +110,7 @@ Tiago: "Mountain, go?"
 
 A second turn Powder Keg was more than enough to match up against the incoming Quirion Dryad. In fact van de Logt decided to keep the Keg around a bit longer and Firebolted the Dryad away before dropping a Pup.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gplis02/a927.jpg)*Tom van de Logt vs. Tiago Chan*
+![](https://i.ormos.uk/59/25/592539e61023c333249eb5728e63c19aa7c1994083965d074bcb6d1d889362c1.jpg)*Tom van de Logt vs. Tiago Chan*
 
 Chan played a Winter Orb a Quirion Dryad before showing his hand (Werebear, Winter Orb, Sleight of Hand, Phyrexian Furnace) to use a Land Grant. When he tried Sleight Tom burned away the Dryad.
 

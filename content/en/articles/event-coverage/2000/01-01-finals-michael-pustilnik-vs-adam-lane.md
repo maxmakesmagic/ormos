@@ -44,21 +44,21 @@ archive_source:
   sha256: 2fcd4812680c696e5dbbfdf131e8bd252362dc2c82abb92bb5c206dc1634fcbb
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPLV01/182flanepust.jpg)
+![](https://i.ormos.uk/b5/ab/b5ab5a75eb37a9ea7a2faddb205e789af3314f11f5747544a39208ebf8d9ae9a.jpg)
 
 Only one man in the history of the game has won a Pro Tour, a Masters, and a Grand Prix championship: Mike Pustilnik. One of the true nice guys in the game, "Mikey P." sat down across from Adam Lane in the finals of Grand Prix Las Vegas to try for his second title. Lane barely edged out Alan Comer for the last spot in the Top 8 and has taken full advantage, with his quarterfinal and semifinal victories giving him first place in the Amateur competition and $1,500 in prize money from that purse. Win or lose in the finals he's taking home more money than Pustilnik. "Mongo" also had a bunch of his friends from Sacramento watching and cheering him on.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPLV01/180Fpustilnik.jpg)
+![](https://i.ormos.uk/af/7f/af7fed51c6e226a122b024730ae3f8e4ebe12c9976f706fe8f83e1926b39046e.jpg)
 
 Lane ran a Three-Deuce deck this weekend. The red-green-white beatdown design has enough aggression to be good against control, enough enchantment removal to be good against Donate, and enough removal to be good against creature decks. Call of the Herd has breathed fresh life into this archetype, which has been around for several years. Pustilnik is playing "The Rock and his Millions" - a green-black deck designed by Sol Malka several years ago and lovingly tuned by Malka for every incarnation of Extended since then. Interestingly, the two copies of The Rock were the only decks in the Top 8 that didn't use Call of the Herd, choosing instead to stick to utility 3-drops including Spike Feeder and Yavimaya Elder. Pustilnik also ran Yavimaya Elders when he won (the Urza-block Constructed format) Grand Prix Memphis.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPLV01/181flane.jpg)
+![](https://i.ormos.uk/eb/65/eb6558777605ad53fecff904387394127b0a5edccff8bca93202dea0aa3128da.jpg)
 
 Lane was the aggressor early in game 1. He summoned forth River Boa, two elephants, River Boa #2, and Mogg Fanatic over the first five turns. Pustilnik did his best to hold off the beats with a pair of Spike Feeders. Pernicious Deed allowed him to stabilize at 5, plus his remaining Spike Feeder had four counters on it. Living Death then gave him a huge advantage, sending his life total to 13, killing two Boas, and bringing back both his Feeders. Spiritmonger came down next and forced Lane to commit everything he could to the board. Pernicious Deed #2 then destroyed any hope Lane had of a comeback in game 1.
 
 Between games the players learned that Mike Flores had just finished winning the Sunday PTQ with the same deck Pustilnik was using to try to win the GP. Both players seemed to think "Doctor P" would make it a weekend sweep for The Rock and his Millions, since they had played in the Swiss with the same results as in game 1. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPLV01/183fpustilnik.jpg)
+![](https://i.ormos.uk/fc/61/fc61b8e778393d18b34c304eb9ab1236c165b6cde210082c0ee3204f927255d6.jpg)
 
 Lane mulliganed away zero creature draw in game 2 and wound up with land, 3 1-drops, and a Wax/Wane. 
 

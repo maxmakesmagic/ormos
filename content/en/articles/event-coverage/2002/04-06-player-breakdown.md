@@ -44,7 +44,7 @@ archive_source:
   sha256: b98b7340b632fd192af780f6340bb965e5101c08b969577ba126286e1df14beb
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpnap02/a987.jpg)296 players are at Grand Prix Naples of which  
+![](https://i.ormos.uk/66/86/6686b4cdbed7a99f8823494b2583a615be4992e0247a8246e38513b0d54de363.jpg)296 players are at Grand Prix Naples of which  
  22 have 3 byes  
  33 have 2 byes  
  33 have one bye and  

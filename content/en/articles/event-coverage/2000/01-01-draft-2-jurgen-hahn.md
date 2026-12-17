@@ -44,7 +44,7 @@ archive_source:
   sha256: d1e31f7031fd137d56f2e5e5cd59df09c6f7b86cc1807f233b2c93e4a1d7b48c
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/CANNAT01/973.jpg)*Jürgen Hahn*
+![](https://i.ormos.uk/fd/25/fd25aa5f558a229c07a8cbafb15e6be682a8d00cb7995bf91503fb9e8b589917.jpg)*Jürgen Hahn*
 
 Jurgen Hahn is a former Canadian National Team member, and he also went 6-0 during the Extended portion of Worlds in 1999. He started off 3-0 today, and is looking to build on that record to head into tomorrow with a solid record.
 

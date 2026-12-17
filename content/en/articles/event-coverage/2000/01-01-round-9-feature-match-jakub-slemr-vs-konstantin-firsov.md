@@ -44,7 +44,7 @@ archive_source:
   sha256: d66ab0755057fc13ebbab0ad6e659ec2992153f7f1d748fab0acb7fac1f02d36
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gppra01/904.jpg)*Jakub Slemr vs. Konstantin Firsov*
+![](https://i.ormos.uk/dd/46/dd46c302fdad4eca35075350d451030650b5118a5c6d740002b799aad0a1cd59.jpg)*Jakub Slemr vs. Konstantin Firsov*
 
 **Game 1**
 
@@ -58,7 +58,7 @@ An Ancient Kavu by Jakub hit just once while Firsov had tapped out to cast Probe
 
 Both players summoned more creatures but didn't attack - Jakub cast Caldera Kavu and Konstantin a Vodalian Zombie. Slemr's attempts to put Sinister Strength on his Ancient Kavu were Prohibited, and the game reached a temporary deadlock with the Phyrexian Scuta and Vodalian Zombie facing the Ancient Kavu and Caldera Kavu.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gppra01/906.jpg)*Jakub Slemr*
+![](https://i.ormos.uk/22/e8/22e86c3ae7aa18762034db12cd6066539d3e60e8d47dc80d398915a1c33afefe.jpg)*Jakub Slemr*
 
 Konstantin was the first to play a creature that looked capable of breaking the stalemate, as his Opt gave him a Faerie Squadron with kicker, and he had the Confound to deal with Jakub's attempts to Agonizing Demise it.
 
@@ -72,7 +72,7 @@ Slemr's Phyrexian Slayer was Assaulted, but his Caldera Kavu was not removed as 
 
 Konstantin was now faced with a choice on his turn, to play Shivan Emissary with kicker or play Vodalian Serpent, which would get him into trouble if Jakub had a removal spell.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gppra01/905.jpg)*Konstantin Firsov*
+![](https://i.ormos.uk/39/6e/396e0a8796038a154533f5faf77c39bd0610610199cc430e62e1d0865301da85.jpg)*Konstantin Firsov*
 
 The Emissary came into play to kill Caldera Kavu. Jakub Soul-Burned the Volcano Imp for two, and attacked with his Reaper. Unfortunately for the Czech, he didn't have the removal spell, especially Agonizing Demise that he would have liked, and he could only play Lava Zombie, which potentially could trade with the Serpent. Firsov played Faerie Squadron, and Slemr faced another setback - he sacrificed Geothermal Crevice to give him the mana necessary for Tsabo Tavoc, but she was returned to his hand by Barrin's Unmaking, leaving him unable to cast her.
 

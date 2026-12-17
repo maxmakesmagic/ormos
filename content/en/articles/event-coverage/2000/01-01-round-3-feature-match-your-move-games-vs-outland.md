@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *by Dave Meeson* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/PTNY0001/Images/772.jpg)
+![](https://i.ormos.uk/a6/da/a6daad71acfcacd187aadb50db393bc2bff70998f626b3c26970f20b1095a71f.jpg)
 
 Team Your Move Games is comprised of Darwin Kastle, Rob Dougherty, and Dave Humpherys. Darwin is a former Duelist Invitational champion, and the team is the defending Team Pro Tour champions from last year. Team Outland is a Norwegian team made up on Nicolai Herzog, Bjorn Jocumsen, and Eivind Nitter. Both Nicolai and Bjorn are Norwegian national champions (Nicolai in 1999, Bjorn in 2000), and Bjorn is also a former European champion, and has placed in the Top 8 at Worlds. Eivind has yet to make a splash on the Pro Tour, but is known as "the bad boy of Norwegian Magic", and has shown up at prestigious Magic events wearing handcuffs. 
 

@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *by Randy Buehler* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/MI00/486.jpg)
+![](https://i.ormos.uk/5d/4a/5d4ad96f2d903021f235563f313974bb5e42b8e51abf13f64835389ed8cd6246.jpg)
 
 Only three men in the history of the Pro Tour have ever made it to the Top 4 of four different Pro Tours. Two of them sat down Sunday afternoon to play for the right to make a Magic card. Jon Finkel is the reigning World Champion and has won just under $200,000 playing Magic over the last four years. "Invitational Champion" is the only major title that Finkel his never won. Ben Rubin doesn't have any premier event titles on his resume, but he has finished second at two Pro Tours and third at two others. This is Rubin's first Invitational but most observers think he should have been invited two years ago at the tender age of 15. (Darwin Kastle is the third player with 4 Top 4's.) 
 
@@ -60,7 +60,7 @@ Finkel won Zak Dolan's 1994 World Championship deck in Friday's Auction of Champ
 
 Finkel talked to the audience about his deck between rounds and commented that he thought it was underrated in the auction. Sure it includes Ley Druid and Siren's Call, but it also has explosive potential and "All the janky cards actually work well together." 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/MI00/491.jpg)
+![](https://i.ormos.uk/a6/c4/a6c42ef417061734848d086cdae5d117c1ce261484de9c131b6fdfa9b9158695.jpg)
 
 Rubin had his trusty Superman shirt for this match, but it didn't help him much when Finkel played a first turn Library of Alexandria, Mox Pearl and Plowed his Jackal Pup. Rubin's Wasteland did help though. Rubin then played a Cursed Scroll, which Finkel copied with Copy Artifact. Rubin thought for a while and then decided to Shatter Finkel's Mox Pearl, not the Scroll. Obviously he was hoping to mana screw Finkel, but Finkel had plenty of lands plus another Mox. Finkel soon started taking random shots at Rubin's creatures with his copied Cursed Scroll. He used Reverse Damage just to offset one Canyon Wildcat hit so he could dump cards from his hand. Mana Drain was the last card in Finkel's hand and he used it to stop a Scalding Tongs. Finkel was then in position to destroy all Rubin's creatures, but while he was doing that, Rubin would be able to Scroll Finkel and win the race. Finkel then drew Disenchant off the top of his deck and it was bye-bye Scroll. Rubin did draw a Shatter for Finkel's Copy Artifact, but Finkel played out Serra and Cloned it. 
 
@@ -74,7 +74,7 @@ Finkel played a turn 1 Sol Ring and followed it up with a second turn Mind Twist
 
 Rubin drew his Ancestral in his game 2 opening hand and played it to draw three cards before Finkel could stop him. Next Rubin played out Goblin Cadet and Sol Ring while Finkel Impulsed for Fireball. Finkel used Demonic Tutor, considered getting CoP: Red, but elected to go get his Ancestral. With Library of Alexandria as one of the 5cards in his hand, Finkel's card advantage strategy seemed appropriate. Rubin tried to Mind Twist Finkel for 3, but Finkel had Mana Drain ready. Then he untapped, Ancestralled, mana burned for 4, and played his Library with 6 cards in hand. Rubin Mystical Tutored for Yawgmoth's Will and Finkel couldn't stop him. Rubin recast the Ancestral from his graveyard, drew two Moxes, and recast the Mind Twist - this time for 2 cards. That was enough to prevent Finkel from activating his Library any time soon, so Finkel went ahead and Fireballed the Goblin Cadet and the board was clear for a few turns. Rubin drew into a Jackal Pup and Finkel's life total went into the single digits. Next Rubin drew and played Boil, destroyed a pair of blue dual lands. Finkel was able to Mind Twist Rubin's hand away, but he was down to 5 with no answer in sight to that Jackal Pup. Rubin Demonic Tutored for Gorilla Shaman and ate both Finkel's Moxes, really pinching his mana supply. Finkel cast Timetwister out of desperation, found a Zuran Orb, but all that did was but him one turn and he died with no permanents in play. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/MI00/488.jpg)
+![](https://i.ormos.uk/43/d9/43d9a2f3acdb8d12b705376a20d00b55b4c40d539f48e15d1ff81194cf3c21cd.jpg)
 
 Thus Type 1 came down to a third and deciding game. Rubin had to feel better now that he finally had a game win under his belt. Finkel played first turn land, Mox Pearl and when Rubin tried to Wasteland away his Volcanic Island, Finkel played Teferi's Response! The Response in an Invasion rare that counters and spell or ability targeting a land and allows the player to draw two cards. It's interesting to note that Finkel's Type 1 deck includes two different Invasion cards - he also plays Obliterate. Next, Finkel Mana Drained a Pup and sacrificed his Lotus to Demonic Tutor for Time Walk. He played that and Moat and Timetwister, refreshing both their hands while Finkel's board included Moat, Zuran Orb, three land, and a Mox. All Rubin had was a Volcanic Island. One Wasteland (off the 'Twister) later, Rubin had no permanents. One Ancestral later, Finkel added CoP: Red to his board and Rubin went ahead and conceded (with no permanents in play). 
 

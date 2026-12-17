@@ -44,7 +44,7 @@ archive_source:
   sha256: 89503917256d468341cd3639f600f99fae0550e6c8a133007a0bc7786e9b176b
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPDET01/172.jpg)*Michelle Bush vs. Eric Kesselman*
+![](https://i.ormos.uk/70/bd/70bdc8d062ae6d4a710f89c6be3985868723ce04fc31b71bb9140d622ac58fcb.jpg)*Michelle Bush vs. Eric Kesselman*
 
 > "In case anyone wants to know, the lipstick I am wearing is Urban Decay and Manic Depressive." -*Michelle Bush*  
 >  "Same." -*Eric Kesselman*
@@ -70,7 +70,7 @@ Bush had three creatures in play - Sparring Golem, Metathran Transport, and Volc
 
 Kesselman took a mulligan this time. However, he was again able to summon a Turn 2 Familiar, and demanded that Bush concede the game. Instead of doing that, she summoned a Phyrexian Slayer.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPDET01/171.jpg)*Eric Kesselman*
+![](https://i.ormos.uk/a1/21/a1214e01b62a6bb46a2556ea5350c7b817839893f92adfc16acd48de8c7a06f1.jpg)*Eric Kesselman*
 
 Michelle kept daring Eric to "Cloak it up" and he did - casting Armadillo Cloak on the Familiar. She then cast a Hunting Drake, sending the Familiar onto the top of his library, and Cloak into the graveyard.
 
@@ -97,7 +97,7 @@ Aurora Griffin and Volcanic Imp were the next creatures played. Kesselman did no
 
 She preferred to race. And to summon a Phyrexian Bloodstock that could become a major problem for Kesselman later in the game. Bush emptied Kesselman's hand with a Hypnotic Cloud and attacked with all. Kesselman used the Griffin's ability to make his Familiar white and let it trade in combat with Vodalian Zombie.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPDET01/170.jpg)*Michelle Bush*
+![](https://i.ormos.uk/e7/9b/e79be91427db2f0e246a2be412413395919c1c8ee00913feca67cb412e0afe2f.jpg)*Michelle Bush*
 
 Bush felt very comfortable as she had an Exclude in hand. Kesselman was holding a Stone Kavu and a Magma Burst, trying to figure out the best way to play. He chose to cast a Stone Kavu, only to have it Excluded. 
 

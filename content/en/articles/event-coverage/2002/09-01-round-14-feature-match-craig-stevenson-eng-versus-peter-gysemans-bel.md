@@ -48,7 +48,7 @@ Those of you who read all the coverage available will have seen the deck tech ar
 
 Game One
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gplon02/902.jpg)
+![](https://i.ormos.uk/5a/ae/5aaec7badb47c447987b2c375526fca01dfa63837ff1f5c55fdd6923c47e81c6.jpg)
 
 Craig started with a [Mesmeric Fiend](https://web.archive.org/web/20020901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mesmeric+Fiend), revealing land, two [Quiet Speculation](https://web.archive.org/web/20020901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quiet+Speculation)s, [Beloved Chaplain](https://web.archive.org/web/20020901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Beloved+Chaplain), [Tireless Tribe](https://web.archive.org/web/20020901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tireless+Tribe), [Battle Screech](https://web.archive.org/web/20020901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Battle+Screech), and [Spurnmage Advocate](https://web.archive.org/web/20020901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spurnmage+Advocate). Not such a bad draw, and Craig took the Chaplain. Peter got three [Deep Analysis](https://web.archive.org/web/20020901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deep+Analysis) into his graveyard with [Quiet Speculation](https://web.archive.org/web/20020901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quiet+Speculation).
 
@@ -58,7 +58,7 @@ His position was sufficiently precarious that Peter cast [Quiet Speculation](htt
 
 Game Two
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gplon02/903.jpg)
+![](https://i.ormos.uk/79/9a/799acc8b9680d6ffe65381fdddb56a8562e8426bc6d0eaabaa34aa80cc065176.jpg)
 
 Peter had to take a mulligan, as he had drawn two [Glory](https://web.archive.org/web/20020901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glory), four land, and a [Confessor](https://web.archive.org/web/20020901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Confessor). His second draw was a lot better though. Peter played first turn Tribe, and second turn [Beloved Chaplain](https://web.archive.org/web/20020901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Beloved+Chaplain). The Tribe was murdered by a [Slithery Stalker](https://web.archive.org/web/20020901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slithery+Stalker), but Peter followed up with a second Chaplain and another Chaplain. There’s no doubt that these are the best creature for the match up. 
 

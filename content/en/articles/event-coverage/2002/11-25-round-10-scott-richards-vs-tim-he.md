@@ -44,7 +44,7 @@ archive_source:
   sha256: 4b9a4a1b3c8ca1f58b7af894affc41b069beba961983cb49343bfb43f87a8940
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpmel02/a905.jpg)
+![](https://i.ormos.uk/79/88/798802121dcc9d87bcdc1a9fe4a95f4284990e20b6bdce110eafc8ab688dcf7c.jpg)
 
 Both players had 1-1 records in this pod coming into this match, the loser on theis match having a considerably more daunting task ahead of them. The winner would still have much to do but a 1-2 draft can be momentum destroying.
 
@@ -54,7 +54,7 @@ Tim wins the toss and play first, but Scott goes on the offensive with a [Goblin
 
 A [Fallen Cleric](https://web.archive.org/web/20021125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fallen+Cleric) hit Scott once before being traded with a [Symbiotic Elf](https://web.archive.org/web/20021125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Symbiotic+Elf) as Scott started collecting small 1/1 tokens. Scott was put on a clock with an unblockable [Severed Legion](https://web.archive.org/web/20021125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Severed+Legion) being played. With both players not missing a land drop in turns, spells were at a premium, and an [Aggravated Assault](https://web.archive.org/web/20021125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aggravated+Assault) seemed out of place. The next turn a [Symbiotic Beast](https://web.archive.org/web/20021125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Symbiotic+Beast) came off the top and took down a [Battering Craghorn](https://web.archive.org/web/20021125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Battering+Craghorn) and a morphed creature, leaving Scott with 6 1/1 tokens against a [Severed Legion](https://web.archive.org/web/20021125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Severed+Legion). With Scott on 3 life after a Legion attack, Tim [Misery Charm](https://web.archive.org/web/20021125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Misery+Charm)ed the [Fallen Cleric](https://web.archive.org/web/20021125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fallen+Cleric) back – an interesting choice with Scott on such low life. With [Solar Blast](https://web.archive.org/web/20021125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Solar+Blast)s ready, Scott was able to remove the Cleric for a second time and then the legion a turn later leaving him on 1 life. Tim unfortunately could draw nothing but land in the subsequent turns allowing Scott to get the win by the smallest of margins.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpmel02/a906.jpg)Scott Richards leads 1-0
+![](https://i.ormos.uk/f3/59/f359a6906c592eed922fa4f7fc2fbfacb9abd46ab13172f54230692c1a4af5a5.jpg)Scott Richards leads 1-0
 
 **Boarding**
 

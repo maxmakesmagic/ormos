@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcle02/a907.jpg)
+![](https://i.ormos.uk/37/35/3735a12b34411663d51457bec8fca62972ad3c6cd37dd10325da9345f43c66ac.jpg)
 
 Jeremy Pinter has been enjoying this field. He made day two and has been playing a sea of mono black and zombie [Upheaval](https://web.archive.org/web/20020908000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Upheaval) decks with his white/green madness deck. Indiana's very own Gabe Walls unfortunately was playing one of the decks Pinter was gunning for, Zombie-[Upheaval](https://web.archive.org/web/20020908000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Upheaval). Walls is hard at work cementing himself as Indiana's #1 Magic player. Walls mentioned he would like to thank The Sports Bench and Don Willis for his success.
 

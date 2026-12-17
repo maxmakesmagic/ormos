@@ -51,7 +51,7 @@ render_recovery:
   - Lista de mazo
   occurrences: 2
 ---
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpmil02/933.jpg)
+![](https://i.ormos.uk/fb/2a/fb2a6108035a29c6dfbfdadc09261354f9ea70b32a05784a4619ef659325a2df.jpg)
 
 Chris Benafel is one of the top five moneywinners in the game of **Magic**. His past exploits as a key member of the former AlphaBetaUnlimited team are well known, but in recent months he's been lacking in high-profile finishes. With his legions of fans on #mtgwacky cheering him on, Michigan's Eric Taylor was undefeated in games on Day 1 up until the final round. The winner of this match would almost certainly make top 8.
 
@@ -81,7 +81,7 @@ But the [Millstone](https://web.archive.org/web/20020512000000/http://gatherer.w
 
 Eric Taylor - Chris Benafel 1-1
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpmil02/935.jpg)
+![](https://i.ormos.uk/8c/6d/8c6da7b47de99a74378bcee62882b730352543c5934d51eebc91f718f2d24c93.jpg)
 
 With seven minutes on the clock, both players shuffled fast in search of a match win. Taylor forced Benafel to play first. Both players played only lands until both players had eight in play. Taylor shot a [Prophetic Bolt](https://web.archive.org/web/20020512000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prophetic+Bolt) at Benafel, snagging a critical [Lightning Angel](https://web.archive.org/web/20020512000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Angel). With a [Goblin Trenches](https://web.archive.org/web/20020512000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Trenches) in his hand and only two minutes on the clock, Taylor had a shot at winning, and he ran with that chance as hard as he could.
 

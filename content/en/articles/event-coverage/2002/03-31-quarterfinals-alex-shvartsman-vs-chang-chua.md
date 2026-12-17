@@ -44,7 +44,7 @@ archive_source:
   sha256: d641f6968a8bbdee7250096047e35b098cb2d91cc68c87c798fc914400021170
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkl02/a935.jpg)
+![](https://i.ormos.uk/09/17/0917c76dfddc6a1d237cc01b2e4de90e085e336a0377678c5e51015120f53c00.jpg)
 
 Everyone knows smilin' Alex Shvartsman, Grand Prix party-crasher. It's no surprise to find he managed to run his final table to get a seat in the Top 8. His deck is particularly nasty, a black-green bit of brutality headed by none other than [Laquatus's Champion](https://web.archive.org/web/20020331000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Laquatus%27s+Champion). Shvartsman's used to having that bad boy win Grand Prix for him.
 

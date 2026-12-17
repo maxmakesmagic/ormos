@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpnap02/a931.jpg)
+![](https://i.ormos.uk/e0/e5/e0e589451662104d830897b069fb00b1e4f4b9e245c5d188bdc7b0e73843fa79.jpg)
 
 Thomas is a well-known player in Sweden. He has been on the National Team for the two last years. And that's the two times he played at Nationals. He also made a name for himself writing the best tournament reports this side of the Atlantic Ocean. Now he is on the gravy train and trying to stay on it. To achieve that he needs one more point either today or in Nice.
 

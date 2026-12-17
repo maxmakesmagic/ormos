@@ -44,7 +44,7 @@ archive_source:
   sha256: a202adbd81ec7eec127a6da40657461d437a239752474ae8f1d8575548596206
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/905.jpg)*Jon Finkel vs. Mattias Jorstedt*
+![](https://i.ormos.uk/30/11/301111e46a1853948f8822edb9b46e977abf9c6704041670ba0aaaf52d45ede3.jpg)*Jon Finkel vs. Mattias Jorstedt*
 
 After an extremely long Masters round yesterday Magic's own whiz kid Jon Finkel found no respite in the first round's pairings. His opponent was the might Mattias Jorstedt, one of Europe's finest players and a fixture in any European event. Mattias's draft started with a Breath of Darigaaz but his upstream neighbor followed the Probe road and sent a very juicy signal: a Sabertooth Nishoba. From then on the two of them got along just great. 
 
@@ -68,7 +68,7 @@ Despite the amazing help of the tapper, Finkel seemed pressed to keep up with th
 
 But Finkel again changed the face of the table with a Benalish Trapper that promised to lock a second attacker. Mattias put one of his Artic Merfolk to good use bouncing the Angel of Mercy to gain three extra life points. Despite all the available tricks, the Galina's Knight traded with the Artic Merfolk, as Jon's mere four life points forced him to be extremely careful. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/907.jpg)*Jon Finkel*
+![](https://i.ormos.uk/89/65/89654454dc72c8983f181e7bf853569d3823e7fbbd293a5339f0cef62ef36ca5.jpg)*Jon Finkel*
 
 With the two tappers holding back the flying duo, Finkel needed to find an answer and he needed it fast. He used a Stormscape Battlemage to gain three life and blow up the Aurora Griffin. That seemed to swing the game around and Jon now had seven creatures to Jorstedt's three and his Benalish Herald forced the eternally calm Mattias to punch his deck in disgust, perhaps demanding his Breath of Darigaaz that would have wiped out everything but his two massive, and presently locked, birds. 
 
@@ -94,7 +94,7 @@ Jon 1-1 Mattias.
 
 **Game 3**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/906.jpg)*Mattias Jorstedt*
+![](https://i.ormos.uk/56/c3/56c388d4087366a6e5f9c61358cb8ff836694f1e145a35f56a7508b8336ad6e4.jpg)*Mattias Jorstedt*
 
 After two very long games, both players tried to do the impossible: finish a game in less than ten minutes. Finkel used a Strength of Unity to create a very, very large Familiar. A Dismantling Blow quickly ended that plan but they both kept playing creatures at an amazing pace trading blows whenever they had the chance. Mattias again locked out Stormscape Battlemage with a Meddling Mage while Jon played a Benalish Trapper and a Prison Barricade. The tension grew as Finkel seemed to question Mattias's game pace with his piercing silent gaze. 
 

@@ -71,7 +71,7 @@ Harvey 1 – van de Logt 0
 
 Van de Logt, down a game and playing first, dug himself a grave by mulliganing twice. His five-card hand was three land, a [Stern Judge](https://web.archive.org/web/20020814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stern+Judge), and a [Shelter](https://web.archive.org/web/20020814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shelter).
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds02/a890.jpg)
+![](https://i.ormos.uk/fc/18/fc189b362448333f0c12ce847f3bb97724f2a46cdfcd6fde65eee444c6d00493.jpg)
 
 Eugene could not capitalize, playing a [Seton's Scout](https://web.archive.org/web/20020814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seton%27s+Scout) as his only creature for the first six turns. Van de Logt forces were not impressive—[Stern Judge](https://web.archive.org/web/20020814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stern+Judge), [Benevolent Bodyguard](https://web.archive.org/web/20020814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Benevolent+Bodyguard), and [Tireless Tribe](https://web.archive.org/web/20020814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tireless+Tribe)—but they were able to attack, and Eugene found himself down to 11 life.
 

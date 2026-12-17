@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *by James White* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPHIR01/P1270147.jpg)
+![](https://i.ormos.uk/0b/3e/0b3efde3d0dcff33301c63078ad3744d9f6a14e4288db7c11a9c983185d56986.jpg)
 
 This match-up saw back-to-back APAC Champion Masaya Mori face off against two-time Japanese National Champion Toshiki Tsukamoto. This match was vital as the winner ends up drafting in pod 1 and consolidating his hopes for top eight. Tsukamoto is playing mainly black/blue but has a splash of red and white, Mori playing white/green/red aggressive beatdown. 
 
@@ -54,7 +54,7 @@ Tsukamoto starts game one with 1st turn Tidal Visionary, 2nd turn Ravenous Rats 
 
 Mori's first three turns see him play Utopia Tree, Thornscape Apprentice and Benalish Trapper. Tsukamoto starts eating away at Mori's hand until the Trapper taps down the Hypnotist in the upkeep. The Hypnotist can only use its ability as a sorcery, thus Mori could prevent the loss of valuable card advantage. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPHIR01/P1270148.jpg)
+![](https://i.ormos.uk/90/57/90570a0aec5ac64cffe1093d75a29086671b7e0581519c6ac8807374cd25a46c.jpg)
 
 Mori cast the 4/4 Serpentine Kavu on turn five and Armadillo Cloaked it the next turn. Tsukamoto thought that he was going to be safe from the Kavu as he had Shoreline Raider, but the Armadillo Cloak trampled over the top. Soon the tappers were shutting down the Shoreline Raider and the cloaked Kavu finished the game quickly. 
 
@@ -62,7 +62,7 @@ Game two looked like it was going to end by turn six. Mori's 2nd turn Yavimaya B
 
 Mori had no other creatures, drawing and playing a Utopia Tree the next turn, which did help out his mana problems. The game had now settled to the pace where the Hypnotist can control the game and Mori was forced into top deck mode. The turn after Mori hit six mana he did topdeck Sabertooth Nishoba, with Tsukamoto now on five life, the pressure was back on. Through a combination of Exotic Curses, chump blockers and Yawgmoth's Agenda, Tsukamoto was able to hold out while Phyrexian Slayer, and Hooded Kavu slowly but surely reduced Mori's life total to zero. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPHIR01/P1270149.jpg)
+![](https://i.ormos.uk/21/25/2125a0bfd3c2969a04d4a77e9e1e8b1cc11ae078740cb8fb5b68403b9c878b2e.jpg)
 
 The third game was a race against the clock, with only ten minutes left to complete the round. Mori started and played a 4th turn Viashino Grappler, Maniacal Raging it on turn five. Tsukamoto had cast Vodalian Serpent on turn four in anticipation of blocking the Grappler, but the Maniacal Rage put a stop to that plan. Tsukamoto's next play was Phyrexian Reaper, which Mori Stunned allowing his raged Grappler to get through for another five points of damage. 
 

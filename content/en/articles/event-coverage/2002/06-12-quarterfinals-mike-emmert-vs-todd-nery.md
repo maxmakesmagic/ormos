@@ -68,7 +68,7 @@ Emmert
 
 ### Game 2
 
-![Phyrexian Arena](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Phyrexian+Arena)
+![Phyrexian Arena](https://i.ormos.uk/3e/26/3e26828e468628913f670b16a43bbec560a7ea8d700918137b08197080b44cf6.jpg)
 
 Nery cast two Phyrexian Arenas in a row, with the second one resolving. Emmert could not counter it, but did cast Fact or Fiction at the end of that turn, taking advantage of his own sources of card economy. He picked up a Duress and two lands then used the Duress to take out a Diabolic Tutor. Nery reciprocated with a Duress, taking Circular Logic over Upheaval, and seeing some lands, Possessed Aven, and Nightscape Familiar.
 

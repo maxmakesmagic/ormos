@@ -53,7 +53,7 @@ render_recovery:
 ---
 Mike Turian, the unquestioned nicest guy on the tour, and one heck of a solid competitor, is coming off a limited win at GP Montreal. I got a chance to sit with him for a few minutes this morning to discuss how the metagame had shifted since New Orleans, and why Zombie Nation was no longer a solid choice at present. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPLV01/135FM6turian.jpg)
+![](https://i.ormos.uk/cd/ed/cded9921ea60a3d1076ad795f5d6bd959ebd5cdd4e03e148d6f5b0e49ddcdd11.jpg)
 
 Mike informed me that a quick trip to Detroit opened his eyes to the current metagame. With a sea of Kai Budde sympathizers carrying red/blue Trix, he held an experiment, heading down, table after table to see when he would not see a Trix deck. It took him 12 tables before he could find a clear one. 
 

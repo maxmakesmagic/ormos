@@ -83,7 +83,7 @@ Other notable performances at this year's Nationals include:
 
 ### Junior Super Series
 
-![](http://www.wizards.com/sideboard/images/usnat02/a755.jpg)
+![](https://i.ormos.uk/a8/30/a830a5012cf93d15887cd560ab55268784ef1cb0a1d57403a9e9f161ff967ac3.jpg)
 
 The JSS metagame was heavily influenced by Day 1 of the U.S. Nationals, as their tournament started a day later than ours did. Psychatog, Opposition and red-green dominated the metagame. It was one of the red-green decks that fought its way to the top. Edward Solis (Texas) won the tournament with it, defeating Ross Anderson's (New York) blue-green deck. In the third place was Kush Patel, who used the Psychatog deck he won the New England Challenge with to place highly in this tournament.
 

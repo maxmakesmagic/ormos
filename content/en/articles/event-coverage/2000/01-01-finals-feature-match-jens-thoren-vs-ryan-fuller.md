@@ -44,7 +44,7 @@ archive_source:
   sha256: 735649713e67ac5a1f3330dd920a5063e6de12282d864ef1918f5644c8459043
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gppra01/832.jpg)*Ryan Fuller vs. Jens Thoren*
+![](https://i.ormos.uk/33/1d/331d73bbc3c3392753f75ee899558ad1aa35c5eb0d2a28d0cd16ff37d2e4228f.jpg)*Ryan Fuller vs. Jens Thoren*
 
 **Game 1**
 
@@ -70,7 +70,7 @@ Jens thought about his sideboard choices for a while, maybe bringing in Sleeping
 
 Fuller started this game with only a six card hand after mulliganing initially. His only creature was a Lava Zombie, but he drew a couple more quickly. In fact Caldera Kavu and Crypt Angel could be described as good top-decks.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gppra01/833.jpg)*Ryan Fuller*
+![](https://i.ormos.uk/99/89/99897678a62a7790dcf02e9c333d3508ad98fee855e3e7a1001cdf8f357f73ef.jpg)*Ryan Fuller*
 
 Jens had a Disciple of Kangee and a Benalish Heralds, although the Heralds were killed right away by Spite/Malice. The players traded hits with their 2/2 creatures, but despite the card disadvantage he incurred from the Mulligan, Ryan was in good shape.
 
@@ -94,7 +94,7 @@ Ryan preferred to summon Lava Zombie rather than pump his Caldera Kavu, but neit
 
 Lava Zombie and the Vodalian Serpent were traded, this lull in the action seemed to favor the Swede who could draw two cards a turn, but he had to find something big enough to deal with Caldera Kavu. A Crosis' Attendant wasn't enough by itself, and this left Jens without enough mana to activate the Heralds so he attacked with them instead.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gppra01/834.jpg)*Jens Thoren*
+![](https://i.ormos.uk/2e/83/2e83f6272774f75fc4d00db3c6a5f4d5a5d0f36bd894a8948bd5e0f9ea16eb43.jpg)*Jens Thoren*
 
 Ryan attacked with the Kavu but only for two as he wanted to play Urborg Emissary and Hooded Kavu instead of pumping. Thoren played an Ardent Soldier with Kicker, but this seemed to give Ryan's Magma Burst two good targets if he wanted to kill them. He stopped a second to think through his options while Antoine Ruel fetched him something to drink, and the Fanta put him in an aggressive mood, as he swung in with Urborg Emissary and Caldera Kavu. He wanted Jens to block the Emissary with his Heralds, as Ryan had a Zap and he was more than happy to trade those cards. 
 

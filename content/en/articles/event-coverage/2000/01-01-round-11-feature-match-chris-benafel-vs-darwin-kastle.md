@@ -44,7 +44,7 @@ archive_source:
   sha256: 306bf83b969a9857c505702e885fd9ecaf572187636f19ecae38d65061287931
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/608.jpg)*Chris Benafel vs. Darwin Kastle*
+![](https://i.ormos.uk/ff/88/ff889cc44c85b82d91f1cde9a3696ab7e01ce8ff45a954d46a3f85627bf6756b.jpg)*Chris Benafel vs. Darwin Kastle*
 
 Darwin and Chris chugged their way through this match with a little, but not the usual amount of trash talking one might expect in a Your Move Games vs. AlphaBetaUnlimited.com match - Chris Benafel being one of the masters of understatement and consolidation.
 
@@ -56,7 +56,7 @@ Darwin won the toss and elected to play first, but his opponent made the first c
 
 On his 5th turn Darwin could still not draw a land, but he did manage to lay a Lava Zombie - returning the Battlemage to his hand. The Hooded Kavu then attacked and traded with the Kavu Recluse. Chris then made a Kavu Climber on his 5th turn (which traded with the Lava Zombie) then **Darigaaz, the Igniter** on his 6th, leaving one green mana open. Darwin had managed to drop a Mire Kavu after drawing his 4th land, and he chose to attack with this to coax the Dragon to block, knowing that if Darigaaz lived he was a dead man. Not knowing whether Darwin was bluffing a burn spell or not, Chris still chose to block confident with his Gaea's Might in his hand. Sure enough the Kavu died and Kastle tried in vain to Soul Burn the Dragon to deliver the final 2 points of damage, but the Might saved it.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/610.jpg)*Chris Benafel*
+![](https://i.ormos.uk/ca/f3/caf3d1530206a5aa5c753b0191304a57df3334c9fbf360f428a22d029e3a98ec.jpg)*Chris Benafel*
 
 To add insult to injury Benafel cast a Serpentine Kavu to join the 6/6 flier and the game was won in no time at al, despite a desperate Rushing River from Darwin - hoping to draw his Terminate.
 
@@ -68,7 +68,7 @@ Again choosing to go first, Darwin managed to make a turn 2 Shivan Zombie, which
 
 Boom! Darigaaz came to town again, but it too was too scared to block the Lava Zombie while tapped out, so Chris went down to 11 whilst a Volcanic Imp bravely came into play to offer itself as a sacrifice to the nasty fire-breather. Sure enough it chumped the Dragon, but the Lava Zombie then had to face a Kavu Scout, which was a 3/2 due to the three different land types Benafel had in play.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/609.jpg)*Darwin Kastle*
+![](https://i.ormos.uk/ae/64/ae64ac34f0f8e95df99954b1ba7d98b22cf8e57ac62bb0991741a6842b1a729a.jpg)*Darwin Kastle*
 
 At this point a huge roar rose up from the gallery, as on an adjacent table Mike Pustilnik had cast **Obliterate** on Scott Johns. (Scott went on to win the match.)
 

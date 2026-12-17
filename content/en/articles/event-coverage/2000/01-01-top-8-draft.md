@@ -46,13 +46,13 @@ render_recovery: []
 ---
 *by Randy Buehler* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPNOR01/T8D.jpg)
+![](https://i.ormos.uk/c3/2c/c32c32fd87932b5727c00e533b55324b177b58cc56a623811b1ac608729be6a5.jpg)
 
 Steven O'Mahoney-Schwartz has already won three Grand Prixs and a Pro Tour. A 4th win in New Orleans would break the tie between he, Jon Finkel, and Kai Budde for the most Grand Prix wins in a career. He advanced to the Top 8 by going 3-0 with a 5-color (yes 5) color deck at his last draft table. The winning attack came when he put Armadillo Cloak on Crosis, the Purger and ended Sol Malka's tournament. He sat down for the Top 8 draft with Jamie Parke feeding him and Gary Rush on his right. 
 
 Steve's biggest decision came in the very first pack. He busted an Armadillo Cloak, thought for a while, looked around to remind himself who else was at the table, and then decided "Yes, I am the green mage." The next best card in the pack was probably Exclude. There was no turning back after that. Steve drafted Canopy Surge over Wash Out and then Razorfoot Griffin over Fact or Fiction and Pouncing Kavu. The green tapper (Thornscape Apprentice) was an easy choice 4th and reaffirmed his belief that green (and especially green/white) would be underdrafted. Steve didn't seem happy about drafting a sixth pick Sunscape Apprentice, but the pack was weak and it should be good in his deck. The green Apprentice ability seems under appreciated by many. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPNOR01/T8buildSteve.jpg)
+![](https://i.ormos.uk/f0/13/f013a4bf787163d900b200743636e5bee567daf93d29f5a45aa33e5d587a6d46.jpg)
 
 Knowing that most of the "Pro's" love to draft black/blue/red decks, Steve drafted Obsidian Acolyte over a Wax/Wane that might have been better in a more balanced metagame. Steve and Jamie Parke got along just fine throughout the draft. Parke took first pick Agonizing Demise, second pick Probe, and never looked back. He dabbled a bit in white, but there was no real conflict there. 
 

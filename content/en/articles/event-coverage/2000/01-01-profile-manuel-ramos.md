@@ -44,7 +44,7 @@ archive_source:
   sha256: f772ef9cceb86a4ed808618cb08f116498b8dab02fdbddefa0b210f8d8b8fe74
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPVAL01/858.jpg)**Name:** Manuel José Ramos Das Faustiso  
+![](https://i.ormos.uk/18/2b/182bfb363081e5e5caa362fd8f608e97b15444d5490fee74608587ebc34700b6.jpg)**Name:** Manuel José Ramos Das Faustiso  
 **Age:** 24  
 **Location:** Almada  
 **Occupation:** Informatic/Guitar player  

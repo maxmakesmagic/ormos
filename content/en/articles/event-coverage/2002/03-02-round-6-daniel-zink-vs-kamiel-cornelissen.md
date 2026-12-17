@@ -56,7 +56,7 @@ A Crippling Fatigue on the Soul Scourge left Zink just the Flock and a Springing
 
 Cornelissen cast Skeletal Scrying in response to Zink's Mesmeric Fiend but it didn't reveal anything more exciting than a Moment's Peace and Gravegouger.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpant02/a951.jpg)*Kamiel Cornelissen* Frustratingly, Zink couldn't find a sixth land, even with a Looter, but it did allow him to discard an otherwise useless Llawan, Cephalid Empress.
+![](https://i.ormos.uk/98/3b/983bae44f996a721a9e683431600e205f8f6ef43a462a6d637d890097d38051a.jpg)*Kamiel Cornelissen* Frustratingly, Zink couldn't find a sixth land, even with a Looter, but it did allow him to discard an otherwise useless Llawan, Cephalid Empress.
 
 Finally it turned up leaving Zink with a number of options. He chose to remove the Gravegouger with Morbid Hunger to get his life total back up to a safer looking eight. This gave him threshold so in went the Wererat only to vanish from the game with Second Thoughts.
 
@@ -78,7 +78,7 @@ Cornelissen 1-1 Zink
 
 Game 3 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpant02/a950.jpg) *Daniel Zink*This one was over far more quickly. Like Zink, Cornelissen chose to draw first only to regret it as Zink came racing out of the blocks. A turn 3 Skywing Aven was followed by turn 4 Whispering Shade and then a turn 5 Aven Windreader.
+![](https://i.ormos.uk/f0/2f/f02f2f1414db023f511ca4c295a8b5abed07b2dcdd7ddae8f3cb112a69a4cc08.jpg) *Daniel Zink*This one was over far more quickly. Like Zink, Cornelissen chose to draw first only to regret it as Zink came racing out of the blocks. A turn 3 Skywing Aven was followed by turn 4 Whispering Shade and then a turn 5 Aven Windreader.
 
 Cornelissen tried to match it with a turn 4 Springing Tiger and turn 5 Soul Scourge but was severely behind the clock. Scourge traded with Windreader and a Patriarch's Desire took down the Shade in an attempt to stem the bleeding. Zink wasn't about to let up as a Psychatog joined the frenzy.
 

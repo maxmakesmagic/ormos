@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *by Sideboard Staff* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/PTNY0001/Images/915.jpg)
+![](https://i.ormos.uk/a4/44/a4444a053819cd091211879d88caca4163baef777b7565bd96e39b931feada67.jpg)
 
 Scott played first and started quickly with a second turn Steadfast Guard. Mike was able to quickly stall the ground however as he cast an early Vine Trellis and Battle Rampart. Scott played out a Defender en-vec, and a Ramosian Commander to kick off his Rebel engine. 
 

@@ -44,7 +44,7 @@ archive_source:
   sha256: 732c5316c7e65a9ae3dfbdc3a74db0d9e728296604928f0853e055d8edc04d3a
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/487.jpg)*Dan Clegg vs. Alan Comer*
+![](https://i.ormos.uk/5c/68/5c6870539ae13a207d352d79208683a54b0e8d5d9dc601073c873a2c4e0fd3b0.jpg)*Dan Clegg vs. Alan Comer*
 
 Two old-timers met in this all-American semifinals under the piercing glaze of the cameras, a fairly recent and exciting feature in Magic, and the gathering crowd. Comer won the coin flip, decided to play first and they went into shuffling mode trading comments about Dan newfound game speed.
 
@@ -79,7 +79,7 @@ After trading good luck wishes Comer came out with a second turn Yavimaya Barbar
 
 He then played a Glimmering Angel and traded it for the Yavimaya Barbarian while Alan dropped land after land. Dan went into turbo mode by dropping Galina's Knight to herald in a Sliver Drake. Comer Zapped him to get an extra card and was rewarded with a Serpentine Kavu. He played and it got Hobbled.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/491.jpg)*Dan Clegg*
+![](https://i.ormos.uk/6b/2b/6b2b3bf5492fa1dd1164fd3471f5f2a375a07ba509aed29143c4ad0c923c27a0.jpg)*Dan Clegg*
 
 His next draw was a Thornscape Familiar that held the Knight back but the Drake was free to roam the Red Zone. The Familiar and a new Kangee's Disciple traded before a Quirion Trailblazer got Alan his much-sought sixth land. The first bomb was Molimo, Maro-Sorcerer (with Comer now holding his two remaining legends: Verdeloth and Nemata). Clegg tried to race with his Drake and a Tower Drake against the scary 7/7 trampling Molimo.
 
@@ -107,7 +107,7 @@ The Assassin killed the Knight and the Green duo once again roamed into the Red 
 
 Dan 2-1 Alan.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/489.jpg)*Alan Comer*
+![](https://i.ormos.uk/04/59/0459f9c438e0269879ad9a921656bc795d2643833758090cce422e577c8b327e.jpg)*Alan Comer*
 
 **Game 4**
 

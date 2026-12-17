@@ -44,7 +44,7 @@ archive_source:
   sha256: 58c0c5eb7396ca87551d49935542463e6418a172eeac5fcfa382e7d4259d2839
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/EURO01/780.jpg)*Jens Thoren vs. Dave Montreuil*
+![](https://i.ormos.uk/f2/65/f265094057ed5a817d1ecda96d00d2b9521a1a707921ab2a9605154bbe6ec5ea.jpg)*Jens Thoren vs. Dave Montreuil*
 
 ### Game 1
 

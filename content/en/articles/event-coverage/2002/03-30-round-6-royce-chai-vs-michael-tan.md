@@ -44,7 +44,7 @@ archive_source:
   sha256: d50ee5ea5494cf314e438440ea3cade486078e8e82d006c560ccacbd8f01b371
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkl02/a976.jpg)
+![](https://i.ormos.uk/45/79/4579a8b125ecd6ace4932947ba6b5ecd6be4a57fce5c6d5db6af14f77ebafa99.jpg)
 
 Malaysia's Michael Tan is one of those players quietly earning a strong local reputation without the high-profile finished to back it up. Recently, he made Top 16 at Grand Prix - Singapore last year. That same event saw Singapore's Royce Chai hit the Top 8. Finally Tan has a chance for revenge. Chai enjoys a bit of celebrity himself, known as "The Tourist" after he spent Worlds taking photos of himself with his opponents.
 
@@ -56,7 +56,7 @@ Tan 1 - Chai 0
 
 Chai kicked off the second with [Basking Rootwalla](https://web.archive.org/web/20020330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Basking+Rootwalla). It hit twice, then fell to [Afflict](https://web.archive.org/web/20020330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Afflict). He was clearly short on offense, as he brought it back with [Morgue Theft](https://web.archive.org/web/20020330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Morgue+Theft). Tan meanwhile got his [Deep Analysis](https://web.archive.org/web/20020330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deep+Analysis) on, and answered [Narcissism](https://web.archive.org/web/20020330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Narcissism) by tapping out for [Dirty Wererat](https://web.archive.org/web/20020330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dirty+Wererat) and [Wild Mongrel](https://web.archive.org/web/20020330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Mongrel). He was already at eleven. He had to play it safe.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkl02/a977.jpg)
+![](https://i.ormos.uk/83/b1/83b18187f749e6943c906f358c6872381cbcbf2f039a545d3f53d42469420591.jpg)
 
 Chai put [Patriarch's Desire](https://web.archive.org/web/20020330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Patriarch%27s+Desire) on the dog. Tan kept it alive for a turn with a pitch. Then he added [Zombie Assassin](https://web.archive.org/web/20020330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zombie+Assassin) to his team. [Stupefying Touch](https://web.archive.org/web/20020330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stupefying+Touch) took away [Dirty Wererat](https://web.archive.org/web/20020330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dirty+Wererat)'s regeneration, but again Tan pitched to keep it active for a turn. Chai added [Werebear](https://web.archive.org/web/20020330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Werebear), trying to keep up.
 

@@ -44,7 +44,7 @@ archive_source:
   sha256: ef3a96f257c631684127a82607c5aa18bdabefe169d609000402cc4bca3565f4
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptbos02/a952.jpg)
+![](https://i.ormos.uk/33/fa/33fa73fcfc0be08b4a781c6c36888adb1983ef665bef0b6bf016a85cb516ef4f.jpg)
 
 The members of The Rock and his DragonCon are preceded by a hefty reputation. Tomi "Jelly" Walamies smashed through to the finals at Pro Tour - New Orleans just last year. Jens Thoren's had a banner year, too, following up his second-place finish at Pro Tour - San Diego with a fourth at Pro Tour - Osaka.
 
@@ -56,7 +56,7 @@ In the first seat, Linde was taking care of business against a land-stalled Thor
 
 Jensen was also on the wrong end of some quick beats. Walamies opened with [Chatter of the Squirrel](https://web.archive.org/web/20020927000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chatter+of+the+Squirrel), [Nantuko Tracer](https://web.archive.org/web/20020927000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nantuko+Tracer) and then [Flame Burst](https://web.archive.org/web/20020927000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flame+Burst) for Jensen's [Puppeteer](https://web.archive.org/web/20020927000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Puppeteer). [Vigilant Sentry](https://web.archive.org/web/20020927000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vigilant+Sentry) tried to hold things up. Walamies came back with [Petravark](https://web.archive.org/web/20020927000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Petravark), keeping Jensen to just one island. [Psionic Gift](https://web.archive.org/web/20020927000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psionic+Gift) answered the one-toughness guys, but Walamies had more power in reserve, thanks to [Grizzly Fate](https://web.archive.org/web/20020927000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grizzly+Fate). Still, Jensen was just starting to take control.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptbos02/a951.jpg)
+![](https://i.ormos.uk/91/f7/91f7b0675b5b3975ae5a2bbc92dce343808098ca1f9910ec903b63af8db2dff6.jpg)
 
 Parker was short on red mana in his match against Sadeghpour, but [Seton's Scout](https://web.archive.org/web/20020927000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seton%27s+Scout), [Nullmage Advocate](https://web.archive.org/web/20020927000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nullmage+Advocate) and [Springing Tiger](https://web.archive.org/web/20020927000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Springing+Tiger) were excellent beatdown. [Mountain](https://web.archive.org/web/20020927000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain) showed up just in time to get rid of an offending [Dreamwinder](https://web.archive.org/web/20020927000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dreamwinder). Sadeghpour blocked and traded as best he could, but even with [Gravedigger](https://web.archive.org/web/20020927000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gravedigger)'s help he was soon on an empty board at five life facing [Rabid Elephant](https://web.archive.org/web/20020927000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rabid+Elephant) and [Ember Beast](https://web.archive.org/web/20020927000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ember+Beast).
 
@@ -74,7 +74,7 @@ Parker untapped. He double-checked the math, then floated four and ate all his l
 
 Huey Brock and Linde 2 - The Rock and his DragonCon 0
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptbos02/a953.jpg)
+![](https://i.ormos.uk/e8/78/e878a6b1baef79f273d4895045ac6019666b5210cc5768fdb863dd475dd5c7dd.jpg)
 
 That seemed to take the wind out of Walamies's sails, helped out by Huey's seeming stabilization at eleven life. 
 

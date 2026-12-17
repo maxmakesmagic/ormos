@@ -44,7 +44,7 @@ archive_source:
   sha256: 733b5b8dd09758fa04f4a902aa1b20c0944df21ec6e1192d6373491837db2342
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPMOS01/927.jpg)*Mattias Jorstedt*
+![](https://i.ormos.uk/49/b8/49b8c0c8c3e86b8a25043dc76df6e792dbddf69170bd828d40464848ff434fc6.jpg)*Mattias Jorstedt*
 
 Both of these players were on 8-2 coming into this match and the winner would have a great chance to make the top 8, whilst the loser still had an outside shot at it.
 
@@ -64,7 +64,7 @@ Antoine went first in the second game, and laid a second turn Galina's Knight. A
 
 Mattias played a Nightscape Familiar on his third turn and a Ravenous Rat on his fourth, allowing him to potentially double-block one of the Knights. Antoine decided to hold off despite the fact that he could use Dromar's Charm to kill one of Jorstedt's creatures, and used the Dromar's Charm at the end of the Swede's turns instead.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPMOS01/925.jpg)*Mattias Jorstedt vs. Antoine Ruel*
+![](https://i.ormos.uk/96/7d/967d04aeafc6652e64b072a4042ad3b5fc2fb1f73aebd7341ad0536dc18f5340.jpg)*Mattias Jorstedt vs. Antoine Ruel*
 
 Jorstedt Addled Antoine who cast Fact or Fiction in response. The Addle revealed that his hand was pretty good now, as he had drawn nothing but spells since the start of the game.
 
@@ -82,7 +82,7 @@ Mattias cast a Blazing Specter and a Nightscape Familiar and he began to go on t
 
 Antoine continued to draw more land, and Mattias removed his Teferi's Moat from his hand with a Void, then played a Ravenous Rat, followed by a Yawgmoth's Agenda, and replayed his Blazing Specter.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPMOS01/926.jpg)*Antoine Ruel*
+![](https://i.ormos.uk/73/3b/733bda81e0d014d0befc2e5e4820ca3a0f7db11381e317df40f3b416d1087f7f.jpg)*Antoine Ruel*
 
 He cast Addle, which showed that Antoine had only four lands in his hand, but Ruel finally drew a spell! His Fact or Fiction showed five spells - two Absorbs, a Crusading Knight, a Rout, and Dromar the Banisher.
 

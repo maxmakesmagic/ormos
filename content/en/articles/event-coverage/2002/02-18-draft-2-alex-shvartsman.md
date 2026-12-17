@@ -44,7 +44,7 @@ archive_source:
   sha256: 1f44b6623656775a64c2d1c8918c70be18f96c41fad2d76e9b79e71fcc77fbf8
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpfuku02/923.jpg)
+![](https://i.ormos.uk/02/0f/020f8790703f8a26c9f7ae1ed50ef17db3520213b639ebc4954597a8b5c3b15e.jpg)
 
 World traveller Alex Shvartsman is right at home at an Asian Grand Prix. With two titles to his name, and a string of Top 8 appearances as long as your arm, he's no stranger to excellence in the face of top-level competition. Having 3-0'd his last draft pod, Shvartsman was downright giddy. All he needed to do was win his first match, and he'd be able to draw into the Top 8. That is, providing his opponents were alright with that. He was being fed by Yusuke Sasaki and feeding Masashiro Kuroda, who coincidentally flanked Tsuyoshi Fujita during the first draft.
 

@@ -44,7 +44,7 @@ archive_source:
   sha256: 72681a10570d27ac562e3b104b47c8c3c2f13250dd35e9ea271a64e51b3e972a
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPDET01/QF3.jpg)*Aaron Breider vs. Brock Parker*
+![](https://i.ormos.uk/0f/f0/0ff095488c7eec2b228c2c0357e37e51f39e4bbd502e2aadfc4173b8cb440a9b.jpg)*Aaron Breider vs. Brock Parker*
 
 In a match featuring two Pro Tour veterans, Michigan native Aaron Breider, who can often be found playing Magic with Eric Taylor and former room mate Pat Chapin, squared off with Brock Parker, who led the tournament after day 1 with an 8-0 record. Parker, a resident of Maryland who most frequently plays with Matt Linde and Billy Jensen, is a veteran of over a dozen Pro Tours, his best being PTLA 2000, where he finished 10th. After losing the die roll, Aaron, who hasn't mulliganed all weekend due to a very aggressive approach towards keeping to seven card hands when possible, came out fast with a second turn Dream Thrush. Brock, also playing Swamps, Plains and Islands, played a Samite Archer in an attempt to kill it, but Aaron was ready with Exotic Curse. Brock then came back with another solid creature, Razorfoot Griffon, but Breider had another problem for the Maryland native: a Silver Drake that gated the Thrush.
 
@@ -62,7 +62,7 @@ Parker 1, Breider 0
 
 Game two started just as quickly as game 1 went, with Breider casting Opt on his first turn. Aaron then cast a second turn Vodalian Zombie before Brock answered with an unkicked Prison Barricade. Aaron played a third land without casting a spell before Brock cast an unkicked Urborg Emissary with his blue mana absent. Aaron, sensing the color problems, decided to get his strongest cards into play, casting Stormscape Master, but Brock was ready, playing his first Island and casting Benalish Heralds, which should be very strong in the match up.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPDET01/QF7.jpg)*Aaron Breider*
+![](https://i.ormos.uk/1c/a8/1ca814793cc3bc1e5a7378e6887b0b6959b32e033af0c88dc020a79c27d79632.jpg)*Aaron Breider*
 
 Aaron the surprised Parker by playing a fourth colored land: Mountain, but, content to start using his Master, decided to only cast Stormscape Familiar. Brock, deciding the key to this game lay in his ability to generate card advantage, attacked with the Heralds for two and cast Probe with the kicker, making Aaron discard Power Armor (his first pick overall) and a land, leaving only Exotic Curse in his hand.
 
@@ -86,7 +86,7 @@ Aaron's turn saw him make an interesting attack. With Ertai staring it in the fa
 
 On Brock's turn, he charged in for three with 'the Corrupted, taking the score to 15-13 in Aaron's favor. After Brock finished his turn with a Sunscape Familiar, Breider cast Magma Burst to try and kill the Thrush and the Familiar, helping Brock's mana problems worse. Brock was ready with a Confound in hand, but Breider, sensing this, was ready himself, Prohibiting the Confound. With no white mana available and his life total getting low, Brock had to stay back on defense, with Aaron's flyers still getting through next turn for three.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPDET01/QF6.jpg)*Brock Parker*
+![](https://i.ormos.uk/db/86/db86ceeebcc06f8a8438f893c1b1ad1ce4058522e3ed1b99d22ed3fadd964f3c.jpg)*Brock Parker*
 
 Then, Brock did a nice piece of top-decking. Attack with Ertai to take the score to 11-6, Brock played his freshly drawn Plains and cast Angel of Mercy, gumming up the air and increasing his life total by 50%. Without a way of dealing with the Angel in hand, Breider cast Opt, but failed to find an answer. With the ground blocked up by Ertai and the air by the Angel, Ertai's special ability became crucial. Attacking with the Angel to move the score to 9-8 in his favor, Brock gave up his turn before Aaron tried to Exotic Curse the Angel. Brock responded by tapping the Imp and sacrificing the Apprentice before Aaron attacked with everything, moving the score to 8-5 Breider (note: casting curse before combat costs Breider 2 points).
 

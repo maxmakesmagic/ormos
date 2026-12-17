@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *by Collin Jackson*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/LAC00/images/sat110.jpg)
+![](https://i.ormos.uk/75/5c/755c7b24139f6cdaa791e75d8db42670d4b3805db83fb818849fa26477f032e8.jpg)
 
 In the feature match for the tenth round, Douglas Maioli (6-2-1) of Buenos Aires played Rafael Alvarenga (6-2-1) of Rio de Janeiro. Tensions were high in this rematch of the finals of Grand Prix Saõ Paulo. Douglas was playing a Flores Control Black deck, while Rafael's deck was Replenish.
 

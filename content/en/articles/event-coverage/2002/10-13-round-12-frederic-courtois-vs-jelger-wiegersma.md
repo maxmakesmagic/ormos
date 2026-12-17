@@ -44,7 +44,7 @@ archive_source:
   sha256: d2da7648ae6aacf3b8a3146b50ec7e72e156ea9a327658b59f1a84e5988ec164
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcop02/a887.jpg)
+![](https://i.ormos.uk/9f/08/9f08300d3a601f9521f9930d37400b3f7c7fee3b72b623fc5d7dd5a0f5e7f2dd.jpg)
 
 These players were in the second draft pod and probably need to win two matches to be able to draw into the top eight, although they might also make it in with two wins and a loss. Jelger is playing Green-Black, and Frederic is playing White-Black.
 
@@ -68,7 +68,7 @@ Frederic Courtois 1 – Jelger Wiegersma 0
 
 Neither player managed to draw a land in their opening hand, so they both had to start with a six card hand. Jelger's was much better though. He went first and played a [Wirewood Savage](https://web.archive.org/web/20021013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wirewood+Savage) on the third turn, whereas Frederik who had no [Plains](https://web.archive.org/web/20021013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plains) could only manage to play an uncastable [Daru Healer](https://web.archive.org/web/20021013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Daru+Healer) face down to go with his [Shepherd of Rot](https://web.archive.org/web/20021013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shepherd+of+Rot). Courtois decided not to block the Savage, and Jelger added a [Serpentine Basilisk](https://web.archive.org/web/20021013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serpentine+Basilisk). The Frenchman drew a fourth land but it was yet another [Swamp](https://web.archive.org/web/20021013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swamp) so he could once again only play a Morph.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcop02/a888.jpg)
+![](https://i.ormos.uk/b1/68/b1681c567a4d1ed7c6862ad4e819ac399bb950b3283a7b64552abffdf0f001c3.jpg)
 
 He couldn't block the Basilisk without losing two creatures so he had to let it through. Wiegersma then played a [Festering Goblin](https://web.archive.org/web/20021013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Festering+Goblin) and another Morph. Courtois yet again topdecked land but this wasn't bad news at all as it let him strip Jelger's hand by unmorphing the [Silent Specter](https://web.archive.org/web/20021013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silent+Specter) he had played. Wiegersma attacked again, and Frederic didn't block, instead going down to nine life.
 

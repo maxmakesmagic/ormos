@@ -44,7 +44,7 @@ archive_source:
   sha256: d4a90f3981aa22a9442c6e23ab2b985b8970a604b592f837ccb61467043449fa
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpstg01/909a.jpg)*Rodrigo Sanchez vs. Jose Echeverria*
+![](https://i.ormos.uk/7c/96/7c9632218ef28a01b67e9636a93f30c7bd4a4a1fe985909f7520a97ba89a4c42.jpg)*Rodrigo Sanchez vs. Jose Echeverria*
 
 In the first round of the Top 8, two locals from Chile met each other. Rodrigo Sanchez, a member of Team Xoptimo.com, of which 4 members made the Top 8, was playing The Solution, while Jose Echeverria, one of the amateurs, was playing an aggressive Blue/Green splash Red deck.
 
@@ -58,7 +58,7 @@ Jose still didn't have any creature action going on, probably partly because he 
 
 Or was he. Rodrigo had a Vindicate for the Titan, and all that Jose's deck gave him was more land. He cast a Flametongue Kavu in order to keep the Lynx from eating away at his life total, but Rodrigo had an Undermine. Jose drew and played a Blurred Mongoose, and the Lynx and Mongoose began to exchange hits, with Rodrigo leading the race by a long shot. However, all of these lands that Jose had been drawing may actually have been starting to do him some good, as he was able to Urza's Rage with kicker Rodrigo, still holding another in his hand. Jose was only at 2, however, and when Rodrigo gained 5 life in response to the Rage with a Dromar's Charm, Rodrigo dealt the final 2 points of damage with his Spectral Lynx.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpstg01/905a.jpg)*Rodrigo Sanchez's hand holds no answer to Jose Echeverria's Blurred Mongoose*
+![](https://i.ormos.uk/f0/95/f0951db0a193cd098a5b4a330e4b5649221efb4ca4625d76f06e8b017073dda1.jpg)*Rodrigo Sanchez's hand holds no answer to Jose Echeverria's Blurred Mongoose*
 
 For the last game, Jose realized the error of his ways in siding in the Flametongue Kavus, and sided them back out in favor of Mystic Snakes.
 

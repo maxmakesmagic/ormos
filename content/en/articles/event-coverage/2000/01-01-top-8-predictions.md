@@ -44,7 +44,7 @@ archive_source:
   sha256: 848d84647a8535b1ed20bd29ab271399f0fcb2c5d7c188a98bcaa135a85bb74e
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a546.jpg)*Which of these eight men will win the Pro Tour?*
+![](https://i.ormos.uk/92/d2/92d20d77daad220e0923171dc880a24570868f9a8b44ea70d96039943dd114cd.jpg)*Which of these eight men will win the Pro Tour?*
 
 Jon Finkel and Kai Budde will be watching this one from the sidelines. In fact, most of the established pros you've heard of are nowhere to be seen in this top 8. Instead, it features a fine mix of newcomers, pro players who are fighting to remain on the gravy train, and the veterans who finally broke through.
 

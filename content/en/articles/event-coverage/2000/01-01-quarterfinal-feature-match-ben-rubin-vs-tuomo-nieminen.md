@@ -44,7 +44,7 @@ archive_source:
   sha256: 9256be3260e742935d7a9a9f838bdd05a9202bd7e25592f1ca006db943c52d15
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/MASTERSBAR01/962.jpg)*Ben Rubin*
+![](https://i.ormos.uk/57/8b/578b1d0c2b3ca8b1097c4023de44dd6f817e74be65160c2d8b3fafa5ed7b3752.jpg)*Ben Rubin*
 
 Under a major thunderstorm and with Rubin needing to resleeve since he was using transparent sleeves all eight players sat down for another exciting round of the Barcelona Masters. With Ben slightly scared by the thunder noisily cracking above the venue they shook and got the game underway after a very, very extensive shuffling period.
 
@@ -115,7 +115,7 @@ This lead to another string of "draw, think for a couple of minutes, go" Magic u
 
 His Kavu raced into the Red Zone crashing into a kamikaze Gallina's Knight before a Rout cleaned the table. The Finnish played another Meddling Mage naming Spite/Malice once again. On the following turn Rubin only had a Fertile Ground to play.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/MASTERSBAR01/978.jpg)*Tuomo Nieminen*
+![](https://i.ormos.uk/2d/87/2d8709a6be440346595a882e8a54f0a1a176198480e22ef467e9768b611b587b.jpg)*Tuomo Nieminen*
 
 With Rubin unwilling to react, remember he was still holding the Obliterate, the Meddling Mage paid several visits to the Red Zone dropping Rubin down to four before he reacted. He blew up the world with Obliterate but Tuomo was ready for it with a Repulse on his Meddling Mage and a Recoil on his own Salt Marsh, discarding a Benalish Herald.
 

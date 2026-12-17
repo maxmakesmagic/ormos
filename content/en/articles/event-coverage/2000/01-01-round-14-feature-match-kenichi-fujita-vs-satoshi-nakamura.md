@@ -44,7 +44,7 @@ archive_source:
   sha256: 86283ff882a342c977f436a7a032e810c384a8c72108c14be4a1249b103361b4
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTLA01/738.jpg)
+![](https://i.ormos.uk/79/61/7961febb7578f7ba8f2d6a80fd0dd0d340d91022f7e38d18a4cf8ee67d6cb01e.jpg)
 
 There's a world of support behind Kenichi Fujita. A victory in this final Swiss round could make him the first Japanese player to make Top Eight at a Pro Tour. Unfortunately, to do it he'll have to best longtime friend and Pro Tour veteran Satoshi Nakamura.
 

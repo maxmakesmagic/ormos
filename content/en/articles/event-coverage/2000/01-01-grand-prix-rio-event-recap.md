@@ -44,7 +44,7 @@ archive_source:
   sha256: a3274299e7ae3a8c0de2c0d718e2600398381b32e1eb77ffc8c2fb824d5de282
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gprio01/899.jpg)*The Finals: Carlos Romao vs. Alex Shvartsman*
+![](https://i.ormos.uk/66/6f/666fb447f536694a6046adaa647ba8b809d977048f058379cabe3fd5ad7df4e1.jpg)*The Finals: Carlos Romao vs. Alex Shvartsman*
 
 It's easy to get the mistaken impression that the Grand Prix circuit is dominated by traveling Pros. Nothing steams a bunch of loyal local fans more than seeing their favorites knocked from competition. Small wonder, then, that the Hotel Gloria filled with the spectators' wild cheering as Carlos Romao blew away Alex Shvartsman's blockers to take the title.
 
@@ -54,7 +54,7 @@ Alex's deck was no match for Carlos' in their two extremely quick games. The Bra
 
 In fact, Alex Shvartsman almost single-handedly held back the Finals for about an hour due to his very long games. His quarterfinals, against Damian Brown-Santirso, took an extra hour and his semifinals, versus Rafael Alvarenga, was not only long but also involved extensive sideboarding. Shvartsman was feeling sick and had to take a break between the mentally taxing rounds to regain his concentration. He was even the target of a Brazilian practical joke when a few spectators wanted to lock him in the bathroom to keep him from playing the Finals! Alex took it all in stride, smiling and joking with everyone.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gprio01/887.jpg)*Carlos Romao shows off his trophy*
+![](https://i.ormos.uk/d7/68/d768546943dac5bd003cbf209b680cc64ce76dcf81953aa08873bfee5baac8ec.jpg)*Carlos Romao shows off his trophy*
 
 A day two of a Grand Prix is always full of great stories. All day long Carlos Romao was sad because he wasn't being chosen for a Feature Match. When he finally got one he was paired up against Rafael Alvarenga. Not only are they very good friends, they were also both in the Top Eight of the last Brazilian Grand Prix, Sao Paulo. Rafael went on to win that event. At this encounter they decided to intentionally draw the round hoping to win their respective matches and meet again in the Top 8. This was doubly important for Romao, as he still hadn't tasted the glory of the Feature Tables.
 
@@ -66,7 +66,7 @@ Justin Schneider was Carlos's opponent in the Semifinals. The American has just 
 
 The Top 8 held plenty of other stories. Justin Schneider's return to magic greatness after a two-year absence is incredible on its own, but add to it Shvartsman's record eleventh Grand Prix Top 8, the confusing nationalities of Damian Brown-Santirso, Rafael Le Saux's teddy bear and strong local representation from three Brazilians (including Daniel Brasil do Corma, a 1700-flagged player), and the result is beyond belief.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gprio01/897.jpg)*The Top 4: Rafael Alvarenga, Justin Schneider, Alex Shvartsman, and Carlos Romao*
+![](https://i.ormos.uk/62/f1/62f1b684f7a67edeea16dbf995c8d3a7c1a98c9de4bf39b816836ebb4223b3e6.jpg)*The Top 4: Rafael Alvarenga, Justin Schneider, Alex Shvartsman, and Carlos Romao*
 
 Two well-known Pros came very, very close to the Top 8 with David Williams finishing in the tough ninth position and Steve O'Mahoney-Schwartz in 13. In fact the end of Williams's last round left a bitter taste in the audience's mouths when he refused to shake his opponent's hand and walked around the play area visibly upset with his fate. He had expected to draw into the Top Eight, but the pairings forced him to play it out. He then proceeded to lose a game to mana difficulties.
 

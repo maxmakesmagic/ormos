@@ -44,7 +44,7 @@ archive_source:
   sha256: 6715ed81d01926e91a758e48f5a8d58e5e68b66181ece21a8bb507e032d6c975
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ausnat01/989.jpg)*Pang Ming Wee*
+![](https://i.ormos.uk/84/0f/840faced6dfac60f493e39fce2c2c6fb41aafb46497f5297e7922d854d3d1cfe.jpg)*Pang Ming Wee*
 
 Pang Ming is a 20 year old Malaysian student who is in Australia doing a years study at the University of Queensland located in Brisbane, which will be the host city of a Grand Prix later in 2001. Pang Mee came to Australia and quickly had himself entered into the Australian rankings database to ensure his eligibility for nationals. Much to the surprise of many of the Australian players, he became the highest composite ranked player in the country.
 

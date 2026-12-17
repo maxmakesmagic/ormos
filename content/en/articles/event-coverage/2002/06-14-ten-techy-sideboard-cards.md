@@ -68,7 +68,7 @@ Brian Kibler preached of the power of this dynamic duo in his article on Miss Am
 
 ### Pyroclasm
 
-![Pyroclasm](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pyroclasm)
+![Pyroclasm](https://i.ormos.uk/9b/cb/9bcb04b532d753aafc1d5b00f41a573928525a1d61815b1d85944a78452ac273.jpg)
 
 Gab Tsang and Elijah Pollock are among the players splashing red in Psychatog decks, and that alteration gives them access to this little gem. All the red/green beatdown creatures, [Yavimaya Barbarian](https://web.archive.org/web/20020614000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yavimaya+Barbarian) included, are adversely affected by taking two damage, and for two mana, it's quite a deal. [Pyroclasm](https://web.archive.org/web/20020614000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyroclasm) is also showing up in burn-heavy red/green decks' sideboards.
 
@@ -78,7 +78,7 @@ Gab Tsang and Elijah Pollock are among the players splashing red in Psychatog de
 
 There was talk in these very halls yesterday among the legions of red/green players about how to beat Deep Dog's wurm tokens. The best answer they could come up with was the original green boon, Giant Growth. Whereas zero copies of the once-popular instant were played at US Nationals, there are many, many copies of it here. And no Deep Dog to use it on. Good thing it's useful in the mirror match.
 
-### ![Sudden Impact](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sudden+Impact)
+### ![Sudden Impact](https://i.ormos.uk/c4/b1/c4b1348fc769d29c4d30512f530bede5a993373f5d70c31f6da27d3a659555ee.jpg)
 
 Sudden Impact
 
@@ -86,7 +86,7 @@ Sudden Impact is old-school low tech, reminiscent of [Storm Seeker](https://web.
 
 ### Alter Reality
 
-![Alter Reality](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Alter+Reality)
+![Alter Reality](https://i.ormos.uk/58/46/5846fd66236e950cc84e7266a7d662b2c398ad33056b73574a0e2a31683783c3.jpg)
 
 If [Gainsay](https://web.archive.org/web/20020614000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gainsay) is a narrow spell, Alter Reality is even narrower. Used primarily to counter Gainsay (by changing "blue" to some other color), Alter Reality is useful because it has flashback, meaning it can counter two Gainsays. The appearance of Obsidian Acolytes in the environment gives Alter Reality something else to do, making it a fine card for 'Tog to board in against Miss America.
 

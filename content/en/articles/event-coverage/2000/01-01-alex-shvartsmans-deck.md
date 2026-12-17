@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPRIO01/990.jpg)*Alex Shvartsman is somewhere in this picture*After a long delay Alex Shvartsman finally got to open his card pool, which was registered by Mark Schneider. The first scare came when Alex couldn't find two lands (a Swamp and a Mountain). After a more focused searched the two elusive cards showed up.
+![](https://i.ormos.uk/ac/57/ac5711c5cb0ba7912228c5bebb1fe7e54033cef2f0469136725c35360d9a73d3.jpg)*Alex Shvartsman is somewhere in this picture*After a long delay Alex Shvartsman finally got to open his card pool, which was registered by Mark Schneider. The first scare came when Alex couldn't find two lands (a Swamp and a Mountain). After a more focused searched the two elusive cards showed up.
 
 Like most players, the American started by splitting the cards in several piles: separated by colors and each color split between creatures and non-creature spells. A quick look at those piles made Alex shake his head: he was in for a long day.
 

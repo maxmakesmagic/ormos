@@ -44,7 +44,7 @@ archive_source:
   sha256: 68cafa68b4712d2ed9f9d0664c8caf3a27a40d6e73733a5082ce06519fe14eaa
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/720.jpg)*Rob Dougherty vs. John Ormerod*
+![](https://i.ormos.uk/94/85/9485ff4499331090d8adde81aff2f565de0a0c57ef61fbca26c4997744e7ed0d.jpg)*Rob Dougherty vs. John Ormerod*
 
 Rob Dougherty is the owner of Your Move Games, and has been a staple on the Pro Tour since his Top 8 finish at 1999 Pro Tour-New York. Dougherty had not been much of a force on the Pro Tour before then, but ever since he's had plenty of success. He won a team Pro Tour, and won Pro Tour-Columbus last week with Team Your Move Games. Many consider John Ormerod to be the best English player, and his record speaks for itself. He placed Top 8 at Pro Tour-Mainz, and 9th at Pro Tour Chicago two years ago.
 
@@ -60,7 +60,7 @@ Dougherty- 1 Ormerod- 0
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/722.jpg)*Rob Dougherty*
+![](https://i.ormos.uk/f5/dd/f5dd610d8b45bb981246b5328596f5da7af19419fb96703995c26875b70aa759.jpg)*Rob Dougherty*
 
 Once again, Dougherty had a first-turn Duress. He saw Force Spike, Nevinyrral's Disk, Brainstorm, Impulse, Powder Keg and Tropical Island. The Powder Keg was sent to the graveyard. Ormerod then used Wasteland to kill off Dougherty's only land. After two turns, Dougherty summoned Crystalline Sliver, which Ormerod targeted with Force Spike. Dougherty added Force Spike to the stack, and the Sliver resolved. Things didn't look too good for Dougherty at this point, since he only had two lands, and one of them was Undiscovered Paradise. He played Meddling Mage, but Ormerod Counterspelled it.
 
@@ -70,7 +70,7 @@ Dougherty- 1 Ormerod- 1
 
 ### Game 3
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/721.jpg)*John Ormerod* Play started off slow this game, and the first non-land spell of the game was Dougherty's turn three Hibernation Sliver. Ormerod countered it with a pair of Force Spikes. Muscle Sliver came out on the following turn, and was Counterspelled. Ormerod cast Disk on turn four, and Dougherty countered it with Force Spike. With Ormerod all tapped out, Dougherty played Winged Sliver, which resolved. Ormerod then played a second Disk, which got to hit play. Ormerod summoned Morphling, but Dougherty had Force of Will. Ormerod played Masticore on the next turn, which resolved. Crystalline Sliver also hit play, and Ormerod let it resolve, probably feeling comfortable with the situation since he had an active Disk out.
+![](https://i.ormos.uk/91/17/9117c99b1d5f523f13a33c85fb7a38232f0e871f67c37fc91d7928001e95c7b0.jpg)*John Ormerod* Play started off slow this game, and the first non-land spell of the game was Dougherty's turn three Hibernation Sliver. Ormerod countered it with a pair of Force Spikes. Muscle Sliver came out on the following turn, and was Counterspelled. Ormerod cast Disk on turn four, and Dougherty countered it with Force Spike. With Ormerod all tapped out, Dougherty played Winged Sliver, which resolved. Ormerod then played a second Disk, which got to hit play. Ormerod summoned Morphling, but Dougherty had Force of Will. Ormerod played Masticore on the next turn, which resolved. Crystalline Sliver also hit play, and Ormerod let it resolve, probably feeling comfortable with the situation since he had an active Disk out.
 
 Sure enough, Masticore attacked and received a regeneration shield, and Disk was used to blow up the world. Masticore survived, and continued to hit Dougherty for four life points every turn. Dougherty used Vampiric Tutor to get Gush, and used it during his main phase after adding mana to his pool. He then targeted Masticore with Vindicate, and Ormerod simply regenerated it. Dougherty realized he couldn't win, and conceded.
 

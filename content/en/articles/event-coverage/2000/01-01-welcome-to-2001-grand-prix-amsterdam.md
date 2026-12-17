@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *by Mark Wraith* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPAMS01/999.jpg)
+![](https://i.ormos.uk/4b/5e/4b5ef8a614674809e35b46fb423037990bcabfbf582099b9dbe81b3f2de0841f.jpg)
 
 Welcome to the first European Grand Prix of the new year. We were expecting a big turnout, but not as many as we got. Six hundred and forty-one players registered either last night or this morning - making it the third biggest Grand Prix we have had in Europe. 
 
@@ -58,7 +58,7 @@ A surprising number of Americans made the trip over; hopefully you will recogniz
 
 Dave Price also made the trip over. He has played in every single Pro Tour since the circuit's inception, but he is not qualified for Barcelona, so he is traveling to every Grand Prix event in the hope of picking up the three Pro Tour points he needs to maintain his record. Of course, if he makes Top 8 here this weekend, he will qualify anyway, as Grand Prix Amsterdam is a large scale qualifier for this years European Tour. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPAMS01/992.jpg)
+![](https://i.ormos.uk/a4/27/a4270c88e1e383a63ef7b83fa3d6cd283c9faa69ecc2de5a52eee9aa182db22d.jpg)
 
 A lot of players will be looking forward to day two to show off their drafting skills - Invasion booster draft is an old format now, and many players are very good at it after practicing many times over. It will be interesting to see which colors do well in both the Sealed and the Draft. My own personal prediction is that black/blue/red decks will do well, with green and white struggling. Of course, the players may have other ideas. 
 

@@ -44,7 +44,7 @@ archive_source:
   sha256: df13f64e6f95178ad245081f03854546a6ee1d925d407b11cc52286d78dc734b
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/776.jpg)*John Ormerod vs. Ryan Fuller*
+![](https://i.ormos.uk/87/35/873555f2ad882827eb16d765b27f8aeb2576f52bfeabe6fcf19ba6e7c883385c.jpg)*John Ormerod vs. Ryan Fuller*
 
 After some small talk and a few jokes about the so-called center of the Magic universe, Hampton Court Palace, both players went through the usual shuffling motions. Their decks were then taken away for deck checking. Mark Rosewater came in to turn the Feature Match into a trip down memory lane. These two players represent the two European Magic powerhouses: England (The Hampton Court centered team) and Netherlands (The ABU-Ruel connection). The players from these two groups are responsible for the decks that dominated the two last Constructed Pro Tours.
 
@@ -66,7 +66,7 @@ Despite having his army held back by the Voice of All, Ormerod still had some fi
 
 John finally found a way around the Voice of All barrier with a Shivan Zombie. He now had to race the Angel to make up for the lost time. He kept dropping Red creatures, hoping to catch Fuller with an all-out attack. But the flashy end of the game was waiting in Fuller's hand: three, count them, three Gaea's Mights! The Angel and the Voice of All went into the Red Zone and the Angel quickly turned into 11/11 to finish the stunned Brit.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/775.jpg)*John Ormerod*
+![](https://i.ormos.uk/ac/cf/accff8dcb8237df6a8f41d10458ddbb042dc3ab38b9b37394dfb1b590555489e.jpg)*John Ormerod*
 
 > Fuller: "That is a head shaker."
 
@@ -94,7 +94,7 @@ A Plague Spores took out the Climber and Ryan's lone Island while the Caldera wa
 
 > Ryan: "That is a good card."
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/774.jpg)*Ryan Fuller*
+![](https://i.ormos.uk/83/c5/83c55322ef39f05d82e094430ddc705cee6495d14f49265013fee6243d32a595.jpg)*Ryan Fuller*
 
 Facing a huge horde and with no blockers Ryan was forced to concede on the following turn when his draw phase gave him no effective answer.
 

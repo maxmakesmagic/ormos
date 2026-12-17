@@ -44,7 +44,7 @@ archive_source:
   sha256: bc97daea4660d06caff9c8d57bf252715297dccd9fc39257cd723d8acb82e4b4
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/673.jpg)*Chad Ellis, Darwin Kastle, and Chris Manning in the draft*
+![](https://i.ormos.uk/fb/3f/fb3fc8edfd7909bf387160042d42087db2b145b2ae866a9e3c768fcf99c8fa96.jpg)*Chad Ellis, Darwin Kastle, and Chris Manning in the draft*
 
 When you are a part of one the more successful teams in Magic you are bound to find yourself in the situation Darwin and Chad faced this morning. They were both on the same table and fate decided to sit them right next to each other with fellow YMG Chris Manning flanking Kastle on the left side.
 
@@ -58,7 +58,7 @@ Darwin was more than happy to collect the Power Armor, two Soul Burns, Plague Sp
 
 Mandel, downstream from Kastle, was happy as well beefing up his Green-Red deck with all the cards his two teammates didn't want. On the second booster Chad opened Darigaaz, the Igniter but decided not to change colors to please the legend and passed it out to Chris Benafel. He had previously taken a Molimo, Maro Sorcerer so it fit right in the process of building a monster deck.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/670.jpg)*Chad Ellis vs. Darwin Kastle*
+![](https://i.ormos.uk/07/78/0778e0cae6aeca86c76f9cb4589098f6acff69b732675d7b2c8a3568c7be8030.jpg)*Chad Ellis vs. Darwin Kastle*
 
 The start of the second pack was very rewarding for both players, with Kastle getting Shivan Emissary, a third Soul Burn, two Shivan Zombies and a myriad of small Black-Red creatures. Ellis took an Exotic Curse over the dragon followed by a Probe, Stormscape Apprentice and Reviving Vapors as highlights of the second pack.
 
@@ -93,7 +93,7 @@ Pile one: Phyrexian Slayer, Terminate, Swamp
 
 Darwin quickly took the bigger pile and passed the turn. At the end of Chad's uneventful turn, the Pilgrim was Terminated and a Shivan Emissary on the next turn gave a kicked death to the Griffin. The Battlemage could now roam free in the Red Zone. Down to one creature, the Ravenous Rats with a Sisay's Ingenuity, and with no visible answers Chad faced three incoming creatures on the next turn.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/668.jpg)*Chad Ellis*
+![](https://i.ormos.uk/00/7e/007ea7cc4de94d5bbace6fb574d12a4ecce9ca8d502dfcacf2c3059429a42ac8.jpg)*Chad Ellis*
 
 > Chad: "Kind of a card advantage situation right here."
 
@@ -119,7 +119,7 @@ The Harpy forced Kastle to sit back and he took the time to play a Phyrexian Sla
 
 The Knight went into the Red Zone for a huge chunk of Kastle's life and Chad dropped another flier: Rainbow Crow. It didn't last long because Darwin Terminated it to clear the path for his whole army to march into the Red Zone. The Harpy blocked the Slayer and bounced back to Chad's hand putting him down to nine. Darwin ended his turn by rebuilding his army with yet another Hooded Kavu.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/669.jpg)*Darwin Kastle*
+![](https://i.ormos.uk/5b/34/5b34d8f785654261ee33a2c93caac8dac2d2c733d9cafb244eda0c54051973d0.jpg)*Darwin Kastle*
 
 With the game winding down both players lapsed into silence while considering all possibilities under the close scrutiny of the crowd. Chad had an Exotic Curse in his hand and after a long deliberation used it to get rid of one of the Kavus. The doubt now was if he needed to replay the Harpy, which would force him to bounce the Knight thus losing the Sinister Strength. He chose not to and may have regretted it when Darwin played a Nightscape Battlemage using the red kicker to blow Chad's lone blue source.
 

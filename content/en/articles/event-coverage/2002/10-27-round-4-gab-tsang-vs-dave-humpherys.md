@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpphi02/a964.jpg)
+![](https://i.ormos.uk/04/2b/042b8788d46f7e3718e89a1e4cea1c8614bd64644d1eab5bbfbd945c74bd3dee.jpg)
 
 Gab Tsang seems never to go away. Just when it looks like his Pro career has taken a turn for the worse, he busts back on the scene with an impressive finish. This year it was at Grand Prix Cleveland, where he finished 2nd after claiming to have never practiced the format. This time, the format is limited, his strong suit, and he wants to improve on that 2nd.
 
@@ -67,7 +67,7 @@ Gab started of with an [Elvish Warrior](https://web.archive.org/web/200210270000
 
 Gab swung in for 2 and cast a [Wirewood Elf](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wirewood+Elf). The Hump attacked back, and Glocked the 2/2 with his 1/2, representing [Vitality Charm](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vitality+Charm). Sure enough, when the Hump passed priority, Gab cast the green instant. But the Hump showed his morph to be the 3/1 first striking [Battering Craghorn](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Battering+Craghorn), earning a nifty 2-for-0.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpphi02/a965.jpg)
+![](https://i.ormos.uk/b9/51/b95188a1fa0b3f53078f8f6becc2a52e8f3f1d2f1481b2c2963352ba31313831.jpg)
 
 If the rules allowed first strike damage to be put on the stack even if no first strikers were in play, Gab may have been able to avoid getting wrecked. But, alas, that's not how the game works.
 
@@ -83,7 +83,7 @@ Tsang 1 – Humpherys 0
 
 The Hump came out strong in Game 2 with a [Wretched Anurid](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wretched+Anurid), but it quickly turned sour when he missed his third land drop and had to settle for an unmorphed [Headhunter](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Headhunter).
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpphi02/a966.jpg)
+![](https://i.ormos.uk/42/55/42552a7d0cfa694664ef512eb94099415f931aaa6fd6b997e3930a8b53c27a98.jpg)
 
 Gab dropped a [Shepherd of Rot](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shepherd+of+Rot) and a [Nantuko Husk](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nantuko+Husk), and the Shepherd ended up trading with the Anurid. The Hump eventually found more land, but Gab had deployed a 4/4 [Soulless One](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soulless+One) that was looking to end things in a hurry.
 

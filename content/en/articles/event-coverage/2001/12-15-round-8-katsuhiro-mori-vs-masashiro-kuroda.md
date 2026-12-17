@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsen01/951.JPG)
+![](https://i.ormos.uk/f7/2c/f72ce804ef0e107655ad0d6d4bd3517022de706ab903406285bd38a5170f383e.jpg)
 
 Katsuhiro "Lightning" Mori, Rookie of the Year and all-around speedfreak squared off against Japanese Sideboard Reporter extraordinaire Masashiro Kuroda in this battle of the titans. Both were guaranteed entry to Day 2, and were fighting for a big leg-up.
 
@@ -63,7 +63,7 @@ Kuroda played a second Feeder, putting himself firmly out of burn range. He atta
 
 Kuroda kicked off Game 2 with Phyrexian Furnace, Llanowar Elf and Rancor. Mori did not have the red mana to stop the vicious beats. He did have Sapphire Medallion. He iced Kuroda's Phyrexian Furnace to pave the way for Intuition for Knowledges. A second Medallion made the whole affair economical. Kuroda blew his Furnace to limit Mori to two cards.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsen01/950.JPG)
+![](https://i.ormos.uk/98/c7/98c7c8290e10aabdd6d7c9eb6039d3c48b47d46ba7d5343fcfe28e21218a584a.jpg)
 
 Still, Mori was on top of things. A Merchant Scroll got him the last Knowledge, and then another gave him Fact or Fiction. That in turn found him Morphling. Fire removed most of Kuroda's offense, and then Morphling started the beats. A second shapeshifter hit play, and when Kuroda's Pernicious Deed was countered, he packed it up.
 

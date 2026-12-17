@@ -44,7 +44,7 @@ archive_source:
   sha256: 32f0214bfca352229e78c4d880928ff371ce9127b647a33a5c951f9cb2cf2a61
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPBOS01/181.jpg)
+![](https://i.ormos.uk/07/a0/07a0b8212f02cca9deea9718bcaff788c530a25fbd8f944b0844e68a92008ef1.jpg)
 
 Pro Tour New York champion Scott Johns drafted a red/blue/black "good stuff" deck, splashing some bad stuff. Tom Swan, was who trying to become the oldest Grand Prix (or Pro Tour) champion in the history of the game, drafted a red/green/white deck with - you guessed it - [rith the awakener](https://web.archive.org/web/20000101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=rith%2Bthe%2Bawakener). Rith likes gold, you see, so he always comes out to play in the Top 8 when the big money is on the line. Rith also likes Armadillo Cloaks and Tom had two of those for him.
 
@@ -54,7 +54,7 @@ Swan had an interesting decision to make on the second turn of game 1. He had [y
 
 Scott played out a [hate weaver](https://web.archive.org/web/20000101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=hate%2Bweaver) and a [cavern harpy](https://web.archive.org/web/20000101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=cavern%2Bharpy) before Tom could play Slingshot Goblin in game 2. "Not that guy again!" complained Johns. He had the Demise yet again, but he did not have a fourth land so his Cavern Harpy wound up back in his hand. Brad was visibly excited for his old man when all Scott did was play an [urborg phantom](https://web.archive.org/web/20000101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=urborg%2Bphantom) and say done. Eventually Scott drew [darigaazs caldera](https://web.archive.org/web/20000101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=darigaazs%2Bcaldera) and got rid of the offensive Goblin. Johns' hand had some absolutely sick Cavern Harpy combos in it: [phyrexian bloodstock](https://web.archive.org/web/20000101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=phyrexian%2Bbloodstock), Crypt Angel, and [hunting drake](https://web.archive.org/web/20000101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=hunting%2Bdrake). All he needed was time and mana.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPBOS01/180.jpg)
+![](https://i.ormos.uk/e9/38/e9386a1b8f00083d80bf19b0552d89a7ad3a3f305e7841118fac0422e8ed2bc8.jpg)
 
 Tom didn't give him much time more time as he played Kavu Climber followed by Rith. Scott needed his 5th land immediately, and got it. He thought for a bit and decided he would play Phyrexian Bloodstock and let Rith hit him once so he could actually destroy it rather than just put it on top of Swan's library. On his turn Swan Cloaked it up and served! Rith only got into the red zone on that one turn, but that was enough - the life totals swung to 28-6 and 4 Saprolings came into play. Scott took a long time for his next turn and decided his best bet was to play [lava zombie](https://web.archive.org/web/20000101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=lava%2Bzombie), bouncing the Bloodstock and killing Rith. He had 2 blockers available, so it looked like he could survive the turn, but [gerrards command](https://web.archive.org/web/20000101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=gerrards%2Bcommand) enhanced one of the Saprolings and dealt the final damage.
 

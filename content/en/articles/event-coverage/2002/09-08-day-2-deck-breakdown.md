@@ -60,7 +60,7 @@ These decks share the same core of madness dudes and enablers, but differ over f
 
 Most of the disagreement between these powerhouses is over the mana base. There's a lot of spells that need to be played early on, so balancing [Swamp](https://web.archive.org/web/20020908000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swamp)s, [Darkwater Catacombs](https://web.archive.org/web/20020908000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darkwater+Catacombs), [Tainted Isle](https://web.archive.org/web/20020908000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tainted+Isle)s and islands is of utmost importance. Beyond the backbone of the combo and the tools to survive to get there you'll find narrower cards like [Compulsion](https://web.archive.org/web/20020908000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Compulsion), [Coffin Purge](https://web.archive.org/web/20020908000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Coffin+Purge), and Kenny Hsiung's [Cabal Therapy](https://web.archive.org/web/20020908000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cabal+Therapy) - [Peek](https://web.archive.org/web/20020908000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Peek) duo.
 
-![Grizzly Fate](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Grizzly+Fate)
+![Grizzly Fate](https://i.ormos.uk/63/7b/637ba52e2fdb42b61bf8f60e585df1be6af4716e95be42e9970bbf3a6ca223f3.jpg)
 
 **Blue-Green Speculation - 5**
 

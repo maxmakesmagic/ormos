@@ -48,7 +48,7 @@ Raphaël Lévy is a known Pro-Tour player who was runner-up at the European Cham
 
 ### Game 1
 
-![Aquamoeba](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Aquamoeba)
+![Aquamoeba](https://i.ormos.uk/83/36/8336d5b10c98a9c7d8de1152b00700bfbc16fcd49fc21cf96b8212d0765eb7c9.jpg)
 
 The first turns saw a Mongrel and an Aquamoeba hitting play and delivering some damage.
 

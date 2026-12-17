@@ -44,7 +44,7 @@ archive_source:
   sha256: 5a4eb9bfdd2668b5ff3be29915a9f74e758a3d76dcb867aea297ff9aa85847de
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gplis02/a957.jpg)*Rui Mariani*
+![](https://i.ormos.uk/bc/2b/bc2bd6d5cb3cb32f757ce076f62ec16fa1a129322c4a007f8563f374a2fc43d4.jpg)*Rui Mariani*
 
 You can call Rui Mariani the Grandfather of Portuguese Magic. As the oldest of the good Portuguese players, he often is the one players turn to for guidance and some council. Of course he sometimes acts like a little kid but he is still a key player in Portugal.
 
@@ -79,7 +79,7 @@ Again Mariani took a mulligan, this time with his only two lands being Treetop V
 
 A Brainstorm later Mariani matched the Seal with his own Seal. But Stefano wasn't out of anti-Oath cards: He tried to play a Phyrexian Furnace. Mariani Forced it and traded Seals before playing his Oath and countering a Swords.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gplis02/a958.jpg)*Stefano Loppi*
+![](https://i.ormos.uk/35/73/35734600161a3bfd97ec8abdbb581e977bfc2fc70bd38ef0932a63ae2d28f3a7.jpg)*Stefano Loppi*
 
 Loppi's sigh of relief on his turn showed he had no way out of that mess. The Oath brought a Morphling and reshuffled the graveyard into the library. The Italian finally found an answer - Aura of Silence - but it was too late: Superman was on the table.
 

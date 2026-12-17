@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *by Matthew Vienneau* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/MI00/872.jpg)**Game 1** 
+![](https://i.ormos.uk/0f/b1/0fb12563c07c3e32b31657b6eb17f217aa64677492f98d723822c26f6fd32772.jpg)**Game 1** 
 
 Dave "I got nothing" Price looked very resigned as he sat down across from Zvi "Chuckles" Mowshowitz. Dave was not confident in his deck building decisions, in particular his decision to include Survival of the Fittest in his self-described "green/white beatdown deck". Zvi chose to have Dave play first and Dave began beating down with Caustic Wasps on turn two. Zvi brought out Devout Witness on turn four; a card that they both agreed was very important in this format with so many important artifacts including Thran Forge that can turn the Witness into an assassin. Dave used Swords to Plowshares to get rid of the Witness and Zvi drew and played Argivian Archeologist. Dave studied the many untapped lands on Zvi's side and asked, "How much do the counterspells cost in this format?" The modified casting costs made the players rethink all their standard assumptions. 
 
@@ -68,7 +68,7 @@ Zvi opened with Exclude, Mana Drain, Animate Dead, Demonic Tutor, Forbid and two
 
 Dave takes the opportunity of Zvi being tapped out to encase his Wasps in Empyrial Armor and attack for eight - bringing the total Wasp damage up to 19 in games one and two. The Wasps would not attack again as their swords were changed to plowshares and they left the game. Dave dropped a Mishra's War Machine and Zvi played a Stronghold Taskmaster and an Argivian Archeologist to block them. But Dave had a Swords to Plowshares of his own and after removing the Archeologist as a blocker, the Machine was able to finish Zvi off in a couple of turns despite Zvi casting Demonic Tutor as he couldn't find anything in his deck to save him. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/MI00/873b.jpg)**Game 3** 
+![](https://i.ormos.uk/f0/12/f012dc500aa1415e26d3aab304e714ce56d41d743b56f59daaa15157b1e86742.jpg)**Game 3** 
 
 Due to the length of the first game, all the other matches were completed before the third game began and a crowd gathered to watch. Again Zvi chose to have Dave play first as the format is incredibly slow and Zvi wanted to make sure he drew lots of land for his expensive spells. Zvi's opening hand was flush with land as he drew six land and Animate Dead. Having already declared that he would keep a six-land hand if given the opportunity, Zvi chose to keep, despite having absolutely no plays against Dave's theoretically aggressive white/green deck. 
 

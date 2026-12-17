@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/CANNAT01/972.jpg)*Murray Evans vs. Jurgen Hahn*
+![](https://i.ormos.uk/e2/47/e24788d26b496e29f1fbfb39b517ce72a61e01b3ea763b8f38966c5147343844.jpg)*Murray Evans vs. Jurgen Hahn*
 
 Jurgen Hahn was on the Canadian National Team in 1999, and he went 6-0 during the Extended portion of Worlds. Murray "The Mauler" Evans is also no stranger to the National Team. Last year he made it to the finals, where he lost to Ryan Fuller. What's more impressive is that he achieved this at the age of thirteen. He followed up that performance by contributing to Team Canada's second place finish at Worlds.
 
@@ -71,7 +71,7 @@ Evans- 0 Hahn- 1
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/CANNAT01/971.jpg)*Murray Evans*
+![](https://i.ormos.uk/d8/87/d887881028c12b7b40cb950478d31ce4e1035083596a068259605eaa320fbd8d.jpg)*Murray Evans*
 
 Murray went first this time, and started off with a Tidal Visionary. Jurgen had his own first play, as he summoned Phyrexian Battleflies. The Visionary attacked for a point of damage, and Jurgen continued his curve with a Putrid Warrior. The Battleflies and Warrior attacked, dealing four damage total. The Warrior's loss of life ability was also used. The Visionary then swung back, and Murray played Coalition Honor Guard to stabilize the ground. Jurgen answered back with his own Honor Guard, and Murray played Razorfoot Griffin. Jurgen then played Bog Down with kicker, forcing Murray to lose two lands and a Soul Link.
 
@@ -85,7 +85,7 @@ Evans- 1 Hahn- 1
 
 ### Game 3
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/CANNAT01/973.jpg)*Jurgen Hahn*
+![](https://i.ormos.uk/fd/25/fd25aa5f558a229c07a8cbafb15e6be682a8d00cb7995bf91503fb9e8b589917.jpg)*Jurgen Hahn*
 
 Ravenous Rats was played on turn two by Jurgen, which caused Murray to discard a swamp. The Rats attacked on the following turn, and was joined by Caldera Kavu. Murray then summoned a Riptide Crab, but Jurgen's Kavu was still free to attack. It dealt three damage, and Jurgen played Putrid Warrior. Faerie Squadron was then played without kicker by Murray, who then summoned Silver Drake, bouncing the Squadron right back. The Kavu attacked for damage again, and Jurgen followed up strong with a Degavolver with both kickers.
 

@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ausnat01/975.jpg)
+![](https://i.ormos.uk/f9/0d/f90dd432fdadbd9f0569bdcaf8e4240a348838109639f5e62d5e420422b285eb.jpg)
 
 Chris Kwan had managed to play himself to a perfect 3-0 record on his first draft table and sat down (or stood up) at table 1 for the second draft. Chris was drafting in 6th place and managed to put together a strong Red/Black beatdown deck. He faced nearly no opposition for red, and both the players to his left and right worked really well with him. Chris had this to say about his draft - "It was a good draft for me. Doecke (Michael) on my right ended up being stuck with Blue/White. The guy on my left went with White/Green so I faced no direct competition for my colours. Red was only being drafted by the player opposite me so it was all good".
 

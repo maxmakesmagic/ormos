@@ -44,7 +44,7 @@ archive_source:
   sha256: 1fa9792ad2d523cf16150a76d439642555b27533f247e4ca5eea619b5326b057
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/CANNAT01/750.jpg)*Sam Lount*
+![](https://i.ormos.uk/e0/03/e00332edb1703d923d2ec15f9209eb031bf95d26ecc0132aa909c619c9aa984e.jpg)*Sam Lount*
 
 Lount and Raymond are both relatively untested players, with no major events to their name. The pair had just been defeated by veterans Terry Tsang and Gary Wise, respectively, leaving them in the loser's bracket to fight it out for the third or fourth position on the National Team. Lount's Dark Fires deck was largely taken from internet sources, while Raymond's very original "Digger" deck was of his own design, and had attracted a huge amount of attention from spectators all weekend.
 
@@ -60,7 +60,7 @@ Ben brought in Juntu Stakes and a few Tsabo's Decree, while Sam brought in Thund
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/CANNAT01/752.jpg)*Sam Lount vs. Ben Raymond*
+![](https://i.ormos.uk/05/c9/05c948e05d631a219e0401ace31dd26da509763613cd0d6bf92811e7d694a6c0.jpg)*Sam Lount vs. Ben Raymond*
 
 Both players opened the game with mulligans, with Ben adding pressure with Ravenous Rats (taking out a land). Though holding a Juntu Stakes, Ben held back the card, waiting to potentially hold down a Bird or an Elf. Sam sat back for a bit, using his Rishadan Port to keep Ben off of mana, finally offing the offending Ravenous Rat with Fire.
 
@@ -72,7 +72,7 @@ Rat recursion quickly began, with a Cavern Harpy sitting on defense. A second Fi
 
 ### Game 3
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/CANNAT01/751.jpg)*Ben Raymond*
+![](https://i.ormos.uk/bd/eb/bdebb32a1963e8674d386b06adc6ddf55502a3cd0ddece6d684cd867c13c7ebd.jpg)*Ben Raymond*
 
 The next game started slowly, with a second turn Juntu Stakes not holding down anything in particular, and a Rishadan Port slowing down Ben just a tad. With a few turns without action, Sam dropped a Spiritmonger, losing a Bird of Paradise to the Stakes in the meantime. A Gravedigger came into play as a random blocker for a turn, and Sam dropped the second Spiritmonger to go on the offensive.
 

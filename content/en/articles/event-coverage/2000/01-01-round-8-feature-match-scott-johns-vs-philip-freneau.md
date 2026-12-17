@@ -44,7 +44,7 @@ archive_source:
   sha256: 17ee5756c9b903bddc8fdeb92df01e2220b5ac630f4ed02bb074651937ec84a7
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPDET01/150.jpg)*Scott Johns*
+![](https://i.ormos.uk/d9/5f/d95fe00e08ec6843b449023d23f639d65aadcb2bbfe06a29d81680929e42b040.jpg)*Scott Johns*
 
 This was the first time Scott Johns and Philip Freneau have faced each other in a "real" event, although they did once meet in a small, insignificant side event.
 
@@ -62,7 +62,7 @@ Philip added a Llanowar Knight to his army of mid-sized fatties and passed. John
 
 "Whatever" was all that Scott could mutter as he continued to draw non-Island cards, while Philip continued the little beats that kept on coming. Johns was feeling the urgency of needing to peel an Island but, this being Daylight Savings Time, didn't, yet again. He took a moment to get up and clear his head before discarding Exotic Curse. In his frustration, he muttered some obscenities under his breath. The exact obscenities were not entirely audible to this reporter.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPDET01/147.jpg)*Scott Johns vs. Philip Freneau*
+![](https://i.ormos.uk/d4/70/d47022ddf1a75fdc8ae805a65ff926d6702d80396104f0704d91c50fbf48c1e0.jpg)*Scott Johns vs. Philip Freneau*
 
 Meanwhile, Phillip beat on his land-screwed foe, getting him to 4. Johns, amazingly, drew a fifth land (Mountain), with the comment of "It always comes on the turn you're going to die!" cast Pouncing Kavu (with kicker) who, like Freneau's earlier Transport, was relegated to defense. 
 
@@ -84,7 +84,7 @@ Johns took a lengthy look through the wonderful world of his sideboard, but deci
 
 Johns mulliganed for Game 3, and didn't even seem surprised. He kept his six-card hand and played a Firebrand Ranger and Volcano Imp to Philip's Llanowar Knight and Tower Drake, which were soon joined by a kicked wall. Little beats were traded to and fro (mostly fro), until Philip dropped a Sunscape Battlemage with the "destroy target Volcano Imp" kicker.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPDET01/151.jpg)*Philip Freneau*
+![](https://i.ormos.uk/bb/2d/bb2d0fc0769695d6a50024d0344372fc9773fc7c2326b9cc15d9fde04c9acded.jpg)*Philip Freneau*
 
 Johns seemed to be in a little trouble, but recovered in a very impressive manner by dropping Tahngarth. It hits with a thud, but it does hit. And stick. Nevertheless, Freneau brought the beats, which put Johns in "thinking cap" mode for a full minute. Tahngarth ended up blocking a Llanowar Knight, and a Tribal Flames came over to finish off the bruised legend. The board situation was this: Battlemage and kicked wall for Philip, and later a Sea Snidd, Nightscape Apprentice for Johns. 
 

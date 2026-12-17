@@ -44,7 +44,7 @@ archive_source:
   sha256: 1d6542f240ac667b0e3e5db723324b0cb8bb3e78620bd570e900c3184900a535
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/EURO01/849.jpg)*Antoine Ruel vs. Pierre Malherbaud*
+![](https://i.ormos.uk/cb/15/cb1537384809f1cffaedd7e9ac59b5a82d6ce15b0c15629135acdb207f7532ca.jpg)*Antoine Ruel vs. Pierre Malherbaud*
 
 This year, for the second time, Pierre Malherbaud won the French National Championship. Antoine Ruel is the calmer half of the Ruel brothers and has been having another great season this year winning Grand Prix Porto by defeating his brother in the finals. Apart from the two great French players I had the pleasure of having Cyril Grillon, Level 4 Judge and international man of mystery, as my sidekick in the feature match area.
 
@@ -74,7 +74,7 @@ They grabbed their sideboard while still discussing the tough decisions on the v
 
 Pierre dropped a Spirit Weaver and Antoine played a Sisay's Ingenuity on it to nullify it. The Weaver attacked alone for a couple of turns until an Aurora Griffin joined him. Antoine finally got a creature on the table in the big shape of a Kavu Runner.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/EURO01/850.jpg)*Antoine Ruel*
+![](https://i.ormos.uk/cc/a2/cca20953e02a46206bf141f2c069174b4ec3b606391f10168c769b58310009fc.jpg)*Antoine Ruel*
 
 Malherbaud is also a fan of big creatures so he dropped a Stone Kavu. That fitted very nicely in Ruel's plans since he had a Hunting Drake and immediately used it to bounce the Kavu and trade it for the Griffin.
 

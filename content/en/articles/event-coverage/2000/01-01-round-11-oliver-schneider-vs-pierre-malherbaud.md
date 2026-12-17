@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPLON01/a914.jpg)*Oliver Schneider vs. Pierre Malherbaud*
+![](https://i.ormos.uk/71/1a/711af24234c764c59801baa72378ff0bbff1650ee8a7f54134c005756ec20f18.jpg)*Oliver Schneider vs. Pierre Malherbaud*
 
 Last time these two National Champions met was in the European Championships where, after a very drawn out match, Pierre eventually emerged the victor 2-1.
 
@@ -77,7 +77,7 @@ Pierre just asked me not to say that he played Llanowar Elite at Worlds. A lot o
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPLON01/a913.jpg)*Pierre Malherbaud*
+![](https://i.ormos.uk/2f/1d/2f1dd18365043e450bec6f55b5985d31c83e89e660111ccfaacdfb7ae1dfc2be.jpg)*Pierre Malherbaud*
 
 Pierre led with a first turn Chromatic Sphere, then Ollie once again managed to make a second turn Meddling Mage naming 'Collective Restraint'. In reply the Frenchman made a Destructive Flow, which Ollie managed to Aura Blast at the cost of only one land, but a second was subsequently laid and Ollie then found himself up against the wall with only one plains and a Mage to show for it.
 
@@ -89,7 +89,7 @@ Ollie 1 Pierre 1
 
 ### Game 3
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPLON01/a911.jpg)*Oliver Schneider*
+![](https://i.ormos.uk/45/f9/45f968059bf33ceabd118c2838410277260210ad92f3ed479d0518e2a8b50d25.jpg)*Oliver Schneider*
 
 Surprise! Choosing to go first, Ollie once again made the Mage on turn two naming 'Collective Restraint' followed by a turn three Galina's Knight, whilst Pierre accelerated with a Fertile Ground into a 3/4 Emblazoned Golem. Ollie just sighed and could do nothing passing the turn back to his opponent, hoping to be able to disrupt a spell, but instead cycled the Disrupt on a Vindicate (targeting one of his land) to try to draw answers. Attacking the Galina's Knight into the Golem enabled him to finish it off with an Urza's Rage, but a Flametongue Kavu then devoured the Meddling Mage.
 

@@ -44,7 +44,7 @@ archive_source:
   sha256: fac828626d5a78301a518ba5db0ba8b67b21e1bbc327e7c4ca70b4b5962428ca
 render_recovery: []
 ---
-![](http://www.wizards.com/sideboard/images/magic_colony.jpg)
+![](https://i.ormos.uk/68/e7/68e708fc029724a10214701540b2157df075e03926c98ed353ae8eee8864db02.jpg)
 
 It's The Grand Experiment. **Magic** meets MTV's The Real World. It's crazy, but just crazy enough to work. Eight **Magic** players whose skills are matched only by their relaxed attitude towards preparation. One house in the middle of nowhere. One month to break the *Odyssey* Block Constructed format wide open.
 
@@ -56,25 +56,25 @@ The commitment was too much for some. Dan Clegg, Brock Parker and William "Baby 
 
 ### Chris Benafel (119 Lifetime Pro Points, Lifetime Earnings $111,600)
 
-![](http://www.wizards.com/sideboard/images/GPHEI02/846.jpg)
+![](https://i.ormos.uk/a0/5e/a05e355f8ac4b53e52a32ced2a06bcdbb1bff6f31da65189437773b7fed48a14.jpg)
 
 Everyone knows Chris Benafel, with his trademark shifty smile and all-too easygoing nature, not to mention his cautious pace of play. The real reason he's known, however, is his string of top finishes, most recently second place at the New Orleans Masters. Before that, he conquered the Team Limited Grand Prix Circuit with Team AlphaBetaUnlimited. If the Colony can unearth a quality deck, Benafel will be able to run with it. He did the same last year at Tokyo, finishing fourth.
 
 ### Brian Hegstad (48 Lifetime Pro Points, Lifetime Earnings $45,400)
 
-![](http://www.wizards.com/sideboard/images/MASTERSSD02/887.jpg)
+![](https://i.ormos.uk/87/47/87470728809a67127c2daa3baa3a8f4ee8b19e805c96c2449d82795fe3fd67be.jpg)
 
 The mild-mannered balance to this often madcap group is Brian Hegstad. He rose to the public eye as he helped the U.S. team continue its dominance at Worlds this year, while at the same time usurping Brian Kibler's place as the Pro Tour's dreamboat. A popular Fantasy PT pick, many expect to see a Pro Tour Top 8 from him in the near future. Could Osaka be his time to shine? 
 
 ### Ken Ho (37 Lifetime Pro Tour Points, Lifetime Earnings $7,150)
 
-![](http://www.wizards.com/sideboard/images/Worlds2001/759.jpg)
+![](https://i.ormos.uk/d1/84/d1841e3146e2c7d3b637738eb8fe3fca8317ca45b69094bc9449c863f36adc19.jpg)
 
 Three Top 32's put Ho ahead in the race for Rookie of the Year last year, but his mediocre performance at Worlds was outshined by that of Katsuhiro Mori, who took the title. A North California player under the tutelage of Ben Rubin and Dan Clegg, the fact that Ho is only just getting started speaks volumes.
 
 ### Peter Szigeti (25 Lifetime Pro Points, Lifetime Earnings $4,000)
 
-![](http://www.wizards.com/sideboard/images/PTSD02/743.jpg)
+![](https://i.ormos.uk/60/50/6050c9afe405a6af4d4b28e3d809e862da5481a9540c029432fd7ca55a81874b.jpg)
 
 Self-styled master criminal Peter Szigeti tasted success with Parker and Clegg at Grand Prix-Columbus, validating his choice to pursue **Magic** over College Baseball. Reportedly crushed by Gary Wise's Top 16 finish at San Diego to remain on the gravy train, it remains to be seen if Szigeti will be able to put his feud on hold and knuckle down to the task at hand. They say that living well is the best revenge, and Szigeti does love revenge.
 
@@ -88,13 +88,13 @@ Those five are the known quantity. With many trips to Asia under their belts, th
 
 ### Terry Tsang (93 Lifetime Pro Points, Lifetime Earnings $21,783)
 
-![](http://www.wizards.com/sideboard/images/Worlds2001/905.jpg)
+![](https://i.ormos.uk/1c/30/1c302560f1518c56bf46650a43ad938f68b11573c93b0ddf7c72052f5e2b286b.jpg)
 
 Leading the Canadian connection is graybeard Terry Tsang, with Pro Tour Top 32's going way back. Age hasn't dulled his abilities any, though. He stormed the gates at San Diego to finish in the Top 16. Don't let his ordinarily goofy grin fool you. He's got a mind like a steel trap. Years of working as a computer programmer have given him a knack for analysis.
 
 ### Jeff Fung (47 Lifetime Pro Points, Lifetime Earnings $15,933)
 
-![](http://www.wizards.com/sideboard/images/PTSD02/609.jpg)
+![](https://i.ormos.uk/cb/ed/cbedc02d3e00f60828e7ce0e2258f821154ac4c0bdc26b376c0d13d94926ddf1.jpg)
 
 After falling off the train following his monster Top 4 finish in Chicago, a win that had many touting him as The Next Big Thing, Fung was absent from the pro scene for a year. He came back with a vengeance at Grand Prix-Hong Kong, climbing to the Top 8 alongside his Colony cohorts before deftly taking the title. He showed that his return was no joke in San Diego, where eighteenth place tucked three grand in his pocket. Now he's on a very real run to reclaim his place on the train.
 

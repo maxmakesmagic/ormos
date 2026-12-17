@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/masterssd02/a994.jpg)*Mike Turian vs. Andrew Stokinger*
+![](https://i.ormos.uk/b1/ea/b1ea79a6237911acabfcbc88a43b6da704e106343ed978df5f5bcb5d39975248.jpg)*Mike Turian vs. Andrew Stokinger*
 
 Mike Turian is best known for his prodigious skills at the drafting table. His recent victory at Grand Prix - Montreal put him on the short-list of safe bets to take down San Diego. Today he aims to smash through the Masters Gateway and secure a profitable weekend. In his path is Boston local Andrew Stokinger known mostly for his website. He spent last weekend at Grand Prix - Houston, and got an invite to Pro Tour - Osaka for his thirteenth place finish.
 
@@ -65,7 +65,7 @@ Two Apocalypses weren't enough. Both players dropped land for the next five turn
 
 This time, Stokinger had run out of action. Turian played a Mongoose and turned it sideways, saying "Goose you." Stokinger replied with "I feel goosed." "Excellent." said Turian, smiling broadly.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/masterssd02/a991.jpg)*Andrew Stokinger*
+![](https://i.ormos.uk/d6/4b/d64b8525299994b0f86bab1e0fdb4740282c4f548c9c66a9631dd0dea8cd4c92.jpg)*Andrew Stokinger*
 
 For three attacks, Stokinger was stuck at one land. Turian got a second Mongoose with Fact or Fiction, and played it. Stokinger drew, and scooped.
 
@@ -79,7 +79,7 @@ Turian held back. He traded his Terravore for Stokinger's and tried to Balance a
 
 "That Memory Lapse was vicious." said Turian. Stokinger agreed "It's dirty."
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/masterssd02/a989.jpg)*Mike Turian*
+![](https://i.ormos.uk/c6/73/c673fbd5f0afc605956737fa2168098fa1e6adca8700cf4f9c56a102dc8252fd.jpg)*Mike Turian*
 
 Turian jumped into a strong position in Game 3 when his Sacred Ground went uncontested, negating Stokinger's Balancing Acts and Obliterates. Stokinger had to blow up two of his lands just to get Bearscape onto the table. He didn't even have any green to activate it.
 

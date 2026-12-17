@@ -44,7 +44,7 @@ archive_source:
   sha256: 5c20ecfcc28d8eafcf8d016585ea1f3b7f9e89908164b94d6ea2820e26ee6ab1
 render_recovery: []
 ---
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpmel02/a954.jpg)
+![](https://i.ormos.uk/02/d9/02d9796e1c18ad5954d1594179daafff2fbf61be65a8de835ffabc37579d6ccf.jpg)
 
 Winning a flight as a lucky door prize enabled Peter to make the trip to Melbourne, and after a win in round one he then faced Adam Kemp who now began his Grand Prix campaign after a round #1 bye. Peter won the coin flip and decided to draw.
 
@@ -65,7 +65,7 @@ Kemp – No Changes
 
 ### Game 2
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpmel02/a953.jpg)
+![](https://i.ormos.uk/94/ff/94ff5ebfb50e91e09889dd8034292ebdae271085d9112bd478a42493c1a84824.jpg)
 
 Pohlman again decided to draw and was forced to mulligan to a sub-optimal draw (hey, that's why you draw...), with Adam following making a his 6-card opening hand that much tougher with a second turn Wirewood Elf and a 3rd turn lay waste. Adam took out Peter's Island, which proved to be the wrong decision as Peter was holding 2 more in his hand. He played a third turn Lavamancer's Skill on his second turn Information Dealer, picking off Adam's Elf in short time. 
 

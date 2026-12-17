@@ -44,7 +44,7 @@ archive_source:
   sha256: 7fccbd3558c9d808d25c6b55a309d460db2589e7dc99cd96d95ef3237590813e
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/665.jpg)*Hammer vs. Tommi Hovi*
+![](https://i.ormos.uk/f6/55/f65590bf5e30ec1ff8f15ce2d1f20324917d33d68a95f5ccd16318404f2a66ec.jpg)*Hammer vs. Tommi Hovi*
 
 This was the battle of the PT LA Champions. Hammer won the first one, and Hovi the second.
 
@@ -58,7 +58,7 @@ Perhaps the Zombie wasn't aggressive, but when the Finn played an Ordered Migrat
 
 It revealed that Hovi had Hobble, Stand/Deliver, and Sisay's Ingenuity in hand, but then Tommi immediately drew Probe and cast it with kicker. "You topdeck like a two-time Pro Tour Champion," said Regnier. The Birds began to attack, and Hammer used Recoil on one of them, trading damage back with his Nightscape Apprentice and Tidal Visionary.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/667.jpg)*Shawn "Hammer" Regnier*
+![](https://i.ormos.uk/ed/02/ed0216288071163e632432299347d5111e19199e4afc04e5d557a8aabf9bf539.jpg)*Shawn "Hammer" Regnier*
 
 The Finn summoned a Razorfoot Griffin to stop the beats, but Hammer had a Plague Spores to clear the path for his 1/1s again and destroy Tommi's only Plains. Both players were on 15 life and had two creatures in play. It was Tommi who had more cards in hand but could not cast them without Plains. He sacrificed Ancient Spring to summon a Benalish Lancer, and had the Confound ready for Hammer's Plague Spores.
 
@@ -68,7 +68,7 @@ Hammer Regnier 0 - Tommi Hovi 1
 
 **Game 2**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/666.jpg)*Tommi Hovi*
+![](https://i.ormos.uk/d4/51/d4519b9c9a6ed1000e1109e4528ed00c42dda3ae4821e5aaa5ebfc8961a26510.jpg)*Tommi Hovi*
 
 Hammer had to take a mulligan at the start of this game. Hovi summoned a Dream Thrush but he didn't need its ability so it started attacking. Regnier found a Caldera Kavu on his third turn, and began to race. The race was slightly uneven, however, as Hammer didn't actually have a Swamp, and Hovi played out Aurora Griffin and then Sea Snidd.
 

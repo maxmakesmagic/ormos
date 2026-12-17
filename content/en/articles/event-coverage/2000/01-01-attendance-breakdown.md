@@ -44,7 +44,7 @@ archive_source:
   sha256: f98088b4b66db8035c1c796dfd3087807760c69bb1d97417af728ea55dbf64e1
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPBRI01/a999.jpg)
+![](https://i.ormos.uk/97/7e/977ea75b014adc7bb7e0ed8b4cb47cc0c014d8228ffcbad9d5597fe7d647c9ec.jpg)
 
 **Total Players** 195
 

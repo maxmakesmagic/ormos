@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *by James White* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPHIR01/P1270184.jpg)
+![](https://i.ormos.uk/32/d1/32d101f66c935670630a213a5f05876c54ba7bb324ea64ee344846cf3aa1d16f.jpg)
 
 After twelve hours of intense mental battle, we were left with two great Japanese superstars to determine who would walk out 2001 Grand Prix Hiroshima Champion. The stage was set for a classic showdown between back to back and current APAC Champion Masaya Mori and 1999 National Champion Masayuki Higashino. 
 
@@ -62,7 +62,7 @@ Higashino played the Vicious Kavu on his third turn and on the fourth turn cast 
 
 Higashino's fifth turn was about casting the Viashino Grappler and saying turn. Mori's defense was causing difficulty for Higashino's Kavus and red creatures. Mori sent the knight over on his next turn taking Higashino to 16 life and followed it up with the flying, first striking Razorfoot Griffin. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPHIR01/P1270185.jpg)
+![](https://i.ormos.uk/57/1a/571a6c876d20b620c8e0937b158761fdc0f349c7f7685ea5c2d2dd861fca3eaf.jpg)
 
 Mori was looking good here with all three of his creatures able to block and kill Higashino's without dying themselves. Higashino was able to mount some offensive threat on turn six in the form of Duskwalker with kicker. The 3/3 'fear' creature would not be enough to race Mori at this rate though so he would have to pull something special out in the next few turns. Higashino certainly did have something up his sleeve, on turn seven casting Do or Die, separating Mori's three creatures into the following: A taped Galina's Knight and untapped Shoreline Raider in pile one, while pile two had the untapped Razorfoot Griffin. Mori naturally took pile one, but this opened the way for Viashino Grappler to attack along with the Duskwalker. Mori blocked the Grappler with the Shoreline Raider, both dying and he took three from the Duskwalker, taking Mori to 17 life. After the attack phase was over, Plague Spitter was cast and end of turn declared. During the end step Mori burned Aggressive Urge hoping to draw an answer to the looming threats next turn. 
 
@@ -78,7 +78,7 @@ Unfortunately, Mori had to discard again, this time Sulam Djinn, and the attack 
 
 The birds served as chump-blockers for the ninth-turn assault, but the attack was proceeded by a five point Soul Burn. This took Mori to two life and unknown to Mori, Higashino was sitting with another Soul Burn in hand. Despite Mori's best efforts next turn, Higashino untapped, drew, tapped all his lands and threw the second Soul Burn onto the table. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPHIR01/P1270186.jpg)
+![](https://i.ormos.uk/85/ab/85abd7e2c51f99828bf6f9130314ca08c64b2ecfa2d2029d86dcc24ac1ff24c6.jpg)
 
 The ever-gracious Mori extended his hand and congratulated Masayuki Higashino for his second Grand Prix win. 
 

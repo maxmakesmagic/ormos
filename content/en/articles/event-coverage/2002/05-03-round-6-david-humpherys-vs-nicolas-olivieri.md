@@ -87,7 +87,7 @@ The token strolled around the Red Zone while the American decided he wanted to s
 
 A third - yup, a third one - [Petravark](https://web.archive.org/web/20020503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Petravark) finally deprived Olivieri of any red mana. Still the French sent everyone, even the Farmhand, into the Red Zone. David agonized over his three [Petravark](https://web.archive.org/web/20020503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Petravark)s but eventually decided to throw them all in front of the elephant token.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptnice02/a884.jpg)
+![](https://i.ormos.uk/be/27/be27065c32dc421efbd385782685dd22655c0a94157ef54642fe990b33de81bb.jpg)
 
 A [Rites of Initiation](https://web.archive.org/web/20020503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rites+of+Initiation) gave the token enough power to bring down two land grabbers and dropped Humpherys down to seven. When Nicolas sacrificed his second Farmhand David grabbed the chanced to shuffle the Barbarian away with a [Repel](https://web.archive.org/web/20020503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Repel).
 
@@ -117,7 +117,7 @@ Despite all this mana fight the Barbarian was still taking huge chunks out of Da
 
 The American played a [Dreamwinder](https://web.archive.org/web/20020503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dreamwinder) to finally stall the ground and it was Olivieri´s turn to slumber into deep thought. He settled for flashbacking the Chatter and playing Halderbier and waiting for another opportunity.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptnice02/a883.jpg)
+![](https://i.ormos.uk/ec/10/ec1004a8a3daf0b47c9463f78036e8de4cd1c88e69b1c7f50afde301412a6aaa.jpg)
 
 [Liquid Fire](https://web.archive.org/web/20020503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liquid+Fire) took out the Barbarian as David reached the magical six mana. He could now cast his expensive spells. [Anarchist](https://web.archive.org/web/20020503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anarchist) got him the Fire back and added another creature to the huge armies.
 

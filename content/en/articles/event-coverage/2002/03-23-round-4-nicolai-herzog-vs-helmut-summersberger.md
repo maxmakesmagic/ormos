@@ -44,7 +44,7 @@ archive_source:
   sha256: f119e33e73bacc6dcf93085456d4519e944a5564d5e9d30db7d20625781e0cc0
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpbar02/a968.jpg)
+![](https://i.ormos.uk/47/a6/47a64cdcf3a6207d631af3f405d2d14fc0c76620235f30c64aab27f11cd50c4c.jpg)
 
 Nicolaï was pretty confident about his deck. He even showed it to Olivier Ruel who was also playing in a feature match next to him and both burst out in laughter as they realized how good Nicolai's deck was. The Norwegian's smiling face would only make anybody who would sit before him more nervous. By the time the Head Judge announced the beginning of round 4, Helmut sat down and had a nice chat with the Herzog.
 
@@ -88,7 +88,7 @@ Herzog 1- 1 Summersberger
 
 ### Game 3
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpbar02/a969.jpg)
+![](https://i.ormos.uk/e9/06/e906fa7a1d997651e3f9ea0da9f9e6fb90f7d0bb6d0ff7d039dcf4a586f1853b.jpg)
 
 Only six minutes remained on the clock and none of the players wanted to draw. With amazing speed Herzog made a mulligan. Meantime there are only five minutes left.
 

@@ -44,7 +44,7 @@ archive_source:
   sha256: 75c465ada7132c274dcf08bca3dcb20f8713741876091c1eb67fb00f5786c6a4
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpant02/a856.jpg)*Arjan van Leeuwen*This quarterfinal pits two fairly unknown players against each other. Arjan is famous amongst his Dutch peers for his amazing ability to come in second at Pro Tour Qualifiers and he´s been to a couple of Pro Tours as well. Wolfgang is known for making top 8 at the last two European Championships and his innovative deck-building. 
+![](https://i.ormos.uk/27/36/27364861755c2aa3e1875902568056583baf7aef8cefbb378b350f4c8a4d61f8.jpg)*Arjan van Leeuwen*This quarterfinal pits two fairly unknown players against each other. Arjan is famous amongst his Dutch peers for his amazing ability to come in second at Pro Tour Qualifiers and he´s been to a couple of Pro Tours as well. Wolfgang is known for making top 8 at the last two European Championships and his innovative deck-building. 
 
 Both players are playing base blue/white control decks and they´re both splashing their rare bombs: Stalking Bloodsucker for Wolfgang and Mystic Enforcer for Arjan. Wolfgang´s splash is more than just his rare though, he´s also playing black for a pair of Mesmeric Fiends who could prove to be key in this matchup as Arjan has no way of removing them.
 
@@ -62,7 +62,7 @@ Game 1 to Wolgang Eder.
 
 Game 2 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpant02/a855.jpg)*Wolfgang Eder* Eder was the aggressive player this time as he came out strong with a Patrol Hound and a Mystic Visionary. His start didn't do much good though as Arjan played a Pilgrim of Virtue and a Treetop Sentinel to stop the beatdown. Eder tried to push some more damage through with a Spirit Flare but a Hydromorph Guardian from Arjan put an end to that too. It looked like this game would be decided on card advantage once again.
+![](https://i.ormos.uk/94/ee/94ee01b793aa84ef1cab165d423e48f092680129bca2522812f3c3134cf63b6f.jpg)*Wolfgang Eder* Eder was the aggressive player this time as he came out strong with a Patrol Hound and a Mystic Visionary. His start didn't do much good though as Arjan played a Pilgrim of Virtue and a Treetop Sentinel to stop the beatdown. Eder tried to push some more damage through with a Spirit Flare but a Hydromorph Guardian from Arjan put an end to that too. It looked like this game would be decided on card advantage once again.
 
 Arjan blinked first, playing a Looter and a Mystic Enforcer that promised to become a 6/6 flier very quick. Once Arjan hit threshold he attacked with his Enforcer in only to have it send farming by an Eder Second Thoughts. All my hopes for a quick end were dashed as the players settled into their draw-go routine. Well, make that a draw-draw-discard for Arjan as he was using his Looter to find one of his two Zealots or his Turbulent Dreams to get through Wolfgang´s wall of creatures.
 

@@ -44,7 +44,7 @@ archive_source:
   sha256: a8a2eba3217d46fe4de0841fde0ae6ba9f9e61b25c334022a045d1704f604b4d
 render_recovery: []
 ---
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/APAC01/911.jpg)*Sam Lau*
+![](https://i.ormos.uk/95/e6/95e64bad6f9fbdc03ca060e3bd3efe9fdb5f40ecf3527fd948441ffa3eaebe09.jpg)*Sam Lau*
 
 1998 Singapore National Champion reaffirmed his place in Asian tournament scene by winning Grand Prix Singapore last December. However, he still has to prove himself on foreign soil. Lau was seeded seventh in this draft pod - a reasonable seat, though not as good as seats three through six according to experts.
 

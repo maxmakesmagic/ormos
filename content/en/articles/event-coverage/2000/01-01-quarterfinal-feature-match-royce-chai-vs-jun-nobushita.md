@@ -44,7 +44,7 @@ archive_source:
   sha256: cf69174acbca9f45311bde2f63447fdba3b65c5674e1703b27cffeba6895dc99
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/APAC01/739.jpg)*Royce Chai vs. Jun Nobushita*
+![](https://i.ormos.uk/de/91/de91d9400dbef44fe78c97914b5f99e0bae700d1d4a274fddc00a1ae4b0e4961.jpg)*Royce Chai vs. Jun Nobushita*
 
 Fires vs. Blue-White control has become a signature matchup of this format. Conventional wisdom is that Blue-White control has a solid advantage in this matchup. However, it is not all clear cut. Trevor Blackwell managed to sweep Hegstad 3-0 in the finals of the U.S. Nationals. Would Chai be able to repeat the upset, or would Nobushita show exactly why the control deck is favored in this matchup?
 
@@ -75,7 +75,7 @@ Chai's plan is to take out his non-recyclable enchantments altogether, as he mig
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/APAC01/748.jpg)*Jun Nobushita*
+![](https://i.ormos.uk/bc/57/bc5743ddcb365916113f6e53f8753833f95846571075152eee50ecb1ca152edf.jpg)*Jun Nobushita*
 
 Both players agonized over their opening hands once again. Chai had plenty of mana but no acceleration and no cards that are good early, holding four lands, Urza's Rage, Flametongue Kavu and Fires of Yavimaya. Nobushita kept a one-land hand on the strength of going second and holding a Tsabo's Web in hand - a dangerous move.
 
@@ -121,7 +121,7 @@ Amazingly, this entire five-game set featured no mulligans. Both players started
 
 Chai summoned a Llanowar Elf with his opponent at twelve life, and was forced to separate a Fact or Fiction pile of Island, 2 Accumulated Knowledges (with one already in the graveyard), Absorb, and Tsabo's Web. Chai made the split, allowing his opponent to end up with a pair of Accumulated Knowledges. Chai cast his third Barbarian, but it was too late - Nobushita drew into a Wrath of God and was able to clear the table of Barbarian-Elves.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/APAC01/749.jpg)*Royce Chai*
+![](https://i.ormos.uk/19/37/19373babd35eb6c20bdb48b357e84777e164a1d61e81edde0e1be3e09a525d3b.jpg)*Royce Chai*
 
 Story Circle: Red entered play, followed shortly by a Mahamoti Djinn. Chai's only Terminate got Misdirected at a Llanowar Elf. Chai ran his Blastoderm into the Djinn (it had no fading counters remaining anyway). He now had two options - summon Kavu Chameleon and race, or attempt to kill off the Djinn via Ghitu Fire. Chai opted for Kavu Chameleon.
 

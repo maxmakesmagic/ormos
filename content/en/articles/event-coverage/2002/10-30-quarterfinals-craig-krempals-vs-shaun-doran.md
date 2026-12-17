@@ -44,7 +44,7 @@ archive_source:
   sha256: 3287980012d41482a612268fa398fc653cfbe15d9c40fbb6ed6872495e3b5666
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpphi02/a847.jpg)
+![](https://i.ormos.uk/f0/1b/f01b797d8ecc21a9b478ef0d6051ba16d13edbae6a54a64bdd7fc1abc78b20e7.jpg)
 
 Craig Krempals is a Jersey boy making his first top 8 at a premiere event. As a member of Team TOGIT, he recently placed ninth at Pro Tour Boston, which was his first Pro Tour. He was obviously nervous, but his deck was very good for the matchup. It was a standard blue/white deck, featuring clerics to hold the ground while fliers take the game in the air. Craig's deck, though, also splashed red for two copies of [Lavamancer's Skill](https://web.archive.org/web/20021030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lavamancer%27s+Skill) and a [Solar Blast](https://web.archive.org/web/20021030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Solar+Blast), solving the standard blue/white problem of not being able to handle [Sparksmith](https://web.archive.org/web/20021030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sparksmith). 
 
@@ -70,7 +70,7 @@ Krempals – 1, Doran – 0
 
 Shaun chose to play game 2, and played nothing until turn three, when he summoned [Aphetto Grifter](https://web.archive.org/web/20021030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aphetto+Grifter). Craig had a turn three Morph, and he had all three colors of land in play when he cast it. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpphi02/a855.jpg)
+![](https://i.ormos.uk/8a/44/8a444f719b6b56236f0abfd1a7d1ea6d4b692428fb27fbc46f7472235047e773.jpg)
 
 Shaun's turn four saw him summon a [Gustcloak Skirmisher](https://web.archive.org/web/20021030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gustcloak+Skirmisher). The three toughness flier is huge in the matchup, as it is able to block and kill most of Craig's fliers and live to tell the tale. 
 
@@ -94,7 +94,7 @@ Krempals – 1, Doran – 1
 
 ### Game 3
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpphi02/a857.jpg)
+![](https://i.ormos.uk/bf/c0/bfc00c275e833210d68409258b7cc2d1125c9c555b5b3fc62c993f535bf11d77.jpg)
 
 "In Game 1, you smash your opponent. In Game 2, your opponent smashes you. In Game 3 someone gets mana screwed." - Tom Guevin
 

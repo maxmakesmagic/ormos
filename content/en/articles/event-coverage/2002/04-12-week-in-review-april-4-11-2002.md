@@ -105,35 +105,35 @@ Italy hosted what was, and probably will remain, the smallest Grand Prix of the 
 
 The small turnout did not prevent us from having a very impressive Top 8. With few other things going on in the world of **Magic**, let's take a quick look at the who's who at the top of this tournament.
 
-![](http://www.wizards.com/sideboard/images/GPNAP02/878.jpg)
+![](https://i.ormos.uk/ef/71/ef71c588998198eaff68477d23837536d63817628a2aa09320f537efdc33f7e1.jpg)
 
 **8th place: Christoph Lippert** - This is the third Top 8 in a row for Lippert, and his fourth overall. Although without an impressive Pro Tour resume yet, he is certainly a player to watch. Is Lippert the next German wunderkind? I know I will be strongly considering him for my Fantasy Pro Tour-Nice team.
 
-![](http://www.wizards.com/sideboard/images/GPNAP02/874.jpg)
+![](https://i.ormos.uk/a1/9b/a19b1c40fa8ba91ed753e4ad7e64ff4be9b833b4d6f28e141d744a710e78a0bf.jpg)
 
 **7th place: Raphael Levy** - An old hand at this and one of the more established players in this Top 8 (which is saying something, considering the list), Levy is one of three French players to make it to the single elimination rounds. I would write about France continuing to dominate the tournament scene, except that Germany placed four of its own into the Top 8!
 
-![](http://www.wizards.com/sideboard/images/GPNAP02/882.jpg)
+![](https://i.ormos.uk/9b/4b/9b4b20f93b1e301a629131b7e0a2206ddbfd19880e4da1d3335f3cf30ba99dd5.jpg)
 
 **6th place: Iwan Tan** - Although certainly the least-familiar competitor in this Top 8, Tan is a fixture at the European Grand Prix circuit. As a matter of fact, I am not sure if he missed a single one over the last year or two. Tan was a finalist at Grand Prix-Moscow and his second Top 8 shows that, although he is not a dominant force on the GP scene yet, his performance in Russia was no fluke.
 
-![](http://www.wizards.com/sideboard/images/GPNAP02/920.jpg)
+![](https://i.ormos.uk/c7/fb/c7fb9cad7f7f3ad3d9ca9cf65964a3d64c6aa686c9109475bb0c2efaf00900e1.jpg)
 
 **5th place: Patrick Mello** - One of Budde's closest friends, he is an awesome player as well. In fact, could Budde be so dominant without the ability to test against the likes of Mello and Baberowski on the regular basis? Mello has been making a lot of Top 8's lately and most of his losses on the Grand Prix circuit seem to be at Kai's hands.
 
-![](http://www.wizards.com/sideboard/images/GPNAP02/948.jpg)
+![](https://i.ormos.uk/95/5d/955dc10dfbd41307eca0deb03673f4cff5f34ed6a40c653330af3e260f951310.jpg)
 
 **4th place: Olivier Ruel** - Already one of the more successful Grand Prix players of all time, Ruel is on fire. Coming off a Top 8 in PT-Osaka, he earned back-to-back Top 8 finishes in Barcelona and Naples. Ruel and I have been in a very close race for the third place in the Player of the Year race, behind Kai and Jens Thoren. Placing fourth in Naples, Ruel overcame me by 2 points - and with no Grand Prix on the horizon he will keep the lead, at least until Pro Tour-Nice.
 
-![](http://www.wizards.com/sideboard/images/GPNAP02/917.jpg)
+![](https://i.ormos.uk/78/31/783163ce21b624f5752a7c0de7d3110d19da38036285b3baa1b2982df0e64469.jpg)
 
 **3rd place: Kai Budde** - It was a rare occurrence - Budde made Top 8, but did not win the whole thing. The Juggernaut stayed at the top of the Swiss throughout the tournament and only lost to the eventual champion Pierre Malherbaud. Budde keeps picking up pro points. Depending on how PT-Nice turns out, the Player of the Year title may be locked in months before Worlds for the first time in history - certainly no players are seriously entertaining the notion of catching him right now.
 
-![](http://www.wizards.com/sideboard/images/GPNAP02/879.jpg)
+![](https://i.ormos.uk/5b/4f/5b4fc73ebeffb436467c0ca73b9ef4dca803d95bdf82232946d551cab442ed8f.jpg)
 
 **2nd place: Jelger Wiegersma** - The only player from outside Germany and France to make a Top 8, Wiegersma represents the third of the European **Magic** powerhouses - The Netherlands. A Pro Tour regular with a solid resume, Wiegersma can still consider this to be his breakout season. He earned his first Pro Tour Top 8, placing third in New Orleans and has also two other Grand Prix Top 8 finishes in recent months. He finds himself currently tied for 7th place in PotY race with Meraghni, and should be qualified for the next couple of Masters tournaments.
 
-![](http://www.wizards.com/sideboard/images/GPNAP02/956.jpg)
+![](https://i.ormos.uk/d5/5e/d55ed6752f10e80febd79af6f488a632f2fa0d0ffaffc438f0aa39a9fe309d35.jpg)
 
 **1st: Pierre Malherbaud** - Though Pro Tour veteran and a Grand Prix fixture, the Top 8 has eluded Malherbaud for many years. He finally broke into one at Grand Prix-London last year. Convinced by friends to come to Naples because he needed pro points, he complied and was not disappointed. His current season standing is 21 thanks to the 6 points he earned for the win, placing Malherbaud on the gravy train for the next year. In addition to fame and cash, Malherbaud also won the original artwork for Goblin Raider, donated by artist Arnie Swekel who was signing at this tournament.
 
@@ -141,7 +141,7 @@ Naples itself is picturesque but not very interesting. However, it is within a 3
 
 ### This Weekend: U.S. and Canadian Regionals
 
-![](http://www.wizards.com/regionals/images/regionals.gif)Naples was the last Grand Prix feeding Pro Tour-Nice. There will be a month-long break with no Grand Prix tournaments until a week after Nice. In the meantime, there will be Regionals and National championships held around the world. The most anticipated event of this weekend will be the U.S. Regionals held simultaneously around the country. By this time next week, deck lists from this series of tournaments will shape the Standard metagame until the release of *Judgment*. 
+![](https://i.ormos.uk/d2/7f/d27f5368c08878c0274dd30aef983092bec46c30e5c324c47337fb83c4ca4941.gif)Naples was the last Grand Prix feeding Pro Tour-Nice. There will be a month-long break with no Grand Prix tournaments until a week after Nice. In the meantime, there will be Regionals and National championships held around the world. The most anticipated event of this weekend will be the U.S. Regionals held simultaneously around the country. By this time next week, deck lists from this series of tournaments will shape the Standard metagame until the release of *Judgment*. 
 
 Also this weekend, the Norwegian National Championship will be held. With Nicolai Herzog having a bad year and Sigurd Eskeland off the Pro Tour, Norway is not as present on the **Magic** scene as it used be. Still, its Nationals event is one of the more important in Europe and may unveil all kinds of interesting tech.
 
@@ -153,7 +153,7 @@ Last week's question:
 
 *What pro player appeared as a contestant on the TV show "Win Ben Stein's Money"?*
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/GPNAP02/929.jpg"><br><i>Fear T.V.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/85/3f/853fd774a653d36cc9512f7bdbe30437ed0f21c2bb1cf8fc416bd9ee0a6ea5a9.jpg"><br><i>Fear T.V.</i></td></tr></tbody></table>
 
 It was Ed Fear. I am cheating a little bit here since the show has not aired yet. It will be airing within the next couple of months and if I find out the exact date of it in advance I will post it here. Should certainly be interesting to watch one of our own match wits with Stein.
 

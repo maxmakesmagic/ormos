@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPLON01/a898.jpg)*Sigurd Eskeland vs. Matt Henstra*
+![](https://i.ormos.uk/05/50/055036ecb59bd6ee3c752fc9a615c2c7ea66a624fce1d7a5b54ca9b92e839efc.jpg)*Sigurd Eskeland vs. Matt Henstra*
 
 After extensive shuffling from both players, Sigurd, going first mulligans down to a five card hand but evens things up by playing a second turn Gerrard's Verdict on Matt, forcing Matt to discard Ghitu Fire and Forest. After thinking for a while, Matt attempted to mount some pressure by playing and attacking with an unkicked Thornscape Battlemage but is soon thwarted by Sigurd's Spectral Lynx.
 
@@ -61,7 +61,7 @@ Matt was not phased by this and played and attacked with Raging Kavu again meeti
 
 Matt 1 - Sigurd 0
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPLON01/a897.jpg)*Matt Henstra*
+![](https://i.ormos.uk/21/4d/214d3fbf55803dde3d8bf60fa6896161bf00b6a44e13a49e875a1ead501d7a04.jpg)*Matt Henstra*
 
 This time it was Matt's turn to mulligan and was further punished by Sigurd with another turn two Gerrard's Verdict, netting Sigurd 6 life from his two discarded lands. Matt played a Thornscape Familiar on his next turn which was simply Recoiled at the end of his turn, again he discarded a land.
 
@@ -77,7 +77,7 @@ Sure enough the next turn he played the Desolation Angel from his graveyard with
 
 Matt 1 - Sigurd 1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPLON01/a896.jpg)*Sigurd Eskeland*
+![](https://i.ormos.uk/b4/78/b478c0f605d567b15fe0a0724613202a898b866b957574fafa5f67325b162877.jpg)*Sigurd Eskeland*
 
 Sigurd makes a point of asking the judge how long they have for sideboarding and shuffling as there is not much time left in the round for the third game.
 

@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 6
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptbos02/a773.jpg)
+![](https://i.ormos.uk/18/be/18beaafc190fab05846fc88e76483c02f8089088fc14dc1d1279e12dc8121fea.jpg)
 
 To be frank, 2020 was not favored to take this match. Courtney's Boys had drafted them into three terrible matchups, and it was only the cards they opened that kept it from being a blowout. They knew their position. Sitting down to the table they were not the model of resolve. This did not escape the notice of Reeves, Wise and Maher, who started to work their nerves. They seemed to sap the confidence right out of the Canadians.
 
@@ -71,7 +71,7 @@ Before their spirits could collapse completely, Wolfman swung for lethal damage 
 
 Maher started his second game with a less-than-spectacular draw. Pollock had [Firebolt](https://web.archive.org/web/20020929000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Firebolt) for [Beloved Chaplain](https://web.archive.org/web/20020929000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Beloved+Chaplain), then Twigwaler and [Anurid Swarmsnapper](https://web.archive.org/web/20020929000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anurid+Swarmsnapper). Maher got rid of the big blocker with [Coral Net](https://web.archive.org/web/20020929000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Coral+Net), but Pollock came right back with [Grizzly Fate](https://web.archive.org/web/20020929000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grizzly+Fate). [Patrol Hound](https://web.archive.org/web/20020929000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Patrol+Hound) caught the second half of [Firebolt](https://web.archive.org/web/20020929000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Firebolt) and then Maher had just [Angelic Wall](https://web.archive.org/web/20020929000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Angelic+Wall) for defense. He was at fourteen and falling fast.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptbos02/a783.jpg)
+![](https://i.ormos.uk/8e/4c/8e4c8ba58470a17316a06a60c7dac00b5d14451b29a9f0c3192de9effbcd177d.jpg)
 
 Wolfman kicked off his Game 2 with [Mesmeric Fiend](https://web.archive.org/web/20020929000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mesmeric+Fiend), stealing [Petravark](https://web.archive.org/web/20020929000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Petravark) over [Fiery Temper](https://web.archive.org/web/20020929000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fiery+Temper) and [Acorn Harvest](https://web.archive.org/web/20020929000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Acorn+Harvest), then [Spirit Cairn](https://web.archive.org/web/20020929000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spirit+Cairn). The Harvest started the beats, and the Temper took out Wolfman's [Fledgling Imp](https://web.archive.org/web/20020929000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fledgling+Imp). He tried [Whispering Shade](https://web.archive.org/web/20020929000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whispering+Shade), but Wise hammered again with [Seton's Desire](https://web.archive.org/web/20020929000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seton%27s+Desire) and [Sonic Seizure](https://web.archive.org/web/20020929000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sonic+Seizure) for the blocker, leaving Wolfman at twelve. Wise was out of gas, and Wolfman came back with a huge [Earsplitting Rats](https://web.archive.org/web/20020929000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Earsplitting+Rats). Wise's plucked [Genesis](https://web.archive.org/web/20020929000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Genesis) was no use, and then he found two land waiting for him at the top of his deck. Wolfman drew [Organ Grinder](https://web.archive.org/web/20020929000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Organ+Grinder), speeding up the inevitable, and giving 2020 the first match.
 
@@ -91,7 +91,7 @@ The outstanding matches had to wait for the Budde - Fabiano match to end, since 
 
 "I'm out a hundred fifty if I'm out a dime! Have you SEEN me money draft?" - Neil Reeves
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptbos02/a782.jpg)
+![](https://i.ormos.uk/ab/f9/abf9e34d0a9a54875fdf98e106cf1970858255ba7750a129deab13d050700c9a.jpg)
 
 Rood's match would play out first. Pollock left the Feature Match area. He couldn't bear to watch.
 

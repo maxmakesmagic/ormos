@@ -44,7 +44,7 @@ archive_source:
   sha256: e2c61a5b36ee38de857725deb5c1ff94569b3bf8f4c2af80fdb0886c658cacd1
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPMOS01/923.jpg)*Rustam Bakirov*
+![](https://i.ormos.uk/01/c9/01c921f14c327f9d4b9c2ce9fa23a42bec17f96b011e52dd85f08def07a0fa08.jpg)*Rustam Bakirov*
 
 These two players were fairly unknown before this event, but they now find themselves in the healthy position of being one match win away from their first Grand Prix Top 8. Both of them are from Russia.
 
@@ -70,7 +70,7 @@ He still had his Voice of All, though, which Rustam couldn't deal with so far, a
 
 Unfortunately I couldn't translate the banter the two players had between the games, as my knowledge of Russian is non-existent. What I do know is that Rustam chose to start in the second game.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPMOS01/921.jpg)*Yuri Markin*
+![](https://i.ormos.uk/6f/82/6f821f3e4ea79216a8d6c905548a4a22e1250a42c8c84d94af82ef8e488fccf5.jpg)*Yuri Markin*
 
 Rustam's first two land drops were Salt Marsh, which meant that Yuri's Galina's Knight was the first play of the game. Rustam was ready with an Exclude for a back-up Knight, although the first one managed to hit him down to sixteen.
 

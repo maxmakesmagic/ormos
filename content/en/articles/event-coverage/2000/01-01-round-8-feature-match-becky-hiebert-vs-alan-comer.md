@@ -44,7 +44,7 @@ archive_source:
   sha256: 2c9440253b076e9c20d9a5474dbb8757eb9f0fef8df3aaee032862421c04efc6
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPDET01/148.jpg)*Becky Hiebert*
+![](https://i.ormos.uk/a6/17/a617cf3a648923664d24ba7d24825683f0655fbc95cb49a4c11aefcbb2bbe1ad.jpg)*Becky Hiebert*
 
 This Round 8 feature match showcased Becky Hiebert and Alan Comer. Alan is from South Cali, which is also where Becky grew up. She has since moved to Boston and plays regularly at Your Move Games. The two are very familiar with each other and this reporter even had the pleasure to eat dinner with both of them at the recent PT Chicago.
 
@@ -52,7 +52,7 @@ Alan started out Saturday 5-0 and ran into a series of pros where his luck dried
 
 Alan sideboarded out the Maniacal Rage for a Bog Down. Becky sided in Slay in place of Kavu Recluse. Alan elected to draw the second game in hope of not getting mana screwed again. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPDET01/149.jpg)*Alan Comer*
+![](https://i.ormos.uk/d9/f1/d9f1d6591a4159144dbb95c27c3bca3d86d187c1c3131118446bfe9cc348e8f2.jpg)*Alan Comer*
 
 Becky played a turn two Thunderscape Familiar which Alan untapped and Scorching Lavaed. Becky then played a turn four Ancient Kavu. Alan then played and attacked with his own Kavu Runner. Becky held back with her kavu because she had a Gaea's Might in her hand. She traded the might for the runner. Alan played a Serpentine Kavu which Becky Slayed. That was just about the last play Alan really made. Becky played a Darigaaz and Alan drew some more land. Darigaaz attacked along with the Ancient Kavu. Darigaaz revealed that Alan was terribly mana flooded and had few if any hopes at winning. 
 

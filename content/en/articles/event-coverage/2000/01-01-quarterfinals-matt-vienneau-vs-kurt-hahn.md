@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *by Bob Maher*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPBOS01/vien.jpg) Matt was at the top of the standings for most of the tournament. He had clinched a Top 8 spot in Round 13. Matt and Kurt were paired for Round 14 and Matt attempted to knock Kurt out of the Top 8. Kurt took the match 2-0. Kurt went into this match looking forward to a chance to knock Matt out of the Top 8. 
+![](https://i.ormos.uk/7b/53/7b533f7274206ceea327823e6c90e60be5a1d3d60c0367818651168143f539a4.jpg) Matt was at the top of the standings for most of the tournament. He had clinched a Top 8 spot in Round 13. Matt and Kurt were paired for Round 14 and Matt attempted to knock Kurt out of the Top 8. Kurt took the match 2-0. Kurt went into this match looking forward to a chance to knock Matt out of the Top 8. 
 
 Matt Vienneau recently won Grand Prix Dallas. He has been a consistent fixture on the Pro Tour for some time. He has had good finishes in past tournaments, but until Dallas, none stood out. With his newest Top 8 appearance, he appears to be on a real streak. 
 

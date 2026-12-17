@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPRIO01/993.jpg)*Dave Williams is somewhere in this picture*
+![](https://i.ormos.uk/a2/91/a291498a379fb4ede0b13dafc183ce13f09a4a1fee902452c8c1e64e32cb7efe.jpg)*Dave Williams is somewhere in this picture*
 
 Dave Williams builds sealed decks in Fast Forward. His hands moved light lightning, first splitting the cards by color and set, double-checking the registration. That done, he scooped up the whole mess and eliminated nearly a third of his pool in the second pass. These were the cards he didn't want to have to play.
 

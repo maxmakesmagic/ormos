@@ -44,7 +44,7 @@ archive_source:
   sha256: a641efe15505f1a0992f29f74832ea1364df6e55c5bce46ddfb4286e25694d10
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptbos02/a812.jpg)
+![](https://i.ormos.uk/e9/34/e934e9a58abbede270f07e0891a4292b1e13b19956f10f9cdc0f3dbf0ad53c4a.jpg)
 
 Phoenix Foundation is the picture of professionalism. Kai Budde, the poster boy of the entire pro circuit, is a fair and friendly opponent. The same thing can be said of his two compatriots, Marco Blume and Dirk Baberowski.
 
@@ -82,7 +82,7 @@ Tommy had a [Hallowed Healer](https://web.archive.org/web/20020928000000/https:/
 
 Kai added a [Puppeteer](https://web.archive.org/web/20020928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Puppeteer) and a [Cephalid Inkshrouder](https://web.archive.org/web/20020928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cephalid+Inkshrouder). At the end of Tom's turn, Kai debated what to tap with the [Puppeteer](https://web.archive.org/web/20020928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Puppeteer). "Judge, can you watch this match for slow play?" asked Tom. Kai looked at him and shook his head. "You can try it, I suppose," said the German.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptbos02/a811.jpg)
+![](https://i.ormos.uk/4e/df/4edf8307757d42c220ee0ec9445e4f482c1213003de96a21c17924b7f3a2f7cd.jpg)
 
 Guevin eventually drew [Fiery Temper](https://web.archive.org/web/20020928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fiery+Temper) to kill the [Puppeteer](https://web.archive.org/web/20020928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Puppeteer) which allowed him to use his Healer again. But Kai kept up the pressure with an [Aether Burst](https://web.archive.org/web/20020928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aether+Burst), then a [Breakthrough](https://web.archive.org/web/20020928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Breakthrough) for 4 with an empty hand. Tom [Cagemail](https://web.archive.org/web/20020928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cagemail)ed the Mongrel after it hit him. The Kai played a [Battlefield Scrounger](https://web.archive.org/web/20020928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Battlefield+Scrounger), and Tom played a [Phantom Flock](https://web.archive.org/web/20020928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phantom+Flock).
 
@@ -108,7 +108,7 @@ So now Tommy had to win. "Come on, guys!" he yelled to the crowd in an attempt t
 
 "BOSTON! BOSTON!" came a yell from the balcony, which turned out to be from the +b Mark LePine, here to check out what he is forbidden from participating in.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptbos02/a802.jpg)*By this point, Kai was just toying with his opponent*The cheering didn't do much good. Kai came out quickly with a [Basking Rootwalla](https://web.archive.org/web/20020928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Basking+Rootwalla) and a nifty [Elephant Guide](https://web.archive.org/web/20020928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elephant+Guide) for it to wear. It kept attacking and attacking, and Guevin was eventually forced to start throwing stuff in front of it. Guevin had a [Second Thoughts](https://web.archive.org/web/20020928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Second+Thoughts) in his hand, but couldn't get close to five mana.
+![](https://i.ormos.uk/50/64/50642889d06b47e6d28edf5aa97befa302ec636ea9f57e1fbf48d9acbbc223f6.jpg)*By this point, Kai was just toying with his opponent*The cheering didn't do much good. Kai came out quickly with a [Basking Rootwalla](https://web.archive.org/web/20020928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Basking+Rootwalla) and a nifty [Elephant Guide](https://web.archive.org/web/20020928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elephant+Guide) for it to wear. It kept attacking and attacking, and Guevin was eventually forced to start throwing stuff in front of it. Guevin had a [Second Thoughts](https://web.archive.org/web/20020928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Second+Thoughts) in his hand, but couldn't get close to five mana.
 
 Budde countered one of Tom's mildly threatening spells, and once he got Tom to one life, he stuck the other Logic he had in his hand to his forehead, showing Tom there was no way out. It was funny yet poetic – a playful reminder that no matter how much of a show Tom puts on, Kai is still the only show in town.
 

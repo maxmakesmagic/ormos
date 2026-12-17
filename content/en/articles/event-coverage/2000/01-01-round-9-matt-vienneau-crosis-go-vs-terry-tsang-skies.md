@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/CANNAT01/887.jpg)*Terry Tsang*
+![](https://i.ormos.uk/d1/b9/d1b963cd91cebf6e0b8fbc43ffe44888eb4b570469f78350cb0e89cbe38ae43f.jpg)*Terry Tsang*
 
 This is the third time this tournament that Tsang and Vienneau have faced off, with Tsang being Vienneau's only two match losses in the draft portion of Canadian Nationals.
 
@@ -65,7 +65,7 @@ On the fifth turn, Terry cast Gush, a Troublesome Spirit, and Foiled Matt's atte
 
 In the next turn, the Thief stole a Nether Spirit from Vienneau's deck. With only two Spirits in the deck, this may have been an error - most Nether Spirit decks run 3 Spirits, and with two remaining, this should be a signal for one in Vienneau's hand. He followed up the theft with a Spiketail Hatchling, and had that as his lone clock after an Urza's Rage destroyed the Rootwater Thief.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/CANNAT01/889.jpg)*Matt Vienneau vs. Terry Tsang*
+![](https://i.ormos.uk/39/ea/39ea3fab9584b7d90392160a1955a8aad2f8b635558de83d42c42e3f3d5e536b.jpg)*Matt Vienneau vs. Terry Tsang*
 
 Matt dropped the Nether Spirit in hand, leaving a hand full of land and a newly drawn Urza's Rage. At 6 life, the Spiketail Hatchling was still quite a threat, and looked for cards with yet more card drawing to get out of the situation. An Accumulated Knowledge brought him a Crosis's Charm and a Spite/Malice, effectively answering Terry's entire offense. Terry had a Thwart for the Charm on his new Waterfront Bouncer, and a Foil for the Spite. Now, with only an Island in hand, Tsang had an active Waterfront Bouncer and a Spiketail Hatchling against Vienneau's Nether Spirit and Urza's Rage in hand.
 
@@ -81,7 +81,7 @@ Matt nodded. "I put that on the line in a game that I lost."
 
 Terry's first three threats (all Spiketail Hatchling) were again countered, but things still were not too excellent for Matt, who failed to drop a third land. He did finally drop a fourth land after Raging away a Rootwater Thief and then Malicing a second. This kind of point-answer play is difficult for a control deck to have to take. Terry was able to play a Gush, forcing Matt to chose between countering the Gush or Countering the threat. Matt chose to counter the threat, but the extra cards could prove costly in this matchup, especially since Matt sided out some card drawing.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/CANNAT01/888.jpg)*Matt Vienneau*
+![](https://i.ormos.uk/b5/cd/b5cdf76ce05a80fe51a6a0f88e80a33501e2c3074b9e9f320704baf50f71f9ee.jpg)*Matt Vienneau*
 
 The first threat to finally hit play was a Waterfront Bouncer, but Terry still had 6 cards in hand when it hit play, while Matt's hand was strong with a Crosis's Charm, Void, Spite/Malice and Misdirection. The real problem with the Bouncer for Matt was the ability to stop yet more point elimination. Throwing this advantage to the wind, however, Terry pushed in with his Bouncer to start a clock on Matt. This opened an opportunity for Matt to Charm the newly summoned Rishadan Airship, and left Terry with a slow clock.
 

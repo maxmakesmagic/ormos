@@ -44,7 +44,7 @@ archive_source:
   sha256: 4f37ee17b5ca2beada46bf697245ced36393421b7b0cd52f0d4eb0b12195da85
 render_recovery: []
 ---
-![Aquamoeba](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Aquamoeba)
+![Aquamoeba](https://i.ormos.uk/83/36/8336d5b10c98a9c7d8de1152b00700bfbc16fcd49fc21cf96b8212d0765eb7c9.jpg)
 
 These two accomplished players find themselves in the position to make Top 8 after a grueling fifteen rounds of swiss. Dirk Baberowski is playing a fairly standard Sligh deck that put Patrick Mello in the top 8 already. Amiel is running his OBC deck with a few [Daze](https://web.archive.org/web/20021201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Daze)s thrown in. Blue/Green madness seems to actually be a fine deck for this environment if you can get a turn 2 [Mongrel](https://web.archive.org/web/20021201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mongrel) or [Aquamoeba](https://web.archive.org/web/20021201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aquamoeba). Flying 6/6s are good in every format, I guess.
 

@@ -44,7 +44,7 @@ archive_source:
   sha256: 9e2bed05a01e2ddb5d2d261aa7a53f02b8f4f1ce67e618fd6cd71b0874967bcc
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/776.jpg)*Kai Budde vs. Alan Comer*
+![](https://i.ormos.uk/9b/5e/9b5e6b8cb73a9df771165d0f9abb6dd0da572bff3ac7294ecbbb0f3bb26d84ef.jpg)*Kai Budde vs. Alan Comer*
 
 If Magic was Pay-Per-View, this would be the big heavyweight title fight rematch. Just a few months back, Budde and Comer met in the finals of Pro Tour-Barcelona. Even though Comer's deck contained maximum fatness in the form of Nemata, Grove Guardian, Molimo, Maro Sorcerer and Verdeloth, the Ancient, Budde fought his way through and picked up his second win of this Pro Tour season. If Comer wants revenge, Worlds is definitely the time and place. Plus, he gets to face Comer in Invasion Limited- the same format as Barcelona.
 
@@ -58,7 +58,7 @@ The difference in this match could be Comer's Tsabo's Assassin. Budde has practi
 
 ### Game 1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/775.jpg)*Kai Budde*
+![](https://i.ormos.uk/bb/c3/bbc3ec2d4ee378c53c4bbdd57cbfd57daf6f5101c8e2e5a9af4701059f89b471.jpg)*Kai Budde*
 
 Comer went first, and Budde had to mulligan his opening hand. Viashino Grappler was played by Comer on turn three, and was joined by Slingshot Goblin, as Comer missed his fourth land drop. Budde whistled a little and called my attention to his hand, which contained nothing but land. Comer found a fourth land, and played Mire Kavu, while Budde summoned Mirrorwood Treefolk. All of Comer's creatures attacked, and the Treefolk blocked the Goblin, while Budde took five damage and went to seven life points. Comer followed up his attack with Magnigoth Treefolk, which was a scary, unblockable clock
 
@@ -76,7 +76,7 @@ Budde- 1 Comer- 1
 
 ### Game 3
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/774.jpg)*Alan Comer*
+![](https://i.ormos.uk/14/1f/141f7e2a4be7668eb81e950fcb25d89ab60ec97d332e6aa024fea4196a6082b8.jpg)*Alan Comer*
 
 Comer wanted to draw first, and played a first turn Ana Disciple. He continued the curve with Nomadic Elf, while Budde summoned Quirion Explorer. Comer sent both his creatures into the Red Zone, and the Explorer blocked the Disciple. Budde used Explosive Growth to save his Explorer. He then untapped, and played Stone Kavu. Meanwhile, Comer cast Phyrexian Rager. Stone Kavu was sent into combat by Kai, and it dealt three damage. Budde complained, "I'd like to draw my Harrow every once in a while". Comer disagreed, noting "I think giving you colored mana is a bad idea." He used Simoon to take out the Explorer, which was key, since Budde only had out forests and one plains.
 

@@ -44,7 +44,7 @@ archive_source:
   sha256: bd5315cb2b6d2a0eb9b609ede08ddb8ecfb54ac111c02c79adc3ce2edf550fc5
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a547.jpg)*Neil Reeves*
+![](https://i.ormos.uk/ff/8b/ff8b0fe97bbe28e155bef5108ce8fbbb31747426753c1bf83fd68023ad8a2b10.jpg)*Neil Reeves*
 
 Arkansas in general has never been considered a den of Magic talent. But don't tell that to Neil Reeves. The 23-year-old has put Little Rock on the map with this, his first Pro Tour Top 8.
 

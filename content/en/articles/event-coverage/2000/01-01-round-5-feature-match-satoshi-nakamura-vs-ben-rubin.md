@@ -44,7 +44,7 @@ archive_source:
   sha256: fd17eaa16cc37606e890a35d2fab522e73c70ddc3ee5d4f2b52fd593b65b77bb
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pttok01/875.jpg)*Satoshi Nakamura vs. Ben Rubin*
+![](https://i.ormos.uk/42/c7/42c7800b07d52f8489a73f1614c343a98dfbeee83cfb78da019085379de40966.jpg)*Satoshi Nakamura vs. Ben Rubin*
 
 Top Japanese player Satoshi Nakamura is not only celebrated for his exotic hats, but for his impressive resume as well. He has four Grand Prix Top Eights in the last year alone. Ben Rubin is no slouch either. Today he sports his trademark Superman T-Shirt, the same that helped him win the Chicago Masters. 
 
@@ -60,7 +60,7 @@ Rubin's ample land meant that Nakamura's Collective Restraint wasn't doing its j
 
 Rubin couldn't believe it. He literally held his head in his hands as he surveyed the cards. Nakamura eventually got the Draco and Restock. Rubin forced him to discard the green card. Nakamura drew, and tapped out for the mighty Draco. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pttok01/876.jpg)*Ben Rubin*
+![](https://i.ormos.uk/e2/0c/e20c30eef81813703645098acd4711058682632bb19a32c363991a63177e7b54.jpg)*Ben Rubin*
 
 Rubin thought for awhile before summoning a pair of kicked Skizziks. Next turn, his nine mana would be enough to attack with both. Nakamura Harrowed into his fifth basic land type, putting a stop to that, but Rubin held a tenth land. He tapped out to knock Nakamura to two. Nakamura drew, and conceded.
 
@@ -90,7 +90,7 @@ Rubin made no play next turn. Nakamura cast Restock, getting back a pair of Vapo
 
 Rubin kicked up a Skizzik. The Tree was shoved in the way to soak two points of damage. Nakamura made another. Rubin sent the Skizzik again, but Nakamura had Ghitu Fire to remove it. Rubin's Nightscape Familiar tried to act like a replacement.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pttok01/877.jpg)*Satoshi Nakamura*
+![](https://i.ormos.uk/31/d2/31d271115c80aded66effc13f5ebfa59c2f3fc12fa64a497a29abf02e6738375.jpg)*Satoshi Nakamura*
 
 Nakamura found another Restock, this time getting Ghitu Fire and Draco, and summoned the beast. Terminate almost couldn't get out of Rubin's hand fast enough. Nakamura had 18 mana available, nearly enough to kill the unscathed Rubin. Rubin played Pyre Zombie to kill the Tree. After all that searching, Nakamura only had nine cards left in his library. He Harrowed out two more land.
 

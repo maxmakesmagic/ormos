@@ -141,7 +141,7 @@ render_recovery:
 ---
 ### Grand Prix-Heidelberg
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/GPHEI02/853.jpg"><br><i>Kamiel Cornelissen, runner up extraordinaire, takes a title.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/89/cd/89cd4974e11182de877bd74241cfb6d6e0f9c7e22686af1d57117b5dd71f2590.jpg"><br><i>Kamiel Cornelissen, runner up extraordinaire, takes a title.</i></td></tr></tbody></table>
 
 Take a brand new format, convenient location right at the heart of Europe, and a chance to qualify for a European Pro Tour, and you get the largest Grand Prix ever held outside of Japan. Almost nine hundred people showed up to play in the small but very old town of Heidelberg, making the organizers scramble to find room for all the extra players. Staff filled up the Side Events room, and the main hall got pretty crowded, but at least no one got turned away.
 
@@ -149,7 +149,7 @@ For the first time since September, there was a large group of American players 
 
 Competition for Day 2 was extremely stiff, prompting many players to complain that a ninth round was not added. Current tournament policy suggests that any Grand Prix with 513 to 1024 players should feature eight rounds on Day 1. As is, some players went 6-1-1 and still missed Day 2. Many pros, myself included, missed out by going 6-2. The story of Day 1 was Thomas Bisballe, the level 4 judge who has not played in a major tournament for almost four years. Despite this, he managed to go 6-1-1, intentionally drawing with Chris Benafel to make Day 2. Although Bisballe had a mediocre Day 2 and finished 45th overall. It was certainly a noteworthy effort.
 
-![](http://www.wizards.com/sideboard/images/GPHEI02/869.jpg)
+![](https://i.ormos.uk/03/50/0350898d589393120d45c69ab06ea6b77c77168b38ac593c1f6a0ebf4a653dc8.jpg)
 
 Jim Herold, a German player who is among the very few pros to win three Grand Prix tournaments missed out on tiebreakers this time, finishing ninth. The only German player to make Top 8 was Patrick Mello, continuing his success streak after a second place finish in Lisbon. Joining him were Grand Prix Top 8 regulars Franck Canu, Jelger Wiegersma, and Joost Vollebregt. Thomas Preyer seems on the way to a comeback. The Pro Tour-London and GP-Cannes finalist fell off the Pro Tour for a time. This top finish gives the Austrian player another chance. Also in the Top 8 was Ukranian Yuri Kolomeyko. The only player from the former Soviet Union to earn a Pro Tour Top 8 finish (in Barcelona last year), Kolomeyko now added a Grand Prix Top 8 to his resume. Players from Russia and Ukraine are becoming more of a common sight at European GPs. Several are expected at GP-Antwerp, as well as at PT-Nice itself.
 
@@ -167,13 +167,13 @@ The next Grand Prix will take place in Fukuoka, Japan on the southern island of 
 
 ### Neutral Ground Under New Management
 
-![](http://www.wizards.com/sideboard/images/ngonline.jpg)
+![](https://i.ormos.uk/6f/4c/6f4c5639946652a926212c706df80184ee8a2058eef9ecaa0d3ea4b3dc426379.jpg)
 
 Neutral Ground spokesman and majority owner Brian-David Marshall posted a surprise announcement early this week, stating that the store has been sold to an NG regular Matt Blank. [Full text](https://web.archive.org/web/20020214000000/http://www.wizards.com/leaving.asp?url=http://www.neutralground.net/Forums/ForumItem.asp?NewsID=1883&BackupLink=Main.asp&origin=sideboard_wir_20020214) of this announcement can be found on NeutralGround.net.
 
 ### Brainburst Editor Quits
 
-![](http://www.wizards.com/sideboard/images/brainburst.gif)Another surprise announcement on the same day saw Scott Johns, editor of Mindripper.com and then Brainburst.com quit to relieve some of the stress on the financially struggling web site. His [announcement](https://web.archive.org/web/20020214000000/http://www.wizards.com/leaving.asp?url=http://www.brainburst.com/feature/scottjohns/020211.asp&origin=sideboard_wir_20020214) can be found at Brainburst.com
+![](https://i.ormos.uk/6b/8b/6b8b94376211c49b475ad2ddff6ddb63ef431dc4466081043a8ef19d85be9cd8.gif)Another surprise announcement on the same day saw Scott Johns, editor of Mindripper.com and then Brainburst.com quit to relieve some of the stress on the financially struggling web site. His [announcement](https://web.archive.org/web/20020214000000/http://www.wizards.com/leaving.asp?url=http://www.brainburst.com/feature/scottjohns/020211.asp&origin=sideboard_wir_20020214) can be found at Brainburst.com
 
 ### Magic Trivia
 

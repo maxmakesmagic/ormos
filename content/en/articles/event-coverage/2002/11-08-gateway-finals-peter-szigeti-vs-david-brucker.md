@@ -44,7 +44,7 @@ archive_source:
   sha256: e6ac23ee086db5831547414c7ff9c0921d09cef38c77a0ccbfaffc4f8b3ad535
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pthou02/a999.jpg)
+![](https://i.ormos.uk/ed/79/ed796a504f8ad87165c1ab6be498ad0b7f2b2bba3cedeee5576907629ed7c11f.jpg)
 
 At least two thousand dollars hangs on the outcome of this match. To the winner, a spot on the Masters Series. To the loser, the bitter disappointment of having come so close. David Brucker is no stranger to high-level competition. This year he brawled the European Championships and took the title. Across from him, perhaps subdued by the import of his situation, is nefarious cueball Peter Szigeti.
 

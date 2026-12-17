@@ -44,7 +44,7 @@ archive_source:
   sha256: e8374b83415a68fd7fdab86ffd35cb6cf9f1cbce6c0f6784b4fb13de844d6074
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptnice02/a979.jpg)
+![](https://i.ormos.uk/9e/56/9e56d2039707170d63c9a28e9d6b6bdd01a46c75859b038db79b890046eeed5b.jpg)
 
 Jens Thorén hasn't been on the Pro Tour for more than two years, but he has already built up quite a reputation. With two consecutive Pro Tour top 8 finishes, the 22-year-old Swede has placed himself in the top of the field. At the same time he is a quiet guy that rarely shows a lot of emotions. "Sometimes people ask me if I have a good deck, and I say that it's bad while trying not to show that it is really good. When they go "that's the best deck ever!" that's really funny," Jens smiles, showing that he has a sense of humour behind his quiet mask.
 
@@ -58,7 +58,7 @@ Regardless of how Jens finishes in the actual Pro Tour, he will still make money
 
 In addition, Jens likes booster draft a lot. Every Wednesday, he drafts in Umeå. The city has three Pro Tour players, Jens, Johan Sadeghpour and Anton Jonsson, and playing against other Pro Players helps keeping him focused and sharp. And every single day, he logs onto Magic Online to draft there. "I like draft in general a lot more than constructed. It is boring to test constructed. Draft is something you do for fun when you're at home and when you have nothing to do," he says, adding that he thinks that playing online has improved his playing skills even though he doesn't always play against the best players.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptnice02/a972.jpg)
+![](https://i.ormos.uk/03/7e/037e54f9f6f07a76baad3b8f58eee106839f24c37f85ef8939c0948c405c6519.jpg)
 
 Thorén admits that he sometimes gets tired of Magic, especially constructed. "Constructed play feels like a job. Extended isn't really fun, you sit and play blue decks against each other for three hours. That's not Magic," he thinks. Still, he likes the skill part of constructed. "I think it is really hard to play control decks, but I always play those decks. There is so much to think about because of time limits and stuff, and I like that challenge," Thorén says. He misses playing just for fun, though. Back when he started playing, he sometimes joined big multi-player games with up to 15 players. Now, as the only certified judge in his area, Jens judges tournaments for kids, effectively giving up on his own casual gaming.
 

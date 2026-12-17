@@ -44,7 +44,7 @@ archive_source:
   sha256: 46ab33da876bd7c23a15ada54556eecfd5ad3fd641f6eaf4d1a8314a3faeb97a
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/JSS01/255.jpg)*Little Darwin*
+![](https://i.ormos.uk/89/01/8901cf4dd7529dae89b0660cc953f324d6ac75f37f9625d98e21dd9401034bb4.jpg)*Little Darwin*
 
 It's nice to know that some things never change. Your Move Games and Neutral Ground, the best-known stores in Boston and New York respectively, have long been producing the finest talent the USA has to offer while maintaining a grudge superseded only by that of the cities they're located in. Jon Finkel, Darwin Kastle, Dave Humpherys, Steve OMS, Zvi Mowshowitz, Rob Dougherty, Justin Gary, Mike Pustilnik, Dan OMS, Billy Jensen and many others have called one of these stores home at one time or another, and things don't appear to be slowing down.
 

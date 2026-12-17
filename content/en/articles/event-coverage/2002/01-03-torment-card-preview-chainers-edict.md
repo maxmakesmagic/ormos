@@ -208,7 +208,7 @@ One of my favorite **Magic** players, Elliot Fung, lives in California. During *
 
 "Off the boat!"
 
-![](http://www.wizards.com/sideboard/images/PTLA01/858.jpg)
+![](https://i.ormos.uk/ad/fb/adfb3108c130984e8506bf73cf2f754c194f95223667da69fd9f8cd10f8ab745.jpg)
 
 Every time we crossed paths we would yip, "Off the boat!"
 

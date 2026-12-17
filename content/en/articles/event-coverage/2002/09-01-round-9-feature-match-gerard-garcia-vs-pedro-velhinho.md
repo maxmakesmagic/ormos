@@ -44,7 +44,7 @@ archive_source:
   sha256: 37fde367526e16096d85a55807ec05c2c83030afba9b2205cd8bd3271a692b74
 render_recovery: []
 ---
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gplon02/936.jpg)
+![](https://i.ormos.uk/66/df/66df13c206adf74165b1311a180cd009835ea9b300536d18d8cf99b1a23406e0.jpg)
 
 After the dust from Day 1 had settled four players remained unbeaten at the top of the rankings. Gérard Garcia of France and Pedro Velhinho of Portugal. Garcia has a previous Pro Tour appearance at New Orleans. The Frenchman is running a black-blue Braids beatdown deck and his disruption should give him an advantage against Velhinho's slower black control deck.
 
@@ -54,7 +54,7 @@ Velhinho tried to race with two [Nantuko Shade](https://web.archive.org/web/2002
 
 Garcia 1-0 Velhinho
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gplon02/935.jpg)
+![](https://i.ormos.uk/c6/e2/c6e29146ca8d8283179fbdfe283f6d3c54b2c5b315747e9f51e35f2e2a1b932a.jpg)
 
 Velhinho started with a turn 1 [Cabal Therapy](https://web.archive.org/web/20020901000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cabal+Therapy) and hit, taking [Chainer's Edict](https://web.archive.org/web/20020901000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chainer%27s+Edict). He followed it up with a [Mesmeric Fiend](https://web.archive.org/web/20020901000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mesmeric+Fiend), taking Garcia's fiend and leaving him with Infiltrator, Braids and [Aether Burst](https://web.archive.org/web/20020901000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aether+Burst).
 

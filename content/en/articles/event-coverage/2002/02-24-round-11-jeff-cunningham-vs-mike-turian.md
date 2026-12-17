@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gptam02/a169fm11cunningham.jpg)*Jeff Cunningham*This match was light-hearted, as Mike Turian is always a pleasure to play against, and Jeff Cunningham is quickly becoming one of my favorite players to watch.
+![](https://i.ormos.uk/08/a5/08a5c713173fc9d92da186f9ae7898d72cf7d267d1887887cd5cd8e29391955c.jpg)*Jeff Cunningham*This match was light-hearted, as Mike Turian is always a pleasure to play against, and Jeff Cunningham is quickly becoming one of my favorite players to watch.
 
 Turian won the roll on a die borrowed from someone on another table...don't you guys ever bring your own ? Both players showed mono-color through three land drops; Turian with [Island](https://web.archive.org/web/20020224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island)s, Cunningham with [Mountain](https://web.archive.org/web/20020224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain)s. Turian's Peek revealed a [Shower of Coals](https://web.archive.org/web/20020224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shower+of+Coals) and a [Firebolt](https://web.archive.org/web/20020224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Firebolt), along with several green cards Cunningham couldn't play. Cunningham finally ripped a [Forest](https://web.archive.org/web/20020224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest) on turn four and began putting the men on the table.
 

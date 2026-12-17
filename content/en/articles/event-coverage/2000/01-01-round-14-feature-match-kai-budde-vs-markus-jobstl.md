@@ -44,7 +44,7 @@ archive_source:
   sha256: 7967ea803eca4d556df84e2a7ca4880570ad02db33e0238c02f8bf4fba429b86
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/553.jpg)*Kai Budde vs. Markus Jöbstl*
+![](https://i.ormos.uk/e4/6b/e46bc08067959b3b715089b9dc6a19759a6006e345e5f50e84be12b0f6897a6e.jpg)*Kai Budde vs. Markus Jöbstl*
 
 Both players knew that they had to win this final round to make the Barcelona Top 8. Kai had gone 0-2 with his g-r splash black deck, and didn't feel like he could possibly go 0-3 as it was not all that bad. Having said this he was not keen on facing a g-w-u deck.
 
@@ -64,7 +64,7 @@ Jöbstl made no play on his third turn, so Kai attacked with his Grappler which 
 
 With still no damage dealt this game the u-w-g mage made a crippling play on his fourth turn: A Samite Archer. Kai glanced down at the board and a little whimper escaped his lips as he looked forlornly at his one-toughness creatures. Figuring they were going to die soon anyway the two creatures attacked into the Samite Archer, who happily stepped aside, then he cast a Thunderscape Battlemage with the black kicker forcing Jöbstl to discard a plains and an Aurora Griffin. The Samite Archer then did a main phase 'pinging' of the Viashino Grappler and the turn was passed back to Budde.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/552.jpg)*Kai Budde*
+![](https://i.ormos.uk/c9/65/c96595a141c2b1151f426361648ed23fb570c6867535ff154eb15f7e65bc49db.jpg)*Kai Budde*
 
 Taking full advantage of the lack of blockers Kai made a Pouncing Kavu with kicker and tore across the runway for another 8 points of damage to reduce his opponent to 8, but at the end of the flight path appeared a brick wall: Moat (naming red), so that was likely to be the last time those red creatures could attack.
 
@@ -80,7 +80,7 @@ The spectators must have thought the game was almost over when Markus once again
 
 Ahead of the life battle, Markus still rallied reasonably well from this blow and laid a Samite Pilgrim, but Kai went one up on that: On his next turn he cast Quirion Sentinel then Darigaaz the Igniter! That was not the end of the world for Markus though as he had a Stormscape Apprentice still in play to tap the huge dude. In an attempt to deal with the tapper, Kai cast a Lightning Dart in his opponent's upkeep, but it was Repulsed and recast. If Kai had done this at the end of his opponent's turn he would have won the game outright, but his decision was fair enough as it was giving Markus an extra draw phase to deal with the removal spell.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/551.jpg)*Markus Jöbstl*
+![](https://i.ormos.uk/e9/a2/e9a2ce7e5e3c8502ae9ab48b976e59c3437d743e597dddc189b3c7d08822d20f.jpg)*Markus Jöbstl*
 
 Despite the Repulse the Dart still gave the German a window to attack for 6 with the Dragon before the tapper became active again and he activated the ability on the Dragon naming white but Jöbstl's hand only revealed a Sparring Golem and a land. Still - this left the life scores at 8 - 12 to Budde as his Thunderscape Apprentice was sucking the life from the Austrian for one a turn.
 

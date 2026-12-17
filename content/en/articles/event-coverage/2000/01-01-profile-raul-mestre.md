@@ -44,7 +44,7 @@ archive_source:
   sha256: a1c8630479a73925c0191ab0ddcca82ab9ade7247e3fa6d179172b6bb6d9de0c
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPVAL01/881.jpg)**Name:** Raul Mestre  
+![](https://i.ormos.uk/ed/15/ed15760fdb3c87a4cf8e3f630cee387055a3c6b2efdf14e81aeb3ba8b0de91a5.jpg)**Name:** Raul Mestre  
 **Age:** 18  
 **Location:** Valencia  
 **Occupation:** Student  

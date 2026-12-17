@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a467.jpg)*Farid Meraghni vs. Jens Thoren*
+![](https://i.ormos.uk/12/9b/129b05b57f42b4d0f01f519252fa1630ce5074115f210b6dd87d3fed64ac4b75.jpg)*Farid Meraghni vs. Jens Thoren*
 
 This is it, folks.
 
@@ -77,7 +77,7 @@ Meraghni 1 - Thoren 0
 
 Thoren sided out his Last Rites and Ray of Distortion (both of which were in his game-one opening hand and ended up as Mongrel food) for two Leaf Dancers.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a466.jpg)*Jens Thoren*
+![](https://i.ormos.uk/1b/cc/1bccece0e42036827ac562abcd4fb3eec742d64b07a01dc55a8e81f158b62694.jpg)*Jens Thoren*
 
 Jens's opening hand for Game 2 had four land, Angelic Wall, Soulcatcher, and Mystic Zealot - a far better start than last time.
 
@@ -107,7 +107,7 @@ Meraghni 2 - Thoren 1
 
 With the possibility of a French player winning a Pro Tour for the first time looming, the big-name French players - Raphael Levy, Antoine Ruel, etc. - started gathering around the edge of the match area in anticipation.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a465.jpg)*Farid Meraghni*
+![](https://i.ormos.uk/7b/65/7b65935f9f8fa56516655c9ee968c1254cf874e56cdd1a476d08315ea88cb98a.jpg)*Farid Meraghni*
 
 The first creature in game 4 was Thoren's dangerous Leaf Dancer, followed by a Meraghni Krosan Avenger and a Thoren Cartographer that traded. Then the heavy-hitters started coming down: Springing Tiger, Nantuko Mentor, Spellbane Centaur, and Nantuko Disciple on the French team, and Nomad Decoy, Stone-Tongue Basilisk, and double Beast Attack on the Swedish side. All those business cards did, however, were stare at each other across the table as the Leaf Dancer danced through Meraghni's leaves.
 

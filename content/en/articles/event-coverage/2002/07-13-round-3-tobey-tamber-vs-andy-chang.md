@@ -44,7 +44,7 @@ archive_source:
   sha256: 59718c261e4a6c2a33f900f04b0cb0332490f0880d176f08db8cc8ae969ac2b1
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gptai02/a985.jpg)
+![](https://i.ormos.uk/c3/fd/c3fdc6c4bb7042aef2e83fb91b7901843a3aa17ec9ab710766654223312a2b96.jpg)
 
 Tobey Tamber is a fixture of Taiwanese Magic. The expatriate U.S. Player-turned-English-teacher has been living the high life at Asian events, taking the title at GP Kaohsiung last year. He and his opponent, Andy Chang have a friendly rivalry extending back to the days of Rising Waters in Masques Block Constructed.
 
@@ -52,7 +52,7 @@ Tamber, playing second, mulliganed into some goodies. He started with Basking Ro
 
 Chang held back, and Tamber rushed him. When the dust settled, Tamber had let his Mongrel die, taking out the Mongoose. Chang took four to fall to thirteen. The Call was flashed back. Lucky for Chang he had one of his own. Again Tamber hit, losing his Elephants and dropping Chang to ten. Tamber was fast running out of gas. He made a Grim Lavamancer.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gptai02/a986.jpg)
+![](https://i.ormos.uk/9e/35/9e3577eee939dbbaaddcde76a3be3c0844391d4f90fd2fbbf21e834edf9947e9.jpg)
 
 Chang flashed back his Call. Tamber held his ground. A fifth land let Chang take out the Lavamancer, and it brought him to eight. It looked like Chang was turning the tide. He hit for two with the Mongrel. Tamber tried to end it with a Flametongue Kavu, pushing through still more damage from the Rootwalla. But Chang had a Flametongue of his own. After trades in combat, Chang's Elephant ruled the board. While Tamber drew land, Chang drew Anurid Brushhopper, taking the game with ease.
 
@@ -62,7 +62,7 @@ Both players opened with Birds, but while Tamber got his Call on, Chang shut it 
 
 Reckless Charge let the incoming Kavu fight, and it took down Chang's. Chang had another Flametongue ready to keep things even. And though Tamber had another Call, Chang had another Flametongue. He parried every thrust. Brushhopper helped matters. Tamber waited on his Mongrel.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gptai02/a984.jpg)
+![](https://i.ormos.uk/46/2a/462a118719178a230f727a3526b13079c4daeebe65a15eda27791fc231981623.jpg)
 
 He pulled a Call of the Herd off the top, but it left him cardless. The Firebolt in Chang's 'yard took out the Mongrel. Again Tamber topdecked, this time Flametongue Kavu to push through three more damage. Another Firebolt took down the 4/2. And the waiting proved to benefit Chang, who threw down Worship. Tamber was caught off-guard. He'd forgotten to board in his Hull Breaches.
 

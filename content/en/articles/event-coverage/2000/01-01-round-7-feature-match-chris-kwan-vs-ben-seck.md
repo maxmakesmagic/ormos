@@ -48,7 +48,7 @@ The two players with perfect records from the draft day faced off in the first r
 
 **Game 1**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ausnat01/951.jpg)
+![](https://i.ormos.uk/2f/a8/2fa858cbe5ec600709bfcfc0cf14c04c2d3560779e4ff795903cebeffaee9819.jpg)
 
 Kwan opened up with a Tsabo's Web on turn 2 but still managed to miss his third turn land drop. Seck went all the way to his fourth land drop before making a play, a hard cast Nether Spirit. Kwan attempted to erect some defense in the form of 2 Walls of Air, but Seck easily dealt with them via a pair of Vendettas. 
 
@@ -58,7 +58,7 @@ Kwan looked for answers for the Spirit with multiple Accumulated Knowledge's, wh
 
 **Game 2**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ausnat01/950.jpg)
+![](https://i.ormos.uk/56/52/565256a56ec85701ab1259a07dba98ce4f5abaf5aabf73764a6178fbe7d24197.jpg)
 
 Kwan began game 2 with a Mulligan but settled on his second hand. By turn 3 both players had one of their key sideboard cards in play, a Millstone. Kwan played his stone a turn earlier then Seck so started out the favorite in the Millstone race. Both players agreed that life totals were not be a crucial part of the game. The next turns featured a Rootwater Thief hitting the table for Kwan and then immediately going to the graveyard thanks to a Spite/Malice from Seck. 
 
@@ -68,7 +68,7 @@ Kwan attempted to speed away to victory when he played his second Millstone, whi
 
 **Game 3**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ausnat01/949.jpg)
+![](https://i.ormos.uk/06/25/06253c8ce7e6882d33cc3a3b1f6a7eec8ddaecfc99ad25ec844e5667878ffe50.jpg)
 
 Kwan had mana problems again, missing his second land drop even after a first turn Opt. By turn 5 however, Seck had missed his land drop and both players were even in the mana development category. The first play by Kwan, a Rootwater Thief, sparked a counterspell war which Kwan lost, but opened a path for him to safely cast a Millstone. Seck responded with a Lobotomy, removing all but the Millstone in play from the game. The Millstone wasn't a threat for long as Seck quickly bounced it back to Kwan's hand with Recoil. 
 

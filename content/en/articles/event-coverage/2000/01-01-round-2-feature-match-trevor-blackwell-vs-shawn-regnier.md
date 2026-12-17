@@ -44,7 +44,7 @@ archive_source:
   sha256: 8fa2f6ab1304802854f4cfe5a46fe9a6ccdae57fd5c3030c312ff52317494078
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/USNAT01/928.jpg)*Trevor Blackwell vs. Shawn Regnier*
+![](https://i.ormos.uk/96/8e/968e6b821f40254aa74fcc49723cbdcfd166a9f2dab262d5b62214d3286ac3f5.jpg)*Trevor Blackwell vs. Shawn Regnier*
 
 ### Game 1
 
@@ -54,7 +54,7 @@ Trevor's Hunting Drake continued to attack through the empty air, and Trevor pla
 
 Hammer swung back with his Weaver and Familiar, and the Hypnotist blocked and traded with the Weaver. Hammer played Nightscape Master, but only had one Island out, and he had no Red in his deck. The Drake attacked yet again, and the Recovered Stormscape Apprentice made its second appearance of the game. At the end of Trevor's turn, Hammer played Worldly Council for three. After some thought, Hammer served with Nightscape Master, and it was not blocked by Stormscape Master.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/USNAT01/927.jpg)*Trevor Blackwellr*
+![](https://i.ormos.uk/10/f9/10f9c836c5a632a37e197fae8da1342d5902784a2b693fdb116100f508e22df4.jpg)*Trevor Blackwellr*
 
 Hammer continued to build up his army with Tower Drake but Trevor killed it off during the end step with Agonizing Demise. Trevor's Drake attacked for yet another two points of damage, and he increased his army with Phyrexian Battleflies and Shoreline Raider. On the following turn, Hammer played Hypnotic Cloud with kicker for one, which is better than usual since Trevor only had two cards in his hand. This forced Trevor to discard Magma Burst, since he had no mountains in play. Hammer then summoned Cavern Harpy, bouncing Nightscape Familiar.
 
@@ -66,7 +66,7 @@ Blackwell 1 - Regnier 0
 
 Hammer started this game off first and played a second turn Vodalian Zombie. It got through for two damage, and Hammer played Hypnotic Cloud without kicker, forcing Trevor to discard a Confound. Trevor was stuck at two lands, and the Zombie continued to attack. Hammer increased the clock on his mana screwed opponent by playing Urborg Phantom. However, Trevor drew a third land and played a great answer in Plague Spitter. Hammer untapped and played Rushing River on the Plague Spitter, and attacked for five damage. Trevor played his fourth land, giving him four black sources except for his Sulfur Vent. He then replayed Plague Spitter, and ended his turn.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/USNAT01/929.jpg)*Shawn "Hammer" Regnier*
+![](https://i.ormos.uk/56/85/5685d705786a3bbcf83b0f12d584c080bcca8f0b1cfe6e5437cafb66bebfea57.jpg)*Shawn "Hammer" Regnier*
 
 This time, Hammer attacked with only the Phantom. If he attacked with both, the Spitter could block the Zombie and kill off both creatures. Trevor weighed his options and let it go through, taking three points of damage. Hammer then gained more of an advantage by playing Probe with kicker. Hammer discarded Island and Stormscape Familiar, while Trevor discarded Sisay's Ingenuity and a Vodalian Hypnotist. Plague Spitter activated on Trevor's turn, killing off the Phantom, but bringing Trevor down to seven. Trevor then played his own Probe with kicker. Trevor discarded Morgue Toad and Island, while Hammer discarded higher quality cards Recoil and Silver Drake.
 

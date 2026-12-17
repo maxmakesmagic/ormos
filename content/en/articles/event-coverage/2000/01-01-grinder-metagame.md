@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 10
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/CANNAT01/999.jpg)*The Meatgrinders*
+![](https://i.ormos.uk/5c/f7/5cf73f48ad6c9a43b61cc254d82e37875040f6c71415ad2ac94b60156bda2a24.jpg)*The Meatgrinders*
 
 The four Canadian Open are both the last chance for players to qualify to play in Canadian Nationals and a good litmus test for the general metagame of the tournament as well. Sixteen players from the four Canadian Opens (two limited, two constructed) will join 108 other competitors in the hunt for the National Championship. Ryan Fuller and Murray Evans duked it out in the finals last year, and while Fuller's recent move to Europe leaves him unable to defend his crown, Murray "The Mauler" remains to fight against the horde of challengers.
 

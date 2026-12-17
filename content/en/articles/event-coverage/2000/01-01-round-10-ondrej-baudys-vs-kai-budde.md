@@ -44,7 +44,7 @@ archive_source:
   sha256: 8d46e221fe2fc194ef874c12b9c36c568752624f8740ac5502f641f554af834d
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/EURO01/879.jpg)*Kai Budde*
+![](https://i.ormos.uk/cc/61/cc61709f3d752dcfc70b76e72ca7e122772646f90b259547028d6433a908ed0e.jpg)*Kai Budde*
 
 Everyone knows who Kai Budde is: The World Champion, the Player of the Year, got two other Pro Tour wins, but it's the flipside of this match that's interesting. Ondrej Baudys has been around for a long time, playing in some 15 pro tours over the last six years and making three top 16s, but he's never realized the dream of a Top 8. Ondrej has already turned down one Worlds invite this year, and when asked if a Top 8 at Euros would change his mind, he merely pointed at his wedding ring and shrugged.
 
@@ -64,7 +64,7 @@ Game 2 started at the same fast tempo seen in game 1, but this time Kai's spells
 
 Kai cast a 3/4 Emblazoned Golem on turn four as he waiting for Ondrej to do something, anything, and finally he got his ill-timed wish, with Baudys casting Lobotomy only to see a hand of Urborg Uprising, Annihilate and Exclude. With Kai only having three Islands and a Swamp, Baudys selected Exclude in the hope Budde wouldn't draw any more land.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/EURO01/880.jpg)*Ondrej Baudys*
+![](https://i.ormos.uk/b4/a2/b4a2a474a0bf3f5e491ce5f6074bca00fa19e5c41d4472be15dbd511a0e589ab.jpg)*Ondrej Baudys*
 
 With the Golem and Toad attacking for five (taking Ondrej to 12), he played his recently drawn Swamp, to which Ondrej could only shrug. Ondrej untapped and cast Stormscape Battlemage, killing the Golem. Kai then attacked with the Morgue Thrull, which Baudys killed with the Battlemage, allowing Kai to cast Urborg Uprising, playing Treva's Cove.
 

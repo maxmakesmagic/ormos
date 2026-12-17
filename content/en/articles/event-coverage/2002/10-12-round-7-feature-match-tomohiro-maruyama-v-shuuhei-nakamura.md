@@ -44,7 +44,7 @@ archive_source:
   sha256: 15bb2aab6c40ede92739c75f7f22624c3f6f061036751da195db56ad22acca21
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gputs02/974.jpg)
+![](https://i.ormos.uk/91/2f/912f612f21ee27c22c0670cd9bfffccbca14d773fe10b0ffc5d1750df9321ff6.jpg)
 
 Shuuhei Nakamura is one of those players whose motions exude confidence. Between games he is calm, almost passive, but as soon as the game starts he is all deliberate action. Sometimes this comes across as recklessness, but in the pauses between plays, you can see him planning far ahead. He's earned a fair bit of success on the teams and singles circuits. Tomohiro Maruyama, his opponent, is somewhat less well-known, but posesses the skills that have brought him to 6-1.
 
@@ -54,7 +54,7 @@ Now Nakamura ratcheted up the pain. [Mistform Shrieker](https://web.archive.org/
 
 Nakamura 1 - Maruyama 0
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gputs02/975.jpg)
+![](https://i.ormos.uk/8b/07/8b072f23b9cbe9ae913c139c9b246a0c0f454a32cb2675fe380e2c7edde19359.jpg)
 
 Maruyama's [Wirewood Elf](https://web.archive.org/web/20021012000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wirewood+Elf) accelerated him into turn-three [Daru Cavalier](https://web.archive.org/web/20021012000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Daru+Cavalier), and it even got him a second one. Nakamura made a 2/2 surprise and passed it back. Maruyama swung for two and made [Leery Fogbeast](https://web.archive.org/web/20021012000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leery+Fogbeast). Nakamura made no play, fronting the fact that his monster was a Lancer. Maruyama believed him, and a good thing too, since he uncovered it at end of turn. 
 

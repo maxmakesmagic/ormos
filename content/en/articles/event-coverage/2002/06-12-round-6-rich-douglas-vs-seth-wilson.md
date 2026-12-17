@@ -44,7 +44,7 @@ archive_source:
   sha256: b45e2b7438bf2d10ba01019ff950c6753dbab334674124ac2c8ce6e1dde7bd88
 render_recovery: []
 ---
-![Llanowar Elves](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Llanowar+Elves)
+![Llanowar Elves](https://i.ormos.uk/f3/0f/f30f2ef8679008acaeaa1f2f00210b8d33693a30b1b2bc092dc0598fd756831d.jpg)
 
 The matchup is certainly in Douglas's favor, and he knows it. Douglas is playing a Psychatog variant similar to that used by Kai Budde to win German Nationals. Wilson is playing a red-green beatdown deck. The winner of this match will be advancing into the Top 8, while the loser is certainly out.
 

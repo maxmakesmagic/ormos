@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsen01/966.JPG)
+![](https://i.ormos.uk/36/8a/368a5e891c4c4ede2b0a55b1383793a7a558838b9273de76786ccbf85ce12443.jpg)
 
 Here's an unlikely pairing. Jun Nobushita and Mike Long have worked together off and on for some time, with Long providing Nobushita decks for several of his top finishes, such as his Top 8's at APACs and Japanese Nationals. This Emperor-Vader relationship has led Nobushita to be nicknamed, uncreatively perhaps, "The Japanese Mike Long".
 
@@ -65,7 +65,7 @@ Nobushita tried to add to the pain with a bought-back Capsize, but Long Force of
 
 Now Long had time to draw his second land. It was a while before it happened, but Nobushita wasn't getting anything. Long's Werebear was Forced, his Quirion Dryad Counterspelled. Dryad number two resolved. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsen01/965.JPG)
+![](https://i.ormos.uk/17/d8/17d868adf8d0d24ec286a66f93a1b66028db89a14a776bd61b7c79a764e17ef1.jpg)
 
 Finally, Nobushita found a Intuition, and grabbed Accumulated Knowledges. The Knowledge itself Long Forced. Next Nobushita Intuitioned for Merchant Scrolls, and used one to fetch Fact or Fiction. That got him Donate and Force of Will, over Thawing Glaciers, Phyrexian Furnace and Counterspell.
 
@@ -83,7 +83,7 @@ Long's hand for Game 3 was a novelty, holding four lands. Brainstorm turned up p
 
 Long Brainstormed into Curiosity, and cast it. Nobushita went for his Knowledges. He untapped, played one, then a second, then tapped out for a second Medallion. Long stepped up production with Wild Mongrel, holding Daze, Foil and Hydroblast, as well as two other cards.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsen01/958.JPG)
+![](https://i.ormos.uk/99/85/99858d9a51a86c7cb0e1d5164207c76227e458b2395d1a97c12089cd794d0d6a.jpg)
 
 Nobushita needed time. He bought it with a Merchant Scroll that got Hibernation. Long pitched to protect his doggie, but his major threat was gone. He rebuilt. Nobushita played Illusions of Grandeur, needing still more time. Two turns went by and he had no Donate.
 

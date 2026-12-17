@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpnj02/976.jpg)
+![](https://i.ormos.uk/e1/bf/e1bf868e1b977e4c5b98e24c5380a340e69d4a35cfad4bbf5c9a9d4a05148da3.jpg)
 
 "The TOGIT Connection" (named after the New Jersey store The Only Game in Town) consisted of members Osyp Lebedowicz (from that store) and team CMU members Mike Turian and US National Champion Eugene Harvey. I sat down with them between the deck registering and deck building periods, to observe the process they used to build their decks.
 
@@ -93,7 +93,7 @@ OL: Shotgun on the black deck. Should I go mono black?
 
 The team began adding a second color to the decks. Osyp added red, while Eugene added white and Mike stared at his mono-green.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpnj02/975.jpg)EH: We don't want black/green. They both can't get to threshold.  
+![](https://i.ormos.uk/63/6a/636a275068ba686de07b376f0c4355911a24ddd7544c93ef29bafda4a1a5371f.jpg)EH: We don't want black/green. They both can't get to threshold.  
  OL: (takes out [Earsplitting Rats](https://web.archive.org/web/20020629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Earsplitting+Rats), [Zombify](https://web.archive.org/web/20020629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zombify), [Zombie Assassin](https://web.archive.org/web/20020629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zombie+Assassin), and [Infected Vermin](https://web.archive.org/web/20020629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Infected+Vermin). Adds in [Barbarian Lunatic](https://web.archive.org/web/20020629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Barbarian+Lunatic), [Barbarian Bully](https://web.archive.org/web/20020629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Barbarian+Bully), [Chainflinger](https://web.archive.org/web/20020629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chainflinger), [Petravark](https://web.archive.org/web/20020629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Petravark), [Arcane Teachings](https://web.archive.org/web/20020629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcane+Teachings), and [Temporary Insanity](https://web.archive.org/web/20020629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Temporary+Insanity)). Now I've got twenty-six cards.  
  EH: We should split the blue into U/W, U/G and then have B/R.  
  MT: Fill the green with stupid cantrips like [Obsessive Search](https://web.archive.org/web/20020629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Obsessive+Search) and [Peek](https://web.archive.org/web/20020629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Peek), and give the Looter to white. Also, the green could splash red or white because of the [Harvester Druid](https://web.archive.org/web/20020629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Harvester+Druid)s and sac lands.  
@@ -108,7 +108,7 @@ The team began adding a second color to the decks. Osyp added red, while Eugene 
 
 Seeing that their blue/green deck wasn't quite up to snuff, they transformed the deck into green/red, and moved the blue cards into the black deck, making that one black/blue.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpnj02/974.jpg)OL: I think I want to run [Scrivener](https://web.archive.org/web/20020629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scrivener) in this deck. I've got Demise and two [Afflict](https://web.archive.org/web/20020629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Afflict)s.  
+![](https://i.ormos.uk/7f/cf/7fcf4481611458375fa5c41ab15b1bcc713b24b008b15ec30dd37f3b99e9d1d2.jpg)OL: I think I want to run [Scrivener](https://web.archive.org/web/20020629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scrivener) in this deck. I've got Demise and two [Afflict](https://web.archive.org/web/20020629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Afflict)s.  
  MT: I might play the Lancer, it's a threshold enabler.  
  OL: I'm not sure I can deal with red/green though.  
  MT: It's not that popular anymore. A lot of players are shying away from it and playing blue/green and red/black.  

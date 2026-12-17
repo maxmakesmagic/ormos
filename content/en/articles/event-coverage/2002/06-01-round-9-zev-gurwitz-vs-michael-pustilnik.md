@@ -44,7 +44,7 @@ archive_source:
   sha256: 00044c95dc481eb1897f9f4e087cf50e3344b36e9bec26f0c60d002162c18cd2
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat02/a846.jpg)
+![](https://i.ormos.uk/86/4a/864a50342b88011f83f3a6cfb443bf7d372309a77a73d2883cf894aaffbc72e0.jpg)
 
 Zev Gurwitz is the accidental creator of Zevatog, the most dominant deck in Standard until recently. He had his first breakout performance at Nationals last year, when he went 5-1 in the draft portion of the tournament. He followed that up with an abysmal 1-5 in Standard, where he played Orbosition in a sea of Yavimaya Barbarians and Juntu Stakes. After winning his first individual Pro Tour Qualifier, he went to Nice and placed in the Top 32. "Mikey P" has won more than his fair share of high profile tournaments. Both players frequently play at Neutral Ground, and have an ongoing rivalry in staring contests. In fact, they decided to have a staring contest to decide who would go first instead of rolling dice or flipping a coin. It lasted about ten seconds, until Pustilnik was the first to laugh. 
 
@@ -75,7 +75,7 @@ A squirrel attack took down some of Gurwitz's team with the help of Narcissism. 
 Pustilnik- "That's not good."  
  Gurwitz- "Heeeeere's Johnny! Oh, wait. There's Johnny. (Points to Jon Finkel at table next to him)" 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat02/a845.jpg)
+![](https://i.ormos.uk/92/e9/92e971cdd4517047146c4a30ba7a07e718347a66150c1e27ea585760dc78578e.jpg)
 
 This gave Gurwitz threshold, so Vigilant Sentry pumped up the Aven as well, bringing Pustilnik to four. Mikey P needed to win on his next turn, counter the Champion when it came back out, or lose. Gurwitz untapped and summoned the Champ, and the only card in Pustilnik's hand happened to be Syncopate. It didn't matter, as the rest of Gurwitz's team was able to finish up the job.
 
@@ -94,7 +94,7 @@ Gurwitz- "Oh please God, don't let him have Overrun!"
 
 Benevolent Bodyguard gave the Champ pro-green, attacking past Pustilnik's squirrel army while he was at six. Gurwitz made a mistake and played Guided Strike on it when damage was already on the stack, and Pustilnik had a response and played Folk Medicine, gaining ten life to stay alive. He then untapped, and summoned Arrogant Wurm. The Aven got through for damage, and the Champ had another squirrel for a snack. Pustilnik attacked with five squirrels and the Wurm, and cast Keep Watch to draw six cards. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat02/a842.jpg)Gurwitz- "Cards in hand Mike?"  
+![](https://i.ormos.uk/ff/c7/ffc7356f892a078a933c7fd79c7bd7214fdb8740f709a2fd7a3b023fef8e45d1.jpg)Gurwitz- "Cards in hand Mike?"  
  Pustilnik- "Ten."
 
 Pustilnik followed up by tapping out to play Churning Eddy on the Champion, but Gurwitz responded by activating Pulsemage Advocate to bring Benevolent Bodyguard back into play. It gave the Champion pro-blue.

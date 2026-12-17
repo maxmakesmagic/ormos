@@ -44,7 +44,7 @@ archive_source:
   sha256: bcaeac665979233e5e606295626de4320560639675de619ce61d0b7b0866f7d4
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat02/a920.jpg)
+![](https://i.ormos.uk/06/54/0654e85bcd612b7fdf070cdd6495474b971aa74e42f1e144e3605cfdee324591.jpg)
 
 Logan's Run aficionados will recognize this as Last Day for Jon Finkel and Steve O'Mahoney-Schwartz. Veterans of the tour from way back, it just made sense that they would always be there. Well, neither one of the Antarctica teammates have an invitation to this year's World Championships in Australia, and earning a spot on the National Team is their one remaining out. Both are running blue-green Opposition decks that splash red for Fire/Ice and Flametongue Kavu. They certainly didn't want to run into each other.
 
@@ -52,7 +52,7 @@ Both were all business as they shuffled up. Their 2-1-1 records meant that a dra
 
 Finkel's play of "Bird, go." was uninspiring. OMS dropped him to seven. Squirrel Nest would be the nail in the coffin for Jonny Magic. He Iced OMS's lone blue mana, then Looted up Circular Logic. He kept OMS off red mana with Fire on his Looter and Bird. OMS tried to flash back his Analysis, but met Circular Logic. Only his Squirrel Nest made it through.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat02/a922.jpg)
+![](https://i.ormos.uk/63/5a/635a0cf815630342370fd9f1efb2734ba93c9e36bd772395e6cbd6c9177cd2e7.jpg)
 
 Finkel was firing on all cylinders. Flametongue Kavu took out a Mongrel, and he made one of his own. OMS would be hard-pressed to push damage through. He made a strong move with Opposition. Finkel calmly untapped and played one of his own. With more and better creatures, his position looked solid. OMS finally hit his trump: red mana.
 
@@ -60,7 +60,7 @@ Fire took care of Finkel's Bird and Looter, and more importantly, put him on the
 
 OMS 1 - Finkel 0
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat02/a921.jpg)
+![](https://i.ormos.uk/e0/84/e08424729fafd400bceafb195f289c5a64cebb832200f527a8740ee135312f7e.jpg)
 
 Finkel's all-painland draw in Game 2 was helped out by Birds of Paradise. He got his Looter, but OMS had already sped into a Squirrel Nest. He tried to get aggressive with Wild Mongrel. OMS made him pay with Fire, taking out Bird and Looter. Finkel's empty graveyard meant he couldn't Circular Logic. OMS was in the driver's seat.
 

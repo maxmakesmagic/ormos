@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a700.jpg)*William Jensen vs. David Humpherys*
+![](https://i.ormos.uk/36/eb/36eb9011d88615a3e71a5670b3954f7dff7051190d7d7f09ccd33861e6e033ce.jpg)*William Jensen vs. David Humpherys*
 
 This match saw two of New England's finest square off against each other. Both players have Grand Prix victories and Pro Tour Top 8s, and are looking to build on their Magic careers with another great performance this weekend. So far they're on track with 4-0-1 records. The winner of this match will be in prime position to make a run at Top 8 tomorrow.
 
@@ -63,7 +63,7 @@ Springing Tiger attacked and was blocked by Angelic Wall. The wall came crashing
 
 Jensen- 1 Humpherys- 0
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a701.jpg)*David Humpherys*
+![](https://i.ormos.uk/80/e1/80e19a2749cd99cf7229a7e43679cf2490eb1236267c3b8f465a93d8f49ee1b9.jpg)*David Humpherys*
 
 ### Game 2
 
@@ -75,7 +75,7 @@ While shuffling, Jensen noted "I'm a very fast player. It compliments Dave's slo
 
 ### Game 3
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a705.jpg)*William Jensen*
+![](https://i.ormos.uk/3d/dc/3ddcef9bae407162f3c40625b25f63de4da42f9f2fab9b494da0f376b49e2367.jpg)*William Jensen*
 
 Jensen dropped a quick Angelic Wall, while Humpherys had the best two drop in the format: Wild Mongrel. It attacked and was blocked by the Wall, and Humpherys played Sylvan Might on the Mongrel. Jensen responded by bouncing back the Mongrel with Aether Burst before damage. Humpherys then brought out Twigwalker, while Jensen began to take control of the board with Nomad Decoy. Unfortunately for Jensen, he missed his fourth land drop yet again, while Humpherys summoned Chainflinger. Decoy and the Wall were able to hold down the fort for the time being, but Humpherys kept playing more creatures. Jensen had to draw lands, and he had to do it soon.
 

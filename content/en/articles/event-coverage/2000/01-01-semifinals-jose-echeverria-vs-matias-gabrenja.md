@@ -44,7 +44,7 @@ archive_source:
   sha256: ae31bb00731d15afc60521763b2a868ac3e3b73b52b332cce1c1ce23075a0f9f
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpstg01/888a.jpg)*Matias Gabrenja vs. Jose Echeverria*
+![](https://i.ormos.uk/6e/07/6e0736fdd3fe7b3197eee8328f45029a859eea0c6387ab5ffe928b37502ae339.jpg)*Matias Gabrenja vs. Jose Echeverria*
 
 Jose Luis Echeverria, who got third in 2001 Chile national, and winner of several Grand Prix Trials, is facing the best positioned Argentinean in the tournament, Matias Gabrenja. Matias U-G-r aggro deck will be fighting with another U-G-r in a very interesting mirror match.
 

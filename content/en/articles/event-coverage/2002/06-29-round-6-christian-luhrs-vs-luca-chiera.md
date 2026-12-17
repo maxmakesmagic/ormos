@@ -44,7 +44,7 @@ archive_source:
   sha256: a49fcaff58691853141620f4126c323805c93365d69f2f21e46121da1a111a04
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/euro02/a919.jpg)
+![](https://i.ormos.uk/cd/5d/cd5d67b60313171b9ab5b5e90cbc5e8153d617408458ce2196f7a5528a21f3ff.jpg)
 
 It started to get dark in Amsterdam and the weather got chillier by the minute.
 
@@ -66,7 +66,7 @@ Chiera 1 – 0 Lührs
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/euro02/a920.jpg)
+![](https://i.ormos.uk/61/a9/61a973590f8eebbac662159631062ffcf7d894132252a9983948842befc6d0ae.jpg)
 
 This time Lührs decided to play first because of the Italian's speedy deck.
 

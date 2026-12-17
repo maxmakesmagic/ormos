@@ -44,7 +44,7 @@ archive_source:
   sha256: 7f50be83e3729f949c22f41336b8455bf3f3441bdbdea7bcd491e28efa498525
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptny01/a803.jpg)*Illuminati*
+![](https://i.ormos.uk/8d/42/8d42850a3a0c44178314ab4df53c28b4421c1511665b968431b4c1bb18e741e0.jpg)*Illuminati*
 
 The Illuminati trio of Justin Gary, Zvi Mowshowitz, and Alex Shvartsman guaranteed that this semifinal match between the first and fourth seeds started off in good humor as they faced off against Les Plus Class, composed of Amiel Tenenbaum, Gabriel Nassif, and Nicolas Olivieri
 
@@ -58,7 +58,7 @@ The first pack showed the Illuminati getting strong picks for their decks, solid
 
 Planeshift seemed to open up a new world of possibilities for the French team. Nicolas' first pick Galina's Knight looked far better when he picked up a first pick Questing Phelddagrif out of Planeshift. Pack 3 looked momentarily poor when Gabriel had nothing but a frown for his first pick Arctic Merfolk, but looked up once more when Amiel brought a Nemata, Grove Guardian out of the first pack to solidify himself into green/red. In the fifth pack, Nicolas drafted a Primal Growth, signaling that he intended to get in the green color spectrum game with Zvi, but the only purpose thus far in the pick was to both solidify his three-color Phelddagrif mana-base while preventing Zvi from getting a late pick land searcher. Of course, Zvi wasn't exactly hurting for quality mana fixers, as Nicolas' pick would have been Zvi's second Primal Growth, not to mention the fact that Zvi had already taken a number of lair lands and Fertile Grounds. Planeshift gave Justin a wide variety of amazing black/red beatdown creatures including 2 Caldera Kavu and a Lava Zombie while Alex spent the pack solidifying himself in U/W control splashing black by picking up more flyers including the insanely resourceful Cavern Harpy.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptny01/a802.jpg)*Les Plus Class*
+![](https://i.ormos.uk/98/67/9867cd5646f5d4da55bfd89a4a6d7b1f5b816ff91d5dedf730207350d70ac614.jpg)*Les Plus Class*
 
 The Apocalypse pack, however, went back in favor of the Illuminati. Alex got an early Standard Bearer and a Coalition Honor Guard, Zvi was handed a fifth pick Consume Strength, and Justin picked up both a Spiritmonger and a Dead Ringers which both look like game-breakers in his semifinal matchup. The French captain took a Dead Ringers of his own for Zvi's green-based deck, but Amiel spontaneously decided to take a Diversionary Tactics against the wishes of his teammates, shipping Zvi a very late pick Jungle Barrier. In fact, this problem arose several times in the final pack where a disagreement in picks among the French team simultaneously benefited the Illuminati while weakening Les Plus Class.
 

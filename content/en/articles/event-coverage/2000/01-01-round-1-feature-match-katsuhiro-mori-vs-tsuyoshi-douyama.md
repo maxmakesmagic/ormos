@@ -44,7 +44,7 @@ archive_source:
   sha256: 8d460d08516ef45b67cacd84ea50c4cbb6d78188227f852bddca925a2fb33349
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/APAC01/966.jpg)*Katsuhiro Mori*
+![](https://i.ormos.uk/d1/70/d17081c9fe115306d0dbb15a6a3c74c76d591bb23119a1709bd8f2cd32aa7082.jpg)*Katsuhiro Mori*
 
 Katsuhiro Mori is neck and neck with Lawrence Creech and Ken Ho in the Rookie of the Year Race. A strong showing at Worlds could put him over the top, and he hopes to get a running start here at APACs. First in his path of destruction is 2000 Japanese National Champion Tsuyoshi Douyama. It will not be an easy match.
 
@@ -54,7 +54,7 @@ On his following turn, Douyama summoned a Zombie Boa, only to have it Repulsed b
 
 Mori chose to mulligan away his hand in the second game. He had two lands - but no green or white mana, which were the main colors of his deck. He chose to keep the six-card hand without actually looking at it - apparently believing in his luck. The new hand offered only one mana, but his following land draws were excellent, and Mori did not skip a land drop till turn six! He summoned a Benalish Emissary without kicker to hold off Douyama's army of green creatures, then began to develop an air force by casting Voice of All and Aurora Griffin. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/APAC01/967.jpg)*Tsuyoshi Douyama*
+![](https://i.ormos.uk/4d/ce/4dce3f1bc477757dcef6d81debec174587b7b910c98a6a54023ee3f225c8da81.jpg)*Tsuyoshi Douyama*
 
 Douyama had larger creatures, including a Kavu Howler, but Mori had more tricks in hand. Douyama solved that problem by casting Bog Down with kicker and forcing his opponent to discard his entire hand. Mori was counting on his Orim's Cure and Confound to carry the day, and was now suddenly behind in the race and unable to catch up. Douyama's superior creatures did their job, unharassed by his opponent's many tricks.
 

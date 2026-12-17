@@ -58,7 +58,7 @@ Contrast this to Car Acrobatic Team's decision to give each individual in the dr
 
 Both teams had a similar opinion on "hate-drafting." "We want to basically be very flexible," said Ishida. "If the strong cards are there for our deck we'll take them, but sometimes we will counter. We will try to be flexible to do both. We don't want to waste packs and not get something for our team out of a pack."
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/masterstok01/843.jpg)*Team AlphaBetaUnlimited.com*
+![](https://i.ormos.uk/e8/49/e8491089310a17b276cf41c07ec64f982029c5258fbf6be0a41d63e740c44d37.jpg)*Team AlphaBetaUnlimited.com*
 
 Forsythe concurred. "Sometimes you can look at a pack and see that the other team really needs cards, so you cut those. Other times, you just take it for your team. There are too many situations when you can go one way or another to really lean any one way."
 

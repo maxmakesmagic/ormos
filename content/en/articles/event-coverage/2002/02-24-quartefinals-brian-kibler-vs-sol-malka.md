@@ -63,7 +63,7 @@ Malka wins the roll and chooses to draw first -- a seemingly unusual choice for 
 
 Malka chooses not to go the aggressive path with Kibler's lands tapped for the Blast and his Windreader used up from his attack as he adds a Dwarven Strike Force after his attack, not hasting the creature. Malka would later add that not attacking with the Force that turn was likely a mistake. Going fully agro, Kibler swings with his Windreader before playing Pardic Firecat, "go."
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gptam02/a196qfkibler.jpg)*Brian Kibler* Sol looked to end it quick as he Tortures the Firecat after it blocked the Creeper and Faceless Butchering Kibler's final creature, the Aven Windreader. At only 8 life, Kibler needed something and needed it fast.
+![](https://i.ormos.uk/61/7a/617adfab1b2fb8e5f247b71cd258a97b1cfa38c5e322bfa32c39f3e380f079fd.jpg)*Brian Kibler* Sol looked to end it quick as he Tortures the Firecat after it blocked the Creeper and Faceless Butchering Kibler's final creature, the Aven Windreader. At only 8 life, Kibler needed something and needed it fast.
 
 Leaving a Mountain open, Kibler casts a Deep Analysis, looking for a sixth land to cast his three point Flame Burst on the Dwarven Strike Force, effectively stabilizing the board on the next turn with a Chainflinger and Rites of Refusal back-up. It was not to be, as the Analysis revealed no such land and Malka finished the game with a 7-point attack and a Morbid Hunger to the nugget.
 
@@ -77,7 +77,7 @@ Malka again comes out of the gates first, playing nothing on turn 2 before layin
 
 The platinum hits keep rolling out of the hand of Brian Kibler as a Frenetic Ogre sees some rare action. Not willing to trade the gigantic beast for a lowly Lunatic, Kibler continues to take 2 as Malka Gravediggers back his Outcast and gives him a 4-1 creature advantage.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gptam02/a194qfmalka.jpg)*Sol Malka*Aven Windreader, perhaps the only creature in Kibler's deck capable of killing Sol Malka, evens the game up a bit, but the Lunatic keeps on swinging. A Pardic Firecat ends that, and outside of some Unhinge/Anarchist action, Malka continues to draw nothing but lands. After 9 lands, 6 spells, Sol rips a Liquid Fire, which Kibler Rites of Refusals, discarding some excess land of his own. The only other spell Sol would draw seemed like a good answer to the Windreader, but Kibler again had the answer in the form of a Thermal Blast. One Sonic Seizure later, we were tied at a game a piece.
+![](https://i.ormos.uk/24/f3/24f3ebac8994dde02a16ab30a2928d3f2a2ee5179b2c6b8de327636d6bd82245.jpg)*Sol Malka*Aven Windreader, perhaps the only creature in Kibler's deck capable of killing Sol Malka, evens the game up a bit, but the Lunatic keeps on swinging. A Pardic Firecat ends that, and outside of some Unhinge/Anarchist action, Malka continues to draw nothing but lands. After 9 lands, 6 spells, Sol rips a Liquid Fire, which Kibler Rites of Refusals, discarding some excess land of his own. The only other spell Sol would draw seemed like a good answer to the Windreader, but Kibler again had the answer in the form of a Thermal Blast. One Sonic Seizure later, we were tied at a game a piece.
 
 Malka 1 – 1 Kibler
 

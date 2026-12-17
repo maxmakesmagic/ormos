@@ -48,7 +48,7 @@ Wei Ren was packing an interesting Blue/White control deck packing a single Neth
 
 **Game 1**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ausnat01/931.jpg)
+![](https://i.ormos.uk/25/a8/25a88b6710960913d4d92b41dfc88753a2c4629e28f4881110982187310331dd.jpg)
 
 The red zone deck began with a typical start, a first turn Llanowar Elves. A Rishadan Port and River Boa were the next cards to feature for Shun. The Port had very little effect on the game, as Wei Ren played a turn 2 Tsabo's Web. From this point on Shun was never really in the game. Wei Ren's control deck was just amazing. This was the sequence of turns (the first card from Shun and the control from Wei Ren): Armageddon - Counterspell, Shivan Wurm - Wrath of God, Ancient Hydra - Wrath of God, River Boa - Thwart and even a Llanowar Elves was stopped by a Foil.
 
@@ -58,7 +58,7 @@ Wei Ren eventually let a Bird of Paradise in play and stated "at least it can't 
 
 Shun opened game two with a first turn Birds of Paradise that was shortly joined by two River Boa. Meanwhile Wei Ren was playing draw go, hitting his fourth land without playing any spells. Shun played a Rishadan Port which kept Wei Ren on only three mana sources for a few turns. As soon as Wei got his fifth land on the table he played Wrath of God, removing the pressure from the Boas.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ausnat01/930.jpg)
+![](https://i.ormos.uk/1f/ec/1feca17547143dc63a0f88ec637bf01c4d657aad42be1e767d50852a1ea151d8.jpg)
 
 Shun next tried a Pure Reflection which was Foiled by Wei Ren, who discarded a Nether Spirit to the Foil cost. Again Wei Ren had all the answers - he stopped a Flametongue Kavu with an Absorb and then a Tahngarth, Talruum Hero was counterspelled. 
 

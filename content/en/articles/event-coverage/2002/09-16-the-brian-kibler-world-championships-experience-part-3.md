@@ -434,7 +434,7 @@ Record 9-4
 
 ### Round 14 - Scott Richards
 
-![](http://wizards.com/sideboard/images/worlds02/764.jpg)
+![](https://i.ormos.uk/5e/52/5e5233b21b8426572bb4b344b2c4758ee197811fec3f649712d3600dd9bd36a1.jpg)
 
 This round is a Feature Match, so you can check out the coverage [here](/en/events/2002/worlds02/round-14-brian-kibler-vs-scott-richards). When Scott played a turn one plains and Spurnmage Advocate in game one, I had an enormous urge to ask him if he was joking - in game two when he played Tireless Tribe, I simply couldn't resist. Green-white isn't a bad deck in OBC, but it certainly doesn't have the raw power of either blue-green or monoblack - Tireless Tribe just can't compete with Nantuko Shade or Quiet Speculation, and the big allure to playing white- Glory - doesn't do anything against most of black's removal and simply gets trumped by Wonder against blue-green. Without an incredibly aggressive start for the green-white deck or a truly miserable draw for monoblack, the deck with Mutilate should generally beat the deck with nothing but creatures. Neither of these situations occurs, and I win in two.
 
@@ -442,7 +442,7 @@ Record 10-4
 
 ### Round 15 - Brian Davis
 
-![](http://wizards.com/sideboard/images/worlds02/753.jpg)
+![](https://i.ormos.uk/44/e2/44e22d97146764948d961388ee63c02b81b93a1c38d1a96b5101c56caa39b2b4.jpg)
 
 Tournament reports get much easier to write toward the end if you're in Top 8 contention. Not only do you have the possibility for intentional draws, but you also get a lot more Feature Matches, so you can just say "[look here](/en/events/2002/worlds02/round-15-feature-match-brian-davis-vs-brian-kibler) to see what happened in this match". Brian's draws were unimpressive in both games, and game one showcased the power of Mirari. With Mirari in play, the black deck just plain wins if it gets a turn when it doesn't have to react immediately to some lethal threat - you just start Forking Diabolic Tutors to get another Tutor and whatever spell you want. Once you run out of Tutors - if the game isn't over yet - you can start going for Tainted Pacts. Game two just showed what happens when the blue-green deck draws its madness enablers and no madness cards. Aquamoeba just doesn't cut it against Nantuko Shade, and once again, I win in two. 
 

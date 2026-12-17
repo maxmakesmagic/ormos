@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a721.jpg)*Jon Finkel*
+![](https://i.ormos.uk/37/e5/37e5b3370b00fc87e45453944c51ccb34d9969aaeb8565e086c737889b55b263.jpg)*Jon Finkel*
 
 Jon came into the draft with a 2-2 record, and hoping to draft something amazing to catapult him into day two. All the players at this table carried the same hope. Unfortunately, there were no real broken rares drafted, and there was some miscommunication between drafters, which compromised the integrity of a few decks, if not all.
 

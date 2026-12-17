@@ -44,7 +44,7 @@ archive_source:
   sha256: 74ed1bf6b6190d0037422bd09f95da0f4b1168e2e7d0d5bfe480745eb5c02446
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat02/a718.jpg)
+![](https://i.ormos.uk/0a/5b/0a5b6584feb4fe5e296c9b09a81ff5a70e343e13f6bf0a012a37e4a8585b8614.jpg)
 
 Kush Patel, a sixteen-year-old from Massachusetts, gets the task of trying to stop young Edward Solis's red/green beatdown deck. I witnessed Solis demolish his quarterfinal opponent in three games, and now we will get to see if red/green is indeed the foil of the format's marquee deck, Psychatog.
 
@@ -72,7 +72,7 @@ With his back against the wall, Solis would need some above-average draws to com
 
 Solis started game 3 with a Grim Lavamacer and Reckless Charged it over on turn 2. He then Volcanic Hammered Patel's Nightscape Familiar, but that gave Patel a card in his graveyard, allowing him to Ghastly Demise the Lavamancer.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat02/a721.jpg)
+![](https://i.ormos.uk/fd/f0/fdf00e2de253b9b5abb51ea12c4ca9c02c9291644a3bfe39cfb349f30f34db8a.jpg)
 
 Solis cast and attacked with some new guys, like Yavimaya Barbarian and Spellbane Centaur. They took a few points off Patel's life, but they were both Demised in turn. Solis made a Call token, but that was Recoiled. He looked upset at how much spot removal Patel had drawn. His next attempt at Spellbane Centaur was countered, but a second Lavamancer resolved.
 
@@ -86,7 +86,7 @@ In game 4, Patel kept a two land hand and put out the trusty Nightscape Familiar
 
 Patel never drew a third land. He countered a Mongrel, but a second Lavamancer came down, plus a Barbarian. Solis complicated things by drawing Keldon Necropolis, a land capable of turning his creatures into little Firebolts. He never needed to activate it, however, winning the game with Grim Lavamancer and a flashed back Firebolt.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat02/a719.jpg)Patel 2 – Solis 2
+![](https://i.ormos.uk/19/e3/19e32056cec7d107711ca533f226f095a6b2c3737f434fbd07ec696ae3e3d148.jpg)Patel 2 – Solis 2
 
 This is it, folks. Solis needs one more win to come back from 0-2.
 

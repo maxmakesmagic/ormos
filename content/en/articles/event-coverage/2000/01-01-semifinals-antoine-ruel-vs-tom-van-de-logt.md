@@ -94,7 +94,7 @@ This was all fine by Ruel. Van de Logt had drawn three boss cards off the top of
 
 Van de Logt drew, and his face lit up. He let the Rage slip from his fingers and on to the table.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/499.jpg)*Tom Van de Logt*
+![](https://i.ormos.uk/dd/f0/ddf0c8e9f41f0827d56973476121395b2d91049c8a0c9d783081dc58c9c9680a.jpg)*Tom Van de Logt*
 
 Ruel couldn't stop giggling as he shuffled for game four. After finding the remaining two Accumulated Knowledges to go from a losing position to a dominant one he had to watch as Van de Logt pulled four successive kill cards from the top of his deck. He leaned forward in his chair and said "You know, I think the winner of this match will be World Champion." to which Van de Logt replied "Sure, if it keeps up like this."
 

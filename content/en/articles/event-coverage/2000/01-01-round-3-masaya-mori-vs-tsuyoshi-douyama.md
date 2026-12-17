@@ -48,7 +48,7 @@ render_recovery: []
 
 Round 3 featured last year's APAC champion Masaya Mori versus this year's Japanese National champion Tsuyoshi Douyama.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/APAC00/Images/FM3douyama.JPG)
+![](https://i.ormos.uk/d2/b7/d2b777ee3aca268ed88c2a3efc9c34c4630a7401f37f7740b3492c492793102d.jpg)
 
 Douyama started off game one with two Lightning Hounds and a Wild Jhovall, while Mori played Lightbringer and then Rhystic Scrying. After drawing two Topples, Mori used them to take out the Jhovall and one of the Hounds. He then played Steadfast Guard and Shield Dancer.
 
@@ -58,7 +58,7 @@ Mori wasn't too excited about losing his Waterfront Bouncer, however, and he tri
 
 The third game wasn't off to a great start for Douyama, who played Flailing Soldier only to have it destroyed on Mori's second turn. Mori traded Chieftain en-Dal for Lightning Hounds, and played Stinging Barrier to lock up the game. But Douyama played Blaster Mage to take out the Barrier, and Keldon Berserkers provided him with the beatdown he needed.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/APAC00/Images/FM3mori.JPG)
+![](https://i.ormos.uk/0f/a8/0fa8c6062483b2f92b24148a0a09cf9f5b301f5f4beb17bc698091f002e8373f.jpg)
 
 Mori began to take back control of the game by playing Rhystic Scrying and then laying down a Sliptide Serpent. Douyama tried to attack with his Berserkers, but he accidentally declared the Berserkers as an attacker and tapped out afterwards. This doesn't trigger the Berserkers, so he was stuck attacking with a 2/3 that was quickly gobbled up by the Serpent.
 

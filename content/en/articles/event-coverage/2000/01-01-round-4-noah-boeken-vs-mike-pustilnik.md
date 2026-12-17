@@ -44,7 +44,7 @@ archive_source:
   sha256: 01349dc2ad36cfaa3d62e8d84fe5fb6fdd8706a94731e05d77b682917a56c8c1
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptnor01/a721.jpg)*Noah Boeken vs. Mike Pustilnik*
+![](https://i.ormos.uk/b7/eb/b7eb4886fb3f5355078481a55e61d98bc37f7f705c16c38e238933900852e79c.jpg)*Noah Boeken vs. Mike Pustilnik*
 
 ### Game 1
 
@@ -66,7 +66,7 @@ Mike boarded in his Druid Lyrist and Tattoo Ward to deal with Noah's Seton's Des
 
 Noah went first once again and Mike started with a first turn Druid Lyrist, and enchanted it with a Tattoo Ward on his second turn. Noah played a Twigwalker, and naturally didn't block. Pustilnik was done.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptnor01/a722.jpg)*Mike Pustilnik*
+![](https://i.ormos.uk/55/10/5510016f98c83dc8067d63b6f2360dca0cb2cc9f17e0c363f0816f18a0f7abd0.jpg)*Mike Pustilnik*
 
 In Noah's fourth turn he attacked with the Walker, and summoned an Aven Fisher. Mike didn't mind about the card disadvantage and attacked into the Fisher, using a Muscle Burst to save his creature. Noah compounded his advantage somewhat by casting Gravedigger to fetch the Fisher.
 
@@ -90,7 +90,7 @@ Noah Boeken 1 - Mike Pustilnik 1
 
 ### Game 3
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptnor01/a723.jpg)*Noah Boeken*
+![](https://i.ormos.uk/fa/95/fa95cdb6d1d8a8ec985ca62ee0d5969484c54846581124d2a51d67ba45e24c0b.jpg)*Noah Boeken*
 
 Mike went first and was off to a fast start with a second turn Wild Mongrel, and then a third turn Barbarian Lunatic. Noah played a Cartographer, and Mike didn't even try to bluff a Muscle Burst, just attacking with Wild Mongrel.
 

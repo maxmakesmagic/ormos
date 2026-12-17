@@ -142,7 +142,7 @@ In related news, Mike Turian accepted a position as editor-in-chief of [www.Grim
 
 ### Canada Nationals
 
-![](http://www.wizards.com/sideboard/images/canat02/883.jpg)
+![](https://i.ormos.uk/38/45/38450e9339d079b42b6b106c917f6a2e1c1975dee0c12e292e4b8bef82a814af.jpg)
 
 The metagame at this tournament followed a simple formula. "Dominance of Psychatog and Opposition at U.S. Nationals equals red-green Anti-Tog being a good deck." Three of the Top 8 decks belonged to this archetype, with two Opposition and one Psychatog deck also making the cut. But it was the blue-red-green archetype, represented by two different decks in the Top 8, that ended up at the top. 
 

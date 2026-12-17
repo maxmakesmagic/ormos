@@ -44,7 +44,7 @@ archive_source:
   sha256: a8f391b4ef5732af91b0ce4c75cabc1e308eafdb67a24bc1b69dd431c52313fc
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/MI00/849.jpg)
+![](https://i.ormos.uk/a8/bf/a8bffd500cb6aef82816abec5e3b6d0d9bfa79ed4afc8a5147d5086b8f9527d3.jpg)
 
 The final round of Duplicate Limited saw San Francisco's Ben Rubin against the Netherlands' Noah Boeken. Playing a White/Blue/Green deck, Ben's main strategy was the underused Winter Orb with Waterfront Bouncer. Noah Boeken utilized a Black/Red/Green deck. The main feature being the combo of Living Plane, Goblin Bombardment and Groundskeeper, effectively destroying all of the opponent's lands while recovering your own.
 
@@ -52,7 +52,7 @@ Game 1 started with Noah electing to draw. The first several turns saw lands bei
 
 Ben proceeded to play Waterfront Bouncer (3U) to Noah's Groundskeeper (1G), until Noah played a Keldron Firebombers, reducing all players land to three. Overall this had little effect on the game with a Winter Orb in play, ultimately in the end the Bombers hurt Noah more.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/MI00/850.jpg)
+![](https://i.ormos.uk/4c/4d/4c4dd1d6869f946624bd44ef68c53c480dff23b8753de614ada2ac4185593988.jpg)
 
 With an active Waterfront Bouncer in play, Noah's creatures where effectively useless until he could deal with the Bouncer. With Noah's creatures at bay, Ben played a Devout Witness (3W) and proceeded to attack for several turns until Noah found an answer for Ben's Waterfront Bouncer in the form of Goblin Bombardment and a sacrificial creature (Groundskeeper). But by this time it was too late as a Wild Mammoth (1G) and Devout Witness came in the win.
 

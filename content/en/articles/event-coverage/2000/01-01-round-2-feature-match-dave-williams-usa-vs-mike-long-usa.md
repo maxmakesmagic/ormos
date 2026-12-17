@@ -44,7 +44,7 @@ archive_source:
   sha256: e630f67faad3d274b3a221c83f64beb966ed65a24a3b0cb4e12ac5521117309a
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/MASTERSCHI00/906.jpg)
+![](https://i.ormos.uk/a7/4c/a74c9479bc41245809c19dd635998881f228385eddc73d8590ce9aa2625b7ae3.jpg)
 
 Mike Long is the only person to attend all five Invitationals. He won the 1999 Barcelona Invitational that win made him famous, putting his cute little face on Rootwater Thief cards around the world. He has made the most money in Magic next to Jon Finkel. He continues to make money in the Magic community buying and selling cards, and with his store The End. By winning Round One, he made another four grand from Magic. He was hoping to make yet another two grand with his Green\\White splashing Red deck.
 
@@ -56,7 +56,7 @@ Before game one started they got deck checked. This isn't unusual for Long and h
 
 Both players started out fast. Williams played a third turn Urborg Drake and Long played a second turn Nomadic Elf. Dave started attacking every turn with the Urborg Drake and shut down anything and everything Long cast. He started with Exotic Curse on the Nomadic Elf, he then Recoiled his Serpentine Kavu, and followed up with Reckless Spite on Long's Sunscape Apprentice and Serpentine Kavu, that Long had cast a second time. It was absolutely ridiculous! During all that Williams cast Crosis' Attendant and was attacking for five a turn with that and the Urborg Drake. Williams then finished up the game by destroying Long's Kavu Climber with Agonizing Demise.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/MASTERSCHI00/907.jpg)**Game 2**
+![](https://i.ormos.uk/56/76/5676ea1e8537c2b20cbd12178542a29eca11119f9fbbe53355219c17756372c6.jpg)**Game 2**
 
 Long went first and kept his opening hand saying, "I'll run this." Long had Might Weaver, Pincer Spider, Quirion Sentinel and Nomadic Elf in play by turn four. He then traded his Might Weaver for Williams' Ravenous Rats and killed Williams' Metathran Transport when he Explosive Growthed his Pincer Spider. That is where Long ran out of steam. The game swung hard in Williams' favor as he cast Hypnotic Cloud and emptied Long's hand. Long was then forced to sit back defenseless as Williams' cast Urborg Drake followed up with Faerie Squadron.
 

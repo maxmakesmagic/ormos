@@ -44,7 +44,7 @@ archive_source:
   sha256: b079cabd77b4be9c01186826f05310f0984a8e706079ae5b634faa700eeca260
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptbos02/a880.jpg)
+![](https://i.ormos.uk/d4/3c/d43c2ffee09f9af104251379a353c6bfa53e72992fcc305344f7a37841ca3cd5.jpg)
 
 **Seat A: Danny Mandel vs. Russell Linnemann, Game 1**
 
@@ -85,7 +85,7 @@ Mandel: "That's what I said from the beginning...I was gonna draw both both Butc
 
 Lindemann begins with a turn 3 [Phantom Tiger](https://web.archive.org/web/20020928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phantom+Tiger) that is met with [Crippling Fatigue](https://web.archive.org/web/20020928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crippling+Fatigue). Mandel follows it up with a [Barbarian Bully](https://web.archive.org/web/20020928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Barbarian+Bully) but Lindemann returns the favor with [Anurid Brushhopper](https://web.archive.org/web/20020928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anurid+Brushhopper). Mandel brings down the turn five [Carrion Wurm](https://web.archive.org/web/20020928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Carrion+Wurm) and suddenly Lindemann is in a bit of trouble, but it only gets worse when next turn a [Lost in Thought](https://web.archive.org/web/20020928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lost+in+Thought) is resolved on the Brushhopper and Mandel attacks Lindemann down to 12. Lindemann digs for an answer with a cycled [Sudden Strength](https://web.archive.org/web/20020928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sudden+Strength) at end of turn but can only come up with [Earth Rift](https://web.archive.org/web/20020928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Earth+Rift) for the one mountain that Mandel has on the table.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptbos02/a884.jpg)
+![](https://i.ormos.uk/aa/b2/aab2b621f0d69d3af12a4454461559d02c2a973e6f3dc9e40ae9e906b204dd8a.jpg)
 
 Mandel attacks with both creatures and Lindemann removes his graveyard to allow his Brushhopper to block the [Barbarian Bully](https://web.archive.org/web/20020928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Barbarian+Bully). Mandel activates the Bully, randomly pitching [Island](https://web.archive.org/web/20020928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island), which results in Lindemann paying four life down to 8 so that the Bully will die. The [Carrion Wurm](https://web.archive.org/web/20020928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Carrion+Wurm) then brings Lindemann down to the precarious life total of 2. Mandel [Morgue Theft](https://web.archive.org/web/20020928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Morgue+Theft)s back the Bully and brings it into play. Lindemann flips the Hopper during Mandel's second main phase, with the Lost In Thought falling off. He untaps and plays [Narcissism](https://web.archive.org/web/20020928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Narcissism) with a [Forest](https://web.archive.org/web/20020928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest) untapped and two cards in the graveyard.
 
@@ -115,7 +115,7 @@ Both players start with one drops as [Druid Lyrist](https://web.archive.org/web/
 
 Guevin: "Not today."
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptbos02/a885.jpg)
+![](https://i.ormos.uk/20/91/2091df6ae91849b98759138200d38b6e2ecd88b268b09706102bfe951110d7bc.jpg)
 
 Cowley then taps out to play [Balshan Griffin](https://web.archive.org/web/20020928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Balshan+Griffin). Guevin sends with the Lyrist for a point and flashes back the Harvest, leaving the life totals at 17 to 15. Cowley plays [Skywing Aven](https://web.archive.org/web/20020928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skywing+Aven) leaving up WW, but Guevin only attacks with the squirrels and the Lyrist. Cowley declares no blocks and takes the three. Cowley draws another land and now has four in his hand, so he passes the turn but Guevin casts [Beast Attack](https://web.archive.org/web/20020928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Beast+Attack) on end step. The 1/1s send again and [Skywing Aven](https://web.archive.org/web/20020928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skywing+Aven) blocks the Lyrist with the Griffin blocking a squirrel. [Skywing Aven](https://web.archive.org/web/20020928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skywing+Aven) returns to the hand and then the Club is sacrificed to finish the Griffin, which also retreats back to Cowley's hand.
 

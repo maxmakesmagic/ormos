@@ -44,7 +44,7 @@ archive_source:
   sha256: 78035b0230179539878ae1999796a91e3e42b4a079c4be5905a981b329e61fd8
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gppra01/938.jpg)*Joost Winter got locked in his room - no fooling*
+![](https://i.ormos.uk/f2/a4/f2a4512e9ee16f62107986d2faff99afee755b459ca1db046a293b4bf611039f.jpg)*Joost Winter got locked in his room - no fooling*
 
 Joost Winter and Alexander Witt both finished day one with respectable records of 8-0 and 7-1. They returned to the apartment they rented for the weekend to get a good night's rest, as the second day began at eight the next morning.
 

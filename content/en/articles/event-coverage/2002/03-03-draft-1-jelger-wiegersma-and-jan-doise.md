@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpant02/a929.jpg)*Jelger Wiegersma and Jan Doise*At table 6, Jan Doise and Jelger Wiegersma find themselves in an unusual situation. Although they're sitting next to each other, Jan to Jelger's left, they will have to play first round. I spoke to both players before the draft and while Jelger strongly prefers blue/something, Jan said he would take whatever would come.
+![](https://i.ormos.uk/49/4f/494f8b111b9bf17f9649fdc173b431cf6cb89fac70764db679c3844e6a6de3f5.jpg)*Jelger Wiegersma and Jan Doise*At table 6, Jan Doise and Jelger Wiegersma find themselves in an unusual situation. Although they're sitting next to each other, Jan to Jelger's left, they will have to play first round. I spoke to both players before the draft and while Jelger strongly prefers blue/something, Jan said he would take whatever would come.
 
 Jelger started off with a Concentrate over a Nantuko Disciple and a Firebolt, not really passing anything good in blue, according to plan. His next few picks were blue and green as Jan was picking up white cards, getting two Zealots and two Resilient Wanderers. When the white started drying up Jan started picking blue cards too and things were looking bleak for Jelger.
 

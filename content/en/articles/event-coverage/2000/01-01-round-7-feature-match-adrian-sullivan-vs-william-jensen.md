@@ -44,7 +44,7 @@ archive_source:
   sha256: f22194ea44dc5146a72abd45320f7524e10549f75af6de069e0504a396436a6f
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/USNAT01/843.jpg)*Adrian Sullivan vs. William Jensen*
+![](https://i.ormos.uk/4f/c2/4fc201987e36dd5087c6edee54171fcc573513ae05cef9cc7381c75714b683a0.jpg)*Adrian Sullivan vs. William Jensen*
 
 Adrian Sullivan is a player well known for playing rogue decks, and this tournament is no exception. Today he is running a monoblue deck with eighteen lands, and many cantrips. The deck also utilizes an impressive amount of time advantage thanks to Memory Lapse and Wash Out. Jensen is playing a metagamed green-red deck with tech such as Yavimaya Barbarian, which is a response to a field where monoblue decks such as German Prison are becoming increasingly popular
 
@@ -64,7 +64,7 @@ Adrian then played a key card in Tsabo's Web, which shut down both of Jensen's P
 
 Sullivan continued to improve his board position with Glacial Wall, and he Memory Lapsed Llanowar Elf on Jensen's turn. On the next turn, Jensen had replayed all his mana creatures, finally getting back to the same amount of mana he had prior to Wash Out. He then played Blastoderm, which resolved. On the next turn Llanowar Elf and 'Derm attacked, and the wall blocked the fatty. A second Blastoderm did not resolve. However, on the following turn, Shivan Wurm was summoned and hit play, only to be Repulsed. When it was cast on the following turn, Adrian countered it. A follow up Yavimaya Barbarian did manage to hit play. Sullivan then increased his defense further with Glacial Wall.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/USNAT01/844.jpg)*Adrian Sullivan*
+![](https://i.ormos.uk/fb/b0/fbb0c6f9abc628c0ab4c88743bc8a9b61c8bfe15ede2a0c453a39887f9f440b8.jpg)*Adrian Sullivan*
 
 Jensen played Thornscape Battlemage with both kickers, hoping to smash Sullivan's Web and gain back the use of his three Ports, but it was countered. The Barbarian served for two, and Sullivan once again played Wash Out on Green, countering the Barbarian when it was replayed. A second one played immediately after was Thwarted. On the next turn, Jensen replayed two Llanowar Elves, which was followed up on the next turn by two Birds. Saproling Burst resolved on the next turn, and a second one as well. Jensen was now at four, due to his City of Brass damaging him for most of the game. Wash Out on green bounced back all the Bursts and mana creatures, and Sullivan played a third Glacial Wall. 
 

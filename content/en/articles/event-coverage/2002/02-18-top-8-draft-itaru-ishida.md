@@ -44,7 +44,7 @@ archive_source:
   sha256: 69893d16917980c7898f664c9cc5a508b6e3e92bddac30d4e88a0cdd01ae9d8d
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpfuku02/904.jpg)
+![](https://i.ormos.uk/9d/68/9d684368d771681862bf699e9832e62d5886b10b9955ab8727f499c05fa568b0.jpg)
 
 Itaru Ishida is probably the Japanese player most likely to have a breakout performance in the near future. He's shown his skills across many formats, having steered Panzer Hunter to the finals of the Tokyo Masters last year, as well as taking a constructed title at the largest Grand Prix ever held. This weekend, he's shown his abilities at singles limited, and now sits at the final table, fed by Masahiko Morita and feeding Masashiro Kuroda.
 

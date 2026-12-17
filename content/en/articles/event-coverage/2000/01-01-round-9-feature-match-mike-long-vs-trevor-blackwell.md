@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *by Early Nguyen* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/MI00/730a.jpg)
+![](https://i.ormos.uk/c0/81/c081d7d863004432fcdac9824ce0d27fc5a4aeb6d9baa28bf9b284d44050bf93.jpg)
 
 After sharing a table for deck construction, the two players started the round early, gathering a large crowd of spectators. In keeping with his reputation as a crowd pleaser, Mike Long put on a show for the crowd that kept even those who had little idea of what was happening amused. Having won the die roll, Long chose to play first. 
 

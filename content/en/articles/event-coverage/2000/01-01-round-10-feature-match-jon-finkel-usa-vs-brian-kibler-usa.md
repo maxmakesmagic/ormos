@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *by Anthony Alongi* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTCHI00/756.jpg)
+![](https://i.ormos.uk/8b/1b/8b1bb8e338f1fb93c42429eddd838503e0f9a843f7e0665942e739621faf2a5b.jpg)
 
 ### THE MATCHUP
 
@@ -64,7 +64,7 @@ Brian won the roll and played first. Both gentlemen kept their initial hands. Th
 
 A mid-game Ancient Hydra from Mr. Finkel was unable to hold off pressure from Brian's Jade Leech, River Boa, and Chimeric Idol. However, a Kavu Chameleon worked a whole lot better. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTCHI00/761.jpg)
+![](https://i.ormos.uk/27/8e/278eb3964534d01af36506f1aa0fb65c28a2d645a8e69d96fe2d2b89d720ec56.jpg)
 
 And then Brian's own Ancient Hydra showed up. The next turn, with fading on the stack, Brian riddled the Chameleon with holes and nailed a poor Llanowar Elf to boot, letting the Hydra fade out immediately and clearing the way for a full ground assault. Jon put up a Chimeric Idol, but with Brian responding with another Jade Leech, Jon conceded after his next draw step. 
 

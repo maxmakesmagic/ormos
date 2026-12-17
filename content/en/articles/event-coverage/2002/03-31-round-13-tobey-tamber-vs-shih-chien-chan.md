@@ -44,7 +44,7 @@ archive_source:
   sha256: 45e6abd71306f711fa5c4e03cdc4fa837bbb4da7db8eaa1da310052a2a6f5fe2
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkl02/a942.jpg)
+![](https://i.ormos.uk/27/ef/27ef543ee00c28bf42f9c04dc6eaedf3a653432c865d67aa6460053c757be177.jpg)
 
 Grand Prix - Kaohsiung Champion Tobey Tamber's deck is B/G with Chainer and [Roar of the Wurm](https://web.archive.org/web/20020331000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Roar+of+the+Wurm). Shih Chien's deck is a top-heavy R/G with 18 land, featuring copious amounts of burn and [Chainflinger](https://web.archive.org/web/20020331000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chainflinger). The winner of this match will get to fight it out for the big bucks in the Top 8.
 
@@ -61,7 +61,7 @@ Sideboarding: Tamber: -1 Chainer -1 [Sandstone Deadfall](https://web.archive.org
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkl02/a943.jpg)
+![](https://i.ormos.uk/8e/cd/8ecd2db9cc537ec07d1c9cb28793845b2acbf1f2871a819ef317dd57d218907c.jpg)
 
 Chan started with [Skyshooter](https://web.archive.org/web/20020331000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skyshooter) on turn two and [Krosan Constrictor](https://web.archive.org/web/20020331000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krosan+Constrictor) on turn four. Combined, they played havoc with Tamber's life total and he was brought down to 12 before he stabilized with [Nantuko Calmer](https://web.archive.org/web/20020331000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nantuko+Calmer), [Nantuko Disciple](https://web.archive.org/web/20020331000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nantuko+Disciple) and [Innocent Blood](https://web.archive.org/web/20020331000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Innocent+Blood). The advantage still remained with Chan however as these were the only spells he had for about five turns - apparently Chan's mana flood was contagious.
 
@@ -71,7 +71,7 @@ Tamber 1 Chan 1
 
 ### Game 3
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkl02/a944.jpg)
+![](https://i.ormos.uk/0f/9c/0f9ca4539fc2f1128965caec3564b363442430fc51129fc86c4247f4b1daa761.jpg)
 
 Tobey Tamber's attentive sideboarding was key in this game. He used the two [Innocent Blood](https://web.archive.org/web/20020331000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Innocent+Blood)s in his opening hand to dispose of Shih Chien's [Wild Mongrel](https://web.archive.org/web/20020331000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Mongrel) and [Seton's Scout](https://web.archive.org/web/20020331000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seton%27s+Scout). He followed up the second Blood with [Mesmeric Fiend](https://web.archive.org/web/20020331000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mesmeric+Fiend), hoping to further blunt Chan's attempts at being the aggressor. He chose to remove [Magma Vein](https://web.archive.org/web/20020331000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magma+Vein) over [Elephant Ambush](https://web.archive.org/web/20020331000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elephant+Ambush). Knowing Chan's hand, on his next turn he enchanted the Fiend with [Shade's Form](https://web.archive.org/web/20020331000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shade%27s+Form). An elephant token came into play on Chan's side and started the beatdown. Tamber took the damage and played [Werebear](https://web.archive.org/web/20020331000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Werebear) and [Diligent Farmhand](https://web.archive.org/web/20020331000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Diligent+Farmhand). He send the Fiend in and pumped it with all the Black mana he had, which was growing by the turn.
 

@@ -54,7 +54,7 @@ In Chicago, Brian was Red/Green beats (without Fires of Yavimaya). This time, he
 
 Kibler goes on telling about the making of his deck. Basically, he was trying to find a version that would beat the other decks of the format, but he hadn't really succeeded until he wrote up a version that played Questing Phelddagrifs as he main win condition. "Suddenly I started not losing to black/red and green/red," he smiles. Then, they added Fertile Grounds, Star Compasses and Harrows to the deck in order to accelerate the mana and also to get the correct colored mana.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pttok01/929.jpg)*Brian Kibler*
+![](https://i.ormos.uk/80/b5/80b5dfe15412940204c5fcca9df30bcda6304931479fb3cc71d38d7fc247cfb5.jpg)*Brian Kibler*
 
 Brian's Chicago deck was dubbed "The Red Zone" after the red field of the playing mats at the Feature Match tables. His new creation is called "Vision Quest," partly after Questing Phelddagrif and partly after the wrestling movie of the same name. The movie was an important part of Brian's preparation for the Pro Tour. He watched the movie on his laptop before going to Tokyo, he watched it on the plane to Tokyo and he even watched it after he got to Tokyo. In addition, he has the soundtrack on his laptop, too. And Brian enjoys the deck as well as the movie. Five rounds into the tournament he had a 4-1 record, on a steady course for making day two.
 

@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsen01/938.JPG)
+![](https://i.ormos.uk/b8/10/b810d82e76f836dff82a3dd7b35f60a69f0a9e72ae483a22f88b77b9883f81f8.jpg)
 
 On one side of the table sat Alex Borteh, Worlds 2001 Finalist and man on a roll. On the other side, Brian Hegstad, member of this year's champion US Team and ouster of Brian Kibler as Pro Tour Heartthrob.
 
@@ -65,7 +65,7 @@ Borteh then started to set up his engine with Wall of Blossoms, a Man O' War, an
 
 Borteh forced Hegstad's hand by throwing down Aluren. Hegstad had no choice but to Counterspell and defend Borteh's Force of Will with one of his own, pitching the last Counterspell in his hand. The tide continued to turn to Borteh's favor.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsen01/939.JPG)
+![](https://i.ormos.uk/b7/9f/b79f296c4b254b8456f56232ddcd54e53dffd10b24f3459a4aae216dd1dcbed7.jpg)
 
 Hegstad untapped and dropped down a Horn of Greed, leaving two islands open to bluff a Counterspell. Borteh Land Granted to find a Tropical Island to further fuel his fire. Hegstad tried to keep ahead in the card drawing race by dropping an Exploration, but had no land to exploit the combo. 
 
@@ -81,7 +81,7 @@ Hegstad's stock took a sharp dive as Borteh laid down the potent sideboarded Def
 
 Laying all his chances down on the line, Hegstad played a Horn of Greed and Exploration. But Borteh had gas in his tank to spare as he Brainstormed and played out more combo pieces. With 2 Raven Familiars and a Force of Will in hand, he could just hit 7 mana and defend his Aluren without fear. He threw down one of the Familiars to pull a Duress. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsen01/940.JPG)
+![](https://i.ormos.uk/5a/48/5a48cf18fa1b149e32ac420ae7d65c74b4e9b9039091b17630c6e01c3738f8a0.jpg)
 
 Borteh dropped a Harpy to bounce the combo, and drew Vampiric Tudor. Despite Time Warping and playing two Horns of Greed, Hegstad couldn't produce enough card drawing power to produce a counter. When Borteh played Vampiric Tutor, Hegstad offered the handshake.
 

@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsap02/a931.jpg)
+![](https://i.ormos.uk/82/7e/827e753a33bc3f0de3a8de560c3fdfd53719505f0334c24159c1b773eb6f08c3.jpg)
 
 Shinichi Kumagai is on a huge roll. After navigating Day 1 with a 6-1-1 record, without the benefit of byes, mind you, he turned around and posted 5-0 on Day 2, drawing his way into the Top 8. Pretty good for an amateur. Opposite him is the man people expect to walk with the tournament title: Masahiko Morita. Apprentice to Tsuyoshi Fujita, Morita is considered the hottest talent on the Japanese pro scene. He possesses a keen eye for the game as well as the drive to prepare diligently for every event. Once upon a time he was the guy who couldn't win a Grand Prix, always exiting in the finals. That all changed at Nagoya, and now players are just waiting for him to crack a Pro Tour Top 8.
 
@@ -59,7 +59,7 @@ Kumagai won the die roll, and tried a turn-two [Quiet Speculation](https://web.a
 
 Finally, Kumagai drew his forest. [Living Wish](https://web.archive.org/web/20020825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Living+Wish) got him [Wonder](https://web.archive.org/web/20020825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wonder), and he pitched it, swinging for six. Morita stood at just six life. Morita untapped and bashed for twelve. Another Speculation got him [Moment's Peace](https://web.archive.org/web/20020825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moment%27s+Peace), [Roar of the Wurm](https://web.archive.org/web/20020825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Roar+of+the+Wurm) and [Grizzly Fate](https://web.archive.org/web/20020825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grizzly+Fate). He made a third Wurm.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsap02/a930.jpg)
+![](https://i.ormos.uk/46/04/4604fe75dc5a0b39c062d58a97661eeae514e5d4b3c37c434f5855006e73cf5b.jpg)
 
 Kumagai didn't like his way one bit. He swung with [Aquamoeba](https://web.archive.org/web/20020825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aquamoeba) and Rootwalla. Morita let it through. He pitched another [Wonder](https://web.archive.org/web/20020825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wonder) and pumped the Rootwalla, forcing the Peace. Morita counterattacked, taking down two Rootwallas. [Careful Study](https://web.archive.org/web/20020825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Careful+Study) after combat put [Wonder](https://web.archive.org/web/20020825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wonder) in his Graveyard. Kumagai drew his fourth land for the Reclamation, but it was too late. He could only hit for four, and Morita's counterattack would crush him.
 
@@ -67,7 +67,7 @@ Morita 1 - Kumagai 0
 
 Kumagai had no early pressure in his hand for Game 2, letting Morita have free reign with [Sylvan Safekeeper](https://web.archive.org/web/20020825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Safekeeper), and then [Quiet Speculation](https://web.archive.org/web/20020825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quiet+Speculation) for two Roars and an Analysis. [Aether Burst](https://web.archive.org/web/20020825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aether+Burst) sent the Safekeeper home, and Kumagai drew into [Aquamoeba](https://web.archive.org/web/20020825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aquamoeba), greatly improving his grip of [Circular Logic](https://web.archive.org/web/20020825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Circular+Logic) and [Roar of the Wurm](https://web.archive.org/web/20020825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Roar+of+the+Wurm).
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsap02/a929.jpg)
+![](https://i.ormos.uk/5a/8c/5a8c58bdced058bf4f62f599e4226097130828e95dba22c176d6a4a58d6660ea.jpg)
 
 Morita Analyzed and replayed his Safekeeper. Kumagai ripped again, this time [Catalyst Stone](https://web.archive.org/web/20020825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Catalyst+Stone), and just in time. He pitched the Roar for damage and then played out the Stone and Roar. Morita Studied away a third Roar and played a Stone of his own, but he was behind in the race. Kumagai bashed him for nine. Morita tried a [Grizzly Fate](https://web.archive.org/web/20020825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grizzly+Fate). It fell to the Logic. Another attack reduced him to two.
 
@@ -81,7 +81,7 @@ Morita mulliganed away a terrible hand of two islands, [Wonder](https://web.arch
 
 Morita started things with [Wild Mongrel](https://web.archive.org/web/20020825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Mongrel). Kumagai ripped one of his own to keep it interesting. Morita swung for two and played [Werebear](https://web.archive.org/web/20020825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Werebear). Kumagai ripped another Mongrel. He pitched [Wonder](https://web.archive.org/web/20020825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wonder), served for three, and played the second Mongrel. Morita hit again and Speculated, getting two Roars and a [Moment's Peace](https://web.archive.org/web/20020825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moment%27s+Peace).
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsap02/a928.jpg)
+![](https://i.ormos.uk/40/52/4052241bb8707bf4ae238f7453747953a8ac4ecaae9bf8f05240708e87fefdd7.jpg)
 
 Kumagai hit for four and did a little Speculating of his own. He got [Krosan Reclamation](https://web.archive.org/web/20020825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krosan+Reclamation) along with two Roars, sending Morita's Roars back into his library. Morita was way behind now. He attacked for two and made a [Grizzly Fate](https://web.archive.org/web/20020825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grizzly+Fate). It was no concern for Kumagai and his [Wonder](https://web.archive.org/web/20020825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wonder). He drew [Catalyst Stone](https://web.archive.org/web/20020825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Catalyst+Stone), played it, and made a Roar token. Morita had no play. The token forced out his [Moment's Peace](https://web.archive.org/web/20020825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moment%27s+Peace).
 

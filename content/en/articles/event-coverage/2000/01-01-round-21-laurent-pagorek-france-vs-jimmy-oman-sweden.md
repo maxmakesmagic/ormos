@@ -44,7 +44,7 @@ archive_source:
   sha256: 19c52d9debf5c8f6df2e5d378d8274f275d80ec94bf1105b5d2fdf8b6f345d20
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/589.jpg)*Laurent Pagorek vs. Jimmy Oman*
+![](https://i.ormos.uk/f1/f1/f1f169a5085185a819a6d3c397041dc0dce497700ccf8a5e3609b80357b33fc4.jpg)*Laurent Pagorek vs. Jimmy Oman*
 
 ### The Matchup
 
@@ -56,7 +56,7 @@ Both players kept their opening hand for both games. In game one, Oman put on ea
 
 This took the air out of Oman's sails, and Pagorek built from there. An Urborg Drake later on fell to the pinging of both a Slingshot Goblin and Razorfin Hunter, and those board advantage cards eventually clinched the win.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/588.jpg)*Laurent Pagorek*
+![](https://i.ormos.uk/02/7f/027fc256fb2a8e75fdf89957c49563e9a8cf44de5984672c816af5badce6e269.jpg)*Laurent Pagorek*
 
 The second game lasted a little longer, as both players dabbled in a little "during-your-upkeep" land tag. Again, Pagorek changed the momentum by smashing a Goblin Legionnaire, this time with Jilt (while Oman was tapped out). A Coalition Honor Guard gave the Frenchman a slight board advantage. As several draw steps gave both players the lands they didn't need, there was plenty of time for Oman to recover; but he couldn't get the cards to stay on the board: the Dream Thrushes died to Slingshot Goblin, his Goblin Legionnaire (reborn off of Urborg Uprising) caught an Exotic Curse, and his Urborg Drake went down to Order.
 

@@ -73,7 +73,7 @@ Taylor may have been taking pain, but the suffering was worth it as he tapped tw
 
 Eric Taylor - Michael Pustilnik 1-0
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpmil02/950.jpg)
+![](https://i.ormos.uk/6c/a3/6ca307eeaaf1ba7d3d582a48d75ebe2e70469129da5622f7a9bf640567e1537d.jpg)
 
 The second game looked bad for Taylor, as he drew two [Lightning Angel](https://web.archive.org/web/20020511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Angel)s and a [Goblin Trenches](https://web.archive.org/web/20020511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Trenches), along with an [Absorb](https://web.archive.org/web/20020511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Absorb), [Skycloud Expanse](https://web.archive.org/web/20020511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skycloud+Expanse), Island, and [Coastal Tower](https://web.archive.org/web/20020511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Coastal+Tower). He could do nothing against Pustilnik's turn two [Nightscape Familiar](https://web.archive.org/web/20020511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nightscape+Familiar), and used [Memory Lapse](https://web.archive.org/web/20020511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Memory+Lapse) on Pustilnik's second Familiar. Pustilnik tapped two mana, seeing his [Circular Logic](https://web.archive.org/web/20020511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Circular+Logic) in hand, but then realized he didn't have any cards in his graveyard. He mana burned for two. The jig was up; Taylor knew at least one Logic was up Pustilnik's sleeve. 
 

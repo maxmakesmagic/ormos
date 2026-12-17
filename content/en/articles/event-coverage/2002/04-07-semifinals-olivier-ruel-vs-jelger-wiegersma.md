@@ -46,7 +46,7 @@ render_recovery: []
 ---
 ### Game 1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpnap02/a872.jpg)
+![](https://i.ormos.uk/3d/b6/3db6043aa756190e40581a9fe7046c4c66a7050570c19c4fa9820d564136572d.jpg)
 
 Wiegersma kept a hand with [Island](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island)s only on strength of [Obsessive Search](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Obsessive+Search), but it was not until turn four that he drew a [Forest](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest). Ruel got a turn two [Minotaur Explorer](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Minotaur+Explorer) into play and got to attack with it once, before Wiegersma cast a [Dreamwinder](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dreamwinder). Ruel, who was stuck on two lands while holding some very impressive cards, cast [Hypochondria](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hypochondria), which allowed his [Minotaur Explorer](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Minotaur+Explorer) to sneak damage past the [Dreamwinder](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dreamwinder).
 

@@ -44,7 +44,7 @@ archive_source:
   sha256: df681da6e84b1695797ba16876aa1e869710b81040951d989cb33446a245a99f
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gppra01/928.jpg)*Konstantin Firsov*
+![](https://i.ormos.uk/81/9e/819e904ed49371797b594145eef520e8e22be5cc0d960825337153c850740b54.jpg)*Konstantin Firsov*
 
 In Prague we are meeting many Eastern European players for the first time - but not Konstantin, who has been going to most of the Grand Prix this year. For example he was in Valencia, and Cologne. Both of these players are therefore well-known faces around the Grand Prix trail, as Ryan has also traveled everywhere so far this season.
 
@@ -58,7 +58,7 @@ His five card hand was good though, at least as good as it could be with such ca
 
 Fuller had cast a Sparring Golem on his third turn, and as if his card advantage from Firsov double-mulliganing going first wasn't enough, Ryan also Zapped the Familiar, and played a Kavu Recluse.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gppra01/927.jpg)*Ryan Fuller vs. Konstantin Firsov*
+![](https://i.ormos.uk/1c/cb/1ccbbc127883d2ca93f92d4ee7a566c2a027520616baf31f74a7e2ece0bcef8f.jpg)*Ryan Fuller vs. Konstantin Firsov*
 
 At this point Ryan had about four cards more active than his opponent, so it perhaps wasn't surprising that he went on the offensive with his two creatures. When the Russian blocked Sparring Golem with his Yavimaya Barbarian and cast Explosive Growth on it, Ryan was ready with a Magma Burst.
 
@@ -76,7 +76,7 @@ Firsov did summon a Duskwalker, but threw it in front of the Sparring Golem imme
 
 Konstantin's play was to cast a Plague Spitter and Recover his Duskwalker - he was brought down to thirteen by the Tar, and his Plague Spitter traded with Kavu Climber. A Kavu Recluse and a Yavimaya Barbarian joined the fray for the Canadian. Creatures stood off as the Russian once again summoned his Duskwalker, which was removed by the Smoldering Tar.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gppra01/925.jpg)*Ryan Fuller*
+![](https://i.ormos.uk/04/51/04519a4b0943063e8a87ee7ae0144082958a708c873b571b231866044c5838cb.jpg)*Ryan Fuller*
 
 Ryan offered a potential trade of 2/2 creatures by attacking with the Recluse and Barbarian, trading his Kavu for Konstantin's Yavimaya Barbarian. Even more card advantage for Ryan casting Probe with kicker, spelt the beginning of the end for Firsov.
 

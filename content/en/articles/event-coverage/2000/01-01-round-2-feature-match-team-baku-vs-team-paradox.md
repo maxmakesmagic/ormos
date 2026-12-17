@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *by Dave Meeson* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/PTNY0001/Images/902.jpg)
+![](https://i.ormos.uk/ea/63/ea6319a9423b4c8b31dc1a062b83097c8a65772c250ff185dc67beb7ad1568b3.jpg)
 
 One-half of the second round's feature matches pitted the Team Baku threesome of Bruce Cowley, Kyle Rose, and Donnie Gallitz against Dave Price and his Team Paradox teammates, Matthew Vienneau and Gary Krakower. Bruce Cowley has a Top-8 performance in LA to his name, Kyle Rose was the US National Champion in 1999, and was the winner of PT London. Dave Price is a PT Champion from Los Angeles in 1998, Matthew Vienneau has a Pro-Tour 8 in Atlanta, and Gary Krakower was the Canadian National Champion in both 1996 and 1997. 
 

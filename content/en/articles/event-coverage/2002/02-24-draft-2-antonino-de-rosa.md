@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gptam02/164t1florida.jpg) At the top of the standings, local hero Antonino DeRosa sat completely undefeated through 10 rounds of play. With a full 30 match points, he needed only a draw to be guaranteed a spot in the top 8. With such flawless play over the past two days of competition, I decided to sit down with him after his second Booster draft and ask him a few questions to try to understand his success.
+![](https://i.ormos.uk/e3/a8/e3a8db2a9c6d26bd29d094663dc859a5f59b143793a1beb199670b2ed0c8881a.jpg) At the top of the standings, local hero Antonino DeRosa sat completely undefeated through 10 rounds of play. With a full 30 match points, he needed only a draw to be guaranteed a spot in the top 8. With such flawless play over the past two days of competition, I decided to sit down with him after his second Booster draft and ask him a few questions to try to understand his success.
 
 **Ben:** (Extends hand) Ben Bleiweiss, mind if I ask you a few questions about your deck?  
 **Antonino:** (Shakes my hand) Nice to meet you, by all means, please.

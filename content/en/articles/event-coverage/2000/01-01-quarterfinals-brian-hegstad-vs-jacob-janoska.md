@@ -46,7 +46,7 @@ render_recovery: []
 ---
 ### THE MATCHUP
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPMINN01/906.jpg)
+![](https://i.ormos.uk/e6/22/e622c0f83c1f3d9a0aa222be1597740cd2ebb701c58cf8531ba45234537f857c.jpg)
 
 Brian Hegstad is the youngest member of Team ABU. With two recent high profile Top 8's (Grand Prix Boston and U.S. Nationals), he is on the hunt for something bigger up here in the heartland. He built his deck over the last week, turning a conventional RG into a near-liquid (plasma?) machine using [Prophetic Bolt](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prophetic+Bolt)s and Fire/Ice.
 
@@ -54,7 +54,7 @@ Jacob Janoska is a member of Cabal Rogue, and benefited greatly from the team's 
 
 ### THE MATCH
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPMINN01/905.jpg)
+![](https://i.ormos.uk/d7/e7/d7e77b3f67a5e2a8b3f81a38d8f176652a39127f1a73216559795baf1304b1da.jpg)
 
 In game one, Brian began with a mulligan, which came back to haunt him as Jacob deluged him in discard: [Ravenous Rats](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ravenous+Rats) (gets [Ghitu Fire](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghitu+Fire), dies to a second), [Gerrard's Verdict](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gerrard%27s+Verdict) (gets the third [Ghitu Fire](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghitu+Fire) and a [Raging Kavu](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Raging+Kavu)), and [Recoil](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Recoil) (which sent a second [Raging Kavu](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Raging+Kavu) back through Brian's empty hand). In fact, a turn five [Ravenous Rats](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ravenous+Rats) found nothing to eat, and looked not a little disappointed. (Or maybe it was just embarrassed to be in the Starter set.)
 
@@ -64,7 +64,7 @@ At the end of Brian's tenth turn and at 5 life, Jacob played [Fact or Fiction](h
 
 Both players had sideboard strategies ready for the other's deck. Brian pulled out his Rat-vulnerable Familiars and [Raging Kavu](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Raging+Kavu) for [Dodecapod](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dodecapod)s and [Jade Leech](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jade+Leech)es. Jacob pulled out his [Recoil](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Recoil)s, his Agenda, and a [Fact or Fiction](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fact+or+Fiction) to pick up four [Hobble](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hobble)s and another single copy of [Desolation Angel](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Desolation+Angel) and [Rout](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rout).
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPMINN01/904.jpg)
+![](https://i.ormos.uk/3b/4f/3b4faa6037096553ebab938c69e80a6ba2a19712cf30923b84823bd7f37e57fa.jpg)
 
 The second game saw even more early discard than the first. Going first, Jacob lit off three Gerrard's Verdicts within the first five turns, forcing Brian to ditch two [Urza's Rage](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urza%27s+Rage)s, a [Prophetic Bolt](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prophetic+Bolt), a [Yavimaya Coast](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yavimaya+Coast), a [Jade Leech](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jade+Leech), and a [Skizzik](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skizzik)...
 

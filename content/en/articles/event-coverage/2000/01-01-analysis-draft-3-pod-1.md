@@ -57,7 +57,7 @@ The top performers of Day One gathered together on Day Two to drink coffee toget
 7.  Michael Gurney
 8.  Erno Ekebom
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTLA01/draft3.jpg)
+![](https://i.ormos.uk/28/c4/28c477da55e75c66a52815594e05227a956589a0bf6ab036ab082f6d18444f21.jpg)
 
 Geertsen, Ranque, Sayers, and Ekebom were undefeated in Day One; the others were a very tall 6-1. A full listing of cards drafted can be found [here](https://web.archive.org/web/20000101000000/http://archive.wizards.com/%20article.asp?x=PTLA01%5C859d3p1); this analysis will refer to it frequently. This will open another browser window and let in some Internet air. 
 

@@ -77,7 +77,7 @@ Both players started to race with their creatures. Warren brought out the Mongoo
 
 Ryan quipped to Warren: "For the sake of my tiebreakers, I would recommend not keeping the one land hands in the future."
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPLON01/a967.jpg)*Warren Marsh vs. Ryan Fuller*
+![](https://i.ormos.uk/45/8e/458e1c9347d07dfbd0f2b11c33927e2584a830519c26bfc7dd53410197f9a4f6.jpg)*Warren Marsh vs. Ryan Fuller*
 
 Warren spent plenty of time thinking about his best play and again taps one of Ryan's lands at the end of turn. Ryan responded by playing Fact or Fiction, which Warren split into an Urborg Volcano (his only source of black so far) and four other cards - Nightscape Familiar, Undermine, Fire/Ice and Island. Ryan spent plenty of time thinking about the decision. He finally took the solitary Volcano.
 

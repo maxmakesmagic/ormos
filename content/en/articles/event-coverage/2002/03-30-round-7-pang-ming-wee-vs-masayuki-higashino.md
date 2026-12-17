@@ -44,7 +44,7 @@ archive_source:
   sha256: 8601f80b3ed5215c6a19d23b6fc5118328c7d36a52d5d6c5185387dca8ea6a91
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkl02/a973.jpg)
+![](https://i.ormos.uk/37/b9/37b949ec276edd6ac35087b85568a75b8184a589434cc27642bca3fe25dc18c3.jpg)
 
 Pang Ming Wee is a local player and is well recognised for being some good at limited Magic. He is currently the top ranked player in Malaysia and has had a GP Top 8 to his name (Brisbane). Higashino is a former Japanese National Champion (1999), a two-time Grand Prix Champion, and generally a guy you do not want to mess with.
 
@@ -70,7 +70,7 @@ Wee 1 Higashino 0
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkl02/a974.jpg)
+![](https://i.ormos.uk/9c/f0/9cf00ac7bba6e33128c01c325b3228d2cace4c0b5e85a75dab2fb9f88ff4456d.jpg)
 
 Both players elected to bring in Red removal spells for Game 2. Higashino also boarded in a [Nantuko Blightcutter](https://web.archive.org/web/20020330000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nantuko+Blightcutter).
 
@@ -86,7 +86,7 @@ Wee kept a hand that had [Island](https://web.archive.org/web/20020330000000/htt
 
 Higashino's turn four saw him draw the third land he needed, and realizing that he was going to be operating land light, cast [Last Rites](https://web.archive.org/web/20020330000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Last+Rites) and exchanged a [Metamorphic Wurm](https://web.archive.org/web/20020330000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Metamorphic+Wurm) and [Narcissism](https://web.archive.org/web/20020330000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Narcissism) for [Soul Scourge](https://web.archive.org/web/20020330000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soul+Scourge) and [Afflict](https://web.archive.org/web/20020330000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Afflict). 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkl02/a975.jpg)
+![](https://i.ormos.uk/6e/4e/6e4ebbbbc7567f57202b19f0cd0ce993b6ae95e7d00cbea52b6c793750b6c9f2.jpg)
 
 PM put even more pressure on H when he found a [Swamp](https://web.archive.org/web/20020330000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swamp) off the top of his deck to go with the [Barbarian Outcast](https://web.archive.org/web/20020330000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Barbarian+Outcast) he had in his hand. PM also played another bear: [Phantom Whelp](https://web.archive.org/web/20020330000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phantom+Whelp). [Possessed Aven](https://web.archive.org/web/20020330000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Possessed+Aven) served, and it was Higashino's turn again. He could only manage [Cabal Torturer](https://web.archive.org/web/20020330000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cabal+Torturer). 
 

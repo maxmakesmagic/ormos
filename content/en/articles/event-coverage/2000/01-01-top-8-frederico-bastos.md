@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pttok01/717.jpg)*Frederico Bastos*
+![](https://i.ormos.uk/fc/87/fc87bf7a2535523a17c808e86d280a1c2f9a2ccb101db8f230d150776364dd27.jpg)*Frederico Bastos*
 
 Portuguese National Champion Frederico Bastos has been playing Magic since the game first came to Portugal. His success here at Pro Tour Tokyo doesn't merely mark the first time that a Portuguese player has made Top 8 at a Pro Tour - it is also Federico's first time making Day 2. His final finish of 11-2-1 puts his right in the middle of the Top 8, playing against Pro-Tour veteran Zvi Mowshowitz in the first round.
 

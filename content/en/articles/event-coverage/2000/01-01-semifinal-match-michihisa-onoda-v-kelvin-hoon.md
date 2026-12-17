@@ -44,13 +44,13 @@ archive_source:
   sha256: 6ece0362cb54f6be7a94d275ac4fee2b973380151e5431b5964076d0fa6dd79d
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPSING01/902.jpg)
+![](https://i.ormos.uk/29/2c/292cd2a106be249cd5790e93a883d1422f47a5a903910b7d8939ad002a3f6ae6.jpg)
 
 Onoda had to take a mulligan in the first game. His hand was seven lands! However, Onoda has consummate poise, and didn't flinch as he started pile shuffling a second time. His six-card hand was acceptable.
 
 A turn two Meddling Mage stranded two Shivan Zombies in Onoda's hand. He made up for it with a Phyrexian Rager that earned a Repulse from Hoon. Hoon played coy, holding back on four mana. This let Onoda Terminate the Mage and bring out a Zombie.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPSING01/901.jpg)
+![](https://i.ormos.uk/06/48/0648a90d075603319a5879be2c0690335299e73c67f90e976e35584b4c3e1122.jpg)
 
 Hoon's reticence let him play Fact or Fiction, turning over Lightning Angel, Disrupt, Galina's Knight and two islands. Onoda wasted no time putting the Angel by itself. Hoon took the other pile. He untapped and made a Galina's Knight and a second Mage, this one stopping the Phyrexian Rager he knew was in Onoda's hand.
 
@@ -58,7 +58,7 @@ Onoda untapped and kicked up a Skizzik. Hoon soaked two with his Knight, but fel
 
 Hoon attacked with his Galina's Knight alone, and made a Goblin Legionnaire. He put one of the Zombies on Ice for a turn, but had no counter for Onoda's second Battlemage, kicked this time. He lost Disrupt and Goblin Trenches.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPSING01/900.jpg)
+![](https://i.ormos.uk/56/83/5683e339b7e2ab6c9b59a40ed41ef3b0955de0d55bba8160ff837bbf3cd37cee.jpg)
 
 Hoon was tired of all this waiting around. He leaned back in his chair and flicked his cards around. He eventually sent all his guys into the Red Zone, sacrificing the Legionnaires to deal two extra to Onoda. With Onoda thus reduced to four life, Hoon tapped five and put a Prophetic Bolt on the table. Onoda packed up his cards.
 
@@ -68,7 +68,7 @@ Onoda kept the pressure up with a second Rager, but this Hoon could not allow. H
 
 Hoon soon had enough. He Repulsed the Zombie, then Absorbed it when Onoda tried to bring it back. This gave Onoda the chance to bring down a third Rager unopposed. However, Hoon was not idle. He tapped out to make a Dodecapod and a Meddling Mage to stop Skizzik.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPSING01/899.jpg)
+![](https://i.ormos.uk/b7/21/b72132ab16ec3c855dfb333eb417bcb0206a47f77dfc291e1963d7c069e266c1.jpg)
 
 However, Onoda's hand was all gas. Flametongue ate the Dodecapod, and the Mage was Terminated. Hoon had a Goblin Legionnaire in reserve, but was running short on cards. Pyre Zombie forced the Legionnaire to blow up the Flametongue, and the Rager hit again.
 
@@ -76,7 +76,7 @@ Onoda regrew the Zombie and Addled. Hoon was forced to Prophetic Bolt in respons
 
 Hoon untapped and played the Barrier, drawing into a Lightning Angel that came down swinging. None of it mattered. Onoda topdecked a mountain, and took the game with Ghitu Fire.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPSING01/898.jpg)
+![](https://i.ormos.uk/de/08/de08af77e732d750a287cf3c12bda8262f8d1955a624a3b654ca14affa85a4ab.jpg)
 
 Hoon had the lead-off position for game three, and made good use of it. His second-turn Meddling Mage prevented Onoda from bringing out his Shivan Zombie. He had to settle for a Nightscape Familiar, which was Repulsed on Hoon's next turn.
 

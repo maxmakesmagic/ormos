@@ -108,7 +108,7 @@ Unlike the previous several games, nothing happened over the course of the first
 
 Very soon Ranks could no longer afford to attack with Psychatog, holding it back to block a Squirrel and even countering Ice that threatened to tap it. Psychatog alone could not keep up though; with Ranks taking four points of damage from the Squirrels each turn. Ranks needed to find an answer, and fast. He had much hope in Fact or Fiction. It resolved, and Harvey offered him either Slay, or Psychatog and three lands. Both players were forced to spend a very long time on the difficult split, with Ranks finally choosing the four-card pile. Although the cards he got weren't as good, he was able to cycle through them with help of Cephalid Coliseum.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat02/a709.jpg)
+![](https://i.ormos.uk/f9/d0/f9d0a5455e5cabb18557faecae9e1cf1e74c4efcab9d427ffbdc4067bc037fe6.jpg)
 
 Ranks untapped and attacked with Psychatog. Harvey made a Squirrel and blocked it. Ranks summoned another Psychatog. Harvey countered with Circular Logic. Harvey's four Squirrels could reduce Ranks' life total down to one point next turn but not kill him. Thus, it made sense for him to attack with just two or three of the tokens to lower the chances of Ranks being able to kill off the rest and punch through with Psychatog for the win.
 

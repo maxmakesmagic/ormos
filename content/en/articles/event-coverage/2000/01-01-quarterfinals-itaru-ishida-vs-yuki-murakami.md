@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsen01/911.JPG)
+![](https://i.ormos.uk/14/9c/149c8791846a5e7a3ecf444e145954af0060ed974b3127191988dd83669cdfe2.jpg)
 
 As if being an amateur in the Top 8 of a Grand Prix weren't enough pressure, Yuki Murakami had to face off against Itaru Ishida, one of Japan's strongest players. His nervousness was apparent. He had a stock of tissues to deal with his sweating hands.
 
@@ -61,7 +61,7 @@ Ishida sent three Ashen Ghouls to the graveyard, and pitched another to his Mong
 
 But no! Waiting patiently at the top of his deck was Illusions of Grandeur. He cast it, took Ishida's beats, and Donated it on the following turn. Ishida had nothing spectacular, and folded.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsen01/912.JPG)
+![](https://i.ormos.uk/af/8b/af8b693b1360cc39a226beda8df7cee3ef0de6b86bb3e94e0f5ea0fff365bf53.jpg)
 
 For Game 2, Ishida led with Duress, snagging Force of Will, and seeing that Murakami held two land, Merchant Scroll, Fire/Ice, Donate and Accumulated Knowledge. He followed up with Wild Mongrel. Murakami answered with Sapphire Medallion. He needed a land. Particularly after Ishida showed him three Krovikan Horrors and a Squee, the ability to hit for six a turn.
 

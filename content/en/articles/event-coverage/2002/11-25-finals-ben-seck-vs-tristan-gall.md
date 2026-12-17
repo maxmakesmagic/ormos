@@ -44,7 +44,7 @@ archive_source:
   sha256: 4c36a46b30559eb6c05c6c7d99370aaf09068a2d5471a5d4990bb5eda42a0679
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpmel02/a855.jpg)
+![](https://i.ormos.uk/76/0f/760fc760728da515b2c282663de4973601dbfe8569a0d8647aa19029e3841525.jpg)
 
 And so it comes down to this. After two days of competition between over 180 competitors, we are into the final match, where Canberra's Tristan Gall takes on Sydney's Ben Seck in the final.
 
@@ -56,7 +56,7 @@ In a world of 2/2's, a 2/3 is king – after attacking with the morphed creature
 
 Seck's 5th turn saw him drop an [Imagecrafter](https://web.archive.org/web/20021125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Imagecrafter) and a [Dive Bomber](https://web.archive.org/web/20021125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dive+Bomber), but being tapped out Gall went in for an all out attack – morphing the Lancer into play for an addition point of damage (Seck - 9). A [Mistform Wall](https://web.archive.org/web/20021125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mistform+Wall) and a [Mistform Stalker](https://web.archive.org/web/20021125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mistform+Stalker) were summoned in reply as the fearless face-down [Nameless One](https://web.archive.org/web/20021125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nameless+One) went in for his third attack (Gall -14). The counter attack saw the wall block the lancer leaving the Harrier to come through for another 3 damage. Gall's second morph creature was revealed as being a [Gravel Slinger](https://web.archive.org/web/20021125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gravel+Slinger), taking out the [Mistform Wall](https://web.archive.org/web/20021125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mistform+Wall).
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpmel02/a853.jpg)
+![](https://i.ormos.uk/ad/50/ad5086e7bec8ca78e2cf8bcfab5dcab64ecea5d316b86f1bc284a8d4bf437cc4.jpg)
 
 A [Unified Strike](https://web.archive.org/web/20021125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unified+Strike) caught the [Nameless One](https://web.archive.org/web/20021125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nameless+One) short, removing it from the game. Gall was now pushing hard with the lancer, making it hard for Seck to stay in the game. With Seck's life total so low it was merely a matter of time.
 
@@ -72,7 +72,7 @@ Seck elected to play, opening with an [Imagecrafter](https://web.archive.org/web
 
 ### Game 3
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpmel02/a855.jpg)
+![](https://i.ormos.uk/76/0f/760fc760728da515b2c282663de4973601dbfe8569a0d8647aa19029e3841525.jpg)
 
 Gall began the decider with a third turn [Pearlspear Courier](https://web.archive.org/web/20021125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pearlspear+Courier), which was followed by Seck's [Mistform Dreamer](https://web.archive.org/web/20021125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mistform+Dreamer). Unwilling to trade, Gall simply placed a morph creature out – allowing Seck to again head to the skies in the Form of an ascending Aven. A [Pacifism](https://web.archive.org/web/20021125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pacifism) promptly shut down the [Ascending Aven](https://web.archive.org/web/20021125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ascending+Aven), but slowed Gall's momentum allowing Seck to bounce the courier and the face down [Daru Lancer](https://web.archive.org/web/20021125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Daru+Lancer) with an [Essence Fracture](https://web.archive.org/web/20021125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Essence+Fracture). Gall wasted no time in recasting these but Seck pushed forward as he played a [Dive Bomber](https://web.archive.org/web/20021125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dive+Bomber). Seck now ruled the air, attacking again and again with Dreamer for early pressure. 
 

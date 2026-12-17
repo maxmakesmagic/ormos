@@ -44,7 +44,7 @@ archive_source:
   sha256: 4c26143e9914435f35ab76a431e90e1beff77206cfa760cce142ba9aeba45156
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPVIE01/860.jpg)*Nicolai Herzog*
+![](https://i.ormos.uk/e4/b1/e4b12b354586f96513000c1fc4f134be0abf8a6e5b85c933c429b25f91be51f4.jpg)*Nicolai Herzog*
 
 Ah, the Norwegian battle between two good friends, both of whom had claimed European Champion titles in their Magic careers: Nicolai in 1999 and Eivind being the current. As Rune said: "Why did you guys fly all the way here just to play each other?" The whole match was conducted in good humour as both players insisted on quoting John Malkovich's character from the film 'Rounders'.
 
@@ -72,7 +72,7 @@ In his next turn the European Champion tapped out to make an Aven Fisher and a s
 
 "I can't win this one", informed Herzog, but he played on, Dematerialising the Master Apothecary who responded by shielding damage. It served no purpose other than to prevent the savage beating he was taking though, as both the Aven Fisher and the Griffin sailed across in the next turn, and the Apothecary was re-cast. Once again Nicolai Dematerialised the Master and served with everything he could, but a shield had been set up on one of the Pilgrims, so when Herzog attacked with his Ember Beast, Anarchist and Dreamwinder all Eivind took was three damage.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPVIE01/861.jpg)*Eivind Nitter*
+![](https://i.ormos.uk/d1/db/d1db40b94934ed82d4ff9d22091038a97cc2050eb081ef317439a936fc32e043.jpg)*Eivind Nitter*
 
 Herzog then pulled a swift one: he used his Dreamwinder to turn one of his opponent's three plains into an Island, which prevented Nitter from being able to cast his Apothecary. He then followed this up with Aboshan, Cephalid Emperor, but the land he had sacrificed to his Dreamwinder was his third island, and he only had two left at this stage to fuel the Legend. Herzog then attacked with his Ember Beast and the Dreamwinder, but the latter was removed from the game with Second Thoughts. With the Serpent dead and unable to change the third plains into an island, Nitter was able to recast his Apothecary.
 

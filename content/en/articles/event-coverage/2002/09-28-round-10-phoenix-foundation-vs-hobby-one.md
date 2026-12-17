@@ -81,7 +81,7 @@ Kai swung into the red zone and played a [Standstill](https://web.archive.org/we
 
 Kai – 1 Antoine – 0
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptbos02/a937.jpg)
+![](https://i.ormos.uk/86/26/86265e4db18ec56e6b1d9516b446ea01429a5aaaa5867de8ad4e5426d3f6bcb6.jpg)
 
 I looked over to see what was happening in Marco and Olivier's match. Marco had a [Savage Firecat](https://web.archive.org/web/20020928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Savage+Firecat) in play with [Benevolent Bodyguard](https://web.archive.org/web/20020928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Benevolent+Bodyguard) for back up. If Olivier somehow managed to deal with both of those cards, Marco was holding enough burn to kill his opponent.
 

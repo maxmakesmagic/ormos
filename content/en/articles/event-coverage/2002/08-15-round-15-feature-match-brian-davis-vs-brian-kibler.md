@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds02/a753.jpg)
+![](https://i.ormos.uk/a1/d2/a1d23f38e93520d529a8423413ece3e8d931cbc79090268d5be193d19fafa186.jpg)
 
 How fitting that these two should find themselves across from each other on Day 3, the Block Constructed day. They last met in The Pit at Pro Tour - Osaka, where Davis took the match with [Psychatog](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychatog) against Kibler's crazy blue-black-red control deck. Today Davis is with Speculation Blue-Green, and Kibler is running Mono-Black.
 
@@ -61,7 +61,7 @@ He also didn't have [Envelop](https://web.archive.org/web/20020815000000/https:/
 
 [Mirari](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirari) hit, and now Davis was in trouble. He busted out Mongrel and Roar token, and a pair of Edicts brought him down to just Roar. Davis brought Kibler to two and thought hard. Another Speculation got him [Krosan Reclamation](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krosan+Reclamation) and two Analyses.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds02/a752.jpg)
+![](https://i.ormos.uk/9b/86/9b868150b928cfbac8453610f11fd0b1ceba4cef556dc9e861117c378460d468.jpg)
 
 Kibler untapped, then activated his Coffers for six. [Rancid Earth](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rancid+Earth) hit both untapped [Island](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island)s with the help of [Mirari](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirari). Davis floated one. Kibler entered his attack step. Davis put the Edict back with Reclamation. Kibler just Tutored twice, getting [Innocent Blood](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Innocent+Blood) and Tutor, finishing off the token.
 
@@ -71,7 +71,7 @@ Kibler 1 - Davis 0
 
 Davis had no play for his first two turns, while Kibler got his [Nantuko Shade](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nantuko+Shade) out. Davis matched with [Wild Mongrel](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Mongrel), [Envelop](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Envelop)ing a [Chainer's Edict](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chainer%27s+Edict). Then he tapped out for [Wonder](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wonder). Hardly the best beatdown draw ever.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds02/a751.jpg)
+![](https://i.ormos.uk/22/5b/225b0326ad6289862a63c05e059cb2ddf89e0856c4512050e2a1dbe4fdbca9d0.jpg)
 
 Kibler hit for four and dropped a second Shade. Davis's men returned the favor. [Quiet Speculation](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quiet+Speculation) got him two Roars and a [Deep Analysis](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deep+Analysis). [Aquamoeba](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aquamoeba) joined his squad. Kibler laid a fifth land and served. Davis let them through. That let Kibler use his mana to play [Haunting Echoes](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Haunting+Echoes), stripping Davis's whole game.
 

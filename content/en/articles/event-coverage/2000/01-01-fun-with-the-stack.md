@@ -44,7 +44,7 @@ archive_source:
   sha256: e308ad2f93f69faafb2b18e0328e7ac0b9a8949d23f3c90821aad87bd339895e
 render_recovery: []
 ---
-![Misdirection](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Misdirection)
+![Misdirection](https://i.ormos.uk/72/54/72547e52dbb0bc7b69593b3515abfd11e9a1f25937ec650365973b02ef359ff1.jpg)
 
 Scott Johns versus David Jafari Round 16. Late in game 3, the following play happened:
 

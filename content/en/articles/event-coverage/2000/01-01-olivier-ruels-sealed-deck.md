@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi01/993.jpg)*Olivier Ruel builds his sealed deck*
+![](https://i.ormos.uk/54/66/5466acb4b85ea7b8dbbfbe9cff6154cc5ee1925ae2b656c7915c2cf43841aecf.jpg)*Olivier Ruel builds his sealed deck*
 
 "My brother doesn't even know I'm here!" After a last minute exchange of communications crossing three continents, French superstar Olivier Ruel made it just in time to attend 705-strong GP: Shizuoka. Ruel needs just one Pro Point to qualify for the New Orleans Masters, and with airfare to Montreal and Shizuoka similarly priced, he decided to return to Japan. Not only will it give him the chance to do the sightseeing he missed while attending Pro Tour - Tokyo, he also feels that he stands a better chance of making Top 32 away from the North American pros. Coming off a tied-for-last-place finish at the Invitational last weekend, Ruel really wants to make the Masters.
 

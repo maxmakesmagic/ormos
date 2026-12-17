@@ -44,7 +44,7 @@ archive_source:
   sha256: ee82f15a82fc4544fade4b9cde612c593b4eadf115d62abd1a485344a39bb907
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/826.jpg)*Tom Guevin vs. Ben Ronaldson*
+![](https://i.ormos.uk/61/93/619386c27d3fcfbe1b111b58bd41c0722e7ddbcc23f066d766c9d00d37341fb9.jpg)*Tom Guevin vs. Ben Ronaldson*
 
 Tom Guevin is a player known more for his mouth than for his skills. Sometimes irritating, often controversial, but never dull, Guevin has talked his way into more warnings for unsportsmanlike conduct than perhaps any other player. Guevin is also a Pro Tour finalist, as he placed second at PT-Los Angeles years ago. Ben Ronaldson is a player whose stock has risen over the past few years. This former English National champion is well known for his deckbuilding skills, dedication to playtesting, and friendly nature. He is also one of the top lawn tennis players in the world, and makes a living teaching the game to others at Hampton Court Palace.
 
@@ -62,7 +62,7 @@ In order to win, Guevin will need to use his evasive creatures to get through Ro
 
 ### Game 1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/827.jpg)*Tom Guevin* Guevin won the roll, and chose to go first. He mulliganed his opening hand, and kept the next six cards. Ronaldson played a second turn Thornscape Familiar, and Guevin found himself stuck at two lands. Even though Guevin was having mana problems, Ronaldson was fine in that department, as he used Primal Growth to get a mountain. Guevin drew, and was still stuck at two lands. He played Duskwalker without kicker, which could hold off the Familiar. Ronaldson got to five lands, and Guevin joked, "Frenzied Tilling?" Kavu Climber was summoned, and Guevin missed another land drop. Ronaldson, obviously not confident in his deck, mentioned "This is the only way I was going to beat you."
+![](https://i.ormos.uk/8c/f0/8cf025108aa15d8739667ea85236a06177b9515f6406dc62ad305f13d5d62989.jpg)*Tom Guevin* Guevin won the roll, and chose to go first. He mulliganed his opening hand, and kept the next six cards. Ronaldson played a second turn Thornscape Familiar, and Guevin found himself stuck at two lands. Even though Guevin was having mana problems, Ronaldson was fine in that department, as he used Primal Growth to get a mountain. Guevin drew, and was still stuck at two lands. He played Duskwalker without kicker, which could hold off the Familiar. Ronaldson got to five lands, and Guevin joked, "Frenzied Tilling?" Kavu Climber was summoned, and Guevin missed another land drop. Ronaldson, obviously not confident in his deck, mentioned "This is the only way I was going to beat you."
 
 Kavu Howler was cast, and never at a loss for words, Guevin said "What a great play!" Benalish Emissary showed up as one of the four cards revealed, and Guevin joked "It must hurt to lose your first pick." Ordered Migration was played for four on Ronaldson's next turn, but the game was over even before that. Guevin finally drew a third land, but it was too late.
 
@@ -72,7 +72,7 @@ While shuffling, Mark Rosewater asked who won, and Ronaldson said that he had, d
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/816.jpg)*Ben Ronaldson* This time, Guevin didn't mulligan, and opened with Phyrexian Battleflies. Ronaldson accelerated his mana with Urborg Elf, but Guevin killed it off right away with Defiling Tears. Penumbra Bobcat showed up on Ronaldson's side of the table, while Guevin summoned Whirlpool Rider. The Bobcat served for two, and Guevin attacked back for three with his creatures. Ronaldson summoned Kavu Climber, but Guevin responded with "I'll take a leak on that," and played Evasive Action. He then untapped, and played Duskwalker with kicker.
+![](https://i.ormos.uk/09/e1/09e1c93c2c7b220de4b007da9aa4f180e0489c67f1723ff5b41f1a7bf4a2dc0a.jpg)*Ben Ronaldson* This time, Guevin didn't mulligan, and opened with Phyrexian Battleflies. Ronaldson accelerated his mana with Urborg Elf, but Guevin killed it off right away with Defiling Tears. Penumbra Bobcat showed up on Ronaldson's side of the table, while Guevin summoned Whirlpool Rider. The Bobcat served for two, and Guevin attacked back for three with his creatures. Ronaldson summoned Kavu Climber, but Guevin responded with "I'll take a leak on that," and played Evasive Action. He then untapped, and played Duskwalker with kicker.
 
 Primal Growth was now played with kicker by Ronaldson, who sacrificed the Bobcat. A 2/1 Bobcat token came out, and was joined by Stone Kavu. Duskwalker got through for damage without a problem, and Ebony Treefolk was added to Guevin's army. Guevin had been eating some food during the match, and was told to put it away. "It's all about pushing the floor rules to their limit. Unsportsmanlike conduct, eating food . . . me and Mike Long have defined these floor rules."
 

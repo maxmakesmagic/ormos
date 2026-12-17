@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/masterssd02/a973.jpg)*Matt Linde vs. Brian Davis*
+![](https://i.ormos.uk/2e/9a/2e9ac19ad780e33914ed17324a4bb954b4d594d92e915f2fc7c2f30ba08f93a5.jpg)*Matt Linde vs. Brian Davis*
 
 "I just want to make mistakes and lose without anyone else knowing about it."
 
@@ -65,7 +65,7 @@ Nightscape Familiar came back down, but Linde had [Exclude](https://web.archive.
 
 Davis tapped out for [Fact or Fiction](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fact+or+Fiction), which was entirely unimpressive thanks to three Repulses. A Nightscape Familiar was summoned on the following turn, and Linde nullified it with [Hobble](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hobble) after a counterwar. This left Linde tapped out, and Davis took full advantage of the situation by playing [Upheaval](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Upheaval). This was the worst possible situation for Linde, who had the game well under his control up until this point. He was holding countermagic in hand, but had tapped out to fight over Hobble. He hadn't expected Upheaval, but Davis had it, and the game was now back to square one.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/masterssd02/a972.jpg)*Matt Linde*
+![](https://i.ormos.uk/9a/39/9a39a97aac974b412744851283abcc1bee19adb38db50569f40c5e4f3841b727.jpg)*Matt Linde*
 
 The Familiar came back out on turn two, and would have been joined by Psychatog if not for Counterspell. Hobble was then replayed on the Familiar. This left Linde tapped out, and Davis once again took advantage of the situation by bringing out Shadowmage Infiltrator. Plus, thanks to the Familiar, he had two untapped lands up and ready to defend Johnny Magic.
 

@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptbos02/a743.jpg)
+![](https://i.ormos.uk/11/18/1118fbae92372d4a52472620378e77df561f2b6af563afef0d4a65fe0ce4c9ad.jpg)
 
 As Marco and Elijah settled into play their match the seasoned veteran explained to the rookie that he could not have paper on the table while the match was underway. Elijah was uncomfortable not tracking his own life totals but the judge put his concerns to rest by explaining how that he would keep track of the definitive life totals and both players would have constant access to the information.
 
@@ -101,7 +101,7 @@ Marco sent everyone in again except for a lone [Mystic Familiar](https://web.arc
 
 Marco = 4 Elijah = 4
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptbos02/a741.jpg)
+![](https://i.ormos.uk/57/65/576571c1cccce70406dd4ce9b0f81e239eb22b37401d49bf98b597efb978e263.jpg)
 
 Marco double blocked the Dragon and prevented a point of damage to himself and that folks was the ballgame.
 
@@ -133,7 +133,7 @@ Marco = 20 Elijah = 14
 
 At this point we all found at that Dirk had lost his match. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptbos02/a742.jpg)
+![](https://i.ormos.uk/65/23/652318c304c14e96bf5d33cb188f5ba477aa68eb55271ab5adc6c310718017af.jpg)
 
 Elijah tried to keep advancing his board position and made two bear tokens with [Grizzly Fate](https://web.archive.org/web/20020929000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grizzly+Fate). Marco continued to send his collection of enchantments into the red zone and there was nothing that Elijah could do but watch his life slip away in fifths.
 

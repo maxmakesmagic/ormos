@@ -44,7 +44,7 @@ archive_source:
   sha256: 620ebb4f13b4acd17c3d7ffea598bd752ac2c4b8ebb31a8c316382cfc0e81175
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/484.jpg)*Kai Budde*
+![](https://i.ormos.uk/21/e8/21e801904080dde11c7bd366c441855554b809fa82719b768d70a57bfee5d4eb.jpg)*Kai Budde*
 
 If you are going to play against anyone in the Top 4 of a Pro Tour, might as well make it your roommate! Kai Budde and Patrick Mello are long-time friends who are currently also roommates, and spent a lot of time preparing together for this Pro Tour. Clearly, their preparation worked very well.
 
@@ -92,7 +92,7 @@ Getting quite behind on tempo, Mello replayed his Kavu and summoned a Duskwalker
 
 Rage Weaver traded with Sunscape Apprentice early on, but then Mello got his scary combo of creature + Sinister Strength + many removal spells going. He enchanted a kicked Kavu Aggressor, making a 7/4 creature. Budde had nothing but a Benalish Lancer in play, but he was able to Repulse the huge monster, though after taking seven points of damage from it.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/482.jpg)*Patrick Mello*
+![](https://i.ormos.uk/53/58/5358089924609c18afb3b2c4d1c6222d151ee46a5a283ddca16352e08cbb0336.jpg)*Patrick Mello*
 
 Mello played Caldera Kavu this time, but Hunting Drake sent it back on top of the library. Rather than play a creature, Mello chose to Annihilate the flier. Boy, did that not work out for him! Budde tapped out on the following turn to cast Sabertooth Nishoba - a card Mello could not deal with easily with an Annihilate already in the graveyard.
 

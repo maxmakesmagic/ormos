@@ -44,7 +44,7 @@ archive_source:
   sha256: 1419c74274486694194c3c9c7620130d421c7163d7cf24cbc095d0c2e1a05046
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPBRI01/a901.jpg)
+![](https://i.ormos.uk/bb/0b/bb0bf753d5e41a189b0a334fd026bfaa9b05df349a9b0122a74579b0d3ae0fa4.jpg)
 
 Age showed no boundary here as highschooler Richard Johnston took on recent Team Pro-Tour top player Alex Shvartsmanin in the Semifinal bracket to see who would fight for the other place in the final. Shvartsman. a crowd favorite as always here in Australia, had defeated hometown hero Dan Romans in the quarterfinals, whilst Richard had beaten Lenny Collins, leader of the entire tournament after swiss with 34 points.
 
@@ -54,7 +54,7 @@ Richard asked Alex to play and was met with a second turn Patrol Hound putting t
 
 Richard in reply was able to find another Mystic Zealot and a Resiliant Wanderer, which let him pitch his hand to also gain threshold. Alex was able to lock down Richard's Mystic Zealots with a pair of Kitar's Desires. At this point in the blocking stage a Wererat was being held at bay by the Wanderer, the Luminous Guard holding the other. The Aven Flock were bouncing off each other and the Mystic Zealot dealt damage once before being removed with a Second Thoughts. Again a stall. Richard had 3 more cards in his library due to the Milikin, so when his next plays were Hallowed Healer and Ghastly Demise (on one of Alex's Zealots) his tempo dropped a gear. From here he decided that as he hadn't actually dealt Alex any damage yet, he would wait for the deck to run dry. Alex last real attempt to force combat was playing another Aven Flock and another Mystic Zealot. Richard had it under control as a Nomad Decoy tied both Wererats up and an Aven Cloudchaser, not only gave him another blocker in the sky but freed up a Zealot. Seeing this Alex scooped and headed to game 2.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPBRI01/a894.jpg)
+![](https://i.ormos.uk/be/1d/be1d9f4a1390bdabe57c0bf77be10317e0133b48598fd9cce3dfd54293c3f90a.jpg)
 
 ### Game 2
 

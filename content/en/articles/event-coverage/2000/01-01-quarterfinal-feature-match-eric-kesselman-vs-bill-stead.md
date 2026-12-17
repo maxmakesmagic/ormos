@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *by Sideboard Staff* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPNOR01/QFKesselman.jpg)
+![](https://i.ormos.uk/93/41/9341eb386d54a1f5bfe11797fbc84a33cee79dc1ea101053798e9ebee889ad26.jpg)
 
 The Pro Tour spawns stars. It was set up in such a way that those players who found success there would be able to further promote the game by letting the world know that fiscal success could be found through one's gaming accomplishments. In this fact, we often forget that while the Pro Tour's finest are obviously strong players, there is a selection of PTQ veterans who have their own accomplishments and storied careers. Eric Kesselman and Bill Stead are two such players. 
 
@@ -54,7 +54,7 @@ Hailing from New York and Tampa respectively, these two tournament veterans lock
 
 After Stead cast an Ancient Kavu, Kasselman played a fifth land and relinquished the turn. With three more assorted Kavu in his hand, Bill continues attacking and sounded confident, playing another 3/3 beast. It was then that Eric lowered the boom: playing a sixth land, Kesselman played his best card, Treva the Renewer, one of five Dragons opened in the draft, asking if Bill had a Banish in hand. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPNOR01/QFStead.jpg)
+![](https://i.ormos.uk/2d/61/2d61a935e6bd57365f55b4d14c6b4badc3a7a5c11bfcb781b8fe4554838c9153.jpg)
 
 The seventeen year old Stead's previously confident demeanor reverted to one of acceptance. With no solution to the Dragon in hand, he decided with Treva's life gain pending, it was time for an all out assault. Attacking with all four of his Kavus, Bill was able to reduce Eric to five, played a second Aggressor and said 'go', adding 'please, no Tsabo's Decree'. Kesselman had a different trick up is sleeve. Tapping his still lone Plains, the New Yorker cast Armadillo Cloak on the Dragon, moving the score to 13-9 in his favor with an attack, leaving back the Stormscape Apprentice as a chump blocker. 
 
@@ -64,7 +64,7 @@ Stead 1, Kesselman 0
 
 With Kesselman electing to play first, he got off to another fast start, playing a second turn Llanowar Knight. With Stead inactive on turn two, Kesselman played a Quirion Elf, naming blue for the Stormscape Apprentice in his hand. After Stead cast a Kavu Aggressor, which died swiftly to an Exotic Curse, he openly prayed to the Magic gods with the cry of 'Come on Tommy'. Stead drew and cast a Hooded Kavu, looking unpleased with the situation as it stood. Kesselman, seeming firmly in control of the game, cast Nomadic Elf and relinquished the turn, choosing not to attack. After a Kavu Aggressor joined the fray, Kesselman drew into his sixth mana, another forest, and attacked for three, after which Stead cast Scorching Lava on the Apprentice, loosening Kesselman's grip on the table. Stead untapped and drew, played his sixth land and cast Maniacal Rage on his Hooded Kavu, attacking for five, as Eric immediately Dismantling Blowed the Rage. Stead then cast Phyrexian Battleflies and Hooded Kavu, giving Eric the turn. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPNOR01/QFKesselTrevaCloak.jpg)
+![](https://i.ormos.uk/f1/40/f140dca90d28b6d6cc5da63596e8daa32b11a18daec725d937bbcd05cd9c2a25.jpg)
 
 On Kesselman's turn, he drew his second Plains and seventh land, enabling him to cast his Halam Djinn with a little help from the Nomadic Elf. With the Elf, Djinn and Knight attacking, Stead went down to four life. Two turns later, the game was over 
 

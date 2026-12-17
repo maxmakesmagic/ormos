@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-![Braids, Cabal Minion](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Braids%2C+Cabal+Minion)
+![Braids, Cabal Minion](https://i.ormos.uk/04/d7/04d72164c3fe7ac43dc3b5a578612b446f34892be4c724744ab9a27d16fb796d.jpg)
 
 John Larkin said after Day 1 that he had a deck that would surprise the field, and he didn't disappoint. Drawing inspiration from Nicolas Olivieri's Osaka Beatdown Blue Black, Larkin's deck is an aggro deck whose creatures double as disruption. Two weeks ago he scored himself an invite to Pro Tour - Houston with it, demolishing the competition. That was all the confirmation he needed to play it this weekend. It served up a 4-1 performance that let him draw his way into the Top 8.
 

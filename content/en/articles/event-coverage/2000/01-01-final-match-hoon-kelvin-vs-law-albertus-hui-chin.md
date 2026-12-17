@@ -53,7 +53,7 @@ render_recovery:
 ---
 Well, well, well...what can you say about teamwork and breaking formats? As volatile and as unpredictable as many people claim Invasion Block Constructed to be, one playtesting group rose to the challenge, putting two of its members in the finals. Albertus Law is one of the Tour's rising stars having two Top 16 finishes in his last two Pro Tours. Kelvin Hoon is not as well known as Albertus, but he has also proved that he is no slouch, winning the Malaysian Open and finding himself in the finals of this Grand Prix.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPSING01/897.jpg)
+![](https://i.ormos.uk/8f/95/8f95c0d52ad913fa2f1ad77120877c4977a006e04f20a9928c00f0a51e141837.jpg)
 
 Law won the die roll, and opted to play first. After a Paris mulligan, his hand held two land, Fact or Fiction, Fire/Ice and Obliterate. Hoon's initial hand held one Repulse and six land, and he too went back for seconds. His new hand held no bears, but did have a rather even mix of land and spells. An Ice from both sides kept the other down in tempo, but things brightened up for Law when he discovered that Hoon held no offense, and did not hold a Disrupt in his hand. Not only that, Law also managed to resolve one of his Fact or Fictions in order to gain the upper hand over Hoon.
 
@@ -65,7 +65,7 @@ Then began the Prophetic Bolt wars. Hoon was the first to move, playing his Prop
 
 The Meddling Mage that Hoon bolted for entered play, holding off all Excludes, which cleared the way for Goblin Legionnaire. Making Stormtrooper tokens at the end of Hoon's turn, Law looked to slowly gain complete control, until a Lightning Angel from Hoon entered play, but it was bolted away by Law, until the Goblin Legionnaire lept it to save the Angel from disaster. This Prophetic Bolt fetched Law an Absorb, while the attacking Meddling Mage was downed by two recruited Goblins. Hoon used a Repulse to rid himself of one of Law's tokens, exclaiming that he "finally found a use for them", but the situation was slowly slipping away from Hoon's grasp.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPSING01/896.jpg)
+![](https://i.ormos.uk/41/8e/418ec6cbcb4fa79d521a6b438fa1f8d94f1dd78b1612f667ef26912897b2e633.jpg)
 
 Although Hoon still had a Lightning Angel in play and raring to go, Hoon's hand of Galina's Knight, Fire/Ice and two lands looked less than impressive compared to Law's Absorb, Prophetic Bolt, Exclude and Urza's Rage as its relevant spells. When Law Repulsed the Lightning Angel, Hoon tried to make up for it by playing a Galina's Knight to draw the Exclude out of Law's hand before trying for a Meddling Mage, which Law allowed. With the dial set to "Exclude", it cleared the way for Hoon's Lightning Angel, which met up with another Absorb from Law. Hoon's next trick included trying to ram the Meddling Mage into two of Law's tokens in an effort to lower Law's supply of mana. However, Law didn't bite and instead Prophetic Bolted Hoon. He didn't look all too please when the Bolt revealed four land, but at least he didn't have to draw them.
 
@@ -77,7 +77,7 @@ Once again, a loudmouthed Nick Wong let us know his latest theories into the min
 
 And mind games it was, and it revolved around whether or not Law would bring in his creature package. In the end, Law took out his Obliterate, three Evasive Actions, two Disrupts, a Prophetic Bolt, a Goblin Trenches and a Mountain in favor of his four Meddling Mages, the Rakavolver and four Gainsays. Hoon took out two Fact or Fictions, three Repulse, a Prophetic Bolt and a Disrupt and brought in four Gainsays and two Lashknife Barriers and a Repulse.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPSING01/895.jpg)
+![](https://i.ormos.uk/e1/37/e13789415fe67b17812a8e3839ab671a37967076ae2a49f5f5f5673660cd9564.jpg)
 
 Hoon started out aggressively in the second game with a second turn Meddling Mage, naming Fire/Ice, followed by a third turn Galina's Knight. Of course, that would be fine and dandy, if it weren't for the fact that Hoon's three lands were comprised of two Shivan Reefs and a Battlefield Forge. At the end of Hoon's third turn, including his attack phase, Hoon was at less life than Law, and Law hadn't even cast a spell yet! A Goblin Legionnaire and a Disrupt later, Hoon's life total stood at 14. When Law Urza's Raged the Legionnaire away, Hoon took an additional point to fling it at Law. 
 
@@ -101,7 +101,7 @@ Law 1 - Hoon 1
 
 Once again, the mind games began. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPSING01/894.jpg)
+![](https://i.ormos.uk/58/9c/589cee41cd35749d7d2c11704b07d57ebb5db9758f5d01d7df32889c16907996.jpg)
 
 Hoon made minimal adjustments with his deck, taking out one Fire/Ice for one Repulse. This time, Law went for the throat by siding in all his creatures, taking out his Goblin Trenches, since Law is playing first. Both players kept their respective hands. While Law had no turn two play of his own, Hoon had a Galina's Knight. This time, it was Law to suffer self-inflicted damage as his Shivan Reef gave the Galina's Knight "a free hit" after he cast Opt twice before drawing a basic island.
 

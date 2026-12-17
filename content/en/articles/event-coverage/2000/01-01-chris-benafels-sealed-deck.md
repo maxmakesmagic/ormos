@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPDET01/120.jpg)*Chris Benafel builds his deck*
+![](https://i.ormos.uk/e2/e0/e2e0d180bb83471d0cd884d82ceeead66b080b04b234c2e271c45207a0d3df3f.jpg)*Chris Benafel builds his deck*
 
 "It was a very hard build - I used the full 45 minutes," was how Chris Benafel described his deck building process. Benafel has been on quite a roll this season: he left Pro Tour Tokyo over $30,000 richer thanks to his 4th place finish in the PT itself plus team AlphaBetaUnlimited.com's win in the Masters Series. Benafel's team - AlphaBetaUnlimited.com - had quite a weekend at Pro Tour Tokyo and Chris was right in the middle of everything. He was one of the four ABU's who made the Top 8 of the PT and he was one of the 3 on the team that not only grinded its way through the Gateway tournament, but won the Masters Series itself. Over $30,000 richer, Benafel turned his attention to Grand Prix Detroit. So the last 4 Grand Prix he's attended, Benafel has put up a 2nd place in Dallas, an 11th in New Orleans, a 1st in Amsterdam, and an 8th in Boston.
 
@@ -122,7 +122,7 @@ Benafel insists on playing an essentially two-color deck with just a splash of a
 </div>
 </section>
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPDET01/121.jpg)*Chris Benafel builds his deck*
+![](https://i.ormos.uk/41/e7/41e773b0031bdefbc506470ae1eda7ba015735ff67811a383771c85760452dd2.jpg)*Chris Benafel builds his deck*
 
 By building his deck this way, Benafel was able to put in 9 and 8 sources respectively of his two main colors (white and blue) plus 4 sources of his splash (plus Dream Thrush). He's certainly got a consistent mana base and, as he says, "I'd rather lose to having worse cards than lose to my mana."
 

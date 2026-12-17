@@ -44,7 +44,7 @@ archive_source:
   sha256: 6b6e311500efa95ff5f4a2c7d74f469382b92d56f9a3eec30a83305b5079650c
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ausnat01/929.jpg)
+![](https://i.ormos.uk/f7/44/f744cf19d96de2a2ba488231bffc0d84997038559543c72c4f53fd1ee28ec91a.jpg)
 
 In what could possibly be the fastest match of the day, round 11 saw Oks and his metagame R/G Fires deck play Nadebaum and his Fires deck. The loser of the matchup would be unable to make the Top 8 and the winner would be forced to play out their last match for a chance. 
 
@@ -56,7 +56,7 @@ Oks was reduced to two mana and was again unable to make a play, whereas Nadebau
 
 **Game 2**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ausnat01/928.jpg)
+![](https://i.ormos.uk/cc/2a/cc2ab9245bba2170143e30fd2aadf7c558fdb752228f61639f956cca10a4e2b9.jpg)
 
 Having had such a great draw in game 1 Nadebaum began game 2 with a mulligan and had to start with a sub-optimal 6 cards, as he refused to mulligan any further. The game started in a mirror like fashion with both players casting a turn 3 Fires of Yavimaya. However the turn 4 Rishadan Port that Nadembaum drew would prove crucial as Oks had only drew one Forest and was trapped with 2 Blastoderms in his hand. Taking his time Nadebaum Ported the lone Forest every turn, even when he could tap out to surge with a Saproling Burst he took his time and waited for the right moment, eventually forcing through 12 damage with 3 saproling men.
 

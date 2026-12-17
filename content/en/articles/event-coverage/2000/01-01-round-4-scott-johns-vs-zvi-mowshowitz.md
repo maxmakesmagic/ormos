@@ -44,7 +44,7 @@ archive_source:
   sha256: 6f1907fc7dfc7473aea0a7c74bc26f6edcfe8569e552835f0d5b94fecd0c39fa
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a729.jpg)*Scott Johns vs. Zvi Mowshowitz*
+![](https://i.ormos.uk/3a/f1/3af1e174840823cb5f6dc1ded15db8cd053545e5d1b97c972672941b6a23ae9a.jpg)*Scott Johns vs. Zvi Mowshowitz*
 
 In the beginning:
 
@@ -60,7 +60,7 @@ Dead corpses littered the ground around Scott, and his giant absorbed the flesh 
 
 On the horizon a sole figure ran to Zvi's side. It was a Otarian [Nomad Decoy](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nomad+Decoy), renowned for their abilities to distract enemies from their murderous charge. He arrived to late to stop the second charge of the Giant, which had absorbed a portion of a [Psychatog](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychatog) raised from the graveyard-like areas around.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a730.jpg)*Zvi Mowshowitz*
+![](https://i.ormos.uk/84/0c/840c9560514e67b2fae933ff51bb560b07646b50673ec6ca59bcc8622187ff28.jpg)*Zvi Mowshowitz*
 
 "Your ally might be able to save you ordinarily, but fear the power of mine!" And with that, Scott motioned to the ground, where a small welling of water appeared. It widened and cracked in instants, and a Cephalid sprung forth from the depths. It was no ordinary Cephalid though-it was a Retainer, capable of stopping entire armies of beasts and soldiers alike through his powers of paralyzation.
 
@@ -86,7 +86,7 @@ The Grand Finale:
 
 With that, both mages prepared to battle to the death. Zvi unleashed a pair of Hounds to attack Scott, who could do naught to defend himself. It was as if all his dark energies had abandoned him. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a731.jpg)*Scott Johns*
+![](https://i.ormos.uk/bf/42/bf428447645a1839f9048678a288912ed6da56855baec6da0a769fbef6aad044.jpg)*Scott Johns*
 
 Suddenly, his last great hope appeared; the [Cephalid Retainer](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cephalid+Retainer) who had aided him in defeating Zvi years earlier. Mowshowitz was prepared this time, as he emitted a Firebolt from each hand, disintegrating the aquatic man where he stood. Without any protection left, Scott fell to the ground, defeated at last by his nemesis.
 

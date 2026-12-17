@@ -65,7 +65,7 @@ Huey opened first in the second pack and had a choice whether or not he would fi
 
 Quietly Antonio De Rosa in seat 6 built himself a very fast red/black deck. While most at the table disagreed with his choice of [Sparksmith](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sparksmith) over [Goblin Sharpshooter](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Sharpshooter), De Rosa's deck still ended up being a very fast build with lots of removal including 3 [Solar Blast](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Solar+Blast)s!
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpphi02/a896.jpg)
+![](https://i.ormos.uk/ea/45/ea45723cae8d0a33a46d02981bea1d918ff838278acfc6cb5ff4c264b9143b10.jpg)
 
 I thought Huey's deck could have ended up being faster with much more explosive potential had he taken a [Wretched Anurid](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wretched+Anurid) or two (a card for witch Jensen has a particular distaste) and wouldn't have had to pick [Festering Goblin](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Festering+Goblin) over a second [Essence Fracture](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Essence+Fracture).
 

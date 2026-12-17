@@ -44,7 +44,7 @@ archive_source:
   sha256: 95657331015662c64ddfea7c910d15877094ef536be165d4acd48e547114c07d
 render_recovery: []
 ---
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/ptnice02/a654.jpg)
+![](https://i.ormos.uk/4f/51/4f510185dfa4ab916eec8e34fca5334021b34937fe05a751b8403afc68183a61.jpg)
 
 When Eivind Nitter of Norway defeated Bram Snepvangers to become the 2002 Pro Tour Nice Champion, he was probably wearing the most expensive outfit ever worn in a Pro Tour final. Nitter had shelled out 600 dollars for his Dolce and Gabbana Indian style pants and shirt, making him the Pro Tour's most fashionable champion. "Now I'm going to expand my clothes budget," the 23-year-old player grins after winning 30 000 dollars.
 

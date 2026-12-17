@@ -44,7 +44,7 @@ archive_source:
   sha256: 057a08c80aa82f8a888e435dca67a7645c8c69c567d23d922fb6830b78ce9a4a
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPMOS01/989a.jpg)
+![](https://i.ormos.uk/e5/4e/e54ecda35fadfda235495cea9062bd207f458631b75289c47352e4407974da3e.jpg)
 
 **By Country**
 

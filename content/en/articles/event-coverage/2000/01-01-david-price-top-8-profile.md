@@ -46,7 +46,7 @@ render_recovery: []
 ---
 **by Sideboard Staff** 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPAMS01/871.jpg)**Name:**David Price  
+![](https://i.ormos.uk/1b/4a/1b4a5db41557693ba85b79ae570e9b8de4036c113198cd85ef0772e01ed7a4ac.jpg)**Name:**David Price  
 **Age:** 25  
 **Location:**  
 **Occupation:** Writer/Magic Player  

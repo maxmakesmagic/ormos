@@ -44,7 +44,7 @@ archive_source:
   sha256: c197bb98add314baa9a3401fb0a56cf0f0cc0e697157b352d3bcb81c06a2822a
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/673.jpg)*Katsuhiro Mori vs. Antoine Ruel*
+![](https://i.ormos.uk/bf/ec/bfec2a4672ac0370b8351ed75fe051ada3d2666dfe6615b6b496ef5e9adb1d53.jpg)*Katsuhiro Mori vs. Antoine Ruel*
 
 Katsuhiro Mori is making the run of his life. Just graduated from High School, the eighteen year-old Japanese player came to Worlds in close contention for the Rookie of the Year title. In the closing rounds of Day 3, not only is he the odds-on favorite for that honor, he is within striking distance of the Top 8. A win, and he can ID into Sunday.
 
@@ -56,7 +56,7 @@ Ruel made a Meddling Mage, preventing Paladin en-Vec. Mori took the fight to the
 
 Ruel continued to produce an all-star cast. He made twin Soltari Priests and passed it back. Mori brought down a Pikula of his own, stopping Mother of Runes, and swung with his Priest and Warrior. He got through for two, and both players lost their Priest. Mori made a Soltari Monk to fill the void. Ruel battled back for four with his Mages and mustered a Steadfast Guard and Ramosian Sergeant. He counted and realized that Mori's Soul Warden had given him eleven life.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/675.jpg)*Antoine Ruel*
+![](https://i.ormos.uk/78/ea/78ea285ba6585ad0e06c36e5c224d67fb848cb4533c70a72b11c71cb7485a2c5.jpg)*Antoine Ruel*
 
 Mori thought hard on his next turn, eventually losing his Monk to Ruel's other Priest, Plowing the rebel searcher before it could come online, and laying a Seal of Cleansing. Ruel, with an empty hand, drew Tithe and passed it back. Mori drew and passed the turn. Ruel found a Tundra waiting for him and passed. Mori thought briefly before playing Armageddon. Ruel's misfortune had become a boon.
 
@@ -68,7 +68,7 @@ In game two Mori led off with a Meddling Mage preventing any more of its kind fr
 
 Mori had meanwhile made a Soltari Monk, and put Empyrial Armor on it to smash. Ruel took it and busted it up with Seal of Cleansing. He also made a trio of Cursed Scrolls. Mori tried the same trick again, but this time Ruel topdecked the plains that let him use the last card in his hand, Seal of Cleansing to scroll the Monk before destroying the Armor. It was downright sad.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/674.jpg)*Katsuhiro Mori*
+![](https://i.ormos.uk/58/9a/589aa60fd688e8ad4189652de2b078b0b6cfb282caabb812bbaf6100c26636ba.jpg)*Katsuhiro Mori*
 
 Mori played a pair of Seals of his own, and dispatched two Scrolls before Ruel could get more bang for his buck. Still, Ruel had an active Scroll, and soon a Mother of Runes for the "Beatdown." Mori's life cushion dwindled. When Ruel had three cards in hand, Mori risked a Meddling Mage to stop Swords to Plowshares, as well as a Mother of Runes. Ruel missed with the first Scroll attempt, but succeeded with the second. His Plow came down on the Mother. Mori used Enlightened Tutor to fetch Seal of Cleansing to stop this crazy train from going off the rails.
 

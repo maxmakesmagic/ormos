@@ -44,7 +44,7 @@ archive_source:
   sha256: fc6efbbf612aa9bce74023d26da333c22abda9b4b00192a0fbaa133993bea14e
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/EURO01/867.jpg)*Sigurd Eskeland vs. Svend Geertsen*
+![](https://i.ormos.uk/06/62/0662126cf7077aaacd34a47609fd68dc07872af30ab8f59097a454698c936e69.jpg)*Sigurd Eskeland vs. Svend Geertsen*
 
 What would you rather have: a Pro Tour win or three Top 8s? Well, in this match pitting two titans of the game against one another, both agreed that Svend's three top 8s would be preferable, but Sigurd Eskeland isn't complaining about his win. The two agreed that Kai Budde's amalgamation of the two would be the preferable and proceeded with the match.
 
@@ -54,7 +54,7 @@ Game 1 started with both players playing Disciples, Sigurd the Dega, Svend the C
 
 When Svend's Knights attacked on turn four, Sigurd had the best common in Apocalypse waiting: Jilt. Using the Helionaut for red mana, he killed one Knight while returning the other to Svend's hand, slowing the Dane's offense. Svend cast Living Airship, and after Sigurd drew two cards off Allied Strategies, Svend's Lightning Angel was successfully cast, allowing him to serve for five. Sigurd next cast Stormscape Familiar and another Helionaut, but this didn't phase Geertsen in the least, attacking with both flyers again. Sigurd double blocked the Angel, but Svend had Scorching Lava, killing both, and things started looking very bleak for the Norwegian.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/EURO01/866.jpg)*Svend Geertsen*
+![](https://i.ormos.uk/e0/85/e085326c53000988cab6ef443cfe177743a1c7b9d7015233465728c1cbbe2cc1.jpg)*Svend Geertsen*
 
 Sigurd next cast Samite Archer, but it appeared to be too late. The Airship, Angel and recast Knight all attacked with the ship trading with Helionaut as Sigurd went to three. Svend cast Crimson Acolyte knowing the Archer needed to prevent a point to Sigurd, and after the Viking cast Samite Pilgrim, the ensuing attack assured Svend's victory.
 
@@ -68,7 +68,7 @@ Svend finally got active on turn five, casting Galina's Knight before Sigurd fin
 
 Sigurd finally sacrificed the Sphere, burning for one in his need for castable cards. Svend then recast the Knight, adding it brother to the mix. The next turn, Svend cast Lightning Angel and was so convinced there was a counter in Sigurd's hand that he immediately placed it in the graveyard, but Sigurd had to tell him the Angel resolved. Next turn, Geertsen put Wings of Hope on the Angel and attacked, but Sigurd had a strong trick waiting, casting Orim's Thunder with the Kicker on the Wings. Amazingly enough, Svend has the same card, using it to target Sigurd's Wings of Hope, with the end result being the destruction of both enchantments and the survival of both creatures.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/EURO01/865.jpg)*Sigurd Eskeland*
+![](https://i.ormos.uk/ec/f6/ecf60b6b084e96e722bb077e890d2fd7754b6cb2fc94c07c555e196dc168a1bd.jpg)*Sigurd Eskeland*
 
 Svend's next turn saw him attack for seven with a Knight dying, allowing Svend to try to kill both creatures only to have his Fire/Ice Absorbed. Finally with Sigurd Dismantling Svend's Hobble, he drew into some business spells, casting both Benalish Heralds and Raka Sanctuary. Svend's next attack reduced the big Viking to five after which he cast he cast Aurora Griffon in an attempt to slow the Sanctuary's dominance, resulting in it dying to the Archer instead of the Angel.
 

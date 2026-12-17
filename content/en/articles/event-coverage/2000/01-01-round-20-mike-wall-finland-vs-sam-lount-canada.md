@@ -44,7 +44,7 @@ archive_source:
   sha256: b3d48de32b504219c6356ea2d7f81a0fedb17bbcceac9776622cfbbd18ee3eeb
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/639.jpg)*Mike Wall vs. Sam Lount*
+![](https://i.ormos.uk/1c/b7/1cb7ad707cec3beb351db06a04c6309ac747a2594cec7aa360692a765878653f.jpg)*Mike Wall vs. Sam Lount*
 
 When I sat down at the Feature Match table, Wall told me to "be gentle" with the match coverage. He made a mistake at Worlds last year during a Feature Match, and was apparently nervous about doing the same again. His opponent, Sam Lount, is a member of Team Canada along with Terry Tsang and Elijah Pollock. He is the only player on the team without Pro Tour experience, but showed that he could handle a high level tournament with his third place finish at Canadian Nationals a few weeks ago. Here on home soil, he's looking to help his team pull ahead and take the lead. They got off to a good start in the first round, beating Australia 2-1. Mike wanted to send greetings to Perttu, his mother.
 

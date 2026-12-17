@@ -44,7 +44,7 @@ archive_source:
   sha256: e4580d56ffe8e5aa50cac0a30a48d709e77d46f8b4d87358739ea5f446b8f5e2
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/726.jpg)*Tommi Hovi*
+![](https://i.ormos.uk/a2/44/a244d03dd6d7d274e783a0a941595a1e7ecc63f333debf51042e89007e0aa1e1.jpg)*Tommi Hovi*
 
 Mike Turian is one of the most well-liked players on the Tour, and he led Potato Nation to a win in the first Pro Tour of the season. With just three rounds left in the season's last Tour, he and Tommi Hovi - the first man ever to win two Pro Tours - met to see who would move to good position at 12-4, and who would have their back to the wall and their fate in the hands of their tiebreakers even if they did win out. This was also a rematch of the first match Turian ever played on the Pro Tour - way back at Chicago '97 (the greatest PT ever, of course).
 

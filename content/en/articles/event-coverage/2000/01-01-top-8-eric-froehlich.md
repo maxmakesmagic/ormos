@@ -44,7 +44,7 @@ archive_source:
   sha256: cbbd0420640d02ecc8367fab2a22702d3b81c4816e74bf94fc6c87c42dc91edb
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a549.jpg)*Eric Froehlich*
+![](https://i.ormos.uk/f0/f8/f0f8de2c0a21c209c03d2b16bce2482f9a8175bc41189a997fff3ae5d01cf255.jpg)*Eric Froehlich*
 
 Playing Magic doesn't necessarily always involve real cards. Online play has become a popular way for players to enjoy the game at all hours of the day, and it gives the serious players a good way to find worthy competition.
 

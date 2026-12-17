@@ -44,7 +44,7 @@ archive_source:
   sha256: 181cd80cef91f25fc41055edbf947221d697dc601d88cdc58f17a89ca5f46424
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptnice02/a991.jpg)
+![](https://i.ormos.uk/24/41/2441e8ce2a868df2580ee1ac292b8a6d4a956aeeac60919b9858a5c8beca6a80.jpg)
 
 So much for white gambit ... Zvi Mowshowitz stirred up some controversy and drew a lot of attention for declaring on the internet before the tournament that he would be drafting white no matter what. He even wore a shirt with a picture of Teroh's Faithful, a circle around the white mana symbol in the mana cost, and the words "Hint Hint." The gambit seemed to work out as he got passed lots of good white cards, but his record did not work out. Zvi wound up as a Staunch Defender: 3/4. Scott Johns tried out the same gambit and wore the same shirt and went 3-3 (in that order) before dropping from the tournament and falling off the gravy train.
 
@@ -54,7 +54,7 @@ Other players with noteworthy day 1 finishes include Peter Szigeti (who made day
 
 One the other end of the spectrum were Jon Finkel and Steve O'Mahoney-Schwartz. Each of these former superstars needed just 3 PT points – a top 128 finish – to earn an invitation to Worlds, but each fell short. Finkel has never missed a Pro Tour and OMS hasn't missed one since Worlds '96, but unless they can put up good performances at US Nationals (in four weeks), they're both going to miss Sydney.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptnice02/a872.jpg)
+![](https://i.ormos.uk/6e/f9/6ef96009ac8ff485dbb592dd83820ebed0cee7f95fd3e9ad69edf03510d8635e.jpg)
 
 Not only is Kai Budde an amazing player, but he's also a nice guy. During game 1 of his round 7 feature match with Svend Geertsen, Geertsen forgot to put a counter on his Repentant Vampire (after it killed Budde's Aven Fisher). A turn later, Geertsen realized his mistake. The players called a judge and head judge Rune Horvik told them that since more than a turn had gone by, he couldn't repair the game state. Geertsen stared at him, slack-jawed and disbelieving. Budde's ended the crisis by picking up a die and putting it onto the Vampire. Giving Geertsen that take-back eventually cost Budde the game and he eventually lost the match 0-2 – Budde's first loss of the weekend.
 

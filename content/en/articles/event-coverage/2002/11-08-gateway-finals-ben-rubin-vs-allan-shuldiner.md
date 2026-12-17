@@ -44,7 +44,7 @@ archive_source:
   sha256: e9d1180ad7c11b5f9dabb444419af5a7a2af02a6d468a2d925655a41d13717fd
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pthou02/a998.jpg)
+![](https://i.ormos.uk/3d/ec/3dec369ff64ed47543a504d56f37dbb0c545551bf7648dbaf3187abc72b9eef3.jpg)
 
 When I covered this draft pod I focused on Mike Turian, Craig Krempals and Osyp Lebedowicz—all three of them lost in the first round. Ben Rubin was all the way on the other side of table drafting under the Sideboard radar. Mentioned in the coverage was Osyp's pick of [Sparksmith](https://web.archive.org/web/20021108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sparksmith) over [Insurrection](https://web.archive.org/web/20021108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Insurrection)—a card that ended up in Allan Shuldiner's deck. 
 
@@ -62,7 +62,7 @@ Ben was able to play a [Sparksmith](https://web.archive.org/web/20021108000000/h
 
 Ben – 0 Allan – 1
 
-![Goblin Taskmaster](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin+Taskmaster)
+![Goblin Taskmaster](https://i.ormos.uk/98/87/9887038669275e6c7a4b7f08062392ee2d04748f0c049adadab2b4864cc7db87.jpg)
 
 Ben elected to lead off this game and both players were satisfied with their opening hands. Both players played a [Goblin Taskmaster](https://web.archive.org/web/20021108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Taskmaster) on the first turn and they traded on the next one. Ben had another Taskmaster and Allan played a pro black [Disciple of Grace](https://web.archive.org/web/20021108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disciple+of+Grace). Ben added a morph guy on his third turn and Allan had no third turn play.
 

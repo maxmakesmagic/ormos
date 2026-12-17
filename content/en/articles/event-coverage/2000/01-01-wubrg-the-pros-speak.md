@@ -44,7 +44,7 @@ archive_source:
   sha256: 295802381060134842656352b462151b6da5fcdd0eca477764f7d393b40b8cc6
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/789.jpg)*Dave Humpherys likes blue-white*
+![](https://i.ormos.uk/f6/1d/f61da8d5ccaec0ded7e7534dc6f7fbd5b461a6679553238d116e8a35a087f793.jpg)*Dave Humpherys likes blue-white*
 
 Here is an in-depth look at what the Worlds competitors consider to be good color combinations in drafting Invasion block. First I went around to all of the tables, looking for people who caught my eye, who were regulars on the Pro Tour circuit, and who were doing well in the event.
 

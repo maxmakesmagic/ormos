@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpphi02/a938.jpg)
+![](https://i.ormos.uk/8e/86/8e864dd22db990fc1dac137e94cab8703cd8c02246d72dd74c78a8efb8ad85b7.jpg)
 
 Both of these PT stalwarts are 6-0, going into this round, but Kibler one-ups Gary: the Invitationalist and GP Top 8 fixture hasn't lost even a single game with his sleek black/red concoction.
 
@@ -92,7 +92,7 @@ Gary sided in a [Disciple of Grace](https://web.archive.org/web/20021027000000/h
 
 Gary came out of the gates with an [Elvish Warrior](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Warrior) and a [Mistform Wall](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mistform+Wall), but when Kibler played a face-down creature, Gary assumed the worst.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpphi02/a940.jpg)
+![](https://i.ormos.uk/38/af/38af0fcdbc04538190fd92a0eb853383ae284c8c477c843e31126579802406e2.jpg)
 
 "Why?" he wailed, "Why does this always happen to me?"
 
@@ -110,7 +110,7 @@ Gary glanced at his morph guy, and decided he didn't want Kibler to get anything
 
 Gary, an inch from death, had the answer: [Choking Tethers](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Choking+Tethers). He tapped four of the five creatures Kibler controlled, and ended up only taking 2 damage from the so-called "[Insurrection](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Insurrection)." Shortly thereafter he realized the error of his ways – had he not unmorphed the Alchemist, he would have gotten back a 2/2 instead of the vastly inferior 1/2.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpphi02/a939.jpg)
+![](https://i.ormos.uk/89/18/891805016c0e5d81c6a1d18477156b304587092c2d27434597d5a1a9d6baf3b1.jpg)
 
 Kibler swung in with his now two [Fallen Cleric](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fallen+Cleric)s and [Screeching Buzzard](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Screeching+Buzzard). Gary was forced to trade the Alchemist and a [Vitality Charm](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vitality+Charm) for one of the 4/2's, losing a card unnecessarily thanks to his earlier subtle gaffe. A Centaur traded with the other, leaving Kibler with just a Buzzard and Gary at 6 life.
 

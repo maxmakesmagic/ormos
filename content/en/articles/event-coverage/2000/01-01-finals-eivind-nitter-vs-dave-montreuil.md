@@ -44,7 +44,7 @@ archive_source:
   sha256: c91fd477e14131707135cdc25983a9724d095cb6acfbe29197db7a99d81af4ba
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/EURO01/776.jpg)*The Finals*
+![](https://i.ormos.uk/5a/12/5a129a2e7d216ca7e7d040e1a22489be0964518bbe91c8f3fdbe43486a2521c5.jpg)*The Finals*
 
 ### Game 1
 

@@ -44,7 +44,7 @@ archive_source:
   sha256: 337fd47b28f6aba0830cb4b451b49942c4079424850bd710752934952ae4a9ae
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/CANNAT01/985.jpg)*Michael Gurney vs. Gary Krakower*
+![](https://i.ormos.uk/9d/96/9d96a24737974f4081b7b02ffab7593dc234e7eb381fc909d30b804b5247f8e4.jpg)*Michael Gurney vs. Gary Krakower*
 
 Michael Gurney placed fifth in this tournament last year, and had a Top 8 showing at Pro Tour Los Angeles, which used the Rochester Draft format. This certainly has to make him a contender to do well today. On the other hand, Canadian Nationals is practically Gary Krakower's tournament. He has won it twice, and placed in the finals once as well. His Pro Tour finishes have been less than stellar this past year, but history could repeat itself this weekend as Krakower looks to hold the National title a third time.
 

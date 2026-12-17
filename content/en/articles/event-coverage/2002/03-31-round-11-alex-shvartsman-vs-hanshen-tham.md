@@ -44,7 +44,7 @@ archive_source:
   sha256: b2eed34f88dbafe9af6ed39a2ac2b2ba3a98ce8b8d478b7587dbd4f2a8878657
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkl02/a953.jpg)
+![](https://i.ormos.uk/d5/cd/d5cdbb3689029c78920b071737f716011e731a7f589b56e8e715c3686b565b07.jpg)
 
 Twelve-year-old Hanshen Tham has been taking names this weekend. After swashbuckling the Sealed Deck portion of the event, he's managed to hold his own at the draft tables. Unfortunately, he needs to run his table in order to reach the lofty goal of Top 8. In his way, and playing the role of dreamcrusher, is pro regular Alex Shvartsman. Experience is sure to be a factor.
 
@@ -56,7 +56,7 @@ Not for long. Shvartsman hit [Aven Windreader](https://web.archive.org/web/20020
 
 Shvartsman 1 - Tham 0
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkl02/a951.jpg)
+![](https://i.ormos.uk/63/dd/63dd6a68f370b93ab700c4a03191ac15dc436542ad7b5d6f90cf54e8d0707110.jpg)
 
 Tham kept a questionable hand of three islands and black spells for the second game, but drew out of it expertly. He still had just [Treetop Sentinel](https://web.archive.org/web/20020331000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treetop+Sentinel) against [Cephalid Sage](https://web.archive.org/web/20020331000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cephalid+Sage), [Pilgrim of Virtue](https://web.archive.org/web/20020331000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pilgrim+of+Virtue) and [Hallowed Healer](https://web.archive.org/web/20020331000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hallowed+Healer). He tried [Crippling Fatigue](https://web.archive.org/web/20020331000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crippling+Fatigue) on the Healer, only to meet [Shelter](https://web.archive.org/web/20020331000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shelter).
 

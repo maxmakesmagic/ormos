@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *by Randy Buehler* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPNOR01/FM6McCarrel.jpg)
+![](https://i.ormos.uk/cb/a4/cba4ef14ab99182142728b4b9c98fd13f1504a3913780364b94c945cc9274b53.jpg)
 
 Pro Tour New York 1999 winner Casey McCarrel went 7-0 on Saturday and went to sleep knowing he was the #1 seed entering day 2. McCarrel played blue/black/red in the Invasion sealed deck portion of Grand Prix New Orleans. That's the same color combination that was played by each of the next three players: Brian Hegsted, Andrew Diaz-Matos, and "Mighty Mighty" Michelle Bush. The fifth and final 7-0 player was Bob Stead, who finished just one place ahead of his brother Bill (who was 6-0-1). Neither Andrew Diaz-Matos, Michelle Bush or Bob Stead had any byes for this event - they earned each of their seven wins the old fashioned way. Stead didn't even drop a game until the final round of the day when Michael Long took him to game 3 before succumbing to his green/white/blue beats. Bush's performance makes her the first woman in Grand Prix history to put up an undefeated record on Day 1. 
 

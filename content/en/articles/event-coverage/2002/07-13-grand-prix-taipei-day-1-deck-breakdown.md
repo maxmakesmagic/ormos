@@ -66,7 +66,7 @@ Whether it was fear of a tide of Speculation-hate or a perception of a more-vari
 
 **Green-Red-White Beatdown - 13**
 
-![Anurid Brushhopper](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Anurid+Brushhopper)
+![Anurid Brushhopper](https://i.ormos.uk/43/2d/432d4e04319105e039322b14e4e32d7648cd3477ae99f236ae4a4eaa8326786d.jpg)
 
 *Judgment*'s wealth of green and white powerhouses are hard to resist. So is [Flametongue Kavu](https://web.archive.org/web/20020713000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flametongue+Kavu). The resulting match is a beatdown deck par excellence. [Anurid Brushhopper](https://web.archive.org/web/20020713000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anurid+Brushhopper), [Phantom Centaur](https://web.archive.org/web/20020713000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phantom+Centaur), [Sylvan Safekeeper](https://web.archive.org/web/20020713000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Safekeeper), and the game-ending [Glory](https://web.archive.org/web/20020713000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glory) appear in various quantities.
 
@@ -76,7 +76,7 @@ Whether it was fear of a tide of Speculation-hate or a perception of a more-vari
 
 **Trenches - 12**
 
-![Fledgling Dragon](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fledgling+Dragon)
+![Fledgling Dragon](https://i.ormos.uk/b5/fb/b5fbc82a6545309a1cd70dab6e2953899d9e5acae09618af228c249eb097c9d0.jpg)
 
 Owing a great deal to Eric Taylor's Champion Grand Prix - Milwaukee design, these are updated to abuse the power of [Cunning Wish](https://web.archive.org/web/20020713000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cunning+Wish). Their tricky manabase can mean disaster against a dedicated beatdown deck, but with many potent weapons against other decktypes they seem to be holding their own. [Opposition](https://web.archive.org/web/20020713000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Opposition) and [Flametongue Kavu](https://web.archive.org/web/20020713000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flametongue+Kavu) are common deviations. [Fledgling Dragon](https://web.archive.org/web/20020713000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fledgling+Dragon) and [Urza's Rage](https://web.archive.org/web/20020713000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urza%27s+Rage) are the alternative kills of choice.
 
@@ -124,7 +124,7 @@ Monsters and [Pernicious Deed](https://web.archive.org/web/20020713000000/https:
 
 **Solitary Confinement - 3**
 
-![Genesis](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Genesis)
+![Genesis](https://i.ormos.uk/1a/6b/1a6b91c1e1eb90bafc5b08dad103379e9909f2c9dc2bb76492b21af637a70074.jpg)
 
 The new style lock deck. [Genesis](https://web.archive.org/web/20020713000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Genesis) lets the upkeep be paid indefinitely.
 

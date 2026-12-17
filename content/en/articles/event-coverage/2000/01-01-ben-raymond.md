@@ -44,7 +44,7 @@ archive_source:
   sha256: dd46fee17f9ded56cc0e7bc7555631d772adc6171ad3f7f5bc63a6923ec1091f
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/CANNAT01/751.jpg)*Ben Raymond*
+![](https://i.ormos.uk/bd/eb/bdebb32a1963e8674d386b06adc6ddf55502a3cd0ddece6d684cd867c13c7ebd.jpg)*Ben Raymond*
 
 Ben Raymond is one of the talks of the tournament. The 29-year old nutritional consultant came to the event unqualified and in one weekend made his first two Top 8 finishes in a Magic tournament - first qualifying through the Canadian Open and then moving into the Top 8 of Nationals for an impressive undefeated record in Standard for the weekend. Before this weekend, his best finish in a big event was Top 16 of 1998 Canadian Nationals.
 

@@ -44,7 +44,7 @@ archive_source:
   sha256: 1f88a2dc6682297573a37b34f2ee719d5c469b8d9de0875997eacbbbabfb75aa
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/799.jpg)*Kai Budde vs. Brian Davis*
+![](https://i.ormos.uk/b0/76/b076d9cf8bc15ab19e1635548747d11d7d954acb396e9cf46e4e5cf447f0f555.jpg)*Kai Budde vs. Brian Davis*
 
 ### The Matchup
 
@@ -56,7 +56,7 @@ This report, as our more astute readers can imagine, will be short. Not even thi
 
 ### The Match
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/801.jpg)*Brian Davis* Brian's first play was a Helionaut, which should bring our slower readers up to speed on the expected final outcome. It swung once before Kai clogged up the skies with a Glimmering Angel, followed by a Standard Bearer, followed by a Hunting Drake (to Time Warp via Brian's tardy Llanowar Knight), followed by an Aurora Griffin.
+![](https://i.ormos.uk/4a/2d/4a2d0dae9e3fef500ed9bc1d5e167e6bc34f6d109d83b6c2b1f8762c3d57c21e.jpg)*Brian Davis* Brian's first play was a Helionaut, which should bring our slower readers up to speed on the expected final outcome. It swung once before Kai clogged up the skies with a Glimmering Angel, followed by a Standard Bearer, followed by a Hunting Drake (to Time Warp via Brian's tardy Llanowar Knight), followed by an Aurora Griffin.
 
 Brian's midgame creatures - Benalish Trapper, Alpha Kavu, Enlistment Officer, and that errant Llanowar Knight - found a champion in Fungal Shambler. (The Helionaut filtered for black.) But before this reporter could rally the crowd to the cheer, "Helionaut wins! Helionaut wins!" Kai showed what a blue-white deck can do in an Apocalyptic age: Order.
 
@@ -64,7 +64,7 @@ The American's Rushing River could only delay the continuing air assault . . . a
 
 In game two, Brian chose to draw first, since Kai had chosen to draw first in game one. It didn't help much. On turns three through six, Kai played out:
 
-*   ![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/800.jpg)*Kai Budde* Coastal Drake
+*   ![](https://i.ormos.uk/ba/6f/ba6ff004342fa523b9b66095434e685ca54bee20b0f4292e579dccdaedb82cf9.jpg)*Kai Budde* Coastal Drake
 *   Coalition Honor Guard
 *   Hunting Drake (Brian had dared to play an Urborg Elf)
 *   Wayfaring Giant

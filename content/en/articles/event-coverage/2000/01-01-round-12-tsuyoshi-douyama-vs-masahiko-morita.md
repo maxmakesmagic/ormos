@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi01/903.jpg)*Masahiko Morita*
+![](https://i.ormos.uk/6e/ee/6eeeb6693eddea55abe0e630c5f29cedbd898a5424b11e9e38e99d4a2df60b26.jpg)*Masahiko Morita*
 
 Nothing spells trouble like teammates forced to play one another. Particularly when they're as strong as these two. Tsuyoshi Douyama is last year's National Champion, and both he and Masahiko Morita appeared in the Top 4 teams of Grand Prix Yokohama, albeit separately. Morita was with Poor Shark, and Douyama ran with Voice of Soul. In fact, the list of Morita's Top 8's is extensive.
 
@@ -61,7 +61,7 @@ Douyama threw caution to the wind and sent his troops. Muscle Burst took down th
 
 Morita calmly tapped five and played Beast Attack. He untapped and made another. On the next attack, Douyama let them both by, and Rites of Initiation for three ended the game.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi01/902.jpg)*Tsuyoshi Douyama*
+![](https://i.ormos.uk/8c/d1/8cd10f3070c297f4f877e46ad2729fe0c0e311ea272b9a00cecc6916002e274f.jpg)*Tsuyoshi Douyama*
 
 Game two was just as vicious. Morita led with Dwarven Grunt and Krosan Avenger. Douyama made way for his Fledgling imp with Firebolt. Morita's Springing Tiger posed a more significant problem. Douyama made Barbarian Lunatic and flew over for two damage.
 

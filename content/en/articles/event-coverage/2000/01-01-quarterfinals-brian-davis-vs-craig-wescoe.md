@@ -46,7 +46,7 @@ render_recovery: []
 ---
 ### Game 1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPMINN01/903.jpg)
+![](https://i.ormos.uk/8b/25/8b25dc9883f2d99bb183b6b8b06964927d5ad05c963d8b4cddbcc5946a34f8be.jpg)
 
 Davis was forced to take a mulligan, but his six card hand was solid, providing him with a way to obtain Domain status quickly. He started off with [Lay of the Land](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lay+of+the+Land) and a [Worldly Counsel](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Worldly+Counsel). In the meantime, Wescoe summoned a [Meddling Mage](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Meddling+Mage), naming [Collective Restraint](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Collective+Restraint). "I love you, Chris Pikula!," he announced. Davis cast a [Sunscape Familiar](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sunscape+Familiar), preventing Mr. Pikula from dealing any damage.
 
@@ -58,7 +58,7 @@ Davis spent quite a bit of time thinking about his next move. He left an Island 
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPMINN01/902.jpg)
+![](https://i.ormos.uk/8c/3c/8c3c8069a766b98165f78bf5f55f30e1307e0848a289f37f71816ecc5e6ffbeb.jpg)
 
 Davis opened with [Sunscape Familiar](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sunscape+Familiar) and [Chromatic Sphere](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chromatic+Sphere). He kept a hand with no blue mana, but the rest of his cards were blue. Fortunately for Davis, he found an Island just in time, cycling the Sphere for blue mana and casting a [Worldly Counsel](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Worldly+Counsel). In the meantime, Wescoe summoned a pair of [Goblin Legionnaire](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Legionnaire)s, able to get some damage past the wall. A second wall entered play, and Davis [Gainsay](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gainsay)ed an attempt to cast [Jilt](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jilt) on both of them. Things were looking good for Davis, until Wescoe played his sideboard bomb - [Mask of Intolerance](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mask+of+Intolerance). Davis lost the counter war over the artifact, and it dealt three points of damage to him during the next upkeep.
 

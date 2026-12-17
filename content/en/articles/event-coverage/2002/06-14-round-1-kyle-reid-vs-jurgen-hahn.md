@@ -75,7 +75,7 @@ With no mulligans on either side, Game 2 was assured to be a more civilized affa
 
 Hahn madnessed out an Arrogant Wurm in respnse, threatening Gainsay with two mana. Reid dropped [Force Spike](https://web.archive.org/web/20020614000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+Spike). Hahn shrugged and paid. The Spike was the fourth card in Reid's graveyard, letting him Demise the Wurm.
 
-![Merfolk Looter](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Merfolk+Looter)
+![Merfolk Looter](https://i.ormos.uk/36/c9/36c92bca6d3cb3d2a8a42540a8538ba6eebc849741f9b62fb3b3ddb73a8ff3f8.jpg)
 
 [Nantuko Blightcutter](https://web.archive.org/web/20020614000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nantuko+Blightcutter) joined Hahn's team, and he started taking big chunks out of Reid's life total. A Fact or Fiction gave Reid more options, but they just served to keep fresh troops off the board. Another Delusions brought Reid to twenty-two. Hahn just kept swinging. Repulse sent the Blightcutter home, but Reid had no counter for it on the way back. He scooped it up.
 

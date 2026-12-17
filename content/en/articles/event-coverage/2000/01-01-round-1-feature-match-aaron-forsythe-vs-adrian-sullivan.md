@@ -44,7 +44,7 @@ archive_source:
   sha256: d10b5630435bbfdc53c0f184aa0516535ea88fb6cd03cdafdd0301b6ef737523
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/USNAT01/947a.jpg)*Aaron Forsythe vs. Adrian Sullivan*
+![](https://i.ormos.uk/41/a6/41a6bd2cfa4626ba26ff6198e4933e2cbb523ec6428b0d1e3bcd13aefc44aea9.jpg)*Aaron Forsythe vs. Adrian Sullivan*
 
 Adrian Sullivan is comparable to a traveling circus. His flamboyant personality and penchant for rogue decks make him a player that people want to watch. He was matched up against Pro Tour good guy Aaron Forsythe. The two sat next to each other for the draft, in fourth and fifth seats.
 
@@ -56,7 +56,7 @@ The absence of a ridiculous flow of bears forced Forsythe to look to Serpentine 
 
 Sullivan was excited about the power of his deck. He went into the draft expecting to draft a much lower curve, with lots of one-drops and creature enhancers, but the quality cards were too good to pass up. Forsythe was naturally dismayed, seeing the black-red he was handing to Sullivan and ending up with a lesser deck as a result. The two headed to the feature match area, shuffled up, and began.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/USNAT01/944a.jpg)*Aaron Forsythe*
+![](https://i.ormos.uk/8d/7f/8d7f5e32e9a3d296176e832f510eca662c96bc9b2a5c32480c0adf0d88e7db53.jpg)*Aaron Forsythe*
 
 Sullivan was delighted with his opening hand. Forsythe, less so. He went to six. Sullivan blazed the table with Thunderscape Apprentice and Hate Weaver, but Forsythe's bear line was at the ready, and a Llanowar Knight held Sullivan up. Ravenous Rats took a Singe from Forsythe. He retorted with a Thornscape Familiar, a Zap for the Weaver and a second Knight. When the Rats traded for the Familiar, the board looked to be in Forsythe's favor.
 
@@ -66,7 +66,7 @@ Now the two were racing: Forsythe's two Knights against Sullivan's Shambler and 
 
 Things were not going Forsythe's way in Game 2. He was without forests for the first five turns, and the only spell he played was a Zap on Sullivan's Thunderscape Apprentice. Sullivan played his head like a bongo drum, sending with Hooded and Caldera Kavu and dropping him to six in short order.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/USNAT01/948a.jpg)*Adrian Sullivan*
+![](https://i.ormos.uk/37/0b/370bc7ab972bd5189adc4ea8c11cf897965d7b8cfc1b14f3115852fe3b7dc781.jpg)*Adrian Sullivan*
 
 Finally he drew into Rith's Grove to power up a Fertile Ground, which in turn busted out Pincer Spider. Sullivan threw on the hood and sent both creatures. Forsythe's best surprise was a Singe to take down the Hooded Kavu. Said Forsythe, "I'm pretty sure this isn't going to help me.", and he was right. Sullivan had Terminate in reserve. Facing lethal damage, all Forsythe could muster was the sentence "Aw, I thought I was in it, too."
 

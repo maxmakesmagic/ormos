@@ -44,7 +44,7 @@ archive_source:
   sha256: 571766f1c6084fc4f49ca7b5dd76398127c14313a2e57063ab66b214b8ed0094
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/731.jpg)*Jon Finkel vs. Gab Tsang*
+![](https://i.ormos.uk/13/82/1382c22dd86877f960c7791d3a4ef7b3b67abab6de86299ab740d655b80ae8d5.jpg)*Jon Finkel vs. Gab Tsang*
 
 The final day of the Swiss got off to a roaring start with a revenge match from yesterday's first draft. Yesterday, the Canadian Ghost of Magic Past Gab Tsang got the better of Magic's Poster Boy, Jon Finkel, with the oft-maligned Death Bomb dealing the killing blow. Now they had to fight in the recently muddied waters of Extended.
 
@@ -58,7 +58,7 @@ Finkel's Kegs grew, and he exploded one on the Ogre, Counterspelling a Briar Shi
 
 The relentless Boa snuck past the mobile machinegun, dropping Finkel to six. Finkel tried to get Tsang's hopes up by reaching for his library, but smiled and pitched Force Spike. He shot the Elite and attacked. Tsang came in again, bringing The Machine to four. He thought hard, and added an Elvish Lyrist to his team. Finkel dispatched it at end of turn.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/732.jpg)*Jon Finkel*
+![](https://i.ormos.uk/0b/74/0b7447781123fcf2abcc5eee0e50d3a48d7321e38341bf956c597e8c50f34cb1.jpg)*Jon Finkel*
 
 The match was joined by Magic Debutante Chris Pikula, who did a double-take at the Veiled Serpent in play. The Meddling Mage was taken aback. "Main deck? Whose idea was that? I want to know who's to blame!" Finkel put on a sly grin and said "It's called Baby Bluey."
 
@@ -74,7 +74,7 @@ Finkel played a second island. He sucked up three from Tsang's army and let the 
 
 It was no matter at all. With a throng of four 1/1's knocking at his door each turn, Finkel packed up his cards in short order.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/733.jpg)*Gab Tsang*
+![](https://i.ormos.uk/f1/57/f1577324625ec959400ef6cc3c9c6bf99fd4b18acfd7ed8fd85e7322ca063255.jpg)*Gab Tsang*
 
 Tsang was slow off the mark in game three, forced to Spirit Guide out a River Boa on his first turn. Finkel let it happen, then Submerged when Tsang tried for a Briar Shield. He further frustrated his game by Boomeranging his Rogue Elephant. He added a Veiled Serpent to his defense.
 

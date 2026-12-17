@@ -52,7 +52,7 @@ Jan started first, and both players revealed that they were playing the same col
 
 At least both players had all their colors of mana, so they could have a game. Antoine's Nightscape Familiar was Strafed, and then Tomcani began to play creatures, first a Pouncing Kavu, then a Duskwalker both with kicker.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gppra01/900.jpg)*Jan Tomcani*
+![](https://i.ormos.uk/c6/41/c6416d708a702aee617b3791f32361471438e74148d6d30ecd7c29e96b1a2804.jpg)*Jan Tomcani*
 
 Antoine killed the Kavu and a Lightning Dart in Jan's hand with Void, after first checking that he couldn't kill both creatures with a Void for five. He played two Sea Snidds but these were incapable of blocking Duskwalker. Ruel did have an answer for the 3/3 though, when he drew another land allowing him to cast Soul Burn on it. The Snidds then began to beatdown.
 
@@ -68,7 +68,7 @@ Jan tried to give it Mourning, and Antoine paid a life to immediately return it 
 
 Jan had nothing else to do - his cards in hand were Tribal Flames, and Vodalian Serpent which he then had to discard when Ruel played Thunderscape Battlemage with kicker. Nevertheless Antoine was still in trouble - he could not deal a Pouncing Kavu that Jan drew - even though Jan had to sacrifice his Morgue Toad to pay it's kicker due to not having a second Mountain out.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gppra01/899.jpg)*Antoine Ruel*
+![](https://i.ormos.uk/d9/f7/d9f7bb362b59c8755c2c81be47b1d0bc7ae6b8d680e09e82ecb150b86a4e26b0.jpg)*Antoine Ruel*
 
 Antoine didn't have a way to stop the 3/3 First Striker, his creature selection of Arctic Merfolk, 2/2 Battlemage, and Sea Snidd could not kill it, and while Ruel drew lands, Jan, who had only five land in play, drew Duskwalker and then Sea Snidd to tilt the creature battle even further in his favor.
 

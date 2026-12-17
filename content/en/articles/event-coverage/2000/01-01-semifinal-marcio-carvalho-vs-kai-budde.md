@@ -44,7 +44,7 @@ archive_source:
   sha256: c2ac277c9d0a811d3ae7403286afe9ffae96481a69dc27fee9adf21306adb7d1
 render_recovery: []
 ---
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gplis02/a972.jpg)*Marcio Carvalho* Sligh against Oath. The matchup that we have known in a thousand different configurations for as long as Oath has been an Extended card. On one side the undisputed best player in the game. On the other a small kid with great confidence and a knack for trash talking.
+![](https://i.ormos.uk/f3/82/f38293b85cb86b63891e1202a3dd3911f2ba28977fe3eeee3aa01e3ebee18db2.jpg)*Marcio Carvalho* Sligh against Oath. The matchup that we have known in a thousand different configurations for as long as Oath has been an Extended card. On one side the undisputed best player in the game. On the other a small kid with great confidence and a knack for trash talking.
 
 Kai: "So are you going to put up a fight?"  
  Marcio: "Yup. I beat Mello and I'm going to beat you."  

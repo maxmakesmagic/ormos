@@ -56,7 +56,7 @@ In my case, looking out for the well being of the team that represents my stores
 
 Being sponsored by YMG has never been a big money deal. I give my players some product, more at cost if they needed it, access to cards, and my help with deck design and testing (whether I’m qualified for the event or not).
 
-![](http://www.wizards.com/sideboard/images/pthou02/405.jpg)
+![](https://i.ormos.uk/20/a8/20a8a43c14ef1079fd035d880c09a6b96cc57e58f148816f81f5c674447f2351.jpg)
 
 When I first started sponsoring players, I had a simple rule: you had to be a player at my store to be sponsored. I felt this was the best way to represent my shop. For some store owners, a policy like this would mean they wouldn’t have access to much talent, but I was fortunate enough to have a local player base that included Darwin Kastle and David Humpherys, among other talented folks. 
 
@@ -66,7 +66,7 @@ This rule found its exception quickly. Darwin Kastle wanted to work with Justin 
 
 This completed the core of team YMG: Justin Gary, David Humpherys, Darwin Kastle, and myself. Calling these players the core of the team is not to diminish the role and contributions of the other members (players like Chad Ellis, Chris Senhouse, and Danny Mandel); I’m defining core members as long term members solidly on the gravy train. 
 
-![](http://www.wizards.com/sideboard/images/pthou02/964.jpg)
+![](https://i.ormos.uk/d1/ab/d1abed9c182599a3e3780cd58e963632ae4841f9ab285c8821179932c52c800f.jpg)
 
 This was a wonderful team to be on. Our close proximity and frequent face-to-face testing (with lots of commuting for Justin) made us friends first and teammates second. I think this is how the intense feelings of camaraderie we share came about. It sounds corny, but the Your Move Games team feels like an extended family.
 
@@ -90,7 +90,7 @@ Justin's high profile landed him skilled teammates: Mike Long and Brian Schniede
 
 The following year, Justin paired up with Magic powerhouses David Williams and Bob Maher to form team “The Fix”. They kicked butt in sealed deck, but this group just didn’t have the team draft synergy going on. The only match they won on Day 2 came when a member of the opposing team spilled a drink (which was banned in the tournament area) and they got a critical game loss.
 
-![](http://www.wizards.com/sideboard/images/ptbos02/913.jpg)
+![](https://i.ormos.uk/87/a5/87a53c5fda5067450cdd9b4f0b4351d5ba11eb92c92e0e0cae81df52e1069786.jpg)
 
 Finally, Justin found a little team magic for the third Team PT with Illuminati ( Zvi Mowshowitz and Alex Shvartsman). They made the Top 4, and Justin finally had a team he was happy with. These three have been playing together ever since. 
 

@@ -44,7 +44,7 @@ archive_source:
   sha256: 1a190a4ff65729c9ff7c211a48770ec2fd25af64758c44bec0410190291bd3c3
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/MASTERSCHI00/780.jpg)
+![](https://i.ormos.uk/45/c8/45c804e769fed2b9055d73a2e4f4bb04276680aab792266dfcbfca713ef9d3e5.jpg)
 
 Jon Finkel was worn out. A full day's worth of Magic had put him at the top of the standings for Pro Tour Chicago. Before he could rest, however, he had to draft and play the first round of the final eight for the Chicago Masters. It might not be a coincidence that he drafted a Black/Red deck focusing on playing early creatures and removing opposition. Packing many powerful spells, including Ghitu Fire, he felt he was in good shape.
 
@@ -52,7 +52,7 @@ Mike Bregoli was less pleased with the result of his draft. With his neighbors c
 
 Game one was a complete fracas. Both players stuck to their offence, casting quality creatures and attacking all out. Finkel's removal-rich deck didn't seem to be delivering the goods, only a Mourning for Bregoli's Razorfoot Griffin, and Bregoli's Serpentine Kavu gave him little option but to trade his Cinder Shade for it. Both players slowed their play, analyzing the board carefully.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/MASTERSCHI00/787.jpg)
+![](https://i.ormos.uk/3b/42/3b42ab1b448363e56d10c9a951bfbca670bfe9ed10534ca4746bd6f09123f32b.jpg)
 
 With both players at low life, Bregoli had a Thornscape Apprentice locking up Finkel's Maniacal Raged Phyrexian Battleflies. Finkel attacked with his Urborg Phantom, and Bregoli let it through, leaving himself at three. Finkel couldn't capitalize. He mustered a Phyrexian Slayer, but that left him only two blockers to Bregoli's Kavu Climber, Kavu Scout and Apprentice. Finkel traded his Slayer for the Scout, dropping to two life. Bregoli played Keldon Necropolis and finished him off.
 
@@ -60,6 +60,6 @@ Game two was more of a slaughter. Finkel played an early Firebrand Ranger and us
 
 Game three began more like game one, with unopposed creature combat. Bregoli stepped into the Think Tank on his third turn, facing down a Firebrand Ranger and an Urborg Phantom with only a Benalish Trapper. Eventually, he decided to tap out for Kavu Runner and attacked. Finkel returned the favor and summoned a Phyrexian Slayer. Bregoli sent in the clowns and cast a Serpentine Kavu.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/MASTERSCHI00/789.jpg)
+![](https://i.ormos.uk/d8/f4/d8f4816c7216ce6d44b0db763e1e3841624d11d9907ad19e586e99a7c33ca898.jpg)
 
 Finkel went for the gusto. Doubling up Maniacal Rages on his Phantom he attacked for nine. Bregoli took it and stepped back into the Tank. His final plan was to attack with the Serpentine and Runner, playing out Keldon Necropolis and Kavu Scout, hoping Finkel had no removal. Finkel played out Cinder Shade, pumped it to 2/2 and removed the Scout, attacking for the win.

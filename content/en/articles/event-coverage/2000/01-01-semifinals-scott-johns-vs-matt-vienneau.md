@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *by Randy Buehler*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPBOS01/168.jpg)
+![](https://i.ormos.uk/15/ca/15ca57edc1e81ba8ff6a9ddc15f466a94051b840a1e70724e63ceafb9137c192.jpg)
 
 According to Aaron Forsythe, "Old people are mizing Magic." Coming on the heels of 35-year old Mike Pustilnik's win at Pro Tour Los Angeles, the semi-finalists are 28, 28, 32, and 50 years old! (That's an average age of 34.5.) The two "kids" squared off in one semi-final where Mindripper editor and Pro Tour New York 2000 co-champion Scott Johns took on Grand Prix Dallas champion Matt Vienneau. Johns - a Top 8 fixture in the very early days of the Pro Tour is actually the youngest player left. 
 

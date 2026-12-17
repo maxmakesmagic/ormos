@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptbos02/a955.jpg)
+![](https://i.ormos.uk/ac/24/ac2462d4bc3eea785875a17cbebf3abd43294650f8c3e6cf6609c78cfa018a03.jpg)
 
 Grand Prix New Jersey was the only team Grand Prix this year aside from Nagoya. Even though established teams such as Illuminati and Your Move Games showed up, The Jokas walked away with the championship. More importantly, due to the restructuring of Team Masters qualifications, The Jokas earned a trip to Vienna, where they are guaranteed even more money. Yet, even though Kyle Rose is well known for his Pro Tour and US Nationals Championships, his teammates Woods and James were essentially unknown headed into that Grand Prix. Needless to say, they established themselves as top-level players with their victory, and no one should be surprised to see these three players continue their success.
 

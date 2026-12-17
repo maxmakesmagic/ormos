@@ -52,7 +52,7 @@ render_recovery:
 ---
 **Wachter:** What exactly happened at The World Series of Poker? Everyone knows you had a good outing but there's been a lot of confusion from people who visited the website and were like "I didn't even see him listed, he's lying!"
 
-![](http://www.wizards.com/sideboard/images/MI00/778.jpg)
+![](https://i.ormos.uk/a2/40/a24064be3e1ed3a8fc369496515697f8532c087b15e7658ad945cd3a4354d89e.jpg)
 
 **Pikula:** There's some confusion about The World Series of Poker. The World Series of Poker is a month and a half long series of Poker tournaments, where every couple of days there's a premiere tournament. There are about 25 of them every year, with different formats and different buy-in amounts. They're all considered prestigious tournaments, but the final event which is a $10,000 buy-in no limit Hold 'em tournament is what the general public thinks of when they think "World Series of Poker". The final event is considered the main event, but these other 25 tournaments before it are considered... those other tournaments are almost all bigger than any other tournaments there are. Of those 25 tournaments, there are probably 25 of the 40 biggest tournaments a year in Poker. I came in tenth... I made the final table at one of them, which is kind of like the equivalent of a Pro Tour or Grand Prix Top 8... somewhere between a Pro Tour Top 8 and a Grand Prix Top 8. Unfortunately the prize structure is much steeper than it is in **Magic**. First place was $96,000, and tenth place was $3,700, so it would be like at a Pro Tour if first place got $80,000, and eighth place got $2,000 or something. It's pretty steep.
 
@@ -98,7 +98,7 @@ render_recovery:
 
 **Wachter:** What was it like doing commentary at Pro Tours?
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/MI00/861.jpg"><br><i>To say that Chris is a character would be something of an understatement.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/a1/5f/a15f7595a7a15d778dd7cb57ef0cccc534ac118f48171771aa5fd7ffed8d6d57.jpg"><br><i>To say that Chris is a character would be something of an understatement.</i></td></tr></tbody></table>
 
 **Pikula:** I really enjoyed it for the most part. It's a lot harder than most people think it is. You hear a lot of stuff from people when you make mistakes, but they don't realize that you're lacking certain information and you're trying to be entertaining at the same time. Sometimes you make a lot of mistakes and sometimes people give you a hard time, but it's really fun. The two commentaries where Dave (Price) was in the Top 8 at Pro Tour LA where he won and then U.S. Nationals were really fun to do.
 
@@ -150,7 +150,7 @@ render_recovery:
 
 **Wachter:** You have a reputation for being quite the storyteller at Pro Tours.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/MI00/879.jpg"><br><i>Old nemeses.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/0f/54/0f54f96c37b0809f2b207b7b34860ed84ff6fb66fc5e74a6d607879afdf02704.jpg"><br><i>Old nemeses.</i></td></tr></tbody></table>
 
 **Pikula:** I am quite the storyteller, but I'm a very bad impromptu storyteller. Like people will come up to me and ask me to tell a good story, and I can't. But if something fires me up, I take hold of something and just run with it. I tell a lot of stories at events, but never under orders to tell a story.
 

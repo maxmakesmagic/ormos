@@ -44,7 +44,7 @@ archive_source:
   sha256: d3d7801326cd7b688d2fb5ea8500567b3a84f76d44a68cb4a01e2d280ecf89d4
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/euro02/a898.jpg)
+![](https://i.ormos.uk/d6/29/d62987a1adf67235b2b5dd8661430f51c121c4c1833f6d85a2c1e2fc61cf7bb3.jpg)
 
 It ended the same way a lot of Standard games have ended in the last few months: a huge Psychatog cruising through an Upheaval-swept table. In the last day of this Standard format, and despite all its naysayers, Mr. Teeth took yet another title. With the best **Magic** player looking over his shoulder the entire time David Brucker did not waver through the long games: he knew his deck would pull him through.
 
@@ -54,7 +54,7 @@ The buzz going around the room right before the semi-finals wasn't about the mat
 
 Perhaps a bit shaken by his national football team result (not performance), Brucker didn't come back as impressive as in had been in the first two games of his match. He had taken those two from Victor van den Broek but stumbled in the next games. In a very dramatic ending he managed to find the perfect answers at the perfect time to take the last game.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/euro02/a774.jpg)
+![](https://i.ormos.uk/fa/76/fa7697fc90ed58e2f195c2c16370f1a87f08f3e02cd3d5911eaf5a368b22f59e.jpg)
 
 So we had one finalist. On the other table Christophe Haim tried what many thought was impossible: defeating Trenches with Green-Blue-Red Madness. Still, the Frenchman found a way to reach the finals.
 

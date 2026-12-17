@@ -44,7 +44,7 @@ archive_source:
   sha256: da9880056061d79afd652d8f4ea30e836ecfbad3864de0ff4e84c7d88d7ca02a
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/TeamUkraine.jpg)*Team Ukraine*
+![](https://i.ormos.uk/49/75/4975751cdd5ed94d79a2ffd541d08f28a3bd0610b4674bece182e9db9b04315b.jpg)*Team Ukraine*
 
 Like much about the life in former USSR, playing Magic at the highest levels there is a struggle. Economic conditions prevent much of the populace that might be interested in the game from playing it, and those who do play Magic are often unable to travel outside of their country to compete on the Pro Tour.
 

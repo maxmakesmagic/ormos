@@ -71,7 +71,7 @@ Elarar- 0 Gerstl- 1
 
 Elarar went first, and played a second turn Rishadan Port, which was used on Gerstl's upkeep. Rishadan Airship came out on turn three, and Gerstl answered back with a Thornscape Battlemage without kicker, which was countered with an alternate casting cost Daze. The Airship flew over for three damage, and Elarar cast Chimeric Idol. A second Idol joined up, and Elarar attacked with an Idol and an Airship. However, there was a dispute, as Jay may have forgotten to tap all his lands before attacking. Mike Donais gave Elarar a warning, and his Idol was allowed to attack. However, it died to Urza's Rage before it could deal damage.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/CANNAT01/848.jpg)*Jeff Gerstl*
+![](https://i.ormos.uk/7f/67/7f67cd3851292a1f7a829e6f96c377e94d8c33bdc80e8e49358f75d4de7be39a.jpg)*Jeff Gerstl*
 
 To make matters worse, a Thornscape Battlemage was played with both kickers, taking out the Airship and the Idol. Gerstl continued to build up his army with Blastoderm, and Elarar tried to slow things down a bit with Wash Out on green. The Blastoderm came back down and attacked for five on the following turn, and Gerstl dropped a Fires of Yavimaya, which was Foiled. He then played a second Blastoderm, which resolved. Elarar took his turn and once again played Wash Out on green, bouncing back both of the 'Derms.
 

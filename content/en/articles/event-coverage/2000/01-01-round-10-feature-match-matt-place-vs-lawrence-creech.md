@@ -44,7 +44,7 @@ archive_source:
   sha256: 7190f3a6418dea5dc3b07bf63bb06117ae58ba06c4ef3ada7b19535f5dc6b3cc
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/622.jpg)*Matt Place vs. Lawrence Creech*
+![](https://i.ormos.uk/d8/99/d899bc777b8ade4f91e8a2329a26618ff03efaa00c1b5257e01ac562d6294b87.jpg)*Matt Place vs. Lawrence Creech*
 
 Contrary to any rumor you may have heard, The Sideboard is not featuring Lawrence Creech in hopes of sabotaging his career. The Rookie of the Year leader doesn't see it that way. He is 1 for 5 in games his two previous Features. That's got to be good news for his opponent, Matt Place, the Ghost of Pro Tours Past.
 
@@ -62,7 +62,7 @@ Place held back for a turn, then cleared the way by tapping Creech's Golem durin
 
 The two matched creatures in the early turns of Game 2. Creech led with a Visionary and Place matched him with a Benalish Trapper. Creech made a Benalish Lancer, and Place answered with Morgue Toad. Creech's kicked Ardent Soldier didn't look so good next to Place's Mire Kavu, but he made a Galina's Knight. Kavu Runner, Thunderscape Apprentice and kicked Pouncing Kavu brought the board complexity to a fever pitch.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/623.jpg)*Matt Place*
+![](https://i.ormos.uk/27/40/2740afded3bd31f4de36f90c5d8e9609a8985ea4b1b8e698584f29bed5f73217.jpg)*Matt Place*
 
 Creech enchanted his Ardent Soldier with Wings of Hope, making a formidable weapon. He removed the only opposition, the Trapper, with a kicked Magma Burst, also destroying the Mire Kavu.
 
@@ -78,7 +78,7 @@ Creech was too busy making Benalish Heralds and sending with his Drake. This let
 
 They traded next turn. Place put an Exotic Curse on the Heralds, but only one of his four lands was basic. He had out mountain, Treva's Ruins, Irrigation Ditch and Urborg Volcano, a pure five-color special.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/624.jpg)*Lawrence Creech*
+![](https://i.ormos.uk/72/fe/72feee384b405456420efd6e8821c68100b45ad41669c09c4bb394812d30fcf9.jpg)*Lawrence Creech*
 
 Creech played an unkicked Ardent Soldier, leaving mana up to activate his Heralds, and watched as Place played a Crosis's Catacombs and responded to the trigger with Magma Burst, sacrificing the Catacombs and Irrigation Ditch. This left Creech with just the Soldier. 
 

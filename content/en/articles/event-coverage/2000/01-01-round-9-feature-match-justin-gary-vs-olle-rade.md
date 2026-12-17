@@ -44,7 +44,7 @@ archive_source:
   sha256: 79433ecb08f0a9e51eea0c6ee4d1eba012e86a08a10f04f692a459b662531cdb
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/643.jpg)*Justin Gary vs. Olle Råde*
+![](https://i.ormos.uk/b2/1e/b21eb660d5d805754c8af21f62c9a5f462e9ea00af25e45f8e278a04264d6bf6.jpg)*Justin Gary vs. Olle Råde*
 
 Both players sat down at the table not feeling too impressed with their decks, despite having won their last rounds. Justin was playing a r-b deck with a couple of green cards in - a Shivan Wurm being the major feature of the deck, having won both games by itself in his round 8 match. Olle was playing (not surprisingly) a blue deck - u-w with loads of Hobbles and Pollen Remedies.
 
@@ -56,7 +56,7 @@ Olle won the toss and elected to play first, making the first play on turn 2 - a
 
 Gary had to start re-deploying his creatures then, which was a reasonably slow process, whilst Råde made a Tower Drake, and then gained card advantage with a Silver Drake bouncing the Tower Drake to get rid of a Mourning Gary had laid on it, and tapped out to do so.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/645.jpg)*Justin Gary*
+![](https://i.ormos.uk/d8/bf/d8bfb40af7b1b296467111e4e9180aee283a85e18e60c8577aae3d7c03a50c08.jpg)*Justin Gary*
 
 Things started to go wrong for the Scandinavian from this point. First his Transport blocked the Viashino Grappler, then the Grappler was Death Bombed to kill the Trapper, leaving him with only a Silver Drake in play. Despite the Stone Kavu on the table Olle started trying to race - attacked with the Drake then made a Lotus Guardian. Plague Spores soon dealt with this though, so Gary could swing back with the Stone Kavu and bring the life totals to an even 14. Still feeling like he had the offensive advantage Råde once again attacked with the Silver Drake and then made his Tower Drake again. Justin then cast Sinister Strength on his Kavu and served unblocked for 9 then Terminated the Silver Drake.
 

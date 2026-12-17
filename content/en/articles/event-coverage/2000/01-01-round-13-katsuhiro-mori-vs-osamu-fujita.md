@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsen01/922.JPG)
+![](https://i.ormos.uk/1a/6a/1a6a4b169fc1dc9990c606866d6a97d359034149ca96081884ea603c479ac4ca.jpg)
 
 Katsuhiro Mori is among the elite who have a title with "Of the Year" in it and is often referred to as "Roy". He recently placed 9th at Worlds. In addition, he's a key player in Japanese powerhouse Team ANCHANS. But facing him on the other side of the table is his fellow ANCHANS teammate and Limited specialist, Osamu Fujita. While his solo outings have fared poorly since coming in second at 1998 APACs, he knows Fujita inside and out. So don't count him out yet.
 
@@ -74,7 +74,7 @@ He Fired away a Bird of Paradise and Yavimaya Elder Fujita had sent through, and
 
 While sideboarding in between games, Fujita quipped (loosely translated) "Three medallions and Capsize are some good, I hear". Mori grinned and laughed.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsen01/923.JPG)
+![](https://i.ormos.uk/6d/b3/6db31532db6c4982cf78c8417749f43e23848271c09896fdc8a53a23d1f9be8d.jpg)
 
 After the dynamic give and take of the first game, the second game was quite refreshing.
 

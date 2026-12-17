@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpphi02/a998.jpg)
+![](https://i.ormos.uk/9c/69/9c6966752b94fc4e9a7cd8b80e602c6e566ff35861bb3027e624c0bff0c2c7e7.jpg)
 
 Ken Krouner has played Magic seemingly forever, but only recently dedicated himself to bringing his game to the next level. He landed a top sixteen finish at US Nationals, and smashed his way into the top eight at Worlds this year. And when I say smashing, I mean absolutely destroying his opponents, winning twelve straight matches in a row! 
 
@@ -83,7 +83,7 @@ Ken separated all his cards into piles by color.
 
 **Ken:** Just looking through here, blue is very strong. Black too. I also have [Shock](https://web.archive.org/web/20021026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock) and [Sparksmith](https://web.archive.org/web/20021026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sparksmith), but he's my only Goblin. This is going to be a toughy. (puts all his white to the side). I have these two [Daru Lancer](https://web.archive.org/web/20021026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Daru+Lancer)s, but the rest of white is weak. 
 
-![Sparksmith](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sparksmith)
+![Sparksmith](https://i.ormos.uk/b7/14/b71403b9d189ab647e55dafdb8a9b0e601375cda3ca8b0376be4effaa78135a1.jpg)
 
 **Ben:** So you're down to four colors.  
 **Ken:** My red is just [Shock](https://web.archive.org/web/20021026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock) and [Sparksmith](https://web.archive.org/web/20021026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sparksmith). The rest is weak, but I have two (Wirewood) Savages which make me want to play as many beasts as possible. I also have [Thunder of Hooves](https://web.archive.org/web/20021026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thunder+of+Hooves). Wrath is good, especially when you can control it.

@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *by Michelle Bush* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTLA01/880.jpg)
+![](https://i.ormos.uk/13/51/1351d1c684c263c6ab7531f327ea20eb5572738c0fc74bb6f1a86bc7b23fd4d9.jpg)
 
 Read Rob Dougherty's Magic resume, and you'll learn that he's the owner of Your Move Games, Co-Champion of Team Pro Tour - DC, and a PT veteran with two individual PT Top 8s. But to meet Rob in person is to know one of the wittiest men in Magic and a man who loves his fatties. Rob's playful personality and beatdown draft style was captured in one small moment he and I shared after draft 1. As I walked by his deck-building table, he silently acknowledged me by fanning his collection of green/red beats for inspection. Without saying a word, he picked up a Jade Leech, windmilled it down onto the table in a tapped position with a wicked grin. Having practiced with Rob many times, I knew that this was his way of saying "5/5 Jade Leech . . . TURN . . . IT . . . SIDE . . . WAYS!" Rob's favorite practice drafts were always those that featured fast, aggressive green beats, and his drafts today in LA have been no exception. 
 

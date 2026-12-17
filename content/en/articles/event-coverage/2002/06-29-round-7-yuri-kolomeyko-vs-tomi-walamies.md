@@ -44,7 +44,7 @@ archive_source:
   sha256: 8ae35bebed9159aa9e9757f11f4632071f316fa89525939f6ee6f91b88e6aa02
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/euro02/a911.jpg)
+![](https://i.ormos.uk/40/3a/403a0382d8a0951ab016a1f763b483894af1e69eab01cbb189c3760b6de27c60.jpg)
 
 First of all we have a message from Tomi Walamies. He would like to send his greetings to Jesus Belle. So there you go, the Finnish got his wish. We never say no to a **Magic** player with pink hair, especially when it's such a simple thing.
 
@@ -100,7 +100,7 @@ They started the game as lightning pace since they were short on time and having
 
 Creatures kept piling in and the pace slowed down with little more than ten minutes on the clock. Stupefying Touch stopped Militant Monk and Aquamoeba attacked. A block and Two Guided Strikes later it traded with the Monk.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/euro02/a912.jpg)
+![](https://i.ormos.uk/08/e9/08e9329cc28c3e1493979800414fa7d3c96a58d36c6f5c98154355ff5a13d043.jpg)
 
 The Ukrainian finally dropped the elbow: Giant Warthog. With only Mirror Wall on the table Walamies needed to regroup fast. He played Balshan Griffin and let the Warthog through.
 

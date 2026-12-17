@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *by Kim Eikefet* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/PTNY0001/Images/800.jpg)
+![](https://i.ormos.uk/cf/24/cf2438a0cafae5b7d5ea75b0b5bc82b928d9021278306af54991faccc2c09846.jpg)
 
 Originally, Nicolas Labarre (23) and Manuel Bevand (23) of Team Yalta were qualified for the Team Pro Tour along with Nicolas' girlfriend Marie-Laure Saulnier after a great top 4 performance in Grand Prix Cannes. However, Marie-Laure had a busy schedule, and she felt that she would lower the team's chances by going. So she chose to stay at home, and Antoine Ménard (21) joined the two others to form Team Yalta. Two rounds into the Pro Tour and with a 0-2 record, Nicolas felt bad about her not going. "We're the worst team you ever interviewed," Manuel jokes. 
 

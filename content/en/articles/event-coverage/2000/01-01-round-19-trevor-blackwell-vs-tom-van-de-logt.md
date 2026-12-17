@@ -44,7 +44,7 @@ archive_source:
   sha256: 049cf414cf339d74c5758c9348941088573db0064789fef4ea2c223d95e3339b
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/641.jpg)*Trevor Blackwell vs. Tom Van de Logt*
+![](https://i.ormos.uk/b3/fe/b3fee6d66164ce98f74feaa4e6eb8e7863ccc476fef0c6dba44ffca7766b73bf.jpg)*Trevor Blackwell vs. Tom Van de Logt*
 
 The Netherlands boasts one of the world's strongest Magic communities. Even before its national team had been determined, some people had them picked as the future World Champions. At the end of the individual portion of this years Worlds, they were twelve points up on their closest competitor, the resurging United States. Unfortunately for the Dutch, with thirty-six points up for grabs in each round of the team competition, that cushion isn't as big as it seems.
 
@@ -60,7 +60,7 @@ However, Blackwell didn't get to be U.S. National Champion on his winning smile 
 
 Van de Logt replayed his beast and passed the turn. Blackwell Recoiled it to push through two more damage, dropping Van de Logt to five. Van de Logt decided to shift gears, playing out Shivan Zombie and Caldera Kavu. Blackwell made a Pouncing Kavu of his own and turned it sideways.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/634.jpg)*Trevor Blackwell*
+![](https://i.ormos.uk/df/a9/dfa9fb816c0e53be8a2ee757baf4e2d5b6d2e1992b53c7b8d51c19b1b8a5abb8.jpg)*Trevor Blackwell*
 
 Van de Logt missed the first strike ability on the Kavu, and went for the double-block. The result was only a disaster for Van de Logt's ego, as letting the beast through would put him at two life, and have it sail over his blockers on the next attack for the win.
 
@@ -78,7 +78,7 @@ Blackwell's attack knocked Van de Logt to seven. He played the Ancient Kavu he h
 
 Blackwell came in with the Bloodstock and passed the turn. Van de Logt played Grave Defiler, and came up roses with Quagmire Druid and Shivan Zombie. Blackwell couldn't believe his fortune. He brought out the Zombie and attacked for one in the air. Blackwell drew and handed it back.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/633.jpg)*Tom Van de Logt*
+![](https://i.ormos.uk/79/c1/79c1ea1ec3bc5d2e713acc267ad457bf91aacbb4571ed7e712262a279f573ab7.jpg)*Tom Van de Logt*
 
 Van de Logt picked up his top card and immediately started smiling. Double-checking that Blackwell's Jilt was in the graveyard, he kicked up a Pouncing Kavu and swarmed in for the kill.
 

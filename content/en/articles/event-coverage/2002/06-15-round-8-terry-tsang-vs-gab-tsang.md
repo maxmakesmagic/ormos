@@ -44,7 +44,7 @@ archive_source:
   sha256: 00b9a4150ee49a648ea5a9535fce46a6ebe0d37547193230f997dcad508bc21b
 render_recovery: []
 ---
-![Mental Note](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mental+Note)
+![Mental Note](https://i.ormos.uk/16/fb/16fbbee0edb4c7f5c678c1f14e5e58f5b9fc13bec7bb8f7cc6f979a7fd420bba.jpg)
 
 The name "Tsang" looms large in the annals of Canadian Magic. Gab Tsang is one of the all-time most revered players in the country, up there with old-time greats Eric Tam, Paul McCabe, and Terry Borer. Gab has made the Canadian team twice, and those two teams finished first and second in the Worlds Team Championships. Only Jon Finkel and Mike Long can claim better results. The other Tsang, Terry (unrelated), is certainly no slouch either. He has a PT Top 8 to his name, and was the winner of this very tournament a year ago.
 

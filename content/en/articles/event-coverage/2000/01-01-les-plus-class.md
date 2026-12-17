@@ -44,7 +44,7 @@ archive_source:
   sha256: 66312e0df5aeb1935181dadc49d936ee75b09abee387aeebea340ef840d27073
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptny01/a823.jpg)*Les Plus Class*
+![](https://i.ormos.uk/c4/74/c4742b281f2606522b4b900be3200bfd0e9cd3c721476f71b6d48ec417bb2fa1.jpg)*Les Plus Class*
 
 Every major event usually has its share of name players who earn the opportunity to play in front of the lights and cameras on Sunday. My Team Part 17 with Justin Gary, Alex Shvartsman and Zvi Mowshowitz and Phoenix Foundation with Marco Blume, Kai Budde and Dirk Baberowski both contain players who have earned National, Grand Prix and Pro Tour victories, and are headed by Mowshowitz and Budde- two names that are closely associated with tournament success. Les Plus Class, a French team made up of Amiel Tenenbaum, Gabriel Nassif and Nicolas Olivieri is definitely the odd team out here. Still, they obviously have the talent and ability necessary to do well, and will admit to having a little luck along the way.
 

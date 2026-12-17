@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *by Adrian Sullivan* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTLA01/851.jpg)
+![](https://i.ormos.uk/b2/4e/b24ec83dab0eb64e432ee11926ce709b3e38cd9a79d23cbb580ed6869b4723bb.jpg)
 
 At the end of Day One, there were four players tied for the top position at 7-0. Pro Tour veterans Svend Geertsen, Adrian Sayers and Erno Ekebom were joined by Pro Tour freshman Wilfried Ranque. At 18 points, 11 other players joined the chase, with regulars like Jon Finkel, Scott Johns, and Trey Van Cleave close behind the leaders. 
 
@@ -54,7 +54,7 @@ One of the big stories of Day One was the amazing success of players from Austin
 
 The new Day Two policy was put to the test here, as well. Where previous Pro Tours cut to the Top 96, this one would allow all players of a similar record to continue, with an unprecedented 169 people making it to Day Two through a combination of draws in the draft Pods and an unusually small number of players with a 4-2-1 record. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTLA01/872.jpg)
+![](https://i.ormos.uk/17/02/17026f85f067669e7a3c7ccdc426e9ed1d1a030aca3b0637d360c32d52eba13f.jpg)
 
 Mike Long put the fledgling Red Zone to another kind of test. Introduced at Pro-Tour Chicago, the Red Zone is not just a deck by Brian Kibler, it is also the name of the "active area" used in Feature Matches. Attacking creatures and spells currently on the stack are all placed in "The Red Zone" in the middle of the play area. In one feature match, Mike Long repeatedly failed to put his attacking creatures into the Red, and invited the judges to give him a warning. 
 
@@ -66,7 +66,7 @@ Finally, a Play of the Day.
 
 At the top tables, Canadian Matt Vienneau and Pro Tour Chicago Top 8 Finisher Jay Elarar were in the midst of an important match. Vienneau's hand was empty, and his board was mostly clear, with the exception of all-important Benalish Herald and Dromar the Banisher. Elarar had no real way to deal with the Dragon in play, but he draws a Recoil for the Dromar. Now all he will have to do is wait until Vienneau tries to draw a card with the Herald, and a Recoil for Dromar will destroy it. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTLA01/850.jpg)
+![](https://i.ormos.uk/4e/c1/4ec10043145ef25a9273a45346bcf62a973c2f2f5297db94029d7a9301206b8d.jpg)
 
 Instead, however, Elarar casts the Recoil immediately, giving Vienneau the chance to draw a card in response and keep his Dromar. 
 

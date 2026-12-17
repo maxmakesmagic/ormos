@@ -50,7 +50,7 @@ Their opponents, S.S.D., are looking for a big upset. They'vealready done it onc
 
 S.S.D. kicked off, and kept their commitment to a minimum. P.S.2 were heading into set roles. Kuroda would be red-black, Mori would get blue-green (his favorite!) and Morita would take green white. This last was a reaction to what they saw as Imai's commitment to green-red after an early [Wild Mongrel](https://web.archive.org/web/20020512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Mongrel).
 
-![Overrun](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Overrun)
+![Overrun](https://i.ormos.uk/8e/c8/8ec83d49de1aafb982ae43db9a5046c13881f7405abc65ee9cc85727965c7f11.jpg)
 
 If there was any doubt about Morita's commitment to green, an early [Overrun](https://web.archive.org/web/20020512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Overrun) married him to it. He started lowering his curve almost immediately. Mori, too, was going for tempo beats. Kuroda was riding the high-end, seemingly looking for a control deck.
 

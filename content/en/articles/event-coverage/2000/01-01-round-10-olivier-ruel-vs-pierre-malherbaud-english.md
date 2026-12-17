@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *by Mark Wraith*
 
-First and second in the field going into this round, Olivier and Pierre were already playing for top eight, as the winner would almost certainly be in. Both of these players have competed in multiple Pro Tours in the past, and Pierre is a former National Champion.![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/FRENAT01/898.jpg)
+First and second in the field going into this round, Olivier and Pierre were already playing for top eight, as the winner would almost certainly be in. Both of these players have competed in multiple Pro Tours in the past, and Pierre is a former National Champion.![](https://i.ormos.uk/06/76/06766fb4dd5055a2d29fbb75af25b8f59feeec8f50a9328b6312e61d9191304a.jpg)
 
 Game One 
 

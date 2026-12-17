@@ -44,7 +44,7 @@ archive_source:
   sha256: 504ed000419d6658fc6cd1c8df82c0bee89685e81030939bf01af7bde1a885b5
 render_recovery: []
 ---
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/pthou02/a525.jpg)
+![](https://i.ormos.uk/a8/59/a85912b49d9b3a3bc458d928c000fd9c9deffd5809601546b477a40b1c94f309.jpg)
 
 When the best player to ever touch the cards sounds off on a format, people listen. Kai Budde and his squad of testers decoded the metagame, and heading into the weekend, the best deck was blue-black Reanimator.
 

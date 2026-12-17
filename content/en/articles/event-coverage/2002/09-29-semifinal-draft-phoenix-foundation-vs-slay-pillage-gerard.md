@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 5
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptbos02/a791.jpg)
+![](https://i.ormos.uk/fb/e8/fbe8f81e98db00563c11af4467c15b865bd6f84e6e6eed52cae52fdca9b2ae33.jpg)
 
 This matchup should be very interesting, as both teams have ridden the strategy of black/X in seat A, blue/green in seat B, and red/white in seat C to the top of the standings. Now that they know they'll be playing what looks like three mirror matchups, it will be interesting to see whether the New Yorkers or the Germans have a better contingency plan.
 
@@ -93,7 +93,7 @@ Fabiano got an [Elephant Guide](https://web.archive.org/web/20020929000000/https
 
 The middle of *Judgment* went normally, with Kai picking up two [Elephant Guide](https://web.archive.org/web/20020929000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elephant+Guide)s of his own. Dirk had to counterdraft the second Thriss because Sonne would wreck him with it. Similarly, Sonne countered a [Selfless Exorcist](https://web.archive.org/web/20020929000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Selfless+Exorcist) from Marco at McCord's insistence, because it can "eat" [Anger](https://web.archive.org/web/20020929000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anger) and keep his Vigilant Sentries from threshold.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptbos02/a792.jpg)
+![](https://i.ormos.uk/00/55/00557592fffa9c917ac2037b53417abb35a28cc682e072af6b65f2d2c427cb83.jpg)
 
 The last pack was interesting. Dirk opened [Treacherous Vampire](https://web.archive.org/web/20020929000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treacherous+Vampire), [Arcane Teachings](https://web.archive.org/web/20020929000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcane+Teachings), [Phantom Tiger](https://web.archive.org/web/20020929000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phantom+Tiger), and [Filth](https://web.archive.org/web/20020929000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Filth). Without hesitation, Dirk took the Incarnation, Kai the Tiger, and Marco the Teachings, allowing the 4/4 flyer to get to Sonne.
 

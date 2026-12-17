@@ -44,7 +44,7 @@ archive_source:
   sha256: 24d6a872e5a5bafae7f285484ffa23fc583a32144458fd7f1c17a8438202d85a
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptny01/a831.jpg)
+![](https://i.ormos.uk/f9/34/f934ba2343d4f47d860b6bb858bf8d06d84510d34c527b23363226462d340ffa.jpg)
 
 It's that time of the year again. The votes are in, the invitations have all been handed out, and the formats have been introduced. The sixteen best Magic players in the world will come to Cape Town, South Africa next month to compete in various formats for the right to be immortalized with their own card. The Invitational is upon us, and Mark Rosewater is the man behind it.
 

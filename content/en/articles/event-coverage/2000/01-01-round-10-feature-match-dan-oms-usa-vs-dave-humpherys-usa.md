@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *by Chad Ellis* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPAMS01/903.jpg)
+![](https://i.ormos.uk/1d/27/1d27a1089f5eacdf947c643c382c450b8ae9874144e62d6de17c53c9094c00ff.jpg)
 
 Feature Match Round Ten - Dan OMS vs. Dave Humpherys 
 

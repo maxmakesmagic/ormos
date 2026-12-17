@@ -70,7 +70,7 @@ Eager to avoid a draw both players shuffled at full speed despite having a lot o
 
 > Darwin: "We have forty-five minutes for two games. I think we can do it."
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/587.jpg)*Jon Finkel*
+![](https://i.ormos.uk/fb/ca/fbca002ffc36e2f161930dd959cd5ccae9e88ca48c0e882cece1e24d4c3b0247.jpg)*Jon Finkel*
 
 > Darwin: "...it's those little things that spell success Jon."  
 >  Jon: "That and green hair."  
@@ -88,7 +88,7 @@ Both players took a minute to bite their nails and look through the graveyards b
 
 The Crocodile came in again this time bouncing the Battlemage for another round of creature removal. Under the protective gaze of a freshly peeled Angelic Shield the Djinn and Crocodile attacked forcing Kastle to double block only to watch the blocked attacker get saved by the Shield. Caldera Kavu, Phyrexian Battleflies and a Metathran Transport were not the perfect blockers for the Marsh Crocodile, Zanam Djinn and Galina's Knight. Despite this huge advantage Jon Finkel pounded the top of his deck, demanding his fourth consecutive topdeck.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/586.jpg)*Darwin Kastle*
+![](https://i.ormos.uk/33/15/331558cbd517908315aa16f2e630a8542d4a65cbdf9c13cbd0fe39e653f7af9d.jpg)*Darwin Kastle*
 
 > Darwin: "Come on, no need to pound your deck."  
 >  Jon: "Maybe I can do it four times."  

@@ -44,7 +44,7 @@ archive_source:
   sha256: 7b81d45f34ab538fcb45f89d5118e3682913418a482108d7db7b7950f21cc14f
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/mastersnice02/a252.jpg)
+![](https://i.ormos.uk/c6/39/c639c208e6fed3eb2b4ad82972db8674b7e2064f047d2928dfd443f405f95c6e.jpg)
 
 The Netherlands's Alexander Witt is trying to live the impossible dream: grind into the Masters via the Gateway, and then with the whole thing. He is currently 9-0 in both tournaments combined, a feat that prompted Head Judge Rune Horvik to comment: "His rating is like 3000." In his way is Justin Gary, the last hope of a surprisingly ineffective American contingent. Witt is playing Super-Gro with 14 lands, Werebear, Meddling Mage, Quirion Dryad, and Mystic Enforcer. Gary is playing Counter-Oath with an atypical creature set of two Morphlings and a Spike Weaver.
 
@@ -66,7 +66,7 @@ The Dryad beat Justin to 13, but the Oath coughed up a Morphling. Witt was stran
 
 The two-Morphling plan paid off, and Gary just Oathed up his other one. He then Plowed the Quirion Dryad during Witt's upkeep so that Oath wouldn't trigger. Morphling swung in. A turn later, Witt, still creatureless, Oathed up a Meddling Mage and named 'Counterspell.'
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/mastersnice02/a259.jpg)
+![](https://i.ormos.uk/66/1c/661c5e345323a4db48b24fdf2d6ce82d0c5b5936f9c8a89430641a720f0c29b1.jpg)
 
 Justin's Sylvan Library was treating him well – he found a Powder Keg and cast it. Witt Forced, but Gary Forced back, emptying his hand. But the Keg was out, and in two turns he could get rid of the Orb and the Mage.
 
@@ -118,7 +118,7 @@ Witt got back up to 4 mana and played the Enforcer correctly. Gary was holding S
 
 Justin had to double-block the Werebear with his Weaver and a Village, which set him back on mana. Witt resolved a Dryad and attacked for two with the Mage. Gary had Powder Keg in his hand but didn't cast it because of Daze. It was all up to Treetop Village #2 to hold down the fort.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/mastersnice02/a249.jpg)
+![](https://i.ormos.uk/5a/08/5a087c97395e40a18d66f88416c71e83665e70cd56ece5bb5d3379359e63ae3c.jpg)
 
 Witt had no fear, sending the 1/1 Dryad and the Meddling Mage into the Red Zone. As predicted, Gary activated his Village and blocked the Dryad. Witt had Wax/Wane, and Waxed the 1/1 to 3/3 for a trade. Gary fell to 3.
 
@@ -138,7 +138,7 @@ Witt played out a quick Werebear, and Gary Forced its Will, pitching a Morphling
 
 Witt untapped and cast another Winter Orb, which Gary tapped out to Counterspell. Unfortunately for Gary, Witt had Force of Will, and Gary was now tied up with the Orb once again. Gary managed to get an Oath out, but Wit had another Wax/Wane.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/mastersnice02/a260.jpg)
+![](https://i.ormos.uk/74/69/7469d98004e209e856a7c431d38794b415a9210092e2f9de7f0718467d92cf4a.jpg)
 
 Gary: "I thought I baited that with the Seal! Oh, well."
 

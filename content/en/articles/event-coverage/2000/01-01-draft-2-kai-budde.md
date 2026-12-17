@@ -46,7 +46,7 @@ render_recovery: []
 ---
 In the first draft today, Kai had an insane Green-White deck. He was at a table with plenty of other good players including Gary Wise and Antoine Ruel but they were intent on fighting on Red, Black and Blue along with everybody else on the table, and Kai was rewarded with a deck with Cloaks, Fleetfoot Panthers, and other goodies.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/835.jpg)*Patrick Mello and Kai Budde draft*
+![](https://i.ormos.uk/56/3c/563cc9720b37ea8bcb09a92d6f1adf83e39a55fda80f73be713c508db302e243.jpg)*Patrick Mello and Kai Budde draft*
 
 Kai was drafting between his countrymen, Patrick Mello and Janosch Kuhn. He had a lot of success with Green in the first draft, and so he must have been tempted to take the Kavu Titan. Perhaps he knew something about Mello's color preferences and in any case, he favors Black-Blue to every other combination on Netdraft, so he took the Probe. Mello took a Trench Wurm but then a Soul Burn over Recoil so at least Blue was free. Kai got a second pick Distorting Wake and then took Stormscape Apprentice over Recoil.
 

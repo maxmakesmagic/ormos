@@ -44,7 +44,7 @@ archive_source:
   sha256: e5270d4709dabba760a0a00849623736a8722b10e7c8676640c83f1e4694802e
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/masterssd02/a949.jpg)*Gabriel Nassif vs. Oyvind Odegaard*
+![](https://i.ormos.uk/ca/ed/caed90c44abaa51bedb9cc101b64bd36919cb4819fd18c39cacfbe76fca787da.jpg)*Gabriel Nassif vs. Oyvind Odegaard*
 
 Gabriel Nassif is from France, and was a finalist in both GP London and the most recent PTNY. Oyvind smiled when I asked of his accomplishments and said that he was a Worlds Teams event finalist two years ago with Team Norway. It was clear that Oyvind wasn't daunted by the seeming lack of prestige he had compared to some of the other competitors, he was having a good time, and there was a smile on his face.
 

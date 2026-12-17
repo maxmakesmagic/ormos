@@ -53,7 +53,7 @@ render_recovery:
 ---
 Gotta love it when this kind of stuff happens. In one corner is Chris Benafel - PT Bad Boy, ruthless competitor, big-time money winner. In the other corner is Liz Lempicki - amateur, friendly and flirtatious, and, oh... Benafel's girlfriend.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpmil02/898.jpg)
+![](https://i.ormos.uk/87/c2/87c2e002458dfe1b73a0123b9f744e7bb6ea4ccc8733fd8db53b67009a0a5a75.jpg)
 
 Both are in prime position to make Top 8 if they win out. Neither of them really wanted to play this match, so Liz went over to the scoreboard, ripped down the standings, and came back to the table. The pair spent almost ten minutes deliberating what good a draw would do them, or if one of them should concede to the other. Benafel stands to benefit from a high finish because the PT points translate into Masters money. Liz stands to benefit by becoming qualified and picking up a phat Amateur prize. They can't come to a good decision, however, and decide to play it out with the agreement that the match won't end in a draw no matter what.
 
@@ -71,7 +71,7 @@ I could probably spend another four pages going on about how Benafel broke out o
 
 Lempicki 1 - Benafel 1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpmil02/899.jpg)
+![](https://i.ormos.uk/ee/fd/eefd3deb33637cafd3941d4f6981e0ca8547581855f49e928d182a87b20aa891.jpg)
 
 Liz came out quick with two [Wild Mongrel](https://web.archive.org/web/20020512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Mongrel)s in the final game, and Chris took the beats down to 10 life. He [Repulse](https://web.archive.org/web/20020512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Repulse)d and the counterspelled one of them, and gained three life back from [Absorb](https://web.archive.org/web/20020512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Absorb) when Liz tried a [Merfolk Looter](https://web.archive.org/web/20020512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Merfolk+Looter).
 
@@ -90,7 +90,7 @@ Liz: "Fine, I scoop."
 
 Chris reached over and started filling out the slip.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpmil02/900.jpg)Chris: "Was that the right thing to do?"  
+![](https://i.ormos.uk/bb/f0/bbf04118cb4b901a758e82e77e2e4404d6c37f3b2951a05ebbabf4f077124a01.jpg)Chris: "Was that the right thing to do?"  
  Liz: "No."  
  Chris: "Explain that to me."
 

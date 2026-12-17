@@ -44,7 +44,7 @@ archive_source:
   sha256: f4e9b20f0d18e3e24429386223db4d59925197c61098a5abfc091ff013327313
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a553.jpg)*Don Gallitz*
+![](https://i.ormos.uk/cd/a1/cda1bc2c6eaf9fd4de398a8c98454cfa6e9f4b873484cebec79c35d7ce8ae931.jpg)*Don Gallitz*
 
 To many in the Magic community, the true sign of accomplishment is to make Top 8 at a Pro Tour. By fighting through two days of swiss competition and coming out on top of hundreds of players around the globe, a player proves that he is among the best in the world. As every year passed since the beginning of the Pro Tour, more and more players got to add their names to the elite list of Top 8 finishers in their time. From Paul McCabe to Jon Finkel and Kai Budde, each era of Magic history has had its own icons. 
 

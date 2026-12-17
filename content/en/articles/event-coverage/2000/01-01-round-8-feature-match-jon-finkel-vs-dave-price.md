@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *by Matthew Vienneau* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/MI00/763.jpg)**Game 1** 
+![](https://i.ormos.uk/fa/c3/fac38392174502d169ffe054a52f056448a342c7ed6a40d4179790a75200bb87.jpg)**Game 1** 
 
 Dispelling the myth that he always draws the perfect mana, current World Champion Jon Finkel was forced to double mulligan to begin game one as he did not draw a single land in any of the first 13 cards. His five-card hand had three different basic lands, Orim and Preferred Selection - which is about as good as can be expected. Jon played Preferred Selection turn four, Spidersilk Armor turn five and Radiant, Archangel on turn six to give him a slow but steady start. 
 

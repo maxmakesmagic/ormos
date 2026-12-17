@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a789.jpg)*Brian Hacker waits for Peter Szigeti to draft*
+![](https://i.ormos.uk/9d/69/9d69020790124f6368780e60167fdb4129e128dcee0ea3c9414fde64e6516e3a.jpg)*Brian Hacker waits for Peter Szigeti to draft*
 
 Brian Hacker is clearly this Pro Tour's local favorite. The San Diego native lives only 2 or 3 miles from the event, and got to go through his normal "morning routine" instead of waking up in a foreign hotel. Will this give him any advantage over the field?
 
@@ -80,7 +80,7 @@ Hacker got a third pick [Cephalid Looter](https://web.archive.org/web/2000010100
 
 Opening bombs doesn't hurt, either; [Persuasion](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Persuasion) in the first pack and [Aboshan, Cephalid Emperor](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aboshan%2C+Cephalid+Emperor) in the second will go a long way toward making Hacker's deck work.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a791.jpg)
+![](https://i.ormos.uk/cc/53/cc535ab7bbc8d708795ae4ed4fcb7bcb50677e16b4227b72b2eef87b4d9ed890.jpg)
 
 Szigeti, meanwhile, had switched into heavy white; he was left scrambling for a second color, however. Hacker and Joebstl had sewn up black on his right, and the inexperienced Muratoff was all over the map with a three-color R/G/U special on his left. Szigeti committed to blue reluctantly with a sixth-pack [Treetop Sentinel](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treetop+Sentinel) behind Hacker's [Persuasion](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Persuasion), and then he opened and took an [Aven Windreader](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aven+Windreader).
 

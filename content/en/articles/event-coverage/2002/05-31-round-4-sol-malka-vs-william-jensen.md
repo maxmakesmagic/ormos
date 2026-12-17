@@ -62,7 +62,7 @@ Tapping nine, he put down Upheaval. The remaining three let Psychatog rule the e
 
 Jensen 1 - Malka 0
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat02/a941.jpg)
+![](https://i.ormos.uk/3a/c6/3ac6c8e6ba43337fc8d57a56d9787de9f02c3a79820b0366d1a1d3cb34dd596b.jpg)
 
 Malka's deck hit the ground running in the second game. Duress caught Fact or Fiction, and Chainer's Edict stopped Nightscape Familiar. Call of the Herd provided pressure while Jensen laid lands. He even had to let Finkel resolve. But all was not lost. Fact or Fiction gave him Nightscape Familiar and Psychatog. They both came down the next turn.
 

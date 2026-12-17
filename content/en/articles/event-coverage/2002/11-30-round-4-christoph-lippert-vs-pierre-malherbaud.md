@@ -44,7 +44,7 @@ archive_source:
   sha256: a620d319183dd16262f6afd75361c685359320d2d60f9d3c79fb58b5c0ca0e50
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gprei02/a970.jpg)
+![](https://i.ormos.uk/f3/11/f3110c23889b351accdca10342800b809a104cd2c5de9d2586715f590a873856.jpg)
 
 Both of these are accomplished pro players. Christoph Lippert from Germany has multiple GP top 8 appearances although he's been a little quiet of late. Two time French national champion Pierre Malherbaud has a very solid record on the Pro Tour and won GP Naples earlier this year. He's playing Suicide Black while Lippert is running a crazy three-color deck.
 
@@ -58,7 +58,7 @@ The Wave ran out but by which point Malherbaud was also desperately low on life.
 
 Lippert 1-0 Malherbaud
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gprei02/a969.jpg)
+![](https://i.ormos.uk/0c/94/0c946279094d1547748d396d60e3481bc8dc5863829d66010fae27f979e3a987.jpg)
 
 Malherbaud started strong game 2 with [Duress](https://web.archive.org/web/20021130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duress) and [Unmask](https://web.archive.org/web/20021130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unmask) plucking a [Vindicate](https://web.archive.org/web/20021130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vindicate) and [Meddling Mage](https://web.archive.org/web/20021130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Meddling+Mage) out of Lippert's hand. He followed it with a [Slay](https://web.archive.org/web/20021130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slay)er and then a [Nantuko Shade](https://web.archive.org/web/20021130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nantuko+Shade) while Lippert summoned a Negator to try and keep up.
 

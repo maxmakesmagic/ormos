@@ -44,7 +44,7 @@ archive_source:
   sha256: 064ced5e2bc806cd5f188735625dc31df957172df827b28c83629d01b0a5da11
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpvie01/draft1a.jpg)*The Seating for Pod 3*
+![](https://i.ormos.uk/35/3f/353f7b38be86673211cc91beebda2b9ac21a840488a5f53043cd3c5326b1a4db.jpg)*The Seating for Pod 3*
 
 Martin had the unfortunate task of starting this draft:
 
@@ -52,7 +52,7 @@ Martin had the unfortunate task of starting this draft:
 
 **Booster 1**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPVIE01/921.jpg)*Pod 3*
+![](https://i.ormos.uk/5c/a1/5ca1de400f111589db763508151c31d26e773b9383886e4878f08cf6770f449b.jpg)*Pod 3*
 
 Martin: Dirty Wererat  
  Bram: Pulsating Illusion  
@@ -146,7 +146,7 @@ Eivind: Beloved Chaplin:
 
 So, after one round of boosters these were the colours the players adopted:
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpvie01/draft1.jpg)
+![](https://i.ormos.uk/c4/05/c405d4f929cf5d539f26f565fb9c4c40fb848c0eb8e4e35e9230bc21bc1e1276.jpg)
 
 As expected there were alternate green players at this draft table. It came as no surprise that there were alternate blue players here too. Julian was well positioned for red cards on this table, as was Eivind for white, but the only colour only drafted by two players on the table was black, which Jakub was very well seated for.
 

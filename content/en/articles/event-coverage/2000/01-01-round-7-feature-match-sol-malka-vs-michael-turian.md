@@ -44,7 +44,7 @@ archive_source:
   sha256: 39e9543d7e15566cb4cfe574af16c0a7e77a1b4079ed870204a455c1c3407505
 render_recovery: []
 ---
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/USNAT01/848.jpg)*Sol Malka*
+![](https://i.ormos.uk/4e/26/4e2668963d9f3a5820a7e1b61dfcd73a9ad0f6948a8a10ad4a4fb5d4a1693a21.jpg)*Sol Malka*
 
 In the first round of the Standard portion of Nationals, the previous day's two best drafters sat down to test their Constructed skills against one another. The surprise undefeated player, Sol Malka, considers himself as more of a successful writer than a successful player, and was recently voted by internet readers as one of the top four most popular Magic writers currently practicing the craft. His opponent, Mike Turian, was eliminated very early in that same writer's poll and was looking for revenge.
 
@@ -66,7 +66,7 @@ Turian 1, Malka 0
 
 Sol struggled to determine the correct way to sideboard. His Scutas were obviously bad due to the threat of having them Waved out, but the cards to bring in weren't so cut and dried. He wanted lots of removal to deal with Mike's searchers, but still needed to maintain a decent offense to keep Turian's nigh-invincible Voices on defense. In the end, he ended up siding out his Scutas and Pyre Zombie for some burn spells and an additional Addle.
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/USNAT01/847.jpg)*Sol Malka vs. Michael Turian*
+![](https://i.ormos.uk/b8/6c/b86c3b777f3e5e9c3a4ef5ae9d5c4a39a4470256e47c32bba3e6178f22d7de35.jpg)*Sol Malka vs. Michael Turian*
 
 Turian made some changes as well, forgoing his Disenchants for some more searchers and the "old tech" Defenders en-Vec, which he hoped would protect his creatures from burn.
 
@@ -80,7 +80,7 @@ At this point, Sol had a second Thunderscape Battlemage in his hand, but Mike ha
 
 Things got worse for Sol before they got better, as Mike pulled a second Anthem right off the top, and attacked for four in the air. Sol finally drew a Karplusan Forest and blew up one Anthem, then Duressed Mike's empty hand, just to tap out. Scoria Cat then served for six, but Mike simply blocked with his 3/5 Defender and used one fading counter to keep it alive. Not wanting to deal with the Defender any longer, Sol used his Seal of Fire on it to take away the last counter, forcing it to vanish during Mike's next upkeep.
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/USNAT01/938.jpg)*Michael Turian*
+![](https://i.ormos.uk/65/c7/65c788ecfd710e1e931ab1a88b79cfd40ead4c9c678c1672e095c1749f1f8c42.jpg)*Michael Turian*
 
 Mike continued his terrific draw phases, however, with Lin-Sivvi. He summoned the lead Rebel and passed, leaving his Voice back to block the Cat.
 

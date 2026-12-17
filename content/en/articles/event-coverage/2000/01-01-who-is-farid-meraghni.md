@@ -44,7 +44,7 @@ archive_source:
   sha256: 39ed599c34c2c22a91e47a6be5f1e7a0c085a2cdc8162428b7f4adb5936b6002
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a520.jpg)
+![](https://i.ormos.uk/94/9e/949e78200bae46d3c453a351c60b484c3c68b4024f30dfd8dbe9241ca57839f4.jpg)
 
 Farid Meraghni? discovered Magic, the Gathering in 1999 in Paris. He started out as a card dealer without knowing how the game works. After some months of commercial activity, the Ostelen tournament center staff suggested that he might have fun in playing the drafts instead of waiting for the players who drafted to buy their cards. That was his start in competitive Magic with his first draft (toward the end of January 2000), paying a participation fee, selling the cards to play in the next draft, starting to win boosters and so on. He played 270 sanctioned drafts in two years, with a Limited ranking close to 2000 points and 99% of these points had been made in Paris in 8-player booster drafts.
 

@@ -44,7 +44,7 @@ archive_source:
   sha256: a37d1d37ca695c7beef2d1ca874eb0c5198c824aa36502c40d9fdb7d2aeaad8d
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkl02/a993.jpg)
+![](https://i.ormos.uk/bc/90/bc90068426e4c4f5b7de842d0828c7f694dfcd809f4bed77e4472d648f5ddc1a.jpg)
 
 Everyone's favorite Australian Ben Seck was brimming with confidence as he awaited the end of the deck swap. The self-proclaimed "Gamer For Life" had unfortunately gamed a little too much, sabotaging his once astronomical rating in time for the bye calculations for this weekend. As a result, he found himself with two.
 

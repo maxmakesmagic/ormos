@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 6
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds02/a613.jpg)
+![](https://i.ormos.uk/82/d4/82d45ec8f4431ab314aa93e9ffb2cd08fc839b5b5a5d26de27bd89fe1fe79ab3.jpg)
 
 The winner of this draft should have a very good shot at making Top 2. Aside from that, a win by Denmark would put the United States in contention for Top 2 if they won.
 

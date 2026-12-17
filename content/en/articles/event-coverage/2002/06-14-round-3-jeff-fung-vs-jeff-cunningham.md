@@ -51,13 +51,13 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/canat02/a976.jpg)
+![](https://i.ormos.uk/0c/24/0c244b8b4ecf62ecac5343363393f371751eaab9b439f4026006d0b44a94b516.jpg)
 
 If you want to talk about Canada's current crop of star players, you want to talk about Jeff Cunningham. His Top 8 at Pro Tour San Diego this year catapulted him to the public eye, and his consistent strong showings have validated that result. The same can be said of Jeff Fung, and neither of these young upstarts were happy to see such a challenging match so early in the tournament. Fung is playing a blue-red-white aggro-control deck, while Cunningham is running red-green 'Tog-hate beatdown.
 
 The opening turns were pure savagery. Cunningham busted out a pair of [Basking Rootwalla](https://web.archive.org/web/20020614000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Basking+Rootwalla)s. Fung plucked [Fire/Ice](https://web.archive.org/web/20020614000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fire%2FIce) and wiped his board. Then Cunnigham missed his third land drop. Fung looked at the three [Memory Lapse](https://web.archive.org/web/20020614000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Memory+Lapse)s and smiled. [Volcanic Hammer](https://web.archive.org/web/20020614000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Volcanic+Hammer) was played three turns while Cunnigham struggled to get his third land. [Opposition](https://web.archive.org/web/20020614000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Opposition) made it even trickier..
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/canat02/a977.jpg)
+![](https://i.ormos.uk/8a/b9/8ab9127d3488646ed8f0040fbf3e4fcda537eced32eef410c9577c102422ecf2.jpg)
 
 The situation after the final Lapse was Cunningham with a full hand and three land, and Fung with five land, Opposition and [Sunscape Familiar](https://web.archive.org/web/20020614000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sunscape+Familiar). Fung wondered aloud what he needed. He drew [Lightning Angel](https://web.archive.org/web/20020614000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Angel).
 
@@ -67,7 +67,7 @@ Fung 1 - Cunningham 0
 
 Cunningham had to mulligan in the second game, and the forbidden look revealed land on top. However, the correct decision paid dividends, as his six cards were just great. He led with [Yavimaya Barbarian](https://web.archive.org/web/20020614000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yavimaya+Barbarian) and started hitting. Fung dug with [Merfolk Looter](https://web.archive.org/web/20020614000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Merfolk+Looter). Eventually he found a [Flametongue Kavu](https://web.archive.org/web/20020614000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flametongue+Kavu) and struck. Cunningham reset the board with Violent Eruption.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/canat02/a978.jpg)
+![](https://i.ormos.uk/5b/83/5b83b618ec2a7a1c2e2c325103ffcc9dc6651a6a981a2ecb07624e1d8a21be0c.jpg)
 
 Another Barbarian came swinging, and joined by [Grim Lavamancer](https://web.archive.org/web/20020614000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grim+Lavamancer), but they were beneath Fung's notice. He had all the hits he needed. Lightning Angel. [Goblin Trenches](https://web.archive.org/web/20020614000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Trenches). And then finally [Worship](https://web.archive.org/web/20020614000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Worship), the nail in the coffin. Cunningham played along, but it was hopeless, what with the endless supply of creatures from the Trenches.
 

@@ -44,7 +44,7 @@ archive_source:
   sha256: 153255c85e8bb9ae7d2acb09fd0b0a42ce69379b15e4a308382d570c9e735a08
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/EURO01/885.jpg)*Benedikt Klauser and Christian Luehrs*
+![](https://i.ormos.uk/c7/3e/c73e6be80af0c87b5c0706e62f56c496a1ffd219048c31ac99a7876e099517c4.jpg)*Benedikt Klauser and Christian Luehrs*
 
 Although the chances of either one of these players making the top 8 was remote, both players were already qualified for the World Championships this year, where they will be teaming up with Team Godzilla.
 
@@ -56,7 +56,7 @@ Benedikt's mana came out great at the beginning of the first game casting a Spec
 
 After a brief discussion with the judges about whether you have to announce the creature target when activating the Scorn (you do), the first victim (Rogue Kavu) died when a Gaea's Might was revealed. Stuck on four mana and unable to attack with the Crusher, Luehrs had to pass to Klauser again. This time Ben had a pop at the five toughness beast and his attempt revealed a Desolation Giant (casting cost four). After quite some thought the Austrian then gambled by sacrificing his Sulfur Vent to activate the Scorn for the second time that turn - targeting the Crusher once more. This time a Thornscape Apprentice was revealed (Christian was holding it back because of the Scorn) but the cumulative effects destroyed the Flowstone dude leaving the path clear to attack, so the Lynx and Honour Guard swung in, reducing Christian to eight life.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/EURO01/887.jpg)*Benedikt Klauser*
+![](https://i.ormos.uk/c1/ba/c1ba1438e95f4efc450d2c9f46c3533f073e59e51d9bd845e79d3aa85c7abadf.jpg)*Benedikt Klauser*
 
 Needing to tear land really badly so he could cast his Desolation Giant two turns later, he ripped his fifth land off the top and just made a Horned Kavu (bouncing the Apprentice). The Scorn was subsequently activated again to reveal a three casting cost spell, so the Kavu chumped and Christian again looked to the top of his deck for the land . . . and there it was. Six mana 'BOOM'. The Desolation Giant wiped the board clean.
 
@@ -72,7 +72,7 @@ Again playing first Klauser made a second turn Stormscape Familiar, which was ma
 
 Again having to play for the gamble Ben played his Whirlpool Drake with three cards in hand. The cards turned out to be pretty good ones as in the next turn he played a Spectral Lynx and a Silver Drake (bouncing the Familiar). Christian meanwhile started building up his creatures: Coalition Honour Guard, Thornscape Apprentice, Flowstone Charger, then when Benedict seemed to keep drawing land, a Shivan Wurm.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/EURO01/886.jpg)*Christian Luehrs*
+![](https://i.ormos.uk/68/6f/686f599941461559eeda170e69dc0fec6fcb612f24a80e69b9fded8679196308.jpg)*Christian Luehrs*
 
 This was not the end of the world for the Austrian though, as the flyers had managed to reduce the German to four life whilst he rested on eighteen. One trampled hit from the Wurm later Benedict was still on twelve (the Lynx blocked), but Christian had remade his Kavu Scout and the army was starting to look a bit threatening. Holding the Silver Drake back Ben just attacked with the 2/2 flyer and made a Prison Barricade, but at the end of his turn Luehrs Singed his Lynx to tap it and tapped his Silver Drake with the Apprentice. To rub salt in the wound he then kicked Klauser on the floor with a Halam Djinn, tapped one of the two remaining blockers and swung in for twenty points of damage.
 

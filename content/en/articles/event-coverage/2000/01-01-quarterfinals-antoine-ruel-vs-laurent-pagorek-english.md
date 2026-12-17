@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *by Mark Wraith*
 
-Antoine had a fairly standard Blue-White control deck similar to his brothers, except that he does not have Mageta, the Lion in the main deck, but Laurent's 'Counter-Crosis' deck was certainly original. While it doesn't feature Crosis himself it does have his Charm and his Catacomb. It uses card-drawing, counters, and eventually kills with Pyre Zombie. While these cards may seem disparate the deck has certainly served Laurent well in the Swiss.![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/FRENAT01/870.jpg)
+Antoine had a fairly standard Blue-White control deck similar to his brothers, except that he does not have Mageta, the Lion in the main deck, but Laurent's 'Counter-Crosis' deck was certainly original. While it doesn't feature Crosis himself it does have his Charm and his Catacomb. It uses card-drawing, counters, and eventually kills with Pyre Zombie. While these cards may seem disparate the deck has certainly served Laurent well in the Swiss.![](https://i.ormos.uk/51/b6/51b63032f65823c55cdc7c13c249d8446e912fb37ebf9f37fc158520776bdcdd.jpg)
 
 Before the match started the players were allowed a few minutes to look at each others deck-lists. 
 

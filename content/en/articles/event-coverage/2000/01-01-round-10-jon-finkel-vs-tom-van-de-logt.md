@@ -44,7 +44,7 @@ archive_source:
   sha256: 0895d5af9138d7a14aec557934b27fc5fb240ca34041a2bbd66ba9954d2aabe7
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/781.jpg)*Jon Finkel vs. Tom Van de Logt*
+![](https://i.ormos.uk/d3/df/d3dfbbb478e92dd0ad5d73aabef311f31019d635ce691110c8d36d805507696f.jpg)*Jon Finkel vs. Tom Van de Logt*
 
 Jon "Johnny Magic" Finkel's draft was the talk of the press room once reports of it came back. The Machine himself had somehow managed to draft Four-Color Non-Green. When asked about his rumored shaky mana base, Finkel replied "People say that only because they don't understand the format. This block is all about shaky mana bases." To his credit, he has at least a Lair and Terminal Moraine to even things out.
 
@@ -60,7 +60,7 @@ Now it was Van de Logt's turn to chump block. He sacrificed his Spider to the Bo
 
 The race hit a fever pitch as Finkel's Boa dropped Van de Logt to one. He had a Kavu Glider in reserve, which fell to save his bacon. Van de Logt made a Kavu Scout. Finkel's draw yielded no creature, and he had to concede the race to Van de Logt, hanging back with his Boa. Van de Logt had no trouble drawing men, however, and the game was soon his.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/780.jpg)*Jon Finkel*
+![](https://i.ormos.uk/96/02/960201c1bdd8dfe0f7bd82ed37736169434ba388ca0cd7504de3e01caa1c7ce7.jpg)*Jon Finkel*
 
 Finkel gave Van de Logt the lead-off position for game 2, and he made good use of it. Quirion Explorer powered out a Goblin Ringleader, which unfortunately sent four spells to the bottom of Van de Logt's deck. Finkel mustered a Tower Drake, but could only watch as Van de Logt made a Stone Kavu.
 
@@ -80,7 +80,7 @@ The first play of the game was Finkel's turn 3 Pyre Zombie, which drew a nervous
 
 Finkel turned up the heat with Lava Zombie, suddenly playing the role of the beatdown deck. Van de Logt turned it around, Cloaking up his Amphibious Kavu and swinging. Finkel took it like a man. His Zombie charged in return, and traded with the Scout. He Terminated the Cloaked troublemaker and replayed his Pyre Zombie.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/782.jpg)*Tom Van de Logt*
+![](https://i.ormos.uk/ad/9a/ad9a11fd95ef52e9b3fc68103ce4e151a4f3a1594bef0ef2237e482f8def08cc.jpg)*Tom Van de Logt*
 
 Van de Logt, quiet and intense, kicked up a Pincer Spider. Finkel dared him to play his card advantage game, swinging with his Pyre Zombie. Van de Logt didn't bite. Finkel added a Ceta Disciple. Van de Logt showed that he could play on his own terms, a Brass Herald getting him a Kavu Climber.
 

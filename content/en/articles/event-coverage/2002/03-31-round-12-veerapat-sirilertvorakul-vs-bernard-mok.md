@@ -44,7 +44,7 @@ archive_source:
   sha256: c4f41486c482d487b6bd9227cfbc3ed58b34cb28aecc094f5d7dfa85df64c100
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkl02/a947.jpg)
+![](https://i.ormos.uk/01/ae/01aededdba37d265430fb8d10f0e25e83a4a11224f3e75be3be627178ecaa0be.jpg)
 
 In this round, rising Thai star Veerapat Sirilertvorakul squared off against Singapore's Bernard Mok. The disparity in the size of their last names only added to the rivalry. Sirilertvorakul tore up Day 1 with the sickest sealed deck ever, and has since stayed at the top of the standings. Mok, on the other hand, has had to fight his way up from twenty-seventh.
 

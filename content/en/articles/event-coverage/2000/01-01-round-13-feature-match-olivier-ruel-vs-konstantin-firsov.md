@@ -44,7 +44,7 @@ archive_source:
   sha256: e1c1ff527d017a6e34e859c290dc041664702c667fd1813a3c52cf3dfbe403f6
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gppra01/877.jpg)*Konstantin Firsov and his fans*
+![](https://i.ormos.uk/77/be/77beec9d2fe0baf8810774e358954de577fb28773d51a69a599705a52aaf0ffb.jpg)*Konstantin Firsov and his fans*
 
 Olivier was on 10-2 going into this round, and a win would be enough to let him draw into the top eight, but Konstantin would need to win both of his last two matches to get in, as he only had nine wins and a draw so far.
 
@@ -94,7 +94,7 @@ The constant mulliganing was eating into the time left to play the match, and th
 
 Despite having only a five card hand, Firsov's start was as good as it could get - he played a second turn Nomadic Elf and gave it an Armadillo Cloak. After only a single hit from this Elf, the enchantment was Waned, and as Konstantin only had two lands and a Hull Breach in hand, he was on the defensive again.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gppra01/930.jpg)*Olivier Ruel*
+![](https://i.ormos.uk/a5/bb/a5bbc1edec32761a14a939b4fd0566ad0bafba9d9eee7c9d601b8b5571846fb4.jpg)*Olivier Ruel*
 
 Olivier drew three cards from Allied Strategies and played a Benalish Heralds. Konstantin summoned a top-decked Ruham Djinn but it was only 3/3 in size, so it couldn't get past the Heralds.
 

@@ -49,7 +49,7 @@ render_recovery:
   reason: The archived link runs JavaScript. The preview kept its text.
   occurrences: 1
 ---
-![](http://wizards.com/sideboard/images/magic_colony.jpg)
+![](https://i.ormos.uk/68/e7/68e708fc029724a10214701540b2157df075e03926c98ed353ae8eee8864db02.jpg)
 
 It wasn't long ago that I first heard about the idea for **Magic** Colony. Eight players living together with one goal in mind: breaking the format for Pro Tour-Osaka. I was intrigued, and when I was asked to participate in the first grand experiment, I was upset that my school commitments prevented me from completely uprooting myself for a month to live in some obscure town in Washington and sling cards all day. Since all of the players who ended up being a part of the Colony were my friends, I was involved with the project despite my absence from the house itself, exchanging ideas and playtesting online with the likes of Terry Tsang and Brian Hegstad, and all the while hearing the Colony gossip - who wasn't putting in their share of time testing, who was angry with who, etc.
 

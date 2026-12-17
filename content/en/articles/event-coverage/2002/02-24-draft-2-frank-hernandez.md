@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gptam02/161d2hernandez.jpg)*Frank Hernandez*rank Hernandez, former member of the United States National Team, and Former Team Worlds Champion sat down to the final draft of the day needing a 3-0 to make top eight, and a 2-1 to at least make money here at Grand Prix: Tampa. Heading into the draft he wanted to make a build that featured black as a predominant color. Knowing what solid bombs are in Torment for the black drafter, he was willing to chance three to four other drafters in order to build what he wanted.
+![](https://i.ormos.uk/2b/f4/2bf4153c23b0fbb87153158a57618ece21af4022095139f702b9b6c1b59f40dd.jpg)*Frank Hernandez*rank Hernandez, former member of the United States National Team, and Former Team Worlds Champion sat down to the final draft of the day needing a 3-0 to make top eight, and a 2-1 to at least make money here at Grand Prix: Tampa. Heading into the draft he wanted to make a build that featured black as a predominant color. Knowing what solid bombs are in Torment for the black drafter, he was willing to chance three to four other drafters in order to build what he wanted.
 
 Frank cracked the first pack and was challenged with a pick between Roar of the Wurm and Stalking Bloodsucker. He struggled with the pick and eventually went with the huge vampire. He never looked back after that point.
 

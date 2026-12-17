@@ -44,7 +44,7 @@ archive_source:
   sha256: b39cd6a61e434a68f71ccca4bb8a80562b855de25f54d31a6d937fb2b319e176
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpstg01/907a.jpg)*Rodrigo Sanchez vs. Jose Echeverria*
+![](https://i.ormos.uk/25/4a/254a4d3d5a1d78e4592d7462a583b705bffe33aac0d1942eea208bf8212e1cfd.jpg)*Rodrigo Sanchez vs. Jose Echeverria*
 
 In this Top 8 match, we found the 2000 Chile National Champion, Juan Reutter against the almost new but very experienced player from Argentina, Matias Gabrenja. They both, in they first Grand Prix top-8 were very nervous. They rolled the die and Matias won, choosing to start.
 

@@ -46,7 +46,7 @@ render_recovery: []
 ---
 Going into round 12 this is how the table looked:
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/draft4a.jpg)
+![](https://i.ormos.uk/00/53/00534a2d7bc8fdb7ca6db0c12a844736292de6b0670024df991056672171b96c.jpg)
 
 Of note is that both Kai and Scott are team-mates and hence any form of hate drafting was not likely to happen in that area as you will see.
 
@@ -56,7 +56,7 @@ Kai went into this draft only needing 2 points to ensure his position in the Top
 
 **Booster 1**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/597.jpg)*Kai Budde and Scott Johns draft*
+![](https://i.ormos.uk/23/63/236332a1def5f34c2b77e4aa16eb3f83749d5308baf8c7600ff2d176ef763044.jpg)*Kai Budde and Scott Johns draft*
 
 Benalish Trapper, Plague Spores, Samite Archer, Stormscape Apprentice, Pouncing Kavu, Llanowar Knight. With the knowledge that Dan Clegg had drafted blue-white decks of some kind all weekend, Kai thought it unwise to take a blue-white card in what was a deep pack of those colors anyway. "Besides, I knew that Scott liked drafting blue-white, so I thought I would try to set him up in it." Therefore Budde drafted the Plague Spores, while Dan to his right took a Probe. Meanwhile Scott had drafted a Stalking Assassin to his left, so I guess Kai should thank his stars that he didn't go blue at that stage.
 
@@ -88,7 +88,7 @@ Kai managed to pick up one more Aggressive Urge before the packs ran out of good
 
 Here was the color distributions at the draft table:
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/draft4.jpg)
+![](https://i.ormos.uk/b2/25/b225ac2fcd7a6e51afac985d02e0200c2c5fe57f2580dff49f3e17c09e9707f9.jpg)
 
 One would imagine from this line-up that Scott Johns would be really web set up as he had 4 white-blue picks in sets 1 and 3, but his deck doesn't look like luck was on his side - I guess we shall see. Two other things of note are that Albertus had loads of red picks in packs 1 and 3, whilst Kai was at the end of a red chain. There was not much Kai could do to avoid this though due to the confusing signals that Dan was sending.
 

@@ -44,7 +44,7 @@ archive_source:
   sha256: 2c455fe48b8646db2b0bf489e4000b102d481cbba570e6d37d5cc966fb31e4d3
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gplis02/a972.jpg)*Marcio Carvalho*
+![](https://i.ormos.uk/f3/82/f38293b85cb86b63891e1202a3dd3911f2ba28977fe3eeee3aa01e3ebee18db2.jpg)*Marcio Carvalho*
 
 On one side a Portuguese player with a long string of Pro Tour qualifications while on the other side... well, one of the youngest and noisiest players in Portugal. After a hundred jokes about pink sleeves and rankings, the round got under way (not before Chan asked to send a kiss to someone called Andreia). Done deal.
 
@@ -96,7 +96,7 @@ A hand full of lands and a Price of Progress gave Marcio food for thought before
 
 A Land Grant gave us all a look at Chan's hand: Winter Orb, Brainstorm, Quirion Dryad, Werebear, Land Grant and Hydroblast. Marcio blew away the newly arrived Dryad with the Fanatic and did a four point Price of Progress.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gplis02/a973.jpg)*Tiago Chan*
+![](https://i.ormos.uk/27/8d/278d94d913b7e264462227f9f57ef1c4bc42ab4385cd00c8874d5007acd4f196.jpg)*Tiago Chan*
 
 He was now officially down to a Mogg Fanatic in hand. The steam had ran off and Chan had his chance to fight back for control of the game, and the match. He Brainstormed and Land Granted rebuilding his mana base and showing two Hydroblasts.
 

@@ -66,7 +66,7 @@ Each player brought out [Hallowed Healers](https://web.archive.org/web/200001010
 
 Gallitz had a second Gift, however, and played it on his [Dreamwinder](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dreamwinder) again. Each player planned on pinging the other, until Gallitz broke up that little game with a Ray of Distortion followed by an [Auramancer](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Auramancer) to get real Gift superiority. Even Farid had to chuckle at the bizarreness of the play.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a562.jpg)*Donnie Gallitz accepts congratulations*
+![](https://i.ormos.uk/48/3f/483f425904b1dd6079954d4306c367e6649f8fd685c4b63dce3511ea89d3549f.jpg)*Donnie Gallitz accepts congratulations*
 
 Farid played out [Animal Boneyard](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Animal+Boneyard), half of his deadly [Animal Boneyard](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Animal+Boneyard)/[Chamber of Manipulation](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chamber+of+Manipulation) combo. Gallitz promptly drew [Aven Cloudchaser](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aven+Cloudchaser) to blow it up, averting any long-term disasters.
 

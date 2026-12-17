@@ -50,7 +50,7 @@ Corney and Russell squared off in round 3 to see who would be sitting at the 3-0
 
 Beginning the game with a mulligan, Corney felt a little better when Russell opened the game on the first turn with a Mountain and Scarred Puma. Russell announced that he had just cast number 23, explaining that it had been the last card he placed in his deck and Corney agreed that it was a horrible card. It seemed a little less horrible when Corney had to bounce a turn 2 Nightscape Familiar with Angelic Shield to stop the two from beating him down. Russell then recast his Familiar, to which Corney replied with an unkicked Prison Barricade. Russell's Rogue Kavu was then removed by Flametongue Kavu. When Corney tapped out to play an Angel of Mercy the next turn, the two monsters made friends with the graveyard when they were the target of a Magma Burst with Kicker. Russell then untapped, Terminated the Barricade and began his Puma-Familiar assault. Putting more pressure on Corney by casting an Ancient Kavu, Corney was forced to Distorting Wake all the creatures to try and buy some more time. After holding out for 2 more turns and drawing nothing but land Corney conceded game 1 to the Puma.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ausnat01/973.jpg)
+![](https://i.ormos.uk/bd/81/bd813fc09e7d13cf4537ac754796597642f34a837ce1fcedb22a04f22d66e081.jpg)
 
 **Game 2**
 
@@ -58,7 +58,7 @@ As the two shuffled their decks for game 2 Russell commented on how bad Corney w
 
 Determined not to lose to the Puma again Corney played first and dropped a Stormscape Apprentice on turn 2, to which Russell replied with a Nightscape Familiar. Corney dropped another tapper of the Benalish persuasion on turn 3, and Russell untapped and played down his Mire Kavu. After untapping and looking at the Kavu for a few seconds Corney took the mountain from his hand and placed it into his land pile, amidst groans from Russell. A few turns later Russell tried to Zap the Apprentice, sick of having his offence tapped down, but it was met with a Confound. Russell complained to a bystander that he couldn't afford to play around Confound anymore because it was costing him too much time in the damage race, and the situation only got worse as his locked down Mire Kavu was Flametongued. Russell found it impossible to push damage through as everything he cast was either tapped down or met by walls like Prison Barricade. It took Corney a while to finally build up enough offence to push through, but there was no doubt he was going to win the game, it was only a matter of time before he drew into his Silver Drake, Aurora Griffin to do the final points of damage.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ausnat01/972.jpg)
+![](https://i.ormos.uk/03/61/0361f523205345cd83470c155927d7089e6827b41e6c6e4b37ce00f42b216f09.jpg)
 
 **Game 3**
 

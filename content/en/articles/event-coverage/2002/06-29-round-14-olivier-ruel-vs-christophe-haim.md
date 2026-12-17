@@ -50,7 +50,7 @@ Two of those tables are not very happy about the pairings: French against French
 
 ### Game 1
 
-![Circular Logic](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Circular+Logic)
+![Circular Logic](https://i.ormos.uk/d8/87/d887fd1e83bdc0da0fb55c38d7d2bfeee6ffa8ff89e3cdcb613fe76f78198978.jpg)
 
 They loudly shook hands and went to it. Haim started things with Wild Mongrel and Olivier immediately matched him and later added Aquamoeba.
 

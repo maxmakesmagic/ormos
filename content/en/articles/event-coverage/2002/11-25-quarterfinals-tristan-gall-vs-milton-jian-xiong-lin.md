@@ -44,7 +44,7 @@ archive_source:
   sha256: b43074c0d5e494070892ab8ad7d07805ef7b637382265d656b27c0c6beac1b30
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpmel02/a863.jpg)
+![](https://i.ormos.uk/63/af/63af62dd28ae8768b6d402339c599b4fa1b8ceabe87038b31573330d9007f29a.jpg)
 
 Milton drafted a solid W/B deck featuring [Akroma's Vengeance](https://web.archive.org/web/20021125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akroma%27s+Vengeance), Tristan had drafted a seemingly W/R deck but ended up with so much lot white including [Jareth](https://web.archive.org/web/20021125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jareth) and [Aven Brigadier](https://web.archive.org/web/20021125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aven+Brigadier) that he played mono white.
 

@@ -83,7 +83,7 @@ render_recovery:
   - JeffWCunningham@yahoo.com
   occurrences: 1
 ---
-![](http://www.wizards.com/sideboard/images/magic_colony.jpg)
+![](https://i.ormos.uk/68/e7/68e708fc029724a10214701540b2157df075e03926c98ed353ae8eee8864db02.jpg)
 
 It's The Grand Experiment. **Magic** meets MTV's The Real World. It's crazy, but just crazy enough to work. Eight **Magic** players whose skills are matched only by their relaxed attitude towards preparation. One house in the middle of nowhere. One month to break the *Odyssey* Block Constructed format wide open.
 

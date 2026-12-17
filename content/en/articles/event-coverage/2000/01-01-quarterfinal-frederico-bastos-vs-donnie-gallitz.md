@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a525.jpg)*Frederico Bastos vs. Donnie Gallitz*
+![](https://i.ormos.uk/61/1b/611bc788f2530bb55c1020693f616399b590f0486b18ed6a87b64b2bacc87493.jpg)*Frederico Bastos vs. Donnie Gallitz*
 
 For Donnie Gallitz, it's good to be back. A boisterous character and one of the great old ones, Gallitz has had a relatively low profile on the Tour of late, and came to San Diego to make one last run. And what a run! With an invitation and plenty of cash guaranteed, Gallitz could easily become a fixture if not for a promise that this would be his last Tour. Across from him sits Frederico Bastos, the former Portuguese National Champion who rose to the public eye at the PT Tokyo Top 8 last year.
 
@@ -69,7 +69,7 @@ Bastos continued to power out dudes, making Krosan Archer and Barbarian Lunatic.
 
 Overrun triggered an unprintable response from Gallitz. Lunatic, Millikin, Cartographer and Archer went to The Red Zone. Aether Burst sent the Lunatic home, and the Bird Soldiers doubled-up on the Millikin. Gallitz lost Kirtar, and was at three. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a527.jpg)*Donnie Gallitz*
+![](https://i.ormos.uk/d9/e2/d9e2625e533aa196373e98ecb5f68802e51b0ec165e33449ef320373b9ba33f8.jpg)*Donnie Gallitz*
 
 Gallitz tried to hold on with Embolden. "I'm not going down without a fight!" he shouted. He was, however, going down.
 
@@ -91,7 +91,7 @@ Pilgrim of Virtue was no match for Bastos's fatties. Druid Lyrist showed up to m
 
 Bastos swung with Tiger and Crusader. Gallitz let them through. They struck again. This time Gallitz blocked the Strike Force with his Crusader. Bastos blew up the Sacrament with his Lyrist and Thermal Blasted Patrol Hound to put Gallitz at threshold, then used Skyshooter to take it down. Next turn he attacked all out to force Game 5.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a526.jpg)*Frederico Bastos*
+![](https://i.ormos.uk/9d/f1/9df1323171fb95f1e6f388d393019a4d87fc081e4e586a4eae8d1f8a6a6176a8.jpg)*Frederico Bastos*
 
 Gallitz fanned his opener and saw plains, swamp, Aether Burst, Scrivener, Careful Study, Kirtar's Desire and Aven Windreader. He stood up. "I'm just gonna take a look around, remember what all this looks like." He packed it up and drew six. Frowning, he kept.
 

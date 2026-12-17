@@ -44,7 +44,7 @@ archive_source:
   sha256: 98ef2b6d2bbfbf7cae9a2922721a14da3702e603d7e09c1febbb4bb52980acc1
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/577.jpg)*Yuri Kolomeyko vs. Stewart Shinkins*
+![](https://i.ormos.uk/20/cf/20cf8d3ad78f8e31d7a13ed9da33ef45bb40d93219b048b34145d6281f72d651.jpg)*Yuri Kolomeyko vs. Stewart Shinkins*
 
 Kolomeyko is a rookie player from Kiev, Ukraine. Being within two matches from possibly (depending on tiebreakers) making Top 8 at your very first Pro Tour is not bad at all. Shinkins, an Irish Pro who competed in six or seven Pro Tours to date is still looking for a title finish, so a win for him would be even sweeter, for all the work he put in. The winner of this round will play the next match for a chance to finish somewhere around 8th-10th, while the loser will play for a shot at a Top 16.
 
@@ -60,7 +60,7 @@ Shinkins, who spent his entire hand in these early attacks, drew a land and a Qu
 
 Shinkins attacked with Serpentine Kavu, prompting Kolomeyko to use the Death Bomb to kill an Aurora Griffin as well. It was a well-calculated plan on the Irish player's part. With that removal spell out of Kolomeyko's hand, he was free to cast Shivan Wurm!
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/576.jpg)*Yuri Kolomeyko*
+![](https://i.ormos.uk/af/a3/afa379c3b51799b5d973d5dc30a9f12496e3829d63300265433c5200f5f2a4c9.jpg)*Yuri Kolomeyko*
 
 "I need a mighty blocker," commented Kolomeyko. So he made one.
 
@@ -78,7 +78,7 @@ Shinkins had to mulligan away his hand, but a new draw had potential - with thre
 
 Sunscape Apprentice did two points of damage, at which point Kolomeyko summoned a Caldera Kavu. Shinkins used Harrow to get more mana, Assaulted the Kavu, attacked for one and summoned a second Sunscape Apprentice.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/575.jpg)*Stewart Shinkins*
+![](https://i.ormos.uk/e5/96/e5960f53e5236fedf50120f572d0f511fa0cbfcc5e22146838f9ad7400c121b1.jpg)*Stewart Shinkins*
 
 Kolomeyko summoned a Mire Kavu, but chose not to block one attacking Apprentice, waiting to untap and be able to counter some sort of Giant Growth effect.
 

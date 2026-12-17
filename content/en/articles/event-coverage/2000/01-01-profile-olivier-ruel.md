@@ -44,7 +44,7 @@ archive_source:
   sha256: 315c0d660bed0d7706e0ce69dcce48b9b05c6f17dae7c5d45d590c24ab668bc2
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPVAL01/884.jpg)**Name:** Olivier Ruel  
+![](https://i.ormos.uk/11/a7/11a7daa35949a399b8d543d1e85667cbc088cd463dbc2891ae24cd2b40164a74.jpg)**Name:** Olivier Ruel  
 **Age:** 19  
 **Location:** Aubervilliers, France  
 **Occupation:** Student  

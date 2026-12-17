@@ -44,7 +44,7 @@ archive_source:
   sha256: 6e6375fe6bdc74496dbc883b39ad3b95980d6f9b967174ed2a2d8205ffe549f0
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/EURO01/846.jpg)*Tom Van de Logt vs. Kai Budde*
+![](https://i.ormos.uk/cd/05/cd05646f88d4e2e8dc57ca09be26ff909b52b0d67453bca0802e3e5c5ecb318f.jpg)*Tom Van de Logt vs. Kai Budde*
 
 With both participants coming into this match at 9-2, both players knew that a win in this match would mean they could draw into Top 8. With Kai's knack for winning day 3 matches, that was a big deal for the rest of the field, but it was van de Logt, winner of Dutch Nationals, for whom the finish would be that much sweeter, with his last international top 8 coming just under a year ago at World Championships.
 
@@ -60,7 +60,7 @@ Budde 1, Van de Logt 0
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/EURO01/848.jpg)*Tom Van de Logt*
+![](https://i.ormos.uk/a9/63/a96378b57c856f4a8757e64e03fdab618b4296f323d911eb0e3cb147bc9f0322.jpg)*Tom Van de Logt*
 
 Amidst Kai's commenting on the fact he'd drawn all of his good cards, Tom chose to draw first in order to avoid mana problems, only to decide to mulligan anyways. The game started with Kai's second turn Rats making the mulligan hurt that much more, forcing Tom to discard Illuminate, but Kai didn't play a third land, and with only two Swamps, was forced to relinquish the turn.
 
@@ -70,7 +70,7 @@ Budde 1, Van de Logt 1
 
 ### Game 3
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/EURO01/847.jpg)*Kai Budde*
+![](https://i.ormos.uk/f1/45/f1455db23d0886c5cb6940c6502f91e12e49f99ccc8aef020cfca8baa61faeb4.jpg)*Kai Budde*
 
 With Kai electing to play first, he came out fast casting Phyrexian Battleflies on turn one and enchanting it with Sinister Strength on turn two. The flies got in six points of damage before Tom's second turn Trapper became active, and were joined by a third turn Ravenous Rat. Tom's third turn saw him Shackle the Battleflies, with Kai casting Phyrexian Rager after playing his third land, but the three time Pro Tour champ could only sigh as Lightning Angel again hit the table on turn four, taking the score to 15-14. Kai attacked with the Rager for two and cast Phyrexian Slayer, suggesting he might have Magma Burst in his hand.
 

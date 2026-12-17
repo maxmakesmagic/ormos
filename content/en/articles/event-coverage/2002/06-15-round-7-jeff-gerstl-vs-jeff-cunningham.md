@@ -44,7 +44,7 @@ archive_source:
   sha256: 6495f33f54b3c73a014ad4c1c50ddb84c42f5f84183e517fc4ff01024b035cd7
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/canat02/a945.jpg)
+![](https://i.ormos.uk/88/74/88749047e5a61439f112d93a253fd7fcc75d0a9856d80d9a6da4284dbfbe4314.jpg)
 
 There's just something about Canadian Jeffs. Not only are Gerstl and Cunningham enjoying the fruits of their skill with records that sent them to the Feature Match Area again and again, the same is true of Jeff Fung. Gerstl is a strong Ontario player on the road to his breakout performance, while Cunningham's fresh face smiles from portraits in every Canadian elementary school. Both are looking for 5-1 performances to secure their place in the final day.
 
@@ -54,7 +54,7 @@ Cunningham brought early beats with [Ironshell Beetle](https://web.archive.org/w
 
 The fates were kind, and Cunningham got a third land to bust out [Nullmage Advocate](https://web.archive.org/web/20020615000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nullmage+Advocate). Gerstl [Syncopate](https://web.archive.org/web/20020615000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Syncopate)d. But the hits kept coming. Two [Cartographer](https://web.archive.org/web/20020615000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cartographer)s were stopped by [Cephalid Sage](https://web.archive.org/web/20020615000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cephalid+Sage). [Dematerialize](https://web.archive.org/web/20020615000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dematerialize) bounced one and they traded hits. Cunningham came back with [Springing Tiger](https://web.archive.org/web/20020615000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Springing+Tiger). Gerstl went one better [Wormfang Behemoth](https://web.archive.org/web/20020615000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wormfang+Behemoth).
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/canat02/a943.jpg)
+![](https://i.ormos.uk/f4/b0/f4b0c36335ce6d21084452cfba092903b82c2c674d9bbbdd0e4b5ce6563c1e92.jpg)
 
 Now Cunningham had his thinking cap on. He [Demoralize](https://web.archive.org/web/20020615000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Demoralize)d to push through five more damage. Gerstl's counterattack left them both at seven. Dematerialize out of the graveyard left Cunningham with just a Cartographer. Things weren't looking great for him. [Acorn Harvest](https://web.archive.org/web/20020615000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Acorn+Harvest) gave him a couple of stand-ins. [Churning Eddy](https://web.archive.org/web/20020615000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Churning+Eddy) sent one home. Gerstl swung with just the Behemoth. Cunningham took it and fell to two. He untapped, swung with his men, and when the lone squirrel brought Gerstl to four, he turned over [Lightning Surge](https://web.archive.org/web/20020615000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Surge) for the game.
 
@@ -66,7 +66,7 @@ He swung in on the seemingly helpless Gerstl. He blocked the Tiger and played [M
 
 Gerstl was feeling safe behind his nigh-unkillable monster. He refuelled with [Deep Analysis](https://web.archive.org/web/20020615000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deep+Analysis), looking for more land. At end of turn, Cunningham took a counter off the Centaur with [Engulfing Flames](https://web.archive.org/web/20020615000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Engulfing+Flames), then untapped and ran in with everyone. The Centaur ate the Lancer, then was finished off by the Flames. Ember Beast made it look like Gerstl was firmly on the back foot.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/canat02/a942.jpg)
+![](https://i.ormos.uk/3c/3f/3c3f37016dea2dc0a1eae82d61e373cd4d26b74ad9ce3280ea0dcd8ca585a833.jpg)
 
 Again Cunningham's troops charged the field. The Wurm ate the Tiger, and the Barkripper dove in front of the Beast. [Lava Dart](https://web.archive.org/web/20020615000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lava+Dart) finished the Wurm. Gerstl refused to Yield. Not even [Fledgling Dragon](https://web.archive.org/web/20020615000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fledgling+Dragon) could convince him. He hired [Wild Mongrel](https://web.archive.org/web/20020615000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Mongrel) and braced for impact. Two pitches took out the [Ember Beast](https://web.archive.org/web/20020615000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ember+Beast). Gerstl had no further play. It looked like the end. Cunningham hit again.
 

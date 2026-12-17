@@ -46,7 +46,7 @@ render_recovery: []
 ---
 **by Sideboard Staff** 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPAMS01/862.jpg)**Name:** Chris Benafel  
+![](https://i.ormos.uk/f4/70/f47042f0f2b3dc344d5da11c7b3af69e4e7efa3948747e5569e585f09f3db83d.jpg)**Name:** Chris Benafel  
 **Age:** 18  
 **Location:** Eugene, OR  
 **Occupation:** Pro Magic player  

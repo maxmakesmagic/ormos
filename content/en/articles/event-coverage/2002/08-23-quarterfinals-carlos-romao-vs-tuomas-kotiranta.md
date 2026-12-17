@@ -52,7 +52,7 @@ archive_source:
   sha256: fcab5f41e506033051788db6486b24cdf97d474cf5ba6d0c5aa03280862e65b9
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds02/a575.jpg) This is the first time on the big stage for Carlos Romao, who has become known as the "Brazilian Huey", and the Finnish Champion Tuomos Kotiranta. Both players are hoping to ride their [Psychatog](https://web.archive.org/web/20020823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychatog) decks to the final round.
+![](https://i.ormos.uk/1a/49/1a49bfb71071c5fce8904d7d3e2df94631dae57b0e2104a60df33e4d11fc5b97.jpg) This is the first time on the big stage for Carlos Romao, who has become known as the "Brazilian Huey", and the Finnish Champion Tuomos Kotiranta. Both players are hoping to ride their [Psychatog](https://web.archive.org/web/20020823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychatog) decks to the final round.
 
 As everyone knows, the [Psychatog](https://web.archive.org/web/20020823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychatog) deck is designed to kill in one overwhelming attack. Although both players have tweaked their decks, outfitting them with some tricks, it's likely each game will end with an [Upheaval](https://web.archive.org/web/20020823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Upheaval) followed by a knockout punch from the grinning demon. Romao is using the traditional [Psychatog](https://web.archive.org/web/20020823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychatog) deck modified with [Cunning Wish](https://web.archive.org/web/20020823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cunning+Wish), which Kotiranta has splashed red for [Burning Wish](https://web.archive.org/web/20020823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Burning+Wish).
 
@@ -66,7 +66,7 @@ Kotiranta blinked first, playing a [Fact or Fiction](https://web.archive.org/web
 
 This pattern continued for some time, with stretches of land being played interrupted by end of turn permission fights over [Fact or Fiction](https://web.archive.org/web/20020823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fact+or+Fiction).
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds02/a577.jpg)
+![](https://i.ormos.uk/3d/73/3d739a944146c04ba4c7a72aeeda7fef48e8886073e673ba396edbf02e1ca254.jpg)
 
 However, Romao was able to force through more card drawing cards than his opponent, and slowly built up hand advantage, patiently gathering in his hand his key cards as well as permission cards to protect them.
 
@@ -86,7 +86,7 @@ Carlos Romao wins 2-0
 
 With his back against the wall, Kotiranta came out swinging, producing an early [Psychatog](https://web.archive.org/web/20020823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychatog) and attacking aggressively while using counters to stop Romao's attempts to remove the 'tog or produce a blocker.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds02/a578.jpg)
+![](https://i.ormos.uk/98/3b/983b177f0be333133a369b8718efb86911af1662dab71fc1d9f3fa131874097c.jpg)
 
 His counters spent stopping Romao from setting up any kind of defense, Kotiranta couldn't stop his opponent from using his card drawing cards to gain hand advantage. The Brazilian Huey started playing [Fact or Fiction](https://web.archive.org/web/20020823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fact+or+Fiction) and [Deep Analysis](https://web.archive.org/web/20020823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deep+Analysis) successively. Realizing Kotiranta had abandoned any attempt at getting the combo, instead going for a beatdown win, Romao even started flashing back [Deep Analysis](https://web.archive.org/web/20020823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deep+Analysis) from his graveyard.
 

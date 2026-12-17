@@ -48,7 +48,7 @@ These decks are unique on day two, Ruud is using the old-school Oath deck with [
 
 ### Game 1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gprei02/a904.jpg)
+![](https://i.ormos.uk/8d/b8/8db8038b81e20c3a0d73110cd322fb4223b8006e8e87055cd32d44b161350d7c.jpg)
 
 The game started off particularly slowly even for a control mirror as the players were deck-checked. Eight minutes later the game could finally begin.
 
@@ -66,7 +66,7 @@ Ruud Warmenhoven 1 – Manuel Bevand 0
 
 With less than twenty minutes left in the round they started Game 2. Ruud went first and [Living Wish](https://web.archive.org/web/20021201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Living+Wish)ed for a [Dust Bowl](https://web.archive.org/web/20021201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dust+Bowl) since Manuel had begun with a [Treetop Village](https://web.archive.org/web/20021201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treetop+Village). The Bowl reduced Manuel to only blue mana as it also destroyed a [Yavimaya Coast](https://web.archive.org/web/20021201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yavimaya+Coast). Then the players spent several turns doing nothing but lay lands and getting them destroyed by [Dust Bowl](https://web.archive.org/web/20021201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dust+Bowl)s. Bevand did manage to play a [Powder Keg](https://web.archive.org/web/20021201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Powder+Keg) though.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gprei02/a903.jpg)
+![](https://i.ormos.uk/98/ed/98ed22ae5df1e2c0a0210ff05729bce8c5fbeab790188241fa1dc976d98a5bb0.jpg)
 
 Since he was a game down, Manuel had to try and find some way to win within the time, so he very hopefully attempted a [Morphling](https://web.archive.org/web/20021201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Morphling), which was [Mana Leak](https://web.archive.org/web/20021201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak)ed. Bevand won the [Accumulated Knowledge](https://web.archive.org/web/20021201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Accumulated+Knowledge) war to draw four cards. Ruud had to tap out to [Cunning Wish](https://web.archive.org/web/20021201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cunning+Wish) for his Knowledge and play it, which allowed Bevand to sneak through both a [Palinchron](https://web.archive.org/web/20021201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Palinchron) and a [Morphling](https://web.archive.org/web/20021201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Morphling).
 

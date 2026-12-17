@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpphi02/a843.jpg)
+![](https://i.ormos.uk/11/83/11835b78c3a6dd46db62deb3dbb96b451b45631da071d522bf2f13bdca054c8b.jpg)
 
 Jeff Cunningham came to this tournament with one goal in mind: make the Top 4 to get a slot in the next Masters Event. He accomplished that about an hour ago, and now he figures to win the whole event. Why not aim high? Cunningham's draft was rumored to be sketchy, due to many other players switching into black once he set himself in the dark color. But he got enough good cards, including an [Infest](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Infest) and a pair of [Wirewood Savage](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wirewood+Savage)s with tons of Beasts.
 
@@ -79,7 +79,7 @@ Cunningham 1 – Doran 1
 
 Cunningham sided in a [Headhunter](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Headhunter) because he was going first, and wouldn't mind getting a quick hit in for a free card.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpphi02/a842.jpg)
+![](https://i.ormos.uk/ee/a5/eea5e05919e2eda8ed614fca2e008f968bfb923196e800f31483066df0500a3a.jpg)
 
 Both players had two-drops in the critical third game: Jeff a [Shepherd of Rot](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shepherd+of+Rot) and Shaun a [Glory Seeker](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glory+Seeker). Jeff put out a [Frightshroud Courier](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frightshroud+Courier) on turn three, but paused when Shaun played a morph. If it was the Angel, Jeff had no answer.
 

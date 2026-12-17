@@ -44,7 +44,7 @@ archive_source:
   sha256: e96b328efa6f10388909935c6a3de440a645a5172f75a7ae86a43818d4c26305
 render_recovery: []
 ---
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpmil02/946.jpg)
+![](https://i.ormos.uk/31/df/31dfa324466103fd4a2c21f853d8a90b710a771a99b3d97840592a00ae6bd75f.jpg)
 
 **James Lee:** Head Judge of Grand Prix Milwaukee, Level three DCI Judge, and Global Judge Manager for the DCI. I sat down with Mr. Lee at the beginning of the top eight to gather his thoughts about life, the universe, and Magic.
 
@@ -58,7 +58,7 @@ render_recovery: []
 
 **Ben:** Were you happy with your judges?
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpmil02/982.jpg)
+![](https://i.ormos.uk/fa/7e/fa7e094cd95af4d1db5c0d977102c0d80b56aebe276f9a22e17ba3fbe64b1587.jpg)
 
 **James:** We had a really good staff. There were a minimum of judges for this size event, but they were all competent enough to keep it going. It really helped that the players and judges were very cooperative.
 

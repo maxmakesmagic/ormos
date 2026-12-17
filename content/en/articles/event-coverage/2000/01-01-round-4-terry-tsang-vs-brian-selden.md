@@ -44,7 +44,7 @@ archive_source:
   sha256: e2a98ece5b27b0e2ebe0ea7a82f1dd45a06f58aabb230cc0ac0a9a03cb4129c6
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/906.jpg)*Terry Tsang vs. Brian Selden*
+![](https://i.ormos.uk/70/31/70318690dc0e4b13115c5a4dd406a97c2a7b4bdb83be488fda5a3c3a6a4b806d.jpg)*Terry Tsang vs. Brian Selden*
 
 Terry Tsang is the current Canadian National champion. He won the title a few weeks back in Ottawa, and is looking to lead his team to victory this weekend on home turf. In his way this round is Brian Selden, an individual who is no stranger to Worlds. He won the tournament back in 1998, and is looking to become World Champion for the second time this week. Tsang is playing a modified version of the Skies deck that he used to win Canadian Nationals, while Selden is running Saproling-Opposition.
 
@@ -54,7 +54,7 @@ Tsang went first, but had to mulligan his opening hand. Chimeric Idol was cast o
 
 Meanwhile, Tsang's Idols got to work, dealing six damage. Selden tried to stop the bleeding with Waterfront Bouncer. Tsang added Foil to the stack, but Selden used Thwart, allowing the Bouncer to resolve. This gave him a "tapper" to work with, and Tsang only got through for three damage on the following turn. The Bouncer brought back an Idol on Tsang's following attack step, and Tsang was now feeling the pressure of the lock. After a few turns passed, Tsang played a Bouncer of his own, which resolved. Selden tapped out on end step to play Fact or Fiction. The piles presented were forest/Yavimaya Coast and Waterfront Bouncer/Opposition/Sleight of Hand. Selden had no green mana at this point, which made the decision somewhat difficult. After some thought, Selden took the two green lands. The Bouncer now tapped down the Orb, allowing Selden to untap everything on his turn.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/907.jpg)*Brian Selden*
+![](https://i.ormos.uk/14/6a/146a1865273251aab4d2bc8780741f3ccdb025597e883224e914225ea93bfde9.jpg)*Brian Selden*
 
 Spontaneous Generation was then cast by Selden, and Tsang added an alternate-casting-cost Gush to the stack. He then played Foil, while Selden played an alternate casting cost Thwart. Tsang added yet another Foil, and the Generation did not resolve. If it did, the game would have certainly been over. The end of Tsang's turn saw the Bouncers send each other back, and Selden's Bouncer came right back down again. Tsang's Bouncer came back out as well, and Selden used his Bouncer to tap down Tsang's Idol during the attack step.
 
@@ -68,7 +68,7 @@ While shuffling, Selden asked, "Did you change the Rootwater Thieves to Bouncers
 
 Tsang went first again, and both players simply played islands for the first few turns. Selden broke the monotony with Spiketail Hatchling, which was Foiled by Tsang. Selden added Gainsay to the stack, allowing the Hatchling to resolve. The Hatchling attacked, and Tsang answered back with an alternate casting cost Gush on his turn (tapping the lands before they were bounced) and Alexi, Zephyr Mage. Selden played Foil, but Tsang used Misdirection, and Alexi hit play. Selden then summoned a Stinging Barrier. Once it became active, it bounced back the Barrier and Hatchling on Selden's end step.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/905.jpg)*Terry Tsang*
+![](https://i.ormos.uk/1c/30/1c302560f1518c56bf46650a43ad938f68b11573c93b0ddf7c72052f5e2b286b.jpg)*Terry Tsang*
 
 With the path cleared, Alexi went into beatdown mode, serving for three. She was joined by Troublesome Spirit, and Tsang now had an impressive army at his command. Selden untapped and played an Opposition, and then replayed the Spiketail Hatchling, which Tsang countered with an alternate casting cost Thwart. Selden summoned Waterfront Bouncer on the following turn, as well as Stinging Barrier. Alexi was tapped on Tsang's upkeep, and it was used in response to bounce back Selden's team. The Bouncer and Barrier came back down again, and this was a pattern Tsang could not afford to continue following. Alexi bounced back both creatures once again, and Selden simply replayed them when his turn came around.
 

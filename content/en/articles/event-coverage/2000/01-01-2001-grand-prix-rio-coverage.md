@@ -208,7 +208,7 @@ The *Rio Daily* newspaper in English.
 [www.riodaily.com](http://www.riodaily.com/)
 
 **MAP OF RIO DE JANEIRO**  
-![Rio de Janeiro map](https://media.magic.wizards.com/image_legacy_migration/grandprix/images/GP_Rio_Map.jpg)
+![Rio de Janeiro map](https://i.ormos.uk/aa/9f/aa9f5317b98954fd501b97c863463dafab2d51c903c2c028033e29ffdc0a9b5a.jpg)
 
 **MAP OF BRAZIL**  
 ![Brazil map](https://media.magic.wizards.com/image_legacy_migration/grandprix/images/GP_Rio_Brazil_Map.jpg)

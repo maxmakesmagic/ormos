@@ -44,7 +44,7 @@ archive_source:
   sha256: 3583c5226d136b49977b60afbbab88678c573ac41ec600e7828a8e65273e9179
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcop02/a925.jpg)
+![](https://i.ormos.uk/18/57/1857059ce1fc30271a93b97a20f6ecad080617a3da0d30b5e51a10ed4e9a78a7.jpg)
 
 The first draft at table one is always vey important for the rest of the tournament. While the 56 other players are playing to get closer to the top, one of these eight guys will be in Top 8 in three rounds while three other players will be 2-1 or 1-1-1 from being in the top 8.
 

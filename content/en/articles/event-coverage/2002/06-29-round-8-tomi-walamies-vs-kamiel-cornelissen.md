@@ -57,7 +57,7 @@ Cornelissen is the man who stormed into the Pro Tour with some great finishes. H
 
 ### Game 1
 
-![Meddling Mage](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Meddling+Mage)
+![Meddling Mage](https://i.ormos.uk/11/e8/11e803a04e7d5827993c0950da0f3e66589a6e02670841ca6e8c12ac8a6c44e7.jpg)
 
 Kamiel started things the wrong way: double mulligan. He wasn't too happy about his third hand but he kept it. On turn two Walamies dropped Meddling Mage and guessing from the one Swamp across the table named Nightscape Familiar.
 
@@ -99,7 +99,7 @@ The Dutch was working hard to clean away Walamies' hand but his second kicked Pr
 
 Tomi: "I'll take that down."
 
-![Upheaval](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Upheaval)
+![Upheaval](https://i.ormos.uk/05/14/0514938b416bd98a5cb7450a0bf5d98d1ce3ba6529ebd74435424c90e4cc1d72.jpg)
 
 And he had the Counterspell to do it. The Trenches started pumping out tokens and Kamiel felt it was about time he went for Upheaval before things got out of hand. Walamies allowed it to resolve and they played "scoop the cards".
 
@@ -138,7 +138,7 @@ Kamiel tried a Fact or Fiction, Walamies had Gainsay but his mana problems made 
 Pile one: Fact or Fiction and land.  
  Pile two: Recoil and two lands.
 
-![Fact or Fiction](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fact+or+Fiction)
+![Fact or Fiction](https://i.ormos.uk/1b/f3/1bf34a2b7d00ef76295cba66a44d68b2b58583f6ddaeb3c603d6a67fe38fee66.jpg)
 
 He took the second pile and went for another Fact or Fiction on the following turn.
 

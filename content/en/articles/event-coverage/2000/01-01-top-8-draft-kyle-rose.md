@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *by Randy Buehler*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPBOS01/154.jpg)
+![](https://i.ormos.uk/8c/d2/8cd21051e6180e83bb1b76885a0fbe1c437c8492173a099f77e7cab8b462343b.jpg)
 
 Kyle Rose made the Top 8 of the Invasion Draft Pro Tour Los Angeles a few weeks ago. He also won the Booster Draft Pro Tour London so there are no doubts about his Limited skills. With two Constructed Top 8s to his credit too, there basically just aren't any doubts that he's one of the best Magic players in the world. He was joined in the Top 8 by, in order to his left, Scott Johns, Tom Swan, Matt Vienneau, Alan Comer, Brian Hegstad, Chris Benafel, and Kurtis "Fat Man" Hahn. 
 

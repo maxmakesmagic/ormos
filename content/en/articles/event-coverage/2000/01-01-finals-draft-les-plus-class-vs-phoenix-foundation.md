@@ -44,7 +44,7 @@ archive_source:
   sha256: 355a34bf687d3310a0170a25165aac6564734d1f2f6c6fc767437ccd1bfd85ed
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptny01/a797.jpg)*Phoenix Foundation drafts*
+![](https://i.ormos.uk/60/0a/600a66478af6504f8b2b4dc7dab0ad1e31c6bbc7a037ae012957312736c3ded5.jpg)*Phoenix Foundation drafts*
 
 New vs. old, youth vs. experience. The contrasts between these two teams are as obvious as Kai Budde's chances of victory on Sunday. Les Plus Class only feature one player, Nicolas Olivieri, with more than one Pro Tour appearance, while the Germans have four Pro Tour victories between them. The question of the contrasts in their draft styles and which is more effective would be answered in just a few moments. Les Plus Class won the coin toss and chose to receive, then the first pack was opened.
 
@@ -60,7 +60,7 @@ The next pack was no better for the Germans, with Gabriel and Amiel getting Rush
 
 Kai's Planeshift pack paid the Germans dividends in the form of Hunting Drake for Kai and Cavern Harpy for Dirk, while the French seemed to have some communications problems, with Nassif taking a card Amiel wanted. Things got a little worse for them when Dirk picked a Terminate and Marco a Magma Burst a pack later, but the pack was a good one, with a number of solid cards left over.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptny01/a802.jpg)*Les Plus Class drafts*
+![](https://i.ormos.uk/98/67/9867cd5646f5d4da55bfd89a4a6d7b1f5b816ff91d5dedf730207350d70ac614.jpg)*Les Plus Class drafts*
 
 After two sets, the advantage seemed to belong to the French, who had definitely out-opened the Germans, but the Foundation's strategy appeared to have put Marco in very good shape going into Apocalypse, as he was the only pure red-white player at the table and also had blue-red cards as an option.
 

@@ -83,7 +83,7 @@ Ah, the [Upheaval](https://web.archive.org/web/20020512000000/https://gatherer.w
 
 Bing 1 - Bearl 1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpmil02/923.jpg)
+![](https://i.ormos.uk/6a/8a/6a8a7255d960a64ecd26a9934827fa572ca55a27d22714a69da04452055679cd.jpg)
 
 Bing kept a hand with double Coliseum as his only blue sources, but drew into an Island early. He put out a quick Familiar which started attacking for 1. Across the table, Bearl was having mana issues - only three Islands, holding stuff like [Fact or Fiction](https://web.archive.org/web/20020512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fact+or+Fiction) and [Chainer's Edict](https://web.archive.org/web/20020512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chainer%27s+Edict). He had to discard once, then Bing decided to test the waters with a [Fact or Fiction](https://web.archive.org/web/20020512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fact+or+Fiction). He won the permission was easily, mostly because his [Gainsay](https://web.archive.org/web/20020512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gainsay)s only cost 1 thanks to "Sexual Chocolate," the [Nightscape Familiar](https://web.archive.org/web/20020512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nightscape+Familiar).
 

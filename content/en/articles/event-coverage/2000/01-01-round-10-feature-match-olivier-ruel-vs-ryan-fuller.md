@@ -44,7 +44,7 @@ archive_source:
   sha256: af2cc5c27aa92c2f0bc44300442c7275a9b08040a5b6869ed9a2efddd2c4a6bd
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPVAL01/921.jpg)**Game One** 
+![](https://i.ormos.uk/32/33/32331e35eaec8c38699b85236d65ef2d6714100407a4098ba0debb73fb01a9d3.jpg)**Game One** 
 
 Olivier Ruel won the toss and opted to go second, but he did get to choose the seat facing the clock. Both players kept their opening hands, although Ryan didn't start with a Swamp in hand. He did draw one immediately, but the first creatures came from Olivier with a turn one Stormscape Apprentice and a turn two Thornscape Familiar. Ryan could hold these off with his 1/3 Metathran Transport, which he played on turn three. 
 
@@ -56,7 +56,7 @@ What Ryan did do was cast Sinister Strength on his Transport, hoping to at least
 
 Ryan started off in the second game as well, again with a hand containing only two Islands and no Swamps. Olivier looked unhappy about his opening draw, playing another turn one Stormscape Apprentice. Ryan in fact missed his second land drop, and Olivier seemed please with his second turn draw, slamming a Forest on the table and playing a Thornscape Apprentice. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPVAL01/920.jpg)
+![](https://i.ormos.uk/3e/2e/3e2e15f721a127dc88ba483031301fc9b5a1b7e6b17a8c60f6348de48df0e011.jpg)
 
 The two Apprentices, along with a turn three Pincer Spider, reduced Ryan to 13 before he found a Sulfur Vent and cast his Metathran Transport. Next turn Ruel cast Primal Growth with kicker, sacrificing his Thornscape Apprentice, and Ryan said "This can't be good". Olivier couldn't cast whatever he had fetched the lands for right away though, but he did cast a Silver Drake instead. 
 

@@ -44,7 +44,7 @@ archive_source:
   sha256: b7fa58a78a0f61e22328303d535e7001af6f893d56f182fb2edfb9782a974399
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds02/a914.jpg)
+![](https://i.ormos.uk/03/b1/03b12d80755c4fd46f8aedd81b2c3aa38609af39d5fbd476262b826421b30357.jpg)
 
 Without a doubt, Cole Swannack is the big story of the first day of competition. Some eyes were on the thirteen year old New Zealand National Champion coming into Worlds, but the novelty interest of a young National Champion has turned into serious surprise, as Swannack went 5-1 in today's Standard portion, beating accomplished Pro Tour players such as Gary Wise and Albertus Law. While it's still a bit early to jump to conclusions, the buzz around the venue today is that Cole would look great as a World Champion on the cover of Sideboard Magazine. Gary Wise even told Cole as he extended his hand in defeat, "You're going to make a great World Champion." I sat down with Cole after the first day of competition had ended to see what he thought about his impressive showing, and his chances for the rest of the tournament.
 
@@ -90,7 +90,7 @@ Without a doubt, Cole Swannack is the big story of the first day of competition.
 **Sideboard:** How does it feel to be getting so much attention? You had a huge crowd cheering you on against Gary Wise.  
 **Swannack:** That's not bad! I'd prefer not, it's less pressure that way.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds02/a891.jpg)**Sideboard:** You don't seem to be intimidated when you're up against an accomplished player like Gary Wise. Why is that?  
+![](https://i.ormos.uk/32/3a/323a9d81cb2fdff1b0ef4c97fa8bf4991db8576bf89b0b4b2c673a17d8f6da2a.jpg)**Sideboard:** You don't seem to be intimidated when you're up against an accomplished player like Gary Wise. Why is that?  
 **Swannack:** I don't really look at them. I don't really concentrate on the player I'm up against; I just concentrate on the game.
 
 **Sideboard:** By the same token, some people might see a thirteen year old and underestimate you.  

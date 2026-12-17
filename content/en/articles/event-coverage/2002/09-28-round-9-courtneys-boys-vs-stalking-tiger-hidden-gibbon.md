@@ -44,7 +44,7 @@ archive_source:
   sha256: fad3a2bdc89813aa27edeace83101d430bd7f3698647becf8cdac1b7fbd7fb88
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptbos02/a849.jpg)
+![](https://i.ormos.uk/38/25/3825d041e40e6ead2922287941fd111ef17567e9a7934e48af6a4223d7fb6c0b.jpg)
 
 Stalking Tiger came into round nine with only one loss and sitting in second place in the overall standings. 
 
@@ -80,7 +80,7 @@ Gary drew another land and attacked into the Bully. When Josh activated it, Gary
 
 Gary made a [Krosan Avenger](https://web.archive.org/web/20020928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krosan+Avenger) and Josh had no land and no play in the bottom half of the turn. Gary swung his Avenger into the Tiger and they traded. Josh was till without land or play on his turn. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptbos02/a851.jpg)
+![](https://i.ormos.uk/ab/d9/abd9fda6a14acab3dc54bd260a5b48e539c3286bf1306058390305c2b7b0526a.jpg)
 
 Gary attacked down to 12 and attempted a longhorn Firebeast which came into play. Josh finally drew a [Swamp](https://web.archive.org/web/20020928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swamp) and was able to play a [Whispering Shade](https://web.archive.org/web/20020928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whispering+Shade) with a [Tainted Wood](https://web.archive.org/web/20020928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tainted+Wood)s open in case of lava dart..
 
@@ -108,7 +108,7 @@ Gary – 1 Josh – 2
 
 By now Bob was up a game on Paul Jordan and things were looking good for Maher in Game 2.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptbos02/a852.jpg)
+![](https://i.ormos.uk/ed/89/ed89f92efa144139d0ad465ad1d8cd20d55c503feb70c66989cd8ee4fab46716.jpg)
 
 Matt and Neil were caught up in a nail biter of a third game. Back on his heels for most of the game—Matt was finally stabilizing and had a real chance of pulling this one—
 

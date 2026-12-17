@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![Llanowar Elves](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Llanowar+Elves)
+![Llanowar Elves](https://i.ormos.uk/f3/0f/f30f2ef8679008acaeaa1f2f00210b8d33693a30b1b2bc092dc0598fd756831d.jpg)
 
 This two Toronto natives have both represented Canada in international competition twice before. Both were on the very first Canadian National Magic Team in 1995 along with Gab Tsang and the long lost Eric Tam. Pollock made the Canadian Team again last year, but Ito has the largest accomplishment – winning the Worlds Team Championship in 1997, the only time a non-US team has done so. Ito's teammates at the time have met various fates; Mike Donais now works for Wizards of the Coast R&D, and Gary Krakower was not qualified for this tournament (and failed at his attempts to grind in yesterday.) But Gab Tsang and Ito are here, trying once again to represent the red and white at Worlds.
 
@@ -81,7 +81,7 @@ Pollock: "That's pretty cool."
 
 Pollock stayed cool himself, however, and dropped an FTK on Ito's Call token, prompting comments of unfairness from Ito. Pollock then added another Psychatog to the table, and Ito answered with a Meteor Storm. On his next turn, Ito emptied his hand, putting out a Grim Lavamancer and a Llanowar Elves.
 
-![Upheaval](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Upheaval)
+![Upheaval](https://i.ormos.uk/05/14/0514938b416bd98a5cb7450a0bf5d98d1ce3ba6529ebd74435424c90e4cc1d72.jpg)
 
 Ito: "Let's play fair! No Fire and Ice!"
 

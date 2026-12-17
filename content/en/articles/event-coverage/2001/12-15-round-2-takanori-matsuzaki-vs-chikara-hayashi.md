@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsen01/991.JPG)
+![](https://i.ormos.uk/8c/12/8c126605a1cb5c44a6f550e0df5056c608f68bb0a33b7b276dfe18d0c544ffb6.jpg)
 
 Chikara Hayashi's single bye belies his talents. A writer for the Japanese Sideboard and well-known deckbuilder, Hayashi has plenty of people in his corner. Matsuzaki had to fight this one without a cheering section, as he is still an up-and-comer.
 
@@ -61,7 +61,7 @@ However, he ripped like a champ. Gerrard's Verdict caught Force of Will and Call
 
 Now the tide seemed to turn in Hayashi's favor. A second Duress revealed the Spiritmonger threat, and a second Mage kept it from entering play. Matsuzaki effortlessly pulled Swords to Plowshares from his deck. Next turn he found a Duress to strip Hayashi of his Plow, and had enough left over to drop the 'Monger.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsen01/990.JPG)
+![](https://i.ormos.uk/a9/d5/a9d5595dcd0b733115d6f8ea362d263a3eead5cfb09b78fddc904c406dc920eb.jpg)
 
 Hayashi's remaining hand of Brainstorm and Masticore was not so mighty. He Brainstormed into a Shadowmage Infiltrator. Combined with the Masticore in hand, they conspired to keep the Spiritmonger at bay until an answer could be found. Surprisingly, Matsuzaki was willing to swing, despite his near-empty hand, letting his opponent dig faster.
 
@@ -71,7 +71,7 @@ Hayashi played his second Masticore. Matsuzaki was not to be denied. Pernicious 
 
 Hayashi kicked off Game 2, and matched Matsuzaki's River Boa with an elephant token. Matsuzaki went for the throat with Choke. Hayashi smiled as he played out Seal of Cleansing. Still, he would have to fight through a lot from Matsuzaki.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsen01/989.JPG)
+![](https://i.ormos.uk/d8/7a/d87a35c2619eb9fcaca65bda902352c890480fba28678dd8ca4dc61e11415a8e.jpg)
 
 Matsuzaki blew up the token with Pernicious Deed, and tried to swarm the board. His Spectral Lynx was countered. His second Boa made it into play only long enough to get Perished. He had Call of the Herd to press for damage. Hayashi flashed his back to stem the bleeding.
 

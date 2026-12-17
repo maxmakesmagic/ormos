@@ -44,7 +44,7 @@ archive_source:
   sha256: 08721772cfc9b73a3ee94d04129c94a24a2274c1b82179f143f905fb4261a733
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gppra01/997.jpg)
+![](https://i.ormos.uk/85/7c/857ce527174c9a5b9f67f13722269918a20bc9871b7f8575ded51f7e0d22dfbb.jpg)
 
 Prague is one of the most historic cities in Eastern Europe. First settled by the Slavs in the seventh and eighth centuries. Built on the banks of the river Vltava, it is one of the smallest capitals in Europe, and everything of any historical interest lies within walking distance of it's centre. In particular it is well known for it's many beautiful medieval buildings.
 

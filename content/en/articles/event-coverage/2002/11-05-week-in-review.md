@@ -197,7 +197,7 @@ Thoren's card is not as exciting as some of the others submitted this time aroun
 
 ### The Grand Prix Circuit
 
-![](http://www.wizards.com/sideboard/images/GPDET01/sf2d.jpg)
+![](https://i.ormos.uk/82/e5/82e5381456c5f5666d3bf517a291437f3b3f8e3f329b50c4250dcefa4f869f20.jpg)
 
 Bob Maher was the only American pro to cross the pond and attend Grand Prix-Copenhagen. Having been suspended for six months, Maher was anxious to get some pro points under his belt and the weekend was no disappointment. Maher took home the gold, defeating an incredibly strong Top 8 field that featured Budde, Baberowski, and Thoren. At the same time, Rei Hashimoto won Grand Prix-Utsanomiya - an event in Japan attended by no players from outside the country. 
 

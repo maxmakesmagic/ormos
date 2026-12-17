@@ -50,7 +50,7 @@ render_recovery:
     card text.
   occurrences: 1
 ---
-![](http://www.wizards.com/sideboard/images/PTSD02/774.jpg)
+![](https://i.ormos.uk/0d/1c/0d1caa554927dfa427d744d9046e42ac8a38da859494b404a5ff1a722f51ba08.jpg)
 
 Chris Pikula is of a dying breed within **Magic**. The game is slowly approaching its tenth year in existence, and many of the first competitive players have faded away. Names like Mark Justice, George Baxter and Terry Borer mean very little to the current **Magic** community, and are only remembered by the old veterans. Pikula is one of these veterans, yet it seems that the demands of "real life" have put a strain on his **Magic** career, and may force him to become yet another one of those faded names. Yet, Pikula's reputation won't allow him to be forgotten. He is widely regarded as one of the funniest players on the Pro Tour, and has a talent for telling all sorts of stories. At any given major event, if you see a crowd gathered, it may just be a group of people being entertained by one of Pikula's anecdotes. 
 
@@ -110,7 +110,7 @@ Then I went back to Cornell, and Cornell had a lot of people with Type 1 cards a
 
 **Wachter:** How did Deadguy start?
 
-![](http://www.wizards.com/sideboard/images/MI00/988.jpg)
+![](https://i.ormos.uk/54/f3/54f30c5a2afc795607cd87c3d7dd3ce454526cd8168b11d8d91b7bad8d1c2fca.jpg)
 
 **Pikula:** Me, Dave Price, and Dave Bartholow... and Tony Tsai, who came a little bit later... originally it was me, Dave, Dave Bartholow and Bob Klein, who was an old school Cornell **Magic** player. He used to be the number one ranked Standard player in the world, and then he moved to Tennessee. He actually single-handedly ruined **Magic** in Tennessee by winning every single tournament for a year, and every one quit. We used to go to the New York **Magic** tournaments, which were run by Gray Matter, which is somewhat connected to Neutral Ground. They used to have $1000 tournaments at the New Yorker Hotel once a month. We started going to those, and there's this band Deadguy, that's a hardcore band, that we really liked. So we had all these Deadguy t-shirts, and we started wearing them to **Magic** tournaments all the time, and someone just started calling us "Deadguy" and that's how it started. I don't remember the exact chain of events, but somehow we became Team Deadguy. We first used the name at an Origins team tournament back in 1995 or '96.
 
@@ -138,7 +138,7 @@ Then I went back to Cornell, and Cornell had a lot of people with Type 1 cards a
 
 **Wachter:** There are a few specific players you have problems with, like Mike Long. What sort of things about his personality or others irritates you?
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/GPNOR01/FM11GoodversusEvil.jpg"><br><i>Pikula in the background of Long vs. Humphreys</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/64/ae/64aefca6fc3e1cd207bbe1887b80aa1dd24e4276224642a9d699db666552555f.jpg"><br><i>Pikula in the background of Long vs. Humphreys</i></td></tr></tbody></table>
 
 **Pikula:** There's a few players over the years - Mike Long, John Chinnock, people who I think give off a insincere aura of friendliness to everyone around them, because they're trying to manipulate people into liking them so that they can screw them later, basically. If you ask people about those kinds of players, they've been doing it their whole lives, and I really have a problem with people who are manipulative. I mean they're thieves, I think cheating is stealing money.
 

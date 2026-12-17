@@ -44,7 +44,7 @@ archive_source:
   sha256: 0a0b9d96b4371a4bfc84ad923a2ac7ac05f71027a75337ef09309560926221d1
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/STC01/952.jpg)*The Finals: Team TOGIT vs. Team Egghead Games*
+![](https://i.ormos.uk/57/75/577596dc4ddc5d1806bb9b01cf3c34739b00293023edc9e26a755c39255a731c.jpg)*The Finals: Team TOGIT vs. Team Egghead Games*
 
 If the swiss rounds were to be any indication, Team TOGIT have the advantage in this, the final five-on-five brawl. The Eggheads were definitely at a disadvantage, as both teams agreed that Borteh's Type 1 deck was no match for Kasliner's mono-blue monstrosity.
 

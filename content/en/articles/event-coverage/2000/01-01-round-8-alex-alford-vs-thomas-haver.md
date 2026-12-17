@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/AMCHAMP01/954.jpg)*Thomas Haver*
+![](https://i.ormos.uk/59/fd/59fd2a5ee8745fab4b0321751087a6a28df5bc1d0aac771fab560e9aa831116c.jpg)*Thomas Haver*
 
 Alex Alford is the owner of the 7Towers card store in Danville, Kentucky. The website of the store (7towers.net) has been gaining a following lately, with writers such as Joshua "X" Claytor and "The Joker". He is playing a Dark Fires deck, with Spiritmongers and Deeds. His opponent Thomas is running a typical Fires deck, but with the Apocalypse addition of Fire/Ice.
 
@@ -67,7 +67,7 @@ Alford- 1 Haver- 0
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/AMCHAMP01/952.jpg)*Alex Alford vs. Thomas Haver*
+![](https://i.ormos.uk/34/16/34167baa2773a7e4b753e4fe78b49f4da2a09fa9e58b8d40c109d1d0e661e7e3.jpg)*Alex Alford vs. Thomas Haver*
 
 This game, Thomas boldly stated "I will play!", resulting in some friendly discussion about Thomas' mistake in the first game. Thomas did not have a first turn play, but Alex opened strong with a Llanowar Elf. However, Thomas had the answer as he killed off the Elf with Fire. Alex now played Rishadan Port, and used it on Thomas' upkeep. Fires of Yavimaya showed up on Alex's side on the following turn, and Thomas summoned Blastoderm. Alex then summoned his own Blastoderm and sent it into the Red Zone, and Thomas was quick to block and trade.
 
@@ -81,7 +81,7 @@ Alford- 1 Haver- 1
 
 ### Game 3-
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/AMCHAMP01/953.jpg)*Alex Alford*
+![](https://i.ormos.uk/40/7a/407a18a9708b37537e09071719257ea76ee3c3e5a49e9e84fac37734ca670e5f.jpg)*Alex Alford*
 
 Alex went first this game, and Thomas mulliganed his opening hand. A second turn Birds of Paradise was summoned by Alex, and Thomas played a Port, which was used to tap down Sulfurous Springs on upkeep. The Bird was used to summon Llanowar Elves, and Alex ended his turn. Thomas tapped on his deck and drew. He then played Karplusan Forest and cast Fire, taking out the Bird and Elf on Alex's side of the table. This didn't stop Alex's board development much, as he summoned Blastoderm. It attacked for five on the following turn, and Thomas played Llanowar Elves, commenting "There's some chumpage". On end step, Alex used Fire to deal one to the Elf and one to Thomas.
 

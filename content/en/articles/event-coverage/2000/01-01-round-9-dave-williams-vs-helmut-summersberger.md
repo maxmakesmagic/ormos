@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPLON01/a927.jpg)*Helmut Summersberger vs. Dave Williams*
+![](https://i.ormos.uk/55/c1/55c1ad81e90bc4f4b198d956629c367faa3ac131dbac6ae60fc25eb12c79266d.jpg)*Helmut Summersberger vs. Dave Williams*
 
 Dave had a Black-blue-white 'Go-Mar' deck, while Helmut came along with black, blue and red cards. Both had a nice day yesterday, going 8-0. This match was to decide who continued that winning streak. Before the match even got underway, the judge decided that Summersberger's sleeves were too worn, and charged round the room to find him a set which were fit for play. While Helmut and the judge resleeved his deck, Dave wandered over to watch the other feature match. It featured the other players on 8-0, and hence potential future opponents (not least of the advantages of this was that if Dave had a match against either of them in the future, he would have a better idea of what to name with his Meddling Mages).
 

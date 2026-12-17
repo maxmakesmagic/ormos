@@ -44,7 +44,7 @@ archive_source:
   sha256: c699d0166202fb1965597d7097647236239b2eccf2148cd60f966836d26df8ea
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPDET01/136.jpg)*Beth Liston*
+![](https://i.ormos.uk/3e/06/3e06607f3ec8ae559e371e6afb243d855a18db6ec4a071dc19f3cdc0a4ddfa7f.jpg)*Beth Liston*
 
 Beth Liston has two Pro Tours to her name, PT Chicago 1998 and PT Los Angeles 2000. Robert Dougherty was on the Champion Your Move Games team for Pro Tour D.C. and has several top 4's in team Grand Prix in his resume. Beth is from Columbus, Ohio; she is in a combined MD and PhD program right now. Rob is the owner of two game stores called Your Moves Games in Boston and Providence. Both players were 4-0 going into this match.
 
@@ -64,7 +64,7 @@ When Dougherty attacked with his Grappler, Beth played Magma Burst to destroy it
 
 On the next turn Beth drew and played a Swamp and Stormscape Battlemage, only to have it Excluded by Rob. Rob continued his assault, attacking with the Thunderscape Battlemage and playing a Volcano Imp. Beth did nothing on her next turn and Rob attacked again, bringing her to 3 life. Beth passed her turn again, leaving Rob to finish her off with his two creatures. The first game went to Rob Dougherty.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPDET01/138.jpg)*Rob Dougherty vs. Beth Liston*
+![](https://i.ormos.uk/9b/6c/9b6c25e18880b3b7869b564d7a6277bf8e251722ff8c2279ec942f11bba4aa0f.jpg)*Rob Dougherty vs. Beth Liston*
 
 Beth started sideboarding and said, "I choose to draw again." Both players quietly sideboarded for the next game.
 
@@ -82,7 +82,7 @@ Rob attacked once more, bringing Beth to 8. Beth drew and played another swamp, 
 
 Beth cast Fact or Fiction at the end of Rob's turn. The choices were Thunderscape Familiar, Tsabo Tavoc, Recover and 2 mountains. Rob divided the Mountains into one pile and the other 3 cards into the other pile. Beth had no choice but to take the two Mountains. Beth drew a Swamp next turn and was finally able to have access to enough mana to possibly turn the game around. She considered her next move carefully and played a Magma Burst to destroy the Ancient Kavu. Rob used Defiling Tears to give his Kavu regeneration ability and regenerated it, saving it from the Magma Burst.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPDET01/137.jpg)*Rob Dougherty*
+![](https://i.ormos.uk/cb/bb/cbbbb02421ad098e595071b0c7cbbdf2288940d333912344d7bc853b6a9dcced.jpg)*Rob Dougherty*
 
 Rob continued his attack next turn and Beth was forced to chump block the Kavu with her Serpent. Beth played a second Mountain and put a Caldera Kavu into play. Rob's hand was pretty amazing at this time and included two Terminates and an Agonizing Demise (which he used on Beth's Kavu during her end phase). Rob finished her off with the Kavu and they immediately shook hands. He said, "Sorry about the mana situation. You had bad mana both games." Rob did acknowledge, "You have to keep those two land hands." 
 

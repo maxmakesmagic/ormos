@@ -44,7 +44,7 @@ archive_source:
   sha256: 755ce856540788e46c71419ecaca87bc1c28caa0bd560c4bba3afba3cded62b3
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/504.jpg)*Alan Comer vs. Brad Swan*
+![](https://i.ormos.uk/72/bf/72bfccda97ea49fe47f0eaeeb6b898565423006bd3c5a9cb7fa9b7cb19db7b78.jpg)*Alan Comer vs. Brad Swan*
 
 These two Americans, and Pro Tour regulars, walked into the Feature Match happy with their drafts and very hopeful for this quaterfinals. The winner would face the winner of the Dan Clegg-Chad Ellis quarterfinals to set up an all-American semifinals.
 
@@ -58,7 +58,7 @@ If Verdeloth looked like a game breaker, Brad's Plague Spores put an end to that
 
 What looked like last swing of the game changed when Swan used a kicked Magma Burst to get rid of two tokens. After blocking, Alan was left with only a single token. It was now time for the Mire Kavu to attack being, replaced on defensive duty by a Thornscape Familiar. The Green Familiar took one for the team stopping the last token.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/496.jpg)*Brad Swan*
+![](https://i.ormos.uk/d0/6c/d06c6b57e6b46bb467ccc87c24d22187b472b17df3322e29b24fd22fc9ded45e.jpg)*Brad Swan*
 
 Alan Comer loves flashy plays and didn't disappoint the audience with a big exclamation point: Molimo, Maro Sorcerer! With no answers to the huge behemoth the surprised Brad conceded the match.
 
@@ -95,7 +95,7 @@ Comer got into the big bruisers business as well with a Kavu Climber. With five 
 
 > Brad: "I don't like Simoon."
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/497.jpg)*Alan Comer*
+![](https://i.ormos.uk/29/2f/292fd3d27cc797b36f9706d9b352a81ee3476a93f0c5e24223d95f49b0b09aae.jpg)*Alan Comer*
 
 Sure enough, Comer had the Zap and then brought trouble to the table with a Nemata. Brad played a much smaller Kavu Scout and sent his Scout in to crash into a freshly spawn token. He then finally found a third land, a Mountain, and played a unkicked Pouncing Kavu setting up for his Lava Zombie or getting a desperate blocker for the Grove Guardian.
 

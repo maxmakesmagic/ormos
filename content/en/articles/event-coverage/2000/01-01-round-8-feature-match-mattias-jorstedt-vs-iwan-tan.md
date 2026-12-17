@@ -44,7 +44,7 @@ archive_source:
   sha256: 824f3668f4362f8f35ac3891b31f8cc72cd46b7d4b6c7be87db00b16b9e7ef56
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPMOS01/948.jpg)*Iwan Tan vs. Mattias Jorstedt*
+![](https://i.ormos.uk/4f/52/4f5209f6dee632e42716559c177ac183ad67398092a2174d6b5117535f0b5123.jpg)*Iwan Tan vs. Mattias Jorstedt*
 
 These players were at the top of the field after day one, Mattias the well-known Swedish player, and Iwan his lesser-known German opponent. Both players had variants on the popular red-black archetype.
 
@@ -60,7 +60,7 @@ The Swede's extra cards in hand began to tell. He used a Flametongue Kavu to kil
 
 **Game 2**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPMOS01/947.jpg)*Iwan Tan*
+![](https://i.ormos.uk/63/9c/639cf2d765c67bb8668e2f7c27767a0e67e367c4161f921dd037dad259a770db.jpg)*Iwan Tan*
 
 Mattias sideboarded out his Ravenous Rats and Voids to bring in Scorching Lava as protection from Pyre Zombie, and Yawgmoth's Agenda just because it is so good in a match where each player is often reduced to no cards in hand.
 
@@ -70,7 +70,7 @@ The German missed his fourth land drop, and the Swede started to beat down with 
 
 Mattias played second Familiar and Terminated Iwan's second Pyre Zombie, continuing the slow but relentless assault and cast an Addle of his own. This showed that Tan's hand was pretty good apart from his lack of mana - Jorstedt took out Blazing Specter but this still left him with Ghitu Fire, Void, and other goodies.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPMOS01/946.jpg)*Mattias Jorstedt*
+![](https://i.ormos.uk/dd/6a/dd6a17710e1c99a396a00a88d2675735b0aecbfd44c868974f2f1f414071c2a5.jpg)*Mattias Jorstedt*
 
 He didn't draw his fourth land on his next turn either though. Jorstedt was able to take advantage of his Familiars to cast Ghitu Fire and bring the German down to eight while still leaving regeneration mana open.
 

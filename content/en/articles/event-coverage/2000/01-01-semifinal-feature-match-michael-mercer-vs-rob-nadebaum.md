@@ -44,7 +44,7 @@ archive_source:
   sha256: 33ede4240edd5fdcc6e9efbbbd4a76307c7d20e4e8c0db22905a1a40e09f9d98
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ausnat01/914.jpg)
+![](https://i.ormos.uk/af/c4/afc4897642b3c8174eda9f9e7e10ac7eb10eedf2bdab4f541a8f76b80e4e9645.jpg)
 
 Both these players were playing Fires and had won their first quarterfinal match. A win here would mean they would be playing for the title of Australian National Champion.
 
@@ -58,7 +58,7 @@ Michael had another Wurm, which bounced a Saproling Burst token to death. Rob's 
 
 Michael began this game with a mulligan, which he was not pleased about. Michael settled on his hand of 6 and play began. Rob opened with Rishadan Port and Michael, a Birds of Paradise. Rob removed the Birds with a Flametongue Kavu and then played a Fires of Yavimaya on the following turn. Michael went with a Blastoderm, which dealt some unblocked beatings for a turn. Rob didn't let this continue for long - he played a Shivan Wurm on his next turn. Michael then attempted to erect a wall of Blastoderms to deal with the Wurm but it was too little too late. Rob played a Saproling Burst on his next turn and Michael scooped.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ausnat01/910.jpg)
+![](https://i.ormos.uk/87/b9/87b95cbe69cb45126cfd0b5eb8377f5e78608456acd9fbb67add728f9a812102.jpg)
 
 **Game 3**
 

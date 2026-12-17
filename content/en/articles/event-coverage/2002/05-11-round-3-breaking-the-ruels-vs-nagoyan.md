@@ -44,7 +44,7 @@ archive_source:
   sha256: d7b206d4788df419ded24c303c8f2f8a580d4fabb11482ab555e7fba26fd5815
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpnagoya02/a979.jpg)*Nagoyan*Dreadful pun aside, there's plenty to fear about Breaking the Ruels. The brothers Olivier and Antoine Ruel are both Invitationalists, and are usually found near the top of the standings at any given Pro Tour. For reference, Olivier is the silly one, and Antoine is the giggly one. Today they are without their legion of stuffed animals. That could be the stern influence of the King of the Asian Grand Prix, Alex Shvartsman. He's looking to take home the Nagoya crown again, having done it years ago with the help of Nick Wong and Trevor Blackwell.
+![](https://i.ormos.uk/77/5c/775c5b89eb710095e59bc450bd8a37dae52a9acfbb2ea3425d7c24769f7d655b.jpg)*Nagoyan*Dreadful pun aside, there's plenty to fear about Breaking the Ruels. The brothers Olivier and Antoine Ruel are both Invitationalists, and are usually found near the top of the standings at any given Pro Tour. For reference, Olivier is the silly one, and Antoine is the giggly one. Today they are without their legion of stuffed animals. That could be the stern influence of the King of the Asian Grand Prix, Alex Shvartsman. He's looking to take home the Nagoya crown again, having done it years ago with the help of Nick Wong and Trevor Blackwell.
 
 Forgetting their arm-length resumes for a moment, their card pool is also ridiculous. Olivier has two Overruns and a Savage Firecat. Antoine has recursion overload thanks to Morgue Thefts that fetch Anarchists that fetch Concentrate. Shvartsman's blue-white with all the best tools is their "bad" deck.
 
@@ -58,7 +58,7 @@ Seeing two blue-white players sitting across from each other, you would expect t
   
  The stalemate between Antoine and Shiozu had grown. Neither could keep a creature on the table. Balshan Collaborator made a brief appearance, but couldn't go the distance. Antoine cast Concentrate, and it was clear how this one would end. Unable to mount an offence despite his overwhelming card advantage, Antoine ran out of cards in his deck and lost.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpnagoya02/a990.jpg)*Breaking the Ruels*Still, the three were resolute. Olivier put on his best game face and walked right into turn-four Thought Devourer. He had drawn both his Overruns, but just two forests to go with them, so his two small dudes couldn't put up a fight. Four turns later he drew Savage Firecat, just in time to watch Thought Devourer come in for the final four points.
+![](https://i.ormos.uk/9b/53/9b536bf6fee18e8a56d0239737c524038a3e7e90fc74ed1ad40f7fcf830e911b.jpg)*Breaking the Ruels*Still, the three were resolute. Olivier put on his best game face and walked right into turn-four Thought Devourer. He had drawn both his Overruns, but just two forests to go with them, so his two small dudes couldn't put up a fight. Four turns later he drew Savage Firecat, just in time to watch Thought Devourer come in for the final four points.
 
 NAGOYAN 1 - Breaking the Ruels 0
 

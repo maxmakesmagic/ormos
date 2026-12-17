@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsen01/906.JPG)
+![](https://i.ormos.uk/a8/6a/a86a7259217f30ef8290d703f9857f484a416bd39773a2873e626c460f2befad.jpg)
 
 With a Donate mirror going on in the other bracket, things are looking good for Mike Long, who has dropped all of one game to Donate this weekend. The only thing standing between him and victory is amateur Kazuaki Arahori.
 
@@ -67,7 +67,7 @@ Arahori pitched Squee to his Masticore. Unfortunately for Long, he failed to not
 
 Still without countermagic, and now with no way to quiet Finkel, Long was in a pickle. He could get some serious beatdown going with two Werebears in hand, but Arahori had a full hand. He tried one. Arahori Forced, pitching another Finkel. Long had to let it happen.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsen01/907.JPG)
+![](https://i.ormos.uk/48/13/4813e4d1ad703ecb422826f6995f9065b112d0167568b24b65c28eaf91db1290.jpg)
 
 Arahori attacked, and passed it back, sitting on three lands. Long tried another Werebear. Arahori Counterspelled, and Long Gushed in response. He got a Force of Will. He let the 'Bear go, and dropped Curiosity on his now 4/4 Dryad. The tide of the game had shifted drastically.
 
@@ -79,7 +79,7 @@ A zombie knocked Long to thirteen. Finally, the Dryad had to stay on defense. Ar
 
 For Game 2, Long kept a hand with just Land Grant, and had it Force of Willed by Arahori. Visibly distressed at this turn of events, Long slammed his deck so loudly it echoed through the hall. His ferocity paid off large. His deck coughed up an island to fuel Sleight of Hand. Another Sleight and he had his second land, as well as the crippling Phyrexian Furnace.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsen01/908.JPG)
+![](https://i.ormos.uk/37/20/37201ad82a6fe9e8c4c14abfbe08cb6bfa053e98e0e3dda90cd2ff2bcf4914ef.jpg)
 
 Arahori was unimpressed. He could feel the game slipping away from him. He made a Zombie Infestation. Long came back with Quirion Dryad and Wild Mongrel. Next turn he Brainstormed into Curiosity for the Mongrel. Long held back. Arahori Intuitioned for Squees. He lost one to the Furnace, but his zombie production was hastened by a Krovikan Horror in hand.
 

@@ -61,7 +61,7 @@ Here was the seating:
 
 Six players seemed to settle down nicely right away into colors. With a first pick Spinal Embrace (and no other obvious blue-black), Djinn got to send a rare signal from the first seat. Since Brian took a Charging Troll and Dan Brasil do Carmo took a Tribal Flames to his left, and Wessel Oomens took a Phyrexian Slayer and Jan Sorenson took a Kavu Scout and Llanowar Knight to his left, Djinn looked reasonably set.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/853.jpg)
+![](https://i.ormos.uk/9f/79/9f793765d2f11ebdf4cd3f9794c03a2621a3a0821576a37391d829ba0cdb2aac.jpg)
 
 But as the experts say, a Rochester doesn't even begin to settle down until the fourth or fifth pack. By then, Jan had begun exploring blue-black with a Recoil, Ravenous Rats, and Tower Drake. In the seventh pack, Jan took a Tidal Visionary . . . and then in the eighth, he took his first pure green card (with only the Llanowar Knight even splashing green before it): Harrow. Djinn gamely kept with his own Embrace signals, finding a Vodalian Zombie and both Zanam and Goham Djinn as the Invasion packs progressed.
 

@@ -54,7 +54,7 @@ Mikey 1-0 Luis.
 
 ### Game two
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsp02/941.jpg)*Massaro trying to fight back from a game loss.*Massaro showed up a minute late but somehow rewarded when Pustilnik was forced to mulligan a six-land hand. The next hand had no lands. On turn three he tried [Psychatog](https://web.archive.org/web/20020714000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychatog) but Massaro had [Absorb](https://web.archive.org/web/20020714000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Absorb).
+![](https://i.ormos.uk/b5/cd/b5cde1f84138cb73d7ead6442d55493a0f53e3507a7e1af15662e783e54b7d89.jpg)*Massaro trying to fight back from a game loss.*Massaro showed up a minute late but somehow rewarded when Pustilnik was forced to mulligan a six-land hand. The next hand had no lands. On turn three he tried [Psychatog](https://web.archive.org/web/20020714000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychatog) but Massaro had [Absorb](https://web.archive.org/web/20020714000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Absorb).
 
 By now the table showed Blue and Black sources on Mikey's side and Red, White and Blue sources on Massaro's side. Thus the decktypes were very obvious. Massaro played [Meddling Mage](https://web.archive.org/web/20020714000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Meddling+Mage), naming [Repulse](https://web.archive.org/web/20020714000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Repulse), and started swinging with it.
 
@@ -70,7 +70,7 @@ Mikey 1-1 Luis.
 
 ### Game three
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsp02/942.jpg)*The sideboarding for the final game.*It was Luis' turn to take a mulligan: he had seven lands in his initial hand. His second one was a lot better and they got the decisive game of their Grand Prix (at least before the Top 8) underway.
+![](https://i.ormos.uk/52/0d/520d9f573030d1034b2584b423b616f0f6efa7ac6b5ebd1ac94e837161533ece.jpg)*The sideboarding for the final game.*It was Luis' turn to take a mulligan: he had seven lands in his initial hand. His second one was a lot better and they got the decisive game of their Grand Prix (at least before the Top 8) underway.
 
 Again Mikey tried to sneak [Psychatog](https://web.archive.org/web/20020714000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychatog) through on the third turn but Massaro had [Counterspell](https://web.archive.org/web/20020714000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterspell). He tried again on his fifth turn and this time it resolved only to be [Repulse](https://web.archive.org/web/20020714000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Repulse)d at the end of turn.
 

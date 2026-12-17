@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPLV01/143fm7zvimck.jpg)
+![](https://i.ormos.uk/24/32/2432d1793398881ba05fdc15bbaa457a10b14ea27e71ac535f5a7f3a27fb82ef.jpg)
 
 Zvi needs no real introduction. Combo builder extraordinaire, the mad scientist of magic, and most importantly, the designer of Turbo Land, his deck of choice for this weekend. Zvi is using a few important modifications for this event. Expecting a control laden field of play, he has brought back his old school design, forgoing the Oath of Druids engine, and bringing in Thawing Glaciers and Call of the Herds. 
 
@@ -59,7 +59,7 @@ Tim McKenna is using one of the popular 3-color agro-control decks, Star Spangle
 
 These two have faced off once before, back in the Neutral Ground grudge match of last year. Zvi served up a face smashing in that one, using Fires to overwhelm McKenna's Nether Spirit deck. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPLV01/144fm7mckenna.jpg)
+![](https://i.ormos.uk/e5/ea/e5ea38b9a1426fb69c20cfcad1f5f88b89e233e72de3d2a634521ebe8e9ac801.jpg)
 
 Zvi opened up with his technology of Thawing Glaciers, but it met with a Wasteland before it could do any damage, his Treetop Village met with the same fate on the next turn. Of course, with a deck called Turbo Land, you don't think a little thing like that will stop him do you? Zvi proceeded to unload a fist full of islands, scroll racking, Accumulating Knowledge and holding Brainstorming sessions to find more business spells, and finally turns over another Glaciers. Tim meanwhile is content to play lands that swing for damage, bringing his Fairy Conclaves to bear. (Sorry folks, in control on control, the lands ARE the match-up, not exciting, but very important). A true business spell from McKenna brings a Lightning Angel down, through a flurry of countermagic, with another landing on the following turn. With Zvi now staring down a one-turn clock, it was time to start digging for an answer, and a chance to go infinite. It didn't happen.
 
@@ -69,7 +69,7 @@ Again Zvi kicked off with a first turn Glaciers, and this time it stuck around l
 
 Apparently the Oath plan was the right way to go, and McKenna heads back to his sideboard, furiously yanking out useless Swords to Plowshares to bring in some real hate cards.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPLV01/145fm7zvi.jpg)
+![](https://i.ormos.uk/7b/ba/7bba3d0dbaed65c68ab8f8b7865a1a7de3bbb5f644ccbb38a14be664a2d74d04.jpg)
 
 For the 3rd game straight, Zvi is able to kick off with a Glacier. Oath hits on turn three, but this time McKenna has the Seal of Cleansing for it. A Meddling Mage for Oath of Druids closes off that nonsense from there-on. This time Ophidian doesn't look nearly as insignificant. Two more Seal of Cleansings, served up the snake, and brings McKenna into a fairly favorable board position. Lightning Angel makes it even better, but Zvi turns it around with a hard cast Morphling and plenty of spare mana. With an Explorations on the table and a pair of Thawing Glaciers, Zvi is bringing a ridiculous amount of mana to bear, making Morphling even more dangerous. McKenna loaded up the board with creatures, hoping to bum rush past Morphling. He gets in 5 damage, bring Zvi down to 8, but with Superman and a Treetop Village still standing after the smoke had cleared, it looked bad for McKenna. As time ran out, Zvi looked to be safely in control of the game, but it looked highly unlikely that he could punch through lethal damage in just those 5 remaining turns. (Even if he took all of them). However, a quick Oath from Zvi brings the 2nd Morphling into play, and he suddenly has two more turns than he needs. 
 

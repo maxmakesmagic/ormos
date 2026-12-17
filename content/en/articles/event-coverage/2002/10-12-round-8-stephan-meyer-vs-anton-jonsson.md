@@ -64,7 +64,7 @@ Game 1 to Stephan
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcop02/a939.jpg)
+![](https://i.ormos.uk/f0/52/f052c3a9f747c6849a28ba6ffcd2588297f0a195253348b098f62cf1e2fa5d81.jpg)
 
 This game it was Stephan's turn to be manascrewed but, like Anton, he drew his third land immediately. He made a [Rotlung Reanimator](https://web.archive.org/web/20021012000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rotlung+Reanimator) to make sure he wouldn't get overran. In the meanwhile Anton never drew his fourth land either and when Stephan did the turn after drawing his third he could only shake his head at his considerable bad luck.
 
@@ -76,7 +76,7 @@ Game 2 to Anton
 
 Both players had fine mana draws for a change and it wasn't long before the board was clogged up with creatures. Anton's [Charging Slateback](https://web.archive.org/web/20021012000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Charging+Slateback) and [Symbiotic Elf](https://web.archive.org/web/20021012000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Symbiotic+Elf) looked good against David's morph guy and 2/2 tokern but when the orph guy turned out to be a [Haunted Cadaver](https://web.archive.org/web/20021012000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Haunted+Cadaver) emptying Anton's hand the tables seemed to turn. A [Cruel Revival](https://web.archive.org/web/20021012000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cruel+Revival) on the Slateback returning a [Rotlung Reanimator](https://web.archive.org/web/20021012000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rotlung+Reanimator) made matters even worse and when Anton said go without playing a creature the game seemed to be close to over.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcop02/a938.jpg)
+![](https://i.ormos.uk/31/09/31099095aeb90af8cb30aab35ee7bac06d367bffd9907ebc9cd85801794d5753.jpg)
 
 Then Silvos came down. A perfect example of the immense power of some of the rares in this set Silvos completed turned the game around. What looked like a losing position for Anton suddenly turned into an even, if not good, one. Silvos can't do everything all on it's own though. Anton summoned a [Spitting Gourna](https://web.archive.org/web/20021012000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spitting+Gourna) to hold the fort and swung with Silvos. Stephan's deck pulled him through and Stephan drew a [Death Pulse](https://web.archive.org/web/20021012000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Death+Pulse) to off the Gourna and counterattack. This gave Stephan the opportunity to race the Silvos if Anton didn't have another creature. Anton had a [Sparksmith](https://web.archive.org/web/20021012000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sparksmith) to block though and Stephan needed to get it out of the way for his attack to be lethal. A [Shock](https://web.archive.org/web/20021012000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock) did just that and Stephan advanced to 6-2 and has to pray...
 

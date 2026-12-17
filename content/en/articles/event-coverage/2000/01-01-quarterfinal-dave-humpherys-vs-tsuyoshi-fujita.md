@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a899.jpg)*Dave Humpherys vs. Tsuyoshi Fujita*
+![](https://i.ormos.uk/05/aa/05aaec346f7952c7e4df2197fadf386df3cca416265651207382a26e35aad45f.jpg)*Dave Humpherys vs. Tsuyoshi Fujita*
 
 Tsuyoshi "Mister Rolly" Fujita is one of Japan's best-known pros. He rose to the spotlight at Pro Tour Tokyo, where he was the first Japanese player to make a Top 8. This time he's on the path to Masters gold, with red-green beats tuned to beat a Psychatog-choked field. The litmus test is his quarterfinal opponent, Dave Humpherys. The Most Deliberate Man in Magic is running just that deck, and brawled his way through two very long mirrors to get here. His Teammate, Rob Dougherty went so far as to say "There is no force more powerful in Magic than an untimed Dave Humpherys. The clock is like his kryptonite. Nooo! There goes two points!". Humpherys demonstrated this by going 5-0-2 on Day 1 of the Pro Tour.
 
@@ -61,7 +61,7 @@ He played an end-of-turn Fact or Fiction, showing Upheaval Lobotomy, Psychatog, 
 
 Humpherys went back for more Fact or Fiction action. This time it was over Psychatog, Recoil, Counterspell, Upheaval, and island. Fujita split off the 'Tog. Again, Humpherys took the larger pile. He untapped and Lobotomized Fujita, forcing his Urza's Rage. He got to pick between Firebolt and Sylvan Might, at a comfortable eleven life. Five minutes later, the Mights were out of Fujita's deck, and it was his turn again.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a902.jpg)*Tsuyoshi Fujita*
+![](https://i.ormos.uk/dd/19/dd19948cbfb7c00ee3134522f6849f2647f215a11a9372c29604974202860d6f.jpg)*Tsuyoshi Fujita*
 
 Fujita swung and dropped Humpherys to nine. Firebolt brought him to seven. But Fujita had drawn yet another land, and had to watch as Humpherys resolved the last Psychatog in his deck. Insult compounded injury as he found land again. Humpherys swung in, pitched to do some damage, then played a textbook Upheaval/Psychatog endgame to take the first game.
 
@@ -71,7 +71,7 @@ Humpherys stalled at four lands. He swung for one and tried Finkel. Fujita waste
 
 Firebolt from the graveyard tapped the Familiar and made way. Humpherys thought hard before Slaying the Kavu, falling to eleven. Wild Mongrel came into play unopposed. Humpherys added Sulfur Vent to his board before handing it back. Fujita ripped Flametongue Kavu, tapping the Familiar for still more beats. Humpherys fell to seven. Another Mongrel joined the cause.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a900.jpg)*Dave Humpherys*
+![](https://i.ormos.uk/18/3a/183a7422a6c3638e95c32a0d388c6e0775492dcc3e1dd5dc194003f7d43a4aa3.jpg)*Dave Humpherys*
 
 Humpherys didn't like his way at all. He pondered and pondered before breaking down and casting Fact or Fiction at the end of Fujita's turn. The cards were Nightscape Familiar, Slay, Psychatog, Fact or Fiction and a land. Fujita split off the Fact or Fiction and Nightscape Familiar, and Humpherys sent them to the graveyard, giving Fujita still more cards. They were not burn. Fujita tapped out for Mongrel.
 

@@ -44,7 +44,7 @@ archive_source:
   sha256: 338aaa91d57946fb775eb43f6bb74de5d5e14c94f5e4b607c85c49b027c7f416
 render_recovery: []
 ---
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/pthou02/a376.jpg)
+![](https://i.ormos.uk/9c/45/9c4523a426407a55fead2ac836212a21855d971e464ef03058e0aed4e8c4f339.jpg)
 
 Justin Gary and his Your Move Games teammates have been the belles of the ball this weekend. Justin has been here before as a competitor and has an impressive career that anyone who follows competitive magic should be familiar with. His opponent Jeroen Remie from the Netherlands has been quietly having an incredible year. After a top 32 finish in San Diego, Jeroen skipped Osaka—because he doesn't care for constructed formats much. He followed up with another top 32 finish in Nice and then a 10th place performance at Worlds. Somewhere in there he nabbed a top 16 at Euros and now he is qualified for the Masters Series by virtue of his performance this weekend.
 
@@ -88,7 +88,7 @@ Justin patted his deck, "This has been known to draw more cards." He then cast [
 
 "I would take it back if I could."
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/pthou02/a377.jpg)
+![](https://i.ormos.uk/d2/24/d224b910d766d9a53d28eeb2e20a3e2ae93055f46b95122404c30b8d44162750.jpg)
 
 Justin got in some beats with a Village until Jeroen played a Dustbowl and traded a [Forest](https://web.archive.org/web/20021110000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest) for it. Justin played a [Pernicious Deed](https://web.archive.org/web/20021110000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pernicious+Deed) and Jeroen continued to attack his non-basics but he could not afford to play a creature thanks to the looming [Oath of Druids](https://web.archive.org/web/20021110000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oath+of+Druids).
 
@@ -116,7 +116,7 @@ Remie mulliganed once again and led off with a [Cabal Therapy](https://web.archi
 
 Remie's third land was a Dustbowl that he [Living Wish](https://web.archive.org/web/20021110000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Living+Wish)ed for and he used it to attempt [Pernicious Deed](https://web.archive.org/web/20021110000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pernicious+Deed) but Justin used [Mana Leak](https://web.archive.org/web/20021110000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak). Jeroen missed his next land drop and could not power up his Bowl. Justin beamed as he ripped his own Dustbowl off the top of his deck and he made a sound like a mortar shell landing behind enemy lines when he played it and ate Jeroen's only source of green, a [Llanowar Wastes](https://web.archive.org/web/20021110000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar+Wastes).
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/pthou02/a378.jpg)
+![](https://i.ormos.uk/9e/be/9ebe5465a629efd901f2167c4323f3361d40e669968bd472b935e9b2527bf89c.jpg)
 
 Jeroen missed his next two land drops and Justin played back-to-back [Treetop Village](https://web.archive.org/web/20021110000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treetop+Village)s aka The Back-up Plan. Justin had [Intuition](https://web.archive.org/web/20021110000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Intuition)ed for AK's before his opponent found a third land but Justin let one of his Villages get its long awaited revenge when he used it eat his opponent's Dustbowl. To add insult to injury, Justin drew three cards EOT and FoF'd the next turn while Jeroen still sat on two lands. 
 

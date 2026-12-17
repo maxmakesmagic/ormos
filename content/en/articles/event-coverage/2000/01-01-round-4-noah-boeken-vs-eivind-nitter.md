@@ -44,7 +44,7 @@ archive_source:
   sha256: d60b5d878f6122be9d1d13a357b640610deef83a6436d29ad4ea9fa07864bd0c
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPVIE01/952.jpg)*Noah Boeken*
+![](https://i.ormos.uk/5a/77/5a77fabfb3966aa51d725a32cc13d315f71f1c804a044fffe8059bc61e01178b.jpg)*Noah Boeken*
 
 This match early in the event was the battle of the European Champions. Noah Boeken was the winner in 2000, and Eivind won the Championships this year. Boeken had been quite happy to show his two Overrun, two Shower of Coals deck to anyone who wanted a look, and so Eivind would do well to compete.
 
@@ -80,7 +80,7 @@ Eivind Nitter 1 - Noah Boeken 1
 
 ### Game 3
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPVIE01/953.jpg)*Eivind Nitter*
+![](https://i.ormos.uk/b9/27/b92798aaee44dc960b6294fe3d8fd06ce651831872d18f3f733650d3dab4f6cc.jpg)*Eivind Nitter*
 
 Eivind forced Noah to go first, and both players liked their hands. Boeken had a first turn play with Chatter of the Squirrel, which he played Flashback for on the second turn. Nitter didn't have anything on the first three turns, which meant Noah brought him down to twelve with the help of his third turn Krosan Avenger.
 

@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a696.jpg)*Jon Finkel vs. Murray Evans*
+![](https://i.ormos.uk/81/36/8136ebbd9eb5ccfd2189764118c7939ba2e1675d61994354e50ad4c2f381166c.jpg)*Jon Finkel vs. Murray Evans*
 
 Murray "The Mauler" Evans of Canada is easily mistaken for a young Eugene Harvey. If not for his sass-mouth and dangerous attire, he might pass for a child of three. But don't let that babyface fool you. Evans is as vicious as they come. And he'll need it, for in order to advance he has to face Jonny Magic himself. Finkel is more than accustomed to crushing dreams, and no amount of helplessness on The Mauler's part could sway his icy gaze.
 
@@ -61,7 +61,7 @@ Finkel was slow off the mark, making a fourth-turn Nantuko Disciple. Evans answe
 
 The Mauler, meanwhile, hadn't missed a land drop. His Mortivore came down as a 2/2, but the regeneration was all he needed. With seven land he played another Assassin. Finkel Thermal Blasted it. Evans got it back with Gravedigger. Finkel made a Halberdier. Evans made his Assassin.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a695.jpg)*Murray Evans*
+![](https://i.ormos.uk/11/b5/11b5fa3032540793591a73e4f955cd3f94087529ed803fa728a12dcd94d0c766.jpg)*Murray Evans*
 
 Finkel struck! Into the Red Zone, taking down the Gravedigger and doing three. The Mauler hit back for three with Mortivore. Barbarian Lunatic came to his aid. Finkel headed into the Red Zone again. Evans double-blocked, flinging his Lunatic at the Halberdier after damage. Finkel tried to Refresh his Disciple. Mauler countered by Assassinating it.
 
@@ -71,7 +71,7 @@ Finkel warmed to an Evans mulligan, and started the beats with Wild Mongrel and 
 
 Mindslicer made Finkel pause, but not for long. Three cards in hand after he drew put Evans firmly into disaster territory. Evans pushed the Mindslicer in front of the Still Life, watched Finkel pitch three, and packed it up.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a694.jpg)*Jon Finkel*
+![](https://i.ormos.uk/66/51/66514b376397442ade4ffa3e649da231fbe08a67fbf89305b5da4d5e842edf4a.jpg)*Jon Finkel*
 
 Finkel's spirits rose. "Still Life is so bad, but it was so good that game!" he said, and added "I wasn't in love with it, I'll tell you that."
 
