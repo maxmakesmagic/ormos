@@ -50,7 +50,7 @@ Mohd Khairul opened on the offensive with [Arena Athlete](https://web.archive.or
 
 Park found [Sentry of the Underworld](https://web.archive.org/web/20140125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sentry+of+the+Underworld) and went for the kill with [Hopeful Eidolon](https://web.archive.org/web/20140125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hopeful+Eidolon) and [Ordeal of Erebos](https://web.archive.org/web/20140125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ordeal+of+Erebos). But Mohd Khairul had an out in [Voyage's End](https://web.archive.org/web/20140125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voyage%27s+End) and [Magma Jet](https://web.archive.org/web/20140125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magma+Jet) on Scholar after damage opened the door for Khairul's offence.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpkl14/q_aziz.jpg)
+![](https://i.ormos.uk/45/80/4580e78f7395bb3719467dbedacb4f1136fa1437c59bf90a16260093533b6954.jpg)
 
 *Mohd Khairul trying to find an opening*
 
@@ -62,7 +62,7 @@ Khairul once against started on the offence with [Ordeal of Thassa](https://web.
 
 When Kairul attacked into the Rider, [Gods Willing](https://web.archive.org/web/20140125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gods+Willing) threatened to trade and forced Khairul to expand [Titan's Strength](https://web.archive.org/web/20140125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Titan%27s+Strength) to save his Satyr.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpkl14/q_park.jpg)
+![](https://i.ormos.uk/30/06/3006722a9bf631a28f86b88b07ce07095ffcefb1a9ca37d079da2db7be0208e7.jpg)
 
 *Park building up Wingsteed Rider*
 

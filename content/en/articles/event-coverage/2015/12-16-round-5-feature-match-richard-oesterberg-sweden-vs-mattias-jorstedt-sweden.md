@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *By Craig Jones* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPHEL00/115.jpg)
+![](https://i.ormos.uk/ab/7d/ab7d90b591305d8faa05a2710598e705533fd7030ead9b6a72d555cbd500339f.jpg)
 
 Round 5 saw the pairing of two Swedes from Gothenburg, Richard Österberg and Mattias Jorstedt. Jorstedt finished 5th in the '99 European Championships but Österberg finished 4th this year. Invasion is all about allied colours so Jorstedt's deck was a departure in that it was red/black/white. Österberg went for green/white/blue to use the common but powerful creature tappers. 
 

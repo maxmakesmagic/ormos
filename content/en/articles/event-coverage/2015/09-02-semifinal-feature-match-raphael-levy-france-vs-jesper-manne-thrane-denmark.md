@@ -44,7 +44,7 @@ archive_source:
   sha256: b3b146878fbbd6db830175f01b7e68333a190c9aae5adb84ce0ba175c3465aae
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPGOT01/869.jpg)*Jesper Manne Thrane vs. Raphal Lvy*
+![](https://i.ormos.uk/4e/a4/4ea4d73e65fc5ef6896c0f71fcf1a422c1faf0af1396078d1199b141255114bc.jpg)*Jesper Manne Thrane vs. Raphal Lvy*
 
 "Gentlemen, kick each others butt". Even the head judge Jaap Brouwer was in a jovial spirit as the event moved into the final four players. Raphaël is certainly a well-known name who hasn't done anything significant for a while; his most recent success was when he came second behind Noah Boeken at the European Championships last year. Having a Danish player in the Top 4 of European Grand Prix is nothing new, but usually it's Trey van Cleave. Lévy's opponent is a fairly new name.
 
@@ -92,7 +92,7 @@ The Dane played a Lashknife Barrier on his third turn, but didn't do anything - 
 
 The Repulse didn't give him a fourth land, but it did give him a Riptide Crab that forced Raphaël to hold off with the Alpha Kavu. When Thrane did draw his fourth land it seemed pretty key as it allowed him to cast a Benalish Heralds.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPGOT01/868.jpg)*Jesper Manne Thrane*
+![](https://i.ormos.uk/8a/46/8a46ed584a7992fdea24e2f1df4bd388c25d7d08a17946bac796b818ded78fdd.jpg)*Jesper Manne Thrane*
 
 Lévy summoned a Stone Kavu and when he attacked with both Kavu, the Dane surprisingly decided to block with the Heralds - while he was still tapped out. As always Lévy was ready with Gerrard's Command to kill off the card-advantage engine. Perhaps the Dane would have been better off holding back for a turn until he could draw some cards, but perhaps he was worried that he would have to use them in his upkeep every turn because of the Thornscape Apprentice.
 
@@ -142,7 +142,7 @@ Raphaël gave his Questing Phelddagrif an Armadillo Cloak, hoping to allow himse
 
 Despite the seeming stall, Lévy had to keep attacking - as his Fact or Fiction meant that he would get decked about four turns before Jesper would. The Questing Phelddagrif attacked, and Raphaël calculated how big the blocking Tower Drake could become.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPGOT01/867.jpg)*Raphal Lvy*
+![](https://i.ormos.uk/9d/c5/9dc54dba1e4ff9ad2d3a0e51385e78311b3f5c01017d87d7f40a29117415bdec.jpg)*Raphal Lvy*
 
 In his initial calculations he forgot that Jesper could use the Sea Snidd to get another white mana - but he spotted this, and kept pumping the Phelddagrif up to a 12/12. Jesper pumped his Tower Drake's toughness to prevent some Trample damage. The end result was that Raphaël went up to thirty-three, and Jesper down to ten.
 

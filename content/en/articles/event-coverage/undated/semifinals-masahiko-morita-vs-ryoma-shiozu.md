@@ -37,7 +37,7 @@ archive_source:
   sha256: be13c84bafbba754ec199bb97e6c4266f2205736a002029289d40506a2bdcb0c
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi01/871.jpg)*Masahiko Morita vs. Ryoma Shiozu*
+![](https://i.ormos.uk/2c/1d/2c1d212f46e887f2b8d6e4c05705b5b39a84f64c3b28b14b8ba1c5215c79469c.jpg)*Masahiko Morita vs. Ryoma Shiozu*
 
 Both Masahiko Morita and Ryoma Shiozu are up-and-coming Japanese players that have shown their skills time and again only to be denied the recognition that comes with winning a major event. Shiozu is on a streak this year, having made the playoffs at Grand Prix - Yokohama and Grand Prix - Kobe. Morita has an extensive resume of his own. A victory here at Shizuoka would crown it nicely.
 
@@ -47,7 +47,7 @@ Morita got the option to play first, a huge advantage for his fast deck. He open
 
 However, Shiozu was not caught looking. He untapped and Persuaded the new recruit to join his side. Morita was forced to remove it with Thermal Blast to keep the damage moving.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi01/872.jpg)*Ryoma Shiozu*
+![](https://i.ormos.uk/b1/0a/b10a31b0a476cf66bd787e3cfeb0b4e16f7cb586b9b719a4c1917f7d02a69b99.jpg)*Ryoma Shiozu*
 
 Shiozu's next defender was more than up to the task: Stalking Bloodsucker. The Halberdier swung again. Shiozu double blocked. The Halberdier died, but Flame Burst finished the vampire. Werebear joined Morita's side, as did a squirrel token.
 
@@ -59,7 +59,7 @@ Shiozu was happy to be starting the second game. He peeked at Morita, seeing the
 
 Morita was happy to trade his token for the Fisher, giving the assist to Chainflinger. He added Lithatog to his roster. Balshan Griffin from Shiozu did not impress. The Lithatog swung, and Shiozu pushed the Griffin in the way, forcing Morita to sacrifice two land. He was fine with that.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi01/873.jpg)*Masahiko Morita*
+![](https://i.ormos.uk/2b/8a/2b8ac90840884d27df9ab74805eb5bc4f0ab2a046537d46a5aeefaba3a25b138.jpg)*Masahiko Morita*
 
 Shiozu wasn't done. He'd bought defenders in bulk. Aven Fisher and Filthy Cur held the fort while Morita decided he liked having lands. He made a Halberdier and passed it back. Shiozu's next play was Zombie Assassin, ready to rain on Lithatog's parade. The Halberdier attacked freely.
 

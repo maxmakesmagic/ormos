@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpbia01/a929.jpg)
+![](https://i.ormos.uk/5a/17/5a171325ba31dd5b2432590e9a42e40b64883bad8088ad86d564cea78b3d8a86.jpg)
 
 There is a little ceremony that takes place in most European Limited Grand Prix on the second day. Players crawl in at the very last minute dead tired from too little sleep (and some from the partying to celebrate making the cut) and plop down at the draft table. To make matters worse, the Head Judge goes on a long tirade of "lay down the cards... next... draft" in the most monotonous tone possible.
 

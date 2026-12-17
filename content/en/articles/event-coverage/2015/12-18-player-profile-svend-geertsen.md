@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *Last Updated 7/14/2000*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/EURO00/Images/219.JPG)Birthdate: September 26, 1980  
+![](https://i.ormos.uk/f2/f4/f2f4b1e3e7220fde29fd7af14570c58c435a2a188b7ed8eced06b695c80a6d49.jpg)Birthdate: September 26, 1980  
 **Birthplace:** Copenhagen, Denmark  
 **Residence:** Copenhagen, Denmark  
 **Languages:** Danish (fluent), English (fluent), Portuguese, German (a little)  

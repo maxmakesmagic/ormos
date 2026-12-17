@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *by Yaro Starak*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/GPSAP00/Images/fm4pic1.jpg)
+![](https://i.ormos.uk/99/ca/99ca59dc6d4103a6392329c8aed2de2bd822a4a30a8dc6c29c10c9dbdcce30a2.jpg)
 
 Satoshi Nakamura, one of Japan's most famous players, is paired against Katsuhiro Mori, an invitee to the 2000 Magic Invitational to be held in Sydney, Australia in November.
 
@@ -58,11 +58,11 @@ Katsuhiro started dropping some creatures including a Horned Troll, Steadfast Gu
 
 Game Result: Katsuhiro Wins
 
-<table><tbody><tr><td><img alt="" src="https://media.magic.wizards.com/image_legacy_migration/sideboard/GPSAP00/Images/fm4pic2.jpg"></td><td>&#10;&#10;<img alt="" src="https://media.magic.wizards.com/image_legacy_migration/sideboard/GPSAP00/Images/fm4pic3.jpg"></td></tr></tbody></table>
+<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/a5/ab/a5ab764b520dff0b2d7451cd27f92265fb5800d0f12955a4e4233d87f702182b.jpg"></td><td>&#10;&#10;<img alt="" src="https://i.ormos.uk/c6/03/c60376d5bfc3447681488f0d75a87099032210a06711eb7f28cde75b53dc4a11.jpg"></td></tr></tbody></table>
 
 Game Two This game proved more interesting then the first, and was also played at a lightning fast pace. Katsuhiro does some early damage with a Crossbow Infantry and a Troubled Healer. This is eventually stopped when Satoshi lays Gerrard's Irregulars and Shock Troops. A Gush is then played by Katsuhiro, which provides him with a Waterfront Bouncer. Satoshi slows the life loss with a Noble Purpose but when a Pious Warrior and Lawbringer join Katsuhiro's team it doesn't look good for the past APAC Champion. Defender en-Vec keeps Satoshi alive for a few more turns but the Waterfront Bouncer is just too strong, and Katsuhiro takes the game.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/GPSAP00/Images/fm4pic4.jpg)
+![](https://i.ormos.uk/9c/7f/9c7fa5d48b78a1e9f9f0f294063937af644d0b9160422bf2f960bfc72943ade6.jpg)
 
 Game Result: Katsuhiro Wins
 

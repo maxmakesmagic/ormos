@@ -46,11 +46,11 @@ Decklists will be updated every Thursday during the PTQ season. To find a PTQ ne
 
 ![Psychatog](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Psychatog)
 
-![Gifts Ungiven](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gifts+Ungiven)
+![Gifts Ungiven](https://i.ormos.uk/70/80/7080bee3b203975a75a14095b091e6a565262d949d818c8c44e2c6396d0c4f01.jpg)
 
-![Isochron Scepter](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Isochron+Scepter)
+![Isochron Scepter](https://i.ormos.uk/7a/9d/7a9d0d5e555bb3e0a560a3e6ed386f35580bf87639faa747636bc73d368923a8.jpg)
 
-![Ichorid](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ichorid)
+![Ichorid](https://i.ormos.uk/34/b9/34b9418b597e384cab8371b8c23a24971ed9e0d88876027f964426ba89775834.jpg)
 
 October 29: [Portland, Oregon](/en/articles/event-coverage/2005/11-08-pro-tourhonolulu-qualifying-season-top-8-decklists)  
  October 29: [Springfield, Illinois](/en/articles/event-coverage/2005/11-08-pro-tourhonolulu-qualifying-season-top-8-decklists-4)  

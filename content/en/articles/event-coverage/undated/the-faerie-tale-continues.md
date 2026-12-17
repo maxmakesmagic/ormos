@@ -1466,7 +1466,7 @@ Here in Kobe Japan we are lucky enough to have not one but two eminent **Magic**
 
 Both Jim Murray and Chippy Dugan originally hail from the United Kingdom, but somewhat bafflingly, they have travelled to Kobe from Montreal and Melbourne respectively. Any jet-lag is well behind them now though, and the queuing masses have to be thankful, as they dutifully wait for their cards to be signed. 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://www.wizards.com/sideboard/images/gpkob08/artists%20%287%29.jpg">&#10;        <i>Jim Murray</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/2e/de/2ede92debfa528f10f5b46dc6c7951f2c558bf58832724622e5572aa23c8c2ab.jpg">&#10;        <i>Jim Murray</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Jim originally started in fantasy artwork illustrating British comic *2000AD*, including Judge Dredd and Slaine, before transitioning onto Batman. This, if nothing else, makes him unassailably cool in my book. For those really on the ball, you might even spot some of his work in the hit British TV show *Spaced* by the team that made *Sean of the Dead.*
 
@@ -1478,7 +1478,7 @@ That said, Jim is loving the travel that comes with being a bit of **Magic** cel
 
 All of Jim’s work, which is primarily character based, to suit his comicbook background, is painstakingly painted onto canvas, meaning that he has a wide array of original artwork on sale this weekend. He’s already sold the Gaea’s Herald original art, and there are many other incredible originals on offer. Oh but for the money with which to buy them. 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://www.wizards.com/sideboard/images/gpkob08/artists%20%2815%29.jpg">&#10;        <i>Chippy Dugan</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/f2/2d/f22dea48d6a2cf4231a436d05aff03df0c62f7ed88231da47cb7341db062a498.jpg">&#10;        <i>Chippy Dugan</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Chippy Dugan, whose Scottish accent probably sounds a little out of place in Australia where he currently resides, got into illustration through being a gamer. Playing RPGs while growing up, there was a natural transition for him into doing fantasy illustration. In fact now, he is involved with the artwork for the new 4th edition of Dungeons and Dragons, along with his long term relationship with **Magic**.
 

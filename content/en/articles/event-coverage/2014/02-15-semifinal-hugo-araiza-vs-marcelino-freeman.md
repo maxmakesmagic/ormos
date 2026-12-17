@@ -54,7 +54,7 @@ And when Araiza finally had access to lots of green, plays like [Setessan Starbr
 
 [Portent of Betrayal](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Portent+of+Betrayal) on [Nylea's Disciple](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nylea%27s+Disciple) kept the pressure up, and a [Titan's Strength](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Titan%27s+Strength) on one of Freeman's unblocked creatures left Araiza at 1, but with more creatures than Freeman at the end of his turn. And with that, Araiza was hanging on by a thread.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpmex14/sf_freeman.jpg)
+![](https://i.ormos.uk/3b/88/3b88a869cbf8e98a51a2c391250bb46e369bee903f6deb96ca9870b5ea718be1.jpg)
 
 *Marcelino Freeman*
 
@@ -68,7 +68,7 @@ Freeman had no follow-up on the next turn, passing with four mana open. When Ara
 
 However, when no blocks came from Araiza, Freeman elected not to make his creature monstrous. He instead added [Arena Athlete](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arena+Athlete) to his board and passed back to Araiza, who promptly played a land and passed back with all seven lands untapped. Smelling something big looming, Freeman attacked with just his [Ember Swallower](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ember+Swallower) before playing another [Arena Athlete](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arena+Athlete). Araiza again had another land and passed back.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpmex14/sf_araiza.jpg)
+![](https://i.ormos.uk/98/00/9800bdf057862b007efede9a9fe7f25359777aeef09cee55ee45936148d8a3b6.jpg)
 
 *Hugo Araiza*
 

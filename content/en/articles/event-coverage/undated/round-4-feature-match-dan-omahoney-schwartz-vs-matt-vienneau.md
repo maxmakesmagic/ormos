@@ -37,7 +37,7 @@ archive_source:
   sha256: 4fd0c1465d210d64a9efe39c2f833f7e866f850a83f2b8ad78442bfc3356fa66
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPDET01/127.jpg)*Dan O'Mahoney-Schwartz vs. Matt Vienneau*
+![](https://i.ormos.uk/ce/f7/cef74ab612f3e505978a5515c8c7d547b5f06b649c888de4fc274e8e3cb4b375.jpg)*Dan O'Mahoney-Schwartz vs. Matt Vienneau*
 
 I asked both players how their decks were. "All right." said Dan OMS, noncommittally. Vienneau smiled and said "I'll be modest by saying it's fantastic."
 
@@ -59,7 +59,7 @@ Dan played another land and followed with a Hunting Drake, bouncing Vienneau's S
 
 Vienneau decided he would draw again for game two. OMS started by mulliganing once. OMS started with a swamp and followed with a mountain and Matt used Cursed Flesh to kill the Ranger and played a Kavu Scout on the next turn.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPDET01/132.jpg)*Matt Vienneau vs. Dan O'Mahoney-Schwartz*
+![](https://i.ormos.uk/66/4d/664de07f6a56516505361ebc81218b5b02e4fd4601f9108dab3d935fb32880aa.jpg)*Matt Vienneau vs. Dan O'Mahoney-Schwartz*
 
 Dan played a Sparring Golem then a fourth turn Scuta with kicker. Matt played Do or Die to kill the Sparring Golem and Terminate to get rid of the Phyrexian Scuta. Dan played a Mire Kavu saying "With kicker" because he controlled a swamp. Vi thought for a long time on his turn and finally played a Hate Weaver and a Morgue Toad, attacking with his Kavu Scout and pumping it once. Dan was at ten life. Matt followed up with a Sparring Golem and now had a 4 to 1 creature advantage against OMS.
 
@@ -85,7 +85,7 @@ On the next turn, Matt recast the Lord of the Undead and the Lava Zombie, leavin
 
 Matt attacked with his Hate Weaver and OMS considered his blocking options. After a minute, he traded his Tower Drake for the Hate Weaver. Matt then played a Phyrexian Reaper to end his turn. When Dan drew his next card he reacted emotionally and Matt commented, "Good poker face." Dan tapped five mana slowly as the large crowded watched. Down came the Hunting Drake again, with no red or green creatures to bounce. Matt attacked with his Reaper on the next turn. Matt said quietly, "If he wasn't so tense, I'd do a Zombie impersonation." 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPDET01/129.jpg)*Dan O'Mahoney-Schwartz*
+![](https://i.ormos.uk/75/84/7584ea3d0ca4ccceba326e21fcdf055446e327536e9a8ef9aa1489957bfb905d.jpg)*Dan O'Mahoney-Schwartz*
 
 Dan blocked the Reaper with both of his creatures, leaving him without blockers. When Dan drew nothing spectacular next turn, he conceded, giving Matt his first win of the day that he had to play for.
 

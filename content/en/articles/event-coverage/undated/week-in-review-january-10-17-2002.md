@@ -150,7 +150,7 @@ Although the players who made Top 8 of PT-San Diego are undoubtedly good, lackin
 
 Jeff Cunningham and Eric Froehlich are two of the up and coming North American pros who had their first taste of major success in San Diego. Along with finalist Jens Thoren, they are both internet regulars and have practiced for this event by drafting online. Neil Reeves has been around a bit longer and enjoyed a Top 8 finish in Grand Prix-St. Louis, but this was his first major accomplishment as well.
 
-![](http://www.wizards.com/sideboard/images/PTSD02/460.jpg)
+![](https://i.ormos.uk/d0/ac/d0ac6d77246997ebbdb3e44475a7ffd9cc2a599db821d3548139cc068efc4196.jpg)
 
 The only rookie player in this Top 8, was also the eventual winner - Farid Meraghni from Paris. Meraghni is among a group of young French players who recently took the Pro Tour scene by storm - Amiel Tenenbaum and Gabriel Nassif among them. Meraghni's first Pro Tour was PT-NY where his team finished in the money. He did not attend PT-New Orleans, but qualified for San Diego on the strength of his 2000+ DCI Limited rating, earned mostly by playing 8 man drafts in Paris. 
 
@@ -158,7 +158,7 @@ Other European players in the Top 8 were Frederico Bastos of Portugal, who is be
 
 Along with a lot of fresh, new faces there were a couple of veterans. Andy Wolf was a fixture on the Pro Tour several years ago, his best hour coming in 1998 when he finished 8th and 11th in two PTs in a row. He fell on harder times and off the gravy train in 2000. Wolf's comeback began several months ago when he managed a second-place finish in Grand Prix-Minneapolis. With a Top 4 finish in San Diego, he is back on the gravy train.
 
-![](http://www.wizards.com/sideboard/images/PTSD02/600.jpg)
+![](https://i.ormos.uk/6f/dd/6fdd8e05434ffc0eb99d48bffafb9e2ddd308d45fc25efcba177a58c25fcecdc.jpg)
 
 The most amazing story of this Pro Tour is that of Donnie Gallitz. A true veteran, Gallitz has been a member of legendary teams such as Tongo Nation and The Jumble. He is a popular, well-known fixture of the Pro Tour. Gallitz has had long streaks of money finishes, but never once broke into a Top 8 despite having played in well over 20 Pro Tours. Early this weekend, Gallitz told his friends that he was done. San Diego was to be his last Pro Tour. He would quit the game to spend more time with his wife and pursue other hobbies, as well as his job. Gallitz fought his way to a Top 4 finish. His match against Farid Meraghni in the semifinals was a thing of beauty, and I urge you to [read about it](about:blank) in the coverage. It was, by far, the most entertaining match played on a Pro Tour Sunday. Although I am among those players who hope Gallitz will have a change of heart and come back to the game, he could not have had a much better exit.
 
@@ -200,7 +200,7 @@ You can view all 32 deck lists (even the really long one) [here](about:blank).
 
 ### Eric Taylor Eats His Hat
 
-![](http://www.wizards.com/sideboard/images/PTSD02/512.jpg)
+![](https://i.ormos.uk/4a/c3/4ac39a627637cffafa997535e6878fff57d488e34d975ba66f83b916187ff717.jpg)
 
 "If Kai Budde wins this Pro Tour, I am going to eat my hat," boasted Eric Taylor just before Pro Tour-New Orleans. Budde won, and Taylor was now on the spot to prove he is the man of his word. Taylor did not back down - in fact, he promised that the hat-eating would take place at PT-San Diego. Being a man of his word, Taylor showed up with his hat and a large bottle of ketchup in the side event room of PT-San Diego on Sunday afternoon. Encouraged by the amused spectators, Taylor ate a large portion of the hat. Budde missed most of the event, as he was watching the Pro Tour Top 8 in the other room. 
 

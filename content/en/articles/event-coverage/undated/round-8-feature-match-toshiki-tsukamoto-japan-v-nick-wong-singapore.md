@@ -41,7 +41,7 @@ render_recovery: []
 
 This round saw two time Japanese National Champion Toshiki Tsukamoto against Grand Prix Nagoya champ Nick Wong. Tsukamoto is playing a strong R/G/b deck topped by Darigaaz himself. Wong is playing a slower U/B deck built around card advantage. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPKAO01/a990.jpg)
+![](https://i.ormos.uk/03/46/0346406cf5ad69a3e44cd21ef65d78d5dce53a3e69201a367dc36d67c24d2a9b.jpg)
 
 Without a two-drop, Wong was in trouble early. Tsukamoto hit with Thunderscape Apprentice and Familiar. He gated in a Lava Zombie. Wong's side of the table was empty. 
 

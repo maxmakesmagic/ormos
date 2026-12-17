@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *By Brian Hacker*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/EURO00/Images/296.JPG)
+![](https://i.ormos.uk/96/07/96074ee39746090a5ac1b8225341a0846b0f4a66e1946f70eb16a3299336e2d6.jpg)
 
 Game 1 was all about Parallax Tide. Three of them in fact. All on Jorstedt's side. Kroeger cast only one spell in the game, a lone turn 6 Llanowar Elf. Kroeger has seen better days. The Tide's locked Kroeger down for a sizable amount of time and all that was left was the clerical work, which Jorstedt managed by using Attunement every turn to find a Replenish. I joked with Kroeger after the game that it was probably the longest match he has ever had in which he cast only one spell. 
 

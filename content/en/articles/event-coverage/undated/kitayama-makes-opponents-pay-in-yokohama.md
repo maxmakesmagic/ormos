@@ -1287,7 +1287,7 @@ A less than beloved card prior to this weekend, [Keymaster Rogue](https://web.ar
 
  
 
-![Ember Beast](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ember+Beast)
+![Ember Beast](https://i.ormos.uk/28/69/286971fe519ac970d1f981024ec3862ef02a29d72e0f01c85b0cee2ca8c7c6bc.jpg)
 
  
 

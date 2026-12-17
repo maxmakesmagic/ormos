@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *By Sideboard Staff* 
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/GPFLO00/179.jpg)**Name:** Bram Snepvangers  
+![](https://i.ormos.uk/35/04/3504380aa61dd74dd2e6de1680629562bc4b27f4968798380d5f07c54b3c4fed.jpg)**Name:** Bram Snepvangers  
 **Age:** 24  
 **Location:** Utrecht, The Netherlands  
 **Occupation:** Editor for the Union of Education  

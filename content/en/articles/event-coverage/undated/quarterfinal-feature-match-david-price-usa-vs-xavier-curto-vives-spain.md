@@ -39,7 +39,7 @@ render_recovery: []
 ---
 *by Craig Jones* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPAMS01/843.jpg)
+![](https://i.ormos.uk/3a/0d/3a0d2d9a95e7a4e1239acb94daa690f2673437f8cd5a9fd69f8d4d0c7b6d6304.jpg)
 
 David Price had drafted another red/black/blue deck with Yawgmoth's Agenda again and was looking for his first big tournament win in a while. Xavier Curto Vives had drafted predominantly white/blue/green but also had Harrow to find the swamp to pay the kicker on his probe. Price won the coin flip and opted to play first. 
 

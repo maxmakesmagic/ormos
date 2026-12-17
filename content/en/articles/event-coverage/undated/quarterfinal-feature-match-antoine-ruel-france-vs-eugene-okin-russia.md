@@ -37,7 +37,7 @@ archive_source:
   sha256: f0f33c97ee89647a926cb668b3edb2eafbb81d6992755c0e8aee2e1c0dba634d
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPMOS01/887.jpg)*Antoine Ruel vs. Eugene Okin*
+![](https://i.ormos.uk/f9/76/f9760e2754500beb6eefdc0d2d42dd212fd46418919f10e9ae6b89b19431372b.jpg)*Antoine Ruel vs. Eugene Okin*
 
 **Game 1**
 
@@ -49,7 +49,7 @@ Ruel - Okin, 1 - 0
 
 **Game 2**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPMOS01/892.jpg)*Eugene Okin*
+![](https://i.ormos.uk/07/05/07059bd4d1c890ea2a0af37a960f3d50f3303808f4940aa8720c48eb9f46d80c.jpg)*Eugene Okin*
 
 Game two started better for Okin. He dropped a Nightscape Familiar on turn two and removed a Dromar's Charm, helped to an Addle on turn three. A fourth turn Bog Down even permitted him to make Antoine discard a Rout and a Teferi's Moat. But all his previous discard work was cancelled by a Fact or Fiction, which gave Ruel Absorb, Opt and Plains. On his fifth turn, the Frenchman Lobotomized Crypt Angel, letting Ravenous Rats, Agonizing Demise and Ghitu Fire in Okin's hand. 
 

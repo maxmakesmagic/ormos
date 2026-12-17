@@ -1714,7 +1714,7 @@ After sideboarding, both players had a few key cards to make the matchup change 
 
 On the play, Wilson led with a [Nimble Mongoose](https://web.archive.org/web/20210503033340/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nimble+Mongoose) , and had a [Force of Will](https://web.archive.org/web/20210503033340/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+of+Will) (pitching [Force of Will](https://web.archive.org/web/20210503033340/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+of+Will) ) to stop a [Mother of Runes](https://web.archive.org/web/20210503033340/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mother+of+Runes) from Enevoldsen. A [Tarmogoyf](https://web.archive.org/web/20210503033340/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf) follow-up, and [Daze](https://web.archive.org/web/20210503033340/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Daze) on [Stoneforge Mystic](https://web.archive.org/web/20210503033340/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stoneforge+Mystic) put him well ahead in the second game in a way that seemed a total transformation compared to game one.
 
-![Nimble Mongoose](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nimble+Mongoose)
+![Nimble Mongoose](https://i.ormos.uk/54/5b/545b79c5638c4fde768793acc0457332584b2a318764fff1dde1857d51050d8e.jpg)
 
 [Ponder](https://web.archive.org/web/20210503033340/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ponder) with no shuffle was next from Wilson, who soon had Enevoldsen at 14 life from attacks. A [Mirran Crusader](https://web.archive.org/web/20210503033340/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirran+Crusader) from the Dane resolved though, and would require a red removal spell to deal with. [Forked Bolt](https://web.archive.org/web/20210503033340/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forked+Bolt) was exactly the answer Enevoldsen didn't want to see, and he was fast on just seven life, facing down yet another [Nimble Mongoose](https://web.archive.org/web/20210503033340/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nimble+Mongoose) .
 
@@ -1765,7 +1765,7 @@ How much do you want to pay for your permanents? In Legacy, the answer is almost
 
  
 
-![Release the Ants](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Release+the+Ants)
+![Release the Ants](https://i.ormos.uk/10/9a/109a709ef0a6ce998e47ffbce84148b5a8f51ee873f9758406adba4771e289c0.jpg)
 
  
 
@@ -1797,7 +1797,7 @@ Two copies of Death and Taxes in the top eight of Grand Prix Strasbourg, and one
 
  
 
-![Sensei's Divining Top](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sensei%27s+Divining+Top)
+![Sensei's Divining Top](https://i.ormos.uk/c9/c0/c9c00111fe764de82f74d249700846e3ad45d072fa78ec5b6452b1be20f70452.jpg)
 
  
 

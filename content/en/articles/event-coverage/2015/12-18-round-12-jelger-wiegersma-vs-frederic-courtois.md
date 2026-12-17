@@ -44,7 +44,7 @@ archive_source:
   sha256: 23fac3e0b30f456de30f5716eaf1bd4be21d27cda91f485d20dd3624ea3a7739
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpbia01/a898.jpg)*Jelger Wiegersma vs. Frédéric Courtois*
+![](https://i.ormos.uk/b0/a8/b0a826f16c612819c014e632f67fc1c5458405e3e623c4225460b17f26a843b5.jpg)*Jelger Wiegersma vs. Frédéric Courtois*
 
 With both players still in contention for the Top 8, they skip the usual pre-game formalities and get straight down to business.
 
@@ -72,7 +72,7 @@ Frédéric opts to go first and opens with an Island. For the first three turns 
 
 Jelger either has or bluffs a Beast Attack on his turn five as he continues to do nothing. Frédéric plays a Whispering Shade and neglects to attack in fear of the potential instant speed creature that Jelger probably has at his disposal. Jelger's first critter of the game is a Nantuko Elder leaving him with only three mana left open, a bizarre play and a sure sign that he has drawn very poorly this game. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpbia01/a899.jpg)*Jelger Wiegersma*
+![](https://i.ormos.uk/98/f8/98f8cc70a4413b1753352f6925ab83af84e00459f43fb7e159f3c86c76b0b283.jpg)*Jelger Wiegersma*
 
 Frédéric takes this opportunity and Patriarch's Desires his own Wererat and takes his men to the Red Zone, dropping Jelger to fifteen. He then lays a Fright Crawler and is done.
 

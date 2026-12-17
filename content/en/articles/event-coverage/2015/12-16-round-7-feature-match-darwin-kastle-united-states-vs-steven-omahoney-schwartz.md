@@ -47,7 +47,7 @@ render_recovery: []
 ---
 *by Kim Eikefet* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/GPMAN00/Images/130.jpg)
+![](https://i.ormos.uk/02/40/024088674b86c849d691fe94b2f03ce1a84bcfefb4f34ca282489a79554a7bdb.jpg)
 
 Before the last round of the Sealed Deck portion of Grand Prix Manchester, both Darwin Kastle and Steve OMS were undefeated. Darwin had a very strong red, black and blue deck while Steve had a pretty good green and black deck with a touch of blue and white. 
 

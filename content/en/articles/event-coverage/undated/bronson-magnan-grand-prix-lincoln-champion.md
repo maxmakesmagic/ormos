@@ -1391,19 +1391,19 @@ The gasp from the crowd gave it away, and Cuneo already had [Thrun, the Last Tro
 
 ## Top 5 Cards
 
-![Dark Confidant](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dark+Confidant)
+![Dark Confidant](https://i.ormos.uk/b6/b2/b6b2dcc1aa66aec99bf3b12788333c8baca5b582899aeb1114f576c2232a9b7b.jpg)
 
 ### 5 - [Dark Confidant](https://web.archive.org/web/20220814072108/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Confidant)
 
 Bob Maher's invitational card [Dark Confidant](https://web.archive.org/web/20220814072108/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Confidant) has been gold in every format since its printing in Ravnica, providing a steady stream of card advantage to players who are after greatness, at any cost. With Modern re-opening the vault for older cards, [Dark Confidant](https://web.archive.org/web/20220814072108/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Confidant) was an easy go-to despite a fragile body and no evasion, demanding an answer lest the opponent get run over by an avalanche of card advantage. The dangerous little guy was all over the top tables throughout the tournament, with twelve copies breaking through to the Top 8.
 
-![Life from the Loam](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Life+from+the+Loam)
+![Life from the Loam](https://i.ormos.uk/64/b2/64b264d8c6570e73ee043c06bcc274fd2f699bbd26373c6c842ea97ed62ee81e.jpg)
 
 ### 4 - [Life from the Loam](https://web.archive.org/web/20220814072108/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Life+from+the+Loam)
 
 This innocent-looking sorcery has been the centerpiece for many powerful decks over multiple formats, first fueling [Psychatog](https://web.archive.org/web/20220814072108/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychatog) before moving onto [Seismic Assault](https://web.archive.org/web/20220814072108/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seismic+Assault) and [Solitary Confinement](https://web.archive.org/web/20220814072108/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Solitary+Confinement). It got fully exploited when combined with *Onslaught*'s cycling lands, providing multiple dredges every turn to churn through the deck. Bronson Magnan proved that [Life from the Loam](https://web.archive.org/web/20220814072108/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Life+from+the+Loam) was good enough even without cycling lands, using the powerful sorcery to keep his retrace spells going before eventually killing opponents with [Seismic Assault](https://web.archive.org/web/20220814072108/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seismic+Assault) on his way to the Grand Prix Lincoln championship.
 
-![Cranial Plating](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cranial+Plating)
+![Cranial Plating](https://i.ormos.uk/d5/42/d54258e9b2b7ad81222f901620a89e89c6c5349bcd4ea5e74b9bfcc311bf954a.jpg)
 
 ### 3 - [Cranial Plating](https://web.archive.org/web/20220814072108/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cranial+Plating)
 

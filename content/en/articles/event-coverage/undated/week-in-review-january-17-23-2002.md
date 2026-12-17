@@ -176,7 +176,7 @@ render_recovery:
 
 ### Grand Prix-Lisbon
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/PTNOR01/662.jpg"><br><i>How do you beat a man who mulligans to 0 and STILL wins the GP?</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/ef/54/ef54bf530d8da31e0d84d337391fa1379227077bfe8d608191c10a9aaca144d7.jpg"><br><i>How do you beat a man who mulligans to 0 and STILL wins the GP?</i></td></tr></tbody></table>
 
 670 players met in Lisbon, Portugal to play in the last Grand Prix of the Extended season, and 100th Grand Prix overall. The organizers celebrated the occasion by offering a bottle of champagne to every player who played a match at table 100 over the course of 8 rounds of day 1. The player who finished in 100th place overall - Carios Sanchez Brito - received a prize of 100 booster packs.
 

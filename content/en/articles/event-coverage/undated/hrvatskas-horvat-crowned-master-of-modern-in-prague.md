@@ -1784,7 +1784,7 @@ People hardly ever talk about [Deathrite Shaman](https://web.archive.org/web/201
 
  
 
-![Fist of Suns](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fist+of+Suns)
+![Fist of Suns](https://i.ormos.uk/ea/e2/eae275dfa32f0691d8450d63f2aabad1e9da245031d9919e1d330a931852c99a.jpg)
 
  
 

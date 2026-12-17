@@ -47,7 +47,7 @@ archive_source:
   sha256: ff7df9967913ae7ffc31151ac8a873748f57b17f5e85547f06be9a563ba2c227
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration//sideboard/images/usnat08/r2_mcdaniel.jpg)*Chris McDaniel is prepared to be embarrassed by Faeries.*Chris McDaniel sat down across from Luis Scott-Vargas and immediately bemoaned his fate, claiming Faeries as his worst matchup.
+![](https://i.ormos.uk/eb/bb/ebbbd5b123fa21bb1b8a648c19cd641396cb9bbdeeeed10d4fe5cc77fb6553d2.jpg)*Chris McDaniel is prepared to be embarrassed by Faeries.*Chris McDaniel sat down across from Luis Scott-Vargas and immediately bemoaned his fate, claiming Faeries as his worst matchup.
 
 "This could be embarrassing."
 
@@ -75,7 +75,7 @@ Vargas managed to find a [Sunken Ruins](https://web.archive.org/web/196912310000
 
 The remaining [Beseech the Queen](https://web.archive.org/web/19691231000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Beseech+the+Queen) the following turn found a [Korlash](https://web.archive.org/web/19691231000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Korlash) for McDaniel, even as he shook his head while searching. A resolved Korlash in this matchup could go a long way toward taking the game, but it would more likely run right into the Remove Soul revealed earlier to [Thoughtseize](https://web.archive.org/web/19691231000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize). Meanwhile, McDaniel sat on four lands, while Vargas built up to five after resolving his [Ancestral Visions](https://web.archive.org/web/19691231000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancestral+Visions).
 
-![](https://media.magic.wizards.com/image_legacy_migration//sideboard/images/usnat08/r2_scott-vargas.jpg)*Luis Scott-Vargas, last year's national champion, is happy to oblige.*A lonely [Spellstutter Sprite](https://web.archive.org/web/19691231000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spellstutter+Sprite) flew in for 1, then got championed by [Mistbind Clique](https://web.archive.org/web/19691231000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mistbind+Clique) on McDaniel's upkeep, after a second Sprite countered the attempted Terror.
+![](https://i.ormos.uk/03/d5/03d5e08c54877a50e7e264eefdd815b2e1071dbf941f42168e631aefb2ee72c9.jpg)*Luis Scott-Vargas, last year's national champion, is happy to oblige.*A lonely [Spellstutter Sprite](https://web.archive.org/web/19691231000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spellstutter+Sprite) flew in for 1, then got championed by [Mistbind Clique](https://web.archive.org/web/19691231000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mistbind+Clique) on McDaniel's upkeep, after a second Sprite countered the attempted Terror.
 
 [Tendrils of Corruption](https://web.archive.org/web/19691231000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tendrils+of+Corruption) took care of the Clique the following turn, but Vargas had managed to find and play a [Bitterblossom](https://web.archive.org/web/19691231000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bitterblossom) in the meantime, threatening to take over the game with 1/1s. A [Murderous Redcap](https://web.archive.org/web/19691231000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Murderous+Redcap) went to McDaniel's dome with no other available targets, putting Vargas up 17 life to 8.
 

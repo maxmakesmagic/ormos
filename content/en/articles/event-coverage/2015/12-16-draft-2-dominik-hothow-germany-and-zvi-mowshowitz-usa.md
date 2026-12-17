@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *By Kim Eikefet* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPHEL00/154.jpg)
+![](https://i.ormos.uk/40/50/4050067adb61117a9b109cff3e8a752f6a3886dd9730ff528fdf84ea203a881c.jpg)
 
 In the second draft in Grand Prix Helsinki, Dominik Hothow from Germany and Zvi Mowshowitz from the USA were seated beside each other. Florent Jeudon of the Black-Ops was in the one seat passing to unknown Janne Harkonen, Hothow was in the third seat, Mowshowitz in the fourth seat, Jens Thoren from Sweden in the fifth seat passing to Mattias Jorstedt of Sweden in the sixth seat, then Justin Gary was in the seventh seat passing to Haljoki Osmo. 
 

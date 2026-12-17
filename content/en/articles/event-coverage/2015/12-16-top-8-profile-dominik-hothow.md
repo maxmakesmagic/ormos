@@ -44,7 +44,7 @@ archive_source:
   sha256: da33648e53a8b63e223d50c101a5683d1ad7fab678d691dd08499adac94b3f08
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPHEL00/165.jpg)**Name:** Dominik Hothow  
+![](https://i.ormos.uk/4e/fb/4efbcea277acd79eed6e3c4a3e094872a35716e82dcc531e9abc2d3d7c397873.jpg)**Name:** Dominik Hothow  
 **Age:** 18  
 **Location:** Winsen, Germany  
 **Occupation:** Student (school)  

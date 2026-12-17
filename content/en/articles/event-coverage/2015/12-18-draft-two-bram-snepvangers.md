@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *By Victor van den Broek*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/EURO00/Images/220.JPG)
+![](https://i.ormos.uk/e0/40/e040b82cfcb5e7093f3b0f9d98361ef2573be819ffcee63ecaccc9ec2f162270.jpg)
 
 A table with 8 undefeated players usually creates an interesting table to cover for a draft. Draft table 4 featured Bram Snepvangers, one of the Dutch top players, who will be fed by the 2000 French National Champion Yann Hamon. 
 

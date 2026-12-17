@@ -37,7 +37,7 @@ archive_source:
   sha256: 712988c7a5b0e511654908d278df45919af61649fc9184a47e7423dcaa06cf36
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptny01/a953.jpg)*Righteous Babe vs. Game Empire*
+![](https://i.ormos.uk/a4/5f/a45f53a31e67c19f48c315b144c82ba2f90ba7caeb9d846f0d65f815759f482a.jpg)*Righteous Babe vs. Game Empire*
 
 > "Why aren't you wearing the team shirt?" -- Mike Flores  
 >  "They didn't have one for me. I'm just a lackey." -- Terry Tsang

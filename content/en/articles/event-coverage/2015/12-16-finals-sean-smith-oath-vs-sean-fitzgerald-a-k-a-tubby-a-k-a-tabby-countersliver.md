@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *by Caroline Kert* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPPHX00/seansmithseanfitzgerald.jpg)**Game One:** On Being Flooded 
+![](https://i.ormos.uk/ed/47/ed4768f98adac08189dd15aed43bd8d0dca89fe1f3d0d4b17ddb0765e3ac1634.jpg)**Game One:** On Being Flooded 
 
 I have to say that, going into this match I am heavily rooting for Sean Smith, a fellow Denver area player. However, being from the Phoenix area, most of the crowd gathered around the table was pulling for Tubby. The judges had said they would hold the match until the Sideboard was ready to have a reporter at the match. But, as I wandered over to see how Smith was doing in the semis it became readily clear that the finals were well under way. My first clue was that each player had about seven lands in play. So, I tried my best to catch up... 
 
@@ -58,7 +58,7 @@ Things quickly go downhill for Smith as he draws his first of three land in a ro
 
 After the game, I decide that despite watching all of Fitzgerald's matches, I haven't watched his side of the table. So, I quickly run over to watch his sideboard. He takes out Winged Slivers, Swords to Plowshares, Misdirects, and Duress in favor of Pyroblasts, Seals of Cleaning and Erases. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPPHX00/SeanFitzgerald.jpg)**Game Two:** 
+![](https://i.ormos.uk/f4/6b/f46b0362da14c640d331cb1968ed3973171a86a7dfe61325332a14a24cfd99fe.jpg)**Game Two:** 
 
 Smith offers Fitzgerald his last chance to split the prize. After all, he adds, "I've never lost after siding in this matchup." 
 

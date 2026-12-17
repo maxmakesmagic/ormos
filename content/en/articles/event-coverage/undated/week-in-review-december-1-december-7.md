@@ -127,13 +127,13 @@ render_recovery:
 
 Traditionally, west coast Grand Prix lag behind the east coast counterparts when it comes to tournament attendance. However, Grand Prix-Los Angeles was certainly not disappointing, gathering about five hundred competitors. That is quite close to numbers posted at the recent GP-Philadelphia. A number of pros arrived from the east coast, Canada and even Mexico. 
 
-![](http://www.wizards.com/sideboard/images/gpla02/897.jpg)
+![](https://i.ormos.uk/c7/b0/c7b0dc906770ded098cdd93ad0dcef5503cb08b5bb3b4e4549335db1cb2df6d2.jpg)
 
 A day of sealed deck play saw some pretty ridiculous decks rise to the top. In the last round of Swiss, Dave Williams’s double Visara deck lost to a deck featuring Visara and Rorix at the top tables. Booster draft came next, with Brian Hegstad quickly rising to the top of the standings and holding that lead all the way into the Top 8. Peter Swarowski, a brother of Robert Swarowski, who made Top 8 in GP San Francisco a few years ago, came in second place at the end of the Swiss rounds. Following him was Allen Sun, another amateur player.
 
 In fourth place came Nick Eisel. Although Nick is not well-known on the tournament scene, he soon will be. Eisel’s original claim to fame came through **Magic** Online, where he is one of the highest rated players. Eisel proved that he can play with physical cards as well as digital ones by earning a Top 8 finish at GP-Philadelphia. He backed up his finish there with a second consecutive Top 8. He is a player to watch at PT-Chicago. 
 
-![](http://www.wizards.com/sideboard/images/gpla02/885.jpg)
+![](https://i.ormos.uk/ac/0a/ac0af6d55a48025a6511e23deeb83e55ef430cbfe53cfd1a637bedb171979196.jpg)
 
 While I am praising players’ performances, how about Bob Maher’s? He earned yet another Top 8, solidifying his lead in the Player of the Year race and remaining dominant over the third format in a row this year. Maher is definitely on fire and is the first player since Cornelissen to challenge Budde’s dominance of the game.
 
@@ -145,7 +145,7 @@ The Top 8 draft was a textbook example of why “playing nice” and not counter
 
 ### Grand Prix-Melbourne
 
-![](http://www.wizards.com/sideboard/images/gpmel02/834.jpg)
+![](https://i.ormos.uk/c5/bd/c5bdbce84cfe3056534887aa7ed931bc497f5dfd64d2e857f76485c8906eb2d1.jpg)
 
 While North American pros battled in Los Angeles, players in the Pacific got to compete in a Grand Prix of their own. Japanese players who traditionally dominate events in that region of the world did not show up, leaving the field up for grabs among competitors from Australia, New Zealand and Singapore. 
 
@@ -153,7 +153,7 @@ The only familiar name in Top 8 was GP-Cape Town champion Ben Seck. Seck did not
 
 ### Grand Prix-Reims
 
-![](http://www.wizards.com/sideboard/images/gprei02/886.jpg)
+![](https://i.ormos.uk/5e/db/5edba52c33ddc6206093af0e456e490c64897260045ce49f6d1a9e2b54039872.jpg)
 
 The *Onslaught* Limited season ended with those events, and the new Constructed season kicked off last weekend with an Extended Grand Prix at Reims. Considering that this event came on the heels of Pro Tour-Houston, it would be no surprise to see similar strategies prominent at this tournament. Based on the Top 8, this was certainly not the case. Not a single Oath, Reanimator or Rock deck showed up in the Top 8. There was one Psychatog deck, played by Sweden’s Anton Jonsson, but it was eliminated in the Quarterfinals as it got the worst pairing – Sligh. 
 

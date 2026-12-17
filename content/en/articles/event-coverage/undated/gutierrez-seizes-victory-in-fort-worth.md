@@ -1245,7 +1245,7 @@ Standings
 
  
 
-![](https://media.magic.wizards.com/image_legacy_migration//mtg/images/daily/events/gpdfw13/jensen_top8.jpg)
+![](https://i.ormos.uk/96/27/962713fd4942418874c641fc565bbf0076f378404635b614842703939e9908e5.jpg)
 
  
 
@@ -1264,7 +1264,7 @@ Standings
 **What was your most memorable **Magic** moment in 2013?**  
  Being elected to the Hall of Fame.
 
-![](https://media.magic.wizards.com/image_legacy_migration//mtg/images/daily/events/gpdfw13/stark_top8.jpg)
+![](https://i.ormos.uk/a1/8a/a18adb394179d2bdb954b128a2625eda8c4be3623d853f8f48b8bfb69cc1e978.jpg)
 
  
 
@@ -1283,7 +1283,7 @@ Standings
 **What was your most memorable **Magic** moment in 2013?**  
  The Hall of Fame ceremony in Dublin. I got inducted with two good friends, Huey and LSV, and my girlfriend Michelle, sister, mom, and dad were there.
 
-![](https://media.magic.wizards.com/image_legacy_migration//mtg/images/daily/events/gpdfw13/minard_top8.jpg)
+![](https://i.ormos.uk/fa/22/fa2208830e267560cd33ee5d904c0aa9c374c9978a819f28d6f41524760cc38b.jpg)
 
  
 
@@ -1302,7 +1302,7 @@ Standings
 **What was your most memorable **Magic** moment in 2013?**  
  Spending 10 hours in a car stuck in snowy weather.
 
-![](https://media.magic.wizards.com/image_legacy_migration//mtg/images/daily/events/gpdfw13/manfield_top8.jpg)
+![](https://i.ormos.uk/d8/66/d86618073639692429a068e205be52a2b6c940e4fbf6f2d46041843cd5ec0d43.jpg)
 
  
 
@@ -1321,7 +1321,7 @@ Standings
 **What was your most memorable **Magic** moment in 2013?**  
  My GP win at Kansas City.
 
-![](https://media.magic.wizards.com/image_legacy_migration//mtg/images/daily/events/gpdfw13/hu_top8.jpg)
+![](https://i.ormos.uk/4d/e6/4de692a57c50d2970c4c8f85ef598e67c69045d4870a6ccd36524d5c881e84c0.jpg)
 
  
 
@@ -1340,7 +1340,7 @@ Standings
 **What was your most memorable **Magic** moment in 2013?**  
  Hopefully not the drive home.
 
-![](https://media.magic.wizards.com/image_legacy_migration//mtg/images/daily/events/gpdfw13/reyes_top8.jpg)
+![](https://i.ormos.uk/08/3b/083b596d29f98367fc08945fdf99f1f2a25f5660afa9a9b2a1028aa6a50d14a7.jpg)
 
  
 
@@ -1359,7 +1359,7 @@ Standings
 **What was your most memorable **Magic** moment in 2013?**  
  Coming to Dallas with my friends, driving 16 hours from Mexico, and having the best weekend of my life!
 
-![](https://media.magic.wizards.com/image_legacy_migration//mtg/images/daily/events/gpdfw13/gutierrez_top8.jpg)
+![](https://i.ormos.uk/ba/a7/baa794794ce2c9c65be30706db7d39d82957a8e04abaa3f8ca709d879318de53.jpg)
 
  
 
@@ -1378,7 +1378,7 @@ Standings
 **What was your most memorable **Magic** moment in 2013?**  
  This Top 8. I know that in Mexico, all of the people are raising their hands for the Big Genkidama.
 
-![](https://media.magic.wizards.com/image_legacy_migration//mtg/images/daily/events/gpdfw13/centauri_top8.jpg)
+![](https://i.ormos.uk/bf/61/bf611b10bb3526d2bc48ed59e7fe4bf906ced72b17e67abe163611efc3ca2cfc.jpg)
 
  
 
@@ -1415,14 +1415,14 @@ The match began with a plethora of mulligans, with Stark going to six and Centau
 
 However, recovering from a mulligan to four for a mana-hungry control deck is difficult, and for Centauri, it proved to be insurmountable when he had no [Supreme Verdict](https://web.archive.org/web/20201206131758/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Supreme+Verdict) when Stark flooded the battlefield after his attacks on the third and fourth turn.
 
-![](https://media.magic.wizards.com/image_legacy_migration//mtg/images/daily/events/gpdfw13/qf_stark.jpg)  
+![](https://i.ormos.uk/b2/58/b25826e76cfd1c2e7ace5f89c7017ac8075351f67831cf39234b77f002268f45.jpg)  
 *No. 1 Ranked Player Ben Stark* 
 
 In the second game, Stark led with [Dryad Militant](https://web.archive.org/web/20201206131758/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dryad+Militant), which was hit with [Azorius Charm](https://web.archive.org/web/20201206131758/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Azorius+Charm) on the next turn. Stark replaced the temporarily disposed one mana creature with [Daring Skyjek](https://web.archive.org/web/20201206131758/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Daring+Skyjek), and then the Hall of Famer pulled the trigger on [Thoughtseize](https://web.archive.org/web/20201206131758/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize) the next turn, revealing three lands (including a [Mutavault](https://web.archive.org/web/20201206131758/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutavault)), [Azorius Charm](https://web.archive.org/web/20201206131758/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Azorius+Charm), and [Jace, Architect of Thought](https://web.archive.org/web/20201206131758/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+Architect+of+Thought) on the next turn. He discarded the [Azorius Charm](https://web.archive.org/web/20201206131758/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Azorius+Charm), then attacked for 3 before casting [Soldier of the Pantheon](https://web.archive.org/web/20201206131758/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soldier+of+the+Pantheon).
 
 Wary of a [Spear of Heliod](https://web.archive.org/web/20201206131758/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spear+of+Heliod) (which Stark had waiting in hand), Centauri passed the turn with four open rather than playing Jace, only to see [Xathrid Necromancer](https://web.archive.org/web/20201206131758/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Xathrid+Necromancer) resolve from Stark on the next turn. "That was pretty good there," Centauri said, taking 3 from Stark's creatures after [Celestial Flare](https://web.archive.org/web/20201206131758/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Celestial+Flare) bought Centauri some life. The sacrificed [Soldier of the Pantheon](https://web.archive.org/web/20201206131758/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soldier+of+the+Pantheon), which was sacrificed to [Celestial Flare](https://web.archive.org/web/20201206131758/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Celestial+Flare), was replaced with a zombie token, and Stark passed back. Centauri again passed with five open, and was helpless to Stark's [Spear of Heliod](https://web.archive.org/web/20201206131758/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spear+of+Heliod) on the next turn.
 
-![](https://media.magic.wizards.com/image_legacy_migration//mtg/images/daily/events/gpdfw13/qf_centauri.jpg)  
+![](https://i.ormos.uk/03/dd/03dd5dde97d24fdde5f6ea43e1a2caec7ceaa8ecf14ce1f6828b4ffabd47abed.jpg)  
 *Eric Centauri* 
 
 A misstep of allowing the [Spear of Heliod](https://web.archive.org/web/20201206131758/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spear+of+Heliod) to resolve before having responses left Centauri unable to deal with the [Xathrid Necromancer](https://web.archive.org/web/20201206131758/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Xathrid+Necromancer) while he had a chance to before it became three power. The [Last Breath](https://web.archive.org/web/20201206131758/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Last+Breath) that Centauri drew now no longer had a god target. The mistake cost Centauri the chance to come back, as Stark's creatures pummeled in and left him without options during his next turn.
@@ -1441,12 +1441,12 @@ Early plays from both players, with Reyes filling his board with [Ash Zealot](ht
 
 From here, Hu went big with his threats, taking to the skies with a pair of [Desecration Demon](https://web.archive.org/web/20201206131758/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Desecration+Demon)s. These Demons were kept at bay initially through some timely sacrifices, but they soon broke through. A [Gray Merchant of Asphodel](https://web.archive.org/web/20201206131758/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gray+Merchant+of+Asphodel) dropped Reyes to four life, clearing the way for one attack from a lone Demon to finish things off.
 
-![](https://media.magic.wizards.com/image_legacy_migration//mtg/images/daily/events/gpdfw13/qf_hu.jpg)  
+![](https://i.ormos.uk/bf/48/bf482129b503edb5a2188a8353e431b4ae5d26562a5c0178a44ba5c3e84d3e35.jpg)  
 *Haibing Hu* 
 
 Game 2 opened as a game of point-counterpoint, as Reyes played creatures only to have them destroyed by Hu. This trend ended abruptly when Reyes resolved a [Xenagos, the Reveler](https://web.archive.org/web/20201206131758/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Xenagos%2C+the+Reveler), on his fourth turn, spewing out the first in a string of hasty Satyrs. This stream of creatures proved to be quite a problem for Hu, who was lacking a [Hero's Downfall](https://web.archive.org/web/20201206131758/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hero%27s+Downfall) to deal with the Planeswalker. He tried to set up the beginnings of a token army of his own with a [Pack Rat](https://web.archive.org/web/20201206131758/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pack+Rat), but it didn't even get to activate once before Hu conceded to the hole he was in. Xenagos, three Satyrs, two [Boros Reckoner](https://web.archive.org/web/20201206131758/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boros+Reckoner)s, and an [Ash Zealot](https://web.archive.org/web/20201206131758/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ash+Zealot) were a significant upgrade over the lone Rat.
 
-![](https://media.magic.wizards.com/image_legacy_migration//mtg/images/daily/events/gpdfw13/qf_reyes.jpg)  
+![](https://i.ormos.uk/c1/4b/c14b7d98bdfd3afbaba4d754b03ffc8a497fcb4269de2d185d80f3d4f67dad67.jpg)  
 *Carlos Becerra Reyes* 
 
 A first-turn [Thoughtseize](https://web.archive.org/web/20201206131758/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize) remedied the problem of the third game, stripping a [Xenagos, the Reveler](https://web.archive.org/web/20201206131758/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Xenagos%2C+the+Reveler), from Reyes's hand. This was an easy way to get rid of Xenagos before he became a problem, and the Planeswalker met his demise while he was nothing more than a glimmer in Reyes's eye. Hu was also able to slow Reyes down with some early removal, including a [Doom Blade](https://web.archive.org/web/20201206131758/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doom+Blade) and [Devour Flesh](https://web.archive.org/web/20201206131758/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Devour+Flesh) for his first two creatures. Unfortunately for Hu, an early stumble on mana prevented him from taking care of the next two, and Reyes's [Boros Reckoner](https://web.archive.org/web/20201206131758/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boros+Reckoner) and [Stormbreath Dragon](https://web.archive.org/web/20201206131758/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stormbreath+Dragon) did work, dropping Hu to 11. A [Hero's Downfall](https://web.archive.org/web/20201206131758/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hero%27s+Downfall) managed to stem the tide slightly, removing the Dragon, but a second [Boros Reckoner](https://web.archive.org/web/20201206131758/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boros+Reckoner) threatened to end the game in short order. Even a [Gray Merchant of Asphodel](https://web.archive.org/web/20201206131758/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gray+Merchant+of+Asphodel), though it padded Hu's life total a bit, couldn't play successful defense against the pair of Reckoners. A [Purphoros, God of the Forge](https://web.archive.org/web/20201206131758/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Purphoros%2C+God+of+the+Forge), on the following turn sealed the deal for Reyes, giving him the match.
@@ -1455,7 +1455,7 @@ A first-turn [Thoughtseize](https://web.archive.org/web/20201206131758/http://ga
 
 Gutierrez mentioned in his player profile how good he thought his massive number of discard spells were in this event, and the first game of this match was the perfect indicator of why. A [Duress](https://web.archive.org/web/20201206131758/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duress) and a pair of [Thoughtseize](https://web.archive.org/web/20201206131758/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize)s ravaged Manfield's hand, leaving him with just an [Essence Scatter](https://web.archive.org/web/20201206131758/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Essence+Scatter) and two [Revelation](https://web.archive.org/web/20201206131758/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphinx%27s+Revelation)s in his hand. Still, when a flurry of discard still leaves a [Revelation](https://web.archive.org/web/20201206131758/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphinx%27s+Revelation) in hand, the cards lost become moot. Manfield simply used his remaining copies of [Revelation](https://web.archive.org/web/20201206131758/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphinx%27s+Revelation) to dig through his deck. This eventually found him a [Supreme Verdict](https://web.archive.org/web/20201206131758/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Supreme+Verdict) to clear away the Baron, though it had dealt him quite a bit of damage, dropping him all the way to nine life. A follow-up [Desecration Demon](https://web.archive.org/web/20201206131758/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Desecration+Demon) was also locked in a [Detention Sphere](https://web.archive.org/web/20201206131758/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Detention+Sphere), providing yet a bit more protection for the imperiled Manfield.
 
-![](https://media.magic.wizards.com/image_legacy_migration//mtg/images/daily/events/gpdfw13/qf_manfield.jpg)  
+![](https://i.ormos.uk/25/72/2572fbe75de3ed961c0dd33708bb5bbaad507888a8c77a9a9312741ffa48aa23.jpg)  
 *Seth Manfield* 
 
 A [Sin Collector](https://web.archive.org/web/20201206131758/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sin+Collector) revealed a three-card hand of two [Dissolve](https://web.archive.org/web/20201206131758/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dissolve)s and [Last Breath](https://web.archive.org/web/20201206131758/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Last+Breath), effectively stripping two cards from Manfield in exchange for its life. Gutierrez pressed his advantage, running Manfield out of cards, but a massive [Sphinx's Revelation](https://web.archive.org/web/20201206131758/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphinx%27s+Revelation) from the top of his deck completely swung the game in his favor. The [Jace, Architect of Thought](https://web.archive.org/web/20201206131758/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+Architect+of+Thought), continued the trend, netting him yet another [Revelation](https://web.archive.org/web/20201206131758/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphinx%27s+Revelation). By this point, Gutierrez was drawing off the top of his deck, and Manfield was chock full of cards. One [Elspeth, Sun's Champion](https://web.archive.org/web/20201206131758/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elspeth%2C+Sun%27s+Champion), and [Ætherling](https://web.archive.org/web/20201206131758/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=%C3%86therling) later, and Gutierrez conceded.
@@ -1470,7 +1470,7 @@ Fortunately for him, his deck was kind, providing a [Detention Sphere](https://w
 
 That illusion of control was quickly shattered. Gutierrez put Manfield to some difficult decisions. A [Pack Rat](https://web.archive.org/web/20201206131758/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pack+Rat) forced Manfield to eventually throw his Jace away looking for cards. Later, he was forced to make a difficult decision on [Pithing Needle](https://web.archive.org/web/20201206131758/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pithing+Needle) opting to lock out [Mutavault](https://web.archive.org/web/20201206131758/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutavault), as opposed to the [Pack Rat](https://web.archive.org/web/20201206131758/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pack+Rat). When a [Desecration Demon](https://web.archive.org/web/20201206131758/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Desecration+Demon) came down soon thereafter (off of the top of the deck), Manfield was bitten by his own Needle, unable to activate his own [Mutavault](https://web.archive.org/web/20201206131758/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutavault) to defend for a turn. This rapid shift in fortunes sent Manfield reaching for his sideboard for the final game.
 
-![](https://media.magic.wizards.com/image_legacy_migration//mtg/images/daily/events/gpdfw13/qf_gutierrez.jpg)  
+![](https://i.ormos.uk/84/ea/84eae3598d7c8011f179feb89a67128a4c153713a53a8bd62d9bea70f3923a4c.jpg)  
 *Marlon Jacob Avila Gutierrez* 
 
 The final game came down to a few interesting turns. Gutierrez opened with a fairly aggressive draw, leading with [Pack Rat](https://web.archive.org/web/20201206131758/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pack+Rat), [Sin Collector](https://web.archive.org/web/20201206131758/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sin+Collector), and [Lifebane Zombie](https://web.archive.org/web/20201206131758/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lifebane+Zombie). The [Sin Collector](https://web.archive.org/web/20201206131758/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sin+Collector) was countered with [Dissolve](https://web.archive.org/web/20201206131758/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dissolve), but the other cards began to make work of Manfield, who was sitting on a pair of [Elspeth, Sun's Champion](https://web.archive.org/web/20201206131758/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elspeth%2C+Sun%27s+Champion)s, in his hand. He was also sitting on a [Sphinx's Revelation](https://web.archive.org/web/20201206131758/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphinx%27s+Revelation), but the turn before he would likely cast it, it was stripped by a [Duress](https://web.archive.org/web/20201206131758/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duress). Since Manfield was going to be looking for a [Supreme Verdict](https://web.archive.org/web/20201206131758/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Supreme+Verdict) anyway, he chose not to cast the [Revelation](https://web.archive.org/web/20201206131758/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Revelation), allowing it to be stripped from his hand. Elspeth came down to provide a frontline of defense, but the [Lifebane Zombie](https://web.archive.org/web/20201206131758/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lifebane+Zombie)'s intimidate meant that a constant stream of damage was still going to be headed at Manfield. Even with three Soldier tokens preventing the bulk of Gutierrez's damage, the [Lifebane Zombie](https://web.archive.org/web/20201206131758/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lifebane+Zombie)s did their job, skirting past Manfield's defenses, eventually dealing the killing blow.
@@ -1523,7 +1523,7 @@ Needless to say, the [Blood Barons](https://web.archive.org/web/20201206131758/h
 
 Gutierrez led with a first-turn [Thoughtseize](https://web.archive.org/web/20201206131758/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize), disposing Stark of [Xathrid Necromancer](https://web.archive.org/web/20201206131758/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Xathrid+Necromancer) and leaving him with [Imposing Sovereign](https://web.archive.org/web/20201206131758/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Imposing+Sovereign), [Boros Elite](https://web.archive.org/web/20201206131758/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boros+Elite), [Godless Shrine](https://web.archive.org/web/20201206131758/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Godless+Shrine), and three Plains. Stark led with his one mana creature, and then added the Sovereign to his board on the next turn, unable to attack with [Boros Elite](https://web.archive.org/web/20201206131758/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boros+Elite) due to Gutierrez's untapped [Mutavault](https://web.archive.org/web/20201206131758/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutavault).
 
-![](https://media.magic.wizards.com/image_legacy_migration//mtg/images/daily/events/gpdfw13/sf_gutierrez.jpg)  
+![](https://i.ormos.uk/ef/22/ef22a1abd438625fb1a5160dce02051f54d3061fefc5b2c9481b6d991884d5cd.jpg)  
 *Marlon Gutierrez* 
 
 Gutierrez had a creature for the board with [Pack Rat](https://web.archive.org/web/20201206131758/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pack+Rat) on the third turn. It came in tapped, and Stark's creatures attacked in, another [Boros Elite](https://web.archive.org/web/20201206131758/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boros+Elite) joined his team post combat. Gutierrez had no fourth land, but he passed with his [Pack Rat](https://web.archive.org/web/20201206131758/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pack+Rat) untapped. Stark sent his team in, dropping Gutierrez to 9 but losing [Imposing Sovereign](https://web.archive.org/web/20201206131758/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Imposing+Sovereign) in the process.
@@ -1534,7 +1534,7 @@ Eventually, Gutierrez reached five mana, and [Blood Baron of Vizkopa](https://we
 
 Gutierrez again led with [Thoughtseize](https://web.archive.org/web/20201206131758/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize) in the second game, seeing a hand of Banisher Preist, [Orzhov Charm](https://web.archive.org/web/20201206131758/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Orzhov+Charm), [Precinct Captain](https://web.archive.org/web/20201206131758/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Precinct+Captain), [Dark Betrayal](https://web.archive.org/web/20201206131758/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Betrayal), and two [Mutavault](https://web.archive.org/web/20201206131758/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutavault)s. He chose to discard Stark's [Dark Betrayal](https://web.archive.org/web/20201206131758/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Betrayal), leaving Stark to cast [Daring Skyjek](https://web.archive.org/web/20201206131758/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Daring+Skyjek) from off the top on the next turn. [Devour Flesh](https://web.archive.org/web/20201206131758/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Devour+Flesh) immediately disposed of the 3/1 creature, and Stark replaced it with [Precinct Captain](https://web.archive.org/web/20201206131758/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Precinct+Captain) on the next turn.
 
-![](https://media.magic.wizards.com/image_legacy_migration//mtg/images/daily/events/gpdfw13/sf_stark.jpg)  
+![](https://i.ormos.uk/dd/83/dd8354c6fcf5c60bc5c1de557df334bd4370088e40e204f9e3e279b739938b67.jpg)  
 *No. 1 Ranked Player Ben Stark* 
 
 ![Mutavault](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mutavault)
@@ -1570,7 +1570,7 @@ Both players were effectively playing off of the tops of their decks at this poi
 
 Gutierrez was faced with an interesting decision on the second turn of the final game. A [Thoughtseize](https://web.archive.org/web/20201206131758/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize) had the chance to strip a [Pithing Needle](https://web.archive.org/web/20201206131758/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pithing+Needle), Elspeth, [Supreme Verdict](https://web.archive.org/web/20201206131758/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Supreme+Verdict), [Dissolve](https://web.archive.org/web/20201206131758/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dissolve), or the [Divination](https://web.archive.org/web/20201206131758/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Divination) that Jensen needed to draw into more lands. He ended up denying the card drawing spell, and a [Sin Collector](https://web.archive.org/web/20201206131758/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sin+Collector) denied him the [Supreme Verdict](https://web.archive.org/web/20201206131758/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Supreme+Verdict) as well. A second [Thoughtseize](https://web.archive.org/web/20201206131758/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize) denied Jensen his other defensive card, [Detention Sphere](https://web.archive.org/web/20201206131758/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Detention+Sphere), and things looked decidedly in Gutierrez's favor. He added a [Lifebane Zombie](https://web.archive.org/web/20201206131758/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lifebane+Zombie) to his side of the board, giving himself a fast clock.
 
-![](https://media.magic.wizards.com/image_legacy_migration//mtg/images/daily/events/gpdfw13/f_gutierrez.jpg)  
+![](https://i.ormos.uk/5b/fb/5bfb109b783eccebbe5257ee18b6217724557b612c74d2eb8f7429bae326a68d.jpg)  
 *Marlon Jacob Avila Gutierrez* 
 
 With his back against the wall, Jensen managed to find a [Divination](https://web.archive.org/web/20201206131758/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Divination), using it to draw himself into a pair of lands. Those lands would allow him to dig even further with his [Sphinx's Revelation](https://web.archive.org/web/20201206131758/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphinx%27s+Revelation), though it was going to be from a losing position. Gutierrez had the chance to strip Jensen of the [Revelation](https://web.archive.org/web/20201206131758/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Revelation) with a third [Thoughtseize](https://web.archive.org/web/20201206131758/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize), but opted instead to take the [Pithing Needle](https://web.archive.org/web/20201206131758/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pithing+Needle), a decision that made much more sense when he cast an [Underworld Connections](https://web.archive.org/web/20201206131758/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Underworld+Connections) immediately thereafter.

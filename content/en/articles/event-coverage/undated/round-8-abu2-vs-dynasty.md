@@ -37,7 +37,7 @@ archive_source:
   sha256: 4d83f018c925d0de4c24b4b7f5cb225b6aa84b42d5fc2434faaad4b622d3d902
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptny01/a869.jpg)*ABU2 vs Dynasty*
+![](https://i.ormos.uk/bc/4f/bc4f41f986acbe0d75d48c32a59686ca2b4b7c9d397f2e160c099c5d9b0cb735.jpg)*ABU2 vs Dynasty*
 
 It was obvious from the very first pack that things were going to be different this draft. AlphaBeatUnlimited.com2 win the flip and chose to kick off. Nothing too weird happened when they made their two picks - they did indicate color preferences by putting Ordered Migration (a great card in a base green deck) in the middle while Benalish trapper went to seat C. In the next pick, though, team Dynasty dropped their bombshell: Ben Rubin picked Galina's Knight! That's right, 2/2, protection from red, for a blue and a white. In seat A. The black-red seat. Of course, since everyone drafts black-red in seat A, you could see what Dynasty was thinking. We'll fill our seat A deck with black-red hate and that will more than make up for any Terminates we might have to pass. Besides, if we don't open a Terminate in that one Planeshift pack, our plan is just better. Mike Turian broke the format last year with a similar chain of logic - swapping the Rebel deck into the "wrong" seat in favor of an anti-Rebel deck. Turian's insight got not just his own team (Potato Nation) into the finals but also his friends and roommate (Car Acrobatic Team).
 
@@ -49,7 +49,7 @@ Dynasty gave Tsang a fairly traditional blue-white-red deck in the middle seat. 
 
 Rubin's deck, however, never really came together. It looked good early when he followed up Galina's Knight with Llanowar Knight, but there just wasn't any more black-red hate available to him. Meanwhile he didn't get any mana fixers, so he could only really run three colors and when he shuffled his random red cards to the back, he was really short on quality playables. He wound up with some real winners in his deck. (Can you say "Falling Timber"? Did you know Ben Rubin could?)
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptny01/a870.jpg)*ABU2*
+![](https://i.ormos.uk/37/f0/37f0f98b1cd87fe02917ef4c9deecab5d7702c490cca87b876bc76a92beea0ff.jpg)*ABU2*
 
 In the end, I'm not sure Dynasty's plan worked out. However, the reasons they're in trouble aren't really their fault and certainly don't have anything to do with their basic strategy. ABU-2 simply opened better cards. I expect Rubin to get slaughtered and Hacker has no really good answers if The Abyss hits play against him.
 
@@ -65,7 +65,7 @@ Tsang was the aggressor early and throughout his first game against Szigeti. Whi
 
 Hegstad and Hacker each mulliganed down to 6 before their second game. Hacker had an early Ebony Treefolk while Hegstad tried to look depressed about not having any white mana. He turned to watch his teammates play on Hacker's next turn when what he really wanted Hacker to do was play a spell he could counter with Suffocating Blast. Hacker didn't fall for Hegstad's trap. He pumped his Treefolk and left an elf and a Slingshot Goblin sitting in his hand. Hegstad was forced to start tapping out for creatures, but Hacker removed Gerrard with a Ghitu Fire and continued to apply pressure. Hegstad dropped a Haunted Angel, but Hacker had Sunscape Battlemage ready to destroy it and suddenly the match was all tied at 1. Hacker never gave Hegstad a chance to play that Suffocating Blast and I couldn't help but wonder if Hegstad's attempt to look helpless had been transparent to the veteran poker player Hacker.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptny01/a871.jpg)*Dynasty*
+![](https://i.ormos.uk/04/08/0408ac7e1814063993497309fcd6bbde28e8ebcd94a2b8733ea21c988b0b35e6.jpg)*Dynasty*
 
 Rubin also managed to even his match at a game apiece so all three came down to game 3.
 

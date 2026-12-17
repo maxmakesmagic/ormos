@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkob01/888.jpg)*Katsuhiro Mori vs. Masayuki Higashino*
+![](https://i.ormos.uk/52/8c/528c664a7f8e2a54c69ab259883ccc65d9937bf87086dc3ba46a3051bec529b5.jpg)*Katsuhiro Mori vs. Masayuki Higashino*
 
 Newly-crowned Rookie of the Year Katsuhiro Mori sat down to his Feature Match wearing his trademark visor around his neck. Across from him sat loveable thug Masayuki Higashino, clad entirely in black. It was sure to be an exciting match, as these are two of Japan's finest talents. Complicating matters was the fact that they were playing the same deck, a Go-Mar/Arena hybrid.
 
@@ -63,7 +63,7 @@ Higashino fell to fourteen from the double-Lynx beats. He played Fact or Fiction
 
 Mori's Lynxes hit again. Higashino Chumped. His Arena dropped him to nine, but offered up the goods. Rout cleared the board, and Death Grasp waited in the wings. Mori Vindicated the Arena before things got out of hand. It was suddenly a topdeck war.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkob01/887.jpg)*Masayuki Higashino*
+![](https://i.ormos.uk/b3/98/b398ebd40dd25ed6e07e4523f0d33c1bb24ddab6bb892271a7c171db206e760b.jpg)*Masayuki Higashino*
 
 Higashino got ahead with a main phase Fact or Fiction that gave him Spectral Lynx and Ravenous Rats over a Lynx and two land. The Rats stripped Mori of a Rout. Mori came back with a Fact or Fiction of his own that earned him three swamps and a Dromar's Charm over Phyrexian Arena. Higashino took advantage of his tapping out with a Death Grasp to the dome for five.
 
@@ -77,7 +77,7 @@ Higashino found a Fact or Fiction, turning over Yawgmoth's Agenda and four cards
 
 Three turns later, Mori found an Agenda of his own, and this time Higashino had no ready answer. When his draw phase didn't show gold, he packed up his cards.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkob01/889.jpg)*Katsuhiro Mori*
+![](https://i.ormos.uk/ef/82/ef829b66f2f7d86dbb65b6138f8b1ba91ec9f99d4e717abb750ff87f86edc8a0.jpg)*Katsuhiro Mori*
 
 Higashino had to work hard to convince himself to keep his starting hand. It had lands and Urborg Shamblers, but no early action. He was soon under fire from Mori's Spectral Lynx, then lost a Shambler and Death Grasp to Mori's Verdict. Higashino came back with a Meddling Mage to prevent any more Verdicts.
 

@@ -37,7 +37,7 @@ archive_source:
   sha256: 3d237cd0464fe0b181cc1bebed79cd96a27d21d6f9a9f2ca9eb6f2b06022b634
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gppra01/919.jpg)*Bram Snepvangers vs. Alexander Blumke*
+![](https://i.ormos.uk/6e/6e/6e6eabcab60e3649302b253b9b6b455591f532187ebbb2c442eaabf85aa0658e.jpg)*Bram Snepvangers vs. Alexander Blumke*
 
 The position facing both of these players were simple - win and you're in. Anything less than a win would definitely eliminate them from the competition.
 
@@ -59,7 +59,7 @@ Once again Bram asked Alexander to play first, but it was Bram who played the fi
 
 He chose to play Amphibious Kavu instead, taking a single point of mana burn for his oversight, and then Alexander fetched a Swamp with his Terminal Moraine!
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gppra01/920.jpg)*Bram Snepvangers*
+![](https://i.ormos.uk/06/fe/06febffd72f2aeae0080a0e849ac07059f06c160bfb53db67feeb4187c985649.jpg)*Bram Snepvangers*
 
 The Swiss player summoned Ancient Kavu, and now Bram was able to cast his Smoldering Tar that he had shown on the previous turn. Bram started to deal damage with his Tar and Amphibious Kavu, Alexander with his Ancient Kavu. Blumke played an Urborg Skeleton with kicker which could hold off the Amphibious Kavu, but not the Sulam Djinn that Bram had on his next turn.
 
@@ -87,7 +87,7 @@ This time the Urborg Drake came over alone, an Ancient Kavu joining the Swiss de
 
 It seemed that if anyone was going to win the game, it would be Bram. He also played a Nomadic Elf which Blumke managed to remove with Exotic Curse, and Tribal Flames on the Vodalian Zombie.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gppra01/921.jpg)*Alexander Blumke*
+![](https://i.ormos.uk/9b/03/9b032f19b1426742cdd45ea392b3f91cb5d8ff6fb353edb383105843e3c53bf4.jpg)*Alexander Blumke*
 
 Now Bram could keep the Ancient Kavu tapped down and the Urborg Drake was suicidally forced to attack each turn. Bram brought Alexander down to five, while he himself was on twelve. Blumke cast Repulse on the Trapper, attacked to put Bram on seven, then summoned Shoreline Raider, and Cavern Harpy returning his Urborg Drake.
 

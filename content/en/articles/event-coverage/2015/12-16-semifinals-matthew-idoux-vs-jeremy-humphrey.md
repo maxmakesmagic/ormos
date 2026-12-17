@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *By Omeed Dariani*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/AMCHAMP00/Images/b29.JPG)
+![](https://i.ormos.uk/39/e6/39e6b8036d2ad6f81bff31d88ac41dec8ded3d1180a29e7ed341526466adffd5.jpg)
 
 After a long quarterfinal battle with a Replenish deck, Matthew Idoux was not very excited about the prospect of another long and drawn out game, though he was pleased with his chances in the matchup. Matthew had built his Draw-go deck (The Three Hour Tour) around a combination of situational and free counterspells, with the intent to protect a Thieving Magpie. Jeremy Humphrey's Replenish deck was very by the book and at a disadvantage in this match, since it was the design Matthew had prepared against. 
 
@@ -58,7 +58,7 @@ Idoux 1, Humphrey 0
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/AMCHAMP00/Images/b27.JPG)
+![](https://i.ormos.uk/43/b7/43b7994c18a41e82c674362c13c73159dd76948cceffb4d36aaee8ab4c6d9098.jpg)
 
 Both players began a slow build-up towards the turn four flashpoint that is the key to this matchup. Matthew had a trick up his sleeve, though - Temporal Adept. He was able to disrupt Jeremy completely, as all of Jeremy's key spells cost four. The Adept spent a lot of time bouncing things, until Matthew drew a Boomerang. In one turn, he bounced Jeremy's only two Plains, forever denying him the two white mana required for several key spells. This gave Idoux plenty to time to acquire mana, which he used to play Morphling. With Morphling in play, the game became a simply exercise for Idoux, who simply countered Humphrey's last three spells and won with the Morphling.
 

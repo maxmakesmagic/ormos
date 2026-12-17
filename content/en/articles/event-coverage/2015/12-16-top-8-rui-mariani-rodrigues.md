@@ -44,7 +44,7 @@ archive_source:
   sha256: 02879c9bccdc2e7c139a6d2399864340abca56d59ffb7befd661ef621737a0fa
 render_recovery: []
 ---
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/GPPORTO00/Images/207.jpg)**Name:** Rui Mariani  
+![](https://i.ormos.uk/95/70/9570638a963309eb38b3f12b7199b36900867bae3f5bfc7a0c1e2c9cac40626f.jpg)**Name:** Rui Mariani  
 **Age:** 30  
 **Location:** Lisbon, Portugal  
 **Occupation:** Computer programmer  

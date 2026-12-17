@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPGOT01/970.jpg)*Mattias Jorstedt*
+![](https://i.ormos.uk/ee/68/ee68b033ff340a9234bb66329309a95ba3865e3ef9f3b9be7d759b3b46cfceb1.jpg)*Mattias Jorstedt*
 
 "It's lovely to have a Grand Prix in your own city. You can sleep well, eat well and it doesn't cost you anything," Mattias Jorstedt smiles. The Gothenburg resident is one of Sweden's Pro Tour veterans, and now, he is looking to do well in his own country. "That would be fun," Mattias thinks. "There are plenty of good Swedish players, and there will probably be three or four in the Top 8."
 

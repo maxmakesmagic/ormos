@@ -38,7 +38,7 @@ archive_source:
   sha256: 39c3e575435551bbee63968b7349deb91decf306a76e1d023e0b921036cc33d6
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gprio01/926.jpg)*Ricardo Barros vs. Damian Brown-Santirso*
+![](https://i.ormos.uk/91/81/9181feb68dfbb52a3a8af70461b5dd69e10a1283db0e20eaa12fcfd0e7eddca3.jpg)*Ricardo Barros vs. Damian Brown-Santirso*
 
 Brazilian Ricardo Barros is still running strong after 12 rounds of play. Unlike Damian he had no byes so he has been fighting from round one. The reward is now within reach: one more win and he will make it to the fabled Top 8. It's easy to see who the local crowd is rooting for in this battle. Damian is Uruguayan but flew in from New Zealand, where he now lives, to play in this tournament.
 

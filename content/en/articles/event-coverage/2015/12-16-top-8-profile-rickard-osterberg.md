@@ -44,7 +44,7 @@ archive_source:
   sha256: af006488e4fb869f89dfe00c2b87532733b032cdcdd4e39e45c47d272eb53be4
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPHEL00/167.jpg)**Name:** Rickard Österberg  
+![](https://i.ormos.uk/43/f7/43f7c827cf73347cb73f14f4214cfe45e26a7124eca8bc8dfdf6f7032394696d.jpg)**Name:** Rickard Österberg  
 **Age:** 24  
 **Location:** Gothenburg, Sweden  
 **Occupation:** -  

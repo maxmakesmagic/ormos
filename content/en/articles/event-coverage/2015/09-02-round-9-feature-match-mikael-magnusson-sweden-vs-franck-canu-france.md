@@ -44,7 +44,7 @@ archive_source:
   sha256: 4de8bddb8b7fbcbd25a14007a8f706f748f2c3bbc462891cbe68833327368d7e
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPGOT01/934.jpg)*Franck Canu*
+![](https://i.ormos.uk/b9/ca/b9ca5648dc27fd9e6727b9024d4d17b60df4bccdeab20755553cde20ce456982.jpg)*Franck Canu*
 
 In the ninth round of 2001 Grand Prix Gothenburg, Mikael Magnusson from Sweden faced Franck Canu from France. Franck is a well-known player in the Pro Tour circuit, he has been around for quite a while and he has had a few good results, including two Grand Prix Top 8 finishes. Mikael Magnusson, also MickeH on IRC, is more unknown. His deck was pretty cool though. Micke was playing a Zombie deck that contained a Lava Zombie, a Phyrexian Reaper, a Phyrexian Scuta and a Pyre Zombie - in addition to the master himself, Lord of the Undead.
 
@@ -70,7 +70,7 @@ Magnusson 0 - Canu 1
 
 Magnusson went first in the second game. Franck got out a second turn Quirion Elves, but Micke had the Zap and killed it to prevent Franck from getting to that blue mana of his. Micke then went into Zombie mode. First, he played a Pyre Zombie, then he played a Phyrexian Reaper that he put in front of a Rooting Kavu.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPGOT01/933.jpg)*Mikael Magnusson*
+![](https://i.ormos.uk/c7/b5/c7b5d3f94096d131f3d2c6a220541f6a8fcfd34493ce6766c349786639708342.jpg)*Mikael Magnusson*
 
 Franck solved his island problem by drawing a Treva's Ruins, and he started playing flyers - first a Razorfoot Griffin and then a Sawtooth Loon. That didn't prevent Magnusson from doing his zombie thingy though. The Swede Recovered his Phyrexian Reaper and then he cast a Lava Zombie, returning the Pyre Zombie to his hand. He then started attacking. Magnusson also had a Plague Spores for Canu's Treva's Ruins and the Sawtooth Loon.
 
@@ -88,7 +88,7 @@ The two first games had been really long, so the two players had around ten minu
 
 Canu played a fourth turn Rooting Kavu, but he chose not to block the Rogue Kavu, going down to 14. Magnusson wanted a bigger creature though, so he played his Phyrexian Scuta with kicker. Unfortunately, Canu had a Rushing River that he used to return the Scuta and Kavu to Magnusson's hand, and he then attacked with his Rooting Kavu.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPGOT01/932.jpg)*Mikael Magnusson vs. Franck Canu*
+![](https://i.ormos.uk/db/49/db496d28ef64af0a1c43ce1e2259e67091d1fb52c75fb2234af7d1be8e61e9d0.jpg)*Mikael Magnusson vs. Franck Canu*
 
 Some color-hosers never hurt though, and Magnusson happily Slayed the Rooting Kavu. He then re-cast his Rogue Kavu, and started attacking again while Canu used his Sawtooth Loon to look for something useful. Magnusson didn't have to look for the good stuff. He went into zombie mode and played Lord of the Undead and Pyre Zombie, and the audience were highly amused.
 

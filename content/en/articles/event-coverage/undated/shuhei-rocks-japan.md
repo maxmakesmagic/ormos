@@ -1206,7 +1206,7 @@ After winning the die roll, Yuma Shiota led off with [Nettle Sentinel](https://w
 
  
 
-![Gilt-Leaf Archdruid](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gilt-Leaf+Archdruid)
+![Gilt-Leaf Archdruid](https://i.ormos.uk/bf/11/bf11fd290da401b00e84896f2972c407dba45ab195cd51d2705613b988ce7893.jpg)
 
 Tsumura cast his own Archdruid, albeit without the help of a Heritage Druid. He also had to use his [Devoted Druid](https://web.archive.org/web/20211202061938/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Devoted+Druid) instead of playing a third land, a theme that had flustered the pro throughout the Top 8. He had been the victim of some unfortunate mana draws in addition to a lot of mulligans. His mana troubles threatened to get even worse as Shiota was holding a Gilt-Leaf Archdruid, a unique addition to the Elves deck that had served Yuma well on the weekend.
 

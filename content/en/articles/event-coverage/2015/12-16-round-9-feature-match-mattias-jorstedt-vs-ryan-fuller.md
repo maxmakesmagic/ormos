@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *By Scott Wills* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPHEL00/149.jpg)
+![](https://i.ormos.uk/fb/88/fb88e329f1ea08f959e7657efabeca5e5ee707f78e9d54261478757b07736829.jpg)
 
 Both players were sitting pretty at the top of the standings coming into this round. With somewhere around 10-2-1 needed to make the finals a win this round for either player would give them a great chance of getting the Swiss points necessary to advance. 
 

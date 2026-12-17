@@ -57,7 +57,7 @@ Freeman was forced to mulligan on the play, but was able to get on the board fai
 
 Freeman managed to gum things up a bit with the most expensive card in his deck, the 4/5 [Ember Swallower](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ember+Swallower). Solorzano used Glimpse of the Sun God to push past it for one turn, dropping Freeman to 6. [Divine Verdict](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Divine+Verdict) on the following turn removed the roadblock. To replace it, Freeman found another of his four-drops, Ill-Temepered Cyclops, which he was able to enchant with [Fearsome Temper](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fearsome+Temper) to hold off Solorzano's troops.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpmex14/r13_freeman.jpg)
+![](https://i.ormos.uk/4a/10/4a1097811c30c13db0d6fb5123227d679e1ac966151a7401562333f9349d7158.jpg)
 
 *Marcelino Freeman*
 
@@ -69,7 +69,7 @@ Once again, both players shot out of the gates. Freeman led with [Loyal Pegasus]
 
 The first big swing came on the fourth turn, when Solorzano sent his two Guides to attack. Freeman blocked one with his Battle Priest and the other with his [Wingsteed Rider](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wingsteed+Rider) and Pegasus. Freeman thought he was getting the big blowout with a [Coordinated Assault](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Coordinated+Assault) to trigger heroic on his Rider and Priest, but a [Gods Willing](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gods+Willing) and [Mortal's Ardor](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mortal%27s+Ardor) turned the tables, keeping both of Solorzano's creatures alive while killing both the Priest and Pegasus. He even had a second [Gods Willing](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gods+Willing) when Freeman played [Ordeal of Purphoros](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ordeal+of+Purphoros) on his Rider, triggering the Ordeal to try and hill one of the Guides.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpmex14/r13_solorzano.jpg)
+![](https://i.ormos.uk/82/fb/82fb84c41f406bb5ba518b29d0ad1143c0b70f29b438fa41f429faecdaa93a16.jpg)
 
 *Michaell Solorzano*
 

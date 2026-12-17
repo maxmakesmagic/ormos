@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *By Matt Vienneau* 
 
-John" Taro Kageyama, captain of the Japanese team appropriately named "Team John," was wearing his team T-shirt as he sat down to play Hiroki Yamazaki who was playing in his first DCI tournament. John recently finished in the Top 8 at Grand Prix Sapporo and was playing a Green/Blue Survival deck with counterspells and splashing the big Nabob himself - Squee. Yamazaki was playing the multi-color Replenish deck using Pandemonium and Saproling Burst for the kill.![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPkyo00/987.jpg)
+John" Taro Kageyama, captain of the Japanese team appropriately named "Team John," was wearing his team T-shirt as he sat down to play Hiroki Yamazaki who was playing in his first DCI tournament. John recently finished in the Top 8 at Grand Prix Sapporo and was playing a Green/Blue Survival deck with counterspells and splashing the big Nabob himself - Squee. Yamazaki was playing the multi-color Replenish deck using Pandemonium and Saproling Burst for the kill.![](https://i.ormos.uk/7a/a2/7aa2a5476e39686d7a2390d974baa6eab205af537859874e51e5552dbe4464cd.jpg)
 
 Game 1 
 
@@ -56,7 +56,7 @@ John opened with his one Island and tried to follow it up turn two by paying the
 
 John tried to get some momentum by casting Quirion Ranger and using it's ability with the Birds of Paradise to get out another green creature, but it all seemed pretty futile after Yamazaki dropped Saproling Burst on turn five for the combo. Unfortunately for Yamazaki, John had just played a Spike Feeder that he could gain life from so he would survive the 21 points of damage that the Burst/Pandemonium combo could generate. Instead Yamazaki destroyed the Ranger and Bird to set John's mana base back a couple of turns. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPkyo00/971.jpg)
+![](https://i.ormos.uk/59/37/59375b8ef48fbd93c1c31c8eb4f9e388676cc21f1c4c54676d00c8a81c2cea78.jpg)
 
 John attempted to come back using an Uktabi Orangutan non-conventionally to kill a Saproling token (with Pandemonium's come into play effect) and looked like he might win just through attacking with creatures as Yamazaki had taken a lot of damage from pain lands. But a couple of turns later Yamazaki finally got a Replenish using Frantic Search and Intuition and Replenished back the Burst to win the game. 
 

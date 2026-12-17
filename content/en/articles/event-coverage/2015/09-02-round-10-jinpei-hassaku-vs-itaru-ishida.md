@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkob01/900.jpg)*Jinpei Hassaku vs. Itaru Ishida*
+![](https://i.ormos.uk/f9/8f/f98f0b70f0583a61315ab490c15e051eb4df511c1abd8e35e555c979d03ad4a9.jpg)*Jinpei Hassaku vs. Itaru Ishida*
 
 Day 2 started with stillness around the hall, in stark contrast to the seething masses of Day 1. Only 128 players remain from a field of 1350. Itaru Ishida boasts a top reputation as the evil genius behind the renowned Panzer Hunters team. While his individual efforts have not borne much fruit recently, he did manage to help Rookie of the Year Katsuhiro Mori reach the finals of GP: Taipei with their one-shot team Anchans. Jinpei Hassaku of Kyoto, no stranger to the big time himself, has 3 Pro Tours under his belt. At 8-1, a win here would be a major step towards achieving the top 8.
 

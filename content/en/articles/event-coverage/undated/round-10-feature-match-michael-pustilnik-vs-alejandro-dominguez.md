@@ -37,7 +37,7 @@ archive_source:
   sha256: d51dc1b9c1db9c24315c52ae55f31a1f4b9ca4c8a2302efa4a74e0bdc790e0c3
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPVAL01/919.jpg) Pustilnik is just fresh off his Pro Tour Los Angeles victory, which placed him at the very top of the Pro Tour player of the year standings, but his second day at Valencia didn't start off so perfectly. He had some problems during the draft and he was not very happy with his deck. Alejandro also complained, as usual, about his deck. 
+![](https://i.ormos.uk/f9/07/f907f0661026b957f9d5695966b1e1b2a83467746eb3cc692d064cc34e91975a.jpg) Pustilnik is just fresh off his Pro Tour Los Angeles victory, which placed him at the very top of the Pro Tour player of the year standings, but his second day at Valencia didn't start off so perfectly. He had some problems during the draft and he was not very happy with his deck. Alejandro also complained, as usual, about his deck. 
 
 Both players where very friendly and despite the language barriers spend a few minutes after the round talking about their decks and discussing the draft they had been in. 
 
@@ -67,7 +67,7 @@ Alejandro 1 - 1 Mike
 
 Mike again played first turn Thunderscape Apprentice and second turn Rat (getting a Mourning this time). Alejandro then played a Kavu Aggressor (no kicker). Pustilnik is just so fond of Ravenous Rats that he played a second Rat (getting a Tsabo's Decree this time) and a Scared Puma. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPVAL01/918.jpg)
+![](https://i.ormos.uk/0f/43/0f433929abce3feb74923f36b6aac60035a760b676ac3abbd0f835dbf6e7f0b6.jpg)
 
 That innocent Puma killed the Aggressor because Alejandro misread it and thought it was safe to attack. Alejandro bounced slightly back by using a Zap to get rid of the Apprentice. When he forgot to draw the cantrip card Mike warned him about it to which Alejandro simply answered "I don't think it will make the difference" with a sad smile. Pustilnik then played a Viashino Grappler. 
 

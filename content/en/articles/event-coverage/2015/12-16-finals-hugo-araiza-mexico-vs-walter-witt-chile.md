@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *by Alex Shvartsman* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPBA00/858.jpg)
+![](https://i.ormos.uk/64/b4/64b4e8b4d673cef06c9784004ed4100d5d6d177d3e9da8ea567e5dabba88c2a0.jpg)
 
 As the first Grand Prix in Argentina is finally winding down, it is a diverse group of players from all over South American, rather than a handful of North American pros that are competing for the title. The final match came down to the matchup between combo and land destruction. 
 
@@ -62,7 +62,7 @@ Witt won the die roll, but he was forced to mulligan away a hand with no lands. 
 
 Ocho cast Duress, removing a Pillage from his opponent's hand. Although Witt was unable to cast anything else for a few turns, he did draw multiple Wastelands, and basically time walked his opponent twice by keeping him down to zero mana while attacking with Jackal Pup. Ocho was able to cast another Duress and take out another Pillage, but he needed more lands to cast anything else. 
 
-Eventually Ocho managed to get an Underground Sea and City of Traitors onto the table and begin casting search spells. He used Intuition to get an Attunement (placing the other two in the graveyard), cast Frantic Search, used Attunement, recast it, and used it again. His graveyard was quickly filling up but he was unable to "go off" quite yet.![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPBA00/865.jpg)
+Eventually Ocho managed to get an Underground Sea and City of Traitors onto the table and begin casting search spells. He used Intuition to get an Attunement (placing the other two in the graveyard), cast Frantic Search, used Attunement, recast it, and used it again. His graveyard was quickly filling up but he was unable to "go off" quite yet.![](https://i.ormos.uk/5a/b3/5ab38fc31ffb875c804d27ff4fab4ac86959e9321d0d1c84e10c0d52fbb1ac6e.jpg)
 
 In the meantime, Witt had a pair of Mountains and a Dust Bowl in play. He also had a pair of Avalanche Riders in hand - a single land would allow him to destroy an Underground Sea, leaving Ocho with City of Traitors as his only land - thus several turns away from being able to Replenish. However, Witt drew non-land cards turn after turn. Eventually he did draw a land - but it was a Ghitu Encampment and could not help him do anything that turn. 
 

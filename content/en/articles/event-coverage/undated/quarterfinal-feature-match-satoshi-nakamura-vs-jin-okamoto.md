@@ -37,7 +37,7 @@ archive_source:
   sha256: ecd4ee1efa5ba3a7ebc5298cb603922ed2345f287cfa10548f398636fa509b41
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/APAC01/743.jpg)*Satoshi Nakamura vs. Jin Okamoto*
+![](https://i.ormos.uk/e8/e9/e8e901e3e5a525b96b0d588fcfad58baa15965819e0008a6ec450776d2fdae74.jpg)*Satoshi Nakamura vs. Jin Okamoto*
 
 ### Game 1
 
@@ -75,7 +75,7 @@ While Nakamura was satisfied with his sideboarding choices from the first game, 
 
 ### Game 3
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/APAC01/744.jpg)*Jin Okamoto*
+![](https://i.ormos.uk/f6/94/f694f3d5fd99749a703bc01c559da385496da9f56b79bce35b439cbf01031411.jpg)*Jin Okamoto*
 
 Using an Elf, Nakamura began with two consecutive Bursts but both were countered. Okamoto had some threats of his own in two Millstones, though I'm sure he was much more concerned with surviving than milling his opponent at this point in the game.
 
@@ -107,7 +107,7 @@ Realizing that he was losing with Millstones in the deck, Okamoto took them back
 
 ### Game 5
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/APAC01/745.jpg)*Satoshi Nakamura*
+![](https://i.ormos.uk/35/f4/35f4ba3559949ccec1876f8ccab8e9aabac2889ea66fe70dbd881b929f1c8d01.jpg)*Satoshi Nakamura*
 
 Okamoto did not start well as he was forced to mulligan, however he still had the Counterspell he needed for Chimeric Idol and the Wrath of God required to handle Spontaneous Generation Tokens and a Silt Crawler. Following up on his early game, Okamoto played Fact or Fiction revealing much dreaded Story Circle, three land and Opt. Aware of how his deck gets wrecked by Story Circle, Nakamura put it in a pile by itself. Okamoto took the lands and used Rout to clear away all the new creatures Nakamura had put into play. As he was tapped out, he was unable to stop Nakamura from playing a Disrupting Scepter. The Scepter started doing serious damage to Okamoto's hand and things began to look a bit grim for the blue-white deck.
 

@@ -265,7 +265,7 @@ A third unblocked Spriggan attack dropped Jelger down to 8, leaving Randy sittin
 
  
 
-![Dire Undercurrents](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dire+Undercurrents)
+![Dire Undercurrents](https://i.ormos.uk/0e/cc/0eccda19f2b5816aa9bedaddd89e2abe72b4c96dea46fbb24104a2452df74a65.jpg)
 
 [Dire Undercurrents](https://web.archive.org/web/20220815220943/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dire+Undercurrents) was Jelger's next play, and after passing the turn he noted that he probably should have attacked with Briarberry.
 
@@ -582,7 +582,7 @@ Gaudenis attacked with [Leech Bonder](https://web.archive.org/web/20220815220943
 
  
 
-![Puresight Merrow](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Puresight+Merrow)
+![Puresight Merrow](https://i.ormos.uk/b7/c3/b7c37bbbefa74fa3b56905d920175c454bcc490eeb7b01e5819957b28493c45e.jpg)
 
 The life totals were 17 each when Gaudenis rumbled in with his now 3/3 [Leech Bonder](https://web.archive.org/web/20220815220943/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leech+Bonder) and [Tattermunge Duo](https://web.archive.org/web/20220815220943/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tattermunge+Duo). After a little thought, Jelger placed [Merrow Wavebreakers](https://web.archive.org/web/20220815220943/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Merrow+Wavebreakers) and [Puresight Merrow](https://web.archive.org/web/20220815220943/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Puresight+Merrow) in the way of [Leech Bonder](https://web.archive.org/web/20220815220943/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leech+Bonder). He didn't want those counters on his [Silkbind Faerie](https://web.archive.org/web/20220815220943/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silkbind+Faerie) spoiling his block. Unforunately for Jelger, the trick that Gaudenis had was a [Consign to Dream](https://web.archive.org/web/20220815220943/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Consign+to+Dream), which left the [Puresight Merrow](https://web.archive.org/web/20220815220943/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Puresight+Merrow) all alone in its blocks.
 

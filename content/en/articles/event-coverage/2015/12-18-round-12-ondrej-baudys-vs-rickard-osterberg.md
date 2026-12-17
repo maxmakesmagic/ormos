@@ -48,7 +48,7 @@ render_recovery: []
 
 Rd12FMBaudysOsterburg
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/EURO00/Images/333.JPG)
+![](https://i.ormos.uk/a6/7a/a67a4f7b8e13516b897130a95804b6a5a2bebf7e4cce7818b96a69d4cb590205.jpg)
 
 Ondrej Baudys and Rickard Osterberg sat down for round 12 exactly where they hoped they would be when the tournament began: playing for Top 8. One match for all the prestige (and money) that comes with a Top 8 finish at a major event. Baudys was running a Trinity Green deck with Processors while Osterberg was running Accelerated Blue. Baudys was the experienced veteran in this matchup - he's a 2-time Czech national champion with a lot of Pro Tour experience.
 
@@ -58,7 +58,7 @@ Baudys led with Llanowar Elf and then Rofellos in game 2. Osterberg played a cou
 
 Osterberg used Daze to stop Baudys' first turn Bird of Paradise by returning an Island to his hand, but he had no answer to turn 2 Rofellos other than some mana acceleration of his own: Grim Monolith. Baudys Splintered the Monolith and saw that Osterberg ad 3 Kegs in his hand, a Morphling, and a Somnophore but no land. One Keg came out and Baudys played a Blastoderm. Osterberg chose to Port Baudys instead of casting a second Keg, but Baudys drew a third land off the top of his deck and not just any land - it was Gaea's Cradle.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/EURO00/Images/334.JPG)
+![](https://i.ormos.uk/1c/6d/1c6df1d69d6b7a358844b97851ad8d8c17e5e8fd81af0c8ec43968d925998d08.jpg)
 
 Baudys decided just to Splinter Osterberg's Keg. Osterberg sacrificed it, of course, and got to keep the other two that were in his hand. I don't know what else was in Baudys' hand, but the Splinter play seemed curious at best. Baudys followed with Deranged Hermit on his next turn, but Osterberg was able to Keg away all the squirrels, untap, and then draw the fourth land he needed to lay Somnophore. 
 

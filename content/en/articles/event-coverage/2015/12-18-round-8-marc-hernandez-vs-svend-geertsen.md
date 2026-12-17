@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *By Brian Hacker*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/EURO00/Images/279.JPG)
+![](https://i.ormos.uk/7a/f1/7af18bc8b6811753b371a07460e2d7b093078848d89d154fcaa066f4a86ef65d.jpg)
 
 They can't all be close. Hernandez playing mono-white rebels knew it was going to be tough going against Geertsen's mono-red burn deck but he couldn't have known that Geertsen was packing additional heat in the board. Game one had Geertsen pillages 2 of Hernandez's Plains. Hernandez couldn't find another Plains in the match and his pre-mana-screw creatures were all burned out. A Lightning Dragon needed only 3 hits.
 

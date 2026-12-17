@@ -287,7 +287,7 @@ Both players are currently at 7-2, with one more loss equalling certain eliminat
 
  
 
-![Helm of the Ghastlord](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Helm+of+the+Ghastlord)
+![Helm of the Ghastlord](https://i.ormos.uk/14/de/14de63fcd1431cd9e6072d718eb470b397548dbd7f35b853e0f959e82eb6b154.jpg)
 
 Olivier won the die-roll, chose to play first and kept his opening seven. Jan kept as well and both players were off to completely mirrored first two turns: Both had [Swamp](https://web.archive.org/web/20220808202327/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swamp)s and [Inkfathom Witch](https://web.archive.org/web/20220808202327/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inkfathom+Witch). But while Ruel had to pass his third turn without any play at all, Doise had [Scuttlemutt](https://web.archive.org/web/20220808202327/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scuttlemutt). Next up, Ruel played [Wanderbrine Rootcutters](https://web.archive.org/web/20220808202327/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wanderbrine+Rootcutters), while Doise enchanted his Witch with [Helm of the Ghastlord](https://web.archive.org/web/20220808202327/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Helm+of+the+Ghastlord) and attacked for some cardadvantage.
 

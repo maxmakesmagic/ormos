@@ -371,7 +371,7 @@ Right from the start this table looked strange, when at the end of the first six
  7 Shogo Ito  
  8 Teruya Kakumae
 
-![Hideous Laughter](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hideous+Laughter)
+![Hideous Laughter](https://i.ormos.uk/e2/2f/e22f53914ed2cb97075620671392632949a9782b98eaefd5ade881c145f3f2ec.jpg)
 
 Tomoharu Saito had clearly signaled during the beginning of the draft that he was going to be in black, but that didn't stop Royce Chai from hopping into black when [Hideous Laughter](https://web.archive.org/web/20211208002430/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hideous+Laughter) came his way in pack 4. This had a negative impact on both of their decks, but the cardpool tried to make up for it by gifting Saitou with Kokusho, Kiku, two [Devouring Greed](https://web.archive.org/web/20211208002430/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Devouring+Greed)s, and a [He Who Hungers](https://web.archive.org/web/20211208002430/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=He+Who+Hungers) along the way, while Chai cleaned up the white cards that came his way in between scrapping for black with the rest of the table. When I asked Chai about his thinking for the switch, he said that he thought he could push Saitou out of black entirely and then he was in the perfect position for black, this giving him a good chance at the best of both worlds. Unfortunately it didn't quite work out that way, though for having an astounding five black drafters at the table, some people still ended up with very strong decks.
 

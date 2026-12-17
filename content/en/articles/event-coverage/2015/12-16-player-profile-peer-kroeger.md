@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *Last Updated 7/14/2000*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/EURO00/Images/KroegerImage.JPG)Birthdate: January 24, 1975  
+![](https://i.ormos.uk/4d/4d/4d4dfa4d54ae6fdb9f856f9449417fe9025383fa77583d4626c0bb15338b5b4a.jpg)Birthdate: January 24, 1975  
 **Birthplace:** Hamburg, Germany  
 **Residence:** Berlin, Germany  
 **Languages:** German, English, Latin  

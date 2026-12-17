@@ -37,7 +37,7 @@ archive_source:
   sha256: bd9ed429ae046765145ddb89c8889761160eeab0c3a97e93767e36045202a652
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/929.jpg)*Gabriel Tsang*
+![](https://i.ormos.uk/8a/24/8a2475baf74dccc5e87b4a6737dc4c75674faf55e4f34f5a0764e58473ee8075.jpg)*Gabriel Tsang*
 
 After two days and twelve rounds, the hometown hero is in first place. Gab Tsang went 6-0 on Thursday, giving him a 10-1-1 record overall and a one point lead on 4 players. Hanging out at 10-2 are two World Champions and two Europeans. 1999 champion Brian Selden and defending champion Jon Finkel have each put up 5-1 records on each day of competition. Finkel noted, with typical modesty, "I always do well at Worlds. 9th, 13th, 3rd, 10th, 1st." Wow! Slovak Republic national team member Jan Tomcani was the last undefeated player in the field, running his record to 8-0 before finishing out the day 2-2. Frenchman Antoine Ruel - previously famous mostly for being one third of team Black Ops - also put up a pair of 5-1 performances.
 

@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *by Ben Ronaldson*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/GPPORTO00/Images/157.jpg)
+![](https://i.ormos.uk/91/cb/91cb4cd9dea8c8f21e39673429b8002de87f6bc6bfed37923deb91607e34038b.jpg)
 
 Both players had very strong two colour decks, but Ed's blue/green was a monstrosity. His Mercadian Masques blue was: Airship, Bouncer, Gush, Coastal Piracy, Barrier, Drake Hatchling, Counterspell! 
 
@@ -64,7 +64,7 @@ Fear 1 - Karlsson 0
 
 **Game 2** 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/GPPORTO00/Images/158.jpg)
+![](https://i.ormos.uk/65/33/65339f7c28ac988a974a800399681b927a48ae16cdde8d5e5f1dd084275e31ce.jpg)
 
 This time Morgan elects to play first and makes a turn 3 Chilling Apparition. Ed has drawn 3 consecutive land though, and can only make a Wandering Eye to block the Spectre. The only other permanent in play at this stage is a Seal of Removal and Fear is amused to see that his opponent has a Topple, 2 Gliders and a Sever Soul, whilst he has a Stinging Barrier and some land (the eye reveals all). Karlsson Topples the Eye and forces the American to discard a land. The Barrier then hits and is immediately Sever Souled but the Seal of Removal sends it back, but the Apparition serves again and another land is placed in the bin. The Barrier is recast, then the Swede makes the first of his two gliders confidently - Ed notices the confidence with which it is played and assumes (correctly) that Morgan has Mageta's Boon, so he starts Pinging to the dome instead - the Boon is placed on the Glider in response. The Glider gets to attack just once before a Windscouter hits the table and stabilises the game. It looks like there will be a stand off until Ed draws a Coastal Piracy and starts to serve with the 3/3 flyer (forgetting that it returns to his hand at the end of combat - but hey - he was excited). 
 

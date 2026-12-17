@@ -46,7 +46,7 @@ render_recovery: []
 ---
 **Bernhard Wurmitzer (Urzatron) vs. Marcel Kachapow (Splinter Twin)**
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gppra14/4.jpg)
+![](https://i.ormos.uk/b3/7e/b37ecd032fe0420be772582bd04f5c5b4dba4304bf2d29dfc120f0df9089d3b7.jpg)
 
   
 *Marcel Kachapow vs. Bernhard Wurmitzer*
@@ -57,7 +57,7 @@ The most lopsided matchup of the top 8 unfortunately also had the most predictab
 
 **Vjeren Horvat (Blue/White/Red) vs. Robin Dolar (4-color Jund)**
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gppra14/1.jpg)
+![](https://i.ormos.uk/48/d0/48d0fb81fcbf98f8053a49e96163709c6aa95194e76f9cb48c5f1ba0449b0779.jpg)
 
   
 *Vjeran Horvat vs. Robin Dolar*
@@ -68,7 +68,7 @@ Robin Dolar, fresh off a top 8 in Vienna had been piloting his 4 color Jund wit
 
 **Andrej Rutar (4-color Jund) vs. Emanuele Giusti Jund)**
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gppra14/2.jpg)
+![](https://i.ormos.uk/65/4e/654e277bf544f5be9d5b60faae4970625544ed5b16f444c8b9516b8546f426d3.jpg)
 
   
 *Emanuele Giusti vs. Andrej Rutar* 
@@ -79,7 +79,7 @@ In the Jund-mirror that many might expect to be a long and grindy matchup the ga
 
 **Carlos Moral (Blue/Red Delver) vs. Jeremy Dezani (Junk)**
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gppra14/3.jpg)
+![](https://i.ormos.uk/96/40/96409fe89c3393dfced3ae1f5797f6c3eb46d3064d9c16e82f69ae019ddcb974.jpg)
 
   
 *Carlos Moral vs. Jeremy Dezani* 

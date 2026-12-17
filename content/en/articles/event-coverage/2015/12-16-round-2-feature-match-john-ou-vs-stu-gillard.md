@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *By Jamie Lynn* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPSYD00/895.jpg)
+![](https://i.ormos.uk/b8/56/b856bf31c6a69152f434634bb1e52388f081debeba0cc9ae42b1b722859ca79e.jpg)
 
 These two have both been qualified for a number of Pro Tours. John Ou (pronounced Oh) was playing an Oath of Druids deck against Stu Gillard's Counter Sliver deck. 
 

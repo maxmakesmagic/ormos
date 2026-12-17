@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *By Mark Wraith*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/EURO00/Images/262.JPG)[Ben Ronaldson's Deck](https://web.archive.org/web/20151218000000/http://archive.wizards.com/eventarticle.asp?event=EURO00&name=900d2decks#ronaldson) 
+![](https://i.ormos.uk/1a/17/1a17265c581e15528795658c313ef115b76ecd76a52ec3404efdfc03eed9985a.jpg)[Ben Ronaldson's Deck](https://web.archive.org/web/20151218000000/http://archive.wizards.com/eventarticle.asp?event=EURO00&name=900d2decks#ronaldson) 
 
 [Michael Debard's Deck](https://web.archive.org/web/20151218000000/http://archive.wizards.com/eventarticle.asp?event=EURO00&name=900d2decks#debard) 
 

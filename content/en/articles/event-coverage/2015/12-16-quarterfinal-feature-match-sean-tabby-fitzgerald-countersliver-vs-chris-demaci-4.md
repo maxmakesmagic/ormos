@@ -49,7 +49,7 @@ render_recovery: []
 
 In a match of control on control, solid draws and timely counter-magic was sure to determine the winner--and, sure enough, they did. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPPHX00/demaci.jpg)**Game 1** 
+![](https://i.ormos.uk/6b/3a/6b3a5b36340e8d64468622687b55f0de052420ace541981ff9ce1ed7852818e1.jpg)**Game 1** 
 
 After a few early turn Wastelands, Fitzgerald is stuck at two lands and tries to force a Crystalline Sliver through Demaci's counters. The Crystalline is met with a Pyroblast, which Fitzgerald Misdirects back to itself. The Sliver resolves and begins to serve while Demaci fills up his hand. At 14 life, Demaci activates a Treetop Village in order to block the Sliver. Before declaration of blockers, Fitzgerald attempts to cast Swords to Plowshares on the Village, but Demaci is able to dodge the Plow with a Force of Will and blocks the Sliver with his manland. Having no creatures in play, Fitzgerald attempts to get an Acidic Sliver on the table, but is met with a Mana Leak. His next attempt to cast a creature is met with no resistance and a Muscle Sliver resolves. 
 
@@ -59,7 +59,7 @@ On his next turn, Fitzgerald casts a second Muscle Sliver and hits Demaci from 5
 
 **Game 2** 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPPHX00/fitzgerald.jpg)
+![](https://i.ormos.uk/69/4c/694ca526820e8bc5b0fbe73414de3693eafc69bc4b83ddc1effa8d092ffa7707.jpg)
 
 Between games, Demaci pulls three Seals of Cleansing and adds two Misdirects and a Wrath of God to his deck. He then opts to keep a hand containing 6 land, including at least one Wasteland, and a Pyroblast. Fitzgerald's first Sliver, of the Muscle variety, is met with a Mana Leak. Several turns pass and Fitzgerald pulls off a perfect Consult, finding his Tundra seven cards deep into his library. He then attempts to cast a Hibernation Sliver, which is Mana Leaked. On his next turn, Fitzgerald's second attempted Hibernation Sliver meets a Pyroblast. On the same turn, and having pulled two counterspells, Fitzgerald attempts to cast a Crystalline Sliver. Demaci counters, Fitzgerald Pyros and Demaci answers with a Forbid without buyback. The Sliver does not resolve, but Fitzgerald is left with a lone Morphling in hand. Demaci draws a Misdirection and Fitzgerald is able to get a Crystalline Sliver into play during his next turn. The Sliver begins to do damage and Demaci attempts to cast a Morphling with Mana Leak/Misdirection backup. Fitzgerald is able to win the ensuing counter war after his Pyroblast is Misdirected, by then countering the Misdirect. 
 

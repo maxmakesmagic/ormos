@@ -47,7 +47,7 @@ Adam had to mulligan away a hand of 6 plains and a Wild Mongrel, his next card b
 
 Roger 1-0.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPBRI01/a914.jpg)
+![](https://i.ormos.uk/e1/b1/e1b1ab4ccdde64be0d577f1baf1620334a59fc198c8d81b523feb820ceb52ffa.jpg)
 
 ### Game 2
 
@@ -57,7 +57,7 @@ This time it was Roger's turn to get shy with mana, islands to be precise, his o
 
 ### Game 3
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPBRI01/a913.jpg)
+![](https://i.ormos.uk/ce/67/ce6762d6c785ce3d060ba39001077b33580883409cb82fb8405e608d69d6be08.jpg)
 
 What looked like a third manascrew turned out to be an anti-climax. After mulliganing to 6 cards Roger was off to a flying start with a third turn dusk Imp, 4th turn Thought Devourer and a fifth turn Painbringer. Adam's drops were of far less quality, turn 3 - Auramancer, Turn 4 Blessed Orator, Turn 5 Werebear.
 

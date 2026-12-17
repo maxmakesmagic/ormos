@@ -44,7 +44,7 @@ archive_source:
   sha256: b2837a7dea76e975a2d999d8ede4aeb85f432506afc803c4e3cc86688247815b
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/GPMAN00/Images/T8Gary.jpg)**Name:** Justin Gary  
+![](https://i.ormos.uk/48/89/488905d44af396d3fd4d28d8c6d6423420792d7b1575508bb36efc6f585da914.jpg)**Name:** Justin Gary  
 **Age:** 20  
 **Location:** Miami, USA  
 **Occupation:** Student - Dartmouth University  

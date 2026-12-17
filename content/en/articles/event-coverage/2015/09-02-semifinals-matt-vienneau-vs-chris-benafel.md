@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *by Randy Buehler* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPdal00/t2benafel.jpg)
+![](https://i.ormos.uk/a9/84/a984dd200fce8652653198c4e0e0787f7d8af413a35d3a10a96a3002922d9995.jpg)
 
 Buckle your seatbelts, folks, this finals was wild. After surviving a 2-hour marathon game with Dan Clegg, Chris Benafel advanced to the finals to take on Matt Vienneau. Vienneau had been running hot all weekend, having lost only one match. Everyone knows Benafel has had a great year, finishing 2nd at both PT LA, and US Nationals, but he hasn't actually won any events. And he's really starting to get tired of finishing second. Vienneau spotted this sore spot immediately and kept harping on it for the entire match, turning to me and sarcastically explaining "He has this thing about finishing 2nd" as soon as I sat down to cover the match. Benafel exploded with "I really want to win! Despite trying to lose that match to Clegg ... why did I play so badly?" He then followed up with "Wow I don't want to come in second ... oh ... PLEASE!" Benafel appears to be a very emotional player, but one can't help but wonder if it's all an act. Benafel can appear happy, sad, frustrated, excited, mocking, or genuine depending on the situation and his opponent. Vienneau doesn't even have second places performances to dwell on. After posting a Top 8 at Pro Tour Atlanta way back in 1996, Vienneau has only about a half dozen Top 32's (but no Top 16s) to show for all the PTs since then. Vienneau did beat Benafel in round 11, thereby clinching his own berth in the Top 8. 
 
@@ -62,7 +62,7 @@ Match tied 1-1
 
 Before the third game of this best 3 out of 5 series, Benafel announced "I'm going to beat you for Ryan ... I dedicate this victory to Ryan Fuller." Vienneau responded "So you're going to bribe me?" Benafel had to mulligan again before game 3. Gary Wise walked over about then and commented in mock horror "Oh no! The Vienneau Shuffle!? You're a dead man Benafel." Benafel came out pretty strong after his mulligan. He played Nomadic Elf, Llanowar Knight, Razorfoot Griffin, and a second Razorfoot Griffin over the first 5 turns. Vienneau answered with Shivan Zombie, Slimy Kavu (which traded with the Nomadic Elf), Phyrexian Slayer, and then Maniacal Rage on the pro-white Zombie. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPdal00/t2benafelthinks.jpg)
+![](https://i.ormos.uk/7e/77/7e770f7de403d475982d1a204618f5eda28bdc9f7e1844537024f8438d18868d.jpg)
 
 Vienneau was at 8 and Benafel was at 10 when the game got really interesting. Benafel had 8-power worth of creatures in play to Vienneau's 6. Vienneau thought for a while and then brought it with everyone, dropping Benafel to 4. Vienneau played Plague Spitter so it could block one of Benafel's attackers. Basically, Benafel could put Vienneau at 1 with the cards on the table, but if he didn't have either a non-white blocker for the Zombie or some other trick, Vienneau's play looked good. Benafel thought for a long time, leaning back and trying to look helpless and frustrated. After about 10 minutes, he leaned forward and very rapidly attacked with 2 Griffins and Llanowar Knight (leaving Rampant Elephant back to block the Spitter and putting Vienneau at 2), played Angel of Mercy (gaining 3 life up to 7), and said done. On Vienneau's upkeep both players took one from the Spitter (making it 1 to 6). Vienneau drew a land and then looked at the Soul Burn in his hand and then Zombie, added up the damage, and saw that the game was his. "You're at 6, right?" With a cocky smirk, Vienneau attacked with everything. Benafel quickly put Rampant Elephant in front of Plague Spitter and Angel of Mercy in front of the Slayer. 
 
@@ -80,7 +80,7 @@ Vienneau: "I can't let it get to me," shrugged, and kept shuffling.
 
 Benafel led 2-1 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPdal00/t2vienneau.jpg)
+![](https://i.ormos.uk/fb/10/fb10caa284a0db45c1012343c892ddaf84efc36f0da9ec0caa25e61d1de00521.jpg)
 
 Benafel had to mulligan yet again before game 4. He was so disgusted with his deck (or was he feigning disgust?) that he desleeved it before shuffling it up and drawing 6 cards. Vienneau had the turn 2 Zombie, turn 3 Maniacal Rage draw again and Benafel never drew a third land. Thornscape Apprentice fought valiantly to slow Vienneau down, but Vienneau Soul Burned it for 1, Agonizing Demised Benafel's other creature, and evened the match at 2. 
 
@@ -88,7 +88,7 @@ Vienneau: "I guess I should have played that third game a little differently."
 
 Match tied 2-2 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPdal00/t2morevienneau.jpg)
+![](https://i.ormos.uk/4c/5b/4c5bfdd289fdf73c40e6aa80cd76a0eae68f657d808e86b2aa89162785072bc9.jpg)
 
 Historically, all the big mistakes that have happened in Magic finals have cost mistake-maker the title. Borer's famous "Do you have any fast effects?" in Atlanta, Justice's double-Consult at Worlds '96, Dave Mills in L.A. ... and Chicago, and Bob Maher at Worlds this past summer all made mistakes and walked away without titles. Mistakes likes Vienneau's always matter. Vienneau offered a prize money split and Benafel exploded again - "I don't care about the money! I just want to win!" Someone was going to have their demons exorcised when this game ended ... 
 

@@ -37,7 +37,7 @@ archive_source:
   sha256: 403e62662d4db6707fd135a5c9eddee66c0f5cafb72f5495cb73e17d1b266e6e
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pttok01/688.jpg)*Tsuyoshi Fujita vs. Lucas Hager*
+![](https://i.ormos.uk/96/22/96225d5f0a0e9dce8daecae46dd84e86982d95072ab15605ffddb5cf97a4de54.jpg)*Tsuyoshi Fujita vs. Lucas Hager*
 
 Opinions were split about who had the advantage in this matchup. Many believed that because Fujita had optimized his maindeck to combat Black/Red control he would be ill-prepared to face Hager's Red/Green creature deck. Among the reasons for this were the large number of burn spells in Hager's deck, and the lack of permanent solutions to creatures in Fujita's.
 
@@ -61,7 +61,7 @@ Hager knocked his deck, asking for something. He needed a Rage to win the race, 
 
 **Game 2**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pttok01/693.jpg)*Lucas Hager*
+![](https://i.ormos.uk/f2/b7/f2b7480a37de0ba6735f6bd383453266ded146078ba5b66c8fe6a775b113c3bf.jpg)*Lucas Hager*
 
 Fujita sideboarded heavily for Game 2. He needed to bring in Nightscape Familiar to hold off Hager's many ground creatures, as well as more Scutas to double as offense and defense, and the gamebreaking Spinal Embrace. He took out his Fact or Fictions, figuring he needed to spend his early turns reacting to Hager's creatures. He also took out his Shamblers, as they would kill his best early plays.
 
@@ -99,7 +99,7 @@ However, after taking another hit from the Scuta he was convinced him to hold th
 
 The scores were even at eight apiece. Hager dropped Overabundance. Fujita let it enter play, then cast Fact or Fiction. Though he only had three land, he could have spared himself a point of damage by floating two mana before the Overabundance resolved. The commentators expressed concern that this one minor misplay could cost Fujita the game.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pttok01/692.jpg)*Tsuyoshi Fujita*
+![](https://i.ormos.uk/02/0d/020daf2a039edd9d1616c81bc6e4248ca110285bd12a1a716c5a21ad5fa22b64.jpg)*Tsuyoshi Fujita*
 
 Regardless, Hager had to split two Scutas, a Recoil and two lands. Fujita received the Recoil and lands. On his turn he dropped to four to Recoil the Overabundance. Hager thought for awhile before throwing it in the graveyard. Fujita tapped a few more mana and played an unkicked Phyrexian Scuta. 
 

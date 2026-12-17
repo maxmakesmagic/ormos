@@ -44,7 +44,7 @@ archive_source:
   sha256: edb0a556178a1d06d19d227a93578f7ac993044e99ee53e49ee2498f4e6c8ccb
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPGOT01/draft2a.jpg)*Table 3*
+![](https://i.ormos.uk/3c/d0/3cd036fab2da472f722085e06c66f30d7e148c66cbdd430ffd2f9ef36ebebdd6.jpg)*Table 3*
 
 Well, I'd like to be able to tell you about how Svend controlled the draft magnificently and adapted properly to the changes made in the draft, but unfortunately I cannot. Instead I'll just explain how he ripped open a Crosis in his first pack and then proceeded to draft the best three cards in those colors for the rest of the draft.
 
@@ -62,7 +62,7 @@ Glimmering Angel, Obsidian Acolyte, Yavimaya Barbarian, **Tribal Flames**, Duskw
 
 Razorfoot Griffin, **Soul Burn**, Vodalian Zombie, Benalish Lancer, Urborg Phantom. Obviously Svend had the intention at this stage to be a red/black mage with a splash of blue for Crosis as Soul Burn is not a very strong spell in a u/b deck. Some people might have picked a Vodalian Zombie in this instance. Markus: Shackles.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPGOT01/910.jpg)*Reporter Ben Ronaldson and Svend Geertsen*
+![](https://i.ormos.uk/48/91/489185534786d9cddc4cb8e3a65fa65e475398b4f6596d288f7c89bc5cfd7d8b.jpg)*Reporter Ben Ronaldson and Svend Geertsen*
 
 **Booster 4**
 
@@ -74,7 +74,7 @@ Svend took a Sky Weaver over an Urborg Phantom and a Prohibit; he also took an A
 
 Other cards he picked up in the first set of boosters: Shoreline Raider, Obsidian Acolyte (defensive), Defiling Tears, Vodalian Serpent.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPGOT01/draft2.jpg)*This is how the colors were set after the first set of boosters*
+![](https://i.ormos.uk/09/8a/098ad286419b54743346a9c49dcdc57ff1100bfc9057fe282350b466b7c3837c.jpg)*This is how the colors were set after the first set of boosters*
 
 Svend: u/r/b  
  Niels: b/g splash u???? - His initial intention was to be u/b.  

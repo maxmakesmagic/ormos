@@ -282,7 +282,7 @@ The most interesting thing about GP-Taipei this year happened to be the deck tha
 
 There are no more major tournaments before pros will be spending a week in Sydney. We've entered the final stretch, so it is all about preparation right now, and as ever preparation is about politics and alliances.
 
-![](http://www.wizards.com/tournaments/images/W_SM_1.jpg)
+![](https://i.ormos.uk/1d/ce/1dce2f0f325e04fc0ce2aa54d4f1907ba1055dbb61e998d4ffdf3504f04efe5c.jpg)
 
 The biggest story of this testing "season" is the breakup of team Godzilla. Rather sudden, it saw some of the game's top names reshuffled into new teams. Kai Budde and Patrick Mello joined with other German players Christoph Lippert and Felix Schneiders and Austrian players Helmut Summersberger and Benedikt Klauser to form a German-speaking team. It was not long however until they re-united with Godzilla teammate Eric Froehlich and his new comrades Brian Kibler, Ben Rubin, and Brian Hegstad. This new hybrid of European Alliance and The Jumble has plenty of star power, but it remains to be seen how well the two groups will work together. There is certainly a high potential for impressive finishes, regardless of just how much the group is able to break the format.
 

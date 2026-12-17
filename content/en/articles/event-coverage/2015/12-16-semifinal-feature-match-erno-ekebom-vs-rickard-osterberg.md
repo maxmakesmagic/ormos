@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *By Kim Eikefet* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPHEL00/170.jpg)
+![](https://i.ormos.uk/fa/2d/fa2da17de1493986d7892c47534518bc4e3a234e142045031b2ef01dd3762555.jpg)
 
 In the semifinals, Erno Ekebom from Finland faced Rickard Österberg from Sweden. Erno has a Pro Tour top 8 performance from 2000 Pro Tour Los Angeles, while Rickard made top 8 in the 2000 Euro Champions - so both are among the best players of their respective countries. "Don't worry if I just pass out," Rickard smiled before starting. The Swede had been fever-ridden throughout the tournament and felt slightly dizzy. 
 

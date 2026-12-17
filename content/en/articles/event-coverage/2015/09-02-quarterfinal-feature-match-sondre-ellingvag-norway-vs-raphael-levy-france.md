@@ -54,7 +54,7 @@ Sondre then played a Mountain and cast Zap on the Thornscape Apprentice not fear
 
 Sondre attacked for two with the Firescreamer and cast a Duskwalker. Raphaël drew more land, but was holding a Sabertooth Nishoba and decided that sacrificing his Irrigation Ditch to play it now was better than playing nothing again. Sondre thought a bit on his turn and while shivering asked the judge a rather peculiar question. He wanted to know if he could play a Phyrexian Delver with no creature in his graveyard to return. After finding out he could, he still decided to cast a Shivan Zombie instead. Raphaël went to 15 after taking a hit from the Duskwalker. He summoned a Stone Kavu on his turn and attacked with the big Nishoba to bring Sondre to 12. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPGOT01/867.jpg)*Raphal Lvy*
+![](https://i.ormos.uk/9d/c5/9dc54dba1e4ff9ad2d3a0e51385e78311b3f5c01017d87d7f40a29117415bdec.jpg)*Raphal Lvy*
 
 Sondre drew an irrelevant Urborg Shambler and cast the unfair Magma Burst with the kicker targeting the Nomadic Elf and the Stone Kavu. He sac'd two of his three swamps, leaving him one swamp, two islands and one mountain, but both the cards remaining in his hand required two black to be cast. He then attacked with both his creatures and pumped the Firescreamer once to bring Raphaël to seven.
 

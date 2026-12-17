@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *by Mark Wriath* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/GPMAN00/Images/165.jpg)
+![](https://i.ormos.uk/16/5c/165c691c875e1397109d894e644b8b80fde3222a36280dc805c70d662cb7c25d.jpg)
 
 The Grand Prix has finally been reduced to just two competitors. Fifteen gruelling rounds lie behind these players, and only this match remains between one of them and their first Grand Prix title. Darwin has made top eights on a few occasions before, but hasn't managed to win one yet. This is England's John Ormerod's first Grand Prix top eight, although he does have a Pro Tour top eight to his credit. 
 

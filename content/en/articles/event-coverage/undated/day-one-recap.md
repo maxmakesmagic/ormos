@@ -37,7 +37,7 @@ archive_source:
   sha256: 1f2ee5db2ab44504fe54d70a381d5de9eb0b3041126a4e995ab5f27513dcf523
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gprio01/982.jpg)*The view in Rio*
+![](https://i.ormos.uk/1c/81/1c8159871a825a17b5a8e7bec21e8079f677cb2aee26a6d9f1287e5e64e0f819.jpg)*The view in Rio*
 
 This morning, 343 hopeful magic players marched into this beautiful hotel conference center and tonight, as in all Grand Prix, only 64 walked out with a smile. Those lucky few will be returning tomorrow for two drafts and six extra rounds.
 

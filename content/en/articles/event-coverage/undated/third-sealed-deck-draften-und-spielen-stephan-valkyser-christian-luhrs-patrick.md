@@ -42,7 +42,7 @@ render_recovery: []
 
 *   [The Card Pool](https://web.archive.org/web/20211202031010/http://archive.wizards.com/eventarticle.asp?event=PTNY0001&name=941sd3decks#draften)
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/PTNY0001/Images/795.jpg)
+![](https://i.ormos.uk/3f/f3/3ff37f6f946ce6e45550e577f316a9fedbfaaf158fef6c7dd88c6ac5ae592712.jpg)
 
 Team Draften Und Speilen (Drafting and Playing) is (obviously) a German team. Its members are Stephan Valkyser, Christian Luhrs, and Patrick Mello. Christian Luhrs and Patrick Mello are from Munich, whereas Stephen is from Aachen. The team formed in April for the first Pro-Tour New York, and although they have not been able to practice together because of the distance between Munich and Aachen, they decided to keep the team together. Stephen Valkyser won Grand Prix Antwerp, Christian Luhrs made the Top 8 in Chicago last year, and Patrick Mello is famous for his Dojo article. 
 

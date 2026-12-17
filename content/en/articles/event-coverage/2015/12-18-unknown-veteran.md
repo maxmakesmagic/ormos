@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *By Kim Eikefet*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/EURO00/Images/Stanoev.JPG)
+![](https://i.ormos.uk/4b/eb/4bebfa4cc788fed6025b3b3564f3ff7866c156188b0753cd2faf6ba50654308a.jpg)
 
 In 1997 Pro Tour New York, an unknown player from the Czech Republic surprised everybody by finishing second in what was his very first Pro Tour event. Then Jakub Slemr sailed up as the frontrunner of the Czech by winning Worlds 97. And without any follow-up performances, things calmed down a bit around Ivan Stanoev. He is still in the game, though. But at 22, the store owner from Brno takes the game a bit less seriously. He doesn't even consider himself a well-known player. "I made that second place a long time ago, and at that time I was just a random scrub from some country. The Czech Republic, where is that?" Ivan jokes.
 

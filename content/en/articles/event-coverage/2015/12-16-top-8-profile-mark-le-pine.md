@@ -44,7 +44,7 @@ archive_source:
   sha256: d950b5d69e535e04f314693371434766825b703a85a7654d419de04ee6c1bf53
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/GPMAN00/Images/T8LePine.jpg)**Name:** Mark LePine  
+![](https://i.ormos.uk/bb/a5/bba5e7fe6f36d75b76abcce8c2328cc2272966452f63a0e2897de56787d2f67a.jpg)**Name:** Mark LePine  
 **Age:** 18  
 **Location:** Merrimack, NH, USA  
 **Played Magic since:** Fallen Empires  

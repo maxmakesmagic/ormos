@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *by Yaro Starak*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/GPSAP00/Images/fm6pic1.jpg)
+![](https://i.ormos.uk/15/98/15985f61617a31fd5a2dcf715474b00fe3245b7f1e35849a1bcd9c27cdc1051c.jpg)
 
 Koichiro Maki, one of Japan's first professional players, has a history of top performances ranging from APAC Top 8s to a Grand Prix Championship and Magic Invitational participation. Masayaki Higashino, Koichiro's opponent in the round 6 Feature match, also has a long list of top performances, including a Japanese National title and a Grand Prix Championship.
 
@@ -54,7 +54,7 @@ Koichiro Maki, one of Japan's first professional players, has a history of top p
 
 An early Vine Trellis for Koichiro gave him a mana advantage that lead to Shock Troops and Spur Grappler. Masayaki had produced a nice defence in the form of a Flowstone Wall, which was quickly turned useless when Koichiro played Waterfront Bouncer. The tables then turned again as Masayaki placed an Arrest on the Bouncer. In a final twist to the story, Koichiro played a Seal of Removal, returned his Bouncer and recast it.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/GPSAP00/Images/fm6pic2.jpg)
+![](https://i.ormos.uk/84/b8/84b8405d53c70fdb7e251368baf1c2c51b74fc2f036e93f9c2e9d732668e9b91.jpg)
 
 The next few turns see Masayaki take some damage and continue to cast his Flowstone Wall each turn as it is bounced back to his hand. He manages to play a Nightwind Glider while Koichiro casts another power card, a Stinging Barrier. Then, arguably the strongest card in Mercadian Masques sealed comes to play for Masayaki, a Blinding Angel. At this point the comments back and forth between the players are flowing, Masayaki and Koichiro both complaining about the power in each other's decks.
 
@@ -66,7 +66,7 @@ Game Result:Koichiro Wins
 
 **Game Two**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/GPSAP00/Images/fm6pic3.jpg)
+![](https://i.ormos.uk/55/b0/55b0bb57169b56c16166c7629600b9a42e2289fba0891843bd964a4dfe66bf81.jpg)
 
 Masayaki opens up with a Plague Witch which proves to be a key card in the second game. Koichiro drops a Waterfront Bouncer, which he loses to the Witch. The next few turns feature a Vine Trellis for Koichiro and an Arms Dealer for Masayaki. For about two seconds it looked like Koichiro could have the second game when he played a Living Terrain, but it was quickly Disenchanted at the end of his turn. An Ancient Hydra hit the table for Koichiro but was taken care of by the Plague Witch.
 

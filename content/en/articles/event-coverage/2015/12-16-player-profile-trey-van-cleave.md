@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *Last Updated 7/14/2000*
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/EURO00/Images/225.JPG)Birthdate: April 2, 1975  
+![](https://i.ormos.uk/b1/43/b143c6c1c8377956f3ad30bca946180c3cfdbcc414f0f6d214f11ed9f6daf479.jpg)Birthdate: April 2, 1975  
 **Birthplace:** Louisville, Kentucky  
 **Residence:** Ringkøbing, Denmark  
 **Languages:** English (fluent), French (fluent), Danish (a little)  

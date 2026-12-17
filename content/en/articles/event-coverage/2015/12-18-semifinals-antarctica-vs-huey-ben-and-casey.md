@@ -48,11 +48,11 @@ render_recovery: []
 
 Before the match between Antarctica and Huey, Ben and Casey, the experts were saying that Billy 'Baby Huey' Jensen and Dan O'Mahoney-Schwartz would win their respective match ups, with the remaining one pitting Steve OMS against Casey McCarrel being the decider. They were mostly right.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/GPPITT00/Images/SemiFinkel.jpg)
+![](https://i.ormos.uk/21/18/21185d6d469aefa8f2d86ce1c884a5c9a47a063a07593d7ce7353507726b6b85.jpg)
 
 The match between Baby Huey and Jon Finkel was a fast one. With Finkel's opening hand causing him to proclaim 'I can win! I can win!' Huey started out with a couple of small creatures before Jon played Blastoderm. Despite the prescience of the untargetable 5/5 however, Jon was unable to do anything about the numerous creatures Jensen played. Finally, with Jon trying to break through with his Green fat, Huey missed the fact that he could have attacked with his Eagle and then recast it, but it didn't matter as Huey's swarm attacked for the victory. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/GPPITT00/Images/Semimorefinkel.jpg)
+![](https://i.ormos.uk/55/bc/55bc08f7f9aa0e803ff44ed203fc5e95a9f400359abe0e312899408154f203d1.jpg)
 
 Game two started slowly for Jon, with Ridgeline Rager and Wandering Eye being cast before Finkel's first creature, a Woodripper. The Wandering Eye combined well with the control elements of Huey's deck, and when Finkel played Lure on his zero-counter Woodripper, Huey returned it to his hand, with the Eye providing him the information he needed to know he could attack for the victory. To the amusement of the spectators, Huey and Jon played four more games, all of which Huey won before DanOMS and Ben Rubin started their second game.
 

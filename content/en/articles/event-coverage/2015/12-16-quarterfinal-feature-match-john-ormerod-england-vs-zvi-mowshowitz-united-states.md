@@ -47,7 +47,7 @@ render_recovery: []
 ---
 *by Mark Wraith* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/GPMAN00/Images/160.jpg)
+![](https://i.ormos.uk/11/b2/11b2a574e8e7f6dbb0ee7271d32d956c7ee52896d6b2e10a37b14139e57dda11.jpg)
 
 Both players had managed to draft their favourite colors in the draft, with John playing a Blue/Black deck, with a little white for only one or two spells, and to pay the activation on his Stormscape Apprentice. Zvi has another White/Blue deck, which he has tried to draft every time so far today. 
 

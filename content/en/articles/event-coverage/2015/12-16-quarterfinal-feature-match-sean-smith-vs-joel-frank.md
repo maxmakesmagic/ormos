@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *by Thomas Pannell* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPPHX00/smithfrank.jpg)
+![](https://i.ormos.uk/ff/e3/ffe31705077f927adcd213ad12bf0755e287f0432c6728909d76da905c5a83b5.jpg)
 
 This match featured Sean Smith playing Enlightened Tutor based Oath of Druids Deck verses Joel Frank playing Counter Sliver. Oath is usually considered favored in this matchup but any thing could happen in this high pressured matchup. 
 

@@ -44,7 +44,7 @@ archive_source:
   sha256: 3cc426a7c361f95a9826670818181edcfd5b08729e4fd905b3859982cd671d2d
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkob01/829.jpg)*Kei Ikeda vs. Shuhei Nakamura*
+![](https://i.ormos.uk/9d/f8/9df86e6aed688ccf328b71ed122916142b0facbb809ebe2c1ff96aef16ff188b.jpg)*Kei Ikeda vs. Shuhei Nakamura*
 
 After punishing tempo decks in their respective quarterfinals the two red-green decks had to square off against each other. Kenshiro Ito of Chiba against Shuhei Nakamura of Osaka. Both respected players at the local level who have yet to make their mark on the world stage.
 
@@ -52,7 +52,7 @@ As expected, it was a slobberknocker. The early turns featured a flurry of Monge
 
 Both brought out a second Mongoose, but Nakamura went to the head with Scorching Lava, signaling destruction for Ikeda. The following turn he ran his creatures into combat. Ikeda's Urza's Rage took out the Familiar, and his Mongoose blocked. After damage was stacked, Nakamura threw his Mongoose at Ikeda.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkob01/831.jpg)*Kei Ikeda*
+![](https://i.ormos.uk/63/9b/639b9a6c1510f895f12cc067c9a812c694a6cd28b55edd6f99ae968b187582c7.jpg)*Kei Ikeda*
 
 Ikeda thought he had the advantage, adding a kicked Thornscape Battlemage to his side, staring at Nakamura's lack of troops. However, Nakamura's last card was Ghitu Fire, taking the first game.
 
@@ -60,7 +60,7 @@ Ikeda had to mulligan for game two, but bounced right back. He traded Mongoose h
 
 Soon, however, Nakamura had three bears to his opponent's one, and was in fabulous shape. Ikeda pulled a forest from the top of his library, and slammed down Shivan Wurm. Not to be outdone, Nakamura played a Wurm of his own.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkob01/830.jpg)*Shuhei Nakamura*
+![](https://i.ormos.uk/3c/71/3c7106e5dd3fd1273d77d89729e1010581b104eace67164bb58920a4089fd7f3.jpg)*Shuhei Nakamura*
 
 The two Wurms traded on Ikeda's attack. He replayed the gated Mongoose and turned it over to Nakamura. Nakamura dropped a second Wurm. Ikeda laughed as he untapped and showed his second Wurm. They traded again. However, Ikeda was getting antsy. He had only two bears to Nakamura's four.
 

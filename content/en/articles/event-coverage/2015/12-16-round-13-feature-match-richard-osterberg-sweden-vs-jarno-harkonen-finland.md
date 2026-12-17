@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *By Alex Shvartsman* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPHEL00/159.jpg)
+![](https://i.ormos.uk/cd/1a/cd1a6d09708ee7f7088cd28d089b96a80738c2489001d891ea9f3395ad78a288.jpg)
 
 The pressure is on in the final swiss round of the tournament. Richard Osterberg (Sweden) and Jarno Harkonen (Finland) are battling over one of the top 8 slots. Osterberg is already qualified, but that makes him no less determined to fight for the high finish. 
 

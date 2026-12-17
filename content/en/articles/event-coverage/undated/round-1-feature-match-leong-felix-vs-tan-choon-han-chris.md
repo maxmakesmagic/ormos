@@ -44,7 +44,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/GPSING01/992.jpg)
+![](https://i.ormos.uk/f2/54/f254da3c18ff0daa0289d242bfb04a265fc063900e56bed26af7bb6700ecf7ed.jpg)
 
 Felix Leong is one of Singapore's past greats, playing a Sligh deck to a 6-0 finish at the 1998 Singapore National Championships. Since then, Leong has faded away from the spotlight, instead playing only in the occasional major event. Our last sighting caught him in the 2001 Singapore National Championships, and before that, at last year's Grand Prix-Singapore, where he also earned a Feature Match. His opponent, Chris Tan is still a relative unknown in the local scene, and has only recently begun to be a frequent participant at large events.
 
@@ -60,7 +60,7 @@ Unfortunately for Tan, by this point he was at a measly 4 life. A 5/5 trampling,
 
 Leong 1 - Tan 0
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/GPSING01/991.jpg)
+![](https://i.ormos.uk/d2/1d/d21d183091e2f7c9bd6fbc3ef92d80bc80bbc69ce90b298a83712a6f78f24e46.jpg)
 
 Delving into their sideboards, both players began preparations for the second game of the match. Fearing [Dodecapod](https://web.archive.org/web/20170904140613/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dodecapod)s, Leong brought out all four [Blazing Specter](https://web.archive.org/web/20170904140613/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blazing+Specter)s, along with a pair of [Addle](https://web.archive.org/web/20170904140613/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Addle)s and a pair of [Thunderscape Battlemage](https://web.archive.org/web/20170904140613/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thunderscape+Battlemage)s, opting to replace them with two [Flametongue Kavu](https://web.archive.org/web/20170904140613/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flametongue+Kavu)s, two [Void](https://web.archive.org/web/20170904140613/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Void)s, two [Tsabo's Decree](https://web.archive.org/web/20170904140613/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tsabo%27s+Decree) and a pair of the little-seen [Annihilate](https://web.archive.org/web/20170904140613/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Annihilate)s. Tan brought out his four [Raging Kavu](https://web.archive.org/web/20170904140613/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Raging+Kavu)s and his one maindeck copy of [Obliterate](https://web.archive.org/web/20170904140613/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Obliterate) for a pair of [Thornscape Battlemage](https://web.archive.org/web/20170904140613/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thornscape+Battlemage)s and three [Flametongue Kavu](https://web.archive.org/web/20170904140613/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flametongue+Kavu)s.
 

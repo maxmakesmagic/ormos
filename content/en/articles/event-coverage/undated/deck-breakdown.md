@@ -39,7 +39,7 @@ render_recovery: []
 ---
 *By Randy Buehler*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/APAC00/Images/BlastoWave.jpg)**Field Breakdown:**
+![](https://i.ormos.uk/fb/ff/fbff9020702f7523be04e3b9c86301233c17014f2d45d563ba0ff8d0fe65699f.jpg)**Field Breakdown:**
 
  
 

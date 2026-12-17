@@ -44,7 +44,7 @@ archive_source:
   sha256: 960012a9a9dbd955168ea4349c5ac8ca90cbf14e9a0f2ef777755bd81979aeaf
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpbia01/a893.jpg)*Jens Thoren vs. Mattias Jorstedt*
+![](https://i.ormos.uk/8d/b2/8db275393040205b3236dbe509cc8e1701d4b361db2723fbeb41a8700c77b66e.jpg)*Jens Thoren vs. Mattias Jorstedt*
 
 Remember Team Punisher placing two team members in the Top 8 (Walamies and Anton Jonsson) at New Orleans? Well, Thoren and Jorstedt also belong to Team Punisher and whoever wins this round gets to play the last round to make the Top 8. So it's Swede against Swede, Punisher against Punisher and above all, friend against friend.
 

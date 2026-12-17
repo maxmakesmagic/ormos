@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *by David Price* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPdal00/t4vienlinde.jpg)
+![](https://i.ormos.uk/06/9b/069b720caf987f70b5ecfb4b43bcc652e244a09ebeb2bc3c37d7f4f396997e82.jpg)
 
 Matt Vienneau and Matt Linde had perhaps the two best decks in the Top 8. Linde is no stranger to beatdown decks. In 1998, Linde won US Nationals with an aggressive white weenie deck and he made Top 8 at the 1999 World Championships in Japan with a Stompy deck. In this Top 8 draft, Linde was playing an aggressive Red/Green deck with quick creatures, multiple Scorching Lavas, and creature enhancers like Aggressive Urge. Matt Vienneau was also playing an aggressive deck, using a Black/Red deck with a splash of Green for Darigaaz the Igniter. 
 
@@ -58,7 +58,7 @@ Matt Vienneau won the die roll and chose to play first. Vienneau got off to a pr
 
 Game 2 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPdal00/t4lindeshurgs.jpg)
+![](https://i.ormos.uk/ef/39/ef3947f1136151627179d0126f98e617cc887fb0ed97dd2b773ad8eb77e91e16.jpg)
 
 Linde chose to play first and was hoping to have a bit better luck this game, after suffering from difficulty drawing land in the first game. While he had land this time, Linde's didn't have the most aggressive draw, playing his first creature, a Llanowar Cavalry, on the fourth turn. Vienneau, however, came out swinging. He cast a third turn Kavu Scout and put a Maniacal Rage on it on the fourth turn. Linde was tapped out, so he was unable to Scorching Lava in response and the big Scout became a big problem. Over the course of the next few turns, Vienneau was able to Smoldering Tar a Kavu Chameleon and Tribal Flames a Slimy Kavu and keep attacking with the Kavu Scout, reducing Linde's life total to 12 life. Linde was eventually able to double block the Maniacal Raged creature with a Viashino Grappler and a Kavu Climber to kill it, but at the cost of both of his creatures. Vienneau played a Power Armor and two additional ground creatures while Linde played a Serpentine Kavu. Linde then Aggressive Urged his Kavu, used Breath of Darigaaz to kill both of Vienneau's creatures and attacked Vienneau for 5. After another turn of attacking, Linde was ready to attack for the win, but Vienneau top decked a Soul Burn and finished Linde off. 
 

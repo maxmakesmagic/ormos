@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *By Mark Wraith*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/EURO00/Images/382.JPG)
+![](https://i.ormos.uk/6d/18/6d182393af10f3e5b8227a0b83c4e2d5a986215e4ec2a64b9be5bd735da84dac.jpg)
 
 This top eight match sees Joost Winter of the Netherlands against Rickard Österberg. Both players have variants on the popular Control Blue archetype, with Joost playing Magpile, and Rickard playing Accelerated Blue.
 
@@ -54,7 +54,7 @@ Magpile uses the card drawing power of Thieving Magpie along with a lot of Count
 
 Rickard goes first in game one. It rapidly becomes apparent that his draw is better than Joost's, as Joost stops laying land on turn four, while Rickard plays land for the first eleven turns, along the way casting Opportunity, which is opponent is unable to counter due to his lack of mana sources. Rickard uses Dust Bowl to continue to control Joost, destroying Rishadan Port firstly, and then a Faerie Conclave.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/EURO00/Images/387.JPG)
+![](https://i.ormos.uk/d7/1c/d71c899abd77ff09ee220d1d43b39fdc90ab460f3f50f3df4ba24f42125478ac.jpg)
 
 Two turns later, Rickard attempts to cast a Morphling. Joost is still very low on land, and his Thwart taps him out, leaving him open to a Daze. Desperate measures are needed, and he discards two cards to try a Foil. However, Rickard has a Thwart of his own, returning three Islands to cast it. Joost doesn't have any more Counterspells available, and after four quick attacks, the players move on to game two.
 
@@ -62,7 +62,7 @@ Neither players sideboards are fantastic in this match, Rickard takes out Treach
 
 Rickard Österberg 1 - 0 Joost Winter
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/EURO00/Images/388.JPG)
+![](https://i.ormos.uk/f3/c5/f3c5c55ea0c18c07d5b2f506b146e8e27a777a4fe266d00662096a23a36b97a7.jpg)
 
 Game Two Joost decides to let Rickard go first, which is fortunate as he elects to keep a one land hand. Some good topdecking by Joost allows him to play nine land in a row ! The first real activity is when Joost wins a small Counterspell battle over a Thieving Magpie. In Rickard's next turn a larger Counterspell battle occurs when a Treachery is eventually countered, Joost's three counterspells triumphing over Rickard's two. Unfortunately Joost had to Thwart twice, and so he is unable to take advantage of his card-drawing engine, replaying his Islands and discarding each turn. Rickard is drawing cards just as rapidly with a pair of Opportunity netting him eight cards.
 
@@ -74,7 +74,7 @@ Game Three sees Joost going on the offensive with a Faerie Conclave, and counter
 
 Rickard Österberg 2 - 1 Joost Winter
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/EURO00/Images/389.JPG)
+![](https://i.ormos.uk/4c/50/4c506c7a86ff184f1c07e9832102f9a352a13a37c9dac7560111b757bd9aa3b2.jpg)
 
 Game four sadly is a bit of an anti-climax. Joost plays first and can only get to two lands. Rickard has a Rishadan Port, and forces through a Morphling. The game is virtually over already at this point, Rickard has a Dust Bowl as well which he could use on Joost's two non-basic lands. A Powder Keg isn't quick enough to help, and the Morphling reduces Joost to zero, with still only three counters on it.
 

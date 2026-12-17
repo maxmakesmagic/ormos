@@ -48,7 +48,7 @@ render_recovery: []
 
 Less then a year ago, Chris Benafel went to PTLA an unknown player and took down the PT's finest. He then went to US Nationals where only Jon Finkel himself was able to stop him. Now qualified for the Masters series and widely known as one of the Pro Tour's newest stars, it is Benafel who brings the advantage of experience to his quarterfinal match with Milwaukee's Dustin Stern. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPdal00/t8stern.jpg)
+![](https://i.ormos.uk/bb/a2/bba2a35dfef9bcb5ba8283b3e36dc043e1f6dcf7c20334eb494317e044cc8876.jpg)
 
 A relatively new player, Stern only started playing at the beginning of the Mercadian Masques run, but he's quickly picked up the nuances of the game. Along with Brian Kowal, Stern makes the 45 minute drive to Madison, Wisconsin each week in order to practice his drafting with Bob Maher, Mike Hron and a number of other PT regulars. This weekend it finally paid off, with Stern making his first premier-level event top 8. 
 

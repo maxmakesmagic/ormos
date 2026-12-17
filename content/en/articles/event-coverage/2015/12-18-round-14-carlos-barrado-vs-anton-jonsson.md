@@ -44,7 +44,7 @@ archive_source:
   sha256: 627516caa4557a6c1cadc87e62393f66c258ba69cf53852137c6cfd4bca3c145
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpbia01/a888.jpg)*Carlos Barrado vs. Anton Jonsson*
+![](https://i.ormos.uk/5d/c0/5dc03052877ccdf40c5fbd410aebd5ccf080843278f77af7614e4965311d71cc.jpg)*Carlos Barrado vs. Anton Jonsson*
 
 This is the round they have been fighting for: a final chance to make it to the Top 8. On both sides of the Feature Match table there is a member of Team Punisher playing for the Top 8. On this side we have Anton Jonsson, fresh of a Top 8 in Pro Tour New Orleans.
 

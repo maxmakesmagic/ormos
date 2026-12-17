@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpatl01/934.jpg)
+![](https://i.ormos.uk/4a/52/4a5217961450b98c54de3adf9539e9622257d62bc96b7ca9a283f61048c812cd.jpg)
 
 Coming into day two at number 1 seed, 7 wins and no losses, Eugene Harvey was seated in the third seat between John Lagges and Chris Fallon. The draft looked like it would be great for Eugene even from the very beginning. John, to Eugene's right, began trying to force white/blue, taking what appeared to be inferior cards, in order to play a deck that suits his style. Chris, to Eugene's left, started taking blue and black cards and looked like he was in a nice position to draft a solid blue/black deck. Eugene had no problem with this and began drafting red and green powerhouses.
 

@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *by Craig Jones* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/GPMAN00/Images/117.jpg)
+![](https://i.ormos.uk/48/b6/48b6d5c44e70730b616d794ac6920729d0578584130fbe35f0dcc74d64fbda57.jpg)
 
 Round 4 of GP Manchester saw the big name players start to enter the fray, this match-up pitting current European champion Noah Boeken (NL) against the Grand Prix king Alex Shvartsman (US). Shvartsman has a staggering 10 top 8 Grand Prix finishes to his credit with wins in Tours and the team GP in Nagoya. How would both players adapt to the new Invasion format? 
 

@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *By Alex Shvartsman*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/EURO00/Images/366.JPG)
+![](https://i.ormos.uk/b3/ae/b3ae481bd7624a39d4bb8121492f0a18e07409f2ab3e62fa07237710097fdb11.jpg)
 
 Denmark and Belgium have a long-standing, good natured feud in sports (soccer, especially). This time around the Magic players from the two countries are facing each other to determine which one will get a chance to advance and play for the European Champion title.
 
@@ -56,7 +56,7 @@ Coeckelbergh is playing a Trinity variant that is somewhat different from the es
 
 ### Game 1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/EURO00/Images/367.JPG)
+![](https://i.ormos.uk/e6/16/e6166dfc44cf783630aa47e9b119e0b3b13d6c895ffd65c21154575703e759e3.jpg)
 
 Boeken was able to apply a lot of early pressure by casting a first turn Pouncing Jaguar, dropping a Vine Dryad into play during his opponent's turn and casting two more Jaguars in a row.
 
@@ -66,7 +66,7 @@ The remaining cards in Coeckelbergh's hand were a pair of Plow Unders and more l
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/EURO00/Images/368.JPG)
+![](https://i.ormos.uk/25/9f/259f8ce8c43a12881860d24499aeb1eca9d9af0e43aff42f75ce3e3f9122b686.jpg)
 
 Boeken decided to sideboard out his Tangle Wires and Elvish Lyrists in favor of Uktabi Orangutans and Cursed Totems. Meanwhile Coeckelbergh took out the slow Plow Unders and Skyshroud Poachers in favor of Worldly Tutors and Uktabi Orangutans of his own. Poacher is an incredibly powerful card in this matchup, but Gert wanted less cards in his deck that would be devastated by a Cursed Totem hitting the table.
 
@@ -90,7 +90,7 @@ Coeckelbergh played a first turn Gaea's Cradle. He was willing to slow down his 
 
 Boeken did not have a Cradle in his opening hand. He did have both Vine Dryad and a Rancor though, so he was able to attack for 3 points of damage on his first turn. Boeken then played a Cursed Totem to shut down his opponent's Bird of Paradise and Llanowar Elves. Coeckelbergh cast an Uktabi Orangutan to deal with it, then dropped a Deranged Hermit and began outracing Boeken on damage with the Squirrels.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/EURO00/Images/374.JPG)
+![](https://i.ormos.uk/57/34/57347d7a36a356af373756a6ed35abacd9c06417274078cd540745e4b05ee972.jpg)
 
 On his final turn Boeken could still win the game if he managed to draw a Wild Might, but Boeken was not that lucky and Coeckelbergh managed to win this game.
 
@@ -102,7 +102,7 @@ Boeken could do nothing more than lay a Treetop Village. His opponent played a B
 
 Unfazed, Boeken enchanted his Jaguar with both Rancors and sent it in, trading it for the Blastoderm and managing to sneak in a point of trample damage in the process. Coeckelbergh played another Port, hoping to prevent Boeken from playing any creatures on the following turn. However, Boeken cast Vine Dryad at the end of Coeckelbergh's turn.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/EURO00/Images/373.JPG)
+![](https://i.ormos.uk/1c/27/1c275cbe61a4151049551c88edbaa7e3d0ac3e9058cae2e570aabc4b03bd6aac.jpg)
 
 On his own turn Boeken enchanted the Dryad with a total of three Rancors! An attack for seven followed. Coeckelbergh drew his next card and dropped his hand of four cards on the table, revealing four lands. He conceded the game, allowing Boeken to advance into the top 4.
 

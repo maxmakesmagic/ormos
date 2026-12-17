@@ -44,7 +44,7 @@ archive_source:
   sha256: 1deff25840bf0fa326a531ee96f16a35b9c99afdc4799358e2d8c5a9e81baf32
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpbia01/a892.jpg)*Olivier Ruel vs. Ben Ronaldson*
+![](https://i.ormos.uk/3e/9f/3e9f9ffff4e8a14284f129f41a14513e27dc7e570af0fd94d3920d360f882925.jpg)*Olivier Ruel vs. Ben Ronaldson*
 
 It's tough when friends meet in the field of competition. Olivier Ruel and Ben Ronaldson have known one another for two years, and while they happen to be separated by Pro Tour teams politics, that hasn't gotten in the way of their sharing a lot of laughs. Sitting next to one another during the draft, it was obvious that the two were trying to co-operate for their mutual success, but only so much success can be had when only one man can win.
 

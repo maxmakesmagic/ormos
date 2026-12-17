@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *By Kim Eikefet* 
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/GPFLO00/167.jpg) In the twelfth round, American Edward Fear faced Sweden's Olle Råde. Both of them were at 24 points, and a loss would definitely put them out of contention for the top 8. So Fear was counting on his quick beatdown to take Råde down before he could get his Stasis lock. 
+![](https://i.ormos.uk/6e/ce/6ece40bc1f66335e35c67459c9eb6689844fa5edac9724375ccf65549a5ce5b9.jpg) In the twelfth round, American Edward Fear faced Sweden's Olle Råde. Both of them were at 24 points, and a loss would definitely put them out of contention for the top 8. So Fear was counting on his quick beatdown to take Råde down before he could get his Stasis lock. 
 
 **Game 1** 
 

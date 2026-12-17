@@ -49,7 +49,7 @@ So far Maher's deck was pretty solid, as any deck with Kirtar's Wrath is. His se
 
 ### Pack 3
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/mastersnor01/a849.jpg)*Bob Maher makes his deck*
+![](https://i.ormos.uk/af/12/af12b87cb14ad4a6c1a7afe48e244379cb1d8490ab33ce26e8cfcc2fa23dcd60.jpg)*Bob Maher makes his deck*
 
 Once again Maher's opening pack offered him nothing playable except a Shelter. The next pack gave him a choice of another Shelter, Cephalid Looter and the opportunity to splash a third color for a Shadowmage Infiltrator. Maher took the Cephalid Looter as he needed creatures and did not want to delve into a 3rd color as he had no mana fixers or sacrifice lands. The next pack was a pack that Maher wished he could keep it all. The contained a Aven Fisher, Balashan Griffin, AEther Burst and a Wayward Angel, Maher smiled as he took the rare. His next few picks rounded out his deck nicely as he was able to get another Shelter, Syncopate, Dreamwinder (over Syncopate) and a Mystic Crusader.
 

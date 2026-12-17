@@ -37,7 +37,7 @@ archive_source:
   sha256: e13910a0375e5269b1a8a077f09132abeffa28b85d6b7a9550376d710ac387b9
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gprio01/900.jpg)*Alex Shvartsman vs. Rafael Alvarenga*
+![](https://i.ormos.uk/c7/91/c79114cf8d9f7d8f984cfeb7f45b835d4d3e8d52175195f5fa43dbc2843a9d3a.jpg)*Alex Shvartsman vs. Rafael Alvarenga*
 
 Having drawn with his good friend Carlos Romao in their twelfth round Feature Match, Rafael found himself in the semifinals facing the possibility of meeting up with him again to fight for the title of Champion. The chance excited the young Brazilian, as they did exactly that at GP Sao Paolo. He looked nervous, but ready to play.
 

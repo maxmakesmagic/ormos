@@ -374,7 +374,7 @@ Despite facing the threat of the Hatchery further down the line, Eric Taylor see
 
 Again the Belgian stopped to ponder his options and replayed his [Brutal Deceiver](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brutal+Deceiver). But it didn't really matter. Eric Taylor had Kumano and the mana to use it. The Hatchery was no match for it, especially when [Frostwielder](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frostwielder) showed up as well.
 
-![Kumano, Master Yamabushi](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kumano%2C+Master+Yamabushi)
+![Kumano, Master Yamabushi](https://i.ormos.uk/0f/c3/0fc3c34d597976f2a7214b70b3c5f67fea2447f2a3796913d3cfb6b1efabc4da.jpg)
 
 Bernardo was visibly out of the game and muttered a few choice words in French about his deck's inability to give him the goods. He pounded the deck one more time, with no results and scooped his cards. He had a black card to deal with the Kumano problem but he could never find a [Swamp](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swamp).
 
@@ -1162,7 +1162,7 @@ The River Kami and [Mothrider Samurai](https://web.archive.org/web/2021121811170
 
 Quentin: "I'm sorry. Well, actually I'm tired of apologizing. I did that all day yesterday."
 
-![Blessed Breath](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blessed+Breath)
+![Blessed Breath](https://i.ormos.uk/dd/e3/dde3b501f1f1bd5835ca8fa4499820f34268b42d0a1d3e295d2c190c95b773c1.jpg)
 
 Quentin 1-0 Raphael.
 

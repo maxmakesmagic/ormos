@@ -39,7 +39,7 @@ render_recovery: []
 ---
 *by Worth Wollpert* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/MI00/945.jpg)
+![](https://i.ormos.uk/c9/df/c9df03d38a1e48596781d56706271fde03019a2d81ae48c249bc91dad668ac19.jpg)
 
 So I'm sitting next to Jon Finkel when he laid out his cards for this year's duplicate Limited format. I'll give you two guesses as to which two colors got laid out first, and the first guess doesn't count. Jon's penchant for playing with Islands is well known, and I remain convinced that he tries to play blue in every format possible, with blinders on when it comes to other colors. Jon started off looking at the blue and white cards almost immediately, before discarding most of them after what seemed like a mere cursory inspection. Noah started out looking at the white cards as well, and also seemed to quickly discard them. 
 

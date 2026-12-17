@@ -1125,6 +1125,6 @@ Tricks and neat little combo cards only get you so far, however. Sometimes you n
 
 ### 1: Fling
 
-![Fling](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fling)
+![Fling](https://i.ormos.uk/2f/83/2f8384260d530733aa5c72e07720bbcaeb05822505fdcb38074004428962d490.jpg)
 
 And finally, the card that decided the finals. In an incredibly close game three, David Garcia Copete had just turned the tide after a mulligan to four. He had battled his opponent down to just 1 life and was about to clinch the title. But Ivo Grossholz of Switzerland topdecked [Fling](https://web.archive.org/web/20170803124006/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fling) to deal lethal damage and snatched victory from the jaws of defeat.

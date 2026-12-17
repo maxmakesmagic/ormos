@@ -58,7 +58,7 @@ While Lewis had an [Aqueous Form](https://web.archive.org/web/20140119000000/htt
 
 Lewis, however, had his own mythic in the form of [Master of Waves](https://web.archive.org/web/20140119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Master+of+Waves), which made three elemental tokens. The now 3/2 [Vaporkin](https://web.archive.org/web/20140119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vaporkin) attacked in, dropping Yam to 15. Yam, however, was not out of the game by any means. [Prognostic Sphinx](https://web.archive.org/web/20140119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prognostic+Sphinx) brought Thassa's devotion to the required amount, and it attacked in alongside [Vaporkin](https://web.archive.org/web/20140119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vaporkin)g, prompting Lewis to block Thassa with one of his elemental tokens. The [Vaporkin](https://web.archive.org/web/20140119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vaporkin) continued its attack, allowing Lewis to scry through his deck thanks to [Aqueous Form](https://web.archive.org/web/20140119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aqueous+Form). He dropped [Wavecrash Triton](https://web.archive.org/web/20140119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wavecrash+Triton) and [Satyr Rambler](https://web.archive.org/web/20140119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Satyr+Rambler) post-combat and passed back to Yam.
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpsac14/sf_lewis.jpg)
+![](https://i.ormos.uk/12/a2/12a2c10540d997b185a03d3ea4f6bca7c9036900d82bac7719c6985c6ccaadaf.jpg)
 
 *Aaron Lewis*
 
@@ -68,7 +68,7 @@ Yam was the first to act despite being on the draw in the second game with [Trit
 
 Lewis was content with the decision, as he gave his Emissary the [Ordeal of Purphoros](https://web.archive.org/web/20140119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ordeal+of+Purphoros). It was sent in for 4. Yam sent in his two creatures, dropping Lewis to 14, but when he passed with five mana open, Lewis's decisions became a lot harder. When Lewis sent in his Emissary, [Griptide](https://web.archive.org/web/20140119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Griptide) promptly sent the creature to the top of Lewis's deck. [Boon of Erebos](https://web.archive.org/web/20140119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boon+of+Erebos) saved his creature from [Rage of Purphoros](https://web.archive.org/web/20140119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rage+of+Purphoros)...at least until the text was pointed out that this wouldn't save a creature from the sorcery Lewis just cast. Without regeneration able to save his [Cavern Lampad](https://web.archive.org/web/20140119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cavern+Lampad), Yam was now down a trick as well as a creature.
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpsac14/sf_yam.jpg)
+![](https://i.ormos.uk/b7/78/b778aaf083a19773b1d4cd412c227edafe04d8012101e0e3543f0163e5f156e2.jpg)
 
 *Philip Yam*
 

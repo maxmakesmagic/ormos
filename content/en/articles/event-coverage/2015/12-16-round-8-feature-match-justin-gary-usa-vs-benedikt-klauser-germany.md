@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *By Craig Jones* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPHEL00/148.jpg)
+![](https://i.ormos.uk/2e/00/2e005eb0e7bc5a162b76f23482f53740278f61cee0328e7e2c9b95300c916c5b.jpg)
 
 Round 8 and Pro Tour regular Justin Gary (USA) was paired up against the Austrian Benedikt Klauser. Klauser was the semi finalist at this year's World Championship. In the draft they'd sat next to each other and drafted co-operatively, making it unfortunate that they'd been paired together. Klauser had drafted G/W with splash U and had a number of useful rares such as Sabretooth Nishoba and Attalya. He'd also opted to play Meteor Shower with a number of sources to give him the red mana. Gary had drafted a R/B splash blue deck with a fantastic amount of removal. 
 

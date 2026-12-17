@@ -44,7 +44,7 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPDET01/160.jpg)*Dan Clegg, Zvi Mowshowitz, Rob Dougherty, and Gab Tsang draft*
+![](https://i.ormos.uk/54/d5/54d54efab663bbe3316bd0399b6e8d11829bec22fbe5acdd3dd50a52c39c8ed9.jpg)*Dan Clegg, Zvi Mowshowitz, Rob Dougherty, and Gab Tsang draft*
 
 With over 600 people competing at the largest North American Grand Prix ever, only a handful of players at the 6-2 record made it into the top 64. Those players needed very strong tiebreakers, so it is no surprise that the players who made it all had three byes - resulting in the eighth table being possibly the strongest. It features the likes of Zvi Mowshowitz, Rob Dougherty, Dan Clegg, Brian Davis, and Dan O'Mahoney Schwartz.
 
@@ -66,7 +66,7 @@ The third pack offered Zvi an option to splash blue for Repulse. He drafted a Ha
 
 Next pack had no good cards in his colors but featured a variety of excellent B/U/R picks - Urborg Drake, Soul Burn, Recoil, and Reckless Assault. Zvi could counter-draft one of these cards, or even potentially consider splashing the card he took, depending on how his deck worked out in the end. Whereas I would have grabbed Reckless Assault, Zvi picked a Recoil.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPDET01/159.jpg)*Zvi Mowshowitz Drafts*
+![](https://i.ormos.uk/93/5a/935a9eca0fb241b284749fc9969b57a473fc3d8dd2b428bd3e228a180c34b0c7.jpg)*Zvi Mowshowitz Drafts*
 
 The rest of his picks in pack two included Stand/Deliver, Thunderscape Apprentice, Sunscape Apprentice, a second Elfhame Sanctuary, and a few minor counterdrafts.
 

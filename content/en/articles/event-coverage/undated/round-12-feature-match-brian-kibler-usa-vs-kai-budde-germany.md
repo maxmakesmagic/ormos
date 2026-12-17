@@ -39,7 +39,7 @@ render_recovery: []
 ---
 *by Anthony Alongi* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTCHI00/731.jpg)
+![](https://i.ormos.uk/dc/0e/dc0e0f6cca8142265d913ca6355884ffb1fca59f2c15f1f169532e7e68989da8.jpg)
 
 ### THE MATCHUP
 
@@ -53,7 +53,7 @@ Looking like a one-man sports drink commercial, Brian got pumped up for the game
 
 Kai won the roll and went first. Brian took one mulligan. Kai laid out a nice progression of rebels, from the lowly Sergeant all the way through Lin Sivvi to the Ramosian Sky Marshal. (Some of these were summoned; some were searched out. The fates were good to Kai's mana supply.) Brian brought out some perfectly respectable creatures - River Boa, Chimeric Idol, and Jade Leech - but since none of them sprouted wings, Kai's assault through the air eventually proved deadly. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTCHI00/732.jpg)**Game 2** 
+![](https://i.ormos.uk/23/73/23734c23ada825a0f43128d942ef5942756f901f42770ceb18fc2015dd03b52d.jpg)**Game 2** 
 
 This time it was Kai's turn to mulligan. Brian went first and wasted no time with the beatdown. Every turn saw a new play: Birds of Paradise, River Boa, Jade Leech, Flashfires (sideboard card), Chimeric Idol, River Boa. He did not have a turn seven play, but since Kai had only made two plays the entire game (Ramosian Sergeant and Chimeric Idol, and he barely got those out in the midst of Flashfires and Rishadan Ports and what not), that didn't seem too horrible. Kai was down to three life, and a simple attack was sufficient. Kai scooped after his next draw step. 
 
@@ -65,7 +65,7 @@ With two seven-turn games under their belt, the next game was set up to be somew
 
 This time, both players came out of the gate swinging. Kai kept a Defiant Falcon in the air for the first half of the game, and a Steadfast Guard and Defiant Vanguard soon joined it in play. Brian played a turn three Armageddon while the Falcon was alone; with a Bird of Paradise and Llanowar Elf on the table (and managing his lands right) he was still able to pull off a turn four Jade Leech. With a River Boa coming on board soon afterward, the momentum seemed to be Brian's. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTCHI00/733.jpg)
+![](https://i.ormos.uk/43/f1/43f1b8d5e1ed23e2dab8af9d034ef7d9f46418a41d3027dcc6a515818341b384.jpg)
 
 Then, on turn nine, Kai finally topdecked the fourth land he needed to play Wrath of God. What followed next was a series of Chimeric Idols (at least two on each side); Kai managed to poke through three times with at least one. When he played a Sky Marshal on turn 13, Brian had no choice on his subsequent draw but to concede. 
 

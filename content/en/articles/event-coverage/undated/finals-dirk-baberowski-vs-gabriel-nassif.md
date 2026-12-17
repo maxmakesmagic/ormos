@@ -37,7 +37,7 @@ archive_source:
   sha256: 3d204a6deee566d12a44606c691842039706b1a93b2f695fd8263b8729b76696
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptny01/a762.jpg)*Gabriel Nassif*
+![](https://i.ormos.uk/62/b8/62b849fb8adb26c1dab2b2cc6d858f7bbb3b4a0808ab89a9cdecd06de7a7c9e3.jpg)*Gabriel Nassif*
 
 This match embodies the classic sports story of the old versus the new. These are definitely the times when we realize that Magic has actually been around for more than a little while. Representing Germany, Dirk Baberowski won PT-Chicago a few years ago in Tempest Block Draft and placed in the top 8 of Chicago 2000 the next year. Dirk's opponent, Gabriel Nassif, is a relative newcomer to the Pro-Tour, having his first Pro-Tour experience at Chicago 2001 where he finished 45th and recently with his finals appearance against Kai Budde at Grand Prix London. So in this David vs. Goliath, underdog vs. experienced, and newcomer vs. old school match, who has the advantage? Well, it's probably a good thing that Kai Budde has so much experience in Invasion Block limited, spotlighted by his win at PT Barcelona, because Dirk admitted during the match that he did absolutely no testing for this Pro-Tour except for reading the Apocalypse cards so that he could match the pictures with the cards. Both seem to be strong players, but Gabriel has been playing hard this last year while Dirk hasn't played a PT since the last New York.
 
@@ -47,7 +47,7 @@ Dirk won the die roll and decided to draw first. Gabriel opened up with a decent
 
 Dirk Baberowski 0 - Gabriel Nassif 1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptny01/a763.jpg)*Dirk Baberowski*
+![](https://i.ormos.uk/4f/fc/4ffc4bac9fa22a4c86dfbba7761fa5a8c884c28d975b52597803e9fa9f4e6801.jpg)*Dirk Baberowski*
 
 ### Game 2
 
@@ -57,7 +57,7 @@ Showing the true skill that every little kiddie that paris mulligans to 5 hopes 
 
 Dirk Baberowski 1 - Gabriel Nassif 1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptny01/a756.jpg)*Dirk Baberowski vs. Gabriel Nassif*
+![](https://i.ormos.uk/61/42/61426f88d10c5362a0b196e8b7741a297c7e2116c6e27244f72fc43ee1a3f496.jpg)*Dirk Baberowski vs. Gabriel Nassif*
 
 ### Game 3
 

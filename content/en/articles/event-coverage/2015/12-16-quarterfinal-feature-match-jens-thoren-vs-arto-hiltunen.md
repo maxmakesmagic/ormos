@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *By Craig Jones* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPHEL00/161.jpg)
+![](https://i.ormos.uk/66/f7/66f75876a8fd48874c4a03aa66b5f9a46db4d3dbf9f7ecda4d7f1aa1dc327975.jpg)
 
 Jens Thoren is a reliable player from Sweden who has qualified for a Pro Tour during the last 4 seasons- no mean feat in a country with only 4 slots. This is his best performance in a major tournament. Arto Hiltunen (Finland) is best known for reaching the top 8 of the European Championships under controversial circumstances. Hiltunen had drafted a strong black/red deck with a number of solid creatures, the pick of which being Darigaaz, the Igniter. Thoren had gone for a white/blue/green deck with a number of Armadillo Cloaks that could be safely dropped on potentially untargetable Glimmering Angels. 
 
@@ -54,7 +54,7 @@ To start Game 1, Thoren took a mulligan but that didn't seem to affect him too b
 
 In game 2 Hiltunen risked a 1 land hand going second, perhaps thinking he could draw into land with a Chromatic Sphere. He didn't, Derek ended up being discarded into the bin and Thoren quickly took the game completely out of reach with an Armadillo Cloaked Llanowar Knight. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPHEL00/163.jpg)
+![](https://i.ormos.uk/d9/70/d9704cd758665a52f0b9bdbb4c54684a2a94f5704d908b34f24625b970ecc9fc.jpg)
 
 Game 3 and despite going second Thoren started quick offence with Tidal Visionary, Crimson Acolyte, Shoreline Raider and Sparring Golem in successive turns. Hiltunen zapped the Visionary and then the Golem met an Agonizing Demise. He then Soul Burned a Razorfoot Griffin to stay in the game. His first creature, a Phyrexian Reaper, stopped the ground attack. Thoren was short on land, stuck on four and crucially none of those was a forest. It meant he had to play Glimmering Angel without blue mana backup and Hiltunen gave it a dose of Plague Spores, taking out a plains as well and leaving Thoren in further trouble. He drew a land the turn after but it was another plains and not the forest he desperately needed. Hiltunen meanwhile was starting to lay creatures and mount his own offence. Out came mighty Derek the Dragon and once the pesky acolyte was burnt out of the way Hiltunen was able to ride it through to the semi's. 
 

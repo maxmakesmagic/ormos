@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *By Collin Jackson*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/EURO00/Images/371.JPG)
+![](https://i.ormos.uk/83/20/8320f0a69f2ea0a791ef44bb80094c59bf685d43e460dc7eb84402efaf01ea78.jpg)
 
 ### GAME 1
 

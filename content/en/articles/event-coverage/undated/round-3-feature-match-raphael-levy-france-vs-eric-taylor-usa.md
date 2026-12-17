@@ -37,7 +37,7 @@ archive_source:
   sha256: bbcff8a79ca9eccec762222e18f21da6f0461e5656704ff614455a498b75b876
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pttok01/900.jpg)*Raphael Levy vs. Eric Taylor*
+![](https://i.ormos.uk/fe/8c/fe8c5c3f14026838dbcc907e7b31349652c8fdcd914b2009cba4a008aac2b44f.jpg)*Raphael Levy vs. Eric Taylor*
 
 Raphael is playing a standard red/black deck, with Terminate in the main deck. Eric is playing a Blue/Black/Red deck with the red splashed for Crosis and Void. The advantage in this matchup might go Eric, because Raphael has dead cards against Eric, namely the Flametongue Kavus and Terminates.
 

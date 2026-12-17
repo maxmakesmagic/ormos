@@ -37,7 +37,7 @@ archive_source:
   sha256: d8c0250a51a80b76cb6e1c78c2ce45728d2d3782318a6703c927c7ad05e95b9d
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPBRI01/a954.jpg)
+![](https://i.ormos.uk/d9/56/d956159571207fb344517370cce055590faf7896da6824fa08e31ac8805b9c95.jpg)
 
 Going into the Australian Nationals this year Pang Ming had the highest composite rating. Being a local favorite of Brisbane it was good to see him at 5-1. His opponent in the final round of swiss was Stephen Wood, a Sydney student whose first sanctioned tournament was the Planeshift Pre-Release this year. Stephen has proved to be no scrub as he went one to win the pre-release and establish himself as one of the better young players.
 

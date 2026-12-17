@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *by Craig Jones* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/GPMAN00/Images/120.jpg)
+![](https://i.ormos.uk/1b/ad/1bad76314435abf833db08b28d638c7183f19c359ea8b772dff30b9e0088cf20.jpg)
 
 Round 5 and one of the UK hopes (John Ormerod) met one of the top French players (Olivier Ruel). Ruel is one of the members of the successful Black Ops team that won Grand Prix Cannes and the Team challenge in New York earlier this year. He is also making a name for himself as an individual player, taking 2nd place In Porto (incidentally losing to his brother Antoine in the final). John Ormerod is a respected UK player with a PT top 8 credit and twice coming 9th. Ruel won and elected to draw first. 
 

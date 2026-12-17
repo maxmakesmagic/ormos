@@ -39,7 +39,7 @@ render_recovery: []
 ---
 *by Early Nguyen* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/MI00/747.jpg)
+![](https://i.ormos.uk/67/6c/676cb885d48d5b6506b3aa98be8828709483da085ba5dc5e9356a13e06e04a93.jpg)
 
 Round 8 of the Invitational saw New York's Zvi Mowshowitz face off against Mexico's Gerardo Godinez Estrada. Zvi solomon drafted a nice five-color deck utilizing the specific advantages each color had to offer, among them, the hard to cast Silver Queen. Zvi also intensely drafted any mana-producing card he saw to power his engine, fertile ground and sol grail where just a few. Gerardo on the other hand drafted primarily a red/ green deck with splashes of white and black. The only downside to the deck was too many two colored casting cards. 
 

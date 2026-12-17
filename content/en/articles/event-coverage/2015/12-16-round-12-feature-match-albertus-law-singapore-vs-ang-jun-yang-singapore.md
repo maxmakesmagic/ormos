@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *by Omeed Dariani* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPSING00/939.jpg)
+![](https://i.ormos.uk/9f/95/9f955e50c8ce8207f20db9285dc29d23f0f28e3224235945c57bdcf577a117fc.jpg)
 
 Two youngsters, Albertus Law and Ang Jun Yang, faced off in round 12. With only a single Swiss round left to determine the Top 8 these two players had a very narrow shot to make it - they would have to win their last two rounds to have a chance. Law, 19, is a university student studying at one of Singapore's fine Technical Universities. His opponent, Ang Jun Yang is a bit younger, at 17; he is still in secondary school. Their matchup was a classic combo vs. control, with Law sporting a strong version of the Trix deck, while Yang played a multicolor Oath deck. Yang would need to stabilize the early game, fighting through the disruption and countermagic to stop the key card Necropotence. 
 
@@ -58,7 +58,7 @@ Law Necroed up to nine cards, finding a bunch of threat cards, but not the entir
 
 Ang Jun looked at his game two hand desperately. While it contained practically everything he needed, it didn't have two lands. He quickly mulliganed. His second hand had several searchers and a Force of Will. But it had a single Forest - and no other lands. After some deliberation, he chose to mulligan to five. Albertus was silent, but he had no room to complain with multiple Pyroblasts, a Phyrexian Negator and a couple other major threats. Yang kept his five-card hand, which contained a Thawing Glaciers. In a slower matchup, this card would allow him to reclaim some of the lost card advantage from his mulligans, but Trix puts so much pressure on its opponent that Yang didn't have time to fool with the Glaciers early on. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPSING00/940.jpg)
+![](https://i.ormos.uk/2a/d5/2ad51cb9ccd6269b72a90fd88787b521fd951a988e13c6d4083410af01cbe51b.jpg)
 
 Law's first play came on turn two, in response to a Brainstorm - he Consulted for a Necro. Yang drew Emerald Charm, which was an amazing card in the matchup, especially since Law was relying so heavily on his Pyroblasts. He played out his Oath of Druids to nullify Law's sideboarded Negators. In the mean time, Law played the Necro and drew twelve cards, setting up another brutal hand. Actually, his hand before the Necro was pretty brutal - I don't think he anticipated getting the Necro into play without any resistance. When he pulled the huge twelve card Necro, he ended up discarding seven power cards. THAT's how good his hand was. Ang Jun was finally able to activate his Thawing Glaciers and get an Island. He drew an Annul to go with the Force of Will in his hand - so he could now cast either one. Along with the Emerald Charm, this was a lot of threat management. 
 

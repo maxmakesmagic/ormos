@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpbia01/a915.jpg)*Between rounds, Kai seems relaxed. And why shouldn't he?*
+![](https://i.ormos.uk/e6/01/e6018e5553147a515a50d4169781366a3cbd560fb4a3e2b2438d5cf2fa5059e1.jpg)*Between rounds, Kai seems relaxed. And why shouldn't he?*
 
 If the first table of the day is all about being nervous and sleepy, the second one is all about your score. If you are doing well, on the verge of intentional drawing into the Top 8, you expect to get a relaxed draft while the tables where players need a 3-0 get very, very tense. And then you have the last tables were some players just want to grab all the rares and drop while others want to fight up the standings to minimize the damage.
 

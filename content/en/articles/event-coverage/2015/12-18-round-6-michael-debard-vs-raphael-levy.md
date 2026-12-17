@@ -44,7 +44,7 @@ archive_source:
   sha256: 58e5435770d088e778d8c2f411581b4ca10bcddf296479f54b8c62b6d85e20d2
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpbia01/a947.jpg)*Raphaël Lévy*
+![](https://i.ormos.uk/6a/9a/6a9ac02424eaaff9d853c9febb149223bd2ac5ce409021a0cb43ad8609cd7a5d.jpg)*Raphaël Lévy*
 
 These two probably crossed paths a couple of times before. Not only are they amongst the best players in France and Europe but they have been at the top for what seems like ages. Both have one loss so far, so the loser of this match will have his back against the wall needing to win the remaining rounds to make day two. Still Debard has been somewhat away from the top levels recently and Lévy had to show him around the Red Zone.
 

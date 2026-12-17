@@ -40,7 +40,7 @@ render_recovery: []
 ---
 *by Randy Buehler* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/MASTERSCHI00/995.jpg)
+![](https://i.ormos.uk/87/fc/87fc6a477f4e4e7fd5261e9f09d3abb21c6b98790f988609a46c40f4687e4db5.jpg)
 
 Pittsburgh playground legend Andrew Cuneo has finally broken onto the Pro Tour. After helping drive the Car Acrobatic Team to a second place finish at the most recent Pro Tour, Cuneo won five matches in the Masters Gateway and landed himself a match against Dan O'Mahoney-Schwartz with the winner advancing to the $150,000 Masters Series event. Dan OMS has been putting up some good Grand Prix results in recent months, out-performing his younger brother Steve. Dan is most famous, of course, for being one third of Team Antarctica, one of the best teams in the game. 
 

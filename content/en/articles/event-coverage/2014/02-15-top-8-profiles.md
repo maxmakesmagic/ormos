@@ -45,7 +45,7 @@ archive_source:
 render_recovery: []
 ---
   
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpmex14/flores_top8.jpg)
+![](https://i.ormos.uk/5a/dd/5add178f4cb5ebbccc9ce5e39462246c4675201bdf74b52e8c69068c8f959e9f.jpg)
 
 ### Mario Flores
 
@@ -77,7 +77,7 @@ render_recovery: []
   
 
   
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpmex14/araisa_top8.jpg)
+![](https://i.ormos.uk/8e/6d/8e6d7750cc069541d1b8df3b9ffdfc613eb24febfde3b229671bf3d6cc39f2df.jpg)
 
 ### Hugo Daniel Araiza Castro
 
@@ -109,7 +109,7 @@ render_recovery: []
   
 
   
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpmex14/sanchez_top8.jpg)
+![](https://i.ormos.uk/04/e0/04e071eedaa05ec2c20b6ab35ea44296666a2e69d77526768d7ae836e4cf8575.jpg)
 
 ### Emiliano Sánchez González
 
@@ -141,7 +141,7 @@ render_recovery: []
   
 
   
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpmex14/freeman_top8.jpg)
+![](https://i.ormos.uk/06/7d/067d6e67e97c4941e149e4d9692103fa188b6de5e34d38615199bde0f26525f4.jpg)
 
 ### Marcelino Freeman
 
@@ -173,7 +173,7 @@ render_recovery: []
   
 
   
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpmex14/ibarra_top8.jpg)
+![](https://i.ormos.uk/e9/ab/e9abe552fbaf12414816b24b2d922a6f84c7a6e7cde94be3e29c0394bd9685ba.jpg)
 
 ### Ignacio Ibarra del Rio
 
@@ -205,7 +205,7 @@ render_recovery: []
   
 
   
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpmex14/lalague_top8.jpg)
+![](https://i.ormos.uk/56/b1/56b17bf4867981ae8e3a3cd6f449f782c7978991f932c1bc180b888abc5a58ef.jpg)
 
 ### Marc Lalague
 
@@ -237,7 +237,7 @@ render_recovery: []
   
 
   
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpmex14/rodriguez_top8.jpg)
+![](https://i.ormos.uk/5e/1f/5e1fc54626feffdfb49fc5846c134369ae4e0a8c13f67dd7fd6ed5cf6cd7d101.jpg)
 
 ### Miguel Angel Rodriguez
 
@@ -269,7 +269,7 @@ render_recovery: []
   
 
   
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpmex14/woloshyn_top8.jpg)
+![](https://i.ormos.uk/13/c8/13c84f3eb62ae83fe9fc942dd39e0c5b7462bc891eb35cb822da1343feaac39c.jpg)
 
 ### Derek Woloshyn
 

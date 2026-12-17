@@ -37,7 +37,7 @@ archive_source:
   sha256: 4a7fa8c09be2edcd9df1b7e28c1db684c979a0e5d1fb820646fe7f47c16f2834
 render_recovery: []
 ---
-![](https://www.wizards.com/protour/images/reg_lg.jpg) *Dissension* made its Standard debut format on May 20 at U.S. and Canada Regionals. How did the new cards impact the format? Let the decklists from Regionals be your guide as you explore the new Standard environment.
+![](https://i.ormos.uk/06/a7/06a776874263f40e547274abdb9df5d7c81a6877a1c39f11f005a0b36f3cc9a4.jpg) *Dissension* made its Standard debut format on May 20 at U.S. and Canada Regionals. How did the new cards impact the format? Let the decklists from Regionals be your guide as you explore the new Standard environment.
 
 You can test each decklist thanks to our [Sample Hand Generator](https://web.archive.org/web/20090602023708/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/294). Just click on the card fan in the upper right of each decklist and you can see what your opening hand could be, along with mulligans and the first three cards you'd draw.
 

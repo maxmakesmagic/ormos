@@ -37,7 +37,7 @@ archive_source:
   sha256: dd344eda50f9a2b7f77ed3679f44fea29ffd51f2906a7f4de694af815231baf8
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi01/999.jpg)
+![](https://i.ormos.uk/30/ee/30ee987ce3331608924853485733b275fb6b93dcd77f1340fabb044b891343a0.jpg)
 
 They came, 705 strong, eager to show their limited skills. Not many players from outside Japan decided to make the trip, no doubt dissuaded by the astronomical attendances that make Japan famous. Many of them will probably be found duking it out at the more-accessable Grand Prix Montreal.
 

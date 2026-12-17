@@ -904,7 +904,7 @@ David won the die roll. "I was 10-1 in die rolls before this," Luis remarked.
  "I was 10-1 in match wins before this," David countered.  
  "You got me on that one."
 
-![Damnation](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Damnation)
+![Damnation](https://i.ormos.uk/08/8d/088d5b345d9733384d8a905759a5ccb37ad5c482ac122eec38e7a1c010bac470.jpg)
 
 Game 1:  
  David threw back his opening hand but liked the second one he saw, while Luis was satisfied with his starter. David got down an early [Kavu Predator](https://web.archive.org/web/20220528150339/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kavu+Predator) with grand plans to make him enormous. But when David cast [Fiery Justice](https://web.archive.org/web/20220528150339/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fiery+Justice), the [Kavu Predator](https://web.archive.org/web/20220528150339/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kavu+Predator) ate a [Strangling Soot](https://web.archive.org/web/20220528150339/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Strangling+Soot) in response instead of +1/+1 counters. David followed up with a [Tarmogoyf](https://web.archive.org/web/20220528150339/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf), but Luis had answers for everything. [Tarmogoyf](https://web.archive.org/web/20220528150339/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf) and [Riftsweeper](https://web.archive.org/web/20220528150339/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Riftsweeper) met [Damnation](https://web.archive.org/web/20220528150339/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Damnation), and the follow-up [Calciderm](https://web.archive.org/web/20220528150339/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Calciderm) met [Void](https://web.archive.org/web/20220528150339/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Void). Luis played a Triskelevus and [Bogardan Hellkite](https://web.archive.org/web/20220528150339/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bogardan+Hellkite) on consecutive turns, prompting David to scoop and go to Game 2.
@@ -931,7 +931,7 @@ Luis Scott-Vargas defeats David Irvine 2-0.
 
  
 
-![Shadowmage Infiltrator](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shadowmage+Infiltrator)
+![Shadowmage Infiltrator](https://i.ormos.uk/8c/79/8c790dcd10c74051fa2f0acabe8ab5ec8f131ad0fb459c58df3042fa8a656f1a.jpg)
 
 Zack brought to the table U/G tempo, with the plan of making a few 2-drops and riding [Snapback](https://web.archive.org/web/20220528150339/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapback) and [Delay](https://web.archive.org/web/20220528150339/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Delay) to victory. Da Rosa cruised into the Top 8 with no losses (but a bunch of draws) running his U/B/r Teachings.
 
@@ -977,7 +977,7 @@ Game 1:
 
 Stocks began the game with [Island](https://web.archive.org/web/20220528150339/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island)s, suspending a [Riftwing Cloudskate](https://web.archive.org/web/20220528150339/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Riftwing+Cloudskate) and playing a morph, while Cheon cast a [Coalition Relic](https://web.archive.org/web/20220528150339/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Coalition+Relic). It looked like the typical Blue Pickles against Relic-Teachings matchup, until...
 
-![Tarmogoyf](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tarmogoyf)
+![Tarmogoyf](https://i.ormos.uk/a1/af/a1af85e8f0e9d25243ab6fd828ee91fb371522ab3d3fa8664c59b35618978a93.jpg)
 
 [Llanowar Reborn](https://web.archive.org/web/20220528150339/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar+Reborn) came into play for Stock. Then, when Cheon cast a [Void](https://web.archive.org/web/20220528150339/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Void) on the following turn, choosing zero, the morph was revealed to be a [Fathom Seer](https://web.archive.org/web/20220528150339/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fathom+Seer). Interesting.
 
@@ -1091,7 +1091,7 @@ But it wouldn't matter. Stocks had enough gas to get him to the finish line. Aft
 
 Da Rosa began the second game with a frustrating mulligan. Visibly upset about losing even an inch in what was a pretty difficult match.
 
-![Serrated Arrows](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Serrated+Arrows)
+![Serrated Arrows](https://i.ormos.uk/78/cc/78ccce9a8e822d4ee2b90c81321b6eec5327e15efd998d0bab4d7ab36b20b710.jpg)
 
 The early edge went to Stocks this game as he managed to stick a [Tarmogoyf](https://web.archive.org/web/20220528150339/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf) and let it grow and grow and grow, all the while chipping away at Da Rosa's life total. A tussle over Teferi came at the end of Stocks' turn when he tried to [Mystic Snake](https://web.archive.org/web/20220528150339/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystic+Snake) the completely ridiculous, almost unfair, wizard. The snake never saw play though as he was sent straight to the bin by a [Pact of Negation](https://web.archive.org/web/20220528150339/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pact+of+Negation). Next turn a [Slaughter Pact](https://web.archive.org/web/20220528150339/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slaughter+Pact) on the [Tarmogoyf](https://web.archive.org/web/20220528150339/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf) put Da Rosa in the driver's seat. Or so it appeared.  
  Stocks was able to keep making guys and sticking damage where he could. A [Fathom Seer](https://web.archive.org/web/20220528150339/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fathom+Seer), a [Tarmogoyf](https://web.archive.org/web/20220528150339/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf), he still had plenty of ways to make things difficult for Vitor.  

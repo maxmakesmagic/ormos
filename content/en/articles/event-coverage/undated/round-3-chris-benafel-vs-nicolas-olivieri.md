@@ -37,7 +37,7 @@ archive_source:
   sha256: 4f2860835b7d7c7e78e072c0698e4b92cecb1a1b78434b8d15fc7d4caba09c44
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/mastersnor01/a845.jpg)*Chris Benafel vs. Nicolas Olivieri*
+![](https://i.ormos.uk/1d/d4/1dd4562b1e42aa4f41b1042abebe46dc342dacb042a326309fcd2649cbcac026.jpg)*Chris Benafel vs. Nicolas Olivieri*
 
 Guaranteed $6,500 at this point, Nicolas Olivieri and Chris Benafel have nowhere to go but up. Olivieri you may remember from Pro Tour New York when he and the rest of Les Plus Class came in second, and who could forget the charismatic Chris Benafel of ABU, whether as Grand Prix winner or 0-0-4 in the Standard Constructed portion of Worlds.
 
@@ -45,7 +45,7 @@ Benafel won the flip, and chose to draw. Olivieri was quickly on the board with 
 
 Olivieri followed up with Lieutenant Kirtar. Benafel Flame Bursted it at end of turn, but Olivieri chose to sacrifice his Pilgrim to protect it. That suited Benafel fine, as the wealth of burn in his deck meant Kirtar wouldn't be a significant factor. Benafel dropped Famished Ghoul, and when Olivieri played out Aven Fisher, showed him the might of Shower of Coals.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/mastersnor01/a843.jpg)*Chris Benafel*
+![](https://i.ormos.uk/9b/15/9b15df22e0e804c631b0d28b0c8c61226064cbc4e5ffc6d03bcf9050bdd4d6f2.jpg)*Chris Benafel*
 
 Benafel kept the hits up. Olivieri dropped Thought Eater and Patrol Hound, and Benafel's five mana meant that Firebolt would get them both eventually. It took out the Hound for the time being, and Pardic Firecat hit the ground running. Olivieri fell to thirteen.
 
@@ -53,7 +53,7 @@ However, all was not lost for Olivieri. His Resilient Wanderer threatened to hol
 
 With that resolved, Benafel played Flame Burst on the Wanderer before it could block. Olivieri pitched Puppeteer to save, but Benafel had a second Burst. Olivieri threw his last card, Amugaba. Benafel played Ghastly Demise. Olivieri topdecked Patriarch's Desire to take care of the Ghoul, but Benafel went one better and found Anarchist to get back Shower of Coals. Surprisingly, the game ended in his favor.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/mastersnor01/a842.jpg)*Nicolas Olivieri*
+![](https://i.ormos.uk/5f/82/5f82da4376b1e3e2c8be0f7017d0df8ea57ff8fc396e88d36c2aec05af294496.jpg)*Nicolas Olivieri*
 
 Game two continued in the same vein. Barbarian Lunatic took out a Puppeteer. A second Lunatic hit the table after Olivieri missed his fourth land drop. Famished Ghoul followed. Olivieri's only response was a Thought Eater that forced him to discard three cards. Benafel took it out with Firebolt.
 

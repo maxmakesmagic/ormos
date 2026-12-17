@@ -37,7 +37,7 @@ archive_source:
   sha256: ce87e0cebee2f960585be5efeb9abadef2f7728ed99933dd4416cf6fbb7a2bed
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ausnat01/913.jpg)
+![](https://i.ormos.uk/28/91/2891deafbf84550b8d7e80108822ef2a7bfdcc2b75ccab6aa1258e86a86de3f5.jpg)
 
 After losing their first finals round, both Grain and McGann need to win here or they face elimination from the top 8. The matchup should favor McGann as he is the one playing the Fires deck.
 
@@ -53,7 +53,7 @@ McGann managed to push through more damage by dropping another Chameleon but aga
 
 **Game 3**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ausnat01/908.jpg)
+![](https://i.ormos.uk/6f/4d/6f4d75d47810558ee3555783bfc55ba2e30872940910570ece54de572c9ad798.jpg)
 
 Starting first for the first time in the match McGann opened with another first turn play, this time a Bird of Paradise. When on turn 2 McGann cast a Fires it looked as though he was going to get an amazing draw just like he had in game 1, but again Grain had a submerge for the Bird, slowing down the pace of the McGann offence. When Grain tapped out to cast a Rishadan Airship, McGann saw an opening and cast a Saproling Burst, but once again Grain had the Foil, pitching a Troublesome Spirit.
 

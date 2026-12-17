@@ -44,7 +44,7 @@ archive_source:
   sha256: 2dbc2ebb4fbd7cb2c3cd6de5b879cc915234abbb88c544ea2d232b8cf8239248
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpbia01/a908.jpg)*Ryan Fuller*
+![](https://i.ormos.uk/5f/4d/5f4d190a61640dae64c65c8dd7b3ea17377bc5f8fdd80e4d4d885cca09a16b7d.jpg)*Ryan Fuller*
 
 Ben Ronaldson comes into this match with a 1-1 record in today's draft, having decided to ignore Kai Budde's advice to sideboard the Escape Artist. He managed to win his last game by doing twenty points of damage with the 1/1 unblockable creature. Both players are looking to consolidate their positions in the top eight as Ryan is lying third and Ben seventh going into round eleven.
 
@@ -64,7 +64,7 @@ Once again Ben Ronaldson decided to draw and laid an Island, using it to cast Pe
 
 Ryan attacked with both his creatures and after a little thought Ben decided that he couldn't afford to block and so he went behind again (14/16) so a Chainflinger was played and the turn was passed. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpbia01/a909.jpg)*Ben Ronaldson*
+![](https://i.ormos.uk/3b/ae/3bae50dd6799df7523aa2fb9e973186266e044569ee3d6cdcf4eea1ebd447b35.jpg)*Ben Ronaldson*
 
 The scores evened again next turn as the Auramancer continued to attack (14/14) but it was joined by a Pilgrim of Virtue whose Protection from Black ability didn't look anywhere near as useful in this situation as it's three toughness. Ryan attacked with both his creatures and when the Pilgrim blocked the Barbarian the red creature was sacrificed to kill the Auramancer after damage was on the stack and the Chainflinger was used to deliver the coup de grace (12/12). 
 

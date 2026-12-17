@@ -168,7 +168,7 @@ Starting the draft the same way as he did the very first draft of the day, Johns
 
 After the draft Collins chance of taking this one out weren't looking too good. Johnston had drafted the near perfect counter to Collins deck but magic is a strange game and its not always the favourite that walks away the winner. Collins won the die roll and elected to make Johnston play first. Coming out fast and furious Johnston cast a turn 2 Mystic Visionary backed up with a turn 3 Hallowed Healer. When Collins had no turn 2 play Johnston whined "Oh comeon don't make me be the only one with a turn two play" but at the end of Johnstons third turn Collins tapped two mana and cast a Flame Burst, stating "There's my turn two play".
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPBRI01/a910.jpg)
+![](https://i.ormos.uk/99/a2/99a2d8663d66b08fded682550c6e8cd9e15993ae036e493d55ea4cfd2f1627b5.jpg)
 
 This set the tone for the rest of the match as the two joked between themselves and with the crowd. Johnston dropped a Dreamwinder on turn 4 which Collins responded to with a Chainflinger, one of the best ways for him to dominate the matchup. After attacking for three turns uncontested the Visionary was chainflung and Johnston decided to play a Phantom Whelp, turning his deck into the more aggressive one. Unfortunately for Johnston this was the last real spell he cast as he continued to draw more land while Collins drew into a Dwarven Lunatic and a Stone Tongued Basilisk. Johnston could find nothing that would deal with these creatures and they went all the way taking Collins up 1-0 in the high priced ante match.
 

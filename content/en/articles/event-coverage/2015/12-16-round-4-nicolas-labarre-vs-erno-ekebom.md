@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *By Brian Hacker*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/EURO00/Images/240.JPG)[Nicolas Labarre's Deck](https://web.archive.org/web/20151216000000/http://archive.wizards.com/eventarticle.asp?event=EURO00&name=900d2decks#labarre) 
+![](https://i.ormos.uk/74/56/7456313c1da561832bf67db23c0807e46639ec6371a98f1ee2d808a685c3b49e.jpg)[Nicolas Labarre's Deck](https://web.archive.org/web/20151216000000/http://archive.wizards.com/eventarticle.asp?event=EURO00&name=900d2decks#labarre) 
 
 [Erno Ekebom's Deck](https://web.archive.org/web/20151216000000/http://archive.wizards.com/eventarticle.asp?event=EURO00&name=900d2decks#ekebom) 
 
@@ -56,7 +56,7 @@ The first game began with both players getting good draws. Ekebom began with Sea
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/EURO00/Images/234.JPG)
+![](https://i.ormos.uk/06/ba/06bab04388debd65f745c944e7d6c7454ab8fb0a6e7817e16c6efaf5b2750e80.jpg)
 
 Both players again had decent draws. Ekebom started with a Defender En-Vec and an Sailmonger. He used a daze on the fourth turn to counter a Keldon Beserker but on the fifth turn Ekebom dropped Jewelled Spirit. You might think that would be game, but Labarre had resources. He dropped a Silkenfist Order and then kept attackng. A Troubled Healer kept the troops alive, and Ekebom turned out to have a creature light draw, which Labarre exploited by going first and using the Healer to keep his creatures alive. Once the Troubled Healer was gone, a Mercadian Atlas gave Labarre a big advantage by drawing twice a turn. It was only a matter of time before Labarre mustered up enough pressure to win.
 

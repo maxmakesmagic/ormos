@@ -37,7 +37,7 @@ archive_source:
   sha256: 6685f44b7e05457b13279edec00af727db881acc5270d36426c6dc33348334d4
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/640.jpg)*Darwin Kastle vs. Shawn "Hammer" Regnier*
+![](https://i.ormos.uk/ae/4d/ae4dd6379f03ff82910d90589a88bb3298c2f122f27e628fb903e6a343d2f418.jpg)*Darwin Kastle vs. Shawn "Hammer" Regnier*
 
 The historic rivalry between Shawn "Hammer" Regnier and Darwin Kastle has died down in recent years. Said Hammer, "I don't think we've played in a decade." Though the two are far from friends, they sat down for their match with a minimum of animosity. Back in the day, though... you had to watch out when these two titans clashed.
 
@@ -53,7 +53,7 @@ Kastle had another Soul Burn at the ready and played another Hooded Kavu, choosi
 
 That seemed to be the death knell for Hammer. The Slayer came back down, forcing a Void for 4 from his hand. He played his last card: A land. But Kastle seemed to have run out of gas, and Hammer topdecked Phyrexian Bloodstock, Plague Spores and Nightscape Familiar to further stabilize the ground.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/642.jpg)*Darwin Kastle*
+![](https://i.ormos.uk/53/13/53136be82aa653225cd3afd23bfb2be9fe9c957f8c115711e75d9c69582cd7df.jpg)*Darwin Kastle*
 
 As Kastle drew for his turn, Hammer checked the life totals and asked "You're at thirteen?", to which Kastle replied "Yep, and you're dead," dropping Soul Burn on the table.
 
@@ -67,7 +67,7 @@ Kastle Backlashed it, and knocked him to 2 with his next attack. Their creatures
 
 I caught up with Hammer a few minutes after he stormed from the Feature Match area. I found him desleeving his deck, and asked him what he felt about his ill fortune.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/641.jpg)*Shawn "Hammer" Regnier*
+![](https://i.ormos.uk/6c/92/6c923fefd497506a011a19748302a5ac81ce44a8b05dd67cb4ce3f4eded4c0e1.jpg)*Shawn "Hammer" Regnier*
 
 > "It's either your day or it's not your day. You know, I even drew first because I wanted to get enough land, even though I'm playing eighteen. Kastle dropped land for the first six turns, and he's not running eighteen lands.
 > 

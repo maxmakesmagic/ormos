@@ -37,7 +37,7 @@ archive_source:
   sha256: 6259e264a0f28b2688cc07a3cd814453f60bb8ee96de510b5ab61f0c1b717905
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a596.jpg)*Donnie Gallitz*
+![](https://i.ormos.uk/35/5e/355e8d9d7a195ec581ac74b63c17a6c85c34f3de0c522ff7caa7dc1be275a891.jpg)*Donnie Gallitz*
 
 Every Pro Tour has a feel-good story, and San Diego's has to be the vindication of Donnie Gallitz's Pro Tour career. Gallitz literally has drawers full of T-shirts from attending big events for six years, yet he has never had the thrill - or the honor - of playing on Sunday. In fact, he held the record for most lifetime PT points without a Top 8.
 
@@ -47,7 +47,7 @@ This tournament also marks the breakout of young Canadian Jeff Cunningham, who l
 
 In other Canada-related news, England's Gary Wise silenced his critics with a fine 12th place showing. Yes, he can draft, and yes, he gets to stay on the Gravy Train.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a616.jpg)*Gary Wise*
+![](https://i.ormos.uk/c8/94/c894abebcf08baf1ec214a13b2a07fcc2371ad5bdef049b41be95dfbf431cc63.jpg)*Gary Wise*
 
 Europeans made a strong showing at this event, putting one familiar face in the Top 8 (Portugal's Frederico Bastos), and two new ones as well (Swedish Grand Prix veteran Jens Thoren and the aforementioned Meraghni). Other Europeans in the Top 16 include Germany's Dirk Baberowski, Italy's Giulio Barra and Gionata Dal Farra, Finn Tomi Hovi, and Wise. Keep an eye on Thoren, whom Europeans are hyping as their next star.
 

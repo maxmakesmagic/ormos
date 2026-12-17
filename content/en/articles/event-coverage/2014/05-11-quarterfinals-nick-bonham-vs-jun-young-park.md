@@ -54,7 +54,7 @@ The early part of the first game was spent by Park sculpting his hand and mana, 
 
 Putting Park to 8 life, Bonham ran out of burn but held [Spell Snare](https://web.archive.org/web/20140511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spell+Snare) and [Cryptic Command](https://web.archive.org/web/20140511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cryptic+Command) up instead as Park continued to search out land. Mana continued to pile up on both sides before Park sprung [Snapcaster Mage](https://web.archive.org/web/20140511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapcaster+Mage) to draw a card and bounce Bonham's [Hallowed Fountain](https://web.archive.org/web/20140511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hallowed+Fountain). When Park tried to repeal the [Snapcaster Mage](https://web.archive.org/web/20140511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapcaster+Mage), Bonham used his [Mana Leak](https://web.archive.org/web/20140511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak) since Park was tapped out.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpmin14/qfbonham.jpg)
+![](https://i.ormos.uk/94/d2/94d2c10e18a985773d313fe701668f723715a3d9001bb120e4137d80380163d1.jpg)
 
 *Nick Bonham struggled to have the right answers at the right time.*
 
@@ -66,7 +66,7 @@ The second game developed like the first, with sculpting and land ramping on Par
 
 An end of turn [Vendilion Clique](https://web.archive.org/web/20140511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vendilion+Clique) put the combat race in favor of [Scapeshift](https://web.archive.org/web/20140511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scapeshift), and Park seemed content to keep the status quo by delaying Bonham's board development for several turns. After Bonham passed without doing anything Park broke the peace at the end of the turn with [Telling Time](https://web.archive.org/web/20140511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Telling+Time), giving Bonham the chance to [Lightning Helix](https://web.archive.org/web/20140511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Helix) the legendary Faerie.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpmin14/qfpark.jpg)
+![](https://i.ormos.uk/18/c4/18c4e375e69ce1525aaeccd8d55a80ac7a0280bd5532c3ee208624683dd6e5d2.jpg)
 
 *Jun Young Park's beatdown plan was working as intended.*
 

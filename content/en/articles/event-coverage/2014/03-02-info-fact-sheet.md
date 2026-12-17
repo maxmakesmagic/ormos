@@ -103,7 +103,7 @@ As one of the major touristic hotspots in the Mediterranean, Barcelona is famous
   
    
 
-<table><tbody><tr><td>&#10;			<div><img src="http://archive.wizards.com/mtg/images/daily/events/gp_logo.jpg"></div>&#10;			</td>&#10;			<td></td>&#10;			<td>Follow live streaming video coverage of Grand Prix Barcelona at<a href="https://web.archive.org/web/20140528122204/http://www.wizards.com/Magic/Magazine/Default.aspx">DailyMTG.com</a> and <a href="http://www.twitch.tv/magic">Twitch.tv</a> with Matej Zatlkaj, Pro Tour Hall of Famer Frank Karsten, Simon Görtzen, Rich Hagon, and Steven Leeming. The live video stream will start at approximately 11 a.m. local time / 10 a.m. GMT / 5 a.m. ET.</td>&#10;			<td>&#10;			<div><a href="http://www.twitch.tv/magic"><img src="http://archive.wizards.com/mtg/images/daily/events/twitch_logo.png"></a></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/01/39/01390cbc0a895cb35d74157deadb47fc6a020897ee828ddf9466c1b146c90722.jpg"></div>&#10;			</td>&#10;			<td></td>&#10;			<td>Follow live streaming video coverage of Grand Prix Barcelona at<a href="https://web.archive.org/web/20140528122204/http://www.wizards.com/Magic/Magazine/Default.aspx">DailyMTG.com</a> and <a href="http://www.twitch.tv/magic">Twitch.tv</a> with Matej Zatlkaj, Pro Tour Hall of Famer Frank Karsten, Simon Görtzen, Rich Hagon, and Steven Leeming. The live video stream will start at approximately 11 a.m. local time / 10 a.m. GMT / 5 a.m. ET.</td>&#10;			<td>&#10;			<div><a href="http://www.twitch.tv/magic"><img src="https://i.ormos.uk/aa/a6/aaa6465a53aacfdb12a5a532d77bb58e3c38686cf931a0eeda79f58391396e8b.png"></a></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 

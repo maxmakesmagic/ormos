@@ -48,7 +48,7 @@ render_recovery: []
 
 The final round of the Swiss rounds featured Scott Johns with a 9-0-3 record vs. Chris Demaci's 9-2-1 record. If Demaci wins, he makes the top 8 so the pressure is on. Johns has been cruising all day, but a loss might squeak him out of the top 8 even with his amazing tiebreakers. Demaci is playing a 4 color (w/u/r/g) control deck while Johns is playing a Tradewind Survival deck. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPPHX00/fm13a.jpg)**Game 1** 
+![](https://i.ormos.uk/8d/a3/8da3299c15017f586070b040ee3dc0c7bbbf207cfecaae834cc0af36e679ced2.jpg)**Game 1** 
 
 Demaci and Johns laid a few lands during the first 3 turns, but Demaci proceeded to miss his next 6 land drops and only dropped a Seal of Cleansing as his only other permanent. However, Johns couldn't capitalize on the situation, instead casting two Land Grants and a Wall of Roots. An attempt to cast a Tradewind Rider from Johns was rebuffed with a Pyroblast from Demaci. Johns answered right back with a Mana Leak, however, Demaci has a Mana Leak as well. 
 

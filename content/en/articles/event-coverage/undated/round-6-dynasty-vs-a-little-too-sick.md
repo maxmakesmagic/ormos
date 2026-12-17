@@ -37,7 +37,7 @@ archive_source:
   sha256: a615ef65d0d29d9c4a29a2f42f15eb42f91a0f30e7b20410b8292f1da7fad8fe
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptny01/a892.jpg)*Dynasty vs. A Little Too Sick*
+![](https://i.ormos.uk/63/1c/631c4ce1457c1ea48a8121e37f13446be1188fb579d21c5e6d2cdea93fec06de.jpg)*Dynasty vs. A Little Too Sick*
 
 This match was an odd assortment for a number of reasons. On one hand there is Dynasty, with old-schoolers Brian Hacker and Gab Tsang teaming alongside Masters kingpin Ben Rubin. Across the table were two of the games finest limited players: Kyle Rose and Kamiel Cornelissen, who met in the quarterfinals of Pro Tour - Los Angeles this year. Taken together, the two teams boast fourteen Top 8's, with only Eric Froehlich having less than two to his name. The winner of this match would make Day 2, while the loser would have to take its next round or sit out.
 
@@ -53,7 +53,7 @@ Cornelissen continued to thwart Hacker. He had Exclude for his Charging Troll, a
 
 Rose played textbook red-black in game two. He made early, small monsters and removed Rubin's threats. A kicked Duskwalker presented a Rubin with a particular difficulty. He tried to slow it with Cursed Flesh, and used Repulse on another of Rose's creatures to buy time, but was eventually overwhelmed.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptny01/a893.jpg)*A Little Too Sick*
+![](https://i.ormos.uk/5d/45/5d456759e672a41fc08f8c0f793ff802dd5aea0635fac44a6b4faf651325cc10.jpg)*A Little Too Sick*
 
 Tsang's life total was low. That, combined with his lack of immediate banishes meant that he was at the mercy of Froehlich's Power Armor. He chumped for a couple of turns, but eventually Froehlich played a second creature, and Tsang was finished.
 
@@ -67,7 +67,7 @@ Cornelissen continued to work against the tide of Hacker's good cards. He worked
 
 Froehlich opened up a powerhouse for the deciding game. Nomadic Elf, then Quirion Sentinel making way for Horned Kavu. Tsang had all of a Ravenous Rat on his board. Tsang augmented with a Lava Zombie and pushed it in the way of the incoming Horned Kavu. His face fell when Froehlich rescued with Fleetfoot Panther.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptny01/a897.jpg)*Dynasty*
+![](https://i.ormos.uk/69/e2/69e2cba0c79d088158cbf9b8811ab311a974bc1e99bb98d53ab3928ba7334f23.jpg)*Dynasty*
 
 That seemed like the end of the match. Tsang untapped and replayed his Rat, catching the Sentinel, and Strafed the Elf. He ate three. Froehlich added a Kavu Climber to his team. Tsang made a Firescreamer and hoped. It took down the Climber on its next attack. Horned Kavu reloaded the Fleetfoot for another round.
 

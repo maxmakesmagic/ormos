@@ -44,7 +44,7 @@ archive_source:
   sha256: 5a12d7b7f3d3e0f8ff3f3c9db6fd9e3d4b971be5ac0a931ad941f71795edb7a2
 render_recovery: []
 ---
-### ![](http://media.wizards.com/legacy/mtg/images/daily/events/gpmin14/t8muska.jpg)Andrew Huska
+### ![](https://i.ormos.uk/bf/56/bf56392b36331ba2a66ced1a750a729b141a247e51e310a3a54517dcd96bb2b7.jpg)Andrew Huska
 
 **Age:** 22  
 **Hometown:** Red Deer, Alberta, Canada  
@@ -100,7 +100,7 @@ render_recovery: []
   
 
   
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpmin14/t8bbd.jpg)
+![](https://i.ormos.uk/23/58/2358ec8ca3782ac17cacf95196fa24a7591fcf3b1b75a2c849e368a30843bcc7.jpg)
 
 ### Brian Braun-Duin
 
@@ -129,7 +129,7 @@ render_recovery: []
   
 
   
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpmin14/t8holiday.jpg)
+![](https://i.ormos.uk/56/7e/567ea9a86b73a8492744280da90926dbd5c2ec00dc909a5662d399c0fdc3a661.jpg)
 
 ### Nathan Holiday
 
@@ -158,7 +158,7 @@ render_recovery: []
   
 
   
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpmin14/t8mclaren.jpg)
+![](https://i.ormos.uk/b0/7b/b07bbe972cfcca0f865f68e15003ae941df302722bfabae292d1032bc81a392c.jpg)
 
 ### Shaun McLaren
 
@@ -187,7 +187,7 @@ render_recovery: []
   
 
   
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpmin14/t8orange.jpg)
+![](https://i.ormos.uk/1d/d5/1dd517190ec9d718cd61efd7f0df84b7b8efc983fcd2dd37dd3ecdf9bb23e49f.jpg)
 
 ### Gregory Orange
 
@@ -216,7 +216,7 @@ render_recovery: []
   
 
   
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpmin14/t8bonham.jpg)
+![](https://i.ormos.uk/20/f4/20f4342bc9c032678c0452408dca4be2fbdf3b21f3dc3e9f59eb2afaa1ce6d0e.jpg)
 
 ### Nick Bonham
 
@@ -245,7 +245,7 @@ render_recovery: []
   
 
   
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpmin14/t8park.jpg)
+![](https://i.ormos.uk/21/88/218852b1d462085831b7e53848e3cf6ea5ae5ee3648473f5995d5c9bec53c013.jpg)
 
 ### Jun Young Park
 

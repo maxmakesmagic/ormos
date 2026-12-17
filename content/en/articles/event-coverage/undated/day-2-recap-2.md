@@ -37,7 +37,7 @@ archive_source:
   sha256: 8a34f2a389372340abf51839a419d62f66c3b617ea5ba07d1798c99b06835617
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/EURO01/996.jpg)
+![](https://i.ormos.uk/76/5e/765e5f9767fb0cf0a99232bfb7834422d6772214b7d988b5df368e5fad86aafa.jpg)
 
 Coming into European Championships, one had to expect that it would be the marquee players who would come out on top. In a continent featuring the likes of Kai Budde, Kamiel Cornelisson and Ryan Fuller, who rank in the top five of this year's Player of the Year race, one had to think that the top Pros in the world would dominate, but a year after Noah Boeken's victory, it was the second tier stars that shone through.
 

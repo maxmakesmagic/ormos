@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *By David Price* 
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/GPdal00/FM12benvien.jpg)
+![](https://i.ormos.uk/51/06/5106db9a0ccb5abec8640616598ea5575922661a752790630c631c2caaf930e1.jpg)
 
 "Ahh, Atlanta." 
 
@@ -62,7 +62,7 @@ Matt Vienneau won the die roll and chose to play first. He cast a third turn Dra
 
 Game 2 
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/GPdal00/FM12vienneau.jpg)
+![](https://i.ormos.uk/f5/f4/f5f431731b1e85dc81cd9eb8994ee9c0fd7d57e82907557510373c587bbcfbc3.jpg)
 
 After losing the first game, Chris Benafel chose to play first, hoping to get off to a quick enough start to stall Matt Vienneau's initial creature rush and take control of the game. Chris Benafel began with a second turn Crimson Acolyte and Matt responded with a Shivan Zombie. Matt Vienneau followed the Shivan Zombie up with a Firebrand Ranger, which was promptly Zapped by Chris Benafel. While the Crimson Acolyte and Shivan Zombie were racing, Matt Vienneau cast a Firescreamer, which was Shackled by Chris Benafel on the following turn. Since Matt Vienneau had an untapped Firescreamer, Benafel couldn't attack with his Crimson Acolyte and Vienneau mistakenly thought that he couldn't attack with Shivan Zombie, despite the fact that the Zombie has Protection from White and thus can't be blocked by white creatures. Vienneau made the same mistake over three turns, missing out on six points of damage to Benafel, but still managed to overwhelm Benafel with multiple creatures, a Reckless Assault, and a Ghitu Fire, as Benafel failed to draw any spells besides the Crimson Acolyte, the Zap, and the Shackles. 
 

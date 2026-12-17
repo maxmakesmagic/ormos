@@ -37,7 +37,7 @@ archive_source:
   sha256: 7efa967de614507b629c70091a26dcab3433030a0376cf3ec1f5ad9ae3250bf8
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pttok01/954.jpg)
+![](https://i.ormos.uk/ec/0f/ec0f3f7d7d877799e84bcf2290a91f7b334ea456aa7f320a775ff864bd8263d2.jpg)
 
 Tokyo Big Sight's four columns support giant inverted pyramids. The quasi-futuristic architecture is balanced out by the giant saw stuck into its front lawn. As unexpected as this setting may be, once inside and into the West Wing the tournament room buzzes with the familiar sound of gaming.
 

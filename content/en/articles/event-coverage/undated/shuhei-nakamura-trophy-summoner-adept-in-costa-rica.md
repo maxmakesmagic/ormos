@@ -1066,7 +1066,7 @@ Jace seems like kind of a cheaty inclusion here in the Top 5 cards because he is
 
  
 
-![Silklash Spider](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Silklash+Spider)
+![Silklash Spider](https://i.ormos.uk/2b/99/2b99345c438717472564f627ca2337817c6f0be7d12e7434a15b39051aba692c.jpg)
 
  
 

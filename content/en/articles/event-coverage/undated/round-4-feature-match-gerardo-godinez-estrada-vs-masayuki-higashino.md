@@ -37,7 +37,7 @@ archive_source:
   sha256: f9cd59756b984f59d14298e500870ae8aa431856df17bf521f3d4b10f375674e
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/856.jpg)*Gerardo Godinez-Estrada*
+![](https://i.ormos.uk/f5/aa/f5aa12a704a4cbbad59d66b4dc45b2b577a0afb87bccc8aaee1f14a328a0eadc.jpg)*Gerardo Godinez-Estrada*
 
 In a clash of fashion statements and cultures the mono-black dressed Japanese faced the brightly multi-colored Mexican, the first Latin player to earn a spot in the Duelist Invitational. Gerardo's colorful mood was noisily supported by his squealing pet pig while Masayuki seemed involved in a Zen-induced silence.
 
@@ -57,7 +57,7 @@ Masayuki 1-0 Gerardo
 
 This time Gerardo came to play and his first creature was a Vodalian Zombie that Higashino Recoiled (nailing a Swamp). He then played his own Vodalian Zombie and countered Godinez-Estrada attempt to replay his copy of the ever popular Zombie. The surviving Zombie was quickly joined by a Phyrexian Slayer while the Mexican merely increased his land count. When he finally reached five (the magic number) he played a kicked Probe (discarding Rushing River and Island and forcing Masayuki to drop an Angelic Shield and a Cursed Flesh).
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/857.jpg)*Masayuki Higashino*
+![](https://i.ormos.uk/4c/d5/4cd5b8e018f354c3876644ee9e393f646ff39ae41c24a45279a9f0b6454602db.jpg)*Masayuki Higashino*
 
 The Japanese likes his clocks fast and furious so he found a Marsh Crocodile, bouncing his Zombie, to show Godinez-Estrada a big clock. Gerardo bought some time with a Soul Burn in the Slayer but was hard pressed when Masayuki played a Ravenous Rats. Visibly annoyed with his deck the Mexican played his own Rats getting the same reaction from the Japanese. Since Masayuki discarded the Vodalian Zombie it was now obvious his great game extended further than the Marsh Crocodile-Cavern Harpy-Ravenous Rats trio now populating his side of the table.
 

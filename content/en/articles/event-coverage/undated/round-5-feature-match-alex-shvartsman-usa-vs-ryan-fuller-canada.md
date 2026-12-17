@@ -39,7 +39,7 @@ render_recovery: []
 ---
 *by Anthony Alongi* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTCHI00/930.jpg)
+![](https://i.ormos.uk/33/1e/331eedd34e7b40fdc23d9f373e06ae39a9ccdce755764481f00ac6322818d5b5.jpg)
 
 ### THE MATCHUP
 
@@ -57,7 +57,7 @@ Even those two cards, however, could not stop the recursive power of Lin Sivvi. 
 
 **Game 2** 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTCHI00/932.jpg)
+![](https://i.ormos.uk/cc/0c/cc0c78f4616f2b68580345055fe25b4d5cd0de6450eff4d4b11f15096a9928d4.jpg)
 
 Ryan had sided in four Last Breaths as metagame against the rebel leader. This game started far more slowly, with six turns seeing two Lin Sivvi's removed from the game and Alex gaining life as if he was in a multiplayer chaos game. Ryan had certainly hoped Alex's deck only had two of the rebel leader; and he was visibly irritated to see a third Lin Sivvi appear a few turns later. She and a Falcon were swept by a Wrath of God. Alex spent the next turn clearing the rest of the board with Armageddon. 
 

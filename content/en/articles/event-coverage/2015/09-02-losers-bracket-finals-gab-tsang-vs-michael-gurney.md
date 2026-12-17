@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *By Del Laugel*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/CANNAT00/Images/LBFgurney.jpg)
+![](https://i.ormos.uk/76/45/7645ea9320d4fb2bdc44f39b6f6db6a4b6d87be92236db067a0ce594ffc1d1c7.jpg)
 
 Both players were quiet while they prepared to start this match. Although the focus of the room was on the Finals between Ryan Fuller and Murray Evans at the next table, both those players already knew they'd be representing Canada at the World Championships in Belgium in August. These two men were playing for the chance to go to Worlds at all. Both playing monoblue, they also knew that they were in for a long grueling match.
 
@@ -62,7 +62,7 @@ Tsang leads 2-0
 
 In the third game, Gurney played the first threat on his seventh turn: a Stronghold Machinist. Tsang played Counterspell, and Gurney responded with a Counterspell of his own. Tsang only had one mana available, and the Machinist was really bad for him, so he picked up three islands for Thwart: no Machinist for you! Gurney also somehow managed to take a point of mana burn during the exchange, and he was not happy about that.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/CANNAT00/Images/LBFtsanggurn.jpg)
+![](https://i.ormos.uk/a8/30/a830629c1a64611a8875b076dbfea4f215c1f1f0fe64838acfcfd3a394bade1d.jpg)
 
 At that point, Tsang had only an island and a Rishadan Port in play. He spent the next few turns replaying his islands while Gurney couldn't draw anything more threatening than a Faerie Conclave and a Grim Monolith. Gurney finally played a Stroke of Genius on his own turn, leaving three mana untapped. Tsang had the Quash again, but Gurney had a Foil. Then Tsang picked up three islands again for his second Thwart of the game!
 

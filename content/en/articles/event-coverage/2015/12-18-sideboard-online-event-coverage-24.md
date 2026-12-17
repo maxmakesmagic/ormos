@@ -52,7 +52,7 @@ render_recovery: []
 
 **Worth Wollpert (1-0) vs. Tony Tsai (1-0)** 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/USNAT99/images/R2Wollpert.JPG)
+![](https://i.ormos.uk/2a/8d/2a8df33cb69418ec10d6128c77bfe05a4e072bcaf40bef9351763878abe8513e.jpg)
 
 Deadguy Teammates Wollpert and Tsai got off to a fast start with their respect for one another being reason enough to forget mind gimes. Wollpert, playing an aggressive B/R deck, won the die roll and started off fast, dropping a 2nd turn Pygmy Pyrosaur. After Tsai played a land, Wollpert attcked for one and continued his onslaught, dropping a Hulking Cyclops. 
 

@@ -48,7 +48,7 @@ The table has been set, the silverware laid out and the decks have been shuffled
 
 Horvat deck has been notorious for defeating Jund and Junk strategies all weekend, but it remains unclear how his Blue/White/Red deck matches up against Kachapow's tempo based [Splinter Twin](https://web.archive.org/web/20140120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Splinter%C2%A0Twin) deck. Surely creatures with Flash would prove crucial in the matchup, allowing both players to get pressure on the board while being able to keep mana up for countermagic and removal.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gppra14/f_kachapow.jpg)
+![](https://i.ormos.uk/b6/8b/b68b5aa2cfbb4d3ee6ee6e631b8671688ff7168e85eb3f8f478a7425dbbeece1.jpg)
 
   
 *Marcel Kachapow* 
@@ -68,7 +68,7 @@ Kachapow elected to let him keep the Thundermaw in hand, and the fifth land was,
 
 Frustration began to show on Kachapow when he saw his opponents hand of 3 [Path to Exile](https://web.archive.org/web/20140120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Path+to+Exile) and 2 [Cryptic Command](https://web.archive.org/web/20140120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cryptic+Command) when he got a peek at it with a [Vendilion Clique](https://web.archive.org/web/20140120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vendilion+Clique). Mana denial became his plan instead. A [Molten Rain](https://web.archive.org/web/20140120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Molten+Rain) took out a land, recurring it with Snapcaster took out another. [Tectonic Edge](https://web.archive.org/web/20140120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tectonic+Edge) kept Horvat even further from mana to cast [Cryptic Command](https://web.archive.org/web/20140120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cryptic+Command).
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gppra14/f_horvat.jpg)
+![](https://i.ormos.uk/20/65/2065ff4d325c7363e6037dd034836b0b74e7188a82faefa523e683671da9fb9e.jpg)
 
   
 *Vjeran Horvat* 

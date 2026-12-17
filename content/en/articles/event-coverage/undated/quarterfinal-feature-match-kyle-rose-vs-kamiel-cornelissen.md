@@ -37,7 +37,7 @@ archive_source:
   sha256: de3029358bc13ad0d082462d741acd48e7f29db7d4f033ca08c98bba0e1970b9
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTLA01/695.jpg)
+![](https://i.ormos.uk/61/3c/613cda8aeb46742c513cd81f525c1e25de45b00271f714da5f91eee03de63d1b.jpg)
 
 Kamiel Cornelissen burst onto the scene last year at New York with an eleventh place finish, only to step into back-to-back Top 8s at Chicago and now Los Angeles. His G/R/w deck features many fat creatures, but not much early defense. His opponent is Former American National and Pro Tour London Champion Kyle Rose. Rose stuck to his preference for ultra-fast beatdown, drafting R/B.
 
@@ -51,7 +51,7 @@ Cornelissen thought hard before tapping out for Meteor Storm and its activation 
 
 Rose drew Hate Weaver, sending his creatures and evening the life totals at nine apiece. He played his Zombie, and Backlashed Cornelissen's Climber. Cornelissen attacked with an Elf alone, and used Aggressive Urge for damage, looking for answers. Rose drew his sixth land. This let him cast and activate his Hate Weaver, forcing Cornelissen to empty his hand in a bid to survive, then cast Scorching Lava for the win.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTLA01/698.jpg)
+![](https://i.ormos.uk/cc/e6/cce63e013a6df867c3a4feaf29b9a57a8ea14679409bee543433cfe48f3bb226.jpg)
 
 In Game 2, Rose again drew the Apprentice that gave Cornelissen so much trouble. Cornelissen's Fertile Ground was equally important, speeding him towards his dense five-slot. His third turn was Sentinel and Nomadic Elf. Rose attacked with a Rogue Kavu and tried to kill Cornelissen's blocker with first strike, but he had the Explosive Growth.
 

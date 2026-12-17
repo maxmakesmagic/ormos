@@ -37,7 +37,7 @@ archive_source:
   sha256: 225d21303a1a6e9a5b6e0cfd125a73746e74a8523bdaee364e6043f276d40267
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptny01/a971.jpg)*Car Acrobatic Team*
+![](https://i.ormos.uk/6b/97/6b97076478aed608eecd6082fa7d3a08c38e0e99410bc1e2c35b88c33eb7e3ca.jpg)*Car Acrobatic Team*
 
 They haven't accomplished a whole lot as individuals, but something happens when the members of the Car Acrobatic Team sit down for team events. It's not even clear that they all like each other, but somehow, some way, they just keep winning. Aaron Forsythe actually had to trick Andrew Cuneo into playing with Andrew Johnson at a team PTQ over a year ago, but they won that, finished second at last year's team PT, and now they're the only team that has ever made two Top 4 appearances at the team Pro Tour. They even made Top 4 at the Tokyo Team Masters Series event.
 

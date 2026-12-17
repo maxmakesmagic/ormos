@@ -37,7 +37,7 @@ archive_source:
   sha256: a6f48c0df6c619355b8faf520110e21e82744d3fc3cf686bc04960e06ab629bf
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptny01/a943.jpg)*Fellowship of the Ting*
+![](https://i.ormos.uk/07/ca/07ca73577857c64e18765f8363654a039d4067032cc07a6301eee455d4d5b8c0.jpg)*Fellowship of the Ting*
 
 "Oh my god, it's Team Pants versus Team Sweater Vests!" exclaimed superstar Lan D. Ho when faced with The Fellowship's stylish and colorful vests. The All-Stars then stood up to display their equally fascinating pants, perhaps stolen from vagrants the night before. Both teams had dropped their first two rounds, and so needed to win out to make Day 2.
 

@@ -44,7 +44,7 @@ archive_source:
   sha256: cbca46f2db310ddc847c6173e15acbd564ae7e9eaeaf783844cb4f16bb06c8ff
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPGOT01/991.jpg)*Head judge Jaap Brouwer and event manager Christophe Weyers*
+![](https://i.ormos.uk/3f/6b/3f6b4596624a66828ab3d27b10b8c3caec0b6b0f20ba63ce395e9da18ec9d991.jpg)*Head judge Jaap Brouwer and event manager Christophe Weyers*
 
 *   **Jaap Brouwer**
 *   Thomas Bisballe

@@ -45,7 +45,7 @@ archive_source:
 render_recovery: []
 ---
   
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpkl14/top8_park.jpg)
+![](https://i.ormos.uk/d3/ea/d3eacbdfed7f2e8c520c00595ebfee757cc4102cd242dc0b53447e9e6a3aebcc.jpg)
 
 ### Park Jun Young
 
@@ -89,7 +89,7 @@ render_recovery: []
   
 
   
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpkl14/top8_young.jpg)
+![](https://i.ormos.uk/df/f6/dff6787515c586c254575e17765f3b6646ed129ad4d41bae49b50ecfb4bd2e2b.jpg)
 
 ### Ryan Young Hao-Wei
 
@@ -133,7 +133,7 @@ render_recovery: []
   
 
   
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpkl14/top8_kuptimitr.jpg)
+![](https://i.ormos.uk/50/d8/50d8c178141b511b95ba8cbb14821bc939d0d83454190f94ffe31ec217827d2d.jpg)
 
 ### Krissapas Kuptimitr
 
@@ -177,7 +177,7 @@ render_recovery: []
   
 
   
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpkl14/top8_yasooka.jpg)
+![](https://i.ormos.uk/31/ad/31ad7373f5257d3d5ce6f1d18fa4b31242dd60593cf5e3801e38eebabf457810.jpg)
 
 ### Shouta Yasooka
 
@@ -221,7 +221,7 @@ render_recovery: []
   
 
   
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpkl14/top8_teo.jpg)
+![](https://i.ormos.uk/57/bb/57bb6e191f56236b81f0aa321e255995b6e8a70fe7104a01d64c0a457333c022.jpg)
 
 ### Jack Teo
 
@@ -265,7 +265,7 @@ render_recovery: []
   
 
   
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpkl14/top8_zainuddin.jpg)
+![](https://i.ormos.uk/dd/52/dd52bc5117d47913cff76a39a941d7802f27d139f4709c553dd2c47e759e65ba.jpg)
 
 ### Shamsul Bahrin Zainuddin
 
@@ -309,7 +309,7 @@ render_recovery: []
   
 
   
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpkl14/top8_li.jpg)
+![](https://i.ormos.uk/f9/b5/f9b526e0350e24e53064cb7439fd81ee5a6c4e95ff7957fbb75afbae8df1178e.jpg)
 
 ### Fabien Li
 
@@ -353,7 +353,7 @@ render_recovery: []
   
 
   
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpkl14/top8_aziz.jpg)
+![](https://i.ormos.uk/52/f0/52f0cdbda274f28380f87bf6a1b7da0807dbbbbdd472391bef499f3a794de334.jpg)
 
 ### Mohd Khairul Anuar Abdul Aziz
 

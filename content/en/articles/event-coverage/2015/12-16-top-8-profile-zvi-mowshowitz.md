@@ -44,7 +44,7 @@ archive_source:
   sha256: 45b4bad78552341ffddc666d1bfd466de35e1de2bc3de7b63d4b2a6ee5858678
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/GPMAN00/Images/T8Mowshowitz.jpg)**Name:** Zvi Mowshowitz  
+![](https://i.ormos.uk/89/06/8906bc12c0de17ce1a95fa49b9ca0ee2542f7ca1b031e30fa9ef18ec36340afe.jpg)**Name:** Zvi Mowshowitz  
 **Age:** 21  
 **Location:** New York, NY, USA  
 **Occupation:** Columbia Senior, Mathematics  

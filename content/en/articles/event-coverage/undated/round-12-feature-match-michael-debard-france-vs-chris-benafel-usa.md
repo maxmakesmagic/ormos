@@ -39,7 +39,7 @@ render_recovery: []
 ---
 *by Mark Wraith* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPAMS01/888.jpg)
+![](https://i.ormos.uk/2d/27/2d2746ae7ae306d8d29c8a5a9884b46147e5e7ed3b6efca0b9f9af8091e60027.jpg)
 
 This match was important, as the winner of it would only need one more win to probably make Top 8, and the loser might not be able to make it. Michael had a red/white/ black deck, and Chris had a Green/White/Blue deck, featuring multiple tappers and two Blurred Mongooses! 
 

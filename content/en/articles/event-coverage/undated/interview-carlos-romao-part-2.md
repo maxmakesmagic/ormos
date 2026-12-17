@@ -61,7 +61,7 @@ render_recovery: []
 
 **Sideboard:** What is it like to be the World Champion?
 
-![](http://wizards.com/sideboard/images/worlds02/814.jpg)
+![](https://i.ormos.uk/a5/48/a5488632238c2fd6a764dc028b41ddf8c7170bd98aee1f098b644159842d364f.jpg)
 
 **Romao:** Very good. It's amazing. Before Worlds, I came to Pro Tours and I was just another player. Now, I am in Feature Matches, and I think Feature Matches for the Latins is a great thing. I always dreamed of being in Feature Matches. People ask me to sign their cards now; it's great.
 

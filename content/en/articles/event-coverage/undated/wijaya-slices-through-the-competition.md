@@ -1275,7 +1275,7 @@ A second [Bloodbraid Elf](https://web.archive.org/web/20170721050427/http://gath
 
 Patrick Cox 1, Matthew Nass 0
 
-![Birchlore Rangers](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Birchlore+Rangers)
+![Birchlore Rangers](https://i.ormos.uk/8a/f9/8af9041b67bb163592b4203720254a966774d8b3bb08ca318715cfa6b2651e68.jpg)
 
 ### Game 2
 
@@ -2221,7 +2221,7 @@ A lonesome spirit ticked away as Cox drew things like [Ancient Grudge](https://w
 
  
 
-![Wirewood Symbiote](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wirewood+Symbiote)
+![Wirewood Symbiote](https://i.ormos.uk/c8/58/c858c3bda4dd3aebfafbe0f1541ac69e25b67e585d71727085ffafc3c5086323.jpg)
 
  
 
@@ -2241,7 +2241,7 @@ Once upon a time, [Wasteland](https://web.archive.org/web/20170721050427/http://
 
  
 
-![Lightning Bolt](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lightning+Bolt)
+![Lightning Bolt](https://i.ormos.uk/8c/a8/8ca8d678d54ad0fa984afd93ad1ce4439d6a097f36050d57d38892e35add180d.jpg)
 
  
 

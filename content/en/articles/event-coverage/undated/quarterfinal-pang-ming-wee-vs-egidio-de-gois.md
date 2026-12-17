@@ -44,7 +44,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPBRI01/a902.jpg)
+![](https://i.ormos.uk/f3/9a/f39aaebab0cb8e07005dff3f835c36da3fe364f945c3b2d9564c172a00bfa85e.jpg)
 
 This quarter final match saw Pang ming Wee (3) of Brisbane, tackle Egidio de Gois (6) of Sydney. Pang Ming drafted strong red with solid green support. No less than 3 Chainflingers and 4 pieces of red removal including 2 flame bursts. Egidio faltered early, being pushed out of green, but a late change by Lenny Collins saw 2 Diligent Farmhands pass through. With these and some splashable larger creatureas in the form of Springing Tiger, Rabid Elephant & Wild Mongrel saw his deck grow into a solid 3 color (U/G/R) deck.
 
@@ -60,7 +60,7 @@ As defense Pang Ming dropped a Cartographer and a Mad Dog, but both had to depar
 
 Pang Ming's turn to go first and a Skyshooter came out second turn, followed by Egidio's Wild Mongrel. Deep Reconnaissance gave a foot up for speed but allowed Egidio to play a cartographer unchallenged. Egidio could do nothing but attack for the next 2 turns as Pang Ming was able to drop a second Chainflinger and an Ember Beast. A double block with the Ember Beast and the Skyshooter saw Egidio lose 4 cards (taking 2 with him), but the card advantage would cost dearly.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPBRI01/a954.jpg)
+![](https://i.ormos.uk/d9/56/d956159571207fb344517370cce055590faf7896da6824fa08e31ac8805b9c95.jpg)
 
 Depleted in the creature department Pang Ming had an answer that served 2 purposes - as a blocker and removal. A well timed Moment of Peace saw the advantage lost as it failed to deal combat damage to a 3/3 Wild Mongrel. An Aven Windreader finally came out to offer some protection, but an Overrun handed Pang Ming the game as Egidio had tapped out and couldn't cast the Moment of Peace. 1-1.
 

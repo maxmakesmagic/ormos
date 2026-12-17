@@ -37,7 +37,7 @@ archive_source:
   sha256: d72b32d148af8214055812044c59aa83c4dadd8072d0501fc4189742fd8c9c85
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptny01/a896.jpg)*Outland vs. Antarctica*
+![](https://i.ormos.uk/fc/18/fc18167a34f0da3e29fd7c6908cb4060d1679b37c66b005c170960b62ab6db24.jpg)*Outland vs. Antarctica*
 
 There are a lot of good teams at 3-2 and some good players are going to be disappointed as loss #3 eliminates them from the tournament. With 142 teams of 3 players each, this is the largest Pro Tour of all time and no matter what your little coach may have told you, not everyone can be a winner.
 
@@ -55,7 +55,7 @@ Dan O and Jocumsen were trading damage fairly evenly during their own second gam
 
 Steve O came out aggressively in game 2, but Nitter slowed him down with a pair of Recoils (the second of which sent Silver Drake to the graveyard) and then Vodalian Serpent forced his Voice of All (set to blue) to play defense. Steve's hand was empty and Nitter Probed to look for a way to bust through, but he couldn't find any way to press his advantage. Soon Steve had drawn into a second Silver Drake and then a Sawtooth Loon. The Loon allowed Steve to dig into is deck for good cards while cycling lands to the bottom. Nitter could not deal with all the fliers Steve found and suddenly the overall match was all square.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptny01/a895.jpg)*Team Outland*
+![](https://i.ormos.uk/24/02/2402b8677015508dcf112990d75ece5f25aa13619f0a6ef53b35bef2b2f43a65.jpg)*Team Outland*
 
 Everything came down to the third game between Jocumsen and Dan OMS. They traded creatures for a few turns and then Dan sacrificed Morgue Toad to bust out a turn 5 Tsabo Tavoc! Jocumsen had the answer: Rushing River sent Tsabo home for at least a turn and provided Jocumsen with the possibility of playing Nemata, but Dan used Hypnotic Cloud to clear out Jocumsen's hand (which had Nemata). Jocumsen did have board advantage, though, and continued beating down with Amphibious Kavu and Living Airship. Dan had his second Terminate ready to take out the Airship, but he didn't have the land to replay Tsabo and Jocumsen kept drawing creatures off the top - first Nomadic Elf and then Thornscape Apprentice. The tapper could have sent Antarctica home, but Dan had spectacular sideboard technology ready: Juntu Stakes. Jocumsen answered back with yet another potential knockout punch: Obsidian Acolyte. Dan had no choice but to hope Jocumsen missed the fact that Nomadic Elf gave Jocumsen one more white mana than was obvious and so Dan tried double-blocking an Amphibious Kavu with two black creatures. They both went to the graveyard while Dan's brother Steve looked on and just shook his head, knowing that Dan had no choice, but disappointed that Jocumsen saw it. Dan's Halam Djinn gave him one red blocker, but it just wasn't enough.
 

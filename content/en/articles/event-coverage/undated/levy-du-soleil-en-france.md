@@ -50,7 +50,7 @@ render_recovery:
 ## 2013 World Magic Cup
 
   
-![](http://wotc-magic-migration.bkomdev.com/sites/wotc-magic-migration.bkomdev.com/files/image_legacy_migration/mtg/images/daily/events/wmc13/trophy.jpg)
+![](https://i.ormos.uk/b2/e5/b2e5162ba7749597f2735e481b3530767d109de05f108fdca83cdb90a4ededca.jpg)
 
 With a thrilling comeback rarely seen at this level of competition, France returned to the forefront of **Magic**'s international stage by defeating Hungary in the finals of the World **Magic** Cup.
 
@@ -106,7 +106,7 @@ Hungary, 2-1
 
 **France, 2-1**
 
-<table><tbody><tr><td><a href="https://www.facebook.com/media/set/?set=a.10153059868125307.1073741842.201120755306&amp;type=1"><img src="http://wotc-magic-migration.bkomdev.com/sites/wotc-magic-migration.bkomdev.com/files/image_legacy_migration/mtg/images/daily/events/wc13/ww_facebook.jpg"></a></td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td><a href="https://www.facebook.com/media/set/?set=a.10153059868125307.1073741842.201120755306&amp;type=1"><img src="https://i.ormos.uk/dc/24/dc245e204e1de1bf495cbf8e8681960b9cf8909b16723d3e5d16e4919e6441b3.jpg"></a></td>&#10;		</tr></tbody></table>
 
   
 

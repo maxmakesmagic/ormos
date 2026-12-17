@@ -173,7 +173,7 @@ So why bother discussing the standings at all? Several of the players at the top
 
 So let us examine the current top 10 in the Player of the Year race:
 
-![](http://www.wizards.com/sideboard/images/PTNOR01/650.jpg)
+![](https://i.ormos.uk/e2/f9/e2f9b35c498c87d1e59b8e013d1278fb63920e236d80eb9beeb6f60aacb73fae.jpg)
 
 **1) Kai Budde, 67 points.** Budde has won both Pro Tours this season and Grand Prix-London. He also finished second in GP-Biarritz, maintaining a near-perfect record. Budde does not need to do much more in order to win the title, but you can be sure he'll continue to post top tournament finishes anyway.
 
@@ -189,7 +189,7 @@ So let us examine the current top 10 in the Player of the Year race:
 
 **7) Alex Shvartsman, 23 points.** Like Nassif, I earned the major chunk of my points at PT-NY, adding a generous sprinkle of GP points and a Day 2 New Orleans finish to get here. With several more GPs over the course of the next month and a half, my goal is to enter Pro Tour-San Diego as one of the top 5.
 
-**![](http://www.wizards.com/sideboard/images/GPATL01/899.jpg)8) Andrew Johnson, 22 points.** Member of the new CMU, he too enjoyed a solid PT-NY finish and then a number of good Grand Prix results culminating in 2nd place at GP-Atlanta to get here. Johnson has been working harder than almost anyone has on preparing for Pro Tour: San Diego. If his preparation pays off, he could make a major bid at the top North American player in the standings.
+**![](https://i.ormos.uk/2e/44/2e446ed14d1f03507ab9fa3400d9131809189aaf629f21bb00ac658e11eabd37.jpg)8) Andrew Johnson, 22 points.** Member of the new CMU, he too enjoyed a solid PT-NY finish and then a number of good Grand Prix results culminating in 2nd place at GP-Atlanta to get here. Johnson has been working harder than almost anyone has on preparing for Pro Tour: San Diego. If his preparation pays off, he could make a major bid at the top North American player in the standings.
 
 **9) Brian Hegstad, 21 points.** ABU has not been doing quite as well this season as it did over the course of the last one, but Hegstad is keeping their name in the spotlight. One of the major young talents to emerge on the Pro Tour scene last year, Hegstad is still learning from his teammates and opponents, and keeps getting better and better. He too has the right stuff to stay at the top.
 

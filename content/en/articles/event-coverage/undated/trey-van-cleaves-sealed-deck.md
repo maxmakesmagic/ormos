@@ -44,7 +44,7 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPVIE01/966.jpg)*Trey Van Cleave*
+![](https://i.ormos.uk/95/44/9544cfd6ec228ab72d76449df4f78139b54383fb398045de4f2e82e3349c1fc9.jpg)*Trey Van Cleave*
 
 As the winner of the most recent Grand Prix in Europe, Trey was obviously hoping to continue his hot streak. Oslo was the third Grand Prix that he has won, and he has a host of other top eight performances as well. His preference is for aggressive sealed decks as a rule. In Cologne his card-pool was pretty bad, but he still achieved a record with no losses and one draw on the first day by including lots of one and two casting-cost creatures.
 

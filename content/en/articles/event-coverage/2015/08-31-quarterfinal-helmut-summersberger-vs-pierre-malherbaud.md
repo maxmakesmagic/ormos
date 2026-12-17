@@ -76,7 +76,7 @@ Helmut 1 - Pierre 1
 
 ### Game 3
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPLON01/a883.jpg)*Helmut Summersbergerd*
+![](https://i.ormos.uk/14/6d/146d36501991c9baa1905e91e592930726ecc501cad0c5148259166e5ad1dba7.jpg)*Helmut Summersbergerd*
 
 Both players kept their opening hands in game three and the game got off to a lot faster start with two Lay of the Land from Pierre and a Ravenous Rat from Helmut. With nothing to lose, Pierre went for the jugular with a early Destructive Flow which left Helmut in an apparently weak position consider his land at the time consisted of two non basics and an Island. Helmut instead chose to return the Rats to his hand with Repulse and replay them the following turn. Pierre continues his aggressive tact this game with a 4/5 Emblazoned Golem. Helmut does not seem worried by this and on his next turn calmly played a Mask of Intolerance which combined with the Rats allowed him to keep pace with the damage being dealt by the Golem. This was not a concern for long, however, as the Golem was killed with Malice the next turn.
 

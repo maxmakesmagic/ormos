@@ -44,7 +44,7 @@ archive_source:
   sha256: ff9a9b6e7ad848d212abc4184e025e3e9e52b05a0f953061bd56fad79e6ca343
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GERNAT01/PIC00007.jpg)*Daniel Zink, 2001 German National Champion*
+![](https://i.ormos.uk/05/e9/05e9205c48105fab18b1dbd48354a0510f83a49c8702c0274816a8858e8da15b.jpg)*Daniel Zink, 2001 German National Champion*
 
 "This is just great. I don't know what to say," Daniel Zink says, just shaking his head, too overwhelmed to speak. After five games against the Magic veteran Stephan Valkyser, the 16-year-old player could bring the National Champion title home to Bochum.
 

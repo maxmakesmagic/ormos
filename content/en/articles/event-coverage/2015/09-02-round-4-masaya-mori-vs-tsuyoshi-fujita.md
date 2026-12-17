@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkob01/962.jpg)*Masaya Mori vs. Tsuyoshi Fujita*
+![](https://i.ormos.uk/11/d6/11d63dc0cb278b7f074c800b76c2b151f077a02ed6c684a8945835a7e3462d26.jpg)*Masaya Mori vs. Tsuyoshi Fujita*
 
 Round 4 is always Go Time for Feature Matches, because that's when the heavyweights who have spent three rounds resting on their byes are forced into the thick of competition. Grand Prix -- Kobe proved to be no exception. As soon as the pairings were posted, Pro Tour -- Tokyo finalist Tsuyoshi Fujita could be heard screaming his ill-fortune across the hall. He'd been paired against two-time APAC Champion Masaya Mori.
 
@@ -63,7 +63,7 @@ He made a Sunscape Familiar that did a fine job of blunting the force of Fujita'
 
 Mori still played passive. Fujita brought a discard-kicked Thunderscape Battlemage. Mori responded with Fact or Fiction, getting Fertile Ground, island and Evasive Action over Fact or Fiction and Collective Restraint. He ditched the Ground and Reviving Vapors, then calmly untapped and played the second Restraint from his hand.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkob01/963.jpg)*Tsuyoshi Fujita*
+![](https://i.ormos.uk/24/eb/24eb74ea9791044bf45128870f113b6b33b308baae618c77f4a5ab7a10aa2791.jpg)*Tsuyoshi Fujita*
 
 Fujita kicked up his Thunderscape, knowing Mori had the answer in Evasive Action, but needing to press his countermagic. He watched as Mori pulled four cards with Allied Strategies before handing him the turn again. Fujita tried a third Thunderscape Battlemage, but again Mori had Evasive Action. He untapped into a mountain and a second Strategies. Fujita sighed.
 
@@ -75,7 +75,7 @@ Both players had early acceleration in game two, Mori with Fertile Ground and Fu
 
 Fujita tried for the fences early with Blazing Specter, but Mori had Evasive Action. Mori untapped and kicked up a surprising Thornscape Battlemage that took down the Familiar and stood in the way of the Titan.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkob01/964.jpg)*Masaya Mori*
+![](https://i.ormos.uk/3d/5c/3d5c71165733576bdb980272eab15e67a3f349685c304164793040a138873eff.jpg)*Masaya Mori*
 
 Unfortunately for Mori, Fujita was bringing the fight to a different front. Blazing Specter soared overhead. Mori played Fact or Fiction to protect the two cards in his hand. Fujita split the cards as he turned them over: Questing Phelddagrif in one pile and island, swamp, Elfhame Palace and Sunscape Familiar in the other. He took the pile of four and lost the Palace to the Specter.
 

@@ -191,7 +191,7 @@ You've seen them before. We've seen them before. In fact, they've even played ea
   
   
 
-[![](http://magic.wizards.com/sites/mtg/files/images/hero/rd11_fm_hero_0.jpg)](/en/articles/feature/2014/06-29-round-11-mikael-magnusson-vs-timothee-simonot) 
+[![](https://i.ormos.uk/ee/9e/ee9e59f7b9ea4f148cba059b9e9113592c6da358dd8a8e07e0c5db33fdc1d954.jpg)](/en/articles/feature/2014/06-29-round-11-mikael-magnusson-vs-timothee-simonot) 
 
 [Article](/en/articles/feature/2014/06-29-round-11-mikael-magnusson-vs-timothee-simonot) June 29, 2014 
 
@@ -306,7 +306,7 @@ Although the pressure isn't as high this early in the tournaments as in the "win
 
 Out of the massive number of 1,147, just four players managed to escape the carnage of the first nine rounds with unblemished records of 9-0. And here are there decks! ...
 
-[![](http://magic.wizards.com/sites/mtg/files/images/hero/qq2_hero_14.jpg)](/en/articles/feature/2014/06-28-quick-questions-2) 
+[![](https://i.ormos.uk/5a/18/5a18a1ca3bc42450f99acad6ca904b1e9d49f6cbe96cc2998b4f59826e065577.jpg)](/en/articles/feature/2014/06-28-quick-questions-2) 
 
 [Article](/en/articles/feature/2014/06-28-quick-questions-2) June 28, 2014 
 
@@ -326,7 +326,7 @@ What's the best card in your deck?Andrea Mengucci: Doomwake Giant. I'm playing a
 
 After this weekend, people will only be able to play in two more events in the 20132014 Professional Point Season. There's the big showdown at Pro Tour Magic 2015 in Portland, Oregon, of course,...
 
-[![](http://magic.wizards.com/sites/mtg/files/images/hero/qq1_hero_8.jpg)](/en/articles/feature/2014/06-28-quick-questions-1) 
+[![](https://i.ormos.uk/14/85/1485bd49b25a465de5d4372e24a36b4f73a29956b3dd269571b6bc28dba1a56b.jpg)](/en/articles/feature/2014/06-28-quick-questions-1) 
 
 [Article](/en/articles/feature/2014/06-28-quick-questions-1) June 28, 2014 
 
@@ -900,7 +900,7 @@ Select a Deck
 
 ## TOP 8 PLAYERS
 
-![](http://magic.wizards.com/sites/mtg/files/images/featured/t8_dezani_4.jpg)
+![](https://i.ormos.uk/88/b9/88b9317543744178a67d0d9cd894881aaf1511468f9fbe992e26fe82e02ae667.jpg)
 
 1st Place $4,000 
 
@@ -908,7 +908,7 @@ Jérémy Dezani
 
 [See Profile](https://web.archive.org/web/20161103175650/http://magic.wizards.com/node/229686#7) 
 
-![](http://magic.wizards.com/sites/mtg/files/images/featured/t8_bohny_0.jpg)
+![](https://i.ormos.uk/90/94/9094664a63b3a3f2e96e107be083b017a835452d20f79447ecc2892785923824.jpg)
 
 2nd Place $2,700 
 
@@ -916,7 +916,7 @@ Nico Bohny
 
 [See Profile](https://web.archive.org/web/20161103175650/http://magic.wizards.com/node/229686#5) 
 
-![](http://magic.wizards.com/sites/mtg/files/images/featured/t8_carvalho_4.jpg)
+![](https://i.ormos.uk/9c/c0/9cc0bdfad185d54691fb3497ee6f169a4794c623166815f1281271d5929c712c.jpg)
 
 3rd Place $1,500 
 
@@ -924,7 +924,7 @@ Marcio Alexandre Pinto de Carvalho
 
 [See Profile](https://web.archive.org/web/20161103175650/http://magic.wizards.com/node/229686#3) 
 
-![](http://magic.wizards.com/sites/mtg/files/images/featured/t8_floch_4.jpg)
+![](https://i.ormos.uk/c9/3e/c93e15ad3174f4a7a98893e733dfdfca80cec526df0ba7b0329287cae234af33.jpg)
 
 4th Place $1,500 
 
@@ -932,7 +932,7 @@ IVAN FLOCH
 
 [See Profile](https://web.archive.org/web/20161103175650/http://magic.wizards.com/node/229686#1) 
 
-![](http://magic.wizards.com/sites/mtg/files/images/featured/t8_wellinger_0.jpg)
+![](https://i.ormos.uk/a4/11/a41148bddd92200a351f6be6ba6c94294e14d7b89089b4e0d4d2a39399dcaa58.jpg)
 
 5th Place $1,000 
 
@@ -940,7 +940,7 @@ Serafin Wellinger
 
 [See Profile](https://web.archive.org/web/20161103175650/http://magic.wizards.com/node/229686#8) 
 
-![](http://magic.wizards.com/sites/mtg/files/images/featured/t8_pestov_0.jpg)
+![](https://i.ormos.uk/93/10/9310bdf586973c770a9ebf50ce49b098ac41234d34162220f11e7852cbd874b7.jpg)
 
 6th Place $1,000 
 
@@ -948,7 +948,7 @@ Evgeny Pestov
 
 [See Profile](https://web.archive.org/web/20161103175650/http://magic.wizards.com/node/229686#4) 
 
-![](http://magic.wizards.com/sites/mtg/files/images/featured/t8_citino_0.jpg)
+![](https://i.ormos.uk/6f/8a/6f8a7aaf45abed497126f3c3e14e6e269f5c71099da9e1f3f1f04b07b990b1f3.jpg)
 
 7th Place $1,000 
 
@@ -956,7 +956,7 @@ Guido Citino
 
 [See Profile](https://web.archive.org/web/20161103175650/http://magic.wizards.com/node/229686#6) 
 
-![](http://magic.wizards.com/sites/mtg/files/images/featured/t8_simonot_0.jpg)
+![](https://i.ormos.uk/90/8a/908a413aa614b455d70a7781e5054538bb32615b7ecac5859b9ecf21fa05f6c3.jpg)
 
 8th Place $1,000 
 
@@ -1032,7 +1032,7 @@ These were the cards that shaped the tournament, that sparked discussions and we
 
 Throughout the weekend, we several times took a look at the Pro Point standings of some of the players in attendance and how their point totals may be affected by the event. Now it's time for a...
 
-[![](http://magic.wizards.com/sites/mtg/files/images/hero/finals_hero_28.jpg)](/en/articles/feature/2014/06-29-finals-nico-bohny-vs-2-jeremy-dezany) 
+[![](https://i.ormos.uk/36/14/36144ef39fe6f26871c73638206cd563e77bc34cba668179dd01b5d011253da5.jpg)](/en/articles/feature/2014/06-29-finals-nico-bohny-vs-2-jeremy-dezany) 
 
 [article GRAND PRIX MILAN 2014](/en/articles/feature/2014/06-29-finals-nico-bohny-vs-2-jeremy-dezany) June 29, 2014 
 
@@ -1092,7 +1092,7 @@ These are the decks that conquered the competition and took their players to the
 
 After many rounds of Swiss and some great games of Magic, the Top 8 for Grand Prix Milan is set! Learn more about this event’s Top 8 competitors, their history at the top tables, and more by...
 
-[![](http://magic.wizards.com/sites/mtg/files/images/hero/drafting_dezani_hero.jpg)](/en/articles/feature/2014/06-29-drafting-with-2-jeremy-dezani) 
+[![](https://i.ormos.uk/93/8b/938b76cdd39c817c878c61724764ed3dc7f7bdfcd1df7afc37757895f5d75d6b.jpg)](/en/articles/feature/2014/06-29-drafting-with-2-jeremy-dezani) 
 
 [article GRAND PRIX MILAN 2014](/en/articles/feature/2014/06-29-drafting-with-2-jeremy-dezani) June 29, 2014 
 
@@ -1112,7 +1112,7 @@ The No. 2-ranked player in the world Jérémy Dezani certainly didn't need to pr
 
 Yesterday we took a detailed look at the point totals of the various players who were looking to pick up additional Pro Points here at Grand Prix Milan to reach Gold (35 points) and Platinum (45...
 
-[![](http://magic.wizards.com/sites/mtg/files/images/hero/rd13_fm_hero_2.jpg)](/en/articles/feature/2014/06-29-round-13-mikael-magnusson-vs-nico-bohny) 
+[![](https://i.ormos.uk/d5/00/d500ede09c2e7f2094fc92797d6814c76ae805f1257326e844df49fa91195a63.jpg)](/en/articles/feature/2014/06-29-round-13-mikael-magnusson-vs-nico-bohny) 
 
 [article GRAND PRIX MILAN 2014](/en/articles/feature/2014/06-29-round-13-mikael-magnusson-vs-nico-bohny) June 29, 2014 
 
@@ -1122,7 +1122,7 @@ Yesterday we took a detailed look at the point totals of the various players who
 
 You've seen them before. We've seen them before. In fact, they've even played each other before. Up until last round Mikael Magnusson was the only player in the tournament still undefeated. The...
 
-[![](http://magic.wizards.com/sites/mtg/files/images/hero/rd11_fm_hero_0.jpg)](/en/articles/feature/2014/06-29-round-11-mikael-magnusson-vs-timothee-simonot) 
+[![](https://i.ormos.uk/ee/9e/ee9e59f7b9ea4f148cba059b9e9113592c6da358dd8a8e07e0c5db33fdc1d954.jpg)](/en/articles/feature/2014/06-29-round-11-mikael-magnusson-vs-timothee-simonot) 
 
 [article GRAND PRIX MILAN 2014](/en/articles/feature/2014/06-29-round-11-mikael-magnusson-vs-timothee-simonot) June 29, 2014 
 
@@ -1152,7 +1152,7 @@ In the battle of the 'manns, Patrick Dickmann met Wenzel Krautmann for a potenti
 
 With a Grand Prix title to his name and a win at last year's World Magic Cup, Timothée Simonot is a well established name on both the French and the European Magic scene. Let's put ourselves...
 
-[![](http://magic.wizards.com/sites/mtg/files/images/hero/battle_of_the_undefeated_hero2.jpg)](/en/articles/feature/2014/06-28-battle-of-the-undefeated) 
+[![](https://i.ormos.uk/11/a9/11a9ac7a4a7fde053dc6359ca32b69993b455c64bd57b587bdbe7191f5d9b6b7.jpg)](/en/articles/feature/2014/06-28-battle-of-the-undefeated) 
 
 [article GRAND PRIX MILAN 2014](/en/articles/feature/2014/06-28-battle-of-the-undefeated) June 28, 2014 
 
@@ -1182,7 +1182,7 @@ This morning, we posted the Sealed pool of a mystery player who is playing in th
 
 Out of the massive number of 1,147, just four players managed to escape the carnage of the first nine rounds with unblemished records of 9-0. And here are there decks! ...
 
-[![](http://magic.wizards.com/sites/mtg/files/images/hero/rd8_fm_hero_4.jpg)](/en/articles/feature/2014/06-28-round-8-frank-karsten-vs-nico-bohny) 
+[![](https://i.ormos.uk/a5/57/a557d67b3e0d03840d0e98bfb98be29fcc88f45f898a750b57341c85dd5ab44f.jpg)](/en/articles/feature/2014/06-28-round-8-frank-karsten-vs-nico-bohny) 
 
 [article GRAND PRIX MILAN 2014](/en/articles/feature/2014/06-28-round-8-frank-karsten-vs-nico-bohny) June 28, 2014 
 
@@ -1202,7 +1202,7 @@ Frank Karsten, the Dutch Hall of Famer, and Nico Bohny, the former top pro from 
 
 These players both had made it to the Top 8 of a Pro Tour in the 2013–2014 season, but while Andrea Mengucci's Top 8 at Pro Tour Journey into Nyx was his first major finish, for Guillaume...
 
-[![](http://magic.wizards.com/sites/mtg/files/images/hero/qq2_hero_14.jpg)](/en/articles/feature/2014/06-28-quick-questions-2) 
+[![](https://i.ormos.uk/5a/18/5a18a1ca3bc42450f99acad6ca904b1e9d49f6cbe96cc2998b4f59826e065577.jpg)](/en/articles/feature/2014/06-28-quick-questions-2) 
 
 [article GRAND PRIX MILAN 2014](/en/articles/feature/2014/06-28-quick-questions-2) June 28, 2014 
 
@@ -1232,7 +1232,7 @@ Although the pressure isn't as high this early in the tournaments as in the "win
 
 After this weekend, people will only be able to play in two more events in the 2013–2014 Professional Point Season. There's the big showdown at Pro Tour Magic 2015 in Portland, Oregon, of...
 
-[![](http://magic.wizards.com/sites/mtg/files/images/hero/qq1_hero_8.jpg)](/en/articles/feature/2014/06-28-quick-questions-1) 
+[![](https://i.ormos.uk/14/85/1485bd49b25a465de5d4372e24a36b4f73a29956b3dd269571b6bc28dba1a56b.jpg)](/en/articles/feature/2014/06-28-quick-questions-1) 
 
 [article GRAND PRIX MILAN 2014](/en/articles/feature/2014/06-28-quick-questions-1) June 28, 2014 
 

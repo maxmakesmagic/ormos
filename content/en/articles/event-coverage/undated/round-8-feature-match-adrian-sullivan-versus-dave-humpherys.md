@@ -37,7 +37,7 @@ archive_source:
   sha256: 170eb9baa9965f30444d2738864603a449c2d05aa78475ea5e79d988a89751a9
 render_recovery: []
 ---
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/USNAT01/828.jpg)*Adrian Sullivan versus Dave Humpherys*
+![](https://i.ormos.uk/f4/2f/f42fb61f4b4fe28116dcc3c77ea23b1730e836594fb89806be587b715ff33ceb.jpg)*Adrian Sullivan versus Dave Humpherys*
 
 This match featured two very different styles of players. Adrian plays at a very hyperactive speed making his decisions instantaneously, and giving his opponent evil looks during their turn. Dave plays a conservative style, taking his time to thoroughly think out the turns. The deck match up was interesting as it pitted Adrian's Magpie Blue versus The Your Move Games's CounterRebel deck.
 
@@ -47,7 +47,7 @@ Adrian won the toss and elected to play first. The game started uneventfully as 
 
 Fearing nothing, Dave Last Breathed the bird and sent his rebels to lower Adrian's life. Adrian cast Magpie number 2 and after a couple of Counterspells the Bird was in play. Dave then proceeded to cast another Falcon so it could chump the Bird and that is exactly what it did. Adrian had more to cast though and a Temporal Adept entered the fray. Dave searched up a Lin Sivvi and things were still looking pretty good for the YMG star. The Magpie attacked again and yet another Falcon died for the common cause. Humpherys searched out a pair of Defiant Vanguards, and had his Lin Sivvi bounced back to his hand.
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/USNAT01/835.jpg)*Dave Humpherys*
+![](https://i.ormos.uk/e5/53/e553a22e70ce9e1300344fb0ee26e9e2239f67d6374009d234e6ccd8398dd6d2.jpg)*Dave Humpherys*
 
 Lin gets recast on Dave's turn and his men tap and attack. Adrian sends again with the Magpie and is able to draw some cards, while bouncing the Lin. A Sky Marshal comes to play for a bit and it gets bounced back. The cards that Adrian was drawing as well as Dave only able to really get one key spell through a turn made things bad for The Hump. A couple turns later two Mahamoti Djinns are on Adrian's side and the first game is his.
 
@@ -57,7 +57,7 @@ Sullivan 1 Humpherys 0
 
 This game didn't start ideally for Dave, he started with two Adarkar Wastes and took 2 damage to cast a Meddling Mage naming Repulse. Adrian played some manipulation spell, and said go with his two islands. Dave missed his land drop on turn 3 and just sent in the Mage. Adrian played a major threat card on his turn in the way of a Temporal Adept. Dave took more pain to counter that one. Dave drew a third land played it sent his Mage and said go. Adrian seeing an advantage busted out a Thieving Magpie, which Humpherys responded with an Absorb. Sullivan was ready for his and Misdirectioned it. Dave untapped and went to Last Breath the Magpie but another Misdirection saw his Meddling Mage removed from the game.
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/USNAT01/836.jpg)*Adrian Sullivan*
+![](https://i.ormos.uk/e6/92/e6920f85fb6e4f0f55082f59ece270996af0cf3f47989606e2cae5a2ff93d9ad.jpg)*Adrian Sullivan*
 
 The game was all down hill from this point on. A second Last Breath killed the first Magpie but the Magpie's brother came out to seek vengeance. Vengeance was had, although Humpherys was able to cast a couple of Meddling Mages, The third and fourth Magpies came out and the game looked terrible. A Wrath of God was met with a counter and that was the end. The game ended with Dave with only lands as permanents, and two cards (both Meddling Mages), and Adrian attacking with three Magpies and 7 cards in hand.
 

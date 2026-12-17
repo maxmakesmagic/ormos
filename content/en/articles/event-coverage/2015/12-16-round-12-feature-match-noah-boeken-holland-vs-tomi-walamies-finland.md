@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *By Kim Eikefet* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPHEL00/155.jpg)
+![](https://i.ormos.uk/35/6b/356b45c33b56b9d4bb8c059ad159306bbce4cac19188a7ebf87899d8fce69ee3.jpg)
 
 In the twelfth round, Noah Boeken from the Netherlands faced Tomi Walamies from Finland. The two players were both at 28 points and needed one more win to make the top 8. 
 

@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *By Jamielynn* 
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/GPFLO00/189.jpg)
+![](https://i.ormos.uk/1b/a3/1ba37c062e9b0d9427360c18497947893e83db6ee4638515ca5a2b541e0b217e.jpg)
 
 I had the pleasure of covering Benedikt Klauser's match yet again today. Not surprisingly he is still playing Trix and he is still winning. Klauser is matched up against Martin Zuercher who was one the dozen players from Switzerland competing today. He made top 16 at 1999 GP Milan and came to GP Florence for the "top players and the prize money." He's "absolutely happy" with his top four as he only planned on making top 32. Zuercher was playing Trix as well. 
 

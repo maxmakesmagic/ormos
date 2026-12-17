@@ -39,7 +39,7 @@ render_recovery: []
 ---
 *by Josh Bennett* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/APAC00/images/PortNg.jpg) Teddy Ng made Top Eight at last years Asian-Pacific Championships. His opponent this round is Indonesia's Joey Siagian. A relative unknown, Joey is 5-0 with no byes. His deck is an absolute powerhouse. 
+![](https://i.ormos.uk/8e/e6/8ee6a70a2c7ce51c5211c176ba5db633115ed79470df28c2095ad4487448059f.jpg) Teddy Ng made Top Eight at last years Asian-Pacific Championships. His opponent this round is Indonesia's Joey Siagian. A relative unknown, Joey is 5-0 with no byes. His deck is an absolute powerhouse. 
 
 After trading early plays, the board stabilized with Ng's Razorfoot Griffin holding off Siagian's Slingshot Goblin and Mire Kavu since he had no Swamps. Siagian Probed, finding one. He attacked with the Kavu. Ng removed it with Malice. Next turn he tapped out for Bog Down and Crimson Acolyte. 
 

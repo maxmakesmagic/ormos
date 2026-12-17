@@ -37,7 +37,7 @@ archive_source:
   sha256: a880a6b3139aaa9e5eae0f99ce055e882c88232c5700ffa4c5473ca328bb928e
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gprio01/930.jpg)*Ricardo de Barros*
+![](https://i.ormos.uk/a1/96/a1968de0aecc5bc1f76dcd97285d7a17d5ad24d1ca3a626a5322c73a08b268ac.jpg)*Ricardo de Barros*
 
 Ricardo must be really tired since he had no byes and fought his way to a 8-2 result so far. Besides the obvious struggle for the Top 8 places these two are also fighting for top honors amongst the flagged players. The round started and they traded good luck wishes and let the Brazilian friendly banter begin.
 
@@ -63,7 +63,7 @@ He still opened up with a Tidal Visionary on his first turn and started swinging
 
 Ricardo bounced back by playing another Plains and a Benalish Trapper that was taken out by a Plague Spores that also took out the lonely Plains. But Barros had more Plains coming and he played another. All that Santos could muster was a Hunting Drake and his opponent again showed the defensive nature of his deck by playing a kicked Ardent Soldier.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gprio01/931.jpg)*Rafael dos Santos*
+![](https://i.ormos.uk/59/e9/59e943123f2ed0bb0ae69215389d2c1278d4fa2ca1ca5c2c5339d9dc38bc0b85.jpg)*Rafael dos Santos*
 
 That Soldier soon found a friend called Benalish Heralds, the better to help Ricardo recover from the mulligan's card disadvantage. Thankfully the Heralds are big or it would have been an excellent target for the Magma Burst that instead burned the Visionary and Soldier. Size didn't matter, however, when he was Terminated a few turns later before he could influence the game.
 

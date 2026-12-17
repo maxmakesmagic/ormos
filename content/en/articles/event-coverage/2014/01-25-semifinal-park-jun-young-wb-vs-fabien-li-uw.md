@@ -50,7 +50,7 @@ By turn four of game one, both players had [Wingsteed Rider](https://web.archive
 
 Park then stole the lead for a brief moment with [Blood-Toll Harpy](https://web.archive.org/web/20140125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood-Toll+Harpy) and [Cavern Lampad](https://web.archive.org/web/20140125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cavern+Lampad) on his Rider, but Fabien had [Voyage's End](https://web.archive.org/web/20140125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voyage%27s+End), [Wavecrash Triton](https://web.archive.org/web/20140125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wavecrash+Triton) and [Favored Hoplite](https://web.archive.org/web/20140125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Favored+Hoplite) to get back in the game.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpkl14/s_park.jpg)
+![](https://i.ormos.uk/87/3f/873f75707f8b6de3f4f625e9ffcf21728d32e0f1d683d8a8c81675551798c917.jpg)
 
 *Park Jun Young*
 
@@ -64,7 +64,7 @@ Park also had an answer for [Hundred-Handed One](https://web.archive.org/web/201
 
 In the end though, the Park's sheer board presence was sufficient to win out.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpkl14/s_li.jpg)
+![](https://i.ormos.uk/3b/21/3b21ff3b1380f2bce75bbb43b6e7db003a0138ec9fd630731556e137ac69d0db.jpg)
 
 *Fabien Li*
 

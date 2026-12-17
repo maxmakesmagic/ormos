@@ -39,7 +39,7 @@ render_recovery: []
 ---
 *by Kim Eikefet* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTCHI00/905.jpg)
+![](https://i.ormos.uk/32/5a/325a1ec712a4b706c9066f3a27c63b9065b297c29328b383dad480048e432f59.jpg)
 
 In the last round of the first day of 2000 Pro Tour Chicago, Magic great Jon Finkel was paired up against Mike Pustilnik. Both players were undefeated, both players were sporting Fires of Yavimaya decks, and both players were looking to get that perfect 7-0 record going into day two. 
 
@@ -51,7 +51,7 @@ Mike got off to a pretty fast start. He cast a turn one Llanowar Elves, turn two
 
 However, Pustilnik ran into mana problems. He had missed his fourth land drop, and he failed to draw that all-important fourth land he needed to be able to play his rather important five casting cost spells. Instead, he had to put regeneration shields on his Boas and attack with his creatures, and he got Finkel down to eight life before a Finkel dropped a Saproling Burst. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTCHI00/907.jpg)
+![](https://i.ormos.uk/6b/85/6b85ba51e4d73f03a9ae3cf2726ecf4aa1f7e97b70230b9c34e08b19cd5e7c9e.jpg)
 
 Finally, Pustilnik drew something that he could actually play, and he summoned a Blastoderm. But during his end of turn step, Finkel made a token that became 5/5 during his own turn. He then attacked, Pustilnik triple blocked with two Chimeric Idols and the Blastoderm, and the Blastoderm went to the graveyard. Finkel then cast Ancient Hydra and shot Pustilnik's Llanowar Elves, putting him even further away from the crucial five mana. 
 
@@ -59,7 +59,7 @@ In order to shoot the Elves, Finkel had to tap out, so Pustilnik took the opport
 
 Pustilnik, now on the defensive, drew a Llanowar Elves and played it. He then passed priority to Finkel, who untapped and played Fires of Yavimaya and then a Saproling Burst. Removing three counters, he made three 4/4 tokens before attacking with the tokens, the other 2/2 token and the Kavu Chameleon. Pustilnik put a regeneration shield on his Boa, and then he activated his two Chimeric Idols and blocked the Chameleon and two tokens. Before damage, Finkel sacrificed his Fires of Yavimaya to save the 2/2 token and to kill the Idol blocking it. Still, Pustilnik was down to six life, and things looked bad for him. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTCHI00/906.jpg)
+![](https://i.ormos.uk/8a/fc/8afcb73bf203b723e59604e7d39734bce9cf620170a3e8ec3342efd1e96c52a8.jpg)
 
 But during his ninth turn, Pustilnik drew a fourth land. He immediately played it and dropped a Saproling Burst, which effectively saved him from Finkel's attack. Finkel just cast a River Boa and passed priority. Pustilnik then drew a fifth land, a Brushland, and he cast a River Boa before giving Finkel another turn. 
 
@@ -79,7 +79,7 @@ Finally, Finkel drew a fourth land, and with five mana available, he cast Saprol
 
 Finkel 1 - Pustilnik 1 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTCHI00/908.jpg)**Game 3** 
+![](https://i.ormos.uk/e8/0f/e80fef7463a3f7c2cd45c1ec14943c53d50169e0b50f5c729d3403aecc58a0f9.jpg)**Game 3** 
 
 Mike got to play first in the third game, and he kept a hand consisting of a Rishadan Port, a Forest, a Mountain, a Brushland, an Aura Mutation, a Kavu Titan and a Saproling Burst. Jon kept his hand as well, which consisted of a forest, a mountain, a Birds of Paradise, a River Boa, a Fires of Yavimaya, a Saproling Burst and a Tangle. 
 

@@ -37,7 +37,7 @@ archive_source:
   sha256: cfaa5cb01200e9fefd32f544be4952648d7c9d52f9da58a7e70aa4859763a464
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ausnat01/920.jpg)
+![](https://i.ormos.uk/ea/39/ea39baae81b611fa81373240146245fb00367e86d6f5abe4ea837a58b9d1eb29.jpg)
 
 After gaining a spot on the Australian National Team Wei Ren Khoo playing blue/white control squared off against Cael McGann playing Fires to determine who would be placed 3rd and 4th respectively. With all the stress lifted from qualifying both players seemed more relaxed in this matchup. Needless to say the competitive natures and will to win was still present. 
 
@@ -47,7 +47,7 @@ A Fires versus Blue/ White control matchup tends to favor the control deck, yet 
 
 **Game 2**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ausnat01/919.jpg)
+![](https://i.ormos.uk/c5/ab/c5ab6c601280d5d0537a90217cd280b9433b2d4dea76604f04816a7e850569bb.jpg)
 
 Game two was a different story and very one-sided game. With an amazing draw Cael made short work of Khoo. A first turn Elf was followed by a second turn Fires, a third turn bird helped play a fourth turn Ku Chameleon with haste thanks to Fires. Cael's fifth turn saw another Kavu Chameleon enter play. With a handful of counters and no way to stop the onslaught, Khoo gracefully conceded.
 

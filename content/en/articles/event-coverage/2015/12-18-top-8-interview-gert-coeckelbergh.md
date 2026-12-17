@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *By Mark Wraith*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/EURO00/Images/345.JPG)
+![](https://i.ormos.uk/b0/b6/b0b6652679946158f9f6b324559f46fbd53b5027fbc2c34d03ae150bad3e91aa.jpg)
 
 Gert Coeckelbergh's main ambition coming into this tournament was to qualify for the World Championship, and he's already done that. Tomorrow he'll find out if he can go that step further and win the European Championships. He was disappointed to finish in fifth place at his National Championship, narrowly missing out on the Worlds Team.
 

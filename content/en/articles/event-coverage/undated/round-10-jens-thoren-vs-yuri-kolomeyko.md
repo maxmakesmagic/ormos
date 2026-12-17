@@ -37,7 +37,7 @@ archive_source:
   sha256: 7106c3bdc5ec3f273cb33e8832aaf369f0e4fd1d6c8cc799f81144ae50c606d2
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPVIE01/907.jpg)*Jens Thorén vs. Yuri Kolomeyko*
+![](https://i.ormos.uk/97/d3/97d3f76dd9b7be91786699e441a02dd8a1d72489d234bcf208007a77b6f5764a.jpg)*Jens Thorén vs. Yuri Kolomeyko*
 
 Both Jens and Yuri are at 7-2 at the start of this round. While Jens started off the day fighting for the points, Yuri had an easy time having a bye. Jens and Yuri both know each other's deck pretty well as they were sitting next to each other during the draft. Jens plays a G/W/u deck with some good creatures, the Basilisk and the Wind Chaser as the big finishers. Yuri plays a U/W deck with lots of fliers, and Persuasion can definitely be a game-breaker.
 
@@ -47,7 +47,7 @@ Jens decided to play after winning the dice roll. He started off with the origin
 
 Yuri tapped out to play Persuasion on the tapper, hence balancing the game a bit. Jens who didn't seem to worry about what just happened, put his creatures into the red zone. Yuri blocked the Hound with the Cephalid and activated its ability to find a solution for the game. Jens gave the Hound first strike, killing the Cephalid and Windreader took Yuri down to four. Jens checked Yuri's top card: Mystic Visionary, and Yuri played it out on his turn to chump the Hound with Seton's Desire on it. Thorén then played the Krosan Archer, trying to seal the game, knowing Yuri's top card is a Plains. However Yuri has an Aven Flock to block and survive for one more turn. Yuri drew a Hound, which both players knew would come.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPVIE01/908.jpg)*Jens Thorén*
+![](https://i.ormos.uk/44/42/44424084d647cde4774aafba278f31b6044a5a7641d581c34ab4ac1993aaadc8.jpg)*Jens Thorén*
 
 Yuri played out two more creatures, hoping to stabilize the game as Thorén plays his Elephant Ambush at the end of his turn. The Hound dies of blocking the Elephant. Thorén then plays a Visionary. Thorén has the Ambush in his graveyard but opting to play the big bad Basilisk during his turn instead, a definitely better call. As Yuri taps down the Basilisk during his next turn, Jens passes the turn. He then plays the elephant at the end of Yuri's next end of turn step from the graveyard to seal the game, and this time for sure as Yuri scoops up his card.
 
@@ -59,7 +59,7 @@ Kolomeyko decided to start the second game, kicking things off with an Auramance
 
 Thorén played the desire on the Basilisk during the next turn and attacked for the first damage, 20-14, he then took two damage back from Yuri's attacking creature. One more attack phase and the standing was at 14-14, as Jens' Basilisk repelled after being Seton's Desired. Yuri played the Scrivener taking back the Gallantry. Jens played out the Basilisk once again. Aven Snokeweaver joined the game. Jens discarded two cards on the Hound during his attack phase to get threshold, forcing Yuri to use the Embolden from the graveyard to save his must-block-the-Basilisk creatures. Thorén played the Windchaser trying to stabilize the situation as Yuri had an overwhelming number of creatures.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPVIE01/908.jpg)*Yuri Kolomeyko*
+![](https://i.ormos.uk/44/42/44424084d647cde4774aafba278f31b6044a5a7641d581c34ab4ac1993aaadc8.jpg)*Yuri Kolomeyko*
 
 With only ten minutes left on the round, Yuri played a Healer. Jens played one of his own immediately afterwards. Yuri at this moment had seventeen cards left in his library. There were many more creatures left in his deck and together with the Persuasion in his hand, he could actually pull off a win in this game, which would give him the quite important point of this round.
 

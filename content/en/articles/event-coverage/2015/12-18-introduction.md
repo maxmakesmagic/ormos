@@ -44,7 +44,7 @@ archive_source:
   sha256: 70a92f8cab4f289bb3bd2f62731792fb29341e50291b1858aeeb5a48b679bc01
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpbia01/a980.jpg)
+![](https://i.ormos.uk/54/40/5440e1417f8b80511599522446e685b3ef7f4a4128f647e4346ff2e946f8d707.jpg)
 
 For the last European Grand Prix of the season we saved a very special venue. Located on the Atlantic coast of France (more precisely in the southern corner of the Bay of Biscay), Biarritz stretched from a quiet fishing village to a fashionable resort favored by Napoleon III in the late nineteenth century and is now an unavoidable mainstay in any international surfing circuit.
 

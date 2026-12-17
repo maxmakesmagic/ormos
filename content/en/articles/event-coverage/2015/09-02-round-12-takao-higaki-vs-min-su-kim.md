@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkob01/877.jpg)*Takao Higaki*
+![](https://i.ormos.uk/21/f4/21f4dbbc5e129167c76245a967a80d2f364f9050db174d22601c1a698862f32c.jpg)*Takao Higaki*
 
 Next on the Feature Match menu today are Takao Higaki and Min-Su Kim. With records of 9-2, a loss here would put their Top 8 hopes in serious jeopardy. Kim won major prominence earlier this year by making it to the finals at Japan's Nationals this year. Higaki also came with a hot streak, earning a top 4 with Team Voice of Soul at Grand Prix: Yokohama.
 
@@ -71,7 +71,7 @@ Higaki would have none of that. After getting set back to 6 life, Higaki flung a
 
 Kim then hit the critical 6 mana threshold where he could return the Pyre Zombie to his hand and cast it. With his opponent at 5 life, Kim's hopes started to rise. However, the dawn was a false one. Higaki took the opportunity to Death Grasp for a searing ten points of damage, hauling Kim down to 4 and putting himself back to 14. Higaki but was brought back to 10 by the Rager and Zombie. The game would be Higaki's if he drew an Agenda or his fourth Death Grasp. Smoothly drawing an Agenda, he laid it on table and Kim conceded. Both sighed; the grueling game had finally ended.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkob01/876.jpg)*Min-Su Kim*
+![](https://i.ormos.uk/fc/5d/fc5dbf90f8975227dd6ca1524d3edeadaf9991fbfa3c9d7ab2928fc511be4756.jpg)*Min-Su Kim*
 
 Game two started with 18 minutes on the official clock, but a judge informed the table that there would be a time extension. Higaki sighed in relief, while Kim rocked his head back and forth in anxiety. The two took a short minute to sideboard and shuffle. Kim started and played the first card, a Phyrexian Rager, which was countered by Dromar's Charm. Higaki refused to counter a Shivan Zombie with his second Charm, but followed with a Ravenous Rats the following turn that nibbled away an Urza's Rage.
 

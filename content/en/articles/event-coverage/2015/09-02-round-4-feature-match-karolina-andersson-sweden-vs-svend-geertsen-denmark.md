@@ -44,7 +44,7 @@ archive_source:
   sha256: e736a5ea90c5ef48008c705808c04203f5e4feee063b0a887bab10f135f44cab
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPGOT01/975.jpg)*Svend Geertsen*
+![](https://i.ormos.uk/93/9c/939c9b5202358e330d04a0f48e993d11c7f785d8158b466a6bf6870fcf767514.jpg)*Svend Geertsen*
 
 In the fourth round of 2001 Grand Prix Gothenburg, the local player Karolina Andersson were undefeated through the first three rounds. She faced a rather well-known name in the Pro Tour circuit, Svend Geertsen from Denmark. Karolina had gone with red, blue and black, while Svend, who is known as a green lover, had chosen green, white and blue with a touch of red.
 
@@ -56,7 +56,7 @@ Unfortunately, Karolina failed to draw a third land, and so she did nothing but 
 
 Andersson 0 - Geertsen 1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPGOT01/974.jpg)*Karolina Andersson vs. Svend Geertsen*
+![](https://i.ormos.uk/7b/a2/7ba29fcda75d3b3cb4aa8aeb9486f6b01c0f78c82dd102d976916615f38dbf3a.jpg)*Karolina Andersson vs. Svend Geertsen*
 
 **Game 2**
 
@@ -66,7 +66,7 @@ Karolina played three lands, and then she got out a Slingshot Goblin. Svend drop
 
 This time though, her problem was that she just drew too much land. In the start, she managed to stay in the game by using the resources already in her hand. Karolina played an Urborg Emissary with kicker to bounce Svend's Samite Archer. She then made a mistake by forgetting about the Amphibious Kavu's self-pumping ability, however, she saved her attacking Emissary by using another Rushing River and then she bounced the Samite Archer once again. Both players missed her paying too much for it because of the Familiar, but it was pointed out to one of the judges, and Karolina got a warning for misrepresentation.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPGOT01/976.jpg)*Karolina Andersson*
+![](https://i.ormos.uk/eb/8e/eb8e91f1c71a7342c54800ad6e86fbeca402aa87fabe3d592990e9f6fc883067.jpg)*Karolina Andersson*
 
 After that, the game got a little messy. Karolina made some mistakes, and Svend made some mistakes - he tried to cast his Samite Archer without tapping blue mana, and so he had to play a Pincer Spider instead. That didn't alter the outcome of the match though. Karolina's lands caught up with her, and holding three lands in hand, she could do nothing but watch Svend add creature after creature to his army. She Agonizing Demised a Rooting Kavu, but that was not enough and she scooped.
 

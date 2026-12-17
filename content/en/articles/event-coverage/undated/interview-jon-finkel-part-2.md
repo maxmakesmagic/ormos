@@ -39,7 +39,7 @@ render_recovery: []
 ---
 ### 
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/MI00/772.jpg"><br><i>Best in the world: Finkel or Budde?</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/b5/77/b577c1cd90c5e3732a5d2b91b5c77db3a8a18742cc639d415fc153f6ae81af8c.jpg"><br><i>Best in the world: Finkel or Budde?</i></td></tr></tbody></table>
 
 **Sideboard:** Have you ever considered yourself to be the best **Magic** player in the world?  
 **Jon:** I think I was definitely the best **Magic** player in the world for some period of time. Probably 1998 to 2000 would be fair to say without trying to sound arrogant or anything like that. I had the best results of that period. Results are obviously the bottom line, and right now Kai is doing much better than I am, so at this point I would say he has a very strong claim to be the best player in the world.
@@ -50,7 +50,7 @@ render_recovery: []
 **Sideboard:** Well, Kai's behind by about $40,000 at this point.  
 **Jon:** Then he's a lot closer than he used to be. He hasn't played for as long as I have, so that does give him something in terms of being the best ever. I really don't know, in all honesty.
 
-![](http://www.wizards.com/sideboard/images/MI00/945.jpg)**Sideboard:** How does it feel to be classified as a **Magic** "poster boy"? You're mentioned in ads, and you were tapped for the Deckmaster set with Richard Garfield. Do you think there's any added pressure on you because of that? Even the average kid who just plays in his local card store and never goes to tournaments knows who Jon Finkel is. What does that mean to you?  
+![](https://i.ormos.uk/c9/df/c9df03d38a1e48596781d56706271fde03019a2d81ae48c249bc91dad668ac19.jpg)**Sideboard:** How does it feel to be classified as a **Magic** "poster boy"? You're mentioned in ads, and you were tapped for the Deckmaster set with Richard Garfield. Do you think there's any added pressure on you because of that? Even the average kid who just plays in his local card store and never goes to tournaments knows who Jon Finkel is. What does that mean to you?  
 **Jon:** There are times when it can be an issue, like when I'm at a tournament I feel like I have to be nice to people. I mean I like to be nice to people, but I'm not necessarily a social person, so I have to put in more effort. It's nice in some ways. I think most of the reason why I'm the poster boy, so to speak, is that my heyday was during the period when **Magic** was really exploding. I got very good at giving the answers that the Wizards people liked to hear (laughs). I said the right things about the game, and they were mostly true. I presented a relatively normal face to help debunk some of the stereotypes that **Magic** players often face. So is there any pressure? Yes, if I'm playing **Magic** I want to try to look nice and presentable, and act in a professional manner, but that's a good thing I think.
 
 **Sideboard:** When did that change? At 1998 Pro Tour-New York you had the dyed hair, and at Worlds 2000 you had a shirt and tie. Did you consciously decide to make that change at some point?
@@ -64,7 +64,7 @@ render_recovery: []
 **Sideboard:** Really? (laughs)  
 **Jon:** Well I don't think that's the reason he stopped, I mean there's a lot of reasons to stop smoking. I try my best to be nice to people, and to be friendly and to try and help out. I'll talk to kids or play against them and stuff like that. I don't think my personal life is in the spotlight enough that I have to act a certain way to set an example, because most of the time I'm just a normal person and no one really cares what I'm doing.
 
-![](http://www.wizards.com/sideboard/images/MI00/761.jpg)
+![](https://i.ormos.uk/dc/d6/dcd61482739f2669e0d835f71cbeccee440373b9100d8c65d38f9136ba6bb217.jpg)
 
 **Sideboard:** When you go to a Pro Tour, do you feel that you have to act differently than you normally would because you're around **Magic** players and a celebrity?
 
@@ -76,7 +76,7 @@ render_recovery: []
 **Sideboard:** Why do you think that is?  
 **Jon:** I really don't know. Just because he's good doesn't change how good I am or how well I'm going to do. If I'm good and he's better than I am, then that's fine. It's not like it's going to make me worse. I guess somewhere is the thought that if I practice I can become better, and maybe do better than he does.
 
-![](http://www.wizards.com/sideboard/images/Worlds2001/718.jpg)**Sideboard:** Are you saying that if you put in more effort you would do better, but you're choosing not to?  
+![](https://i.ormos.uk/80/29/8029f3b7f4404b32826de40d4fb4a8de19d612670a7755d3ae6cc46bf7a700a5.jpg)**Sideboard:** Are you saying that if you put in more effort you would do better, but you're choosing not to?  
 **Jon:** I don't know if I would do better or not, but it's something I think about. If I put in more effort I would definitely do better than I am now. I don't think I'd do ridiculously better, but preparation is obviously a strong part of the game. It's a very important part of the game, and it's a place where Kai has a definite advantage over me, and that's very relevant. I can say that if I put in effort I might do better than he would, but maybe I wouldn't. I really don't know, and the only way to find out is to put in that effort, and I don't know if I'm going to do that or not.
 
 **Sideboard:** Is there any reason you don't want to put in the effort?  

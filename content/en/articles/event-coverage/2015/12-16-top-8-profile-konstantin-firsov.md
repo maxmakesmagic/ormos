@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *By Alex Shvartsman* 
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/GPHEL00/150.jpg)
+![](https://i.ormos.uk/52/62/5262b39109938e9d5f68fb0ab538877bae5d4215e5f6eb8dd46ab526c10798ab.jpg)
 
 Very few players in this game can boast winning a National championship. Let alone twice. Let alone twice in a row. Firsov has been there, and done that. 
 

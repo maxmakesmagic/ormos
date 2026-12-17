@@ -44,7 +44,7 @@ archive_source:
   sha256: c09a933744a90f9742732ec12d621f6072b2133556e00942707e13fd9588c754
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPHEL00/161.jpg)
+![](https://i.ormos.uk/66/f7/66f75876a8fd48874c4a03aa66b5f9a46db4d3dbf9f7ecda4d7f1aa1dc327975.jpg)
 
 **Name:** Arto Hiltunen  
 **Age:** 24  

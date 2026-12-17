@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *By Matthew Vienneau* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPSYD00/877.jpg)
+![](https://i.ormos.uk/8d/f5/8df575d66d9173832f59d39973ba0eb514187908fb00224a5f8b78b1a439b84c.jpg)
 
 Dave Humpherys is known for many things but one thing about him that few people know is that he defeated Terry Borer in the first ever Pre-Release tournament in Toronto, Canada. The set was Ice Age and Dave fondly remembers beating Terry down with an Arctic Fox. 
 

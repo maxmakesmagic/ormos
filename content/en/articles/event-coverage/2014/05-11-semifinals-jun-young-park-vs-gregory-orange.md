@@ -54,7 +54,7 @@ Ramping lands and sculpting hands was Park's early plan in the first game, and O
 
 Eventually, Park tried for [Scapeshift](https://web.archive.org/web/20140511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scapeshift) but met [Remand](https://web.archive.org/web/20140511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Remand). Even with nine more mana avalable he passed on trying again until next turn when it met Orange's [Cryptic Command](https://web.archive.org/web/20140511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cryptic+Command) instead. Park fought the Command with [Remand](https://web.archive.org/web/20140511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Remand), and a second [Cryptic Command](https://web.archive.org/web/20140511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cryptic+Command) from Orange tried to force it through.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpmin14/sfpark.jpg)
+![](https://i.ormos.uk/aa/c5/aac5f98809f237f6170abe6a5a53331bd36e5e70792c77dc79f6330db1cfa3b9.jpg)
 
 *Jun Young Park put patience on display setting up his ultimate turns.*
 
@@ -68,7 +68,7 @@ This time, however, artifacts punctuated the quiet: [Relic of Progenitus](https:
 
 After protecting the Baloth Park began to beat down, the familiar alternative from his Quarterfinal victory. However, [Scapeshift](https://web.archive.org/web/20140511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scapeshift) was off the table for the Korean pro: Using [Cryptic Command](https://web.archive.org/web/20140511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cryptic+Command) to return Orange's [Spellskite](https://web.archive.org/web/20140511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spellskite) to hand, Park tried to [Scapeshift](https://web.archive.org/web/20140511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scapeshift) only to find [Counterflux](https://web.archive.org/web/20140511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterflux) in wait.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpmin14/sforange.jpg)
+![](https://i.ormos.uk/a1/51/a151fba69ae9de9f84dc31172930c36f5a10094af8db10731598c9618637a002.jpg)
 
 *Gregory Orange had patience of his own. It was answers he fell short on.*
 

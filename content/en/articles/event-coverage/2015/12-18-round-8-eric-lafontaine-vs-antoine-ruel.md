@@ -44,7 +44,7 @@ archive_source:
   sha256: cf7ced6e8c0e677b058dfa4924329019dfa06cc7e6d7a3079d22b6233a2fd1c0
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpbia01/a932.jpg)*Eric LaFontaine vs. Antoine Ruel*
+![](https://i.ormos.uk/ec/ee/ecee4d32019178848e1279e0df2ffe94606519f8fe8eceaa660d8070d23c17b3.jpg)*Eric LaFontaine vs. Antoine Ruel*
 
 The money round. The winner makes the second day; the loser gets to complain about his bad luck at the side events tomorrow. Not exactly the place you expect to find Worlds' Top 8 player Antoine Ruel, considered by many one of the top Limited players in Europe and even in the world. But his day has been long and difficult and he now has to face his compatriot Eric LaFontaine (debuting in the feature match area and on the Sideboard pages).
 
@@ -64,7 +64,7 @@ Antoine 1-0 Eric
 
 LaFontaine got the first creature in the small shape of a Frightcrawler while Ruel played a Werebear, Beloved Chaplain and Peeked into Eric's hand (taking note of the cards).
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpbia01/a937.jpg)*Eric LaFontaine*
+![](https://i.ormos.uk/3d/c2/3dc29fb20b3dcda4803c73c17c8b2b45431b8915c9022c6c82c1d788989d8427.jpg)*Eric LaFontaine*
 
 After trading a few blows Antoine tried to play an Aven Flock only to have it countered by a Rites of Refusal. Eric then killed the Werebear with a Patriarch's Desire. If his plan was to keep Antoine's flyers out of the table he was in trouble because on the next turn an Aven Windreader came into play.
 
@@ -86,7 +86,7 @@ Antoine 1-1 Eric.
 
 A Fledging Imp from Eric's side was the first to enter the table and the Red Zone. Ruel immediately stopped it with a Krosan Archers before taking a Peek (seeing Moment's Peace, Patriarch's Desire, Metamorphic Wurm and Afflict). He baited the Afflict with a Werebear before discarding the Roar.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpbia01/a936.jpg)*Antoine Ruel*
+![](https://i.ormos.uk/69/6a/696af52d5a7356ef12b360bc4b85faac315c472999f798ebecd4407e392afeca.jpg)*Antoine Ruel*
 
 Sure enough the 6/6 came into play with Flashback on the next turn and Eric got ready for the pain dropping the Metamorphic Wurm hoping he could reach Threshold to block the token.
 

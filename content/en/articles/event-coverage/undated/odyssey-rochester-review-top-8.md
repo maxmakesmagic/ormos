@@ -335,7 +335,7 @@ render_recovery:
 ---
 ### 
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/PTSD02/546.jpg"><br><i>The drafters</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/ba/e8/bae8e8014fbddc4a3f61ff19f31474e48b003ed97f702f1965ca427ef5310f61.jpg"><br><i>The drafters</i></td></tr></tbody></table>
 
 Normally the story of a draft begins with the first card. In the case of the final draft of Pro Tour-San Diego, the story begins a bit earlier. Whatever the draft format, at tables full of good drafters it's vital that players be flexible. In any given draft, the cards will favor some strategies over others in any given seat, and a player who isn't prepared to draft what he needs to draft faces disaster. Such a player might get away with such a gamble for a while, but over five drafts it will almost certainly catch up to them. Last year, the player dedicated to a single color combination was Ekebom. He'd gotten through the tournament drafting nothing but blue-black, and he continued following this strategy in the Top 8. The resulting position was less than stellar, but Ekebom felt that the combination was so strong that it was worth forcing regardless.
 

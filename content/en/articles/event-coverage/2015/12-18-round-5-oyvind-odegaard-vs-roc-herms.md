@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *By Randy Buehler*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/EURO00/Images/249.JPG)[Øyvind Ødegaard's Deck](https://web.archive.org/web/20151218000000/http://archive.wizards.com/eventarticle.asp?event=EURO00&name=900d2decks#odegaard) 
+![](https://i.ormos.uk/7a/f3/7af3d63cf409734cf7a908b0ce96792d49d92b90abfb63f46b9c41537b636da1.jpg)[Øyvind Ødegaard's Deck](https://web.archive.org/web/20151218000000/http://archive.wizards.com/eventarticle.asp?event=EURO00&name=900d2decks#odegaard) 
 
 [Roc Herms's Deck](https://web.archive.org/web/20151218000000/http://archive.wizards.com/eventarticle.asp?event=EURO00&name=900d2decks#herms) 
 

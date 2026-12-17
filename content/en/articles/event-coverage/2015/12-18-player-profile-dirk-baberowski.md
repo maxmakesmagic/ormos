@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *Last Updated 7/14/2000*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/EURO00/Images/154.JPG)Birthdate: December 24, 1977  
+![](https://i.ormos.uk/20/b6/20b6493e10d76bab9c6293ad990147274a28d1ea0e08434e09e825af0e940367.jpg)Birthdate: December 24, 1977  
 **Birthplace:** Wolfsburg, Germany  
 **Residence:** Salzgitter, Germany  
 **Languages:** English (fluent), German (fluent), French (enough to get by)  

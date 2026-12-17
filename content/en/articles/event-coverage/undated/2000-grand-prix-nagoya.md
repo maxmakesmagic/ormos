@@ -38,13 +38,13 @@ archive_source:
 render_recovery:
 - code: broad_content_selector
 ---
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/fd/df/fddfee672c07d16fbb35b69d1c892b2453f3a711d8f9fb6f318517601453edca.gif"></td>&#10;			<td>&#10;			<h2>Grand Prix Nagoya Coverage</h2>&#10;			</td>&#10;			<td><img alt="" src="https://media.magic.wizards.com/image_legacy_migration/sideboard/GPNAGOYA00/images/nagoyaja.gif"></td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/fd/df/fddfee672c07d16fbb35b69d1c892b2453f3a711d8f9fb6f318517601453edca.gif"></td>&#10;			<td>&#10;			<h2>Grand Prix Nagoya Coverage</h2>&#10;			</td>&#10;			<td><img alt="" src="https://i.ormos.uk/71/b6/71b65c657dcf389ab262e9127d1423bb4a5a7b11041e8523158f80fd41144c27.gif"></td>&#10;		</tr></tbody></table>
 
 **Congratulations to Team New Wave (Alex Shvartsman, Trevor Blackwell, Nick Wong) for winning Grand Prix-Nagoya!**
 
 A total of 217 teams were competing for $15,000 in prize money and 4 invitations to Pro Tour New York (the first Pro Tour of the 2000/2001 season). With 651 players at the event, this event set an attendance record for team-format Grand Prix.
 
-### ![](https://media.magic.wizards.com/image_legacy_migration/sideboard/GPNAGOYA00/images/winners.jpg)[Final Standings](https://web.archive.org/web/20201025195323/http://archive.wizards.com/eventarticle.asp?event=GPNAGOYA00&name=962finalstand)
+### ![](https://i.ormos.uk/aa/fd/aafda3d9c44f841a499859911215e2f7d181c088a7c4fe46c7a1908d7469452c.jpg)[Final Standings](https://web.archive.org/web/20201025195323/http://archive.wizards.com/eventarticle.asp?event=GPNAGOYA00&name=962finalstand)
 
 ### Finals
 

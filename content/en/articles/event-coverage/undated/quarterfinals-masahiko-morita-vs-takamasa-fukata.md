@@ -37,13 +37,13 @@ archive_source:
   sha256: 37f006229d39a3e49596423a129c5e3082a4ce63fb7ee0d49c3d301c735375c3
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/JPNAT01/326F.jpg)
+![](https://i.ormos.uk/69/75/697597a69099c8f7995f7fd383be70ac81ca028ac1bf1e86cb597b00d879daa3.jpg)
 
 Both Kim and Usami are relative newcomers to tournament Magic, with this being their first major showing. However, they are no strangers to each other, as they are often seen playing in drafts at the Tokyo DCI Japan Tournament Center. Usami even joked that seeing Kim sitting across from him it felt more like a Saturday tournament at the Center than the National Championship.
 
 Both players were content just to play lands for the first few turns of the game, but Usami missed the drop on turn five, while Kim drew a second Port. Busting out two Blazing Specters on successive turns, using his Ports to prevent any possible counters, Kim quickly took control of the game. Usami held out for a Recoil, but couldn't draw on and soon conceded.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/JPNAT01/332F.jpg)
+![](https://i.ormos.uk/b2/e1/b2e1dce9110c348b574fd1a3fec3f0150ccc9467b9c3f8e4c5c168d809cea57f.jpg)
 
 Both players chose to mulligan in the second game, but that didn't slow Kim down, who used Dark Ritual to produce a first turn Plague Spitter. Stuck at one land, Usami was shown no mercy by Kim, who Duressed away Recoil, Usami's only hope of quickly dealing with the Spitter.
 

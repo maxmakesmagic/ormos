@@ -954,7 +954,7 @@ Endou was still stuck on five green mana, facing Watanabe's [Chasm Drake](https:
 
 ## Top 5 Cards
 
-![Pentavus](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pentavus)
+![Pentavus](https://i.ormos.uk/31/04/310478549e80a53abd33757febbb78ad31f7f4c60f3cef09a3da34b522ef4128.jpg)
 
 ### #5 [Pentavus](https://web.archive.org/web/20211204150338/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pentavus)
 
@@ -978,7 +978,7 @@ In an environment where blood is spilt earlier than usual and where card advanta
 
 [Doom Blade](https://web.archive.org/web/20211204150338/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doom+Blade) is impressive for its unrivalled consensus to be the best common in the set for limited. We went as far as not bothering to ask people what common most wanted open in draft, because we already knew the answer. The gap is hardly close, and for good reason. Of the 116 creatures in this Core Set, 5 have hexproof, and 21 are black. If you do the math, [Doom Blade](https://web.archive.org/web/20211204150338/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doom+Blade) deals with more than 77% of all the creatures you will ever encounter in *M12* sealed deck or booster draft, and at the low, low price of two mana.
 
-![Fireball](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fireball)
+![Fireball](https://i.ormos.uk/0e/3c/0e3c2e5a7cc1ad9809508e4e7c4445059c3e0f2f4d82882d97298ca3307b367b.jpg)
 
 ### #1 [Fireball](https://web.archive.org/web/20211204150338/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fireball)
 

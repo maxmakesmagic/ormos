@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkob01/859.jpg)*Jun Nobushita vs. Tadayoshi Komiya*
+![](https://i.ormos.uk/5c/98/5c983be3c31571f3e5cf27fcd384275aa42a7faf8a7a8a30dc542cdaca920861.jpg)*Jun Nobushita vs. Tadayoshi Komiya*
 
 The always-expressive Jun Nobushita glowered his way to his Feature Match against former Japanese National Champion Tadayoshi Komiya, the "Blue Master". He earned this nickname after a number of high-profile finishes in blue-dominated environments. If blue is the color to beat, Komiya is a safe bet to win.
 
@@ -65,7 +65,7 @@ Nobushita Raged the Familiar at end of turn. Komiya answered with a Harrow that 
 
 Komiya played Fact or Fiction, looking for a way out. He managed to get Sunscape Familiar, Fertile Ground and Dromar's Charm over a pair of Restraints. He played them all, Charming to gain life on Nobushita's next attack.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkob01/860.jpg)*Tadayoshi Komiya*
+![](https://i.ormos.uk/17/20/1720dbfac85147d7b81e2a9fc9437052597d3ae0a2aad932567ab55f005e5583.jpg)*Tadayoshi Komiya*
 
 The time it bought was well worth it. He cast Global Ruin, and had Evasive Action for Nobushita's Absorb. This knocked Nobushita down to mountain and island. He topdecked plains and passed the turn. Komiya laid Legacy Weapon. Nobushita's deck continued to be kind, offering up Battlefield Forge and allowing him to knock Komiya to two.
 
@@ -83,7 +83,7 @@ Nobushita was soon in dire straits. The Familiar smoothed the way for the hippo,
 
 Komiya swung for six with hippo and Snake, and then decided he needed another Phelddagrif. Nobushita was fast running out of time. He took two more single hippo hits, drawing counters instead of action. Komiya thought hard before sending both hippos to the air. The two cards Nobushita drew were no help at all, and he shuffled up for the next game.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkob01/861.jpg)*Jun Nobushita*
+![](https://i.ormos.uk/64/47/64479ed3a1c5609b2abe34293203bd9e10b4121b5c538476cd69a5a94d5dbb47.jpg)*Jun Nobushita*
 
 Nobushita was happy with his hand in game three. He'd gotten the coveted double-Legionnaire draw. Komiya stopped the rocking with Evasive Action, then untapped and Harrowed into Sunscape Familiar. Nobushita found a third Legionnaire and put it into play. He tried to Gainsay the mighty purple beatdown hippo, but Komiya also had the power of Gainsay.
 

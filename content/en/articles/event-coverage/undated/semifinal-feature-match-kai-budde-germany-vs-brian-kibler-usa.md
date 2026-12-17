@@ -39,7 +39,7 @@ render_recovery: []
 ---
 *by Sheldon K. Menery* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTCHI00/668.jpg)
+![](https://i.ormos.uk/6d/a1/6da10f9939d41bcdf315459be0f8e1a2e9fd9989f03c3b4c53b66a996271155a.jpg)
 
 Top-seeded Kai Budde of Hamburg, Germany continued his march into the Pro Tour Chicago Finals with a convincing 3-1 victory over New Hampshire's Brian Kibler. Budde was able to use all the weapons in his arsenal while Kibler sputtered with two mulligans and modest opening draws. 
 
@@ -51,7 +51,7 @@ Kibler mulliganed in game 2 with only one land-Rishadan Port-and three mana crea
 
 Kibler couldn't get out of the box in game 3. Budde started with Ramosian Sergeant on turn 1 and Steadfast Guard on turn 2. He proceeded to do 11 damage before Kibler could equalize. The young Emory University student then fell victim to the combination of his own City of Brass and Budde's double Rishadan Ports, with 5 of the final 7 damage coming from the Cities. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTCHI00/670.jpg)
+![](https://i.ormos.uk/96/ea/96eae2f32b813d6966daa0ecfb3d3918cf084aacb4f46bda814b8df9e0da63c6.jpg)
 
 In the final game, Kibler once again got a mediocre start, not having a first-turn mana creature. He managed a second turn Birds of Paradise on the way to a third-turn Blastoderm, but Budde had an answer by searching for Defiant Vanguard and blocking the Beast. Kibler managed to squeeze out a Jade Leech and River Boa, while Budde searched for Thermal Glider and Defiant Falcon. Budde served with the Glider while playing defense with the threat of another Vanguard. Budde kept Kibler mana shy with a Dustbowl and slowly ate away life until playing a Parallax Wave. He then cleared the path of blockers and rode the Falcons and Vanguard to victory. 
 

@@ -38,7 +38,7 @@ archive_source:
   sha256: 14b2852db84948ebe21e99f20e5e5843ee21cc14bf68b21f17ccbddb58594b98
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptny01/a775.jpg)*Kai Budde*
+![](https://i.ormos.uk/f8/f9/f8f97fc0f3fcd38f10a4f1d5cf63f4e34405ee82bde3f24f6e21df65d546640b.jpg)*Kai Budde*
 
 Well, it didn't take long for the banter to start trading back and forth. Andy Johnson has always provided confidence and bravado in abundance, while Kai Budde has a rep to protect, and these two are very familiar with one another. With both players suggesting they had a 60% chance at victory, they had a basis for those respective beliefs in familiarity with one another's games, with Kai beating Andy in limited at Worlds, and drew unintentionally at GP Columbus before Kai's team defeated CAT there, and the two split two matches at Andy's house in Pittsburgh when the German and his teammates visited on the way to the GP. They shook hands, felt confident in their seven opening cards and began the match.
 
@@ -62,7 +62,7 @@ Kai's six-card hand was better and after he decided to keep, saying "I guess I'l
 
 Kai's turn saw his draw his vaunted Primal Growth, but with four land types already in play, he cast it without the kicker, searching a Swamp out of his library. "I might have been a little worried if you'd left some green open" said Johnson, but Kai could only shrug and end his turn. Johnson attacked for three again, choosing to not cast spells, with the Snidd changing Kai's Swamp to an Island during Budde's upkeep. Kai said "go," taking three damage from the fliers, but the end of the turn saw the Illusionist kill the Snidd, followed by Kai's untapping to cast Pernicious Deed, which activated during Andy's upkeep. Andy responded by regenerating his Nightscape Familiar and casting Rushing River on the Drake and the Infiltrator. Kai's next turn saw him Demise the Coastal Drake and cast Ceta Disciple and Gaea's Skyfolk, but Andy had apparently been holding back also, casting a kicked Faerie Squadron.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptny01/a777.jpg)*Andrew Johnson*
+![](https://i.ormos.uk/65/40/6540118ed0d6929b956b5fc88c5eafc32ccf0cff81cb382a7915c52c4f5e3678.jpg)*Andrew Johnson*
 
 Kai's next turn saw Kai cast Stone Kavu, but with the Infiltrator having gone unchecked until now, Andy was ready to go in for the kill. The black 2/2 traded teams with the Gaea's Skyfolk, allowing the Squad to attack safely, taking Kai to four. The Kavu and Infiltrator attacked back, taking Johnson to thirteen, after which Alpha Kavu joined the fray. Andy's next attack was pointless though, showing Kai a Soul Burn. The Juggernaut conceded.
 

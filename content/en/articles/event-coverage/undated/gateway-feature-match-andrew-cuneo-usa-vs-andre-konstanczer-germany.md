@@ -39,7 +39,7 @@ render_recovery: []
 ---
 *by Randy Buehler* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/MASTERSCHI00/994.jpg)
+![](https://i.ormos.uk/78/dc/78dcab057ee8e4e869527c2bf91fe3a67e378f29b1e2b641771cf79b8242f2c7.jpg)
 
 Andrew Cuneo is a credit to this great game. 
 

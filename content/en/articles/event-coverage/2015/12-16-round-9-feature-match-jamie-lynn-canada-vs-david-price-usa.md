@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *by Kim Eikefet*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/GPPORTO00/Images/173.jpg)
+![](https://i.ormos.uk/fe/b3/feb381ae30e371352ba8bdd5a0e68c42ccba20480363041276ce82b67c55234f.jpg)
 
 The ninth round pitted the only girl to make Top 64, Canadian Jamie Lynn against Pro Tour veteran David Price. Lynn had a white and green Rebel deck with some green fatties and tricks, while Price was with black and green. 
 
@@ -56,7 +56,7 @@ Lynn searched for a Defiant Falcon, and she kept sending some guys over to pay P
 
 **Lynn 1 - Price 0** 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/GPPORTO00/Images/174.jpg)
+![](https://i.ormos.uk/52/b8/52b8020e01a2daf54a25c671e5eeb86712068235625ecc5b4ec430eb466b0a9b.jpg)
 
 After being horribly mana screwed in the first game, Price got a good draw in the second game. Unfortunately, Lynn managed to stall on three lands. Over the six turns the game lasted, Jamie played a Ramosian Lieutenant that got Snuffed Out, a Fresh Volunteers, a Defiant Falcon and a Soul Charmer. 
 
@@ -66,7 +66,7 @@ David on the other hand, dropped a turn two Pygmy Razorback, a turn three Catera
 
 The third game was more exciting than the two previous ones. Jamie chose to play, and she got out some early pressure; a turn two Defiant Falcon, a turn three Diving Griffin and a turn four Giant Caterpillar that was turn five Treetop Braced. David answered by playing some removal, the Falcon had to go to Maggot Therapy, and a Seal of Doom wiped out the big Caterpillar. In addition, Dave produced a Caterpillar of his own. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/GPPORTO00/Images/175.jpg)
+![](https://i.ormos.uk/9d/c6/9dc6b8fd340fed42dc53faf0f9156ca7a64c71a99db8890642408f6ef47a411a.jpg)
 
 Unfortunately, Jamie didn't have a follow-up to the good start. She summoned a Rib Cage Spider and a Venomous Dragonfly, but that was it. Meanwhile, David dropped a Misshapen Fiend, a Blastoderm and a Venomous Dragonfly of his own. Jamie had taken him down to seven thanks to the Diving Griffin, but suddenly she found herself on the defense as the rather big creatures on the opposite side of the table started attacking. 
 

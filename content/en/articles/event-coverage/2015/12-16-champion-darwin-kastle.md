@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *by Kim Eikefet* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/GPMAN00/Images/T8Kastle.jpg)
+![](https://i.ormos.uk/eb/71/eb71ce2c87198981d33c11e856553cd9043e9216c536b3fadc3808b2b7cd176d.jpg)
 
 Monday before Grand Prix Manchester, Darwin Kastle quit his job to play Magic full time. Then he flew to the Grand Prix, where his career as a professional Magic player got a kick-start - Darwin won the whole thing. "This is a good way to get started. It seems like the time I spent was worth it," he smiles after one week of practising Invasion limited. 
 

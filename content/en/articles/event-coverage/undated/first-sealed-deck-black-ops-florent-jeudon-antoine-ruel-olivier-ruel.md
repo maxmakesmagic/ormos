@@ -41,7 +41,7 @@ render_recovery: []
 
 *   [The Card Pool](https://web.archive.org/web/20211202080925/http://archive.wizards.com/eventarticle.asp?event=PTNY0001&name=943sd1decks#blackops)
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/PTNY0001/Images/811.jpg)
+![](https://i.ormos.uk/c2/96/c296073e66b9a0a289ea45e823829df66aa6efecbbe2f63dd180c7aae3cd7049.jpg)
 
 Team Black Ops, consisting of Antoine Ruel, Olivier Ruel and Florent Jeudon, are very experienced when it comes to limited Team Events. They have won the Team Challenge, won this year's Team Grand Prix in Cannes and are current French National Team Champions. In addition to this, the Ruel brothers are on a recent high from last weeks Grand Prix in Porto where Antoine and Olivier faced off against each other in the championship match to decide the winner of the tournament. 
 

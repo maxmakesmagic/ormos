@@ -57,7 +57,7 @@ Paul Cheon is not only one of the best and most well known players at this tourn
 
 And when Cheon flashed a [Mistbind Clique](https://web.archive.org/web/19691231000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mistbind+Clique) while shuffling, Black returned the favor by blatantly shuffling his deck toward Cheon.
 
-![](https://media.magic.wizards.com/image_legacy_migration//sideboard/images/usnat08/sf2_black_cheon.jpg)*Paul Cheon and Sam Black are aiming for the Finals, and the only thing in their way is one another.*
+![](https://i.ormos.uk/46/2d/462d1be70179596fa7c2cc6745a296fc3b7afc1bdda316cbde35f064dd4b5bf2.jpg)*Paul Cheon and Sam Black are aiming for the Finals, and the only thing in their way is one another.*
 
 "What? You’re playing [Thoughtseize](https://web.archive.org/web/19691231000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize)?" Cheon deadpanned.
 
@@ -89,7 +89,7 @@ Two turns later, Black tapped all eight of his lands for [Profane Command](https
 
 On his turn, Cheon drew a nearly useless [Spellstutter Sprite](https://web.archive.org/web/19691231000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spellstutter+Sprite) and attacked with his lone hope, the [Shadowmage Infiltrator](https://web.archive.org/web/19691231000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shadowmage+Infiltrator).
 
-![Mistbind Clique](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mistbind+Clique)
+![Mistbind Clique](https://i.ormos.uk/d7/d9/d7d915fa9b8f6bd09dc68e7725c600305c83e40f9f19fe4a689282013506aa79.jpg)
 
 When [Shadowmage Infiltrator](https://web.archive.org/web/19691231000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shadowmage+Infiltrator) hit, Cheon shuffled the card into his hand without looking at it.
 
@@ -131,7 +131,7 @@ Black took his time on his turn, rearranging his lands a bit before eventually o
 
 [Slaughter Pact](https://web.archive.org/web/19691231000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slaughter+Pact) in the upkeep dealt with [Razormane Masticore](https://web.archive.org/web/19691231000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Razormane+Masticore) after Cheon discarded a [Bitterblossom](https://web.archive.org/web/19691231000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bitterblossom), and suddenly Black’s board position looked as good as it had before the [Cryptic Command](https://web.archive.org/web/19691231000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cryptic+Command) turn.
 
-![](https://media.magic.wizards.com/image_legacy_migration//sideboard/images/usnat08/sf2_black.jpg)*Black’s usually quiet demeanor gives in to the barrage of Cheon chatter.*Two Faeries attacked, putting life totals at 15-12 in Blacks’ favor. [Murderous Redcap](https://web.archive.org/web/19691231000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Murderous+Redcap) came in and killed a [Civic Wayfinder](https://web.archive.org/web/19691231000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Civic+Wayfinder).
+![](https://i.ormos.uk/cc/5c/cc5ccfdf15bdc7bca42847b649e08dee5266a6028230b5673f747eb6d81af7ce.jpg)*Black’s usually quiet demeanor gives in to the barrage of Cheon chatter.*Two Faeries attacked, putting life totals at 15-12 in Blacks’ favor. [Murderous Redcap](https://web.archive.org/web/19691231000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Murderous+Redcap) came in and killed a [Civic Wayfinder](https://web.archive.org/web/19691231000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Civic+Wayfinder).
 
 After Black remembered to pay for his Slaughter pact, and then crashed in to drop Cheon to 8. A post-combat [Thoughtseize](https://web.archive.org/web/19691231000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize) took [Terror](https://web.archive.org/web/19691231000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terror) and revealed a useless [Bitterblossom](https://web.archive.org/web/19691231000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bitterblossom).
 
@@ -181,7 +181,7 @@ Again, Cheon ran the math and moved around his creatures. He eventually attacked
 
 The life totals stood at 9-3 in Black’s favor as Cheon passed the turn without any further plays.
 
-![](https://media.magic.wizards.com/image_legacy_migration//sideboard/images/usnat08/sf2_cheon.jpg)*Cheon’s still smiling.*Then it was Blacks’s turn to think about his attack back. With Cheon at 3 and still with a [Bitterblossom](https://web.archive.org/web/19691231000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bitterblossom) in play, Black animated two [Treetop Village](https://web.archive.org/web/19691231000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treetop+Village)s and attacked with them alongside [Wren’s Run Vanquisher](https://web.archive.org/web/19691231000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wren%E2%80%99s+Run+Vanquisher). Before blockers, Black cast [Nameless Inversion](https://web.archive.org/web/19691231000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nameless+Inversion) targeting the untapped [Shadowmage Infiltrator](https://web.archive.org/web/19691231000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shadowmage+Infiltrator).
+![](https://i.ormos.uk/92/60/92608e01ca7c485a6449406a4aa2692ec026ab53112c701452a092612d5fe8b8.jpg)*Cheon’s still smiling.*Then it was Blacks’s turn to think about his attack back. With Cheon at 3 and still with a [Bitterblossom](https://web.archive.org/web/19691231000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bitterblossom) in play, Black animated two [Treetop Village](https://web.archive.org/web/19691231000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treetop+Village)s and attacked with them alongside [Wren’s Run Vanquisher](https://web.archive.org/web/19691231000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wren%E2%80%99s+Run+Vanquisher). Before blockers, Black cast [Nameless Inversion](https://web.archive.org/web/19691231000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nameless+Inversion) targeting the untapped [Shadowmage Infiltrator](https://web.archive.org/web/19691231000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shadowmage+Infiltrator).
 
 And while most players would have reflexively spent their [Cryptic Command](https://web.archive.org/web/19691231000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cryptic+Command) tapping down the attackers, Cheon had it saved for just this moment. He used it to counter the spell and bounce a Village, allowing him to sacrifice a token to the Vanquisher and kill a Village with his Clique. Still, [Bitterblossom](https://web.archive.org/web/19691231000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bitterblossom) continued to tick down his life total.
 
@@ -243,4 +243,4 @@ In need of another small miracle, Cheon’s Infiltrator attack yielded the [Bitt
 
 Sam Black defeats Paul Cheon 3-2 and advances to the Finals!
 
-![](https://media.magic.wizards.com/image_legacy_migration//sideboard/images/usnat08/sf2_shake.jpg)
+![](https://i.ormos.uk/b3/49/b349365a90726f1930eb69eb677fca21d189aebee7b76b3f77467269fae1f5f2.jpg)

@@ -44,7 +44,7 @@ archive_source:
   sha256: 4d5444995d4e8da0f5e12e69e400cbd28ed80966479a5d8a264e42f4893a6853
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/EURO00/Images/253.JPG)
+![](https://i.ormos.uk/11/26/1126120acfa499b333b64beeef9179f630555e44d1bfa6e5f52702a8f7d5e6c7.jpg)
 
 Having seen the cards that Warren was able to draft before this match started, I have to say that he was the firm favourite. Boasting both Alexi, Zephyr Mage and Mageta, The Lion, as well as a host of Rebels that he could search for the matchup seemed very one sided. Sturla's deck was a solid Green/Black beat down deck whose only hope was to get a good start and race Warren's control.
 

@@ -1680,7 +1680,7 @@ Tudman found and cast a [Birthing Pod](https://web.archive.org/web/2017080300153
 
 ### Game 3
 
-![Tarmogoyf](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tarmogoyf)
+![Tarmogoyf](https://i.ormos.uk/a1/af/a1af85e8f0e9d25243ab6fd828ee91fb371522ab3d3fa8664c59b35618978a93.jpg)
 
 Tudman's [Scavenging Ooze](https://web.archive.org/web/20170803001538/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scavenging+Ooze) faced down against Horig's [Tarmogoyf](https://web.archive.org/web/20170803001538/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf) in the final game. When the 'Goyf attacked, Tudman used a [Birds of Paradise](https://web.archive.org/web/20170803001538/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birds+of+Paradise) to shrink Horig's graveyard, killing the [Tarmogoyf](https://web.archive.org/web/20170803001538/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf) and earning an annoyed headshake from Horig.
 

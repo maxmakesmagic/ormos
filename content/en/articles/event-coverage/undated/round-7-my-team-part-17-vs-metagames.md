@@ -37,7 +37,7 @@ archive_source:
   sha256: a9b3103c801ef65f997a2e806b8d916c55e6b80f9430a96a34f9f2c77167d681
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptny01/a879.jpg)*My Team Part 17 vs. Metagames*
+![](https://i.ormos.uk/c2/ac/c2ac48bf79ade601dfe2241669bbe027948de2137c72dda72292ea83937ea11f.jpg)*My Team Part 17 vs. Metagames*
 
 These two teams were sitting comfortably at 6-0. While a loss wasn't desired, the threat of it was minimized by their being guaranteed a place in Day 2. As a result, the tone of the match was relaxed but sensible, like tan cotton slacks. Metagames is composed of some of the best French players, and My Team Part 17 is the unholy alliance of Alex Shvartsman, Zvi Mowshowitz and Justin Gary.
 
@@ -51,7 +51,7 @@ Gary was content to build up forces behind his first-striker. He made a Zombie B
 
 Mowshowitz doubled up again in game two, this time on Serpentine Kavus. However, he didn't have excess mana to haste them, and so was behind thanks to Levy's Duskwalker. When both 4/4's swung on the following turn, Levy was ready with the brutal combination of Bloodstock, Tidal Visionary and Repulse. He took no damage and brought down one of the Kavus.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptny01/a878.jpg)*Metagames*
+![](https://i.ormos.uk/ee/d8/eed80934ffda49cfc8c8973e0e64cec8393273d02d0ae5c948100a86bf90162e.jpg)*Metagames*
 
 Shvartsman's draw did him no favors. Canu had picked up Jungle Barrier, Aurora Griffin and Nomadic Elf, as well as a Confound for Shvartsman's Jilt. Angel of Mercy joined Canu's party. Shvartsman made a half-hearted Goblin Trenches, but wasn't able to come back from five a turn.
 
@@ -67,7 +67,7 @@ Incredibly, Shvartsman's game was still underway. He had pulled a second Razorfo
 
 The familiar Gary-Ranque scenario played out a third time, with Mourning smoothing the way for Ranque's creatures. A Plague Spores that took Ranque's only mountain made sure a 1/3 Pouncing Kavu would be able to handle Ranque's Angelfire Crusader. Eventually Ranque found another mountain and smashed through, but Gary had Urborg Uprising to get a chump blocker and an Attendant to take care of the Crusader permanently.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptny01/a877.jpg)*My Team Part 17*
+![](https://i.ormos.uk/4e/4c/4e4c137414e3e0c4e70cf77c4c82a6b19f3ec9e22cd9a084d1e2be869442fa66.jpg)*My Team Part 17*
 
 Shvartsman had a quick start in the third game of his match against Canu. He made Sapphire Leech and Disciple of Kangee, then invested further in bombers with Silver Drake. Canu held only ground forces. He delayed as long as possible, falling to eight before tapping out for an instant-speed Rout. Shvartsman rescued his Drake and Honor Guard with Rushing River.
 

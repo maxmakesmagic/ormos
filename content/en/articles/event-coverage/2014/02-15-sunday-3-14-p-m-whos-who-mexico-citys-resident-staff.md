@@ -53,7 +53,7 @@ More to the point, each one of these staff members has been involved with *Magic
 I sat down to talk to each of these four people to learn a little bit more about their *Magic* backgrounds. In addition to that, as residents of Mexico City, they also offered up some recommendations for places that visitors should check out.
 
   
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpmex14/trnka_feature.jpg)
+![](https://i.ormos.uk/42/56/4256da6de6962b940dab504fdf0b3b052dae54eea1765ff06fa589bff84d8cc1.jpg)
 
 ### Dalibor Trnka
 
@@ -78,7 +78,7 @@ I sat down to talk to each of these four people to learn a little bit more about
   
 
   
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpmex14/ibanez_feature.jpg)
+![](https://i.ormos.uk/db/d9/dbd97e6a15c3578cc4de46633e13b8e66824376fc5ad887ea664f2d7d1e1d32f.jpg)
 
 ### Alvaro Ibañez
 
@@ -103,7 +103,7 @@ I sat down to talk to each of these four people to learn a little bit more about
   
 
   
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpmex14/fuentes_feature.jpg)
+![](https://i.ormos.uk/e9/6c/e96ce97cf410b8839fb96cc9231b7a62310e449942a41baeb980483f069b282f.jpg)
 
 ### Hector Fuentes
 
@@ -128,7 +128,7 @@ I sat down to talk to each of these four people to learn a little bit more about
   
 
   
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpmex14/arreola_feature.jpg)
+![](https://i.ormos.uk/50/d3/50d33c59728a4b524eb2e4e48a74ccc99769246bfc0f635b9a45aa9541fa9f79.jpg)
 
 ### Saul Arreola
 

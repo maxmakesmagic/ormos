@@ -44,7 +44,7 @@ archive_source:
   sha256: 2cf4178ae68c4d0e646a47c344bbcb3cb512ea3d243d510a02b4f958fbaa9468
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/GPPORTO00/Images/205.jpg)**Name:** Olivier Ruel  
+![](https://i.ormos.uk/e5/b1/e5b177ec2fd6d5037825226f2306e90a895fb963fe8cc02d3880dfe7534dffd2.jpg)**Name:** Olivier Ruel  
 **Age:** 19  
 **Location:** Aubervilliers, France  
 **Occupation:** Student in English at Nanterre University  

@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *By Mark Wraith*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/EURO00/Images/336.JPG)
+![](https://i.ormos.uk/20/e6/20e6bc8f4135f453394c3fdb787219a300c05d87014ab6d50fbcb7542b038464.jpg)
 
 Both players in this match were playing for a quarter-final berth on 25 points. A draw wouldn't be good enough for either of them so they had to play. Stewart Shinkins had an unusual deck, a Rebel deck with a splash of black for Vampiric Tutor and sideboard options such as Perish. Frank had an Angry Hermit deck.
 

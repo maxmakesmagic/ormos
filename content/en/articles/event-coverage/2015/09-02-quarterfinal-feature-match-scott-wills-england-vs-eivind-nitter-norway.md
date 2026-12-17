@@ -44,7 +44,7 @@ archive_source:
   sha256: 3e14d1b770d8a3f80ec5c5948442967ad4d2f50263d95c7ad9fe701d3e74c9e3
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPGOT01/878.jpg)*Scott Wills*
+![](https://i.ormos.uk/20/1f/201ffd1c269a0a9fed3d6198ebff830750dd027fd374b7f4661b70aa74976b32.jpg)*Scott Wills*
 
 Neither player had a clue what the other had drafted, but both had some preconceptions about their opponent's color preferences. Scott thought Eivind was a Green/White drafter, while Eivind thought that Scott was maybe Green/Blue/White, especially given all of the amazing Green/White cards at the table. Eivind was closer to the mark as they sat down to play, Scott with his U/W/b Dromar.dec, and Eivind with his Ultra Aggro B/R deck. Having seen both decks before the match, I knew that if it went to a late game, Scott would be victorious, but he'd likely be on the back foot and heavily defensive early on.
 
@@ -54,7 +54,7 @@ Scott won the dice roll and elected to play. Both players kept their hands, Eivi
 
 Scott Hobbled the Volcano Imp and attacked with all of his Guys, leaving Eivind on four. Eivind still couldn't draw a Mountain, but with a Death Bomb in hand, could give himself another draw step if Scott played slightly incorrectly. Scott saw the plan, tapped the Apprentice, and swung for the kill.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPGOT01/882.jpg)*Eivind Nitter vs. Scott Wills*
+![](https://i.ormos.uk/1d/4d/1d4d08414f3edc216391e57e984c2a511748489079111b4d87f1dcde7304eb2f.jpg)*Eivind Nitter vs. Scott Wills*
 
 Scott 1 - 0 Eivind.
 
@@ -64,7 +64,7 @@ Eivind sideboarded in an additional land (up to seventeen) since he was planning
 
 Scott then played Samite Archer and passed, while Eivind finally drew a third land and after attacking Scott down to ten life, cast a Vicious Kavu. Scott untapped, cast Dromar the Banisher and passed, looking fairly confident. The Rogue Kavu was shot on Eivind's next attack, and Dromar was stunned into not blocking. Eivind drew a Lightning dart off the Stun and wished the Dragon could block. Eivind also managed to play a fourth land, and passed the turn. Scott attacked with Dromar, Banishing all red creatures to their owner's hands, and played Sunscape Familiar to block any haste creatures that might hit play.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPGOT01/881.jpg)*Eivind Nitter*
+![](https://i.ormos.uk/75/b1/75b160e12c9770e077c41045031a12d63e4d8376d967ae258294acbaf581a103.jpg)*Eivind Nitter*
 
 Eivind Lightning Darted the Samite Archer in end of turn step, Scott shooting Eivind in Response, since he wanted to save his Pollen Remedy for a burn spell aimed at his head. Eivind then remade the Vicious Kavu, and passed the turn. Dromar beat Eivind down to seven life, and then Scott summoned a Glimmering Angel for a kill next turn. Eivind finally managed to topdeck though and played Do or Die, leaving Scott with only the Dragon and attacking him down to two with Vicious Kavu, and a Soul Burn in hand, and the kill next turn... if he played right.
 

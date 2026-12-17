@@ -44,7 +44,7 @@ archive_source:
   sha256: c2d2d1a782d894ac4ab8a486f591eb934c401040ea9b3cfd94577526c2c5f745
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPGOT01/895.jpg)*Jos Schreurs vs. Alex Shvartsman*
+![](https://i.ormos.uk/70/e3/70e33744ae7ef1833744e4ad1c0686b60d7116acfbab67d34268cc1c207f14cb.jpg)*Jos Schreurs vs. Alex Shvartsman*
 
 Jos Schreurs and Alex Shvartsman were fighting for a spot in the top 8 of Grand Prix Gothenburg. Alex Shvartsman was paired down for the second time in a row preventing him from drawing in the top 8. He was playing a White/Blue deck with a splash of black against Jos' Red/Black/Blue deck.
 

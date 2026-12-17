@@ -37,7 +37,7 @@ archive_source:
   sha256: 3bfe92d42a2ae900cf81297223b016450852c0ab3a7eb6166a0ed9137a058093
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPDET01/161.jpg)*Dan O'Mahoney-Schwartz vs. Zvi Mowshowitz*
+![](https://i.ormos.uk/bc/3f/bc3fb473c413c121933ce47b4263c7fd22890a178d35a3e8a6109c5c40a36572.jpg)*Dan O'Mahoney-Schwartz vs. Zvi Mowshowitz*
 
 This match might as well have taken place at the Thursday Night Draft at Neutral Ground NY four years ago., since that's when both of these players began to compete in earnest, eventually fighting their way into the spotlight.
 
@@ -69,7 +69,7 @@ Dan cast a Phyrexian Slayer, but it was Zvi's turn to gain some card economy, as
 
 Two Vodalian Zombies entered play, shutting down Zvi's offense entirely - or not! Zvi used the Disciples ability to send the Nomadic Elf to the skies, bringing Dan's life total down to eight.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPDET01/162.jpg)*Dan O'Mahoney-Schwartz*
+![](https://i.ormos.uk/77/c6/77c6f1587066647ad4e29b04840f80b0e0d4dfc14a4ed3bba274c4e0bffba01d.jpg)*Dan O'Mahoney-Schwartz*
 
 Zvi was able to gain further card economy by pretending to trade his Elf and Might Weaver in combat with Rat and Battlemage, but saving his creatures with Pollen Remedy. He summoned a Serpentine Kavu and a Voice of All, making an amazing comeback despite losing so many cards to Dan's tricks early in the game.
 
@@ -87,7 +87,7 @@ Zvi kept peeling off the top of his library. His latest draw was Voice of All, w
 
 Dan finally drew an answer to the Disciple of Kangee. He cast Shivan Emissary with kicker to remove it. Zvi bought another turn by giving one of his green monsters flying, but the Phyrexian Slayer was beginning to look scary. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPDET01/163.jpg)*Zvi Mowshowitz*
+![](https://i.ormos.uk/d2/bb/d2bb4632ec759118452dfb3d8b6b20eb5098267cbe5205dc6f05de668733115c.jpg)*Zvi Mowshowitz*
 
 Yet another top-deck - a Steel-Leaf Paladin which bounced the Battlemage. However, Dan had an answer in hand this time. A Phyrexian Rat was in his hand, but he chose to cast a Sleeper's Robe first. The Robe yielded nothing interesting, but allowed Dan to get an extra point of damage through with a Shivan Emissary. He then cast a Rat, taking out the Sunscape Battlemage. 
 

@@ -268,7 +268,7 @@ Towards the top tables are both Michael Bungay and Ian Riboulet of the Eclectic 
 
 Ian was on table one against John Hopkins, in a favourable matchup with [Greater Good](https://web.archive.org/web/20200918211836/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Greater+Good) against Green/White Glare, a deck taken from last years worlds, and streamlined a little for the format as it stands. He took Game 1 with relative ease, off the back of a Yosei who popped in and out of the graveyard with Footsteps of Goryo and [Greater Good](https://web.archive.org/web/20200918211836/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Greater+Good). Hopkins had to scoop it up with a shake of the head.
 
-![Magnivore](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Magnivore)
+![Magnivore](https://i.ormos.uk/ad/31/ad31e12fe3d5329221256a25eaad8d3eacee39e2c38fb63e61bc8cba46a5a34c.jpg)
 
 The very next table saw another Glare deck… this time in the hands of StarCityGames.com editor Craig Stevenson. Here though, the matchup looked a little better. Tom Harle, former English Nationals finalist, had an innovative Boros Burn build, which has a little trouble against [Loxodon Hierarch](https://web.archive.org/web/20200918211836/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loxodon+Hierarch)s, Dragons, in fact, most of the key elements of Stevenson's build.
 

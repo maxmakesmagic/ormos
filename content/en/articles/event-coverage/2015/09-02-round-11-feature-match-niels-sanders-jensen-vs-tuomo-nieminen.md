@@ -44,7 +44,7 @@ archive_source:
   sha256: 8d32fe4a716b9530560d3965abcd4facf498893a3143bb04b502b0bee3546c55
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPGOT01/908.jpg)*Niels Sanders Jensen vs. Tuomo Nieminen*
+![](https://i.ormos.uk/46/4a/464a5197f99c6dd35847572da936351f15997f1433136c76d3d12325cf6108e3.jpg)*Niels Sanders Jensen vs. Tuomo Nieminen*
 
 Niels was playing a green/black deck with splash for blue! - Not a common deck archetype, but he was having a little difficulty drafting u/b in between two u/b players.
 
@@ -64,7 +64,7 @@ Turn one Maggot Carrier. Yeah - beats. The game continued to go 'janky' as Niemi
 
 Niels' Cavern Harpy proved to be most useful as it not only fended off a Marsh Crocodile with the Greevil for a while, but it also attacked for two each turn then laid itself and the Maggot Carrier again!
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPGOT01/909.jpg)*Tuomo Nieminen*
+![](https://i.ormos.uk/b2/90/b290b35cd9c5216b80e9d8a92037b5c62984f6ee3c7a9aeccbec00ac3186f60b.jpg)*Tuomo Nieminen*
 
 As if all this was not enough bounce for one day Tuomo Repulsed the Root Greevil, made a Cavern Harpy of his own and then spent the next few turns bouncing his Ravenous Rat back and forth to empty Niels' hand. The finishing blow came when a THIRD Cavern Harpy came into play, this one being Tuomo's again, followed by a Silver Drake. At this stage the Fin had five cards in hand whilst the Dane had none. The board situation looked grim as Jensen's Cavern Harpy, Root Greevil, Duskwalker and Phyrexian Bloodstock faced down a Ravenous Rat, two Cavern Harpies, a Silver Drake, a Maggot Carrier (yes they were both playing them!), a Marsh Crocodile and a Vodalian Zombie.
 

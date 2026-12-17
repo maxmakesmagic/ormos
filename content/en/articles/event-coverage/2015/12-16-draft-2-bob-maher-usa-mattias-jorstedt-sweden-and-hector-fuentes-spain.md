@@ -48,7 +48,7 @@ render_recovery: []
 
 ## The pod
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/GPPORTO00/Images/199.jpg)
+![](https://i.ormos.uk/fa/5a/fa5a034983024da8cbc9892e3d2b01c3e5f63b0de7922dd4597188c55d8c2e1c.jpg)
 
 1.  Omar Sagol (SPN)
 2.  Helder Coelho (POR)

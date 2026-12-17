@@ -52,7 +52,7 @@ render_recovery: []
 
 **Dave Humpherys vs. Brian Hacker** 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/USNAT99/images/R3FeatureHacker.JPG)
+![](https://i.ormos.uk/e4/2b/e42b6252405ee7beb4836cffa8c8e21d119fc198eef166a93c37ca04acf30ea0.jpg)
 
 In another triumph for Your Moves Games, Dave Humpherys laid upon DKLA's Brian Hacker one of the more severe beatings he's taken in some time. Hacker's three-Rancor deck seemed strong coming out of the draft, but it proved to be no match for Humpherys' B/W Monstrocity. 
 

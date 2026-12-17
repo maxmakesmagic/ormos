@@ -37,7 +37,7 @@ archive_source:
   sha256: 3b679f4df2a040523cad8c84fbde79acc8b98b8c2a0e1dff8f34d61bac35f08d
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPVIE01/873.jpg)*Maurizio Vergendo vs. Bram Snepvangers*
+![](https://i.ormos.uk/a3/48/a3482db77e9f421f70349ecc5560ba96a5add67a30c03964abd99bf21ab17e96.jpg)*Maurizio Vergendo vs. Bram Snepvangers*
 
 The situation facing these competitors was simple - a win would put them in the top eight, whereas any other result would eliminate them.
 
@@ -57,7 +57,7 @@ The first game was played thoughtfully, and at this point there were only twenty
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPVIE01/874.jpg)*Maurizio Vergendo*
+![](https://i.ormos.uk/6d/96/6d96e8bd1388966f7b2e65f469c02e4e96c21641b736607cf98518ef6225e1eb.jpg)*Maurizio Vergendo*
 
 Bram made Maurizio go first once again, and the Italian obliged with a second turn Mystic Visionary and a third turn Cephalid Scout. Bram played a Hallowed Healer and surprisingly blocked the Visionary with it. The reason for this play became clear when the Dutchman played Gravdigger on his next turn. Vergendo continued with an Aven Flock and a Luminous Guardian, while Bram had a Flock of his own this time as well as a Painbringer.
 

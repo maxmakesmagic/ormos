@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *By Sideboard Staff* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPHEL00/164.jpg)
+![](https://i.ormos.uk/9f/00/9f00dc3f9dcd3807790956745e6ef14be65fcd5f02e0673ba34543854b3adcb6.jpg)
 
 Noah Boeken is the reigning European Champion, with a number of solid performances of late including top 8 at GP Copenhagen, Top 4 at GP Manchester and 14th at the team PTNY 2000. Messa is playing in his first premier Top 8, but after the draft felt fairly confident that he could give the favorite a run for his money. 
 
@@ -56,7 +56,7 @@ Noah opened quickly with a Nomadic Elf, a Llanowar Knight and Pouncing Kavu all 
 
 **Game 2** 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPHEL00/166.jpg)
+![](https://i.ormos.uk/27/32/27327f0c19b7a1b391cd36d0ababce9620e5306e524bbc5424d4bc05fac20483.jpg)
 
 This game lasted six whole turns, as Messa stalled at 3 land, and only made a Faerie Squadron without Kicker before he was horribly beaten by Noah's insane draw of turn 1 Thornscape Apprence, Turn 2 Nomadic Elf, Turn 4 Llanowar Knight, turn 5 Spider and second knight, before Breath of Darigazzing without the kicker for the kill on turn 6. 
 

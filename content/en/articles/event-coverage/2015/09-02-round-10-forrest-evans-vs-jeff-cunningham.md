@@ -46,15 +46,15 @@ render_recovery: []
 ---
 *By Jay Elarar*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/CANNAT00/Images/FM10wide.jpg)
+![](https://i.ormos.uk/bd/7a/bd7ad6c5ad7abb75897e35edb02056dacc2cb94c71c532a135f87bd341f72372.jpg)
 
 Round Ten paired former Junior Super Series competitors Jeff Cunningham and Forrest Evans. Evans played accelerated blue, and Cunningham played "Peaceful Hermit" (more on that later). Cunningham is one of Vancouver's finer players. At 5-4, Cunningham's chances at the Top 8 in this tournament are slim. Evans was in better shape at 5-3-1. There are some rumors flying around that one or two players might get in at 8-4, but the loser of this match is pretty much out of it. Forrest has really taken his kid brother Murray under his wing, and Murray is still in contention in this tournament.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/CANNAT00/Images/FM10Cunningham.jpg)
+![](https://i.ormos.uk/67/a4/67a4d7db8a743b69d3827875fa7cc8f3a8e67829d303e5cb00a7827447a7e145.jpg)
 
 Both Jeff Cunningham and Jurgen Hahn (who also had 16 points going into Round 10) played the Peaceful Hermit deck today. It's basically "Angry Hermit," but has white mana for Armageddons and Disenchants over its angry cousin's Arc Lightnings and Avalanche Riders. with Armageddon. Cunningham won the die roll and chose to play. He kept a six-land hand with a Blastoderm. Evans decided to mulligan. He looked at his six-card hand and decided to mulligan again before keeping a five-card hand. Predictably, the game started off very slowly. The early Rishadan Port wars resulted in a Cunningham advantage. He followed that up with a Blastoderm and then a Masticore. Evans played Treachery on the Masticore, ending his turn with a huge smirk. Cunningham attempted to play another Masticore but his attempt was Thwarted. Cunningham failed to draw an answer for the Masticore over the next five turns and lost the battle against his own creature.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/CANNAT00/Images/FM10Evans.jpg)
+![](https://i.ormos.uk/39/f9/39f9b86682eb47000650f61588f2ad60960c66039b5f1527707d3d8e11aaee8b.jpg)
 
 The next game also started out slowly. Cunningham should be the aggressor, but he just didn't draw any of his Birds or Elves to get a burst of speed. He did play a fourth-turn Blastoderm, but after thinking about it Evans countered it. Then Evans drew and played a Masticore . . . Jeff got a horrified look on his face as he realized his situation. Cunningham played Deranged Hermits on each of his next two turns, but he still couldn't beat an active Masticore. In two games, Evans's Masticores dealt 40 damage, once again proving its dominance in the Standard environment.
 

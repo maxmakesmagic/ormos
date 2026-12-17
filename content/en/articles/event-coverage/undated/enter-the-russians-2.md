@@ -260,7 +260,7 @@ Thomas won the die roll and chose to play first. His opening hand, though, consi
 
 The first play was [Ashcoat Bear](https://web.archive.org/web/20211206184309/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ashcoat+Bear) from Thomas, but he could only frown when not drawing a third land. Frown and attack.
 
-![Ashcoat Bear](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ashcoat+Bear)
+![Ashcoat Bear](https://i.ormos.uk/2c/86/2c8638a2988ec48131a7ec019c07d731b64d1443e7775458d8b5a1274e55f00d.jpg)
 
 Next up was a [Deepcavern Imp](https://web.archive.org/web/20211206184309/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deepcavern+Imp) from Andre, which returned the favor of hitting for two. Thomas missed out on the land drop again, while Andre paid the upkeep cost of his Imp by playing [Gorgon Recluse](https://web.archive.org/web/20211206184309/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gorgon+Recluse) at discount rate.
 

@@ -44,7 +44,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi01/962.jpg)*Olivier Ruel vs. Jinpei Hassaku*
+![](https://i.ormos.uk/06/23/062399a855bfce3847d999596d8d32679ab5b271c4ebc2d1714f8934adf561f8.jpg)*Olivier Ruel vs. Jinpei Hassaku*
 
 Olivier Ruel is fresh off an ill-fated run at the Magic Invitational, and has made the trip to Shizuoka in search of the one Pro Tour Point that will qualify him for the New Orleans Masters Series. After enjoying three byes, he won his fourth round needing only 2-2 to make Day 2, a good chance considering he's packing both Cabal Patriarch and Kamahl, Pit Fighter!
 
@@ -54,7 +54,7 @@ With a flourish, Olivier Ruel won the die roll, choosing to draw first. He made 
 
 Hassaku continued to whittle his life total, bolstering his creatures with Blessed Orator. Ruel hoped to stop the bleeding with Dreamwinder. Hassaku blew two sac-lands and ditched a card to his Archer to play Skeletal Scrying for three at end of turn. He untapped and dropped a reasonably-sized Gorilla Titan, disappointed that it had turned up only after he'd played the Scrying.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi01/961.jpg)*Olivier Ruel*
+![](https://i.ormos.uk/57/c8/57c88e2e432b8450fd1b255cc6a770b13a701f6710043fbc519a3cf0051396dd.jpg)*Olivier Ruel*
 
 Ruel frantically poured Dusk Imp and Millikin onto the table, trying to force a creature stall. Hassaku was happy to oblige, dropping Hallowed Healer and threatening to run away with the game. Ruel was ready with Ghastly Demise and Dreamwinder number two.
 
@@ -68,7 +68,7 @@ Ruel took a mulligan in game two after choosing to draw. He met Hassaku's twice-
 
 Hassaku made no play and held back. Ruel sent his Explorer headlong into an Elephant Ambush, the token surviving thanks to the Healer.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi01/960.jpg)*Jinpei Hassaku*
+![](https://i.ormos.uk/7d/d6/7dd62788c51d23e9e2e57f02ca508cfc556f9a2ac0fff8f767c9c36e059bd30d.jpg)*Jinpei Hassaku*
 
 Now Ruel was committed to winning in the air. He added Childhood Horror, now at threshold, and started swinging. Ghastly Demise on his Sentinel took him out of the driver's seat. Spiritualize bought Hassaku even more time. Soon, Hassaku was at threshold, and Ruel couldn't do damage with his flyer.
 

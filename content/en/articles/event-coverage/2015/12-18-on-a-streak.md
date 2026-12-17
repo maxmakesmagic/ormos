@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *By Kim Eikefet*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/EURO00/Images/Walamies.JPG)
+![](https://i.ormos.uk/35/3a/353ab465753fd0b6f6b6519cd47a07a6a87c172b7dee998d9c788582d1f7eef7.jpg)
 
 Tomi Antti Juhani Walamies is on a streak. He won a qualifier one month ago, and he also qualified for the Euro Championships by finishing seventh in the Finnish nationals. In Euros, he has continued his winning streak by going 6-0 in the draft portion. Not bad, considering that six months ago, the 19 year old was in the army, deliberately losing to a sergeant in order not to get punished. "I don't know if I would get punished, but I didn't want to take that chance. And he was really bad, so I just discarded even though I had lands. Then again, I didn't go to the army to win Magic games," Tomi smiles.
 

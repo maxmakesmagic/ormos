@@ -47,7 +47,7 @@ render_recovery: []
 ---
 *by Kim Eikefet* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/GPMAN00/Images/161.jpg)
+![](https://i.ormos.uk/a6/09/a6092bc18f2533895bd8123dbe02d5a06cae8e8c3b1ff2903c5ee78a6f39a1ed.jpg)
 
 In the quarterfinals, Darwin Kastle from the United States faced Marc Hernandez from France. Darwin had drafted a strong black, red and blue deck with bounce, burn and good creatures while Marc had a white and green deck with a little black and red. 
 

@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *by Kim Eikefet* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/GPMAN00/Images/121.jpg)
+![](https://i.ormos.uk/39/60/396052fe1d0f73e72813dc83f1686d10c5c6457a4410bc94ae76ded2b0254b28.jpg)
 
 Two of the top German players were pitted against each other in the fifth round. 1999 World Champion and three times Grand Prix Champion Kai Budde faced the young and talented 2000 World Championship top 8 finisher Dominik Hothow, or "Billy the Kid" as he doesn't like to be called. The two of them had playtested their decks against each other several times as they both had three byes, but none of the decks seemed to beat the other one consistently. 
 

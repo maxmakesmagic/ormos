@@ -44,7 +44,7 @@ archive_source:
   sha256: adf15d65ec2cb6aa7ae54370a8d4238e5e4665a163c1897fdc2ddf9e413d7d82
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/GPMAN00/Images/T8Rigby.jpg)**Name:** Neil Rigby  
+![](https://i.ormos.uk/0a/8e/0a8eb8331f193a7eeb6bdf1a0a0914743c7320eae337e677a0ff8480e5ca960f.jpg)**Name:** Neil Rigby  
 **Age:** 23  
 **Location:** Home  
 **Occupation:** Job  

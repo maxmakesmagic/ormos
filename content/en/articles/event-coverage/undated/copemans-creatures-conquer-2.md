@@ -400,7 +400,7 @@ This pod featured four undefeated players, plus four more players with six wins,
  Seat 7: Masami Ibamoto  
  Seat 8: Tom Hay
 
-![Befoul](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Befoul)
+![Befoul](https://i.ormos.uk/0e/48/0e4862f9ea29adf12ab001bc4e5e16c3b492db97cba9fef69275f1d591ddb361.jpg)
 
 The draft started off with a ruckus, as Johnston took a [Befoul](https://web.archive.org/web/20211208011047/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Befoul) first out of pack 2, and Piechnick jumped into the color right behind him by snatching Horobi, Death's Wail. Pack three had a similar situation, as Varga, who started out strong with white in the first two packs picked a [Mothrider Samurai](https://web.archive.org/web/20211208011047/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mothrider+Samurai) and Johnston grabbed an [Indomitable Will](https://web.archive.org/web/20211208011047/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Indomitable+Will) right behind him. So much for peaceful cooperation among Rochester drafters.
 

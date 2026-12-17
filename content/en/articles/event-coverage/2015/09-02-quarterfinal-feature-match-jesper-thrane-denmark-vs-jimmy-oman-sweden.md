@@ -44,7 +44,7 @@ archive_source:
   sha256: 6deca1604473d28b0ef3472abaf30704500e9530309a332be44a90f6c7f36045
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPGOT01/875.jpg)*Jimmy man vs. Jesper Thrane*
+![](https://i.ormos.uk/3b/a0/3ba068fe83b19ebe85185ab3a477c169d87a2e67c6fe082f723bc2652040783a.jpg)*Jimmy man vs. Jesper Thrane*
 
 Although Öman is not well-known outside of Sweden, he has proven to be one of the top Swedish players by winning the National championship twice. He also played in several Pro Tours. Thrane has been playing the game for many years now, but it is his first major tournament success. Thrane's other claim to fame was introducing and mentoring the top Denmark player Svend Geertsen to playing Limited Magic.
 
@@ -56,7 +56,7 @@ Thrane's deck is a little strange. Its base is a fairly standard U/W/b strategy,
 
 The Swedish player could not immediately remove the Griffin. He enchanted it with Cursed Flesh, allowing the Slingshot Goblin to come through for two points of damage. Shivan Zombie was able to attack anyway, as it had protection from white.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPGOT01/876.jpg)*Jesper Thrane*
+![](https://i.ormos.uk/b2/1d/b21dcce64f45d2e8c77a2453719f765c140fc29537cd42973b817a825354f37c.jpg)*Jesper Thrane*
 
 At this point Öman mana-stalled at four, unable to summon a Duskwalker for several turns. Thrane began to recover slowly, casting a Glimmering Angel and a Meddling Mage. Since he did not know the contents of Öman's deck, Thrane named the common card he feared the most at the moment - Magma Burst.
 
@@ -68,7 +68,7 @@ In the second game Öman drew a hand of several lands, a Mire Kavu, Singe, and K
 
 Thrane on the other hand, had a pretty good draw. He cast a turn two Meddling Mage, naming Slingshot Goblin. He followed it up with a Tower Drake (which got immediately removed with Singe), and a Razorfoot Griffin.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPGOT01/877.jpg)*Jimmy man*
+![](https://i.ormos.uk/0b/56/0b5697613962ee578517a416825e4bc4aecbf10ad16a0f9ef37db8e9dd6e376b.jpg)*Jimmy man*
 
 Unlike the first game, Thrane was able to keep the initiative, and remain on the offensive. It looked scary for just a moment when Öman enchanted his Mire Kavu with Sinister Strength and attacked for seven - but Thrane peeled a Shackles off the top of his library, dealing with that threat.
 

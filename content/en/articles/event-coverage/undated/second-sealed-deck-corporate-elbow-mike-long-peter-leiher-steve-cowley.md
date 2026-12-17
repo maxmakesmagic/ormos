@@ -41,7 +41,7 @@ render_recovery: []
 
 *   [The Card Pool](https://web.archive.org/web/20211130022619/http://archive.wizards.com/eventarticle.asp?event=PTNY0001&name=942sd2decks#elbow)
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/PTNY0001/Images/810.jpg)
+![](https://i.ormos.uk/d1/7e/d17e544cecb66eec075461519c3ac0862dd9492a5226324d0f919d5d40d7d035.jpg)
 
 Michael Long, Peter Leiher, and Steve Cowley were disappointed to only have one draw from their first two matches. In particular, Pete was involved in a close match with Casey McCarrel which could have affected their score, so they were hoping for better things in the next two rounds of Sealed Decks. 
 

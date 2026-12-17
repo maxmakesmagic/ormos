@@ -52,7 +52,7 @@ Teo refused to feel the pressure, instead summoning an Erebos. Teo then used a [
 
 With his Erebos now firmly up and running, Teo summoned a [Gray Merchant of Asphodel](https://web.archive.org/web/20140125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gray+Merchant+of+Asphodel) for an impressive 7-point life swing, putting Young further on the back foot. Young bestowed a [Nylea's Emissary](https://web.archive.org/web/20140125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nylea%27s+Emissary) on his Warrior, making it both incredibly large and, more importantly, trampling.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpkl14/sf_teo.jpg)
+![](https://i.ormos.uk/7c/fa/7cfa17f79d9f96c4e22aaf4c342363cc25e2229da94daf28799d3d1e4c02a114.jpg)
 
 *Teo's a devoted fellow*
 
@@ -62,7 +62,7 @@ Young had a [Sip of Hemlock](https://web.archive.org/web/20140125000000/https://
 
 Young started the game off with a Leafcrown Elder, while Teo had a [Shipwreck Singer](https://web.archive.org/web/20140125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shipwreck+Singer) to slow down its' offensive. Young added to his board with an [Agent of Horizons](https://web.archive.org/web/20140125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Agent+of+Horizons), while Teo had a [Returned Centaur](https://web.archive.org/web/20140125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Returned+Centaur) to keep pace. Young had a [Dark Betrayal](https://web.archive.org/web/20140125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Betrayal) for the [Returned Centaur](https://web.archive.org/web/20140125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Returned+Centaur) before pummeling Teo once more. Teo summoned a second [Shipwreck Singer](https://web.archive.org/web/20140125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shipwreck+Singer), potentially reducing the value of Young's attacks at the cost of tying up a great deal of mana. Young was having none of this, though, and simply upgraded to a [Nessian Asp](https://web.archive.org/web/20140125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nessian+Asp), threatening future hugeness.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpkl14/sf_young.jpg)
+![](https://i.ormos.uk/7a/eb/7aebf6db4dd272013223a0c59671920e04e0cb9c50e9ca4a41d5240e08a0beb1.jpg)
 
 *Young seems decidedly unfazed facing down a God.*
 

@@ -309,7 +309,7 @@ render_recovery:
   - Underground River
   occurrences: 2
 ---
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://www.wizards.com/sideboard/images/gpkra07/matej_zatlkaj_qf2.jpg">&#10;        <i>As humble as ever.</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/e2/2f/e22f17a9dc88d461e9c9464847f51c82292874e4d3cd295279399bf48d9e749d.jpg">&#10;        <i>As humble as ever.</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 While it's getting colder and colder outside here in Krakow, tension rises inside. We're off to quarterfinals with Austria's Armin Birner facing Slovac Matej Zatlkaj. Matej: "Write in the coverage that I'm not a good player, even though I played some Pro Tours!"
 
@@ -353,7 +353,7 @@ The Slovac changes his sideboarding for Game 3 by removing 2 Profane Command and
 
 **Game 3** 
 
-![](https://www.wizards.com/sideboard/images/gpkra07/armin_birner_qf2.jpg)
+![](https://i.ormos.uk/0c/83/0c8391e34afcd932102a40791e121631330bc35636c04fd7b8d197b2580ad5dd.jpg)
 
 Armin choses to play and chooses the trip to Paris once before suspending Search for Tomorrow on turn one. Matej has a Thoughtseize on his first turn, seeing three lands and Cloudthresher: "That was easy." Armin just drops Treetop Village, adds Wall of Roots on his next turn and starts some beatdown with walking lands. The Slovac evokes Shriekmaw to kill Wall, going to ten after Armin's next attack with Treetop Village. Tarmogoyf meets Mannequin (targeting Maw), but Incinerate takes care of the blocker. Due to pain from Underground River, Matej drops to 6.
 

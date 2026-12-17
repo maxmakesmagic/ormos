@@ -714,7 +714,7 @@ So in the following table Julien Nuijten had picks 1 and 16 while Matvey Linov h
 
 ## Sunday, September 25: 6:21 pm - Top 8 Draft Report
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/rusinv05/top8.jpg)*The teams prepare to draft*
+![](https://i.ormos.uk/0f/14/0f14fcd23b6999c7b417c92b0b282e45719a206cef8c45d6f50d492186abea09.jpg)*The teams prepare to draft*
 
 And this is the moment you've been waiting for. Given the choice of every card in 9th Edition, which card should you take first? Well there weren't too many surprises. Julien Nuijten, as the top ranked player in the swiss, got to choose first and rather predictably chose [Loxodon Warhammer](https://web.archive.org/web/20210503171056/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loxodon+Warhammer). As an indication of how powerful equipment is in the post-*Mirrodin* environment Gerasimenko immediately took [Vulshok Morningstar](https://web.archive.org/web/20210503171056/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vulshok+Morningstar). Antoine Ruel also plumped for an artifact, [Icy Manipulator](https://web.archive.org/web/20210503171056/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Icy+Manipulator), before some people's top pick, [Wrath of God](https://web.archive.org/web/20210503171056/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wrath+of+God), went fourth. Cornelissen opted for [Royal Assassin](https://web.archive.org/web/20210503171056/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Royal+Assassin); Alieksieiev, [Worship](https://web.archive.org/web/20210503171056/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Worship); Olivier Ruel, [Plague Wind](https://web.archive.org/web/20210503171056/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plague+Wind) and then Linov wheeled [Confiscate](https://web.archive.org/web/20210503171056/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Confiscate) and [Mahamoti Djinn](https://web.archive.org/web/20210503171056/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mahamoti+Djinn).
 
@@ -726,7 +726,7 @@ Julien Nuijten looked to capitalize on the Warhammer with a very fast red-white 
 
 Denis Tagunov seemed to have a solid plan when he started with [Wrath of God](https://web.archive.org/web/20210503171056/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wrath+of+God) and [Millstone](https://web.archive.org/web/20210503171056/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Millstone). I thought he was going for a "stall the game out, deck you" kind of deck but then seemed to lose focus and get pulled into both green and blue.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/rusinv05/1pick.jpg)*Nuijten secures the first pick of the draft*
+![](https://i.ormos.uk/2b/44/2b442225245a683c5220ab15d359919887d566c78b7b418afc81b398ce8383b4.jpg)*Nuijten secures the first pick of the draft*
 
 Green seemed to be universally shunned until several players moved into it late and even then I was surprised at the order of the picks. I think the general depth of the green common creatures loses its appeal when you have access to every rare and uncommon first. [Silklash Spider](https://web.archive.org/web/20210503171056/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silklash+Spider) was the highest green rare pick with [Ancient Silverback](https://web.archive.org/web/20210503171056/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancient+Silverback) being snapped up later.
 
@@ -738,7 +738,7 @@ Some cards went surprisingly late. Poor old [Serra Angel](https://web.archive.or
 
 ## Sunday, September 25: 6:43 pm - Quarterfinals: Antoine Ruel vs. Olivier Ruel
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/rusinv05/qf1_1.jpg)*These two brothers came all the way to Moscow to play each other*
+![](https://i.ormos.uk/ba/a5/baa51eb0b2d9ac06549fd2fa9f487b96ba914105a806f59fb10d117a944ec0b5.jpg)*These two brothers came all the way to Moscow to play each other*
 
 The two brothers Ruel get to battle it out in the quarter-finals. The draft was interesting as Olivier got to form the virtually mono-black [Hell's Caretaker](https://web.archive.org/web/20210503171056/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hell%27s+Caretaker), [Nekrataal](https://web.archive.org/web/20210503171056/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nekrataal), [Grave Pact](https://web.archive.org/web/20210503171056/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grave+Pact) deck. Antoine responded by not drafting any creatures other than a [Shivan Dragon](https://web.archive.org/web/20210503171056/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shivan+Dragon) and [Anarchist](https://web.archive.org/web/20210503171056/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anarchist), relying instead on burn or [Traumatize](https://web.archive.org/web/20210503171056/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Traumatize) backed up with counters to win his games.
 
@@ -770,7 +770,7 @@ A [Serpent Warrior](https://web.archive.org/web/20210503171056/http://gatherer.w
 
 A [Nightmare](https://web.archive.org/web/20210503171056/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nightmare) showed up late but Antoine was able to bring back [Blaze](https://web.archive.org/web/20210503171056/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blaze) with an [Anarchist](https://web.archive.org/web/20210503171056/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anarchist) and then Olivier ran out of library.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/rusinv05/qf1_2.jpg)*Olivier Ruel*
+![](https://i.ormos.uk/ec/a4/eca4e3199f98cbe63849838e743eab8dab492c7fff0995316126a8fa63e227ef.jpg)*Olivier Ruel*
 
 Olivier 1-1 Antoine
 
@@ -806,7 +806,7 @@ Now it was down to a decider.
 
 Olivier 2-2 Antoine
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/rusinv05/qf1_3.jpg)*Antoine Ruel*
+![](https://i.ormos.uk/d2/c9/d2c91ad5e17db0ee1d53002126ef1662cf08fa21434422c5ed2f927ef575511f.jpg)*Antoine Ruel*
 
 The useful [Nantuko Husk](https://web.archive.org/web/20210503171056/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nantuko+Husk) put in a crucial early appearance from Olivier as Antoine did nothing more than ramp up his mana with an [Ur-Golem's Eye](https://web.archive.org/web/20210503171056/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ur-Golem%27s+Eye) and [Fellwar Stone](https://web.archive.org/web/20210503171056/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fellwar+Stone).
 
@@ -820,7 +820,7 @@ Antoine wins the battle of the brothers Ruel 3-2 and goes onto the semi-finals.
 
 ## Sunday, September 25: 6:55 pm - Semifinals: Matvey Linov vs. Andrii Alieksieiev
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/rusinv05/sf_linov.jpg)*Matvey Linov*
+![](https://i.ormos.uk/d8/5e/d85e014d0d395630df8403ab4952854b9616a6834bbf30996f1eed975bb96bb9.jpg)*Matvey Linov*
 
 This match is to determine top dog amongst the Local Heroes in 9th Edition. Linov had close to free reign on the blue cards and assembled a fairly potent blue-black deck. Andrii Alieksieiev started out with [Worship](https://web.archive.org/web/20210503171056/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Worship) and then moved into green later.
 
@@ -840,7 +840,7 @@ A [Ballista Squad](https://web.archive.org/web/20210503171056/http://gatherer.wi
 
 Linov 2-0 Alieksieiev
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/rusinv05/sf_andrii.jpg)*Andrii Alieksieiev*
+![](https://i.ormos.uk/a5/a4/a5a4d4a2c8485231eebb0beec3160e2baa4626f4fe86ade6fabfe74c7ef14478.jpg)*Andrii Alieksieiev*
 
 Alieksieiev led off, but didn't quite find a quick start. His third turn [Paladin en-Vec](https://web.archive.org/web/20210503171056/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Paladin+en-Vec) was prevented from ever arriving with [Remove Soul](https://web.archive.org/web/20210503171056/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Remove+Soul). Alieksieiev was not about to let it all be one-way traffic. His splashed [Dark Banishing](https://web.archive.org/web/20210503171056/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Banishing) stopped a [Temporal Adept](https://web.archive.org/web/20210503171056/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Temporal+Adept) from causing too much havoc.
 
@@ -856,7 +856,7 @@ Matvey Linov beats Andrii Alieksieiev 3-0.
 
 ## Sunday, September 25: 8:40 pm - Final: Matvey Linov vs. Antoine Ruel
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/rusinv05/f_ruel.jpg)*Antoine Ruel*
+![](https://i.ormos.uk/33/68/336865e4ba6835efc82d0f8fdcf73e181e63fdc521c493d23f4571b57fb24b5a.jpg)*Antoine Ruel*
 
 Welcome to the final of the Moscow Invitational. Matvey Linov and Antoine Ruel have both battled to the top of their respective teams. Yesterday the Best of the Rest mauled the Local Heroes by around a 30 game margin. Matvey Linov can salvage some pride for the Local Heroes by taking the overall title. His deck is pretty good. He had the lion's share of the blue cards and has yet to lose a game in the top 8.
 
@@ -882,7 +882,7 @@ Linov came back at him. First an [Aven Fisher](https://web.archive.org/web/20210
 
 He tried to kill the big flier with a [Blaze](https://web.archive.org/web/20210503171056/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blaze) only for a [Boomerang](https://web.archive.org/web/20210503171056/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boomerang) to mean it was no long there to take the burn. Motty came back and looked like a daunting proposition. A [Hammer](https://web.archive.org/web/20210503171056/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hammer)/Tactics combo accounted for the Drake but the Djinn was just too big. Ruel went looking for answers with an [Archivist](https://web.archive.org/web/20210503171056/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Archivist) and found none.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/rusinv05/f_linov.jpg)*Matvey Linov*
+![](https://i.ormos.uk/71/5d/715db3b5a69f21e7ef0659307a010a4730fcc9d8feb8b7e0df2e5825a911191f.jpg)*Matvey Linov*
 
 Linov 2-0 Ruel.
 
@@ -906,7 +906,7 @@ Linov 2-2 Ruel
 
 So now it's down to one game. Linov led off again with the usually awful [Fugitive Wizard](https://web.archive.org/web/20210503171056/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fugitive+Wizard). Ruel ignored it and fried a [Puppeteer](https://web.archive.org/web/20210503171056/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Puppeteer) with Guerilla Tactics instead. [Shock](https://web.archive.org/web/20210503171056/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock) took down a [Wind Drake](https://web.archive.org/web/20210503171056/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wind+Drake).
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/rusinv05/f_shake.jpg)*And with a shake the tournament was over!*
+![](https://i.ormos.uk/0d/93/0d936fba85139ebe0fb342ec08808ed09634997493b321dc20a04cdd2de259b5.jpg)*And with a shake the tournament was over!*
 
 A [Wanderguard Sentry](https://web.archive.org/web/20210503171056/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wanderguard+Sentry) revealed Ruel was short an [Island](https://web.archive.org/web/20210503171056/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island). He found it and stole one of Linov's with [Annex](https://web.archive.org/web/20210503171056/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Annex). The theft was temporary thanks to a [Boomerang](https://web.archive.org/web/20210503171056/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boomerang).  
 [Wanderguard Sentry](https://web.archive.org/web/20210503171056/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wanderguard+Sentry) and [Fugitive Wizard](https://web.archive.org/web/20210503171056/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fugitive+Wizard) might not be the most exciting of creatures (actually, they're usually crap) but they were doing the job here, paving the way for a [Mahamoti Djinn](https://web.archive.org/web/20210503171056/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mahamoti+Djinn) to leave Ruel in really big trouble.

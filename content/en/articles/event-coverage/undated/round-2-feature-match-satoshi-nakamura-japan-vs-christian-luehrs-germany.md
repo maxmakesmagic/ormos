@@ -37,7 +37,7 @@ archive_source:
   sha256: 5c3d6bb5a27f84aab1fe12c08daf6a022fbcb4bffad6667875b73a3e643c8887
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/MASTERSCHI00/903.jpg)**THE MATCHUP**
+![](https://i.ormos.uk/34/dc/34dc36a114c289efe2f025e609912e9b1bf342d9c1b114efbb59c34e73d3b358.jpg)**THE MATCHUP**
 
 Satoshi was champion at Grand Prix Sapporo and the 1998 APAC, and third at the Grand Prix in Sydney. At the latest World Championship, he placed 24th. Christian's team (Draften und Spielen) came in fourth at PTNY; last year in Chicago Christian placed third.
 
@@ -55,7 +55,7 @@ Christian won the roll and elected to go first. Satoshi mulliganed once. Christi
 
 This time, Satoshi and his quirky snake hat came to play. Mr. Nakamura elected to go first. Some initial skirmishing between Christian's Stormscape Apprentice and Satoshi's Dream Thrush gave way to a more impressive standoff between an array of Nakamuran creatures (Shoreline Raider, Phyrexian Slayer, Vodalian Zombie, Ravenous Rats, Tower Drake) and Luhrian beasts - namely, Blind Seer, Dromar's Attendant, and Metathran Aerostat. The Aerostat was a mid-game MVP, keeping Satoshi's air force home.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/MASTERSCHI00/904.jpg)
+![](https://i.ormos.uk/c7/e1/c7e1a214f3f9a4769d58593ca19216b22c59b33e8d623e2f74ec168c78545114.jpg)
 
 Phase two of this barnstormer started around turn 13, when Satoshi attempted to play a Vodalian Serpent with kicker, Christian Excluded it, and then Christian played a Benalish Heralds. The Heralds went shopping for four consecutive end-steps, and Christian was able to begin a combat push with creatures like Vodalian Zombie, backed up by the Blind Seer. He also uncovered two Mournings, which he used to confound Satoshi's blocking schemes.
 
@@ -67,7 +67,7 @@ Christian, after consulting with a judge, activated the Metathran Aerostat's abi
 
 The next turn, the game got wilder as Satoshi played the Phyrexian Infiltrator, with eight mana still open afterward. With Christian tapped out of blue mana, he did the double-activation trick, leaving his opponent with a Shackled Dream Thrush and enjoying a shiny new Blind Seer. (And no, that's not the end of the Shackled Dream Thrush, people. I don't know about these other fancy Sideboard writers, but I won't lead you down the fabled Shackled Dream Thrush path unless there's a big payoff. Stay frosty.)
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/MASTERSCHI00/905.jpg)
+![](https://i.ormos.uk/e4/0e/e40e7d171a09d4a339d1d5ec99262b45169325b99b53b50ae0617eb777f4f4d0.jpg)
 
 Both sides still had impressive armies when Christian laid down Do or Die. He separated Satoshi's creatures as follows: Blind Seer (stolen), Phyrexian Infiltrator, and Phyrexian Slayer in one pile; a second (unshackled) Dream Thrush, Ravenous Rats, and Vodalian Zombie in the other. Satoshi selected the first pile. Christian then used his Apprentice to tap the Seer, and laid his Mournings down on the other two creatures. Attacking with his full army, he brought Satoshi down to five life.
 
@@ -79,7 +79,7 @@ Christian turns over his last card: Agonizing Demise. He taps his Dream Thrush..
 
 Christian has a Zombie, Seer, Aerostat, and Rats to deal damage, as well as a Stormscape Apprentice to tap. He taps Satoshi's Infiltrator and announces his intention to attack.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/MASTERSCHI00/930.jpg)
+![](https://i.ormos.uk/84/8e/848e339423be48073bc28fdaf19868bab9eb03046423dea35225a26e0c6df21c.jpg)
 
 At this point, Satoshi made his only questionable call, letting the attack happen before choosing to exchange the Infiltrator for a creature. (Had he exchanged before combat, he would have had an untapped blocker and would have survived.) He takes the Blind Seer out of combat, but without a blocker, he takes lethal damage. Thus ends an incredibly hard-fought and entertaining game, from both sides.
 

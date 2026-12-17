@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *By Kim Eikefet* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPHEL00/104.jpg)
+![](https://i.ormos.uk/f9/ca/f9caf9de2866122dc024f8fc9de9a5dd3c6dbac93814153cc68ee2ae7dceb0c3.jpg)
 
 In the last round of the Sealed Deck portion of Grand Prix Helsinki, the old-timer Olle Råde faced the unknown Norwegian player Ole Christian Fjeld. They were both at 3-3 and had no way of making the cut to the second day, however, Ole didn't want to draw and so the match was played out - on the feature match table. 
 

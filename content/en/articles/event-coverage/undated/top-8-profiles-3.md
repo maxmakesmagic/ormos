@@ -39,7 +39,7 @@ render_recovery: []
 ---
 **Antoine Ruel**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/536.jpg)
+![](https://i.ormos.uk/16/cc/16cc89dcf977706cce28046706c96541675a923149ae0141366ac77e2542c0c1.jpg)
 
 Antoine Ruel, along with his brother Olivier, make an unmatched duo in the European Magic circuit; the two are generally considered to be the best Magic players France has to offer, as the pair's win at Grand Prix-Cannes with team Black Ops begins to show... but match that with their 11th-place finish at the first Team Pro Tour in Washington, DC and their 6th-place finish at this season's Team Pro Tour in New York City and you can see there is definitely something behind that hype.
 
@@ -49,7 +49,7 @@ With his trusty blue-black-red variation on the more traditional Nether-Go deck,
 
 **Dave Williams**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/541.jpg)
+![](https://i.ormos.uk/ec/d6/ecd6a5bdcf48a421ce121a41a7e0a118f2ec231fa76d430f026c513f06284dbc.jpg)
 
 Dave Williams has been one of the Pro Tour mainstays, a player everyone knew and everyone liked who showed up to every event, but who never quite seemed to get what he deserved with the much-desired Pro Tour Top Eight. Until this season Dave had been denied, but with his first Top 8 at Pro Tour-Tokyo, this Top 8 at Worlds shows that Dave Williams has finally arrived into his own as a player, with enough of both luck *and* skill needed to navigate through the Swiss and take it to the elimination rounds.
 
@@ -67,7 +67,7 @@ While Alex may not be well known, he is definitely well-liked. In many cases thi
 
 **Jan Tomcani**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/538.jpg)
+![](https://i.ormos.uk/6c/ac/6cac18bf87a51b825bccd5af80b8b71a2301dfe61bf01b631c424a628ad399d6.jpg)
 
 Jan Tomcani is another player you haven't heard of, for no fault of his own. Jan's at the start of a very solid run, first with a Top 32 finish at Pro Tour-Tokyo, then an unlucky ninth-place finish at Barcelona, and now the Top 8 that he doubtlessly feels he was due at Barcelona. This isn't just a recent string, though, because he has also finished highly at two separate Grand Prix, first Grand Prix-Milan 2000 and Grand Prix-Prague 2001. It's been quite a year for Jan, and what better way to end a season?
 

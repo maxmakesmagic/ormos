@@ -42,7 +42,7 @@ render_recovery: []
 
 *   [The Card Pool](https://web.archive.org/web/20211207211439/http://archive.wizards.com/eventarticle.asp?event=PTNY0001&name=942sd2decks#hbc)
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/PTNY0001/Images/815.jpg)
+![](https://i.ormos.uk/92/b8/92b808be47e8f4e125cbd74b146945c3f6726c5d6cd846061b2f41164187284f.jpg)
 
 Ben, Casey, and Huey went 1-0-1 in the first two rounds, drawing the first round after a staggering match between Casey and Pete Leiher. They opened their packs in this second Sealed construction period, and separated the colors out for initial inspection. 
 

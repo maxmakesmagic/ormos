@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *By Brian Hacker*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/EURO00/Images/233.JPG)
+![](https://i.ormos.uk/29/2c/292c54133b93be84c903a0860f2427b69fc6902422c5c9502530e579528f65d0.jpg)
 
 Raphael Levy was sitting just to the left of Michael Debard and both players were 3-0.
 

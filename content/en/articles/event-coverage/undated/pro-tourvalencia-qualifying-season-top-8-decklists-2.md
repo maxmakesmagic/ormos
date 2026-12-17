@@ -46,7 +46,7 @@ You can test each decklist thanks to our [Sample Hand Generator](https://web.arc
 
 Decklists will be updated weekly during the PTQ season. The season runs until August 26. To find a PTQ near you, [click here](https://web.archive.org/web/20211128131040/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/protour/valencia07-qualifiers). Pro Tour-Valencia is scheduled for October 12-14, 2007, and the format is Extended.
 
-![Korlash, Heir to Blackblade](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Korlash%2C+Heir+to+Blackblade)
+![Korlash, Heir to Blackblade](https://i.ormos.uk/16/e0/16e02013f021ac79bed292f387d301a46dc5b67ad4bff707c7bade03b7f7ffea.jpg)
 
 June 23: [Chicago, Illinois](/en/articles/event-coverage/2007/07-06-pro-tourvalencia-qualifying-season-top-8-decklists-5): Adrian Sullivan (Attendance: 122)  
  June 23: [Mobile, Alabama](/en/articles/event-coverage/2007/07-06-pro-tourvalencia-qualifying-season-top-8-decklists-7): Zac Hill (Attendance: 81)  
@@ -75,7 +75,7 @@ June 23: [Chicago, Illinois](/en/articles/event-coverage/2007/07-06-pro-tourvale
  July 22: [Louisville, Kentucky](/en/articles/event-coverage/2007/07-26-pro-tourvalencia-qualifying-season-top-8-decklists-3): Brandon Nixon (Attendance: 149)  
   
 
-![Tarmogoyf](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tarmogoyf)
+![Tarmogoyf](https://i.ormos.uk/a1/af/a1af85e8f0e9d25243ab6fd828ee91fb371522ab3d3fa8664c59b35618978a93.jpg)
 
 July 28: [Little Rock, Arkansas](/en/articles/event-coverage/2007/08-08-pro-tourvalencia-qualifying-season-top-8-decklists-2): Tuan Nguyen (Attendance: 79)  
  July 28: [Montreal, Quebec](/en/articles/event-coverage/2007/08-08-pro-tourvalencia-qualifying-season-top-8-decklists-5): Yi Cheng (Attendance: 73)  

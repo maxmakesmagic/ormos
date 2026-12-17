@@ -207,9 +207,9 @@ Eldrazi Stompy, Eldrazi Post, and Sneak & Show represent the magical trinity of 
 
 Eldrazi Stompy is the faster of the two creature-based decks, and it depends greatly from [Eye of Ugin](https://web.archive.org/web/20181130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eye+of+Ugin) for its most explosive opening. [Eye of Ugin](https://web.archive.org/web/20181130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eye+of+Ugin) allows Eldrazi Stomp to summon all [Eldrazi Mimic](https://web.archive.org/web/20181130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eldrazi+Mimic)s and [Endless One](https://web.archive.org/web/20181130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Endless+One)s on the first turn. As you can see, this deck tries to overrun the opponent with fast creatures.
 
-*   [![Cloudpost](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cloudpost)](https://web.archive.org/web/20181130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cloudpost)
+*   [![Cloudpost](https://i.ormos.uk/0d/3e/0d3eb09ed61a161d101153e932040eb4e0d1ad0fb700e9a5c3a7e5bf05af958d.jpg)](https://web.archive.org/web/20181130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cloudpost)
 *   [![Glimmerpost](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Glimmerpost)](https://web.archive.org/web/20181130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glimmerpost)
-*   [![Vesuva](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Vesuva)](https://web.archive.org/web/20181130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vesuva)
+*   [![Vesuva](https://i.ormos.uk/49/58/49584e79ce58360d7f7f66418c518da408c427bb9b64c740cdedcdeda76f5d3c.jpg)](https://web.archive.org/web/20181130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vesuva)
 *   [![Ulamog, the Ceaseless Hunger](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ulamog%2C+the+Ceaseless+Hunger)](https://web.archive.org/web/20181130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ulamog%2C+the+Ceaseless+Hunger)
 *   [![Emrakul, the Promised End](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Emrakul%2C+the+Promised+End)](https://web.archive.org/web/20181130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Emrakul%2C+the+Promised+End)
 *   [![All is Dust](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=All+is+Dust)](https://web.archive.org/web/20181130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=All+is+Dust)
@@ -225,8 +225,8 @@ As for the combo deck built around [Emrakul, the Aeons Torn](https://web.archive
 *   [![Emrakul, the Aeons Torn](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Emrakul%2C+the+Aeons+Torn)](https://web.archive.org/web/20181130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Emrakul%2C+the+Aeons+Torn)
 *   [![Show and Tell](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Show+and+Tell)](https://web.archive.org/web/20181130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Show+and+Tell)
 *   [![City of Traitors](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=City+of+Traitors)](https://web.archive.org/web/20181130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=City+of+Traitors)
-*   [![Brainstorm](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Brainstorm)](https://web.archive.org/web/20181130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brainstorm)
-*   [![Sneak Attack](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sneak+Attack)](https://web.archive.org/web/20181130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sneak+Attack)
+*   [![Brainstorm](https://i.ormos.uk/6e/a0/6ea0b1168c672419020b99c05a50737a000427c31abcd38600816add24adfb71.jpg)](https://web.archive.org/web/20181130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brainstorm)
+*   [![Sneak Attack](https://i.ormos.uk/6e/eb/6eeb503d3a34b4947174e9b93c0c01df5d95222dd5963295a098edbf172d0770.jpg)](https://web.archive.org/web/20181130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sneak+Attack)
 *   [![Omniscience](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Omniscience)](https://web.archive.org/web/20181130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Omniscience)
 
 Sneak and Show, as the community agreed, was a much more balanced deck and remained one of the most powerful decks in the format. As Kentaro Yamamoto demonstrated, it’s possible for [Emrakul, the Aeons Torn](https://web.archive.org/web/20181130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Emrakul%2C+the+Aeons+Torn) to hit the board as early as turn one, thanks to [Lotus Petal](https://web.archive.org/web/20181130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lotus+Petal) and [City of Traitors](https://web.archive.org/web/20181130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=City+of+Traitors).
@@ -246,7 +246,7 @@ Secondly, two years later, the format has shifted significantly with the banning
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thought+Scour)](https://web.archive.org/web/20181130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thought+Scour)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ponder)](https://web.archive.org/web/20181130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ponder)
+[![](https://i.ormos.uk/f2/a0/f2a0089be175ffba3456b055c13a55b88812cc4ad796e470c9596e46d9977dd7.jpg)](https://web.archive.org/web/20181130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ponder)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Preordain)](https://web.archive.org/web/20181130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Preordain)
 

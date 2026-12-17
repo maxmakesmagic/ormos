@@ -37,7 +37,7 @@ archive_source:
   sha256: 98a507eb7116ffe35788c190eabc6d6c9a00b5aa67e5a86588e74f0eb4d65676
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/MASTERSBAR01/985.jpg)*Jens Thoren vs. Gary Krakower*
+![](https://i.ormos.uk/42/31/4231ca8bc15e280e0776361a7278f89cf7ea3cea9fb47815a8f04189ea2969d8.jpg)*Jens Thoren vs. Gary Krakower*
 
 Two-time Canadian National Champion Gary Krakower has been reduced to a shell of his former shell. After a few glorious years on the Gravy Train, he dropped off, barely making it to Barcelona on ranking. He'll tell anyone who'll listen about his hard road back to the Tour. He hopes to take his next two matches with his Go-Mar deck.
 
@@ -51,7 +51,7 @@ He untapped and tried to bring out his Knight. The counterspells flew back and f
 
 Thoren's Malice on the Knight started a second counter war. Spite met Undermine, which was in turn trumped by Dromar's Charm. Thoren followed that madness up with a Nightscape Familiar. He had two cards in hand. Krakower went for the kicked Probe, and met the third Undermine. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/MASTERSBAR01/983.jpg)*Gary Krakower*
+![](https://i.ormos.uk/31/91/31911c9e2e44c58c65cb69f000eea5e1b34813ccbc464810b0303e1c746f0186.jpg)*Gary Krakower*
 
 Thoren then Repulsed the Knight and drew Probe to remove it permanently. The road from there to victory was short and enlightening.
 
@@ -73,7 +73,7 @@ Thoren untapped and played Ravenous Rats, catching a Probe. Then he Recoiled Kra
 
 He drew Dismantling Blow.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/MASTERSBAR01/986.jpg)*Jens Thoren*
+![](https://i.ormos.uk/62/ef/62ef6ad663602280eeef7fe732c83a445579a8c9d642612728efdc1a3ff37888.jpg)*Jens Thoren*
 
 Afterwards, he would describe it as the one card in his deck he did not want to draw. His face fell, knowing that the game had gotten away from him. When Thoren Lobotomized him the next turn, he threw his cards onto the table in disgust.
 

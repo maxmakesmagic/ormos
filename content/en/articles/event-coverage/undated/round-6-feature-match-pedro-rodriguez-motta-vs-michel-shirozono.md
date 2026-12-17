@@ -37,7 +37,7 @@ archive_source:
   sha256: 1ab1d1c1f8106747dc26262ace8423b6509d8e0044a2d8ed502956119cf01f4e
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gprio01/965.jpg)*Michel Shirozono vs. Pedro Rodriguez Motta*
+![](https://i.ormos.uk/08/0a/080ab17db9eba110664f7edce8c236933c25ad6d9d13d7196fea15655ae44f87.jpg)*Michel Shirozono vs. Pedro Rodriguez Motta*
 
 Michel had three byes while Pedro got his fifteen points by playing, and winning, five real rounds. Motta couldn't help but to smile for some pictures while his friends taunted him marking the start of another All-Latin feature match. 
 
@@ -49,7 +49,7 @@ Michel played an Attendant that was burned by some Tribal Flames but his next cr
 
 Michel started to regain control of the match by Singing the Thrush. He then played a Stormscape Familiar and used a Exotic Curse to get rid of the Sea Snidd. With Pedro's creatures dwindling away Michel was about to walk away with the game at seven life. He played an Urborg Emissary, bouncing a creature, and finally allowing his Squadron to go on the offensive. Shirozono also got a Keldon Necropolis and used it to trade the Emissary for the Firescreamer.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gprio01/966.jpg)*Pedro Rodriguez Motta*
+![](https://i.ormos.uk/a1/4e/a14e6cdc981decab9c328fa3df5d7968c37a4e756f072d61abc482de17880806.jpg)*Pedro Rodriguez Motta*
 
 Pedro tried to come back with a Tower Drake but a Stormscape Battlemage killed it. To gain some time he used a Wash Out to bounce the two Blue creatures. Michel took the time to play a Ravenous Rats before recasting the Squadron and onlookers could see the despair in Motta's eyes. He called the judge at a point because Michel underpaid the activation of the Necropolis but everything turned out ok. There was nothing Pedro could do and Michel finished the match in few turns.
 
@@ -63,7 +63,7 @@ Pedro now had to find a way to speed things up or remove the Kavu. He seemed to 
 
 Finally Motta played a Hooded Kavu but lost the Rats to the Singe and the Kavu to the Flames. To rub some salt in the bleeding wound Michel then played a Planeswalker's Scorn. Pedro tried to breathe some live back into the game by bouncing both creatures with a Nightscape Battlemage. The Kavu came back hastily to bring Pedro down to seven. He needed a good answer and he needed it fast.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gprio01/967.jpg)*Michel Shirozono*
+![](https://i.ormos.uk/be/71/be71cbce0ab83b93be0a18225f6e5a61cbaaef18f1aaca7ab3996ecf9f71acb0.jpg)*Michel Shirozono*
 
 He Terminated the Pouncing Kavu and Michel sacrificed it, using the Necropolis, to get rid of the Battlemage. Motta then played a Kavu Recluse. He needed to move fast to stay away from the Scorn. Michel activated the enchantment and hit a Death Bomb, killing the Kavu. He then played a Metathran Zombie. The Zombie and the Scorn got bounced by a Rushing River, with kicker. Motta was obviously trying to buy some time but Shirozono's deck gave him no quarter. The Stormscape Battlemage and the Scorn came back. The Battlemage died surrounded by Tribal Flames.
 

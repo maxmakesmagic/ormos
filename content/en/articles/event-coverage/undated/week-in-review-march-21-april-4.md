@@ -104,7 +104,7 @@ render_recovery:
 
 ### Grand Prix-Barcelona
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/GPBAR02/917.jpg"><br><i>Noah Boeken has another day in the sun.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/78/b4/78b470635730e43eec899bbc7daaed30cdcb892202a403086a9a6785b1429711.jpg"><br><i>Noah Boeken has another day in the sun.</i></td></tr></tbody></table>
 
 Held so soon after Pro Tour-Osaka, Grand Prix-Barcelona was skipped by many of the Grand Prix regulars. I was preparing for another week-long trip to Asia and Kai stayed at home to feed a cat. Nevertheless, just over 700 other players did attend the tournament. Majority of these players were from Spain and Portugal, with a number of French and some of the other Europeans making the trip. United States were represented only by Ed Fear and Andy Stokinger, but neither advanced to Day 2.
 
@@ -120,7 +120,7 @@ Grand Prix circuit returns to Malaysia for the second time. I suspect that despi
 
 This year, only 240 players showed up for the tournament. It was a disappointing number, since the previous GP-KL gathered about 300. A low international turnout was partly to blame, notably lacking many of the Asian GP circuit regulars from Hong Kong, Taiwan, and Japan. Singapore was very well represented thanks to being only a driving distance away. It dominated the top of the standings, earning four of the Top 8 slots. 
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/GPKL02/923.jpg"><br><i>Ding Yuen Leong</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/a8/89/a889822bf2645507080d9cd462d979efddee92e960e2c62eda65bc7e7d796766.jpg"><br><i>Ding Yuen Leong</i></td></tr></tbody></table>
 
 Champion Ding Yuen Leong has made Singapore national team twice, and earned a third-place finish in Grand Prix-Singapore a year ago. In that Top 8, he was also joined by the finalist Chang Chua. Singapore's Yujian Zhou, Thailand's Vee Sirilertvorakul and Philippines' Edsel Alvarez all earned their first Top 8's over the weekend. Best-known players in the Top 8 were me, Nick Wong, and Tobey Tamber.
 
@@ -200,7 +200,7 @@ Since his opponent never passed priority after casting Duress, Circular Logic re
 
 ### Bad Play of the Week
 
-![](http://www.wizards.com/sideboard/images/PTSD02/a551.jpg)
+![](https://i.ormos.uk/fd/68/fd6895d7d9e38f7fa4f2b65477d1aaf5b7714e9be24dd3d78e8aaa0fb33aec25.jpg)
 
 Pro Tour-San Diego champion Farid Meraghni did not go to PT-Osaka. "I have enough points to qualify for the Nice Masters," he reasoned, "and with no points falling off, will pick up more at PT-Nice, qualifying for the next individual Masters as well. In the meantime, I am not very good at Constructed and the ticket to Osaka is quite expensive, so I will sit this one out."
 

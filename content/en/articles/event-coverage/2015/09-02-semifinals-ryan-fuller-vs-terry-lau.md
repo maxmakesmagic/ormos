@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *By Randy Buehler*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/CANNAT00/Images/SMFuller.jpg)
+![](https://i.ormos.uk/37/0b/370ba31503aa47547931cbf4bbd648553760182ad0b7ea54b17612ba0d3e04c7.jpg)
 
 Ryan Fuller needed five games to beat Michael Gurney's monoblue deck in his quarterfinal match while Terry Lau needed five games of his own to take down Roland Aw. In the semifinals, it was Fuller's Stompy deck versus Lau's Tinker deck. The winner would clinch a spot on the Canadian national team and advance to the finals for the right to play for the championship title.
 
@@ -58,7 +58,7 @@ Fuller leads 1-0
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/CANNAT00/Images/SMtlau.jpg)
+![](https://i.ormos.uk/6b/21/6b2185ecc90cadffafd32b44af2ac62423d93aa2bd211a504a232155de5d4d30.jpg)
 
 Lau mulliganed again before the second game and then led with Rishadan Port instead of an island, knowing that Fuller probably brought in Rushwood Legates from his sideboard. Fuller played a pair of early Wild Dogs, but then Lau played a Tangle Wire. Tangle Wire #2 (and a Rishadan Port) prevented Fuller from doing anything for his next three turns. After the first Wire was out of fading counters, Lau sacrificed it to a Tinker, commenting "I should have had these \[Tangle Wires\] in the main deck." Lau decided to Tinker for Metalworker. Fuller said "uh-oh", but then blew it up with Uktabi Orangutan. Lau played a second Metalworker on his next turn, but by then his Wires were no longer shutting down Fuller's offense. Lau was trying to create a turn where he could dump a large amount of mana into his mana pool and then cast Masticore and shoot down all of Fuller's creatures. Fuller smashed him low on life and then dropped a second Uktabi to blow up Metalworker #2.
 

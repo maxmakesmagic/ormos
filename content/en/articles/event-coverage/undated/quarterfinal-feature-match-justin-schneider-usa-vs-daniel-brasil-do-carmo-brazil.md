@@ -70,7 +70,7 @@ He untapped and passed the turn. Getting greedy, Carmo sent with the Merfolk aga
 
 Schneider spend five mana adding a Horned Kavu to his board after combat. Carmo untapped and went for the Scorn on the Spider. Out of four cards, only Rith, the Awakener would kill it. He found him.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gprio01/912.jpg)*Daniel Brasil do Carmo*
+![](https://i.ormos.uk/a4/bc/a4bc0f19f9f4ff96a6412350ed4a3bba62cba2b0322ea9a7b1693bb90f0399d3.jpg)*Daniel Brasil do Carmo*
 
 Schneider drew and played Voracious Cobra, hitting Carmo with the Kavu. Carmo used the Scorn again, on the Cobra, but this time with a 75% chance of success. He saw Rith yet again. Schneider drew, attacked, and passed the turn.
 

@@ -37,7 +37,7 @@ archive_source:
   sha256: bb9cb67582e0a42d9a0210853033e9211803d69edda89f13c96c624f1e2d019a
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPBRI01/a917.jpg)
+![](https://i.ormos.uk/e0/0b/e00bf218228401733069082154a93d8d19326c2b4ddf652b71260661aec951d5.jpg)
 
 With only two rounds left the fight to make top 8 at GP Brisbane was really heating up, with both players needing to win their two remaining matches to have any chance at making their way into the top 8. Being the only American at the GP, Shvartsman was doing this one for the stars and bars.
 
@@ -45,7 +45,7 @@ With only two rounds left the fight to make top 8 at GP Brisbane was really heat
 
 Gordon won the die roll and elected to go first, screaming out of the blocks with a turn 2 Cephalid Scout, followed by a turn 4 and 5 Dreamwinder. Shvartsman's turn 3 Bearscape was no match for the monsters and he was forced to AEther Burst one of them at the end of the turn. After attempting to trade one of the Dreamwinders with his Aven Windreader, Gordon cast Shelter on his creature, gaining more advantage. Shvartsman was forced to go into damage control mode, casting a second AEther Burst on the two monsters and casting a Scrivener to return a burst to his hand. There was no relenting from Gordon, casting a Krosan Archer which joined the red zone the very next turn but Shvartsman had a trick up his sleeve. He bursted the scout and the Dreamwinder into Gordon's hand and blocked the archer with the scrivener, using Muscle Burst to finish it off. When Gordon cast Elephant Ambush at the end of the turn and sent his whole team into the red zone, Shvartsman really needed something huge to pull this one out of the fire. He recast Scrivener returning AEther Burst again and when the ambush was flashed back he bounced both the tokens but the damage had already been done. The Dreamwinders smashed him down on life and the Scout picked up the remaining points.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPBRI01/a916.jpg)
+![](https://i.ormos.uk/60/91/609108cf9381ea0394d50a9fc3426dc43dfcf9e3dd176b9fda2675a24431c259.jpg)
 
 ### Game 2
 
@@ -53,7 +53,7 @@ Electing to draw, Shvartsman's first spell was a turn 3 Cephalid Looter that was
 
 Shvartsman, on the other hand, was looting up a frenzy dropping a Puppeteer, Bearscape and a Metamorphic Wurm, not to mention an AEther Burst which forced Gordon to recast his Scout. When Shvartsman finally looted into his archer it looked as though Gordon could no longer force through the last 4 damage that was needed to finish him off. Gordon attacked with the scout once again and Shvartsman blocked with the Archer, however instead of pumping with the discard effect Shvartsman Muscle Bursted the Archer forcing Gordon to sacrifice land to the Scout in the hope of drawing something worthwhile before it went to the graveyard. Shvartsman then bursted Gordon's only blockers and sent his own team into the red zone dealing a massive 10 points of damage for his first blood. When he cast Scrivener after the attack phase, returning an AEther burst. Gordon scooped up his cards and moved onto game 3.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPBRI01/a915.jpg)
+![](https://i.ormos.uk/08/d7/08d766d33059e7c86a157d52bfa267c888d39194693dd2fdd64401796f190278.jpg)
 
 ### Game 3
 

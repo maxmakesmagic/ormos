@@ -52,7 +52,7 @@ Now, the two get the chance to resolve their games. Who would win after their th
 
 Admittedly, it's pretty hard to call the first game, by all rights, "a game." This is primarily due to Ibarra Del Rio getting more than enough creatures on board to finish off Lalague before he could draw a second land, a result of a rough keep on a mulligan to six.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpmex14/sf_iberra.jpg)
+![](https://i.ormos.uk/ff/11/ff117d25703c7448f61d3826096f6f308d5ae7ffd308694af6da9b339c61c8bc.jpg)
 
 *Ignacio Ibarra Del Rio*
 
@@ -60,7 +60,7 @@ The second game didn't start out any better as both players shipped their seven 
 
 The third game got off to an even start from both players, with Ibarra Del Rio leading with Calvary Pegasus into [Spearpoint Oread](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spearpoint+Oread), and Lalague sifting through cards with scry lands and [Omenspeaker](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Omenspeaker). [Lightning Strike](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Strike) kept Lalague from falling behind to an [Ill-Tempered Cyclops](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ill-Tempered+Cyclops), and [Fanatic of Mogis](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fanatic+of+Mogis) gave Ibarra Del Rio a reason to keep his [Spearpoint Oread](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spearpoint+Oread) back on defense.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpmex14/sf_lalague.jpg)
+![](https://i.ormos.uk/8a/76/8a76108f262619ef1318111db022959cdd15f33d1d7b8430f432a3fee41f8217.jpg)
 
 *Marc Lalague*
 

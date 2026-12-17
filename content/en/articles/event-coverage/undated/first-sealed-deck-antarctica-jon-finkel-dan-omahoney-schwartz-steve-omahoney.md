@@ -42,7 +42,7 @@ render_recovery: []
 
 *   [The Card Pool](https://web.archive.org/web/20211128032415/http://archive.wizards.com/eventarticle.asp?event=PTNY0001&name=943sd1decks#antarctica)
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/PTNY0001/Images/938.jpg)
+![](https://i.ormos.uk/0f/f0/0ff00808287480ecf4b039586fa2b56850ef521df1f574da641fbd5b89905016.jpg)
 
 Team Antarctica needs no introduction, as it has the world's most famous Magic player: World Champion John Finkel. The other two members of the team, the brothers O'Mahoney-Schwartz (Dan and Steve), are no slouches themselves, as Steve won Pro Tour LA in 1999 and Dan has finished second at Grand Prix Copenhagen. 
 

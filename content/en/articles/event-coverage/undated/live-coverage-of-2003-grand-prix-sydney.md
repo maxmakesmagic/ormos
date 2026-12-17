@@ -38,7 +38,7 @@ archive_source:
 render_recovery:
 - code: broad_content_selector
 ---
-![](http://archive.wizards.com/global/images/sideboard_events_gpsyd03_pic1_en.jpg)
+![](https://i.ormos.uk/04/15/041572b9ebdb4e517be3bf4ca573f3d4b748ecdb9a895c13e40ec9a007fd940a.jpg)
 
 There’s no denying that Magic in Australia is on the rise, with GP Sydney 2003 now holding the record for the largest number of competitors in an Australian GP. A very healthy combination of foreign players and the ever-present locals have combined to make a field of 274 players. Located in the same venue as the previous GP Sydney, many players will be hoping that the tower will remain lucky for them as they crack open their sealed deck, whilst others will be praying that this new tournament will erase any old misfortunes. With *Mirrodin* only a few weeks old it should prove interesting to see which colour and card combinations work best together, so keep checking back here to see how the standings progress as play gets underway on the first day of the Sydney Grand Prix!
 

@@ -164,7 +164,7 @@ With about 450 players in attendance, it was a relatively small Grand Prix for J
 
 Top 8 featured some of Japan's best. Itaru Ishida, who had an amazing year having won the largest Grand Prix ever held, navigated his team Panzer Hunters to a second place in the Masters, and won the prestigious Japanese "Finals" tournament held every year on December 31. Tsuyoshi Fujita, finalist of Pro Tour-Tokyo who also participated in the Magic Invitational this year. GP-Yokohama finalist Masahiro Kuroda and GP Kobe finalist Shuhei Nakamura round up what the Japanese Sideboard called "the best GP in Japan". 
 
-![](http://www.wizards.com/sideboard/images/gpfuku02/917.jpg)
+![](https://i.ormos.uk/0e/91/0e91c9b7d094d48370e3f2fe57b411560df587181fcd40486e97ea2eb2aa1cac.jpg)
 
 Masahika Morita has three previous GP Top 8s, including a 2nd place finish in Shizuoka - the most recent Japanese GP. He now has two back to back 2nd place finishes, having lost in the finals. To me. 
 

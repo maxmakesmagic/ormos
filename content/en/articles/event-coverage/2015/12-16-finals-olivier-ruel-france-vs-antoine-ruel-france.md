@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *By Ben Ronaldson* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/GPPORTO00/Images/218.jpg)
+![](https://i.ormos.uk/0e/70/0e70551760e8c9eef18b5530d733121254bc95879edd7093f000ef942e07df02.jpg)
 
 If ever there was a great atmosphere for a match it was right here. The tensa-barriers were released so the crowd could move in and the two brothers faced off in deadly silence. Well, in fact they faced off with a barrage of light hearted abuse and I guess we can only be thankful that most of the crowd could not understand French too well. 
 
@@ -89,7 +89,7 @@ Still knowing he is the underdog Antoine jumps up again and claims that Olivier 
 
 **Game 3** 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/GPPORTO00/Images/219.jpg)
+![](https://i.ormos.uk/17/da/17dad9b2c48c335984e58025673205473ef5939188b1274386ed7c4b29c7c744.jpg)
 
 This game was over in a flash. By the end all Olivier had drawn was a Fault Riders, a Wandering Eye and a Lunge. 
 

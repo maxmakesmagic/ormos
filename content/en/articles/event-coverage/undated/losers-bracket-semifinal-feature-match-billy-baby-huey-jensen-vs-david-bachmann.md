@@ -38,7 +38,7 @@ archive_source:
   sha256: e884b75257d55ccfa059e4f65e6e940a139457b545fc4032edbeff8a1bdc6046
 render_recovery: []
 ---
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/USNAT01/742.jpg)*Billy "Baby Huey" Jensen*
+![](https://i.ormos.uk/1b/bb/1bbbe2e26b6bd080d5f75dd266ae90daf0ef26afe327b3eb7be7a5f53b073c37.jpg)*Billy "Baby Huey" Jensen*
 
 In a match featuring two old rivals, Boston's Billy Jensen and New Jersey's Dave Bachmann squared off, renewing the rivalry that ended years ago.
 
@@ -64,7 +64,7 @@ Billy cast a Yavimaya Barbarian and a Fires, but it just wasn't to be. Dave cast
 
 Bachmann 2, Jensen 0
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/USNAT01/748.jpg)*David Bachmann*
+![](https://i.ormos.uk/6c/a4/6ca4f5fc7aacf7335290105b8ad57709e7e89ef7e524b0283df058211ff1287b.jpg)*David Bachmann*
 
 ### Game 3
 

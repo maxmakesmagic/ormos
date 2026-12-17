@@ -39,7 +39,7 @@ render_recovery: []
 ---
 *by Kim Eikefet* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTCHI00/698.jpg)
+![](https://i.ormos.uk/a7/b7/a7b7fd2c9b63361d9ffdc302efb7ca6f60715b2c5bdb8bb55281400a3c57e4cd.jpg)
 
 In 2000 Pro Tour New York, Holland's Kamiel Cornelissen had to win one of his last two matches in order to break into the Top 8. However, he drew in both matches, and in the last one he was only one bitter turn away from winning. Now, he has made up for that. The Dutchman went 10-2-2 in 2000 Pro Tour Chicago and went into the playoff as the seventh seed. "It's great," Kamiel smiles. 
 

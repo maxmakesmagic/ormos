@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *By Kim Eikefet*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/EURO00/Images/244.JPG)
+![](https://i.ormos.uk/48/09/4809a5cadcdbdfee0104a82dee7f44771bcb1870cc43ab68669db811e8c7515b.jpg)
 
 A lot of people have probably heard about the Red Deck Wins 2000 deck (RDW) that took the British by surprise in the UK Nationals. But no-one was more surprised than the deck's designer, John Ormerod. "I built the deck in April, played a few games against Replenish and decided that it didn't beat it and that it was no good. So I left it lying in a box. Then Dan Paskins picked it up and played it, and I realized it was good," the Englishman says.
 

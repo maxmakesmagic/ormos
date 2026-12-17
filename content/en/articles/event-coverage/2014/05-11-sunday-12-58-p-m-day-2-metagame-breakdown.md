@@ -48,7 +48,7 @@ render_recovery: []
 
 Patrick Dickmann shared his thoughts on the Modern metagame yesterday, but the story we've seen at every Grand Prix is different than such a pithy summary. One of the features of Modern is that it seems to reward playing "your" deck to its best. "I'm familiar with most of the top decks of the format, but once I decide on one I really want to master it rather than searching for the 'best' deck," Pro Tour *Born of the Gods* winner and currently 19-th ranked Shaun McLaren said. A believer of knowing one deck inside out paid handsomely for him in Valencia, and it's clear – like Legacy – players have taken it to heart to play their favorite deck wherever Modern may go.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpmin14/d2metapie.jpg)
+![](https://i.ormos.uk/33/2b/332b88a80ea472c089365828df241b6edf368279123e983065abf7061275959f.jpg)
 
 *Grand Prix Minneapolis Day 2 Metagame*
 

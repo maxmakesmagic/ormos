@@ -44,7 +44,7 @@ archive_source:
   sha256: 996ea42d628b98ffc596454d1adfe945fb1771b16334b795c859f84f458ab7a8
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/EURO00/Images/Hernandez.JPG)Last Updated 7/14/2000
+![](https://i.ormos.uk/2e/75/2e75697d809bae8e9d846aec598e2d362387664cbd5f190d68675f63dd28cf68.jpg)Last Updated 7/14/2000
 
 Birthdate: November 14, 1974  
 **Birthplace:** Rennes, France  

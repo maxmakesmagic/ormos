@@ -44,7 +44,7 @@ archive_source:
   sha256: 1d7fa09b5950b33828233c1087f7e62cbfe0be99bcdc56b2df98cdc830f46345
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPGOT01/955.jpg)*Eivind Nitter vs. Svend Geertsen*
+![](https://i.ormos.uk/05/da/05da0e1c24b4417cf743664906adc66d8e1fe7dd9a411a9737a55c0bad090f73.jpg)*Eivind Nitter vs. Svend Geertsen*
 
 In the final round of the first day of 2001 Grand Prix Gothenburg, a Norwegian and a Dane faced each other to fight for a perfect 7-0 record. Norwegian bad boy Eivind Nitter had put together a "traditional" red, black and blue deck, while Geertsen was with the green, white and blue with a little splash of red.
 
@@ -64,7 +64,7 @@ Nitter 1 - Geertsen 0
 
 "You're so lucky," Svend said after Nitter's topdecking. "You're so bad," the Norwegian replied, smiling though. The two players took a good while shuffling and sideboarding, and then Geertsen chose to have Nitter play first in the second game.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPGOT01/954.jpg)*Eivind Nitter*
+![](https://i.ormos.uk/ee/21/ee214d55a5cc24156095858a24bd2f4e047c59ccd31341d12721eaa9ad514550.jpg)*Eivind Nitter*
 
 The Norwegian got out a turn three Hooded Kavu, but Geertsen had a quick start. He got out a turn two Quirion Explorer and then he cast a fourth turn Rooting Kavu. Nitter had a way of dealing with it though. The Norwegian Magma Bursted it, without the kicker, and then he started attacking with his Kavu.
 
@@ -76,7 +76,7 @@ Geertsen played his Hunting Drake and returned the Hooded Kavu to the top of Nit
 
 Slightly annoyed when seeing the huge creature on the other side of the table, Geertsen drew a forest and played a Benalish Trapper and a Faerie Squadron with kicker. But Nitter was on a roll. He cast Probe with kicker, drawing a Rushing River - and Geertsen had to discard his hand that held an Armadillo Cloak. Nitter then used the Rushing River to return Amphibious Kavu and the Faerie Squadron to Geertsen's hand, and then he attacked to bring the Dane down to five measly life.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPGOT01/975.jpg)*Svend Geertsen*
+![](https://i.ormos.uk/93/9c/939c9b5202358e330d04a0f48e993d11c7f785d8158b466a6bf6870fcf767514.jpg)*Svend Geertsen*
 
 Nitter wasn't the only one who could top deck though. Geertsen drew, and then he played Teferi's Moat, calling blue. Unfortunately, Nitter had plenty of black creatures. He attacked with his Nightscape Familiar and the Trench Wurm, and then he cast a Phyrexian Bloodstock. Geertsen had to get blockers in play, so he cast his Amphibious Kavu and the Faerie Squadron without kicker. He also had a Hobble for the Phyrexian Bloodstock, and the two players had a few rounds trying to draw something.
 

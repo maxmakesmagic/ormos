@@ -39,7 +39,7 @@ render_recovery: []
 ---
 *by Kim Eikefet* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTCHI00/736.jpg)
+![](https://i.ormos.uk/1a/36/1a36ba15bd5fa22ee2ba7f0a64d7e455d7deadfdabcca83293e2691fe722e410.jpg)
 
 After eleven rounds of play, England's Ben Ronaldson and 2000 Pro Tour New York Champion Sigurd Eskeland both had 7-3-1 records. In order to have a shot, not likely though but still, they needed to win the last three matches of the day. Ronaldson, whom Randy Buehler considers one of the most important players in the World right now, had brought a mono-white rebel deck to Chicago. Eskeland had picked up a rebel deck as well, although his version had blue in it for some countermagic. 
 
@@ -61,7 +61,7 @@ Ronaldson was wearing Dirk Baberowski's Top 8 shirt for the occasion, and he cho
 
 So although Ronaldson got to play first, he didn't get the quickest start. In fact, he played three lands, while Sigurd got out a turn one Ramosian Sergeant and then a third turn Lin Sivvi. But after all, Ronaldson had the Wrath of God, and he chose to use it during his fourth turn to wipe out the Sivvi and the Sergeant. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTCHI00/735.jpg)
+![](https://i.ormos.uk/dd/fe/ddfe9c12bc4dbf69b06f110e99d72729b856f72c28869608d63ea76f0933fb2c.jpg)
 
 But Sigurd played his second Lin Sivvi, and Ronaldson then played his Parallax Wave and waved out the Lin Sivvi. However, he was unable to use the advantage he won to the fullest as Sigurd dropped a Rishadan Port and then a Dust Bowl. The Norwegian tapped down one of Ronaldson's lands and destroyed one of the Dust Bowls before the Englishman drew another land - a Rishadan Port. Eskeland destroyed the second Dust Bowl, leaving Ronaldson with two Plains and a Rishadan Port in play. But Ronaldson drew a Plains and chose to play his second Parallax Wave as Eskeland would get him down to three lands during his next turn. 
 

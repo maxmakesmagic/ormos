@@ -41,7 +41,7 @@ render_recovery: []
 
 *   [The Card Pool](https://web.archive.org/web/20211127202748/http://archive.wizards.com/eventarticle.asp?event=PTNY0001&name=941sd3decks#fix)
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/PTNY0001/Images/798.jpg)
+![](https://i.ormos.uk/bf/e2/bfe2c1899b139cbbf9d5de7a6ede09b13b16fe87a1fe144462d9818beb354edb.jpg)
 
 The Fix are in a pretty strong position at this stage of the tournament. They are sitting on 3-0-1 needing only one win out of their next two matches to ensure a spot on Day Two. Obviously, a team of this caliber is looking to finish a lot better than that, and that's what they hoped the decks they received would help them do. 
 

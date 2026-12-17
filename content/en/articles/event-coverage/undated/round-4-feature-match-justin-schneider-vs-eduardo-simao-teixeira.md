@@ -37,7 +37,7 @@ archive_source:
   sha256: d8554f4068517affcde7302c4bdbb5eb41040face735a0e38e0fd26938ce991a
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gprio01/971.jpg)*Eduardo Simao Teixeira vs. Justin Schneider*
+![](https://i.ormos.uk/b2/f5/b2f5e5793d99840691900925e1a5b39c4be33ca35eeb2711dbe0c653b19413dc.jpg)*Eduardo Simao Teixeira vs. Justin Schneider*
 
 You can probably all still remember Justin, who making his comeback after a two year hiatus. Eduardo is one of Brazil's most respected players, with his huge list of achievements including great results at the Latin championships (seventh) and previous Brazilian Grand Prix (sixth).
 
@@ -53,7 +53,7 @@ Justin 1 - 0 Eduardo
 
 **Game 2**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gprio01/972.jpg)*Eduardo Simao Teixeira*
+![](https://i.ormos.uk/cb/a5/cba53d6e7792e878ecfb83cbcdc1796295b0dd48c05c6ffa5aea768006681276.jpg)*Eduardo Simao Teixeira*
 
 Justin took the time to compliment Eduardo's play during the first game and after talking a bit was impressed with Eduardo's previous results. They traded good luck wishes and where off to the second game, with Schneider taking a mulligan.
 
@@ -67,7 +67,7 @@ Justin 1 - 1 Eduardo
 
 **Game 3**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gprio01/973.jpg)*Eduardo Simao Teixeira*
+![](https://i.ormos.uk/92/dc/92dc849502c0970fe89f567b1008e75694d25ab9bfe1885e6aac4ef3e235a2cb.jpg)*Eduardo Simao Teixeira*
 
 This time it was Justin's turn to come out smoking with a Metathran Zombie and a Tidal Visionary doing some early damage while Teixeira tried to set up a defense. His first attempt, a Urborg Shambler, got Zapped out of the table after blocking. A Hooded Kavu finally stopped the 1/1 duo and then Teixeira tried to play a Terminate with a Blue and a Red mana. After some confusion Eduardo ended up burning for two and keeping the Terminate in his hand.
 

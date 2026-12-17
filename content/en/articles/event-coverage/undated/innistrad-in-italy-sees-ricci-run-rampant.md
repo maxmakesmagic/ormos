@@ -1211,7 +1211,7 @@ As Ricci took it, he won the game, and the match, to be Grand Prix Milan 2011 Ch
 
 Grand Prix Milan 2011 is in the books, but the cards that defined the tournament will stay with us. Whenever there's *Innistrad* Sealed Deck or a Booster Draft going on, the lessons learned this weekend will be worthwile to keep in mind. Milan was the first premiere event to showcase *Innistrad*, many others will follow. These are some of the key cards that shaped the tournament:
 
-![Shimmering Grotto](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shimmering+Grotto)
+![Shimmering Grotto](https://i.ormos.uk/e5/d6/e5d654e28a7e903c011ff55d83d2d4199ddb3d3eaf49a6c201c9068379940839.jpg)
 
 ### [Shimmering Grotto](https://web.archive.org/web/20211204131123/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shimmering+Grotto)
 

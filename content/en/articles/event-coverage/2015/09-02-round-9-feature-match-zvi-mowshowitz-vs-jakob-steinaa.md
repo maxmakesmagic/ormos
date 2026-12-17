@@ -44,7 +44,7 @@ archive_source:
   sha256: f2fe522959d123f0f840ce531d71255887c6ff12b30a388acaabee8bf7b91506
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPGOT01/937.jpg)*Jakob Steinaa*
+![](https://i.ormos.uk/4f/8a/4f8a56fbd353e4bb485265c0823b86cc1a15789ed50c5cde6728c74045e6daad.jpg)*Jakob Steinaa*
 
 Zvi had an explosive r/g splash black deck with a bunch of 2/2s and some black removal. This was facing a g/w splash blue deck with some cards that could be reasonably nasty in this match-up like Lashknife Barrier and Hobble.
 
@@ -64,7 +64,7 @@ Game 1 to Jakob.
 
 In quite a scary fashion Zvi bust out a turn one Apprentice followed by a Sinister Strength and managed to attack twice before Steinaa made a Quirion Sentinel and a Lashknife Barrier. Choosing not to trade with the Sentinel on his fourth turn, Zvi instead sent a Kavu Runner (haste) through for another 3 putting Jakob on 9.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPGOT01/935.jpg)*Jakob Steinaa vs. Zvi Mowshowitz*
+![](https://i.ormos.uk/90/3b/903b5ce5c5a3fe2d9ad75b711c8397baeb6f92ee65efc6da5cc95003a00a8970.jpg)*Jakob Steinaa vs. Zvi Mowshowitz*
 
 Feeling like he might have stabilised somewhat Jakob then made an Amphibous Kavu, but it also received a Maniacal Rage (disenabling it from blocking) and the Mowshowitz cast Savage Offensive! This made his Apprentice a first striking 5/3 and his Kavu Runner a first striking 4/4! For some reason Steinaa cast Gerard's Command on his Quirion Elf, but it died to the first strike damage. 
 
@@ -80,7 +80,7 @@ Steinaa thought about it for a while, but decided to play first in the end. Mows
 *   Turn 2 Thornscape Familiar
 *   Turn 3 Blazing Specter!
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPGOT01/936.jpg)*Zvi Mowshowitz*
+![](https://i.ormos.uk/27/23/2723f62f23fd9140a05419c79ecfb635418a996eee46d67ef0b4988d9c1e571c.jpg)*Zvi Mowshowitz*
 
 Having cast Harrow on turn 3 after the Specter had taken an island out of his hand, Jakob then managed to Hobble the Specter. Zvi then cast a Grappler and served for 3 more putting his opponent on 11. The Familiar then traded with a Kavu Climber (it was pumpe with the Apprentice) and the Grappler dealt another 3.
 

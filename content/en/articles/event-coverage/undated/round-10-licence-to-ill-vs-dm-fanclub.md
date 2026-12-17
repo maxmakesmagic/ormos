@@ -37,7 +37,7 @@ archive_source:
   sha256: e62a63dd7720820f7966b559c23ad110470859852c67785af1285e4de5a678a2
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptny01/a827.jpg)*Licence to Ill vs. DM Fanclub*
+![](https://i.ormos.uk/68/0e/680e982d08c5ba2c6d0a44cd9dd02a9d49ae1aa6c027c1c240249ab1f2a38d87.jpg)*Licence to Ill vs. DM Fanclub*
 
 The color lines were drawn early in this cross-continental matchup. Europe's DM Fanclub followed traditional wisdom and put black-red, blue-white and base-green in A, B, and C respectively. Licence to Ill, of North America, were wilier. They switched the roles of A and C, hoping to overwhelm red-black with green fat, and to beat the green deck with an avalanche of dudes.
 
@@ -57,7 +57,7 @@ Jay Elarar's mana was giving him grief against Tomi Walamies. Walamies made him 
 
 At the far end of the table, Jamie Park and Johan Sadeghpour and Jamie Parke traded hits with mediocre dudes. When Parke hit five mana, he tried to run away with the game by playing Shivan Wurm. Sadeghpour, however, held one of his two Terminates, and the race turned in his favor.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptny01/a836.jpg)*Licence to Ill*
+![](https://i.ormos.uk/94/76/9476772103c1bfe190e14ec13cf95b9ddd8a327e53621161810cbf654e082264.jpg)*Licence to Ill*
 
 Leiher did play out his kicked Faerie Squadron, and then a 4/4 Spirit Linked Rakavolver. The threat of life gain made sure that the Golem couldn't race him. Two more attacks for six ended the game in Leiher's favor.
 
@@ -73,7 +73,7 @@ Parke was facing Mire Kavu, Morgue Toad and Bloodfire Dwarf with just a very fra
 
 Next door, Leiher's was completing the job he began. Thoren's four land was not enough to stand in the way of five in the air. Licence to Ill took the first match. The imbalance was corrected in short order as Walamies shelled Elarar with Serpentine Kavu and Shivan Wurm. Elarar held no banish, and so it all turned on Sadeghpour-Parke.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptny01/a837.jpg)*DM Fanclub*
+![](https://i.ormos.uk/b3/da/b3dab512e4470ef5f87200531831d3f3af42fe1bfcd94780f210dcad2e233285.jpg)*DM Fanclub*
 
 Parke opened up three lands and some spells for game three, so he was in business. He led with Amphibious Kavu. Sadeghpour matched with Morgue Toad. It wasn't so impressive when Parke upgraded to Sparkcaster. Sadeghpour made a Volcano Imp and passed it back.
 

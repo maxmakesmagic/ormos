@@ -37,7 +37,7 @@ archive_source:
   sha256: 2779a0444609e9abcc8952f64e2adcb67ea4f8da2deb6ff5159bb967163666d8
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pttok01/714.jpg)*Tsuyoshi Fujita*
+![](https://i.ormos.uk/76/b3/76b30121e85659793ab993113a042de4e53e62987b4741960ddcbc6462e3c1f6.jpg)*Tsuyoshi Fujita*
 
 Despite having been on the Pro Tour for several years, this is Dave Williams's first Top 8. After making the cut he was visibly excited. When asked about his chances, he was frank: "I mean, I want to win, but I put myself on a quick exit, you know? I'm just happy to make it." Today he is playing a version of the dominant Red/Black control deck that has access to green mana for its Thunderscape Battlemages.
 
@@ -69,7 +69,7 @@ Williams mulliganed in game 3, fanning the top of his deck and shaking his head.
 
 Williams stunted his growth with Darigaaz's Caldera and Addled for blue. He found no valid choices, only Ravenous Rats, Shambler, Agenda and land. A second Rats from Fujita caught his Specter. The turn after he had a Recoil for Williams's Caldera, leaving him at one land. Williams pitched Crypt Angel.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pttok01/718.jpg)*Dave Williams*
+![](https://i.ormos.uk/37/12/3712a54264a58fb2842475f8f78d4ac596e5d74fd965d66e88cb927a2d389b69.jpg)*Dave Williams*
 
 The twin Rats continued to beat. Fujita Addled for black, getting another Specter and leaving Williams with Void and two land. Williams eventually hit four mana off a Caldera, but only had Bog Down to play. Fujita discarded Shambler and Swamp. Fujita untapped and played the Agenda. Williams replayed a fourth land, giving Fujita the window he needed to Addle away the Void.
 

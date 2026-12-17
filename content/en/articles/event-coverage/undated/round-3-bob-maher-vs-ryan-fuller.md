@@ -37,7 +37,7 @@ archive_source:
   sha256: a897112271beaa055ddaf2a878a13024130fef9f0ca9c9f35b1ff2ffba9798f4
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/mastersnor01/a848.jpg)*Bob Maher vs. Ryan Fuller*
+![](https://i.ormos.uk/ef/7d/ef7ddc1c658d40c255de93882eac80543538bc907e25d0f5c8ddd709fe5c4376.jpg)*Bob Maher vs. Ryan Fuller*
 
 Both players sat down at the table with impressive resumes. As the 10th and 11th all time money leaders, these 2 have over $150,000 in winnings combined between the two. Fuller drafted a G/U deck with a Thermal Blast and a Shelter. Maher drafted a W/U deck with several high quality rares and solid creatures.
 
@@ -47,13 +47,13 @@ Bob Maher won the roll and chose to play first. He mulliganed and played an isla
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/mastersnor01/a841.jpg)*Bob Maher*
+![](https://i.ormos.uk/9a/6f/9a6ff76061de29ecb69fb1b90dcda8799b71581fe3bf749a7667e99fad1de98c.jpg)*Bob Maher*
 
 Maher went first and started off fast with a Mystic Visionary. Fuller responded with an Escape Artist on his turn. Surprisingly Fuller was unwilling to trade the Escape Artist for the Mystic Visionary (or Shelter) but his reasoning is revealed when he played a Call of the Herd the next turn. The first elephant is Kirtar's Desired, but the second elephant held Maher's 2/2 creatures at bay while the Escape artist tings Maher one point at a time. Fuller's attempt to hasten up the beatings via a Balshan Griffin was Syncopated. Fuller then played a Krosan Avenger and a Cephalid looter the next turn and a dejected Maher can only pass his turn. With Maher tapped out to cast a Limestone Golem, Fuller sent the second elephant, and the Krosan Avenger into combat. The avenger is able to take out the Patrol Hound and Auramancer with the help of Sylvan Might, and the Elephant token is able to take out the Limestone Golem when the first elephant token becomes Psionically Gifted. Maher's life total is slowly diminishing by 2 a turn from the gift and the Escape Artist. Meanwhile Fuller was also improving his hand with his looter and played a second looter. Maher turned things around by Aura Grafting the Psionic Gift onto his Patrol Hounds, which then killed the pair of looters. Maher played an Aven Flock, but Fuller responded with a Springing Tiger. Maher then played a Mystic Zealot and a Mystic Crusader, but the latter is Syncopated by Fuller. With a Patrol Hound, Aven Flock and Mystic Zealot on defense, Fuller attacked with his Springing Tiger and was able to take out the Mystic Zealot and Patrol Hounds with the help of the Sylvan Might. Neither player had a play, but with Maher at 5 life he was not able to race the Escape Artist with his Aven Flock. Maher bought himself a turn by sending the Escape Artist back to Fuller's hand with a Second Thoughts. The next turn Maher played a Wayward Angel. The angel was enough to able to race the Escape Artist and Maher trampled over for the last points of damage.
 
 ### Game 3
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/mastersnor01/a844.jpg)*Ryan Fuller*
+![](https://i.ormos.uk/5c/1d/5c1d897c831b54dcaf5b3eecb0193fb0dbd3431dd7739f994ba992f22dde6e43.jpg)*Ryan Fuller*
 
 Fuller elected to go first but is forced to mulligan when his hand had only one land and several high casting cost cards. Fuller put on the early pressure with a Call of the Herd and an Escape Artist, and Maher responded with Aven Fisher and Auramancer. Fuller Dematerialized the Aven Fisher and attacked for 4. Maher's next play was an Aven Flock, which traded with the first elephant token when Maher Double blocked along with the Auramancer. Fuller then made the second elephant and passed the turn. Maher took this opportunity to play the MVP from the last game, the Wayward Angel. Fuller hoped to force damage though by attacking with his elephant token into the angel, thinking Maher wouldn't block in fear of a growth spell. Maher did not buy the bluff and blocked, leaving Fuller with an Escape Artist and a freshly cast Cephalid Looter. Maher then played a Mystic Crusader and a Phantatog, which was Syncopated. Fuller used the looter in a desperate attempt to look for an answer for the Wayward Angel, but all he could find was an Aven Flock. Maher, now on the offensive, sent his entire team and the Mystic Crusader and Aven Fisher traded. A flashbacked Dematerialize only slowed the inevitable, as the Wayward Angel delivered the final hits in the next few turns
 

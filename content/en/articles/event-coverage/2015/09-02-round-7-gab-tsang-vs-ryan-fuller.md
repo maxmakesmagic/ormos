@@ -48,7 +48,7 @@ render_recovery: []
 
 As the players sat down for Round 7, defending Canadian national team member Jurgen Hahn looked over at the feature match table and said, "Holy S\*\*\*!" "Yeah, that's a good feature match," someone answered. "You mean the best two guys in the country?" With apologies to Gary Wise, Hahn's claim is quite defensible. Ryan Fuller and Gab Tsang were sitting across from each other, ready to battle it out.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/CANNAT00/Images/FM7thinking.jpg)
+![](https://i.ormos.uk/c9/46/c946d719ef2fd13914fd47cb65c053969369a2f05784e1ea6a1378b6ee7101c0.jpg)
 
 Fuller was playing a Stompy deck with three copies of the Prophecy card Wild Might. Tsang ran a mono-blue deck that was somewhere between Draw/Go and Accelerated Blue. He has 4 Grim Monoliths, but only 6 creatures (3 Masticores and 3 Morphlings). Tsang's design includes 14 counters (including two main deck Annuls) and 26 land.
 
@@ -56,7 +56,7 @@ Fuller won the die roll, but had to mulligan. His new hand was kind of slow - fi
 
 Fuller brought in Rushwood Legates and on his second turn (after Gab played an island), Fuller played both Albino Troll and Rushwood Legate. Tsang played a second land and then after Fuller paid echo for his Troll, Tsang Submerged it back onto the top of Fuller's library. Fuller then played a third land and an Elvish Lyrist, which Tsang stopped with Counterspell. That Submerge stopped a huge amount of damage and totally changed the tempo of this game. Fuller replayed the Troll on his fourth turn and put Rancor on that Legate. Tsang was now facing down 7 power worth of beatdown, but he was at a relatively high 14 life as he started his fourth turn. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/CANNAT00/Images/FM7gab.jpg)
+![](https://i.ormos.uk/e7/75/e7758b0d1e5d3c2a1888b28ac32387f4762ca856a4e9e15fda385eebae35a7bf.jpg)
 
 And then Tsang's turn was pretty good too: Grim Monolith, Treachery your Troll, leave my lands untapped so I can untap Monolith. Fuller did nothing, deciding to wait for the Troll go away since Tsang couldn't pay the echo. Tsang did lose that Troll on his upkeep, but once he got to his main phase he played Treachery on the Rancored Legate and then dropped Morphling (with three land untapped)! Fuller just extended his hand and threw the last card from his hand onto the table in disgust.
 

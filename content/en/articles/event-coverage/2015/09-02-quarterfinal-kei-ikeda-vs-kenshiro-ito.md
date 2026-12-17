@@ -44,7 +44,7 @@ archive_source:
   sha256: 459d2a1e588e1383f1fc0bccd61e5ec1e7519cc41eb588e74a69c2c7b3bafd9a
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkob01/836.jpg)*Kei Ikeda vs. Kenshiro Ito*
+![](https://i.ormos.uk/4e/86/4e860ac055314f1223651b45270f661becfa4227d7e0eab89f1bfb5524ef0e7c.jpg)*Kei Ikeda vs. Kenshiro Ito*
 
 This quarterfinal promised to be one of the quickest. On one side was Kei Ikeda, a one-time Pro Tour player and his ultra-fast red-green deck, splashing blue for Ice and Prophetic Bolt. On the other was fifteen-year old Kenshiro Ito and his blue-green-white tempo deck. Both have access to plenty of early plays and ways around their opponents monsters.
 
@@ -70,7 +70,7 @@ He drew more land, and his Familiar and Raging Kavu smashed for five past Ito's 
 
 Ito bounced the Raging Kavu with Angelic Shield, falling to thirteen. Ikeda replayed it and ended his turn. Ito made a second Shield and passed the turn back. Ikeda swung with Ranging Kavu. Ito thought for a moment, then took it. He untapped and cast Blurred Mongoose.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkob01/837.jpg)*Kenshiro Ito*
+![](https://i.ormos.uk/ee/c3/eec3071e91994c05208ef92038ce53e7f00b4095b9d545d2fb20d83f9133dc01.jpg)*Kenshiro Ito*
 
 The crowd gasped as Ikeda drew a second Raging Kavu. He played it and attacked with his four creatures. The Mongoose traded with one of the Raging Kavus, and the Skyfolk took down a Familiar. Ito stood at five life. Ikeda upped the ante with a Mongoose of his own.
 

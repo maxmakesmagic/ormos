@@ -1386,7 +1386,7 @@ It has been quite a weekend here at Grand Prix Amsterdam, and with 1,210 cards l
 
 It wasn't really any great surprise when [Snapcaster Mage](https://web.archive.org/web/20220808204757/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapcaster+Mage) was all over the room here in Amsterdam, but this little wizard is one who hadn't received quite the same amount of buzz (do you see what I did there?) before the event. [Insectile Aberration](https://web.archive.org/web/20220808204757/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Insectile+Aberration) turns out to be exactly the kind of mana efficient threat that Canadian Threshold decks need to be able to both attack and disrupt an opponent's game plan at the same time. As one player said to me this weekend "[Brainstorm](https://web.archive.org/web/20220808204757/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brainstorm) is the best card in Legacy, and [Delver of Secrets](https://web.archive.org/web/20220808204757/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Delver+of+Secrets) is a natural combo with it, it was always going to see play." – perhaps it was no surprise at all that it made it to the finals.
 
-![Aven Mindcensor](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Aven+Mindcensor)
+![Aven Mindcensor](https://i.ormos.uk/a7/f5/a7f5530b533afb367ef8eacaec39c7c6b794a0dc7c5c6fd97e216c83545430f2.jpg)
 
  
 
@@ -1402,7 +1402,7 @@ Maverick is not one of the most overtly powerful decks in the Legacy format, but
 
 While we're talking about searching, it would be highly remiss to avoid talking about the Zenith of *Mirrodin*'s newest sun. Fetching out everything from [Dryad Arbor](https://web.archive.org/web/20220808204757/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dryad+Arbor) to [Gaddock Teeg](https://web.archive.org/web/20220808204757/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gaddock+Teeg) to [Regal Force](https://web.archive.org/web/20220808204757/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Regal+Force) and more, the versatile sorcery means that green decks can now have an answer to most things available at a moment's notice.
 
-![Force of Will](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Force+of+Will)
+![Force of Will](https://i.ormos.uk/02/af/02af3898eaf3df8950fe7d34bee36b0488330045a33c1f2c7bccffbd394acb4d.jpg)
 
  
 

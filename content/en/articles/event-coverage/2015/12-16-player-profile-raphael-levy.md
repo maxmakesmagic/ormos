@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *Last Updated 7/14/2000*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/EURO00/Images/239.JPG)Birthdate: September 25, 1981  
+![](https://i.ormos.uk/05/a8/05a81c7c9e56d4f40c17bd2907ffee3e82cc289320ec258890a4f6bb0b907d39.jpg)Birthdate: September 25, 1981  
 **Birthplace:** Toulouse, France  
 **Residence:** Toulouse, France  
 **Languages:** French, English  

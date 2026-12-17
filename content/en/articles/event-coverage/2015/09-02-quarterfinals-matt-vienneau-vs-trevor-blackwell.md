@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *By Mason Peatross* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPdal00/t8vienneau.jpg)
+![](https://i.ormos.uk/33/5a/335a177241bc3a0e8d46e3eb2d60d3222885eb69116e2b484aea54e6c438bc6d.jpg)
 
 Matthew Vienneau had lost only one match coming into the semi-finals, having seemingly mastered the sealed deck and draft strategies of Invasion. On the other hand, Trevor Blackwell is the Masters Draft Champion, no small title to hold, considering the caliber of players it is won from. Both players are careful and calculating, and after minimal pre-match banter about why Blackwell's deck wasn't sleeved (he had busted his 40th sleeve and didn't want to get new ones). Vienneau wins the die roll and opts to play. 
 

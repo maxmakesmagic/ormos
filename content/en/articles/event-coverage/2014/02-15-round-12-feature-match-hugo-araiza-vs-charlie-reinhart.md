@@ -50,7 +50,7 @@ Hugo Araiza is a name you may not be familiar with, but if you were playing back
 
 Araiza followed his Grand Prix victory with a 13th place finish at Grand Prix Santiago later in 2001. Unfortunately, during these years, Pro Tours were not really an option for him, despite putting up some solid finishes in the Grand Prix circuit. "I didn't play in Pro Tours because Pro Tours were mostly in the United States, and I didn't have a visa," he explained.
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpmex14/r12_araiza.jpg)
+![](https://i.ormos.uk/28/bf/28bff10c2aeb0946f156ff6e6c266a1a0b8a926c83fc4fcc615e8b4fed61abae.jpg)
 
 *Hugo Araiza*
 
@@ -74,7 +74,7 @@ Reinhart spent his early turns on color fixing, such as [Traveler's Amulet](http
 
 However, Reinhart came over the top of the three mana red creature with [Mistcutter Hydra](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mistcutter+Hydra) for three, which knocked down Araiza to 16. Araiza's follow-up, [Anvilwrought Raptor](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anvilwrought+Raptor), was not what he was looking for. The Hydra attacked in again, knocking Araiza to 13. Reinhart popped his [Traveler's Amulet](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Traveler%27s+Amulet), fetching out a Swamp, then followed it up with [Cavern Lampad](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cavern+Lampad).
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpmex14/r12_reinhart.jpg)
+![](https://i.ormos.uk/49/b4/49b40611102e7dec6cce68800cb889cb37b867cda0a7767d372286b3df7b350e.jpg)
 
 *Charlie Reinhart*
 

@@ -44,7 +44,7 @@ archive_source:
   sha256: 9cee9d95195cb067767195506ec4a5f7836f361e0836b6171d97af60124c5c50
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPGOT01/864.jpg)*Jos Schreurs*
+![](https://i.ormos.uk/74/cc/74cc7de8f16a3813ce6bcc31ce98950fa513c8d44740dd1021b08dedf5a11d89.jpg)*Jos Schreurs*
 
 In the semifinals, Jos Schreurs from the Netherlands faced Scott Wills from England. Schreurs had taken down Marcus Angelin from Sweden in the quarterfinals while Wills had defeated Eivind Nitter from Norway.
 
@@ -82,7 +82,7 @@ Scott then got out a Sunscape Familiar and a Tower Drake while Jos only had a us
 
 Jos got out a Shoreline Raider, but it was a little too small when Scott played his Angelic Shield, so the Dutchman went down to fourteen after the following attack. He really needed a bigger creature to stabilize the board situation, but all he could find was a Hunting Drake. Scott then Opted, drawing a Cavern Harpy. "Hmm," he said, then he chose to keep it - and then he drew Dromar.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPGOT01/863.jpg)*Scott Wills vs. Jos Schreurs*
+![](https://i.ormos.uk/a7/7b/a77b6175e8805158fe3b21c62e6fe575d60b7e0be9a50cab793d53b2b3db8b1d.jpg)*Scott Wills vs. Jos Schreurs*
 
 The Englishman attacked with his Drake and the Lancer, and Jos chose to double-block the Lancer in an attempt to kill it. But Scott Rushing Rivered the Hunting Drake, and the Shoreline Raider died. He then cast a Cavern Harpy, returning the Tower Drake to his hand. Left on Jos' side of the table was only the useless Urborg Phantom.
 
@@ -112,7 +112,7 @@ So the best out of three matches went to four games, but at least Scott got to p
 
 Scott then took some damage from the Familiar, and then he cast a Benalish Lancer - but Jos said no and used an Exclude to counter it. Jos continued attacking with his Familiar, and Scott tried to cast a Glimmering Angel - but Jos had another Exclude. The Dutchman didn't even play another creature, but he didn't have a counter for the Tower Drake that followed. He did have a Probe though, and he cast it with kicker, targeting Scott. It resolved, and Jos improved the card quality of his hand while Scott had to discard a Pollen Remedy and Prohibit.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPGOT01/865.jpg)*Scott Wills*
+![](https://i.ormos.uk/8e/79/8e79f92eb7823e5fdc54f238bcda660e778b8aedd909be30f07c9a6bdfe1076e.jpg)*Scott Wills*
 
 Scott got to attack with the Tower Drake though, and he also played an Ardent Soldier with kicker. The Familiar then knocked him down to 16, and then Jos figured it was time to do something and he cast a Mire Kavu. He still took damage from the Tower Drake though, and a Sunscape Familiar came into play on the other side of the table. "Cards?" Jos asked. "Two," Scott replied, mentioning the two Excludes and the Probe. Then Jos cast Bog Down. Scott answered by returning the Familiar and the Kavu to Jos's hand though.
 

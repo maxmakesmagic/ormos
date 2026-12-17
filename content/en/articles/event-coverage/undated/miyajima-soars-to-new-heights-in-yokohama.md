@@ -1546,19 +1546,19 @@ Congratulations Jyun'ichi Miyajima. You've just won Grand Prix Yokohama 2012, Ja
 
 Why not? It was good enough to get banned in block constructed, good enough to put multiple people in the Top 8 at Pro Tour *Dark Ascension* and good enough to help Tom Martell hoist a Grand Prix trophy. Why not Modern too? [Lingering Souls](https://web.archive.org/web/20220814104924/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lingering+Souls) was one of the key additions to Yokohama champion Jyun'ichi Miyajima's Black White Tokens deck, and it was the card that almost single handedly won him his finals match against Kei Umehara. Four 1/1s from one card more often than not turns into four 2/2s or 3/3s, and just as often results in a dead opponent. With every other format besides Vintage mastered, what more could [Lingering Souls](https://web.archive.org/web/20220814104924/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lingering+Souls) possibly do?
 
-![Cranial Plating](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cranial+Plating)
+![Cranial Plating](https://i.ormos.uk/d5/42/d54258e9b2b7ad81222f901620a89e89c6c5349bcd4ea5e74b9bfcc311bf954a.jpg)
 
 ### 4\. [Cranial Plating](https://web.archive.org/web/20220814104924/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cranial+Plating)
 
 Really, [Cranial Plating](https://web.archive.org/web/20220814104924/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cranial+Plating) is a stand in for everything in Affinity. [Cranial Plating](https://web.archive.org/web/20220814104924/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cranial+Plating) is one of the best reasons to play a deck full of artifacts in a format with [Ancient Grudge](https://web.archive.org/web/20220814104924/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancient+Grudge) and [Hurkyl's Recall](https://web.archive.org/web/20220814104924/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hurkyl%27s+Recall). The speed the deck offers rivals even [Splinter Twin](https://web.archive.org/web/20220814104924/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Splinter+Twin)'s best draws, and the all artifact deck proved to be popular on the weekend. The archetype had the best conversion rate from Day 1 to Day 2, giving 18 percent of its players a 7-2 record or better. Modern players would do well to pack more artifact hate from here on out.
 
-![Kiki-Jiki, Mirror Breaker](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kiki-Jiki%2C+Mirror+Breaker)
+![Kiki-Jiki, Mirror Breaker](https://i.ormos.uk/de/92/de92e9a71dc10ab3f574e1adfd0497060ff8ecec57469c5c87478fd8fb66b892.jpg)
 
 ### 3\. [Kiki-Jiki, Mirror Breaker](https://web.archive.org/web/20220814104924/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kiki-Jiki%2C+Mirror+Breaker)
 
 Mr. Mirror Breaker broke out a bit this weekend. Always a card players used as additional, if more expensive, [Splinter Twin](https://web.archive.org/web/20220814104924/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Splinter+Twin), Kiki-Jiki stepped out of the enchantment's shadow in Yokohama by headlining not only the Blue-Red combo deck, but also the Naya Pod deck that put four players in the Top 8. [Restoration Angel](https://web.archive.org/web/20220814104924/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Restoration+Angel), a far more useful and resilient creature than [Deceiver Exarch](https://web.archive.org/web/20220814104924/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deceiver+Exarch) and [Pestermite](https://web.archive.org/web/20220814104924/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pestermite), put Kiki-Jiki over the top and cemented its position as one of the best creatures in Modern.
 
-![Kitchen Finks](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kitchen+Finks)
+![Kitchen Finks](https://i.ormos.uk/f8/d9/f8d97c206bbc1dff8fd00b38f9124733c460eb3c748ce29136578e280b9e65a0.jpg)
 
 ### 2\. [Kitchen Finks](https://web.archive.org/web/20220814104924/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitchen+Finks)
 

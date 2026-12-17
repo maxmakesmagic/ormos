@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *By Craig Jones* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPHEL00/152.jpg)
+![](https://i.ormos.uk/23/2c/232cbd672270a3e77a3c22aa1222df3e357af80910a37751bdf1923f88e3a07c.jpg)
 
 Round 10 and Swede Richard Österberg met Frenchman Florent Jeudon in a game that would decide Pod 4 and leave the winner with a strong chance of challenging for a top 8 position. Österberg was a semi-finalist in this year's European Championships and Jeudon is the third member of the highly successful Black Ops Team. Österberg played a white/blue deck while Jeudon had drafted a black/red deck around Kavu Monarch. 
 

@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *by Christopher Wong* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPPHX00/fm7a.jpg)
+![](https://i.ormos.uk/a1/7e/a17ef45318b06c6d59b50718838880ada096081d6a73841ea8faa0ba3610ced2.jpg)
 
 Round 7 matched both of these female competitors against each other with the winner going on to Day 2 and the loser relegated to sitting on the sidelines. Both players played the most popular deck of Grand Prix Phoenix, Necro-Donate. This match was sure to be an attention grabber given the situation. Unfortunately, this match was both brutal and short 
 
@@ -70,6 +70,6 @@ Michelle laid a badlands and said go, with Lauren consulting for a necro during 
 
 Michelle answered right back by laying a swamp and cast her own Necro, Necroing for 10. She discarded land, 3 vampiric tutors, and a duress. Lauren consulted for an illusions during her main step which was only about 10 cards down, cast a mox diamond and laid a badlands. She cast her Illusions of Grandeur and necroed for the rest of her deck which only had 14 cards left. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPPHX00/fm7c.jpg)
+![](https://i.ormos.uk/64/0e/640ecfd2f416a340b77d56622760951f2f60fcbe4d0d0851002e3fbe9a6f1e09.jpg)
 
 Michelle laid a swamp and duressed Lauren, which was Force of Willed. After looking through the out of game pile, Michelle necroed for 7 going down to 3 life. Lauren donated the illusions during her own turn. In response, Michelle consulted for a Force of Will and alternatively cast it pitching another Force of Will. Lauren answered right back with her own Force of Will. With no other options available, Michelle conceded.

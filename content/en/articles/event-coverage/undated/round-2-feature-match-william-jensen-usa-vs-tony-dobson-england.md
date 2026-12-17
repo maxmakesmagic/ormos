@@ -37,7 +37,7 @@ archive_source:
   sha256: 02f74f007c82f84b3b698ed3b4837de3f4ae104d855004dc716f1925124691e2
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pttok01/921.jpg)*William Jensen vs. Tony Dobson*
+![](https://i.ormos.uk/03/19/031933658399fdd85e2559b11033d693d001fdd74b68da11f0dbef254ec1bb75.jpg)*William Jensen vs. Tony Dobson*
 
 In the second round of 2001 Pro Tour Tokyo, William Jensen of the United States faced Tony Dobson of England. Both players are Pro Tour veterans, and they both have several strong performances. Dobson made the Top 8 in 1999 Pro Tour Chicago, and he also made the Top 8 at Grand Prix Madrid. Jensen is slightly more merited. He won the very first Masters Series, he has won two Grand Prix events and he also has a Top 8 performance from Pro Tour London.
 
@@ -51,7 +51,7 @@ The Englishman rolled a 20 and chose to play first. His opening hand was very la
 
 Jensen's opening had held a plains, a forest, a mountain, a Fertile Ground, a Worldly Counsel, an Allied Strategies and a Questing Phelddagrif, and naturally he kept the hand. After playing a forest the first turn, he then played a plains during his second turn, after which he dropped a Fertile Ground on the forest.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pttok01/920.jpg)*William Jensen*
+![](https://i.ormos.uk/78/f4/78f48c9b6351e2c851bd83d99ef6db2759a438225078d411c18b6cdc32b48e54.jpg)*William Jensen*
 
 Dobson continued by casting a third turn Yavimaya Barbarian, and the Mongoose took Jensen down to 18. Jensen didn't do anything during his own turn, so the Englishman could attack with both his creatures during the next turn, bringing Jensen down to 14. However, Jensen had plans. During Dobson's end of turn step, he cast sacrificed a forest to a Harrow, getting an island and a swamp into play. He then played Worldly Counsel for four, untapped and played a mountain to get all five basic land types into play. "Hmm," Dobson commented in response to Jensen's mountain, and he got even more worried when a Questing Phelddagrif came into play.
 
@@ -77,7 +77,7 @@ Jensen chose to play first in the third game, and his opening hand was pretty mu
 
 Jensen didn't want that though. He played a turn four Collective Restraint, and the Jade Leech had to sit back in spite of having haste. Dobson tried to attack during his fifth turn though, but in response, Jensen cast Harrow to get a swamp and a mountain that effectively prevented Dobson's attack. "I won't be doing much attacking," Dobson noted, before playing another Fires of Yavimaya and a Shivan Oasis.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pttok01/922.jpg)*Tony Dobson*
+![](https://i.ormos.uk/9d/29/9d29d84cfe6e848865ae5d84a5dd75115aba07e74449beb74fee9711a7827d24.jpg)*Tony Dobson*
 
 The American cast a Reviving Vapors during the Englishman's end of turn step, getting three lands. During his own turn, he played Worldly Counsel for five and picked a Spite/Malice. So when Dobson tried to attack with his Jade Leech, Jensen first Worldly Counseled for five yet again, taking a Draco. He then Maliced the Leech.
 

@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *By Kim Eikefet*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/EURO00/Images/342.JPG)
+![](https://i.ormos.uk/43/97/4397c3afad557d020a76f7a3fe6e0bc4b514e2cae922d81b294499ec9fc52f64.jpg)
 
 The European Championship saw 19 year old Noah Boeken from Amsterdam, the Netherlands make his first ever top 8 performance. But he didn't just stop there, instead he went all the way to take home the title and 11,500 dollars. "It feels great. Finally I made a top 8, I've been close two times," he grins.
 

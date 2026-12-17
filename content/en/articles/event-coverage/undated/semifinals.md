@@ -709,7 +709,7 @@ render_recovery:
   - Tooth and Nail
   occurrences: 1
 ---
-![](https://www.wizards.com/sideboard/images/gphk04/sf1_1.jpg) With Olivier Ruel already secure in his spot in the finals there was the potential for a rematch between France and Japan in the finals of the Grand Prix. Ruel would be looking to avenge the loss of his countryman Gabriel Nassif last weekend in Kobe's finals.
+![](https://i.ormos.uk/c7/f1/c7f1e93aec29f4f1858c967f8207a3390323809aa6219c66c0c0ac4531eaa6b2.jpg) With Olivier Ruel already secure in his spot in the finals there was the potential for a rematch between France and Japan in the finals of the Grand Prix. Ruel would be looking to avenge the loss of his countryman Gabriel Nassif last weekend in Kobe's finals.
 
 Chuen Hwa Tan had other plans. He had all the black cards that were missing from Gabe Walls' Top 8 deck. He even had the Blinding Beam that Walls' values so dearly. 
 
@@ -731,7 +731,7 @@ The reed thin Oiso chose to play first and kept his opening seven as did Tan. Ta
 
 Oiso had a Somber Hoverguard but chose not to block when the Bats attacked. He paid two life and dropped Oiso to nine. He went to thirteen and fell to ten when he played a post attack Nim Abomination. 
 
-![](https://www.wizards.com/sideboard/images/gphk04/sf1_2.jpg)
+![](https://i.ormos.uk/ef/c6/efc6d7bc091a1c7138cf5353cd9354f238d26ec7679ae1fab0dbe04562c4d633.jpg)
 
 Oiso copied the Arcbound Stinger with a Sculpting Steel and attacked with his Scimitar wielding Hoverguard. Tan chumped with his Stinger. On his own turn he attacked and tapped down the blocker with an entwined Blinding Beam. 
 

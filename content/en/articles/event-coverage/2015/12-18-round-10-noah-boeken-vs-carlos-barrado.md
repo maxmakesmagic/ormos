@@ -44,7 +44,7 @@ archive_source:
   sha256: 80e213f68e427acf874e295e1139d273943bce5c06fa52318738c989ab5e7659
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpbia01/a919.jpg)*Carlos Barrado*
+![](https://i.ormos.uk/7b/5e/7b5e61125cc9a89465e5d3678cf7d7fac476e44db3b320dd68a319c2fd5010ec.jpg)*Carlos Barrado*
 
 Noah started the round off by introducing Carlos to the time honored tradition of the feature match area: throwing the dice not only to decide who draws first but also who gets to sit with the library on its right side. A lot of players prefer to have the deck on his right side and the current layout forces one of them to have the library and graveyard in the left side.
 
@@ -60,7 +60,7 @@ Sadly that didn't save the Orator who got shot down by a Firebolt. Now is troubl
 
 Another Fisher show up to block, along with a Cephalid Scout and the Spanish actually stopped to think before sending everyone in. The crowd behind Barrado seemed to dwarf the whole table and the hard-pressed Boeken as he dropped to one and drew his final card.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpbia01/a918.jpg)*Noah Boeken*
+![](https://i.ormos.uk/b4/28/b428399650d02f30452102e334ec84174fccb7be6692ec07f850918119dd4111.jpg)*Noah Boeken*
 
 In seven minutes the game the first game was over. This is what green-red has to do to win this match-up: a true Blitzkrieg before the slower blue-white deck can close the gates.
 

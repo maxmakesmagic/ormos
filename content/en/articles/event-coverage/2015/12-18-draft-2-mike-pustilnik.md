@@ -53,7 +53,7 @@ render_recovery:
 ---
 In pod two generally you will have two players advance onto the top 8, so you need to have a pretty busty deck in order to win. This was a pretty strong pod with seat 1, David Leader, seat 2, Matt Linde, seat 3 Craig Wescoe, seat 4, Tom Willoughby, seat 5, MikeyP, seat 6, Joe Crosby, seat 7, Kenny Hsiung, and seat 8 Mauro Bongiovanni.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpatl01/909.jpg)
+![](https://i.ormos.uk/e4/b7/e4b7e022533cc07cfb5a19d024ac76acf226d10e0ea24e267ba62ea1036bc24b.jpg)
 
 One of the problems in *Odyssey* is that the pack collation seems much more random than it has been in the past, so you will have boosters with 5 or 6 cards in one color and none or just one in some other colors. This makes it very difficult to send signals (a signal is when you draft a card you don't really like, you just draft it so that your neighbors know what colors you are). There is a big advantage to being friends with your neighbors in Rochester, both of your decks get better because you don't step all over each other. Pros know the relative depths of the colors so the first few packs are often just used for signaling what colors you are, so that nobody will have to fight for a color with a neighbor. For *Odyssey* specifically you have a depth where you want 4 green mages, 3.5 blue mages, 3 black and white mages and 2.5 red mages.
 

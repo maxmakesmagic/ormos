@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkob01/934.jpg)*Satoshi Nakamura vs. Michihisa Onoda*
+![](https://i.ormos.uk/6f/3b/6f3bc96887cfdf5af0981bfade64a873201cf95caa3f61428db4e8c52db278d4.jpg)*Satoshi Nakamura vs. Michihisa Onoda*
 
 There's little left to say about Satoshi Nakamura. Well-known and well-liked both for his talent and sportsmanship, he is probably Japan's most-recognized player. He was certainly sorely missed at this year's World Championships, where it seemed every pro was asking after him. In this round, he and his Black-White Aggro Arena deck faced off against last year's Japanese National Champion, Michihisa Onoda. Onoda has quite a career of his own, having competed at multiple Pro Tours. Today he is playing Black-Red-Blue control.
 
@@ -63,7 +63,7 @@ Onoda played a second one, claiming the ground as his turf. Nakamura played a Ph
 
 Nakamura went on the offensive with a pro-red Voice of All, only to watch as Onoda's Fact or Fiction gave him Undermine and Void over Salt Marsh, Nightscape Familiar and Fact or Fiction. The Void took care of the Voice, and the Undermine stopped a Putrid Warrior.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkob01/935.jpg)*Michihisa Onoda*
+![](https://i.ormos.uk/85/11/8511a3deae835b7ff311c6411faabccf1fd34b9f4f0995b82956672d4fa1761e.jpg)*Michihisa Onoda*
 
 Nakamura was relentless, playing out yet another Putrid Warrior. When Onoda failed to break the game wide-open, Nakamura took the reins. He Vindicated his Agenda and played Gerrard's Verdict on himself to gain six life. Shivan Zombie touched down to threaten destruction. Nakamura tried Addle away Onoda's last card, but it was Crosis's Charm, and bounced the Zombie. Nakamura was free to Rout away the troublesome board.
 
@@ -77,7 +77,7 @@ Onoda turned it around, dropping Nightscape Familiar and blowing up the Lynx wit
 
 It missed. Now Nakamura was in full control. The two traded hits while Onoda topdecked lands. Angel of Mercy came down for Nakamura, and now Onoda's Zombie was playing defense. It wasn't enough. Nakamura also had Voice of All.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkob01/936.jpg)*Satoshi Nakamura*
+![](https://i.ormos.uk/f4/14/f414af55235a9781563f729085008b5845ae244076341126a312a51ecaff70a1.jpg)*Satoshi Nakamura*
 
 Onoda's last play was Lobotomy, taking Nakamura's Arenas. After taking a second salvo of five, he packed up his cards.
 

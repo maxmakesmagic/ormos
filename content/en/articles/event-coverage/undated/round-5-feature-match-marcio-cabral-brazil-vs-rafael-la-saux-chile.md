@@ -37,7 +37,7 @@ archive_source:
   sha256: 304d97ddb0ffb37e43894d020d12514c8fb687a31dbb2d1fd7016e8250b64714
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gprio01/970.jpg)*Rafael La Saux*
+![](https://i.ormos.uk/ed/1a/ed1af84067cbf0fa08db9faeea55074db5877a441cdfb924d68aa928e832df9d.jpg)*Rafael La Saux*
 
 A Brazilian player with no byes makes his Feature Match debut versus a Chilean with a great deal of experience, and good results, in major tournaments (and a bright green flowerly shirt). Visibly nervous, Marcio has glad to have a Portuguese speaking reporter to help them break down the language barrier. They both made a considerable effort to communicate and took their turns carefully to avoid any problem.
 
@@ -49,7 +49,7 @@ Marcio found a blocker in a Magnigoth Treefolk but Rafael had another bomb: Than
 
 A Thunderscape Apprentice and a Firescreamer tried to stop the flood but Cabral's one-card hand compared to the Chilean's hand of four gave Rafael the confidence to attack with everything. The Firescreamer blocked the Flametongue Kavu and the Treefolk blocked the Battlemage. Marcio tried to cast a Tribal Flames during combat. After explaining that it was a Sorcery, Rafael allowed him to take it back. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gprio01/968.jpg)*Marcio Cabral vs. Rafael La Saux*
+![](https://i.ormos.uk/82/6f/826f5433ae912e10d300d847100e48c6e771b4cd932f09b169369b30893b90dd.jpg)*Marcio Cabral vs. Rafael La Saux*
 
 The Stone Kavu got bigger and suddenly Marcio found himself at a measly three life. During his turn Cabral correctly burned the Stone Kavu with the Tribal Flames but that seemed too little when Le Saux came swinging with everything on the next turn. Cabral blocked in the best possible way but still died under very hot Scorching Lava.
 
@@ -61,7 +61,7 @@ Rafael later later told me that despite playing with all colors except white he 
 
 Marcio opened up with a Nightscape Familiar while Le Saux played a Yavimaya Barbarian and a Tower Drake. Cabral dropped a seldom seen Llanowar Cavalry to stop the Barbarian but the Chilean would have none of that: his Flametongue Kavu claimed another victim. Next the Brazilian got out a Firescreamer but again Le Saux got rid of the blocker, this time with a Scorching Lava. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gprio01/969.jpg)*Marcio Cabral*
+![](https://i.ormos.uk/17/59/175940723ac121956a38dac370a2034aac7fa65c1e52c591fb5539e6c6de33da.jpg)*Marcio Cabral*
 
 Cabral took a few moments to catch its breath and find some defense: a 3/3 Battery token. That didn't even slow Rafael, he sacrificed the Barbarian to cast a Death Bomb and removed it. The onslaught was not stopping and Marcio had no choice but to concede, smiling and saying, "Impossible."
 

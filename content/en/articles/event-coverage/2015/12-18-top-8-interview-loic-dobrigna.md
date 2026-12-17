@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *By Collin Jackson*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/EURO00/Images/347.JPG)
+![](https://i.ormos.uk/23/9b/239b2969888df862923d13b53f78987842854a0c2b179c7b672325d5c90936f0.jpg)
 
 Loic Dobrigna was 4-2 after the draft portion of this event, and he needed to go undefeated the next day in order to assure a spot in the finals.
 

@@ -45,7 +45,7 @@ render_recovery:
   occurrences: 8
 - code: broad_content_selector
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpdort06/fin.jpg)*The two happy finalists of Grand Prix Dortmund, Julien Goron of France and David Brucker of Germany*
+![](https://i.ormos.uk/ae/36/ae3602cacc7f514aca931ac324fcb0683d296b1ab0615e87ac0664922b3eef4c.jpg)*The two happy finalists of Grand Prix Dortmund, Julien Goron of France and David Brucker of Germany*
 
 Grand Prix Dortmund has a winner! David Brucker from Germany takes the trophy in three games over Julien Goron from France.
 
@@ -753,7 +753,7 @@ Both Germans keep their initial seven, and Dennis kicks off the match with a [Bo
 
 Thinking for a while, the younger German (Dennis) brings on a [Sabertooth Alley Cat](https://web.archive.org/web/20211130184505/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sabertooth+Alley+Cat), gives it haste and serves with Guildmage, Equenaut and Cat. Drift of Phantsasm stops the Equenaut and [Darkblast](https://web.archive.org/web/20211130184505/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darkblast) takes out the Cat. Mathias retaliates with the unblockable Savant and adds tho his board with a [Gelectrode](https://web.archive.org/web/20211130184505/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gelectrode), still not content with his deck although he is looking to be in good shape.
 
-![Cleansing Beam](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cleansing+Beam)
+![Cleansing Beam](https://i.ormos.uk/ac/ea/acea0e5f736974e9f35b36ac74c62497424694ee9827f76892f28d4af8955940.jpg)
 
 A twice Replicated [Pyromatics](https://web.archive.org/web/20211130184505/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyromatics) takes out the [Gelectrode](https://web.archive.org/web/20211130184505/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gelectrode) and the [Drift of Phantasms](https://web.archive.org/web/20211130184505/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drift+of+Phantasms) that had been blocking, and Mathias comments with "That was a big play" as he sighs and puts the two creatures into his graveyard. [Izzet Chronarch](https://web.archive.org/web/20211130184505/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Izzet+Chronarch) allows him to retrieve the [Darkblast](https://web.archive.org/web/20211130184505/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darkblast) from his graveyard, as there was nothing else and he felt the need for a defense at 11 life. Dennis says "go" with six mana untapped, and Mathias smells something fishy, remarking "I don't like go". In come both the Chronarch and the Savant, and it is the battle trick against trick - or just bluff against bluff?
 
@@ -801,7 +801,7 @@ Julien started with [Castigate](https://web.archive.org/web/20211130184505/https
 
 Game 2 looked started really good for Marco, with a [Mourning Thrull](https://web.archive.org/web/20211130184505/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mourning+Thrull) that got enchanted by [Moldervine Cloak](https://web.archive.org/web/20211130184505/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moldervine+Cloak). Julien tried to get tricky with [Courier Hawk](https://web.archive.org/web/20211130184505/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Courier+Hawk) and [Leave No Trace](https://web.archive.org/web/20211130184505/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leave+No+Trace), but Marco had [Seeds of Strength](https://web.archive.org/web/20211130184505/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seeds+of+Strength) and dredged the Cloak back. Luckily for Julien, he got [Droning Bureaucrats](https://web.archive.org/web/20211130184505/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Droning+Bureaucrats), and could hold off the monster Thrull for only two mana each turn. Marco tried another path, and played a [Dimir House Guard](https://web.archive.org/web/20211130184505/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dimir+House+Guard) that could evade Julien's blockers. When a [Greater Mossdog](https://web.archive.org/web/20211130184505/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Greater+Mossdog) was added to Marco's side, Julien eventually had to switch to paying four mana for the Bureaucrats. Marco ignored the fact that his two-mana Thrull could attack, and just played a [Siege Wurm](https://web.archive.org/web/20211130184505/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Wurm) instead. That gave Julien a chance to play [Hex](https://web.archive.org/web/20211130184505/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hex), but Marco could regenerate his House Guard, and dredge the Cloak back for the win.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpdort06/b51.jpg)*Julien Goron*
+![](https://i.ormos.uk/db/d7/dbd779120bea1cedeb851202e3ab2c69fe87f7558e452dcfda56d7c5e8f6fc80.jpg)*Julien Goron*
 
 1-1
 
@@ -839,7 +839,7 @@ David Brucker is a German Grand Prix mainstay and one of the old-timers. Having 
 
 David had Julien Nuijten on his right and Julien Goron on his left and definitely profited from the young Dutchies draft: He picked up a lot of the good green cards that Nuijten let go through. David's deck looks strong, it is basically a Golgari goodness mix with a white splash for two Pillories thrown in for good measure. "It's quite alright", said Brucker, presenting his two Pillories, [Last Gasp](https://web.archive.org/web/20211130184505/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Last+Gasp) and [Necroplasm](https://web.archive.org/web/20211130184505/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Necroplasm).
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpdort06/t8_rentzsch.jpg)*Stefan Rentzsch*
+![](https://i.ormos.uk/4d/be/4dbe5cfa82ee8f74b9f1855939254d511ed1d6bde7eedcc055c8faad620e2ca1.jpg)*Stefan Rentzsch*
 
 **Stefan Rentzsch**  
  Age: 21  
@@ -849,7 +849,7 @@ David had Julien Nuijten on his right and Julien Goron on his left and definitel
 
 Stefan Rentzsch is a young hopeful from Dresden. This T8 appearance is his first, and it comes as a bit of a surprise even for Stefan himself: "I have no idea how I did this", says he. Stefan, who started to play five years ago, has drafted a so-so deck. "Well", he contemplates, "it was alright but it could have been better." His deck is Dimir blue-black with no splash, having nothing of worth to add to his deck. Also, he is short on removal and his chances are not too good.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpdort06/t8_rothaupt.jpg)*Marco Rothaupt*
+![](https://i.ormos.uk/9b/80/9b8074fd2142642b9a91207e11e50177e30130c60d99e25ec0d4649cea62bac6.jpg)*Marco Rothaupt*
 
 **Marco Rothaupt**  
  Age: 20  
@@ -859,7 +859,7 @@ Stefan Rentzsch is a young hopeful from Dresden. This T8 appearance is his first
 
 Marco Rothaupt is the second amateur in this Top 8. He takes a pessimistic approach, saying: "I am happy that I made this Top 8 at all." He comes back from a two year's break from Magic, only to find himself with a green-black draft deck with a white splash that he likes. "It's not too bad, I think", commented Marco on his [Angel of Despair](https://web.archive.org/web/20211130184505/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Angel+of+Despair), double [Moldervine Cloak](https://web.archive.org/web/20211130184505/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moldervine+Cloak), double [Siege Wurm](https://web.archive.org/web/20211130184505/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Wurm) and a [Drooling Groodion](https://web.archive.org/web/20211130184505/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drooling+Groodion). "I have next to no removal", complains Marco, but then points to the [Grave-Shell Scarab](https://web.archive.org/web/20211130184505/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grave-Shell+Scarab) that should be able to help out.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpdort06/t8_goron.jpg)*Julien Goron*
+![](https://i.ormos.uk/8c/d0/8cd055b450e1c1dcd0d866a0f64fdff0ba837d18e232be2435be68d0ef6da92b.jpg)*Julien Goron*
 
 **Julien Goron**  
  Age 23  
@@ -946,7 +946,7 @@ David Brucker advances to the finals of GP Dortmund with a 2-1 win over Mathias 
 
 ## Sunday, February 19: 9:56 p.m. - Quarterfinals: David Brucker vs. Stefan Rentzsch
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpdort06/b54.jpg)*Stefan Rentzsch*
+![](https://i.ormos.uk/d7/ef/d7ef081cf5452ff13a4f12c0803e508c089a96d089e4815e803f143c73e7effb.jpg)*Stefan Rentzsch*
 
 David Brucker is a very well known player from Germany, with tons of international successes. Stefan's biggest international success was a 26th place at GP Vienna - so far. David's deck was a green and black powerhouse, featuring amazing cards like [Woodwraith Corrupter](https://web.archive.org/web/20211130184505/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Woodwraith+Corrupter) and [Vulturous Zombie](https://web.archive.org/web/20211130184505/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vulturous+Zombie). Stefan's deck was a blue and black mix with a lot of spells but very few decent creatures.
 

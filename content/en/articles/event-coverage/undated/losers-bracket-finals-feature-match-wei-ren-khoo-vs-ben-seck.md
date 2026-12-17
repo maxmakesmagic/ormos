@@ -37,7 +37,7 @@ archive_source:
   sha256: e920c7106ff79f0df1ce8b98894cb06de3ac1cd80b75c9e1f9dc240b6ecb97d4
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ausnat01/909.jpg)
+![](https://i.ormos.uk/70/3d/703d7e062a2f36280314e52bae2a1eb21e06d3d501f3a4c57fc4b75aa4c51f65.jpg)
 
 After going 1-1in their first 2 finals matches, both Seck and Khoo were playing to stay alive. The winner of the match would face the winner of the other 1-1 matchup to see who would end up 3rd or 4th. The loser would go home bitterly dissapointed to have come so close and left with so little.
 

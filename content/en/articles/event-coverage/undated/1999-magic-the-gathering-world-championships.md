@@ -91,7 +91,7 @@ After the 3 days and 18 rounds of grueling competition, the Top 8 will playoff i
 *   [Quarterfinals Pictures](https://web.archive.org/web/20221025013657/https://magic.wizards.com/en/articles/archive/event-coverage/1999-magic-gathering-world-championshipspictures-top-8-2015-11-05)
 *   [Judge Staff Pictures](https://web.archive.org/web/20221025013657/https://magic.wizards.com/en/articles/archive/event-coverage/1999-magic-gathering-world-championshipspictures-judge-staff-2015-11)
 *   [First Draft Pictures](https://web.archive.org/web/20221025013657/https://magic.wizards.com/en/articles/archive/event-coverage/1999-magic-gathering-world-championshipsdraft-1-pictures-2015-11-05)
-*   Signed Worlds Playmat ([Picture](http://archive.wizards.com/sideboard/worlds99/images/Playmat.jpg))
+*   Signed Worlds Playmat ([Picture](https://i.ormos.uk/7b/8a/7b8a882028b9210dd49055e4c6ed4f6bd11088a80e4e6fd370e96d22b3ef4652.jpg))
 *   [Pictures from Thursday](https://web.archive.org/web/20221025013657/https://magic.wizards.com/en/articles/archive/event-coverage/1999-magic-gathering-world-championshipspictures-thursday-2015-11-05)
 *   [Opening Ceremony Pictures](/en/articles/event-coverage/undated/1999-magic-the-gathering-world-championshipsopening-ceremony-pictures-3)
 *   [National Flag Pictures](/en/articles/event-coverage/undated/1999-magic-the-gathering-world-championshipsopening-ceremony-pictures-2)

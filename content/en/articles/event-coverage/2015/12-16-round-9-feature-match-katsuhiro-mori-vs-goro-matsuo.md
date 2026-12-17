@@ -48,7 +48,7 @@ render_recovery: []
 
 Katsuhiro Mori was the highest ranked APAC player this year and was invited to the invitationals in Sydney. Unfortunately he had to turn down the invitation because he has already missed too much school to play Magic and wouldn't get all his credits to graduate. Mori was playing Pande Burst and was matched up against Goro Matsu, one of Japan's top Constructed players, who played Survival. With two of Japan's finest, it promised to be a good match. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPkyo00/912.jpg)
+![](https://i.ormos.uk/3e/f8/3ef8e031d7441b1dedb140c5794c31bb740dacd22a47f29332da3b6df70f6d39.jpg)
 
 Game 1 
 
@@ -60,7 +60,7 @@ Katsuhiro Mori
 
 Game 2 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPkyo00/954.jpg)
+![](https://i.ormos.uk/c0/30/c03080213f1d404b35ca584cacd0a27376c17fd545945340e5916cbf09cead7d.jpg)
 
 Katsuhiro mulliganed down to six. Goro started and on turn two played a Merfolk Looter. Turn three Mori played a Powder Keg and sacrificed it turn five to rid Goro of his Merfolk Looter. Next he followed up with intuition where he Force of Willed Goro's Counterspell. He played an Intuition and Goro went on to play Spike Feeder, Quirion Ranger and Masticore. At 14 life Mori played Replenish and had Goro Counterspell it, which in turn Mori Counterspelled and Force of Willed Goro's second Counterspell. Mori had two Saproling Bursts and one Pandemonium come into play. It was the end of the game but Goro tried to stay alive using counters from Spike Feeder. It wasn't enough and that was the end of Game two and the match. 
 

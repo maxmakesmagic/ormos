@@ -44,7 +44,7 @@ archive_source:
   sha256: 7277b37e4c4628cbab2b70328859d8eab7a76e13f3484a48b724d22a8ec62088
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkob01/827.jpg)*Shuhei Nakamura vs. Itaru Ishida*
+![](https://i.ormos.uk/bc/b6/bcb6827ca14ff705889d68347bb0a361a0881906802d102674b10f06956cee3f.jpg)*Shuhei Nakamura vs. Itaru Ishida*
 
 After all the fuss surrounding tempo decks of all descriptions, the finals of Grand Prix - Kobe were a classic matchup. Shuhei Nakamura stormed the battlefield with a cagey metagame choice of straight up red-green beatdown. Against this irresistible force is the immovable object of Itaru Ishida. Best known as the brains behind Panzer Hunters, Ishida has had many close calls with greatness over his career, and has been to many Pro Tours. Today he and his near-permanentless Blue-White-Red deck try for his first individual title.
 

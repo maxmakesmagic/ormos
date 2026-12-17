@@ -46,7 +46,7 @@ render_recovery: []
 ---
 By Randy Buehler
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/GPPITT00/Images/SemiYMGdrafts.jpg)
+![](https://i.ormos.uk/04/e5/04e5db25e939bc7dbf561fbabd11419aaf2d370eeda70e9daaa61395cb761528.jpg)
 
 There are 7 players from the Boston area among the 12 competitors in the finals. In a final testimony to the quality of the teams at the top of the Swiss, all four of these finalists are already qualified for the Pro Tour. In fact, the 4 qualification spots dropped all the way down to 12th place! (They went to teams 8, 10, 11, and 12.)
 

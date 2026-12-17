@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *By Sideboard Staff* 
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/GPFLO00/180.jpg)**Name:** Benedikt Klauser  
+![](https://i.ormos.uk/fb/d2/fbd2f36cfa07982c8b5f3964739ff48db161dec2905a7a3294f4ccb14ccfb172.jpg)**Name:** Benedikt Klauser  
 **Age:** 19  
 **Location:** Vienna, Austria  
 **Occupation:** Law student at the University of Austria  

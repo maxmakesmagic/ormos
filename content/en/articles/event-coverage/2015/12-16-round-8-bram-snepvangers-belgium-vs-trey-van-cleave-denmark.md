@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *By Mark Wraith*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/EURO00/Images/275.JPG)
+![](https://i.ormos.uk/d1/7b/d17b674ac42594f1abf0fb33c52cfda82c21930aa266adfe2a22661cc9766fe8.jpg)
 
 The reader who has been reading these feature match reports earnestly will have met Bram Snepvangers before. His deck is a very interesting multi-colored Pattern of Rebirth deck with utility creatures. Trey Van Cleave has the Angry Hermit deck, a Red/Green deck with burn, and the Hermit/Poacher engine. He also has a small splash of white for enchantment removal. He is well known for his success in Grand Prix events - he has won in both San Francisco and Philadelphia.
 

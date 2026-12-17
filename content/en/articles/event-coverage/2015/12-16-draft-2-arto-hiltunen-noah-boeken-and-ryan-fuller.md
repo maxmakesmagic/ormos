@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *By Scott Wills* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPHEL00/153.jpg)
+![](https://i.ormos.uk/3c/0d/3c0d65b222edc179581c2b161de754759d7402aadf08ac9d43e1f7af06903671.jpg)
 
 The top table featured a good mixture of well-known and relatively unknown players. It was everything Ryan Fuller and Noah Boeken could have hoped for coming into this event as these two close friends found themselves sitting next to each other in the last draft of the day. Cooperating with the players sitting next to you is a typical essential to a good Rochester draft and with Ryan and Noah splitting whatever money they may end up winning these two players were obviously not even considering drafting against each other. Arto Hiltunen was sitting on Noah's right and these three together made up most infamous players on the table. 
 

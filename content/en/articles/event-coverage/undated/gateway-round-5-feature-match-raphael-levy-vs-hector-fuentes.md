@@ -37,7 +37,7 @@ archive_source:
   sha256: 9cfa7925e549e7f7803a6383efe335d612bda2cbe79cd83762ddf073a55f5f0c
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/MASTERSBAR01/987.jpg)*Raphael Levy*
+![](https://i.ormos.uk/23/d0/23d04e8f3e18b8f8ab23d2bdbd984e943ee593df5911162319f63393cb35bf05.jpg)*Raphael Levy*
 
 These players were only two matches away from a spot in the Masters Series and the nice payday that goes with it. Spain's Hector Fuentes had a Go-Mar deck and the support of the local crowd, while Raphael Levy of France was playing Red-Black Beats.
 
@@ -59,7 +59,7 @@ He did indeed manage to Fact or Fiction his way into the two lands necessary to 
 
 This meant that if Raphael's next draw was a land he would be able to kill Hector if he Routed, and if not Fuentes would sill have to find some way of stopping the Blazing Specter in three turns, since Levy would cast that if Hector Routed during the attack phase.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/MASTERSBAR01/990.jpg)*Hector Fuentes vs. Raphael Levy*
+![](https://i.ormos.uk/8e/33/8e33036cae6cb91d24a1df507b7e3b01649c345f82be95ac2df3ab020cff13b9.jpg)*Hector Fuentes vs. Raphael Levy*
 
 Hector chose to save Rout for Raphael's end step, which meant that he would be able to stop Blazing Specter, but this put him on three, and Raphael was now able to use Ghitu Fire as an instant despite the fact that he hadn't drawn another land.
 
@@ -89,7 +89,7 @@ He drew two more Lobotomies in his next two draw steps, but didn't have a Counte
 
 Raphael put him deeper in trouble by summoning a second Blazing Specter. Hector cast Fact or Fiction in response to Raphael's attack but was unable to find either Rout or Dromar's Charm to remove Specters. Instead he took a pile containing three lands so that if he at least drew a Rout we would be able to cast it.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/MASTERSBAR01/989.jpg)*Hector Fuentes*
+![](https://i.ormos.uk/39/3c/393cbb80e5e55d405e60fad7d8cb61d70b6088bac286467fa702baaf05a1cf5c.jpg)*Hector Fuentes*
 
 His next draw was Disrupt though, and the Spaniard's only play was a Lobotomy. Levy revealed a nice-looking hand of land, Ghitu Fire, Crypt Angel, and Thunderscape Battlemage, and Hector got rid of the Crypt Angels.
 

@@ -57,7 +57,7 @@ Earlier, I had a chance to sit down and [watch my first draft](https://web.archi
 
 This match would prove to be an age-old battle of ground pounders against fliers. Leon's deck was completely full of evasive threats, while Lalague's deck had a number of monstrous, earthbound attackers. In matches like this, the roll of the die often has a large impact on the outcome of the game, as the first to gain an advantage usually keeps it. Leon was fortunate enough to win the die roll, and he found himself even more fortunate when Lalague threw back an unimpressive first hand for a better six.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpmex14/r11_lalague.jpg)
+![](https://i.ormos.uk/eb/27/eb27e8329d1d53a828facd858da606bad9a1e630459a033bcd1f0e42de81112a.jpg)
 
 *Marc Lalague*
 
@@ -67,7 +67,7 @@ Lalague felt that his deck had the appropriate tools to deal with fliers, he jus
 
 Leon did manage to get a [Nimbus Naiad](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nimbus+Naiad) into play, but the 5/5 trampling Emissary, and the 5/5 [Nemesis of Mortals](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nemesis+of+Mortals) that soon joined it, proved far too strong for Leon to handle.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpmex14/r11_leon.jpg)
+![](https://i.ormos.uk/3e/7d/3e7d9469a73e0141d47a8cf56ec34f90b95a908943bf3549ef87b62f6f228a95.jpg)
 
 *Gilbert Leon*
 

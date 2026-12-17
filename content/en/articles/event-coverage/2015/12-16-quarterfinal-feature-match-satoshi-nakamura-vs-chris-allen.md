@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *By Matthew Vienneau* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPSYD00/812.jpg)**Game 1** 
+![](https://i.ormos.uk/dc/56/dc561a72fb3d7682eaa8b25c8da87e51ecb57049e1e187e7708a1dc387ef5e33.jpg)**Game 1** 
 
 Both players chose to mulligan to begin the match. Nakamura's second hand consisted of three Impulses, Wasteland, Island and Gush. Allen Duressed an Impulse and Nakamura Wasted his Underground Sea on the off chance the mulligan left him light on land. With only a Swamp in play, Allen cast a Mox Diamond that Nakamura considered countering, but he let it through and lost the Arcane to Duress. 
 

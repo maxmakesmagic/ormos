@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *By Pete Norris* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPHEL00/128.jpg)
+![](https://i.ormos.uk/a2/ec/a2ec0a96f4404a8ddf9ab4aa3ba3413eed57c9b9fc4b0baa3007671ab691b478.jpg)
 
 Pod 1 of day 2 involved some of Europe's big name players as well as international jet setter Ryan Fuller. European champion Noah Boeken, and European Alliance team member Mattias Jorstedt were sat in positions 3 and 4, with Arto Hiltunen in position 1. 
 

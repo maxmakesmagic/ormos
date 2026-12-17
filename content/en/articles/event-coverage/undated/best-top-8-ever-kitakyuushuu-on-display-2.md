@@ -259,7 +259,7 @@ As one would expect of a man in the running for Player of the Year, Tsumura show
 
 Tsumura 0 - 2 Mihara
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkita05/r9_tsumura.jpg)*Tsumura: Player of the Year?*  
+![](https://i.ormos.uk/36/49/3649c1430c699fa0dc0163deaa9c784dfd80e719e00c7a3a488defc3a0187dff.jpg)*Tsumura: Player of the Year?*  
 
 ## Sunday, November 6: 8:09 p.m. - Decklists: The Top 8 Decks
 

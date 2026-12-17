@@ -193,7 +193,7 @@ Some Valakut players have incorporated this beast into their builds and it is co
 
 Efficient removal will always be efficient removal. Regardless of whether you're playing a control or beatdown, all decks containing [Swamp](https://web.archive.org/web/20170721050213/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swamp)s should run this Mirrodin Besieged uncommon and for good reason. It's cost-effective, it's nifty and it has a nice card title. More importantly, it deals with almost any threat in the format barring [Wurmcoil Engine](https://web.archive.org/web/20170721050213/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wurmcoil+Engine) and [Mirran Crusader](https://web.archive.org/web/20170721050213/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirran+Crusader)s.
 
-![Jace Beleren](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Jace+Beleren)
+![Jace Beleren](https://i.ormos.uk/b4/d7/b4d7e866d452c99a769faf1688cdb4865f5c0764fb1e6c54b2f9452ddeee658d.jpg)
 
 It seems fitting that when the King of the Jungle passes away in the circle of life, a new lion emerges to rule the pride. [Jace, the Mind Sculptor](https://web.archive.org/web/20170721050213/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+the+Mind+Sculptor)'s demise has forced blue players to "downgrade" with [Jace Beleren](https://web.archive.org/web/20170721050213/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace+Beleren) but honestly, it is STILL very good. This goes to show that even without four abilities (of which each and every one were highly relevant), Jaces still rock in the world of Standard and promises to be a vital staple until it rotates out at the end of the year.
 

@@ -88,7 +88,7 @@ Miller couldn't deal with the [Scholar of Athreos](https://web.archive.org/web/2
 
 Tom Martell defeats Ryan Miller in three games!
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpsac14/qf_ru.jpg)
+![](https://i.ormos.uk/03/51/035176cbc361cd4fc6c1525dcdece075d4872f8bcb24268f29b04a1d7a4e8ee4.jpg)
 
 **Philip Yam vs. Nathannael Maliszekski**
 

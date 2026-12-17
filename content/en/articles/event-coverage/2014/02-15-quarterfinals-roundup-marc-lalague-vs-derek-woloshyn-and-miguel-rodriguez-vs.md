@@ -51,7 +51,7 @@ Woloshyn curved out nicely in the first game, stringing a [Bronze Sable](https:/
 
 This game of constantly rising stakes continued for a few turns, with each player adding yet another impressive body to their respective squads. The first truly game-changing moment came soon after Lalague played a [Horizon Scholar](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Horizon+Scholar). With his array of creatures protection his life total, he decided it was time to finally attack, sending the Scholar over to deal the first attack damage of the game. In retaliation, Woloshyn added a [Purphoros's Emissary](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Purphoros%27s+Emissary) to his already 6/6 Tromper, though he decided not to attack.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpmex14/qf_woloshyn.jpg)
+![](https://i.ormos.uk/39/84/398454a7e3ddcea80bc56b9d85fa97e4008b8e3f5a957b716e6ee08808ec59df.jpg)
 
 *Derek Woloshyn*
 
@@ -63,7 +63,7 @@ Lalague laughed, "Yeah, I'm pretty sure that not attacking was definitely the ri
 
 The second game started much faster for Woloshyn, turning [Hero of Leina Tower](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hero+of+Leina+Tower) and a [Titan's Strength](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Titan%27s+Strength) into a five-point swing on the second turn of the game. Lalague was able to stem the bleeding with [Stymied Hopes](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stymied+Hopes) and [Dissolve](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dissolve), stopping consecutive casts from Woloshyn, but it wasn't until he played [Sealock Monster](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sealock+Monster) that he was truly able to feel a bit safe about his position. Woloshyn had cut his life total in half, but his offense was stopped cold by the 5/5 Octopus. It was stopped even colder when Lalague added a [Pillar of War](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pillar+of+War) to his side.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpmex14/qf_lalague.jpg)
+![](https://i.ormos.uk/e3/e7/e3e71fd5e7edad1c31833a1db5d68b6c9adbe0fbb5402e75dd33e1398a5d38a8.jpg)
 
 *Marc Lalague*
 
@@ -81,7 +81,7 @@ Rodriguez had a fair amount of control against Araiza's deck as the turns climbe
 
 Undeterred, Rodriguez took control of the board once more, this time using [Kraken of the Straits](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kraken+of+the+Straits) to get large and keep Araiza's team under lock and key. To make matters worse, an [Artisan of Forms](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Artisan+of+Forms) became a second Kraken, making one gigantic, lethal attack, dropping Araiza from twelve to well below zero.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpmex14/qf_rodriguez.jpg)
+![](https://i.ormos.uk/26/a2/26a29d7ae951a6db8b4e7741b1aa47be3cd0e5802940fb9a6901012273902ce9.jpg)
 
 *Miguel Rodriguez*
 
@@ -89,7 +89,7 @@ In the second game, Araiza was in complete control of the game from the fourth t
 
 The final game was played on two fronts. The more obvious road was taken by Araiza, sending his troops across the ground at Rodriguez, who decided on the sneakier route. [Artisan of Forms](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Artisan+of+Forms), back from his first-game performance, combined with [Aqueous Form](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aqueous+Form) and [Ordeal of Nylea](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ordeal+of+Nylea), went for the rapidly increasing unblockable damage. To add to that, his [Ashiok, Nightmare Weaver](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ashiok%2C+Nightmare+Weaver), hit the table when Araiza was less well-equipped to deal with it, and it began to take care of the top of Araiza's deck.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpmex14/qf_araiza.jpg)
+![](https://i.ormos.uk/6d/21/6d21763f4bf9c5b43c6071630059a035d97d9e99f2211ee2297dd109a93e23e1.jpg)
 
 *Hugo Daniel Araiza*
 

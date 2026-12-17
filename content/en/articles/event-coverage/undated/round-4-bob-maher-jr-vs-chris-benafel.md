@@ -37,7 +37,7 @@ archive_source:
   sha256: 96af97d45a510c62c720e748c2f643d28b462819edb4d8c49ef6ef65bcd1a8c7
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptnor01/a720.jpg)*Bob Maher, Jr. vs. Chris Benafel*
+![](https://i.ormos.uk/86/86/8686f9ca8de795d30db615d21f4ecf67b485c42548c879c08093485487bed8b2.jpg)*Bob Maher, Jr. vs. Chris Benafel*
 
 It's no surprise to see these two combatants so close to the big money. Benafel's been a regular recipient of Pro Tour dough for some time now. A member of the infamous Team AlphaBetaUnlimited.com (ABU), Benafel has shown himself to be a master of Limited formats. Opposite him is last year's Player of the Year, Bob Maher, Jr. A Masters win would go nicely with his Pro Tour Champion title.
 
@@ -53,7 +53,7 @@ The rest of Maher's hand had a defensive bend. Dreamwinder came out to hold the 
 
 Limestone Golem appeared on Maher's side, and caused Benafel to enter the think tank. Emergining minutes later, he Firebolted the Golem, then got it back with Anarchist for a repeat performance. Maher's Second Thoughts took care of it when it swung next turn. Benafel played his second, yet again returning Firebolt.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptnor01/a719.jpg)*Bob Maher, Jr.*
+![](https://i.ormos.uk/fd/0d/fd0df85a839c213e98eafe3b38a4086e6e141106fc7fc8b8a1730cd02f8dc92f.jpg)*Bob Maher, Jr.*
 
 Maher took care of the Anarchist with Kirtar's Desire, but had nothing to dispatch Barbarian Lunatic. Each had nine mana on the table. Maher made an Aven Fisher. Benafel answered with a second Lunatic and passed it back. Maher didn't budge. Benafel untapped and played Innocent Blood, losing his pacified Anarchist and coming through for four.
 
@@ -69,7 +69,7 @@ Giving it back to Beafel, Maher jokingly asked if Benafel had Pardic Firecat. Be
 
 Benafel chose to draw again for game two. Maher stared at a hand of plains, Kirtar's Desire, Patrol Hound, Angelic Wall, Shelter, Syncopate and Dreamwinder for a full minute before choosing to keep. He ripped a plains like the pro he is, and dropped Patrol Hound. Benafel trashed it with Firebolt. Finding no third land, he played his Wall and gave it back. Benafel raised his eyebrows.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptnor01/a718.jpg)*Chris Benafel*
+![](https://i.ormos.uk/3f/97/3f97c14c3a4938d54283e6a1ffcd07d42b9db5109d0c668f788f18f615e151b1.jpg)*Chris Benafel*
 
 Benafel tested the waters by sending in his Lunatic. When Maher blocked, he decided to wait on destroying it, playing out Halberdier instead. Maher cycled his Shelter, and drew, but found no land. He sighed as he played Kirtar's Desire on the Halberdier.
 

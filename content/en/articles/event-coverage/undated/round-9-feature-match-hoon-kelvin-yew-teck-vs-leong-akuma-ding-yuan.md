@@ -44,7 +44,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPSING01/950.jpg)
+![](https://i.ormos.uk/6a/e6/6ae6151e5ec08da79b8b715dc8049d57fcfca51be46240073a0ebe5c02a1397a.jpg)
 
 It's yet another battle of local perennial top players. Kelvin Hoon's most well known for winning the Malaysian Open just this past July, while Ding Yuan Leong made up one third of this year's Singapore National Team, before meeting a rather unfortunate disqualification in the first round of the World Championships. Both players are riding a winning streak- they're both completely undefeated at 8-0 each. This match promises to remove one player from that list of undefeated players.
 
@@ -56,7 +56,7 @@ A Fact or Fiction from Hoon revealed neither of those cards which he would need 
 
 When Leong played out a Spectral Lynx, the creature situation stood at three creatures on Leong's side, compared to a rather blank field on Hoon's. Hoon decided to risk a counterspell, playing the Lightning Angel, which actually entered play and immediately tried to make up for lost time by swinging around for three points. Unfortunately, to do so would be incredibly difficult, for Leong's hand comprised of a pair of Repulses and a Dromar's Charm. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPSING01/951.jpg)
+![](https://i.ormos.uk/8d/84/8d8405144a6286ac06058ec56e149c820632cb99abf4f4d0a02924d5a6eea0e1.jpg)
 
 In an attempt to stem the damage from the Galina's Knights, Hoon played out his own, which got Repulsed back at the end of his turn. Hoon played out his own Repulse to send back Leong's Knight to even things out. Since Hoon had no blue mana open, Leong spent his remaining Repulse and his mana to bounce the Lightning Angel. Things got gruesome when Leong played a Meddling Mage, stopping all Lightning Angels- two of which were in Hoon's hand.
 
@@ -66,7 +66,7 @@ When Leong finally decided to attack with all three creatures, Hoon used his two
 
 Leong 1 - Hoon 0
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPSING01/952.jpg)
+![](https://i.ormos.uk/9b/d8/9bd8b73100c3e1615e37630f62d1501eb77b955d4c9e2078b5d302ba1916df14.jpg)
 
 Here's how they sideboarded: Hoon brought in four Gainsays, and completed his set of Repulses with the last copy in his sideboard. He also secured any bear wars with a pair of Lashknife Barriers from the sideboard. He decided to remove one Disrupt, one Goblin Trenches, both Fact or Fictions and three Prophetic Bolts in order to make room. Leong brought in four Gainsays, one Exclude and three Crimson Acolytes, taking out a pair of Absorbs, Dromar's Charms, Spectral Lynx and Fact or Fictions.
 

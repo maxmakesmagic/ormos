@@ -39,7 +39,7 @@ render_recovery: []
 ---
 *by Josh Bennett* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/APAC00/images/PortWong.jpg)
+![](https://i.ormos.uk/01/5a/015a36f6c031539bd7844b814d19bc21c210a213d5af108cd70df74a96ce75b5.jpg)
 
 Hon Ming Au Yeung has a reputation as an incredible drafter. This is evidenced by his consistently strong finishes in the draft portion of Worlds. He matches up this round against the exciting Doctor Wong, who made Top 8 at last year's APAC Championships. The winner of this match will advance to Day Two. The loser will have to be content with offering congratulations. 
 

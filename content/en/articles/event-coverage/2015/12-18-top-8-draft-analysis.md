@@ -44,7 +44,7 @@ archive_source:
   sha256: 61b28a105cf0ebe34a160bbfbfdf41a54535c4efb8bf4953134c686dc9675030
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpatl01/881.jpg)
+![](https://i.ormos.uk/a7/9c/a79c1327f2db78b462206a03a2d68f179938064d77e89cac8c04e767a1bdb894.jpg)
 
 Unlike the rest of the day, the top 8 of the Grand Prix uses single elimination instead of Swiss pairings and you play the person across from the table from you instead of a random pairing. What this means in terms of the draft is that a lot of the time you will draft a deck which is more highly tuned to beat the person across the table from you, instead of a generically strong deck.
 
@@ -62,7 +62,7 @@ Booster three saw most players stay in their preferences while Antonino DeRosa t
 
 In booster 4, players took their normal colors while DeRosa showed no preference other than for green taking a Tiger, while Brad Swan took a [Ghastly Demise](https://web.archive.org/web/20151218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghastly+Demise) as a fourth pick and Borteh showed also a preference for blue/black taking [Syncopate](https://web.archive.org/web/20151218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Syncopate) and a black card on the way back.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpatl01/882.jpg)
+![](https://i.ormos.uk/0a/3b/0a3b49245fe2e7e2d9f9c91e230988f104a1c668efcf37f3079ab105a962b86b.jpg)
 
 Booster 6 was when it all broke lose, Antonino opened up that big black flying beast, the [Stalking Bloodsucker](https://web.archive.org/web/20151218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stalking+Bloodsucker). Now Brad Swan was in a fix, as Antonino was clearly going to go green/black, but Brad had already taken a few quality picks in that color. He had a quick decision to make, stay the course, or jump ship. He decided to stay, and while Borteh took his first green card of the day, Bin Chen took the [Angelic Wall](https://web.archive.org/web/20151218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Angelic+Wall).
 
@@ -72,7 +72,7 @@ His deck was the disaster that you can sometimes get when you can't determine yo
 
 By contrast on the other side of the table, Andrew Johnson and Eugene Harvey cooperated perfectly. It certainly helps that they are teammates and know each other's styles so well.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpatl01/883.jpg)
+![](https://i.ormos.uk/e3/1d/e31dc33033f315ecdc3a0d9d460223fc0933218cd5eb225845f45e5ce3ca026c.jpg)
 
 One example of their close cooperation was in booster 23 when a [Filthy Cur](https://web.archive.org/web/20151218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Filthy+Cur) was coming back on the wheel and they didn't want Wescoe to have it, so Eugene Harvey hate drafted the card two seats away from Wescoe, allowing Andrew Johnson to pick up one of the red special lands for his deck.
 

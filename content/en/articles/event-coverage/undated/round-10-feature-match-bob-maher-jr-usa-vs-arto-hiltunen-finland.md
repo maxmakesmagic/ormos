@@ -39,7 +39,7 @@ render_recovery: []
 ---
 *by Josh Bennett* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTCHI00/758.jpg)
+![](https://i.ormos.uk/bc/fa/bcfaf91702f26ee78d3c810db8bdb7079819fcf9d332089706ad05ef18bbdf65.jpg)
 
 "You seem to have done pretty well for yourself," says Arto Hiltunen as he sits across from Bob Maher Jr. That certainly doesn't put too fine a point on it. After winning last year's Pro Tour-Chicago, Maher finished second at Worlds. Hiltunen's career is also going well, having been crowned Finnish National Champion multiple times, as well as putting in strong finishes at the European Championships and Grand Prix: Sydney. The two have played each other on a number of occasions, but joke that it was before they really "got good." 
 

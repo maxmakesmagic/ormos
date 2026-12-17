@@ -1022,7 +1022,7 @@ End result: Michael Thiel defeats Alessandro Lippi 2-0 and advances to the final
 
 On the sly, Antonino De Rosa is just a little bit superstitious. He was quick to grab the very same seat that he won his quarterfinals in, and to make sure that his name tag on the scoreboard was not moved. He settled in for the match with a smile on his face. He had already qualified for Pro Tour Avacyn Restored, and now had the opportunity to go even better. De Rosa's opponent, Jose Luis Velazquez was similarly happy to be going to the Pro Tour. Living in Madrid, it would be a short trip in miles, but a huge one in terms of being able to play at the highest level.
 
-![Serum Visions](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Serum+Visions)
+![Serum Visions](https://i.ormos.uk/78/6c/786c06da3c3d00994d5917e7f9ea1bbe9ba7267687e95222c6e7e0c6dce663a2.jpg)
 
 Having finished higher in the Swiss rounds, Velazquez was the first to play, and had a [Lightning Bolt](https://web.archive.org/web/20220122034747/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt) ready to off [Delver of Secrets](https://web.archive.org/web/20220122034747/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Delver+of+Secrets) . Velazquez used [Gitaxian Probe](https://web.archive.org/web/20220122034747/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gitaxian+Probe) to see what he was working with. He saw three copies of [Serum Visions](https://web.archive.org/web/20220122034747/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serum+Visions) , [Tarmogoyf](https://web.archive.org/web/20220122034747/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf) , [Lightning Bolt](https://web.archive.org/web/20220122034747/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt) and a land. Those [Serum Visions](https://web.archive.org/web/20220122034747/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serum+Visions) changed the landscape of De Rosa's hand at quite a lick.
 
@@ -1156,7 +1156,7 @@ Thiel double checked, and laughed to himself as he extended his hand. In that mo
 
 We've had a great weekend here in Turin watching what the Modern format has become, and here are five cards that some up quite how awesome things have been here in sunny Italy.
 
-![Gifts Ungiven](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gifts+Ungiven)
+![Gifts Ungiven](https://i.ormos.uk/70/80/7080bee3b203975a75a14095b091e6a565262d949d818c8c44e2c6396d0c4f01.jpg)
 
 The Gifts that keep on giving have performed a whole variety of tricks over the course of GP Turin. With [Snapcaster Mage](https://web.archive.org/web/20220122034747/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapcaster+Mage) in the mix, along with [Lingering Souls](https://web.archive.org/web/20220122034747/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lingering+Souls) , it can set up some terrifying decisions. More exciting, there is the interaction with [Unburial Rites](https://web.archive.org/web/20220122034747/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unburial+Rites) and the likes of Elesh Norn or [Iona, Shield of Emeria](https://web.archive.org/web/20220122034747/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Iona%2C+Shield+of+Emeria) . Fetching just those two forces your opponent to let you put them in the graveyard, for an effective reanimation plan.
 

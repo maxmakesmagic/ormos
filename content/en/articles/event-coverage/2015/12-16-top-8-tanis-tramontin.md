@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *by Omeed Dariani*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/AMCHAMP00/Images/b21.JPG)
+![](https://i.ormos.uk/1f/b3/1fb3371b81cc3b91552b308e3eb8da4cd66f2dcfd7cbecac71785111c356e34e.jpg)
 
 Sideboard (S): Where are you from?
 

@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *By Scott Wills* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPHEL00/159.jpg)
+![](https://i.ormos.uk/cd/1a/cd1a6d09708ee7f7088cd28d089b96a80738c2489001d891ea9f3395ad78a288.jpg)
 
 This was the "win and in" round with the winner advancing to the Top 8 finals. Both players here have a lot of experience of this sort of pressure, with Dominik the one with the most recent success coming off a recent top eight at the 2000 World Championships. They are both playing blue-white decks and their decks are very much alike making this an interest mirror match for the last round of the day. 
 

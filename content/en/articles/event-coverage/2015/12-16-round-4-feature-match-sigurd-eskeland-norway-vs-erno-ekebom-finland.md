@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *By Kim Eikefet* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPHEL00/110.jpg)
+![](https://i.ormos.uk/ef/16/ef160e8b777a8149bee306573bd01d9897427e047940403792df591a96974620.jpg)
 
 In the fourth round of Grand Prix Helsinki, Sigurd Eskeland from Norway and Erno Ekebom from Finland faced each other at the feature match table. They both had three byes, and so the match was the first test for their decks. Sigurd was with a five-coloured deck with a lot of strong spells but a tad light on removal, while Erno had a typical black, red and blue deck with plenty of creature removal in addition to strong creatures. 
 

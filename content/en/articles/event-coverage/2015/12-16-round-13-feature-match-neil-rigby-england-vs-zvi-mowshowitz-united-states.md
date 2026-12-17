@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *by Sideboard Staff* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/GPMAN00/Images/158.jpg)
+![](https://i.ormos.uk/60/ec/60ecb5f7a02cba340320fc5a888f26524b76ee60bf359d0d08254a0dc4294a57.jpg)
 
 This is the final round of the Swiss portion of Grand Prix Manchester, and Neil Rigby needed to win this match to make it through to the top eight. Zvi Mowshowitz had a good chance of making it through regardless of the result. 
 

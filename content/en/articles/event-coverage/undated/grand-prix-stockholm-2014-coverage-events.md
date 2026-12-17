@@ -332,7 +332,7 @@ Niklas Ramquist has one previous Grand Prix Top 8 finish under his belt, Valenti
 
 Oliver Polak-Rottmann won the previous European Grand Prix in Europe with Mono-Blue Devotion. Since then, Nightveil Specter and Tidebinder M 
 
-[![](http://magic.wizards.com/sites/mtg/files/images/hero/Thoralf-Severin.jpg)](#) 
+[![](https://i.ormos.uk/3f/1a/3f1abd2d3740bc184dcbfdf57be5ee444d464c0cd1b87f5f14f338c8893b5762.jpg)](#) 
 
 [Article](/en/events/2014/gpsto14/deck-tech-sidisi-whip-with-thoralf-severin) October 25, 2014 
 
@@ -1361,7 +1361,7 @@ Niklas Ramquist has one previous Grand Prix Top 8 finish under his belt, Valenti
 
 Oliver Polak-Rottmann won the previous European Grand Prix in Europe with Mono-Blue Devotion. Since then, Nightveil Specter and Tidebinder Mage had rotated out of Standard, and he switched to Sidisi-Whip. He ran the deck, which is based around Sidisi, Brood Tyrant an...
 
-[![](http://magic.wizards.com/sites/mtg/files/images/hero/Thoralf-Severin.jpg)](/en/events/2014/gpsto14/deck-tech-sidisi-whip-with-thoralf-severin) 
+[![](https://i.ormos.uk/3f/1a/3f1abd2d3740bc184dcbfdf57be5ee444d464c0cd1b87f5f14f338c8893b5762.jpg)](/en/events/2014/gpsto14/deck-tech-sidisi-whip-with-thoralf-severin) 
 
 [article GRAND PRIX STOCKHOLM 2014](/en/events/2014/gpsto14/deck-tech-sidisi-whip-with-thoralf-severin) 
 

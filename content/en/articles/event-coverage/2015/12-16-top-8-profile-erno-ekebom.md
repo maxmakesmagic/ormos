@@ -44,7 +44,7 @@ archive_source:
   sha256: 4a5d0f50e79ca68af347214d5bb020f3e7582e538e5b9870079f7a0a105bf476
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPHEL00/162.jpg)**Name:** Erno Ekebom  
+![](https://i.ormos.uk/0c/5d/0c5d4124afc978b9c2311e62f99d28f4a2ab3f3b3a898dc7a329766f39f15263.jpg)**Name:** Erno Ekebom  
 **Age:** 21  
 **Location:** Helsinki, Finland  
 **Occupation:** Helsinki University, Sociology  

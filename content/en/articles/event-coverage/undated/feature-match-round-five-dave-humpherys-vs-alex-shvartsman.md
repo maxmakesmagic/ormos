@@ -41,7 +41,7 @@ In a classic grudge match stemming from the popular YMG (Your Move Games) versus
 
 ### Game 1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPMINN01/977.jpg)
+![](https://i.ormos.uk/3c/62/3c62c311e889d6dc098e9b69f4654a877f615d4308dcdb368ba63a7a969d21d1.jpg)
 
 Dave started the game and began the pressure with a second turn [Spectral Lynx](https://web.archive.org/web/20220519003452/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spectral+Lynx), but it was matched a turn later with one of Alex's own. Dave stole three lands from Alex through a [Vindicate](https://web.archive.org/web/20220519003452/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vindicate) and a [Gerrard's Verdict](https://web.archive.org/web/20220519003452/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gerrard%27s+Verdict) which netted six life. Alex made the more impressive play, however, by dropping a [Phyrexian Arena](https://web.archive.org/web/20220519003452/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Arena) to draw right out of his low-land situation. Dave answered with another [Vindicate](https://web.archive.org/web/20220519003452/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vindicate) removing the Arena, and swung with his [Spectral Lynx](https://web.archive.org/web/20220519003452/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spectral+Lynx) while Alex was tapped out.
 
@@ -51,7 +51,7 @@ Humpherys 1 - Shvartsman 0
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPMINN01/976.jpg)
+![](https://i.ormos.uk/fc/47/fc47e735b25f61c820e158e10d8335a6c583728d0257c80ed780b931da0f3bc7.jpg)
 
 Alex decided to start first but looked dejected after having to paris mulligan his first hand away. Dave failed to find any blue mana before the fifth turn, but still put up a fight against Alex by pairing a [Phyrexian Rager](https://web.archive.org/web/20220519003452/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Rager), [Spectral Lynx](https://web.archive.org/web/20220519003452/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spectral+Lynx), and [Vindicate](https://web.archive.org/web/20220519003452/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vindicate) up against Alex's Rager, Lynx, and [Dromar's Charm](https://web.archive.org/web/20220519003452/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dromar%27s+Charm).
 

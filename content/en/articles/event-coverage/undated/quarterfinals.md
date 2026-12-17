@@ -37,7 +37,7 @@ archive_source:
   sha256: bdf891753b67c41cc0015e4c4e84264c93f3babf408c7330ad92c61e66e013dd
 render_recovery: []
 ---
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://www.wizards.com/sideboard/images/gpkra07/wafo-tapa_ruel.jpg">&#10;        <i> Pro points as a gift between friends: Guillaume Wafo-Tapa and Olivier Ruel.</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/67/74/67747dc20ee33edc74cd70a1eaa5ba7059fed608ade436636456171321cb0e65.jpg">&#10;        <i> Pro points as a gift between friends: Guillaume Wafo-Tapa and Olivier Ruel.</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 The story of this match is extremely short: Olivier wants to pick up as many pro points as possible to maybe make level 5, and Guillaume Wafo-Tapa just wants to be a level 6 pro and doesn't care about the Player of the Year race. So Guillaume concedes, easy as pie.
 

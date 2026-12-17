@@ -44,7 +44,7 @@ archive_source:
   sha256: e7a163a12388b85514483db283d2ac7ccbfefcc9a9b8e7211288f20e2df23d94
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpbia01/a977.jpg)
+![](https://i.ormos.uk/51/f5/51f5d8204475d939e09ee78b85af5aebac6d275841e946a2d38b2b8dcdeb0ecc.jpg)
 
 There are 524 players from 22 different countries.
 

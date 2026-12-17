@@ -52,7 +52,7 @@ Both of these players came in looking to get a little more experience with the *
 
 With most of the pressure off, there was a friendly vibe as the match began. The early game was filled with posturing for both players, something that would greatly benefit Lalague's slower U/R deck. Freeman's aggressive W/R/G deck didn't quite have the insane assortment of one-drops that his previous draft deck did, but it did share one thing in common with it: [Ember Swallower](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ember+Swallower). Freeman didn't even need to think when asked what his best card on the weekend was, and its aid continued into the Top 8. When it hit the table on turn 4, it dominated the board. When [Xenagos, the Reveler](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Xenagos%2C+the+Reveler), followed, it looked like Freeman was in great shape to take the first game.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpmex14/finals_freeman.jpg)
+![](https://i.ormos.uk/9a/00/9a00062b985e469dabc12ce0b7fcaba89a9e4661a78f6ceb5aa15d87069af904.jpg)
 
 *Marcelino Freeman*
 
@@ -60,7 +60,7 @@ Lalague wasn't without his defenses, though. The threat of a monstrous [Ill-Temp
 
 Freeman tried to break the game out of the stalemate with a huge [Portent of Betrayal](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Portent+of+Betrayal), but Lalague was ready with a timely [Dissolve](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dissolve). He thought for quite some time about keeping the card, eventually deciding that it was something he wanted, which is something you never want to see as an opponent in this spot. When Lalague dropped a [Horizon Scholar](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Horizon+Scholar) onto his side of the table, the game finally found some offense. It found a lethal dose two turns later when Lalague's [Kraken of the Straits](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kraken+of+the+Straits) took to the skies via a [Nimbus Naiad](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nimbus+Naiad), bringing an abrupt end to the game.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpmex14/finals_lalague.jpg)
+![](https://i.ormos.uk/d4/a9/d4a982ff00f0d0b8bc28062006ed2f3cac42321448620077d505b3c8207597ca.jpg)
 
 *Marc Lalague*
 

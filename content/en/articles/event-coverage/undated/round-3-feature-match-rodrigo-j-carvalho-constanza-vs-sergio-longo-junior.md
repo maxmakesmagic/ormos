@@ -37,7 +37,7 @@ archive_source:
   sha256: f972ab8db86352828a921edfd1bea06e067abe4650aefff1365739e8baf87491
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gprio01/976.jpg)*Rodrigo J. Carvalho Constanza vs. Sergio Longo Junior*
+![](https://i.ormos.uk/e4/9a/e49a07acfdfd8043a93992b1d2658fd01ae233da7c36ec085894a4466d96cb6f.jpg)*Rodrigo J. Carvalho Constanza vs. Sergio Longo Junior*
 
 Feature matches usually begin on Round 4, when the players with all the byes enter the fray. Today, the reporting begins a bit earlier. On this third round two great Brazilian players face off in a lonely feature match. Rodrigo is a bit quiet while Sergio keeps making a lot of amusing comments during the round.
 
@@ -63,7 +63,7 @@ Rodrigo 1 - 0 Sergio
 
 **Game 2**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gprio01/977.jpg)*Sergio Longo Junior*
+![](https://i.ormos.uk/d8/9e/d89e6d7ce47d51e0afb5f947eed9dd717fff12916daeaac75064aec31018ba4c.jpg)*Sergio Longo Junior*
 
 Sergio was very depressed with his deck, especially since the deck he registered was brilliant, and the great beating from the first game didn't help at all. Despite all this he felt confident that with a little extra luck he could have balanced the first game.
 
@@ -79,7 +79,7 @@ Rodrigo 1 - 1 Sergio
 
 **Game 3**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gprio01/978.jpg)*Rodrigo J. Carvalho Constanza*
+![](https://i.ormos.uk/d3/56/d3569dc416a4055a71c719a7a4e8c4bebb777b5694a4217e818b0a9c9ebd7a54.jpg)*Rodrigo J. Carvalho Constanza*
 
 Sergio claimed his victory was an absolute miracle. He told one of his friends in the audience that even if you tried to build a worse sealed deck, you couldn't. He kept joking with anyone around, drawing laughs from both his opponent and the crowd.
 

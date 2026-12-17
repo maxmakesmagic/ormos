@@ -47,7 +47,7 @@ render_recovery:
 ---
 ## Grand Prix Calgary 2013
 
-![](https://media.magic.wizards.com/image_legacy_migration//mtg/images/daily/events/gpcal13/trophy.jpg)
+![](https://i.ormos.uk/b2/98/b298f195a82ff62b38bc4b49375dcf9f2c3a525956e0f21d370bb03f47b88623.jpg)
 
 Tomorrow might be Alexander Hayne's birthday, but today he's going to celebrate his first Grand Prix victory.
 
@@ -763,7 +763,7 @@ Standings
 
  
 
-![](https://media.magic.wizards.com/image_legacy_migration//mtg/images/daily/events/gpcal13/t8_boychuk.JPG)
+![](https://i.ormos.uk/8c/36/8c36c97b698f40ac82f109492c0a48c0bbd0508ef05ce083d6114ee9d79c1caf.jpg)
 
  
 
@@ -786,7 +786,7 @@ Standings
 [Barter in Blood](https://web.archive.org/web/20220808065716/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Barter+in+Blood) out of Jund  
  Trent's (almost) MBC
 
-![](https://media.magic.wizards.com/image_legacy_migration//mtg/images/daily/events/gpcal13/t8_wilson.JPG)
+![](https://i.ormos.uk/51/29/5129f2a3f720b05fdc2480f9b8ee8d0d65f94e9eeed10aa90750256cc212bb13.jpg)
 
  
 
@@ -808,7 +808,7 @@ Standings
  Best – Aggro, JundWorst – [Cavern of Souls](https://web.archive.org/web/20220808065716/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cavern+of+Souls) and Fatties **What cards/decks/plays surprised you this weekend?**  
  Nothing, predicted the metagame fortunately
 
-![](https://media.magic.wizards.com/image_legacy_migration//mtg/images/daily/events/gpcal13/t8_laforest.JPG)
+![](https://i.ormos.uk/bc/c5/bcc5079d4748dcd344358994035850a6a8275495c0efafe4b79e1338eff3c754.jpg)
 
  
 
@@ -832,7 +832,7 @@ Standings
  Bant Hexproof, R/G **What cards/decks/plays surprised you this weekend?**  
 [BURNING EARTH](https://web.archive.org/web/20220808065716/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=BURNING+EARTH)
 
-![](https://media.magic.wizards.com/image_legacy_migration//mtg/images/daily/events/gpcal13/t8_hayne.JPG)
+![](https://i.ormos.uk/c0/0c/c00cca27a29c2d26924254847f0e3e8f48d4c9119f4a0d9fa6a5a357b43a34cb.jpg)
 
  
 
@@ -855,7 +855,7 @@ Standings
  I like all my matchups, except fast decks with [Burning Earth](https://web.archive.org/web/20220808065716/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Burning+Earth)**What cards/decks/plays surprised you this weekend?**  
  Tyler Blum playing [Demonic Rising](https://web.archive.org/web/20220808065716/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Demonic+Rising) dot deck. I raced Bant Hexproof by giving my team lifelink with [Azorius Charm](https://web.archive.org/web/20220808065716/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Azorius+Charm)s 3 times in a row.
 
-![](https://media.magic.wizards.com/image_legacy_migration//mtg/images/daily/events/gpcal13/t8_douglas.JPG)
+![](https://i.ormos.uk/f3/6a/f36a1341ceb650c4f3bd9328f3821166678eef6a16c4b2fe40ae170ddb7ad2d7.jpg)
 
  
 
@@ -877,7 +877,7 @@ Standings
  Worst is [Sphinx's Revelation](https://web.archive.org/web/20220808065716/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphinx%27s+Revelation).deck. Everything else seems to be decent (Bant Hexproof is best) **What cards/decks/plays surprised you this weekend?**  
  Rogues Passage with a 6/6 beast made with Bounty—[Abrupt Decay](https://web.archive.org/web/20220808065716/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abrupt+Decay) my Liliana to make it 9/9 and lethal versus UW. [Primeval Bounty](https://web.archive.org/web/20220808065716/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primeval+Bounty) I think surprised a lot of people.
 
-![](https://media.magic.wizards.com/image_legacy_migration//mtg/images/daily/events/gpcal13/t8_bennett.JPG)
+![](https://i.ormos.uk/c3/25/c325dff8ff393c268baed0e6c48e9df330cdb2c8353016f9bdd14fe2c279041f.jpg)
 
  
 
@@ -901,7 +901,7 @@ Standings
  Red Green Aggro, White Aggro decks, RWU ControlWorst Matchup - Jund **What cards/decks/plays surprised you this weekend?**  
  I only got my enchantments [Ray of Revelation](https://web.archive.org/web/20220808065716/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ray+of+Revelation)ed Once all day.
 
-![](https://media.magic.wizards.com/image_legacy_migration//mtg/images/daily/events/gpcal13/t8_zawalsky.JPG)
+![](https://i.ormos.uk/ee/49/ee49f0ad95e40057bd503f79068190e5fd118940ba161ffa6520a641db468beb.jpg)
 
  
 
@@ -924,7 +924,7 @@ Standings
 [Demonic Rising](https://web.archive.org/web/20220808065716/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Demonic+Rising)s  
 [BONFIRE](https://web.archive.org/web/20220808065716/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bonfire+of+the+Damned)!!!! Yeaaaaaaaahhhhhh
 
-![](https://media.magic.wizards.com/image_legacy_migration//mtg/images/daily/events/gpcal13/t8_gerard.JPG)
+![](https://i.ormos.uk/c0/08/c008a2a55bc6e8fab9d3823a0b571fa99b80ffcd896f470b8b74402e972bf8f3.jpg)
 
  
 
@@ -971,7 +971,7 @@ Helped by a bit of mana trouble from Laforest and a constant narration from Gera
 
 His play may have had something to do with it as well.
 
-![](https://media.magic.wizards.com/image_legacy_migration//mtg/images/daily/events/gpcal13/qf_gerard.jpg)  
+![](https://i.ormos.uk/c2/ba/c2ba3a9ccb9ca96420b74460bebe0518ff9e2239eb99a6b5ada3e629665364e0.jpg)  
 *Stephane Gerard* 
 
 The first game was all about [Burning Earth](https://web.archive.org/web/20220808065716/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Burning+Earth). Laforest had it in his opener, flashing it on turn three to Gerard's [Lifebane Zombie](https://web.archive.org/web/20220808065716/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lifebane+Zombie) (which did actually nab [Boros Reckoner](https://web.archive.org/web/20220808065716/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boros+Reckoner)). [Chandra's Phoenix](https://web.archive.org/web/20220808065716/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra%27s+Phoenix) and [Mutavault](https://web.archive.org/web/20220808065716/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutavault) put on enough pressure to keep Gerard under the gun the whole game.
@@ -988,7 +988,7 @@ The second game was all about [Golgari Charm](https://web.archive.org/web/202208
 
 [Burning Earth](https://web.archive.org/web/20220808065716/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Burning+Earth) didn't make an appearance in Game 2, instead, [Golgari Charm](https://web.archive.org/web/20220808065716/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Golgari+Charm) kept two wolves and a [Ravager of the Fells](https://web.archive.org/web/20220808065716/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ravager+of+the+Fells) from dying to a Miracled [Bonfire of the Damned](https://web.archive.org/web/20220808065716/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bonfire+of+the+Damned). The resulting attack was enough to put Laforest too far under the gun to come back. Even a [Blasphemous Act](https://web.archive.org/web/20220808065716/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blasphemous+Act) that cleared the board wasn't enough to keep him alive.
 
-![](https://media.magic.wizards.com/image_legacy_migration//mtg/images/daily/events/gpcal13/qf_laforest.jpg)  
+![](https://i.ormos.uk/f4/f0/f4f00ebbc7f211cfc2d43beb8145746d9c1b93c0282a344bab7871923aaeec77.jpg)  
 *Adam Laforest* 
 
 Laforest made an interesting sequence of plays that might have doomed him, however, as he neglected to cast either [Boros Reckoner](https://web.archive.org/web/20220808065716/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boros+Reckoner) or [Thundermaw Hellkite](https://web.archive.org/web/20220808065716/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thundermaw+Hellkite) into an open board with no real instant speed plays in order to, theoretically, set up [Blasphemous Act](https://web.archive.org/web/20220808065716/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blasphemous+Act). But the move ended up backfiring when he ended the game with those same Hellkites still sitting uselessly in his hand. He did cast one, but Gerard had a healthy life total and an [Olivia Voldaren](https://web.archive.org/web/20220808065716/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Olivia+Voldaren), giving the boisterous Gerard a chance to have a little fun to end the game.
@@ -1023,7 +1023,7 @@ Across from them, Alexander Hayne (playing Blue-White-Red Control) and Jacob Wil
 
 Gavin Bennett (playing Bant Hexproof, or "Bantalones" if you can stomach puns) did not celebrate Ryan Zawalsky (Jund) going down to six cards, and a good thing too. He'd have looked foolish when Zawalsky rolled of turn one [Arbor Elf](https://web.archive.org/web/20220808065716/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arbor+Elf), turn two [Farseek](https://web.archive.org/web/20220808065716/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Farseek), turn three [Garruk, Primal Hunter](https://web.archive.org/web/20220808065716/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Garruk%2C+Primal+Hunter). Worse, Bennett had failed to draw any enchantments, so his anemic beaters couldn't get through the beast token. Zawalsky all but put it away with a follow-up [Thragtusk](https://web.archive.org/web/20220808065716/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thragtusk) and draw five off Garruk. It was over shortly thereafter, Douglas/Boychuk, with the big Demon ending things in a hurry.
 
-![](https://media.magic.wizards.com/image_legacy_migration//mtg/images/daily/events/gpcal13/qf_bennett.jpg)  
+![](https://i.ormos.uk/50/2b/502b05c5be690f7838efdff97570f84cf40618aeee29d75ce53e82e1ee39df33.jpg)  
 *Gavin Bennett* 
 
 Zawalsky 1 - Bennett 0
@@ -1034,14 +1034,14 @@ Hayne/Wilson: No score, but a knife-edge of tension.
 
 Boychuk's started the second game with a late turn-three [Strangleroot Geist](https://web.archive.org/web/20220808065716/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Strangleroot+Geist). Douglas had the turn-three [Lifebane Zombie](https://web.archive.org/web/20220808065716/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lifebane+Zombie), but again he missed, seeing two [Domri Rade](https://web.archive.org/web/20220808065716/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Domri+Rade), a [Hellrider](https://web.archive.org/web/20220808065716/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hellrider) and a [Thundermaw Hellkite](https://web.archive.org/web/20220808065716/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thundermaw+Hellkite). Boychuk was free to play Domri, fight the zombie with his [Strangleroot Geist](https://web.archive.org/web/20220808065716/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Strangleroot+Geist) and hit for three. Douglas drew but found no fourth land. He had to settle for [Liliana of the Veil](https://web.archive.org/web/20220808065716/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana+of+the+Veil), forcing Boychuk to sacrifice his Geist. Boychuk dropped [Hellrider](https://web.archive.org/web/20220808065716/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hellrider), pinging Liliana to send her packing and hitting for three. Douglas was in a pinch.
 
-![](https://media.magic.wizards.com/image_legacy_migration//mtg/images/daily/events/gpcal13/qf_douglas.jpg)  
+![](https://i.ormos.uk/18/82/18823d1b6b6f5f6ca297ece01a78028f94cdfdad490e6a5d6019b28345142543.jpg)  
 *Trent Douglas* 
 
 Meanwhile it was Bennett's turn to go down to six cards, but his deck refused to make them good. Just a single land and nothign to do with it. He kept and hoped for good things. They did not come right away. Zawalsky's draw was a little slow, however, so he managed to find a pair of lands eventually and get out [Invisible Stalker](https://web.archive.org/web/20220808065716/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Invisible+Stalker) and then [Geist of Saint Traft](https://web.archive.org/web/20220808065716/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Geist+of+Saint+Traft). Then he watched in disgust as Zawalsky miracled [Bonfire of the Damned](https://web.archive.org/web/20220808065716/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bonfire+of+the+Damned). That about did it.
 
 ### Ryan Zawalsky defeats Gavin Bennett 2-0
 
-![](https://media.magic.wizards.com/image_legacy_migration//mtg/images/daily/events/gpcal13/qf_zawalsky.jpg)  
+![](https://i.ormos.uk/7f/37/7f37ae97ea4938c68324a6058558dc34348ce1fafc52469bbde506291b10deaa.jpg)  
 *Ryan Zawalsky* 
 
 Douglas's deck refused to cooperate, leaving him stalled on three lands, and forcing a game three.
@@ -1052,7 +1052,7 @@ Hayne/Wilson: Still no score, but now Hayne has managed to keep an Angel on the 
 
 Apparently Douglas's deck was so despondent that it gave up entirely. For game three it only gave him a pair of lands, and Boychuk's beaters gave it no time to change its mind.
 
-![](https://media.magic.wizards.com/image_legacy_migration//mtg/images/daily/events/gpcal13/qf_boychuk.jpg)  
+![](https://i.ormos.uk/3f/8c/3f8c4d1eab7d900402e5dae1e69964b6e1f0ab1dbab11df1391c002d4e15e20d.jpg)  
 *Brady Boychuk* 
 
 Brady Boychuk defeats Trent Douglas 2-1
@@ -1063,7 +1063,7 @@ Hayne 1 - Wilson 0
 
 Now all eyes were or Hayne vs Wilson. They jockeyed with [Think Twice](https://web.archive.org/web/20220808065716/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Think+Twice) and [Augur of Bolas](https://web.archive.org/web/20220808065716/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Augur+of+Bolas) in the early turns, but Hayne was unable to stop a turn-four [Jace, Architect of Thought](https://web.archive.org/web/20220808065716/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+Architect+of+Thought), who grew to five loyalty. Hayne played a mainphase [Restoration Angel](https://web.archive.org/web/20220808065716/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Restoration+Angel), flickering his Augur for a [Think Twice](https://web.archive.org/web/20220808065716/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Think+Twice), but Wilson had [Supreme Verdict](https://web.archive.org/web/20220808065716/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Supreme+Verdict) to reset the board. Jace went up to six.
 
-![](https://media.magic.wizards.com/image_legacy_migration//mtg/images/daily/events/gpcal13/qf_hayne.jpg)  
+![](https://i.ormos.uk/d0/4e/d04e418d49e68f38d4221c2d4860e58507ff10bf236bd24e1f1c6c9ab2a7ddaf.jpg)  
 *Alexander Hayne* 
 
 Hayne played another mainphase Angel. Wilson upped Jace to seven and passed. Hayne tried to hit Jace for two with his Angel, but Wilson's [Azorius Charm](https://web.archive.org/web/20220808065716/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Azorius+Charm) sent it packing. Hayne played [Think Twice](https://web.archive.org/web/20220808065716/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Think+Twice) and replayed his Angel. Wilson played an anemic [Sphinx's Revelation](https://web.archive.org/web/20220808065716/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphinx%27s+Revelation) for one, but the reason was soon clear: He was spending his next turn on [Ætherling](https://web.archive.org/web/20220808065716/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=%C3%86therling) with mana open, one of the matchup's trumps. Jace went up to 8 loyalty. Hayne knocked him down to six, played land and passed.
@@ -1076,7 +1076,7 @@ Hayne thought briefly before keeping his opening hand. The problem was that it w
 
 Wilson took the opportunity to play his [Jace, Memory Adept](https://web.archive.org/web/20220808065716/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+Memory+Adept) and upped it to five loyalty. Hayne played [Thundermaw Hellkite](https://web.archive.org/web/20220808065716/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thundermaw+Hellkite) and hit it for four. He had no sixth land. Wilson played [Supreme Verdict](https://web.archive.org/web/20220808065716/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Supreme+Verdict) to keep Jace around with two loyalty and passed. Hayne finished it off on his turn with [Burn](https://web.archive.org/web/20220808065716/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Burn), then played [Think Twice](https://web.archive.org/web/20220808065716/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Think+Twice) and a sixth land. They each spent a turn playing out lands.
 
-![](https://media.magic.wizards.com/image_legacy_migration//mtg/images/daily/events/gpcal13/qf_wilson.jpg)  
+![](https://i.ormos.uk/0c/40/0c40b937ac908331fe7d7fbffd18f76785ba17873b2e52d6b43d8139da2a7d66.jpg)  
 *Jacob Wilson* 
 
 Wilson flashed back his [Think Twice](https://web.archive.org/web/20220808065716/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Think+Twice) at the end of Hayne's turn, then cycled [Azorius Charm](https://web.archive.org/web/20220808065716/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Azorius+Charm), leaving him with just two mana open. Hayne responded by tapping six for [Sphinx's Revelation](https://web.archive.org/web/20220808065716/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphinx%27s+Revelation) for three, one mana open to protect against [Syncopate](https://web.archive.org/web/20220808065716/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Syncopate). It was a bold move that left Wilson with a window to try a [Revelation](https://web.archive.org/web/20220808065716/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Revelation) of his own (ideal for Hayne, who held [Dispel](https://web.archive.org/web/20220808065716/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dispel)) or worse, [Ætherling](https://web.archive.org/web/20220808065716/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=%C3%86therling). Luckily for Hayne, Wilson ahd neither.
@@ -1103,7 +1103,7 @@ Gerard has no problem talking relevant strategy before a match, even as Boychuk 
 
 "I will endeavor to stay jocular, because I enjoy **Magic** and having fun."
 
-![](https://media.magic.wizards.com/image_legacy_migration//mtg/images/daily/events/gpcal13/sf_gerard.jpg)  
+![](https://i.ormos.uk/ff/fb/fffb7b5fa242100bdff41655e0ef0ba68f7589622497d4e1add6d4db84abaf73.jpg)  
 *Stephane Gerard* 
 
 The first game was a back and forth affair, punctuated by Gerard's narration every stop of the way, starting with mulligans.
@@ -1118,7 +1118,7 @@ All the while, Gerard was happy to talk out loud at every juncture, including re
 
 During all of the talking, Boychuk was throwing haymakers left and right, [Hellrider](https://web.archive.org/web/20220808065716/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hellrider)s, [Thundermaw Hellkite](https://web.archive.org/web/20220808065716/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thundermaw+Hellkite), and even an overloaded [Mizzium Mortars](https://web.archive.org/web/20220808065716/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mizzium+Mortars).
 
-![](https://media.magic.wizards.com/image_legacy_migration//mtg/images/daily/events/gpcal13/sf_boychuk.jpg)  
+![](https://i.ormos.uk/c0/87/c087fd1f9db676ed5ad1bf92fac374f6c75bd5b46e2663432b60440306485e3c.jpg)  
 *Brady Boychuk* 
 
 But a series of trades and a non-miracle [Bonfire of the Damned](https://web.archive.org/web/20220808065716/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bonfire+of+the+Damned) let Gerard get back into the game while Boychuk drew blanks. Eventually, Gerard drew a [Thragtusk](https://web.archive.org/web/20220808065716/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thragtusk) to put him out of danger and, the very next turn, take the first game.
@@ -1145,7 +1145,7 @@ Donning a white Stetson hat all weekend, Hayne's 2-0 win over Ryan Zawalsky's Ju
 
 Hayne, the 2011-12 Rookie of the Year who took second at Grand Prix Montreal in 2011, has deftly piloted his UWR Flash deck all weekend, carving through the field like a knife through warm maple syrup.
 
-![](https://media.magic.wizards.com/image_legacy_migration//mtg/images/daily/events/gpcal13/sf_hayne.jpg)  
+![](https://i.ormos.uk/5a/15/5a15479f698db1167f7c354519ae0a13a02a7df95a0e9539851c75336e122630.jpg)  
 *Alexander Hayne* 
 
 Ok, so there aren't many Canadian things that lend themselves to carving analogies, but you get the idea. Just pretend I said something clever about Tim Horton's, and let's move on.
@@ -1170,7 +1170,7 @@ Zawalsky's start was slower, but more robust. [Scavenging Ooze](https://web.arch
 
 Hayne made an interesting play early in the second game. Facing both Olivia and [Scavenging Ooze](https://web.archive.org/web/20220808065716/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scavenging+Ooze), he elected to attack with [Augur of Bolas](https://web.archive.org/web/20220808065716/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Augur+of+Bolas). With both [Restoration Angel](https://web.archive.org/web/20220808065716/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Restoration+Angel) and [Azorius Charm](https://web.archive.org/web/20220808065716/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Azorius+Charm) in hand, it was a free attack to try and bait an Olivia block. Zawalsky didn't take the bait, but in the end it wouldn't matter.
 
-![](https://media.magic.wizards.com/image_legacy_migration//mtg/images/daily/events/gpcal13/sf_zawalsky.jpg)  
+![](https://i.ormos.uk/94/6d/946df61790924909daa635d3ffd294bf8e92be3d3e2aaf9bddfb4fb53ab49870.jpg)  
 *Ryan Zawalsky* 
 
 After that sequence, Hayne got aggressive with [Thundermaw Hellkite](https://web.archive.org/web/20220808065716/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thundermaw+Hellkite), crashing in as Zawalsky was constrained on mana and lacking removal.
@@ -1201,7 +1201,7 @@ Before the match began, the two contenders studied each others' decklists. As I 
 
 Hayne smiled. "It's been great. It's won me some games. It often trades for a spell, which is great."
 
-![](https://media.magic.wizards.com/image_legacy_migration//mtg/images/daily/events/gpcal13/finals_hayne.jpg)  
+![](https://i.ormos.uk/8d/dd/8ddd283bc6a89ea77ea60476dfba250fd06260e5e7153fd3f5a2cdc7daea0654.jpg)  
 *Alexander Hayne* 
 
 Then they talked briefly about Gerard's choosing to play fewer than the maximum [Farseek](https://web.archive.org/web/20220808065716/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Farseek)s, and Hayne confirmed that Gerard would be on the play. He tried to tempted him to choose to draw.
@@ -1224,7 +1224,7 @@ Hayne showed two land, [Counterflux](https://web.archive.org/web/20220808065716/
 
 "See... your trade is QUITE tempting, but I think I will take one."
 
-![](https://media.magic.wizards.com/image_legacy_migration//mtg/images/daily/events/gpcal13/finals_gerard.jpg)  
+![](https://i.ormos.uk/fe/f4/fef490d524e6dc1bae8ac6bd53eba6facb25004fcbd8e045e819dfd1f462c679.jpg)  
 *Stephane Gerard* 
 
 Hayne played a third land and passed. Gerard hit back for three and played another [Lifebane Zombie](https://web.archive.org/web/20220808065716/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lifebane+Zombie), drawing out the [Counterflux](https://web.archive.org/web/20220808065716/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterflux). He noted that he had no fourth land, and passed the turn back to Hayne. Hayne played an untapped [Steam Vents](https://web.archive.org/web/20220808065716/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steam+Vents), falling to fifteen, then went back up to nineteen with the Helix on the zombie. Still no land for Gerard, and he spent [Dreadbore](https://web.archive.org/web/20220808065716/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dreadbore) on the [Augur of Bolas](https://web.archive.org/web/20220808065716/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Augur+of+Bolas). Hayne played his fifth land and passed.

@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkob01/985.jpg)*Naoki Higono vs. Tomohiro Tatsumi*
+![](https://i.ormos.uk/26/ba/26bae9f27733e7bab1de8b75c79a88a0c9c665f80fe3bde0d3a735edf393e153.jpg)*Naoki Higono vs. Tomohiro Tatsumi*
 
 Higono's paper eclipsed Tatsumi's rock, and he chose to play first. He turned over his first seven cards and laughed when he saw no lands there. He piled up into a more acceptable six-card hand. Tatsumi had to think a moment before deciding to stick with his opening hand.
 
@@ -75,7 +75,7 @@ Tatsumi finally found a Yavimaya Coast, and tried to draw out of his predicament
 
 Higono had meanwhile failed to draw anything of significance. His Dromar's Charm was Addled away, and Tatsumi bounced his Familiar only to Snake it when Higono recast it. He found a Questing Phelddagrif at the top of his library, but didn't have the tools to push it past Tatsumi's countermagic. He tried to play the waiting game, thinning his library with Harrow.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkob01/984.jpg)*Naoki Higono*
+![](https://i.ormos.uk/36/1b/361b3e119ece760076e89ae2c5054335c85fc155547165301b13ae00c9c36f84.jpg)*Naoki Higono*
 
 It worked. Higono drew a second 'Grif and it entered play after the original fell to a second Mystic Snake. Tatsumi had no way past it, and had to content himself with Lobotomy. It revealed that Higono's hand was nothing but lands and an Elfhame Sanctuary. Tatsumi took the Coast but didn't search for others, for fear of improving his opponent's draws.
 

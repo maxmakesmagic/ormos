@@ -1767,7 +1767,7 @@ Gerard cast an [Oblivion Ring](https://web.archive.org/web/20210502212944/http:/
 
 ![Jace, the Mind Sculptor](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Jace%2C+the+Mind+Sculptor)
 
-![Meddling Mage](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Meddling+Mage)
+![Meddling Mage](https://i.ormos.uk/11/e8/11e803a04e7d5827993c0950da0f3e66589a6e02670841ca6e8c12ac8a6c44e7.jpg)
 
 Utter-Leyton sent in again with the Knight, and [Meddling Mage](https://web.archive.org/web/20210502212944/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Meddling+Mage) on Jace blocked – Fabiano was hoping that the Jace he'd drawn could dig him out of this mess. However, the Mage's death allowed Utter-Leyton to cast his own Jace post-combat. When Fabiano tried to survive with a [Baneslayer Angel](https://web.archive.org/web/20210502212944/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Baneslayer+Angel), Utter-Leyton merely used Jace's -1 to bounce it and Fabiano scooped them up.
 
@@ -2382,7 +2382,7 @@ Josh began exactly the opposite of how he would have liked – down two cards fr
 
 Eason did have a [Searing Blaze](https://web.archive.org/web/20210502212944/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Searing+Blaze) to handle the accelerant, taking Utter-Leyton down to 16. The process repeated the next turn – especially problematic because in addition to going down 13, he still had only the single [Forest](https://web.archive.org/web/20210502212944/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest).
 
-![Birds of Paradise](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Birds+of+Paradise)
+![Birds of Paradise](https://i.ormos.uk/5c/90/5c90d93173a2203519d1e580204bee7e1f35c36846100b6947f08f302b2004eb.jpg)
 
 ![Searing Blaze](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Searing+Blaze)
 

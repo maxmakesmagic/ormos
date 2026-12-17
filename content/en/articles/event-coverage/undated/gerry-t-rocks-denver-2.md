@@ -765,7 +765,7 @@ A few of the more interesting inclusions in the deck are [Lash Out](https://web.
 
  
 
-![Guttural Response](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Guttural+Response)
+![Guttural Response](https://i.ormos.uk/e6/37/e637017e5d2f49a90ae9430c71c1a45673b11679cba97431828d777ca2fa8354.jpg)
 
 The card that they've been most pleased with this weekend, though, is in their sideboard. With more players playing [Consign to Dream](https://web.archive.org/web/20170727040336/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Consign+to+Dream) and [Snakeform](https://web.archive.org/web/20170727040336/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snakeform), [Guttural Response](https://web.archive.org/web/20170727040336/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Guttural+Response) has been working overtime. Add to that its ability to stop a [Cryptic Command](https://web.archive.org/web/20170727040336/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cryptic+Command), and you've got a real winner. Most decks that run [Cryptic Command](https://web.archive.org/web/20170727040336/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cryptic+Command) commit so heavily to plays involving it that stopping one can be a huge advantage. The Commands can provide a huge tempo swing, and the Responses allow the aggressive player to stay on the offensive. Since it only costs one mana, you can do a bunch of other stuff after casting it, too. They commit four mana to trying to bounce your [Chameleon Colossus](https://web.archive.org/web/20170727040336/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chameleon+Colossus), so you just Response it and use your left over mana to pump it. The advantage is huge.
 

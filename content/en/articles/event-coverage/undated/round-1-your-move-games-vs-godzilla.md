@@ -37,7 +37,7 @@ archive_source:
   sha256: 52ead573b3b7bdd38b62123717e96f86f5b47a592e506d67d71b10a1f4fe99d6
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptny01/a966.jpg)*Your Move Games vs. Godzilla*
+![](https://i.ormos.uk/16/8d/168dcf11b0b8385f42478622168f92ad7cf7780c85abed17cf6769a05a18bd83.jpg)*Your Move Games vs. Godzilla*
 
 Two for the best teams in the game squared off in the first round. Team Godzilla, has claimed ach of the last two constructed Pro Tours thanks largely to the English playtesting brain trust that meets at Hampton Court Palace. Three of those Englishmen - 2000 national champion Ben Ronaldson, 2001 national champion Ollie Schneider, and two-time PT Top 8 finishers Jon Ormerod took on the wily veterans from team Your Move Games. Darwin Kastle, Dave Humpherys, and Rob Dougherty won the first big team event - Pro Tour D.C. - and the most recent one - Grand Prix Columbus.
 

@@ -48,7 +48,7 @@ Albertus Law is riding on what might be the best twelve months in his Magic care
 
 Leong won the die roll and decided to keep his hand after some debate, which is understandable if your hand holds Lashknife Barrier, Absorb and five lands. Law immediately went back to his library for seconds. When he came out, his hand held four land, Repulse and Urza's Rage.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPSING01/905.jpg)
+![](https://i.ormos.uk/82/1d/821dd9a660aac251bfc9093e69939b3c50ff3cf3af3ffcac0c2c273091950e41.jpg)
 
 Due to the conditions of both players' hands, one would not expect much action for the first four turns of the game. However, Leong was able to use a freshly drawn Galina's Knight and employ it before Law reached three mana. The Galina's Knight went through unopposed. Then, Leong went for a Voice of All, but Law had drawn an Evasive Action. When Law played his fourth land, it became obvious that his problem was no white mana. Fortunately, he was not alone. Leong still had not drawn any cards of significance, and other than land, held just the aforementioned Lashknife Barrier and Absorb in his hand, the latter of which was spent to counter Law's end step Repulse.
 
@@ -58,7 +58,7 @@ Law tried to rid himself of the Galina's Knight again with a second Repulse. Whe
 
 With all three Lashknife Barriers in play, Law's Urza's Rages were now useless as a source of creature removal. Instead, he looked at the eight lands in play and the two Urza's Rage in hand. He then began to formulate a plan.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPSING01/904.jpg)
+![](https://i.ormos.uk/01/f9/01f9d6cc6651c3d5e38c8e83d7ae8638d567f55e8d162f454902666195f6eb1c.jpg)
 
 Beginning with an end step Prophetic Bolt, which Leong allowed, Law fished for the lands needed to reach that all-powerful twelve-mana barrier. Given that his draws would go correctly, Leong now had just three turns to live. Another Fact or Fiction was split, giving Leong the option between Absorb-Plains or Galina's Knight and two Repulse. Obviously sensing the Urza's Rage plan and valuing his life, Leong chose to take the Absorb pile.
 
@@ -76,7 +76,7 @@ Leong decided to keep his opening hand, which was slightly better than the first
 
 Unfortunately, he still did not have a way to rid himself of the Meddling Mage, although he certainly held lots of ways to deal with Leong's other threats, with Exclude, Absorb and Gainsay in his hand. However, Leong refused to move, mostly because he couldn't. If Law's hand sounded fine, look at Leong's: Gainsay, Gainsay, Absorb and Dromar's Charm.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPSING01/903.jpg)
+![](https://i.ormos.uk/3c/53/3c53125a93d3a86f69e49c7caabe9acf0a06ce72afefa31163749ac67ad32fd3.jpg)
 
 Eventually, Leong reached another one of his sideboarded cards: Pure Reflection. With Law at five mana, Leong decided that it was worth the risk, and went for the Pure Reflection with Gainsay backup. But, as we all know, Law holds both Absorb and Gainsay, so Leong held back some more. Besides, he really wasn't in a rush since it was he who had the threat on the table - that is until Law just about had enough of the Meddling Mage and Repulsed it back. His Repulse met with Leong's Gainsay, which Law defended with a Gainsay of his own. Showing little affection for his counterspells, Leong called upon Dromar's Charm to protect his Meddling Mage once again.
 

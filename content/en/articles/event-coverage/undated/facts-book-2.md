@@ -43,7 +43,7 @@ render_recovery: []
 
 *Sideboard Magazine* Online is a central hub for information. Here you will find statistics, rosters, lists, data and results from many **Magic**-related areas.
 
-![](http://www.wizards.com/sideboard/images/ENinformation_for_players.jpg)
+![](https://i.ormos.uk/1e/d1/1ed12c7f9bc283c35d0e2c100eb484f216058432a8a091b284ef70a7c8c3a391.jpg)
 
 [Banned/Restricted Lists](https://web.archive.org/web/20080518030627/http://www.wizards.com/default.asp?x=judge/resources/banned) - The complete list of all cards banned or restricted in any format  
 [Oracle Card Reference](https://web.archive.org/web/20170515165506/http://www.wizards.com/default.asp?x=dci/oracle) - The official wordings of all **Magic** cards  
@@ -52,7 +52,7 @@ render_recovery: []
 [Amateur Player Status](/en/articles/event-coverage/undated/amateur-player-status) - All players on this list have earned 1 or more pro points and have therefore lost their amateur status. (last updated 11/10/2003)  
 [Rulings and Errata](https://web.archive.org/web/20170630114627/http://www.wizards.com/leaving.asp?url=http://www.crystalkeep.com/magic/rules/summaries.html&origin=sideboard_facts) - Stephen D'Angelo's compilation of all clarifications ever issued for **Magic: The Gathering**
 
-![](http://www.wizards.com/sideboard/images/ENtournament_results.jpg)
+![](https://i.ormos.uk/f3/e1/f3e1a886cbc1a25265a0cbae3d539c48405d397ca545d3f8fd7bc38b0476f8af.jpg)
 
 [Pro Player of the Year Race](/en/articles/event-coverage/undated/2003-2004-player-of-the-year-race) - Rickard Osterberg has the early lead in the 2003-2004 Player of the Year race. *(Updated 11/10/2003)*  
 [Rookie of the Year](/en/articles/event-coverage/undated/2003-2004-rookie-of-the-year-race) - Tomohiro Kaji has the lead for Rookie of the Year. *(Updated 11/10/2003)*  

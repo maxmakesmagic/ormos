@@ -37,7 +37,7 @@ archive_source:
   sha256: 78cf2734fa3cd1c61f8c896de27e0c6a07f51d6da34c353c2db8d7071b057d86
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gprio01/925.jpg)*Ernesto Mingorance vs. Dave Williams*
+![](https://i.ormos.uk/c0/57/c057c9807a44811299492e88a992a648f597d61716d9b5cb2a8787d43dbe73c9.jpg)*Ernesto Mingorance vs. Dave Williams*
 
 Dave Williams was fully expecting to be able to draw into the Top Eight. However, the pairings did not come out as players thought they would, and all of the top-ranked players were forced to play out their final round. He was paired down against Brazilian favorite Ernesto Mingorance. With twenty-eight points, a win means his spot in the Top 8.
 

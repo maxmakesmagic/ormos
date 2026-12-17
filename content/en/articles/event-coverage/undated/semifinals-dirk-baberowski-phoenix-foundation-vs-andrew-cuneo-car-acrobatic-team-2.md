@@ -45,7 +45,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptny01/a779.jpg)*Dirk Baberowski*
+![](https://i.ormos.uk/35/1b/351b20b1422b76114724a9836dadd678db1aba4db9d559e088b7b771e8630acf.jpg)*Dirk Baberowski*
 
 There has been plenty of hype surrounding Kai Budde lately, considering his win at Grand Prix London last week, and his strong showing so far in New York. Because of this, it's rather easy to overlook the abilities of his teammates, who are quite accomplished in their own right. Dirk Baberowski won Pro Tour Chicago 98, which was Rath Cycle Limited. Even though that was three years ago, it shows that Baberowski has an exceptionally good Limited game. His opponent, Andrew Cuneo, is no pushover either. Car Acrobatic Team has emerged as a group that can work incredibly well together. Even though Forsythe, Cuneo and Johnson may not have the individual accomplishments of their German opponents, they have proven to be one of the most consistent Rochester draft teams on the planet. They placed second at this Pro Tour last year, and have made their way to Sunday once again.
 
@@ -61,7 +61,7 @@ At this point Cuneo was up against the ropes, and made an odd play, enchanting B
 
 Baberowski- 1 Cuneo- 0
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptny01/a778.jpg)*Car Acrobatic Team*
+![](https://i.ormos.uk/47/76/4776c49cd1db71d68518519a3ae6f09e880a42fd7c14a009bd308a50bfe80205.jpg)*Car Acrobatic Team*
 
 ### Game 2
 

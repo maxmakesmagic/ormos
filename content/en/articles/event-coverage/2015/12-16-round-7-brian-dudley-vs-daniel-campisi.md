@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *By David Price*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/AMCHAMP00/Images/b15.JPG)
+![](https://i.ormos.uk/60/44/60447e2d6092eb5f3a261746fb58f27706438b082c7cb5a4fd85ebf84c29131d.jpg)
 
 Brian Dudley is from Boston, where he plays at TJ Collectibles. He was playing a version of Control Black, designed by Mike Flores and used by Jon Finkel to win the US National Championship. Previous to this match, he had lost almost every first game in the tournament, only to come back and win after sideboarding. Daniel Campisi hails from Buffalo, NY and has been tuning his Remembrance/Sneak Attack deck for months. He lost only two games in all of the previous matches. These two were playing at the number one seat and many spectators were gathered around to watch the exciting matchup.
 
@@ -56,7 +56,7 @@ Daniel won the die roll and chose to play first. He started off by laying a Moun
 
 Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/AMCHAMP00/Images/b16.JPG)
+![](https://i.ormos.uk/e7/10/e710edd7f06e8698b69a4479b74ccf6d50fb414380ba5100656544413247d5e2.jpg)
 
 For the second game, Brian sideboarded out many of his weenie control cards like Massacre, Perish, and Engineered Plague for a little extra Phyrexian Negator beatdown and extra control in the form of discard, Stromgald Cabal, and Powder Keg. Daniel Campisi brought in a Light of Day, a COP: Black, and two Replenishes against Brian's black creatures and discard. Brian chose to play first and had a strong start with a Swamp, Dark Ritual, and a Skittering Horror. Daniel played a Plains and said "Done." Brian then untapped, drew, and attacked with the Horror. He had failed to draw a land, so at the end of Daniel Campisi's next turn, he Vampiric Tutored for a second Swamp, after Daniel had played a Mountain and a Grim Monolith. Brian played the second Swamp and attacked again with the Horror, bringing Daniel down to 12, but he had no disruption to stop Daniel's Academy Rector from coming out the next turn. Pretty soon, Campisi had a Sneak Attack on the board, he had cleared away the Skittering Horror with a Crater Hellion and then began attacking and blocking with Shivan Phoenix. Brian was almost able to disrupt him with a late Unmask and race him with a Phyrexian Negator and a Stromgald Cabal, but Daniel drew a Serra Avatar to join the Phoenix in one final attack.
 

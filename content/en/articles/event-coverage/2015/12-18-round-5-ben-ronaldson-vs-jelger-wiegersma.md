@@ -54,7 +54,7 @@ Ben won the dice roll and elected to play first, but mulliganed his first seven 
 
 On Ben's next turn he attacked the Crypt Keeper into the Frightcrawler, ate a Shadowblood Egg from Jelger's graveyard before casting Gravedigger to get back the Keeper and recasting the 2/1 monster. Jelger used his own Crypt keeper on his turn to get back his Frightcrawler before recasting the scary 1/1. Ben sacrificed his Keeper in Jelger's end step to remove the second Egg before attacking with the Gravedigger and summoning Dreamwinder. It was at this point I realized what Jelger's problem was... His apparent inaction was caused by a massive lack of blue mana, despite having drawn a bunch of extra cards with Eggs and stuff. Jelger's screw continued for the next three turns, which is all it took for Ben, a Psychatog and a Dreamwinder to finish him off.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpbia01/a954.jpg)*Ben Ronaldson*
+![](https://i.ormos.uk/75/80/75802d521a7fb439be1013a9f6fb362867629388d7d07937e7cb7ef82537058f.jpg)*Ben Ronaldson*
 
 Ben 1 - 0 Jelger
 

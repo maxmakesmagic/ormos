@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *By Omeed Dariani*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/AMCHAMP00/Images/b22.JPG)
+![](https://i.ormos.uk/ab/40/ab40a3786fda0aba4503567c6d8c6b90b60d02e5232ad09bf812faf7eba10ddd.jpg)
 
 Daniel Campisi's Sneak Attack deck (Sneaky Phoenix) was definitely the talk of the tournament. After blazing through the Swiss rounds, Daniel's deck was creating a huge buzz, finishing first. The quarterfinals pitted him against Jeremy Humphrey, who was participating in his first sanctioned tournament. He played a very consistent, by the book, Replenish deck. Daniel's deck, however, was not something most people had considered, when playtesting for this event. He had spent months tuning it at local tournaments, preparing for this event. 
 
@@ -58,7 +58,7 @@ Campisi 0, Humphrey 1
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/AMCHAMP00/Images/b27.JPG)
+![](https://i.ormos.uk/43/b7/43b7994c18a41e82c674362c13c73159dd76948cceffb4d36aaee8ab4c6d9098.jpg)
 
 Game two was basically a repeat of game one, with Daniel drawing even less land. While stuck at two lands, Campisi got a lesson in the exact workings of Replenish. While he looked on, Jeremy set up a classic Replenish draw and executed it perfectly, winning on turn six without a shred of resistance. 
 

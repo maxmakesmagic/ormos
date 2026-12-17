@@ -44,7 +44,7 @@ archive_source:
   sha256: c958697fddc8a0a90762404f40146de48ddb466b8476a8f0e8051b85b07ad1aa
 render_recovery: []
 ---
-**![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/USNAT99/images/AwardsTeam.jpg)**Welcome to Sideboard Online's ongoing coverage of the 1999 U.S. Nationals. We will be posting round-by-round pairings, standings and match reports. Keep checking back for updates. 
+**![](https://i.ormos.uk/48/7a/487a43b7ac5927edfced070c3959da34d66ba9099560f85662368b3e2bcd6ff4.jpg)**Welcome to Sideboard Online's ongoing coverage of the 1999 U.S. Nationals. We will be posting round-by-round pairings, standings and match reports. Keep checking back for updates. 
 
 **Congratulation to Kyle Rose - U.S. National Champion! Congratulations also to John Hunka and Christopher Tobler and Zvi Mowshowitz who have won spots on the U.S. National Team.** 
 

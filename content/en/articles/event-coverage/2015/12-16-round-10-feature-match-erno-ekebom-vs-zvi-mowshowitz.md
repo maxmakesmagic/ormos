@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *By Alex Shvartsman* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPHEL00/151.jpg)
+![](https://i.ormos.uk/db/90/db90e010b65a15376ae300c049d2eb519165a529e232fdad3aba0c3611bf410e.jpg)
 
 One of the top local players in the tournament, Ekebom finished in the top 8 of Pro Tour Los Angeles last season. He is defending against one of the only four US players to attend this tournament, Zvi Mowshowitz. 
 

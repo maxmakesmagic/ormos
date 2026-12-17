@@ -226,7 +226,7 @@ Levy 1 - Ruel 0
 
 Sideboarding in any mirror is always interesting, particularly when both players are bringing the exact same 75 to the table.
 
-![Sudden Shock](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sudden+Shock)
+![Sudden Shock](https://i.ormos.uk/8b/73/8b73c45d32dfc7e425dc5e5746a080d18aab8fb879d55eed903bdf1eed94e5e2.jpg)
 
 Surprisingly enough, both players sideboarded nearly exactly- they each took out one copy of [Boros Swiftblade](https://web.archive.org/web/20220127182651/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boros+Swiftblade), [Savannah Lions](https://web.archive.org/web/20220127182651/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Savannah+Lions), [Sudden Shock](https://web.archive.org/web/20220127182651/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sudden+Shock), but Raphael took out [Brute Force](https://web.archive.org/web/20220127182651/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brute+Force), while Antoine chose [Breeding Pool](https://web.archive.org/web/20220127182651/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Breeding+Pool). The choice of a single card now separated the two decks.
 

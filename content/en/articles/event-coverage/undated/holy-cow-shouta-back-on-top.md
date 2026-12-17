@@ -213,7 +213,7 @@ The list continues with another land. This weekend, decks featring Valakut made 
 
 Who would have ever guessed that this little innocuous card would cause the splash that it has? On its own, it's a harmless, nearly unplayable enchantment. Add in a sprinkling of [Scapeshift](https://web.archive.org/web/20221001102610/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scapeshift) and a heaping dose of Valakut, and you have yourself a killer combo. With this added into the mix, Valakut decks don't have to worry about including a critical mass of [Mountain](https://web.archive.org/web/20221001102610/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain)s in their deck. With Omen, all your lands are [Mountain](https://web.archive.org/web/20221001102610/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain)s, including Valakut! This little enchantment was powerful enough to carry Makihito Mihara to a second-place finish this weekend. There is a reason that this version of the deck was the one to make the finals, and it's a harmless two-drop enchantment. Well, it's not exactly harmless…
 
-![Spellstutter Sprite](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Spellstutter+Sprite)
+![Spellstutter Sprite](https://i.ormos.uk/a9/b5/a9b5b4a4d0fe3c629c3b044cb8278bf487a1301f86b9813b4f439b6a2a7cd079.jpg)
 
 ### 2.) [Spellstutter Sprite](https://web.archive.org/web/20221001102610/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spellstutter+Sprite)
 

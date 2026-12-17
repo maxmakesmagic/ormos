@@ -56,7 +56,7 @@ And passed his other two Donates.
 
 Lau remarked that that was the first time he'd lost on a Consult during the entire tournament. He joked that he had handed Jonathan the first game - and Jonathan wasn't complaining at all. The two kept joking while sideboarding - and the crowd got in on the action, too. As they drew up their hands for game two, Sam's hand looked alright, but he chose to Paris it. Chan gave it a Sigma-6 and handed it back over. Lau chose to keep the hand, remarking "I have faith." Chan asked him where his newfound faith came from, since he was so quick to Paris a decent hand last game, to which Lau replied "late conversion." Chan led off with a first turn Pup, and Lau immediately Force of Willed it, commenting "I'd better not Consult now." Without the Pup, Jonathan didn't have an offense - he was resigned to using a Rishadan Port to tap lands for a little while. Nothing happened for a couple turns, then Chan found a second Pup. He attacked twice before Sam played a Masticore. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPSING00/925.jpg)
+![](https://i.ormos.uk/c9/fe/c9feed65db5bceb326f85f0e3202002f0a0879bce64d241ffde085d64594e531.jpg)
 
 The Masticore drastically changed the game. Though it locked Lau, who only had one card, it shut down Chan's entire offense. He had been holding two Pyroblasts and an Incinerate - hoping to catch Sam off guard, but he was not prepared for the Masticore. He destroyed a few of Sam's lands, but drew land after land, and nothing to combine with the Incinerate to kill the Masticore. Five turns later, to the jibes of "if this Masticore kills you, it'll be the saddest thing I've ever seen," the Masticore had dealt twenty damage, embarrassingly killing the almost prepared Chan. 
 
@@ -70,7 +70,7 @@ The Sphere is a random.artifact that occasionally showed up in old school Hatred
 
 And that's as far as it would get. A quick Force of Will took care of it, as Lau observed just how bad it was for his deck. Chan had a Pyroblast, but chose to hold onto it for the coming battle over the combo. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPSING00/920.jpg)
+![](https://i.ormos.uk/94/a0/94a0745e86296d30d6e8a27eb4c66fbb2e2d77e874d42c1d3a40ee3117f9772e.jpg)
 
 That happened on the next turn. Lau gave Chan a big smile and said "I'm going for it." He played an Underground Sea and dropped his Illusions. Jonathan waited for the lifegain to go on the stack before Pyroblasting it. Sam smiled and Misdirected it onto his Necropotence. He Necroed for twenty, putting a massive array of countermagic into his hand. With the Donate in his hand, too, the game seemed like a lock. 
 
@@ -82,7 +82,7 @@ He felt, just like Lau, that this game was over.
 
 He waited for Lau to pay the upkeep on Illusions - which he did; he was waiting for the draw step. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPSING00/921.jpg)
+![](https://i.ormos.uk/fa/93/fa936907f42770994854062da4c699a47ff1572a0319526fb02070a7c5a7284d.jpg)
 
 Lau suddenly played a land. Chan asked him to wait a minute because he didn't understand why he played a land during his draw step. Lau motioned at the Necropotence in play, glaring the words "skip your draw step." 
 

@@ -204,7 +204,7 @@ render_recovery:
 
 Held during Gen-Con UK, Grand Prix-London gathered a satisfying 700 players from around the world, culminating in a diverse Top 8 with rookies, new stars, and true veterans.
 
-![](http://www.wizards.com/sideboard/images/gplon02/871.jpg)
+![](https://i.ormos.uk/d4/7f/d47f1caf410381e38f986f4b803250cba5fe14d9e96fe7fd10916a2628d10482.jpg)
 
 Czech Republic's Jakub Slemr is best-known for winning World Championships in 1997. He has a string of other solid tournament finishes, but has been completely out of touch for over a year now. Slemr returned with a bang, winning this very large tournament with a u-g aggro deck. Bram Snepvangers is certainly the second most experienced player in this Top 8; he continued a steady success rate on the Grand Prix scene earning his 5th Top 8. In the up and coming category, you have Cristophe Haim who went from being a rookie at Pro Tour-Osaka to becoming one of the top European players in a period of six months. Another player I believe deserves a note is Dario Minieri. He has been doing better and better at events since he began traveling on the GP and PT circuit. This is the first Top 8 for the young Italian player, but I expect it is not the last. Gary Wise, Gabriel Nassif and John Larkin were among players to miss the Top 8 narrowly. 
 
@@ -222,7 +222,7 @@ September 1 has come and gone quietly. The quarterly Banned and Restricted annou
 
 ### Suspended Update
 
-![](http://www.wizards.com/sideboard/images/USNAT01/829.jpg)
+![](https://i.ormos.uk/b9/81/b981370908bb4ed12d99ff87c42a1696f427ba54a0494511845d28374608a062.jpg)
 
 Pro Tour regular Dan Clegg has been suspended by the DCI for a period of one year. The reason listed was "Excessive accumulated warnings for procedural errors, misrepresentation and slow play". Clegg is legendary on the Tour for his extremely "cautious" pace of play. This was compounded by Dan accumulated two game losses in Sydney - one during the Worlds itself and one during the Australian Open. In the first case, he failed to keep a record of his life total accurately, in the second, he played two lands on the same turn. Players are still debating as to whether foul play at all was involved, but DCI apparently felt the they had enough reason to hand down a harsh verdict.
 

@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *by Sideboard Staff* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPBA00/892.jpg)
+![](https://i.ormos.uk/e0/9b/e09b9c4fbf31e48cbfabe9f6d12bad647c76f7626ce5e72414cc801797062d6b.jpg)
 
 This match was between the experienced Michael Pustilnik, who has played almost 20 Pro Tours and won GP-Memphis, faced a very difficult match against the 2000 Argentinean star and Nationals runner-up Jose Ignacio Barbero. They were both playing NecroDonate or "Trix." 
 

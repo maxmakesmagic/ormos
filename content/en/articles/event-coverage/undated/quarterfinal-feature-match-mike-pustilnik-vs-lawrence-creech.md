@@ -37,7 +37,7 @@ archive_source:
   sha256: f8171d0f7d8f05438f7bae150a91941bd82c1378eafac7a16b587b9ee7483104
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTLA01/703.jpg)
+![](https://i.ormos.uk/3d/04/3d04bf0b99ce3c1d42b7f5e0e87c19cc07e5f499e0749e23c4997559e1eedadf.jpg)
 
 Mike Pustilnik, or Mikey P to his adoring fans, is really on a hot streak. He finished 6th in Chicago, and has had fairly high finishes in his last three Grand Prix performances. He's devoting himself full time to Magic, and that devotion is paying serious dividends. Lawrence Creech is a new face to the Top 8 of a Pro Tour, but he did finish 28th in Chicago, so winning isn't foreign to him. Both players had awkward drafts, and were both forced into playing three colors. Mike is playing blue/white/black, and Creech is playing blue/white/green. The match is best of five, so the first player to three wins. 
 
@@ -45,7 +45,7 @@ Game One began with the basics of a good blue/white base deck - from both player
 
 *Game 1 to Pustilnik.* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTLA01/704.jpg)
+![](https://i.ormos.uk/1a/07/1a0783837008c26580ad2535480f1934c272202c5cc6267d97ac14e866c6260c.jpg)
 
 In game 2, the players both opened with Galina's Knight. Creech followed that up with a Benalish Trapper and Tidal Visionary, while Mike could only summon a Spirit Weaver. Creech put a Wings of Hope on his Galina's Knight and started to serve up the beats. When Mike tried to Shackles the Knight, Lawrence Repulsed it, and the Shackles went into the graveyard. On Lawrence's turn, he played out a Pincer Spider and an Angelic Shield. Had he been more patient, he could have laid the Pincer Spider on the next turn and paid kicker, but instead, all he could do was play a Charging Troll without the ability to regenerate. It didn't matter, since Mikey P didn't have an immediate answer for the Troll. Then Creech decided, it seemed, to lose this game as well. Several turns in a row he just didn't attack with the Charging Troll. Mike didn't have any defenses lined up, having tapped out repeatedly for Faerie Squadron, Probe, and Vodalian Serpent, all with kicker. There were three turns where Creech could have attacked and beat down on Pustilnik, but instead simply passed the turn. It is unclear what he was waiting for, but he did draw another bomb in Sabertooth Nishoba, but at that point it wasn't as relevant, as Mikey P had built up his defenses, and had a Benalish Trapper he could use to tap down the Beast. When Mikey P summoned the Stormscape Master, Creech again conceded. 
 
@@ -55,7 +55,7 @@ In game 3, both players started out by playing Stormscape Apprentices, and Mikey
 
 *Game 3 to Creech.* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTLA01/706.jpg)
+![](https://i.ormos.uk/2c/ce/2ccea6e14f132b930718e0307336bd417d255f185ab5e809a52af17e66c1aa80.jpg)
 
 This game was odd. Both players were missing mana - Pustilnik white, Creech blue. Both players said "go", turn after turn. Pustilnik's first creature was a Vodalian Serpent with kicker. At that point, it was the only non land permanent on the board. Mikey Excluded a Creech attempt at Razorfoot Griffin, and drew into a Slinking Serpent, Vodalian Zombie, and Stormscape Apprentice. Creech drew a Chromatic Sphere and used it to play a Stormscape Apprentice which he paired up with a Pincer Spider. It didn't matter, though. 
 

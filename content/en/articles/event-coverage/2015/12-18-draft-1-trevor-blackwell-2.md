@@ -51,7 +51,7 @@ render_recovery:
   - Реестр колоды
   occurrences: 1
 ---
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpatl01/935.jpg)
+![](https://i.ormos.uk/af/29/af296496209ba8da1dc026cb4560c4c4bffa1cd18b6c8ce25f4d7bcccbcd3587.jpg)
 
 Trevor was the first to open, generally not a seat that is highly coveted amongst veteran Rochester drafters. There were many solid cards in this packs, including a couple of outstanding choices, making Blackwell's first pick very important.
 

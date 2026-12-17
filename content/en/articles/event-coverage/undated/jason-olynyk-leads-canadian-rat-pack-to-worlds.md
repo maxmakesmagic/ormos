@@ -967,7 +967,7 @@ Jason - 1 Paul - 0
 
 Paul brought in 2 [Sun Droplet](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sun+Droplet), 3 [Cranial Extraction](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cranial+Extraction), and 1 Meloku taking out 3 Mox, 2 [Mana Leak](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak), and a [Mindslaver](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mindslaver). Jason took out 2 Needles, 1 [Nekrataal](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nekrataal), 4 Jittes, 1 Ink-Eyes, and 1 [Nezumi Shortfang](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nezumi+Shortfang) to make room for 4 [Distress](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Distress), 1 [Hippie](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hippie), 3 [Cranial Extraction](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cranial+Extraction), and 1 Shaman.
 
-![Mindslaver](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mindslaver)
+![Mindslaver](https://i.ormos.uk/ff/e3/ffe3438d706314a39d3fcffb24667a69ab8495d43ff24c045e425f7a2232f894.jpg)
 
 ### Game 2
 
@@ -1153,7 +1153,7 @@ Tyler finally found something in Trike on his next turn, taking down a fresh [Ne
 
 He failed.
 
-![Blackmail](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blackmail)
+![Blackmail](https://i.ormos.uk/9c/c5/9cc5cb0986d34e87d57ed6837dcb405de9e7a758b304f55269a28ef4caeb6957.jpg)
 
 Evan - 2 Tyler - 1
 
@@ -1279,7 +1279,7 @@ Both players made identical plays on turn one [Serum Visions](https://web.archiv
 
 Paul resolved [Solemn Simulacrum](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Solemn+Simulacrum) and Tyler flipped his Top EOT to cast [Thirst for Knowledge](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thirst+for+Knowledge) - he pitched a [Chrome Mox](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chrome+Mox). He untapped to play his own Simulacrum and replayed his Top. Paul untapped and played Meloku and Tyler lost his happy feeling. "The Clouded Mirror…sure." The fifteen-year-old bounced Meloku with [Echoing Truth](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Echoing+Truth). Paul set off a search for empty sleeves by making a token creature in response. The token swung in and Tyler narrowed his eyes, "Again he draws first blood."
 
-![Solemn Simulacrum](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Solemn+Simulacrum)
+![Solemn Simulacrum](https://i.ormos.uk/29/0b/290bce8638dd3cdfd755369d00a95dcdea69a86b346db3298f2a553bef035fb9.jpg)
 
 "Let's see what you got," probed Paul as he replayed Meloku. The answer was [Condescend](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Condescend). He dug down to find an [Annex](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Annex) and left Paul two pieces away from a tron although he did not complete his own either.
 

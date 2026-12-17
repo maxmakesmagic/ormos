@@ -44,7 +44,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi01/890.jpg)*Hiroaki Hoshino vs. Kohei Yamadaya*
+![](https://i.ormos.uk/18/13/1813f219c6a82849cf7c58c35b8001ec85472c9a5e50b9e63b71b16f56ab276c.jpg)*Hiroaki Hoshino vs. Kohei Yamadaya*
 
 The two are not known, as many are, for strong finishes, or vaunted skills. Instead, Hiroaki Hoshino and Kohei Yamadaya are known for their sportsmanship and overall pleasant attitude towards the game. That, and their passion for money draft. This was evidenced by Hoshino's team name at Pro Tour New York: Cycle Money Draft
 
@@ -56,7 +56,7 @@ Game two was Hoshino's chance to shine. He started with Krosan Avenger, then ste
 
 Hoshino made a Werebear, but looked at Yamadaya's five untapped mana and had a feeling that said "Second Thoughts". The Werebear went in alone, adding a Springing Tiger to his team. Unfortunately for him, there was no Second Thoughts. There was only Kirtar's Wrath. It was only after Hoshino tried to rebuild with Nantuko Disciple that Yamadaya drew the phantom spell.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi01/891.jpg)*Kohei Yamadaya*
+![](https://i.ormos.uk/a8/5d/a85d12128d4d609a65c0358c7ee5c099650decce325d25b9a7490a5ecb2eb97f.jpg)*Kohei Yamadaya*
 
 Hoshino pre-empted that bit of programming with a dangerous bit of sideboard technology: Price of Glory. Spectators practically fell over in amazement. Now all of Yamadaya's best spells would leave him unable to play more. Yamadaya blew his Aether Burst on the Disciple in response.
 
@@ -66,7 +66,7 @@ They traded hits for four, but that wouldn't lead to a Yamadaya victory. He was 
 
 Hoshino mulliganed in the deciding game. He bounced back with twin Werebears, for the time being held back by a Pilgrim of Justice. Krosan Avenger heard about Hoshino's party and decided to stop by. Yamadaya played a fifth land and tried to pretend like he wasn't holding Second Thoughts. Hoshino refused to attack.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi01/892.jpg)*Hiroaki Hoshino*
+![](https://i.ormos.uk/48/10/4810bc279d5fd9c4765e2c0dd92d283158a50451b20b960d849de83c38628b61.jpg)*Hiroaki Hoshino*
 
 Yamadaya's defenses were strengthened by Beloved Chaplain. Hoshino knew from the first game that he couldn't wait things out; there were bound to be fliers. Still, he didn't have the tools to overcome. Treetop Sentinel confirmed his suspicions.
 

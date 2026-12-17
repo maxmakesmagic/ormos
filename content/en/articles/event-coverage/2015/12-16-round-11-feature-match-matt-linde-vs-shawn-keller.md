@@ -48,13 +48,13 @@ render_recovery: []
 
 In a matchup of seasoned pro tour Veterans, Shawn Keller and Matt Linde were both playing for a chance at the top 8. Keller's Tradewind Survival deck faced off against Linde's Counter-Oath deck. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPPHX00/fm11a.jpg)**Game 1** 
+![](https://i.ormos.uk/65/20/6520423b7936fd40994dd624ac67111c27ece82e32cd0a6afa552c1291e5ed72.jpg)**Game 1** 
 
 Keller started off strong laying lands, Wall of Roots and 2 Tradewind Riders during the first 4 turns. Linde laid his own lands, a Sylvan Library, and attempted to cast an Oath of Druids which was Force of Willed by Keller. Keller systematically started to bounce Linde's lands starting to control the table. Linde's second try at an Oath of Druids was counterspelled by Keller, but Linde was ready this time with a Force of Will pitching an Annul. 
 
 Keller seemed unfazed though as he continued on bouncing Linde's lands, casting a Wall of Roots and a Morphling to add to his ever growing army. Linde activated his oath dredging up his own Morphling and continued laying lands that Keller bounced. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPPHX00/fm10b.jpg)
+![](https://i.ormos.uk/c3/60/c360d0e24b366d5f0132d4e2f8b2a9f1b6e22a0c7c415e2d03f720536ba6f752.jpg)
 
 The critical point in this match came in turn 8. Keller bounced some lands, ignoring the Oath of Druids on the board and attacked with his Morphling. Linde blocked and let his Morphling die while Keller spent one mana keeping his alive. During Keller's end step, Linde impulsed and then during his upkeep, oathed. Going through basically his entire library save 5 cards, Linde oathed up a Crater Hellion which devastated Keller. Keller looked visibly shaken as he didn't think that there was a Crater Hellion in the deck. Keller made his Morphling a 1/5 and bounced one of his Tradewinds back to his hand, but lost the other Tradewind Rider, and both Wall of Roots. 
 
@@ -70,7 +70,7 @@ Keller then played a board while Linde casted a Brainstorm. What followed was a 
 
 With Linde essentially tapped out and only having 3 cards in hand, Keller attempted to cast a Back to Basics. Linde was ready though with his second Force of Will pitching a Brainstorm. Linde then oathed up a Crater Hellion hitting a Gaea's Blessing on the way down. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPPHX00/fm10b.jpg)
+![](https://i.ormos.uk/c3/60/c360d0e24b366d5f0132d4e2f8b2a9f1b6e22a0c7c415e2d03f720536ba6f752.jpg)
 
 Keller played a Survival on the next turn, which was okay with Linde. Interestingly enough, Keller decided not to use Linde's own Oath of Druids to call up a creature. This may have been Keller's downfall as after the Crater Hellion passed away, he had no more chance to use the Oath of Druids. At this point, Keller's chance at a comeback seemed remote. Several turns passed for both players as Keller started using Survival, first getting Squee, Goblin Nabob and then filling his hand with creatures. After several turns, Keller attempted to Emerald Charm the Oath of Druids, but Linde had a Counterspell ready. Keller countered with his own Counterspell, which Linde stopped with a Pyroblast. 
 

@@ -37,7 +37,7 @@ archive_source:
   sha256: 8d35c63f7588b2e808b272de448ca198d6eaf540d58514f6a2c11150a9a7826e
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi01/977.jpg)*Daisuke Haneda vs. Yuji Otsubo*
+![](https://i.ormos.uk/cc/59/cc59e597d65b332a8d2dfd17a2b520339abb0183627278a0024242a1357bac82.jpg)*Daisuke Haneda vs. Yuji Otsubo*
 
 This is the first chance for Tokyo's Daisuke Haneda and Handa's Yuji Otsubo to step into the pit of the Feature March. Otsubo has two GP Top 8s, most recently at Sapporo, while this is Haneda's third Grand Prix. Both players are sporting black, widely panned as Odyssey's weakest color.
 

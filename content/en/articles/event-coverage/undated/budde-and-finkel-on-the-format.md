@@ -37,7 +37,7 @@ archive_source:
   sha256: 8ffc5f6a1db33180bab41ff5817ae6a8ce7ce413f269bbbcf0f37f3c7ac629a7
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptny01/a935.jpg)*Kai Budde and Phoenix Foundation*
+![](https://i.ormos.uk/bc/b4/bcb4f3fbbc7df4e0435b0cfac036a1b48867b9cdaa55beede9897e8cefd8345b.jpg)*Kai Budde and Phoenix Foundation*
 
 I sat down with arguably the game's two best players in Jon Finkel and Kai Budde and asked them for some thoughts on varying aspects of PTNY. Their responses were similar is some areas, different in others, but the basic gist of the conversation was that draft is superior to all other formats. (Big shocker there, no?)
 

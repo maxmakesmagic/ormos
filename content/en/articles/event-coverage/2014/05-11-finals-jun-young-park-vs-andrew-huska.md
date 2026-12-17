@@ -68,7 +68,7 @@ The first game of the match was about as one-sided as a game can get. Park's dec
 
 "So I basically need you to brick here," Huska said with a smile.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpmin14/fhuska.jpg)
+![](https://i.ormos.uk/e6/33/e6332760f671f23dec0b1c71d07bb81b00a288a6b0ba9608098122476612c651.jpg)
 
 *Andrew Huska*
 
@@ -80,7 +80,7 @@ When Park put both cards on the top of his deck, Huska knew he was beat. Two [Ta
 
 The second game was a reversal of fortunes, with Huska jumping out to a very early lead. [Tarmogoyf](https://web.archive.org/web/20140511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf) hit the table early and began to attack. [Fulminator Mage](https://web.archive.org/web/20140511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fulminator+Mage) ran interference, taking out Park's lands, keeping him from the all-important seven. Even an [Obstinate Baloth](https://web.archive.org/web/20140511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Obstinate+Baloth) couldn't stop Huska, as he immediately removed it with [Liliana of the Veil](https://web.archive.org/web/20140511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana+of+the+Veil). Park was able to fog two attacks from the Goyf with a pair of [Sakura-Tribe Elder](https://web.archive.org/web/20140511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sakura-Tribe+Elder)s, but a second Goyf really put the hammer down. With one last turn before the lethal attack came, Park managed to clear the board with an [Engineered Explosives](https://web.archive.org/web/20140511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Engineered+Explosives), but a [Raging Ravine](https://web.archive.org/web/20140511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Raging+Ravine) was able to pick up where the Goyfs left off and end things before Park could reach seven lands. Park had one turn to draw a Scapshift, but the green card he revealed ended up being a [Search for Tomorrow](https://web.archive.org/web/20140511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Search+for+Tomorrow), forcing him to concede.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpmin14/fpark.jpg)
+![](https://i.ormos.uk/c2/a2/c2a2d83798c3779c97d286da8582ea4028d5ff5a18ebc6e7a82567e4269c5224.jpg)
 
 *Jun Young Park*
 

@@ -44,7 +44,7 @@ archive_source:
   sha256: 85659c66a5053b1303a3bee2f96df8e58a3f83a4d5be328019df673f6386c3be
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/GPMAN00/Images/T8Kastle.jpg)**Name:** Darwin Kastle  
+![](https://i.ormos.uk/eb/71/eb71ce2c87198981d33c11e856553cd9043e9216c536b3fadc3808b2b7cd176d.jpg)**Name:** Darwin Kastle  
 **Age:** 29  
 **Location:** Medford, MA, USA  
 **Occupation:** Professional Magic player  

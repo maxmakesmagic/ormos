@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *By Forrest Evans*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/CANNAT00/Images/LBFlaus.jpg)
+![](https://i.ormos.uk/95/89/958991cb20bb3649cc46d4ac6707c2bd6b8d66d9c8f7c0519b06d1104579e134.jpg)
 
 This matchup featured Terry Lau of Richmond, BC, against Sam Lau of Scarborough, Ontario, playing for a slot on the Canadian national team. These two players seemed very relaxed as they sat down for what was sure to be an interesting match of Sam's Accelerated Blue deck , against Terry's monoblue Tinker variant. This matchup seemed to be about which player got to play his game: either Terry would run over Sam with fast mana, or Sam would be able to counter key spells and ride Morphling to victory.
 
@@ -70,7 +70,7 @@ Terry Lau - 1 Sam Lau - 2
 
 ### Game 4
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/CANNAT00/Images/LBFsamlau.jpg)
+![](https://i.ormos.uk/a9/1f/a91f06994da029bdf9420996e9741f2091ce3f1f1b2096c145c9e5e6219eba15.jpg)
 
 Sam Annulled a Grim Monolith and countered a Tangle Wire, but Terry still forced out a Defense Grid and another Tangle Wire. Shortly afterwards, Terry played a Helix, and it looked like Sam was going to lose. After Terry tinkered for a Phyrexian Processor and paid ten life, no one in the room felt Sam had more than a remote chance of surviving. But then Terry made a mistake, and when Terry went to untap a Dynamo with Voltaic Key so he could make a 10/10, Sam used his Powder Keg to destroy the Processor and Dynamo in response. This was devastating to Terry, as his main route to victory condition was gone, and now Sam was getting enough land to play around the Helix. He got out a Stronghold Machinist, and even though Terry still had control, he could not produce a threat. Seal of Removal and Grim Monolith came into play soon after, and Terry was in big trouble. In an attempt to delay the inevitable, he Tinkered for another Tangle Wire, but it didn't stop Sam from playing the Morphling in his hand, and Terry conceded with no way to deal with the Morph. 
 

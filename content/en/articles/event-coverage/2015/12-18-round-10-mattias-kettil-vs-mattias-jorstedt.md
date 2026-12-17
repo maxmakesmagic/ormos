@@ -44,7 +44,7 @@ archive_source:
   sha256: 8f713ceeebcf74a255fafc61d65b0aaf2eac75cdc8d233f33fd85d5c1b2267b5
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpbia01/a916.jpg)*Mattias Kettil vs. Mattias Jorstedt*
+![](https://i.ormos.uk/40/ee/40eec6bbc56429f4663d5455da714224d563140bfbecbb72ba7d6dd3069ba9fb.jpg)*Mattias Kettil vs. Mattias Jorstedt*
 
 The Swedes had the advantage of sitting next to each other in the draft and were able to co-operate with Mattias Kettil drafting blue-white and Mattias Jorstedt taking green-black. "I only stabbed him five or six times for the fun of it" - Kettil. Before the match they felt Kettil had the advantage with the amount of card drawers, but Jorstedt had Overrun. This was only the second time they'd played against each other in a major tournament. Last time Kettil came out on top.
 
@@ -64,7 +64,7 @@ A Concentrate put Kettil even more cards up and although Jorstedt used Morbid Hu
 
 A Pulsating Illusion finally gave Jorstedt a creature worth using the Ghastly Demise on. The situation was bad for him as he had to leave the third Elephant back on defense. Kettil Repelled a Nantuko Disciple to "timewalk" Jorstedt as he was getting close to killing him. With the kill next turn Kettil turned three of Jorstedt's four swamps into islands in Jorstedt's upkeep. Jorstedt drew a swamp though and was able to flashback Morbid Hunger to stay alive.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpbia01/a917.jpg)*Mattias Kettil*
+![](https://i.ormos.uk/03/82/03826cad4743045f283792555a2573854edb21bb9ba643110bffa03d6142b8ae.jpg)*Mattias Kettil*
 
 Jorstedt's creatures were forcing some damage through. At one point he could have won the game on a technicality as Kettil, in the middle of working out blockers, declared one creature as a blocker and then went to use his Cephalid Looter's ability before he'd decided how he was going to block with the others. Jorstedt didn't want to screw out a friend and didn't call him up on it.
 

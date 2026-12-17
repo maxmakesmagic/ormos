@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *by Ben Ronaldson*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/GPPORTO00/Images/162.jpg)Table 1 First Draft. 
+![](https://i.ormos.uk/af/a4/afa49558a94be4b4c3489fd030eb3abe26bf9267e8360e3a20c9b41ae840e776.jpg)Table 1 First Draft. 
 
 The players: Mike Pustilnik, Noah Boeken, Antoine Ruel, Ed Fear, Helder Coelho, Paco Llopis, David Williams and Morgan Karlsson. 
 

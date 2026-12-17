@@ -44,7 +44,7 @@ archive_source:
   sha256: e569107452b2813b0f28681d5f0b51e60a55162776153d9b99a5d2a37c25796a
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPGOT01/916.jpg)*Jos Schreurs*
+![](https://i.ormos.uk/c4/3c/c43ce0b63f13a680d0fa26d081cae47ca38f3ce29d6a6f2ee761fcafe8dd2d60.jpg)*Jos Schreurs*
 
 Around 450 players from Europe and America visited beautiful Gothenburg, Sweden to play in the 2001 Grand Prix Gothenburg. Most of them were hoping to be able to travel back to wherever they live with perhaps some money and some Pro Tour points. Others again were hoping for more than that. They were hoping to take home the Champion trophy.
 

@@ -447,7 +447,7 @@ Game 2 started much better for Jonathan Randle, and he played his dream opening 
 
  
 
-![Mistbind Clique](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mistbind+Clique)
+![Mistbind Clique](https://i.ormos.uk/d7/d9/d7d915fa9b8f6bd09dc68e7725c600305c83e40f9f19fe4a689282013506aa79.jpg)
 
 With a [Mistbind Clique](https://web.archive.org/web/20170721042326/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mistbind+Clique) on offense, plenty of cards in hand, and two [Bitterblossom](https://web.archive.org/web/20170721042326/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bitterblossom)s generating a sea of cloned Faerie stormtroopers Randle was well positioned to see out the game in just a couple of turns and level the match.
 
@@ -501,7 +501,7 @@ Game 1 started swiftly, with Russ Davies managing a Doran just seconds before a 
 
  
 
-![Chameleon Colossus](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Chameleon+Colossus)
+![Chameleon Colossus](https://i.ormos.uk/bf/16/bf1637adaf7db7923936c4a498364d744df3021d518f2187283c3409de43ba6a.jpg)
 
 Boom! Russ Davies' Doran knocked again at the door of the red deck, dropping Kyriazis to 5 life. Kyriazis hit back with an [Ashenmoor Gouger](https://web.archive.org/web/20170721042326/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ashenmoor+Gouger) and, stuck on 4 land, had to waste two [Skred](https://web.archive.org/web/20170721042326/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skred) to remove the Siege Tower on Russ' next attack, dropping to just 2 life as the [Tarmogoyf](https://web.archive.org/web/20170721042326/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf) swelled to a ¾. Davies followed up with a [Chameleon Colossus](https://web.archive.org/web/20170721042326/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chameleon+Colossus), but on only 9 life himself would have to be careful. Kyriazis played a Demigod Of Revenge, but it was one of those rare Demigods that doesn't arrive in play tapped and attacking, but sits back on defense. It's not enough though - [Shriekmaw](https://web.archive.org/web/20170721042326/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shriekmaw) removed Kyriazis' Magus of The Moon which was the only non-black creature he had, and the Pro:Black [Chameleon Colossus](https://web.archive.org/web/20170721042326/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chameleon+Colossus) romped home for the final points.
 
@@ -515,7 +515,7 @@ Ioannis Kyriazis 1 - 1 Russ Davies
 
  
 
-![Loxodon Warhammer](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Loxodon+Warhammer)
+![Loxodon Warhammer](https://i.ormos.uk/04/d4/04d4d316ef40c33bb78d68fcee4ed503fb6425282b3e13ea242cf58cd868c9af.jpg)
 
 Another full speed collision between two muscled decks in Game 3 - Figure Of Destiny, Figure Of Destiny, [Ashenmoor Gouger](https://web.archive.org/web/20170721042326/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ashenmoor+Gouger) for Kyriazis while Davies responded with a [Tarmogoyf](https://web.archive.org/web/20170721042326/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf), Wall Of Roots, and Doran. With a mana base of basic forests and swamps Kyriazis' Magus Of The Moon did little to stop Davies playing his spells, and it certainly did nothing to stop him casting a [Loxodon Warhammer](https://web.archive.org/web/20170721042326/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loxodon+Warhammer). Before he could equip it to anything and begin gaining life back, however, a Demigod Of Revenge flew directly over the heads of Russ' creatures and demolished his life total in just a few swift turns. The Magus Of The Moon that had seemed to have so little immediate impact in fact proved crucial - keeping Davies from getting anywhere close to the 2GGGG he would need for a [Cloudthresher](https://web.archive.org/web/20170721042326/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cloudthresher) to survive the Demigod.
 

@@ -50,7 +50,7 @@ render_recovery: []
 
 [Noah Boeken's Deck](https://web.archive.org/web/20151216000000/http://archive.wizards.com/eventarticle.asp?event=EURO00&name=900d2decks#boeken) 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/EURO00/Images/261.JPG)
+![](https://i.ormos.uk/4c/b4/4cb49febf749ffee3714501baad85c5edcd5fb6c873e8fd56663ee6de13fbb37.jpg)
 
 Before the match, Noah Boeken turned to me and said, "Did you hear what he said? He said 'Shall we roll a die?' Didn't he learn anything from Copenhagen?!" Boeken teasing Raphael Levy about his ejection from Grand Prix Copenhagen set the tone for a fun, and friendly feature match. Both players had perfect 5-0 records going into this round and were each hoping to carry undefeated records into Saturday. [click here](https://web.archive.org/web/20151216000000/http://archive.wizards.com/eventarticle.asp?event=EURO00&name=947d2levy) to read about Levy's draft.
 

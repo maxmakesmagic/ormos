@@ -44,7 +44,7 @@ archive_source:
   sha256: c40062370b5025c4f226edc32773f6ff8a85ab0276f0a592db84379c0a8b1a61
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPGOT01/945.jpg)*Another danger of smoking*
+![](https://i.ormos.uk/13/f6/13f613a72b130f5fa116f300904ba92af9c21fc11558160ba6af444950f65a8e.jpg)*Another danger of smoking*
 
 During the first round of the second day, many players and spectators discovered a weird smell in the playing area. A couple even reported the burnt smell. It turned out that the smell came from the French player Franck Canu's jacket. The Frenchman had been smoking half a cigarette or so, and then he had put it into his pocket without extinguishing it properly.
 

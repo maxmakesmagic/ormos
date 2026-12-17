@@ -39,7 +39,7 @@ render_recovery: []
 ---
 *by Sideboard Staff* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPNOR01/SGSteveAndCronies.jpg)
+![](https://i.ormos.uk/ef/b2/efb2951ff7134515ee0d11d1057b7e52097c6b80f046b90a2aa6ef6fc926d90d.jpg)
 
 Bill Stead is a little-known player from Tampa, Florida. He's done well in a number of PTQ's, but only made the trip to one Pro Tour, Dallas. He doesn't follow the Pro Tour too closely and isn't familiar with its stars. It's up to Steve O'Mahoney-Schwartz to educate him in this, the first of two semifinals. 
 
@@ -49,7 +49,7 @@ Fortunately for Stead, he had his deck's best answer in the form of an Agonizing
 
 OMS 1, Stead 0 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPNOR01/SFStead2.jpg)
+![](https://i.ormos.uk/ce/ca/ceca9035f30a7217e6415431ed38a08724c734200839deba5c4b3e550cd62d39.jpg)
 
 Game two was SteveO's time to have mana problems. While the three-time GP champ was able to cast a second turn Utopia Tree, and a third turn Razorfoot Griffin, his mana supplies stopped there for far too long. Stead was able to cast a second turn Shivan Zombie followed by a third turn Kavu Aggressor, and was able to keep the pressure on eventually casting Maniacal Rage on both creatures. SteveO tried to mount a comeback, casting Armadillo Cloak on a Charging Troll, but Stead had the best possible answer: a Plague Spores killing the Troll and a Forest enchanted by Fertile Ground. Two turns later, the board was swarming with Stead-controlled Kavus and the game was over. 
 
@@ -57,7 +57,7 @@ OMS 1, Stead 1
 
 Game 3 saw Steve O, playing first, started things off with a tap land, followed by a second turn Thornscape Apprentice. Bill started off even faster, playing first turn Battleflies, second turn Shivan Zombie. After Steve played a land and said go, Stead, after having his Zombie tapped, cast Kavu Aggressor, seemingly taking the advantage. SteveO, with two sac lands in play, then had a lot of contemplating to do, having to decide whether to cast one of his two Benalish Emissaries With or without kicker) or Serpentine Kavu. Finally saccing a land to cast a kicked Emissary, targeting Stead's lone Swamp (The Floridian hadn't played a land on turn 4), Stead top decked a second, casting a Hooded Kavu. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPNOR01/SFSteveTrademarkPen.jpg)
+![](https://i.ormos.uk/5f/f6/5ff6ffa36e5db2fc4cdd316bface4e54022e1905dd2a2dc478eeeee1e0cce3a6.jpg)
 
 After Steve passed played a land and passed his turn, Bill drew into another land, a Mountain. After casting a second Hooded Kavu and taking OMS to 17, SteveO played his second Emissary, destroying the second Swamp. Unfortunately for the PTLA4 champ, Stead drew his third (of seven) Swamp and continued to attack with one Hood, taking SteveO to 15. SteveO then continued to solidify the table, casting a Serpentine Kavu, but Stead has a surprise waiting in the form of a Scorching Lava for Steve's Thornscape Apprentice. 
 

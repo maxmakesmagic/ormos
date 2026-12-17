@@ -50,7 +50,7 @@ The first game of this match opened like you would expect in this matchup. Huska
 
 "I actually don't want to Pact yet," Huska explained.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpmin14/qfholiday.jpg)
+![](https://i.ormos.uk/b7/68/b768c533c518c6fd2e3d7b1499a899636eec8afd11e2c8dc76bd70907dffdf86.jpg)
 
 *Nathan Holiday*
 
@@ -60,7 +60,7 @@ He then began his assault, sending a [Scavenging Ooze](https://web.archive.org/w
 
 In the next game, Holiday was forced to mulligan, but his hand was pretty good for a six-carder. [Wall of Roots](https://web.archive.org/web/20140511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wall+of+Roots) enabled an early [Birthing Pod](https://web.archive.org/web/20140511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birthing+Pod), and it began turning his creatures into other, better creatures. [Voice of Resurgence](https://web.archive.org/web/20140511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voice+of+Resurgence) became [Sin Collector](https://web.archive.org/web/20140511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sin+Collector), stripping [Rakdos Charm](https://web.archive.org/web/20140511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakdos+Charm) from Huska's hand. When Holiday topdecked a [Kitchen Finks](https://web.archive.org/web/20140511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitchen+Finks) a turn later, it turned that into [Murder](https://web.archive.org/web/20140511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Murder)ous Recap, taking out Huska's freshly-cast [Scavenging Ooze](https://web.archive.org/web/20140511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scavenging+Ooze). Huska was able to rip a [Maelstrom Pulse](https://web.archive.org/web/20140511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Maelstrom+Pulse) to get rid of the Pod, but the damage was done. Between the creatures that were already in play and the ones in his hand, Holiday was in complete control of the game despite his mulligan. The final shot was fired by a [Shriekmaw](https://web.archive.org/web/20140511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shriekmaw), which Holiday cast to get rid of Huska's lone [Tarmogoyf](https://web.archive.org/web/20140511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf).
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpmin14/qfhuska.jpg)
+![](https://i.ormos.uk/cf/7b/cf7bd8ac70c9ffdddf1ee1643138d44db2cda6958654e5d3be77be54fb6dacbc.jpg)
 
 *Andrew Huska*
 
@@ -72,7 +72,7 @@ This match was long and tedious, but ended with a flash of brilliance. In the fi
 
 Late in the game, with Orange down to 5, Laehn went for the kill, casting a [Snapcaster Mage](https://web.archive.org/web/20140511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapcaster+Mage). With the trigger on the stack, Orange [Electrolyze](https://web.archive.org/web/20140511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Electrolyze)d it, but Laehn had a second Snapcaster in his hand in response. The second one got [Mana Leak](https://web.archive.org/web/20140511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak)ed, which Laehn tapped out to pay for. This gave Orange a free window to cast [Sphinx's Revelation](https://web.archive.org/web/20140511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphinx%27s+Revelation) for eight, going up to a much safer 13 life and a hand filled with cards. This, in turn, let Laehn have a free turn. If he had the combo in his hand, the game was over. If he didn't, Orange would come out the extreme winner in the exchange. It turned out he didn't and Orange just took over. From that point, Orange's extreme card advantage allowed him to run Laehn out of cards, eventually winning one more massive fight over a [Snapcaster Mage](https://web.archive.org/web/20140511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapcaster+Mage) before Laehn conceded.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpmin14/qforange.jpg)
+![](https://i.ormos.uk/34/d9/34d9e81e8eadbdf84bc615d013e3e5c58f6ccdf1864eab2dbaf838c1f56b6179.jpg)
 
 *Gregory Orange*
 
@@ -80,7 +80,7 @@ Late in the game, with Orange down to 5, Laehn went for the kill, casting a [Sna
 
 For the second game, Laehn made the unorthodox decision to draw in this heavy control matchup. Unfortunately for him, Orange had a trump card in this matchup, and it wasn't one I expected: [Crucible of Worlds](https://web.archive.org/web/20140511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crucible+of+Worlds). It hit play on turn three, allowing Orange to effectively keep Laehn locked down on lands, constantly recurring a [Tectonic Edge](https://web.archive.org/web/20140511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tectonic+Edge) to kill a land. Whenever he had the chance, he would use it to recur an [Arid Mesa](https://web.archive.org/web/20140511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arid+Mesa), furthering his own mana base. Eventually, Laehn managed to get enough basic lands into play to cast a [Batterskull](https://web.archive.org/web/20140511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Batterskull), but Orange had enough control of the game to keep it from attacking. [Path to Exile](https://web.archive.org/web/20140511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Path+to+Exile) and a [Snapcaster Mage](https://web.archive.org/web/20140511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapcaster+Mage) made sure it stayed unequipped, despite Laehn's efforts, returning and recasting it. It was almost [Mana Leak](https://web.archive.org/web/20140511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak)ed, but Laehn had the [Spell Snare](https://web.archive.org/web/20140511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spell+Snare) to force it back into play.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpmin14/qflaehn.jpg)
+![](https://i.ormos.uk/d9/75/d97520998cb5e59ec4571b2d98d3b5acd151d1d38dce2e133b3716c86888ea03.jpg)
 
 *Taylor Laehn*
 

@@ -50,7 +50,7 @@ Remember this gem?
 
 If you haven't been playing since the dawn of forever, you might not have ever encountered it, but its lineage lives on in some more contemporary examples.
 
-<table><tbody><tr><td>&#10;						<div><div><img alt="Grand Arbiter Augustin IV" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Grand+Arbiter+Augustin+IV"></div></div>&#10;					</td>&#10;					<td>&#10;						<div><div><img alt="Thalia, Guardian of Thraben" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Thalia%2C+Guardian+of+Thraben"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
+<table><tbody><tr><td>&#10;						<div><div><img alt="Grand Arbiter Augustin IV" src="https://i.ormos.uk/a5/7a/a57ac30c3d52b6602772e3bc3bc9d6f8c0a76ea25f552247d18a79b6ef29cc33.jpg"></div></div>&#10;					</td>&#10;					<td>&#10;						<div><div><img alt="Thalia, Guardian of Thraben" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Thalia%2C+Guardian+of+Thraben"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
 
 Every one of these cards is framed as a way to punish greedy opponents for not playing or having enough mana to operate normally. A tax of one mana is seemingly small, but often incredibly significant. Just compare these two cards.
 

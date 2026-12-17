@@ -37,7 +37,7 @@ archive_source:
   sha256: 309a1bd836ea97b1c29915aa0d4b640ee535c44c2aa3c845510395d331b50153
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTLA01/767.jpg)
+![](https://i.ormos.uk/cd/f0/cdf0d34f301abc62934b91aec2913d627c2ccce8cb8f2fff44ac6b4cc3f540f2.jpg)
 
 Michael Pustilnik and Svend Sparre Geertsen are both at 9-1-1 record right now. A 2-1 finish in this draft pod will guarantee either of them a slot in the Top 8.
 
@@ -53,7 +53,7 @@ Halam Djinn hit Pustilnik once, but a Recoil was able to send it back to Geertse
 
 Pustilnik boarded out his Dismantling Blow for a Metathran Zombie. Geertsen, knowing about Pustilnik's somewhat precarious mana situation, boarded in Pain/Suffering.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTLA01/768.jpg)
+![](https://i.ormos.uk/03/8e/038ed6cf7c2646c1e38bdf72a53421bd594574c4e3f52683d9a01419eae1f67e.jpg)
 
 Pustilnik played a Phyrexian Infiltrator and proceeded to attack with it for a few turns, removing Geertsen's creatures along the way. Geertsen used Suffering to destroy his opponent's only Island, then cast Hypnotic Cloud to take out a bunch of good cards, but he still did not have any offense on the table.
 
@@ -69,7 +69,7 @@ Geertsen boarded in a Tainted Well, further trying to meddle with his opponent's
 
 This time it was Geertsen's turn to mulligan. His new hand was keepable but far from exciting. Geertsen could not muster an early offense, but much like his opponent in the first game, he drew into the other lands he needed very quickly.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTLA01/769.jpg)
+![](https://i.ormos.uk/7b/27/7b272fc1eb8b8ef4291fdf8442c6ceb59b83a4e9ac4396696a2cfc356fba97c3.jpg)
 
 Marauding Knight came to play as a 4/4, but Pustilnik had a number of answers. His Phyrexian Infiltrator needed just one more Island to trade with the Knight, and he cast a Stormscape Apprentice to go along with it.
 

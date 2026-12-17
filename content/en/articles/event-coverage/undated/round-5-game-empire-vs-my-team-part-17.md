@@ -37,7 +37,7 @@ archive_source:
   sha256: a3cc141b8d8c368632daa28cd737575dca79ce035a0840e0cd4bbbbbb0284f27
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptny01/a917.jpg)*Game Empire vs. My Team Part 17*
+![](https://i.ormos.uk/ce/a0/cea0cea0cebf5a61c378bfb9198ee71ad1c8ebacc662a7c78a271aa81bccd061.jpg)*Game Empire vs. My Team Part 17*
 
 This match wasn't just a standard tangle between two undefeated teams. Nor was it merely the sort of star-studded extravaganza generally associated with the Pro Tour. No, this was a repeat of a practice match that happened just a week before. The light-hearted atmosphere that the players brought with them erased the seriousness that comes with play at this level.
 
@@ -49,7 +49,7 @@ Brian Selden was swarming Zvi Mowshowitz with plenty of three casting cost nasti
 
 Comer had meanwhile dispatched Shvartsman with an outrageous 6/7 Emblazoned Golem. At the far end, Justin Gary and Terry Tsang were mired in the control mirror. Tsang was the recipient of early beats, but counteracted Gary's discard with a Benalish Heralds. The standoff had Tsang's Stormscape Apprentice and Cavern Harpy against Gary's Harpy and Urborg Drake, with Tsang far behind on life.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptny01/a921.jpg)*My Team Part 17*
+![](https://i.ormos.uk/c2/74/c274e308e1b477fce5f2ef7ce62b800ef348497e9d97300a2547a613dd0d35a0.jpg)*My Team Part 17*
 
 In Selden's game two he destroyed Mowshowitz's early game with a Bloodfire Infusion on his Hooded Kavu. He followed up with a pair of creatures to beat down. Mowshowitz matched him, and it was a race. Verdeloth got Maliced, but provided Saprolings to chump block, keeping Mowshowitz in the game.
 
@@ -61,7 +61,7 @@ Just as this was going on, Mowshowitz had topdecked Darigaaz, the Igniter to sta
 
 And so it all came down to Tsang versus Gary. Tsang had taken a lot of damage, and chose to eat some more to wipe out Gary's hand with Hypnotic Cloud. Gary happily showed him his three lands. His Duskwalker hit again, and then drew a Cloud of his own. This one was much more successful, stealing Confound, Gerrard Capashen and Stormscape Battlemage.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptny01/a922.jpg)*Game Empire*
+![](https://i.ormos.uk/6f/66/6f66768a984b3e49c2a9e8de49e0b789c0068e6cefaa4d669e7aa205cd91bc98.jpg)*Game Empire*
 
 Still, Tsang wasn't out of gas. He played out Stormscape Apprentice for the Duskwalker and Benalish Heralds to refill his hand. The last Duskwalker hit put Tsang to four. Holding Recover and a land, Gary suicided his Vodalian Merchant into Tsang's defenses. The two extra cards he got to see were both lands. Tsang's air force started to swing, and it looked like they would be forced into game three.
 

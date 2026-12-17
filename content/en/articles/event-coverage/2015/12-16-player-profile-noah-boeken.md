@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *Last Updated 7/14/2000*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/EURO00/Images/342.JPG)Birthdate: January 6, 1981  
+![](https://i.ormos.uk/43/97/4397c3afad557d020a76f7a3fe6e0bc4b514e2cae922d81b294499ec9fc52f64.jpg)Birthdate: January 6, 1981  
 **Birthplace:** Amsterdam, The Netherlands  
 **Residence:** Amsterdam, The Netherlands  
 **Languages:** Dutch, English  

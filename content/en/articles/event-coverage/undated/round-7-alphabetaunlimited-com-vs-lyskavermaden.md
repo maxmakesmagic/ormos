@@ -37,7 +37,7 @@ archive_source:
   sha256: d52858ef96d813ac7c2399a645dfd9d01cbd5244030fff0bf0c98d439f97fb82
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptny01/a880.jpg)*AlphaBetaUnlimited.com vs. Lyskavermaden*
+![](https://i.ormos.uk/f4/53/f453321172cfd9dcb364106cd00aeac087ed80ddf51816e9af5e4591548a6480.jpg)*AlphaBetaUnlimited.com vs. Lyskavermaden*
 
 While shuffling, there was some talk about Fuller's reputation for trash talking. Valkyser commented "You didn't wash your hair" to Fuller, which seemed to confuse a few people in the area. Never at a loss for words, Mark Rosewater mentioned that "In Germany, that's probably funny".
 
@@ -45,13 +45,13 @@ Benafel started off his match strong against Mello, using Prohibit to counter Ra
 
 On the other side of the table, Kroger had the attack zone locked down thanks to two tappers, Benalish Heralds, Benalish Knight and Standard Bearer. Benafel had won his first game, and the score was even. Valkyser and Fuller shuffled for game two, and continued their friendly trash talking. Valkyser proposed "How about we lose today and win tomorrow?" Fuller responded by asking "What? You lose today and we win tomorrow? Okay!"
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptny01/a882.jpg)*Lyskavermaden*
+![](https://i.ormos.uk/de/b7/deb783861bd6d28817d57e230ee0e2b10bb719bc668a611cf782074b1f9f69f0.jpg)*Lyskavermaden*
 
 Kroger and Boeken were still at a stalemate, as Obsidian Acolyte and Standard Bearer along with a full ground army kept Boeken's red/black deck in a less than aggressive position. However, Boeken did have out Smoldering Tar, which was dealing a point of damage a turn. Benafel started off his second game strong with Tower Drake and Tidal Visionary, but Mello made the situation much less optimal with Razorfin Hunter. It pinged away Benafel's troops, while Mello built an army of his own. This helped Mello to win the second game, bringing his match to a deciding third. Valkyser used Breath to kill off two of Fuller's creatures in their second game, and summoned the Phelddagrif. This left Valkyser with only a mountain untapped, but Fuller did not have a removal spell available to capitalize on the situation. Fuller looked towards Boeken on the other side of the table, and asked his teammate "How are you doing over there?", implying that he was about to lose, and that Boeken had to win his match. Fuller used Tangle in an attempt to stop the bleeding, but it didn't help matters. He lost the game, putting his team down a match.
 
 Boeken and Kroger were still in their first game, and Boeken sacrificed his Smoldering Tar, targeting the Standard Bearer. Kroger responded by using Obsidian Acolyte to give his Bearer protection from black. This gave Boeken the opportunity to go for it all with Death Grasp, since it now could not target the Bearer. However, Kroger had Pollen Remedy to save himself. With the board now heavily in his favor and no Smoldering Tar to worry about, Kroger won the first game.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptny01/a881.jpg)*AlphaBetaUnlimited.com*
+![](https://i.ormos.uk/63/85/6385e4d6347bca407bb3447cb8f09f057d8b06366afdf882f97e82d6ed02ffe6.jpg)*AlphaBetaUnlimited.com*
 
 Benafel had his flying beatdown at full force in his third game, with Razorfoot Griffin and Hunting Drake flying through the air, and Shoreline Raider holding down the ground. Mello seemed to be beaten, but used Illuminate with red kicker to kill off Benafel's Griffin. This brought Benafel down to a fragile two life points, and Mello had Plague Spitter out. It dealt a point on Mello's next upkeep, and attacked for the win, since it would deal the last point of damage needed as it hit the graveyard. This gave Lyskavermaden the win
 
