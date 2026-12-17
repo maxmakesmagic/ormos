@@ -1,0 +1,63 @@
+# Editing the archive
+
+The archive stores article and event pages as Markdown files in [`content/`](../content/). Each file starts with a YAML header. [Build the site locally](building.md) to preview changes.
+
+## Article credits and dates
+
+List writers under `authors` and translators under `translated_by` in the article header. Both lists use `slug` and `name` to link to a person's profile. If the original credit differs from the profile name, add `byline` to that person's entry.
+
+A profile lists translations separately from articles the person wrote. Each translation links to the original writer's profile. The author search filter only includes writers.
+
+Use `published` for the actual publication date. Set `presentation_date` if the article uses a different date as part of its premise.
+
+## Articles with several parts
+
+To group related article pages, list their canonical paths under `associated_pages` in the introduction's header. Author listings group the pages under the introduction.
+To send readers to a random branch, add `data-random-branch` to the introduction's start link. Give the link an `href` to a starting branch so it also works without JavaScript.
+
+## Event names
+
+Each line in `data/event-names.jsonl` records an event code, a display name, and the archive path that supports the name.
+Use `Grand Prix <place> <year>` and `Pro Tour <name> <year>`. Put any edition qualifier before the year. Use the year when the event took place.
+
+## Flash players
+
+Flash uses the pinned Ruffle package installed by `npm ci`. The Flash catalog in `data/flash.json` records the SHA-256 hashes for movies on `media.ormos.uk` and puzzle images on `i.ormos.uk`.
+To place a Flash player in an article, add `![Animation name](/flash/<catalog-id>)` as a separate paragraph.
+Add a `poster_url` to the catalog entry if readers open the embedded player from a preview image.
+
+## Card images
+
+Use a `card-frame` figure in Markdown to add a frame around a card image.
+Keep an original card link around the image when available. Add a `figcaption` if the archive records a caption.
+
+```html
+<figure class="card-frame">
+  <img src="https://i.ormos.uk/..." alt="Card name">
+</figure>
+```
+
+## Search index
+
+The search plan records the order of pages within each shard. Keep that order when you edit `data/search-plan.json` because Pagefind uses it to assign page numbers.
+When you add a canonical page, append its path to a shard or add a shard for it.
+
+## Media links
+
+`data/media-urls.jsonl` records public destinations for historical image and media URLs. Each line contains `original_url`, `target_url`, and `kind`. An original URL can have several entries when the archive holds different versions.
+
+The builder uses the media map to repair historical links and prefers Ormos copies to verified Wizards or Wayback destinations. When you add a working destination, remove its original URL from `data/missing-media.jsonl`.
+
+## Add a standalone page
+
+Save the page as `sites/<slug>.md`.
+Start the first line with `# ` and the page title.
+The archive builder publishes the page at `/<slug>` with the shared archive layout and adds it to the sitemap.
+
+## Find a page by its old URL
+
+Paste the original article or event URL on the [lookup page](https://archive.ormos.uk/lookup). The lookup opens a matching permalink. If several pages match, it prefers English.
+
+To share a lookup, use `/lookup?url=<encoded-url>` or `/lookup?hash=<sha1>`. Compute the SHA-1 hash from the exact URL in UTF-8.
+
+The builder expands `data/wizards-urls.csv.gz` to `/wizards-urls.csv` and uses it to build the lookup. It also reads source URLs in document headers.
