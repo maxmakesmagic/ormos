@@ -12,7 +12,9 @@
 
 ## Where the material comes from
 
-Ormos uses copies of Wizards’ websites saved by the Internet Archive’s Wayback Machine to reconstruct articles and restore links between them. You can see what Wizards published in [its May 2008 article index](data/sources/wizards-fullarchive-20080518.md). Some pages and images are still missing.
+Wizards retired many older articles when it moved DailyMTG to a new publishing system in 2022. [A brief history of Wizards’ *Magic* websites](docs/WIZARDS.md) traces the changes back to 2002.
+
+Ormos uses copies of those sites saved by the Internet Archive’s Wayback Machine to reconstruct articles and restore links between them. Some pages and images are still missing.
 
 At the foot of an article, you can copy a permanent link, view the Markdown in this repository and open the archived capture when one is available.
 
@@ -20,6 +22,8 @@ If you spot a problem, select “Report problems” at the bottom of the page. T
 
 ## Working on Ormos
 
-[Build the site locally](docs/building.md) · [Edit the archive](docs/editing.md) · [Deploy the site](docs/deployment.md)
+- [Build the site locally](docs/building.md)
+- [Edit the archive](docs/editing.md)
+- [Deploy the site](docs/deployment.md)
 
 [Fan content notice](LICENSE)
