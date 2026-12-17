@@ -20,7 +20,9 @@ To reuse full-text Pagefind shards across local builds, pass `--pagefind-cache <
 
 The builder reads redirects, Wizards URL mappings, the search shard list, and video transcripts from `data/`. The checkout contains these files.
 
-If the archived credit differs from the author name, add `byline` to the author entry in the article header. The article displays that credit. Author listings use `slug` and `name`.
+List writers under `authors` and translators under `translated_by` in the article header. Both lists use `slug` and `name` to link to a person's profile. If the original credit differs from the profile name, add `byline` to that person's entry.
+
+A profile lists translations separately from articles the person wrote. Each translation links to the original writer's profile. The author search filter only includes writers.
 
 Use `published` for the actual publication date. Set `presentation_date` if the article uses a different date as part of its premise.
 

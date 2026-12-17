@@ -201,11 +201,20 @@ def _place_flash(body: str, items: tuple[FlashItem, ...]) -> tuple[str, str]:
 
 @dataclass(frozen=True, slots=True)
 class Person:
-    """Store an author name and its archive path component."""
+    """Store a contributor's profile and optional original credit."""
 
     slug: str
     name: str
     byline: str = ""
+
+    @classmethod
+    def read(cls, credit: dict[str, Any]) -> Person:
+        """Read an author or translator from the article header."""
+        return cls(
+            component(credit["slug"]),
+            str(credit["name"]),
+            str(credit.get("byline") or ""),
+        )
 
     @property
     def credited_name(self) -> str:
@@ -271,6 +280,7 @@ class Document:
     column_slug: str
     column: str
     authors: tuple[Person, ...]
+    translated_by: tuple[Person, ...] = ()
     flash_ids: tuple[str, ...] = ()
     associated_pages: tuple[AssociatedPage, ...] = ()
     associated_aliases: tuple[str, ...] = ()
@@ -282,14 +292,6 @@ class Document:
     @classmethod
     def read(cls, metadata: dict[str, Any]) -> Document:
         """Read page metadata from the article header."""
-        authors = tuple(
-            Person(
-                component(person["slug"]),
-                str(person["name"]),
-                str(person.get("byline") or ""),
-            )
-            for person in metadata.get("authors") or ()
-        )
         column_slug = metadata.get("column_slug")
         original_publication = metadata.get("reprint_of")
         presentation_date = metadata.get("presentation_date")
@@ -313,7 +315,10 @@ class Document:
             published=str(metadata.get("published") or ""),
             column_slug=component(column_slug) if column_slug else "",
             column=str(metadata.get("column") or column_slug or ""),
-            authors=authors,
+            authors=tuple(Person.read(p) for p in metadata.get("authors") or ()),
+            translated_by=tuple(
+                Person.read(p) for p in metadata.get("translated_by") or ()
+            ),
             associated_pages=tuple(
                 AssociatedPage.read(value)
                 for value in metadata.get("associated_pages") or ()

@@ -9,6 +9,7 @@ import pytest
 
 from ormos.content import ArticleSource, Document, Person
 from ormos.paths import site_file, write_new
+from ormos.search import SearchIndex
 from ormos.site import Site
 from ormos.videos import VideoLibrary
 
@@ -467,6 +468,67 @@ def test_author_tables_show_all_articles_in_date_order(
         assert re.findall(r'href="([^"]+)"', table) == [
             link for row in rows for link in (paths[row], "/columns/feature")
         ]
+
+
+def test_translator_credits_and_profiles(tmp_path: Path) -> None:
+    """Keep translation credits separate from authorship on articles and profiles."""
+    translated = Document.read(
+        {
+            "id": "translated",
+            "kind": "article",
+            "path": "/ja/articles/translated",
+            "lang": "ja",
+            "authors": [{"slug": "alice", "name": "Alice"}],
+            "translated_by": [
+                {"slug": "bob", "name": "Bob", "byline": "B. Smith"},
+                {"slug": "carol", "name": "Carol"},
+            ],
+        }
+    )
+    written = replace(
+        _document("written", "2004-01-01"),
+        path="/ja/articles/written",
+        lang="ja",
+        authors=(Person("bob", "Bob"),),
+    )
+    _write_navigation(tmp_path, [translated, written])
+
+    article = site_file(tmp_path, translated.path).read_text(encoding="utf-8")
+    author_link = '<a href="/ja/authors/alice">Alice</a>'
+    assert f'<span data-pagefind-meta="author">{author_link}</span>' in article
+    credits = article.partition("Translated by")[2].partition("</div>")[0]
+    assert '<a href="/ja/authors/bob">B. Smith</a>' in credits
+    assert '<a href="/ja/authors/carol">Carol</a>' in credits
+    assert SearchIndex.document_filters(translated)["author"] == {"alice": "Alice"}
+
+    directory = site_file(tmp_path, "/authors").read_text(encoding="utf-8")
+    assert 'href="/authors/bob">Bob</a> <span class="count">2</span>' in directory
+    assert 'href="/authors/carol">Carol</a> <span class="count">1</span>' in directory
+    for prefix in ("", "/ja"):
+        bob = site_file(tmp_path, f"{prefix}/authors/bob").read_text(encoding="utf-8")
+        carol = site_file(tmp_path, f"{prefix}/authors/carol").read_text(
+            encoding="utf-8"
+        )
+        assert "<h2>Written by</h2>" in bob
+        assert "<h2>Written by</h2>" not in carol
+        originals, translations = bob.split("<h2>Translated by</h2>")
+        assert f'href="{written.path}"' in originals
+        assert f'href="{translated.path}"' not in originals
+        for table in (translations, carol.partition("<h2>Translated by</h2>")[2]):
+            assert f'href="{written.path}"' not in table
+            assert f'href="{translated.path}"' in table
+            assert author_link in table
+
+
+def test_author_directory_counts_a_self_translation_once(tmp_path: Path) -> None:
+    """Count distinct articles even if a writer also translated their own work."""
+    alice = Person("alice", "Alice")
+    article = replace(
+        _document("article", "2004-01-01"), authors=(alice,), translated_by=(alice,)
+    )
+    _write_navigation(tmp_path, [article])
+    directory = site_file(tmp_path, "/authors").read_text(encoding="utf-8")
+    assert 'href="/authors/alice">Alice</a> <span class="count">1</span>' in directory
 
 
 def test_column_tables_show_all_articles_in_date_order(
